@@ -1,7 +1,7 @@
 # Codebook — Fase 1
 ### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
 
-**Versione 1.3 — CONGELATA** · 8 ottobre 2026
+**Versione 1.4 — CONGELATA** · 8 ottobre 2026
 Universo: 109 comuni capoluogo (`frame.csv`)
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
@@ -56,6 +56,7 @@ Variabili di contesto a livello regionale, precompilate (§7):
 | `piano_anno` | AAAA / `s.d.` | v. R6 e il campo seguente |
 | `piano_anno_fonte` | `delibera` > `titolo_piano` > `titolo_file` > `dichiarazione_in_pagina` > `data_pubblicazione_pagina` > `non_determinabile` | **Gerarchia riscritta.** `frontespizio` e `metadati_pdf` sono stati **rimossi**: richiedono di aprire il PDF e R1 lo vieta, quindi in v0.1 il rango 2 della gerarchia semplicemente non esisteva. Sono riservati alla Fase 2, che ricodificherà il campo. `non_determinabile` è obbligatorio quando `piano_anno = s.d.` |
 | `piano_anno_incerto` | `si` / `no` | **Vincolo critico.** `data_pubblicazione_pagina` **non è mai sufficiente da sola** a valorizzare `piano_anno` se produrrebbe `post` o `2025_indeterminato`: in quel caso si usa `s.d.`, si pone `piano_anno_incerto = si` e si rimanda allo Stadio 3. *Motivo:* a Isernia gli allegati sono datati 04/04/2025 sulla piattaforma ma il contenuto usa il censimento **2001**. Poiché `piano_pre_post_2025` è la variabile indipendente centrale del paper, un falso positivo qui è l'errore più costoso dell'intera indagine. |
+| `piano_data_approvazione` | AAAA-MM-GG | **campo nuovo e decisivo (v1.4).** Data esatta della delibera, quando nota. Va compilato ogni volta che `piano_anno_fonte = delibera`. Il campo derivato `piano_pre_post_2025` si calcola **sulla data** quando questa è nota, e solo in sua assenza sull'anno.<br><br>**Perché serve la data e non l'anno.** Le Indicazioni operative sono del 10/03/2025, pubblicate in G.U. il 22/03/2025. Calcolare la variabile sull'anno manda in `2025_indeterminato` tutti i piani del 2025, **cancellando la distinzione proprio nell'anno in cui è più informativa**. Caso d'origine: Ascoli Piceno approva il 18/02/2025 (**prima** del decreto) e Ancona il 10/07/2025 (**dopo**), e con la regola per anno risultavano identiche; con la data esatta diventano `pre` e `post`. Essendo questa la variabile indipendente centrale del paper, era il difetto più costoso del codebook. |
 | `piano_anno_ultimo_stralcio` | AAAA | v. R6(b) |
 | `piano_anno_min` | AAAA | v. R6(c) |
 | `piano_url` | URL | Pagina di atterraggio. Se la pagina è morta e i documenti vivi: snapshot Wayback della pagina indice, URL diretti in `piano_file_elenco`, e `piano_reperimento = documenti_vivi_pagina_morta`. |
@@ -76,6 +77,7 @@ Variabili di contesto a livello regionale, precompilate (§7):
 | `coinvolgimento_evidenza` | citazione letterale, max 300 caratteri |
 | `coinvolgimento_url` | URL |
 | `coinvolgimento_fonte_tipo` | `delibera` / `news_comunale` / `verbale` / `stampa` / `sito_associazione` / `altro` |
+| `coinvolgimento_evidenza_forza` | *(v1.4)* `atto` / `comunicato_comunale` / `stampa` / `nessuna` — **lo zero documentato da un verbale di Consiglio non vale come quello desunto da una frase di un assessore sulla stampa**, e la distinzione va registrata invece di essere appiattita. Vale sia per gli zeri documentati sia per i codici positivi |
 | `coinvolgimento_soggetti` | organizzazioni citate (FISH, FAND, UICI, ENS, Anffas, consulta comunale disabilità…) |
 
 ### 2.4 Impegno formale alla pianificazione inclusiva *(sezione nuova)*
@@ -117,7 +119,16 @@ Sono **esclusi**, e vanno annotati in `note`:
 
 **Caso inverso, da contare:** un allegato del piano la cui **funzione dichiarata** è informare la popolazione e che ha una **propria pagina di pubblicazione** si conteggia in `materiali_*` ed è **escluso** da `piano_n_file`, per non duplicare. Annotare la scelta.
 
-*(v1.1, precisazione del discriminante.)* L'ispezione del caso Belluno mostra che «Norme comportamentali» porta il frontespizio del piano («PIANO COMUNALE DI PROTEZIONE CIVILE — ELABORATO: NORME COMPORTAMENTALI», ex L.R. 13/2022): è dunque formalmente un elaborato del piano. Il discriminante rispetto all'allegato «Informazione alla popolazione» escluso sopra è **unicamente l'esistenza di una pagina di pubblicazione propria, rivolta ai cittadini**. Il criterio è quindi editoriale, non documentale: conta se il comune lo ha *pubblicato come prodotto per la cittadinanza*, non come sia intitolato. Dichiararlo così nel paper, perché è una scelta di codifica che un revisore può contestare.
+**Discriminante definitivo** *(riscritto in v1.4; la formulazione v1.1 basata sulla «pagina propria» si è rivelata inapplicabile ai casi intermedi)*. Il criterio è **editoriale, non documentale**: non conta come l'artefatto sia intitolato né se sia formalmente un elaborato del piano, ma se il comune lo abbia **confezionato e messo a disposizione come prodotto informativo per i cittadini**. Si conta quando valgono entrambe:
+
+1. la **funzione dichiarata** è informare la popolazione (norme comportamentali, consigli di autoprotezione, schede «cosa fare se»), e
+2. è **raggiungibile da un contesto rivolto ai cittadini** — una pagina propria, oppure una pagina tematica o di rischio che lo propone al pubblico.
+
+**Non** si conta la mera comparsa nell'elenco allegati della scheda tecnica del piano, senza alcuna messa a disposizione editoriale.
+
+Casi risolti da questa formulazione: Belluno «Norme comportamentali», con pagina propria → **sì**; Ancona, 2 flyer per cittadini e scuole allegati alla scheda ma confezionati come prodotti divulgativi → **sì**; Fermo, Manuale «Norme comportamentali» linkato dalle pagine di rischio → **sì** (la v1.1 lo escludeva solo perché priva di pagina propria: incoerente con Belluno, che è lo stesso artefatto); un «Allegato — Informazione alla popolazione» presente solo nella lista allegati → **no**.
+
+Dichiararlo nel paper: è una scelta di codifica contestabile, e la formulazione precedente produceva esiti diversi per artefatti identici.
 
 **Materiali generati da un template sovracomunale** *(regola v1.3)*. Alcune regioni producono materiali divulgativi per conto dei comuni: il portale del Friuli-Venezia Giulia genera decine di **pieghevoli per area di attesa** da template regionale (74 per Trieste, 54 per Pordenone, 52 per Udine, 43 per Gorizia), pubblicati come allegati alle sezioni del piano.
 
@@ -136,7 +147,11 @@ Il valore di `materiali_livello` conserva comunque il fenomeno, che è interessa
 | `coordinamento_locale` | `si` / `parziale` / `no` / `nr` | `si` solo se la struttura istituita dal Sindaco comprende **tutte** le componenti previste: servizi sanitari e sociali, terzo settore, associazioni di rappresentanza. `parziale` con obbligo di specificare quali. *Attesa:* `parziale` è il caso modale e il `si` puro quasi inesistente. Bologna ha una convenzione bilaterale con l'Azienda USL — sanitario sì, terzo settore e associazioni no → `parziale`. |
 | `coordinamento_componenti` | multi-valore | `sanitario_sociale` / `terzo_settore` / `associazioni_rappresentanza` / `non_applicabile` (quando `coordinamento_locale` è `no` o `nr`) |
 | `censimento_persone` | `si` / `no` / `nr` | banca dati o auto-mappatura volontaria delle persone con specifiche necessità |
-| `censimento_tipo` | `banca_dati` / `auto_mappatura` / `misto` / `segnalazione_mono_rischio` | |
+| `censimento_tipo` | `banca_dati` / `auto_mappatura` / `misto` / `segnalazione_mono_rischio` / `acquisto_deliberato` | |
+
+**`censimento_persone = si` richiede che il sistema sia operativo** *(v1.4)*. Una delibera che **approva l'acquisto** di una piattaforma di censimento è un impegno, non un censimento: si codifica `censimento_persone = nr`, `censimento_tipo = acquisto_deliberato` e `impegno_inclusivo = si` con `impegno_tipo = atto_indirizzo`. *Caso d'origine:* Macerata, delibera di Giunta del 2026 per l'acquisto di una piattaforma di censimento dei fragili, con piano del 2021.
+
+**Escluso:** un campo «difficoltà motoria / visiva / uditiva grave» dentro il **modulo di iscrizione a un servizio di allertamento** non è un censimento né un'auto-mappatura: i sistemi di allertamento sono fuori dal perimetro (§2.5) e la raccolta è incidentale. *Caso d'origine:* Fermo. Si annota.
 
 **Esclusioni per `censimento_persone`:** i meccanismi legati a un **singolo rischio** (piani caldo/freddo, telefonia sociale estiva) e i servizi sociali ordinari non valgono `si`. Si annotano con `censimento_tipo = segnalazione_mono_rischio`, categoria **non valorizzante**. *Caso d'origine:* il Piano ondate di calore di Perugia manda volontari al domicilio di chi segnala disagi — presa in carico reale, ma mono-rischio e su auto-segnalazione reattiva, non una banca dati né un'auto-mappatura. *(v1.3)* In questi casi `censimento_persone` è **`nr`, non `no`**: l'esistenza di un meccanismo mono-rischio non è una fonte che attesti l'assenza di un censimento vero, e R4 resta valida. Altro caso: il Piano di Emergenza Caldo di Pordenone, gestito dalle Politiche sociali con l'azienda sanitaria, la Croce Rossa e associazioni di volontariato.
 
@@ -333,14 +348,25 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 | **1.1** | **2026-10-08** | Correzioni di schema dopo l'integrazione v1.0 dei 10 comuni del pilota. **Nessuna regola di codifica esistente è stata modificata**, tranne l'ampliamento del §2.4, che ha richiesto la ri-codifica di 1 comune (Pescara). |
 | **1.2** | **2026-10-08** | Recepita la ricognizione strategica: §7 rifatto, 2 falsi positivi, regola sulle esercitazioni, attesa sulla dipendente rivista. **Nessuna ri-codifica necessaria.** |
 | **1.3** | **2026-10-08** | Dopo il lotto FVG: 3 valori di enum, regola sui materiali da template sovracomunale, chiarimento su censimento mono-rischio. **Nessuna ri-codifica necessaria.** |
+| **1.4** | **2026-10-08** | Dopo il lotto Marche: `piano_data_approvazione` (correzione di un difetto di disegno sulla variabile indipendente centrale), `coinvolgimento_evidenza_forza`, discriminante dei materiali riscritto, censimento operativo vs deliberato. **3 ri-codifiche: Ascoli Piceno, Fermo, Macerata.** |
 
-> **Nota sulla stabilità delle regole.** Dalla v1.0 a oggi le *regole di codifica* sono cambiate **una sola volta** (l'ampliamento del §2.4 sull'impegno, v1.1, con ri-codifica di 1 comune). Tutto il resto sono valori di enum mancanti e precisazioni emerse dal contatto con i casi reali: additivi, senza effetto sui dati già raccolti. È questa la distinzione che rende il congelamento un argomento metodologico e non una formalità.
+> **Nota sulla stabilità delle regole.** Dalla v1.0 a oggi le *regole di codifica* sono cambiate **tre volte**: l'ampliamento del §2.4 sull'impegno (v1.1, 1 ri-codifica), il discriminante dei materiali e la soglia del censimento (v1.4, 2 ri-codifiche), più una ri-codifica per errore di applicazione (Ascoli). In più la v1.4 corregge un **difetto di disegno** sulla variabile indipendente centrale, che non impone ri-codifiche ma andava corretto prima di scalare. Tutto il resto sono valori di enum mancanti e precisazioni emerse dal contatto con i casi reali: additivi, senza effetto sui dati già raccolti. È questa la distinzione che rende il congelamento un argomento metodologico e non una formalità.
 
 ### v1.1 — correzioni di schema (additive, nessuna ri-codifica)
 
 L'integrazione ha mostrato che **cinque enumerazioni non avevano un valore per il caso vuoto**, costringendo il codificatore a inserire valori di servizio falsi che avrebbero inquinato le distribuzioni su tutti i 109 comuni. Aggiunti: `ostacoli_tecnici = nessuno` (escluso dal trigger di ritentativo), `materiali_ambito = non_applicabile`, `coordinamento_componenti = non_applicabile`, `piano_tipo_documento = non_determinabile`, `cartografie_stato = misto`, `piano_reperimento = documenti_vivi_pagina_non_reperita`. Chiarito il caso del portale temporaneamente indisponibile (§2.2) e il discriminante editoriale dell'allegato divulgativo (§2.5). Riscritta la nota sullo user-agent (§5) dopo il riscontro del WAF su MyPortal.
 
 **Correzione di un errore di fatto:** la v1.0 illustrava `cartografie_stato` dicendo che «a Belluno» lo zero significa «non esistono». Era sbagliato: Belluno ha 19 cartografie pubblicate. Esempio corretto.
+
+### v1.4 — dopo il lotto Marche: la correzione più importante dal congelamento
+
+| | |
+|---|---|
+| **`piano_data_approvazione`** | **correzione di un difetto di disegno.** `piano_pre_post_2025` si calcolava sull'anno, quindi tutti i piani del 2025 finivano in `2025_indeterminato`, cancellando la distinzione nell'anno in cui è più informativa. Ascoli (18/02/2025, pre) e Ancona (10/07/2025, post) risultavano identiche. Ora si calcola sulla data quando è nota. **Non richiede ri-codifica** — il campo derivato è ricalcolato dallo script — ma richiede di *aggiungere* la data dove la delibera è già stata identificata |
+| `coinvolgimento_evidenza_forza` | lo zero documentato da verbale di Consiglio non può valere come quello desunto da una frase sulla stampa |
+| **§2.5, discriminante riscritto** | la formulazione v1.1 («pagina di pubblicazione propria») dava esiti **diversi per artefatti identici**: il Manuale di Fermo escluso e le Norme comportamentali di Belluno incluse, pur essendo lo stesso tipo di documento. Nuovo criterio a due condizioni: funzione dichiarata di informare la popolazione **e** raggiungibilità da un contesto rivolto ai cittadini. Ri-codificato Fermo |
+| §2.6 | `censimento_persone = si` solo se il sistema è **operativo**; l'acquisto deliberato è impegno, non censimento. Ri-codificata Macerata. Escluso il campo sulla disabilità dentro i moduli di allertamento |
+| **Ri-codifica di Ascoli Piceno: 0 → 1** | il comunicato del Comune afferma che il piano è «caso di best practice in cui sono stati coinvolti esperti, tecnici, soccorritori **e persone con disabilità**» (presentazione alla sessione ONU di Ginevra sull'art. 29 della Convenzione, aprile 2025). È un'affermazione di coinvolgimento riferita alla disabilità **senza soggetti, atti o momenti identificati**: è la definizione letterale del codice 1, che esiste per questo caso. L'agente aveva applicato R9 scendendo a 0, ma R9 disambigua fra due codici quando l'evidenza è incerta, non declassa un'evidenza chiara di tipo generico. **Primo valore non nullo del dataset** |
 
 ### v1.3 — dopo il lotto FVG
 

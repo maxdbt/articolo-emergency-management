@@ -34,13 +34,14 @@ CAMPI_FRAME = ['id_comune', 'comune', 'slug', 'sigla', 'provincia', 'tipo_ente',
 CAMPI_CODIFICA = [
     # piano
     'piano_presente', 'piano_reperimento', 'piano_tipo_documento',
-    'piano_anno', 'piano_anno_fonte', 'piano_anno_incerto',
-    'piano_anno_ultimo_stralcio', 'piano_anno_min',
+    'piano_anno', 'piano_data_approvazione', 'piano_anno_fonte',
+    'piano_anno_incerto', 'piano_anno_ultimo_stralcio', 'piano_anno_min',
     'piano_url', 'piano_n_file', 'piano_n_fascicoli',
     'piano_cartografie', 'cartografie_stato', 'piano_formato',
     # coinvolgimento (processo)
     'coinvolgimento_disabili', 'coinvolgimento_evidenza', 'coinvolgimento_url',
-    'coinvolgimento_fonte_tipo', 'coinvolgimento_soggetti',
+    'coinvolgimento_fonte_tipo', 'coinvolgimento_evidenza_forza',
+    'coinvolgimento_soggetti',
     # impegno formale (intenzione dichiarata) - campo nuovo v1.0
     'impegno_inclusivo', 'impegno_tipo', 'impegno_evidenza', 'impegno_url',
     'impegno_atto',
@@ -79,7 +80,9 @@ ENUM = {
     'coordinamento_locale': {'si', 'parziale', 'no', 'nr'},
     'censimento_persone': {'si', 'no', 'nr'},
     'censimento_tipo': {'banca_dati', 'auto_mappatura', 'misto',
-                        'segnalazione_mono_rischio'},
+                        'segnalazione_mono_rischio', 'acquisto_deliberato'},
+    'coinvolgimento_evidenza_forza': {'atto', 'comunicato_comunale', 'stampa',
+                                      'nessuna'},
     'confidenza': {'alta', 'media', 'bassa'},
     'piano_anno_incerto': {'si', 'no'},
     # v1.0: 'frontespizio' e 'metadati_pdf' rimossi (richiedono di aprire il PDF,
@@ -91,6 +94,7 @@ ENUM = {
 
 # campi introdotti dalla v1.0: assenti nei JSON del pilota, che va integrato
 CAMPI_V1 = ['piano_reperimento', 'piano_tipo_documento', 'piano_anno_incerto',
+            'coinvolgimento_evidenza_forza',
             'piano_n_fascicoli', 'cartografie_stato', 'impegno_inclusivo',
             'impegno_tipo', 'materiali_livello', 'materiali_ambito',
             'coordinamento_componenti', 'ostacoli_tecnici']
@@ -118,10 +122,22 @@ def leggi_json(cartella):
     return out
 
 
+# Indicazioni operative: firmate il 10/03/2025, in G.U. il 22/03/2025.
+# La soglia adottata e' la pubblicazione in Gazzetta.
+SOGLIA_DATA = '2025-03-22'
+
+
 def derivati(d):
     """Campi calcolati, non codificati a mano."""
+    # v1.4: se la data esatta della delibera e' nota, decide lei. Calcolare
+    # sull'anno mandava tutti i piani del 2025 in '2025_indeterminato',
+    # cancellando la distinzione nell'anno in cui e' piu' informativa.
+    data = str(d.get('piano_data_approvazione', '')).strip()
     anno = str(d.get('piano_anno', '')).strip()
-    if not anno or anno in ('s.d.', 'None'):
+    prepost = ''
+    if len(data) == 10 and data[4] == '-':
+        prepost = 'pre' if data < SOGLIA_DATA else 'post'
+    elif not anno or anno in ('s.d.', 'None'):
         prepost = ''
     else:
         try:
@@ -211,6 +227,16 @@ def qa(riga, errori, avvisi):
             and riga.get('piano_anno_incerto') != 'si'):
         err('anno da data_pubblicazione_pagina produce "%s": serve s.d. + '
             'piano_anno_incerto = si' % riga.get('piano_pre_post_2025'))
+
+    # v1.4: con fonte 'delibera' la data esatta va compilata, altrimenti
+    # si perde la distinzione pre/post per i piani del 2025
+    if (riga.get('piano_anno_fonte') == 'delibera'
+            and not (riga.get('piano_data_approvazione') or '').strip()):
+        avv('fonte = delibera senza piano_data_approvazione: '
+            'pre/post 2025 resta approssimato all\'anno')
+    if riga.get('piano_pre_post_2025') == '2025_indeterminato':
+        avv('piano del 2025 senza data esatta -> determinare la data della '
+            'delibera, e\' la variabile indipendente centrale')
 
     # v1.0: coerenza anno / fonte
     if (riga.get('piano_anno') or '').strip() in ('s.d.', '') and riga.get('piano_presente') == 'si':
@@ -306,7 +332,8 @@ def main():
                       'piano_pre_post_2025', 'coinvolgimento_disabili',
                       'coinvolgimento_binario', 'impegno_inclusivo',
                       'materiali_comunicativi', 'materiali_livello',
-                      'coordinamento_locale', 'censimento_persone', 'confidenza'):
+                      'coordinamento_locale', 'censimento_persone',
+                      'coinvolgimento_evidenza_forza', 'confidenza'):
             c = Counter(str(r.get(campo, '')) for r in fatte)
             print('  %-24s %s' % (campo, dict(sorted(c.items()))))
 
