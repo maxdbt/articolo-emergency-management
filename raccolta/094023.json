@@ -1,0 +1,96 @@
+{
+  "id_comune": "094023",
+  "comune": "Isernia",
+  "piano_presente": "si",
+  "piano_anno": "s.d.",
+  "piano_anno_fonte": "non_determinabile",
+  "piano_url": "https://web.archive.org/web/20250514063339/https://www.comune.isernia.it/it/page/piano-comunale-di-protezione-civile",
+  "piano_n_file": 4,
+  "piano_cartografie": 2,
+  "piano_file_elenco": [
+    {
+      "titolo": "Piano di Protezione Civile - Parte generale",
+      "url": "https://isernia-api.municipiumapp.it/s3/3372/allegati/protezione-civile/parte_a_isernia.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "Piano comunale di Protezione Civile - Lineamenti di pianificazione",
+      "url": "https://isernia-api.municipiumapp.it/s3/3372/allegati/protezione-civile/parte_b_isernia.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "Piano di Protezione Civile - Modello di intervento",
+      "url": "https://isernia-api.municipiumapp.it/s3/3372/allegati/protezione-civile/parte_c_isernia.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "Procedure per l'attivazione del sistema di Protezione Civile",
+      "url": "https://isernia-api.municipiumapp.it/s3/3372/allegati/protezione-civile/fasi_emergenza.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "Aree di attesa",
+      "url": "https://isernia-api.municipiumapp.it/s3/3372/allegati/protezione-civile/aree_emergenza.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Caratteristiche aree di attesa",
+      "url": "https://isernia-api.municipiumapp.it/s3/3372/allegati/protezione-civile/caratteristiche-aree-di-attesa.pdf",
+      "tipo": "cartografia"
+    }
+  ],
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "",
+  "coinvolgimento_url": "",
+  "coinvolgimento_fonte_tipo": "",
+  "coinvolgimento_soggetti": "",
+  "materiali_comunicativi": "nr",
+  "materiali_tipo": "",
+  "materiali_url": "",
+  "materiali_n": 0,
+  "materiali_elenco": [],
+  "coordinamento_locale": "nr",
+  "censimento_persone": "nr",
+  "censimento_tipo": "",
+  "confidenza": "media",
+  "data_accesso": "2026-10-08",
+  "note": "CASO ANOMALO RILEVANTE PER IL PILOTA: link rot da migrazione di CMS. Il Comune di Isernia ha migrato il sito da Municipium a un nuovo portale WordPress (comune.isernia.it) intorno a novembre 2025. La pagina di atterraggio del piano, https://www.comune.isernia.it/it/page/piano-comunale-di-protezione-civile, restituisce ora 404 e non ha equivalente sul nuovo sito: la pagina tematica https://comune.isernia.it/argomento/protezione-civile/ e' viva ma COMPLETAMENTE VUOTA (nessun servizio, documento, ufficio o notizia associati), e la ricerca interna del sito per 'protezione civile' non restituisce nulla di pertinente. I SEI PDF DEL PIANO SONO TUTTAVIA ANCORA ONLINE E RAGGIUNGIBILI sul vecchio storage isernia-api.municipiumapp.it (verificati tutti con richiesta HTTP: 206/application-pdf, 2026-10-07). Per questo piano_presente = 'si' e non 'nr': i documenti sono reperibili online, ma solo tramite ricerca su motore, non piu' tramite navigazione del sito comunale. In piano_url si riporta lo snapshot Wayback del 14/05/2025 della pagina di atterraggio, unica pagina indice citabile; gli URL diretti dei PDF in piano_file_elenco sono invece quelli vivi. ELENCO FILE: la pagina archiviata dichiara 'Nella sezione Allegati e' possibile visionare tutti i documenti del Piano comunale di Protezione Civile' e ne elenca 6, tutti datati 04-04-2025 (data di ricaricamento su Municipium, non di redazione). Struttura classica a tre parti (Parte generale / Lineamenti di pianificazione / Modello di intervento) + Procedure di attivazione + due allegati sulle aree di attesa. DUBBIO DI CODIFICA: 'Aree di attesa' (2,63 MB) e 'Caratteristiche aree di attesa' (37,07 MB) sono classificati come cartografia sulla base del solo titolo e del peso, senza apertura dei file; se fossero schede testuali piano_n_file salirebbe a 6 e piano_cartografie a 0. ANNO: non determinabile da fonte esterna. Nessuna delibera di approvazione reperita (albo pretorio e amministrazione trasparente di Isernia non indicizzati per questo atto; la convocazione di Consiglio del 29/09/2025 non contiene il piano all'ordine del giorno). Il piano e' redatto 'nell'ambito del Progetto Vigilpro' e la Parte generale usa i dati del censimento 2001 ('20.884 residenti'), quindi si tratta con alta probabilita' di un piano di meta' anni 2000 non aggiornato, ma per non violare R1 non si e' aperto il frontespizio. Si e' deliberatamente EVITATO di usare la data di pubblicazione pagina (04-04-2025), perche' coderebbe come 'post-2025' un documento quasi certamente anteriore di vent'anni, con un falso positivo grave sulla variabile derivata piano_pre_post_2025. Codificato 's.d.' e confidenza 'media'. COINVOLGIMENTO: nessuna evidenza. Nessuna fonte comunale, nessuna delibera, nessun organo associativo, nessuna notizia di stampa locale collega il piano di Isernia a disabilita', persone con specifiche necessita' o associazioni di rappresentanza. Codice 0. MATERIALI: nessun opuscolo, brochure, infografica, video o pagina web divulgativa del comune reperita; 'nr'. NON CONTATE: (a) la notizia comunale 'Campagna Io non rischio - buone pratiche di protezione civile, giornate nazionali 14 e 15 ottobre 2023' (campagna nazionale non prodotta dal comune); (b) l'esercitazione del 7 febbraio nel 'Festival dell'Educazione Civica' promossa dalla Prefettura e dal Comando VVF di Isernia (non prodotta dal comune e rivolta alle scuole nell'ambito di un progetto prefettizio). COORDINAMENTO 2025 e CENSIMENTO: nessuna fonte in alcun senso, quindi 'nr' (R4). Nessun elenco nominativo di persone con disabilita' incontrato. PORTALE REGIONALE (passo 4): il Molise NON ha repository dei piani comunali. Il sito https://protezionecivile.molise.it/ ha sezioni Ente, Documenti (Studi e pubblicazioni, Bollettini), Rischi, Volontariato e servizi online URBI (albo pretorio, amministrazione trasparente della Regione): nessuna sezione 'Pianificazione' ne' 'Piani comunali'. Il piano di Isernia non e' presente sul portale regionale. Passo 4 a resa zero per questa regione. || INTEGRAZIONE v1.0 (2026-10-08). CASO DI SCUOLA DEL VINCOLO CRITICO SU piano_anno_incerto, citato dal §2.2: gli allegati sono datati 04/04/2025 sulla piattaforma Municipium, ma la Parte generale usa i dati del censimento 2001 ('20.884 residenti'). Usare 'data_pubblicazione_pagina' avrebbe prodotto piano_pre_post_2025 = 'post', classificando come allineato alle Indicazioni operative del 10/03/2025 un documento di vent'anni prima: il falso positivo piu' costoso dell'indagine, dato che piano_pre_post_2025 e' la variabile indipendente centrale. La scelta del pilota e' quindi CONFERMATA e ora NORMATA: piano_anno = 's.d.', piano_anno_fonte = 'non_determinabile' (in v0.1 il campo era vuoto perche' il codice non esisteva), piano_anno_incerto = 'si', rinvio allo Stadio 3. piano_reperimento = 'documenti_vivi_pagina_morta': i sei PDF rispondono tutti 206 application/pdf sul vecchio storage isernia-api.municipiumapp.it, mentre la pagina di atterraggio risponde 404 sul nuovo portale WordPress e la pagina tematica /argomento/protezione-civile/ e' viva ma completamente vuota. Non 'solo_archivio': i documenti sono raggiungibili sul web vivo, non solo su Wayback, e il §2.2 imporrebbe altrimenti piano_presente = nr. Conferma della ricetta Municipium del §5: i file sopravvivono alla dismissione del sito. piano_n_fascicoli = 4 (Parte generale, Lineamenti di pianificazione, Modello di intervento, Procedure per l'attivazione) contro piano_n_file = 4 testuali + 2 allegati sulle aree di attesa classificati come cartografia. cartografie_stato = 'pubblicate' (i 2 allegati sono online e verificati), con il dubbio di classificazione gia' annotato dal pilota e rinviato allo Stadio 4. IMPEGNO INCLUSIVO = nr. Ricerca nuova: la ricerca interna comune.isernia.it/?s=disabilita+protezione+civile restituisce '0 Risultati'; nessun ordine del giorno, mozione o obiettivo di DUP reperito. MATERIALI: confermato 'nr' con materiali_livello = 'nessuno'. Nessun prodotto divulgativo del comune esiste, quindi R1c non e' esercitabile e lis/caa/easy_to_read/braille/sottotitoli restano necessariamente vuoti. materiali_ambito valorizzato 'piano_generale' come valore di servizio (il §2.5 non prevede un valore per il caso 'nessun materiale'). OSTACOLI = sito_in_migrazione: migrazione da Municipium a WordPress intorno a novembre 2025, con link rot completo sulla sezione protezione civile.",
+  "coder": "pilota+integrazione-v1.1",
+  "query_log": [
+    "site:comune.isernia.it piano protezione civile emergenza comunale",
+    "Comune di Isernia piano di emergenza comunale protezione civile delibera approvazione",
+    "comune.isernia.it protezione civile piano comunale allegati \"parte a\" vigilpro",
+    "isernia-api.municipiumapp.it allegati protezione-civile piano isernia",
+    "probe HTTP https://www.comune.isernia.it/protezione-civile (404)",
+    "probe HTTP https://www.comune.isernia.it/it/page/protezione-civile (404)",
+    "probe HTTP https://comune.isernia.it/piano-comunale-di-protezione-civile/ (404)",
+    "fetch https://comune.isernia.it/ (estrazione link, nessun riferimento a protezione civile)",
+    "fetch https://comune.isernia.it/?s=protezione+civile (ricerca interna, nessun risultato pertinente)",
+    "fetch https://comune.isernia.it/argomento/protezione-civile/ (pagina viva ma vuota)",
+    "Wayback CDX API: url=comune.isernia.it* filtro (protezione|emergenz|civile)",
+    "fetch Wayback 20250514063339 /it/page/piano-comunale-di-protezione-civile (pagina indice con 6 allegati)",
+    "probe HTTP dei 6 PDF su isernia-api.municipiumapp.it (tutti 206 application/pdf)",
+    "Isernia delibera consiglio comunale approvazione piano protezione civile Vigilpro anno",
+    "Isernia piano protezione civile disabilita' persone fragili associazioni consulta comunale emergenza",
+    "Isernia comune opuscolo protezione civile cittadini \"cosa fare in caso di\" emergenza brochure informativa",
+    "Isernia comune registro persone fragili censimento specifiche necessita' coordinamento sindaco terzo settore protezione civile 2025",
+    "fetch https://protezionecivile.molise.it/ (verifica repository regionale: assente)",
+    "INTEGRAZIONE v1.0 (2026-10-08) - verifica HTTP con curl + user-agent di ricerca, intervalli -r 0-0 (compatibile con R1b)",
+    "curl https://comune.isernia.it/?s=disabilita+protezione+civile (0 Risultati)",
+    "WebSearch: Catanzaro Isernia Sondrio DUP ordine del giorno consiglio comunale piano protezione civile disabilita (nessun atto)"
+  ],
+  "piano_reperimento": "documenti_vivi_pagina_morta",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno_incerto": "si",
+  "piano_n_fascicoli": 4,
+  "cartografie_stato": "pubblicate",
+  "impegno_inclusivo": "nr",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+  "materiali_livello": "nessuno",
+  "materiali_ambito": "non_applicabile",
+  "coordinamento_componenti": "non_applicabile",
+  "ostacoli_tecnici": "sito_in_migrazione",
+  "impegno_tipo": "nessuno"
+}

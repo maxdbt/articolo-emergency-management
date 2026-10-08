@@ -1,0 +1,359 @@
+# Codebook — Fase 1
+### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
+
+**Versione 1.2 — CONGELATA** · 8 ottobre 2026
+Universo: 109 comuni capoluogo (`frame.csv`)
+Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
+
+> **Stato.** Questa versione recepisce il pilota su 10 comuni (Roma, Milano, Bologna, Perugia, Pescara, Catanzaro, Sondrio, Isernia, Oristano, Belluno). Da qui in avanti ogni modifica impone la ri-codifica dei comuni già fatti: il registro delle modifiche al §8 è il verbale da allegare al paper.
+
+---
+
+## 1. Regole generali di codifica
+
+**R1 — Non si apre il piano; i materiali comunicativi sì.** La Fase 1 si basa su ciò che è visibile *senza leggere il piano*: pagine web, news, delibere, albo pretorio, amministrazione trasparente, portali regionali, stampa locale, siti di associazioni. **Non si apre il PDF del piano** per cercarvi contenuti sulla disabilità: è Fase 2.
+*Eccezioni esplicite:* (a) pagine indice e schede che elencano i fascicoli, per contare i file e leggerne i titoli; (b) richieste HTTP di sola verifica di esistenza e dimensione (HEAD, o GET con `-r 0-0`); (c) **i materiali comunicativi possono e devono essere aperti**, perché non sono il piano ed è l'unico modo per valorizzare `lis`, `caa`, `easy_to_read`, `braille`, `sottotitoli` — che altrimenti resterebbero sistematicamente vuoti, azzerando l'indicatore centrale della ricerca.
+
+**R2 — Mai inferire.** Non si deduce la presenza di un piano dall'esistenza di un gruppo comunale di protezione civile, né il coinvolgimento delle associazioni dalla presenza di una consulta sulla disabilità. Vedi la lista nera al §4.
+
+**R3 — Ogni codice diverso da zero richiede una prova.** URL della fonte più **citazione letterale** (max 300 caratteri). Un codice senza prova è respinto dal QA.
+
+**R4 — `no` e `nr` non sono sinonimi.** `no` solo se una fonte attesta l'assenza (una delibera che dà mandato di redigere il piano, un atto che lo dichiara in corso). In ogni altro caso di mancato reperimento: `nr`. `nr` misura un deficit di **trasparenza**, `no` un deficit di **pianificazione**.
+
+**R5 — Tracciare le query.** Se l'esito è `nr`, `query_log` e `note` devono dimostrare la diligenza della ricerca.
+
+**R6 — Un solo piano per comune, con tre precisazioni** *(riscritta dopo il pilota)*:
+- (a) Se esistono più **versioni** dello stesso piano, si codifica la più recente pubblicamente disponibile.
+- (b) Se il comune pubblica un piano generale e **piani stralcio o integrativi** più recenti, `piano_anno` è l'anno del **piano generale**; l'anno dello stralcio più recente va in `piano_anno_ultimo_stralcio`. *Motivo:* applicare la regola (a) a Bologna avrebbe dato 2025 → `post`, classificandola come allineata alle Indicazioni operative, quando il suo piano generale è del 2016. `piano_pre_post_2025` si calcola **sempre** sul piano generale.
+- (c) Se il piano è articolato in **fascicoli complementari di età diversa** (non alternativi), `piano_anno` è l'anno del fascicolo più recente e `piano_anno_min` quello del più vecchio. La forbice è un dato di interesse: Oristano va da 2011 a 2015, cioè non è mai stato aggiornato in blocco.
+
+**R7 — Archiviazione locale, non Wayback** *(riscritta: la versione 0.1 non era eseguibile)*. L'API di disponibilità di `web.archive.org` risponde 429 e l'endpoint `/save/` va in timeout: **verificato direttamente, non è una limitazione dei singoli agenti**. Lo snapshot non è più richiesto all'agente. Lo script dello Stadio 4 salva una **copia locale dell'HTML** di ogni pagina citata in `snapshot/<id_comune>/`, con data e hash SHA-256. Come prova di citazione per un paper funziona allo stesso modo ed è interamente sotto il nostro controllo. La **Wayback CDX API** resta invece utilissima *in lettura* ed è promossa a strumento standard del protocollo (§5).
+
+**R8 — Data di accesso obbligatoria** su ogni record.
+
+**R9 — Conservatività.** Nel dubbio tra due codici si assegna **il più basso** e si annota il dubbio. In un'indagine che misura un deficit, un falso positivo è più dannoso di un falso negativo.
+
+**R10 — Precedenza dell'evidenza citabile sul rango della fonte** *(nuova)*. Nella gerarchia di `piano_anno_fonte`, "disponibile" significa *citabile con citazione letterale verificata*. Una fonte di rango superiore individuata ma **non estraibile** (PDF con flussi compressi, scansione) non promuove il rango: si annota in `note` e si segnala per OCR allo Stadio 3. *Caso d'origine:* a Pescara la delibera era citata in un PDF della Prefettura non estraibile.
+
+---
+
+## 2. Dizionario dei campi
+
+### 2.1 Identificazione (precompilata da `frame.csv`, non modificabile dagli agenti)
+
+`id_comune` · `comune` · `slug` · `sigla` · `provincia` · `regione` · `ripartizione` · `citta_metropolitana` · `abitanti` · `abitanti_data_rif` (2025-01-01) · `classe_demografica` (`<50k` / `50-100k` / `100-250k` / `>250k`)
+
+Variabili di contesto a livello regionale, precompilate (§7):
+`portale_regionale_piani` (`si` / `no` / `riservato_enti`) · `linee_guida_regionali` (estremi) · `linee_guida_regionali_disabilita` (`si` / `no`)
+
+### 2.2 Piano di emergenza
+
+| Campo | Valori | Regola |
+|---|---|---|
+| `piano_presente` | `si` / `no` / `nr` | `si` se è raggiungibile online almeno un documento che costituisce il piano comunale. Una pagina che descrive il piano **senza renderlo scaricabile** → `si` con `piano_n_file = 0` (caso Pescara, Milano parziale, Bologna piano generale). Un documento reperibile **solo** su Wayback e con nessun URL vivo → `nr`, perché il cittadino non può raggiungerlo. *(v1.1)* Questa regola **non si applica al portale temporaneamente indisponibile**: se gli URL rispondevano in un passato recente e l'indisponibilità è un guasto o una manutenzione, si codifica normalmente, si valorizza `ostacoli_tecnici` e si rimanda allo Stadio 3 per la riconferma. Caso d'origine: il portale di Roma, 503 su tutto il dominio sia il 07 sia l'08/10/2026, i cui allegati rispondevano a maggio 2026. |
+| `piano_reperimento` | `pagina_viva` / `documenti_vivi_pagina_morta` / `documenti_vivi_pagina_non_reperita` / `solo_archivio` / `portale_regionale` / `nessuno` | **Campo nuovo e sostanziale.** Metà del lotto C (Isernia, Oristano) ha i PDF online con nessuna pagina che li linki: raggiungibili solo conoscendo l'URL. È un secondo livello di deficit di trasparenza, distinto da `nr`, e va misurato. |
+| `piano_tipo_documento` | `piano_completo` / `piano_speditivo` / `estratto_sintesi` / `piano_stralcio_per_rischio` / `settoriale_multiplo` / `non_determinabile` | Un piano speditivo vale `piano_presente = si` ma **forza `confidenza` a non superare `media`**. `non_determinabile` è obbligatorio quando il piano non è pubblicato e il tipo si potrebbe solo desumere dalla descrizione (casi Milano e Pescara): non si attribuisce `piano_completo` sulla fiducia. |
+| `piano_anno` | AAAA / `s.d.` | v. R6 e il campo seguente |
+| `piano_anno_fonte` | `delibera` > `titolo_piano` > `titolo_file` > `dichiarazione_in_pagina` > `data_pubblicazione_pagina` > `non_determinabile` | **Gerarchia riscritta.** `frontespizio` e `metadati_pdf` sono stati **rimossi**: richiedono di aprire il PDF e R1 lo vieta, quindi in v0.1 il rango 2 della gerarchia semplicemente non esisteva. Sono riservati alla Fase 2, che ricodificherà il campo. `non_determinabile` è obbligatorio quando `piano_anno = s.d.` |
+| `piano_anno_incerto` | `si` / `no` | **Vincolo critico.** `data_pubblicazione_pagina` **non è mai sufficiente da sola** a valorizzare `piano_anno` se produrrebbe `post` o `2025_indeterminato`: in quel caso si usa `s.d.`, si pone `piano_anno_incerto = si` e si rimanda allo Stadio 3. *Motivo:* a Isernia gli allegati sono datati 04/04/2025 sulla piattaforma ma il contenuto usa il censimento **2001**. Poiché `piano_pre_post_2025` è la variabile indipendente centrale del paper, un falso positivo qui è l'errore più costoso dell'intera indagine. |
+| `piano_anno_ultimo_stralcio` | AAAA | v. R6(b) |
+| `piano_anno_min` | AAAA | v. R6(c) |
+| `piano_url` | URL | Pagina di atterraggio. Se la pagina è morta e i documenti vivi: snapshot Wayback della pagina indice, URL diretti in `piano_file_elenco`, e `piano_reperimento = documenti_vivi_pagina_morta`. |
+| `piano_n_file` | intero | **Numero di file scaricabili distinti** (PDF/HTML testuali), non le articolazioni logiche. Roma ha 8 fascicoli ma 10 PDF. Un PDF unico che contiene tre volumi conta **1** (Perugia). |
+| `piano_n_fascicoli` | intero | articolazione logica dichiarata |
+| `piano_cartografie` | intero | conteggio **effettivo dei link**; una cifra dichiarata diversa va in `note` (Roma dichiara 289, ne linka 288) |
+| `cartografie_stato` | `nessuna` / `pubblicate` / `citate_non_pubblicate` / `misto` / `non_censibili` | `0` da solo era ambiguo: a Sondrio significa «esistono ma non sono pubblicate» (il comunicato stampa 40/2022 le dichiara), a Belluno «ce ne sono 19 pubblicate». Nessun numero magico tipo `-1`. `misto` per il caso doppio: Bologna ha 8 tavole pubblicate negli stralci **e** 6 tavole 1:20.000 del piano generale citate e non pubblicate. Si codifica il corpus effettivamente inventariato e si annota l'altro. |
+| `piano_formato` | `pdf_testo` / `pdf_scansione` / `html` / `misto` | **compilato dallo script dello Stadio 4**, non dall'agente |
+| `piano_file_elenco` | lista | `{titolo, url, tipo}` con `tipo` ∈ `testuale` / `cartografia` / **`incerto`**. La disambiguazione degli incerti spetta allo script dello Stadio 4, che apre comunque i file per rilevarne il formato: più onesto che forzare l'agente a indovinare da titolo e peso. |
+
+**Non valgono come piano comunale** (esclusione esplicita): i Piani di Emergenza Esterna (PEE) ex Seveso, prodotti da gestore o Prefettura; i piani provinciali o d'ambito; le schede di informazione sui rischi di incidente rilevante. Vanno annotati, non conteggiati. *Rischio concreto:* cercando "piano emergenza <comune>" i PEE della Prefettura escono in cima ai risultati.
+
+### 2.3 Coinvolgimento dei rappresentanti delle persone con disabilità
+
+| Campo | Valori |
+|---|---|
+| `coinvolgimento_disabili` | `0` / `1` / `2` / `3` — scala al §3 |
+| `coinvolgimento_evidenza` | citazione letterale, max 300 caratteri |
+| `coinvolgimento_url` | URL |
+| `coinvolgimento_fonte_tipo` | `delibera` / `news_comunale` / `verbale` / `stampa` / `sito_associazione` / `altro` |
+| `coinvolgimento_soggetti` | organizzazioni citate (FISH, FAND, UICI, ENS, Anffas, consulta comunale disabilità…) |
+
+### 2.4 Impegno formale alla pianificazione inclusiva *(sezione nuova)*
+
+| Campo | Valori | Regola |
+|---|---|---|
+| `impegno_inclusivo` | `si` / `no` / `nr` | Esistenza di un impegno **formale, datato e documentato** a rendere inclusiva la pianificazione di protezione civile |
+| `impegno_tipo` | `atto_indirizzo` / `progetto_finanziato` / `convenzione` / `nessuno` | *(v1.1)* |
+| `impegno_evidenza` / `impegno_url` / `impegno_atto` | testo / URL / estremi | |
+
+**Ampliamento della v1.1 — e perché vale una deroga al congelamento.** La v1.0 definiva l'impegno come un **atto di indirizzo**, cioè di fatto un atto consiliare. Questa definizione scartava il reperto più forte dell'intero pilota: il Comune di **Pescara è capofila del progetto europeo RESCUE NET** (Erasmus+ KA210-ADU, avvio 12/11/2025), «nato per rendere i sistemi di protezione civile più inclusivi, accessibili e resilienti, soprattutto per le persone con disabilità sensoriali», con l'obiettivo dichiarato di «creare protocolli operativi inclusivi» e di formare 100 volontari «sull'uso di linguaggi accessibili, tra cui la Lingua dei Segni Internazionale». È un impegno formale, datato, finanziato e verificabile, più sostanziale di molte delibere — e la v1.0 lo buttava via perché non era una delibera.
+
+`impegno_inclusivo = si` vale quindi anche per un **progetto finanziato** o una **convenzione** il cui oggetto dichiarato sia rendere inclusiva la pianificazione o l'informazione di protezione civile, purché vi sia un atto o un documento ufficiale datato e un ruolo formale del comune. Restano esclusi gli affidamenti di servizi a persone con disabilità non riferiti alla protezione civile (v. lista nera del §4).
+
+L'attesa della v1.0 — «molti comuni avranno l'impegno senza avere il coinvolgimento» — **non è confermata dal pilota**: con la definizione v1.0 l'esito era 1 su 10. La distanza tra intenzione dichiarata e processo partecipativo misura 1 contro 0, non "molti" contro 0. L'ampliamento della v1.1 serve proprio a verificare se quella distanza esista davvero o se sia un artefatto della definizione.
+
+**Perché un campo separato.** Il Consiglio comunale di Bologna ha deliberato nel DUP 2023-25 l'obiettivo di integrare nel piano «specifiche disposizioni per le azioni e gli interventi di protezione civile da mettere in atto per persone con disabilità di diversa natura», ribadito da un ordine del giorno del 2025. È un impegno deliberato, datato e citabile — ma riguarda il **contenuto** del piano, non il **processo** di redazione: nessun soggetto coinvolto, quindi la scala del §3 impone 0. Senza questo campo il dato più rilevante su Bologna finirebbe solo in `note` e non entrerebbe in nessuna tabella. La scala del coinvolgimento resta una misura di **processo**; questa è una misura di **intenzione dichiarata**. Attesa: molti comuni avranno l'impegno senza avere il coinvolgimento, e la distanza tra i due è un risultato in sé.
+
+### 2.5 Materiali comunicativi rivolti alla popolazione
+
+| Campo | Valori |
+|---|---|
+| `materiali_comunicativi` | `si` / `no` / `nr` |
+| `materiali_livello` | `opuscolo_dedicato` / `pagina_web_divulgativa` / `modulistica_autoprotezione` / `nessuno` |
+| `materiali_tipo` | multi-valore con `\|`: `opuscolo` / `brochure` / `infografica` / `video` / `pagina_web` / `app_informativa` / `lis` / `sottotitoli` / `caa` / `easy_to_read` / `braille` / `lingua_straniera` / `altro` |
+| `materiali_url` / `materiali_n` / `materiali_elenco` | URL multipli con `\|` / intero / lista |
+| `materiali_ambito` | `piano_generale` / `per_evento` / `per_rischio` / `non_applicabile` | `non_applicabile` quando non esistono materiali: senza questo valore si è costretti a scrivere `piano_generale` di servizio, che inquina la distribuzione |
+
+**La soglia — la modifica più importante di questa versione.** `materiali_comunicativi = si` **solo** per prodotti progettati per la cittadinanza e **distinti** dal piano e dalla sua scheda.
+
+Sono **esclusi**, e vanno annotati in `note`:
+- **la pagina di atterraggio del piano e la sua descrizione in amministrazione trasparente, anche se lunga e divulgativa.** *Motivo:* se la scheda del piano valesse come materiale comunicativo, ogni comune con un piano pubblicato otterrebbe `si` e l'indicatore collasserebbe, distruggendo esattamente il divario che la ricerca vuole misurare. Caso d'origine: la pagina del piano stralcio idraulico di Bologna, genuinamente divulgativa, codificata `nr`;
+- le sintesi testuali di registro tecnico-amministrativo sul sito istituzionale (caso Pescara);
+- **i sistemi e le app di allertamento** (iscrizione, notifiche, SMS, sirene, Alert System, bollettini): non sono contenuti divulgativi derivati dal piano. `app_informativa` è riservato ad app con contenuto informativo-educativo. Milano offre ai cittadini **soltanto** il sistema di allerta, e questo la porta a `nr`;
+- i materiali rivolti ai soccorritori e non alla popolazione;
+- i materiali di *Io Non Rischio* non prodotti dal comune;
+- i PEE Seveso e le schede del gestore;
+- **un "Allegato — Informazione alla popolazione" interno al piano**, quando è una scheda tecnica del piano e non un prodotto pubblicato a sé. *Motivo:* molti piani redatti su linee guida regionali hanno questo allegato come adempimento formale standard; contarlo farebbe esplodere `materiali_comunicativi = si` per via di un adempimento e il campo smetterebbe di misurare lo strato comunicativo mancante.
+
+**Caso inverso, da contare:** un allegato del piano la cui **funzione dichiarata** è informare la popolazione e che ha una **propria pagina di pubblicazione** si conteggia in `materiali_*` ed è **escluso** da `piano_n_file`, per non duplicare. Annotare la scelta.
+
+*(v1.1, precisazione del discriminante.)* L'ispezione del caso Belluno mostra che «Norme comportamentali» porta il frontespizio del piano («PIANO COMUNALE DI PROTEZIONE CIVILE — ELABORATO: NORME COMPORTAMENTALI», ex L.R. 13/2022): è dunque formalmente un elaborato del piano. Il discriminante rispetto all'allegato «Informazione alla popolazione» escluso sopra è **unicamente l'esistenza di una pagina di pubblicazione propria, rivolta ai cittadini**. Il criterio è quindi editoriale, non documentale: conta se il comune lo ha *pubblicato come prodotto per la cittadinanza*, non come sia intitolato. Dichiararlo così nel paper, perché è una scelta di codifica che un revisore può contestare.
+
+`materiali_livello` serve a non perdere i casi intermedi che la soglia esclude: Perugia e Pescara risultano `materiali_comunicativi = no` ma `materiali_livello = modulistica_autoprotezione` e `pagina_web_divulgativa`. Così la soglia resta severa e il gradiente resta misurabile.
+
+### 2.6 Altri requisiti delle Indicazioni operative 2025
+
+| Campo | Valori | Regola |
+|---|---|---|
+| `coordinamento_locale` | `si` / `parziale` / `no` / `nr` | `si` solo se la struttura istituita dal Sindaco comprende **tutte** le componenti previste: servizi sanitari e sociali, terzo settore, associazioni di rappresentanza. `parziale` con obbligo di specificare quali. *Attesa:* `parziale` è il caso modale e il `si` puro quasi inesistente. Bologna ha una convenzione bilaterale con l'Azienda USL — sanitario sì, terzo settore e associazioni no → `parziale`. |
+| `coordinamento_componenti` | multi-valore | `sanitario_sociale` / `terzo_settore` / `associazioni_rappresentanza` / `non_applicabile` (quando `coordinamento_locale` è `no` o `nr`) |
+| `censimento_persone` | `si` / `no` / `nr` | banca dati o auto-mappatura volontaria delle persone con specifiche necessità |
+| `censimento_tipo` | `banca_dati` / `auto_mappatura` / `misto` / `segnalazione_mono_rischio` | |
+
+**Esclusioni per `censimento_persone`:** i meccanismi legati a un **singolo rischio** (piani caldo/freddo, telefonia sociale estiva) e i servizi sociali ordinari non valgono `si`. Si annotano con `censimento_tipo = segnalazione_mono_rischio`, categoria **non valorizzante**. *Caso d'origine:* il Piano ondate di calore di Perugia manda volontari al domicilio di chi segnala disagi — presa in carico reale, ma mono-rischio e su auto-segnalazione reattiva, non una banca dati né un'auto-mappatura.
+
+### 2.7 Metadati di qualità
+
+| Campo | Valori |
+|---|---|
+| `confidenza` | `alta` / `media` / `bassa` — `bassa` comporta **invio automatico allo Stadio 3** |
+| `ostacoli_tecnici` | multi-valore: `nessuno` / `http_5xx` / `tls_invalido` / `sito_in_migrazione` / `robots_blocco` / `pdf_non_estraibile` / `spa_javascript` / `waf_403` / `captcha` — `nessuno` è obbligatorio quando non ci sono ostacoli e **non** attiva il ritentativo |
+| `data_accesso` · `note` · `coder` · `query_log` | |
+
+**`ostacoli_tecnici` è una variabile sostanziale, non un campo di servizio.** `nr` accomuna "il comune non pubblica" e "il comune pubblica ma il server è giù oggi", che per la tesi del paper sono cose diverse. La sua presenza **forza il passaggio allo Stadio 3 con ritentativo a distanza di giorni**. Casi del pilota: portale di Roma in manutenzione (503 su tutto il dominio, ancora il 08/10); Catanzaro con TLS rotto sul dominio legacy, un 522 persistente sul sito tematico e pagine che dichiarano «questo è un sito demo»; Milano che risponde 403 agli automatismi ma si apre nel browser.
+
+---
+
+## 3. Scala del coinvolgimento
+
+| Codice | Etichetta | Criterio |
+|---|---|---|
+| **0** | Nessuna evidenza | nessuna fonte pubblica documenta un coinvolgimento |
+| **1** | Menzione generica | si afferma un coinvolgimento **riferibile alla disabilità, alla fragilità o alle associazioni di rappresentanza**, senza identificare soggetti, atti o momenti |
+| **2** | Coinvolgimento documentato | almeno uno tra: organizzazione nominata, tavolo o consulta convocata sul piano, consultazione pubblica, incontro con verbale o data |
+| **3** | Coinvolgimento strutturato | partecipazione continuativa o co-progettuale: organismo permanente, co-redazione di sezioni, partecipazione di persone con disabilità a esercitazioni, piani individuali co-progettati |
+
+**Il codice 1 richiede un riferimento alla disabilità** *(precisazione nuova e necessaria)*. Una formula generica su «stakeholder», «portatori di interesse», «realtà associative del territorio» o «cittadinanza» vale **0**. *Motivo:* per Milano l'agenzia in-house dichiara «coinvolgimento degli stakeholder e messa a sistema dei saperi e degli strumenti già attivi», che letteralmente soddisfaceva il criterio del codice 1 pur non nominando disabilità, fragilità né associazioni. Quella formula è boilerplate diffusissimo: senza questa precisazione i codificatori diventerebbero incoerenti su decine di comuni.
+
+**Le esercitazioni: partecipare o esserne oggetto** *(regola v1.2)*. Il codice 3 elenca la «partecipazione delle persone con disabilità a esercitazioni». Va distinto il caso in cui le persone con disabilità **partecipano alla progettazione o alla conduzione** dell'esercitazione (codice **3**) da quello in cui sono **oggetto di un'evacuazione simulata** — una scuola, un centro diurno, un servizio socioeducativo vengono evacuati e le persone figurano come assistite (codice **2** al massimo, e solo se il coinvolgimento dell'ente o dell'associazione è documentato). È la stessa distinzione fra modello assistenziale e modello partecipativo che attraversa tutta la ricerca, e applicarla alle esercitazioni è coerente con R9.
+*Caso d'origine:* l'esercitazione nazionale di Cernobbio (CO) del 7 ottobre 2025, «Verso una pianificazione di protezione civile inclusiva», con evacuazione simulata di una scuola e di un servizio socioeducativo. **Codificata 2 in attesa di evidenza** sul ruolo delle persone con disabilità nella progettazione; sale a 3 se tale evidenza emerge. È un comune non capoluogo, quindi caso di contrasto fuori campione.
+
+**Lo zero documentato.** Quando una fonte attesta **positivamente** che la redazione è stata un processo interno all'amministrazione, il codice resta 0 ma `coinvolgimento_evidenza` va compilato. Non è più "non abbiamo trovato prove": è "il coinvolgimento non c'è stato, e la fonte lo dice". In una ricerca che misura un deficit la differenza è sostanziale. *Caso:* il piano di Roma è «frutto di un processo continuo di condivisione tra il Dipartimento Protezione Civile e le altre strutture dell'Amministrazione Capitolina», con gli Enti del Terzo Settore presenti solo come soggetti operativi in emergenza.
+
+---
+
+## 4. Lista nera dei falsi positivi
+
+Tutti incontrati nel pilota. **Nessuno di questi vale come coinvolgimento o come coordinamento.**
+
+| Trappola | Perché non vale |
+|---|---|
+| «Consulta comunale delle associazioni di volontariato di protezione civile» | è il volontariato di protezione civile, non la rappresentanza della disabilità |
+| Funzione di supporto «Assistenza alla popolazione» del COC | è una funzione operativa interna |
+| «Direzione e coordinamento operativo delle risorse comunali» dell'ufficio PC | non è la struttura multi-attore delle Indicazioni 2025 |
+| Protocollo d'intesa con un singolo organismo di soccorso (es. CISOM) | non è la struttura di coordinamento |
+| Consulta comunale per la disabilità **esistente** | serve evidenza che si sia occupata **del piano di emergenza** |
+| Enti del Terzo Settore come soggetti **operativi in emergenza** (catering, senza dimora) | non sono partecipanti alla stesura |
+| Avviso di co-progettazione per servizi a persone con disabilità **non legato al piano** | è affidamento di servizi. *Caso:* l'avviso di Roma riguardava l'accoglienza di pellegrini con disabilità per il Giubileo 2025 |
+| «Il piano verrà illustrato alla popolazione in alcuni incontri» | è informazione a valle, non partecipazione a monte; non vale nemmeno 1 |
+| «Gruppo di lavoro inclusivo» composto da **professionisti incaricati** | *(v1.2)* non è rappresentanza: sono tecnici affidatari. **Caso d'origine: Ascoli Piceno**, che a una lettura rapida sembra un caso positivo ed è invece codice 0. Falso positivo particolarmente insidioso, perché il lessico è quello giusto |
+| Persone con disabilità **evacuate come soggetti** di un'esercitazione simulata | *(v1.2)* essere oggetto di una simulazione non è partecipare: v. la regola sulle esercitazioni al §3 |
+
+---
+
+## 5. Protocollo di ricerca *(riscritto: la versione 0.1 era in parte inefficace)*
+
+> **Correzione di fondo.** L'operatore `site:` di WebSearch **non viene applicato in modo affidabile**: restituisce risultati di altri comuni, o zero per il dominio richiesto. Lo hanno riscontrato in modo indipendente due agenti su tre. Il passo 1 della v0.1 era quindi inefficace e va sostituito.
+
+**Blocco A — esistenza e reperimento del piano**
+1. **Ricerca interna del sito comunale** — `https://<dominio>/?s=piano+comunale+di+emergenza` (siti WordPress/AgID) oppure `https://<dominio>/ricerca?q=...`. **È lo strumento a resa più alta.** Ha trovato Sondrio in una chiamata e ha fatto emergere la pagina del piano di Perugia, l'opuscolo di Catanzaro e — per Bologna — il piano, i due stralci, la convenzione con l'Azienda USL e il vademecum, tutte cose che nessun motore esterno aveva trovato. Se `?s=` dà 404, provare `/ricerca?q=` e in fallback `/sitemap/`.
+2. **Wayback CDX API** — `http://web.archive.org/cdx/search/cdx?url=<dominio>&matchType=domain&fl=original&collapse=urlkey&limit=60000`, poi filtrare **in locale** per `protezione|emergenz` (il filtro server-side è inaffidabile: regex case-sensitive e talvolta output vuoto). Ha risolto Isernia, Oristano e Belluno.
+3. **Una query `WebSearch` in modalità `extended`** per comune. Su Catanzaro è stata l'unica chiamata a far emergere insieme il PDF del piano, il sito tematico della PC e l'articolo del DPC.
+4. **Sito o dominio tematico della protezione civile comunale**, inclusi i **domini esterni** non collegati al sito istituzionale: pattern `protezionecivile<comune>.it`, `pc<comune>.it`. Caso: `protezionecivilecatanzaro.it`.
+5. **Sottodomini di download e sportello** — `download.<dominio>`, `sportello.<dominio>`: sopravvivono spesso al rifacimento del sito principale (Oristano, Sondrio).
+6. **Pagina dell'unità organizzativa** — `/amministrazione/unita-organizzativa/...`: elenca le competenze e cita le delibere. Resa migliore dell'amministrazione trasparente, che nel pilota non ha prodotto nulla in 3 casi su 3 in cui è stata tentata.
+7. **Ordinanze di apertura del COC su `prefettura.interno.gov.it`** — citano in premessa il piano comunale con numero e data della delibera. Pattern: `/sites/default/files/<id>/<anno-mese>/ord_*-comune-<nome>-apertura-coc.pdf`. Spesso non estraibili: serve OCR (v. R10).
+8. **Ordini del giorno e delibere del Consiglio comunale** — `<comune> ordine del giorno consiglio comunale piano protezione civile`. Sottovalutati e molto densi: un solo OdG di Bologna ha dato anno del piano, delibera DUP sull'inclusione, cabina di regia e stato dell'aggiornamento.
+9. **Agenzie e società in-house del comune** — per Milano l'unica attestazione solida sullo stato del piano viene da AMAT, non dal Comune.
+10. **Portale regionale** — **solo** dove la tabella del §7 lo indica come esistente. Declassato dal rango 4 della v0.1: nel pilota ha avuto resa **zero** su sette regioni verificate.
+
+**Blocco B — coinvolgimento e impegno**
+11. `<comune> piano protezione civile disabilità` · `<comune> protezione civile associazioni disabili` · `<comune> piano emergenza persone con disabilità` · `<comune> piano protezione civile consulta disabilità`
+12. `<comune> delibera approvazione piano protezione civile <anno>` — la delibera elenca spesso i soggetti consultati
+13. `<comune> DUP integrazione piano protezione civile disabilità` — per `impegno_inclusivo`
+14. Siti di associazioni locali e stampa locale
+
+**Blocco C — materiali comunicativi**
+15. `<comune> opuscolo protezione civile cittadini` · `<comune> cosa fare in caso di emergenza` · `<comune> brochure piano emergenza` · `<comune> norme comportamentali protezione civile`
+16. `<comune> protezione civile LIS` · `<comune> emergenza lingua dei segni` · `<comune> emergenza easy to read` · `<comune> protezione civile CAA`
+
+**Blocco D — requisiti 2025**
+17. `<comune> coordinamento persone con specifiche necessità` · `<comune> censimento persone fragili emergenza` · `<comune> registro persone fragili protezione civile` · `<comune> convenzione ASL protezione civile persone fragili`
+
+### Note tecniche obbligatorie
+
+- **Usare `curl` da shell come metodo primario, WebFetch come fallback.** WebFetch è andato in timeout a 300 s su `comune.sondrio.it` (due pagine su due), dove `curl` con user-agent di browser ha risolto in meno di 2 secondi. Per le verifiche di esistenza e dimensione usare HEAD o `-r 0-0`: è veloce, non consuma contesto e **non apre il contenuto del piano**, quindi è compatibile con R1.
+- **Quando WebFetch restituisce il testo di una licenza Creative Commons, la pagina non è vuota:** rende in JavaScript. Rileggerla col browser con qualche secondo di attesa.
+- **403 agli automatismi non significa assenza:** `comune.milano.it` ha un WAF ma si apre nel browser.
+- **CAPTCHA: non si risolvono.** Se un motore alternativo inizia a servirli, fermarsi, annotare `ostacoli_tecnici = captcha` e cambiare strada.
+- **Rate limiting:** ~1 richiesta/secondo per dominio; rispetto di `robots.txt`.
+- **User-agent** *(riscritta in v1.1)*. La v1.0 prescriveva un user-agent identificabile che dichiarasse la finalità di ricerca. Si è scoperto che **alcuni WAF lo bloccano**: l'API MyPortal di Belluno risponde con una pagina «Web Page Blocked!» servita con codice **HTTP 500** allo user-agent di ricerca, e 200 a uno user-agent di browser. Procedura adottata: (1) si **verifica `robots.txt`**; se il percorso è escluso, non si procede e si codifica `nr` con `ostacoli_tecnici = robots_blocco`, che è a sua volta un dato; (2) se `robots.txt` lo consente, si usa uno user-agent convenzionale **mantenendo un header `From` con l'indirizzo di contatto** e il rate limiting, così la richiesta resta attribuibile; (3) la procedura va **dichiarata nella nota metodologica del paper**. Non si aggirano CAPTCHA, autenticazioni o controlli di accesso: qui si tratta solo di documenti pubblici serviti a qualunque browser.
+
+### Ricette per piattaforma
+
+**Siti AgID / Designers Italia (WordPress; i più diffusi dopo il PNRR)**
+Pagine: `/la-citta/piano-comunale-di-emergenza/`, `/argomento/protezione-civile/`, `/novita/<slug>/`. Allegati in `/wp-content/uploads/sites/<N>/<AAAA>/<MM>/` — il percorso contiene anno e mese di caricamento, proxy **debole** per la data (v. `piano_anno_incerto`). Struttura costante: Descrizione → Allegati → Collegamenti (qui il link alla delibera) → Ultimo aggiornamento.
+
+**Municipium (molto diffuso tra i comuni piccoli)**
+Allegati su `https://<slug>-api.municipiumapp.it/s3/<id-ente>/allegati/...` o `https://cloud.municipiumapp.it/s3/<id>/allegati/...`. **I file sopravvivono alla dismissione del sito:** se il comune ha migrato, i PDF ci sono ancora (caso Isernia). Cercare `<comune> municipiumapp allegati protezione-civile`.
+
+**MyPortal 3 (Regione Veneto, centinaia di comuni)**
+⚠️ Ogni URL restituisce lo stesso guscio SPA di ~13 KB: **invisibile a WebFetch, a curl, ai motori e alla Wayback Machine**. Senza questa ricetta ogni comune veneto su MyPortal verrebbe codificato `nr` **per errore**. `https://<dominio>/build.js` espone l'API; poi `GET /myportal/<IPA>/api/content/slug/<slug>?resolveAttachments=true` restituisce il JSON completo con testi e allegati, e `GET /myportal/<IPA>/api/content/download?id=<id_CONTENUTO>` scarica l'allegato — **usare il campo `id` del contenuto, non `file.id`, che dà HTTP 500**. IPA è il codice ente (Belluno: `C_A757`); gli slug si recuperano dalla Wayback CDX API, che indicizza gli URL pur non catturandone i contenuti. Altri endpoint: `/api/search-advanced` (POST), `/api/notice-board`, `/api/portal/info`.
+**Da fare prima del lotto Veneto:** uno script riusabile, **con fallback di user-agent** (v. la nota sopra: l'API risponde «Web Page Blocked!» con HTTP 500 allo user-agent di ricerca). Riguarda Padova, Rovigo, Treviso, Venezia, Verona, Vicenza oltre a Belluno: **senza questo accorgimento sarebbero sei falsi negativi concentrati in una sola regione**, cioè un bias geografico sistematico.
+
+**Template regionale sardo / Comunweb**
+Allegati in `/.galleries/doc-<sezione>/<file>.pdf`; frequente un sottodominio di download separato.
+
+**Pattern a URL opachi**
+Sui CMS AgID gli allegati stanno talvolta su `/myportal/<codice>/api/content/download?id=<id>`, **senza nome file**: lo script di download deve leggere l'header `Content-Disposition`.
+
+---
+
+## 6. Vincoli etici e trattamento dati
+
+- Documenti pubblici di amministrazioni pubbliche, riuso ex d.lgs. 36/2006. Si cita sempre la fonte; non si ridistribuiscono i PDF, solo i riferimenti.
+- **Elenchi nominativi di persone con disabilità: non conservare il documento.** Annotare l'occorrenza e segnalarla, trattandola nel paper in forma aggregata e non identificativa. Nel pilota non ne sono stati incontrati.
+- **Dati a grana fine su popolazioni a rischio** *(precisazione nuova)*. Il divieto resta circoscritto ai dati nominativi: le informazioni di evacuazione sono legittimamente pubbliche. Ma dove un comune pubblica vie e numeri civici di un'area di evacuazione (Bologna, area Garisenda, circa 500 residenti), **questi indirizzi non vanno riportati nei nostri output né aggregati**: si cita la fonte e si descrive il caso in forma generale.
+
+---
+
+## 7. Fonti sovracomunali e portali regionali
+
+*Sezione rifatta in v1.2 dopo la ricognizione strategica. Tutte le voci sono verificate; data di accesso 8 ottobre 2026.*
+
+### 7.1 Fonte di validazione nazionale — da usare per tutti i 109
+
+**DPC, «Piani di protezione civile comunali: dati di dettaglio»**, su `servizio-nazionale.protezionecivile.gov.it` (il vecchio URL su `protezionecivile.gov.it` dà 404). Il file `pianicomunali-21072022-pubblicazione-su-sito-dpc.xlsx` ha un foglio per regione con colonne Provincia / Comune / Pianificazione di emergenza.
+
+**È già precompilato nel frame** nelle colonne `dpc_piano_2022` e `dpc_stato_testuale` (v. `scripts/dpc_frame.py`): l'agente non deve cercarlo. Esito sui 109 capoluoghi, verificato con join indipendente:
+- **96** con piano dichiarato;
+- **5 con assenza attestata** — Como, Pavia, Agrigento, Enna, Prato. Sono **gli unici capoluoghi per cui esiste una fonte ufficiale che attesta l'assenza**, e quindi gli unici candidati legittimi a `piano_presente = no` ai sensi di R4. Su tutti gli altri l'esito negativo è `nr`;
+- **8 celle vuote, tutte piemontesi** (Torino, Alessandria, Asti, Biella, Cuneo, Novara, Verbania, Vercelli). **Non equivalgono ad assenza**: sono una lacuna di rilevazione regionale e vanno trattate come dato mancante. Essendo sistematiche per regione, vanno dichiarate nel paper.
+
+⚠️ **Due date, due fonti.** Il dettaglio per comune è al **21/07/2022** (la data è nel nome del file); la tabella aggregata in pagina dichiara **settembre 2024** e i totali divergono (Sicilia 190 vs 250, Campania 486 vs 530). Citarle come fonti distinte, mai come una sola.
+
+**Uso corretto del dato.** Non sostituisce la rilevazione e non vale come `piano_presente`. Serve a due cose: dare all'agente un'attesa a priori, così un `nr` su un comune che il DPC dava come dotato di piano è un segnale forte di deficit di trasparenza e non un probabile errore di ricerca; e misurare **l'accordo fra il registro 2022 e la nostra rilevazione 2026**, che è esso stesso un risultato — un piano che esisteva e oggi non è reperibile online misura il decadimento della pubblicazione.
+
+### 7.2 Scorciatoie regionali verificate — 19 capoluoghi
+
+| Fonte | Capoluoghi | Resa |
+|---|---|---|
+| **Friuli-Venezia Giulia** — `pianiemergenza.protezionecivile.fvg.it/municipalities/<codice ISTAT>/sections.pdf` scarica il piano **senza autenticazione**; `/sections/attachments` dà gli estremi della delibera | Trieste, Udine, Gorizia, Pordenone | **l'unico vero repository pubblico d'Italia.** Verificato: Trieste restituisce un PDF di 4,5 MB con HTTP 200. Porta `piano_anno_fonte` al rango `delibera` |
+| **Campania** — elenco regionale `20260608elencoPiani.pdf`, con numero e data della delibera più il link per ogni comune | Napoli, Salerno, Avellino, Benevento, Caserta | rango `delibera` |
+| **Toscana** — Google My Map estraibile in KML, 273 comuni con anno, stato istruttorio e URL | tutti e 10 i capoluoghi toscani | **solo come controllo incrociato**, v. §7.4 |
+
+### 7.3 Osservatorio di settore
+
+**`abiliaproteggere.net`** non è un sito di settore ma un osservatorio nazionale: sitemap WordPress completa (1.599 post recuperabili in 2 chiamate), copertura settimanale dal 2014, 158 slug riferiti a singoli comuni, **oltre 25 dei 109 capoluoghi**. FISH, FAND, UICI, ENS e Anffas non offrono nulla di comparabile.
+
+**Statuto metodologico, da dichiarare nel paper.** Si esegue il **protocollo pieno su tutti i 109** comuni e l'osservatorio si usa **solo come rete di sicurezza a valle**, misurando il **tasso di recupero**: quante volte l'osservatorio trova qualcosa che il protocollo istituzionale non aveva trovato. Così il rischio di bias di selezione si trasforma in un indicatore — la visibilità pubblica di un'iniziativa fuori dai canali istituzionali del comune.
+
+### 7.4 Regioni senza repository pubblico
+
+**Nessun repository pubblico dei piani comunali:** Lombardia (*PPC online* è un sistema di redazione riservato agli uffici tecnici), Emilia-Romagna, Veneto, Piemonte, Liguria, Lazio, Umbria, Abruzzo, **Marche**, Molise, Basilicata, Calabria, Sicilia, Sardegna, Valle d'Aosta, P.A. Bolzano. P.A. Trento da riverificare.
+
+⚠️ **Correzione di un'ipotesi sbagliata della v1.0 e v1.1.** Avevo indicato le Marche come l'unica regione con repository reale. **È errato.** La cartella `regione.marche.it/portals/0/Protezione_Civile/Piani-Comunali/` contiene gli **indirizzi per redigere** i piani, non i piani: nessun piano comunale, nessun indice, nessuno dei 5 capoluoghi marchigiani. `portale_regionale_piani` per le Marche = **no**. Nota tecnica: `www.regione.marche.it` serve un CAPTCHA Radware — usare `static.regione.marche.it`.
+
+⚠️ **L'elenco regionale pugliese è incompleto** (mancano 4 capoluoghi su 8 benché il DPC dia la Puglia al 100%): **mai usarlo come prova di assenza**.
+
+**Da non usare:** gli elenchi regionali sul sito DPC (`protezionecivile.gov.it/it/approfondimento/<regione>/`): il file lombardo è del **marzo 2013**.
+
+**Statuto del KML toscano.** Non rientra nella gerarchia di `piano_anno_fonte` e **non vi viene aggiunto**, per non imporre una ri-codifica. Si usa come **controllo incrociato**: se concorda con la fonte trovata dall'agente, aumenta `confidenza`; se discorda, il caso va allo Stadio 3. La discordanza va registrata in `note`.
+
+### 7.5 Le linee guida marchigiane sulla disabilità — variabile di contesto
+
+Esistono e sono di prim'ordine: **D.G.R. 942 del 17/06/2024**, oggi **D.G.R. 44 del 26/01/2026** (L.R. 7/2025). Chiedono ai comuni di rinominare la funzione di supporto del COC in «assistenza socio-sanitaria e disabilità», di censire con la classificazione **ICF**, di dotarsi di piattaforme di auto-mappatura, di istituire tavoli di lavoro **a cui devono partecipare le persone con disabilità**, di comunicare in **LIS, braille ed easy-to-read** e di produrre **il piano stesso in versioni accessibili**.
+
+Precedono di nove mesi le Indicazioni operative nazionali del marzo 2025. Le Marche diventano quindi un **quasi-esperimento naturale**: `linee_guida_regionali_disabilita = si` solo per le Marche, da usare come variabile di contesto regionale.
+
+⚠️ **Ma l'ipotesi va formulata con prudenza.** Il caso di **Osimo (AN)** — piano del 23/12/2024 che recepisce esplicitamente la D.G.R. marchigiana — risulta `coinvolgimento_disabili = 0` con `impegno_inclusivo` positivo. Suggerisce che l'indirizzo regionale sposti i **contenuti** del piano, non il **processo** partecipativo. È un'ipotesi da testare sui 5 capoluoghi marchigiani, non un risultato.
+
+### 7.6 Lo strumento di valutazione del DPC è cieco all'inclusività
+
+Il portale `governancerischio.protezionecivile.gov.it` **è spento**: risponde 200 su qualunque percorso servendo la stessa pagina d'errore. Non è una fonte di validazione (dati aggregati per contesto territoriale, al massimo 2 capoluoghi su 109). Ma recuperandolo dall'archivio emerge il reperto più importante della ricognizione, **verificato direttamente** scaricando ed estraendo il documento:
+
+**`CAL_F3.1 — Analisi e valutazione dei piani comunali`**, versione 1.1 del 13/12/2021, PON Governance e Capacità Istituzionale 2014-2020, DPC con affidamento al CNR-IGAG: lo strumento ufficiale italiano più sofisticato di valutazione della qualità dei piani comunali — **395 campi, 98 indicatori, circa 90 piani su 10 contesti territoriali in 5 regioni**.
+
+Ricerca sistematica sulle 45 pagine (80.690 caratteri estratti):
+
+| Termine | Occorrenze |
+|---|---|
+| `disabil*` · `fragil*` · `inclusiv*` · «specifiche necessità» · `non autosufficien*` · `anzian*` · «persone con» · «lingua dei segni» · «easy to read» · «barriere architettoniche» | **0** |
+| `vulnerabil*` | 7, **tutte** nella triade ingegneristica «pericolosità, esposizione e vulnerabilità» per il rischio sismico e idrogeologico |
+| `accessibil*` | 3, **tutte** riferite alla connettività viaria di edifici strategici e aree di emergenza («infrastrutture di connessione e accessibilità») |
+
+Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` è una proprietà strutturale degli edifici, `accessibilità` è la raggiungibilità stradale.
+
+**Perché conta.** È l'argomento più forte per l'introduzione del paper: lo strumento con cui lo Stato italiano valuta la qualità dei piani comunali non contiene una sola parola sulla disabilità. La nostra misura non duplica nulla di esistente — colma un vuoto documentabile.
+
+## 8. Registro delle modifiche
+
+| Versione | Data | Modifica |
+|---|---|---|
+| 0.1 | 2026-10-07 | prima stesura, pre-pilota |
+| **1.0** | **2026-10-08** | **Congelata dopo il pilota su 10 comuni.** 19 proposte adottate, 5 accorpate, 3 respinte. |
+| **1.1** | **2026-10-08** | Correzioni di schema dopo l'integrazione v1.0 dei 10 comuni del pilota. **Nessuna regola di codifica esistente è stata modificata**, tranne l'ampliamento del §2.4, che ha richiesto la ri-codifica di 1 comune (Pescara). |
+| **1.2** | **2026-10-08** | Recepita la ricognizione strategica: §7 rifatto, 2 falsi positivi, regola sulle esercitazioni, attesa sulla dipendente rivista. **Nessuna ri-codifica necessaria.** |
+
+### v1.1 — correzioni di schema (additive, nessuna ri-codifica)
+
+L'integrazione ha mostrato che **cinque enumerazioni non avevano un valore per il caso vuoto**, costringendo il codificatore a inserire valori di servizio falsi che avrebbero inquinato le distribuzioni su tutti i 109 comuni. Aggiunti: `ostacoli_tecnici = nessuno` (escluso dal trigger di ritentativo), `materiali_ambito = non_applicabile`, `coordinamento_componenti = non_applicabile`, `piano_tipo_documento = non_determinabile`, `cartografie_stato = misto`, `piano_reperimento = documenti_vivi_pagina_non_reperita`. Chiarito il caso del portale temporaneamente indisponibile (§2.2) e il discriminante editoriale dell'allegato divulgativo (§2.5). Riscritta la nota sullo user-agent (§5) dopo il riscontro del WAF su MyPortal.
+
+**Correzione di un errore di fatto:** la v1.0 illustrava `cartografie_stato` dicendo che «a Belluno» lo zero significa «non esistono». Era sbagliato: Belluno ha 19 cartografie pubblicate. Esempio corretto.
+
+### v1.2 — recepimento della ricognizione strategica
+
+| | |
+|---|---|
+| **§7 rifatto** | fonte di validazione nazionale DPC (precompilata nel frame), 3 scorciatoie regionali verificate per 19 capoluoghi, statuto dell'osservatorio di settore, elenco delle regioni senza repository |
+| **Correzione di un'ipotesi errata** | le Marche **non** hanno un repository dei piani comunali: la cartella regionale contiene gli indirizzi per redigerli. L'avevo dato per acquisito in v1.0 e v1.1. Nessuna ri-codifica necessaria: il campo è di contesto regionale e non era stato valorizzato in nessun JSON (verificato) |
+| **§4** | due falsi positivi nuovi: il «gruppo di lavoro inclusivo» di professionisti incaricati (caso Ascoli Piceno) e le persone con disabilità evacuate come soggetti di una simulazione |
+| **§3** | regola nuova sulle esercitazioni: partecipare alla progettazione o alla conduzione vale 3, essere oggetto di un'evacuazione simulata vale 2 al massimo |
+| **§7.4** | il KML toscano resta un controllo incrociato e **non** entra nella gerarchia di `piano_anno_fonte`, per non imporre ri-codifiche |
+| **§7.6** | documentata la cecità all'inclusività dello strumento di valutazione DPC/CNR-IGAG, verificata direttamente |
+| **Attesa rivista** | il `coinvolgimento_disabili = 0` su 10/10 del pilota **non si proietta sui 109**. Messina ha costituito un gruppo di lavoro con rappresentanti delle diverse disabilità da affiancare alla funzione F9 (delibera di Consiglio del 3/4/2024, codice atteso 2-3) e Genova ha svolto un corso LIS di 20 ore con ENS. Attesa: **5-15 capoluoghi con codice ≥ 1 e 3-5 con ≥ 2**. Con varianza nella variabile dipendente, classe demografica, città metropolitana e contesto regionale diventano predittori testabili |
+
+### v1.1 — ampliamento sostanziale del §2.4
+
+Unica modifica che tocca una regola di codifica, e quindi l'unica che impone una ri-codifica (1 comune su 10). Motivazione completa nel §2.4. In breve: definire l'impegno come atto di indirizzo consiliare scartava il reperto più forte del pilota — Pescara capofila di un progetto Erasmus+ sulla protezione civile inclusiva per persone con disabilità sensoriali, con formazione in Lingua dei Segni Internazionale. Un impegno finanziato e datato è almeno quanto una delibera.
+
+### Proposte adottate
+Gerarchia di `piano_anno_fonte` riscritta con rimozione di `frontespizio` e `metadati_pdf` · `non_determinabile` · `piano_anno_incerto` con il vincolo su `data_pubblicazione_pagina` · `piano_reperimento` · `piano_tipo_documento` · `piano_anno_ultimo_stralcio` e `piano_anno_min` (R6 b-c) · `piano_n_fascicoli` · `cartografie_stato` · `tipo: incerto` · `impegno_inclusivo` · precisazione del codice 1 · zero documentato · soglia dei materiali con esclusione della pagina di atterraggio · esclusione dei sistemi di allertamento · `materiali_livello` · `coordinamento_locale = parziale` con componenti · esclusione del censimento mono-rischio · `ostacoli_tecnici` · lista nera dei falsi positivi · R7 riscritta su archiviazione locale · R10 · protocollo riscritto · tabella dei portali regionali.
+
+### Proposte accorpate
+`piano_landing_page_esiste` → assorbito da `piano_reperimento`. `piano_n_volumi_dichiarati` → assorbito da `piano_n_fascicoli` più `note`. `cartografie = -1 / nd` → sostituito da `cartografie_stato`, per non usare numeri magici in un campo intero. `coordinamento` in tre campi separati → un solo campo con `parziale` più `coordinamento_componenti`. `dichiarazione_in_pagina_istituzionale` e `titolo_piano` → due ranghi distinti nella stessa gerarchia.
+
+### Proposte respinte
+- **`materiali_tipo = non_ispezionato`.** Respinta a favore dell'eccezione R1(c): i materiali comunicativi **si aprono**. È l'unico modo per valorizzare `lis`, `caa`, `easy_to_read`, `braille` e `sottotitoli`, che sono il cuore della ricerca; un valore "non ispezionato" li avrebbe lasciati vuoti per sempre.
+- **Documento reperibile solo su Wayback codificato `si`.** Respinta: resta `nr` con `piano_reperimento = solo_archivio`. Se il cittadino non può raggiungerlo, il piano non è pubblicato.
+- **Estensione del divieto del §6 agli indirizzi delle aree di evacuazione.** Respinta: sono informazioni legittimamente pubbliche e necessarie. Introdotto invece il vincolo di non riportarle né aggregarle nei nostri output.
