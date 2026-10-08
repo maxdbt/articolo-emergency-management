@@ -1,0 +1,73 @@
+{
+  "id_comune": "032006",
+  "comune": "Trieste",
+  "piano_presente": "si",
+  "piano_reperimento": "portale_regionale",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno": "2024",
+  "piano_anno_fonte": "delibera",
+  "piano_anno_incerto": "no",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "",
+  "piano_url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/32006/sections",
+  "piano_n_file": 1,
+  "piano_n_fascicoli": 3,
+  "piano_cartografie": 0,
+  "cartografie_stato": "non_censibili",
+  "piano_file_elenco": [
+    {
+      "titolo": "Piano comunale di emergenza di Trieste (PDF unico generato dal portale regionale, sezioni A-B-C e allegati)",
+      "url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/32006/sections.pdf",
+      "tipo": "incerto"
+    }
+  ],
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "",
+  "coinvolgimento_url": "",
+  "coinvolgimento_fonte_tipo": "",
+  "coinvolgimento_soggetti": "",
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+  "materiali_comunicativi": "no",
+  "materiali_livello": "modulistica_autoprotezione",
+  "materiali_tipo": "altro",
+  "materiali_url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/32006/sections/attachments",
+  "materiali_n": 74,
+  "materiali_ambito": "per_rischio",
+  "materiali_elenco": [
+    {
+      "titolo": "Pieghevole con elenco aree di attesa",
+      "url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/32006/attachments/flyer",
+      "tipo": "altro"
+    },
+    {
+      "titolo": "Pieghevoli per singola area di attesa (73 file, /documents/<id>/attachments/flyer), template regionale 'Informazioni alla popolazione' con consigli per terremoto, alluvione, incendio boschivo",
+      "url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/32006/sections/attachments",
+      "tipo": "altro"
+    }
+  ],
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "",
+  "confidenza": "alta",
+  "ostacoli_tecnici": "nessuno",
+  "data_accesso": "2026-10-08",
+  "coder": "stadio2-FVG-sonnet55",
+  "note": "PIANO: presente sul portale regionale. Estremi (pagina /sections/attachments): 'Delibera CC n.41/2024 del 16/09/2024 - Aggiornamento Piano comunale di emergenza di Protezione Civile del Comune di Trieste'; confermati dalla pagina comunale https://polizialocaletrieste.it/protezione-civile-comunale/piano-comunale-e-regionale-delle-emergenze-di-protezione-civile/ ('si e' dotato nel 1998 del Piano Comunale di Protezione Civile aggiornandolo nel 2011 e nel settembre del 2024 (Delibera Consiglio Comunale 41/2024)'), che linka il portale regionale: esiste quindi una pagina comunale (sito della Polizia Locale) ma il piano si scarica solo dal portale regionale. DISCREPANZA: il file allegato alla delibera si chiama 'Delibera CC 41_2025 Approvazione aggiornamento Piano Emergenza.pdf' (probabile refuso nel nome; etichetta e sito comunale dicono 2024). Il PDF della delibera e' una scansione (pdftotext 18 caratteri): non estratto, serve OCR se in Fase 2 si vuole l'elenco dei soggetti consultati. Anno piano = 2024 (piano generale, rango delibera). Struttura: sezioni A parte generale, B lineamenti della pianificazione, C modello di intervento, Allegati; sections.pdf 4.526.732 byte. Cartografie: solo mappa interattiva /carto e stampa A1 generata: non censibili come file; i 74 pieghevoli non sono cartografie. DPC 2022: concorde. COINVOLGIMENTO: 0, nessuna fonte (ricerche su stampa, Consulta disabili FVG/CRiD Trieste, siti di associazioni: nessun riferimento al piano; non si inferisce dall'esistenza della Consulta, R2). IMPEGNO: nr. REPOSITORY FVG: robots.txt del portale regionale senza restrizioni (verificato); UA browser + From. Endpoint: /municipalities/<ISTAT>/sections/attachments (estremi delibera, elenco pieghevoli) e /sections.pdf (solo richiesta di esistenza/dimensione: HTTP 200, application/pdf; il PDF del piano NON e' stato aperto, R1). MATERIALI: soglia §2.5 non superata, per R9. I pieghevoli per area di attesa sono allegati del piano generati dal template regionale (aperti ai sensi di R1c per Trieste e Gorizia; stesso template presunto per gli altri), pubblicati come allegati nella scheda del portale regionale e non come prodotto editoriale comunale a se': codificato no, livello modulistica_autoprotezione, ambito per_rischio (terremoto/alluvione/incendio boschivo); nessuna versione LIS, easy-to-read, CAA, braille, sottotitoli, lingua straniera; unico riferimento alla disabilita' e' assistenziale ('Aiuta i disabili e gli anziani del tuo edificio a mettersi al sicuro'). AMBIGUITA' del codebook: se i pieghevoli valgano come 'allegato informativo con propria pagina di pubblicazione' (§2.5, caso inverso) o come allegato tecnico interno e' dubbio, soprattutto dove il comune li linka ai cittadini (Gorizia). materiali_n = pieghevoli per area piu' quello con l'elenco. COORDINAMENTO/CENSIMENTO: nr, nessuna fonte reperita. Nessun elenco nominativo di persone con disabilita' incontrato. Trieste: sul sito comunale polizialocaletrieste.it nessun opuscolo o pagina divulgativa; la pagina 'Protezione civile comunale' (agg. 15/01/2026) descrive solo organizzazione e COC. Convegno 2023 su soccorso e disabilita' con LIS (VVF/Regione/periti industriali, non comunale) non conta. Confidenza alta sul piano; 0 e nr derivano da assenza di evidenza.",
+  "query_log": [
+    "curl robots.txt portale FVG (nessuna restrizione)",
+    "curl portale FVG /municipalities/032006/sections/attachments (estremi delibera, 74 pieghevoli)",
+    "curl -r 0-100 /municipalities/032006/sections.pdf (200, 4526732 B)",
+    "curl /municipalities/32006/attachments/285612 (delibera, scansione; pdftotext 18 car.)",
+    "curl robots.txt polizialocaletrieste.it; pagine Protezione Civile Comunale e Piano Comunale e Regionale",
+    "WebSearch extended: Trieste piano protezione civile persone con disabilita' associazioni coinvolgimento",
+    "WebSearch extended: Trieste opuscolo cittadini cosa fare LIS persone con disabilita'",
+    "WebSearch extended: Trieste esercitazione persone con disabilita' Consulta disabili",
+    "WebSearch standard: Trieste app informativa sordi LIS allerta",
+    "curl pieghevoli (R1c) per verificare contenuto"
+  ]
+}

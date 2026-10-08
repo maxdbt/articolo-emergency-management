@@ -1,0 +1,80 @@
+{
+  "id_comune": "031007",
+  "comune": "Gorizia",
+  "piano_presente": "si",
+  "piano_reperimento": "portale_regionale",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno": "2017",
+  "piano_anno_fonte": "delibera",
+  "piano_anno_incerto": "no",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "",
+  "piano_url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/31007/sections",
+  "piano_n_file": 1,
+  "piano_n_fascicoli": 3,
+  "piano_cartografie": 0,
+  "cartografie_stato": "non_censibili",
+  "piano_file_elenco": [
+    {
+      "titolo": "Piano comunale di emergenza di Gorizia (PDF unico generato dal portale regionale, sezioni A-B-C e allegati)",
+      "url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/31007/sections.pdf",
+      "tipo": "incerto"
+    }
+  ],
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "L'Assessore Del Sordi illustra la proposta, evidenziando come sia un atto tecnico al 99% e politico per il restante 1%... il Piano non prevede nulla di specifico per i disabili, ma la loro situazione e' a conoscenza degli Enti preposti",
+  "coinvolgimento_url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/31007/attachments/213629",
+  "coinvolgimento_fonte_tipo": "delibera",
+  "coinvolgimento_soggetti": "",
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+  "materiali_comunicativi": "no",
+  "materiali_livello": "modulistica_autoprotezione",
+  "materiali_tipo": "altro",
+  "materiali_url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/31007/sections/attachments|https://www.comune.gorizia.it/it/piano-comunale-per-le-emergenze-di-protezione-civile-297091",
+  "materiali_n": 43,
+  "materiali_ambito": "per_rischio",
+  "materiali_elenco": [
+    {
+      "titolo": "Pieghevole con elenco aree di attesa",
+      "url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/31007/attachments/flyer",
+      "tipo": "altro"
+    },
+    {
+      "titolo": "Pieghevoli per singola area di attesa (42 file, /documents/<id>/attachments/flyer), template regionale 'Informazioni alla popolazione' con consigli per terremoto, alluvione, incendio boschivo",
+      "url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/31007/sections/attachments",
+      "tipo": "altro"
+    },
+    {
+      "titolo": "3 video YouTube 'Consigli utili in caso di alluvione/terremoto/incendi boschivi' (paternita' da verificare)",
+      "url": "https://www.youtube.com/watch?v=SXWBbKdcUIE",
+      "tipo": "video"
+    }
+  ],
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "",
+  "confidenza": "media",
+  "ostacoli_tecnici": "spa_javascript",
+  "data_accesso": "2026-10-08",
+  "coder": "stadio2-FVG-sonnet55",
+  "note": "PIANO: portale regionale; estremi 'Delibera CC n.33/17 del 18/12/2017 - Approvazione del Piano comunale delle emergenze di protezione civile del Comune di Gorizia'. Delibera aperta (atto): il piano precedente 'doveva essere adeguato gia' a partire dal 2012' (cons. Portelli); piano elaborato dall'ing. Tuzzi (U.T.I. Collio-Alto Isonzo) con il Responsabile comunale PC. Anno = 2017, rango delibera. DPC 2022: concorde. sections.pdf 5.343.897 byte. PAGINA COMUNALE: esiste, https://www.comune.gorizia.it/it/piano-comunale-per-le-emergenze-di-protezione-civile-297091 (pubbl. 17/03/2025), che linka /sections.pdf e /sections/attachments e invita i cittadini a scaricare il pieghevole dell'area d'attesa piu' vicina; scheda ufficio https://www.comune.gorizia.it/it/amministrazione-265169/aree-amministrative-265170/settore-polizia-locale-e-attivita-produttive-264648/servizio-comunale-di-protezione-civile-264674 . Il sito nuovo e' una SPA (curl riceve un guscio di 21.541 B identico per ogni URL; pagine lette col browser); il vecchio host www3.comune.gorizia.it non risponde a curl e i vecchi URL (es. .../protezione-civile-53140) danno 'pagina non trovata': ostacoli_tecnici = spa_javascript, ritentativo consigliato. COINVOLGIMENTO: 0 con zero documentato: il verbale registra il piano come 'atto tecnico al 99%', redatto da tecnici, che 'non prevede nulla di specifico per i disabili'. Un consigliere (Portelli) chiede che 'nei futuri aggiornamenti si dovra' tener conto' di disabili e fasce vulnerabili e un altro (Zotti) propone 'una specifica squadra per il prelevamento dei disabili': richieste consiliari, non impegno formale ne' coinvolgimento di rappresentanze -> impegno nr. DEBOLE EVIDENZA NON CODIFICATA (R9): il progetto H2020 RESILOC (Comune di Gorizia partner con ISIG; Local Resilience Team) il cui lavoro 'si e' focalizzato sui temi dell'inclusivita' dei processi volti alla riduzione del rischio per la comunita'' fu presentato il 16/10/2022 alla cerimonia 'Premio Solidarieta' 2022' promossa dalla Consulta Regionale di Coordinamento delle Associazioni delle persone con disabilita' (CRAD) FVG (https://www.telemare.it/2022/10/gestire-lemergenza-confronto-europeo.html). Non risulta che CRAD o associazioni di disabili abbiano partecipato alla LRT ne' che riguardi il piano comunale: non soddisfa il codice 1, ma e' un lead per Fase 2/3. Ago 2024: CRI Gorizia e PC evacuano persone vulnerabili per un ordigno bellico (abiliaproteggere.net): intervento operativo, non pianificazione. REPOSITORY FVG: robots.txt del portale regionale senza restrizioni (verificato); UA browser + From. Endpoint: /municipalities/<ISTAT>/sections/attachments (estremi delibera, elenco pieghevoli) e /sections.pdf (solo richiesta di esistenza/dimensione: HTTP 200, application/pdf; il PDF del piano NON e' stato aperto, R1). MATERIALI: soglia §2.5 non superata, per R9. I pieghevoli per area di attesa sono allegati del piano generati dal template regionale (aperti ai sensi di R1c per Trieste e Gorizia; stesso template presunto per gli altri), pubblicati come allegati nella scheda del portale regionale e non come prodotto editoriale comunale a se': codificato no, livello modulistica_autoprotezione, ambito per_rischio (terremoto/alluvione/incendio boschivo); nessuna versione LIS, easy-to-read, CAA, braille, sottotitoli, lingua straniera; unico riferimento alla disabilita' e' assistenziale ('Aiuta i disabili e gli anziani del tuo edificio a mettersi al sicuro'). AMBIGUITA' del codebook: se i pieghevoli valgano come 'allegato informativo con propria pagina di pubblicazione' (§2.5, caso inverso) o come allegato tecnico interno e' dubbio, soprattutto dove il comune li linka ai cittadini (Gorizia). materiali_n = pieghevoli per area piu' quello con l'elenco. COORDINAMENTO/CENSIMENTO: nr, nessuna fonte reperita. Nessun elenco nominativo di persone con disabilita' incontrato. Gorizia: la pagina del piano linka 3 video YouTube 'Consigli utili in caso di alluvione/terremoto/incendi boschivi' (SXWBbKdcUIE, rJNw5yiNNAs, kxj5V-VeBXw): paternita' e accessibilita' (sottotitoli/LIS) NON verificabili (YouTube non risponde ai client automatici); se prodotti dal Comune e sottotitolati sarebbero materiali; lasciato no per R9, DA VERIFICARE nello Stadio 3. Link a Io Non Rischio e Alert System esclusi (§2.5).",
+  "query_log": [
+    "curl robots.txt portale FVG",
+    "curl /municipalities/031007/sections/attachments",
+    "curl -r 0-100 sections.pdf (200, 5343897 B)",
+    "curl /municipalities/31007/attachments/213629 + pdftotext (delibera CC 33/2017, verbale)",
+    "curl www3.comune.gorizia.it (timeout) e www.comune.gorizia.it (guscio SPA)",
+    "browser: Servizio Comunale PC, Volontari PC, Piano comunale per le Emergenze (297091)",
+    "Wayback CDX comune.gorizia.it (48797 URL, filtro locale)",
+    "WebSearch extended: Gorizia protezione civile piano emergenza persone con disabilita' fragili",
+    "WebSearch extended: Gorizia opuscolo brochure cittadini norme comportamento",
+    "WebSearch extended: Gorizia RESILOC disabilita'",
+    "curl telemare.it / forumpachallenge / imagazine (RESILOC)",
+    "curl/browser YouTube (nessun metadato)"
+  ]
+}

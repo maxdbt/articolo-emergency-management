@@ -1,0 +1,121 @@
+# Reperti notevoli — banca delle citazioni
+
+Registro delle evidenze testuali più forti emerse dal censimento, con fonte e data di accesso, pronte per essere citate nel paper. Si aggiorna a ogni lotto.
+
+**Non è un documento di metodo** (quello è `FASE1_piano_di_lavoro.md`) **né di codifica** (quello è `codebook.md`): è la selezione di ciò che vale la pena citare per esteso. I dati completi restano in `raccolta/*.json` e `censimento_fase1.csv`.
+
+---
+
+## 1. Lo strumento di valutazione dello Stato è cieco all'inclusività
+
+**La citazione più forte per l'introduzione, ed è un'assenza.**
+
+`CAL_F3.1 — Analisi e valutazione dei piani comunali`, versione 1.1 del 13/12/2021. PON Governance e Capacità Istituzionale 2014-2020, Dipartimento della Protezione Civile con affidamento al CNR-IGAG. **395 campi, 98 indicatori, circa 90 piani comunali valutati su 10 contesti territoriali in 5 regioni.**
+
+Ricerca sistematica sulle 45 pagine (80.690 caratteri estratti, verifica diretta):
+
+| Termine | Occorrenze |
+|---|---|
+`disabil*`, `fragil*`, `inclusiv*`, «specifiche necessità», `non autosufficien*`, `anzian*`, «persone con», «lingua dei segni», «easy to read», «barriere architettoniche» | **0** |
+`vulnerabil*` | 7, tutte nella triade ingegneristica «pericolosità, esposizione e vulnerabilità» (rischio sismico e idrogeologico) |
+`accessibil*` | 3, tutte riferite alla raggiungibilità viaria: «infrastrutture di connessione e accessibilità», «profili di funzionalità fisiche (resistenza al sisma) e relazionali (connettività e accessibilità)» |
+
+Lo strumento con cui lo Stato italiano valuta la qualità dei piani comunali non contiene una sola parola sulla disabilità, e le due parole che sembrano pertinenti significano altro. **La misura costruita in questa ricerca non duplica nulla di esistente.**
+
+Fonte: portale `governancerischio.protezionecivile.gov.it`, oggi spento, documento recuperato dall'Internet Archive (snapshot 10/06/2024). Accesso 8 ottobre 2026.
+
+---
+
+## 2. Gorizia — la logica assistenziale messa agli atti
+
+**La citazione più forte sul piano del contenuto.** Verbale della seduta di Consiglio comunale che approva il piano (deliberazione CC 33/17 del 18/12/2017):
+
+> L'Assessore Del Sordi illustra la proposta, evidenziando come sia **un atto tecnico al 99%** e politico per il restante 1% […] **il Piano non prevede nulla di specifico per i disabili, ma la loro situazione è a conoscenza degli Enti preposti.**
+
+Un amministratore dichiara a verbale che il piano non contiene nulla per le persone con disabilità, e ne giustifica l'assenza con la delega implicita ad altri enti. È la logica assistenziale e delegante enunciata in forma esplicita.
+
+**Nella stessa seduta, la domanda politica esiste già:** un consigliere chiede che gli aggiornamenti futuri considerino le persone con disabilità e le fasce vulnerabili; un altro propone «una specifica squadra per il prelevamento dei disabili» — proposta che resta, a sua volta, dentro il registro del trasporto di oggetti passivi.
+
+Valore per il paper: documenta che il deficit non è per disattenzione né per assenza di domanda, ma per una concezione del piano come documento tecnico in cui la questione non ha luogo.
+
+Codifica: `coinvolgimento_disabili = 0` **documentato**; `impegno_inclusivo = nr` (le richieste consiliari non sono un atto di indirizzo).
+
+---
+
+## 3. Udine — il primo piano post-decreto, con partecipazione rinviata
+
+Piano approvato con deliberazione di Consiglio comunale **39/2026 del 25 maggio 2026**: **primo piano del dataset successivo alle Indicazioni operative** del 10 marzo 2025, approvato quattordici mesi dopo.
+
+> Il Piano sarà oggetto di apposita campagna di comunicazione e coinvolgimento degli stakeholders — *delibera CC 39/2026, con esplicito riferimento alla fase successiva all'approvazione*
+
+> frutto di un intenso lavoro da parte degli uffici comunali in collaborazione con tutti i corpi che intervengono in caso d'emergenza — *comunicato del Comune*
+
+`coinvolgimento_disabili = 0`. La partecipazione è concepita come **informazione a valle** dell'approvazione, non come processo a monte della redazione; i soggetti della collaborazione sono gli uffici e i corpi di intervento. La formula «coinvolgimento degli stakeholders», senza riferimento a disabilità o associazioni, è la stessa riscontrata a Milano ed è il motivo per cui il codice 1 richiede un riferimento esplicito (codebook §3).
+
+Valore per il paper: **il caso che mostra come il decreto del 2025 non abbia, da solo, modificato la pratica.** Da riconsiderare quando si conoscerà la numerosità dei piani post-decreto.
+
+---
+
+## 4. Pescara — impegno europeo e piano assente
+
+Il Comune è **capofila del progetto RESCUE NET**, Erasmus+ KA210-ADU, codice `2025-1-IT02-KA210-ADU-000357907`, avvio 12/11/2025 (verifica diretta della pagina istituzionale).
+
+> RESCUE NET è un progetto europeo finanziato dal Programma Erasmus+ – Educazione degli Adulti (KA210), **nato per rendere i sistemi di protezione civile più inclusivi, accessibili e resilienti, soprattutto per le persone con disabilità sensoriali**
+
+Obiettivi dichiarati: «creare protocolli operativi inclusivi, testati tramite esercitazioni pratiche»; «formare 100 volontari e operatori di protezione civile sull'uso di linguaggi accessibili, tra cui la **Lingua dei Segni Internazionale**»; campagna di sensibilizzazione verso almeno 2.000 cittadini.
+
+**Nello stesso comune, il piano di protezione civile non è scaricabile:** la pagina istituzionale lo descrive e rinvia «al documento integrale» con un link che non esiste.
+
+Valore per il paper: **il caso di disaccoppiamento più netto.** L'impegno, il finanziamento europeo e la formazione in lingua dei segni viaggiano separati dallo strumento di pianificazione, che non è nemmeno pubblicato.
+
+---
+
+## 5. Bologna — la banca dati senza le persone
+
+Convenzione Comune–Azienda USL del **04/07/2025**: piattaforma che incrocia i dati dell'Azienda sanitaria con la mappatura dei rischi per **localizzare in tempo reale le persone fragili**, destinata «esclusivamente all'attuazione delle misure del piano comunale di protezione civile» (disabilità motoria, sensoriale, intellettiva, psichica, patologie invalidanti).
+
+Nello stesso comune, `coinvolgimento_disabili = 0`: **nessuna associazione di rappresentanza compare in alcuna fonte pubblica** relativa al piano.
+
+C'è però un impegno deliberato — O.d.G. n. 244/2025, P.G. 453842/2025, seduta del Consiglio comunale del 30/06/2025, che riprende un obiettivo del DUP 2023-25:
+
+> IMPEGNA IL SINDACO E LA GIUNTA A: […] Integrare nel Piano di Protezione Civile Comunale specifiche disposizioni per le azioni e gli interventi di protezione civile da mettere in atto per **persone con disabilità**, accompagnate da apposite ed idonee strategie di informazione
+
+E il piano generale è **del 2016**.
+
+Valore per il paper: **il modello assistenziale-sorvegliante nella sua forma più compiuta.** Si costruisce una tecnologia sofisticata *sulle* persone con disabilità senza coinvolgere *le* persone con disabilità, mentre l'impegno formale a includerle resta inattuato e il piano generale ha dieci anni. Combinazione tabulabile: `censimento = si` **e** `coinvolgimento = 0`.
+
+---
+
+## 6. Roma — lo zero documentato
+
+Piano approvato con **Deliberazione della Giunta Capitolina n. 30 del 15 febbraio 2024**.
+
+> frutto di un processo continuo di condivisione tra il Dipartimento Protezione Civile e le altre strutture dell'Amministrazione Capitolina
+
+Gli Enti del Terzo Settore compaiono solo come soggetti **operativi in emergenza** (servizi per persone senza dimora, catering), non come partecipanti alla stesura. Nessun materiale in LIS, CAA, easy-to-read o sottotitolato; le azioni di comunicazione verso la cittadinanza annunciate «nei prossimi mesi» senza specificarne il formato.
+
+Valore per il paper: non è «non abbiamo trovato prove di coinvolgimento», è **una fonte che descrive positivamente un processo interno all'amministrazione**. Nella capitale, e nel piano più articolato d'Italia (8 fascicoli, 10 PDF, 288 cartografie).
+
+---
+
+## 7. Il registro dello Stato non sa dove sono i piani del Piemonte
+
+Nel file ufficiale del DPC sui piani comunali (dettaglio al 21/07/2022), **tutti e otto i capoluoghi piemontesi hanno la cella vuota**: Torino, Alessandria, Asti, Biella, Cuneo, Novara, Verbania, Vercelli. Non è mancanza casuale ma una lacuna di rilevazione sistematica per regione, e va dichiarata come tale: non equivale ad assenza di piano.
+
+Nello stesso file, **cinque capoluoghi con assenza di piano attestata**: Como, Pavia, Agrigento, Enna, Prato. Sono gli unici casi, su 109, in cui una fonte ufficiale afferma che il piano non c'è.
+
+⚠️ Il dettaglio per comune è al 21/07/2022 mentre la tabella aggregata in pagina dichiara settembre 2024, e i totali divergono (Sicilia 190 contro 250, Campania 486 contro 530): **due fonti, da citare separatamente.**
+
+---
+
+## 8. Il lessico assistenziale nei materiali per i cittadini
+
+Dove i materiali divulgativi esistono e nominano le persone con disabilità, le nominano come **oggetto dell'aiuto altrui**, mai come destinatarie dirette dell'informazione.
+
+> Aiuta i disabili e gli anziani del tuo edificio a mettersi al sicuro — *pieghevoli per area di attesa, template regionale FVG*
+
+Lo stesso schema a Bologna, Catanzaro e Belluno: «aiuta gli anziani e le persone con disabilità…». Il pieghevole di Sondrio non contiene **nessuna** occorrenza di «disabilità», «fragile» o «anziano».
+
+Su tutti i comuni finora codificati: **zero materiali in LIS, CAA, easy-to-read, braille o con sottotitoli.** L'unica eccezione è una brochure in inglese di Roma, che è accessibilità linguistica e non per disabilità.
+
+Valore per il paper: il materiale accessibile non manca soltanto nel formato, **manca nel destinatario presupposto.** La persona con disabilità non è concepita come lettrice del messaggio.

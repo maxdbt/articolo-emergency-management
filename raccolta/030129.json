@@ -1,0 +1,74 @@
+{
+  "id_comune": "030129",
+  "comune": "Udine",
+  "piano_presente": "si",
+  "piano_reperimento": "portale_regionale",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno": "2026",
+  "piano_anno_fonte": "delibera",
+  "piano_anno_incerto": "no",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "",
+  "piano_url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/30129/sections",
+  "piano_n_file": 1,
+  "piano_n_fascicoli": 3,
+  "piano_cartografie": 0,
+  "cartografie_stato": "non_censibili",
+  "piano_file_elenco": [
+    {
+      "titolo": "Piano comunale di emergenza di Udine (PDF unico generato dal portale regionale, sezioni A-B-C e allegati)",
+      "url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/30129/sections.pdf",
+      "tipo": "incerto"
+    }
+  ],
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "Il Piano sara' oggetto di apposita campagna di comunicazione e coinvolgimento degli stakeholders (delibera CC 39/2026, dopo l'approvazione); comunicato: frutto di un intenso lavoro da parte degli uffici comunali in collaborazione con tutti i corpi che intervengono in caso d'emergenza",
+  "coinvolgimento_url": "https://www.comune.udine.it/Novita/Comunicati/EVENTI-CLIMATICI-ESTREMI-IL-COMUNE-SI-ATTREZZA-CON-UN-NUOVO-PIANO-DI-EMERGENZA",
+  "coinvolgimento_fonte_tipo": "news_comunale",
+  "coinvolgimento_soggetti": "",
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+  "materiali_comunicativi": "no",
+  "materiali_livello": "modulistica_autoprotezione",
+  "materiali_tipo": "altro",
+  "materiali_url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/30129/sections/attachments",
+  "materiali_n": 52,
+  "materiali_ambito": "per_rischio",
+  "materiali_elenco": [
+    {
+      "titolo": "Pieghevole con elenco aree di attesa",
+      "url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/30129/attachments/flyer",
+      "tipo": "altro"
+    },
+    {
+      "titolo": "Pieghevoli per singola area di attesa (51 file, /documents/<id>/attachments/flyer), template regionale 'Informazioni alla popolazione' con consigli per terremoto, alluvione, incendio boschivo",
+      "url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/30129/sections/attachments",
+      "tipo": "altro"
+    }
+  ],
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "",
+  "confidenza": "alta",
+  "ostacoli_tecnici": "nessuno",
+  "data_accesso": "2026-10-08",
+  "coder": "stadio2-FVG-sonnet55",
+  "note": "PIANO: portale regionale; estremi 'Delibera CC n. 39/2026 del 25/05/2026 - Aggiornamento del Piano di Protezione Civile Comunale'. Delibera aperta (atto, non piano): richiama GC 102/2013 (piano) e CC 39/2018 (aggiornamento organizzativo); l'aggiornamento 2026 copre parte informativa generale, aree di attesa e ricovero e modelli di intervento per rischio. Anno piano = 2026 (generale, rango delibera). DPC 2022: concorde. sections.pdf 3.203.978 byte. Pagina comunale del piano: NON reperita su comune.udine.it (solo scheda Unita' Operativa Protezione Civile e Difesa del Suolo e comunicato 2026, che non linka il portale): il piano e' raggiungibile dal cittadino solo cercando il portale regionale. COINVOLGIMENTO: 0 con ZERO DOCUMENTATO. Il comunicato attribuisce la redazione agli uffici comunali con i corpi di intervento e rinvia a dopo l'approvazione il coinvolgimento degli 'stakeholders': formula generica senza riferimento a disabilita', fragilita' o rappresentanze (§3, caso Milano) e comunque a valle -> 0. robots.txt di comune.udine.it rispettato (nessuna richiesta a /content/search, /Media/, /api/; crawl-delay 10 s). IMPEGNO: nr. REPOSITORY FVG: robots.txt del portale regionale senza restrizioni (verificato); UA browser + From. Endpoint: /municipalities/<ISTAT>/sections/attachments (estremi delibera, elenco pieghevoli) e /sections.pdf (solo richiesta di esistenza/dimensione: HTTP 200, application/pdf; il PDF del piano NON e' stato aperto, R1). MATERIALI: soglia §2.5 non superata, per R9. I pieghevoli per area di attesa sono allegati del piano generati dal template regionale (aperti ai sensi di R1c per Trieste e Gorizia; stesso template presunto per gli altri), pubblicati come allegati nella scheda del portale regionale e non come prodotto editoriale comunale a se': codificato no, livello modulistica_autoprotezione, ambito per_rischio (terremoto/alluvione/incendio boschivo); nessuna versione LIS, easy-to-read, CAA, braille, sottotitoli, lingua straniera; unico riferimento alla disabilita' e' assistenziale ('Aiuta i disabili e gli anziani del tuo edificio a mettersi al sicuro'). AMBIGUITA' del codebook: se i pieghevoli valgano come 'allegato informativo con propria pagina di pubblicazione' (§2.5, caso inverso) o come allegato tecnico interno e' dubbio, soprattutto dove il comune li linka ai cittadini (Gorizia). materiali_n = pieghevoli per area piu' quello con l'elenco. COORDINAMENTO/CENSIMENTO: nr, nessuna fonte reperita. Nessun elenco nominativo di persone con disabilita' incontrato. Udine: la checklist delle persone riunite nei centri di raccolta (comunicato) e' procedura di appello, non censimento di fragili; 'No alla solit'Udine' (numero verde anziani, vecchia news) e misure ISEE 2025 per anziani non autosufficienti sono servizi sociali ordinari (esclusi). Confidenza alta.",
+  "query_log": [
+    "curl robots.txt portale FVG",
+    "curl /municipalities/030129/sections/attachments",
+    "curl -r 0-100 sections.pdf (200, 3203978 B)",
+    "curl /municipalities/30129/attachments/361516 + pdftotext (delibera CC 39/2026)",
+    "curl robots.txt comune.udine.it (Disallow /content/search, /Media/; crawl-delay 10)",
+    "curl comunicato 'EVENTI CLIMATICI ESTREMI...' (testo integrale)",
+    "curl /Argomenti/Diritto/Protezione-civile e scheda Unita' Operativa Protezione Civile",
+    "Wayback CDX comune.udine.it (60000 URL, filtro locale protezion|emergenz|opuscol): nessun opuscolo",
+    "WebSearch extended: Udine protezione civile persone con disabilita' piano emergenza associazioni",
+    "WebSearch extended: Udine opuscolo cittadini LIS easy to read",
+    "WebSearch extended: Udine registro persone fragili"
+  ]
+}

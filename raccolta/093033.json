@@ -1,0 +1,74 @@
+{
+  "id_comune": "093033",
+  "comune": "Pordenone",
+  "piano_presente": "si",
+  "piano_reperimento": "portale_regionale",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno": "2018",
+  "piano_anno_fonte": "delibera",
+  "piano_anno_incerto": "no",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "2014",
+  "piano_url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/93033/sections",
+  "piano_n_file": 1,
+  "piano_n_fascicoli": 3,
+  "piano_cartografie": 0,
+  "cartografie_stato": "non_censibili",
+  "piano_file_elenco": [
+    {
+      "titolo": "Piano comunale di emergenza di Pordenone (PDF unico generato dal portale regionale, sezioni A-B-C e allegati)",
+      "url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/93033/sections.pdf",
+      "tipo": "incerto"
+    }
+  ],
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "",
+  "coinvolgimento_url": "",
+  "coinvolgimento_fonte_tipo": "",
+  "coinvolgimento_soggetti": "",
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+  "materiali_comunicativi": "no",
+  "materiali_livello": "modulistica_autoprotezione",
+  "materiali_tipo": "altro",
+  "materiali_url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/93033/sections/attachments",
+  "materiali_n": 54,
+  "materiali_ambito": "per_rischio",
+  "materiali_elenco": [
+    {
+      "titolo": "Pieghevole con elenco aree di attesa",
+      "url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/93033/attachments/flyer",
+      "tipo": "altro"
+    },
+    {
+      "titolo": "Pieghevoli per singola area di attesa (53 file, /documents/<id>/attachments/flyer), template regionale 'Informazioni alla popolazione' con consigli per terremoto, alluvione, incendio boschivo",
+      "url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/93033/sections/attachments",
+      "tipo": "altro"
+    }
+  ],
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "segnalazione_mono_rischio",
+  "confidenza": "media",
+  "ostacoli_tecnici": "nessuno",
+  "data_accesso": "2026-10-08",
+  "coder": "stadio2-FVG-sonnet55",
+  "note": "PIANO: portale regionale; estremi (due): 'Delibera GC n. 3/18 del 11/01/2018 - Approvazione aggiornamento Piano Comunale delle Emergenze' (https://pianiemergenza.protezionecivile.fvg.it/municipalities/93033/attachments/213793) e 'Delibera CC n.31/14 del 07/07/2014 - Approvazione del Piano comunale' (.../attachments/213795). Delibera GC aperta (atto): il piano e' stato revisionato nel 2015 (DGC 248/2015) e 2016 (DGC 280/2016) e aggiornato con GC 3/2018; 'e' composto di quattro volumi' (relazione e allegati cartografici; monografie delle aree; ...). R6(a): versione piu' recente = 2018; piano_anno_min = 2014 come atto istitutivo. DA CONFERMARE se il 2018 aggiorna l'intero piano o solo alcuni volumi (R6 b/c); in ogni caso pre-2025. Sul portale il piano e' 1 PDF (sections.pdf 3.947.493 byte); piano_n_fascicoli=3 e' la struttura A-B-C del portale mentre la delibera dichiara 4 volumi. DPC 2022: concorde. PAGINA COMUNALE: la vecchia pagina Protezione civile (settore-4/.../protezione-civile) restituisce oggi 'Questa pagina non esiste' sul nuovo sito; la ricerca interna e' JS e non ha prodotto risultati; Wayback CDX mostra vecchie pagine e un 'opuscoliposter' non verificabili. Pagina comunale vigente del piano: NON reperita (il piano e' raggiungibile solo dal portale regionale). COINVOLGIMENTO: 0, nessuna fonte (testo della delibera GC 2018 senza riferimenti a disabilita' o consultazioni; la delibera CC 2014 e' stata solo scandita per parole chiave). IMPEGNO: nr. REPOSITORY FVG: robots.txt del portale regionale senza restrizioni (verificato); UA browser + From. Endpoint: /municipalities/<ISTAT>/sections/attachments (estremi delibera, elenco pieghevoli) e /sections.pdf (solo richiesta di esistenza/dimensione: HTTP 200, application/pdf; il PDF del piano NON e' stato aperto, R1). MATERIALI: soglia §2.5 non superata, per R9. I pieghevoli per area di attesa sono allegati del piano generati dal template regionale (aperti ai sensi di R1c per Trieste e Gorizia; stesso template presunto per gli altri), pubblicati come allegati nella scheda del portale regionale e non come prodotto editoriale comunale a se': codificato no, livello modulistica_autoprotezione, ambito per_rischio (terremoto/alluvione/incendio boschivo); nessuna versione LIS, easy-to-read, CAA, braille, sottotitoli, lingua straniera; unico riferimento alla disabilita' e' assistenziale ('Aiuta i disabili e gli anziani del tuo edificio a mettersi al sicuro'). AMBIGUITA' del codebook: se i pieghevoli valgano come 'allegato informativo con propria pagina di pubblicazione' (§2.5, caso inverso) o come allegato tecnico interno e' dubbio, soprattutto dove il comune li linka ai cittadini (Gorizia). materiali_n = pieghevoli per area piu' quello con l'elenco. COORDINAMENTO/CENSIMENTO: nr, nessuna fonte reperita. Nessun elenco nominativo di persone con disabilita' incontrato. Pordenone: il 'Piano di Emergenza Caldo' comunale (assessorato Politiche Sociali con Asfo, Croce Rossa, Associazione San Valentino, Auser, Aifa; 20/06/2025; https://www.comune.pordenone.it/it/novita/piano-di-emergenza-caldo) e' mono-rischio e servizio sociale ordinario: censimento_tipo = segnalazione_mono_rischio (non valorizzante), censimento_persone resta nr; il tag 'Assistenza a persona con disabilita'' e' solo un argomento della news. Nessun opuscolo comunale reperito (WebSearch + Wayback). Confidenza media per incertezza su piano_anno e pagina comunale.",
+  "query_log": [
+    "curl robots.txt portale FVG",
+    "curl /municipalities/093033/sections/attachments (2 delibere)",
+    "curl -r 0-100 sections.pdf (200, 3947493 B)",
+    "curl /municipalities/93033/attachments/213793 e 213795 + pdftotext (delibere GC 3/2018 e CC 31/2014)",
+    "curl robots.txt comune.pordenone.it (Allow all)",
+    "curl vecchia pagina protezione civile (non esiste), ricerca interna (JS)",
+    "Wayback CDX comune.pordenone.it (60000 URL, filtro locale)",
+    "curl news Piano di Emergenza Caldo",
+    "WebSearch extended: Pordenone piano emergenza disabilita' fragili associazioni",
+    "WebSearch extended: Pordenone opuscolo norme comportamentali LIS",
+    "WebSearch extended: Pordenone piano aggiornamento 2025 2026 Consulta"
+  ]
+}

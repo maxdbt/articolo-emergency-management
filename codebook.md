@@ -1,7 +1,7 @@
 # Codebook — Fase 1
 ### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
 
-**Versione 1.2 — CONGELATA** · 8 ottobre 2026
+**Versione 1.3 — CONGELATA** · 8 ottobre 2026
 Universo: 109 comuni capoluogo (`frame.csv`)
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
@@ -62,7 +62,7 @@ Variabili di contesto a livello regionale, precompilate (§7):
 | `piano_n_file` | intero | **Numero di file scaricabili distinti** (PDF/HTML testuali), non le articolazioni logiche. Roma ha 8 fascicoli ma 10 PDF. Un PDF unico che contiene tre volumi conta **1** (Perugia). |
 | `piano_n_fascicoli` | intero | articolazione logica dichiarata |
 | `piano_cartografie` | intero | conteggio **effettivo dei link**; una cifra dichiarata diversa va in `note` (Roma dichiara 289, ne linka 288) |
-| `cartografie_stato` | `nessuna` / `pubblicate` / `citate_non_pubblicate` / `misto` / `non_censibili` | `0` da solo era ambiguo: a Sondrio significa «esistono ma non sono pubblicate» (il comunicato stampa 40/2022 le dichiara), a Belluno «ce ne sono 19 pubblicate». Nessun numero magico tipo `-1`. `misto` per il caso doppio: Bologna ha 8 tavole pubblicate negli stralci **e** 6 tavole 1:20.000 del piano generale citate e non pubblicate. Si codifica il corpus effettivamente inventariato e si annota l'altro. |
+| `cartografie_stato` | `nessuna` / `pubblicate` / `citate_non_pubblicate` / `interattive` / `misto` / `non_censibili` | `0` da solo era ambiguo: a Sondrio significa «esistono ma non sono pubblicate» (il comunicato stampa 40/2022 le dichiara), a Belluno «ce ne sono 19 pubblicate». Nessun numero magico tipo `-1`. `misto` per il caso doppio: Bologna ha 8 tavole pubblicate negli stralci **e** 6 tavole 1:20.000 del piano generale citate e non pubblicate. Si codifica il corpus effettivamente inventariato e si annota l'altro. |
 | `piano_formato` | `pdf_testo` / `pdf_scansione` / `html` / `misto` | **compilato dallo script dello Stadio 4**, non dall'agente |
 | `piano_file_elenco` | lista | `{titolo, url, tipo}` con `tipo` ∈ `testuale` / `cartografia` / **`incerto`**. La disambiguazione degli incerti spetta allo script dello Stadio 4, che apre comunque i file per rilevarne il formato: più onesto che forzare l'agente a indovinare da titolo e peso. |
 
@@ -99,8 +99,8 @@ L'attesa della v1.0 — «molti comuni avranno l'impegno senza avere il coinvolg
 | Campo | Valori |
 |---|---|
 | `materiali_comunicativi` | `si` / `no` / `nr` |
-| `materiali_livello` | `opuscolo_dedicato` / `pagina_web_divulgativa` / `modulistica_autoprotezione` / `nessuno` |
-| `materiali_tipo` | multi-valore con `\|`: `opuscolo` / `brochure` / `infografica` / `video` / `pagina_web` / `app_informativa` / `lis` / `sottotitoli` / `caa` / `easy_to_read` / `braille` / `lingua_straniera` / `altro` |
+| `materiali_livello` | `opuscolo_dedicato` / `pagina_web_divulgativa` / `modulistica_autoprotezione` / `pieghevole_template_sovracomunale` / `nessuno` |
+| `materiali_tipo` | multi-valore con `\|`: `nessuno` / `opuscolo` / `brochure` / `infografica` / `video` / `pagina_web` / `app_informativa` / `lis` / `sottotitoli` / `caa` / `easy_to_read` / `braille` / `lingua_straniera` / `altro` |
 | `materiali_url` / `materiali_n` / `materiali_elenco` | URL multipli con `\|` / intero / lista |
 | `materiali_ambito` | `piano_generale` / `per_evento` / `per_rischio` / `non_applicabile` | `non_applicabile` quando non esistono materiali: senza questo valore si è costretti a scrivere `piano_generale` di servizio, che inquina la distribuzione |
 
@@ -119,6 +119,14 @@ Sono **esclusi**, e vanno annotati in `note`:
 
 *(v1.1, precisazione del discriminante.)* L'ispezione del caso Belluno mostra che «Norme comportamentali» porta il frontespizio del piano («PIANO COMUNALE DI PROTEZIONE CIVILE — ELABORATO: NORME COMPORTAMENTALI», ex L.R. 13/2022): è dunque formalmente un elaborato del piano. Il discriminante rispetto all'allegato «Informazione alla popolazione» escluso sopra è **unicamente l'esistenza di una pagina di pubblicazione propria, rivolta ai cittadini**. Il criterio è quindi editoriale, non documentale: conta se il comune lo ha *pubblicato come prodotto per la cittadinanza*, non come sia intitolato. Dichiararlo così nel paper, perché è una scelta di codifica che un revisore può contestare.
 
+**Materiali generati da un template sovracomunale** *(regola v1.3)*. Alcune regioni producono materiali divulgativi per conto dei comuni: il portale del Friuli-Venezia Giulia genera decine di **pieghevoli per area di attesa** da template regionale (74 per Trieste, 54 per Pordenone, 52 per Udine, 43 per Gorizia), pubblicati come allegati alle sezioni del piano.
+
+Sono prodotti rivolti ai cittadini, ma **non misurano uno sforzo comunicativo del comune**: misurano una politica regionale. Poiché l'indicatore deve misurare l'azione comunale, si applica il discriminante editoriale già fissato sopra:
+- `materiali_comunicativi = no` con `materiali_livello = pieghevole_template_sovracomunale` quando il materiale esiste solo sul portale sovracomunale;
+- `materiali_comunicativi = si` **solo se il comune lo pubblica e lo promuove come proprio prodotto ai cittadini** da una propria pagina. Caso d'origine: Gorizia li linka dalla pagina comunale del piano, Udine e Pordenone no.
+
+Il valore di `materiali_livello` conserva comunque il fenomeno, che è interessante in sé: **la comunicazione accessibile, dove esiste, è più spesso un prodotto regionale che comunale.** Da tabulare.
+
 `materiali_livello` serve a non perdere i casi intermedi che la soglia esclude: Perugia e Pescara risultano `materiali_comunicativi = no` ma `materiali_livello = modulistica_autoprotezione` e `pagina_web_divulgativa`. Così la soglia resta severa e il gradiente resta misurabile.
 
 ### 2.6 Altri requisiti delle Indicazioni operative 2025
@@ -130,7 +138,7 @@ Sono **esclusi**, e vanno annotati in `note`:
 | `censimento_persone` | `si` / `no` / `nr` | banca dati o auto-mappatura volontaria delle persone con specifiche necessità |
 | `censimento_tipo` | `banca_dati` / `auto_mappatura` / `misto` / `segnalazione_mono_rischio` | |
 
-**Esclusioni per `censimento_persone`:** i meccanismi legati a un **singolo rischio** (piani caldo/freddo, telefonia sociale estiva) e i servizi sociali ordinari non valgono `si`. Si annotano con `censimento_tipo = segnalazione_mono_rischio`, categoria **non valorizzante**. *Caso d'origine:* il Piano ondate di calore di Perugia manda volontari al domicilio di chi segnala disagi — presa in carico reale, ma mono-rischio e su auto-segnalazione reattiva, non una banca dati né un'auto-mappatura.
+**Esclusioni per `censimento_persone`:** i meccanismi legati a un **singolo rischio** (piani caldo/freddo, telefonia sociale estiva) e i servizi sociali ordinari non valgono `si`. Si annotano con `censimento_tipo = segnalazione_mono_rischio`, categoria **non valorizzante**. *Caso d'origine:* il Piano ondate di calore di Perugia manda volontari al domicilio di chi segnala disagi — presa in carico reale, ma mono-rischio e su auto-segnalazione reattiva, non una banca dati né un'auto-mappatura. *(v1.3)* In questi casi `censimento_persone` è **`nr`, non `no`**: l'esistenza di un meccanismo mono-rischio non è una fonte che attesti l'assenza di un censimento vero, e R4 resta valida. Altro caso: il Piano di Emergenza Caldo di Pordenone, gestito dalle Politiche sociali con l'azienda sanitaria, la Croce Rossa e associazioni di volontariato.
 
 ### 2.7 Metadati di qualità
 
@@ -324,12 +332,26 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 | **1.0** | **2026-10-08** | **Congelata dopo il pilota su 10 comuni.** 19 proposte adottate, 5 accorpate, 3 respinte. |
 | **1.1** | **2026-10-08** | Correzioni di schema dopo l'integrazione v1.0 dei 10 comuni del pilota. **Nessuna regola di codifica esistente è stata modificata**, tranne l'ampliamento del §2.4, che ha richiesto la ri-codifica di 1 comune (Pescara). |
 | **1.2** | **2026-10-08** | Recepita la ricognizione strategica: §7 rifatto, 2 falsi positivi, regola sulle esercitazioni, attesa sulla dipendente rivista. **Nessuna ri-codifica necessaria.** |
+| **1.3** | **2026-10-08** | Dopo il lotto FVG: 3 valori di enum, regola sui materiali da template sovracomunale, chiarimento su censimento mono-rischio. **Nessuna ri-codifica necessaria.** |
+
+> **Nota sulla stabilità delle regole.** Dalla v1.0 a oggi le *regole di codifica* sono cambiate **una sola volta** (l'ampliamento del §2.4 sull'impegno, v1.1, con ri-codifica di 1 comune). Tutto il resto sono valori di enum mancanti e precisazioni emerse dal contatto con i casi reali: additivi, senza effetto sui dati già raccolti. È questa la distinzione che rende il congelamento un argomento metodologico e non una formalità.
 
 ### v1.1 — correzioni di schema (additive, nessuna ri-codifica)
 
 L'integrazione ha mostrato che **cinque enumerazioni non avevano un valore per il caso vuoto**, costringendo il codificatore a inserire valori di servizio falsi che avrebbero inquinato le distribuzioni su tutti i 109 comuni. Aggiunti: `ostacoli_tecnici = nessuno` (escluso dal trigger di ritentativo), `materiali_ambito = non_applicabile`, `coordinamento_componenti = non_applicabile`, `piano_tipo_documento = non_determinabile`, `cartografie_stato = misto`, `piano_reperimento = documenti_vivi_pagina_non_reperita`. Chiarito il caso del portale temporaneamente indisponibile (§2.2) e il discriminante editoriale dell'allegato divulgativo (§2.5). Riscritta la nota sullo user-agent (§5) dopo il riscontro del WAF su MyPortal.
 
 **Correzione di un errore di fatto:** la v1.0 illustrava `cartografie_stato` dicendo che «a Belluno» lo zero significa «non esistono». Era sbagliato: Belluno ha 19 cartografie pubblicate. Esempio corretto.
+
+### v1.3 — dopo il lotto FVG
+
+Tre valori di enum e una precisazione. **Nessuna regola sostanziale modificata, nessuna ri-codifica.**
+
+| | |
+|---|---|
+| `materiali_livello` | nuovo valore `pieghevole_template_sovracomunale` e regola al §2.5 sui materiali generati da un template regionale. Decisione: contano come materiale comunale **solo se il comune li pubblica come propri** da una propria pagina. Riguarda potenzialmente tutti i comuni del FVG e va dichiarata, perché sposta l'indicatore centrale |
+| `materiali_tipo` | aggiunto `nessuno`: mancava un valore per il caso senza materiali |
+| `cartografie_stato` | aggiunto `interattive`: il portale FVG genera mappe navigabili con stampa A1 su richiesta, non file scaricabili |
+| §2.6 | chiarito che il censimento mono-rischio dà `nr` e non `no`, perché non è una fonte che attesti l'assenza (R4) |
 
 ### v1.2 — recepimento della ricognizione strategica
 
