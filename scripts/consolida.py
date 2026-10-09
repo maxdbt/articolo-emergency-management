@@ -264,7 +264,8 @@ def qa(riga, errori, avvisi):
 
     # v1.1: 'nessuno' e' un valore legittimo e non attiva il ritentativo
     ost = (riga.get('ostacoli_tecnici') or '').strip()
-    if ost and ost != 'nessuno':
+    # v1.7: 'spa_javascript_risolto' e' un ostacolo superato: non si ritenta
+    if ost and ost not in ('nessuno', 'spa_javascript_risolto'):
         avv('ostacoli tecnici (%s) -> ritentare a distanza di giorni' % ost)
 
     # v1.0: campi introdotti dopo il pilota e rimasti vuoti

@@ -1,7 +1,7 @@
 # Codebook — Fase 1
 ### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
 
-**Versione 1.6 — CONGELATA** · 9 ottobre 2026
+**Versione 1.7 — CONGELATA** · 9 ottobre 2026
 Universo: 109 comuni capoluogo (`frame.csv`)
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
@@ -60,7 +60,7 @@ Variabili di contesto a livello regionale, precompilate (§7):
 | `piano_anno_ultimo_stralcio` | AAAA | v. R6(b) |
 | `piano_anno_min` | AAAA | v. R6(c) |
 | `piano_url` | URL | Pagina di atterraggio. Se la pagina è morta e i documenti vivi: snapshot Wayback della pagina indice, URL diretti in `piano_file_elenco`, e `piano_reperimento = documenti_vivi_pagina_morta`. |
-| `piano_n_file` | intero | **Numero di file scaricabili distinti** (PDF/HTML testuali), non le articolazioni logiche. Roma ha 8 fascicoli ma 10 PDF. Un PDF unico che contiene tre volumi conta **1** (Perugia). *(v1.5)* **I dataset tecnici pubblicati in blocco si contano a parte**, non in `piano_n_file`: Messina espone 2.357 file di cui 2.176 sono schede dei nodi critici, e conteggiarli renderebbe la variabile incomparabile fra comuni. Si registra il conteggio del corpus documentale del piano e si annota a parte la consistenza del dataset. |
+| `piano_n_file` | intero | **Numero di file scaricabili distinti** (PDF/HTML testuali), non le articolazioni logiche. Roma ha 8 fascicoli ma 10 PDF. Un PDF unico che contiene tre volumi conta **1** (Perugia). *(v1.7)* **Si escludono dal conteggio, annotandoli:** la delibera di approvazione del piano e gli altri atti amministrativi allegati; i piani di altra natura allegati per comodità (piano di rischio aeroportuale, PEE Seveso, piani provinciali). `piano_n_file` conta il **corpus documentale del piano**, non il contenuto della cartella. *(v1.5)* **I dataset tecnici pubblicati in blocco si contano a parte**, non in `piano_n_file`: Messina espone 2.357 file di cui 2.176 sono schede dei nodi critici, e conteggiarli renderebbe la variabile incomparabile fra comuni. Si registra il conteggio del corpus documentale del piano e si annota a parte la consistenza del dataset. |
 | `piano_n_fascicoli` | intero | articolazione logica dichiarata |
 | `piano_cartografie` | intero | conteggio **effettivo dei link**; una cifra dichiarata diversa va in `note` (Roma dichiara 289, ne linka 288) |
 | `cartografie_stato` | `nessuna` / `pubblicate` / `citate_non_pubblicate` / `interattive` / `misto` / `non_censibili` | `0` da solo era ambiguo: a Sondrio significa «esistono ma non sono pubblicate» (il comunicato stampa 40/2022 le dichiara), a Belluno «ce ne sono 19 pubblicate». Nessun numero magico tipo `-1`. `misto` per il caso doppio: Bologna ha 8 tavole pubblicate negli stralci **e** 6 tavole 1:20.000 del piano generale citate e non pubblicate. Si codifica il corpus effettivamente inventariato e si annota l'altro. |
@@ -139,6 +139,10 @@ Sono prodotti rivolti ai cittadini, ma **non misurano uno sforzo comunicativo de
 
 Il valore di `materiali_livello` conserva comunque il fenomeno, che è interessante in sé: **la comunicazione accessibile, dove esiste, è più spesso un prodotto regionale che comunale.** Da tabulare.
 
+**`no` e `nr` nei materiali** *(regola v1.7)*. La distinzione segue la stessa logica di R4: **`no`** quando un prodotto è stato trovato ma **non supera la soglia** (e `materiali_livello` ne registra il tipo); **`nr`** quando **non si è trovato nulla**. Senza questa distinzione si confonde «il comune produce materiali inadeguati» con «il comune non produce materiali», che sono due deficit diversi.
+
+**Materiali orfani** *(regola v1.7)*. Un PDF divulgativo ancora raggiungibile per URL diretto, ma **non più linkato da nessuna pagina**, non supera la seconda condizione del discriminante: si codifica `no` con il `materiali_livello` appropriato, perché dal punto di vista del cittadino non esiste. Si annota. *Caso d'origine:* il vademecum 2018 di Vicenza, vivo in rete ma orfano dopo un rifacimento del sito. È il corrispettivo, sul lato materiali, di `piano_reperimento = documenti_vivi_pagina_morta`.
+
 `materiali_livello` serve a non perdere i casi intermedi che la soglia esclude: Perugia e Pescara risultano `materiali_comunicativi = no` ma `materiali_livello = modulistica_autoprotezione` e `pagina_web_divulgativa`. Così la soglia resta severa e il gradiente resta misurabile.
 
 ### 2.6 Altri requisiti delle Indicazioni operative 2025
@@ -152,6 +156,8 @@ Il valore di `materiali_livello` conserva comunque il fenomeno, che è interessa
 
 **`censimento_persone = si` richiede che il sistema sia operativo** *(v1.4)*. Una delibera che **approva l'acquisto** di una piattaforma di censimento è un impegno, non un censimento: si codifica `censimento_persone = nr`, `censimento_tipo = acquisto_deliberato` e `impegno_inclusivo = si` con `impegno_tipo = atto_indirizzo`. *Caso d'origine:* Macerata, delibera di Giunta del 2026 per l'acquisto di una piattaforma di censimento dei fragili, con piano del 2021.
 
+**Incluso** *(v1.7)*: una **mappatura a livello di nucleo familiare** che registri fra i propri attributi la presenza di persone con disabilità, quando il comune la dichiara **realizzata e utilizzata per il piano**, vale `censimento_persone = si` con `censimento_tipo = banca_dati`, anche se non è un elenco nominativo di persone. Il requisito del §2.6 è che il sistema sia operativo, non che sia anagrafico. *Caso d'origine:* Treviso, «piattaforma informatica di mappatura dei nuclei familiari (numero di componenti, presenza di persone con disabilità, tipologia di edifici)», costruita su archivi comunali esistenti e dichiarata dal Sindaco come parte dell'aggiornamento del piano.
+
 **Escluso:** un campo «difficoltà motoria / visiva / uditiva grave» dentro il **modulo di iscrizione a un servizio di allertamento** non è un censimento né un'auto-mappatura: i sistemi di allertamento sono fuori dal perimetro (§2.5) e la raccolta è incidentale. *Caso d'origine:* Fermo. Si annota.
 
 **Esclusioni per `censimento_persone`:** i meccanismi legati a un **singolo rischio** (piani caldo/freddo, telefonia sociale estiva) e i servizi sociali ordinari non valgono `si`. Si annotano con `censimento_tipo = segnalazione_mono_rischio`, categoria **non valorizzante**. *Caso d'origine:* il Piano ondate di calore di Perugia manda volontari al domicilio di chi segnala disagi — presa in carico reale, ma mono-rischio e su auto-segnalazione reattiva, non una banca dati né un'auto-mappatura. *(v1.3)* In questi casi `censimento_persone` è **`nr`, non `no`**: l'esistenza di un meccanismo mono-rischio non è una fonte che attesti l'assenza di un censimento vero, e R4 resta valida. Altro caso: il Piano di Emergenza Caldo di Pordenone, gestito dalle Politiche sociali con l'azienda sanitaria, la Croce Rossa e associazioni di volontariato.
@@ -161,7 +167,7 @@ Il valore di `materiali_livello` conserva comunque il fenomeno, che è interessa
 | Campo | Valori |
 |---|---|
 | `confidenza` | `alta` / `media` / `bassa` — `bassa` comporta **invio automatico allo Stadio 3** |
-| `ostacoli_tecnici` | multi-valore: `nessuno` / `http_5xx` / `tls_invalido` / `sito_in_migrazione` / `robots_blocco` / `pdf_non_estraibile` / `spa_javascript` / `waf_403` / `captcha` — `nessuno` è obbligatorio quando non ci sono ostacoli e **non** attiva il ritentativo |
+| `ostacoli_tecnici` | multi-valore: `nessuno` / `http_5xx` / `tls_invalido` / `sito_in_migrazione` / `robots_blocco` / `pdf_non_estraibile` / `spa_javascript` / `spa_javascript_risolto` / `waf_403` / `captcha` — `nessuno` è obbligatorio quando non ci sono ostacoli e **non** attiva il ritentativo. *(v1.7)* `spa_javascript_risolto` registra l'ostacolo **superato** con successo tramite la ricetta di piattaforma: resta un dato sulla reperibilità per il cittadino, ma non attiva il ritentativo, perché i dati sono completi |
 | `data_accesso` · `note` · `coder` · `query_log` | |
 
 **`ostacoli_tecnici` è una variabile sostanziale, non un campo di servizio.** `nr` accomuna "il comune non pubblica" e "il comune pubblica ma il server è giù oggi", che per la tesi del paper sono cose diverse. La sua presenza **forza il passaggio allo Stadio 3 con ritentativo a distanza di giorni**. Casi del pilota: portale di Roma in manutenzione (503 su tutto il dominio, ancora il 08/10); Catanzaro con TLS rotto sul dominio legacy, un 522 persistente sul sito tematico e pagine che dichiarano «questo è un sito demo»; Milano che risponde 403 agli automatismi ma si apre nel browser.
@@ -254,7 +260,22 @@ Pagine: `/la-citta/piano-comunale-di-emergenza/`, `/argomento/protezione-civile/
 **Municipium (molto diffuso tra i comuni piccoli)**
 Allegati su `https://<slug>-api.municipiumapp.it/s3/<id-ente>/allegati/...` o `https://cloud.municipiumapp.it/s3/<id>/allegati/...`. **I file sopravvivono alla dismissione del sito:** se il comune ha migrato, i PDF ci sono ancora (caso Isernia). Cercare `<comune> municipiumapp allegati protezione-civile`.
 
-**MyPortal 3 (Regione Veneto, centinaia di comuni)**
+**MyPortal 3 (Regione Veneto) — ricetta collaudata su Treviso, IPA `C_L407`**
+
+*(Perfezionata in v1.7 dopo l'uso reale. Le tre varianti qui sotto sono più efficaci della formulazione precedente e vanno preferite.)*
+
+1. **Identificazione.** `GET /build.js` → 200 significa MyPortal (il bundle di Treviso pesa 19 MB e contiene l'IPA); 404 o 410 significa un'altra piattaforma. `GET /myportal/<IPA>/api/portal/info` conferma. L'IPA si trova nel bundle con il pattern `C_[A-Z][0-9]{3}`; possono comparire varianti suffissate (`C_L407_ZTL`), che non sono quella giusta.
+2. **Trovare i contenuti — usare la ricerca interna, non la Wayback CDX.** Sulla CDX il limite si esaurisce senza produrre nulla di utile. Funziona invece:
+   `POST /myportal/<IPA>/api/search-advanced?page=1&pageSize=50`
+   con body `{"preconditions":{},"attributes":{"sys_title":{"type":"TEXT","value":"<termine>"}}}`.
+   Restituisce slug, tipo e id di tutti i contenuti che corrispondono al titolo. **È molto più efficace della CDX** e va provata per prima. La struttura del body si ricava da `build.js`.
+3. **Risolvere gli allegati — attenzione al segmento `/api/`.** Gli allegati della scheda del piano sono id di contenuti di tipo `rve_allegato`. Si risolvono con
+   `POST /myportal/<IPA>/content/contents?resolveAttachments=true`, body `{"ids":[...]}` — **senza** `/api/`. Con `/api/` si ottiene il guscio HTML e sembra un errore dell'API.
+   Poi `GET /myportal/<IPA>/api/content/download?id=<id>` scarica (verificare con HEAD: a Treviso un allegato arriva a 336 MB).
+4. **WAF.** Su Treviso **non** si è presentato: `/api/portal/info` risponde 200 anche a uno user-agent di ricerca. Il blocco riscontrato su Belluno è quindi specifico di quell'installazione, non della piattaforma. Mantenere comunque lo user-agent convenzionale con header `From`.
+5. `/robots.txt` restituisce il guscio SPA, quindi nessuna esclusione dichiarata.
+
+**Vecchia formulazione, da usare solo in fallback**
 ⚠️ Ogni URL restituisce lo stesso guscio SPA di ~13 KB: **invisibile a WebFetch, a curl, ai motori e alla Wayback Machine**. Senza questa ricetta ogni comune veneto su MyPortal verrebbe codificato `nr` **per errore**. `https://<dominio>/build.js` espone l'API; poi `GET /myportal/<IPA>/api/content/slug/<slug>?resolveAttachments=true` restituisce il JSON completo con testi e allegati, e `GET /myportal/<IPA>/api/content/download?id=<id_CONTENUTO>` scarica l'allegato — **usare il campo `id` del contenuto, non `file.id`, che dà HTTP 500**. IPA è il codice ente (Belluno: `C_A757`); gli slug si recuperano dalla Wayback CDX API, che indicizza gli URL pur non catturandone i contenuti. Altri endpoint: `/api/search-advanced` (POST), `/api/notice-board`, `/api/portal/info`.
 **⚠️ Correzione v1.6 — l'estensione del problema era sovrastimata.** Avevo scritto che la ricetta riguardava tutti i capoluoghi veneti. **Verificato: è falso.** Verona è su Opencontent/eZ Publish (`/build.js` → 410), Padova su SPA Angular con backend Drupal JSON:API (`/build.js` → 404), Venezia su Drupal 7 server-side (`/myportal/*` → 404). Fra i capoluoghi veneti finora esaminati **solo Belluno è su MyPortal 3**. Restano da verificare Vicenza, Treviso e Rovigo.
 
@@ -368,6 +389,7 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 | **1.4** | **2026-10-08** | Dopo il lotto Marche: `piano_data_approvazione` (correzione di un difetto di disegno sulla variabile indipendente centrale), `coinvolgimento_evidenza_forza`, discriminante dei materiali riscritto, censimento operativo vs deliberato. **3 ri-codifiche: Ascoli Piceno, Fermo, Macerata.** |
 | **1.5** | **2026-10-09** | Dopo il lotto Sicilia: avvertenza sul riciclo dei testi dell'osservatorio di settore, 2 valori di `piano_reperimento`, armonizzazione del «piano attestato ma non pubblicato», esclusione dei materiali generici di altre istituzioni, 2 falsi positivi. **2 ri-codifiche: Agrigento, Palermo.** |
 | **1.6** | **2026-10-09** | Dopo il lotto Veneto A: regola sull'organo deliberante (Giunta vs Consiglio), precisazione su `piano_anno_fonte = delibera`, **correzione dell'avvertenza MyPortal che era sovrastimata** e regola diagnostica sul guscio SPA, 1 falso positivo. **Nessuna ri-codifica.** |
+| **1.7** | **2026-10-09** | Dopo il lotto Veneto B: ricetta MyPortal riscritta e collaudata, distinzione `no`/`nr` nei materiali, materiali orfani, `piano_n_file` depurato da atti e piani estranei, mappatura per nucleo familiare, `spa_javascript_risolto`. **Nessuna ri-codifica.** |
 
 > **Nota sulla stabilità delle regole.** Dalla v1.0 a oggi le *regole di codifica* sono cambiate **tre volte**: l'ampliamento del §2.4 sull'impegno (v1.1, 1 ri-codifica), il discriminante dei materiali e la soglia del censimento (v1.4, 2 ri-codifiche), più una ri-codifica per errore di applicazione (Ascoli). In più la v1.4 corregge un **difetto di disegno** sulla variabile indipendente centrale, che non impone ri-codifiche ma andava corretto prima di scalare. Tutto il resto sono valori di enum mancanti e precisazioni emerse dal contatto con i casi reali: additivi, senza effetto sui dati già raccolti. È questa la distinzione che rende il congelamento un argomento metodologico e non una formalità.
 
@@ -376,6 +398,16 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 L'integrazione ha mostrato che **cinque enumerazioni non avevano un valore per il caso vuoto**, costringendo il codificatore a inserire valori di servizio falsi che avrebbero inquinato le distribuzioni su tutti i 109 comuni. Aggiunti: `ostacoli_tecnici = nessuno` (escluso dal trigger di ritentativo), `materiali_ambito = non_applicabile`, `coordinamento_componenti = non_applicabile`, `piano_tipo_documento = non_determinabile`, `cartografie_stato = misto`, `piano_reperimento = documenti_vivi_pagina_non_reperita`. Chiarito il caso del portale temporaneamente indisponibile (§2.2) e il discriminante editoriale dell'allegato divulgativo (§2.5). Riscritta la nota sullo user-agent (§5) dopo il riscontro del WAF su MyPortal.
 
 **Correzione di un errore di fatto:** la v1.0 illustrava `cartografie_stato` dicendo che «a Belluno» lo zero significa «non esistono». Era sbagliato: Belluno ha 19 cartografie pubblicate. Esempio corretto.
+
+### v1.7 — dopo il lotto Veneto B
+
+| | |
+|---|---|
+| **§5, ricetta MyPortal riscritta** | collaudata su Treviso (IPA `C_L407`). Tre varianti che la rendono utilizzabile: **la ricerca interna `POST /api/search-advanced` sostituisce la Wayback CDX** per trovare gli slug (sulla CDX il limite si esaurisce senza risultati utili); gli allegati si risolvono con `POST /myportal/<IPA>/content/contents` **senza** il segmento `/api/`, che altrimenti restituisce il guscio e sembra un errore; il WAF non si è presentato, quindi il blocco di Belluno è specifico di quell'installazione e non della piattaforma |
+| §2.5 | `no` significa «prodotto trovato ma sotto soglia», `nr` «nulla trovato», con la stessa logica di R4. Regola sui **materiali orfani**: un PDF vivo ma non più linkato da alcuna pagina si codifica `no`, perché per il cittadino non esiste (caso Vicenza) |
+| §2.2, `piano_n_file` | si escludono la delibera di approvazione, gli atti amministrativi e i piani di altra natura allegati per comodità: si conta il corpus documentale del piano, non il contenuto della cartella |
+| §2.6 | una **mappatura per nucleo familiare** che registri la presenza di persone con disabilità vale `banca_dati` se il comune la dichiara realizzata e usata per il piano: il requisito è che il sistema sia operativo, non anagrafico (caso Treviso) |
+| §2.7 | `spa_javascript_risolto` per l'ostacolo superato con successo: resta un dato sulla reperibilità ma non attiva il ritentativo |
 
 ### v1.6 — dopo il lotto Veneto A
 
