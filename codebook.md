@@ -1,7 +1,7 @@
 # Codebook — Fase 1
 ### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
 
-**Versione 1.8 — CONGELATA** · 9 ottobre 2026
+**Versione 1.9 — CONGELATA** · 9 ottobre 2026
 Universo: 109 comuni capoluogo (`frame.csv`)
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
@@ -11,7 +11,13 @@ Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protez
 
 ## 1. Regole generali di codifica
 
-**R1 — Non si apre il piano; i materiali comunicativi sì.** La Fase 1 si basa su ciò che è visibile *senza leggere il piano*: pagine web, news, delibere, albo pretorio, amministrazione trasparente, portali regionali, stampa locale, siti di associazioni. **Non si apre il PDF del piano** per cercarvi contenuti sulla disabilità: è Fase 2.
+**R1 — Il criterio è la domanda, non il documento** *(riformulata in v1.9)*. La Fase 1 risponde a una sola domanda: **chi ha partecipato alla redazione del piano**. Cerca quindi il **processo** dovunque sia documentato — delibera di approvazione e verbale di seduta, determina di affidamento, atti di indirizzo, comunicati, e anche il **capitolo metodologico o introduttivo del piano**, dove spesso si dichiara con chi è stato redatto. Non valuta il **contenuto** del piano (misure, procedure, sezioni dedicate, accessibilità del documento), che è Fase 2.
+
+La formulazione precedente — «non si apre il piano» — vietava il documento invece della domanda, e scartava prove di processo solo perché si trovavano nel posto sbagliato: Ascoli ha un «Allegato 7 — Piano di formazione per la gestione inclusiva», Messina una sezione 15 «Emergenza e disabilità», e in entrambi i casi la traccia dell'istruttoria poteva stare lì.
+
+**In pratica:** si legge l'indice del piano e, se esiste, la sezione su premesse, metodologia o soggetti coinvolti. **Non** si leggono i capitoli di rischio né le sezioni sulla disabilità per ricavarne contenuti: se nel farlo si incontra materiale di contenuto, si annota in `note` come lead per la Fase 2 e **non si codifica**.
+
+**R1-bis — I materiali comunicativi si aprono sempre.** La Fase 1 si basa su ciò che è visibile *senza leggere il piano*: pagine web, news, delibere, albo pretorio, amministrazione trasparente, portali regionali, stampa locale, siti di associazioni. **Non si apre il PDF del piano** per cercarvi contenuti sulla disabilità: è Fase 2.
 *Eccezioni esplicite:* (a) pagine indice e schede che elencano i fascicoli, per contare i file e leggerne i titoli; (b) richieste HTTP di sola verifica di esistenza e dimensione (HEAD, o GET con `-r 0-0`); (c) **i materiali comunicativi possono e devono essere aperti**, perché non sono il piano ed è l'unico modo per valorizzare `lis`, `caa`, `easy_to_read`, `braille`, `sottotitoli` — che altrimenti resterebbero sistematicamente vuoti, azzerando l'indicatore centrale della ricerca.
 
 **R2 — Mai inferire.** Non si deduce la presenza di un piano dall'esistenza di un gruppo comunale di protezione civile, né il coinvolgimento delle associazioni dalla presenza di una consulta sulla disabilità. Vedi la lista nera al §4.
@@ -85,6 +91,9 @@ Variabili di contesto a livello regionale, precompilate (§7):
 | `coinvolgimento_evidenza` | citazione letterale, max 300 caratteri |
 | `coinvolgimento_url` | URL |
 | `coinvolgimento_fonte_tipo` | `delibera` / `news_comunale` / `verbale` / `stampa` / `sito_associazione` / `altro` |
+| `delibera_url` | *(v1.9)* URL della delibera di approvazione o del verbale di seduta |
+| `delibera_stato` | *(v1.9)* `letta` / `reperita_non_estraibile` / `non_reperibile` / `non_cercata` — `letta` significa che il testo dell'istruttoria è stato effettivamente estratto e valutato |
+| `soggetti_consultati` | *(v1.9)* elenco **letterale** dei soggetti che l'atto dichiara coinvolti nell'istruttoria, quali che siano: uffici, professionisti incaricati, enti, volontariato, associazioni. È il campo che rende lo zero documentabile — **un elenco che non contiene associazioni di rappresentanza è la prova dell'assenza**, non la sua mancanza |
 | `coinvolgimento_evidenza_forza` | *(v1.4)* `atto` / `comunicato_comunale` / `stampa` / `nessuna` — **lo zero documentato da un verbale di Consiglio non vale come quello desunto da una frase di un assessore sulla stampa**, e la distinzione va registrata invece di essere appiattita. Vale sia per gli zeri documentati sia per i codici positivi |
 | `coinvolgimento_soggetti` | organizzazioni citate (FISH, FAND, UICI, ENS, Anffas, consulta comunale disabilità…) |
 
@@ -196,7 +205,13 @@ Il valore di `materiali_livello` conserva comunque il fenomeno, che è interessa
 **Le esercitazioni: partecipare o esserne oggetto** *(regola v1.2)*. Il codice 3 elenca la «partecipazione delle persone con disabilità a esercitazioni». Va distinto il caso in cui le persone con disabilità **partecipano alla progettazione o alla conduzione** dell'esercitazione (codice **3**) da quello in cui sono **oggetto di un'evacuazione simulata** — una scuola, un centro diurno, un servizio socioeducativo vengono evacuati e le persone figurano come assistite (codice **2** al massimo, e solo se il coinvolgimento dell'ente o dell'associazione è documentato). È la stessa distinzione fra modello assistenziale e modello partecipativo che attraversa tutta la ricerca, e applicarla alle esercitazioni è coerente con R9.
 *Caso d'origine:* l'esercitazione nazionale di Cernobbio (CO) del 7 ottobre 2025, «Verso una pianificazione di protezione civile inclusiva», con evacuazione simulata di una scuola e di un servizio socioeducativo. **Codificata 2 in attesa di evidenza** sul ruolo delle persone con disabilità nella progettazione; sale a 3 se tale evidenza emerge. È un comune non capoluogo, quindi caso di contrasto fuori campione.
 
-**Lo zero documentato.** Quando una fonte attesta **positivamente** che la redazione è stata un processo interno all'amministrazione, il codice resta 0 ma `coinvolgimento_evidenza` va compilato. Non è più "non abbiamo trovato prove": è "il coinvolgimento non c'è stato, e la fonte lo dice". In una ricerca che misura un deficit la differenza è sostanziale. *Caso:* il piano di Roma è «frutto di un processo continuo di condivisione tra il Dipartimento Protezione Civile e le altre strutture dell'Amministrazione Capitolina», con gli Enti del Terzo Settore presenti solo come soggetti operativi in emergenza.
+**Lo zero documentato dalla delibera** *(regola v1.9, la più importante per la tenuta del dato)*. Il codice 0 confondeva due cose molto diverse: **l'assenza osservata** («non abbiamo trovato prove») e **l'assenza documentata** («la fonte elenca i soggetti coinvolti e le associazioni non ci sono»). Solo la seconda regge a una revisione.
+
+Quando `delibera_stato = letta` e `soggetti_consultati` è compilato **senza** associazioni di rappresentanza né persone con disabilità, lo zero è **documentato**: `coinvolgimento_evidenza_forza = atto`, e `coinvolgimento_evidenza` riporta la citazione dell'istruttoria. È questo che trasforma la misura da «non osservato» a «constatato».
+
+Quando la delibera non è reperibile o non è estraibile, lo zero resta **osservato** e va dichiarato come tale: è un limite della rilevazione, non un fatto sul comune.
+
+**Lo zero documentato (altre fonti).** Quando una fonte attesta **positivamente** che la redazione è stata un processo interno all'amministrazione, il codice resta 0 ma `coinvolgimento_evidenza` va compilato. Non è più "non abbiamo trovato prove": è "il coinvolgimento non c'è stato, e la fonte lo dice". In una ricerca che misura un deficit la differenza è sostanziale. *Caso:* il piano di Roma è «frutto di un processo continuo di condivisione tra il Dipartimento Protezione Civile e le altre strutture dell'Amministrazione Capitolina», con gli Enti del Terzo Settore presenti solo come soggetti operativi in emergenza.
 
 ---
 
@@ -399,6 +414,7 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 | **1.6** | **2026-10-09** | Dopo il lotto Veneto A: regola sull'organo deliberante (Giunta vs Consiglio), precisazione su `piano_anno_fonte = delibera`, **correzione dell'avvertenza MyPortal che era sovrastimata** e regola diagnostica sul guscio SPA, 1 falso positivo. **Nessuna ri-codifica.** |
 | **1.7** | **2026-10-09** | Dopo il lotto Veneto B: ricetta MyPortal riscritta e collaudata, distinzione `no`/`nr` nei materiali, materiali orfani, `piano_n_file` depurato da atti e piani estranei, mappatura per nucleo familiare, `spa_javascript_risolto`. **Nessuna ri-codifica.** |
 | **1.8** | **2026-10-09** | Dopo il lotto Campania: definita la soglia di attestazione di `piano_presente`, `dominio_esterno_non_collegato`, R6-bis (adottato ≠ approvato), R6-ter (prevale la fonte comunale; date segnaposto negli elenchi regionali). **1 ri-codifica: Salerno.** |
+| **1.9** | **2026-10-09** | **R1 riformulata sulla domanda invece che sul documento.** Tre campi nuovi sulle delibere e la distinzione fra assenza documentata e assenza osservata. Apre il passaggio di consolidamento sui 34 comuni gia' codificati. |
 
 > **Nota sulla stabilità delle regole.** Dalla v1.0 a oggi le *regole di codifica* sono cambiate **tre volte**: l'ampliamento del §2.4 sull'impegno (v1.1, 1 ri-codifica), il discriminante dei materiali e la soglia del censimento (v1.4, 2 ri-codifiche), più una ri-codifica per errore di applicazione (Ascoli). In più la v1.4 corregge un **difetto di disegno** sulla variabile indipendente centrale, che non impone ri-codifiche ma andava corretto prima di scalare. Tutto il resto sono valori di enum mancanti e precisazioni emerse dal contatto con i casi reali: additivi, senza effetto sui dati già raccolti. È questa la distinzione che rende il congelamento un argomento metodologico e non una formalità.
 
@@ -407,6 +423,16 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 L'integrazione ha mostrato che **cinque enumerazioni non avevano un valore per il caso vuoto**, costringendo il codificatore a inserire valori di servizio falsi che avrebbero inquinato le distribuzioni su tutti i 109 comuni. Aggiunti: `ostacoli_tecnici = nessuno` (escluso dal trigger di ritentativo), `materiali_ambito = non_applicabile`, `coordinamento_componenti = non_applicabile`, `piano_tipo_documento = non_determinabile`, `cartografie_stato = misto`, `piano_reperimento = documenti_vivi_pagina_non_reperita`. Chiarito il caso del portale temporaneamente indisponibile (§2.2) e il discriminante editoriale dell'allegato divulgativo (§2.5). Riscritta la nota sullo user-agent (§5) dopo il riscontro del WAF su MyPortal.
 
 **Correzione di un errore di fatto:** la v1.0 illustrava `cartografie_stato` dicendo che «a Belluno» lo zero significa «non esistono». Era sbagliato: Belluno ha 19 cartografie pubblicate. Esempio corretto.
+
+### v1.9 — il passaggio sulle delibere
+
+Nasce dalla valutazione critica condotta su 34 comuni: **solo il 28% degli zeri era documentato**, il 72% poggiava sull'assenza di tracce, e 19 zeri su 32 erano stati rilevati su siti con ostacoli tecnici. Uno zero così non regge a una revisione.
+
+| | |
+|---|---|
+| **R1 riformulata** | il criterio è **la domanda, non il documento**. La Fase 1 cerca il processo dovunque sia documentato, **compreso il capitolo metodologico del piano**; non valuta il contenuto. La formulazione precedente vietava il piano in blocco e scartava prove di processo perché erano nel posto sbagliato |
+| `delibera_url`, `delibera_stato`, `soggetti_consultati` | tre campi nuovi. `soggetti_consultati` è il perno dell'operazione |
+| **§3, zero documentato dalla delibera** | distingue l'assenza **documentata** da quella **osservata**: solo la lettura dell'atto produce la prima |
 
 ### v1.8 — dopo il lotto Campania: la soglia di `piano_presente`
 
@@ -452,6 +478,9 @@ L'integrazione ha mostrato che **cinque enumerazioni non avevano un valore per i
 | | |
 |---|---|
 | **`piano_data_approvazione`** | **correzione di un difetto di disegno.** `piano_pre_post_2025` si calcolava sull'anno, quindi tutti i piani del 2025 finivano in `2025_indeterminato`, cancellando la distinzione nell'anno in cui è più informativa. Ascoli (18/02/2025, pre) e Ancona (10/07/2025, post) risultavano identiche. Ora si calcola sulla data quando è nota. **Non richiede ri-codifica** — il campo derivato è ricalcolato dallo script — ma richiede di *aggiungere* la data dove la delibera è già stata identificata |
+| `delibera_url` | *(v1.9)* URL della delibera di approvazione o del verbale di seduta |
+| `delibera_stato` | *(v1.9)* `letta` / `reperita_non_estraibile` / `non_reperibile` / `non_cercata` — `letta` significa che il testo dell'istruttoria è stato effettivamente estratto e valutato |
+| `soggetti_consultati` | *(v1.9)* elenco **letterale** dei soggetti che l'atto dichiara coinvolti nell'istruttoria, quali che siano: uffici, professionisti incaricati, enti, volontariato, associazioni. È il campo che rende lo zero documentabile — **un elenco che non contiene associazioni di rappresentanza è la prova dell'assenza**, non la sua mancanza |
 | `coinvolgimento_evidenza_forza` | lo zero documentato da verbale di Consiglio non può valere come quello desunto da una frase sulla stampa |
 | **§2.5, discriminante riscritto** | la formulazione v1.1 («pagina di pubblicazione propria») dava esiti **diversi per artefatti identici**: il Manuale di Fermo escluso e le Norme comportamentali di Belluno incluse, pur essendo lo stesso tipo di documento. Nuovo criterio a due condizioni: funzione dichiarata di informare la popolazione **e** raggiungibilità da un contesto rivolto ai cittadini. Ri-codificato Fermo |
 | §2.6 | `censimento_persone = si` solo se il sistema è **operativo**; l'acquisto deliberato è impegno, non censimento. Ri-codificata Macerata. Escluso il campo sulla disabilità dentro i moduli di allertamento |

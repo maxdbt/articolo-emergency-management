@@ -42,6 +42,7 @@ CAMPI_CODIFICA = [
     'coinvolgimento_disabili', 'coinvolgimento_evidenza', 'coinvolgimento_url',
     'coinvolgimento_fonte_tipo', 'coinvolgimento_evidenza_forza',
     'coinvolgimento_soggetti',
+    'delibera_url', 'delibera_stato', 'soggetti_consultati',
     # impegno formale (intenzione dichiarata) - campo nuovo v1.0
     'impegno_inclusivo', 'impegno_tipo', 'impegno_evidenza', 'impegno_url',
     'impegno_atto',
@@ -86,6 +87,8 @@ ENUM = {
                         'segnalazione_mono_rischio', 'acquisto_deliberato'},
     'coinvolgimento_evidenza_forza': {'atto', 'comunicato_comunale', 'stampa',
                                       'nessuna'},
+    'delibera_stato': {'letta', 'reperita_non_estraibile', 'non_reperibile',
+                       'non_cercata'},
     'confidenza': {'alta', 'media', 'bassa'},
     'piano_anno_incerto': {'si', 'no'},
     # v1.0: 'frontespizio' e 'metadati_pdf' rimossi (richiedono di aprire il PDF,
@@ -273,6 +276,18 @@ def qa(riga, errori, avvisi):
     mancanti = [c for c in CAMPI_V1 if not str(riga.get(c, '')).strip()]
     if mancanti and riga.get('stato_codifica') != 'da_fare':
         avv('campi v1.0 non compilati: %s' % ', '.join(mancanti))
+
+    # v1.9: la forza 'atto' presuppone che l'atto sia stato letto
+    if (riga.get('coinvolgimento_evidenza_forza') == 'atto'
+            and riga.get('delibera_stato') not in ('letta', '', None)):
+        avv('evidenza dichiarata "atto" ma delibera_stato = "%s"'
+            % riga.get('delibera_stato'))
+    # v1.9: lo zero e' documentato solo se l'istruttoria e' stata letta
+    if (str(riga.get('coinvolgimento_disabili')) == '0'
+            and riga.get('delibera_stato') == 'letta'
+            and not (riga.get('soggetti_consultati') or '').strip()):
+        avv('delibera letta ma soggetti_consultati vuoto: lo zero resta '
+            'osservato, non documentato')
 
     # casi da rimandare allo Stadio 3
     if riga.get('confidenza') == 'bassa':
