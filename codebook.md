@@ -1,7 +1,7 @@
 # Codebook — Fase 1
 ### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
 
-**Versione 1.5 — CONGELATA** · 9 ottobre 2026
+**Versione 1.6 — CONGELATA** · 9 ottobre 2026
 Universo: 109 comuni capoluogo (`frame.csv`)
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
@@ -56,7 +56,7 @@ Variabili di contesto a livello regionale, precompilate (§7):
 | `piano_anno` | AAAA / `s.d.` | v. R6 e il campo seguente |
 | `piano_anno_fonte` | `delibera` > `titolo_piano` > `titolo_file` > `dichiarazione_in_pagina` > `data_pubblicazione_pagina` > `non_determinabile` | **Gerarchia riscritta.** `frontespizio` e `metadati_pdf` sono stati **rimossi**: richiedono di aprire il PDF e R1 lo vieta, quindi in v0.1 il rango 2 della gerarchia semplicemente non esisteva. Sono riservati alla Fase 2, che ricodificherà il campo. `non_determinabile` è obbligatorio quando `piano_anno = s.d.` |
 | `piano_anno_incerto` | `si` / `no` | **Vincolo critico.** `data_pubblicazione_pagina` **non è mai sufficiente da sola** a valorizzare `piano_anno` se produrrebbe `post` o `2025_indeterminato`: in quel caso si usa `s.d.`, si pone `piano_anno_incerto = si` e si rimanda allo Stadio 3. *Motivo:* a Isernia gli allegati sono datati 04/04/2025 sulla piattaforma ma il contenuto usa il censimento **2001**. Poiché `piano_pre_post_2025` è la variabile indipendente centrale del paper, un falso positivo qui è l'errore più costoso dell'intera indagine. |
-| `piano_data_approvazione` | AAAA-MM-GG | **campo nuovo e decisivo (v1.4).** Data esatta della delibera, quando nota. Va compilato ogni volta che `piano_anno_fonte = delibera`. Il campo derivato `piano_pre_post_2025` si calcola **sulla data** quando questa è nota, e solo in sua assenza sull'anno.<br><br>**Perché serve la data e non l'anno.** Le Indicazioni operative sono del 10/03/2025, pubblicate in G.U. il 22/03/2025. Calcolare la variabile sull'anno manda in `2025_indeterminato` tutti i piani del 2025, **cancellando la distinzione proprio nell'anno in cui è più informativa**. Caso d'origine: Ascoli Piceno approva il 18/02/2025 (**prima** del decreto) e Ancona il 10/07/2025 (**dopo**), e con la regola per anno risultavano identiche; con la data esatta diventano `pre` e `post`. Essendo questa la variabile indipendente centrale del paper, era il difetto più costoso del codebook. |
+| `piano_data_approvazione` | AAAA-MM-GG | **campo nuovo e decisivo (v1.4).** Data esatta della delibera, quando nota. Va compilato ogni volta che `piano_anno_fonte = delibera`.<br><br>**Quale organo, quando sono due** *(regola v1.6)*. Un piano passa spesso prima in Giunta e poi in Consiglio. Vale **la data dell'atto che il comune stesso cita come approvazione**, e in presenza di entrambi **il Consiglio comunale**, coerentemente con l'obbligo di approvazione consiliare. *Caso d'origine:* Venezia, proposta approvata dalla Giunta il 06/11/2025 e delibera di Consiglio del 26/03/2026 — e **tutte le fonti di stampa e di settore si fermano alla fase di Giunta**. Chi si fermasse lì codificherebbe 2025 (`2025_indeterminato`) invece di `post`: la trappola cade esattamente sulla variabile indipendente centrale, quindi la data va sempre cercata sull'atto finale.<br><br>**Che cosa significa `piano_anno_fonte = delibera`** *(precisazione v1.6)*: che **numero e data dell'atto sono attestati da una fonte istituzionale**, non necessariamente che si sia letto il testo della delibera. Il comune che cita i propri estremi è sufficiente. Il campo derivato `piano_pre_post_2025` si calcola **sulla data** quando questa è nota, e solo in sua assenza sull'anno.<br><br>**Perché serve la data e non l'anno.** Le Indicazioni operative sono del 10/03/2025, pubblicate in G.U. il 22/03/2025. Calcolare la variabile sull'anno manda in `2025_indeterminato` tutti i piani del 2025, **cancellando la distinzione proprio nell'anno in cui è più informativa**. Caso d'origine: Ascoli Piceno approva il 18/02/2025 (**prima** del decreto) e Ancona il 10/07/2025 (**dopo**), e con la regola per anno risultavano identiche; con la data esatta diventano `pre` e `post`. Essendo questa la variabile indipendente centrale del paper, era il difetto più costoso del codebook. |
 | `piano_anno_ultimo_stralcio` | AAAA | v. R6(b) |
 | `piano_anno_min` | AAAA | v. R6(c) |
 | `piano_url` | URL | Pagina di atterraggio. Se la pagina è morta e i documenti vivi: snapshot Wayback della pagina indice, URL diretti in `piano_file_elenco`, e `piano_reperimento = documenti_vivi_pagina_morta`. |
@@ -202,6 +202,7 @@ Tutti incontrati nel pilota. **Nessuno di questi vale come coinvolgimento o come
 | «Il piano verrà illustrato alla popolazione in alcuni incontri» | è informazione a valle, non partecipazione a monte; non vale nemmeno 1 |
 | «Gruppo di lavoro inclusivo» composto da **professionisti incaricati** | *(v1.2)* non è rappresentanza: sono tecnici affidatari. **Caso d'origine: Ascoli Piceno**, che a una lettura rapida sembra un caso positivo ed è invece codice 0. Falso positivo particolarmente insidioso, perché il lessico è quello giusto |
 | Dichiarazione di intenti al **futuro** ripresa da una fonte secondaria senza riscontro primario | *(v1.5)* «si costituirà un gruppo di lavoro», «si affiancherà alla Funzione F9»: è un'intenzione, non un processo. Vale al più `impegno_inclusivo`. **Caso d'origine: Messina**, la cui evidenza apparente risaliva al 2018 e al futuro |
+| **Consultazione pubblica generica** sul piano (incontri aperti, osservazioni via PEC) senza riferimento alla disabilità | *(v1.6)* è partecipazione civica indifferenziata, non coinvolgimento della rappresentanza. Caso d'origine: Venezia, due incontri pubblici nel novembre 2025 con raccolta di osservazioni |
 | Consulta comunale per la disabilità **istituita ma non insediata** | *(v1.5)* caso d'origine: Siracusa, consulta istituita il 28/10/2025 e non ancora insediata a maggio 2026 |
 | Persone con disabilità **evacuate come soggetti** di un'esercitazione simulata | *(v1.2)* essere oggetto di una simulazione non è partecipare: v. la regola sulle esercitazioni al §3 |
 
@@ -255,7 +256,16 @@ Allegati su `https://<slug>-api.municipiumapp.it/s3/<id-ente>/allegati/...` o `h
 
 **MyPortal 3 (Regione Veneto, centinaia di comuni)**
 ⚠️ Ogni URL restituisce lo stesso guscio SPA di ~13 KB: **invisibile a WebFetch, a curl, ai motori e alla Wayback Machine**. Senza questa ricetta ogni comune veneto su MyPortal verrebbe codificato `nr` **per errore**. `https://<dominio>/build.js` espone l'API; poi `GET /myportal/<IPA>/api/content/slug/<slug>?resolveAttachments=true` restituisce il JSON completo con testi e allegati, e `GET /myportal/<IPA>/api/content/download?id=<id_CONTENUTO>` scarica l'allegato — **usare il campo `id` del contenuto, non `file.id`, che dà HTTP 500**. IPA è il codice ente (Belluno: `C_A757`); gli slug si recuperano dalla Wayback CDX API, che indicizza gli URL pur non catturandone i contenuti. Altri endpoint: `/api/search-advanced` (POST), `/api/notice-board`, `/api/portal/info`.
-**Da fare prima del lotto Veneto:** uno script riusabile, **con fallback di user-agent** (v. la nota sopra: l'API risponde «Web Page Blocked!» con HTTP 500 allo user-agent di ricerca). Riguarda Padova, Rovigo, Treviso, Venezia, Verona, Vicenza oltre a Belluno: **senza questo accorgimento sarebbero sei falsi negativi concentrati in una sola regione**, cioè un bias geografico sistematico.
+**⚠️ Correzione v1.6 — l'estensione del problema era sovrastimata.** Avevo scritto che la ricetta riguardava tutti i capoluoghi veneti. **Verificato: è falso.** Verona è su Opencontent/eZ Publish (`/build.js` → 410), Padova su SPA Angular con backend Drupal JSON:API (`/build.js` → 404), Venezia su Drupal 7 server-side (`/myportal/*` → 404). Fra i capoluoghi veneti finora esaminati **solo Belluno è su MyPortal 3**. Restano da verificare Vicenza, Treviso e Rovigo.
+
+**Il rischio sottostante resta reale, ma è più generale di MyPortal:** un **guscio SPA identico per ogni URL** è un pattern diffuso su piattaforme diverse. Padova ne è il falso amico perfetto — restituisce lo stesso guscio di 2.895 byte a qualunque percorso, esattamente come MyPortal, ma non è MyPortal e richiede un'API del tutto diversa.
+
+**Regola diagnostica, da applicare a qualunque sito che restituisca un guscio costante** *(v1.6)*:
+1. `GET /build.js` → **200** significa MyPortal; **404 o 410** significa un'altra piattaforma, e la ricetta MyPortal non si applica;
+2. `GET /myportal/<IPA>/api/portal/info`;
+3. `grep` dell'IPA nel bundle JS principale, pattern `C_[A-Z][0-9]{3}`.
+
+**Un guscio SPA non autorizza mai a codificare `nr`:** è il segnale che serve scavare, non la conclusione. Per Padova la via è `GET /api/entity?path=<alias>`, che restituisce JSON:API con `field_documenti[].furl` e i link ai PDF sotto `/sites/default/files/attachment/`; gli alias si recuperano dalla Wayback CDX.
 
 **Template regionale sardo / Comunweb**
 Allegati in `/.galleries/doc-<sezione>/<file>.pdf`; frequente un sottodominio di download separato.
@@ -357,6 +367,7 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 | **1.3** | **2026-10-08** | Dopo il lotto FVG: 3 valori di enum, regola sui materiali da template sovracomunale, chiarimento su censimento mono-rischio. **Nessuna ri-codifica necessaria.** |
 | **1.4** | **2026-10-08** | Dopo il lotto Marche: `piano_data_approvazione` (correzione di un difetto di disegno sulla variabile indipendente centrale), `coinvolgimento_evidenza_forza`, discriminante dei materiali riscritto, censimento operativo vs deliberato. **3 ri-codifiche: Ascoli Piceno, Fermo, Macerata.** |
 | **1.5** | **2026-10-09** | Dopo il lotto Sicilia: avvertenza sul riciclo dei testi dell'osservatorio di settore, 2 valori di `piano_reperimento`, armonizzazione del «piano attestato ma non pubblicato», esclusione dei materiali generici di altre istituzioni, 2 falsi positivi. **2 ri-codifiche: Agrigento, Palermo.** |
+| **1.6** | **2026-10-09** | Dopo il lotto Veneto A: regola sull'organo deliberante (Giunta vs Consiglio), precisazione su `piano_anno_fonte = delibera`, **correzione dell'avvertenza MyPortal che era sovrastimata** e regola diagnostica sul guscio SPA, 1 falso positivo. **Nessuna ri-codifica.** |
 
 > **Nota sulla stabilità delle regole.** Dalla v1.0 a oggi le *regole di codifica* sono cambiate **tre volte**: l'ampliamento del §2.4 sull'impegno (v1.1, 1 ri-codifica), il discriminante dei materiali e la soglia del censimento (v1.4, 2 ri-codifiche), più una ri-codifica per errore di applicazione (Ascoli). In più la v1.4 corregge un **difetto di disegno** sulla variabile indipendente centrale, che non impone ri-codifiche ma andava corretto prima di scalare. Tutto il resto sono valori di enum mancanti e precisazioni emerse dal contatto con i casi reali: additivi, senza effetto sui dati già raccolti. È questa la distinzione che rende il congelamento un argomento metodologico e non una formalità.
 
@@ -365,6 +376,15 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 L'integrazione ha mostrato che **cinque enumerazioni non avevano un valore per il caso vuoto**, costringendo il codificatore a inserire valori di servizio falsi che avrebbero inquinato le distribuzioni su tutti i 109 comuni. Aggiunti: `ostacoli_tecnici = nessuno` (escluso dal trigger di ritentativo), `materiali_ambito = non_applicabile`, `coordinamento_componenti = non_applicabile`, `piano_tipo_documento = non_determinabile`, `cartografie_stato = misto`, `piano_reperimento = documenti_vivi_pagina_non_reperita`. Chiarito il caso del portale temporaneamente indisponibile (§2.2) e il discriminante editoriale dell'allegato divulgativo (§2.5). Riscritta la nota sullo user-agent (§5) dopo il riscontro del WAF su MyPortal.
 
 **Correzione di un errore di fatto:** la v1.0 illustrava `cartografie_stato` dicendo che «a Belluno» lo zero significa «non esistono». Era sbagliato: Belluno ha 19 cartografie pubblicate. Esempio corretto.
+
+### v1.6 — dopo il lotto Veneto A
+
+| | |
+|---|---|
+| **§2.2, regola sull'organo deliberante** | quando il piano passa in Giunta e poi in Consiglio vale la data dell'atto che il comune cita come approvazione, e in presenza di entrambi **il Consiglio**. Caso d'origine: Venezia, Giunta 06/11/2025 e Consiglio 26/03/2026, con **tutte le fonti secondarie ferme alla Giunta**. La trappola cade sulla variabile indipendente centrale: `2025_indeterminato` invece di `post` |
+| §2.2, precisazione | `piano_anno_fonte = delibera` significa che numero e data sono **attestati da una fonte istituzionale**, non che si sia letto il testo dell'atto |
+| **§5, correzione di un'affermazione errata** | avevo scritto che la ricetta MyPortal riguardava tutti i capoluoghi veneti: **falso**. Verona, Padova e Venezia sono su tre piattaforme diverse e nessuna è MyPortal; fra i veneti finora esaminati solo Belluno lo è. Il rischio sottostante — il guscio SPA costante che produce falsi `nr` — resta reale ma è più generale, e Padova ne è il falso amico. Aggiunta una **regola diagnostica in tre passi** e il principio che un guscio SPA non autorizza mai a codificare `nr` |
+| §4 | nuovo falso positivo: la consultazione pubblica generica senza riferimento alla disabilità (Venezia) |
 
 ### v1.5 — dopo il lotto Sicilia
 
