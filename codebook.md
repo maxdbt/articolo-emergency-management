@@ -1,7 +1,7 @@
 # Codebook — Fase 1
 ### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
 
-**Versione 1.4 — CONGELATA** · 8 ottobre 2026
+**Versione 1.5 — CONGELATA** · 9 ottobre 2026
 Universo: 109 comuni capoluogo (`frame.csv`)
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
@@ -50,8 +50,8 @@ Variabili di contesto a livello regionale, precompilate (§7):
 
 | Campo | Valori | Regola |
 |---|---|---|
-| `piano_presente` | `si` / `no` / `nr` | `si` se è raggiungibile online almeno un documento che costituisce il piano comunale. Una pagina che descrive il piano **senza renderlo scaricabile** → `si` con `piano_n_file = 0` (caso Pescara, Milano parziale, Bologna piano generale). Un documento reperibile **solo** su Wayback e con nessun URL vivo → `nr`, perché il cittadino non può raggiungerlo. *(v1.1)* Questa regola **non si applica al portale temporaneamente indisponibile**: se gli URL rispondevano in un passato recente e l'indisponibilità è un guasto o una manutenzione, si codifica normalmente, si valorizza `ostacoli_tecnici` e si rimanda allo Stadio 3 per la riconferma. Caso d'origine: il portale di Roma, 503 su tutto il dominio sia il 07 sia l'08/10/2026, i cui allegati rispondevano a maggio 2026. |
-| `piano_reperimento` | `pagina_viva` / `documenti_vivi_pagina_morta` / `documenti_vivi_pagina_non_reperita` / `solo_archivio` / `portale_regionale` / `nessuno` | **Campo nuovo e sostanziale.** Metà del lotto C (Isernia, Oristano) ha i PDF online con nessuna pagina che li linki: raggiungibili solo conoscendo l'URL. È un secondo livello di deficit di trasparenza, distinto da `nr`, e va misurato. |
+| `piano_presente` | `si` / `no` / `nr` | `si` se è raggiungibile online almeno un documento che costituisce il piano comunale. Una pagina che descrive il piano **senza renderlo scaricabile** → `si` con `piano_n_file = 0` (caso Pescara, Milano parziale, Bologna piano generale). Un documento reperibile **solo** su Wayback e con nessun URL vivo → `nr`, perché il cittadino non può raggiungerlo — **salvo** che una pagina istituzionale viva ne attesti l'esistenza con gli estremi dell'atto: in quel caso vale la regola precedente (`si` con `piano_n_file = 0`) e `piano_reperimento = attestato_non_pubblicato`. *(v1.5, armonizzazione.)* Caso d'origine: Agrigento, la cui pagina viva dichiara «Piano di Protezione Civile Anno 2022 approvato con Delibera di Giunta n. 256 del 07/12/2022» mentre tutti i documenti rispondono 404. È la stessa situazione epistemica di Pescara, Milano e del piano generale di Bologna, e va codificata allo stesso modo: **il piano esiste, non è pubblicato**. Distinguerla da `nr` è essenziale, perché separa il deficit di *trasparenza* da quello di *pianificazione*, che è il cuore di R4. *(v1.1)* Questa regola **non si applica al portale temporaneamente indisponibile**: se gli URL rispondevano in un passato recente e l'indisponibilità è un guasto o una manutenzione, si codifica normalmente, si valorizza `ostacoli_tecnici` e si rimanda allo Stadio 3 per la riconferma. Caso d'origine: il portale di Roma, 503 su tutto il dominio sia il 07 sia l'08/10/2026, i cui allegati rispondevano a maggio 2026. |
+| `piano_reperimento` | `pagina_viva` / `pagina_viva_link_rotti` / `documenti_vivi_pagina_morta` / `documenti_vivi_pagina_non_reperita` / `attestato_non_pubblicato` / `solo_archivio` / `portale_regionale` / `nessuno` | **Campo nuovo e sostanziale.** Metà del lotto C (Isernia, Oristano) ha i PDF online con nessuna pagina che li linki: raggiungibili solo conoscendo l'URL. È un secondo livello di deficit di trasparenza, distinto da `nr`, e va misurato. |
 | `piano_tipo_documento` | `piano_completo` / `piano_speditivo` / `estratto_sintesi` / `piano_stralcio_per_rischio` / `settoriale_multiplo` / `non_determinabile` | Un piano speditivo vale `piano_presente = si` ma **forza `confidenza` a non superare `media`**. `non_determinabile` è obbligatorio quando il piano non è pubblicato e il tipo si potrebbe solo desumere dalla descrizione (casi Milano e Pescara): non si attribuisce `piano_completo` sulla fiducia. |
 | `piano_anno` | AAAA / `s.d.` | v. R6 e il campo seguente |
 | `piano_anno_fonte` | `delibera` > `titolo_piano` > `titolo_file` > `dichiarazione_in_pagina` > `data_pubblicazione_pagina` > `non_determinabile` | **Gerarchia riscritta.** `frontespizio` e `metadati_pdf` sono stati **rimossi**: richiedono di aprire il PDF e R1 lo vieta, quindi in v0.1 il rango 2 della gerarchia semplicemente non esisteva. Sono riservati alla Fase 2, che ricodificherà il campo. `non_determinabile` è obbligatorio quando `piano_anno = s.d.` |
@@ -60,7 +60,7 @@ Variabili di contesto a livello regionale, precompilate (§7):
 | `piano_anno_ultimo_stralcio` | AAAA | v. R6(b) |
 | `piano_anno_min` | AAAA | v. R6(c) |
 | `piano_url` | URL | Pagina di atterraggio. Se la pagina è morta e i documenti vivi: snapshot Wayback della pagina indice, URL diretti in `piano_file_elenco`, e `piano_reperimento = documenti_vivi_pagina_morta`. |
-| `piano_n_file` | intero | **Numero di file scaricabili distinti** (PDF/HTML testuali), non le articolazioni logiche. Roma ha 8 fascicoli ma 10 PDF. Un PDF unico che contiene tre volumi conta **1** (Perugia). |
+| `piano_n_file` | intero | **Numero di file scaricabili distinti** (PDF/HTML testuali), non le articolazioni logiche. Roma ha 8 fascicoli ma 10 PDF. Un PDF unico che contiene tre volumi conta **1** (Perugia). *(v1.5)* **I dataset tecnici pubblicati in blocco si contano a parte**, non in `piano_n_file`: Messina espone 2.357 file di cui 2.176 sono schede dei nodi critici, e conteggiarli renderebbe la variabile incomparabile fra comuni. Si registra il conteggio del corpus documentale del piano e si annota a parte la consistenza del dataset. |
 | `piano_n_fascicoli` | intero | articolazione logica dichiarata |
 | `piano_cartografie` | intero | conteggio **effettivo dei link**; una cifra dichiarata diversa va in `note` (Roma dichiara 289, ne linka 288) |
 | `cartografie_stato` | `nessuna` / `pubblicate` / `citate_non_pubblicate` / `interattive` / `misto` / `non_censibili` | `0` da solo era ambiguo: a Sondrio significa «esistono ma non sono pubblicate» (il comunicato stampa 40/2022 le dichiara), a Belluno «ce ne sono 19 pubblicate». Nessun numero magico tipo `-1`. `misto` per il caso doppio: Bologna ha 8 tavole pubblicate negli stralci **e** 6 tavole 1:20.000 del piano generale citate e non pubblicate. Si codifica il corpus effettivamente inventariato e si annota l'altro. |
@@ -113,7 +113,8 @@ Sono **esclusi**, e vanno annotati in `note`:
 - le sintesi testuali di registro tecnico-amministrativo sul sito istituzionale (caso Pescara);
 - **i sistemi e le app di allertamento** (iscrizione, notifiche, SMS, sirene, Alert System, bollettini): non sono contenuti divulgativi derivati dal piano. `app_informativa` è riservato ad app con contenuto informativo-educativo. Milano offre ai cittadini **soltanto** il sistema di allerta, e questo la porta a `nr`;
 - i materiali rivolti ai soccorritori e non alla popolazione;
-- i materiali di *Io Non Rischio* non prodotti dal comune;
+- i materiali di *Io Non Rischio* non prodotti dal comune, e **più in generale i materiali generici prodotti da un'altra istituzione** (Dipartimento della Protezione Civile, ministeri, regione) che il comune si limita a ospitare o linkare: il Vademecum DPC, gli opuscoli ministeriali sul caldo, i pieghevoli nazionali sul maremoto *(regola esplicitata in v1.5; i casi d'origine sono Catania, Siracusa e Messina)*.
+  **Distinzione da non confondere con la regola sui template sovracomunali:** un materiale **generico** di un'altra istituzione è escluso sempre; un materiale **generato per quel comune specifico** da un template sovracomunale (i pieghevoli per area di attesa del FVG, che contengono la mappa dell'area di quel comune) rientra nella regola v1.3 e conta se il comune lo pubblica come proprio prodotto. Il criterio è se l'artefatto dice qualcosa *di quel territorio* o è materiale generale;
 - i PEE Seveso e le schede del gestore;
 - **un "Allegato — Informazione alla popolazione" interno al piano**, quando è una scheda tecnica del piano e non un prodotto pubblicato a sé. *Motivo:* molti piani redatti su linee guida regionali hanno questo allegato come adempimento formale standard; contarlo farebbe esplodere `materiali_comunicativi = si` per via di un adempimento e il campo smetterebbe di misurare lo strato comunicativo mancante.
 
@@ -200,6 +201,8 @@ Tutti incontrati nel pilota. **Nessuno di questi vale come coinvolgimento o come
 | Avviso di co-progettazione per servizi a persone con disabilità **non legato al piano** | è affidamento di servizi. *Caso:* l'avviso di Roma riguardava l'accoglienza di pellegrini con disabilità per il Giubileo 2025 |
 | «Il piano verrà illustrato alla popolazione in alcuni incontri» | è informazione a valle, non partecipazione a monte; non vale nemmeno 1 |
 | «Gruppo di lavoro inclusivo» composto da **professionisti incaricati** | *(v1.2)* non è rappresentanza: sono tecnici affidatari. **Caso d'origine: Ascoli Piceno**, che a una lettura rapida sembra un caso positivo ed è invece codice 0. Falso positivo particolarmente insidioso, perché il lessico è quello giusto |
+| Dichiarazione di intenti al **futuro** ripresa da una fonte secondaria senza riscontro primario | *(v1.5)* «si costituirà un gruppo di lavoro», «si affiancherà alla Funzione F9»: è un'intenzione, non un processo. Vale al più `impegno_inclusivo`. **Caso d'origine: Messina**, la cui evidenza apparente risaliva al 2018 e al futuro |
+| Consulta comunale per la disabilità **istituita ma non insediata** | *(v1.5)* caso d'origine: Siracusa, consulta istituita il 28/10/2025 e non ancora insediata a maggio 2026 |
 | Persone con disabilità **evacuate come soggetti** di un'esercitazione simulata | *(v1.2)* essere oggetto di una simulazione non è partecipare: v. la regola sulle esercitazioni al §3 |
 
 ---
@@ -299,6 +302,10 @@ Sui CMS AgID gli allegati stanno talvolta su `/myportal/<codice>/api/content/dow
 
 **`abiliaproteggere.net`** non è un sito di settore ma un osservatorio nazionale: sitemap WordPress completa (1.599 post recuperabili in 2 chiamate), copertura settimanale dal 2014, 158 slug riferiti a singoli comuni, **oltre 25 dei 109 capoluoghi**. FISH, FAND, UICI, ENS e Anffas non offrono nulla di comparabile.
 
+⚠️ **Avvertenza critica sull'uso della fonte** *(v1.5)*. **L'osservatorio ripubblica testi di anni precedenti senza segnalarlo.** Caso accertato: un post datato 2024 sull'aggiornamento del piano di Messina riproduce **testualmente** un articolo del 24/04/2018, comprese le frasi su «diversi incontri con le categorie rappresentative delle diverse disabilità» e sul gruppo che «si affiancherà» alla Funzione F9 — al **futuro**, perché nel 2018 il piano era «in fase di approvazione». Preso per buono, avrebbe prodotto un codice 2 o 3 su un'intenzione vecchia di sei anni e mai verificata.
+
+**Regola operativa:** ogni evidenza tratta dall'osservatorio va (a) **datata rispetto all'atto** a cui si riferisce, (b) **confrontata con la fonte primaria** (delibera, verbale, comunicato del comune), e (c) **controllata nei tempi verbali** — un futuro o un condizionale segnalano un'intenzione, non un fatto, e non valgono più di `impegno_inclusivo`. Un'evidenza che esiste solo sull'osservatorio e non trova riscontro primario non supera il codice 1.
+
 **Statuto metodologico, da dichiarare nel paper.** Si esegue il **protocollo pieno su tutti i 109** comuni e l'osservatorio si usa **solo come rete di sicurezza a valle**, misurando il **tasso di recupero**: quante volte l'osservatorio trova qualcosa che il protocollo istituzionale non aveva trovato. Così il rischio di bias di selezione si trasforma in un indicatore — la visibilità pubblica di un'iniziativa fuori dai canali istituzionali del comune.
 
 ### 7.4 Regioni senza repository pubblico
@@ -349,6 +356,7 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 | **1.2** | **2026-10-08** | Recepita la ricognizione strategica: §7 rifatto, 2 falsi positivi, regola sulle esercitazioni, attesa sulla dipendente rivista. **Nessuna ri-codifica necessaria.** |
 | **1.3** | **2026-10-08** | Dopo il lotto FVG: 3 valori di enum, regola sui materiali da template sovracomunale, chiarimento su censimento mono-rischio. **Nessuna ri-codifica necessaria.** |
 | **1.4** | **2026-10-08** | Dopo il lotto Marche: `piano_data_approvazione` (correzione di un difetto di disegno sulla variabile indipendente centrale), `coinvolgimento_evidenza_forza`, discriminante dei materiali riscritto, censimento operativo vs deliberato. **3 ri-codifiche: Ascoli Piceno, Fermo, Macerata.** |
+| **1.5** | **2026-10-09** | Dopo il lotto Sicilia: avvertenza sul riciclo dei testi dell'osservatorio di settore, 2 valori di `piano_reperimento`, armonizzazione del «piano attestato ma non pubblicato», esclusione dei materiali generici di altre istituzioni, 2 falsi positivi. **2 ri-codifiche: Agrigento, Palermo.** |
 
 > **Nota sulla stabilità delle regole.** Dalla v1.0 a oggi le *regole di codifica* sono cambiate **tre volte**: l'ampliamento del §2.4 sull'impegno (v1.1, 1 ri-codifica), il discriminante dei materiali e la soglia del censimento (v1.4, 2 ri-codifiche), più una ri-codifica per errore di applicazione (Ascoli). In più la v1.4 corregge un **difetto di disegno** sulla variabile indipendente centrale, che non impone ri-codifiche ma andava corretto prima di scalare. Tutto il resto sono valori di enum mancanti e precisazioni emerse dal contatto con i casi reali: additivi, senza effetto sui dati già raccolti. È questa la distinzione che rende il congelamento un argomento metodologico e non una formalità.
 
@@ -357,6 +365,17 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 L'integrazione ha mostrato che **cinque enumerazioni non avevano un valore per il caso vuoto**, costringendo il codificatore a inserire valori di servizio falsi che avrebbero inquinato le distribuzioni su tutti i 109 comuni. Aggiunti: `ostacoli_tecnici = nessuno` (escluso dal trigger di ritentativo), `materiali_ambito = non_applicabile`, `coordinamento_componenti = non_applicabile`, `piano_tipo_documento = non_determinabile`, `cartografie_stato = misto`, `piano_reperimento = documenti_vivi_pagina_non_reperita`. Chiarito il caso del portale temporaneamente indisponibile (§2.2) e il discriminante editoriale dell'allegato divulgativo (§2.5). Riscritta la nota sullo user-agent (§5) dopo il riscontro del WAF su MyPortal.
 
 **Correzione di un errore di fatto:** la v1.0 illustrava `cartografie_stato` dicendo che «a Belluno» lo zero significa «non esistono». Era sbagliato: Belluno ha 19 cartografie pubblicate. Esempio corretto.
+
+### v1.5 — dopo il lotto Sicilia
+
+| | |
+|---|---|
+| **§7.3, avvertenza critica** | **l'osservatorio `abiliaproteggere.net` ripubblica testi di anni precedenti senza segnalarlo.** Verificato: il testo su Messina attribuito al 2024 è quello del 24/04/2018, al futuro. Nuova regola in tre punti: datare rispetto all'atto, confrontare con la fonte primaria, controllare i tempi verbali. Riguarda una fonte che il §7.3 prevede di usare come rete di sicurezza su tutti i 109 comuni, quindi è l'avvertenza più importante di questa versione |
+| `piano_reperimento` | due valori nuovi: `pagina_viva_link_rotti` (Palermo: pagina viva, link 404, documenti vivi su un altro host) e `attestato_non_pubblicato` (Agrigento) |
+| **§2.2, armonizzazione** | una pagina viva che attesta il piano con gli estremi dell'atto dà `si` con `piano_n_file = 0`, anche se i documenti non sono raggiungibili. Agrigento era `nr` ed è la stessa situazione epistemica di Pescara, Milano e del piano generale di Bologna. **Ri-codificata Agrigento** |
+| §2.2, `piano_n_file` | i dataset tecnici pubblicati in blocco si contano a parte: Messina espone 2.357 file di cui 2.176 schede di nodi critici |
+| §2.5 | esclusi i **materiali generici di altre istituzioni** solo ospitati dal comune (Vademecum DPC, opuscoli ministeriali), con la distinzione dai materiali generati per quel comune da un template sovracomunale, che restano inclusi |
+| §4 | due falsi positivi nuovi: la dichiarazione di intenti al futuro senza riscontro primario (Messina) e la consulta istituita ma non insediata (Siracusa) |
 
 ### v1.4 — dopo il lotto Marche: la correzione più importante dal congelamento
 

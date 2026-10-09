@@ -119,3 +119,39 @@ Lo stesso schema a Bologna, Catanzaro e Belluno: «aiuta gli anziani e le person
 Su tutti i comuni finora codificati: **zero materiali in LIS, CAA, easy-to-read, braille o con sottotitoli.** L'unica eccezione è una brochure in inglese di Roma, che è accessibilità linguistica e non per disabilità.
 
 Valore per il paper: il materiale accessibile non manca soltanto nel formato, **manca nel destinatario presupposto.** La persona con disabilità non è concepita come lettrice del messaggio.
+
+---
+
+## 9. Messina — un'intenzione del 2018 riciclata come notizia nel 2024
+
+**Il caso di critica delle fonti più istruttivo del progetto, e un avvertimento su una fonte che intendevamo usare su tutti i 109 comuni.**
+
+Una ricognizione preliminare segnalava Messina come il candidato più forte al codice più alto dell'indagine: il Comune avrebbe organizzato «diversi incontri con rappresentanti delle varie tipologie di disabilità» e costituito un gruppo di lavoro da affiancare alla Funzione F9 del COC, con approvazione del Consiglio comunale del 3 aprile 2024.
+
+**La verifica alla fonte primaria smonta la cronologia.** Il testo proviene da un articolo dell'osservatorio di settore `abiliaproteggere.net` del **24 aprile 2018**, ripubblicato sei anni dopo senza segnalarlo:
+
+> […] si sono tenuti diversi incontri con le categorie rappresentative delle diverse disabilità al fine di stabilire le specifiche esigenze e **costituire** un gruppo di lavoro […] Nell'ambito del COC, alla Funzione F9 «Assistenza alla Popolazione» **si affiancherà** un gruppo di persone che rappresenteranno le categorie di persone disabili
+
+I verbi sono al **futuro**. Nel 2018 il piano era «in fase di approvazione» e quello descritto era un proposito. Il comunicato autentico del Comune del 4 aprile 2024, che conferma l'approvazione all'unanimità con trenta voti favorevoli, **non cita disabilità, incontri né gruppi di lavoro**.
+
+L'unica prova primaria, e debole, è il programma dell'esercitazione «Messina Risk SIS.MA. 2025» dell'8 ottobre 2025, che menziona l'«attivazione del gruppo di supporto dei referenti per le varie disabilità» senza dire chi lo componga né quando sia nato.
+
+**Esito:** codice **1**, non 2 né 3. E se allo Stadio 3 risultasse che i «referenti» sono dipendenti comunali anziché rappresentanti, scenderebbe a 0.
+
+**Doppio valore per il paper.**
+1. *Sostanziale:* un proposito di coinvolgimento formulato nel 2018 risulta, otto anni dopo, ancora non documentato come realizzato. È la distanza fra intenzione e attuazione, misurata su un caso singolo.
+2. *Metodologico:* è la prova che l'osservatorio di settore — la fonte più ricca disponibile sul tema, con oltre 25 dei 109 capoluoghi coperti — **ripubblica testi d'archivio senza datarli**. Preso per buono avrebbe prodotto il valore più alto del dataset su un'intenzione mai verificata. Da qui la regola del codebook §7.3: datare rispetto all'atto, confrontare con la fonte primaria, **controllare i tempi verbali**.
+
+---
+
+## 10. Agrigento — il registro dello Stato aveva ragione, ed è già obsoleto
+
+Il registro DPC al 21/07/2022 elenca Agrigento fra i cinque soli capoluoghi con assenza di piano attestata. La pagina istituzionale viva oggi dichiara:
+
+> Piano di Protezione Civile Anno 2022 approvato con **Delibera di Giunta n. 256 del 07/12/2022**
+
+Il piano è arrivato **quattro mesi e mezzo dopo** la fotografia del registro. Il registro aveva ragione allora e non ce l'ha più oggi — ed è l'unica fonte nazionale disponibile sulla dotazione dei piani comunali.
+
+**Ma nessun documento è raggiungibile:** i dieci URL e il PDF rispondono 404, e l'archivio conserva solo una legenda e nove mappe. Il piano **esiste e non è pubblicato**: codificato `si` con zero file e `piano_reperimento = attestato_non_pubblicato`.
+
+Valore per il paper: il caso che separa con chiarezza le due cose che la ricerca deve tenere distinte — **il deficit di pianificazione e il deficit di trasparenza**. Ad Agrigento il piano c'è, l'atto è citabile, e il cittadino non può leggerlo.
