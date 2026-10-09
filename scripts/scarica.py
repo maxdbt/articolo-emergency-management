@@ -28,8 +28,9 @@ import shutil
 import sys
 import time
 import unicodedata
-import urllib.request
 import urllib.error
+import urllib.parse
+import urllib.request
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RACCOLTA = os.path.join(BASE, 'raccolta')
@@ -42,15 +43,23 @@ CARTOGRAFIE = os.path.join(PIANI, '_cartografie.csv')
 LOG = os.path.join(BASE, 'log', 'download.log')
 
 TETTO_COMUNE = 300 * 1024 * 1024      # 300 MB per comune (politica A.5)
-TETTO_FILE = 120 * 1024 * 1024        # singolo file oltre il quale si chiede conferma
+# Tetto per singolo file. Oltre questa soglia un PDF non e' un testo da
+# analizzare ma una raccolta di tavole: nella prima esecuzione un singolo
+# file di Treviso pesava 321 MB. Si censisce senza scaricare.
+TETTO_FILE = 40 * 1024 * 1024
 PAUSA = 1.1                           # secondi tra richieste allo stesso dominio
 UA = ('Ricerca-accademica-piani-emergenza/1.0 '
       '(censimento inclusivita piani di protezione civile; contatto: max.dbt@gmail.com)')
 
 # titoli che indicano cartografia: non si scaricano, si censiscono
 RE_CARTOGRAFIA = re.compile(
-    r'\b(carta|carte|cartograf|tavola|tavole|tav\.|allegato cartograf|'
-    r'inquadramento territoriale|shapefile|shp|ortofoto|planimetri)',
+    r'(carta|carte|cartograf|tavola|tavole|tav\.|allegato cartograf|'
+    r'inquadramento territoriale|shapefile|\bshp\b|ortofoto|planimetri|'
+    # aggiunti dopo la prima esecuzione reale: sono prodotti cartografici
+    # che il filtro per titolo non riconosceva, e pesavano da soli l'80%
+    r"monografi|scenario|scenari\b|aree di attesa|aree d'attesa|"
+    r'aree di emergenza|aree emergenza|ammassamento|corografi|'
+    r'mappa|mappe|zonizzazion)',
     re.IGNORECASE)
 
 
@@ -84,13 +93,44 @@ def e_cartografia(voce):
     return bool(RE_CARTOGRAFIA.search(voce.get('titolo') or ''))
 
 
+def normalizza(url):
+    """Codifica i caratteri non ASCII: http.client incodifica in ascii e
+    un trattino lungo nell'URL faceva morire l'intera esecuzione."""
+    p = urllib.parse.urlsplit(url)
+    return urllib.parse.urlunsplit((
+        p.scheme, p.netloc.encode('idna').decode('ascii') if any(
+            ord(c) > 127 for c in p.netloc) else p.netloc,
+        urllib.parse.quote(p.path, safe="/%:@&=+$,;~*'()!"),
+        urllib.parse.quote(p.query, safe="/?&=%+:@,;~*'()!"),
+        p.fragment))
+
+
 def scarica(url, dest):
-    req = urllib.request.Request(url, headers={'User-Agent': UA})
+    """Restituisce (dati, estensione_effettiva) o solleva Troppo_grande."""
+    req = urllib.request.Request(normalizza(url), headers={'User-Agent': UA})
     with urllib.request.urlopen(req, timeout=120) as r:
-        dati = r.read()
+        ctype = (r.headers.get('Content-Type') or '').lower()
+        lung = r.headers.get('Content-Length')
+        if lung and int(lung) > TETTO_FILE:
+            raise Troppo_grande('%.1f MB' % (int(lung) / 1048576.0))
+        dati = r.read(TETTO_FILE + 1)
+        if len(dati) > TETTO_FILE:
+            raise Troppo_grande('oltre %d MB, troncato e scartato'
+                                % (TETTO_FILE // 1048576))
+    # l'estensione dichiarata dal server prevale su quella indovinata:
+    # diversi allegati erano archivi ZIP che venivano salvati come .pdf
+    vera = None
+    if 'zip' in ctype or dati[:2] == b'PK':
+        vera = '.zip'
+    elif 'pdf' in ctype or dati[:4] == b'%PDF':
+        vera = '.pdf'
     with open(dest, 'wb') as fh:
         fh.write(dati)
-    return dati
+    return dati, vera
+
+
+class Troppo_grande(Exception):
+    pass
 
 
 def pdf_tipo(percorso):
@@ -176,12 +216,35 @@ def main():
             if not os.path.isdir(sub):
                 os.makedirs(sub)
             try:
-                dati = scarica(v['url'], dest)
-            except (urllib.error.URLError, urllib.error.HTTPError, OSError) as e:
-                log.append('%s %s: ERRORE %s -> %s' % (cid, comune, v['url'], e))
-                continue
-            finally:
+                dati, vera = scarica(v['url'], dest)
+            except Troppo_grande as e:
+                # non e' un errore: e' la politica. Si censisce senza scaricare.
+                carto.append({'id_comune': cid, 'comune': comune,
+                              'titolo': '[oltre il tetto: %s] %s' % (
+                                  e, v.get('titolo', '')),
+                              'url': v['url']})
+                log.append('%s %s: oltre il tetto per file (%s), censito: %s'
+                           % (cid, comune, e, nome))
+                if os.path.isfile(dest):
+                    os.remove(dest)
                 time.sleep(PAUSA)
+                continue
+            except (urllib.error.URLError, urllib.error.HTTPError, OSError,
+                    UnicodeError) as e:
+                log.append('%s %s: ERRORE %s -> %s' % (cid, comune, v['url'], e))
+                time.sleep(PAUSA)
+                continue
+            time.sleep(PAUSA)
+
+            # un archivio non e' un documento testuale: si conserva ma si
+            # segnala, perche' va aperto prima di poter essere analizzato
+            if vera and not nome.lower().endswith(vera):
+                nuovo = os.path.splitext(dest)[0] + vera
+                os.replace(dest, nuovo)
+                dest, nome = nuovo, os.path.basename(nuovo)
+            if vera == '.zip':
+                log.append('%s %s: archivio ZIP, da estrarre prima '
+                           'dell\'analisi: %s' % (cid, comune, nome))
 
             tot_comune += len(dati)
             manifest.append({
