@@ -227,6 +227,23 @@ Articolo Emergency Management/
 └─ log/                               (query eseguite, errori, URL falliti)
 ```
 
+### B.5-bis Robustezza degli agenti — lezione appresa sul campo
+
+Due agenti dello Stadio 2 (Veneto e Campania, 10 comuni) sono andati **in stallo per assenza di progresso** e hanno perso **l'intero lavoro**: zero file su disco. La causa prossima è una richiesta di rete appesa senza timeout; la causa vera è un difetto del mio disegno dei prompt.
+
+**Il difetto.** Avevo chiesto agli agenti di produrre «un file JSON per comune», senza specificare *quando* scriverlo. Gli agenti hanno ragionevolmente accumulato i risultati e scritto alla fine. Un singolo blocco di rete dopo quattro comuni su cinque ha quindi azzerato tutto, invece di costare un comune.
+
+**Le quattro regole aggiunte a ogni prompt da qui in avanti:**
+
+1. **Persistenza incrementale.** Il JSON di un comune si scrive **appena quel comune è finito**, prima di iniziare il successivo. È la regola che converte un fallimento catastrofico in un fallimento parziale.
+2. **Timeout espliciti.** Ogni richiesta con `--max-time 45` e `--connect-timeout 15`. Senza timeout, un server lento non rallenta l'agente: lo uccide.
+3. **Verifica senza scaricare.** Per accertare esistenza e dimensione di un documento si usa `HEAD` o `-r 0-0`, mai il download completo. I piani pesano decine di MB e le cartografie molto di più.
+4. **Due tentativi e avanti.** Se una fonte non risponde, si annota l'ostacolo in `ostacoli_tecnici` e si procede. L'insistenza su una fonte morta è il modo più comune di esaurire il tempo disponibile.
+
+**E una regola di dimensionamento:** i lotti con carico tecnico alto vanno **spezzati**. Il Veneto è stato diviso in 3 + 2 comuni proprio perché la ricetta MyPortal richiede molte chiamate per comune. Il costo di un agente in più è trascurabile rispetto al costo di un lotto perso.
+
+**Generalizzazione per il paper**, nella parte metodologica sull'uso di agenti: in una raccolta dati distribuita su agenti, *la granularità della persistenza deve coincidere con la granularità dell'unità di analisi*. Qui l'unità è il comune, quindi si scrive per comune. È un principio trasferibile a qualunque censimento condotto con questa architettura, e non è ovvio a priori: lo si impara perdendo dieci comuni.
+
 ### B.6 Rischi e mitigazioni
 
 | Rischio | Mitigazione |
