@@ -70,21 +70,31 @@ Valore per il paper: **il caso di disaccoppiamento più netto.** L'impegno, il f
 
 ---
 
-## 5. Bologna — la banca dati senza le persone
+## 5. Bologna — l'impegno deliberato che non arriva al piano
 
-Convenzione Comune–Azienda USL del **04/07/2025**: piattaforma che incrocia i dati dell'Azienda sanitaria con la mappatura dei rischi per **localizzare in tempo reale le persone fragili**, destinata «esclusivamente all'attuazione delle misure del piano comunale di protezione civile» (disabilità motoria, sensoriale, intellettiva, psichica, patologie invalidanti).
+**Il test più diretto del progetto fra intenzione dichiarata e attuazione, e l'esito è documentato dagli atti.**
 
-Nello stesso comune, `coinvolgimento_disabili = 0`: **nessuna associazione di rappresentanza compare in alcuna fonte pubblica** relativa al piano.
-
-C'è però un impegno deliberato — O.d.G. n. 244/2025, P.G. 453842/2025, seduta del Consiglio comunale del 30/06/2025, che riprende un obiettivo del DUP 2023-25:
+**L'impegno esiste, datato e citabile.** O.d.G. n. 244/2025, P.G. 453842/2025, seduta del Consiglio comunale del **30 giugno 2025**, che richiama un obiettivo del DUP 2023-25 deliberato a dicembre 2022:
 
 > IMPEGNA IL SINDACO E LA GIUNTA A: […] Integrare nel Piano di Protezione Civile Comunale specifiche disposizioni per le azioni e gli interventi di protezione civile da mettere in atto per **persone con disabilità**, accompagnate da apposite ed idonee strategie di informazione
 
-E il piano generale è **del 2016**.
+**Il piano generale è del 2016, ed è stato scritto in casa.** Approvato con deliberazione di **Giunta** PG 122691/2016 del 20 aprile 2016 — non di Consiglio — che lo dichiara:
 
-Valore per il paper: **il modello assistenziale-sorvegliante nella sua forma più compiuta.** Si costruisce una tecnologia sofisticata *sulle* persone con disabilità senza coinvolgere *le* persone con disabilità, mentre l'impegno formale a includerle resta inattuato e il piano generale ha dieci anni. Combinazione tabulabile: `censimento = si` **e** `coinvolgimento = 0`.
+> l'aggiornamento del piano di protezione civile **predisposto dall'U.I. Protezione Civile della Polizia Municipale**
 
----
+Nessuna consultazione, nessuna associazione, nessun riferimento alla disabilità in tutta l'istruttoria. **Zero documentato dall'atto.**
+
+**Lo stralcio approvato dopo l'impegno non ne porta traccia.** Il piano stralcio per il rischio idraulico è approvato con deliberazione di Giunta PG 906770/2025, seduta del **2 dicembre 2025**, cinque mesi dopo l'ordine del giorno. La delibera **non richiama l'O.d.G. 244/2025** e non contiene le parole «disabilità», «fragile», «specifiche necessità» né «USL»; nell'Allegato A la radice `disabil*` **non compare mai**. L'istruttoria cita un «stretto raccordo con […] Regione Emilia-Romagna e Prefettura di Bologna».
+
+C'è anche una ragione cronologica che spiega l'esito: l'incarico di aggiornamento (Determina PG 25666/2025) è del **15 gennaio 2025**, **cinque mesi prima** dell'ordine del giorno. L'impegno consiliare non poteva influenzare un lavoro già avviato — che è un modo in cui gli atti di indirizzo restano inattuati senza che nessuno li disattenda.
+
+**La convenzione con l'Azienda USL è prospettica, non operativa** *(correzione rispetto alla prima stesura di questo registro)*. L'atto è la deliberazione di Giunta PG 507132/2025, seduta del 1° luglio 2025, pubblicata il 4 luglio, durata tre anni più due. Ma il testo è **al futuro**: il Comune «intende avviare», e i dati «saranno» resi accessibili alle funzioni preposte. La sola formulazione al presente («è stata sviluppata una piattaforma… che consente») sta in un comunicato del 5 dicembre 2025 e non attesta né dati caricati né uso operativo.
+
+Di conseguenza `censimento_persone` è stato **ricodificato da `si` a `nr`** con `censimento_tipo = acquisto_deliberato`: la regola del codebook richiede che il sistema sia operativo, non annunciato. La prima stesura di questa sezione descriveva la piattaforma come se localizzasse già in tempo reale le persone fragili: **era una lettura troppo generosa di un atto al futuro**, e la correzione è annotata nel record.
+
+La convenzione, inoltre, è **bilaterale** sulla gestione dei dati ex art. 15 L. 241/1990: non istituisce la struttura di coordinamento del Sindaco prevista dalle Indicazioni operative. `coordinamento_locale` resta `parziale`, con la sola componente sanitario-sociale.
+
+**Valore per il paper.** Bologna è il caso in cui tutto ciò che dovrebbe funzionare esiste — un impegno consiliare esplicito, una convenzione sanitaria, un comune con risorse — e **nessuno dei tre arriva al piano**. L'impegno è deliberato e non attuato; la piattaforma è deliberata e non operativa; il piano generale ha dieci anni e fu scritto da un ufficio interno. Non è negligenza: è uno scollamento fra i cicli decisionali, misurabile nelle date degli atti.
 
 ## 6. Roma — lo zero documentato
 
@@ -164,18 +174,21 @@ Valore per il paper: il caso che separa con chiarezza le due cose che la ricerca
 
 Quattro piani del campione sono stati approvati **dopo** la pubblicazione in G.U. delle Indicazioni operative (22 marzo 2025):
 
-| Comune | Atto di approvazione | `coinvolgimento_disabili` |
-|---|---|---|
-| Ancona | DCC 71 del 10/07/2025 | **0** |
-| Venezia | DCC 36 del 26/03/2026 | **0** |
-| Udine | DCC 39 del 25/05/2026 | **0** |
-| Vicenza | OdG 63 del 02/07/2026 | **0** |
+| Comune | Atto di approvazione | Scarto dal decreto | `coinvolgimento_disabili` | Natura dello zero |
+|---|---|---|---|---|
+| Ancona | DCC 71 del 10/07/2025 | 4 mesi | **0** | osservato (delibera non reperibile) |
+| Venezia | DCC 36 del 26/03/2026 | 12 mesi | **0** | osservato (delibera non reperibile) |
+| Udine | DCC 39 del 25/05/2026 | 14 mesi | **0** | **documentato dall'atto** |
+| Vicenza | OdG 63 del 02/07/2026 | 16 mesi | **0** | **documentato dall'atto** |
 
-Nessuno dei quattro documenta un coinvolgimento delle associazioni di rappresentanza o delle persone con disabilità nella redazione. Il caso di Udine è il più esplicito: la delibera rinvia la «campagna di comunicazione e coinvolgimento degli stakeholders» a **dopo** l'approvazione.
+**Due dei quattro hanno ora lo zero documentato**, cioè l'istruttoria dell'atto elenca i soggetti coinvolti e le associazioni di rappresentanza non ci sono.
 
-Perché conta più dello zero generalizzato: questi quattro comuni avevano le Indicazioni operative a disposizione — da quattro mesi a sedici — e un obbligo esplicito di istituire un coordinamento con le associazioni di rappresentanza. **Lo zero sui piani pre-decreto misura un'assenza storica; lo zero sui piani post-decreto misura una mancata attuazione.** Da aggiornare man mano che il campione cresce: è la tabella da mettere nei risultati.
+- **Udine:** «Servizio Viabilità (struttura proponente)», uffici e C.O.C., uffici di Protezione Civile della Regione F.V.G. con parere ex art. 18 L.R. 64/1986, Commissione consiliare «Territorio e Ambiente», responsabile della regolarità tecnica. La delibera rinvia inoltre la «campagna di comunicazione e coinvolgimento degli stakeholders» a **dopo** l'approvazione.
+- **Vicenza:** relazione dell'Assessore, Commissione Tecnica Provinciale per la verifica di conformità (osservazioni del 25/11/2025), Regione Veneto, Settore Protezione Civile comunale con lo Studio ADGEO per la redazione. **Le uniche occorrenze della parola «associazioni» nell'intero atto sono nella clausola di riservatezza dei dati.** E la delibera, a sedici mesi dal decreto, **non cita le Indicazioni operative**: richiama il d.lgs. 1/2018, la L.R. 13/2022 e le delibere regionali venete.
 
----
+Perché conta più dello zero generalizzato: questi comuni avevano le Indicazioni operative a disposizione da quattro a sedici mesi, con l'obbligo esplicito di istituire un coordinamento con le associazioni di rappresentanza. **Lo zero sui piani pre-decreto misura un'assenza storica; lo zero sui piani post-decreto misura una mancata attuazione.**
+
+*(Catania era inizialmente in questo gruppo come indeterminata: la delibera di Consiglio n. 4 del 22/01/2025 la colloca 59 giorni **prima** della soglia, quindi è `pre`.)*
 
 ## 12. Napoli — una città metropolitana con un piano del 2012
 
