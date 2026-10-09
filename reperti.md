@@ -155,3 +155,36 @@ Il piano è arrivato **quattro mesi e mezzo dopo** la fotografia del registro. I
 **Ma nessun documento è raggiungibile:** i dieci URL e il PDF rispondono 404, e l'archivio conserva solo una legenda e nove mappe. Il piano **esiste e non è pubblicato**: codificato `si` con zero file e `piano_reperimento = attestato_non_pubblicato`.
 
 Valore per il paper: il caso che separa con chiarezza le due cose che la ricerca deve tenere distinte — **il deficit di pianificazione e il deficit di trasparenza**. Ad Agrigento il piano c'è, l'atto è citabile, e il cittadino non può leggerlo.
+
+---
+
+## 11. I piani post-decreto hanno tutti coinvolgimento zero
+
+**Il risultato più forte emerso finora, e riguarda i comuni che non hanno la scusa della cronologia.**
+
+Quattro piani del campione sono stati approvati **dopo** la pubblicazione in G.U. delle Indicazioni operative (22 marzo 2025):
+
+| Comune | Atto di approvazione | `coinvolgimento_disabili` |
+|---|---|---|
+| Ancona | DCC 71 del 10/07/2025 | **0** |
+| Venezia | DCC 36 del 26/03/2026 | **0** |
+| Udine | DCC 39 del 25/05/2026 | **0** |
+| Vicenza | OdG 63 del 02/07/2026 | **0** |
+
+Nessuno dei quattro documenta un coinvolgimento delle associazioni di rappresentanza o delle persone con disabilità nella redazione. Il caso di Udine è il più esplicito: la delibera rinvia la «campagna di comunicazione e coinvolgimento degli stakeholders» a **dopo** l'approvazione.
+
+Perché conta più dello zero generalizzato: questi quattro comuni avevano le Indicazioni operative a disposizione — da quattro mesi a sedici — e un obbligo esplicito di istituire un coordinamento con le associazioni di rappresentanza. **Lo zero sui piani pre-decreto misura un'assenza storica; lo zero sui piani post-decreto misura una mancata attuazione.** Da aggiornare man mano che il campione cresce: è la tabella da mettere nei risultati.
+
+---
+
+## 12. Napoli — una città metropolitana con un piano del 2012
+
+Il piano generale di Napoli, **909.013 abitanti**, risale alla delibera di Giunta n. 566 del 13 luglio 2012. Il Servizio comunale dichiara di «elaborare la Revisione 1», non pubblicata.
+
+Esistono stralci successivi e più recenti — aree di attesa per Vesuvio e Campi Flegrei (DCC 132/2017), rischio sismico (DCC 46/2019), neve e gelate (DCC 23/2023), allontanamento Campi Flegrei (DCC 56/2024) — ma nessuno sostituisce il piano generale, e per R6(b) l'anno resta **2012**.
+
+Materiali: esiste un opuscolo sui Campi Flegrei, in italiano e inglese, legato a un singolo stralcio. **Nessun materiale divulgativo per il piano generale.**
+
+Alla delibera consiliare 56/2024 un consigliere ha chiesto approfondimenti sulle persone con disabilità e l'assessore ha risposto che l'evacuazione «sarà corretta anche per loro». Dichiarazione politica in sede di approvazione, non coinvolgimento: `coinvolgimento_disabili = 0`.
+
+Valore per il paper: il caso che mostra come la **stratificazione per stralci** possa mascherare l'età del piano di base. Un comune che aggiorna per rischi ha l'aspetto di un comune aggiornato, mentre l'impianto generale — dove stanno le misure di sistema per le persone con specifiche necessità — ha quattordici anni. È un argomento a favore della regola R6(b) e un avvertimento su come leggere le statistiche nazionali di copertura.

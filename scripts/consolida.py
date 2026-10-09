@@ -59,6 +59,7 @@ CAMPI_DERIVATI = ['piano_pre_post_2025', 'coinvolgimento_binario', 'stato_codifi
 ENUM = {
     'piano_presente': {'si', 'no', 'nr'},
     'piano_reperimento': {'pagina_viva', 'pagina_viva_link_rotti',
+                          'dominio_esterno_non_collegato',
                           'documenti_vivi_pagina_morta',
                           'documenti_vivi_pagina_non_reperita',
                           'attestato_non_pubblicato',
