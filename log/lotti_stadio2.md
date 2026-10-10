@@ -1,10 +1,10 @@
 # Lotti dello Stadio 2
 
-Generato da `scripts/lotti.py`. Comuni ancora da codificare: **99** su 109 (già fatti: 10).
+Generato da `scripts/lotti.py`. Comuni ancora da codificare: **75** su 109 (già fatti: 34).
 
 Raggruppamento **per regione**: i comuni della stessa regione condividono CMS, linee guida regionali e portale, quindi l'agente riusa il pattern imparato sui comuni successivi del lotto.
 
-Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet 5.5 in parallelo per ondata.
+Lotti: **18** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet 5.5 in parallelo per ondata.
 
 ## Lotto 01 — Abruzzo (3 comuni)
 
@@ -27,19 +27,7 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 
 - **Portale regionale (Calabria):** no (linee guida D.G.R. 160/2025)
 
-## Lotto 03 — Campania (5 comuni)
-
-| id_comune | comune | slug | provincia | abitanti | classe | CM |
-|---|---|---|---|---|---|---|
-| 063049 | Napoli | Napoli | Napoli | 909,013 | >250k | si |
-| 065116 | Salerno | Salerno | Salerno | 126,000 | 100-250k | no |
-| 064008 | Avellino | Avellino | Avellino | 51,975 | 50-100k | no |
-| 062008 | Benevento | Benevento | Benevento | 55,712 | 50-100k | no |
-| 061022 | Caserta | Caserta | Caserta | 72,793 | 50-100k | no |
-
-- **Portale regionale (Campania):** da verificare — non spendere più di 2 chiamate
-
-## Lotto 04 — Emilia-Romagna (5 comuni)
+## Lotto 03 — Emilia-Romagna (5 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -51,7 +39,7 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 
 - **Portale regionale (Emilia-Romagna):** no (solo piani regionali e provinciali)
 
-## Lotto 05 — Emilia-Romagna (3 comuni)
+## Lotto 04 — Emilia-Romagna (3 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -61,18 +49,7 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 
 - **Portale regionale (Emilia-Romagna):** no (solo piani regionali e provinciali)
 
-## Lotto 06 — Friuli-Venezia Giulia (4 comuni)
-
-| id_comune | comune | slug | provincia | abitanti | classe | CM |
-|---|---|---|---|---|---|---|
-| 032006 | Trieste | Trieste | Trieste | 198,388 | 100-250k | no |
-| 093033 | Pordenone | Pordenone | Pordenone | 52,314 | 50-100k | no |
-| 030129 | Udine | Udine | Udine | 98,279 | 50-100k | no |
-| 031007 | Gorizia | Gorizia | Gorizia | 33,620 | <50k | no |
-
-- **Portale regionale (Friuli-Venezia Giulia):** da verificare — non spendere più di 2 chiamate
-
-## Lotto 07 — Lazio (4 comuni)
+## Lotto 05 — Lazio (4 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -81,9 +58,9 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 | 060038 | Frosinone | Frosinone | Frosinone | 43,015 | <50k | no |
 | 057059 | Rieti | Rieti | Rieti | 45,083 | <50k | no |
 
-- **Portale regionale (Lazio):** da verificare — non spendere più di 2 chiamate
+- **Portale regionale (Lazio):** no (§7.4)
 
-## Lotto 08 — Liguria (4 comuni)
+## Lotto 06 — Liguria (4 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -92,9 +69,9 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 | 009056 | Savona | Savona | Savona | 58,581 | 50-100k | no |
 | 008031 | Imperia | Imperia | Imperia | 42,580 | <50k | no |
 
-- **Portale regionale (Liguria):** da verificare — non spendere più di 2 chiamate
+- **Portale regionale (Liguria):** no (§7.4)
 
-## Lotto 09 — Lombardia (5 comuni)
+## Lotto 07 — Lombardia (5 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -104,9 +81,10 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 | 013075 | Como | Como | Como | 83,135 | 50-100k | no |
 | 019036 | Cremona | Cremona | Cremona | 70,922 | 50-100k | no |
 
+- **Como** — ⚠️ **ASSENZA ATTESTATA DAL DPC.** E' uno dei soli 5 capoluoghi per cui esiste una fonte ufficiale che attesta l'assenza del piano, e quindi uno dei soli candidati legittimi a `piano_presente = no` ai sensi di R4. Su tutti gli altri comuni l'esito negativo e' `nr`. Verificare comunque sul sito comunale: il registro e' del 21/07/2022
 - **Portale regionale (Lombardia):** no (PPC online e riservato agli uffici tecnici)
 
-## Lotto 10 — Lombardia (5 comuni)
+## Lotto 08 — Lombardia (5 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -116,22 +94,10 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 | 098031 | Lodi | Lodi | Lodi | 45,357 | <50k | no |
 | 020030 | Mantova | Mantova | Mantova | 49,607 | <50k | no |
 
+- **Pavia** — ⚠️ **ASSENZA ATTESTATA DAL DPC.** E' uno dei soli 5 capoluoghi per cui esiste una fonte ufficiale che attesta l'assenza del piano, e quindi uno dei soli candidati legittimi a `piano_presente = no` ai sensi di R4. Su tutti gli altri comuni l'esito negativo e' `nr`. Verificare comunque sul sito comunale: il registro e' del 21/07/2022
 - **Portale regionale (Lombardia):** no (PPC online e riservato agli uffici tecnici)
 
-## Lotto 11 — Marche (5 comuni)
-
-| id_comune | comune | slug | provincia | abitanti | classe | CM |
-|---|---|---|---|---|---|---|
-| 042002 | Ancona | Ancona | Ancona | 99,533 | 50-100k | no |
-| 041044 | Pesaro | Pesaro | Pesaro e Urbino | 95,266 | 50-100k | no |
-| 044007 | Ascoli Piceno | Ascoli-Piceno | Ascoli Piceno | 45,277 | <50k | no |
-| 109006 | Fermo | Fermo | Fermo | 35,727 | <50k | no |
-| 043023 | Macerata | Macerata | Macerata | 40,585 | <50k | no |
-
-- **Portale regionale (Marche):** SI - repository reale + linee guida sulla disabilita
-- ⚠️ **Marche:** Provare PRIMA il repository regionale: regione.marche.it/portals/0/Protezione_Civile/Piani-Comunali/
-
-## Lotto 12 — Piemonte (5 comuni)
+## Lotto 09 — Piemonte (5 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -141,9 +107,10 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 | 005005 | Asti | Asti | Asti | 73,440 | 50-100k | no |
 | 004078 | Cuneo | Cuneo | Cuneo | 55,751 | 50-100k | no |
 
-- **Portale regionale (Piemonte):** da verificare — non spendere più di 2 chiamate
+- **Torino, Novara, Alessandria, Asti, Cuneo** — ⚠️ **CELLA VUOTA NEL REGISTRO DPC — NON equivale ad assenza.** E' una lacuna di rilevazione regionale (tutte e 8 le celle vuote dei 109 sono piemontesi) e va trattata come DATO MANCANTE, non come prova. Nessuna attesa a priori: la rilevazione decide da sola
+- **Portale regionale (Piemonte):** no (§7.4)
 
-## Lotto 13 — Piemonte (3 comuni)
+## Lotto 10 — Piemonte (3 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -151,9 +118,10 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 | 103072 | Verbania | Verbania | Verbano-Cusio-Ossola | 29,953 | <50k | no |
 | 002158 | Vercelli | Vercelli | Vercelli | 45,951 | <50k | no |
 
-- **Portale regionale (Piemonte):** da verificare — non spendere più di 2 chiamate
+- **Biella, Verbania, Vercelli** — ⚠️ **CELLA VUOTA NEL REGISTRO DPC — NON equivale ad assenza.** E' una lacuna di rilevazione regionale (tutte e 8 le celle vuote dei 109 sono piemontesi) e va trattata come DATO MANCANTE, non come prova. Nessuna attesa a priori: la rilevazione decide da sola
+- **Portale regionale (Piemonte):** no (§7.4)
 
-## Lotto 14 — Puglia (5 comuni)
+## Lotto 11 — Puglia (5 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -163,9 +131,9 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 | 110001 | Andria | Andria | Barletta-Andria-Trani | 96,750 | 50-100k | no |
 | 110002 | Barletta | Barletta | Barletta-Andria-Trani | 92,191 | 50-100k | no |
 
-- **Portale regionale (Puglia):** da verificare — non spendere più di 2 chiamate
+- **Portale regionale (Puglia):** elenco regionale INCOMPLETO — mancano 4 capoluoghi su 8 benche' il DPC dia la Puglia al 100%: MAI usarlo come prova di assenza (§7.4)
 
-## Lotto 15 — Puglia (3 comuni)
+## Lotto 12 — Puglia (3 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -173,9 +141,9 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 | 075035 | Lecce | Lecce | Lecce | 94,187 | 50-100k | no |
 | 110009 | Trani | Trani | Barletta-Andria-Trani | 54,803 | 50-100k | no |
 
-- **Portale regionale (Puglia):** da verificare — non spendere più di 2 chiamate
+- **Portale regionale (Puglia):** elenco regionale INCOMPLETO — mancano 4 capoluoghi su 8 benche' il DPC dia la Puglia al 100%: MAI usarlo come prova di assenza (§7.4)
 
-## Lotto 16 — Sardegna (4 comuni)
+## Lotto 13 — Sardegna (4 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -187,19 +155,7 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 - **Portale regionale (Sardegna):** no (portale orientato ad allerte)
 - ⚠️ **Sardegna:** Template regionale sardo / Comunweb: allegati in /.galleries/doc-<sezione>/; provare sempre il sottodominio download.<dominio>, che sopravvive al rifacimento del sito
 
-## Lotto 17 — Sicilia (5 comuni)
-
-| id_comune | comune | slug | provincia | abitanti | classe | CM |
-|---|---|---|---|---|---|---|
-| 087015 | Catania | Catania | Catania | 298,054 | >250k | si |
-| 082053 | Palermo | Palermo | Palermo | 628,693 | >250k | si |
-| 083048 | Messina | Messina | Messina | 217,033 | 100-250k | si |
-| 089017 | Siracusa | Siracusa | Siracusa | 115,776 | 100-250k | no |
-| 084001 | Agrigento | Agrigento | Agrigento | 55,252 | 50-100k | no |
-
-- **Portale regionale (Sicilia):** da verificare — non spendere più di 2 chiamate
-
-## Lotto 18 — Sicilia (4 comuni)
+## Lotto 14 — Sicilia (4 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -208,9 +164,10 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 | 081021 | Trapani | Trapani | Trapani | 54,949 | 50-100k | no |
 | 086009 | Enna | Enna | Enna | 25,102 | <50k | no |
 
-- **Portale regionale (Sicilia):** da verificare — non spendere più di 2 chiamate
+- **Enna** — ⚠️ **ASSENZA ATTESTATA DAL DPC.** E' uno dei soli 5 capoluoghi per cui esiste una fonte ufficiale che attesta l'assenza del piano, e quindi uno dei soli candidati legittimi a `piano_presente = no` ai sensi di R4. Su tutti gli altri comuni l'esito negativo e' `nr`. Verificare comunque sul sito comunale: il registro e' del 21/07/2022
+- **Portale regionale (Sicilia):** no (§7.4)
 
-## Lotto 19 — Toscana (5 comuni)
+## Lotto 15 — Toscana (5 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -220,9 +177,11 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 | 051002 | Arezzo | Arezzo | Arezzo | 96,479 | 50-100k | no |
 | 053011 | Grosseto | Grosseto | Grosseto | 81,264 | 50-100k | no |
 
-- **Portale regionale (Toscana):** da verificare — non spendere più di 2 chiamate
+- **Prato** — ⚠️ **ASSENZA ATTESTATA DAL DPC.** E' uno dei soli 5 capoluoghi per cui esiste una fonte ufficiale che attesta l'assenza del piano, e quindi uno dei soli candidati legittimi a `piano_presente = no` ai sensi di R4. Su tutti gli altri comuni l'esito negativo e' `nr`. Verificare comunque sul sito comunale: il registro e' del 21/07/2022
+- **Portale regionale (Toscana):** SOLO CONTROLLO INCROCIATO — Google My Map estraibile in KML, 273 comuni con anno, stato istruttorio e URL. NON entra nella gerarchia di `piano_anno_fonte` (§7.4): se concorda con la fonte trovata aumenta la confidenza, se discorda il caso va allo Stadio 3 e la discordanza si registra in `note`
+- ⚠️ **Toscana:** il KML regionale e' un controllo incrociato, non una fonte: la rilevazione va fatta comunque sul sito comunale
 
-## Lotto 20 — Toscana (5 comuni)
+## Lotto 16 — Toscana (5 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -232,22 +191,10 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 | 047014 | Pistoia | Pistoia | Pistoia | 88,889 | 50-100k | no |
 | 052032 | Siena | Siena | Siena | 52,990 | 50-100k | no |
 
-- **Portale regionale (Toscana):** da verificare — non spendere più di 2 chiamate
+- **Portale regionale (Toscana):** SOLO CONTROLLO INCROCIATO — Google My Map estraibile in KML, 273 comuni con anno, stato istruttorio e URL. NON entra nella gerarchia di `piano_anno_fonte` (§7.4): se concorda con la fonte trovata aumenta la confidenza, se discorda il caso va allo Stadio 3 e la discordanza si registra in `note`
+- ⚠️ **Toscana:** il KML regionale e' un controllo incrociato, non una fonte: la rilevazione va fatta comunque sul sito comunale
 
-## Lotto 21 — Veneto (5 comuni)
-
-| id_comune | comune | slug | provincia | abitanti | classe | CM |
-|---|---|---|---|---|---|---|
-| 023091 | Verona | Verona | Verona | 255,039 | >250k | no |
-| 028060 | Padova | Padova | Padova | 207,412 | 100-250k | no |
-| 027042 | Venezia | Venezia | Venezia | 249,490 | 100-250k | si |
-| 024116 | Vicenza | Vicenza | Vicenza | 110,468 | 100-250k | no |
-| 026086 | Treviso | Treviso | Treviso | 85,652 | 50-100k | no |
-
-- **Portale regionale (Veneto):** no (solo bandi e linee guida di conformita)
-- ⚠️ **Veneto:** MyPortal 3: ogni URL restituisce lo stesso guscio SPA da ~13 KB, invisibile a fetch, motori e Wayback. SENZA la ricetta API del codebook §5 questi comuni verrebbero codificati `nr` PER ERRORE. Usare /build.js -> /myportal/<IPA>/api/content/slug/<slug>?resolveAttachments=true
-
-## Lotto 22 — Basilicata + Molise + Trentino-Alto Adige/Südtirol (5 comuni)
+## Lotto 17 — Basilicata + Molise + Trentino-Alto Adige/Südtirol (5 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -257,11 +204,11 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 | 021008 | Bolzano | Bolzano | Bolzano/Bozen | 106,568 | 100-250k | no |
 | 022205 | Trento | Trento | Trento | 118,640 | 100-250k | no |
 
-- **Portale regionale (Basilicata):** da verificare — non spendere più di 2 chiamate
+- **Portale regionale (Basilicata):** no (§7.4)
 - **Portale regionale (Molise):** no (nessuna sezione Pianificazione)
-- **Portale regionale (Trentino-Alto Adige/Südtirol):** da verificare — non spendere più di 2 chiamate
+- **Portale regionale (Trentino-Alto Adige/Südtirol):** P.A. Bolzano no; P.A. Trento da riverificare (§7.4)
 
-## Lotto 23 — Umbria + Valle d'Aosta/Vallée d'Aoste + Veneto (3 comuni)
+## Lotto 18 — Umbria + Valle d'Aosta/Vallée d'Aoste + Veneto (3 comuni)
 
 | id_comune | comune | slug | provincia | abitanti | classe | CM |
 |---|---|---|---|---|---|---|
@@ -270,7 +217,7 @@ Lotti: **23** (max 5 comuni ciascuno). Esecuzione consigliata: 4-6 agenti Sonnet
 | 029041 | Rovigo | Rovigo | Rovigo | 49,922 | <50k | no |
 
 - **Portale regionale (Umbria):** no
-- **Portale regionale (Valle d'Aosta/Vallée d'Aoste):** da verificare — non spendere più di 2 chiamate
+- **Portale regionale (Valle d'Aosta/Vallée d'Aoste):** no (§7.4)
 - **Portale regionale (Veneto):** no (solo bandi e linee guida di conformita)
-- ⚠️ **Veneto:** MyPortal 3: ogni URL restituisce lo stesso guscio SPA da ~13 KB, invisibile a fetch, motori e Wayback. SENZA la ricetta API del codebook §5 questi comuni verrebbero codificati `nr` PER ERRORE. Usare /build.js -> /myportal/<IPA>/api/content/slug/<slug>?resolveAttachments=true
+- ⚠️ **Veneto:** guscio SPA costante — un sito che restituisce lo stesso guscio a qualunque URL NON autorizza mai a codificare `nr`: e' il segnale che serve scavare. Regola diagnostica in 3 passi (§5): GET /build.js -> 200 = MyPortal 3, 404/410 = altra piattaforma; poi /myportal/<IPA>/api/portal/info; poi grep dell'IPA nel bundle JS (pattern C_[A-Z][0-9]{3}). Se e' MyPortal usare la ricetta COLLAUDATA v1.7: POST /api/search-advanced per trovare gli slug, e POST /myportal/<IPA>/content/contents?resolveAttachments=true SENZA il segmento /api/ per risolvere gli allegati
 

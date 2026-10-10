@@ -312,7 +312,7 @@ def scrivi_csv(path, righe, campi):
     if not os.path.isdir(os.path.dirname(path)):
         os.makedirs(os.path.dirname(path))
     with io.open(path, 'w', newline='', encoding='utf-8-sig') as fh:
-        w = csv.DictWriter(fh, fieldnames=campi, delimiter=';', extrasaction='ignore')
+        w = csv.DictWriter(fh, fieldnames=campi, delimiter=';', lineterminator='\n', extrasaction='ignore')
         w.writeheader()
         w.writerows(righe)
 

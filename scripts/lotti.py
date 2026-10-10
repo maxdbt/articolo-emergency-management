@@ -23,9 +23,13 @@ FRAME = os.path.join(BASE, 'frame.csv')
 RACCOLTA = os.path.join(BASE, 'raccolta')
 OUT = os.path.join(BASE, 'log', 'lotti_stadio2.md')
 
-# Regioni con repository pubblico dei piani comunali, da codebook.md §7.
-# 'no' = verificato assente; None = ancora da verificare.
+# Regioni con repository pubblico dei piani comunali, da codebook.md §7.2 e §7.4.
+# 'no' = verificato assente; voce mancante = ancora da verificare.
+# ⚠️ Allineato al codebook v1.10: la voce 'Marche' diceva «SI - repository reale»,
+# che il §7.4 ha corretto in modo esplicito (la cartella regionale contiene gli
+# indirizzi PER REDIGERE i piani, non i piani). Mandava l'agente su una pista morta.
 PORTALE = {
+    # verificate assenti (§7.4)
     'Lombardia': 'no (PPC online e riservato agli uffici tecnici)',
     'Emilia-Romagna': 'no (solo piani regionali e provinciali)',
     'Veneto': 'no (solo bandi e linee guida di conformita)',
@@ -34,21 +38,72 @@ PORTALE = {
     'Umbria': 'no',
     'Abruzzo': 'no (linee guida D.G.R. 521/2018)',
     'Calabria': 'no (linee guida D.G.R. 160/2025)',
-    'Marche': 'SI - repository reale + linee guida sulla disabilita',
+    'Marche': 'no (la cartella regionale contiene gli indirizzi per REDIGERE i '
+              'piani, non i piani: §7.4). Nota: www.regione.marche.it serve un '
+              'CAPTCHA Radware, usare static.regione.marche.it',
+    'Piemonte': 'no (§7.4)',
+    'Liguria': 'no (§7.4)',
+    'Lazio': 'no (§7.4)',
+    'Basilicata': 'no (§7.4)',
+    'Sicilia': 'no (§7.4)',
+    "Valle d'Aosta/Vallée d'Aoste": 'no (§7.4)',
+    'Trentino-Alto Adige/Südtirol': 'P.A. Bolzano no; P.A. Trento da riverificare (§7.4)',
+    # esistenti, con lo statuto che il codebook gli assegna
+    'Friuli-Venezia Giulia': "SI — pianiemergenza.protezionecivile.fvg.it/"
+                             "municipalities/<ISTAT>/sections.pdf scarica il piano "
+                             "senza autenticazione; /sections/attachments da' gli "
+                             "estremi della delibera. L'unico vero repository "
+                             "pubblico d'Italia, porta al rango `delibera` (§7.2)",
+    'Campania': "SI — elenco regionale 20260608elencoPiani.pdf, con numero e data "
+                "della delibera piu' il link per ogni comune: rango `delibera` "
+                "(§7.2). Attenzione a R6-ter: prevale la fonte comunale, e le date "
+                "tipo 01/01/<anno> sono SEGNAPOSTO, non date reali",
+    'Toscana': 'SOLO CONTROLLO INCROCIATO — Google My Map estraibile in KML, 273 '
+               'comuni con anno, stato istruttorio e URL. NON entra nella gerarchia '
+               'di `piano_anno_fonte` (§7.4): se concorda con la fonte trovata '
+               'aumenta la confidenza, se discorda il caso va allo Stadio 3 e la '
+               'discordanza si registra in `note`',
+    'Puglia': "elenco regionale INCOMPLETO — mancano 4 capoluoghi su 8 benche' il "
+              "DPC dia la Puglia al 100%: MAI usarlo come prova di assenza (§7.4)",
 }
 
 # Piattaforme note per cui esiste una ricetta nel codebook §5.
 NOTE_PIATTAFORMA = {
-    'Veneto': ('MyPortal 3: ogni URL restituisce lo stesso guscio SPA da ~13 KB, '
-               'invisibile a fetch, motori e Wayback. SENZA la ricetta API del '
-               'codebook §5 questi comuni verrebbero codificati `nr` PER ERRORE. '
-               'Usare /build.js -> /myportal/<IPA>/api/content/slug/<slug>'
-               '?resolveAttachments=true'),
+    # ⚠️ Riscritta sulla v1.6/v1.7: la formulazione precedente era quella che il
+    # codebook marca come «vecchia, da usare solo in fallback», e sovrastimava il
+    # problema attribuendolo a tutti i capoluoghi veneti. Verificato falso: fra i
+    # veneti solo Belluno e' su MyPortal 3 (Verona e' Opencontent/eZ, Padova SPA
+    # Angular con backend Drupal JSON:API, Venezia Drupal 7 server-side).
+    'Veneto': ('guscio SPA costante — un sito che restituisce lo stesso guscio a '
+               'qualunque URL NON autorizza mai a codificare `nr`: e\' il segnale '
+               'che serve scavare. Regola diagnostica in 3 passi (§5): GET /build.js '
+               '-> 200 = MyPortal 3, 404/410 = altra piattaforma; poi '
+               '/myportal/<IPA>/api/portal/info; poi grep dell\'IPA nel bundle JS '
+               '(pattern C_[A-Z][0-9]{3}). Se e\' MyPortal usare la ricetta '
+               'COLLAUDATA v1.7: POST /api/search-advanced per trovare gli slug, e '
+               'POST /myportal/<IPA>/content/contents?resolveAttachments=true '
+               'SENZA il segmento /api/ per risolvere gli allegati'),
     'Sardegna': ('Template regionale sardo / Comunweb: allegati in '
                  '/.galleries/doc-<sezione>/; provare sempre il sottodominio '
                  'download.<dominio>, che sopravvive al rifacimento del sito'),
-    'Marche': ('Provare PRIMA il repository regionale: '
-               'regione.marche.it/portals/0/Protezione_Civile/Piani-Comunali/'),
+    'Toscana': ('il KML regionale e\' un controllo incrociato, non una fonte: la '
+                'rilevazione va fatta comunque sul sito comunale'),
+}
+
+# Comuni per cui il registro DPC 2022 dice qualcosa che cambia l'attesa a priori.
+# Serve perche' R4 ammette `piano_presente = no` solo dove una fonte attesta
+# l'assenza, e il registro DPC e' l'unica fonte di quel tipo esistente.
+DPC_AVVERTENZA = {
+    'no': ("⚠️ **ASSENZA ATTESTATA DAL DPC.** E' uno dei soli 5 capoluoghi per cui "
+           "esiste una fonte ufficiale che attesta l'assenza del piano, e quindi "
+           "uno dei soli candidati legittimi a `piano_presente = no` ai sensi di "
+           "R4. Su tutti gli altri comuni l'esito negativo e' `nr`. Verificare "
+           "comunque sul sito comunale: il registro e' del 21/07/2022"),
+    'cella_vuota': ("⚠️ **CELLA VUOTA NEL REGISTRO DPC — NON equivale ad assenza.** "
+                    "E' una lacuna di rilevazione regionale (tutte e 8 le celle "
+                    "vuote dei 109 sono piemontesi) e va trattata come DATO "
+                    "MANCANTE, non come prova. Nessuna attesa a priori: la "
+                    "rilevazione decide da sola"),
 }
 
 
@@ -119,6 +174,16 @@ def main():
                 format(int(r['abitanti']), ','), r['classe_demografica'],
                 r['citta_metropolitana']))
         righe.append('')
+        # avvertenze sul registro DPC: toccano R4, quindi vanno in testa alle note
+        # di regione. Raggruppate per avvertenza, perche' in Piemonte valgono per
+        # tutti e 8 i comuni e ripeterle 5 volte rende il lotto illeggibile.
+        per_avvertenza = {}
+        for r in gruppo:
+            av = DPC_AVVERTENZA.get(r['dpc_piano_2022'].strip())
+            if av:
+                per_avvertenza.setdefault(av, []).append(r['comune'])
+        for av, comuni in per_avvertenza.items():
+            righe.append('- **%s** — %s' % (', '.join(comuni), av))
         for reg_singola in reg.split(' + '):
             p = PORTALE.get(reg_singola)
             if p:

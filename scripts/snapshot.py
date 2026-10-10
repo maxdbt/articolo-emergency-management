@@ -207,7 +207,7 @@ def scrivi(path, righe):
     campi = ['id_comune', 'comune', 'campo', 'url', 'http', 'content_type',
              'bytes', 'sha256', 'file', 'nota', 'data_snapshot']
     with io.open(path, 'w', newline='', encoding='utf-8-sig') as fh:
-        w = csv.DictWriter(fh, fieldnames=campi, delimiter=';',
+        w = csv.DictWriter(fh, fieldnames=campi, delimiter=';', lineterminator='\n',
                            extrasaction='ignore')
         w.writeheader()
         w.writerows(righe)

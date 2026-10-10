@@ -190,7 +190,7 @@ def main():
         tenuti = [r for r, s, _ in esiti if s != 'NON CONFORME']
         campi = list(righe[0].keys())
         with io.open(MANIFEST, 'w', newline='', encoding='utf-8-sig') as fh:
-            w = csv.DictWriter(fh, fieldnames=campi, delimiter=';',
+            w = csv.DictWriter(fh, fieldnames=campi, delimiter=';', lineterminator='\n',
                                extrasaction='ignore')
             w.writeheader()
             w.writerows(tenuti)

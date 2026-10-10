@@ -157,7 +157,7 @@ def main():
             r['dpc_piano_2022'] = 'altro'
 
     with io.open(FRAME, 'w', newline='', encoding='utf-8-sig') as fh:
-        w = csv.DictWriter(fh, fieldnames=campi, delimiter=';',
+        w = csv.DictWriter(fh, fieldnames=campi, delimiter=';', lineterminator='\n',
                            extrasaction='ignore')
         w.writeheader()
         w.writerows(righe)
