@@ -1,7 +1,7 @@
 # Codebook — Fase 1
 ### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
 
-**Versione 1.9 — CONGELATA** · 9 ottobre 2026
+**Versione 1.10 — CONGELATA** · 10 ottobre 2026
 Universo: 109 comuni capoluogo (`frame.csv`)
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
@@ -92,9 +92,9 @@ Variabili di contesto a livello regionale, precompilate (§7):
 | `coinvolgimento_url` | URL |
 | `coinvolgimento_fonte_tipo` | `delibera` / `news_comunale` / `verbale` / `stampa` / `sito_associazione` / `altro` |
 | `delibera_url` | *(v1.9)* URL della delibera di approvazione o del verbale di seduta |
-| `delibera_stato` | *(v1.9)* `letta` / `reperita_non_estraibile` / `non_reperibile` / `non_cercata` — `letta` significa che il testo dell'istruttoria è stato effettivamente estratto e valutato |
+| `delibera_stato` | *(v1.9, esteso in v1.10)* `letta` / `reperita_non_estraibile` / `bloccata_da_waf` / `non_reperibile` / `non_cercata` — `letta` significa che il testo dell'istruttoria è stato effettivamente estratto e valutato. *(v1.10)* `reperita_non_estraibile` vale ora **solo per i documenti illeggibili anche con OCR**: poiché l'OCR di sistema è disponibile (§5), una scansione non è più un ostacolo. `bloccata_da_waf` per l'atto che esiste e sarebbe leggibile ma il cui server rifiuta la richiesta: **non si aggira il blocco**, si registra. Caso d'origine: Caserta, dove il portale di trasparenza risponde 403 anche a uno user-agent di browser |
 | `soggetti_consultati` | *(v1.9)* elenco **letterale** dei soggetti che l'atto dichiara coinvolti nell'istruttoria, quali che siano: uffici, professionisti incaricati, enti, volontariato, associazioni. È il campo che rende lo zero documentabile — **un elenco che non contiene associazioni di rappresentanza è la prova dell'assenza**, non la sua mancanza |
-| `coinvolgimento_evidenza_forza` | *(v1.4)* `atto` / `comunicato_comunale` / `stampa` / `nessuna` — **lo zero documentato da un verbale di Consiglio non vale come quello desunto da una frase di un assessore sulla stampa**, e la distinzione va registrata invece di essere appiattita. Vale sia per gli zeri documentati sia per i codici positivi |
+| `coinvolgimento_evidenza_forza` | *(v1.4, ridefinito in v1.10)* **Misura quanto è solida la fonte che documenta il PROCESSO**, cioè chi ha partecipato alla redazione — non la fonte del codice assegnato, che sta in `coinvolgimento_fonte_tipo`. Scala decrescente: **`atto`** (delibera o verbale letti) · **`piano_capitolo_redazione`** *(nuovo in v1.10)* (frontespizio, premessa o capitolo metodologico del piano approvato: è un documento ufficiale, ma dichiara chi ha *scritto*, non chi è stato *sentito*) · **`comunicato_comunale`** · **`stampa`** · **`nessuna`**.<br><br>**Perché la distinzione conta.** Il campo era usato per due cose insieme, e tre agenti hanno dovuto scegliere a loro discrezione: la stessa fonte è finita come `atto` per Benevento e Messina, `comunicato_comunale` per Treviso, `stampa` per Ancona. Poiché la quota di «zeri documentati da un atto» è la cifra principale dei risultati, l'incoerenza la falsava. Caso inverso: ad Ascoli Piceno la delibera **è** stata letta e la sua istruttoria trascritta, quindi il processo è documentato da un `atto`, anche se il codice 1 poggia su un comunicato — i due fatti vanno in campi diversi. |
 | `coinvolgimento_soggetti` | organizzazioni citate (FISH, FAND, UICI, ENS, Anffas, consulta comunale disabilità…) |
 
 ### 2.4 Impegno formale alla pianificazione inclusiva *(sezione nuova)*
@@ -266,6 +266,17 @@ Tutti incontrati nel pilota. **Nessuno di questi vale come coinvolgimento o come
 **Blocco D — requisiti 2025**
 17. `<comune> coordinamento persone con specifiche necessità` · `<comune> censimento persone fragili emergenza` · `<comune> registro persone fragili protezione civile` · `<comune> convenzione ASL protezione civile persone fragili`
 
+### OCR — disponibile senza installazioni *(v1.10, correzione)*
+
+Molte delibere comunali sono **scansioni** e `pdftotext` ne restituisce zero caratteri. Era stato riferito che l'OCR non fosse disponibile perché `tesseract` non è installato: **è il controllo sbagliato**. Windows espone i componenti necessari, già presenti e con riconoscimento italiano:
+
+- `Windows.Data.Pdf.PdfDocument` rasterizza le pagine del PDF;
+- `Windows.Media.Ocr.OcrEngine` le riconosce.
+
+Entrambi si usano da PowerShell senza installare nulla (in PowerShell 5.1 serve `Add-Type -AssemblyName System.Runtime.WindowsRuntime`, altrimenti l'interoperabilità WinRT non esiste). Gli script sono `scripts/ocr.ps1` e `scripts/ocr_delibere.py`, che misura l'estraibilità di ogni delibera e passa all'OCR quelle sotto soglia.
+
+**Limite da dichiarare nel paper:** l'OCR sbaglia su nomi propri, cifre e parti manoscritte — e nelle delibere numero e data di protocollo sono spesso manoscritti. Il testo OCR serve a **leggere** l'istruttoria; una citazione letterale destinata alla pubblicazione richiede un riscontro visivo.
+
 ### Note tecniche obbligatorie
 
 - **Usare `curl` da shell come metodo primario, WebFetch come fallback.** WebFetch è andato in timeout a 300 s su `comune.sondrio.it` (due pagine su due), dove `curl` con user-agent di browser ha risolto in meno di 2 secondi. Per le verifiche di esistenza e dimensione usare HEAD o `-r 0-0`: è veloce, non consuma contesto e **non apre il contenuto del piano**, quindi è compatibile con R1.
@@ -415,6 +426,7 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 | **1.7** | **2026-10-09** | Dopo il lotto Veneto B: ricetta MyPortal riscritta e collaudata, distinzione `no`/`nr` nei materiali, materiali orfani, `piano_n_file` depurato da atti e piani estranei, mappatura per nucleo familiare, `spa_javascript_risolto`. **Nessuna ri-codifica.** |
 | **1.8** | **2026-10-09** | Dopo il lotto Campania: definita la soglia di attestazione di `piano_presente`, `dominio_esterno_non_collegato`, R6-bis (adottato ≠ approvato), R6-ter (prevale la fonte comunale; date segnaposto negli elenchi regionali). **1 ri-codifica: Salerno.** |
 | **1.9** | **2026-10-09** | **R1 riformulata sulla domanda invece che sul documento.** Tre campi nuovi sulle delibere e la distinzione fra assenza documentata e assenza osservata. Apre il passaggio di consolidamento sui 34 comuni gia' codificati. |
+| **1.10** | **2026-10-10** | `coinvolgimento_evidenza_forza` ridefinito e `piano_capitolo_redazione`; `bloccata_da_waf`; corretta l'affermazione sull'OCR, che è disponibile. **7 normalizzazioni.** |
 
 > **Nota sulla stabilità delle regole.** Dalla v1.0 a oggi le *regole di codifica* sono cambiate **tre volte**: l'ampliamento del §2.4 sull'impegno (v1.1, 1 ri-codifica), il discriminante dei materiali e la soglia del censimento (v1.4, 2 ri-codifiche), più una ri-codifica per errore di applicazione (Ascoli). In più la v1.4 corregge un **difetto di disegno** sulla variabile indipendente centrale, che non impone ri-codifiche ma andava corretto prima di scalare. Tutto il resto sono valori di enum mancanti e precisazioni emerse dal contatto con i casi reali: additivi, senza effetto sui dati già raccolti. È questa la distinzione che rende il congelamento un argomento metodologico e non una formalità.
 
@@ -423,6 +435,14 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 L'integrazione ha mostrato che **cinque enumerazioni non avevano un valore per il caso vuoto**, costringendo il codificatore a inserire valori di servizio falsi che avrebbero inquinato le distribuzioni su tutti i 109 comuni. Aggiunti: `ostacoli_tecnici = nessuno` (escluso dal trigger di ritentativo), `materiali_ambito = non_applicabile`, `coordinamento_componenti = non_applicabile`, `piano_tipo_documento = non_determinabile`, `cartografie_stato = misto`, `piano_reperimento = documenti_vivi_pagina_non_reperita`. Chiarito il caso del portale temporaneamente indisponibile (§2.2) e il discriminante editoriale dell'allegato divulgativo (§2.5). Riscritta la nota sullo user-agent (§5) dopo il riscontro del WAF su MyPortal.
 
 **Correzione di un errore di fatto:** la v1.0 illustrava `cartografie_stato` dicendo che «a Belluno» lo zero significa «non esistono». Era sbagliato: Belluno ha 19 cartografie pubblicate. Esempio corretto.
+
+### v1.10 — separazione di due significati, e l'OCR
+
+| | |
+|---|---|
+| **`coinvolgimento_evidenza_forza` ridefinito** | misura la solidità della fonte che documenta il **processo**, non quella del codice assegnato (che sta in `coinvolgimento_fonte_tipo`). Nuovo valore **`piano_capitolo_redazione`** per frontespizio, premessa e capitolo metodologico del piano approvato: documento ufficiale, ma dichiara chi ha *scritto*, non chi è stato *sentito*. **7 normalizzazioni**, perché la stessa fonte era codificata in quattro modi diversi e la cifra principale dei risultati ne risultava falsata |
+| `delibera_stato` | `reperita_non_estraibile` vale ora solo per ciò che è illeggibile **anche con OCR**; nuovo `bloccata_da_waf` per l'atto che esiste ma il cui server rifiuta la richiesta — **il blocco non si aggira, si registra** (caso Caserta) |
+| **§5, OCR** | corretta un'affermazione errata: l'OCR **è** disponibile senza installazioni, tramite `Windows.Data.Pdf` e `Windows.Media.Ocr`. Avevo verificato l'assenza di `tesseract`, che è il controllo sbagliato. Ha permesso di leggere tre delibere in scansione (Trieste, Napoli, Palermo), una delle quali ha prodotto il reperto più forte del progetto |
 
 ### v1.9 — il passaggio sulle delibere
 
@@ -479,7 +499,7 @@ Nasce dalla valutazione critica condotta su 34 comuni: **solo il 28% degli zeri 
 |---|---|
 | **`piano_data_approvazione`** | **correzione di un difetto di disegno.** `piano_pre_post_2025` si calcolava sull'anno, quindi tutti i piani del 2025 finivano in `2025_indeterminato`, cancellando la distinzione nell'anno in cui è più informativa. Ascoli (18/02/2025, pre) e Ancona (10/07/2025, post) risultavano identiche. Ora si calcola sulla data quando è nota. **Non richiede ri-codifica** — il campo derivato è ricalcolato dallo script — ma richiede di *aggiungere* la data dove la delibera è già stata identificata |
 | `delibera_url` | *(v1.9)* URL della delibera di approvazione o del verbale di seduta |
-| `delibera_stato` | *(v1.9)* `letta` / `reperita_non_estraibile` / `non_reperibile` / `non_cercata` — `letta` significa che il testo dell'istruttoria è stato effettivamente estratto e valutato |
+| `delibera_stato` | *(v1.9, esteso in v1.10)* `letta` / `reperita_non_estraibile` / `bloccata_da_waf` / `non_reperibile` / `non_cercata` — `letta` significa che il testo dell'istruttoria è stato effettivamente estratto e valutato. *(v1.10)* `reperita_non_estraibile` vale ora **solo per i documenti illeggibili anche con OCR**: poiché l'OCR di sistema è disponibile (§5), una scansione non è più un ostacolo. `bloccata_da_waf` per l'atto che esiste e sarebbe leggibile ma il cui server rifiuta la richiesta: **non si aggira il blocco**, si registra. Caso d'origine: Caserta, dove il portale di trasparenza risponde 403 anche a uno user-agent di browser |
 | `soggetti_consultati` | *(v1.9)* elenco **letterale** dei soggetti che l'atto dichiara coinvolti nell'istruttoria, quali che siano: uffici, professionisti incaricati, enti, volontariato, associazioni. È il campo che rende lo zero documentabile — **un elenco che non contiene associazioni di rappresentanza è la prova dell'assenza**, non la sua mancanza |
 | `coinvolgimento_evidenza_forza` | lo zero documentato da verbale di Consiglio non può valere come quello desunto da una frase sulla stampa |
 | **§2.5, discriminante riscritto** | la formulazione v1.1 («pagina di pubblicazione propria») dava esiti **diversi per artefatti identici**: il Manuale di Fermo escluso e le Norme comportamentali di Belluno incluse, pur essendo lo stesso tipo di documento. Nuovo criterio a due condizioni: funzione dichiarata di informare la popolazione **e** raggiungibilità da un contesto rivolto ai cittadini. Ri-codificato Fermo |

@@ -25,17 +25,16 @@ Popolazione coperta: **9.111.636 abitanti**, pari al 52% dei capoluoghi e a circ
 |---|---|---|
 | Zeri totali | 32 | 100% |
 | di cui con una qualche evidenza | 23 | 72% |
-| di cui **documentati da un atto** | 19 | 59% |
+| di cui **documentati da un atto** | 18 | 56% |
 | per **assenza di tracce** | 9 | 28% |
 
 ### Forza dell'evidenza
 
 | Valore | n | % |
 |---|---|---|
-| atto | 20 | 59% |
+| atto | 19 | 56% |
 | nessuna | 9 | 26% |
-| comunicato_comunale | 4 | 12% |
-| stampa | 1 | 3% |
+| piano_capitolo_redazione | 6 | 18% |
 
 ### Stato della delibera di approvazione
 
@@ -44,9 +43,8 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 | Valore | n | % |
 |---|---|---|
 | letta | 19 | 56% |
-| non_reperibile | 13 | 38% |
-| non_cercata | 1 | 3% |
-| reperita_non_estraibile | 1 | 3% |
+| non_reperibile | 14 | 41% |
+| bloccata_da_waf | 1 | 3% |
 
 ---
 
@@ -94,8 +92,8 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 
 | Comune | Approvazione | Coinvolgimento | Natura dello zero | Materiali |
 |---|---|---|---|---|
-| Ancona | 2025-07-10 | **0** | parziale (stampa) | si |
-| Belluno | 2025-11-28 | **0** | parziale (comunicato_comunale) | si |
+| Ancona | 2025-07-10 | **0** | parziale (piano_capitolo_redazione) | si |
+| Belluno | 2025-11-28 | **0** | parziale (piano_capitolo_redazione) | si |
 | Venezia | 2026-03-26 | **0** | osservato | si |
 | Udine | 2026-05-25 | **0** | documentato (atto) | no |
 | Vicenza | 2026-07-02 | **0** | documentato (atto) | no |
