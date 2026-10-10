@@ -1,210 +1,215 @@
 {
- "id_comune": "064008",
- "comune": "Avellino",
- "piano_presente": "si",
- "piano_reperimento": "pagina_viva",
- "piano_tipo_documento": "piano_completo",
- "piano_anno": "2024",
- "piano_data_approvazione": "2024-02-07",
- "piano_anno_fonte": "delibera",
- "piano_anno_incerto": "no",
- "piano_anno_ultimo_stralcio": "",
- "piano_anno_min": "",
- "piano_url": "https://www.pecavellino.it/piano-di-emergenza/piano-di-emergenza-comunale-2023/",
- "piano_n_file": 28,
- "piano_n_fascicoli": 6,
- "piano_cartografie": 11,
- "cartografie_stato": "pubblicate",
- "piano_file_elenco": [
-  {
-   "titolo": "Elaborato A – Parte Generale",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/A_PARTE_GENERALE.pdf",
-   "tipo": "testuale"
-  },
-  {
-   "titolo": "Elaborato B – Lineamenti della Pianificazione",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/B_LINEAMENTI_della_PIANIFICAZIONE.pdf",
-   "tipo": "testuale"
-  },
-  {
-   "titolo": "1) COC – Centro Operativo Comunale",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/C_MODELLO_DI_INTERVENTO/MI_COC.pdf",
-   "tipo": "testuale"
-  },
-  {
-   "titolo": "2) RS – Rischio Sismico",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/C_MODELLO_DI_INTERVENTO/MI_RS.pdf",
-   "tipo": "testuale"
-  },
-  {
-   "titolo": "3) RI – Rischio Meteo-Idrogeologico",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/C_MODELLO_DI_INTERVENTO/MI_RI.pdf",
-   "tipo": "testuale"
-  },
-  {
-   "titolo": "4) RIB – Rischio Incendi Boschivi e di Interfaccia",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/C_MODELLO_DI_INTERVENTO/MI_RIB.pdf",
-   "tipo": "testuale"
-  },
-  {
-   "titolo": "5) RV – Rischio Vulcanico",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/C_MODELLO_DI_INTERVENTO/MI_RV.pdf",
-   "tipo": "testuale"
-  },
-  {
-   "titolo": "6) Rin – Rischio Industriale",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/C_MODELLO_DI_INTERVENTO/MI_RIN.pdf",
-   "tipo": "testuale"
-  },
-  {
-   "titolo": "Appendice",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/D_APPENDICE/Appendice.pdf",
-   "tipo": "testuale"
-  },
-  {
-   "titolo": "1 – Aspetti Territoriali e Amministrativi",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_01/Tavola_01.pdf",
-   "tipo": "cartografia"
-  },
-  {
-   "titolo": "2 – Risorse strategiche, infrastrutture e servizi essenziali",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_02/Tavola_02.pdf",
-   "tipo": "cartografia"
-  },
-  {
-   "titolo": "3 – Aree di Emergenza (Attesa – Ammassamento – Accoglienza/Ricovero)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_03/Tavola_03.pdf",
-   "tipo": "cartografia"
-  },
-  {
-   "titolo": "Scenario di Rischio Sismico (Tr=101 anni)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_06/Tavola_06.pdf",
-   "tipo": "cartografia"
-  },
-  {
-   "titolo": "Scenario di Rischio Sismico (Tr=475 anni)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_07/Tavola_07.pdf",
-   "tipo": "cartografia"
-  },
-  {
-   "titolo": "Scenario di Rischio Meteo-Idrogeologico (idraulico)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_04/Tavola_04.pdf",
-   "tipo": "cartografia"
-  },
-  {
-   "titolo": "Scenario di Rischio Meteo-Idrogeologico (frane)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_05/Tavola_05.pdf",
-   "tipo": "cartografia"
-  },
-  {
-   "titolo": "Scenario di Rischio Vulcanico (Piano Emergenza Nazionale per il Vesuvio)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_10/Tavola_10.pdf",
-   "tipo": "cartografia"
-  },
-  {
-   "titolo": "Scenario di Rischio Industriale (PEE – Piano Emergenza Esterno ME.RES. srl)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_11/Tavola_11.pdf",
-   "tipo": "cartografia"
-  },
-  {
-   "titolo": "Scenario di Pericolosità Incendi Boschivi e di Interfaccia (urbana-rurale)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_08/Tavola_08.pdf",
-   "tipo": "cartografia"
-  },
-  {
-   "titolo": "Scenario di Rischio Incendi Boschivi e di Interfaccia (urbana – rurale)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_09/Tavola_09.pdf",
-   "tipo": "cartografia"
-  },
-  {
-   "titolo": "Allegato 01 – Strutture strategiche, aggregazione e servizi",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_01-dB_strutture.pdf",
-   "tipo": "incerto"
-  },
-  {
-   "titolo": "Allegato 02 – Database Censimento Cartografico dei Civici",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_02-dB_Censimento_Civici.pdf",
-   "tipo": "incerto"
-  },
-  {
-   "titolo": "Allegato 03 – Isolati, residenti e Aree di Attesa",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_03-dB_Isolato-Residenti-Area_Attesa.pdf",
-   "tipo": "incerto"
-  },
-  {
-   "titolo": "Allegato 04 – Aree di Emergenza (Attesa, Ammassamento e Accoglienza)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_04-Schede_Aree_Emergenza.pdf",
-   "tipo": "incerto"
-  },
-  {
-   "titolo": "Allegato 05 – Punti di Crisi – Protezione Civile Campania (Presidio Idrogeologico in Campania)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_05-Punti_Crisi_PC_Regione_Campania.pdf",
-   "tipo": "incerto"
-  },
-  {
-   "titolo": "Allegato 06 – Allerte e Criticità Meteo-Idrogeologiche e Idrauliche (Sistema di Allertamento Nazionale PCM-DPCN)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_06-Tabella_Criticita-Meteo.pdf",
-   "tipo": "incerto"
-  },
-  {
-   "titolo": "Allegato 07 – Piano di Emergenza dell’area Vesuviana – 2015 (Vesuvio: mappa del carico da cenere con probabilità superiore al 5%)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_07-Piano_Nazionale_Vesuvio.pdf",
-   "tipo": "incerto"
-  },
-  {
-   "titolo": "Allegato 08 – PEE MERES srl – 23/05/2003 notifica-4126",
-   "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_08-PEE_MERESsrl.pdf",
-   "tipo": "incerto"
-  }
- ],
- "coinvolgimento_disabili": 0,
- "coinvolgimento_evidenza": "Con Determinazione dirigenziale n. 1978 del 23/08/2022 è stato conferito all'operatore economico abilitato sul MEPA Geologo Roberto D'Orsi, l'incarico per l'attività di Aggiornamento del piano di protezione civile mediante affidamento diretto",
- "coinvolgimento_url": "https://www.pecavellino.it/wp-content/uploads/2025/12/Delibera_Aggiornamento_PEC_2023.pdf",
- "coinvolgimento_fonte_tipo": "delibera",
- "coinvolgimento_evidenza_forza": "atto",
- "coinvolgimento_soggetti": "",
- "impegno_inclusivo": "nr",
- "impegno_tipo": "nessuno",
- "impegno_evidenza": "",
- "impegno_url": "",
- "impegno_atto": "",
- "materiali_comunicativi": "si",
- "materiali_livello": "opuscolo_dedicato",
- "materiali_tipo": "opuscolo|app_informativa",
- "materiali_url": "https://www.pecavellino.it/piano-di-emergenza/piano-di-emergenza-comunale-2023/rischi-e-norme-comportamentali/|https://www.pecavellino.it/wp-content/uploads/2024/01/AvelliNOrisk.pdf|https://www.pecavellino.it/piano-di-emergenza/piano-di-emergenza-comunale-2023/app-avellinorisk/",
- "materiali_n": 2,
- "materiali_ambito": "piano_generale",
- "materiali_elenco": [
-  {
-   "titolo": "Avellino non rischia - Buone pratiche di protezione civile (pieghevole)",
-   "url": "https://www.pecavellino.it/wp-content/uploads/2024/01/AvelliNOrisk.pdf",
-   "tipo": "opuscolo"
-  },
-  {
-   "titolo": "App AvelliNOrisk (Android/iOS)",
-   "url": "https://www.pecavellino.it/piano-di-emergenza/piano-di-emergenza-comunale-2023/app-avellinorisk/",
-   "tipo": "app_informativa"
-  }
- ],
- "coordinamento_locale": "nr",
- "coordinamento_componenti": "non_applicabile",
- "censimento_persone": "nr",
- "censimento_tipo": "",
- "confidenza": "alta",
- "ostacoli_tecnici": "spa_javascript",
- "data_accesso": "2026-10-09",
- "note": "AVELLINO. PIANO: sito dedicato https://www.pecavellino.it/ ('Avellino non rischia', ufficioprotocollo@cert.comune.avellino.it nel header; indicato dal Comune come fonte dopo le scosse dell'ottobre 2025 secondo stampa), pagina https://www.pecavellino.it/piano-di-emergenza/piano-di-emergenza-comunale-2023/ : 'Delibera Consiglio Comunale num. 2 del 07/02/2024'. Delibera aperta (atto, PDF testuale; file Delibera_Aggiornamento_PEC_2023.pdf caricato dicembre 2025): 'DELIBERAZIONE DEL CONSIGLIO COMUNALE N. 2/2024 del 07/02/2024, OGGETTO: PIANO DI PROTEZIONE CIVILE COMUNALE - AGGIORNAMENTO', albo 29/02-15/03/2024, approvata con immediata esecutivita'; precedenti: DCC 61 del 27/07/2007, delibera commissariale 13 del 18/01/2013. Coincide con l'elenco regionale (64008 Avellino, delibera 2, 07/02/2024, CC; nessun link nell'elenco). Il piano e' denominato '2023' (elaborati consegnati 01/08 e 30/11/2023) ma approvato nel 2024: piano_anno=2024 da delibera, data 2024-02-07 (pre 22/03/2025). Il piano dell'ultima versione NON e' sul sito istituzionale comune.avellino.it/sito (SPA Angular/Publisys; i documenti 'Piano di Protezione Civile Comunale' ivi pubblicati sono il piano 2007, aggiornamento 2013 A/B/C e atti, tutti 'ultimo aggiornamento 25/03/2024'): sul sito istituzionale non ho trovato il piano 2024; ho usato il browser pane solo per leggere le pagine documento (robots.txt del Comune vieta /kapi: nessun download/HEAD di allegati kapi, nessuna API). Piano 2018 (archivio pecavellino): contiene solo la delibera GC 302/2018 (individuazione COC) secondo titolo file; piano 2013 = P00013CO.pdf. File piano 2023: Elaborato A, B, C (6 modelli COC/RS/RI/RIB/RV/RIN), Appendice, 11 tavole, 8 allegati (db strutture, censimento civici, isolati/residenti/aree di attesa, schede aree, punti di crisi, tabella allerte, piano Vesuvio 2015, PEE ME.RES.). I PEE Seveso (Allegato 08 PEE ME.RES. srl e Tav. 11) sono parte del piano ma non vanno scambiati con esso. Non aperti i PDF (R1). I file sono visualizzati con flipbook DearPDF (URL sorgente letti dal markup). COINVOLGIMENTO = 0 DOCUMENTATO (atto): la delibera CC 2/2024 non cita consultazioni; il piano e' stato redatto da un geologo incaricato con affidamento diretto, su finanziamento POC 2014-20 (DD Regione 152/2019, 79.995 euro). Cerca in delibera disabil/fragil/associazion/consult/partecip: l'unica occorrenza e' il dispositivo 4 'portare a conoscenza della cittadinanza ed alle istituzioni ed associazioni pubbliche e private il Piano ... dove e' stato previsto il Piano semplificato per la Cittadinanza' (informazione a valle: lista nera 4). Consulta comunale disabili: MID (Orticalab, Il Mattino, non datati) denuncia che dal 2018 il Comune non ha piu' la Consulta delle associazioni persone con disabilita'. MATERIALI = si: 'Avellino non rischia - Buone pratiche di protezione civile' (pieghevole, titolo PDF 'Avellino non rischia_Pieghevole_Web', 2 pagine, creato 05/01/2024, 2,5 MB), pubblicato alla pagina 'Rischi e Norme Comportamentali: materiale informativo' del sito del piano (viewer flipbook), aperto ed esaminato come immagine (PDF senza testo). Contenuti: numeri emergenza, COC, aree di emergenza, norme per sismico, meteo-idro, incendi, industriale, vulcanico. Nessuna LIS/CAA/easy-to-read/braille/sottotitoli; unica menzione a disabilita': 'Aiuta gli anziani e le persone con disabilita' che si trovano nell'edificio' (istruzione generica). App AvelliNOrisk (Android/iOS, v1.0): 'App con informazioni di Protezione Civile del Comune di Avellino' (Google Play): app_informativa, non aperta. Ambito piano_generale (multirischio). Esclusa la scheda del piano e le pagine tempo reale. COORDINAMENTO/CENSIMENTO = nr (nessuna fonte). IMPEGNO = nr: non reperito atto di impegno inclusivo sulla protezione civile (il PEBA/questionario barriere architettoniche 2025 non riguarda la PC). DPC 2022 = si (coerente). Disallineamento: l'elenco regionale non da' link e il piano non e' linkato dalle pagine documento del sito istituzionale: reperimento solo via dominio dedicato pecavellino.it (trovato con WebSearch, non con ricerca interna/CDX del comune).",
- "coder": "stadio2-Campania-sonnet55",
- "query_log": [
-  "curl elenco regionale (vedi Napoli)",
-  "robots.txt comune.avellino.it (Disallow /kapi, /sito/albo-pretorio/)",
-  "WebSearch extended: Avellino piano PC 2024 delibera 2",
-  "Wayback CDX comune.avellino.it (60000 URL) filtro locale; sitemap https://www.comune.avellino.it/sito/sitemap.xml: pagine documento piano 2007/2013",
-  "browser pane + iframe: pagine documento comune (SPA) per titoli e date; nessun download kapi",
-  "WebSearch extended: Avellino disabilita/consulta; opuscolo/vademecum",
-  "curl pecavellino.it (robots ok), wp-sitemap, 44 pagine piano (source flipbook)",
-  "HEAD + GET delibera CC 2/2024 e pdftotext (grep disabil/fragil/associazion/consult/partecip)",
-  "GET AvelliNOrisk.pdf (senza testo) e rendering pagine come immagini",
-  "curl Google Play AvelliNOrisk (meta description)"
- ]
+  "id_comune": "064008",
+  "comune": "Avellino",
+  "piano_presente": "si",
+  "piano_reperimento": "pagina_viva",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno": "2024",
+  "piano_data_approvazione": "2024-02-07",
+  "piano_anno_fonte": "delibera",
+  "piano_anno_incerto": "no",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "",
+  "piano_url": "https://www.pecavellino.it/piano-di-emergenza/piano-di-emergenza-comunale-2023/",
+  "piano_n_file": 28,
+  "piano_n_fascicoli": 6,
+  "piano_cartografie": 11,
+  "cartografie_stato": "pubblicate",
+  "piano_file_elenco": [
+    {
+      "titolo": "Elaborato A – Parte Generale",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/A_PARTE_GENERALE.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "Elaborato B – Lineamenti della Pianificazione",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/B_LINEAMENTI_della_PIANIFICAZIONE.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "1) COC – Centro Operativo Comunale",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/C_MODELLO_DI_INTERVENTO/MI_COC.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "2) RS – Rischio Sismico",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/C_MODELLO_DI_INTERVENTO/MI_RS.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "3) RI – Rischio Meteo-Idrogeologico",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/C_MODELLO_DI_INTERVENTO/MI_RI.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "4) RIB – Rischio Incendi Boschivi e di Interfaccia",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/C_MODELLO_DI_INTERVENTO/MI_RIB.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "5) RV – Rischio Vulcanico",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/C_MODELLO_DI_INTERVENTO/MI_RV.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "6) Rin – Rischio Industriale",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/C_MODELLO_DI_INTERVENTO/MI_RIN.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "Appendice",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/D_APPENDICE/Appendice.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "1 – Aspetti Territoriali e Amministrativi",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_01/Tavola_01.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "2 – Risorse strategiche, infrastrutture e servizi essenziali",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_02/Tavola_02.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "3 – Aree di Emergenza (Attesa – Ammassamento – Accoglienza/Ricovero)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_03/Tavola_03.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Scenario di Rischio Sismico (Tr=101 anni)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_06/Tavola_06.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Scenario di Rischio Sismico (Tr=475 anni)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_07/Tavola_07.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Scenario di Rischio Meteo-Idrogeologico (idraulico)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_04/Tavola_04.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Scenario di Rischio Meteo-Idrogeologico (frane)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_05/Tavola_05.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Scenario di Rischio Vulcanico (Piano Emergenza Nazionale per il Vesuvio)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_10/Tavola_10.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Scenario di Rischio Industriale (PEE – Piano Emergenza Esterno ME.RES. srl)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_11/Tavola_11.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Scenario di Pericolosità Incendi Boschivi e di Interfaccia (urbana-rurale)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_08/Tavola_08.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Scenario di Rischio Incendi Boschivi e di Interfaccia (urbana – rurale)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/E_ELABORATI/tavola_09/Tavola_09.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Allegato 01 – Strutture strategiche, aggregazione e servizi",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_01-dB_strutture.pdf",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "Allegato 02 – Database Censimento Cartografico dei Civici",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_02-dB_Censimento_Civici.pdf",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "Allegato 03 – Isolati, residenti e Aree di Attesa",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_03-dB_Isolato-Residenti-Area_Attesa.pdf",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "Allegato 04 – Aree di Emergenza (Attesa, Ammassamento e Accoglienza)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_04-Schede_Aree_Emergenza.pdf",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "Allegato 05 – Punti di Crisi – Protezione Civile Campania (Presidio Idrogeologico in Campania)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_05-Punti_Crisi_PC_Regione_Campania.pdf",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "Allegato 06 – Allerte e Criticità Meteo-Idrogeologiche e Idrauliche (Sistema di Allertamento Nazionale PCM-DPCN)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_06-Tabella_Criticita-Meteo.pdf",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "Allegato 07 – Piano di Emergenza dell’area Vesuviana – 2015 (Vesuvio: mappa del carico da cenere con probabilità superiore al 5%)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_07-Piano_Nazionale_Vesuvio.pdf",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "Allegato 08 – PEE MERES srl – 23/05/2003 notifica-4126",
+      "url": "https://www.pecavellino.it/wp-content/uploads/PEC2023/F_ALLEGATI/Allegato_08-PEE_MERESsrl.pdf",
+      "tipo": "incerto"
+    }
+  ],
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "Premesse: incarico a «Geologo Roberto D'Orsi ... mediante affidamento diretto» (DD 1978/2022); pareri solo di Dirigente LLPP, Servizi Finanziari, Segretario Generale. Nessuna consultazione di associazioni o disabili.",
+  "coinvolgimento_url": "https://www.pecavellino.it/wp-content/uploads/2025/12/Delibera_Aggiornamento_PEC_2023.pdf",
+  "coinvolgimento_fonte_tipo": "delibera",
+  "coinvolgimento_evidenza_forza": "atto",
+  "coinvolgimento_soggetti": "",
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+  "materiali_comunicativi": "si",
+  "materiali_livello": "opuscolo_dedicato",
+  "materiali_tipo": "opuscolo|app_informativa",
+  "materiali_url": "https://www.pecavellino.it/piano-di-emergenza/piano-di-emergenza-comunale-2023/rischi-e-norme-comportamentali/|https://www.pecavellino.it/wp-content/uploads/2024/01/AvelliNOrisk.pdf|https://www.pecavellino.it/piano-di-emergenza/piano-di-emergenza-comunale-2023/app-avellinorisk/",
+  "materiali_n": 2,
+  "materiali_ambito": "piano_generale",
+  "materiali_elenco": [
+    {
+      "titolo": "Avellino non rischia - Buone pratiche di protezione civile (pieghevole)",
+      "url": "https://www.pecavellino.it/wp-content/uploads/2024/01/AvelliNOrisk.pdf",
+      "tipo": "opuscolo"
+    },
+    {
+      "titolo": "App AvelliNOrisk (Android/iOS)",
+      "url": "https://www.pecavellino.it/piano-di-emergenza/piano-di-emergenza-comunale-2023/app-avellinorisk/",
+      "tipo": "app_informativa"
+    }
+  ],
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "",
+  "confidenza": "alta",
+  "ostacoli_tecnici": "spa_javascript",
+  "data_accesso": "2026-10-09",
+  "note": "AVELLINO. PIANO: sito dedicato https://www.pecavellino.it/ ('Avellino non rischia', ufficioprotocollo@cert.comune.avellino.it nel header; indicato dal Comune come fonte dopo le scosse dell'ottobre 2025 secondo stampa), pagina https://www.pecavellino.it/piano-di-emergenza/piano-di-emergenza-comunale-2023/ : 'Delibera Consiglio Comunale num. 2 del 07/02/2024'. Delibera aperta (atto, PDF testuale; file Delibera_Aggiornamento_PEC_2023.pdf caricato dicembre 2025): 'DELIBERAZIONE DEL CONSIGLIO COMUNALE N. 2/2024 del 07/02/2024, OGGETTO: PIANO DI PROTEZIONE CIVILE COMUNALE - AGGIORNAMENTO', albo 29/02-15/03/2024, approvata con immediata esecutivita'; precedenti: DCC 61 del 27/07/2007, delibera commissariale 13 del 18/01/2013. Coincide con l'elenco regionale (64008 Avellino, delibera 2, 07/02/2024, CC; nessun link nell'elenco). Il piano e' denominato '2023' (elaborati consegnati 01/08 e 30/11/2023) ma approvato nel 2024: piano_anno=2024 da delibera, data 2024-02-07 (pre 22/03/2025). Il piano dell'ultima versione NON e' sul sito istituzionale comune.avellino.it/sito (SPA Angular/Publisys; i documenti 'Piano di Protezione Civile Comunale' ivi pubblicati sono il piano 2007, aggiornamento 2013 A/B/C e atti, tutti 'ultimo aggiornamento 25/03/2024'): sul sito istituzionale non ho trovato il piano 2024; ho usato il browser pane solo per leggere le pagine documento (robots.txt del Comune vieta /kapi: nessun download/HEAD di allegati kapi, nessuna API). Piano 2018 (archivio pecavellino): contiene solo la delibera GC 302/2018 (individuazione COC) secondo titolo file; piano 2013 = P00013CO.pdf. File piano 2023: Elaborato A, B, C (6 modelli COC/RS/RI/RIB/RV/RIN), Appendice, 11 tavole, 8 allegati (db strutture, censimento civici, isolati/residenti/aree di attesa, schede aree, punti di crisi, tabella allerte, piano Vesuvio 2015, PEE ME.RES.). I PEE Seveso (Allegato 08 PEE ME.RES. srl e Tav. 11) sono parte del piano ma non vanno scambiati con esso. Non aperti i PDF (R1). I file sono visualizzati con flipbook DearPDF (URL sorgente letti dal markup). COINVOLGIMENTO = 0 DOCUMENTATO (atto): la delibera CC 2/2024 non cita consultazioni; il piano e' stato redatto da un geologo incaricato con affidamento diretto, su finanziamento POC 2014-20 (DD Regione 152/2019, 79.995 euro). Cerca in delibera disabil/fragil/associazion/consult/partecip: l'unica occorrenza e' il dispositivo 4 'portare a conoscenza della cittadinanza ed alle istituzioni ed associazioni pubbliche e private il Piano ... dove e' stato previsto il Piano semplificato per la Cittadinanza' (informazione a valle: lista nera 4). Consulta comunale disabili: MID (Orticalab, Il Mattino, non datati) denuncia che dal 2018 il Comune non ha piu' la Consulta delle associazioni persone con disabilita'. MATERIALI = si: 'Avellino non rischia - Buone pratiche di protezione civile' (pieghevole, titolo PDF 'Avellino non rischia_Pieghevole_Web', 2 pagine, creato 05/01/2024, 2,5 MB), pubblicato alla pagina 'Rischi e Norme Comportamentali: materiale informativo' del sito del piano (viewer flipbook), aperto ed esaminato come immagine (PDF senza testo). Contenuti: numeri emergenza, COC, aree di emergenza, norme per sismico, meteo-idro, incendi, industriale, vulcanico. Nessuna LIS/CAA/easy-to-read/braille/sottotitoli; unica menzione a disabilita': 'Aiuta gli anziani e le persone con disabilita' che si trovano nell'edificio' (istruzione generica). App AvelliNOrisk (Android/iOS, v1.0): 'App con informazioni di Protezione Civile del Comune di Avellino' (Google Play): app_informativa, non aperta. Ambito piano_generale (multirischio). Esclusa la scheda del piano e le pagine tempo reale. COORDINAMENTO/CENSIMENTO = nr (nessuna fonte). IMPEGNO = nr: non reperito atto di impegno inclusivo sulla protezione civile (il PEBA/questionario barriere architettoniche 2025 non riguarda la PC). DPC 2022 = si (coerente). Disallineamento: l'elenco regionale non da' link e il piano non e' linkato dalle pagine documento del sito istituzionale: reperimento solo via dominio dedicato pecavellino.it (trovato con WebSearch, non con ricerca interna/CDX del comune). || PASSAGGIO DELIBERE F1 (2026-10-10). Delibera CC 2/2024 riletta integralmente (pdftotext, PDF nativo, 1424 righe): contiene dispositivo + RESOCONTO STENOGRAFICO della seduta (allegato all'atto), quindi anche il verbale e' letto. Istruttoria: elenco soggetti in soggetti_consultati. Il verbale conferma che il piano e' stato illustrato dal consulente D'Orsi in Consiglio e in Commissione LLPP (consiliare, 'il Dottore ne e' stato il coordinatore'); interventi dei consiglieri su COC, scuole, app, informazione: nessun intervento su disabilita', fragilita', associazioni o consulta. Unica espressione affine: un consigliere (G. Melillo) auspica formazione/informazione 'partendo innanzitutto dalle scuole ... da tutti quei luoghi nei quali ci sono persone sensibili' = formula generica a futuro, a valle: non vale 1 (R9, §3). Dispositivo 4: piano portato a conoscenza di 'cittadinanza ... istituzioni ed associazioni pubbliche e private' mediante pubblicazione = informazione a valle (lista nera). Zero DOCUMENTATO da atto: passa da osservato a documentato (la v. precedente aveva gia' forza atto sul solo dispositivo; ora l'elenco e' completo e il verbale e' letto). Il piano '2023' e' approvato 2024. Nessuna modifica di codice.",
+  "coder": "stadio2-Campania-sonnet55",
+  "query_log": [
+    "curl elenco regionale (vedi Napoli)",
+    "robots.txt comune.avellino.it (Disallow /kapi, /sito/albo-pretorio/)",
+    "WebSearch extended: Avellino piano PC 2024 delibera 2",
+    "Wayback CDX comune.avellino.it (60000 URL) filtro locale; sitemap https://www.comune.avellino.it/sito/sitemap.xml: pagine documento piano 2007/2013",
+    "browser pane + iframe: pagine documento comune (SPA) per titoli e date; nessun download kapi",
+    "WebSearch extended: Avellino disabilita/consulta; opuscolo/vademecum",
+    "curl pecavellino.it (robots ok), wp-sitemap, 44 pagine piano (source flipbook)",
+    "HEAD + GET delibera CC 2/2024 e pdftotext (grep disabil/fragil/associazion/consult/partecip)",
+    "GET AvelliNOrisk.pdf (senza testo) e rendering pagine come immagini",
+    "curl Google Play AvelliNOrisk (meta description)",
+    "F1: curl robots.txt pecavellino.it (Disallow solo /wp-admin/) + GET Delibera_Aggiornamento_PEC_2023.pdf (919 KB)",
+    "F1: pdftotext -layout dell'intero atto incluso resoconto di seduta; grep disabil/fragil/associazion/consult/partecip/commission/sensibil"
+  ],
+  "delibera_url": "https://www.pecavellino.it/wp-content/uploads/2025/12/Delibera_Aggiornamento_PEC_2023.pdf",
+  "delibera_stato": "letta",
+  "soggetti_consultati": "Istruttoria dichiarata nell'atto (DCC 2/2024, 07/02/2024): Sindaco (proponente); Dirigente Settore LLPP (parere tecnico); Responsabile Servizi Finanziari (parere contabile); Segretario Generale (conformita'); Geologo Roberto D'Orsi (professionista incaricato con DD 1978 del 23/08/2022, affidamento diretto MEPA; gia' incaricato con DD 2023/2017); Regione Campania (finanziamento POC 2014-20, DD 152/2019); Servizio di Protezione Civile; Commissione consiliare LLPP (illustrazione del piano, richiamata nel verbale); Dott. Codraro (tecnico, citato nel verbale come co-redattore). Nessuna associazione di rappresentanza, nessun soggetto del terzo settore, nessuna organizzazione di persone con disabilita' fra i soggetti consultati."
 }

@@ -24,18 +24,18 @@ Popolazione coperta: **9.111.636 abitanti**, pari al 52% dei capoluoghi e a circ
 | | n | % degli zeri |
 |---|---|---|
 | Zeri totali | 32 | 100% |
-| di cui con una qualche evidenza | 21 | 66% |
-| di cui **documentati da un atto** | 16 | 50% |
-| per **assenza di tracce** | 11 | 34% |
+| di cui con una qualche evidenza | 23 | 72% |
+| di cui **documentati da un atto** | 19 | 59% |
+| per **assenza di tracce** | 9 | 28% |
 
 ### Forza dell'evidenza
 
 | Valore | n | % |
 |---|---|---|
-| atto | 17 | 50% |
-| nessuna | 11 | 32% |
+| atto | 20 | 59% |
+| nessuna | 9 | 26% |
 | comunicato_comunale | 4 | 12% |
-| stampa | 2 | 6% |
+| stampa | 1 | 3% |
 
 ### Stato della delibera di approvazione
 
@@ -43,9 +43,10 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| letta | 14 | 41% |
-| non_reperibile | 12 | 35% |
-| non_cercata | 8 | 24% |
+| letta | 19 | 56% |
+| non_reperibile | 13 | 38% |
+| non_cercata | 1 | 3% |
+| reperita_non_estraibile | 1 | 3% |
 
 ---
 
@@ -61,10 +62,10 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| pagina_viva | 24 | 71% |
+| pagina_viva | 25 | 74% |
 | portale_regionale | 4 | 12% |
-| documenti_vivi_pagina_morta | 3 | 9% |
 | attestato_non_pubblicato | 2 | 6% |
+| documenti_vivi_pagina_morta | 2 | 6% |
 | pagina_viva_link_rotti | 1 | 3% |
 
 ### Tipo di documento
