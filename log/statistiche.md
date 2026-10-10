@@ -24,17 +24,17 @@ Popolazione coperta: **9.111.636 abitanti**, pari al 52% dei capoluoghi e a circ
 | | n | % degli zeri |
 |---|---|---|
 | Zeri totali | 32 | 100% |
-| di cui con una qualche evidenza | 23 | 72% |
-| di cui **documentati da un atto** | 18 | 56% |
-| per **assenza di tracce** | 9 | 28% |
+| di cui con una qualche evidenza | 26 | 81% |
+| di cui **documentati da un atto** | 19 | 59% |
+| per **assenza di tracce** | 6 | 19% |
 
 ### Forza dell'evidenza
 
 | Valore | n | % |
 |---|---|---|
-| atto | 19 | 56% |
-| nessuna | 9 | 26% |
-| piano_capitolo_redazione | 6 | 18% |
+| atto | 20 | 59% |
+| piano_capitolo_redazione | 10 | 29% |
+| nessuna | 4 | 12% |
 
 ### Stato della delibera di approvazione
 
@@ -42,9 +42,9 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| letta | 19 | 56% |
-| non_reperibile | 14 | 41% |
-| bloccata_da_waf | 1 | 3% |
+| letta | 20 | 59% |
+| non_reperibile | 12 | 35% |
+| bloccata_da_waf | 2 | 6% |
 
 ---
 
@@ -82,8 +82,8 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| pre | 27 | 79% |
-| post | 5 | 15% |
+| pre | 26 | 76% |
+| post | 6 | 18% |
 | non determinato | 2 | 6% |
 
 ### I piani post-decreto, uno per uno
@@ -94,9 +94,10 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 |---|---|---|---|---|
 | Ancona | 2025-07-10 | **0** | parziale (piano_capitolo_redazione) | si |
 | Belluno | 2025-11-28 | **0** | parziale (piano_capitolo_redazione) | si |
-| Venezia | 2026-03-26 | **0** | osservato | si |
+| Venezia | 2026-03-26 | **0** | parziale (piano_capitolo_redazione) | si |
 | Udine | 2026-05-25 | **0** | documentato (atto) | no |
 | Vicenza | 2026-07-02 | **0** | documentato (atto) | no |
+| Pescara | 2026-09-01 | **0** | documentato (atto) | no |
 
 ---
 
@@ -142,13 +143,13 @@ Su 34 comuni codificati.
 
 ### Formato tecnico dei documenti scaricati
 
-Rilevato sui 199 file in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader.
+Rilevato sui 187 file in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader.
 
 | Valore | n | % |
 |---|---|---|
-| pdf_testo | 158 | 79% |
-| non_pdf | 23 | 12% |
-| pdf_scansione | 16 | 8% |
+| pdf_testo | 147 | 79% |
+| non_pdf | 22 | 12% |
+| pdf_scansione | 16 | 9% |
 | pdf_incerto | 2 | 1% |
 
 **Materiali divulgativi che sono scansioni** — pensati per i cittadini e illeggibili da una macchina:
@@ -204,13 +205,14 @@ Un ostacolo tecnico riduce la probabilità di trovare prove *di qualunque cosa*:
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 15 | 44% |
+| nessuno | 16 | 47% |
 | sito_in_migrazione | 5 | 15% |
 | spa_javascript | 5 | 15% |
 | waf_403 | 4 | 12% |
-| pdf_non_estraibile | 3 | 9% |
 | http_5xx | 2 | 6% |
+| pdf_non_estraibile | 2 | 6% |
 | robots_blocco | 2 | 6% |
+| robots_blocco_host_atti | 1 | 3% |
 | wayback_429 | 1 | 3% |
 
 ---

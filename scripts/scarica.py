@@ -87,6 +87,33 @@ def estensione(url, default='.pdf'):
     return default
 
 
+# --- conformita' a robots.txt -------------------------------------------
+# Questo controllo mancava nella prima versione e lo script ha scaricato 12
+# PDF da un comune il cui robots.txt li esclude, e che vieta del tutto i
+# crawler di IA. Il codebook prescrive il rispetto di robots.txt: ora lo
+# applica anche il codice, non solo le istruzioni agli agenti.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import audit_robots as _rb
+
+_cache_robots = {}
+
+
+def permesso(url):
+    """(consentito, motivo). In dubbio NON si scarica: senza un robots.txt
+    leggibile non si afferma la conformita'."""
+    host = urllib.parse.urlsplit(url).netloc
+    if host not in _cache_robots:
+        _cache_robots[host] = _rb.scarica_robots(host)
+    testo, nota = _cache_robots[host]
+    if testo is None:
+        return False, 'robots.txt non verificabile (%s)' % nota
+    percorso = urllib.parse.urlsplit(url).path or '/'
+    ok, regola = _rb.consentito(_rb.regole(testo), percorso)
+    if ok:
+        return True, ''
+    return False, 'escluso da robots.txt (regola: %s)' % (regola or '/')
+
+
 def e_cartografia(voce):
     if (voce.get('tipo') or '').lower().startswith('cartograf'):
         return True
@@ -215,6 +242,15 @@ def main():
                 continue
             if not os.path.isdir(sub):
                 os.makedirs(sub)
+            ok, motivo = permesso(v['url'])
+            if not ok:
+                log.append('%s %s: NON SCARICATO, %s -> %s'
+                           % (cid, comune, motivo, v['url']))
+                carto.append({'id_comune': cid, 'comune': comune,
+                              'titolo': '[%s] %s' % (motivo, v.get('titolo', '')),
+                              'url': v['url']})
+                continue
+
             try:
                 dati, vera = scarica(v['url'], dest)
             except Troppo_grande as e:
