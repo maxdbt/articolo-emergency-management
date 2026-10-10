@@ -1,0 +1,182 @@
+# Risultati della Fase 1 — rapporto intermedio
+
+**34 comuni capoluogo su 109** · 10 ottobre 2026
+
+Le cifre di questo rapporto sono generate da `scripts/statistiche.py` e si trovano per esteso in `log/statistiche.md`. I dati grezzi sono in `raccolta/` (un JSON per comune, con citazioni e log delle ricerche); la tabella in `censimento_fase1.csv`; i documenti in `piani/` e `materiali/`.
+
+---
+
+## In breve
+
+I 34 comuni codificati coprono **9.111.636 abitanti**, il 52% della popolazione dei capoluoghi. **Tutti e 34 hanno un piano**, ma solo 25 hanno una pagina viva che lo renda raggiungibile. Il **coinvolgimento delle persone con disabilità o delle loro organizzazioni nella redazione del piano è assente in 32 casi su 34**, e nei due restanti si riduce a un'affermazione generica non confermata dagli atti. **Nessun comune**, su 34, ha un materiale informativo in LIS, CAA, easy-to-read, braille o con sottotitoli.
+
+Il dato va letto con una distinzione che è il cuore metodologico di questo lavoro: **un'assenza documentata non è un'assenza osservata**. Dopo la lettura di 19 delibere di approvazione, **18 zeri su 32 (56%) sono documentati da un atto** che elenca i soggetti dell'istruttoria senza associazioni di rappresentanza; 5 (16%) poggiano sul capitolo di redazione del piano; **9 (28%) restano senza alcuna evidenza** e sono il limite dichiarato di questo rapporto.
+
+---
+
+## 1. I piani esistono, la loro reperibilità no
+
+`piano_presente = si` per **34 su 34**. Ma la soglia adottata è l'attestazione dell'atto da parte di una fonte istituzionale, non la disponibilità del documento — e le due cose divergono:
+
+| Reperibilità | n |
+|---|---|
+| pagina viva | 25 |
+| portale regionale (solo Friuli-Venezia Giulia) | 4 |
+| documenti vivi, pagina morta | 2 |
+| **attestato ma non pubblicato** | **2** |
+| pagina viva con link rotti | 1 |
+
+**Quattro comuni hanno un piano che il cittadino non può leggere.** Ad **Agrigento** la pagina istituzionale dichiara «Piano di Protezione Civile Anno 2022 approvato con Delibera di Giunta n. 256 del 07/12/2022» e ogni documento risponde 404. A **Salerno** è l'elenco regionale campano ad attestare la delibera e, nelle colonne su pubblicazione e link, a registrare un trattino dove i comuni vicini hanno «SI» e l'URL: il portale comunale ha la sezione del piano **commentata nell'HTML**. A **Palermo** la pagina è viva e i suoi link danno 404, mentre gli stessi file rispondono su un altro host. A **Milano** il piano non è pubblicato affatto.
+
+Questa è la differenza fra un deficit di **pianificazione** e un deficit di **trasparenza**, e il censimento la misura separatamente.
+
+### Il caso Milano
+
+La ricerca su Milano è stata esaustiva: 16.897 atti di Giunta e Consiglio nell'archivio ufficiale, 22 risultati per «protezione civile» letti uno per uno, filtri per direzione competente, ricerche web estese. **Nessun atto di approvazione, adozione, indirizzo o incarico sul piano.**
+
+Esistono però tre programmi annuali dell'agenzia in-house AMAT, approvati in Giunta, che tracciano un investimento continuo: GC 109/2024 («supporto all'avvio del procedimento, alla redazione del Piano»), GC 113/2025 («revisione e aggiornamento della parte generale del PPC approvato», 347.642 €), GC 27/2026 («completamento degli scenari… ma non conclusi nel 2025», «approvazione della prima versione del Piano», 150.000 € annui).
+
+Mezzo milione di euro di supporto tecnico programmato, e un piano che nel 2026 è ancora alla «prima versione». Resta un lead aperto: gli atti del 2025 e 2026 parlano di un «PPC approvato» che le ricerche non trovano.
+
+---
+
+## 2. Il coinvolgimento: 32 zeri su 34
+
+| Codice | n |
+|---|---|
+| 0 — nessuna evidenza di coinvolgimento | **32** |
+| 1 — affermazione generica | 2 |
+| 2 — coinvolgimento documentato | 0 |
+| 3 — coinvolgimento strutturato | 0 |
+
+I due codici 1 sono **Ascoli Piceno** e **Messina**, e in entrambi i casi l'affermazione **non è confermata dall'atto**.
+
+Ad Ascoli un comunicato del Comune presenta il piano alla sessione ONU di Ginevra sull'art. 29 della Convenzione come «caso di best practice in cui sono stati coinvolti esperti, tecnici, soccorritori e persone con disabilità». La delibera, letta per intero, elenca incontri con la struttura comunale, il volontariato di protezione civile, il servizio regionale e i professionisti incaricati; la consultazione pubblica è un avviso all'albo per 30 giorni con «non sono pervenute osservazioni». Nessuna associazione.
+
+A Messina la premessa della sezione 15 del piano afferma, al passato, «si sono tenuti diversi incontri con le categorie rappresentative delle diverse disabilità» — ma **quel testo è ereditato dal piano del 2018**, dove gli stessi passaggi erano al futuro, e nessuna organizzazione, data o verbale è mai indicato. Il codice 1 regge sul documento approvato; non sale a 2 perché manca qualunque soggetto identificabile.
+
+### Su che cosa poggiano i 32 zeri
+
+| Natura dello zero | n | % |
+|---|---|---|
+| **documentato da un atto** (istruttoria letta, nessuna associazione) | **18** | **56%** |
+| documentato dal capitolo di redazione del piano | 5 | 16% |
+| **senza evidenza** (assenza osservata, non constatata) | **9** | **28%** |
+
+Delle 34 delibere cercate: **19 lette**, 14 non reperibili, 1 bloccata da un WAF.
+
+Il 28% senza evidenza è il limite da dichiarare in testa ai risultati, non in nota. Per quei nove comuni l'affermazione corretta è «non abbiamo trovato prove di coinvolgimento», che non equivale a «il coinvolgimento non c'è stato».
+
+### Che cosa dicono le istruttorie lette
+
+Le diciannove delibere lette convergono su un profilo ricorrente: **un professionista esterno redige, gli uffici istruiscono, il Consiglio approva.** Ricorrono un geologo o un ingegnere incaricato (Sondrio, Pesaro, Pordenone, Padova, Verona, Avellino, Vicenza, Messina), gli uffici comunali, il parere di regolarità tecnica ex art. 49 TUEL, talvolta il parere regionale, e la commissione consiliare. Il volontariato di protezione civile compare spesso; le associazioni di rappresentanza delle persone con disabilità **mai**.
+
+Due istruttorie si distinguono per ampiezza, e proprio per questo sono istruttive. A **Verona** il piano «è stato inviato preventivamente a tutte le 8 Circoscrizioni e alla Provincia», con pareri favorevoli di tutte e otto e osservazioni accolte: è la consultazione più estesa del campione, e non include alcuna organizzazione della disabilità. A **Padova** l'aggiornamento «è stato redatto in collaborazione con i Volontari del Gruppo Comunale di Protezione Civile che hanno formulato alcune osservazioni»: la collaborazione esiste, ed è con il volontariato di protezione civile.
+
+### Trieste: l'assenza come qualificazione giuridica
+
+La delibera di Trieste non tace sulla consultazione. **La esclude:**
+
+> dato atto che il presente atto, unitamente all'aggiornamento del «Piano comunale di emergenza di Protezione Civile», pur non rientrando tra le fattispecie sottoposte a **consultazione obbligatoria** di cui all'art. 24 punto 9) del Regolamento
+
+È il reperto più forte del censimento. Altrove l'assenza di partecipazione si inferisce da un elenco; qui l'amministrazione la constata come **classificazione dell'atto**. Per la tesi che il deficit non è normativo ma progettuale, questo è il punto d'appoggio.
+
+### Gorizia: il lessico del trasporto
+
+Il verbale di seduta di Gorizia è il documento più citabile del censimento perché mostra la questione discussa in aula e risolta in una direzione precisa. L'assessore:
+
+> è un atto tecnico al 99% e politico per il restante 1% […] il Piano non prevede nulla di specifico per i disabili, ma la loro situazione è a conoscenza degli Enti preposti (il C.O.C. […] viene allestito presso la scuola di via del Carso **e gestisce anche i disabili**)
+
+Due consiglieri chiedono di più, e le loro proposte restano nello stesso registro: «una specifica squadra per il **prelevamento** dei disabili» e le corriere dell'azienda di trasporti. La domanda politica esiste; l'oggetto del discorso è il trasporto di soggetti passivi. In tutto il verbale nessun intervento menziona associazioni, consulte o enti di rappresentanza.
+
+---
+
+## 3. La comunicazione alla popolazione
+
+| Materiali comunicativi | n |
+|---|---|
+| sì (prodotto editoriale per i cittadini) | 13 |
+| no (trovato, sotto soglia) | 7 |
+| non reperibile | 14 |
+
+| Formato accessibile | comuni |
+|---|---|
+| LIS · CAA · easy-to-read · braille · sottotitoli | **0 ciascuno** |
+
+**Zero su 34, su ogni formato.** È il dato più solido del rapporto, perché non è inferito: i materiali sono stati **aperti e ispezionati** uno per uno.
+
+### L'inaccessibilità è anche tecnica
+
+Il rilevamento del formato sui 199 documenti scaricati dà 158 PDF con testo estraibile e 16 scansioni. Ma fra le sedici scansioni ci sono proprio i materiali divulgativi: **l'opuscolo e la brochure del Piano di Roma, le Norme comportamentali di Belluno, l'opuscolo illustrato sul rischio idraulico di Palermo**. I documenti pensati per informare i cittadini sono immagini senza testo, quindi **inaccessibili a uno screen reader**. Il piano di Venezia ha i glifi privi di mappa Unicode, stampato con uno strumento gratuito: illeggibile da qualunque macchina.
+
+Un comune che pubblica un opuscolo scansionato ha fatto lo sforzo editoriale e lo ha annullato in tipografia.
+
+### Il destinatario presupposto
+
+Dove i materiali nominano le persone con disabilità, le nominano come **oggetto dell'aiuto altrui**: «aiuta i disabili e gli anziani del tuo edificio a mettersi al sicuro» nei pieghevoli del template regionale friulano, e formule analoghe a Bologna, Catanzaro, Belluno. Il pieghevole di Sondrio non contiene **nessuna** occorrenza di «disabilità», «fragile» o «anziano».
+
+L'accessibilità non manca soltanto nel formato: manca nel destinatario che il testo presuppone. La persona con disabilità non è concepita come lettrice del messaggio.
+
+---
+
+## 4. I piani approvati dopo il decreto
+
+Cinque piani del campione sono successivi alla pubblicazione in G.U. delle Indicazioni operative (22 marzo 2025):
+
+| Comune | Approvazione | Scarto | Coinvolgimento | Natura dello zero |
+|---|---|---|---|---|
+| Ancona | DCC 71 del 10/07/2025 | 4 mesi | **0** | capitolo di redazione |
+| Venezia | DCC 36 del 26/03/2026 | 12 mesi | **0** | osservato |
+| Udine | DCC 39 del 25/05/2026 | 14 mesi | **0** | **atto** |
+| Vicenza | OdG 63 del 02/07/2026 | 16 mesi | **0** | **atto** |
+| *(Pescara)* | *Consiglio, 1-2/09/2026* | *18 mesi* | **0** | *da confermare* |
+
+**Tutti zero.** Due documentati dall'atto: a Udine l'istruttoria elenca uffici, C.O.C., servizio regionale e commissione consiliare, e la delibera rinvia la «campagna di comunicazione e coinvolgimento degli stakeholders» a **dopo** l'approvazione; a Vicenza, a sedici mesi dal decreto, la delibera **non cita le Indicazioni operative** e le uniche occorrenze della parola «associazioni» nell'intero atto stanno nella clausola di riservatezza dei dati.
+
+Questo sottoinsieme pesa più degli altri: **lo zero sui piani pre-decreto misura un'assenza storica, lo zero sui piani post-decreto misura una mancata attuazione.** Con n = 5 è un'indicazione, non un risultato, e va rivalutato a censimento completo.
+
+---
+
+## 5. Tre forme di disaccoppiamento
+
+Il censimento fa emergere un meccanismo ricorrente: ciò che dovrebbe produrre inclusività esiste, ed è **scollegato dallo strumento di piano**.
+
+**Pescara** è capofila del progetto Erasmus+ RESCUE NET, «nato per rendere i sistemi di protezione civile più inclusivi, accessibili e resilienti, soprattutto per le persone con disabilità sensoriali», con formazione di 100 volontari sulla Lingua dei Segni Internazionale. Nello stesso comune il piano **non è scaricabile**. E nel nuovo piano approvato nel settembre 2026 l'emendamento sulla banca dati georeferenziata delle persone fragili è passato, secondo il proponente, solo dopo l'eliminazione del vincolo temporale dei sessanta giorni: la misura entra senza scadenza verificabile. Sono stati respinti gli emendamenti sul sistema di allertamento automatizzato e sull'apertura notturna delle aree di attesa chiuse.
+
+**Bologna** ha un impegno consiliare esplicito (O.d.G. 244/2025 del 30/06/2025) a «integrare nel Piano di Protezione Civile Comunale specifiche disposizioni […] per persone con disabilità». Il piano stralcio approvato il 2 dicembre 2025, cinque mesi dopo, **non lo richiama**, e la radice `disabil*` non compare nel suo allegato tecnico. La ragione sta nelle date: l'incarico di aggiornamento è del 15 gennaio 2025, **cinque mesi prima** dell'ordine del giorno. L'impegno non poteva influenzare un lavoro già avviato.
+
+**Le Marche** hanno linee guida regionali sulla disabilità nella pianificazione comunale (D.G.R. 942/2024, oggi D.G.R. 44/2026) che precedono di nove mesi le Indicazioni nazionali e chiedono tavoli «a cui devono partecipare le persone con disabilità». Sui cinque capoluoghi marchigiani il coinvolgimento resta 0 o 1. Dove l'indirizzo regionale lascia traccia, come ad Ascoli, muove il **contenuto** del piano — allegati sulla formazione inclusiva, Safety Card, accessibilità delle aree — non il **processo**.
+
+---
+
+## 6. Due reperti di governance
+
+Non erano l'oggetto della ricerca e sono emersi leggendo gli atti.
+
+**Palermo.** Il Segretario Generale segnala per iscritto (mail del 28/11/2016) «la competenza del Consiglio Comunale ad approvare il Piano in argomento»; il dirigente controdeduce; la Giunta approva «quale atto di indirizzo» e demanda agli uffici di proporre l'approvazione al Consiglio. **Di quell'approvazione consiliare non risulta traccia.** Da verificare, ma se confermato il piano della quinta città italiana non è mai stato ratificato dall'organo che la stessa amministrazione riconosce competente.
+
+**Napoli.** Il piano generale è del 2012, approvato dalla **Giunta**, e si dichiara «redatto nelle forme e nei modi **speditivi e d'urgenza**». Gli stralci successivi — Vesuvio e Campi Flegrei 2017, sismico 2019, neve 2023, allontanamento 2024 — danno l'aspetto di un comune aggiornato, mentre l'impianto generale, dove stanno le misure di sistema per le persone con specifiche necessità, ha quattordici anni e nasce come piano speditivo.
+
+---
+
+## 7. Che cosa questo rapporto non può dire
+
+**Il campione non è rappresentativo.** I 34 comuni non sono stati estratti casualmente: dieci sono il pilota stratificato, ventiquattro sono stati scelti per collaudare scorciatoie e piattaforme a rischio. Sono sovrarappresentate le grandi città (52% della popolazione dei capoluoghi) e alcune regioni; Toscana, Piemonte e Liguria sono interamente assenti. **Nessuna percentuale di questo rapporto va letta come stima nazionale.**
+
+**Il 28% degli zeri non è documentato.** Per nove comuni l'assenza è osservata, non constatata. In sette di quei nove la delibera non è reperibile, e in due casi l'irreperibilità è una caratteristica del comune: a **Macerata** il `robots.txt` esclude i PDF, che sono il formato degli atti; a **Benevento** albo e amministrazione trasparente hanno `Disallow: /` per tutti.
+
+**Tre variabili sono cieche.** `coordinamento_locale`, `censimento_persone` e in parte `impegno_inclusivo` sono quasi costanti su «non reperibile». Non è un dato sui comuni: una struttura di coordinamento interna o una banca dati non lasciano traccia pubblica, quindi una ricognizione desk non può vederle. Per misurarle servono l'accesso civico o un questionario.
+
+**La variabile dipendente ha varianza quasi nulla.** Con 32 zeri e 2 uno, nessun modello è possibile: classe demografica, città metropolitana e contesto regionale non sono testabili come predittori. L'analisi resta descrittiva, e la varianza utilizzabile sta altrove — reperibilità del piano, livello dei materiali, timing pre/post decreto.
+
+**L'affidabilità non è ancora misurata.** Il campione per la doppia codifica (22 comuni, seme fisso 20261007) è estratto ma la seconda codifica non è stata eseguita: Cohen's κ non è disponibile.
+
+**Un limite tecnico.** L'OCR di sistema sbaglia su nomi propri, cifre e parti manoscritte, che nelle delibere sono spesso numero e data di protocollo. Le citazioni destinate alla pubblicazione richiedono un riscontro visivo.
+
+---
+
+## 8. Il passo successivo
+
+Non è aggiungere comuni: è **chiudere i nove zeri senza evidenza** prima che il campione cresca, perché a 109 comuni la stessa quota diventerebbe una trentina di casi indifendibili. Le strade sono due: la ricerca negli albi pretori con l'OCR ora disponibile, e per i casi irriducibili una richiesta di **accesso civico** su un campione stratificato, che converte l'inferenza in una risposta istituzionale — o in un silenzio che ha un termine di legge ed è a sua volta un dato.
+
+In parallelo: la **doppia codifica** sui 22 comuni, per avere il κ; e la conferma dell'atto di **Pescara**, che è la verifica a più alto valore del censimento, perché sposterebbe un comune nel gruppo post-decreto e chiuderebbe il caso di disaccoppiamento più netto che abbiamo.
