@@ -24,17 +24,17 @@ Popolazione coperta: **9.111.636 abitanti**, pari al 52% dei capoluoghi e a circ
 | | n | % degli zeri |
 |---|---|---|
 | Zeri totali | 32 | 100% |
-| di cui con una qualche evidenza | 26 | 81% |
+| di cui con una qualche evidenza | 27 | 84% |
 | di cui **documentati da un atto** | 19 | 59% |
-| per **assenza di tracce** | 6 | 19% |
+| per **assenza di tracce** | 5 | 16% |
 
 ### Forza dell'evidenza
 
 | Valore | n | % |
 |---|---|---|
 | atto | 20 | 59% |
-| piano_capitolo_redazione | 10 | 29% |
-| nessuna | 4 | 12% |
+| piano_capitolo_redazione | 11 | 32% |
+| nessuna | 3 | 9% |
 
 ### Stato della delibera di approvazione
 
@@ -43,8 +43,8 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 | Valore | n | % |
 |---|---|---|
 | letta | 20 | 59% |
-| non_reperibile | 12 | 35% |
-| bloccata_da_waf | 2 | 6% |
+| non_reperibile | 13 | 38% |
+| bloccata_da_waf | 1 | 3% |
 
 ---
 
@@ -205,10 +205,10 @@ Un ostacolo tecnico riduce la probabilità di trovare prove *di qualunque cosa*:
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 16 | 47% |
+| nessuno | 15 | 44% |
 | sito_in_migrazione | 5 | 15% |
 | spa_javascript | 5 | 15% |
-| waf_403 | 4 | 12% |
+| waf_403 | 5 | 15% |
 | http_5xx | 2 | 6% |
 | pdf_non_estraibile | 2 | 6% |
 | robots_blocco | 2 | 6% |

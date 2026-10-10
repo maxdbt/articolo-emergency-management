@@ -10,7 +10,7 @@ Le cifre di questo rapporto sono generate da `scripts/statistiche.py` e si trova
 
 I 34 comuni codificati coprono **9.111.636 abitanti**, il 52% della popolazione dei capoluoghi. **Tutti e 34 hanno un piano**, ma solo 25 hanno una pagina viva che lo renda raggiungibile. Il **coinvolgimento delle persone con disabilità o delle loro organizzazioni nella redazione del piano è assente in 32 casi su 34**, e nei due restanti si riduce a un'affermazione generica non confermata dagli atti. **Nessun comune**, su 34, ha un materiale informativo in LIS, CAA, easy-to-read, braille o con sottotitoli.
 
-Il dato va letto con una distinzione che è il cuore metodologico di questo lavoro: **un'assenza documentata non è un'assenza osservata**. Dopo la lettura di 19 delibere di approvazione, **18 zeri su 32 (56%) sono documentati da un atto** che elenca i soggetti dell'istruttoria senza associazioni di rappresentanza; 5 (16%) poggiano sul capitolo di redazione del piano; **9 (28%) restano senza alcuna evidenza** e sono il limite dichiarato di questo rapporto.
+Il dato va letto con una distinzione che è il cuore metodologico di questo lavoro: **un'assenza documentata non è un'assenza osservata**. Dopo la lettura di 20 delibere di approvazione, **19 zeri su 32 (59%) sono documentati da un atto** che elenca i soggetti dell'istruttoria senza associazioni di rappresentanza; 10 (31%) poggiano sul capitolo di redazione del piano, che dichiara chi lo ha scritto e non chi è stato sentito; **3 (9%) restano senza alcuna evidenza**: Milano, Macerata e Isernia.
 
 ---
 
@@ -59,13 +59,15 @@ A Messina la premessa della sezione 15 del piano afferma, al passato, «si sono 
 
 | Natura dello zero | n | % |
 |---|---|---|
-| **documentato da un atto** (istruttoria letta, nessuna associazione) | **18** | **56%** |
-| documentato dal capitolo di redazione del piano | 5 | 16% |
-| **senza evidenza** (assenza osservata, non constatata) | **9** | **28%** |
+| **documentato da un atto** (istruttoria letta, nessuna associazione) | **19** | **59%** |
+| documentato dal capitolo di redazione del piano | 10 | 31% |
+| **senza evidenza** (assenza osservata, non constatata) | **3** | **9%** |
 
-Delle 34 delibere cercate: **19 lette**, 14 non reperibili, 1 bloccata da un WAF.
+Delle 34 delibere cercate: **20 lette**, 13 non reperibili, 1 bloccata da un WAF.
 
-Il 28% senza evidenza è il limite da dichiarare in testa ai risultati, non in nota. Per quei nove comuni l'affermazione corretta è «non abbiamo trovato prove di coinvolgimento», che non equivale a «il coinvolgimento non c'è stato».
+I tre comuni che restano senza evidenza sono **Milano, Macerata e Isernia**, e in due casi su tre la ragione è documentata e non è un limite della ricerca: a Macerata gli atti sono su host che escludono ogni crawler, a Milano il piano non è pubblicato e nessun atto di approvazione esiste negli archivi. Resta **Isernia**, dove la migrazione del sito ha reso irreperibile sia l'atto sia l'anno.
+
+La distinzione fra le due forme di documentazione va tenuta nel paper: `atto` significa che l'istruttoria è stata letta e vi si vede chi è stato sentito; `capitolo di redazione` significa che il piano dichiara chi lo ha **scritto**, il che è una prova più debole perché il silenzio sulle consultazioni non equivale alla loro assenza.
 
 ### Che cosa dicono le istruttorie lette
 
@@ -121,19 +123,24 @@ L'accessibilità non manca soltanto nel formato: manca nel destinatario che il t
 
 ## 4. I piani approvati dopo il decreto
 
-Cinque piani del campione sono successivi alla pubblicazione in G.U. delle Indicazioni operative (22 marzo 2025):
+Sei piani del campione sono successivi alla pubblicazione in G.U. delle Indicazioni operative (22 marzo 2025):
 
 | Comune | Approvazione | Scarto | Coinvolgimento | Natura dello zero |
 |---|---|---|---|---|
 | Ancona | DCC 71 del 10/07/2025 | 4 mesi | **0** | capitolo di redazione |
-| Venezia | DCC 36 del 26/03/2026 | 12 mesi | **0** | osservato |
+| Belluno | 28/11/2025 | 8 mesi | **0** | capitolo di redazione |
+| Venezia | DCC 36 del 26/03/2026 | 12 mesi | **0** | capitolo di redazione |
 | Udine | DCC 39 del 25/05/2026 | 14 mesi | **0** | **atto** |
 | Vicenza | OdG 63 del 02/07/2026 | 16 mesi | **0** | **atto** |
-| *(Pescara)* | *Consiglio, 1-2/09/2026* | *18 mesi* | **0** | *da confermare* |
+| Pescara | **DCC 103 del 01/09/2026** | **17 mesi** | **0** | **atto** |
 
-**Tutti zero.** Due documentati dall'atto: a Udine l'istruttoria elenca uffici, C.O.C., servizio regionale e commissione consiliare, e la delibera rinvia la «campagna di comunicazione e coinvolgimento degli stakeholders» a **dopo** l'approvazione; a Vicenza, a sedici mesi dal decreto, la delibera **non cita le Indicazioni operative** e le uniche occorrenze della parola «associazioni» nell'intero atto stanno nella clausola di riservatezza dei dati.
+**Tutti e sei a zero**, e tre con l'istruttoria letta.
 
-Questo sottoinsieme pesa più degli altri: **lo zero sui piani pre-decreto misura un'assenza storica, lo zero sui piani post-decreto misura una mancata attuazione.** Con n = 5 è un'indicazione, non un risultato, e va rivalutato a censimento completo.
+A **Udine** l'istruttoria elenca uffici, C.O.C., servizio regionale e commissione consiliare, e la delibera rinvia la «campagna di comunicazione e coinvolgimento degli stakeholders» a **dopo** l'approvazione. A **Vicenza**, a sedici mesi dal decreto, la delibera **non cita le Indicazioni operative** e le uniche occorrenze della parola «associazioni» nell'intero atto stanno nella clausola di riservatezza dei dati. A **Venezia** la delibera è stata votata all'unanimità come «Allegato A» **senza alcun dibattito**: la trascrizione della seduta, 207 pagine, è stata verificata.
+
+**Pescara è il caso più istruttivo**, e per una ragione che non riguarda l'assenza ma la composizione. Il piano ha ottenuto il parere della **Commissione consiliare «Politiche Sociali e della Salute»** il 25 agosto 2026 — è passato cioè dall'organo competente per il sociale — e l'istruttoria registra un professionista incaricato, il Servizio di Protezione Civile, l'Agenzia Regionale e i pareri dei dirigenti. **Nessuna associazione di rappresentanza.** Il dispositivo, al punto 8, incarica l'Ufficio di Protezione Civile e il Settore Politiche Sociali, di concerto con ASL e INPS, di costituire la banca dati georeferenziata delle «persone con specifiche necessità (disabilità motorie, sensoriali, psichiche e soggetti non autosufficienti)» e di istituire i gruppi di lavoro di comparto e di sezione: **nei gruppi non è prevista alcuna associazione di rappresentanza**. Il piano prescrive gruppi di lavoro sulla disabilità composti senza i rappresentanti delle persone con disabilità.
+
+Questo sottoinsieme pesa più degli altri: **lo zero sui piani pre-decreto misura un'assenza storica, lo zero sui piani post-decreto misura una mancata attuazione.** Con n = 6 è un'indicazione, non un risultato, e va rivalutato a censimento completo.
 
 ---
 
@@ -141,7 +148,9 @@ Questo sottoinsieme pesa più degli altri: **lo zero sui piani pre-decreto misur
 
 Il censimento fa emergere un meccanismo ricorrente: ciò che dovrebbe produrre inclusività esiste, ed è **scollegato dallo strumento di piano**.
 
-**Pescara** è capofila del progetto Erasmus+ RESCUE NET, «nato per rendere i sistemi di protezione civile più inclusivi, accessibili e resilienti, soprattutto per le persone con disabilità sensoriali», con formazione di 100 volontari sulla Lingua dei Segni Internazionale. Nello stesso comune il piano **non è scaricabile**. E nel nuovo piano approvato nel settembre 2026 l'emendamento sulla banca dati georeferenziata delle persone fragili è passato, secondo il proponente, solo dopo l'eliminazione del vincolo temporale dei sessanta giorni: la misura entra senza scadenza verificabile. Sono stati respinti gli emendamenti sul sistema di allertamento automatizzato e sull'apertura notturna delle aree di attesa chiuse.
+**Pescara** è capofila del progetto Erasmus+ RESCUE NET, «nato per rendere i sistemi di protezione civile più inclusivi, accessibili e resilienti, soprattutto per le persone con disabilità sensoriali», con formazione di 100 volontari sulla Lingua dei Segni Internazionale. Il piano approvato nel settembre 2026 **prescrive gruppi di lavoro sulla disabilità in cui nessuna associazione di rappresentanza è prevista**, e la sua istruttoria, passata anche dalla Commissione Politiche Sociali, non registra alcuna associazione.
+
+*Nota sulle fonti.* Il verbale della seduta conferma numeri e voti degli emendamenti — approvati il 7, l'8 e il 10, respinti dall'1 al 6 e il 9 — ma **non** trascrive gli interventi e **non** conferma né il testo degli emendamenti respinti né la rimozione del vincolo dei sessanta giorni dall'emendamento sulla banca dati. Quei dettagli restano di fonte giornalistica, e nel paper vanno attribuiti come tali: la trascrizione integrale è «depositata agli atti» e non pubblicata.
 
 **Bologna** ha un impegno consiliare esplicito (O.d.G. 244/2025 del 30/06/2025) a «integrare nel Piano di Protezione Civile Comunale specifiche disposizioni […] per persone con disabilità». Il piano stralcio approvato il 2 dicembre 2025, cinque mesi dopo, **non lo richiama**, e la radice `disabil*` non compare nel suo allegato tecnico. La ragione sta nelle date: l'incarico di aggiornamento è del 15 gennaio 2025, **cinque mesi prima** dell'ordine del giorno. L'impegno non poteva influenzare un lavoro già avviato.
 
@@ -163,7 +172,11 @@ Non erano l'oggetto della ricerca e sono emersi leggendo gli atti.
 
 **Il campione non è rappresentativo.** I 34 comuni non sono stati estratti casualmente: dieci sono il pilota stratificato, ventiquattro sono stati scelti per collaudare scorciatoie e piattaforme a rischio. Sono sovrarappresentate le grandi città (52% della popolazione dei capoluoghi) e alcune regioni; Toscana, Piemonte e Liguria sono interamente assenti. **Nessuna percentuale di questo rapporto va letta come stima nazionale.**
 
-**Il 28% degli zeri non è documentato.** Per nove comuni l'assenza è osservata, non constatata. In sette di quei nove la delibera non è reperibile, e in due casi l'irreperibilità è una caratteristica del comune: a **Macerata** il `robots.txt` esclude i PDF, che sono il formato degli atti; a **Benevento** albo e amministrazione trasparente hanno `Disallow: /` per tutti.
+**Il 9% degli zeri non è documentato**, ed è il residuo di un lavoro di chiusura: Milano, Macerata, Isernia. Un ulteriore 31% poggia sul capitolo di redazione del piano, che è una prova più debole dell'istruttoria di un atto.
+
+**Due comuni non sono raggiungibili da un crawler conforme, e questo è un risultato.** Il `robots.txt` di **Macerata** esclude i PDF — che sono il formato in cui gli atti sono pubblicati — e vieta espressamente i crawler di IA; gli atti e le cartografie stanno su due host che hanno `Disallow: /` per tutti. A **Benevento** albo e amministrazione trasparente hanno `Disallow: /` per tutti. A **Caserta** il portale di trasparenza e l'albo pretorio, su domini distinti, rispondono entrambi 403 ai client automatici, e la delibera del 2015 risulta pubblicata il 31 maggio 2017, quasi due anni dopo l'atto.
+
+**Una violazione sanata, da dichiarare in metodologia.** Lo script di acquisizione non controllava `robots.txt` e ha scaricato 12 documenti da Macerata in violazione delle sue regole. I file sono stati rimossi, le righe eliminate dal manifest, e il controllo è ora nel codice con la regola che in dubbio non si scarica. I documenti non sono stati aperti né usati per la codifica. Un audit su tutti i 199 file e 30 host ha trovato quel solo caso di non conformità, più **71 file su host il cui `robots.txt` non è leggibile**, per i quali la conformità non viene affermata.
 
 **Tre variabili sono cieche.** `coordinamento_locale`, `censimento_persone` e in parte `impegno_inclusivo` sono quasi costanti su «non reperibile». Non è un dato sui comuni: una struttura di coordinamento interna o una banca dati non lasciano traccia pubblica, quindi una ricognizione desk non può vederle. Per misurarle servono l'accesso civico o un questionario.
 

@@ -201,3 +201,33 @@ Materiali: esiste un opuscolo sui Campi Flegrei, in italiano e inglese, legato a
 Alla delibera consiliare 56/2024 un consigliere ha chiesto approfondimenti sulle persone con disabilità e l'assessore ha risposto che l'evacuazione «sarà corretta anche per loro». Dichiarazione politica in sede di approvazione, non coinvolgimento: `coinvolgimento_disabili = 0`.
 
 Valore per il paper: il caso che mostra come la **stratificazione per stralci** possa mascherare l'età del piano di base. Un comune che aggiorna per rischi ha l'aspetto di un comune aggiornato, mentre l'impianto generale — dove stanno le misure di sistema per le persone con specifiche necessità — ha quattordici anni. È un argomento a favore della regola R6(b) e un avvertimento su come leggere le statistiche nazionali di copertura.
+
+---
+
+## 13. Pescara — i gruppi di lavoro sulla disabilità senza le persone con disabilità
+
+**Il reperto più preciso del censimento sul piano del merito, non dell'assenza.**
+
+Il nuovo piano di Pescara è approvato con **deliberazione di Consiglio comunale n. 103 del 1° settembre 2026** — diciassette mesi dopo le Indicazioni operative — e «sostituisce integralmente» quello del 2020. Voto: 29 votanti, 17 favorevoli, 3 contrari, 9 astenuti.
+
+L'istruttoria registra: il professionista incaricato, il Servizio di Protezione Civile, l'Agenzia Regionale di Protezione Civile per le osservazioni, i pareri dei dirigenti, e **il parere della Commissione consiliare «Politiche Sociali e della Salute» del 25 agosto 2026**. Nessuna associazione di rappresentanza. Il piano è passato dall'organo consiliare competente per il sociale senza che alcuna organizzazione delle persone con disabilità venisse sentita.
+
+**E il dispositivo prescrive il modello.** Al punto 8 incarica l'Ufficio di Protezione Civile e il Settore Politiche Sociali, di concerto con ASL e INPS, di costituire la banca dati georeferenziata delle «persone con specifiche necessità (disabilità motorie, sensoriali, psichiche e soggetti non autosufficienti)» e di istituire i gruppi di lavoro di comparto e di sezione. **Nella composizione di quei gruppi non è prevista alcuna associazione di rappresentanza.**
+
+Un piano approvato con il decreto in vigore prescrive gruppi di lavoro sulla disabilità **composti senza i rappresentanti delle persone con disabilità**. Non è un'omissione nella redazione: è il disegno organizzativo scritto nell'atto.
+
+Nello stesso comune capofila del progetto Erasmus+ RESCUE NET sulla protezione civile inclusiva, con formazione di 100 volontari sulla Lingua dei Segni Internazionale.
+
+*Avvertenza sulle fonti.* Il verbale conferma numeri e voti degli emendamenti dell'opposizione (approvati il 7, l'8 e il 10; respinti dall'1 al 6 e il 9) ma **non trascrive gli interventi**: il testo degli emendamenti respinti e la rimozione del vincolo dei sessanta giorni dall'emendamento sulla banca dati restano di fonte giornalistica. La trascrizione integrale è «depositata agli atti» e non pubblicata. Nel paper vanno attribuiti come stampa.
+
+---
+
+## 14. Venezia — il piano approvato senza una parola
+
+La deliberazione di Consiglio comunale n. 36 del 26 marzo 2026 approva il piano di protezione civile **all'unanimità, con 27 voti favorevoli**, votato come «Allegato A» di una proposta.
+
+La trascrizione della seduta — **207 pagine, verificata integralmente** — non contiene **alcun dibattito** sul punto. Il piano passa senza un intervento.
+
+Nelle commissioni congiunte, riunite il 3 e il 10 dicembre 2025 e il 25 marzo 2026, l'ordine del giorno non prevede **nessuna audizione di soggetti esterni**; il parere al Consiglio è favorevole e unanime.
+
+Valore per il paper: è il caso in cui l'assenza di partecipazione non incontra nemmeno una domanda. A Gorizia due consiglieri avevano almeno chiesto; a Venezia, su un piano approvato dodici mesi dopo il decreto, non c'è una riga di discussione in 207 pagine di verbale.
