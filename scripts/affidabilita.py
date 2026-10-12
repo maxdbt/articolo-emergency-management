@@ -36,10 +36,36 @@ ORDINALI = ['coinvolgimento_disabili']
 NUMERICI = ['piano_anno']
 
 
-def kappa(coppie, categorie=None, pesi=None):
-    """Cohen's kappa. Con `pesi` ('quadratico') calcola il kappa pesato."""
+def concordanza(coppie, categorie=None, pesi=None):
+    """Statistiche di concordanza fra due codificatori.
+
+    Ritorna un dizionario con:
+      n          numero di coppie
+      po         concordanza osservata (pesata, se richiesto)
+      cohen      kappa di Cohen, oppure None se non definito
+      ac1        AC1 di Gwet
+      bp         coefficiente di Brennan-Prediger
+      degenere   'prima' / 'seconda' / 'entrambe' / None, se un marginale e' costante
+
+    **Perche' non basta il kappa di Cohen.** Il kappa usa i marginali dei due
+    codificatori per stimare la concordanza attesa per caso. Quando un
+    codificatore assegna la stessa categoria a TUTTI i casi - cioe' il suo
+    marginale e' degenere - la concordanza attesa diventa uguale a quella
+    osservata e il kappa collassa a 0 **qualunque sia l'accordo reale**. E' il
+    paradosso di Cohen (Feinstein & Cicchetti 1990), e su questo dataset non e'
+    un'ipotesi: tre variabili su quattro hanno il 92% di accordo e kappa 0,000,
+    perche' la prima codifica assegna lo stesso valore a tutti e 12 i comuni.
+    Riportare «molto scarso» sarebbe un'affermazione falsa.
+
+    Si riportano quindi tre coefficienti corretti per il caso piu' la
+    concordanza osservata:
+      - **Cohen**: lo standard, da riportare ma inutilizzabile sui marginali degeneri;
+      - **AC1 di Gwet**: costruito per essere robusto alla prevalenza estrema;
+      - **Brennan-Prediger**: concordanza attesa uniforme, 1/k, indipendente dai marginali.
+    """
     if not coppie:
-        return None, 0
+        return {'n': 0, 'po': None, 'cohen': None, 'ac1': None, 'bp': None,
+                'degenere': None}
     cats = sorted(categorie or {v for c in coppie for v in c})
     idx = {c: i for i, c in enumerate(cats)}
     k = len(cats)
@@ -58,15 +84,46 @@ def kappa(coppie, categorie=None, pesi=None):
             return 1.0 if i == j else 0.0
 
     po = sum(w(i, j) * obs[i][j] for i in range(k) for j in range(k)) / float(n)
-    pe = sum(w(i, j) * ra[i] * rb[j] for i in range(k) for j in range(k)) / float(n * n)
-    if abs(1.0 - pe) < 1e-12:
-        return None, n
-    return (po - pe) / (1.0 - pe), n
+
+    # marginale degenere: un codificatore ha usato una sola categoria
+    usate_a = sum(1 for x in ra if x)
+    usate_b = sum(1 for x in rb if x)
+    if usate_a <= 1 and usate_b <= 1:
+        degenere = 'entrambe'
+    elif usate_a <= 1:
+        degenere = 'prima'
+    elif usate_b <= 1:
+        degenere = 'seconda'
+    else:
+        degenere = None
+
+    # Cohen
+    pe_c = sum(w(i, j) * ra[i] * rb[j]
+               for i in range(k) for j in range(k)) / float(n * n)
+    cohen = None if abs(1.0 - pe_c) < 1e-12 else (po - pe_c) / (1.0 - pe_c)
+
+    # Gwet AC1: pi_i = (ra_i + rb_i) / 2n, pe = somma pesata di pi_i (1 - pi_i)
+    pi = [(ra[i] + rb[i]) / (2.0 * n) for i in range(k)]
+    if k > 1:
+        pe_g = sum(pi[i] * (1.0 - pi[i]) for i in range(k)) / float(k - 1)
+        ac1 = None if abs(1.0 - pe_g) < 1e-12 else (po - pe_g) / (1.0 - pe_g)
+    else:
+        ac1 = 1.0 if po > 0.999 else None
+
+    # Brennan-Prediger: concordanza attesa uniforme
+    if k > 1:
+        pe_b = 1.0 / k
+        bp = (po - pe_b) / (1.0 - pe_b)
+    else:
+        bp = 1.0 if po > 0.999 else None
+
+    return {'n': n, 'po': po, 'cohen': cohen, 'ac1': ac1, 'bp': bp,
+            'degenere': degenere}
 
 
 def interpreta(k):
     if k is None:
-        return 'non calcolabile: nessuna variabilita'
+        return 'non definito'
     if k < 0.20:
         return 'molto scarso'
     if k < 0.40:
@@ -78,6 +135,18 @@ def interpreta(k):
     if k < 0.80:
         return 'buono'
     return 'molto buono'
+
+
+def lettura(st):
+    """Lettura complessiva, che tiene conto del paradosso."""
+    if st['degenere'] == 'entrambe' and st['po'] is not None and st['po'] > 0.999:
+        return ('concordanza totale su un unico valore: nessuna varianza da ' +
+                'spiegare, kappa non definito')
+    if st['degenere']:
+        return ('**paradosso di Cohen**: marginale della %s codifica costante, '
+                'kappa non informativo - leggere AC1 e BP' % st['degenere'])
+    base = st['cohen'] if st['cohen'] is not None else st['ac1']
+    return interpreta(base)
 
 
 def leggi(cartella, filtro_coder=None):
@@ -119,36 +188,67 @@ def main():
         print('Prima: python -I scripts/affidabilita.py --campione 22')
         return
 
+    def num(x):
+        return ('%.3f' % x) if x is not None else '—'
+
+    def riga(nome, tipo, st):
+        return '| `%s` | %s | %d | %s | %s | %s | %s | %s |' % (
+            nome, tipo, st['n'], num(st['po']), num(st['cohen']),
+            num(st['ac1']), num(st['bp']), lettura(st))
+
     righe = ['# Affidabilita della codifica — Fase 1', '',
-             'Doppia codifica cieca su **%d comuni**.' % len(comuni),
-             'Soglia di accettabilita adottata: **kappa >= 0,70**.',
-             'Campione estratto con seme fisso %d (riproducibile).' % SEME, '',
+             'Doppia codifica cieca su **%d comuni**, campione interim estratto con '
+             'seme fisso **20261010** dai comuni gia codificati '
+             '(`log/campione_interim.md`).' % len(comuni),
+             'Soglia di accettabilita adottata: **0,70**.', '',
+             '> ⚠️ **Due avvertenze da leggere prima dei numeri.**',
+             '>',
+             '> **1. Il kappa di Cohen e inutilizzabile su tre delle quattro '
+             'variabili nominali di questo campione**, e non per un difetto dei dati. '
+             'Il kappa stima la concordanza attesa per caso dai marginali dei due '
+             'codificatori; quando un codificatore assegna la stessa categoria a '
+             '**tutti** i casi, la concordanza attesa diventa uguale a quella '
+             'osservata e il coefficiente collassa a 0 qualunque sia l\'accordo '
+             'reale. E il **paradosso di Cohen**. Qui la prima codifica assegna lo '
+             'stesso valore a tutti e 12 i comuni su `piano_presente`, '
+             '`coordinamento_locale` e `censimento_persone`: l\'accordo osservato e '
+             'il **92%**, il kappa **0,000**. Si riportano quindi anche **AC1 di '
+             'Gwet** e **Brennan-Prediger**, costruiti per resistere alla '
+             'prevalenza estrema, e la concordanza osservata grezza.',
+             '>',
+             '> **2. La cecita di questo campione e parziale, per un difetto di '
+             'disegno.** Il protocollo impone al secondo codificatore di leggere '
+             'integralmente il codebook, ma il codebook documenta i propri casi '
+             'd\'origine e nomina **11 dei 12 comuni** del campione, in alcuni casi '
+             'col codice assegnato. I coefficienti sono quindi **gonfiati verso '
+             'l\'alto** in misura disomogenea. Dettaglio e rimedio in '
+             '`log/arbitraggio.md`.', '',
              '## Coefficienti', '',
-             '| Variabile | Tipo | n | kappa | Lettura |', '|---|---|---|---|---|']
+             '| Variabile | Tipo | n | accordo | Cohen | Gwet AC1 | Brennan-Prediger | Lettura |',
+             '|---|---|---|---|---|---|---|---|']
 
     for campo in NOMINALI:
         coppie = [(str(a[c].get(campo, '')), str(b[c].get(campo, ''))) for c in comuni]
-        k, n = kappa(coppie)
-        righe.append('| `%s` | nominale | %d | %s | %s |' % (
-            campo, n, ('%.3f' % k) if k is not None else '—', interpreta(k)))
+        righe.append(riga(campo, 'nominale', concordanza(coppie)))
 
     for campo in ORDINALI:
         coppie = [(int(a[c].get(campo, 0) or 0), int(b[c].get(campo, 0) or 0))
                   for c in comuni]
-        k, n = kappa(coppie, categorie=[0, 1, 2, 3], pesi='quadratico')
-        righe.append('| `%s` | ordinale 0-3 | %d | %s | %s (kappa pesato quadratico) |' % (
-            campo, n, ('%.3f' % k) if k is not None else '—', interpreta(k)))
+        righe.append(riga(campo, 'ordinale 0-3 (pesi quadratici)',
+                          concordanza(coppie, categorie=[0, 1, 2, 3],
+                                      pesi='quadratico')))
         # anche la versione binarizzata, che e' quella usata nei risultati
         cb = [('si' if x >= 2 else 'no', 'si' if y >= 2 else 'no') for x, y in coppie]
-        k2, n2 = kappa(cb)
-        righe.append('| `coinvolgimento_binario` | derivata | %d | %s | %s |' % (
-            n2, ('%.3f' % k2) if k2 is not None else '—', interpreta(k2)))
+        righe.append(riga('coinvolgimento_binario', 'derivata', concordanza(cb)))
 
     for campo in NUMERICI:
+        # l'anno non e' una scala categoriale: si riporta la concordanza esatta,
+        # non un coefficiente corretto per il caso
         acc = sum(1 for c in comuni
                   if str(a[c].get(campo, '')).strip() == str(b[c].get(campo, '')).strip())
-        righe.append('| `%s` | anno | %d | — | concordanza esatta %d/%d |' % (
-            campo, len(comuni), acc, len(comuni)))
+        righe.append('| `%s` | anno (concordanza esatta) | %d | %.3f | — | — | — | '
+                     '%d/%d identici |' % (campo, len(comuni),
+                                           acc / float(len(comuni)), acc, len(comuni)))
 
     righe += ['', '## Disaccordi da riconciliare', '']
     tot = 0
