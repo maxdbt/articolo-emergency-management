@@ -2,9 +2,9 @@
 
 Generato da `scripts/statistiche.py`. **Non modificare a mano.**
 
-**Comuni codificati: 67 su 109** (61% dell'universo).
+**Comuni codificati: 71 su 109** (65% dell'universo).
 
-Popolazione coperta: **14.127.621 abitanti**, pari al 81% dei capoluoghi e a circa il 24% della popolazione italiana.
+Popolazione coperta: **14.600.771 abitanti**, pari al 83% dei capoluoghi e a circa il 25% della popolazione italiana.
 
 ---
 
@@ -14,7 +14,7 @@ Popolazione coperta: **14.127.621 abitanti**, pari al 81% dei capoluoghi e a cir
 
 | Valore | n | % |
 |---|---|---|
-| 0 | 63 | 94% |
+| 0 | 67 | 94% |
 | 1 | 2 | 3% |
 | 2 | 2 | 3% |
 
@@ -24,18 +24,18 @@ Popolazione coperta: **14.127.621 abitanti**, pari al 81% dei capoluoghi e a cir
 
 | | n | % degli zeri |
 |---|---|---|
-| Zeri totali | 63 | 100% |
-| di cui con una qualche evidenza | 47 | 75% |
-| di cui **documentati da un atto** | 26 | 41% |
-| per **assenza di tracce** | 16 | 25% |
+| Zeri totali | 67 | 100% |
+| di cui con una qualche evidenza | 50 | 75% |
+| di cui **documentati da un atto** | 27 | 40% |
+| per **assenza di tracce** | 17 | 25% |
 
 ### Forza dell'evidenza
 
 | Valore | n | % |
 |---|---|---|
-| atto | 28 | 42% |
-| piano_capitolo_redazione | 20 | 30% |
-| nessuna | 16 | 24% |
+| atto | 29 | 41% |
+| piano_capitolo_redazione | 21 | 30% |
+| nessuna | 18 | 25% |
 | comunicato_comunale | 3 | 4% |
 
 ### Stato della delibera di approvazione
@@ -44,8 +44,8 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| letta | 33 | 49% |
-| non_reperibile | 27 | 40% |
+| letta | 34 | 48% |
+| non_reperibile | 30 | 42% |
 | bloccata_da_robots | 3 | 4% |
 | bloccata_da_waf | 3 | 4% |
 | non_cercata | 1 | 1% |
@@ -58,15 +58,15 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| si | 62 | 93% |
-| nr | 5 | 7% |
+| si | 65 | 92% |
+| nr | 6 | 8% |
 
 ### Reperibilità del piano
 
 | Valore | n | % |
 |---|---|---|
-| pagina_viva | 51 | 76% |
-| nessuno | 5 | 7% |
+| pagina_viva | 54 | 76% |
+| nessuno | 6 | 8% |
 | portale_regionale | 4 | 6% |
 | attestato_non_pubblicato | 3 | 4% |
 | documenti_vivi_pagina_morta | 2 | 3% |
@@ -77,8 +77,8 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| piano_completo | 52 | 78% |
-| non_determinabile | 11 | 16% |
+| piano_completo | 55 | 77% |
+| non_determinabile | 12 | 17% |
 | estratto_sintesi | 1 | 1% |
 | piano_speditivo | 1 | 1% |
 | piano_stralcio_per_rischio | 1 | 1% |
@@ -90,9 +90,9 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| pre | 49 | 73% |
-| post | 12 | 18% |
-| non determinato | 6 | 9% |
+| pre | 51 | 72% |
+| post | 13 | 18% |
+| non determinato | 7 | 10% |
 
 ### I piani post-decreto, uno per uno
 
@@ -112,6 +112,7 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 | Vicenza | 2026-07-02 | **0** | documentato (atto) | no |
 | Pescara | 2026-09-01 | **0** | documentato (atto) | no |
 | Genova | 2026-09-29 | **2** | parziale (comunicato_comunale) | si |
+| Foggia | 2026-09-29 | **0** | osservato | nr |
 
 ---
 
@@ -121,26 +122,26 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 
 | Valore | n | % |
 |---|---|---|
-| nr | 29 | 43% |
-| si | 21 | 31% |
-| no | 17 | 25% |
+| nr | 32 | 45% |
+| si | 22 | 31% |
+| no | 17 | 24% |
 
 ### Livello del materiale
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 29 | 43% |
-| opuscolo_dedicato | 22 | 33% |
-| pagina_web_divulgativa | 11 | 16% |
+| nessuno | 32 | 45% |
+| opuscolo_dedicato | 23 | 32% |
+| pagina_web_divulgativa | 11 | 15% |
 | modulistica_autoprotezione | 5 | 7% |
 
 ### Ambito del materiale
 
 | Valore | n | % |
 |---|---|---|
-| non_applicabile | 30 | 45% |
-| per_rischio | 22 | 33% |
-| piano_generale | 14 | 21% |
+| non_applicabile | 33 | 46% |
+| per_rischio | 22 | 31% |
+| piano_generale | 15 | 21% |
 | per_evento | 1 | 1% |
 
 ### Formati accessibili
@@ -153,7 +154,7 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 | braille | **0** |
 | sottotitoli | **0** |
 
-Su 67 comuni codificati.
+Su 71 comuni codificati.
 
 ---
 
@@ -163,21 +164,21 @@ Su 67 comuni codificati.
 
 | Valore | n | % |
 |---|---|---|
-| nr | 65 | 97% |
+| nr | 69 | 97% |
 | parziale | 2 | 3% |
 
 ### Censimento delle persone
 
 | Valore | n | % |
 |---|---|---|
-| nr | 64 | 96% |
+| nr | 68 | 96% |
 | si | 3 | 4% |
 
 ### Impegno formale all'inclusione
 
 | Valore | n | % |
 |---|---|---|
-| nr | 62 | 93% |
+| nr | 66 | 93% |
 | si | 5 | 7% |
 
 > Questi tre campi sono quasi costanti su `nr`. **Non è un dato sui comuni, è un dato sullo strumento:** una struttura di coordinamento interna o una banca dati non lasciano traccia pubblica, quindi una ricognizione desk non può vederle. Va dichiarato nei limiti.
@@ -190,8 +191,8 @@ Su 67 comuni codificati.
 
 | Valore | n | % |
 |---|---|---|
-| media | 44 | 66% |
-| bassa | 16 | 24% |
+| media | 48 | 68% |
+| bassa | 16 | 23% |
 | alta | 7 | 10% |
 
 ### Ostacoli tecnici incontrati
@@ -200,12 +201,12 @@ Un ostacolo tecnico riduce la probabilità di trovare prove *di qualunque cosa*:
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 36 | 54% |
+| nessuno | 39 | 55% |
 | robots_blocco | 9 | 13% |
 | waf_403 | 7 | 10% |
 | sito_in_migrazione | 5 | 7% |
 | spa_javascript | 5 | 7% |
-| http_5xx | 3 | 4% |
+| http_5xx | 4 | 6% |
 | pdf_non_estraibile | 3 | 4% |
 | busta_firma_digitale | 1 | 1% |
 | contenuto_rimosso | 1 | 1% |

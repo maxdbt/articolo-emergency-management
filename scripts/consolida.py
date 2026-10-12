@@ -97,6 +97,14 @@ ENUM = {
                        # v1.13: l'atto esiste ma sta su un host il cui robots.txt
                        # lo esclude. Non si aggira: si registra.
                        'bloccata_da_robots',
+                       # v1.16: gli estremi dell'atto sono noti ma il documento non
+                       # si e' potuto recuperare. Il MECCANISMO sta in
+                       # ostacoli_tecnici (http_5xx, spa_javascript, robots_blocco):
+                       # serve per non far passare per `non_reperibile`, che per R4
+                       # suona come trasparenza carente, un atto che invece esiste
+                       # ed e' attestato. Casi d'origine: Piacenza (portale 503),
+                       # Ferrara (portale a portlet JavaScript).
+                       'attestata_non_raggiungibile',
                        'non_reperibile', 'non_cercata'},
     'confidenza': {'alta', 'media', 'bassa'},
     'piano_anno_incerto': {'si', 'no'},
