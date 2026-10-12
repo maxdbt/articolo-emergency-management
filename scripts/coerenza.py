@@ -32,7 +32,12 @@ import sys
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FRAME = os.path.join(BASE, 'frame.csv')
-OUT = os.path.join(BASE, 'log', 'coerenza.md')
+
+def out_per(cartella):
+    """Un report per cartella: eseguirlo su verifica/ non deve sovrascrivere
+    quello di raccolta/, che e' il controllo sul dataset."""
+    suffisso = '' if cartella == 'raccolta' else '_' + cartella
+    return os.path.join(BASE, 'log', 'coerenza%s.md' % suffisso)
 
 # I tre campi multi-valore, separatore '|'. Assenti dall'ENUM di consolida.py.
 MULTI = {
@@ -241,6 +246,7 @@ def controlla(d, dpc_assenza_attestata):
 def main():
     cartella = sys.argv[1] if len(sys.argv) > 1 else 'raccolta'
     percorso = os.path.join(BASE, cartella)
+    out = out_per(cartella)
 
     with io.open(FRAME, encoding='utf-8-sig') as fh:
         frame = list(csv.DictReader(fh, delimiter=';'))
@@ -291,13 +297,13 @@ def main():
         righe.append('')
         righe += dettaglio
 
-    if not os.path.isdir(os.path.dirname(OUT)):
-        os.makedirs(os.path.dirname(OUT))
-    io.open(OUT, 'w', encoding='utf-8').write('\n'.join(righe) + '\n')
+    if not os.path.isdir(os.path.dirname(out)):
+        os.makedirs(os.path.dirname(out))
+    io.open(out, 'w', encoding='utf-8').write('\n'.join(righe) + '\n')
 
     print('%s/: %d errori, %d avvisi su %d comuni'
           % (cartella, tot_err, tot_avv, len(files)))
-    print('Scritto: %s' % OUT)
+    print('Scritto: %s' % out)
     return 1 if tot_err else 0
 
 
