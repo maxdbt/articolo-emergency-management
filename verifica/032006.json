@@ -1,0 +1,81 @@
+{
+  "id_comune": "032006",
+  "comune": "Trieste",
+
+  "piano_presente": "si",
+  "piano_reperimento": "portale_regionale",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno": "2024",
+  "piano_data_approvazione": "2024-09-16",
+  "piano_anno_fonte": "delibera",
+  "piano_anno_incerto": "no",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "",
+  "piano_url": "https://polizialocaletrieste.it/protezione-civile-comunale/piano-comunale-e-regionale-delle-emergenze-di-protezione-civile/",
+  "piano_n_file": 1,
+  "piano_n_fascicoli": 0,
+  "piano_cartografie": 0,
+  "cartografie_stato": "interattive",
+  "piano_file_elenco": [
+    {
+      "titolo": "Piano Comunale di Emergenza del Comune di Trieste (sezioni generate dal portale regionale FVG)",
+      "url": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/32006",
+      "tipo": "testuale"
+    }
+  ],
+
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "«L'incontro è stato focalizzato sul Piano di Emergenza Comunale [...] L'intento era quello che i parlamentini rionali potessero avere conoscenze adeguate»: informazione a valle ai Consigli circoscrizionali, senza alcun riferimento alla disabilità (lista nera §4).",
+  "coinvolgimento_url": "https://agenparl.eu/2026/02/04/ts-4-2-2026-piano-di-emergenza-comunale-incontro-con-le-7-circoscrizioni/",
+  "coinvolgimento_fonte_tipo": "news_comunale",
+  "coinvolgimento_evidenza_forza": "nessuna",
+  "coinvolgimento_soggetti": "",
+  "delibera_url": "https://amministrazionetrasparente.comune.trieste.it/wp-content/uploads/2025/01/Elenco_deliberazioni_consiliari_2024.pdf",
+  "delibera_stato": "non_reperibile",
+  "soggetti_consultati": [],
+
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+
+  "materiali_comunicativi": "no",
+  "materiali_livello": "pieghevole_template_sovracomunale",
+  "materiali_tipo": "nessuno",
+  "materiali_url": "",
+  "materiali_n": 0,
+  "materiali_ambito": "non_applicabile",
+  "materiali_elenco": [],
+
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "",
+
+  "confidenza": "media",
+  "ostacoli_tecnici": "spa_javascript_risolto",
+  "data_accesso": "2026-10-12",
+  "note": "PIANO. Aggiornamento del «Piano comunale di emergenza di Protezione Civile» del Comune di Trieste approvato dal Consiglio comunale il 16/09/2024 con D.C. n. 41, all'unanimita'. Doppio riscontro istituzionale indipendente, entrambi verificati direttamente: (1) comunicato dell'Ufficio Stampa del Comune del 4/2/2026, «l'aggiornamento - ricordiamo - e' stato approvato all'unanimita' dal Consiglio Comunale il 16 settembre 2024, con Delibera n° 41»; (2) 'Elenco delle deliberazioni adottate dal Consiglio comunale di Trieste, anno 2024' pubblicato in amministrazione trasparente, dove sotto l'intestazione 'Seduta dd. 16 settembre 2024' compare «D.C. n. 41 Aggiornamento 'Piano comunale di emergenza di Protezione Civile' del Comune di Trieste», proponente Dipartimento Polizia Locale, Sicurezza e Protezione Civile - Servizio Protezione Civile e Servizio Amministrativo (PDF scaricato ed estratto con pdftotext; la seduta successiva nell'elenco e' quella del 7 ottobre 2024, quindi la data e' univoca). Il piano precedente risale al 1998, aggiornato nel 2011: «Il Comune di Trieste si e' dotato nel 1998 del Piano Comunale di Protezione Civile aggiornandolo nel 2011 e nel settembre del 2024 (Delibera Consiglio Comunale 41/2024)» (sito tematico della Polizia Locale, ultimo aggiornamento 3 febbraio 2026). REPERIMENTO. Il piano non e' pubblicato sul sito comunale: la pagina comunale 'Protezione Civile Comunale' (/it/guide-223180/protezione-civile-comunale-13804) e' descrittiva e NON ha allegati (verificato leggendo il JSON della pagina: liste 'attachments' e 'links' vuote), e il sito tematico della Polizia Locale rimanda al portale regionale con il link 'Piano Comunale di Emergenza del Comune di Trieste' -> https://pianiemergenza.protezionecivile.fvg.it/municipalities/32006. Quindi portale_regionale: unica regione d'Italia con un repository pubblico reale (§7.2), e il comune lo linka dalla propria pagina. Il comunicato comunale lo dichiara: «Il Piano e' accessibile a tutti dal portale della Protezione Civile Regionale o dai siti del Comune e della Polizia Locale di Trieste». OSTACOLO SPA RISOLTO. www.comune.trieste.it restituisce lo stesso guscio Angular di 21.541 byte a QUALUNQUE percorso, compreso /build.js (che quindi e' un falso positivo della regola diagnostica del §5: 200 non significa MyPortal - il contenuto del 'build.js' e' il guscio stesso) e compresi /myportal/C_L424/api/portal/info e /sitemap. La ricetta trovata: il bundle Angular (main.db27c226173359d2.js, 2,6 MB) espone environment {static:true, apiUrl:'/', backendUrl:'https://backoffice-comuni.regione.fvg.it/'}; l'endpoint pubblico prerenderizzato sulla stessa origine e' GET /core/entity/it/ (configurazione d'ente, da cui code=032006) e GET /core/page/032006/<id_pagina>/it/, dove <id_pagina> e' il numero finale dello slug dell'URL (/it/<slug>-<id>); /sitemap.xml e' servito e da' il pattern degli URL. Gli endpoint di ricerca (core/search_page, core/pagestreesitemap, search/bot) NON sono prerenderizzati e danno 404 nginx, perche' in modalita' 'static' risiedono sul backend regionale. Il guscio e' quindi stato superato e i dati sono completi sul lato comunale: spa_javascript_risolto. Osservazione separata, non registrata come ostacolo: /robots.txt del comune esclude /media/, che e' la cartella in cui il CMS serve i file di contenuto (/media/contentfiles/); nessun percorso /media/ e' stato richiesto e nessun documento che mi servisse vi risiedeva, quindi non ho codificato robots_blocco, ma la clausola rende non indicizzabili gli allegati del CMS. LIMITE DA RIPRENDERE (non imputabile al comune, R11): tutto il dominio *.fvg.it e' irraggiungibile da questo ambiente di esecuzione, quindi non ho potuto aprire ne' il piano sul portale regionale ne' /sections/attachments, che il §7.2 indica come la via per gli estremi della delibera, ne' consultadisabili.fvg.it. Per questo NON ho codificato nr su questa base e ho abbassato confidenza a media. COINVOLGIMENTO = 0, osservato e non documentato. Nessuna fonte documenta la partecipazione di associazioni di rappresentanza, della Consulta Territoriale delle associazioni delle persone con disabilita' della provincia di Trieste o di persone con disabilita' all'aggiornamento 2024. L'unico processo partecipativo documentato e' l'incontro del 3/2/2026 dell'assessore alle Politiche della sicurezza cittadina, del Vice Comandante della Polizia Locale e dei volontari comunali di Protezione Civile con i 7 Consigli Circoscrizionali, cioe' informazione a valle a organi politici di quartiere, oltre un anno DOPO l'approvazione: la lista nera del §4 la esclude espressamente e non vale nemmeno 1. Ricerca interna del sito tematico della Polizia Locale (?s=disabil, ?s=opuscolo, ?s=emergenza, ?s=aree+di+attesa, ?s=piano): i 20 risultati su 'disabil' riguardano tutti controlli sull'uso improprio del contrassegno disabili, nulla di protezione civile. L'esistenza della Consulta Territoriale non vale (§4: serve evidenza che si sia occupata del piano). DELIBERA. Testo non reperito: l'amministrazione trasparente del Comune pubblica soltanto gli ELENCHI annuali delle deliberazioni (numero, oggetto, proponente), non i testi; la pagina /it/albo-pretorio-245020 non e' prerenderizzata dall'API e gli endpoint albo/adweb del bundle non rispondono sull'origine statica. Quindi delibera_stato = non_reperibile e lo zero resta osservato ai sensi del §3; segnalo che la via indicata dal §7.2 (/sections/attachments sul portale FVG) e' rimasta non tentabile per il blocco di rete del nostro ambiente, quindi il caso va riaperto. MATERIALI = no, livello pieghevole_template_sovracomunale (regola v1.3). Sul sito comunale e sul sito tematico della Polizia Locale non esiste alcun opuscolo, pieghevole, infografica o video di produzione comunale: la pagina comunale di protezione civile non ha allegati e la ricerca interna su 'opuscolo' non restituisce nulla. I pieghevoli per area di attesa generati dal template regionale FVG (74 per Trieste secondo il §2.5) stanno solo sul portale sovracomunale: il comune lo linka come portale, non li pubblica ne' li promuove come propri prodotti da una propria pagina, quindi e' il caso Udine/Pordenone e non il caso Gorizia. Prodotti trovati e valutati sotto soglia: la pagina 'Piano Neve: istruzioni e avvisi (chi fa cosa)' sul sito della Polizia Locale, che e' una pagina web divulgativa per rischio; le attivita' di educazione nelle scuole del Gruppo Comunale Volontari ('A scuola con la Protezione Civile', 'Interventi nelle scuole della Protezione Civile del Comune di Trieste'), che sono formazione e non materiale pubblicato. Blocco C su LIS/easy-to-read/CAA: nulla. Scelto pieghevole_template_sovracomunale perche' e' il valore che il codebook ha introdotto per questo caso specifico; se si privilegiasse il prodotto effettivamente comunale il valore sarebbe pagina_web_divulgativa, ed e' un punto di ambiguita' dell'enum a valore singolo. COORDINAMENTO = nr, CENSIMENTO = nr. Nessuna evidenza di struttura multi-attore istituita dal Sindaco ne' di banca dati o auto-mappatura delle persone con specifiche necessita'; nessuna fonte attesta l'assenza, quindi nr e non no (R4). DISCORDANZA DA SEGNALARE: una risposta del motore di ricerca ha attribuito a D.C. n. 41 l'intestazione 'Seduta dd. 18 novembre 2024'; l'estrazione diretta del PDF mostra che l'intestazione che la precede e' 'Seduta dd. 16 settembre 2024'. La data 16/09/2024 e' confermata dal comunicato comunale. Non e' una discordanza fra fonti istituzionali (R6-ter) ma un errore del nostro strumento.",
+  "coder": "doppia-opus-A",
+  "query_log": [
+    "curl https://www.comune.trieste.it/robots.txt -> 200, 'Disallow: /media/'",
+    "curl https://www.comune.trieste.it/ , /it/protezione-civile , /build.js , /myportal/C_L424/api/portal/info -> sempre 200 e sempre 21541 byte (guscio Angular costante)",
+    "download main.db27c226173359d2.js, runtime.js e i 7 chunk lazy; grep di apiUrl/backendUrl e degli endpoint -> core/entity/, core/page/, core/search_page/, media/contentfiles/",
+    "curl https://www.comune.trieste.it/core/entity/it/ -> 200 JSON, code=032006, sitemap su backoffice-comuni.regione.fvg.it",
+    "curl https://www.comune.trieste.it/sitemap.xml -> 200, pattern /it/<slug>-<id>",
+    "curl https://www.comune.trieste.it/core/page/032006/43543/it/ -> 200 JSON (ricetta confermata); /core/page/032006/13804/it/ -> pagina 'Protezione Civile Comunale', zero allegati",
+    "curl core/search_page/032006/it/?q=protezione civile , core/pagestreesitemap/..., search/bot/032006/it/?q=... -> 404 nginx (non prerenderizzati)",
+    "WebSearch extended: comune.trieste.it protezione civile piano comunale di emergenza pagina",
+    "WebSearch extended: Trieste 41/2024 delibera Consiglio comunale piano comunale emergenza settembre 2024 approvato",
+    "WebSearch extended: Trieste piano emergenza protezione civile disabilita consulta associazioni coinvolgimento censimento fragili",
+    "WebSearch extended: Trieste D.C. n. 41 consiglio comunale 16 settembre 2024 Piano comunale di emergenza testo allegato albo pretorio",
+    "curl https://polizialocaletrieste.it/robots.txt -> 200; pagina /protezione-civile-comunale/piano-comunale-e-regionale-delle-emergenze-di-protezione-civile/ letta integralmente",
+    "ricerca interna polizialocaletrieste.it: ?s=disabil , ?s=opuscolo , ?s=emergenza , ?s=aree+di+attesa , ?s=piano",
+    "curl https://agenparl.eu/robots.txt -> 200 (Disallow vuoto); comunicato Ufficio Stampa Comune di Trieste del 4/2/2026 letto integralmente",
+    "curl https://amministrazionetrasparente.comune.trieste.it/robots.txt -> 200; ricerca interna ?s=protezione+civile , ?s=delibere+consiglio , ?s=piano+di+emergenza",
+    "download Elenco_deliberazioni_consiliari_2024.pdf + pdftotext + grep 'protezione civile' e 'D.C. n. 41'",
+    "pianiemergenza.protezionecivile.fvg.it e consultadisabili.fvg.it: tutto *.fvg.it irraggiungibile da questo ambiente (policy di rete nostra, non ostacolo del comune - R11)",
+    "Wayback CDX (passo 2 del §5) non eseguibile: web.archive.org non risolve in questo ambiente"
+  ]
+}
