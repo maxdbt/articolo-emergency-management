@@ -8,6 +8,11 @@ snapshot/
 *.gsheet
 *.gslides
 
+# Bytecode Python: rigenerato a ogni esecuzione, specifico della versione
+# dell'interprete (un .pyc di CPython 3.14 non serve a nessun altro)
+__pycache__/
+*.py[cod]
+
 # Residui di sistema
 ~$*
 .~lock.*

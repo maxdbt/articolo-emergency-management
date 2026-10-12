@@ -184,7 +184,7 @@ Non erano l'oggetto della ricerca e sono emersi leggendo gli atti.
 
 **La variabile dipendente ha varianza quasi nulla.** Con 32 zeri e 2 uno, nessun modello è possibile: classe demografica, città metropolitana e contesto regionale non sono testabili come predittori. L'analisi resta descrittiva, e la varianza utilizzabile sta altrove — reperibilità del piano, livello dei materiali, timing pre/post decreto.
 
-**L'affidabilità non è ancora misurata.** Il campione per la doppia codifica (22 comuni, seme fisso 20261007) è estratto ma la seconda codifica non è stata eseguita: Cohen's κ non è disponibile.
+**L'affidabilità non è ancora misurata.** Il campione **interim** per la doppia codifica (**12 comuni**, seme fisso 20261010, `log/campione_interim.md`) è estratto ma la seconda codifica non è stata eseguita: Cohen's κ non è disponibile. Il campione di 22 comuni estratto in precedenza con seme 20261007 era tirato sull'intero frame dei 109: poiché il κ si calcola sulle **coppie** di codifiche, e i comuni codificati sono 34, il campione è stato riestratto su quelli, stratificato per lotto di provenienza. Il tentativo di eseguirla si è fermato sul blocco di rete della sessione del 10/10 (`log/blocco_rete_sessione_cloud.md`).
 
 **Un limite tecnico.** L'OCR di sistema sbaglia su nomi propri, cifre e parti manoscritte, che nelle delibere sono spesso numero e data di protocollo. Le citazioni destinate alla pubblicazione richiedono un riscontro visivo.
 
@@ -192,6 +192,8 @@ Non erano l'oggetto della ricerca e sono emersi leggendo gli atti.
 
 ## 8. Il passo successivo
 
-Non è aggiungere comuni: è **chiudere i nove zeri senza evidenza** prima che il campione cresca, perché a 109 comuni la stessa quota diventerebbe una trentina di casi indifendibili. Le strade sono due: la ricerca negli albi pretori con l'OCR ora disponibile, e per i casi irriducibili una richiesta di **accesso civico** su un campione stratificato, che converte l'inferenza in una risposta istituzionale — o in un silenzio che ha un termine di legge ed è a sua volta un dato.
+La chiusura degli zeri senza evidenza, che era il passo più urgente, **è stata fatta**: il passaggio sulle delibere li ha portati da nove a **tre** — Milano, Macerata e Isernia — e in due casi su tre la ragione è documentata e non è un limite della ricerca (§7). Restava la preoccupazione che a 109 comuni la stessa quota diventasse una trentina di casi indifendibili: con il 9% attuale non è più il rischio principale.
 
-In parallelo: la **doppia codifica** sui 22 comuni, per avere il κ; e la conferma dell'atto di **Pescara**, che è la verifica a più alto valore del censimento, perché sposterebbe un comune nel gruppo post-decreto e chiuderebbe il caso di disaccoppiamento più netto che abbiamo.
+Resta **Isernia**, dove la migrazione del sito ha reso irreperibile sia l'atto sia l'anno, e per i casi irriducibili la strada è una richiesta di **accesso civico** su un campione stratificato, che converte l'inferenza in una risposta istituzionale — o in un silenzio che ha un termine di legge ed è a sua volta un dato.
+
+In parallelo: la **doppia codifica** sui 12 comuni del campione interim, per avere il κ; e la conferma dell'atto di **Pescara**, che è la verifica a più alto valore del censimento, perché sposterebbe un comune nel gruppo post-decreto e chiuderebbe il caso di disaccoppiamento più netto che abbiamo.
