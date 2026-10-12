@@ -446,3 +446,28 @@ di finire la raccolta.
   verificato la catena fino alla radice **senza mai disabilitare la verifica**, che è la
   condotta corretta. Non registrato in `ostacoli_tecnici` perché i browser completano la
   catena da soli — da riverificare.
+
+### Verifiche sulla variabile centrale aperte dal lotto Piemonte A
+
+| Comune | Caso | Perché va verificato |
+|---|---|---|
+| **Novara** | `post` con `piano_data_approvazione = 2025-07-24` ricavata dalla **convocazione** del Consiglio (punto 4: «Approvazione dell'aggiornamento del Piano… anno 2025», non ricorrente nelle altre 21 convocazioni 2025) più la risposta all'interrogazione 18/2026 che conferma «aggiornato nel 2025». Il testo della delibera non è stato letto | La data **non viene dall'atto** ma dalla sessione in cui era all'ordine del giorno: l'approvazione in quella data è **inferita** dalla non ricorrenza. Il `piano_anno_incerto = si` e la `confidenza = bassa` lo instradano già allo Stadio 3, ed è giusto così, ma è un `post` sulla variabile indipendente centrale che poggia su un'inferenza. Da chiudere leggendo la delibera |
+| **Novara** | PDF del piano servito con lunghezza dichiarata ma **privo di trailer/xref** e con font illeggibili: `pdftotext` e `pypdf` falliscono | Può essere un **difetto del file pubblicato dal comune**, cioè un dato di reperibilità, oppure un problema di trasferimento. Registrato `pdf_non_estraibile`. Da riaprire in browser e con OCR in locale, dove si decidono anche `piano_tipo_documento` e la data |
+| **Alessandria** | Titolo del link «Piano comunale 2022» contro frontespizio «Luglio 2021». Codificato 2022 da `titolo_file` con `incerto = si` | Il vincolo v1.12 copre `data_pubblicazione_pagina`, non il conflitto fra titolo e frontespizio. Irrilevante per `pre`/`post` (entrambi `pre`), ma il criterio va scritto |
+| **Asti** | `piano_presente = nr` con `contenuto_rimosso`: la stampa del 2020-2021 riferisce piano e sintesi online, approvati in Consiglio, ma le URL sono 404 e la scheda comunale cita solo la D.G.C. 159/2024 che **affida** l'aggiornamento | Caso nuovo: un piano **documentato solo dalla stampa** e oggi non più pubblicato. Non è `no` (nessuna fonte attesta l'assenza) e non raggiunge la soglia di `piano_presente` (nessun atto con numero e data). Da decidere se `contenuto_rimosso` richieda una prova **istituzionale** della pubblicazione passata |
+
+**Reperto da seguire — Alessandria, «Io mi abilito» (2019):** auto-mappatura delle persone
+con disabilità e anziani presentata dal sindaco «in occasione dell'aggiornamento del
+Piano», con rete prevista con Disability Manager, ASL, medici di base e associazioni, ma
+**al futuro** e solo da stampa. Non vale oltre `impegno_inclusivo` per R2 e §4. Se un atto
+o comunicato datato ne attestasse il funzionamento, sposterebbe `censimento_persone`.
+
+**Reperto — Torino:** è l'unico atto del dataset che nomina esplicitamente la disabilità
+nell'istruttoria («strategie per la disabilità sviluppate in accordo con il **Disability
+Manager**»). Resta codice 0 perché il Disability Manager è un dirigente comunale e non
+rappresentanza (§4, R9), ma l'agente segnala che un secondo codificatore potrebbe dare 1.
+**Da arbitrare se ricorre:** un referente interno sulla disabilità conta per il codice 1?
+La mia posizione provvisoria è **no** — il codice 1 richiede un riferimento alla
+disabilità *in un'affermazione di coinvolgimento di soggetti esterni*, e un dirigente
+interno è l'amministrazione che parla a sé stessa — ma va scritta solo se il caso si
+ripresenta, per non legiferare su un comune solo.
