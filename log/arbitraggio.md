@@ -236,6 +236,56 @@ determina, pareri dei dirigenti — e in 35 pagine `disabil*`, `fragil*`, `anzia
 «specifiche necessità» **non compaiono mai**; «associazioni» compare una sola volta, nel
 deliberato, per «portare a conoscenza» il piano, cioè informazione a valle esclusa dal §4.
 
+### Da `doppia-sonnet55-B` (Catanzaro, Isernia) — 12/10/2026
+
+Entrambi con `confidenza = bassa`, quindi entrambi allo Stadio 3.
+
+| # | Campo | Caso | Nota dell'orchestratore |
+|---|---|---|---|
+| D1 | `piano_tipo_documento` | **Isernia.** Nessun criterio per decidere fra `piano_completo` e `non_determinabile` quando le cartografie non si possono aprire. Scelto `piano_completo` con cautela | Interagisce con la regola del §2.2 che impone `non_determinabile` quando il piano non è pubblicato: qui il piano **è** raggiungibile ma non ispezionabile per intero. Caso intermedio non coperto |
+| D2 | `cartografie_stato` | **Nessuna regola per il PDF non sfogliabile senza violare R1.** Usato `non_censibili` | **Quarta occorrenza** del difetto (v. A5, B8). `non_censibili` accorpa ormai: figure in un PDF unico, tavole in archivi, PDF non ispezionabile per R1, e nessun documento esistente |
+| D3 | `piano_reperimento` | **Catanzaro.** La vecchia sezione `/files/` è viva ma il nuovo sito WordPress non la linka. Codificato `documenti_vivi_pagina_non_reperita` e non `documenti_vivi_pagina_morta`; «la distinzione non è netta» | I due valori sono stati introdotti in momenti diversi (v1.0 e v1.1) e il confine non è mai stato scritto. Da definire: *pagina morta* = esisteva e non risponde; *pagina non reperita* = non se ne trova nessuna |
+| D4 | `censimento_tipo` | **Conferma B5/C5**, terza segnalazione indipendente. A Catanzaro messo `segnalazione_mono_rischio` per una pagina «SOS Caldo» **basandosi solo sul titolo**, senza aprirla | La mancanza del valore vuoto spinge a riempire il campo su base debole. Da sanare |
+
+**Nota sul vincolo d'ambiente, che qui ha morso davvero.** L'agente segnala che su
+**Catanzaro** il piano resta `s.d.` *anche* perché Wayback non era raggiungibile: il
+`Last-Modified` del PDF (26/03/2025) è solo la data del ricaricamento e avrebbe prodotto un
+falso `post` sulla variabile indipendente centrale. Ha applicato il vincolo del §2.2 e
+lasciato `s.d.` con `piano_anno_incerto = si`. **È l'applicazione corretta**, ed è anche la
+dimostrazione che R11 e il vincolo del §2.2 funzionano: senza di essi quel comune sarebbe
+finito fra i post-decreto per un artefatto di caricamento.
+
+Su **Isernia** la stessa trappola, già descritta nel §2.2 come caso d'origine: file datati
+04/04/2025 sulla piattaforma, testo che usa il censimento **2001** e metadato PDF che
+indica il 2005. Lasciato `s.d.`, con indizio forte per `pre`.
+
+---
+
+## §6 — elenchi nominativi: prima occorrenza accertata nel progetto
+
+Il §6 del codebook dice: «**Elenchi nominativi di persone con disabilità: non conservare il
+documento.** Annotare l'occorrenza e segnalarla» e chiudeva con «Nel pilota non ne sono
+stati incontrati». **Ora ne sono stati incontrati**, e la frase va aggiornata.
+
+| Comune | Occorrenza | Trattamento |
+|---|---|---|
+| **Isernia** | nelle parti A e C del piano, riferimenti a persone con disabilità fra cui **un elenco nominativo da aggiornare** | L'agente non l'ha codificato né copiato, e l'ha segnalato come traccia per la Fase 2. Condotta corretta |
+| **Ancona** | «Allegato 2 (elenco persone con disabilità o specifiche necessità)» | Già rilevato dalla prima codifica: «non aperto, dati personali: non conservato» |
+
+**Verifica di conformità eseguita dall'orchestratore (12/10/2026).** Controllato che nulla
+contenente dati personali sia rimasto: nel repository non c'è alcun PDF, archivio o testo
+estratto dai piani; gli unici file di lavoro degli agenti stanno in `/tmp`, fuori dal
+repository e fuori da git, e **nessuno riguarda Isernia**. L'unico estratto di piano
+presente (Catanzaro) è stato controllato per pattern di dati personali: i due riscontri
+sono **slug di URL** di servizi di stato civile («attribuzione cognome»), non dati di
+persone. `/tmp` non è stato ripulito perché un agente è ancora in esecuzione; va svuotato
+alla chiusura.
+
+**Implicazione per la Fase 2, da mettere nel suo codebook.** La bozza della Fase 2 lo
+prevedeva già al §3 e ora ha una conferma empirica: la Fase 2 legge i piani per intero e
+**incontrerà sistematicamente** questi allegati. La regola del §8.4 della bozza — lo script
+non estrae il testo di quelle sezioni e l'agente non le riceve — non è una cautela teorica.
+
 ---
 
 ## Disaccordi con la prima codifica
