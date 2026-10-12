@@ -54,16 +54,18 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| si | 34 | 100% |
+| si | 33 | 97% |
+| nr | 1 | 3% |
 
 ### Reperibilità del piano
 
 | Valore | n | % |
 |---|---|---|
 | pagina_viva | 23 | 68% |
-| attestato_non_pubblicato | 4 | 12% |
 | portale_regionale | 4 | 12% |
+| attestato_non_pubblicato | 3 | 9% |
 | documenti_vivi_pagina_morta | 2 | 6% |
+| nessuno | 1 | 3% |
 | pagina_viva_link_rotti | 1 | 3% |
 
 ### Tipo di documento
@@ -82,9 +84,9 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| pre | 26 | 76% |
+| pre | 25 | 74% |
 | post | 6 | 18% |
-| non determinato | 2 | 6% |
+| non determinato | 3 | 9% |
 
 ### I piani post-decreto, uno per uno
 
@@ -94,7 +96,7 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 |---|---|---|---|---|
 | Ancona | 2025-07-10 | **0** | parziale (piano_capitolo_redazione) | si |
 | Belluno | 2025-11-28 | **0** | parziale (piano_capitolo_redazione) | si |
-| Venezia | 2026-03-26 | **0** | parziale (piano_capitolo_redazione) | si |
+| Venezia | 2026-03-26 | **0** | parziale (piano_capitolo_redazione) | no |
 | Udine | 2026-05-25 | **0** | documentato (atto) | no |
 | Vicenza | 2026-07-02 | **0** | documentato (atto) | no |
 | Pescara | 2026-09-01 | **0** | documentato (atto) | no |
@@ -107,9 +109,9 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 
 | Valore | n | % |
 |---|---|---|
-| nr | 14 | 41% |
-| si | 13 | 38% |
-| no | 7 | 21% |
+| nr | 13 | 38% |
+| si | 12 | 35% |
+| no | 9 | 26% |
 
 ### Livello del materiale
 
@@ -203,8 +205,8 @@ Una variabile costante non può essere né dipendente né predittore.
 | Variabile | valori distinti | utilizzabile |
 |---|---|---|
 | `coinvolgimento_disabili` | 2 | sì |
-| `piano_presente` | 1 | **NO** |
-| `piano_reperimento` | 5 | sì |
+| `piano_presente` | 2 | sì |
+| `piano_reperimento` | 6 | sì |
 | `materiali_comunicativi` | 3 | sì |
 | `materiali_livello` | 4 | sì |
 | `impegno_inclusivo` | 2 | sì |

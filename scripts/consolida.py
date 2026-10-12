@@ -69,7 +69,10 @@ ENUM = {
                              'piano_stralcio_per_rischio', 'settoriale_multiplo',
                              'non_determinabile'},
     'cartografie_stato': {'nessuna', 'pubblicate', 'citate_non_pubblicate',
-                          'interattive', 'misto', 'non_censibili'},
+                          'interattive', 'misto', 'non_censibili',
+                          # v1.12: le cartografie esistono ma non sono isolabili
+                          # (figure in un PDF unico, tavole dentro archivi)
+                          'esistenti_non_isolabili'},
     'materiali_comunicativi': {'si', 'no', 'nr'},
     'materiali_livello': {'opuscolo_dedicato', 'pagina_web_divulgativa',
                           'modulistica_autoprotezione',
@@ -84,9 +87,12 @@ ENUM = {
     'coordinamento_locale': {'si', 'parziale', 'no', 'nr'},
     'censimento_persone': {'si', 'no', 'nr'},
     'censimento_tipo': {'banca_dati', 'auto_mappatura', 'misto',
-                        'segnalazione_mono_rischio', 'acquisto_deliberato'},
+                        'segnalazione_mono_rischio', 'acquisto_deliberato',
+                        'nessuno', ''},   # v1.12: mancava il valore vuoto
     'coinvolgimento_evidenza_forza': {'atto', 'piano_capitolo_redazione',
                                       'comunicato_comunale', 'stampa', 'nessuna'},
+    'coinvolgimento_fonte_tipo': {'delibera', 'news_comunale', 'verbale', 'stampa',
+                                  'sito_associazione', 'altro', 'nessuna', ''},
     'delibera_stato': {'letta', 'reperita_non_estraibile', 'bloccata_da_waf',
                        'non_reperibile', 'non_cercata'},
     'confidenza': {'alta', 'media', 'bassa'},
@@ -307,8 +313,28 @@ def main():
     ver = {}
     if os.path.isdir(VERIFICA):
         print('Lettura verifica/ ...')
-        ver = leggi_json(VERIFICA)
-        print('  %d file' % len(ver))
+        tutti = leggi_json(VERIFICA)
+        # ⚠️ `verifica/` contiene DUE cose diverse, e solo una va fusa nel dataset:
+        #   - i record dello Stadio 3, che CORREGGONO la prima codifica e quindi
+        #     hanno legittimamente la precedenza;
+        #   - la DOPPIA CODIFICA CIECA (`coder` che inizia per `doppia`), che e'
+        #     una misura INDIPENDENTE dello stesso comune, serve solo a calcolare
+        #     il kappa in `affidabilita.py` e NON deve entrare nel censimento.
+        # Fonderla significherebbe sovrascrivere in silenzio i valori arbitrati
+        # con quelli del secondo codificatore, rendendo `censimento_fase1.csv` un
+        # ibrido di due codifiche. Accaduto davvero: prima di questo filtro il CSV
+        # dava Catania come `attestato_non_pubblicato`, Catanzaro come
+        # `documenti_vivi_pagina_non_reperita` e Avellino come
+        # `dominio_esterno_non_collegato` - tutti valori della doppia codifica che
+        # nessun JSON di `raccolta/` conteneva.
+        doppie = sorted(c for c, d in tutti.items()
+                        if str(d.get('coder', '')).startswith('doppia'))
+        ver = {c: d for c, d in tutti.items() if c not in doppie}
+        print('  %d file, di cui %d di doppia codifica ESCLUSI dal censimento'
+              % (len(tutti), len(doppie)))
+        if doppie:
+            print('  (doppia codifica: %s -> solo per scripts/affidabilita.py)'
+                  % ' '.join(doppie))
 
     ignoti = [c for c in racc if c not in frame]
     if ignoti:

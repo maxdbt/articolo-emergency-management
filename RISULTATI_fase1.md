@@ -16,19 +16,22 @@ Il dato va letto con una distinzione che è il cuore metodologico di questo lavo
 
 ## 1. I piani esistono, la loro reperibilità no
 
-`piano_presente = si` per **34 su 34**. Ma la soglia adottata è l'attestazione dell'atto da parte di una fonte istituzionale, non la disponibilità del documento — e le due cose divergono:
+`piano_presente = si` per **33 su 34**. L'unica eccezione è **Milano**, e vale la pena dirlo subito: non è un comune senza piano, è un comune di cui **non si riesce ad accertare che un piano sia stato approvato**. La soglia adottata è l'attestazione dell'atto *con numero e data* da parte di una fonte istituzionale, non la disponibilità del documento — e le due cose divergono:
 
 | Reperibilità | n |
 |---|---|
 | pagina viva | 23 |
 | portale regionale (solo Friuli-Venezia Giulia) | 4 |
-| **attestato ma non pubblicato** | **4** |
+| **attestato ma non pubblicato** | **3** |
 | documenti vivi, pagina morta | 2 |
 | pagina viva con link rotti | 1 |
+| nessuna (atto non accertato) | 1 |
 
-**Cinque comuni hanno un piano che il cittadino non può scaricare.** Ad **Agrigento** la pagina istituzionale dichiara «Piano di Protezione Civile Anno 2022 approvato con Delibera di Giunta n. 256 del 07/12/2022» e ogni documento risponde 404. A **Salerno** è l'elenco regionale campano ad attestare la delibera e, nelle colonne su pubblicazione e link, a registrare un trattino dove i comuni vicini hanno «SI» e l'URL: il portale comunale ha la sezione del piano **commentata nell'HTML**. A **Milano** il piano non è pubblicato affatto. A **Pescara** la pagina istituzionale lo descrive in una sintesi di registro tecnico-amministrativo senza renderlo scaricabile — ed è il caso in cui la divergenza morde più forte, perché la delibera di approvazione è stata letta integralmente mentre il piano che approva non è consultabile. A **Palermo**, infine, la pagina è viva e i suoi link danno 404, mentre gli stessi file rispondono su un altro host: è il solo dei cinque in cui il documento resta raggiungibile, a condizione di conoscerne l'URL.
+**Quattro comuni hanno un piano che il cittadino non può scaricare.** Ad **Agrigento** la pagina istituzionale dichiara «Piano di Protezione Civile Anno 2022 approvato con Delibera di Giunta n. 256 del 07/12/2022» e ogni documento risponde 404. A **Salerno** è l'elenco regionale campano ad attestare la delibera mentre il portale comunale ha la sezione del piano **commentata nell'HTML**. A **Pescara** la pagina istituzionale lo descrive in una sintesi di registro tecnico-amministrativo senza renderlo scaricabile — ed è il caso in cui la divergenza morde più forte, perché la delibera di approvazione è stata letta integralmente mentre il piano che approva non è consultabile. A **Palermo** la pagina è viva e i suoi link danno 404, mentre gli stessi file rispondono su un altro host: è il solo dei quattro in cui il documento resta raggiungibile, a condizione di conoscerne l'URL.
 
-> *Normalizzazione v1.11.* Milano e Pescara erano codificate `pagina_viva` con zero file, cioè come se il piano fosse reperibile, benché il §2.2 del codebook le nomini esplicitamente come la stessa situazione di Agrigento. Prima della correzione questa tabella dava «pagina viva 25» e «attestato ma non pubblicato 2», e il conteggio nel testo era quattro. Dettaglio nel §8 del codebook.
+**Milano è un caso a sé, e il più grave.** La pagina comunale non nomina atti né anni; l'unica attestazione forte è l'agenzia in-house AMAT, che dichiara il Comune «impegnato nell'aggiornamento del proprio Piano» con «anno inizio 2024 (in corso)»; e una ricerca su **16.897 atti** di Giunta e Consiglio non ha trovato alcuna approvazione, adozione, indirizzo o incarico. Un aggiornamento in corso non è un piano approvato: il comune più grande del campione è `nr`, cioè il piano potrebbe esistere ma nessuna fonte pubblica lo attesta. Resta `nr` e non `no` perché il registro DPC 2022 lo dà come dotato di piano (R4).
+
+> *Ri-codifiche su questa tabella, in due passaggi.* La **v1.11** ha portato Milano e Pescara da `pagina_viva` con zero file ad `attestato_non_pubblicato`, perché il §2.2 le nominava fra i casi di quella famiglia: la tabella passò da «pagina viva 25 / attestato 2» a «23 / 4» e il conteggio nel testo da quattro a cinque. La **v1.12**, dopo la doppia codifica cieca, ha corretto Milano una seconda volta: il secondo codificatore ha applicato la soglia del §2.2 alla lettera ed è arrivato a `nr`, e **aveva ragione** — la normalizzazione precedente aveva seguito un esempio illustrativo invece della soglia, che è posteriore e più specifica. Dettaglio nel §8 del codebook e in `log/arbitraggio.md`.
 
 Questa è la differenza fra un deficit di **pianificazione** e un deficit di **trasparenza**, e il censimento la misura separatamente.
 

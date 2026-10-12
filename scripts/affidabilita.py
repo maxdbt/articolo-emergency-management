@@ -180,6 +180,27 @@ def main():
         estrai_campione(int(sys.argv[sys.argv.index('--campione') + 1]))
         return
 
+    # ⚠️ Presidio contro un errore metodologico facile e invisibile.
+    # L'affidabilita si misura sulle due codifiche INDIPENDENTI. Dopo
+    # l'arbitraggio la prima codifica e' stata spostata verso la seconda sui
+    # disaccordi dove la seconda aveva ragione, quindi ricalcolare i coefficienti
+    # misura la nostra riconciliazione e non la concordanza fra codificatori: su
+    # questo dataset `piano_presente` passerebbe da 0,917 a 1,000 di accordo
+    # perfetto, che e' accordo PER COSTRUZIONE. Il report valido e' lo snapshot
+    # pre-arbitraggio, congelato.
+    if os.path.exists(OUT) and '--forza' not in sys.argv:
+        with io.open(OUT, encoding='utf-8') as fh:
+            if 'SNAPSHOT PRE-ARBITRAGGIO' in fh.read(2000):
+                print('%s e congelato allo stato PRE-ARBITRAGGIO.' % OUT)
+                print('Rigenerarlo dopo l\'arbitraggio produce numeri privi di '
+                      'significato: misurerebbero la riconciliazione, non la')
+                print('concordanza fra codificatori. Vedi l\'avvertenza in testa '
+                      'al file e log/arbitraggio.md.')
+                print('')
+                print('Per una NUOVA tornata di doppia codifica: rimuovere il file '
+                      'e rieseguire. Per forzare comunque: --forza')
+                return
+
     a = leggi(RACCOLTA)
     b = leggi(VERIFICA, filtro_coder='doppia')
     comuni = sorted(set(a) & set(b))

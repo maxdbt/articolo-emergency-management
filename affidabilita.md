@@ -1,5 +1,20 @@
 # Affidabilita della codifica — Fase 1
 
+> 🔒 **SNAPSHOT PRE-ARBITRAGGIO, CONGELATO. Non rigenerare questo file.**
+>
+> I coefficienti qui riportati sono calcolati sulle **due codifiche indipendenti**, prima
+> che l'arbitraggio del 12/10/2026 intervenisse sui disaccordi. **Sono l'unica misura di
+> affidabilita valida.**
+>
+> Rieseguire `scripts/affidabilita.py` **dopo** l'arbitraggio produce numeri privi di
+> significato, perche l'arbitraggio ha spostato la prima codifica verso la seconda su 3
+> dei 7 disaccordi: i coefficienti misurerebbero allora la nostra riconciliazione, non la
+> concordanza fra codificatori. A riprova, dopo l'arbitraggio `piano_presente` passa a
+> 1,000 — accordo per costruzione, non affidabilita.
+>
+> L'esito dell'arbitraggio sta in `log/arbitraggio.md`; le regole che ne sono derivate nel
+> §8 del codebook (v1.12).
+
 Doppia codifica cieca su **12 comuni**, campione interim estratto con seme fisso **20261010** dai comuni gia codificati (`log/campione_interim.md`).
 Soglia di accettabilita adottata: **0,70**.
 

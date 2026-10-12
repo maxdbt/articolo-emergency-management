@@ -43,7 +43,14 @@ def out_per(cartella):
 MULTI = {
     'ostacoli_tecnici': {'nessuno', 'http_5xx', 'tls_invalido', 'sito_in_migrazione',
                          'robots_blocco', 'pdf_non_estraibile', 'spa_javascript',
-                         'spa_javascript_risolto', 'waf_403', 'captcha'},
+                         'spa_javascript_risolto', 'waf_403', 'captcha',
+                         # v1.12, tutti e tre ostacoli DEL COMUNE (R11):
+                         # l'origine non restituisce byte; il contenuto e' stato
+                         # rimosso o messo fuori pubblicazione; il documento e' in
+                         # busta di firma digitale .p7m, che un cittadino senza
+                         # software di verifica non apre
+                         'origine_non_risponde', 'contenuto_rimosso',
+                         'busta_firma_digitale'},
     'coordinamento_componenti': {'sanitario_sociale', 'terzo_settore',
                                  'associazioni_rappresentanza', 'non_applicabile'},
     'materiali_tipo': {'nessuno', 'opuscolo', 'brochure', 'infografica', 'video',
@@ -209,6 +216,25 @@ def controlla(d, dpc_assenza_attestata):
         avv('§2.5', '`materiali_comunicativi = nr` («nulla trovato») ma '
                     '`materiali_n = %d`: se un prodotto e stato trovato e non '
                     'supera la soglia, la regola v1.7 vuole `no`' % nmat)
+
+    # invariante livello <-> soglia (v1.12). Era la variabile con l'affidabilita
+    # piu' bassa della doppia codifica: i tre disaccordi cadevano tutti qui.
+    liv = g('materiali_livello')
+    if liv and (liv == 'nessuno') != (mat == 'nr'):
+        err('§2.5/v1.12', 'invariante violato: `materiali_livello = nessuno` deve '
+                          'equivalere a `materiali_comunicativi = nr` («nulla '
+                          'trovato»). Trovato livello `%s` con soglia `%s`: se un '
+                          'prodotto comunale e stato trovato il livello lo registra '
+                          'e la soglia non puo essere `nr`; se non e stato trovato '
+                          'nulla il livello e `nessuno`' % (liv, mat))
+    if mat == 'si' and liv not in ('opuscolo_dedicato',
+                                   'pieghevole_template_sovracomunale'):
+        err('§2.5/v1.12', '`materiali_comunicativi = si` con `materiali_livello = '
+                          '%s`: il §2.5 dichiara `pagina_web_divulgativa` e '
+                          '`modulistica_autoprotezione` livelli SOTTO soglia. '
+                          'Sopra soglia solo `opuscolo_dedicato`, e '
+                          '`pieghevole_template_sovracomunale` nel solo caso in cui '
+                          'il comune lo pubblichi come proprio (caso Gorizia)' % liv)
 
     # --- F. §3 v1.9, lo zero documentato -------------------------------------
     forza = g('coinvolgimento_evidenza_forza')

@@ -288,6 +288,74 @@ non estrae il testo di quelle sezioni e l'agente non le riceve — non è una ca
 
 ---
 
+## ESITO DELL'ARBITRAGGIO — 12 ottobre 2026, codebook v1.12
+
+Arbitrati tutti e 7 i disaccordi. **4 ri-codifiche**, di cui una ribalta una mia
+normalizzazione della v1.11.
+
+| Comune | Variabile | 1ª | 2ª | **Esito** | Chi aveva ragione |
+|---|---|---|---|---|---|
+| **Milano** | `piano_presente` | `si` | `nr` | **`nr`** | 2ª — la soglia §2.2 richiede l'atto **con numero e data**, e non esiste: 16.897 atti cercati, nessuna approvazione; AMAT attesta un aggiornamento *in corso*. **Ribalta la normalizzazione v1.11**, che aveva seguito l'illustrazione v1.5 invece della soglia v1.8 |
+| **Venezia** | `materiali_comunicativi` | `si` | `no` | **`no`** | 2ª — `si` + `pagina_web_divulgativa` era l'unica combinazione di quel tipo su 34, e il §2.5 dichiara quel livello sotto soglia |
+| **Venezia** | `censimento_persone` | `nr` | `si` | **`nr`** | 1ª — la 2ª ha codificato da una **previsione interna al piano**, che R1 assegna alla Fase 2 e che non attesta un sistema operativo. Il codificatore di Palermo, sullo stesso tipo di evidenza, si è correttamente rifiutato: la v1.12 scioglie l'incoerenza |
+| **Pesaro** | `materiali_comunicativi` | `nr` | `no` | **`nr`** | 1ª — l'unico artefatto era di un'altra istituzione (Commissario per le persone scomparse): non è un prodotto comunale sotto soglia, è assenza di prodotto |
+| **Salerno** | `materiali_comunicativi` | `nr` | `no` | **`nr`** | 1ª — idem, norme comportamentali della Giunta regionale della Campania |
+| **Perugia** | `piano_anno` | `2024` | `s.d.` | **`s.d.`** | 2ª nel merito — il 2024 era la data di caricamento del PDF, il contenuto usa i residenti al 31/12/2014. La regola lo permetteva alla lettera: da qui l'estensione del vincolo |
+| **Catanzaro** | `piano_anno` | `2014` | `s.d.` | **`2014`** | 1ª — il 2014 poggia su dichiarazione in pagina **+** copertina del PDF **+** snapshot indipendente. ⚠️ La 2ª è arrivata a `s.d.` perché **priva di Wayback e dell'archivio locale**: questo disaccordo misura il nostro accesso, non il codebook, e va escluso dall'interpretazione del κ |
+| **Palermo** | `coordinamento_locale` | `nr` | `parziale` | **`nr`** | 1ª — `parziale` poggiava su un dispositivo **mono-rischio e stagionale** (piano ondate di calore), che non è la struttura delle Indicazioni |
+
+**Più una ri-codifica non nata da un disaccordo:** **Padova**, `materiali_comunicativi` da
+`nr` a `no`, per l'invariante livello↔soglia introdotto in v1.12 e applicato a tutti i 34.
+Era l'unico record con un livello valorizzato e `nr`.
+
+**Bilancio per codificatore:** la seconda codifica ha avuto ragione **3 volte su 7**, la
+prima **4 volte su 7**. Nessuno dei due domina, che è il segno che i disaccordi nascevano
+da regole incomplete e non da negligenza.
+
+### Regole scritte nel codebook (v1.12)
+
+R12 (fonte muta sul processo) · mappatura deterministica livello→soglia dei materiali con
+invariante eseguibile · materiale generico di altra istituzione ≠ prodotto sotto soglia ·
+correzione della soglia di `piano_presente` sul caso Milano, con il principio che fra
+esempio illustrativo e soglia **prevale la soglia** · estensione del vincolo su
+`data_pubblicazione_pagina` · struttura mono-rischio ≠ `coordinamento_locale` ·
+`censimento_persone` non si valorizza da previsioni del piano · correzione del passo 1
+della regola diagnostica del §5 e ricetta del CMS di Trieste · attribuzione territoriale
+nel §7.3 · 6 valori di enum mancanti.
+
+---
+
+## 🔴 Bug trovato arbitrando: il censimento era un ibrido di due codificatori
+
+**Scoperto per caso**, controllando perché le cifre non quadravano dopo le ri-codifiche, e
+sarebbe rimasto invisibile: `censimento_fase1.csv` è generato, nessuno lo legge a mano, e
+i valori sbagliati erano plausibili.
+
+`consolida.py` faceva **prevalere `verifica/` su `raccolta/`**, campo per campo. È la
+semantica giusta per lo Stadio 3, dove `verifica/` **corregge** la prima codifica — ma
+`verifica/` ospita ora anche la **doppia codifica cieca**, che è una misura *indipendente*
+e non una correzione. Risultato: i valori del secondo codificatore sovrascrivevano in
+silenzio quelli arbitrati, su tutti e 12 i comuni del campione.
+
+Effetti accertati prima del filtro: il CSV dava **Catania** come `attestato_non_pubblicato`,
+**Catanzaro** come `documenti_vivi_pagina_non_reperita` e **Avellino** come
+`dominio_esterno_non_collegato` — tutti valori che **nessun JSON di `raccolta/`
+conteneva**. Catanzaro risultava inoltre `s.d.` e quindi fuori dal conteggio `pre`/`post`,
+cioè **la variabile indipendente centrale era alterata**.
+
+**Correzione:** `consolida.py` esclude i record il cui `coder` inizia per `doppia`,
+stampa quali ha escluso, e conserva la precedenza dello Stadio 3 per i record di verifica
+veri. Verificato a valle: il CSV ora coincide con i JSON su tutte le variabili chiave,
+divergenze **zero**.
+
+**Lezione, da mettere in metodologia:** `verifica/` è stata riusata per due scopi
+incompatibili — correggere e misurare — e la pipeline non distingueva. Il kappa non ne è
+stato intaccato, perché `affidabilita.py` legge le due cartelle separatamente e filtra
+per `coder`; ne è stato intaccato il **censimento**. Da qui in avanti il filtro è nel
+codice.
+
+---
+
 ## Disaccordi con la prima codifica
 
 Da compilare con l'output di `scripts/affidabilita.py` dopo i 12 comuni. Annotazione
