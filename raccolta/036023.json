@@ -1,0 +1,72 @@
+{
+  "id_comune": "036023",
+  "comune": "Modena",
+  "piano_presente": "si",
+  "piano_reperimento": "pagina_viva",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno": "2024",
+  "piano_data_approvazione": "2024-01-18",
+  "piano_anno_fonte": "delibera",
+  "piano_anno_incerto": "no",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "",
+  "piano_url": "https://www.comune.modena.it/argomenti/protezione-civile",
+  "piano_n_file": 1,
+  "piano_n_fascicoli": 1,
+  "piano_cartografie": 0,
+  "cartografie_stato": "citate_non_pubblicate",
+  "piano_file_elenco": [
+    {
+      "titolo": "Piano comunale di Protezione civile (116 pp., AGG 18/01/2024)",
+      "url": "https://www.comune.modena.it/argomenti/protezione-civile/piano-comunale-di-protezione-civile.pdf/@@download/file",
+      "tipo": "testuale"
+    }
+  ],
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "«il Servizio di Protezione Civile del Comune ha elaborato un Piano Comunale di Emergenza»; comunicato 20/01/2024: «Nell'ambito dell'ente l'impegno è trasversale e riguarda un po' tutti i settori del Comune»",
+  "coinvolgimento_url": "https://www.comune.modena.it/argomenti/protezione-civile",
+  "coinvolgimento_fonte_tipo": "altro",
+  "coinvolgimento_evidenza_forza": "comunicato_comunale",
+  "coinvolgimento_soggetti": "",
+  "delibera_url": "https://atti-l190-provvedimentidirigenti.comune.modena.it/L190/atto/show/1282672?sort=&idSezione=746908&justGrid=1&logo=1",
+  "delibera_stato": "bloccata_da_robots",
+  "soggetti_consultati": [],
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+  "materiali_comunicativi": "no",
+  "materiali_livello": "pagina_web_divulgativa",
+  "materiali_tipo": "pagina_web",
+  "materiali_url": "https://www.comune.modena.it/argomenti/protezione-civile/piccolo-manuale-di-protezione-civile",
+  "materiali_n": 1,
+  "materiali_ambito": "per_rischio",
+  "materiali_elenco": [
+    {
+      "titolo": "Piccolo manuale di protezione civile (pagina web: alluvione, terremoto, incendio, evento chimico-industriale)",
+      "url": "https://www.comune.modena.it/argomenti/protezione-civile/piccolo-manuale-di-protezione-civile"
+    }
+  ],
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "segnalazione_mono_rischio",
+  "confidenza": "media",
+  "ostacoli_tecnici": "robots_blocco|busta_firma_digitale",
+  "data_accesso": "2026-10-12",
+  "note": "PIANO: Piano comunale di Protezione civile, PDF unico di 116 pagine (OpenOffice, creato 07/06/2024), copertina 'AGG: 18/01/2024 - Approvato con Deliberazione del Consiglio Comunale n. 1 in data 18/01/2024'; il file ha anche descrizione 'Approvato con DCC n. 1 in data 18/01/2024'. Riscontro indipendente: registro Delibere di Consiglio, atto 1/2024 (proposta 5452/2023) 'AGGIORNAMENTO PIANO DI PROTEZIONE CIVILE - APPROVAZIONE', Ufficio Amministrazione Bilancio e Affari Generali, pubblicato 22/01/2024; comunicato comunale 20/01/2024 'approvato all'unanimita' giovedi' 18 gennaio dal Consiglio comunale'. Organo = Consiglio, data 18/01/2024 -> pre-2025. Nota: il registro assegna il n. 2/2024 alla proroga del bando PUG della stessa seduta; nessuna discordanza sul n. 1. Piano precedente: aggiornamento 2014 (comunicato 2014/3). Nessun stralcio piu' recente trovato. Il PDF contiene residui di template regionale (DGR ER 1439/2018: 'In questa sezione del piano occorre indicare...', par. 1.5 'In fase di elaborazione'): lo tengo piano_completo ma confidenza non alta. Alert: nessun capitolo di redazione/metodologia che dichiari chi ha scritto il piano (premessa = solo indice). DELIBERA: esiste (SU_DEL_DELC_1_2024.pdf piu' ~20 allegati .p7m, fra cui le cartografie 1.A/1.B proprieta', 2 MO_SCOP, 3.A/3.B componenti e manufatti, 4 criticita', aree di attesa/ammassamento/accoglienza e 'ALLEGATI al piano comunale di protezione civile') sul portale Amministrazione Trasparente atti-l190-provvedimentidirigenti.comune.modena.it, ma il robots.txt di quell'host ha 'User-agent: * Disallow: /AttiVisualizzatore/download/* e /L190/atto/download*': NON scaricata (R: robots_blocco / delibera_stato bloccata_da_robots). La scheda dell'atto (/L190/atto/show/, consentita) e' stata letta solo per i metadati. Non ho usato l'host alias atti-ricerca.comune.modena.it (SFERA, login) per aggirare l'esclusione. Poiche' l'atto non e' leggibile, lo zero e' OSSERVATO e non documentato dall'atto: forza=comunicato_comunale (la pagina istituzionale dichiara che 'il Servizio di Protezione Civile del Comune ha elaborato un Piano', il comunicato del 20/01/2024 parla di impegno trasversale dei settori comunali); dubbio R12: la fonte nomina un solo ufficio interno, non soggetti esterni. Da riprendere con revisione umana (browser) per leggere l'istruttoria della delibera. COINVOLGIMENTO: 0. Il piano (116 pp.) non contiene 'specifiche necessita'' ne' riferimenti a associazioni di rappresentanza; l'unico 'disabili' e' nella tabella dei messaggi ('Malati/disabili' tra le categorie da tenere presente), contenuto e non processo (non codificato). Cercato (REST ++api++/@search su comune.modena.it, WebSearch extended): nessuna evidenza di consulta handicap/associazioni sul piano. Il 'volontariato' consultato e' il volontariato di PC (lista nera). IMPEGNO: nr (nessun atto, progetto o convenzione trovato). COORDINAMENTO: nr; l'unita' di crisi del Piano caldo 'Estate Sicura' (Politiche sociali, Dipartimento cure primarie AUSL, MMG, Protezione civile; comunicato 28/05/2026) e' mono-rischio e stagionale -> non vale (v1.12), occorrenza annotata. CENSIMENTO: nr con censimento_tipo=segnalazione_mono_rischio: il Piano caldo prevede la 'mappatura degli anziani over 75 a rischio' con elenchi per medico di base (mono-rischio, categoria non valorizzante §2.6). Il sistema di allertamento Nowtice/App IO (iscrizione, SMS) e' escluso dal perimetro (§2.5). MATERIALI: no + pagina_web_divulgativa. 'Piccolo manuale di protezione civile' e' una pagina web del Comune (Document, 2014, modificata 11/05/2023) con consigli per alluvione, terremoto, incendio, evento chimico-industriale, raggiungibile dalla pagina Protezione civile: prodotto comunale sotto soglia (non e' un opuscolo dedicato). Escluse: pagina Avvisi ai cittadini (Nowtice, allertamento), 'Dove andare in caso di emergenza' (mappa Google delle aree: consultazione di dati territoriali). Nessun LIS/CAA/easy-to-read/braille/lingua straniera trovato. CARTOGRAFIA: il sito non pubblica tavole; sono allegate all'atto in .p7m e non scaricabili (busta_firma_digitale + robots): cartografie_stato=citate_non_pubblicate, piano_cartografie=0; il sito offre solo la mappa interattiva delle aree di emergenza. Attesa DPC 2022: piano dichiarato -> concordante. Il piano 2024 precede le Indicazioni del 10/03/2025. Lead Fase 2: nessuno rilevante.",
+  "coder": "stadio2-EmiliaRomagnaA-sonnet55",
+  "query_log": [
+    "curl robots.txt www.comune.modena.it (nessuna esclusione)",
+    "GET /ricerca?q= (404: Plone/Volto); uso di ++api++/@search: piano comunale di protezione civile; piano di emergenza protezione civile; protezione civile; disabilita' emergenza; persone con disabilita' protezione civile; fragili protezione civile; delibere consiglio comunale",
+    "GET ++api++ /argomenti/protezione-civile e sottopagine (piano PDF, piccolo manuale, avvisi, dove andare)",
+    "Download PDF piano (116 pp., pdftotext) e scansione termini",
+    "curl robots.txt atti-ricerca.comune.modena.it (pagina login, nessuna esclusione; SFERA richiede autenticazione) e atti-l190-provvedimentidirigenti.comune.modena.it (Disallow download atti)",
+    "GET /L190/atto/lista?...anno=2024&numeroMin=1&numeroMax=3 e /L190/atto/show/1282672 (solo metadati, nessun download)",
+    "WebSearch extended: Comune di Modena deliberazione CC n.1 18/01/2024 aggiornamento piano",
+    "WebSearch extended: seduta 18 gennaio 2024 verbale (verbale non reperito)",
+    "WebSearch extended: Modena protezione civile persone con disabilita' consulta handicap",
+    "Comunicati 17 e 20/01/2024 e Piano caldo 2026"
+  ]
+}

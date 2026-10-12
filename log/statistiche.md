@@ -2,9 +2,9 @@
 
 Generato da `scripts/statistiche.py`. **Non modificare a mano.**
 
-**Comuni codificati: 57 su 109** (52% dell'universo).
+**Comuni codificati: 67 su 109** (61% dell'universo).
 
-Popolazione coperta: **12.821.132 abitanti**, pari al 73% dei capoluoghi e a circa il 22% della popolazione italiana.
+Popolazione coperta: **14.127.621 abitanti**, pari al 81% dei capoluoghi e a circa il 24% della popolazione italiana.
 
 ---
 
@@ -14,9 +14,9 @@ Popolazione coperta: **12.821.132 abitanti**, pari al 73% dei capoluoghi e a cir
 
 | Valore | n | % |
 |---|---|---|
-| 0 | 53 | 93% |
-| 1 | 2 | 4% |
-| 2 | 2 | 4% |
+| 0 | 63 | 94% |
+| 1 | 2 | 3% |
+| 2 | 2 | 3% |
 
 ### La natura dello zero
 
@@ -24,19 +24,19 @@ Popolazione coperta: **12.821.132 abitanti**, pari al 73% dei capoluoghi e a cir
 
 | | n | % degli zeri |
 |---|---|---|
-| Zeri totali | 53 | 100% |
-| di cui con una qualche evidenza | 40 | 75% |
-| di cui **documentati da un atto** | 25 | 47% |
-| per **assenza di tracce** | 13 | 25% |
+| Zeri totali | 63 | 100% |
+| di cui con una qualche evidenza | 47 | 75% |
+| di cui **documentati da un atto** | 26 | 41% |
+| per **assenza di tracce** | 16 | 25% |
 
 ### Forza dell'evidenza
 
 | Valore | n | % |
 |---|---|---|
-| atto | 27 | 47% |
-| piano_capitolo_redazione | 16 | 28% |
-| nessuna | 12 | 21% |
-| comunicato_comunale | 2 | 4% |
+| atto | 28 | 42% |
+| piano_capitolo_redazione | 20 | 30% |
+| nessuna | 16 | 24% |
+| comunicato_comunale | 3 | 4% |
 
 ### Stato della delibera di approvazione
 
@@ -44,11 +44,11 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| letta | 30 | 53% |
-| non_reperibile | 22 | 39% |
-| bloccata_da_waf | 3 | 5% |
-| bloccata_da_robots | 1 | 2% |
-| non_cercata | 1 | 2% |
+| letta | 33 | 49% |
+| non_reperibile | 27 | 40% |
+| bloccata_da_robots | 3 | 4% |
+| bloccata_da_waf | 3 | 4% |
+| non_cercata | 1 | 1% |
 
 ---
 
@@ -58,30 +58,31 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| si | 53 | 93% |
-| nr | 4 | 7% |
+| si | 62 | 93% |
+| nr | 5 | 7% |
 
 ### Reperibilità del piano
 
 | Valore | n | % |
 |---|---|---|
-| pagina_viva | 42 | 74% |
-| nessuno | 4 | 7% |
-| portale_regionale | 4 | 7% |
-| attestato_non_pubblicato | 3 | 5% |
-| documenti_vivi_pagina_morta | 2 | 4% |
-| documenti_vivi_pagina_non_reperita | 1 | 2% |
-| pagina_viva_link_rotti | 1 | 2% |
+| pagina_viva | 51 | 76% |
+| nessuno | 5 | 7% |
+| portale_regionale | 4 | 6% |
+| attestato_non_pubblicato | 3 | 4% |
+| documenti_vivi_pagina_morta | 2 | 3% |
+| documenti_vivi_pagina_non_reperita | 1 | 1% |
+| pagina_viva_link_rotti | 1 | 1% |
 
 ### Tipo di documento
 
 | Valore | n | % |
 |---|---|---|
-| piano_completo | 44 | 77% |
-| non_determinabile | 10 | 18% |
-| piano_speditivo | 1 | 2% |
-| piano_stralcio_per_rischio | 1 | 2% |
-| settoriale_multiplo | 1 | 2% |
+| piano_completo | 52 | 78% |
+| non_determinabile | 11 | 16% |
+| estratto_sintesi | 1 | 1% |
+| piano_speditivo | 1 | 1% |
+| piano_stralcio_per_rischio | 1 | 1% |
+| settoriale_multiplo | 1 | 1% |
 
 ### Rispetto alle Indicazioni operative (soglia 22/03/2025)
 
@@ -89,9 +90,9 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| pre | 40 | 70% |
-| post | 12 | 21% |
-| non determinato | 5 | 9% |
+| pre | 49 | 73% |
+| post | 12 | 18% |
+| non determinato | 6 | 9% |
 
 ### I piani post-decreto, uno per uno
 
@@ -120,27 +121,27 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 
 | Valore | n | % |
 |---|---|---|
-| nr | 25 | 44% |
-| si | 17 | 30% |
-| no | 15 | 26% |
+| nr | 29 | 43% |
+| si | 21 | 31% |
+| no | 17 | 25% |
 
 ### Livello del materiale
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 25 | 44% |
-| opuscolo_dedicato | 18 | 32% |
-| pagina_web_divulgativa | 9 | 16% |
-| modulistica_autoprotezione | 5 | 9% |
+| nessuno | 29 | 43% |
+| opuscolo_dedicato | 22 | 33% |
+| pagina_web_divulgativa | 11 | 16% |
+| modulistica_autoprotezione | 5 | 7% |
 
 ### Ambito del materiale
 
 | Valore | n | % |
 |---|---|---|
-| non_applicabile | 26 | 46% |
-| per_rischio | 17 | 30% |
-| piano_generale | 13 | 23% |
-| per_evento | 1 | 2% |
+| non_applicabile | 30 | 45% |
+| per_rischio | 22 | 33% |
+| piano_generale | 14 | 21% |
+| per_evento | 1 | 1% |
 
 ### Formati accessibili
 
@@ -152,7 +153,7 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 | braille | **0** |
 | sottotitoli | **0** |
 
-Su 57 comuni codificati.
+Su 67 comuni codificati.
 
 ---
 
@@ -162,22 +163,22 @@ Su 57 comuni codificati.
 
 | Valore | n | % |
 |---|---|---|
-| nr | 56 | 98% |
-| parziale | 1 | 2% |
+| nr | 65 | 97% |
+| parziale | 2 | 3% |
 
 ### Censimento delle persone
 
 | Valore | n | % |
 |---|---|---|
-| nr | 54 | 95% |
-| si | 3 | 5% |
+| nr | 64 | 96% |
+| si | 3 | 4% |
 
 ### Impegno formale all'inclusione
 
 | Valore | n | % |
 |---|---|---|
-| nr | 52 | 91% |
-| si | 5 | 9% |
+| nr | 62 | 93% |
+| si | 5 | 7% |
 
 > Questi tre campi sono quasi costanti su `nr`. **Non è un dato sui comuni, è un dato sullo strumento:** una struttura di coordinamento interna o una banca dati non lasciano traccia pubblica, quindi una ricognizione desk non può vederle. Va dichiarato nei limiti.
 
@@ -189,9 +190,9 @@ Su 57 comuni codificati.
 
 | Valore | n | % |
 |---|---|---|
-| media | 35 | 61% |
-| bassa | 15 | 26% |
-| alta | 7 | 12% |
+| media | 44 | 66% |
+| bassa | 16 | 24% |
+| alta | 7 | 10% |
 
 ### Ostacoli tecnici incontrati
 
@@ -199,14 +200,15 @@ Un ostacolo tecnico riduce la probabilità di trovare prove *di qualunque cosa*:
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 29 | 51% |
-| waf_403 | 7 | 12% |
-| robots_blocco | 6 | 11% |
-| sito_in_migrazione | 5 | 9% |
-| spa_javascript | 5 | 9% |
-| http_5xx | 3 | 5% |
-| pdf_non_estraibile | 3 | 5% |
-| contenuto_rimosso | 1 | 2% |
+| nessuno | 36 | 54% |
+| robots_blocco | 9 | 13% |
+| waf_403 | 7 | 10% |
+| sito_in_migrazione | 5 | 7% |
+| spa_javascript | 5 | 7% |
+| http_5xx | 3 | 4% |
+| pdf_non_estraibile | 3 | 4% |
+| busta_firma_digitale | 1 | 1% |
+| contenuto_rimosso | 1 | 1% |
 
 ---
 

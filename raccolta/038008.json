@@ -1,0 +1,221 @@
+{
+  "id_comune": "038008",
+  "comune": "Ferrara",
+  "piano_presente": "si",
+  "piano_reperimento": "pagina_viva",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno": "2023",
+  "piano_data_approvazione": "",
+  "piano_anno_fonte": "titolo_piano",
+  "piano_anno_incerto": "no",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "",
+  "piano_url": "https://www.comune.ferrara.it/b/18928/piano-intercomunale-di-protezione-civile",
+  "piano_n_file": 25,
+  "piano_n_fascicoli": 5,
+  "piano_cartografie": 8,
+  "cartografie_stato": "pubblicate",
+  "piano_file_elenco": [
+    {
+      "titolo": "PianoIntercomunale2023",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?id=21569&hash=87105bcec6a26ac3279bd0dbf8e7bc08&size=original",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "A.1-Censimento Elementi Sensibili e Risorse",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=e2c1d57b4cafe69553fdbab54eeacc3d&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_2_1_Carta_Geologica",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=a2511bd8f11e35b470e7929ab7d1419b&canCache=0",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "A_2_2_Densità_della_Popolazione",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=21558355e437867e81b6c3f591f335f8&canCache=0",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "A_3_1_Scenario_Rischio_Idraulico_Fiume_Po_COI",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=075ad78403bb78cc3bc3c70b11a29d54&canCache=0",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "A_3_2_Scenario_Rischio_Idraulico_Fiume_Reno_COI",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=7e13fa216c271891e2b8d2db9095bcd4&canCache=0",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "A_3_3_Scenario_Rischio_Idraulico_Reticolo_Secondario_COI",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=d33147529d1ce9731c8e94937f18ae59&canCache=0",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "A_3_4_modello_intervento_rischio_idraulico_fiume_po",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=8a8cef1615349c522527287115935ff4&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_3_5_Modello_Intervento_Rischio_Idraulico_Fiume_Reno",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=dcb868a1fc264ddf3efb2a64c6083205&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_3_6_MI_Rischio_Idraulico_Reticolo_secondario_Nord",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=225dc8df49edcd356db2b46756404904&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_3_7_MI_Rischio_Idraulico_Reticolo_Secondario_Sud",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=1c99b9e775e59a488c98f8c3b6e27c74&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_4_1_Scenario_Rischio_Chimico_Industriale - PEE 2018",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=b53b12b52013d6186fb8ddac6c92235e&canCache=0",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "A_4_1_1_Scenario_Rischio_Chimico_Industriale - CTR 2019_rid",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=ca6dbe6634c6f37398d874ba37b4332a&canCache=0",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "A_4_2_MI_Rischio_Chimico_Industriale_An_AL_LB_Ve",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=531c420026112fb49bea3280123d1097&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_4_3_MI_Rischio_Chimico_Industriale_Yara",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=ce5c23d203c5ac499cc374c9e0cdcb83&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_5_1_Scenario_Rischio_Sismico_COI",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=4120075cb55d2f9a476ec5735a60ca4f&canCache=0",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "A_5_2_1_Analisi_Condizione_Limite_per_Emergenza_Ferrara",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=b33d1f084d84536688f4889507188a8d&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_5_3_Modello_Intervento_Rischio_Sismico_Masi_Torello",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=494dfa7e5ada94507fa5ee33a4eb3f24&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_5_2_Modello_Intervento_Rischio_Sismico_Ferrara",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=cbb4128b9461234ad56efd68851d90d5&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_5_4_Modello_Intervento_Rischio_Sismico_Voghiera",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=9f9de0bc1a73a618885d6ac29d2862c8&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_6_2_Scenario_e_MI_Rischio_Forti_Precipitazioni_Ferrara",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=f21f1b2dcba4e74637fbc14abebfaa96&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_6_1_Scenario_e_MI_Rischio_Forti_Precipitazioni_COI",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=824a39fd6cd7d6fd86efc5412882648b&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_7_1_Scenario_e_Modello_Intervento_Emergenza_Viabilità",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=de8acc6ac63aee1ae79d31b937293ba4&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_8_1_Scenario_e_MI_Rischio_Incendi_Intefaccia_Nord",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=651486c149cbafead218887baf513152&canCache=0",
+      "tipo": "incerto"
+    },
+    {
+      "titolo": "A_8_2_Scenario_e_MI_Rischio_Incendi_Intefaccia_Sud",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=fc2066c9fd818d3628bd7435464289a4&canCache=0",
+      "tipo": "incerto"
+    }
+  ],
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "Frontespizio, 'CONTRIBUTI': «Per la parte politica» i tre Sindaci; «Per la parte tecnica» il Responsabile e il personale del Servizio Associato di Protezione Civile Terre Estensi e gli Uffici Tecnici di Masi Torello e Voghiera. Nessuna associazione o rappresentanza della disabilita'.",
+  "coinvolgimento_url": "https://www.comune.ferrara.it/attachments/file/view?id=21569&hash=87105bcec6a26ac3279bd0dbf8e7bc08&size=original",
+  "coinvolgimento_fonte_tipo": "altro",
+  "coinvolgimento_evidenza_forza": "piano_capitolo_redazione",
+  "coinvolgimento_soggetti": "",
+  "delibera_url": "",
+  "delibera_stato": "non_reperibile",
+  "soggetti_consultati": [],
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+  "materiali_comunicativi": "si",
+  "materiali_livello": "opuscolo_dedicato",
+  "materiali_tipo": "opuscolo|pagina_web",
+  "materiali_url": "https://www.comune.ferrara.it/attachments/file/view?hash=87804af2c7d9aa75e1909f8738e62956&canCache=0|https://www.comune.ferrara.it/attachments/file/view?hash=dbe9f85aff5a4f415b94ff7cd7b3b094&canCache=0|https://www.comune.ferrara.it/attachments/file/view?hash=9587657bdf029044a94b8ff7440694f2&canCache=0|https://www.comune.ferrara.it/attachments/file/view?hash=35e25a38998254d6fdad83618e139f67&canCache=0",
+  "materiali_n": 8,
+  "materiali_ambito": "per_rischio",
+  "materiali_elenco": [
+    {
+      "titolo": "Opuscolo rischio alluvione e misure di autoprotezione (7 pp., 2021)",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=87804af2c7d9aa75e1909f8738e62956&canCache=0"
+    },
+    {
+      "titolo": "Opuscolo rischio sismico (8 pp., 2014)",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=dbe9f85aff5a4f415b94ff7cd7b3b094&canCache=0"
+    },
+    {
+      "titolo": "Opuscolo rischio industriale",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=9587657bdf029044a94b8ff7440694f2&canCache=0"
+    },
+    {
+      "titolo": "Opuscolo rischio piogge eccezionali",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=35e25a38998254d6fdad83618e139f67&canCache=0"
+    },
+    {
+      "titolo": "Autoprotezione criticita' idraulica (scheda 1 p.)",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=166bacb612ed577b59b116b92d403cdf&canCache=0"
+    },
+    {
+      "titolo": "Autoprotezione rischio sismico",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=061b7f0f4a3e14aabe69eec7eaa60af8&canCache=0"
+    },
+    {
+      "titolo": "Autoprotezione rischio industriale",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=d53a6e87629343dc81dae392a63eb910&canCache=0"
+    },
+    {
+      "titolo": "Autoprotezione piogge eccezionali",
+      "url": "https://www.comune.ferrara.it/attachments/file/view?hash=15296eabf629a6e9169c90db7d874559&canCache=0"
+    }
+  ],
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "nessuno",
+  "confidenza": "media",
+  "ostacoli_tecnici": "nessuno",
+  "data_accesso": "2026-10-12",
+  "note": "PIANO: 'Piano Intercomunale di Protezione Civile' dell'Associazione Intercomunale Terre Estensi (Ferrara, Masi Torello, Voghiera), Servizio Associato di Protezione Civile con sede a Ferrara; e' il piano vigente anche del Comune di Ferrara (non e' un piano provinciale/d'ambito, quindi ammesso §2.2). PDF principale 'PianoIntercomunale2023' (163 pp., Adobe Acrobat 11 del 14/02/2023, copertina 'EDIZIONE 2023') + 25 allegati A.* sulla pagina https://www.comune.ferrara.it/b/18928 (aggiornata 14/02/2023). Il frontespizio dichiara: 'Approvato: Delibera Consiglio Comunale di Ferrara verbale n. 10 PG 120672 del 14/12/2015; CC Masi Torello n. 7 del 25/02/2016; CC Voghiera n. 3 del 07/03/2016. Ultimi Aggiornamenti: DGC Ferrara 2022-13 del 25/01/2022 e 2022-255 del 31/05/2022'. La pagina cita anche 'Delibera GC-2019-562 PG-2019-124561 del 08-10-2019'. Il comunicato comunale del 25/01/2022 (Cronaca Comune) dice 'adottata nel 2015 e aggiornata nel 2019' e che il 25/01/2022 la Giunta ha approvato l'aggiornamento. SCELTA ANNO (R6a): si codifica la versione piu' recente pubblicata, l'EDIZIONE 2023 (titolo_piano); l'impianto e' del Consiglio 14/12/2015, gli aggiornamenti 2019/2022 sono di Giunta (non 'stralci per rischio': sono riedizioni del piano generale). Non ho valorizzato piano_data_approvazione perche' l'edizione 2023 non cita un proprio atto e la data piu' recente attestata e' di Giunta (DGC 255 del 31/05/2022); qualunque scelta (14/12/2015 Consiglio, 31/05/2022 Giunta, 2023) da' pre-2025. PROPOSTA al codebook: R6 non prevede il caso 'impianto consiliare + aggiornamenti di Giunta + riedizione senza atto'. DELIBERA: non letta. Gli atti (CC verbale n. 10 PG 120672/15 e DGC 2022-13, 2022-255) non sono pubblicati sul sito principale; l'archivio delibere sta su ferrara.trasparenza-valutazione-merito.it (portale Liferay/JCityGov, robots permissivo) ma la ricerca avviene via portlet JavaScript che con curl non restituisce risultati: limite del NOSTRO strumento (R11), non autorizza nr. Da riprendere con browser/revisione umana. Per questo lo zero e' OSSERVATO, non documentato dall'atto; la fonte e' il capitolo 'Contributi' del piano (constatativo, nomina i redattori: Sindaci, personale del Servizio Associato, uffici tecnici dei tre Comuni) -> piano_capitolo_redazione, senza associazioni di rappresentanza. COINVOLGIMENTO: 0. Nel piano (163 pp.) la parola 'disabil' compare una volta (servizi igienici in un'area di accoglienza) e 'non autosufficienti' nei modelli di evacuazione (contenuto, non processo: lead Fase 2, non codificato). Il progetto caldo 'UFFA CHE AFA!!' (Comune, AUSL, Sant'Anna, CUP 2000, volontariato; over 75) e' mono-rischio estivo. WebSearch extended x3: nessuna consulta/associazione di disabilita' collegata al piano; il Piano provinciale e d'ambito (BUR 287 del 20/11/2025, sez. 4.8 fragilita' e disabilita') e' sovracomunale ed escluso. IMPEGNO nr; COORDINAMENTO nr (nessuna struttura multi-attore ex Indicazioni 2025; C.O.C./C.O.I. e funzioni sono contenuto del piano, lista nera §4); CENSIMENTO nr/nessuno (il piano prevede 'censimento della popolazione' da fare in fase di evacuazione: previsione del piano, non sistema in funzione). La convenzione per la gestione associata della PC fra Ferrara, Voghiera e Masi Torello rinnovata il 15-16/12/2025 (fascicolo 181/25) e' un accordo di gestione, non un impegno inclusivo. MATERIALI: si/opuscolo_dedicato, ambito per_rischio. Il Servizio Associato pubblica sulle pagine di rischio (rischio idraulico, sismico, industriale, piogge eccezionali; raggiungibili da Nucleo di Protezione Civile > Correlati) opuscoli dedicati al territorio Terre Estensi e schede di 'autoprotezione': alluvione 7 pp. (PDF creato 27/01/2021), sismico 8 pp. (2014; cita 'persone con disabilita'' solo come invito ad aiutare), industriale e piogge eccezionali. Per R9 non ho altri opuscoli multilingue/LIS/easy-to-read: nessuna evidenza trovata di lis, caa, easy_to_read, braille o lingue straniere nei PDF aperti (alluvione, sismico, scheda idraulica). Esclusi: sistema di allertamento, Telegram @PROTCIVFE, pagine rischio di sola descrizione. CARTOGRAFIE: 8 allegati identificati dal titolo come carte/scenari (carta geologica, densita' popolazione, scenari idraulici, chimico-industriale, sismico); gli altri allegati A_* sono 'incerto' (modelli d'intervento con mappa e testo). Dimensione sondata con HEAD su 4 allegati (200, application/pdf, fino a 7 MB). Attesa DPC 2022: piano dichiarato -> concordante. Il piano e tutti i suoi atti precedono le Indicazioni DPC del 10/03/2025.",
+  "coder": "stadio2-EmiliaRomagnaA-sonnet55",
+  "query_log": [
+    "curl robots.txt www.comune.ferrara.it ('Disallow: ./' = nessuna esclusione reale), servizi.comune.fe.it (redirect a servizi.comune.ferrara.it), www.cronacacomune.it, ferrara.trasparenza-valutazione-merito.it",
+    "GET /it/ricerca?q=piano+comunale+protezione+civile (risultati dinamici, vuoto)",
+    "WebSearch extended: Comune di Ferrara piano comunale di protezione civile approvato delibera consiglio",
+    "WebSearch extended: DGC 2022 255 31/05/2022 aggiornamento piano intercomunale",
+    "WebSearch extended: Verbale 10 PG 120672/15 14/12/2015 consiglio comunale",
+    "WebSearch extended: opuscolo cittadini Terre Estensi",
+    "WebSearch extended: persone con disabilita' emergenza Ferrara",
+    "GET /b/18928 piano (HTML con 26 allegati), download PDF principale e pdftotext",
+    "GET pagine rischio alluvione/sismico/industriale/piogge e download di 3 PDF",
+    "GET cronacacomune.it notizia 44114 (25/01/2022)",
+    "GET ferrara.trasparenza-valutazione-merito.it albo-pretorio e Archivio Delibere (portlet JS, nessun risultato)"
+  ]
+}

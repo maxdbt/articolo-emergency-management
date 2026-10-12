@@ -1,0 +1,326 @@
+{
+  "id_comune": "097042",
+  "comune": "Lecco",
+  "piano_presente": "si",
+  "piano_reperimento": "pagina_viva",
+  "piano_tipo_documento": "estratto_sintesi",
+  "piano_anno": "2024",
+  "piano_data_approvazione": "2024-11-26",
+  "piano_anno_fonte": "delibera",
+  "piano_anno_incerto": "no",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "",
+  "piano_url": "https://www.comune.lecco.it/Servizi/Piano-di-Protezione-Civile",
+  "piano_n_file": 48,
+  "piano_n_fascicoli": 7,
+  "piano_cartografie": 42,
+  "cartografie_stato": "pubblicate",
+  "piano_file_elenco": [
+    {
+      "titolo": "Tavola 1/A Pericolosità Idrogeologica",
+      "url": "https://www.comune.lecco.it/content/download/4859/110773/file/1_IDROGEOLOGICO_Tav_1_A_pericolosita_idrogeologica.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Tavola 1/B Rischio Idrogeologico",
+      "url": "https://www.comune.lecco.it/content/download/4860/110815/file/2_IDROGEOLOGICO_Tav_1_B_rischio_idrogeologico.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Idrogeologico 001 - Corso Bergamo",
+      "url": "https://www.comune.lecco.it/content/download/4862/110907/file/4_IDROGEOLOGICO_SRIG_001_Rischio_Idrogeologico_001_-_Corso_Bergamo.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Idrogeologico 002 - Sant'Egidio",
+      "url": "https://www.comune.lecco.it/content/download/4863/110949/file/5_IDROGEOLOGICO_SRIG_002_Rischio_Idrogeologico_002_-_Sant'Egidio.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Idrogeologico 003 - Le Caviate",
+      "url": "https://www.comune.lecco.it/content/download/4864/110991/file/6_IDROGEOLOGICO_SRIG_003_Rischio_Idrogeologico_003_-_Le_Caviate.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Idrogeologico 004 - Rancio Superiore",
+      "url": "https://www.comune.lecco.it/content/download/4865/111033/file/7_IDROGEOLOGICO7SRIG_004_Rischio_Idrogeologico_004_-_Rancio_Superiore.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Idrogeologico 005 - Laorca",
+      "url": "https://www.comune.lecco.it/content/download/4866/111075/file/8_IDROGEOLOGICO_SRIG_005_Rischio_Idrogeologico_005_-_Laorca.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Idrogeologico 006 - Via Silvio Pellico",
+      "url": "https://www.comune.lecco.it/content/download/4867/111117/file/3_IDROGEOLOGICO_SRIG_006_Rischio_Idrogeologico_006_-_Via_Silvio_Pellico.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Norme di comportamento",
+      "url": "https://www.comune.lecco.it/content/download/4868/111159/file/9_IDROGEOLOGICO_norme_di_comportamento.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "Tavola 2/A Pericolosità Idraulica - torrenti",
+      "url": "https://www.comune.lecco.it/content/download/4869/111201/file/1_IDRAULICO_Tav_2_A_pericolosita_idraulica_-_torrenti.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Tavola 2/B Rischio Idraulico - torrenti",
+      "url": "https://www.comune.lecco.it/content/download/4870/111243/file/2_IDRAULICO_Tav_2_B_rischio_idraulico_-_torrenti.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Idraulico 001 - Gerenzone Via Bixio",
+      "url": "https://www.comune.lecco.it/content/download/4871/111285/file/5_IDRAULICO_SRI_001_Rischio_Idraulico_001_-_Gerenzone_Via_Bixio.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Idraulico 002 - Caldone Via Carlo Porta",
+      "url": "https://www.comune.lecco.it/content/download/4872/111327/file/6_IDRAULICO_SRI_002_Rischio_Idraulico_002_-_Caldone_Via_Carlo_Porta.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Idraulico 005 - Cascata Culigo",
+      "url": "https://www.comune.lecco.it/content/download/4873/111369/file/9_IDRAULICO_SRI_005_Rischio_Idraulico_005_-_Cascata_Culigo.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Idraulico 006 - Torrente Moeda",
+      "url": "https://www.comune.lecco.it/content/download/4874/111411/file/10_IDRAULICO_SRI_006_Rischio_Idraulico_006_-_Torrente_Moeda.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Idraulico 007 - Sottopasso Carlo Alberto",
+      "url": "https://www.comune.lecco.it/content/download/4875/111453/file/11_IDRAULICO_SRI_007_Rischio_Idraulico_007_-_Sottopasso_Carlo_Alberto.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Tavola 2/C Pericolosità Idraulica - lacuale",
+      "url": "https://www.comune.lecco.it/content/download/4876/111495/file/3_IDRAULICO_Tav_2_C_pericolosita_idraulica_-_lacuale.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Tavola 2/D Rischio Idraulico - lacuale",
+      "url": "https://www.comune.lecco.it/content/download/4877/111537/file/4_IDRAULICO_Tav_2_D_rischio_idraulico_-_lacuale.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Idraulico 003 - Pescarenico",
+      "url": "https://www.comune.lecco.it/content/download/4878/111579/file/7_IDRAULICO_SRI_003_Rischio_Idraulico_003_-_Pescarenico.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Idraulico 004 - Campeggio",
+      "url": "https://www.comune.lecco.it/content/download/4879/111621/file/8_IDRAULICO_SRI_004_Rischio_Idraulico_004_-_Campeggio.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Norme di comportamento",
+      "url": "https://www.comune.lecco.it/content/download/4880/111663/file/12_IDRAULICO_norme_di_comportamento.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "Tavola 3 pericolosita e rischio incendio boschivo",
+      "url": "https://www.comune.lecco.it/content/download/4881/111705/file/1_INCENDIO_BOSCHIVO_Tav_3_pericolosita_e_rischio_incendio_boschivo.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Norme di comportamento",
+      "url": "https://www.comune.lecco.it/content/download/4882/111747/file/2_INCENDIO_BOSCHIVO_norme_di_comportamento.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "Tavola 4 Rischio Sismico",
+      "url": "https://www.comune.lecco.it/content/download/4883/111789/file/1_SISMICO_Tav_4_rischio_sismico.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Sismico 001 - Acquate",
+      "url": "https://www.comune.lecco.it/content/download/4884/111831/file/2_SISMICO_SRS_001_Rischio_Sismico_001_-_Acquate.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Sismico 002 - Pescarenico",
+      "url": "https://www.comune.lecco.it/content/download/4885/111873/file/3_SISMICO_SRS_002_Rischio_Sismico_002_-_Pescarenico.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Sismico 003 - Via sant Egidio",
+      "url": "https://www.comune.lecco.it/content/download/4886/111915/file/4_SISMICO_SRS_003_Rischio_Sismico_003_-_Via_sant_Egidio.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Sismico 004 - Lecco centro",
+      "url": "https://www.comune.lecco.it/content/download/4887/111957/file/5_SISMICO_SRS_004_Rischio_Sismico_004_-_Lecco_centro.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Sismico 005 - Laorca",
+      "url": "https://www.comune.lecco.it/content/download/4888/111999/file/6_SISMICO_SRS_005_Rischio_Sismico_005_-_Laorca.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Norme di comportamento",
+      "url": "https://www.comune.lecco.it/content/download/4889/112041/file/7_SISMICO_norme_di_comportamento.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "Tavola 5 Rischio Industriale",
+      "url": "https://www.comune.lecco.it/content/download/4890/112083/file/1_INDUSTRIALE_Tav_5_rischio_industriale.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Industriale PEE 001 - Fiocchi",
+      "url": "https://www.comune.lecco.it/content/download/4891/112125/file/3_INDUSTRIALE_SRA_001_Rischio_Industriale_PEE_001_-_Fiocchi.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rischio Industriale PEE 002 - Carbitalia",
+      "url": "https://www.comune.lecco.it/content/download/4892/112167/file/4_INDUSTRIALE_SRA_002_Rischio_Industriale_PEE_002_-_Carbitalia.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rifiuti Lombardini PEE",
+      "url": "https://www.comune.lecco.it/content/download/4893/112209/file/5_INDUSTRIALE_SRA_003_Rifiuti_Lombardini_PEE.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rifiuti Arlenico PEE",
+      "url": "https://www.comune.lecco.it/content/download/4895/112293/file/6_INDUSTRIALE_SRA_004_Rifiuti_Arlenico_PEE.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rifiuti Centro Raccolta PEE",
+      "url": "https://www.comune.lecco.it/content/download/4896/112335/file/7_INDUSTRIALE_SRA_005_Rifiuti_Centro_Raccolta_PEE.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rifiuti Frigerio PEE",
+      "url": "https://www.comune.lecco.it/content/download/4897/112377/file/8_INDUSTRIALE_SRA_006_Rifiuti_Frigerio_PEE.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Rifiuti Autodemolizione lecchese PEE",
+      "url": "https://www.comune.lecco.it/content/download/4898/112419/file/9_INDUSTRIALE_SRA_007_Rifiuti_Autodemolizione_lecchese_PEE.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "depuratore PEE",
+      "url": "https://www.comune.lecco.it/content/download/4899/112461/file/10_INDUSTRIALE_SRA_008_depuratore_PEE.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Tavola 6 Rischio Stradale",
+      "url": "https://www.comune.lecco.it/content/download/4900/112503/file/2_INDUSTRIALE_Tav_6_rischio_stradale.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Norme di comportamento",
+      "url": "https://www.comune.lecco.it/content/download/4901/112545/file/11_INDUSTRIALE_norme_di_comportamento.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "Tavola 7 Pericolo e Rischio Valanghe",
+      "url": "https://www.comune.lecco.it/content/download/4902/112587/file/1_VALANGHE_Tav_7_pericolo_e_rischio_valanghe.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Norme di comportamento",
+      "url": "https://www.comune.lecco.it/content/download/4903/112629/file/2_VALANGHE_norme_di_comportamento.pdf",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "Tavola 8 Strutture strategiche e rilevanti - con tabelle",
+      "url": "https://www.comune.lecco.it/content/download/4904/112671/file/Tav_8_strutture_strategiche_e_rilevanti_-_con_tabelle.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Tavola 9 Aree assistenza alla popolazione",
+      "url": "https://www.comune.lecco.it/content/download/4905/112713/file/Tav_9_aree_assistenza_alla_popolazione.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Tavola 10 Monitoraggio schede dissesti",
+      "url": "https://www.comune.lecco.it/content/download/4906/112755/file/Tav_10_monitoraggio_schede_dissesti.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Tavola 11 Ambiti multirischio",
+      "url": "https://www.comune.lecco.it/content/download/4907/112797/file/Tav_11_ambiti_multirischio.pdf",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "Tavola 12 Parcheggi e punti di accesso",
+      "url": "https://www.comune.lecco.it/content/download/4908/112839/file/Tav_12_parcheggi_e_punti_di_accesso.pdf",
+      "tipo": "cartografia"
+    }
+  ],
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "",
+  "coinvolgimento_url": "https://www.comune.lecco.it/ocmultibinary/download/4861/110883/4/82bd4a9f521eeaff140cffa17a6e710d.pdf/file/dlc_00042_26-11-2024.pdf",
+  "coinvolgimento_fonte_tipo": "nessuna",
+  "coinvolgimento_evidenza_forza": "nessuna",
+  "coinvolgimento_soggetti": "",
+  "delibera_url": "https://www.comune.lecco.it/ocmultibinary/download/4861/110883/4/82bd4a9f521eeaff140cffa17a6e710d.pdf/file/dlc_00042_26-11-2024.pdf",
+  "delibera_stato": "letta",
+  "soggetti_consultati": [],
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+  "materiali_comunicativi": "si",
+  "materiali_livello": "opuscolo_dedicato",
+  "materiali_tipo": "brochure",
+  "materiali_url": "https://www.comune.lecco.it/content/download/4868/111159/file/9_IDROGEOLOGICO_norme_di_comportamento.pdf|https://www.comune.lecco.it/content/download/4880/111663/file/12_IDRAULICO_norme_di_comportamento.pdf|https://www.comune.lecco.it/content/download/4882/111747/file/2_INCENDIO_BOSCHIVO_norme_di_comportamento.pdf|https://www.comune.lecco.it/content/download/4889/112041/file/7_SISMICO_norme_di_comportamento.pdf|https://www.comune.lecco.it/content/download/4901/112545/file/11_INDUSTRIALE_norme_di_comportamento.pdf|https://www.comune.lecco.it/content/download/4903/112629/file/2_VALANGHE_norme_di_comportamento.pdf",
+  "materiali_n": 6,
+  "materiali_ambito": "per_rischio",
+  "materiali_elenco": [
+    {
+      "titolo": "Norme di comportamento del cittadino in caso di emergenza (9_IDROGEOLOGICO_norme_di_comportamento.pdf)",
+      "url": "https://www.comune.lecco.it/content/download/4868/111159/file/9_IDROGEOLOGICO_norme_di_comportamento.pdf"
+    },
+    {
+      "titolo": "Norme di comportamento del cittadino in caso di emergenza (12_IDRAULICO_norme_di_comportamento.pdf)",
+      "url": "https://www.comune.lecco.it/content/download/4880/111663/file/12_IDRAULICO_norme_di_comportamento.pdf"
+    },
+    {
+      "titolo": "Norme di comportamento del cittadino in caso di emergenza (2_INCENDIO_BOSCHIVO_norme_di_comportamento.pdf)",
+      "url": "https://www.comune.lecco.it/content/download/4882/111747/file/2_INCENDIO_BOSCHIVO_norme_di_comportamento.pdf"
+    },
+    {
+      "titolo": "Norme di comportamento del cittadino in caso di emergenza (7_SISMICO_norme_di_comportamento.pdf)",
+      "url": "https://www.comune.lecco.it/content/download/4889/112041/file/7_SISMICO_norme_di_comportamento.pdf"
+    },
+    {
+      "titolo": "Norme di comportamento del cittadino in caso di emergenza (11_INDUSTRIALE_norme_di_comportamento.pdf)",
+      "url": "https://www.comune.lecco.it/content/download/4901/112545/file/11_INDUSTRIALE_norme_di_comportamento.pdf"
+    },
+    {
+      "titolo": "Norme di comportamento del cittadino in caso di emergenza (2_VALANGHE_norme_di_comportamento.pdf)",
+      "url": "https://www.comune.lecco.it/content/download/4903/112629/file/2_VALANGHE_norme_di_comportamento.pdf"
+    }
+  ],
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "nessuno",
+  "confidenza": "media",
+  "ostacoli_tecnici": "nessuno",
+  "data_accesso": "2026-10-12",
+  "note": "ROBOTS: www.comune.lecco.it ha un robots.txt con User-agent * e lunga lista di bot bloccati per nome (563 righe User-agent; nessun agente Claude/anthropic nominato); percorsi usati (/Servizi/, /Amministrazione/, /content/download/, /ocmultibinary/, /sitemap.xml) non esclusi; i percorsi /content/search, /content/view, /Media, /archivio NON sono stati usati. PIANO: pagina viva https://www.comune.lecco.it/Servizi/Piano-di-Protezione-Civile, titolo 'Piano di Protezione Civile comunale approvato con Delibera di Consiglio comunale n. 42 del 26/11/2024', linkata dalla pagina dell'ufficio Protezione Civile. DCC n. 42 del 26/11/2024 (letta, 6 pp., PDF sul sito, 26 voti favorevoli) approva il nuovo Piano, che 'abroga e sostituisce' il Piano di emergenza comunale DCC n. 39 del 20/09/2010 (aggiornato con DGC 232/2019, 169/2021, 177/2022, solo contenuti operativi). Consiglio, atto finale: pre/post = pre (26/11/2024). Il piano approvato (44 elaborati, fra cui 'Relazione generale _PPC_Lecco_2024' e 'Relazione PPC784 estratto da PPC online') NON e' integralmente pubblicato: la pagina dichiara di riportare 'un estratto di tale elaborato per la consultazione dei cittadini' = 48 PDF (42 fra tavole di pericolosita'/rischio, tavole tematiche 8-12 e schede-scenario SRI/SRIG/SRS/SRA/PEE; 6 'Norme di comportamento'); la Relazione generale non e' fra i file (tipo documento estratto_sintesi, confidenza non oltre media). I fascicoli (7) = macro-sezioni della pagina (idrogeologico, idraulico, incendio, sismico, industriale e stradale, valanghe, varie). Il PDF della delibera e l'indice dei PEE (8 schede SRA 'PEE' per rifiuti/industria, 2 tavole) sono parte del corpus pubblicato; non sono stati contati altri piani. COINVOLGIMENTO: delibera letta per intero: nomina solo l'Assessore proponente (Simona Piazza), i pareri art. 49 del Responsabile del servizio e del Responsabile ragioneria, il voto del Consiglio; nessun soggetto dell'istruttoria o della redazione. E' quindi iter istituzionale (v1.13): muta sul processo => forza 'nessuna', zero OSSERVATO (R12), soggetti_consultati vuoto. Nessun capitolo di redazione letto (la Relazione generale non e' pubblicata). Nessuna fonte di processo trovata (WebSearch extended su disabilita'/associazioni: nulla di Lecco). MATERIALI: sulla pagina del piano, rivolta ai cittadini ('estratto... per la consultazione dei cittadini dal quale emergono... le norme di comportamento che ogni cittadino e' tenuto a conoscere'), il Comune pubblica sei PDF di 2 pagine 'Norme di comportamento del cittadino in caso di emergenza' (idrogeologico, idraulico, incendio boschivo, sismico, industriale/stradale, valanghe; creato 18/12/2024), uno per rischio, confezionati come schede 'prima/durante/dopo' per la popolazione. Per il discriminante editoriale v1.4 (funzione dichiarata di informare + raggiungibilita' da contesto per cittadini; precedenti Fermo e Belluno) => si/opuscolo_dedicato/per_rischio. DUBBIO (R9) da annotare: il testo e' generico (stile Io Non Rischio/DPC, rimanda a 'consulta il Piano...'), non specifico del territorio, e la pagina e' la stessa di atterraggio del piano; se l'arbitraggio le considerasse materiale di terzi o parte della scheda del piano il valore diventa nr (o no). Nel PDF idrogeologico compare 'persone disabili' solo nel punto 'verifica se vi sono persone che necessitano assistenza': nessun LIS/CAA/easy-to-read/braille. Il servizio 'Allerte di Protezione Civile' (sistema di allertamento) e' escluso. COORDINAMENTO/CENSIMENTO/IMPEGNO: nessuna fonte trovata; nr (R4). Wayback non disponibile (par. 2-ter). Registro DPC 2022: si, coerente.",
+  "coder": "stadio2-LombardiaB-sonnet55",
+  "query_log": [
+    "curl robots.txt www.comune.lecco.it (nessun Claude/anthropic)",
+    "WebSearch extended: Comune di Lecco piano protezione civile deliberazione",
+    "sitemap.xml (159 URL): nessuna pagina utile oltre agli argomenti",
+    "pagine /Servizi/Piano-di-Protezione-Civile, /Amministrazione/Uffici/Protezione-Civile, /Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto",
+    "DCC 42/2024 (pdftotext, letta per intero)",
+    "norme di comportamento idrogeologico (pdftotext)",
+    "Determina 1531/2024 (volontariato, non pertinente)",
+    "WebSearch extended: Lecco persone con disabilita' fragili censimento (nulla di locale)",
+    "WebSearch: Lecco nuovo piano approvato novembre 2024 (conferma DCC 42)"
+  ]
+}
