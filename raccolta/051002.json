@@ -1,0 +1,74 @@
+{
+  "id_comune": "051002",
+  "comune": "Arezzo",
+  "piano_presente": "si",
+  "piano_reperimento": "documenti_vivi_pagina_non_reperita",
+  "piano_tipo_documento": "non_determinabile",
+  "piano_anno": "2023",
+  "piano_anno_fonte": "titolo_file",
+  "piano_anno_incerto": "si",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "",
+  "piano_url": "https://www.comune.arezzo.it/sites/default/files/estratto_piano_di_protezione_civile_2023.pdf",
+  "piano_n_file": 1,
+  "piano_n_fascicoli": 1,
+  "piano_cartografie": 0,
+  "cartografie_stato": "citate_non_pubblicate",
+  "piano_file_elenco": [
+    {
+      "titolo": "Piano di Protezione Civile del Comune di Arezzo - Revisione 21 dicembre 2023 (156 pp.; file 'estratto_piano_di_protezione_civile_2023.pdf')",
+      "url": "https://www.comune.arezzo.it/sites/default/files/estratto_piano_di_protezione_civile_2023.pdf",
+      "tipo": "testuale"
+    }
+  ],
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "«Il Piano di Protezione Civile è stato realizzato da: Dott. Alessandro Forzoni [Servizio Ambiente, Clima e Protezione Civile]. Hanno collaborato per la realizzazione del presente piano: Per.Ind. Daniele Baldi, Ing. Francesco De Figlio, Geom. Luca Senserini (Servizio Ambiente, Clima e Protezione Civile) [...] Dott. Geol. Annalisa Romizi (Ufficio tutela ambientale)»",
+  "coinvolgimento_url": "https://www.comune.arezzo.it/sites/default/files/estratto_piano_di_protezione_civile_2023.pdf",
+  "coinvolgimento_fonte_tipo": "altro",
+  "coinvolgimento_soggetti": "",
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+  "materiali_comunicativi": "no",
+  "materiali_livello": "pagina_web_divulgativa",
+  "materiali_tipo": "pagina_web",
+  "materiali_url": "https://www.comune.arezzo.it/informazioni-di-protezione-civile",
+  "materiali_n": 1,
+  "materiali_ambito": "piano_generale",
+  "materiali_elenco": [
+    {
+      "titolo": "Informazioni di protezione civile (aree di attesa e di ricovero, mezzi) con planimetria e legenda",
+      "url": "https://www.comune.arezzo.it/informazioni-di-protezione-civile"
+    }
+  ],
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "nessuno",
+  "confidenza": "bassa",
+  "ostacoli_tecnici": "nessuno",
+  "data_accesso": "2026-10-12",
+  "note": "AREZZO. PIANO: l'unico documento reperito e' il PDF 'PIANO DI PROTEZIONE CIVILE 2023 def' (156 pp., 3,2 MB, titolo sul frontespizio 'Revisione: 21 dicembre 2023', Servizio Ambiente, Clima e Protezione Civile), URL .../sites/default/files/estratto_piano_di_protezione_civile_2023.pdf. Last-Modified HTTP 07/04/2025, PDF creato 08/01/2024. NON trovati ne' la scheda comunale che lo linka (la pagina /protezione-civile e /informazioni-di-protezione-civile non lo citano; il vecchio percorso Plone 'revisione-piano-comunale-di-protezione-civile-1' dà 404), ne' gli estremi (numero/data/organo) della delibera di approvazione: il testo non li riporta (il piano cita la DGR Toscana 911/2022). Quindi: piano_anno 2023 da titolo del file/frontespizio (rango basso), piano_anno_incerto = si perche' la data di revisione non e' la data di approvazione, che potrebbe essere 2024 o 2025: NON si puo' escludere 'post' 10/03/2025 e non si puo' affermare 'pre'. Lo stesso nome del file dice 'estratto': piano_tipo_documento = non_determinabile (156 pp., con struttura da piano completo, ma estratto per nome). Soglia §2.2: documento raggiungibile online = si; senza estremi dell'atto, nessuna attestazione istituzionale con numero e data. CONTROLLO INCROCIATO KML regionale: 'FASE DI PREDISPOSIZIONE', anno aggiornamento 2017, link alla pagina /area-tematica/protezione-civile (ora 404): DISCORDA nettamente (2017 vs 2023) -> allo Stadio 3 (R: discordanza registrata). Una ricerca web riporta anche che il piano del 2002 fu approvato con GC n. 635 del 23/09/2002 e che un 'PIANO DI PROTEZIONE CIVILE 2017.pdf' fu ospitato sul vecchio sito. Il Piano Provinciale (DCP n. 5 del 19/02/2025) NON e' il piano comunale. COINVOLGIMENTO: la pagina di redazione del piano (frontespizio) e' CONSTATATIVA ('realizzato da... hanno collaborato...') e elenca solo personale interno: zero con fonte piano_capitolo_redazione, non 'atto' (delibera non reperita -> delibera_stato non_reperibile). Nessuna associazione ne' soggetto della disabilita'. Le menzioni del piano su 'assistenza alle persone in condizioni di fragilita' sociale, con disabilita'' (cap. competenze dei Comuni, copiato dalla direttiva) sono contenuto, non processo. MATERIALI: solo la pagina web 'Informazioni di protezione civile' (aree di attesa/ricovero, mezzi, planimetria e legenda in PDF): pagina_web_divulgativa -> no; nessun opuscolo/LIS/CAA trovato (ricerca interna Drupal /search/ esclusa da robots, quindi ricerca per slug, sitemap 404 e WebSearch). Cartografie: planimetria luoghi emergenza + legenda sulla pagina informativa; nel piano le tavole non risultano pubblicate -> citate_non_pubblicate, non verificato. IMPEGNO/COORDINAMENTO/CENSIMENTO: nulla trovato -> nr. Wayback non raggiungibile (R11), nessun campo dedotto da questo. robots.txt www.comune.arezzo.it: solo /search/ e path tecnici esclusi.",
+  "coder": "stadio2-ToscanaA-sonnet55",
+  "piano_data_approvazione": "",
+  "coinvolgimento_evidenza_forza": "piano_capitolo_redazione",
+  "delibera_url": "",
+  "delibera_stato": "non_reperibile",
+  "soggetti_consultati": [
+    "Dott. Alessandro Forzoni (Direttore, Servizio Ambiente, Clima e Protezione Civile)",
+    "Per.Ind. Daniele Baldi, Ing. Francesco De Figlio, Geom. Luca Senserini (Servizio Ambiente, Clima e Protezione Civile)",
+    "Dott. Geol. Annalisa Romizi (Ufficio tutela ambientale)"
+  ],
+  "query_log": [
+    "curl robots.txt www.comune.arezzo.it",
+    "GET /sitemap.xml (404)",
+    "GET /protezione-civile, /informazioni-di-protezione-civile, home",
+    "tentativi slug Drupal documento-pubblico/servizi/novita piano-di-protezione-civile* (tutti 404)",
+    "percorsi Plone storici ufficio-sicurezza-del-lavoro... (404)",
+    "WebSearch extended x3: piano comunale approvato delibera; aggiornamento 2025; opuscolo/fragili",
+    "HEAD+download PDF piano, solo frontespizio/redazione/delibere (grep)",
+    "KML regionale riga AREZZO"
+  ]
+}

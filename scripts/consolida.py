@@ -94,6 +94,9 @@ ENUM = {
     'coinvolgimento_fonte_tipo': {'delibera', 'news_comunale', 'verbale', 'stampa',
                                   'sito_associazione', 'altro', 'nessuna', ''},
     'delibera_stato': {'letta', 'reperita_non_estraibile', 'bloccata_da_waf',
+                       # v1.13: l'atto esiste ma sta su un host il cui robots.txt
+                       # lo esclude. Non si aggira: si registra.
+                       'bloccata_da_robots',
                        'non_reperibile', 'non_cercata'},
     'confidenza': {'alta', 'media', 'bassa'},
     'piano_anno_incerto': {'si', 'no'},
