@@ -42,6 +42,105 @@ per caso: una regola decisa su un comune singolo rischia di non reggere sugli al
 
 ---
 
+## 🔴 Il reperto principale: **il codebook contiene le risposte**
+
+**È un difetto del disegno, non degli agenti, e cambia come il κ va calcolato e riportato.**
+
+Segnalato da `doppia-opus-B`, che lo ha dichiarato spontaneamente come «violazione
+sostanziale della cecità, non procedurale». Ha ragione.
+
+Il protocollo impone al secondo codificatore di leggere **integralmente** `codebook.md`.
+Ma il codebook è un documento didattico, cresciuto documentando **caso d'origine per caso
+d'origine** ogni regola che le undici revisioni hanno aggiunto. Quei casi d'origine sono i
+comuni già codificati, e il codebook ne riporta spesso **il codice assegnato**:
+
+- §2.5: «**Ancona**, 2 flyer per cittadini e scuole allegati alla scheda ma confezionati
+  come prodotti divulgativi → **sì**»;
+- §2.2: «*Caso d'origine della soglia:* **Salerno** […] `si` con `piano_n_file = 0` e
+  `attestato_non_pubblicato`»;
+- §2.2 e §8: «`dominio_esterno_non_collegato` […] Caso d'origine: **Avellino**, il cui
+  piano 2024 sta su un dominio dedicato»;
+- §2.2: «**Ancona** il 10/07/2025 (**dopo**)» — cioè la variabile indipendente centrale.
+
+### Quanto è estesa: verificato meccanicamente
+
+| | |
+|---|---|
+| comuni del campione interim nominati nel codebook | **11 su 12** (solo **Pesaro** no) |
+| menzioni per i più citati | Milano 12, Venezia 8, Catanzaro 7, Isernia 5, Perugia 5, Salerno 5 |
+| **comuni già codificati mai nominati nel codebook** | **1 su 34** |
+
+Non è un problema del campione estratto: è strutturale. **Qualunque** campione tirato sui
+34 comuni già codificati è contaminato, perché il codebook li nomina quasi tutti. Il
+campione interim non ha scelto male — non esisteva una scelta migliore.
+
+### Conseguenza sul κ
+
+Il κ calcolato su questi 12 comuni **non misura quello che dichiara di misurare.** Doveva
+misurare quanto il codebook è non ambiguo quando lo applicano modelli diversi; dove il
+codebook enuncia il codice del comune, misura invece la capacità del secondo codificatore
+di leggere e applicare un'istruzione. È una concordanza **gonfiata verso l'alto**, e in
+modo disomogeneo fra variabili e comuni.
+
+**Da non fare:** riportare il κ come se fosse pulito. **Da non fare nemmeno:** buttarlo —
+resta informativo sui campi che il codebook non nomina per quel comune, e i disaccordi che
+emergono *malgrado* la contaminazione sono tanto più significativi.
+
+### Il rimedio, ed è praticabile
+
+La contaminazione nasce dal fatto che il codebook nomina i comuni **già incontrati**. I 75
+ancora da codificare sono quindi in larga parte puliti — verificato:
+
+| | |
+|---|---|
+| **comuni da codificare mai nominati nel codebook** | **58 su 75 (77%)** |
+| nominati | 17, tutti con **una sola** menzione, e sempre in contesti di *elenco* (le 5 assenze attestate dal registro DPC, le 8 celle vuote piemontesi, le note di piattaforma) — mai con un codice assegnato |
+
+**Proposta:** condurre lo studio di affidabilità **sui 75**, con doppia codifica
+indipendente dall'inizio su un campione estratto dai 58 puliti. È anche la prassi corretta
+in sé: l'affidabilità si misura **durante** la codifica, non la si retrofitta a dataset
+chiuso. Il κ sui 12 resta come misura di concordanza *in presenza di contaminazione*, da
+riportare con la sua etichetta.
+
+**Da dichiarare nel paper.** Il meccanismo è interessante e va raccontato, non nascosto: un
+codebook che documenta i propri casi d'origine — che è ciò che lo rende difendibile in
+revisione — **rende per costruzione impossibile la doppia codifica cieca sui comuni che lo
+hanno generato**. I due requisiti di qualità sono in tensione, e la tensione va risolta
+separando il campione di affidabilità dal campione che ha costruito lo strumento.
+
+---
+
+## ⚠️ Errore di fatto da verificare prima di correggere il §2.2 — la tabella campana
+
+`doppia-opus-B` riferisce di aver scaricato l'elenco regionale campano e di aver trovato
+che **la lettura su cui il §2.2 fonda la soglia non regge**:
+
+- il §2.2 dice che per Salerno l'elenco ha «nelle colonne su pubblicazione e link, un
+  trattino dove i comuni vicini hanno «SI» e l'URL», e conclude che «è la Regione stessa ad
+  attestare l'atto e a registrare la mancata pubblicazione»;
+- secondo l'agente le colonne reali sono *istat / Comune / prov / Delibera / Data / Tipo /
+  **Inter Comunale** / Capofila / Provvedimento di Aggiornamento / **Link***, il «SI» sta
+  nella colonna **«Inter Comunale»** (piano intercomunale) e **non** in una colonna sulla
+  pubblicazione, e la colonna Link è vuota per **425 comuni su 551**, cioè nella
+  maggioranza dei casi.
+
+Se confermato, il trattino **non è** un'attestazione regionale di mancata pubblicazione, e
+la motivazione scritta nel §2.2 è sbagliata — pur restando corretta la codifica di Salerno,
+la cui mancata pubblicazione l'agente dice di aver **constatato direttamente** sul sito
+comunale. L'agente segnala anche che applicare la regola alla lettera avrebbe prodotto un
+falso `piano_n_file = 0` su **Avellino**, dove la cella Link è vuota ma il piano **è**
+pubblicato su dominio esterno.
+
+**Stato: NON corretto nel codebook.** Ho tentato di riscontrare la tabella in modo
+indipendente e non l'ho reperita con una ricerca; il `robots.txt` dell'host regionale
+(Drupal standard) non esclude i percorsi dei documenti, quindi la verifica è lecita e va
+solo ripetuta con l'URL esatto. **Non correggo una regola del codebook su un report non
+riscontrato:** è esattamente la regola che il §7.3 impone a noi — confrontare con la fonte
+primaria prima di prendere per buono un resoconto. È la verifica a più alto valore
+dell'arbitraggio, perché riguarda la soglia da cui dipende `piano_presente` su tutti i 109.
+
+---
+
 ## ⚠️ Difetto del codebook accertato — la regola diagnostica del §5 dà un falso positivo
 
 **Non è un'ambiguità, è una regola sbagliata, e va corretta prima di scalare ai 75.**
@@ -114,6 +213,28 @@ su `verifica/*.json`** e di toccare solo i propri file. Da recepire nel §1 del 
 La dichiarazione spontanea è il comportamento corretto e va detto nel paper: il protocollo
 chiedeva di dichiarare le esposizioni, e l'agente lo ha fatto su un caso che nessuno
 avrebbe scoperto.
+
+### Da `doppia-opus-B` (Ancona, Avellino, Salerno) — 12/10/2026
+
+Oltre ai due reperti maggiori già trattati sopra (contaminazione del codebook, tabella campana):
+
+| # | Campo | Caso | Nota dell'orchestratore |
+|---|---|---|---|
+| C1 | R6-bis | **«Adottato» da chi?** Ancona: «*adottato* con Delibera **C.C.** n. 71». R6-bis distingue la Giunta che adotta dal Consiglio che approva, ma qui ad adottare è **il Consiglio**, cioè l'organo finale | **Gap reale, e cade sulla variabile `pre`/`post`.** R6-bis è nata su Caserta (Giunta che «approva» senza concludere l'iter) e non prevede il verbo «adotta» usato dall'organo giusto. Da fissare |
+| C2 | `impegno_inclusivo` | **Il piano incorpora le linee guida regionali.** L'Allegato 2 del piano di Ancona è il file regionale sull'inclusione delle persone con disabilità. Il §7.5 dà `impegno_inclusivo` positivo a Osimo che «recepisce esplicitamente la D.G.R.»; ma il §2.5 esclude in modo speculare i materiali «prodotti da un'altra istituzione che il comune si limita a ospitare» | **Due regole tirano in direzioni opposte sullo stesso artefatto.** Se vale la lettura restrittiva, Ancona va a `nr` **e con lei probabilmente tutti i marchigiani** — cioè si svuota il quasi-esperimento del §7.5. Da decidere con la massima cura |
+| C3 | `coinvolgimento_evidenza_forza` | **Stampa e capitolo del piano coesistono**, ma il capitolo è prescrittivo e copiato dalla D.G.R. Applicato R9 e scelto `stampa` | **Quarta occorrenza del gruppo A3/B1.** La scala non dice se `piano_capitolo_redazione` richieda un capitolo *constatativo* o basti un capitolo metodologico qualunque. Converge nella stessa regola da scrivere |
+| C4 | `piano_n_file` | **Piano generale più stralci per rischio.** Ad Ancona l'hub dichiara 5 articolazioni di età diversa: contando tutto **70** file, contando il solo piano generale **1**. Scelto l'inclusivo, con il valore alternativo annotato | **Forbice 1:70 su una variabile quantitativa.** Il §2.2 dice «il corpus documentale del piano» e R6(b) tratta gli stralci come famiglia, ma nessuna regola dice se entrino nel conteggio. Disaccordo quasi certo col primo codificatore |
+| C5 | `censimento_tipo`, `coinvolgimento_fonte_tipo` | **Nessun valore per il caso vuoto**, usato `""` | Conferma B5 ed estende: sono **due** gli enum rimasti senza valore vuoto, lo stesso buco che la v1.1 ha sanato per cinque altri |
+| C6 | `ostacoli_tecnici` | **Un 403 applicativo non è un WAF.** Due pagine di Salerno rispondono «Non sei autorizzato ad accedere a questa pagina»: è un 403 di Drupal su contenuti spubblicati, servito a chiunque, browser compreso. Usato `waf_403` con la distinzione in `note` | Ostacolo del comune (R11) e va registrato, ma `waf_403` ne travisa la natura: manca un valore per «contenuto rimosso o non autorizzato» |
+| C7 | R11 vs robots.txt | **Un `robots.txt` che esclude l'API di una SPA.** Avellino è un Angular kPortal il cui unico contenuto passa da `/kapi`, che il suo `robots.txt` **esclude**. Il §5 dice che un guscio SPA «non autorizza mai a codificare `nr`» e impone di scavare; il protocollo dice che se il percorso è escluso «non si procede» | **Contraddizione reale fra due regole**, quando l'unico modo di scavare è il percorso escluso. L'agente ha rispettato `robots.txt` — scelta corretta — e dichiarato il limite. La precedenza di `robots.txt` va scritta esplicitamente |
+
+**Un reperto sostanziale da questo lotto:** **Avellino** è ora uno zero **documentato
+dall'atto** nel senso pieno. L'agente ha scaricato e letto integralmente la D.C.C. n. 2/2024
+del 07/02/2024 (35 pagine, verbale di seduta compreso), che ricostruisce tutta l'istruttoria
+— affidamento al geologo incaricato, finanziamento regionale POC, trasmissione elaborati,
+determina, pareri dei dirigenti — e in 35 pagine `disabil*`, `fragil*`, `anzian*` e
+«specifiche necessità» **non compaiono mai**; «associazioni» compare una sola volta, nel
+deliberato, per «portare a conoscenza» il piano, cioè informazione a valle esclusa dal §4.
 
 ---
 
