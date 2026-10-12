@@ -1,0 +1,305 @@
+# -*- coding: utf-8 -*-
+"""
+Controllo di coerenza interna dei JSON di codifica.
+
+`consolida.py` valida gli enum a valore singolo, ma NON controlla:
+  - i tre campi **multi-valore** (`ostacoli_tecnici`, `coordinamento_componenti`,
+    `materiali_tipo`), che non sono nel suo dizionario ENUM: e' cosi' che
+    `robots_blocco_host_atti` e' entrato nel dataset senza essere segnalato;
+  - le regole **fra campi** del codebook, che sono la maggior parte delle regole:
+    R3 (ogni codice non nullo richiede una prova), R4 (`no` solo dove una fonte
+    attesta l'assenza), la soglia di `piano_presente`, lo zero documentato del §3,
+    le esclusioni del §2.5 e del §2.6.
+
+Questo script copre quel buco. Va eseguito su `raccolta/` prima di ogni commit di
+dati, e su `verifica/` durante la doppia codifica.
+
+Severita':
+  [ERRORE]  viola una regola scritta del codebook: va corretto
+  [AVVISO]  combinazione sospetta che richiede un giudizio umano
+
+Uso:
+    python -I scripts/coerenza.py
+    python -I scripts/coerenza.py verifica
+"""
+import csv
+import glob
+import io
+import json
+import os
+import re
+import sys
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+FRAME = os.path.join(BASE, 'frame.csv')
+OUT = os.path.join(BASE, 'log', 'coerenza.md')
+
+# I tre campi multi-valore, separatore '|'. Assenti dall'ENUM di consolida.py.
+MULTI = {
+    'ostacoli_tecnici': {'nessuno', 'http_5xx', 'tls_invalido', 'sito_in_migrazione',
+                         'robots_blocco', 'pdf_non_estraibile', 'spa_javascript',
+                         'spa_javascript_risolto', 'waf_403', 'captcha'},
+    'coordinamento_componenti': {'sanitario_sociale', 'terzo_settore',
+                                 'associazioni_rappresentanza', 'non_applicabile'},
+    'materiali_tipo': {'nessuno', 'opuscolo', 'brochure', 'infografica', 'video',
+                       'pagina_web', 'app_informativa', 'lis', 'sottotitoli', 'caa',
+                       'easy_to_read', 'braille', 'lingua_straniera', 'altro'},
+}
+
+DATA_RE = re.compile(r'^\d{4}-\d{2}-\d{2}$')
+
+
+def vuoto(v):
+    if v is None:
+        return True
+    if isinstance(v, (list, tuple, dict)):
+        return len(v) == 0
+    return not str(v).strip()
+
+
+def intero(v):
+    try:
+        return int(str(v).strip() or 0)
+    except ValueError:
+        return None
+
+
+def controlla(d, dpc_assenza_attestata):
+    """Ritorna una lista di (severita, regola, messaggio)."""
+    e = []
+
+    def err(regola, msg):
+        e.append(('ERRORE', regola, msg))
+
+    def avv(regola, msg):
+        e.append(('AVVISO', regola, msg))
+
+    g = lambda k: d.get(k, '')
+
+    # --- A. enum multi-valore -------------------------------------------------
+    for campo, ammessi in MULTI.items():
+        raw = g(campo)
+        if vuoto(raw):
+            continue
+        for tok in [t.strip() for t in str(raw).split('|') if t.strip()]:
+            if tok not in ammessi:
+                err('§2.7/§2.6', 'valore fuori enum in `%s`: `%s`' % (campo, tok))
+        toks = [t.strip() for t in str(raw).split('|') if t.strip()]
+        if 'nessuno' in toks and len(toks) > 1:
+            err('§2.7', '`%s` combina `nessuno` con altri valori: %s'
+                % (campo, raw))
+        if 'non_applicabile' in toks and len(toks) > 1:
+            err('§2.6', '`%s` combina `non_applicabile` con altri valori: %s'
+                % (campo, raw))
+
+    # --- B. R3: ogni codice non nullo richiede una prova ----------------------
+    cod = intero(g('coinvolgimento_disabili'))
+    if cod is None:
+        err('§3', '`coinvolgimento_disabili` non e un intero: %r'
+            % g('coinvolgimento_disabili'))
+    elif cod > 0:
+        if vuoto(g('coinvolgimento_evidenza')):
+            err('R3', 'codice %d senza `coinvolgimento_evidenza`' % cod)
+        if vuoto(g('coinvolgimento_url')):
+            err('R3', 'codice %d senza `coinvolgimento_url`' % cod)
+        if len(str(g('coinvolgimento_evidenza'))) > 300:
+            avv('R3', '`coinvolgimento_evidenza` supera i 300 caratteri (%d)'
+                % len(str(g('coinvolgimento_evidenza'))))
+
+    if g('impegno_inclusivo') == 'si':
+        if vuoto(g('impegno_evidenza')):
+            err('R3', '`impegno_inclusivo = si` senza `impegno_evidenza`')
+        if vuoto(g('impegno_url')) and vuoto(g('impegno_atto')):
+            err('R3', '`impegno_inclusivo = si` senza ne `impegno_url` ne '
+                      '`impegno_atto`')
+        if g('impegno_tipo') == 'nessuno':
+            err('§2.4', '`impegno_inclusivo = si` con `impegno_tipo = nessuno`')
+    elif g('impegno_tipo') not in ('nessuno', ''):
+        avv('§2.4', '`impegno_tipo = %s` ma `impegno_inclusivo = %s`'
+            % (g('impegno_tipo'), g('impegno_inclusivo')))
+
+    # --- C. piano -------------------------------------------------------------
+    nfile = intero(g('piano_n_file'))
+    pres = g('piano_presente')
+
+    if g('piano_anno_fonte') == 'delibera' and vuoto(g('piano_data_approvazione')):
+        err('§2.2', '`piano_anno_fonte = delibera` senza `piano_data_approvazione`')
+    if not vuoto(g('piano_data_approvazione')) \
+            and not DATA_RE.match(str(g('piano_data_approvazione'))):
+        err('§2.2', '`piano_data_approvazione` non e in formato AAAA-MM-GG: %r'
+            % g('piano_data_approvazione'))
+
+    if str(g('piano_anno')).strip() == 's.d.' \
+            and g('piano_anno_fonte') != 'non_determinabile':
+        err('§2.2', '`piano_anno = s.d.` impone `piano_anno_fonte = '
+                    'non_determinabile`, trovato `%s`' % g('piano_anno_fonte'))
+
+    if pres == 'si' and nfile == 0:
+        if g('piano_reperimento') not in ('attestato_non_pubblicato',
+                                          'pagina_viva_link_rotti',
+                                          'documenti_vivi_pagina_non_reperita'):
+            avv('§2.2', '`piano_presente = si` con 0 file ma `piano_reperimento '
+                        '= %s`: la soglia del §2.2 prevede '
+                        '`attestato_non_pubblicato`' % g('piano_reperimento'))
+        if g('piano_tipo_documento') != 'non_determinabile':
+            err('§2.2', 'piano non pubblicato (0 file) ma `piano_tipo_documento '
+                        '= %s`: il §2.2 impone `non_determinabile`, non si '
+                        'attribuisce un tipo sulla fiducia'
+                % g('piano_tipo_documento'))
+
+    if pres in ('no', 'nr') and nfile:
+        err('§2.2', '`piano_presente = %s` ma `piano_n_file = %d`' % (pres, nfile))
+
+    if pres == 'no' and d.get('id_comune') not in dpc_assenza_attestata:
+        err('R4', '`piano_presente = no` senza fonte che attesti l assenza: R4 '
+                  'ammette `no` solo per i 5 capoluoghi con assenza attestata dal '
+                  'registro DPC, altrove l esito negativo e `nr`')
+
+    if g('piano_tipo_documento') == 'piano_speditivo' and g('confidenza') == 'alta':
+        err('§2.2', '`piano_speditivo` forza `confidenza` a non superare `media`')
+
+    # --- D. §2.6 coordinamento e censimento ----------------------------------
+    comp = str(g('coordinamento_componenti'))
+    if g('coordinamento_locale') in ('no', 'nr'):
+        if comp.strip() and comp.strip() != 'non_applicabile':
+            err('§2.6', '`coordinamento_locale = %s` impone '
+                        '`coordinamento_componenti = non_applicabile`, trovato `%s`'
+                % (g('coordinamento_locale'), comp))
+    elif g('coordinamento_locale') in ('si', 'parziale'):
+        if vuoto(comp) or comp.strip() == 'non_applicabile':
+            err('§2.6', '`coordinamento_locale = %s` richiede di specificare le '
+                        'componenti' % g('coordinamento_locale'))
+        if g('coordinamento_locale') == 'si' and comp.strip() != 'non_applicabile':
+            mancanti = {'sanitario_sociale', 'terzo_settore',
+                        'associazioni_rappresentanza'} - set(
+                            t.strip() for t in comp.split('|'))
+            if mancanti:
+                err('§2.6', '`coordinamento_locale = si` richiede TUTTE le '
+                            'componenti; mancano: %s. Con una parte vale '
+                            '`parziale`' % ', '.join(sorted(mancanti)))
+
+    if g('censimento_tipo') in ('acquisto_deliberato', 'segnalazione_mono_rischio') \
+            and g('censimento_persone') != 'nr':
+        err('§2.6', '`censimento_tipo = %s` non e valorizzante: `censimento_persone`'
+                    ' deve essere `nr`, trovato `%s`'
+            % (g('censimento_tipo'), g('censimento_persone')))
+    if g('censimento_persone') == 'si' and vuoto(g('censimento_tipo')):
+        err('R3', '`censimento_persone = si` senza `censimento_tipo`')
+
+    # --- E. §2.5 materiali ----------------------------------------------------
+    mat = g('materiali_comunicativi')
+    nmat = intero(g('materiali_n'))
+    if mat == 'si':
+        if vuoto(g('materiali_url')):
+            err('R3', '`materiali_comunicativi = si` senza `materiali_url`')
+        if not nmat:
+            err('R3', '`materiali_comunicativi = si` con `materiali_n = 0`')
+        if g('materiali_livello') == 'nessuno':
+            err('§2.5', '`materiali_comunicativi = si` con '
+                        '`materiali_livello = nessuno`')
+        if g('materiali_ambito') == 'non_applicabile':
+            err('§2.5', '`materiali_comunicativi = si` con '
+                        '`materiali_ambito = non_applicabile`')
+    if mat == 'nr' and nmat:
+        avv('§2.5', '`materiali_comunicativi = nr` («nulla trovato») ma '
+                    '`materiali_n = %d`: se un prodotto e stato trovato e non '
+                    'supera la soglia, la regola v1.7 vuole `no`' % nmat)
+
+    # --- F. §3 v1.9, lo zero documentato -------------------------------------
+    forza = g('coinvolgimento_evidenza_forza')
+    if forza == 'atto' and g('delibera_stato') != 'letta':
+        err('§3/v1.10', '`coinvolgimento_evidenza_forza = atto` richiede '
+                        '`delibera_stato = letta`, trovato `%s`'
+            % g('delibera_stato'))
+    if g('delibera_stato') == 'letta' and vuoto(g('soggetti_consultati')):
+        err('§3/v1.9', '`delibera_stato = letta` ma `soggetti_consultati` vuoto: e '
+                       'il campo che rende lo zero documentabile')
+    if cod == 0 and forza == 'atto' and vuoto(g('coinvolgimento_evidenza')):
+        err('§3/v1.9', 'zero documentato da un atto senza `coinvolgimento_evidenza`:'
+                       ' la citazione dell istruttoria e obbligatoria')
+    if cod and cod > 0 and forza == 'nessuna':
+        err('§3', 'codice %d con `coinvolgimento_evidenza_forza = nessuna`' % cod)
+
+    # --- G. metadati ----------------------------------------------------------
+    if vuoto(g('data_accesso')):
+        err('R8', '`data_accesso` mancante')
+    elif not DATA_RE.match(str(g('data_accesso'))):
+        err('R8', '`data_accesso` non e in formato AAAA-MM-GG: %r'
+            % g('data_accesso'))
+    if vuoto(g('coder')):
+        err('§2.7', '`coder` mancante')
+    if vuoto(g('query_log')) and 'nr' in (pres, mat, g('coordinamento_locale'),
+                                          g('censimento_persone')):
+        err('R5', 'esito `nr` senza `query_log`: R5 chiede di dimostrare la '
+                  'diligenza della ricerca')
+    if vuoto(g('note')):
+        avv('§2.7', '`note` vuoto')
+
+    return e
+
+
+def main():
+    cartella = sys.argv[1] if len(sys.argv) > 1 else 'raccolta'
+    percorso = os.path.join(BASE, cartella)
+
+    with io.open(FRAME, encoding='utf-8-sig') as fh:
+        frame = list(csv.DictReader(fh, delimiter=';'))
+    dpc_assenza = {r['id_comune'] for r in frame
+                   if r['dpc_piano_2022'].strip() == 'no'}
+    nomi = {r['id_comune']: r['comune'] for r in frame}
+
+    files = sorted(glob.glob(os.path.join(percorso, '*.json')))
+    if not files:
+        print('Nessun JSON in %s/' % cartella)
+        return 0
+
+    tot_err = tot_avv = 0
+    righe = ['# Coerenza interna della codifica', '',
+             'Generato da `scripts/coerenza.py` su `%s/` (%d comuni).'
+             % (cartella, len(files)), '',
+             'Copre i controlli che `consolida.py` non fa: i tre campi multi-valore '
+             'fuori dal suo dizionario ENUM, e le regole **fra campi** del codebook '
+             '(R3, R4, R5, R8, soglia del §2.2, §2.5, §2.6, zero documentato del §3).',
+             '']
+    dettaglio = []
+
+    for p in files:
+        with io.open(p, encoding='utf-8') as fh:
+            d = json.load(fh)
+        cid = str(d.get('id_comune', '')).zfill(6)
+        esiti = controlla(d, dpc_assenza)
+        if not esiti:
+            continue
+        nerr = sum(1 for s, _, _ in esiti if s == 'ERRORE')
+        navv = len(esiti) - nerr
+        tot_err += nerr
+        tot_avv += navv
+        dettaglio.append('### %s — %s (%d errori, %d avvisi)'
+                         % (cid, nomi.get(cid, d.get('comune', '?')), nerr, navv))
+        dettaglio.append('')
+        for sev, regola, msg in esiti:
+            dettaglio.append('- **[%s]** `%s` — %s' % (sev, regola, msg))
+        dettaglio.append('')
+
+    righe.append('**Esito: %d errori e %d avvisi su %d comuni.**'
+                 % (tot_err, tot_avv, len(files)))
+    righe.append('')
+    if not dettaglio:
+        righe.append('Nessuna incoerenza rilevata.')
+    else:
+        righe.append('## Dettaglio')
+        righe.append('')
+        righe += dettaglio
+
+    if not os.path.isdir(os.path.dirname(OUT)):
+        os.makedirs(os.path.dirname(OUT))
+    io.open(OUT, 'w', encoding='utf-8').write('\n'.join(righe) + '\n')
+
+    print('%s/: %d errori, %d avvisi su %d comuni'
+          % (cartella, tot_err, tot_avv, len(files)))
+    print('Scritto: %s' % OUT)
+    return 1 if tot_err else 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

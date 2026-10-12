@@ -1,7 +1,7 @@
 # Codebook — Fase 1
 ### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
 
-**Versione 1.10 — CONGELATA** · 10 ottobre 2026
+**Versione 1.11 — CONGELATA** · 12 ottobre 2026
 Universo: 109 comuni capoluogo (`frame.csv`)
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
@@ -44,6 +44,20 @@ La formulazione precedente — «non si apre il piano» — vietava il documento
 **R9 — Conservatività.** Nel dubbio tra due codici si assegna **il più basso** e si annota il dubbio. In un'indagine che misura un deficit, un falso positivo è più dannoso di un falso negativo.
 
 **R10 — Precedenza dell'evidenza citabile sul rango della fonte** *(nuova)*. Nella gerarchia di `piano_anno_fonte`, "disponibile" significa *citabile con citazione letterale verificata*. Una fonte di rango superiore individuata ma **non estraibile** (PDF con flussi compressi, scansione) non promuove il rango: si annota in `note` e si segnala per OCR allo Stadio 3. *Caso d'origine:* a Pescara la delibera era citata in un PDF della Prefettura non estraibile.
+
+**R11 — Un ostacolo dei nostri strumenti non è un ostacolo del comune** *(v1.11)*. `ostacoli_tecnici` misura ciò che impedisce **al cittadino** di raggiungere i documenti del comune: è per questo che il §2.7 lo dichiara variabile sostanziale e non campo di servizio. Non vi si registra ciò che impedisce **a noi** di lavorare.
+
+La distinzione cade su tre classi di eventi che nel corso della rilevazione si sono presentate tutte:
+
+- **ostacolo del comune** → si registra: il portale risponde 503, il certificato TLS è scaduto, il sito è in migrazione, `robots.txt` esclude il percorso, il WAF rifiuta la richiesta, il contenuto esiste solo dietro un guscio SPA. Sono fatti sulla pubblicazione, e un cittadino li incontrerebbe;
+- **ostacolo di un nostro strumento** → **non** si registra in `ostacoli_tecnici`, si annota in `note`: il 429 dell'API di `web.archive.org` (R7 accerta che non è una limitazione dei singoli agenti), un timeout di `WebFetch` dove `curl` risolve, l'indisponibilità dell'OCR nell'ambiente di esecuzione, un limite di quota di un motore di ricerca;
+- **ostacolo dell'ambiente di esecuzione** → **non** si registra, e **sospende la codifica** invece di produrre `nr`. Se non possiamo raggiungere il sito, non sappiamo nulla della sua reperibilità.
+
+*Casi d'origine:* Catanzaro, dove `wayback_429` era stato messo fra gli ostacoli del comune; e la sessione del 10/10/2026, in cui la policy di rete dell'ambiente negava tutto l'egress — verbale in `log/blocco_rete_sessione_cloud.md`.
+
+**Perché è una regola e non una pulizia.** Per R4 `nr` attribuisce al comune un **deficit di trasparenza**. Un `nr` prodotto da un ostacolo nostro attribuisce al comune un difetto che è nostro, e lo fa sulla variabile che la ricerca misura. È lo stesso errore, con il segno invertito, che il §3 corregge distinguendo l'assenza *documentata* da quella *osservata*: là non si conclude dal silenzio, qui non si conclude dalla propria cecità.
+
+**Corollario operativo.** L'enum del §2.7 è chiuso: un valore che non vi compare non si inventa. I valori fuori enum non si tabulano e sfuggivano al QA, perché `consolida.py` non valida i campi multi-valore; il controllo è ora in `scripts/coerenza.py`, da eseguire su `raccolta/` prima di ogni commit di dati.
 
 ---
 
@@ -427,14 +441,29 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 | **1.8** | **2026-10-09** | Dopo il lotto Campania: definita la soglia di attestazione di `piano_presente`, `dominio_esterno_non_collegato`, R6-bis (adottato ≠ approvato), R6-ter (prevale la fonte comunale; date segnaposto negli elenchi regionali). **1 ri-codifica: Salerno.** |
 | **1.9** | **2026-10-09** | **R1 riformulata sulla domanda invece che sul documento.** Tre campi nuovi sulle delibere e la distinzione fra assenza documentata e assenza osservata. Apre il passaggio di consolidamento sui 34 comuni gia' codificati. |
 | **1.10** | **2026-10-10** | `coinvolgimento_evidenza_forza` ridefinito e `piano_capitolo_redazione`; `bloccata_da_waf`; corretta l'affermazione sull'OCR, che è disponibile. **7 normalizzazioni.** |
+| **1.11** | **2026-10-12** | **R11: un ostacolo dei nostri strumenti non è un ostacolo del comune.** Nata dall'audit di coerenza interna (`scripts/coerenza.py`, nuovo), che ha trovato 2 valori fuori enum e 2 sotto-applicazioni di regole esistenti su 34 comuni. **4 normalizzazioni: Milano, Pescara, Catanzaro, Macerata.** Nessuna regola di codifica preesistente modificata. |
 
-> **Nota sulla stabilità delle regole.** Dalla v1.0 a oggi le *regole di codifica* sono cambiate **tre volte**: l'ampliamento del §2.4 sull'impegno (v1.1, 1 ri-codifica), il discriminante dei materiali e la soglia del censimento (v1.4, 2 ri-codifiche), più una ri-codifica per errore di applicazione (Ascoli). In più la v1.4 corregge un **difetto di disegno** sulla variabile indipendente centrale, che non impone ri-codifiche ma andava corretto prima di scalare. Tutto il resto sono valori di enum mancanti e precisazioni emerse dal contatto con i casi reali: additivi, senza effetto sui dati già raccolti. È questa la distinzione che rende il congelamento un argomento metodologico e non una formalità.
+> **Nota sulla stabilità delle regole.** Dalla v1.0 a oggi le *regole di codifica* sono cambiate **tre volte** (la R11 della v1.11 è additiva: vincola un enum e il perimetro di `ostacoli_tecnici`, e non sposta nessun codice assegnato correttamente in precedenza): l'ampliamento del §2.4 sull'impegno (v1.1, 1 ri-codifica), il discriminante dei materiali e la soglia del censimento (v1.4, 2 ri-codifiche), più una ri-codifica per errore di applicazione (Ascoli). In più la v1.4 corregge un **difetto di disegno** sulla variabile indipendente centrale, che non impone ri-codifiche ma andava corretto prima di scalare. Tutto il resto sono valori di enum mancanti e precisazioni emerse dal contatto con i casi reali: additivi, senza effetto sui dati già raccolti. È questa la distinzione che rende il congelamento un argomento metodologico e non una formalità.
 
 ### v1.1 — correzioni di schema (additive, nessuna ri-codifica)
 
 L'integrazione ha mostrato che **cinque enumerazioni non avevano un valore per il caso vuoto**, costringendo il codificatore a inserire valori di servizio falsi che avrebbero inquinato le distribuzioni su tutti i 109 comuni. Aggiunti: `ostacoli_tecnici = nessuno` (escluso dal trigger di ritentativo), `materiali_ambito = non_applicabile`, `coordinamento_componenti = non_applicabile`, `piano_tipo_documento = non_determinabile`, `cartografie_stato = misto`, `piano_reperimento = documenti_vivi_pagina_non_reperita`. Chiarito il caso del portale temporaneamente indisponibile (§2.2) e il discriminante editoriale dell'allegato divulgativo (§2.5). Riscritta la nota sullo user-agent (§5) dopo il riscontro del WAF su MyPortal.
 
 **Correzione di un errore di fatto:** la v1.0 illustrava `cartografie_stato` dicendo che «a Belluno» lo zero significa «non esistono». Era sbagliato: Belluno ha 19 cartografie pubblicate. Esempio corretto.
+
+### v1.11 — l'audit di coerenza interna, e R11
+
+Non nasce da un lotto ma da un **controllo sistematico sui 34 comuni già codificati**, scritto perché `consolida.py` validava gli enum a valore singolo e non i tre **multi-valore** (`ostacoli_tecnici`, `coordinamento_componenti`, `materiali_tipo`), che non figuravano nel suo dizionario, né le regole **fra campi** — che sono la maggior parte delle regole del codebook. Il nuovo `scripts/coerenza.py` copre quel buco: R3, R4, R5, R8, la soglia del §2.2, le esclusioni del §2.5 e del §2.6, lo zero documentato del §3. Va eseguito prima di ogni commit di dati.
+
+Esito sui 34: **2 errori e 2 avvisi**, tutti e quattro reali.
+
+| | |
+|---|---|
+| **R11, nuova** | `ostacoli_tecnici` misura ciò che impedisce **al cittadino** di raggiungere i documenti, non ciò che impedisce **a noi** di lavorare. *Caso d'origine:* Catanzaro aveva `wayback_429` fra gli ostacoli del comune, cioè il rate limit di `web.archive.org` — che R7 accerta essere nostro e non del comune. Regola additiva: non modifica nessun codice assegnato correttamente in precedenza |
+| **Milano e Pescara, `attestato_non_pubblicato`** | **sotto-applicazione di una regola esistente, ed è il reperto più importante dell'audit.** Il §2.2 nomina esplicitamente Pescara e Milano come «la stessa situazione epistemica di Agrigento» e prescrive che «va codificata allo stesso modo»; ma l'armonizzazione della v1.5 ha ricodificato **solo Agrigento**, e la v1.8 solo Salerno, senza tornare sui due casi a cui li aveva allineati. Restavano `pagina_viva` con `piano_n_file = 0`: una pagina che non rende scaricabile nulla, codificata come se il piano fosse reperibile. Ora tutti e quattro i casi della famiglia «il piano esiste, non è pubblicato» hanno lo stesso valore |
+| **Macerata** | `robots_blocco_host_atti`, valore inventato dall'agente e fuori enum, normalizzato in `robots_blocco`. La distinzione che esprimeva — l'esclusione riguardava l'host che serve gli **atti**, non il sito principale — è sostanziale e resta in `note`, ma un valore fuori enum non si tabula |
+
+**Lezione metodologica, da dichiarare.** Due dei quattro reperti sono **ri-codifiche mancate**: la regola era giusta e scritta, ma non è stata applicata retroattivamente ai casi che l'avevano generata. È il rischio specifico di un codebook che evolve per versioni successive su un dataset che cresce, e il §8 da solo non lo intercetta — registra che una regola è cambiata, non verifica che sia stata applicata. Serviva un controllo eseguibile, e da qui in avanti c'è.
 
 ### v1.10 — separazione di due significati, e l'OCR
 

@@ -20,13 +20,15 @@ Il dato va letto con una distinzione che è il cuore metodologico di questo lavo
 
 | Reperibilità | n |
 |---|---|
-| pagina viva | 25 |
+| pagina viva | 23 |
 | portale regionale (solo Friuli-Venezia Giulia) | 4 |
+| **attestato ma non pubblicato** | **4** |
 | documenti vivi, pagina morta | 2 |
-| **attestato ma non pubblicato** | **2** |
 | pagina viva con link rotti | 1 |
 
-**Quattro comuni hanno un piano che il cittadino non può leggere.** Ad **Agrigento** la pagina istituzionale dichiara «Piano di Protezione Civile Anno 2022 approvato con Delibera di Giunta n. 256 del 07/12/2022» e ogni documento risponde 404. A **Salerno** è l'elenco regionale campano ad attestare la delibera e, nelle colonne su pubblicazione e link, a registrare un trattino dove i comuni vicini hanno «SI» e l'URL: il portale comunale ha la sezione del piano **commentata nell'HTML**. A **Palermo** la pagina è viva e i suoi link danno 404, mentre gli stessi file rispondono su un altro host. A **Milano** il piano non è pubblicato affatto.
+**Cinque comuni hanno un piano che il cittadino non può scaricare.** Ad **Agrigento** la pagina istituzionale dichiara «Piano di Protezione Civile Anno 2022 approvato con Delibera di Giunta n. 256 del 07/12/2022» e ogni documento risponde 404. A **Salerno** è l'elenco regionale campano ad attestare la delibera e, nelle colonne su pubblicazione e link, a registrare un trattino dove i comuni vicini hanno «SI» e l'URL: il portale comunale ha la sezione del piano **commentata nell'HTML**. A **Milano** il piano non è pubblicato affatto. A **Pescara** la pagina istituzionale lo descrive in una sintesi di registro tecnico-amministrativo senza renderlo scaricabile — ed è il caso in cui la divergenza morde più forte, perché la delibera di approvazione è stata letta integralmente mentre il piano che approva non è consultabile. A **Palermo**, infine, la pagina è viva e i suoi link danno 404, mentre gli stessi file rispondono su un altro host: è il solo dei cinque in cui il documento resta raggiungibile, a condizione di conoscerne l'URL.
+
+> *Normalizzazione v1.11.* Milano e Pescara erano codificate `pagina_viva` con zero file, cioè come se il piano fosse reperibile, benché il §2.2 del codebook le nomini esplicitamente come la stessa situazione di Agrigento. Prima della correzione questa tabella dava «pagina viva 25» e «attestato ma non pubblicato 2», e il conteggio nel testo era quattro. Dettaglio nel §8 del codebook.
 
 Questa è la differenza fra un deficit di **pianificazione** e un deficit di **trasparenza**, e il censimento la misura separatamente.
 

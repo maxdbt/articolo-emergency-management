@@ -60,9 +60,9 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| pagina_viva | 25 | 74% |
+| pagina_viva | 23 | 68% |
+| attestato_non_pubblicato | 4 | 12% |
 | portale_regionale | 4 | 12% |
-| attestato_non_pubblicato | 2 | 6% |
 | documenti_vivi_pagina_morta | 2 | 6% |
 | pagina_viva_link_rotti | 1 | 3% |
 
@@ -141,25 +141,6 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 
 Su 34 comuni codificati.
 
-### Formato tecnico dei documenti scaricati
-
-Rilevato sui 187 file in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader.
-
-| Valore | n | % |
-|---|---|---|
-| pdf_testo | 147 | 79% |
-| non_pdf | 22 | 12% |
-| pdf_scansione | 16 | 9% |
-| pdf_incerto | 2 | 1% |
-
-**Materiali divulgativi che sono scansioni** — pensati per i cittadini e illeggibili da una macchina:
-
-- Belluno — `Belluno_2025_NormeComportamentaliPianoProtezioneCivil.pdf`
-- Roma — `Roma_2024_ScaricaLOpuscoloOpuscoloPianoProtezioneC.pdf`
-- Roma — `Roma_2024_DownloadTheBrochureBrochureTheCivilProte.pdf`
-- Palermo — `Palermo_2016_RischioIdraulicoAlluvioneOpuscoloIllustr.pdf`
-- Fermo — `Fermo_2022_ManualeNormeComportamentali.pdf`
-
 ---
 
 ## 4. I requisiti organizzativi delle Indicazioni 2025
@@ -212,8 +193,6 @@ Un ostacolo tecnico riduce la probabilità di trovare prove *di qualunque cosa*:
 | http_5xx | 2 | 6% |
 | pdf_non_estraibile | 2 | 6% |
 | robots_blocco | 2 | 6% |
-| robots_blocco_host_atti | 1 | 3% |
-| wayback_429 | 1 | 3% |
 
 ---
 
