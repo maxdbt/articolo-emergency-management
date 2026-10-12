@@ -399,3 +399,50 @@ comune più grande del campione.
   `delibera`. Il secondo codificatore ha quindi avuto **meno fonti del primo**: un
   eventuale disaccordo su Trieste misura il nostro accesso, non l'ambiguità del codebook,
   e va escluso dal κ o ricodificato.
+
+---
+
+## Verifiche aperte dalla raccolta sui 75
+
+### ⚠️ Rilettura dei 24 `coinvolgimento_evidenza_forza = atto` (aperta)
+
+La precisazione v1.13 a R12 — **l'iter istituzionale non è l'istruttoria** — impone di
+rileggere i record che hanno `atto`. Un atto che elenca solo «proposta della Giunta, parere
+della Commissione consiliare» verbalizza la propria procedura e **non** dice chi ha
+contribuito a redigere il piano: vale `nessuna`, non `atto`.
+
+Casi d'origine del discriminante: **Livorno** (ATI affidataria, gruppo di lavoro interno,
+Regione, Provincia, volontariato, gestori dei servizi, Collegio dei Periti, dipendenti,
+cittadini → `atto`) contro **Savona** (solo proposta di Giunta e parere di Commissione →
+`nessuna`).
+
+**Perché va fatta a mano.** Ho tentato uno screening automatico e **non è affidabile**:
+distinguere «Servizio Protezione Civile della *Regione*» (soggetto esterno) da «Servizio
+Protezione Civile del *Comune*» (ufficio interno) richiede di leggere la stringa, non di
+cercare parole chiave. Lo screening dava 14 record su 24 come candidati, quasi tutti falsi
+positivi.
+
+**Impatto potenziale:** la quota di «zeri documentati da un atto» è la cifra principale dei
+risultati, e questa precisazione può abbassarla. Da chiudere prima di pubblicare, non prima
+di finire la raccolta.
+
+### Ambiguità segnalate dai lotti, non ancora decise
+
+| Lotto | Caso | Stato |
+|---|---|---|
+| Liguria | **Edizione comunale di testo altrui.** La brochure «Protezione Civile in famiglia» di La Spezia è edita dal Comune con prefazioni di Sindaco e assessore, ma i testi sono dichiarati di DPC e Regione Valle d'Aosta e non dicono nulla del territorio spezzino. Codificata `nr` applicando la regola v1.12 sul materiale generico di altri | **Da decidere:** conta la veste editoriale del comune o il test «dice qualcosa di quel territorio»? La v1.12 ha scelto il secondo, e la codifica è coerente; ma il caso è più forte degli altri, perché il comune ci mette la firma politica |
+| Liguria | **Frase prescrittiva da modello che contraddice il frontespizio.** Il piano di La Spezia dice che durante la stesura il Comune collabora con terzo settore e associazioni di rappresentanza, in un paragrafo da template, mentre il frontespizio elenca un gruppo di lavoro tutto interno. Non codificata (R1/R9) | **Da aggiungere al §4** come falso positivo: è il gemello del capitolo prescrittivo di Ancona |
+| Toscana | **`piano_anno_ultimo_stralcio` oltre la soglia del decreto.** Grosseto ha piano generale 2021 (`pre`) e un'integrazione del 30/01/2026 che riguarda **proprio** le persone fragili. R6(b) calcola il pre/post sul generale, quindi il comune risulta `pre` | **Da dichiarare nel paper.** La regola è giusta — il piano generale è quello in vigore — ma il caso mostra che la variabile dipendente può muoversi *dopo* la soglia senza che la dipendente lo registri. Candidato a un indicatore secondario |
+| Liguria, Toscana | **Confine fra «stralcio» e «fascicolo aggiornato»** (R6b vs R6c). Genova e Savona applicano R6(c) con `piano_anno_min`, Imperia R6(b) con l'ultimo stralcio, e l'aggiornamento n. 4 di Imperia riguarda un solo scenario di rischio | **Da precisare:** il discriminante proposto è se il documento aggiornato **sostituisce** un fascicolo esistente (R6c) o **aggiunge** una trattazione per un rischio specifico (R6b) |
+
+### Ricette di piattaforma nuove, da portare nel §5
+
+- **Plone/Volto** (La Spezia): `/++api++/` davanti al percorso restituisce il JSON,
+  `/@@download/file` scarica gli allegati. Senza, i link `.pdf` restituiscono il guscio SPA.
+- **Municipium** (Savona, Imperia, Ancona): allegati su
+  `municipium-images-production.s3-eu-west-1.amazonaws.com/s3/<id>/allegati/...`
+- **Catena TLS incompleta** (Savona, `documentale.comune.savona.it`): il server non serve
+  l'intermedio Let's Encrypt. L'agente ha scaricato l'intermedio dalla fonte ufficiale e
+  verificato la catena fino alla radice **senza mai disabilitare la verifica**, che è la
+  condotta corretta. Non registrato in `ostacoli_tecnici` perché i browser completano la
+  catena da soli — da riverificare.

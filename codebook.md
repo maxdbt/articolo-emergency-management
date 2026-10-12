@@ -55,6 +55,14 @@ La formulazione precedente — «non si apre il piano» — vietava il documento
 
 **Decisione.** Vale la gerarchia del §2.3 **solo per ciò che la fonte afferma**. Se la fonte è stata letta e **non dichiara soggetti**, `coinvolgimento_evidenza_forza = nessuna`, e lo zero è **osservato**, non documentato. Il valore `atto` richiede che l'atto **elenchi** i soggetti dell'istruttoria; `piano_capitolo_redazione` richiede un capitolo **constatativo** («il piano è stato redatto da…»), non un capitolo metodologico o prescrittivo.
 
+**Precisazione v1.13 — l'iter istituzionale non è l'istruttoria.** La regola v1.9 dice che quando l'atto è letto e `soggetti_consultati` è compilato senza associazioni di rappresentanza lo zero è *documentato* (`atto`). Ma un atto può elencare **solo il proprio passaggio istituzionale** — «proposta della Giunta, parere della Commissione consiliare» — e questo non dice nulla su chi ha contribuito a **redigere** il piano: è l'amministrazione che verbalizza la propria procedura.
+
+Discriminante: `coinvolgimento_evidenza_forza = atto` richiede che l'atto nomini **chi ha contribuito alla redazione** — professionisti incaricati, uffici estensori, enti, volontariato, associazioni, cittadini consultati. Se nomina **soltanto** gli organi che hanno deliberato e i loro pareri, l'atto è **muto sul processo** e vale `nessuna`.
+
+*Casi d'origine:* **Livorno**, dove l'istruttoria elenca l'ATI affidataria, un gruppo di lavoro interno, Regione e Provincia, il volontariato, i gestori dei servizi essenziali, il Collegio dei Periti, i dipendenti e i cittadini → `atto`, zero **documentato**. **Savona**, dove la delibera registra solo la proposta di Giunta e il parere della Terza Commissione → `nessuna`, zero **osservato**.
+
+⚠️ **Verifica aperta sui record già codificati.** 24 record hanno `coinvolgimento_evidenza_forza = atto` e vanno riletti con questo discriminante prima di chiudere la Fase 1, perché la quota di zeri documentati è la cifra principale dei risultati e questa precisazione può abbassarla. Lo screening automatico non è affidabile — distinguere «Servizio Protezione Civile della Regione» (esterno) da «Servizio Protezione Civile del Comune» (interno) richiede di leggere la stringa, non di cercare parole chiave — quindi la verifica va fatta a mano, record per record. Registrata in `log/arbitraggio.md`.
+
 **Perché è la regola più importante di questa versione.** La quota di «zeri documentati da un atto» è la cifra principale dei risultati. Senza R12 quella quota include casi in cui l'atto è stato letto e non dice nulla, cioè misura *la nostra diligenza nel procurarci documenti* invece della *documentabilità dell'assenza*. `delibera_stato = letta` resta un dato sulla trasparenza e va valorizzato comunque: dice che l'atto era accessibile, non che fosse informativo.
 
 **R11 — Un ostacolo dei nostri strumenti non è un ostacolo del comune** *(v1.11)*. `ostacoli_tecnici` misura ciò che impedisce **al cittadino** di raggiungere i documenti del comune: è per questo che il §2.7 lo dichiara variabile sostanziale e non campo di servizio. Non vi si registra ciò che impedisce **a noi** di lavorare.
@@ -266,6 +274,16 @@ Il valore di `materiali_livello` conserva comunque il fenomeno, che è interessa
 | **3** | Coinvolgimento strutturato | partecipazione continuativa o co-progettuale: organismo permanente, co-redazione di sezioni, partecipazione di persone con disabilità a esercitazioni, piani individuali co-progettati |
 
 **Il codice 1 richiede un riferimento alla disabilità** *(precisazione nuova e necessaria)*. Una formula generica su «stakeholder», «portatori di interesse», «realtà associative del territorio» o «cittadinanza» vale **0**. *Motivo:* per Milano l'agenzia in-house dichiara «coinvolgimento degli stakeholder e messa a sistema dei saperi e degli strumenti già attivi», che letteralmente soddisfaceva il criterio del codice 1 pur non nominando disabilità, fragilità né associazioni. Quella formula è boilerplate diffusissimo: senza questa precisazione i codificatori diventerebbero incoerenti su decine di comuni.
+
+**Il convegno: relatore o pubblico** *(v1.13)*. Un evento pubblico sul piano può essere due cose opposte, e la scala le distingue:
+
+- l'associazione è **pubblico** di un incontro in cui il piano, già fatto, viene illustrato → **0**. È la riga del §4 «il piano verrà illustrato alla popolazione in alcuni incontri»: informazione a valle, non partecipazione a monte;
+- l'associazione ha un **ruolo di parola** — relazione, sessione dedicata, contributo verbalizzato — in un evento che il comune organizza **dentro il processo di pianificazione** e **prima** dell'approvazione → **2**. Il coinvolgimento è documentato: soggetti nominati, data, oggetto il piano;
+- l'associazione siede in un **organismo permanente** o **co-redige** → **3**.
+
+*Caso d'origine:* **Genova**, convegno del 28/03/2026 promosso dalla Direzione Protezione Civile del Comune, con una sessione sul punto di vista del Terzo Settore e relazioni di **ENS, UICI, AISM e ANGSA**, dichiarato dal comune «nell'ambito di un più ampio progetto di adeguamento della pianificazione di Protezione Civile comunale»; il piano è approvato sei mesi dopo, il 29/09/2026.
+
+⚠️ **Obbligo di registrare il divario.** Quando il coinvolgimento poggia su un evento, va annotato **se le associazioni fossero anche nel tavolo tecnico** che ha redatto le procedure. A Genova non c'erano: il tavolo interistituzionale di agosto 2026 comprende Comune, Vigili del fuoco, ASL e 118, e la delibera di approvazione **non nomina alcuna associazione**. Lo scarto fra *sentite in convegno* e *assenti dal tavolo che scrive* è esattamente l'oggetto della ricerca, e un codice 2 che lo nascondesse sarebbe inutile.
 
 **Il momento conta, e l'iniziativa va registrata** *(v1.13)*. Due precisazioni che la raccolta ha reso necessarie, e che riguardano *quando* e *su richiesta di chi* avviene il coinvolgimento.
 

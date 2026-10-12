@@ -242,9 +242,17 @@ def controlla(d, dpc_assenza_attestata):
         err('§3/v1.10', '`coinvolgimento_evidenza_forza = atto` richiede '
                         '`delibera_stato = letta`, trovato `%s`'
             % g('delibera_stato'))
-    if g('delibera_stato') == 'letta' and vuoto(g('soggetti_consultati')):
-        err('§3/v1.9', '`delibera_stato = letta` ma `soggetti_consultati` vuoto: e '
-                       'il campo che rende lo zero documentabile')
+    # v1.13: la regola precedente dava ERRORE per `letta` + soggetti vuoti, ma R12
+    # (v1.12) prevede esattamente quel caso: un atto letto che NON dichiara
+    # soggetti. Il vincolo giusto non e' «compila i soggetti», e' «dichiara che
+    # l'atto era muto», cioe' forza = nessuna. Caso d'origine: Genova e La Spezia,
+    # le cui delibere nominano solo l'ufficio istruttore.
+    if g('delibera_stato') == 'letta' and vuoto(g('soggetti_consultati')) \
+            and forza != 'nessuna':
+        err('§3/R12', '`delibera_stato = letta` con `soggetti_consultati` vuoto '
+                      'richiede `coinvolgimento_evidenza_forza = nessuna`: se '
+                      'l atto e stato letto e non dichiara soggetti, per R12 non '
+                      'documenta il processo. Trovato `%s`' % (forza or 'vuoto'))
     if cod == 0 and forza == 'atto' and vuoto(g('coinvolgimento_evidenza')):
         err('§3/v1.9', 'zero documentato da un atto senza `coinvolgimento_evidenza`:'
                        ' la citazione dell istruttoria e obbligatoria')
