@@ -58,6 +58,60 @@ decine di comuni.
 
 ---
 
+## 2-bis. Novità della v1.12 — nate dalla doppia codifica cieca, cambiano codifiche concrete
+
+- **R12 — una fonte muta sul processo non documenta il processo.** Se leggi la delibera o il
+  capitolo di redazione e **non dichiarano soggetti**, `coinvolgimento_evidenza_forza =
+  nessuna` e lo zero è *osservato*. `atto` richiede che l'atto **elenchi** i soggetti
+  dell'istruttoria; `piano_capitolo_redazione` richiede un capitolo **constatativo** («il
+  piano è stato redatto da…»), non prescrittivo o copiato da linee guida regionali.
+- **Materiali: mappatura deterministica livello → soglia.** `opuscolo_dedicato` → `si`;
+  `pagina_web_divulgativa` e `modulistica_autoprotezione` → `no`; `nessuno` → `nr`;
+  `pieghevole_template_sovracomunale` → `no`, e `si` solo se il comune lo pubblica come
+  proprio. **Invariante controllato dal QA:** `materiali_livello = nessuno` **se e solo
+  se** `materiali_comunicativi = nr`.
+- **Un materiale generico di un'altra istituzione non è un prodotto comunale sotto soglia:
+  è assenza di prodotto** → `nr` + `nessuno`, annotato in `note`. Vale per Vademecum DPC,
+  opuscoli ministeriali, materiali regionali solo ospitati. Il criterio è se l'artefatto
+  dice qualcosa **di quel territorio**. Anche la pagina di atterraggio del piano non è un
+  prodotto.
+- **Soglia di `piano_presente`:** serve l'attestazione dell'atto **con numero e data** da
+  fonte istituzionale. Dove un esempio illustrativo del codebook e la soglia divergono,
+  **prevale la soglia**.
+- **`coordinamento_locale`:** un dispositivo **mono-rischio o stagionale** (piano
+  caldo/freddo) non è la struttura delle Indicazioni → `nr`.
+- **`censimento_persone`** non si valorizza da una **previsione interna al piano**: serve
+  una fonte che attesti il sistema **in funzione**.
+- **`data_pubblicazione_pagina`** non valorizza `piano_anno` quando esiste evidenza
+  positiva che il contenuto sia **più vecchio** della pagina (anno di censimento, dati di
+  riferimento).
+- **§5, regola diagnostica corretta:** `GET /build.js` vale come indizio di MyPortal **solo
+  se il corpo è JavaScript** — un catch-all risponde 200 a qualunque percorso restituendo
+  il guscio HTML.
+- **§7.3:** di ogni documento tratto da una fonte aggregante verifica il **frontespizio**,
+  per accertare **di quale comune** parli.
+- Valori di enum nuovi: `censimento_tipo = nessuno`, `coinvolgimento_fonte_tipo = nessuna`,
+  `cartografie_stato = esistenti_non_isolabili`, `ostacoli_tecnici = origine_non_risponde |
+  contenuto_rimosso | busta_firma_digitale`.
+
+## 2-ter. Vincoli di ambiente della sessione cloud
+
+**`web.archive.org` NON è raggiungibile** (fuori dall'allowlist dell'ambiente): il **passo
+2 del protocollo §5, la Wayback CDX API, è inutilizzabile**. Non perderci chiamate.
+Compensa con la ricerca interna del sito (`?s=`, `/ricerca?q=`, `/sitemap.xml`), i
+sottodomini `download.` e `sportello.`, i domini tematici esterni, la ricetta Municipium
+(i file sopravvivono alla dismissione del sito), le ordinanze di apertura del COC su
+`prefettura.interno.gov.it` e gli ordini del giorno del Consiglio.
+
+Anche **`WebFetch` non risolve alcun host** in questa sessione: usa `curl`.
+
+**R11:** un ostacolo del nostro ambiente **non** va in `ostacoli_tecnici` — che è riservato
+a ciò che impedisce **al cittadino** di raggiungere i documenti — e **non autorizza `nr`**.
+Se un campo resta indeterminato solo per questo, abbassa `confidenza`, dillo in `note` e
+segnalalo nel report. Un `nr` prodotto dalla nostra cecità attribuirebbe al comune un
+deficit di trasparenza che è nostro, e per R4 quello è il cuore di ciò che la ricerca
+misura.
+
 ## 3. Persistenza — la regola che ha già fatto perdere due lotti
 
 **Scrivi `raccolta/<id_comune>.json` appena finito quel comune, prima di passare al
