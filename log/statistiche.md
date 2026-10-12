@@ -2,9 +2,9 @@
 
 Generato da `scripts/statistiche.py`. **Non modificare a mano.**
 
-**Comuni codificati: 56 su 109** (51% dell'universo).
+**Comuni codificati: 57 su 109** (52% dell'universo).
 
-Popolazione coperta: **12.750.210 abitanti**, pari al 73% dei capoluoghi e a circa il 22% della popolazione italiana.
+Popolazione coperta: **12.821.132 abitanti**, pari al 73% dei capoluoghi e a circa il 22% della popolazione italiana.
 
 ---
 
@@ -14,7 +14,7 @@ Popolazione coperta: **12.750.210 abitanti**, pari al 73% dei capoluoghi e a cir
 
 | Valore | n | % |
 |---|---|---|
-| 0 | 52 | 93% |
+| 0 | 53 | 93% |
 | 1 | 2 | 4% |
 | 2 | 2 | 4% |
 
@@ -24,18 +24,18 @@ Popolazione coperta: **12.750.210 abitanti**, pari al 73% dei capoluoghi e a cir
 
 | | n | % degli zeri |
 |---|---|---|
-| Zeri totali | 52 | 100% |
-| di cui con una qualche evidenza | 39 | 75% |
-| di cui **documentati da un atto** | 25 | 48% |
+| Zeri totali | 53 | 100% |
+| di cui con una qualche evidenza | 40 | 75% |
+| di cui **documentati da un atto** | 25 | 47% |
 | per **assenza di tracce** | 13 | 25% |
 
 ### Forza dell'evidenza
 
 | Valore | n | % |
 |---|---|---|
-| atto | 27 | 48% |
-| piano_capitolo_redazione | 16 | 29% |
-| nessuna | 11 | 20% |
+| atto | 27 | 47% |
+| piano_capitolo_redazione | 16 | 28% |
+| nessuna | 12 | 21% |
 | comunicato_comunale | 2 | 4% |
 
 ### Stato della delibera di approvazione
@@ -44,9 +44,10 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| letta | 30 | 54% |
+| letta | 30 | 53% |
 | non_reperibile | 22 | 39% |
 | bloccata_da_waf | 3 | 5% |
+| bloccata_da_robots | 1 | 2% |
 | non_cercata | 1 | 2% |
 
 ---
@@ -57,17 +58,17 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| si | 53 | 95% |
-| nr | 3 | 5% |
+| si | 53 | 93% |
+| nr | 4 | 7% |
 
 ### Reperibilità del piano
 
 | Valore | n | % |
 |---|---|---|
-| pagina_viva | 42 | 75% |
+| pagina_viva | 42 | 74% |
+| nessuno | 4 | 7% |
 | portale_regionale | 4 | 7% |
 | attestato_non_pubblicato | 3 | 5% |
-| nessuno | 3 | 5% |
 | documenti_vivi_pagina_morta | 2 | 4% |
 | documenti_vivi_pagina_non_reperita | 1 | 2% |
 | pagina_viva_link_rotti | 1 | 2% |
@@ -76,8 +77,8 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| piano_completo | 44 | 79% |
-| non_determinabile | 9 | 16% |
+| piano_completo | 44 | 77% |
+| non_determinabile | 10 | 18% |
 | piano_speditivo | 1 | 2% |
 | piano_stralcio_per_rischio | 1 | 2% |
 | settoriale_multiplo | 1 | 2% |
@@ -88,7 +89,7 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| pre | 39 | 70% |
+| pre | 40 | 70% |
 | post | 12 | 21% |
 | non determinato | 5 | 9% |
 
@@ -119,15 +120,15 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 
 | Valore | n | % |
 |---|---|---|
-| nr | 24 | 43% |
+| nr | 25 | 44% |
 | si | 17 | 30% |
-| no | 15 | 27% |
+| no | 15 | 26% |
 
 ### Livello del materiale
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 24 | 43% |
+| nessuno | 25 | 44% |
 | opuscolo_dedicato | 18 | 32% |
 | pagina_web_divulgativa | 9 | 16% |
 | modulistica_autoprotezione | 5 | 9% |
@@ -136,7 +137,7 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 
 | Valore | n | % |
 |---|---|---|
-| non_applicabile | 25 | 45% |
+| non_applicabile | 26 | 46% |
 | per_rischio | 17 | 30% |
 | piano_generale | 13 | 23% |
 | per_evento | 1 | 2% |
@@ -151,7 +152,7 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 | braille | **0** |
 | sottotitoli | **0** |
 
-Su 56 comuni codificati.
+Su 57 comuni codificati.
 
 ---
 
@@ -161,21 +162,21 @@ Su 56 comuni codificati.
 
 | Valore | n | % |
 |---|---|---|
-| nr | 55 | 98% |
+| nr | 56 | 98% |
 | parziale | 1 | 2% |
 
 ### Censimento delle persone
 
 | Valore | n | % |
 |---|---|---|
-| nr | 53 | 95% |
+| nr | 54 | 95% |
 | si | 3 | 5% |
 
 ### Impegno formale all'inclusione
 
 | Valore | n | % |
 |---|---|---|
-| nr | 51 | 91% |
+| nr | 52 | 91% |
 | si | 5 | 9% |
 
 > Questi tre campi sono quasi costanti su `nr`. **Non è un dato sui comuni, è un dato sullo strumento:** una struttura di coordinamento interna o una banca dati non lasciano traccia pubblica, quindi una ricognizione desk non può vederle. Va dichiarato nei limiti.
@@ -188,8 +189,8 @@ Su 56 comuni codificati.
 
 | Valore | n | % |
 |---|---|---|
-| media | 35 | 62% |
-| bassa | 14 | 25% |
+| media | 35 | 61% |
+| bassa | 15 | 26% |
 | alta | 7 | 12% |
 
 ### Ostacoli tecnici incontrati
@@ -198,9 +199,9 @@ Un ostacolo tecnico riduce la probabilità di trovare prove *di qualunque cosa*:
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 29 | 52% |
+| nessuno | 29 | 51% |
 | waf_403 | 7 | 12% |
-| robots_blocco | 5 | 9% |
+| robots_blocco | 6 | 11% |
 | sito_in_migrazione | 5 | 9% |
 | spa_javascript | 5 | 9% |
 | http_5xx | 3 | 5% |
