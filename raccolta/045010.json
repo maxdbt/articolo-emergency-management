@@ -1,0 +1,396 @@
+{
+  "id_comune": "045010",
+  "comune": "Massa",
+  "piano_presente": "si",
+  "piano_reperimento": "pagina_viva",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno": "2024",
+  "piano_anno_fonte": "titolo_piano",
+  "piano_anno_incerto": "si",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "",
+  "piano_url": "https://pasharing.comune.massa.ms.it/publicfolder/nodes/faae888f-2d1c-4e85-98d6-77bf2c2f924f",
+  "piano_n_file": 20,
+  "piano_n_fascicoli": 4,
+  "piano_cartografie": 45,
+  "cartografie_stato": "pubblicate",
+  "piano_file_elenco": [
+    {
+      "titolo": "01_RELAZIONE_GENERALE/RELAZIONE_GENERALE_PEC_MASSA.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/cf18f8d3-ee71-4832-97ef-01b1d0e72d26/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/01_INQUADRAMENTO/1_1_Inquadramento territoriale.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/c92c2c32-b88d-4b60-bc08-f0cb97747c23/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/01_INQUADRAMENTO/1_2_Reti tecnologiche.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/719c7df8-855b-46dc-9d54-9aa59f20dabc/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/01_INQUADRAMENTO/1_3_Infrastrutture di comunicazione.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/48749e6b-56a9-4b3a-b43a-e7b8f07f0e67/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/01_INQUADRAMENTO/1_4_Idrografia e Manufatti idraulici.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/fc9e8176-d813-4f0d-8b0d-0de6ad2b768a/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/01_INQUADRAMENTO/1_5_Reti di monitoraggio P-I.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/f7de4a9e-a202-4635-a48e-388b235475cb/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/01_INQUADRAMENTO/1_6_Uso e copertura del suolo.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/ffcbbd6e-7728-415a-b164-cf0f9472768c/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/01_INQUADRAMENTO/1_7_Geologia.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/093465bb-f7ca-41ac-8ec9-0f7c03b625f5/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/01_INQUADRAMENTO/1_8_Strutture rilevanti.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/be83939c-b432-42f1-b53c-3d4e05a09291/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/02_PERICOLOSITA/01_IDRAULICA/2_1_Pericolosità idraulica (PGRA).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/87eaaad3-0539-494c-9db1-8f21fe929c1a/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/02_PERICOLOSITA/01_IDRAULICA/2_2_Studio idraulico (sormonti).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/4d3e422a-1783-4a44-bcc3-d734f7900c92/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/02_PERICOLOSITA/01_IDRAULICA/2_3_Studio idraulico (rotture arginali).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/985442b3-0a0b-4cd6-9009-e735c3a7baed/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/02_PERICOLOSITA/02_IDROGEOLOGICA/2_4_Pericolosità idrogeologica (P.A.I.).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/ba813cd5-7c86-4ff8-bfdc-150408fdcc19/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/02_PERICOLOSITA/02_IDROGEOLOGICA/2_5_Pericolosità geologica (R.U.).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/7130e347-de26-4e0a-8a18-824ae57ec491/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/02_PERICOLOSITA/03_MAREMOTO/2_6_Pericolosità per maremoto.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/d282f96b-03da-41a6-9e86-df511e18dc32/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/01_IDRAULICI/01_SORMONTO/RETICOLO_MINORE/3_1_1_Rischio Idraulico - Fosso Lavello (sormonto).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/df5bcf40-51d0-4149-b0ff-567af00663d6/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/01_IDRAULICI/01_SORMONTO/RETICOLO_MINORE/3_1_2_Rischio Idraulico - Torrente Ricortola (sormonto).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/ac553d5c-28f3-4072-b22d-993b866da295/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/01_IDRAULICI/01_SORMONTO/RETICOLO_MINORE/3_1_3_Rischio Idraulico - Fosso Brugiano (sormonto).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/80ccc9ab-b2e9-448a-99a1-1fed0c276674/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/01_IDRAULICI/01_SORMONTO/RETICOLO_MINORE/3_1_4_Rischio Idraulico - Fosso Magliano (sormonto).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/4d9b9e07-d6d4-4ddd-adb7-9bdfdb910805/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/01_IDRAULICI/01_SORMONTO/RETICOLO_MINORE/3_1_5_Rischio Idraulico - Fosso Poveromo (sormonto).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/e809ee0a-dd4c-41f9-a60d-24856efc3369/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/01_IDRAULICI/01_SORMONTO/RETICOLO_MINORE/3_1_6_Rischio Idraulico - Torrente Canalmagro (sormonto).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/71bda3e7-849a-4a0b-a683-21a036b2f5c5/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/01_IDRAULICI/01_SORMONTO/RETICOLO_PRINCIPALE/3_1_7_Rischio Idraulico - Fiume Frigido (sormonto).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/5675f7dc-ab8c-485f-88f4-28f6794673a8/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/01_IDRAULICI/02_ROTTURA_ARGINALE/3_1_10_Rischio Idraulico - Fiume Frigido (rottura arginale sponda destra).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/0ddf5d7e-87ea-42ad-b19f-243b0f20b4a3/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/01_IDRAULICI/02_ROTTURA_ARGINALE/3_1_11_Rischio Idraulico - Fiume Frigido (rottura arginale sponda sinistra).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/b936d298-7326-4765-aede-ab7c00474896/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/01_IDRAULICI/02_ROTTURA_ARGINALE/3_1_12_Rischio Idraulico - Torrente Canalmagro (rottura arginale sponda destra).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/a39cde26-c45b-4ecd-a9aa-9094400ae15c/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/01_IDRAULICI/02_ROTTURA_ARGINALE/3_1_8_Rischio Idraulico - Torrente Ricortola (rottura arginale - sponda destra).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/d8804ef0-5ec6-4189-9357-6e90e53603d1/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/01_IDRAULICI/02_ROTTURA_ARGINALE/3_1_9_Rischio Idraulico - Torrente Ricortola (rottura arginale - sponda sinistra).pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/2ade7874-8b13-49ca-90ec-0711a560ca39/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/02_IDROGEOLOGICI/3.2_Rischio Idrogeologico.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/08bad181-c022-4375-8595-e34d4a64c9c2/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/03_SISMICO/3.3.1_Densità dei danni attesi da sisma.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/685c44db-7acc-49b2-8e88-c644b0b2e202/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/03_SISMICO/3.3.2_Zone di confluenza.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/0260b870-a0bb-45c2-8a25-3ef7a82480a8/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/04_VENTO/3_4_Rischio vento.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/94a78765-30e4-498c-bbc7-3c87aa17670f/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/05_NEVE_GHIACCIO/3.5_Rischio neve e ghiaccio.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/687901b9-8544-452a-b79b-47af4d28d60f/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/06_MAREMOTO/3.6_Rischio Maremoto.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/cc59cec7-b059-47fb-8078-4704cca8b836/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/07_MAREGGIATA/3.7_Rischio Mareggiata.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/15aac55b-5228-4ee7-9b12-034ca91d87b6/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/08_INDUSTRIALE/3.8.1_Rischio industriale_Solvay Chimica Italia.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/ca29e771-1151-4925-8e1e-844d6130d293/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/08_INDUSTRIALE/3.8.2_Rischio industriale_Sapi Green Oil.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/173380c1-2d3c-44f3-973b-a28a251bb75f/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/08_INDUSTRIALE/3.8.3_Rischio industriale_Autoparco s.r.l..pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/929576b9-b85a-4ac8-a4a2-b55175e5b964/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/03_SCENARI/08_INDUSTRIALE/3.8.4_Rischio industriale_Camilli & C..pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/23e885c3-5941-4cd4-9ac6-7f780a23f839/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "02_CARTOGRAFIA/04_RISORSE_PROTEZIONE_CIVILE/4.1_Risorse di Protezione Civile.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/e247ad29-6fec-49ad-8796-d9532000a08e/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "03_PROCEDURE_OPERATIVE/01_IDRAULICO_IDROGEOLOGICO/PROCEDURA_OPERATIVA_IDRAULICO_IDROGEOLOGICO_RETICOLO MINORE_TEMPORALI_FORTI.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/a1cfdfa9-e674-4b37-b41b-2c262fe08f8d/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "03_PROCEDURE_OPERATIVE/02_SISMICO/PROCEDURA_OPERATIVA_SISMICO.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/b0816a05-2765-4718-a700-81942e824596/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "03_PROCEDURE_OPERATIVE/03_VENTO/PROCEDURA_OPERATIVA_VENTO_FORTE.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/a3c9c0c7-0b3a-4972-a660-58d2bf7f23ca/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "03_PROCEDURE_OPERATIVE/04_NEVE_GHIACCIO/PROCEDURA_OPERATIVA_NEVE_GHIACCIO.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/0721c9ec-f82f-4d25-8d3c-78c464f0da10/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "03_PROCEDURE_OPERATIVE/05_MAREMOTO/PROCEDURA_OPERATIVA_MAREMOTO.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/87dc7fc9-5da6-4759-bda3-26fcc2dbd90c/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "03_PROCEDURE_OPERATIVE/06_MAREGGIATA/PROCEDURA_OPERATIVA_MAREGGIATA.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/4fc4635c-3065-48dd-917b-018b8b170035/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "03_PROCEDURE_OPERATIVE/07_INCENDI_INTERFACCIA/PROCEDURA_OPERATIVA_INCENDI_INTERFACCIA.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/494db52a-6aaf-442b-b644-12ee113d0025/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "03_PROCEDURE_OPERATIVE/08_INDUSTRIALE/PROCEDURA_OPERATIVA_INDUSTRIALE.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/5e46a46e-bc1a-4604-9cf4-253f4d1016c4/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "04_ALLEGATI/02_PIANO_PC_AIB/PIANO_PC_AIB_MASSA.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/5b2dc33a-c655-4514-94ac-9f3e2dcdc399/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "04_ALLEGATI/02_PIANO_PC_AIB/TAV 1 - pericolo.jpg",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/305fb622-10fe-415b-b257-8d55ad65234f/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "04_ALLEGATI/02_PIANO_PC_AIB/TAV 2 - rischio.jpg",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/ce6e7cf8-9b20-4248-9f84-7e68ae0a28aa/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "04_ALLEGATI/02_PIANO_PC_AIB/TAV 3 - area interfaccia.jpg",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/b8d0e52c-f01a-4a65-8379-f73fbe9eaf92/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "04_ALLEGATI/02_PIANO_PC_AIB/TAV 4 - zone critiche tavole O-1.jpg",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/6f42b5c7-4300-44cc-9ebb-d4864261265d/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "04_ALLEGATI/02_PIANO_PC_AIB/TAV 4 - zone critiche tavole O-2.jpg",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/10bfc939-5fae-46dc-995c-9fc76d475587/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "04_ALLEGATI/02_PIANO_PC_AIB/TAV 4 - zone critiche tavole O-3.jpg",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/e603103d-af4a-4831-839b-d29faf21f753/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "04_ALLEGATI/02_PIANO_PC_AIB/TAV 4 - zone critiche.jpg",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/9ceb26c7-487a-4ab5-af1a-87c89ae91102/content",
+      "tipo": "cartografia"
+    },
+    {
+      "titolo": "04_ALLEGATI/03_SCHEDE_AREE_ASSISTENZA/SCHEDA__AS_01.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/bffb31cd-e8ef-4e79-8688-92486a8c195b/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "04_ALLEGATI/03_SCHEDE_AREE_ASSISTENZA/SCHEDA__AS_02.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/c8465719-a2a8-45fb-ad13-d492e0f03687/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "04_ALLEGATI/03_SCHEDE_AREE_ASSISTENZA/SCHEDA__AS_03.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/6ba3a88a-3077-48d8-92c2-e89c36849967/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "04_ALLEGATI/03_SCHEDE_AREE_ASSISTENZA/SCHEDA__AS_04.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/1d355e80-cdb0-4036-8f0a-7253803b7c7a/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "04_ALLEGATI/03_SCHEDE_AREE_ASSISTENZA/SCHEDA__AS_05.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/c896d3a3-70d0-49dd-8c6a-e1e9af4e3dbc/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "04_ALLEGATI/03_SCHEDE_AREE_ASSISTENZA/SCHEDA__AS_06.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/33560032-102f-4f56-9b72-f7216950c86b/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "04_ALLEGATI/03_SCHEDE_AREE_ASSISTENZA/SCHEDA__AS_07.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/13025f2f-242f-49ca-8717-efe3196b345d/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "04_ALLEGATI/03_SCHEDE_AREE_ASSISTENZA/SCHEDA__AS_08.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/f83d3910-3d9d-4580-85a6-48d878b7c0a8/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "04_ALLEGATI/03_SCHEDE_AREE_ASSISTENZA/SCHEDA__AS_09.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/03793abe-ad25-4505-bc51-6bd9a519789b/content",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "04_ALLEGATI/03_SCHEDE_AREE_ASSISTENZA/SCHEDA__AS_10.pdf",
+      "url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/da137f75-89af-443a-852c-43e7b06f283e/content",
+      "tipo": "testuale"
+    }
+  ],
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "«Tramite l'Ufficio Protezione Civile, le Associazioni di Volontariato di Protezione Civile hanno rappresentato parte attiva nel processo di redazione del presente Piano.»",
+  "coinvolgimento_url": "https://pasharing.comune.massa.ms.it/alfresco/api/-default-/private/abdpublicaccesses/versions/1/nodes/cf18f8d3-ee71-4832-97ef-01b1d0e72d26/content",
+  "coinvolgimento_fonte_tipo": "altro",
+  "coinvolgimento_soggetti": "",
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+  "materiali_comunicativi": "no",
+  "materiali_livello": "pagina_web_divulgativa",
+  "materiali_tipo": "pagina_web",
+  "materiali_url": "https://protezionecivile.comune.massa.ms.it/content/rischio-sismico|https://protezionecivile.comune.massa.ms.it/node/7",
+  "materiali_n": 2,
+  "materiali_ambito": "per_rischio",
+  "materiali_elenco": [
+    {
+      "titolo": "Rischio sismico - consigli di comportamento",
+      "url": "https://protezionecivile.comune.massa.ms.it/content/rischio-sismico"
+    },
+    {
+      "titolo": "Rischio inondazione - consigli di comportamento",
+      "url": "https://protezionecivile.comune.massa.ms.it/node/7"
+    }
+  ],
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "nessuno",
+  "confidenza": "bassa",
+  "ostacoli_tecnici": "robots_blocco",
+  "data_accesso": "2026-10-12",
+  "note": "MASSA. PIANO: Relazione Generale (272 pp.) col frontespizio «Piano Comunale di Protezione Civile – Relazione Generale – Aggiornamento: 2024» (titolo_piano), nella cartella condivisa PIANO_PC pubblicata dal Comune il 13/11/2025 sul proprio Alfresco pasharing.comune.massa.ms.it (visualizzatore pubblico; il link e' nel blocco 'Piano di Protezione Civile' della home di www.comune.massa.ms.it); struttura: 01 Relazione generale, 02 Cartografia (38 PDF), 03 Procedure operative (8), 04 Allegati (decreto COC DS 70, Piano AIB con 7 tavole JPG, 10 schede aree di assistenza, PEE di 4 aziende, Piano neve Prefettura). piano_n_file=20 = Relazione + 8 procedure + 10 schede AS + Piano AIB; esclusi PEE, Piano neve della Prefettura e decreto COC (atto/altri piani). Cartografie 38+7 JPG AIB = 45. ATTO DI APPROVAZIONE NON REPERITO: il piano precedente, ancora online sul sito (PDF caricato 09/2024), reca 'Approvato dal Consiglio Comunale in data 20 dicembre 2019 con deliberazione n. 137'. Per l'aggiornamento 2024 non ho trovato ne' la delibera ne' notizie di stampa: l'Albo Pretorio e la trasparenza stanno su cloud.urbi.it, il cui robots.txt e' 'User-agent: * Disallow: /' -> NON interrogato (robots_blocco sull'host degli atti, come Macerata). Il testo del piano dice che il piano 'e' approvato con deliberazione consiliare' (cap. 8) ma non indica estremi. Quindi piano_data_approvazione assente e piano_anno = 2024 solo da titolo_piano, con piano_anno_incerto = si: il contenuto arriva a stagione 2024-25 (Piano neve Prefettura 2024-2025, anno scolastico 2024-25, DCR 25/2024) e il PDF e' stato pubblicato a 11/2025; non si puo' escludere che l'approvazione consiliare sia posteriore al 10/03/2025 (post). PRE/POST DA VERIFICARE ALLO STADIO 3 (e' la variabile centrale). CONTROLLO INCROCIATO KML regionale: stato 'ISTRUITO OK', anno aggiornamento 2025, link alla pagina /pagina/piano-comunale-di-protezione-civile (oggi 404 su www e linkata dal vecchio sito protezionecivile.comune.massa.ms.it, fermo al 2023). L'anno 2025 DISCORDA dal 2024 del frontespizio: non corretta la rilevazione, registrata la discordanza, caso allo Stadio 3 (suggerisce un'approvazione/validazione regionale nel 2025). COINVOLGIMENTO 0 OSSERVATO (non documentato dall'atto: delibera non letta, R12): il capitolo di redazione del piano (par. 'Partecipazione del Volontariato di Protezione Civile all'attivita' di pianificazione', pag. ~225) e' constatativo: «le Associazioni di Volontariato di Protezione Civile hanno rappresentato parte attiva nel processo di redazione del presente Piano» (censimento strutture strategiche, convenzioni, presidio territoriale, telecomunicazioni): solo volontariato di protezione civile = lista nera §4, nessun riferimento a disabilita'/associazioni di rappresentanza. forza = piano_capitolo_redazione. Il piano contiene un par. 1.2.4 'Persone non autosufficienti' e indicazioni per 'anziani e disabili' nelle procedure: CONTENUTO (Fase 2), non letto ne' codificato. MATERIALI: il sito tematico protezionecivile.comune.massa.ms.it (Drupal 7, ultimo aggiornamento 2023) ha pagine comunali 'Consigli di comportamento' per rischio sismico, inondazione, frana, incendio, industriale: pagina_web_divulgativa -> no (§2.5). Alert System, IT-Alert, Bollettino allerta/geoportale esclusi (sistemi di allertamento; map.portalecomuni.net risponde 500). Nessun opuscolo, LIS, CAA, easy-to-read, braille trovato. Il Piano Comunale prevede (non e' un prodotto) iniziative di informazione. IMPEGNO/COORDINAMENTO/CENSIMENTO: nulla trovato (ricerca su sito comunale e web). Nota tecnica: /search?search_api_fulltext= del sito principale ha risposto 403 (e /search/ e' Disallow in robots.txt): non insistito, non e' stato aggirato; ?s= restituisce la home non filtrata; /sitemap.xml 404. Wayback non raggiungibile (R11). robots.txt: www.comune.massa.ms.it Disallow solo /core, /profiles, /search/ ecc.; pasharing.comune.massa.ms.it /robots.txt = 404 (nessuna esclusione; API del visualizzatore pubblico abdpublicaccesses usata come fa il browser); trasparenza.comune.massa.ms.it Disallow /search/; protezionecivile.comune.massa.ms.it Crawl-delay 10 (rispettato, ~10 s fra richieste); cloud.urbi.it Disallow / (non usato).",
+  "coder": "stadio2-ToscanaB-sonnet55",
+  "piano_data_approvazione": "",
+  "coinvolgimento_evidenza_forza": "piano_capitolo_redazione",
+  "delibera_url": "",
+  "delibera_stato": "non_reperibile",
+  "soggetti_consultati": [],
+  "query_log": [
+    "curl robots.txt www/trasparenza/protezionecivile/pasharing/cloud.urbi.it/consiglicloud (cloud.urbi.it Disallow /)",
+    "KML regionale riga MASSA",
+    "GET /pagina/piano-comunale-di-protezione-civile (404)",
+    "GET /?s= (non filtra), /sitemap.xml (404)",
+    "GET servizio PC, home, trasparenza",
+    "API pubblica abdpublicaccesses: albero della cartella PIANO_PC",
+    "download+pdftotext Relazione Generale 2024 (grep su deliberazione/approvazione/partecipazione); PDF 2019 su www (DCC 137/2019)",
+    "WebSearch extended: Massa approvazione aggiornamento piano deliberazione 2025",
+    "WebSearch standard x2: Massa delibera consiglio piano; ordinanza COC Massa",
+    "GET protezionecivile.comune.massa.ms.it e pagine rischio"
+  ]
+}
