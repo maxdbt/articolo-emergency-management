@@ -50,7 +50,11 @@ MULTI = {
                          # busta di firma digitale .p7m, che un cittadino senza
                          # software di verifica non apre
                          'origine_non_risponde', 'contenuto_rimosso',
-                         'busta_firma_digitale'},
+                         'busta_firma_digitale',
+                         # v1.19: documento pubblicato ma dietro login. Il
+                         # contenuto c'e', e' l'accesso a essere riservato:
+                         # `contenuto_rimosso` significherebbe un'altra cosa.
+                         'richiede_autenticazione'},
     'coordinamento_componenti': {'sanitario_sociale', 'terzo_settore',
                                  'associazioni_rappresentanza', 'non_applicabile'},
     'materiali_tipo': {'nessuno', 'opuscolo', 'brochure', 'infografica', 'video',
