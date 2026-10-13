@@ -1,11 +1,10 @@
 # Risultati della Fase 1 — censimento dei comuni capoluogo
 
-**n = 105 su 109 capoluoghi** · 17,3 milioni di abitanti, il **99%** della popolazione dei
-capoluoghi e circa il 29% di quella italiana · aggiornato al 13 ottobre 2026 · codebook
-**v1.21**
+**n = 109 su 109 capoluoghi — UNIVERSO COMPLETO** · 17.507.731 abitanti, il **100%** della
+popolazione dei capoluoghi e circa il **30%** di quella italiana · aggiornato al 13 ottobre
+2026 · codebook **v1.21**
 
-> **Stato.** Mancano quattro comuni (Rieti, Verbania, Aosta, Rovigo), in codifica. Le
-> distribuzioni qui sotto sono su 105 e vanno rigenerate alla chiusura. Le cifre derivate
+> **Stato: raccolta chiusa.** Tutti i 109 comuni capoluogo sono codificati. Le cifre derivate
 > stanno in `log/statistiche.md`, prodotte da `scripts/statistiche.py`; i dati in
 > `censimento_fase1.csv`, generato da `scripts/consolida.py` a partire dai JSON di
 > `raccolta/`, che sono la fonte di verità. **Il QA è a 0 errori** (`scripts/coerenza.py`).
@@ -17,9 +16,9 @@ capoluoghi e circa il 29% di quella italiana · aggiornato al 13 ottobre 2026 ·
 
 ---
 
-## 1. Il risultato centrale: un comune su 105
+## 1. Il risultato centrale: un comune su 109
 
-Su **393 materiali comunicativi inventariati** in 105 capoluoghi, i formati accessibili
+Su **394 materiali comunicativi inventariati** in 109 capoluoghi, i formati accessibili
 alle disabilità sensoriali e cognitive sono questi:
 
 | Formato | Comuni |
@@ -46,28 +45,30 @@ template regionale friulano, e formule analoghe altrove.
 
 ## 2. I piani esistono, la loro reperibilità è un'altra cosa
 
-`piano_presente = si` per **94 su 105**. Gli **11 `nr`** non sono comuni senza piano: sono
+`piano_presente = si` per **97 su 109**. I **12 `nr`** non sono comuni senza piano: sono
 comuni di cui **non si riesce ad accertare che un piano sia stato approvato**, perché nessuna
 fonte istituzionale ne attesta gli estremi e nessun documento è raggiungibile.
 
 | Reperibilità | n |
 |---|---|
-| pagina viva | 77 |
-| **nessuna** (atto non accertato) | **11** |
+| pagina viva | 79 |
+| **nessuna** (atto non accertato) | **12** |
 | **attestato ma non pubblicato** | **6** |
 | portale regionale (solo Friuli-Venezia Giulia) | 4 |
 | documenti vivi, pagina morta | 2 |
 | pagina viva con link rotti | 2 |
 | **non verificato** (ostacolo di accesso) | **2** |
-| documenti vivi, pagina non reperita | 1 |
+| documenti vivi, pagina non reperita | 2 |
 
 **Sei comuni hanno un piano che il cittadino non può scaricare** — Agrigento, Salerno,
 Pescara, Cosenza, Enna, Caltanissetta — e in tutti e sei è un'amministrazione a dichiarare
 l'atto mentre il documento non c'è. A Pescara la delibera di approvazione è stata letta
 integralmente e il piano che approva non è consultabile.
 
-**Gli 11 `nr` meritano di essere nominati**, perché includono i due comuni più grandi del
-gruppo: Milano, Monza, Cremona, Andria, Campobasso, Teramo, Chieti, Viterbo e altri. Su
+**I 12 `nr` meritano di essere nominati**: Milano, Monza, Cremona, Andria, Campobasso,
+Teramo, Chieti, Viterbo, **Aosta** e altri. Aosta è il caso più netto: il sito comunale non
+pubblica il piano, mentre il registro DPC lo dà presente e la Regione dichiara **74 comuni
+valdostani su 74** dotati di piano — in entrambi i casi senza estremi dell'atto. Su
 **Milano** la ricerca è stata esaustiva — 16.897 atti di Giunta e Consiglio nell'archivio
 ufficiale — e non esiste alcun atto di approvazione, adozione, indirizzo o incarico: l'unica
 attestazione è l'agenzia in-house AMAT che dichiara il Comune «impegnato
@@ -88,24 +89,26 @@ Esito della verifica:
 | **Agrigento** | assente | `si`, attestato e non pubblicato |
 
 **Tre smentite su cinque, una probabile quarta.** `piano_presente = no` non è stato
-assegnato a **nessun comune dei 105**: non esiste un solo capoluogo italiano per cui una
+assegnato a **nessuno dei 109 comuni**: non esiste un solo capoluogo italiano per cui una
 fonte attesti che il piano non c'è. Il che significa che la domanda «quanti comuni hanno un
 piano» non è quella interessante — tutti ce l'hanno, o dicono di averlo. La domanda
 interessante è che cosa c'è dentro, e chi l'ha scritto.
 
 ---
 
-## 3. Il processo: 99 zeri su 105
+## 3. Il processo: 103 zeri su 109
 
 | Codice | Etichetta | n |
 |---|---|---|
-| **0** | nessuna evidenza di coinvolgimento | **99** |
+| **0** | nessuna evidenza di coinvolgimento | **103** |
 | 1 | menzione generica riferita alla disabilità | 3 — Ascoli Piceno, Messina, Ragusa |
 | 2 | coinvolgimento documentato | 3 — Genova, Grosseto, **Trento** |
 | 3 | coinvolgimento strutturato | **0** |
 
-Il **94%** dei capoluoghi italiani non ha alcuna evidenza pubblica di aver coinvolto
-rappresentanti delle persone con disabilità nella redazione del piano di emergenza.
+Il **94,5%** dei capoluoghi italiani — 103 su 109 — non ha alcuna evidenza pubblica di aver
+coinvolto rappresentanti delle persone con disabilità nella redazione del piano di emergenza.
+**Nessun comune raggiunge il codice 3**: nessuno documenta una partecipazione continuativa o
+co-progettuale.
 
 ### I sei casi non nulli, e perché sono sei e non zero
 
@@ -142,21 +145,21 @@ rappresentanti delle persone con disabilità nella redazione del piano di emerge
 
 ### Assenza documentata o assenza osservata: la distinzione che regge la revisione
 
-Dei 99 zeri, la qualità dell'evidenza si distribuisce così:
+Dei 103 zeri, la qualità dell'evidenza si distribuisce così:
 
 | Forza dell'evidenza sul processo | n | significato |
 |---|---|---|
-| **`atto`** | **39** | la delibera è stata letta ed **elenca** i soggetti dell'istruttoria, senza associazioni di rappresentanza. *L'assenza è constatata* |
-| `piano_capitolo_redazione` | 22 | il piano dichiara chi lo ha **scritto**, non chi è stato sentito |
-| `comunicato_comunale` / `stampa` | 5 | fonte comunale o giornalistica |
-| **`nessuna`** | **33** | nessuna fonte sul processo è stata letta. *L'assenza è solo osservata* |
+| **`atto`** | **40** | la delibera è stata letta ed **elenca** i soggetti dell'istruttoria, senza associazioni di rappresentanza. *L'assenza è constatata* |
+| `piano_capitolo_redazione` | 23 | il piano dichiara chi lo ha **scritto**, non chi è stato sentito |
+| `comunicato_comunale` / `stampa` | 6 | fonte comunale o giornalistica |
+| **`nessuna`** | **34** | nessuna fonte sul processo è stata letta. *L'assenza è solo osservata* |
 
 **Il 39% degli zeri è documentato da un atto; il 33% non ha alcuna fonte sul processo.** La
 seconda cifra è il limite più serio del censimento e va dichiarata come tale: non dice che
 quei comuni non hanno coinvolto nessuno, dice che non siamo riusciti a leggere l'atto —
 portali in 503, host che escludono i crawler, atti pubblicati senza numero.
 
-⚠️ **I 39 `atto` vanno riletti prima di pubblicare.** La precisazione v1.13 stabilisce che
+⚠️ **I 40 `atto` vanno riletti prima di pubblicare.** La precisazione v1.13 stabilisce che
 un atto il quale elenchi **solo** «proposta della Giunta, parere della Commissione
 consiliare» verbalizza la propria procedura e non documenta chi ha redatto il piano: vale
 `nessuna`. La rilettura può abbassare il 39%, e va fatta a mano — uno screening automatico
@@ -167,11 +170,11 @@ del *Comune*».
 
 ## 4. Il decreto non ha (ancora) cambiato il processo
 
-**18 piani su 105 sono successivi** alla pubblicazione in G.U. delle Indicazioni operative
+**19 piani su 109 sono successivi** alla pubblicazione in G.U. delle Indicazioni operative
 (22 marzo 2025). È il sottoinsieme che più interessa, perché quei comuni avevano l'atto a
 disposizione.
 
-**Di 18 piani post-decreto, uno solo ha coinvolgimento sopra zero: Genova.**
+**Di 19 piani post-decreto, uno solo ha coinvolgimento sopra zero: Genova.**
 
 E c'è un fatto che ricorre troppo per essere casuale: **i piani post-decreto spesso non
 citano il decreto**. Accertato su Ancona (piano chiuso a maggio 2025, due mesi dopo le
@@ -194,7 +197,7 @@ I casi più istruttivi:
   COC, che non include le componenti richieste dalle Indicazioni.
 
 **Nota sul denominatore.** Un piano del 2025 senza data esatta finisce in
-`2025_indeterminato` (1 caso) e 10 comuni hanno `piano_anno = s.d.`, quindi fuori dal
+`2025_indeterminato` (1 caso) e 11 comuni hanno `piano_anno = s.d.`, quindi fuori dal
 confronto pre/post. La variabile si calcola **sulla data** quando è nota, perché calcolarla
 sull'anno cancellerebbe la distinzione proprio nel 2025: Ascoli approva il 18/02/2025
 (**prima**) e Ancona il 10/07/2025 (**dopo**).
@@ -203,14 +206,14 @@ sull'anno cancellerebbe la distinzione proprio nel 2025: Ascoli approva il 18/02
 
 ## 5. Gli altri requisiti delle Indicazioni: quasi tutti a zero
 
-| Requisito | Esito su 105 |
+| Requisito | Esito su 109 |
 |---|---|
-| **struttura di coordinamento** istituita dal Sindaco con terzo settore e associazioni | **0 `si`**, 2 `parziale` (Bologna, Bari), 103 `nr` |
-| **censimento** delle persone con specifiche necessità, operativo | 4 `si`, 101 `nr` |
-| **impegno formale** alla pianificazione inclusiva | 5 `si`, 100 `nr` |
-| **materiali comunicativi** rivolti alla popolazione | 31 `si`, 25 `no` (sotto soglia), 49 `nr` |
+| **struttura di coordinamento** istituita dal Sindaco con terzo settore e associazioni | **0 `si`**, 2 `parziale` (Bologna, Bari), 107 `nr` |
+| **censimento** delle persone con specifiche necessità, operativo | 4 `si`, 105 `nr` |
+| **impegno formale** alla pianificazione inclusiva | 5 `si`, 104 `nr` |
+| **materiali comunicativi** rivolti alla popolazione | 32 `si`, 25 `no` (sotto soglia), 52 `nr` |
 
-**Nessun comune su 105 ha la struttura di coordinamento completa.** I due `parziale` sono
+**Nessun comune su 109 ha la struttura di coordinamento completa.** I due `parziale` sono
 legami bilaterali col sistema sanitario — la convenzione di Bologna con l'Azienda USL e
 l'accordo di Bari con l'ASL del 12/12/2025 — senza terzo settore né associazioni di
 rappresentanza.
@@ -219,13 +222,13 @@ Sui materiali, la distribuzione per livello mostra dove si fermano i comuni:
 
 | Livello | n |
 |---|---|
-| nessuno | 49 |
-| **opuscolo dedicato** | **33** |
+| nessuno | 52 |
+| **opuscolo dedicato** | **34** |
 | pagina web divulgativa | 18 |
 | modulistica di autoprotezione | 5 |
 
-Un terzo dei capoluoghi produce un opuscolo proprio per i cittadini. **Nessuno di quei 33
-opuscoli, tranne il video di Trento, esiste in un formato accessibile.**
+Poco meno di un terzo dei capoluoghi produce un opuscolo proprio per i cittadini. **Nessuno
+di quei 34 opuscoli, tranne il video di Trento, esiste in un formato accessibile.**
 
 ---
 
@@ -242,7 +245,7 @@ usando alias — e i comuni sono segnalati per **revisione umana**: una persona 
 un sito pubblico col proprio browser non è un crawler. È un dato sulla reperibilità del
 documento pubblico agli strumenti automatici, e come tale va dichiarato.
 
-**L'osservatorio di settore ha un tasso di recupero di 1 su 105.** `abiliaproteggere.net`
+**L'osservatorio di settore ha un tasso di recupero di 1 su 109.** `abiliaproteggere.net`
 era stato adottato come rete di sicurezza a valle del protocollo istituzionale, misurando
 quante volte trovasse qualcosa che il protocollo non aveva trovato: ha prodotto **un solo
 codice** (Ragusa). Un tasso così basso è esso stesso un risultato — le iniziative
@@ -304,7 +307,7 @@ si misura *durante* la codifica, non si retrofitta a dataset chiuso.
 
 1. **Il 33% degli zeri è osservato e non documentato.** È il limite più serio. Lo Stadio 3
    deve ridurlo leggendo gli atti che i portali non hanno restituito.
-2. **24 comuni su 105 hanno `confidenza = bassa`** e sono instradati allo Stadio 3.
+2. **25 comuni su 109 hanno `confidenza = bassa`** e sono instradati allo Stadio 3.
 3. **Nessun codificatore è umano.** Il κ misura quanto il codebook è non ambiguo quando lo
    applicano modelli diversi; non certifica che un ricercatore umano otterrebbe gli stessi
    codici. Per quello serve una ricodifica a mano su una decina di casi.
