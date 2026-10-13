@@ -92,6 +92,19 @@ def controlla(d, dpc_assenza_attestata):
 
     g = lambda k: d.get(k, '')
 
+    # --- A0. tipo dei campi di lista ------------------------------------------
+    # Lo schema dichiara questi tre campi come liste, ma il QA non lo verificava
+    # e 26 record su 109 avevano una stringa: `consolida.py` serializza le liste
+    # in JSON e lascia passare le stringhe grezze, quindi la colonna del CSV era
+    # eterogenea (a volte un array, a volte testo libero). Difetto del pacchetto
+    # di replica, non dei dati: normalizzato in v1.22 e qui reso non ripetibile.
+    for campo in ('soggetti_consultati', 'piano_file_elenco', 'materiali_elenco',
+                  'query_log'):
+        v = d.get(campo)
+        if v is not None and not isinstance(v, list):
+            err('schema', '`%s` deve essere una lista, non %s'
+                % (campo, type(v).__name__))
+
     # --- A. enum multi-valore -------------------------------------------------
     for campo, ammessi in MULTI.items():
         raw = g(campo)
