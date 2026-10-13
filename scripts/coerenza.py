@@ -153,7 +153,9 @@ def controlla(d, dpc_assenza_attestata):
     if pres == 'si' and nfile == 0:
         if g('piano_reperimento') not in ('attestato_non_pubblicato',
                                           'pagina_viva_link_rotti',
-                                          'documenti_vivi_pagina_non_reperita'):
+                                          'documenti_vivi_pagina_non_reperita',
+                                          # v1.21: zero NON verificato, non zero constatato
+                                          'non_verificato'):
             avv('§2.2', '`piano_presente = si` con 0 file ma `piano_reperimento '
                         '= %s`: la soglia del §2.2 prevede '
                         '`attestato_non_pubblicato`' % g('piano_reperimento'))

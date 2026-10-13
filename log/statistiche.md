@@ -2,9 +2,9 @@
 
 Generato da `scripts/statistiche.py`. **Non modificare a mano.**
 
-**Comuni codificati: 95 su 109** (87% dell'universo).
+**Comuni codificati: 105 su 109** (96% dell'universo).
 
-Popolazione coperta: **16.610.887 abitanti**, pari al 95% dei capoluoghi e a circa il 28% della popolazione italiana.
+Popolazione coperta: **17.349.677 abitanti**, pari al 99% dei capoluoghi e a circa il 29% della popolazione italiana.
 
 ---
 
@@ -14,9 +14,9 @@ Popolazione coperta: **16.610.887 abitanti**, pari al 95% dei capoluoghi e a cir
 
 | Valore | n | % |
 |---|---|---|
-| 0 | 90 | 95% |
+| 0 | 99 | 94% |
 | 1 | 3 | 3% |
-| 2 | 2 | 2% |
+| 2 | 3 | 3% |
 
 ### La natura dello zero
 
@@ -24,19 +24,20 @@ Popolazione coperta: **16.610.887 abitanti**, pari al 95% dei capoluoghi e a cir
 
 | | n | % degli zeri |
 |---|---|---|
-| Zeri totali | 90 | 100% |
-| di cui con una qualche evidenza | 70 | 78% |
-| di cui **documentati da un atto** | 38 | 42% |
-| per **assenza di tracce** | 20 | 22% |
+| Zeri totali | 99 | 100% |
+| di cui con una qualche evidenza | 74 | 75% |
+| di cui **documentati da un atto** | 39 | 39% |
+| per **assenza di tracce** | 25 | 25% |
 
 ### Forza dell'evidenza
 
 | Valore | n | % |
 |---|---|---|
-| atto | 40 | 42% |
-| nessuna | 26 | 27% |
-| piano_capitolo_redazione | 24 | 25% |
+| atto | 41 | 39% |
+| nessuna | 33 | 31% |
+| piano_capitolo_redazione | 25 | 24% |
 | comunicato_comunale | 5 | 5% |
+| stampa | 1 | 1% |
 
 ### Stato della delibera di approvazione
 
@@ -44,10 +45,10 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| letta | 47 | 49% |
-| non_reperibile | 37 | 39% |
+| letta | 48 | 46% |
+| non_reperibile | 44 | 42% |
+| bloccata_da_robots | 5 | 5% |
 | attestata_non_raggiungibile | 3 | 3% |
-| bloccata_da_robots | 3 | 3% |
 | bloccata_da_waf | 3 | 3% |
 | non_cercata | 2 | 2% |
 
@@ -59,18 +60,19 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| si | 87 | 92% |
-| nr | 8 | 8% |
+| si | 94 | 90% |
+| nr | 11 | 10% |
 
 ### Reperibilità del piano
 
 | Valore | n | % |
 |---|---|---|
-| pagina_viva | 72 | 76% |
-| nessuno | 8 | 8% |
+| pagina_viva | 77 | 73% |
+| nessuno | 11 | 10% |
 | attestato_non_pubblicato | 6 | 6% |
 | portale_regionale | 4 | 4% |
 | documenti_vivi_pagina_morta | 2 | 2% |
+| non_verificato | 2 | 2% |
 | pagina_viva_link_rotti | 2 | 2% |
 | documenti_vivi_pagina_non_reperita | 1 | 1% |
 
@@ -78,9 +80,9 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| piano_completo | 73 | 77% |
-| non_determinabile | 18 | 19% |
-| estratto_sintesi | 1 | 1% |
+| piano_completo | 77 | 73% |
+| non_determinabile | 23 | 22% |
+| estratto_sintesi | 2 | 2% |
 | piano_speditivo | 1 | 1% |
 | piano_stralcio_per_rischio | 1 | 1% |
 | settoriale_multiplo | 1 | 1% |
@@ -91,9 +93,10 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| pre | 70 | 74% |
-| post | 17 | 18% |
-| non determinato | 8 | 8% |
+| pre | 76 | 72% |
+| post | 18 | 17% |
+| non determinato | 10 | 10% |
+| 2025 indeterminato | 1 | 1% |
 
 ### I piani post-decreto, uno per uno
 
@@ -108,6 +111,7 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 | Novara | 2025-07-24 | **0** | osservato | nr |
 | Forlì | 2025-07-30 | **0** | documentato (atto) | si |
 | Belluno | 2025-11-28 | **0** | parziale (piano_capitolo_redazione) | si |
+| Campobasso | 2026-01-26 | **0** | osservato | nr |
 | Venezia | 2026-03-26 | **0** | parziale (piano_capitolo_redazione) | no |
 | Cagliari | 2026-04-15 | **0** | documentato (atto) | nr |
 | Lucca | 2026-05-19 | **0** | documentato (atto) | no |
@@ -127,39 +131,39 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 
 | Valore | n | % |
 |---|---|---|
-| nr | 44 | 46% |
-| si | 27 | 28% |
-| no | 24 | 25% |
+| nr | 49 | 47% |
+| si | 31 | 30% |
+| no | 25 | 24% |
 
 ### Livello del materiale
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 44 | 46% |
-| opuscolo_dedicato | 29 | 31% |
-| pagina_web_divulgativa | 17 | 18% |
+| nessuno | 49 | 47% |
+| opuscolo_dedicato | 33 | 31% |
+| pagina_web_divulgativa | 18 | 17% |
 | modulistica_autoprotezione | 5 | 5% |
 
 ### Ambito del materiale
 
 | Valore | n | % |
 |---|---|---|
-| non_applicabile | 45 | 47% |
-| per_rischio | 27 | 28% |
-| piano_generale | 21 | 22% |
+| non_applicabile | 50 | 48% |
+| per_rischio | 29 | 28% |
+| piano_generale | 24 | 23% |
 | per_evento | 2 | 2% |
 
 ### Formati accessibili
 
 | Formato | comuni |
 |---|---|
-| lis | **0** |
+| lis | **1** |
 | caa | **0** |
 | easy-to-read | **0** |
 | braille | **0** |
 | sottotitoli | **0** |
 
-Su 95 comuni codificati.
+Su 105 comuni codificati.
 
 ---
 
@@ -169,21 +173,21 @@ Su 95 comuni codificati.
 
 | Valore | n | % |
 |---|---|---|
-| nr | 93 | 98% |
+| nr | 103 | 98% |
 | parziale | 2 | 2% |
 
 ### Censimento delle persone
 
 | Valore | n | % |
 |---|---|---|
-| nr | 92 | 97% |
-| si | 3 | 3% |
+| nr | 101 | 96% |
+| si | 4 | 4% |
 
 ### Impegno formale all'inclusione
 
 | Valore | n | % |
 |---|---|---|
-| nr | 90 | 95% |
+| nr | 100 | 95% |
 | si | 5 | 5% |
 
 > Questi tre campi sono quasi costanti su `nr`. **Non è un dato sui comuni, è un dato sullo strumento:** una struttura di coordinamento interna o una banca dati non lasciano traccia pubblica, quindi una ricognizione desk non può vederle. Va dichiarato nei limiti.
@@ -196,9 +200,9 @@ Su 95 comuni codificati.
 
 | Valore | n | % |
 |---|---|---|
-| media | 64 | 67% |
-| bassa | 21 | 22% |
-| alta | 10 | 11% |
+| media | 70 | 67% |
+| bassa | 24 | 23% |
+| alta | 11 | 10% |
 
 ### Ostacoli tecnici incontrati
 
@@ -206,11 +210,11 @@ Un ostacolo tecnico riduce la probabilità di trovare prove *di qualunque cosa*:
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 55 | 58% |
-| robots_blocco | 12 | 13% |
-| waf_403 | 8 | 8% |
+| nessuno | 60 | 57% |
+| robots_blocco | 16 | 15% |
+| waf_403 | 9 | 9% |
+| spa_javascript | 7 | 7% |
 | sito_in_migrazione | 6 | 6% |
-| spa_javascript | 6 | 6% |
 | http_5xx | 4 | 4% |
 | pdf_non_estraibile | 3 | 3% |
 | busta_firma_digitale | 1 | 1% |
@@ -229,12 +233,12 @@ Una variabile costante non può essere né dipendente né predittore.
 |---|---|---|
 | `coinvolgimento_disabili` | 3 | sì |
 | `piano_presente` | 2 | sì |
-| `piano_reperimento` | 7 | sì |
+| `piano_reperimento` | 8 | sì |
 | `materiali_comunicativi` | 3 | sì |
 | `materiali_livello` | 4 | sì |
 | `impegno_inclusivo` | 2 | sì |
 | `coordinamento_locale` | 2 | sì |
 | `censimento_persone` | 2 | sì |
 
-| `piano_pre_post_2025` (derivata) | 3 | sì |
+| `piano_pre_post_2025` (derivata) | 4 | sì |
 

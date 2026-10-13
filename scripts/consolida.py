@@ -64,7 +64,12 @@ ENUM = {
                           'documenti_vivi_pagina_morta',
                           'documenti_vivi_pagina_non_reperita',
                           'attestato_non_pubblicato',
-                          'solo_archivio', 'portale_regionale', 'nessuno'},
+                          'solo_archivio', 'portale_regionale',
+                          # v1.21: soglia raggiunta per attestazione ma
+                          # reperibilita' NON accertata per ostacolo di accesso.
+                          # Separa la constatazione dalla mancata verifica.
+                          'non_verificato',
+                          'nessuno'},
     'piano_tipo_documento': {'piano_completo', 'piano_speditivo', 'estratto_sintesi',
                              'piano_stralcio_per_rischio', 'settoriale_multiplo',
                              'non_determinabile'},
