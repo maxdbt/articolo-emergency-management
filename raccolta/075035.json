@@ -1,0 +1,84 @@
+{
+  "id_comune": "075035",
+  "comune": "Lecce",
+  "piano_presente": "si",
+  "piano_reperimento": "pagina_viva",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno": "2023",
+  "piano_data_approvazione": "2023-06-20",
+  "piano_anno_fonte": "delibera",
+  "piano_anno_incerto": "no",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "",
+  "piano_url": "https://lecce.infoalert365.it/piano-di-emergenza/",
+  "piano_n_file": 2,
+  "piano_n_fascicoli": 3,
+  "piano_cartografie": 60,
+  "cartografie_stato": "pubblicate",
+  "piano_file_elenco": [
+    {
+      "titolo": "Relazione generale",
+      "url": "https://drive.google.com/file/d/1yUoh9mSpCCoqRsvZT66vWRfE13-J-Tn2/view?usp=sharing",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "Allegato A. Schede tecniche DGR Puglia n. 1414/2019",
+      "url": "https://drive.google.com/file/d/12u6r7gr5_FiPzSaVGxGjCqn5FtzHbB6w/view?usp=drive_link",
+      "tipo": "testuale"
+    },
+    {
+      "titolo": "60 tavole cartografiche (Tavola 01 - 18.A.1) su Google Drive, elencate nella pagina del piano",
+      "url": "https://lecce.infoalert365.it/piano-di-emergenza/",
+      "tipo": "cartografia"
+    }
+  ],
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "Pagina del piano: \"Il Piano di emergenza è stato condiviso con l'Amministrazione, gli Uffici Comunali preposti e le strutture operative locali ed è stato approvato con Deliberazione del Consiglio Comunale n. 63 del 20 giugno 2023\".",
+  "coinvolgimento_url": "https://lecce.infoalert365.it/piano-di-emergenza/",
+  "coinvolgimento_fonte_tipo": "altro",
+  "coinvolgimento_evidenza_forza": "comunicato_comunale",
+  "coinvolgimento_soggetti": "",
+  "delibera_url": "https://www.comune.lecce.it/docs/default-source/altri-documenti/delibera-consiglio-comunale-n-63-del-20-06-2023_---aggiornamento-piano-comunale-protezione-civile.pdf?sfvrsn=82c2ab09_6",
+  "delibera_stato": "attestata_non_raggiungibile",
+  "soggetti_consultati": [
+    "3P LAB S.r.l. (supporto tecnico, 'in stretta e continua collaborazione con gli uffici comunali e, in particolare, con l'Ufficio di Protezione Civile Comunale')",
+    "Amministrazione",
+    "Uffici comunali preposti",
+    "strutture operative locali"
+  ],
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+  "materiali_comunicativi": "no",
+  "materiali_livello": "pagina_web_divulgativa",
+  "materiali_tipo": "pagina_web",
+  "materiali_url": "https://lecce.infoalert365.it/autoprotezione/",
+  "materiali_n": 1,
+  "materiali_ambito": "per_rischio",
+  "materiali_elenco": [
+    {
+      "titolo": "Sezione Autoprotezione di infoALERT365 LECCE (norme per rischio, inclusa 'Assistenza ai disabili': motorio, sensoriale, cognitivo)",
+      "url": "https://lecce.infoalert365.it/autoprotezione/"
+    }
+  ],
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "nessuno",
+  "confidenza": "bassa",
+  "ostacoli_tecnici": "tls_invalido",
+  "data_accesso": "2026-10-13",
+  "note": "PIANO. Pagina del piano su piattaforma di fornitore (infoALERT365/infoCITY365, dominio lecce.infoalert365.it, intestazione 'Città di Lecce - Settore Polizia Locale e Protezione Civile'); WebSearch riporta la stessa pagina come 'Piano di emergenza - InfoALERT365 LECCE' sotto www.comune.lecce.it/amministrazione/settori/polizia-locale/progetti/piano-comunale-di-protezione-civile (pagina comunale NON aperta, v. ostacoli). La pagina elenca relazione generale, 60 tavole e allegati via Google Drive (i file 'non scaricabili' sono 'in consultazione presso l'Ufficio'); allegati C-N sono piani di altri enti (neve della Prefettura, PEE Seveso, RFI, ANAS), esclusi da piano_n_file. ANNO. Pagina: 'approvato con DCC n. 63 del 20 giugno 2023' (aggiornamento parziale su rischio idraulico/idrogeologico, finanziato POR Puglia 2014-2020 Az. 5.1, della versione approvata con DCC n. 29 dell'11/02/2021; stampa leccesette.it e comunicato comunale 21/06/2023). Il piano generale vigente e' quindi l'aggiornamento consiliare del 20/06/2023 (R6a); pre-decreto. Nota: la pagina dice anche 'ultimo aggiornamento ... approvato con DCC n. 29 dell'11/02/2021' (testo non aggiornato, stessa pagina): contraddizione interna annotata, vale l'ultimo atto con numero e data (n. 63/2023). OSTACOLI: www.comune.lecce.it serve una catena TLS incompleta (manca l'intermedia 'Telecom Italia Trust Technologies RSA OV SSL CA 2'; AIA su crt.sectigo.com non raggiungibile dal nostro ambiente): curl rifiuta il certificato e non si disabilita la verifica. Un browser con fetch AIA probabilmente apre il sito: il difetto e' del server comunale ma l'impatto sul cittadino e' incerto; registrato tls_invalido con cautela e confidenza bassa, da riconfermare in Stadio 3 con browser. Per R11 nessun nr attribuito al comune per questo. COINVOLGIMENTO. Codice 0, zero OSSERVATO: la DCC 63/2023 (URL sopra, trovata via WebSearch, estremi: 27 consiglieri presenti, voto unanime) non e' stata letta, percio' delibera_stato=attestata_non_raggiungibile e soggetti_consultati proviene solo dalla pagina del piano (nessuna associazione di rappresentanza, nessun riferimento alla disabilita'); forza=comunicato_comunale. Ricerche su consulta/associazioni disabilita' + piano Lecce: nulla. DA FARE: leggere la DCC 63/2023 (premesse/istruttoria) con browser. MATERIALI. La sezione 'Autoprotezione' di infoALERT365 (consigli per rischio, 'Assistenza ai disabili' motorio/sensoriale/cognitivo, testo generico) e' pagina web divulgativa sotto soglia: no + pagina_web_divulgativa; nessun opuscolo/LIS/CAA/easy-to-read trovato; i PDF rischio-sismico.pdf ecc. sono estratti della relazione generale, non prodotti. Il testo e' generico da piattaforma e potrebbe non 'dire nulla del territorio': se Stadio 3 lo riconosce come tale, si passa a nr+nessuno. REQUISITI 2025: nessun coordinamento multi-attore ne' censimento di persone con disabilita' trovati (ricerche web); sistema infoALERT365 e' allertamento (escluso). Impegno inclusivo: nulla trovato. Registro DPC 2022: piano presente.",
+  "coder": "stadio2-ResiduiNordCentro-sonnet55",
+  "query_log": [
+    "curl robots.txt www.comune.lecce.it: TLS chain incompleta (SSL certificate problem), 2 tentativi + openssl s_client: intermedia mancante; AIA crt.sectigo.com handshake failure",
+    "curl robots.txt lecce.infoalert365.it (Allow) e www.leccesette.it (Allow)",
+    "WebSearch extended: Lecce piano comunale protezione civile approvato delibera consiglio (trovati DCC 63/2023 e DCC 29/2021)",
+    "WebSearch extended: DCC 63 20/06/2023 Lecce premesso 3P LAB",
+    "curl lecce.infoalert365.it: pagina piano-di-emergenza, sitemap pagine/post (5499 URL post, nessun opuscolo/disabilita' in slug), sezione autoprotezione",
+    "curl leccesette.it: articolo approvazione aggiornamento piano (DCC 29/2021 -> 63/2023)",
+    "WebSearch standard x3: piano emergenza persone con disabilita' Lecce; censimento persone fragili Lecce; consulta/associazioni disabilita' piano Lecce (nulla di pertinente)"
+  ]
+}

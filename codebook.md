@@ -1,7 +1,7 @@
 # Codebook — Fase 1
 ### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
 
-**Versione 1.19 — CONGELATA** · 13 ottobre 2026
+**Versione 1.20 — CONGELATA** · 13 ottobre 2026
 Universo: 109 comuni capoluogo (`frame.csv`)
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
@@ -498,6 +498,14 @@ Sui CMS AgID gli allegati stanno talvolta su `/myportal/<codice>/api/content/dow
 
 **Corollario, applicabile a qualunque fonte** *(v1.12)*: un errore introdotto da un **nostro strumento** non è una discordanza fra fonti istituzionali e non attiva R6-ter. Caso d'origine: un motore attribuiva alla D.C. 41 di Trieste l'intestazione «Seduta dd. 18 novembre 2024», mentre l'estrazione diretta del PDF mostra «Seduta dd. 16 settembre 2024». Per R11 non si registra come dato sul comune: si corregge e si va avanti.
 
+**Il tetto del codice 1 è RAGGIUNGIBILE, a quattro condizioni** *(v1.20)*. La clausola «un'evidenza che esiste solo sull'osservatorio e non trova riscontro primario non supera il codice 1» è stata esercitata per la prima volta su **Ragusa**, dove l'osservatorio (13/02/2023) afferma che il censimento dei bisogni è stato fatto «con il supporto delle associazioni delle persone con disabilità e dei medici di famiglia» e nessun comunicato comunale originale è stato reperito.
+
+Un codificatore ha proposto di abbassare questi casi a **0**, ammettendo l'1 solo se la frase è attribuita al comune con le sue parole. **Respinta:** se si pretendesse l'attribuzione al comune l'evidenza non sarebbe più *solo* dell'osservatorio, sarebbe primaria, e la clausola del §7.3 diventerebbe lettera morta. Il tetto di 1 esiste proprio per questi casi.
+
+Le condizioni sono invece le **quattro verifiche** del §7.3, tutte obbligatorie e da documentare in `note`: (a) l'evidenza è **datata rispetto all'atto**; (b) è stata **cercata la fonte primaria** e non trovata; (c) i **tempi verbali** non sono futuri o condizionali — un'intenzione vale al più `impegno_inclusivo`; (d) il **frontespizio o il contenuto** confermano che si parla di *quel* comune. In più: `coinvolgimento_fonte_tipo = altro` e `confidenza` **non oltre `media`**. Su Ragusa tutte e quattro sono soddisfatte — il codificatore ha verificato i post del 2013, 2014, 2018 e 2023 contro i frontespizi escludendo il riciclo — quindi **il codice 1 regge**.
+
+**Dato per il tasso di recupero.** È anche la prima misura del tasso che il paragrafo seguente prevede: su 109 comuni l'osservatorio ha prodotto **un** codice che il protocollo istituzionale non aveva trovato. Un tasso di recupero così basso è esso stesso un risultato: le iniziative inclusive, quando esistono, non sono invisibili ai canali istituzionali — semplicemente non esistono.
+
 **Statuto metodologico, da dichiarare nel paper.** Si esegue il **protocollo pieno su tutti i 109** comuni e l'osservatorio si usa **solo come rete di sicurezza a valle**, misurando il **tasso di recupero**: quante volte l'osservatorio trova qualcosa che il protocollo istituzionale non aveva trovato. Così il rischio di bias di selezione si trasforma in un indicatore — la visibilità pubblica di un'iniziativa fuori dai canali istituzionali del comune.
 
 ### 7.4 Regioni senza repository pubblico
@@ -563,6 +571,7 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 | **1.17** | **2026-10-12** | Dopo il lotto Puglia A. §2.2: il **segnaposto non vale come attestazione** nemmeno quando è il comune a pubblicarlo (caso Taranto, «DCC n. __ del __/05/2023»), e fra due atti citati dalla stessa fonte vale l'ultimo con numero e data pieni. Nuova voce sul **boilerplate di fornitore**: i capitoli identici generati dalle piattaforme commerciali (TEGIS) sono prescrittivi e valgono `nessuna` per R12. **Nessuna ri-codifica.** |
 | **1.18** | **2026-10-13** | Dopo il lotto Sardegna. **R6-quater:** un aggiornamento di Giunta del solo modello di intervento non sposta `piano_anno` (caso Sassari, dove la lettura alternativa avrebbe prodotto un falso `post`). Il **Commissario straordinario con poteri di Consiglio** vale come organo consiliare (caso Nuoro). **Nessuna ri-codifica.** |
 | **1.19** | **2026-10-13** | Dopo il lotto Calabria. Nuovo `ostacoli_tecnici = richiede_autenticazione` per il documento del piano pubblicato ma **dietro login**, che per il cittadino non è raggiungibile pur risultando online (caso Vibo Valentia). **1 normalizzazione: Vibo Valentia**, dove l'agente aveva forzato `contenuto_rimosso` in mancanza del valore giusto. |
+| **1.20** | **2026-10-13** | Dopo il lotto Sicilia B. §7.3: il **tetto del codice 1 per l'evidenza solo da osservatorio è raggiungibile**, alle quattro verifiche obbligatorie (datazione, ricerca della fonte primaria, tempi verbali, frontespizio) più `fonte_tipo = altro` e `confidenza` non oltre `media`. Respinta la proposta di abbassarli a 0, che renderebbe la clausola lettera morta. Primo dato sul **tasso di recupero** dell'osservatorio: 1 codice su 109 comuni. **Nessuna ri-codifica.** |
 
 > **Nota sulla stabilità delle regole.** Dalla v1.0 a oggi le *regole di codifica* sono cambiate **tre volte** (la R11 della v1.11 è additiva: vincola un enum e il perimetro di `ostacoli_tecnici`, e non sposta nessun codice assegnato correttamente in precedenza): l'ampliamento del §2.4 sull'impegno (v1.1, 1 ri-codifica), il discriminante dei materiali e la soglia del censimento (v1.4, 2 ri-codifiche), più una ri-codifica per errore di applicazione (Ascoli). In più la v1.4 corregge un **difetto di disegno** sulla variabile indipendente centrale, che non impone ri-codifiche ma andava corretto prima di scalare. Tutto il resto sono valori di enum mancanti e precisazioni emerse dal contatto con i casi reali: additivi, senza effetto sui dati già raccolti. È questa la distinzione che rende il congelamento un argomento metodologico e non una formalità.
 
