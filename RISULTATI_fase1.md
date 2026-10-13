@@ -10,9 +10,11 @@ popolazione dei capoluoghi e circa il **30%** di quella italiana · aggiornato a
 > `raccolta/`, che sono la fonte di verità. **Il QA è a 0 errori** (`scripts/coerenza.py`).
 >
 > ⚠️ **Verifiche aperte che possono spostare i numeri**, elencate in `log/arbitraggio.md`:
-> la rilettura dei **39 record** con `coinvolgimento_evidenza_forza = atto` secondo la
-> precisazione v1.13, i **24 comuni a confidenza bassa** da riprendere allo Stadio 3, e il
-> codice 2 di **Trento**, non ancora arbitrato e possibile 3.
+> la rilettura dei **42 record** con `coinvolgimento_evidenza_forza = atto` — di cui **40
+> sono zeri**, ed è su quei 40 che poggia la quota di assenza *documentata* — secondo la
+> precisazione v1.13, e i **25 comuni a confidenza bassa** da riprendere allo Stadio 3. Il
+> codice 2 di **Trento** è stato arbitrato il 13/10/2026 e **confermato**: la regola che ne
+> è nata è R13, codebook v1.22.
 
 ---
 
@@ -108,7 +110,12 @@ interessante è che cosa c'è dentro, e chi l'ha scritto.
 Il **94,5%** dei capoluoghi italiani — 103 su 109 — non ha alcuna evidenza pubblica di aver
 coinvolto rappresentanti delle persone con disabilità nella redazione del piano di emergenza.
 **Nessun comune raggiunge il codice 3**: nessuno documenta una partecipazione continuativa o
-co-progettuale.
+co-progettuale. Lo zero in fondo alla scala non è una casella rimasta vuota per mancanza di
+candidati: l'unico che ci si è avvicinato, Trento, è stato **arbitrato espressamente**, con
+la motivazione e il test in tre passi scritti nel codebook (R13, v1.22) e il verbale in
+`log/arbitraggio.md`. La regola è nata da quel caso — come tutte quelle di questo codebook
+— e per questo è pubblicata insieme all'esito: il lettore può applicarla a Trento e
+dissentire. Il codice 3 era raggiungibile, ed è rimasto vuoto.
 
 ### I sei casi non nulli, e perché sono sei e non zero
 
@@ -123,15 +130,19 @@ co-progettuale.
   mirate» (23/12/2019, prima della revisione 2021 codificata). **L'incontro è avvenuto su
   richiesta della consulta, non per convocazione del comune**, e l'istruttoria della
   delibera non lo registra.
-- **Trento (2, da arbitrare).** È il caso più forte e il più promettente: il piano stesso
-  (Scheda ORG 9) dichiara che la mappatura delle persone con specifiche necessità «viene
-  realizzata grazie alla collaborazione del Servizio Welfare e coesione sociale, del
-  **tavolo Graziella Anesi** e delle associazioni e cooperative sociali aderenti». Il
-  tavolo è un **organismo permanente istituito con atto** (G.C. 13 del 22/01/2024), e
-  Trento è anche l'unico comune con un **video in LIS**. ⚠️ **Potrebbe valere 3**, perché
-  il §3 assegna il codice 3 a un «organismo permanente»; va deciso se la collaborazione
-  documentata riguardi la **redazione** del piano o un'**attività operativa** che il piano
-  descrive, che è la distinzione di R1.
+- **Trento (2, arbitrato e confermato).** È il caso più forte dei 109 e l'unico che sia
+  arrivato a un passo dal 3. Il piano stesso (Scheda ORG 9, p. 48) dichiara che la
+  mappatura delle persone con specifiche necessità «viene realizzata grazie alla
+  collaborazione del Servizio Welfare e coesione sociale, del **tavolo Graziella Anesi** e
+  delle associazioni e cooperative sociali aderenti»; il tavolo è un **organismo permanente
+  istituito con atto** (G.C. 13 del 22/01/2024, una quindicina di cooperative e
+  associazioni), e Trento è l'unico comune con **video in LIS**. **Resta 2** perché la
+  permanenza richiesta dal codice 3 è permanenza *nella pianificazione*: la **Prefazione al
+  Piano** — il luogo in cui il piano dichiara chi lo ha scritto — elenca uffici comunali,
+  Provincia, APSS, gestori e volontariato di protezione civile e **non nomina il tavolo**,
+  che compare solo nelle schede della mappatura. *Il comune più inclusivo sui prodotti
+  informativi tiene la rappresentanza fuori dal resoconto della propria redazione*: è la
+  figura di Genova, qui dentro un unico documento.
 - **Ascoli Piceno (1).** Il comune afferma che il piano è «caso di best practice in cui
   sono stati coinvolti esperti, tecnici, soccorritori **e persone con disabilità**»,
   presentato alla sessione ONU di Ginevra. Affermazione riferita alla disabilità senza

@@ -471,3 +471,105 @@ La mia posizione provvisoria è **no** — il codice 1 richiede un riferimento a
 disabilità *in un'affermazione di coinvolgimento di soggetti esterni*, e un dirigente
 interno è l'amministrazione che parla a sé stessa — ma va scritta solo se il caso si
 ripresenta, per non legiferare su un comune solo.
+
+---
+
+## Arbitrato di Trento (13/10/2026) — l'unico candidato al codice 3 dei 109
+
+**Esito: codice 2 confermato. Il dataset chiude senza alcun codice 3.** Regola nata
+dall'arbitrato: **R13**, codebook v1.22, con il testo completo al §3.
+
+### La domanda
+
+Il criterio del codice 3 elenca fra le sue forme l'«organismo permanente». Trento ne ha
+uno in senso pieno — il **Tavolo Città di Trento «Graziella Anesi» per l'inclusione delle
+persone con disabilità**, protocollo approvato con G.C. 13 del 22/01/2024, una quindicina
+di cooperative e associazioni aderenti — e il piano lo nomina: Scheda ORG 9, p. 48, «La
+mappatura viene realizzata grazie alla collaborazione del Servizio Welfare e coesione
+sociale, del tavolo Graziella Anesi e delle associazioni e cooperative sociali aderenti».
+La domanda è se quella collaborazione riguardi la **redazione** del piano (R1) o
+un'**attività** che il piano descrive.
+
+### La decisione e il perché
+
+Letto alla lettera, «organismo permanente» porterebbe al massimo della scala qualunque
+comune che abbia una consulta sulla disabilità — istituto ordinario dei regolamenti
+comunali — e l'abbia coinvolta una volta. Il 3 misurerebbe allora l'**esistenza di un
+organismo**, un fatto sull'organizzazione dei servizi sociali, invece della **continuità
+della partecipazione**, che è l'oggetto della ricerca. Da qui R13: la permanenza richiesta
+è permanenza **nella pianificazione**.
+
+Il test in tre passi dà esito negativo su tutti e tre:
+
+| Verifica | Trento |
+|---|---|
+| L'organismo è nel resoconto che il piano fa della propria redazione? | **No.** La Prefazione al Piano elenca uffici comunali, PAT, APSS, gestori dei servizi e volontariato di protezione civile, e **non nomina il Tavolo** |
+| Compare in `coordinamento_locale`? | **No.** `nr`; nelle funzioni di supporto (FUSU) non siedono associazioni di rappresentanza |
+| L'atto di approvazione lo elenca fra i soggetti dell'istruttoria? | **Non verificabile:** l'atto di approvazione della revisione 2025 non è reperibile |
+
+Il contributo documentato del Tavolo è di **aver veicolato un modulo online** compilato
+volontariamente dalle persone che rappresenta. Per R9 questo sta più vicino all'essere
+**fonte di un dato che l'amministrazione ha progettato** — cioè oggetto del censimento —
+che al co-progettare una sezione del piano.
+
+### Il divario da registrare, che è il reperto
+
+Lo scarto è interno al piano stesso: la **Prefazione**, che è il luogo in cui il piano
+dichiara chi lo ha scritto, non nomina il Tavolo; la collaborazione compare **solo** nelle
+schede della mappatura. Il comune più inclusivo dei 109 sui prodotti informativi tiene la
+rappresentanza fuori dal resoconto della redazione. È la stessa figura del caso Genova
+(sentite in convegno, assenti dal tavolo che scrive), qui per di più entro un unico
+documento.
+
+### Perché i video LIS non alzano il codice
+
+La prova di co-progettazione più forte di tutto il dataset riguarda i **materiali**:
+Scheda INFO 1, «progettazione e realizzazione con ENS di brevi filmati sul piano», e gli
+8 video in Lingua dei segni del 19/11/2025 fatti «in collaborazione con l'Ente nazionale
+sordi e il Tavolo Graziella Anesi». Non entra nella scala del coinvolgimento per una
+ragione di disegno, non di merito: quei video sono **già misurati** da `materiali_tipo` e
+`materiali_livello`, e sono l'**unico `lis` dei 109**. Farli pesare anche sulla dipendente
+conterebbe due volte lo stesso fatto e renderebbe Trento incomparabile con gli altri 108,
+dove i materiali non hanno mai mosso il codice. La Fase 1 misura la partecipazione alla
+**redazione**; la co-progettazione dei prodotti informativi è un reperto per la Fase 2.
+
+### Decisioni collaterali confermate
+
+- **`censimento_persone = si`** (l'agente la segnalava come discutibile sotto R12). Non è
+  il solo piano a parlare: la Scheda ORG 8 cita un protocollo Comune-APSS con numero e
+  data (prot. 149307 del 26/05/2022) e un parere privacy (prot. 165050 del 10/06/2022) su
+  elenchi trasmessi bimestralmente **dal 2015**, e la pagina comunale «Protezione civile»
+  espone indipendentemente la mappa «Ppcc 04 Luoghi e persone». Fatto compiuto, due fonti,
+  una esterna al piano. La cautela della nota 17/p. 34 («il lavoro è in corso di
+  esecuzione») riguarda la mappatura 2025, non gli elenchi APSS.
+- **`piano_pre_post_2025 = 2025_indeterminato`** resta. È l'unico valore indeterminato dei
+  109 sulla variabile indipendente centrale, e resta tale perché l'atto di approvazione
+  non è reperibile e R6-bis impone di escludere che la revisione sia solo *adottata*. Va
+  però registrato che il testo pubblicato cita fatti posteriori al 22/03/2025 (Sindaco
+  proclamato il 06/05/2025, Giunta costituita il 12/05/2025 con decreto sindacale 37/2025,
+  schede «primavera 2025»): la **versione pubblicata è certamente posteriore alle
+  Indicazioni operative**, ed è un indizio forte di `post` che solo l'atto può chiudere.
+  Da riprendere allo Stadio 3.
+- **`coinvolgimento_evidenza_forza = piano_capitolo_redazione`** confermato: la G.C.
+  13/2024 è stata letta, ma è l'atto che **istituisce il Tavolo**, non un atto
+  sull'istruttoria del piano.
+
+### Condotta da registrare
+
+L'agente dichiara un proprio errore: ha scaricato **una** pagina di `ildolomiti.it`
+**prima** di leggerne il `robots.txt`, che nomina `anthropic-ai`. Il contenuto **non è
+usato come fonte** — tutte le informazioni sono confermate dal comunicato del Comune — e
+nessun'altra richiesta è stata fatta su quell'host. Registrato qui perché un protocollo
+che vale solo quando non viene violato non è un protocollo.
+
+---
+
+## Domanda chiusa: il Disability Manager (lotto Piemonte A → v1.22)
+
+Il lotto Piemonte A lasciava aperto se un **referente interno sulla disabilità** nominato
+nell'istruttoria valga il codice 1, con la mia posizione provvisoria («no») da scrivere
+*solo se il caso si ripresenta*. Sull'universo chiuso il caso ricorre in **quattro**
+comuni — Torino, Alessandria, Treviso, Cosenza — e **tutti e quattro i codificatori hanno
+assegnato 0 indipendentemente, senza che la regola fosse scritta**. La regola entra nella
+lista nera del §4 (v1.22) per fissare una convergenza già avvenuta, non per decidere un
+caso.
