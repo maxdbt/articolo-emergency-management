@@ -573,3 +573,91 @@ comuni — Torino, Alessandria, Treviso, Cosenza — e **tutti e quattro i codif
 assegnato 0 indipendentemente, senza che la regola fosse scritta**. La regola entra nella
 lista nera del §4 (v1.22) per fissare una convergenza già avvenuta, non per decidere un
 caso.
+
+---
+
+## Verifica chiusa: rilettura a mano dei 42 record con `forza = atto` (13/10/2026)
+
+La v1.13 aveva aperto questa verifica e imposto che fosse **manuale**: distinguere
+«Servizio Protezione Civile della Regione» (esterno) da «Servizio Protezione Civile del
+Comune» (interno) richiede di leggere la stringa, non di cercare parole chiave. Riletti
+tutti e 42 in sei gruppi, confrontando `soggetti_consultati` e `coinvolgimento_evidenza`
+con il discriminante.
+
+**Esito: 42 su 42 confermati. Nessuna ri-codifica, nessuna normalizzazione. La quota di
+zeri documentati non si abbassa.**
+
+### Le tre ambiguità emerse, e come sono state chiuse (v1.23)
+
+| Ambiguità | Comuni che l'hanno rivelata | Decisione |
+|---|---|---|
+| L'atto nomina una **struttura amministrativa come proponente** e nessun soggetto esterno: iter istituzionale o chi ha redatto? | Trieste, Palermo, Napoli, Pistoia | Conta la **natura del soggetto, non il verbo**. Solo organi deliberanti e pareri di rito → `nessuna`; una struttura amministrativa (Settore, Servizio, Dipartimento, Ufficio) o qualunque soggetto esterno → `atto`. Nominare l'ufficio risponde alla domanda: la redazione è stata interna a quella struttura |
+| `delibera_stato` descrive l'atto di **approvazione** o quello da cui vengono i **soggetti**? | Caltanissetta | Quello da cui vengono i soggetti: la v1.13(c) ammette già un atto diverso da quello di approvazione. Senza la precisazione lo stesso record era codificabile in due modi opposti |
+| La **registrazione di un convegno** con interpretariato LIS è un materiale comunicativo? | Ascoli Piceno | No: il discriminante è il **destinatario** (professionisti con crediti formativi), non il formato. Ma il confine va dichiarato nel paper, perché nell'universo gli artefatti in LIS sono **due**, non uno |
+
+### I sei reperti della rilettura
+
+**1. Il reperto centrale: sei piani post-decreto con lo zero documentato.** Approvati *dopo*
+le Indicazioni operative, con l'atto letto che elenca chi ha contribuito alla redazione, e
+nessuna associazione di rappresentanza fra loro:
+
+| Comune | Approvazione | Chi l'atto nomina |
+|---|---|---|
+| **Forlì** | 30/07/2025 | Comitati Territoriali di Quartiere (4 incontri), Associazioni di Volontariato di PC, dirigenti del COC, **Ordini delle Professioni tecniche**, NIER Ingegneria, cartografo GIS |
+| **Cagliari** | 15/04/2026 | ART s.r.l. affidataria, Ufficio PC, **due tavoli tecnici** (servizi interni 15/05/2025, enti esterni 15/07/2025), Municipalità di Pirri |
+| **Lucca** | 19/05/2026 | Regione e Provincia (pareri preventivi), partner tecnici CiVa (ISIG, QueSiTe), Settore proponente |
+| **Udine** | 25/05/2026 | l'Amministrazione come revisore, uffici e COC, PC regionale; coinvolgimento degli «stakeholders» rinviato a **dopo** l'approvazione |
+| **Vicenza** | 02/07/2026 | Settore PC del Comune e Studio ADGEO (redazione), Commissione Tecnica Provinciale, Regione |
+| **Pescara** | 01/09/2026 | DI.VAL. srl affidataria, Agenzia Regionale di PC (che **condiziona** l'approvazione al recepimento delle osservazioni), Commissione «Politiche Sociali e della Salute» |
+
+Non è «non abbiamo trovato prove»: è l'elenco dei soggetti, dopo il decreto, in cui le
+persone con disabilità non ci sono. **Forlì è l'esemplare**: quattro incontri con i
+comitati di quartiere, il volontariato, gli ordini professionali — il comune sapeva
+consultare, ha consultato cinque categorie, e le Indicazioni erano già in vigore.
+Da notare l'ironia documentale di **Pescara**: il parere viene dalla Commissione consiliare
+«Politiche Sociali e della Salute», e non ne risulta alcuna osservazione sul tema.
+
+**2. Trieste, lo zero più forte del dataset.** La delibera non tace sulla consultazione: la
+**esclude espressamente** — il piano «pur non rientrando tra le fattispecie sottoposte a
+consultazione obbligatoria di cui all'art. 24 punto 9) del Regolamento». L'amministrazione
+afferma che la consultazione non era dovuta. *(Avvertenza: il PDF è una scansione, letta per
+rendering visivo; l'elenco completo dei soggetti richiederebbe OCR in locale.)*
+
+**3. Caltanissetta, il coinvolgimento associativo più profondo dei 109 — ed è uno zero.**
+Tre ODV di protezione civile figurano come «**co-redattori**» della Parte D del piano
+(procedure operative del volontariato). Codice 0, perché sono componenti del sistema di
+protezione civile e non rappresentanza delle persone con disabilità (§4, v1.23). Il reperto
+conta: **il sistema sa co-redigere con le associazioni quando le considera competenti.**
+
+**4. Fermo, la conferenza di servizi decisoria.** Il piano è stato trasmesso ex artt. 14 e
+14-bis L. 241/1990 a **diciotto** enti, autorità e soggetti privati nominati uno per uno —
+Prefettura, Regione, Provincia, Demanio, Questura, Carabinieri, VVF, Guardia di Finanza,
+Guardia Costiera, ARPAM, ASUR, gestori Seveso. Nessuna associazione di rappresentanza.
+Quando l'amministrazione vuole consultare in modo formale e tracciato, sa farlo.
+
+**5. Verona e Roma: l'assenza messa a verbale.** Entrambe le istruttorie sono ricostruite
+integralmente (Verona: tecnico incaricato, Commissione Provinciale, 8 Circoscrizioni con
+osservazioni accolte; Roma: Dipartimento redattore, Municipi con quattro verbali nominati),
+ed entrambe elencano i destinatari del piano **a valle** — fra cui le organizzazioni di
+volontariato — distinguendoli dai soggetti consultati a monte. È la distinzione che la
+ricerca misura, scritta dalle amministrazioni stesse.
+
+**6. Il «no» che nessuno dichiara.** In 42 atti letti, **nessuno** attesta di avere
+*deliberatamente escluso* la rappresentanza, e nessuno spiega perché non l'abbia coinvolta.
+L'assenza è constatabile ma non è mai motivata: non è una scelta documentata, è un'assenza
+di domanda. Per il paper è il punto da non lasciare implicito.
+
+### Che cosa la rilettura NON ha potuto chiudere
+
+- **Pistoia** e **Palermo** restano i due casi più tenui: l'atto nomina l'ufficio proponente
+  e poco altro. Tengono per il discriminante organo/ufficio, ma se un revisore adottasse la
+  lettura restrittiva scenderebbero a `nessuna`, portando gli zeri documentati da 40 a 38.
+  Va dichiarato come sensibilità, non nascosto.
+- **Lucca**: l'«Allegato A» elenca amministrazione, COC, volontari, scuole, cittadini e una
+  «Consulta della resilienza Locale». Può essere un elenco **prescrittivo** del progetto
+  CiVa invece dell'elenco di chi è stato consultato: in quel caso il `forza = atto` di Lucca
+  poggerebbe solo sui partner tecnici e sui pareri di Regione e Provincia. Da riaprire in
+  Fase 2 leggendo l'allegato.
+- **Siracusa**: `soggetti_consultati` mescola l'istruttoria dell'atto e il capitolo 1
+  «Redazione del piano» della Relazione Generale. Il codice non cambia, ma la provenienza
+  dei soggetti va separata se il campo verrà usato come variabile.

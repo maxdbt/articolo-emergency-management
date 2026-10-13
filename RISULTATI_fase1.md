@@ -170,12 +170,38 @@ seconda cifra è il limite più serio del censimento e va dichiarata come tale: 
 quei comuni non hanno coinvolto nessuno, dice che non siamo riusciti a leggere l'atto —
 portali in 503, host che escludono i crawler, atti pubblicati senza numero.
 
-⚠️ **I 40 `atto` vanno riletti prima di pubblicare.** La precisazione v1.13 stabilisce che
-un atto il quale elenchi **solo** «proposta della Giunta, parere della Commissione
-consiliare» verbalizza la propria procedura e non documenta chi ha redatto il piano: vale
-`nessuna`. La rilettura può abbassare il 39%, e va fatta a mano — uno screening automatico
-non distingue «Servizio Protezione Civile della *Regione*» da «Servizio Protezione Civile
-del *Comune*».
+✅ **I 42 record `atto` sono stati riletti a mano, uno per uno** (13/10/2026; 42 record in
+tutto, dei quali 40 sono zeri). La precisazione v1.13 stabilisce che un atto il quale elenchi
+**solo** «proposta della Giunta, parere della Commissione consiliare» verbalizza la propria
+procedura e non documenta chi ha redatto il piano: vale `nessuna`. **Esito: 42 su 42
+confermati, nessuna ri-codifica. Il 39% tiene.** Verbale in `log/arbitraggio.md`.
+
+⚠️ **Sensibilità da dichiarare.** Il discriminante che la rilettura ha reso necessario
+(codebook v1.23) è *organo o ufficio*: un atto che nomina una **struttura amministrativa**
+come proponente o estensore documenta il processo, uno che nomina **solo organi deliberanti
+e pareri di rito** non lo documenta. Due casi — **Pistoia** e **Palermo** — stanno sul
+confine: tengono con questa lettura, ma un revisore che adottasse quella restrittiva li
+porterebbe a `nessuna`, e gli zeri documentati passerebbero da 40 a 38 (dal 39% al 37%).
+
+### I tre reperti che il codice 0 non riesce a contenere
+
+- **Caltanissetta: il coinvolgimento associativo più profondo dei 109, ed è uno zero.** Tre
+  organizzazioni di volontariato di protezione civile figurano come «**co-redattori**» della
+  Parte D del piano. Codice 0, perché sono componenti del sistema di protezione civile e non
+  rappresentanza delle persone con disabilità. Ma il reperto conta: **il sistema sa
+  co-redigere con le associazioni quando le considera competenti.** Non è una questione di
+  procedure mancanti.
+- **Fermo: diciotto soggetti convocati, nessuna associazione.** Il piano è stato trasmesso in
+  conferenza di servizi decisoria ex artt. 14 e 14-bis L. 241/1990 a diciotto enti, autorità
+  e privati nominati uno per uno — Prefettura, Regione, Provincia, Demanio, Questura,
+  Carabinieri, Vigili del fuoco, Guardia di finanza, Guardia costiera, ARPAM, ASUR, gestori
+  Seveso. Quando l'amministrazione vuole consultare in modo formale e tracciato, sa farlo.
+- **Trieste: l'esclusione messa a verbale.** È lo zero più forte del dataset, perché la
+  delibera non tace sulla consultazione: la **esclude espressamente**, dando atto che il
+  piano «pur non rientrando tra le fattispecie sottoposte a consultazione obbligatoria di
+  cui all'art. 24 punto 9) del Regolamento». L'amministrazione afferma che la consultazione
+  non era dovuta. *(Il PDF è una scansione, letta per rendering visivo: l'elenco completo dei
+  soggetti richiederebbe OCR.)*
 
 ---
 
@@ -186,6 +212,37 @@ del *Comune*».
 disposizione.
 
 **Di 19 piani post-decreto, uno solo ha coinvolgimento sopra zero: Genova.**
+
+### Sei di quei diciotto zeri sono *documentati*, e sono il reperto centrale della ricerca
+
+Non è «non abbiamo trovato prove». In sei comuni l'atto di approvazione è stato letto, elenca
+chi ha contribuito alla redazione, e le persone con disabilità e le loro associazioni non ci
+sono — in piani approvati **dopo** che le Indicazioni operative erano in vigore:
+
+| Comune | Approvazione | Chi l'atto nomina fra i soggetti della redazione |
+|---|---|---|
+| **Forlì** | 30/07/2025 | Comitati Territoriali di Quartiere (incontri il 17 e 22/01, 12 e 29/02/2024), Associazioni di Volontariato di PC, dirigenti e funzionari del COC, **Ordini delle Professioni tecniche**, NIER Ingegneria, cartografo GIS |
+| **Cagliari** | 15/04/2026 | ART s.r.l. affidataria, Ufficio di Protezione Civile, **due tavoli tecnici** (servizi interni il 15/05/2025, enti esterni il 15/07/2025), Municipalità di Pirri |
+| **Lucca** | 19/05/2026 | Regione Toscana e Provincia (pareri preventivi), partner tecnici del progetto CiVa (ISIG, QueSiTe), Settore proponente |
+| **Udine** | 25/05/2026 | l'Amministrazione come revisore, uffici e COC, PC regionale; il coinvolgimento degli «stakeholders» è rinviato a **dopo** l'approvazione |
+| **Vicenza** | 02/07/2026 | Settore Protezione Civile del Comune e Studio ADGEO (redazione), Commissione Tecnica Provinciale, Regione del Veneto |
+| **Pescara** | 01/09/2026 | DI.VAL. srl affidataria, Agenzia Regionale di PC (che **condiziona** l'approvazione al recepimento delle proprie osservazioni), Commissione consiliare «Politiche Sociali e della Salute» |
+
+**Forlì è l'esemplare.** Quattro incontri con i comitati di quartiere, uno con il
+volontariato di protezione civile, uno con gli ordini professionali, uno con i dirigenti del
+COC: il comune sapeva consultare, ha consultato cinque categorie di soggetti, e le
+Indicazioni operative erano già in vigore. Non manca la capacità di consultare: manca la
+domanda.
+
+A **Pescara** il parere viene dalla Commissione consiliare «Politiche Sociali e della
+Salute», e non ne risulta alcuna osservazione sul tema.
+
+### E in 42 atti letti, nessuno motiva l'esclusione
+
+Nessuno dei 42 atti che documentano il processo attesta di avere *deliberatamente escluso* la
+rappresentanza, e nessuno spiega perché non l'abbia coinvolta. L'assenza è constatabile ma
+non è mai argomentata: non è una scelta documentata, è l'assenza di una domanda. In una
+ricerca sull'inclusività è il dato più eloquente, e il più facile da non vedere.
 
 E c'è un fatto che ricorre troppo per essere casuale: **i piani post-decreto spesso non
 citano il decreto**. Accertato su Ancona (piano chiuso a maggio 2025, due mesi dopo le
