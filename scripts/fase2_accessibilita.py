@@ -146,7 +146,16 @@ def main():
         print('Manca la libreria pypdf, che serve a leggere la struttura dei'
               ' PDF (/StructTreeRoot, /Lang, metadati).')
         print('Installala e rilancia:\n')
-        print('    pip install pypdf\n')
+        print('    python -m pip install pypdf\n')
+        print('Poi VERIFICA che sia visibile in modalita isolata:\n')
+        print('    python -I -c "import pypdf; print(pypdf.__version__)"\n')
+        print('Se questo fallisce ma `python -c` funziona, pypdf e finita nel'
+              ' user site,\nche `python -I` ignora di proposito. In quel caso'
+              ' serve un ambiente virtuale:\n')
+        print('    python -m venv .venv')
+        print('    .venv\\Scripts\\python -m pip install pypdf      (Windows)')
+        print('    .venv/bin/python -m pip install pypdf           (Linux, macOS)\n')
+        print('e poi si lancia lo script con il python del venv.\n')
         return
 
     cartella = PIANI
