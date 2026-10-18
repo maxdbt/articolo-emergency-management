@@ -1,11 +1,28 @@
 # Sintesi esecutiva
 
-### L'inclusività dei piani di emergenza dei 109 comuni capoluogo italiani
+### Chi ha scritto i piani di emergenza dei 109 comuni capoluogo italiani
+#### Fase 1: il processo di redazione, non il contenuto dei piani
 
-**Oggetto.** Misurare quanto i piani comunali di protezione civile dei capoluoghi di
-provincia recepiscano le *Indicazioni operative del Capo Dipartimento della Protezione
-Civile per la pianificazione degli interventi di protezione civile a favore di persone con
-specifiche necessità* (10 marzo 2025, G.U. n. 68 del 22 marzo 2025).
+**Oggetto.** Misurare **chi ha partecipato alla redazione** dei piani comunali di protezione
+civile dei capoluoghi, rispetto a quanto chiedono le *Indicazioni operative del Capo
+Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione
+civile a favore di persone con specifiche necessità* (10 marzo 2025, G.U. n. 68 del 22 marzo
+2025).
+
+⚠️ **Perimetro, da tenere presente leggendo ogni cifra di questo documento.** La Fase 1
+misura il **processo**, non il contenuto. Le fonti sono gli **atti** — delibere e verbali di
+seduta, determine di affidamento, comunicati, pagine istituzionali — non il testo dei piani.
+Due eccezioni, previste dal codebook: i **materiali comunicativi si aprono sempre** (R1-bis),
+ed è per questo che il dato sui formati accessibili è solido; e in 26 comuni è stato letto il
+**capitolo in cui il piano dichiara chi l'ha scritto**, che R1 ammette espressamente perché
+riguarda il processo.
+
+**Quello che qui NON è misurato**, e che è oggetto della Fase 2: le misure per le persone
+con disabilità *dentro* il piano, le procedure di allertamento ed evacuazione, le tecnologie
+assistive, e l'accessibilità tecnica del documento a un lettore di schermo. Quando questo
+documento dice che un comune «non documenta alcun coinvolgimento», afferma che **nessuna
+fonte pubblica attesta che qualcuno sia stato consultato** — non che il piano non contenga
+misure.
 
 **Enumerazione completa di uno strato, non un campione.** 109 capoluoghi su 109,
 **17.507.731 abitanti**: il 100% dei capoluoghi e il **29,7%** della popolazione italiana
