@@ -1,7 +1,7 @@
 ﻿id_comune;comune;file;gruppo;termine;occorrenze;pagine_distinte;pagine
 051002;Arezzo;Arezzo_2023_PianoDiProtezioneCivileDelComuneDiArezzo.pdf;disabilita;disabil\w*;3;3;11 50 148
-051002;Arezzo;Arezzo_2023_PianoDiProtezioneCivileDelComuneDiArezzo.pdf;disabilita;portator\w+ di handicap;1;1;28
-051002;Arezzo;Arezzo_2023_PianoDiProtezioneCivileDelComuneDiArezzo.pdf;disabilita;invalid\w*;2;2;50 148
+051002;Arezzo;Arezzo_2023_PianoDiProtezioneCivileDelComuneDiArezzo.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;28
+051002;Arezzo;Arezzo_2023_PianoDiProtezioneCivileDelComuneDiArezzo.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);2;2;50 148
 051002;Arezzo;Arezzo_2023_PianoDiProtezioneCivileDelComuneDiArezzo.pdf;fragilita;fragil\w*;3;3;11 145 146
 051002;Arezzo;Arezzo_2023_PianoDiProtezioneCivileDelComuneDiArezzo.pdf;fragilita;non autosufficien\w*;1;1;148
 051002;Arezzo;Arezzo_2023_PianoDiProtezioneCivileDelComuneDiArezzo.pdf;ambigui_da_disambiguare;vulnerabil\w*;9;5;13 23 102 106 110
@@ -25,7 +25,7 @@
 044007;Ascoli Piceno;Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamentoAllaPopola.pdf;tipo_motoria;carrozzin\w*;1;1;19
 044007;Ascoli Piceno;Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamentoAllaPopola.pdf;tipo_motoria;sedi\w*\s+a\s+rotelle;1;1;19
 044007;Ascoli Piceno;Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamentoAllaPopola.pdf;tipo_visiva;non\s+vedent\w*;1;1;19
-044007;Ascoli Piceno;Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamentoAllaPopola.pdf;misure_per_tipo;segnal\w*\s+(?:luminos|visiv)\w*;1;1;13
+044007;Ascoli Piceno;Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamentoAllaPopola.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:luminos|visiv)\w*;1;1;13
 044007;Ascoli Piceno;Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamentoAllaPopola.pdf;misure_per_tipo;can[ei]\s+guida;1;1;19
 044007;Ascoli Piceno;Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.pdf;disabilita;disabil\w*;8;3;9 10 18
 044007;Ascoli Piceno;Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.pdf;fragilita;fragil\w*;4;4;6 7 10 19
@@ -53,11 +53,11 @@
 044007;Ascoli Piceno;Ascoli-Piceno_2025_06_Allegato7PianoDiFormazionePerLaGestioneI.pdf;tipo_intellettiva;demenz\w*;1;1;6
 044007;Ascoli Piceno;Ascoli-Piceno_2025_07_Allegato8LaSafetyCardELineeGuidaPerLaCom.pdf;disabilita;disabil\w*;1;1;2
 044007;Ascoli Piceno;Ascoli-Piceno_2025_07_Allegato8LaSafetyCardELineeGuidaPerLaCom.pdf;tipo_motoria;carrozzin\w*;2;2;6 7
+044007;Ascoli Piceno;Ascoli-Piceno_2025_07_Allegato8LaSafetyCardELineeGuidaPerLaCom.pdf;tipo_motoria;tetrapleg\w*;1;1;6
 044007;Ascoli Piceno;Ascoli-Piceno_2025_08_Allegato9EsempioAttiDelSindacoEModelliDi.pdf;disabilita;disabil\w*;2;1;5
 044007;Ascoli Piceno;Ascoli-Piceno_2025_08_Allegato9EsempioAttiDelSindacoEModelliDi.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;5
 044007;Ascoli Piceno;Ascoli-Piceno_2025_09_Allegato10SistemaGISDedicatoEConnessione.pdf;ambigui_da_disambiguare;accessibil\w*;3;2;3 4
 025006;Belluno;Belluno_2025_01_PianoComunaleDiPianoProtezioneCivileComu.pdf;disabilita;disabil\w*;8;5;1 28 127 137 158
-025006;Belluno;Belluno_2025_01_PianoComunaleDiPianoProtezioneCivileComu.pdf;disabilita;invalid\w*;1;1;82
 025006;Belluno;Belluno_2025_01_PianoComunaleDiPianoProtezioneCivileComu.pdf;fragilita;fragil\w*;2;2;65 82
 025006;Belluno;Belluno_2025_01_PianoComunaleDiPianoProtezioneCivileComu.pdf;fragilita;non autosufficien\w*;7;5;1 28 82 128 137
 025006;Belluno;Belluno_2025_01_PianoComunaleDiPianoProtezioneCivileComu.pdf;fragilita;specifiche necessit\w*;4;2;1 28
@@ -72,8 +72,8 @@
 025006;Belluno;Belluno_2025_01_PianoComunaleDiPianoProtezioneCivileComu.pdf;misure_per_tipo;telesoccorso;1;1;82
 025006;Belluno;Belluno_2025_02_AllegatoLAreeRicoveroP0102021AreeRicover.pdf;fragilita;specifiche necessit\w*;2;1;7
 062008;Benevento;Benevento_2023_PIANODIPROTEZIONECIVILERelazioneGenerale.pdf;disabilita;disabil\w*;17;9;179 186 191 193 194 199 203 220 237
-062008;Benevento;Benevento_2023_PIANODIPROTEZIONECIVILERelazioneGenerale.pdf;disabilita;portator\w+ di handicap;3;3;122 160 165
-062008;Benevento;Benevento_2023_PIANODIPROTEZIONECIVILERelazioneGenerale.pdf;disabilita;invalid\w*;2;2;203 220
+062008;Benevento;Benevento_2023_PIANODIPROTEZIONECIVILERelazioneGenerale.pdf;disabilita;portator\w+\s+di\s+handicap;3;3;122 160 165
+062008;Benevento;Benevento_2023_PIANODIPROTEZIONECIVILERelazioneGenerale.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);2;2;203 220
 062008;Benevento;Benevento_2023_PIANODIPROTEZIONECIVILERelazioneGenerale.pdf;fragilita;fragil\w*;14;8;55 56 70 118 238 241 242 243
 062008;Benevento;Benevento_2023_PIANODIPROTEZIONECIVILERelazioneGenerale.pdf;fragilita;non autosufficien\w*;11;9;115 116 165 179 186 191 199 203 220
 062008;Benevento;Benevento_2023_PIANODIPROTEZIONECIVILERelazioneGenerale.pdf;ambigui_da_disambiguare;vulnerabil\w*;103;38;3 24 25 29 30 51 52 53 55 56 68 77 99 102 104 105 108 109 113 115 116 133 134 145 148
@@ -87,7 +87,7 @@
 062008;Benevento;Benevento_2023_PIANODIPROTEZIONECIVILERelazioneGenerale.pdf;tipo_sanitaria;malatti\w*\s+(?:cronic|rar|degenerativ)\w*;2;2;115 116
 062008;Benevento;Benevento_2023_PIANODIPROTEZIONECIVILERelazioneGenerale.pdf;tipo_sanitaria;ossigeno[\s-]?terapi\w*;1;1;112
 062008;Benevento;Benevento_2023_PIANODIPROTEZIONECIVILERelazioneGenerale.pdf;lessico_datato;handicappat\w*;1;1;160
-062008;Benevento;Benevento_2023_PIANODIPROTEZIONECIVILERelazioneGenerale.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;2;2;33 274
+062008;Benevento;Benevento_2023_PIANODIPROTEZIONECIVILERelazioneGenerale.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;2;2;33 274
 016024;Bergamo;Bergamo_2025_PPC2025RELAZIONEPdf259MB.pdf;disabilita;disabil\w*;2;2;2 74
 016024;Bergamo;Bergamo_2025_PPC2025RELAZIONEPdf259MB.pdf;fragilita;specifiche necessit\w*;1;1;68
 016024;Bergamo;Bergamo_2025_PPC2025RELAZIONEPdf259MB.pdf;ambigui_da_disambiguare;vulnerabil\w*;24;18;6 9 15 18 19 21 22 25 32 33 34 52 54 76 82 85 92 94
@@ -108,7 +108,6 @@
 096004;Biella;Biella_2020_ProtezioneCivilePianoIntercomunale.pdf;tipo_sanitaria;malatti\w*\s+(?:cronic|rar|degenerativ)\w*;3;3;97 98 106
 096004;Biella;Biella_2020_ProtezioneCivilePianoIntercomunale.pdf;misure_per_tipo;\bsms\b;1;1;26
 096004;Biella;Biella_2020_ProtezioneCivilePianoIntercomunale.pdf;misure_per_tipo;elettromedical\w*;2;2;102 104
-096004;Biella;Biella_2020_ProtezioneCivilePianoIntercomunale.pdf;misure_per_tipo;salvavita;2;2;102 104
 037006;Bologna;Bologna_2016_01_PianoStralcioIdraulicoPianoDiProtezioneC.pdf;fragilita;fragil\w*;5;2;41 44
 037006;Bologna;Bologna_2016_01_PianoStralcioIdraulicoPianoDiProtezioneC.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;18
 037006;Bologna;Bologna_2016_01_PianoStralcioIdraulicoPianoDiProtezioneC.pdf;ambigui_da_disambiguare;accessibil\w*;4;4;33 42 43 45
@@ -136,7 +135,6 @@
 017029;Brescia;Brescia_2022_RelazionePianoDiEmergenzaComunaleAggiorn.pdf;tipo_uditiva;sord\w*;1;1;77
 017029;Brescia;Brescia_2022_RelazionePianoDiEmergenzaComunaleAggiorn.pdf;misure_per_tipo;\bsms\b;2;1;192
 017029;Brescia;Brescia_2022_RelazionePianoDiEmergenzaComunaleAggiorn.pdf;misure_per_tipo;elettromedical\w*;2;1;178
-017029;Brescia;Brescia_2022_RelazionePianoDiEmergenzaComunaleAggiorn.pdf;misure_per_tipo;salvavita;9;8;129 132 137 139 141 147 149 178
 074001;Brindisi;Brindisi_2023_01_RelazioneRischioSismicoRelazioneRischioS.pdf;fragilita;non autosufficien\w*;1;1;34
 074001;Brindisi;Brindisi_2023_01_RelazioneRischioSismicoRelazioneRischioS.pdf;ambigui_da_disambiguare;vulnerabil\w*;25;7;2 5 11 12 16 17 30
 074001;Brindisi;Brindisi_2023_01_RelazioneRischioSismicoRelazioneRischioS.pdf;ambigui_da_disambiguare;accessibil\w*;2;2;6 16
@@ -209,7 +207,7 @@
 111009;Carbonia;Carbonia_2020_02_Allegato3CensimentoRisorseEContatti.pdf;disabilita;disabil\w*;1;1;32
 111009;Carbonia;Carbonia_2020_02_Allegato3CensimentoRisorseEContatti.pdf;misure_per_tipo;trasport\w*\s+(?:special\w*|dedicat\w*|attrezzat\w*);1;1;28
 087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;disabilita;disabil\w*;2;2;42 89
-087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;disabilita;portator\w+ di handicap;2;2;44 71
+087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;disabilita;portator\w+\s+di\s+handicap;2;2;44 71
 087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;fragilita;fragil\w*;2;2;46 48
 087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;fragilita;non autosufficien\w*;2;2;43 89
 087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;ambigui_da_disambiguare;vulnerabil\w*;26;15;4 8 15 46 47 48 50 51 62 63 68 69 71 94 101
@@ -218,6 +216,7 @@
 087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;altri_gruppi;stranier\w*;9;3;28 29 30
 087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;tipo_sanitaria;ossigeno[\s-]?terapi\w*;1;1;76
 087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;misure_per_tipo;\bsms\b;1;1;42
+087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;1;1;39
 087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;misure_per_tipo;elettromedical\w*;1;1;76
 087015;Catania;Catania_2025_02_RischioCOLLASSODIGHEALLM.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;14
 087015;Catania;Catania_2025_03_RischioTEMPERATURERIGIDEALLI.pdf;ambigui_da_disambiguare;vulnerabil\w*;2;2;3 7
@@ -233,9 +232,10 @@
 087015;Catania;Catania_2025_06_RischioINCENDIIMPSTOCCRoghiTossiciALLS.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;15
 087015;Catania;Catania_2025_06_RischioINCENDIIMPSTOCCRoghiTossiciALLS.pdf;altri_gruppi;anzian\w*;1;1;26
 087015;Catania;Catania_2025_06_RischioINCENDIIMPSTOCCRoghiTossiciALLS.pdf;misure_per_tipo;\bsms\b;1;1;26
+087015;Catania;Catania_2025_06_RischioINCENDIIMPSTOCCRoghiTossiciALLS.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;1;1;21
 087015;Catania;Catania_2025_07_RischioIDOCARBURIINMAREALLH.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;9
 087015;Catania;Catania_2025_08_RischioIDROGEOALLB.pdf;disabilita;disabil\w*;1;1;38
-087015;Catania;Catania_2025_08_RischioIDROGEOALLB.pdf;disabilita;portator\w+ di handicap;3;3;29 30 32
+087015;Catania;Catania_2025_08_RischioIDROGEOALLB.pdf;disabilita;portator\w+\s+di\s+handicap;3;3;29 30 32
 087015;Catania;Catania_2025_08_RischioIDROGEOALLB.pdf;fragilita;fragil\w*;2;2;22 23
 087015;Catania;Catania_2025_08_RischioIDROGEOALLB.pdf;fragilita;non autosufficien\w*;3;3;30 32 33
 087015;Catania;Catania_2025_08_RischioIDROGEOALLB.pdf;ambigui_da_disambiguare;vulnerabil\w*;16;4;3 6 7 27
@@ -243,10 +243,9 @@
 087015;Catania;Catania_2025_08_RischioIDROGEOALLB.pdf;altri_gruppi;anzian\w*;1;1;38
 087015;Catania;Catania_2025_08_RischioIDROGEOALLB.pdf;tipo_motoria;allettat\w*;3;3;29 30 32
 087015;Catania;Catania_2025_08_RischioIDROGEOALLB.pdf;misure_per_tipo;\bsms\b;1;1;15
-087015;Catania;Catania_2025_08_RischioIDROGEOALLB.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;1;1;10
 087015;Catania;Catania_2025_08_RischioIDROGEOALLB.pdf;misure_per_tipo;mezz\w*\s+idone\w*\s+al\s+trasporto;2;2;30 32
 087015;Catania;Catania_2025_09_2RischioIDROGEOALLB.pdf;disabilita;disabil\w*;1;1;38
-087015;Catania;Catania_2025_09_2RischioIDROGEOALLB.pdf;disabilita;portator\w+ di handicap;3;3;29 30 32
+087015;Catania;Catania_2025_09_2RischioIDROGEOALLB.pdf;disabilita;portator\w+\s+di\s+handicap;3;3;29 30 32
 087015;Catania;Catania_2025_09_2RischioIDROGEOALLB.pdf;fragilita;fragil\w*;2;2;22 23
 087015;Catania;Catania_2025_09_2RischioIDROGEOALLB.pdf;fragilita;non autosufficien\w*;3;3;30 32 33
 087015;Catania;Catania_2025_09_2RischioIDROGEOALLB.pdf;ambigui_da_disambiguare;vulnerabil\w*;16;4;3 6 7 27
@@ -254,7 +253,6 @@
 087015;Catania;Catania_2025_09_2RischioIDROGEOALLB.pdf;altri_gruppi;anzian\w*;1;1;38
 087015;Catania;Catania_2025_09_2RischioIDROGEOALLB.pdf;tipo_motoria;allettat\w*;3;3;29 30 32
 087015;Catania;Catania_2025_09_2RischioIDROGEOALLB.pdf;misure_per_tipo;\bsms\b;1;1;15
-087015;Catania;Catania_2025_09_2RischioIDROGEOALLB.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;1;1;10
 087015;Catania;Catania_2025_09_2RischioIDROGEOALLB.pdf;misure_per_tipo;mezz\w*\s+idone\w*\s+al\s+trasporto;2;2;30 32
 087015;Catania;Catania_2025_10_PianoRischioIdrogeologico.pdf;disabilita;disabil\w*;1;1;48
 087015;Catania;Catania_2025_10_PianoRischioIdrogeologico.pdf;fragilita;specifiche necessit\w*;1;1;23
@@ -265,7 +263,7 @@
 087015;Catania;Catania_2025_11_PianoRischioGeomorfologicoFrane.pdf;disabilita;disabil\w*;5;5;10 13 15 17 18
 087015;Catania;Catania_2025_11_PianoRischioGeomorfologicoFrane.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;11
 087015;Catania;Catania_2025_11_PianoRischioGeomorfologicoFrane.pdf;altri_gruppi;anzian\w*;6;6;10 12 13 15 17 18
-087015;Catania;Catania_2025_12_RischioINCENDIODIINTERFACCIAALLD.pdf;disabilita;portator\w+ di handicap;1;1;9
+087015;Catania;Catania_2025_12_RischioINCENDIODIINTERFACCIAALLD.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;9
 087015;Catania;Catania_2025_12_RischioINCENDIODIINTERFACCIAALLD.pdf;fragilita;non autosufficien\w*;1;1;8
 087015;Catania;Catania_2025_12_RischioINCENDIODIINTERFACCIAALLD.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;17
 087015;Catania;Catania_2025_12_RischioINCENDIODIINTERFACCIAALLD.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;26
@@ -287,7 +285,7 @@
 087015;Catania;Catania_2025_17_RischioINDUSTRIALEALLC.pdf;ambigui_da_disambiguare;vulnerabil\w*;13;7;3 4 8 9 10 11 27
 087015;Catania;Catania_2025_17_RischioINDUSTRIALEALLC.pdf;altri_gruppi;anzian\w*;3;3;4 8 10
 087015;Catania;Catania_2025_18_PianoOndateAnomaleDiCalore2013.pdf;disabilita;disabil\w*;1;1;20
-087015;Catania;Catania_2025_18_PianoOndateAnomaleDiCalore2013.pdf;disabilita;invalid\w*;2;2;19 22
+087015;Catania;Catania_2025_18_PianoOndateAnomaleDiCalore2013.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);1;1;22
 087015;Catania;Catania_2025_18_PianoOndateAnomaleDiCalore2013.pdf;fragilita;fragil\w*;12;7;6 9 21 22 26 34 46
 087015;Catania;Catania_2025_18_PianoOndateAnomaleDiCalore2013.pdf;fragilita;non autosufficien\w*;7;6;7 12 16 19 20 46
 087015;Catania;Catania_2025_18_PianoOndateAnomaleDiCalore2013.pdf;ambigui_da_disambiguare;vulnerabil\w*;5;4;20 26 33 37
@@ -297,7 +295,7 @@
 087015;Catania;Catania_2025_18_PianoOndateAnomaleDiCalore2013.pdf;tipo_sanitaria;dialis\w*;1;1;21
 087015;Catania;Catania_2025_18_PianoOndateAnomaleDiCalore2013.pdf;misure_per_tipo;\bsms\b;1;1;46
 087015;Catania;Catania_2025_19_PianoOndateAnomaleDiCalore.pdf;disabilita;disabil\w*;1;1;21
-087015;Catania;Catania_2025_19_PianoOndateAnomaleDiCalore.pdf;disabilita;invalid\w*;2;2;20 23
+087015;Catania;Catania_2025_19_PianoOndateAnomaleDiCalore.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);1;1;23
 087015;Catania;Catania_2025_19_PianoOndateAnomaleDiCalore.pdf;fragilita;fragil\w*;12;7;7 10 22 23 27 35 47
 087015;Catania;Catania_2025_19_PianoOndateAnomaleDiCalore.pdf;fragilita;non autosufficien\w*;7;6;8 13 17 20 21 47
 087015;Catania;Catania_2025_19_PianoOndateAnomaleDiCalore.pdf;ambigui_da_disambiguare;vulnerabil\w*;5;4;21 27 34 38
@@ -319,7 +317,7 @@
 087015;Catania;Catania_2025_21_PianoDiEmergenzaComunale.pdf;misure_per_tipo;\bsms\b;2;1;14
 087015;Catania;Catania_2025_21_PianoDiEmergenzaComunale.pdf;misure_per_tipo;telesoccorso;1;1;46
 087015;Catania;Catania_2025_22_1RischioSISMICOALLA.pdf;disabilita;disabil\w*;3;3;15 19 22
-087015;Catania;Catania_2025_22_1RischioSISMICOALLA.pdf;disabilita;portator\w+ di handicap;1;1;22
+087015;Catania;Catania_2025_22_1RischioSISMICOALLA.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;22
 087015;Catania;Catania_2025_22_1RischioSISMICOALLA.pdf;fragilita;fragil\w*;1;1;4
 087015;Catania;Catania_2025_22_1RischioSISMICOALLA.pdf;fragilita;non autosufficien\w*;2;2;19 22
 087015;Catania;Catania_2025_22_1RischioSISMICOALLA.pdf;ambigui_da_disambiguare;vulnerabil\w*;17;8;3 4 13 14 17 19 21 23
@@ -375,8 +373,8 @@
 101010;Crotone;Crotone_2016_RelazionePianoDiEmergenzaDiProtezioneCiv.pdf;altri_gruppi;anzian\w*;2;2;107 131
 101010;Crotone;Crotone_2016_RelazionePianoDiEmergenzaDiProtezioneCiv.pdf;altri_gruppi;stranier\w*;5;3;10 13 158
 101010;Crotone;Crotone_2016_RelazionePianoDiEmergenzaDiProtezioneCiv.pdf;tipo_uditiva;sord\w*;1;1;36
-101010;Crotone;Crotone_2016_RelazionePianoDiEmergenzaDiProtezioneCiv.pdf;misure_per_tipo;segnal\w*\s+(?:luminos|visiv)\w*;1;1;26
-101010;Crotone;Crotone_2016_RelazionePianoDiEmergenzaDiProtezioneCiv.pdf;misure_per_tipo;salvavita;1;1;113
+101010;Crotone;Crotone_2016_RelazionePianoDiEmergenzaDiProtezioneCiv.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:luminos|visiv)\w*;1;1;26
+101010;Crotone;Crotone_2016_RelazionePianoDiEmergenzaDiProtezioneCiv.pdf;misure_per_tipo;(?:farmac|terapi|medicinal)\w*\s+salvavita;1;1;113
 004078;Cuneo;Cuneo_2025_01_1IntroduzioneCuneo.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;9
 004078;Cuneo;Cuneo_2025_03_3ScenariRischioCuneo.pdf;ambigui_da_disambiguare;vulnerabil\w*;13;9;5 9 13 14 30 35 36 42 45
 004078;Cuneo;Cuneo_2025_03_3ScenariRischioCuneo.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;28
@@ -393,7 +391,7 @@
 004078;Cuneo;Cuneo_2025_07_5InfoPopolazioneCuneo.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;5
 004078;Cuneo;Cuneo_2025_07_5InfoPopolazioneCuneo.pdf;altri_gruppi;anzian\w*;1;1;6
 109006;Fermo;Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.pdf;disabilita;disabil\w*;4;3;58 152 153
-109006;Fermo;Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.pdf;disabilita;invalid\w*;1;1;57
+109006;Fermo;Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);1;1;57
 109006;Fermo;Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.pdf;disabilita;diversamente abil\w*;4;4;9 60 145 160
 109006;Fermo;Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.pdf;fragilita;fragil\w*;1;1;127
 109006;Fermo;Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.pdf;fragilita;non autosufficien\w*;1;1;57
@@ -406,10 +404,10 @@
 109006;Fermo;Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.pdf;tipo_intellettiva;autistic\w*;1;1;58
 109006;Fermo;Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.pdf;tipo_sanitaria;ossigeno[\s-]?terapi\w*;1;1;55
 109006;Fermo;Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.pdf;misure_per_tipo;\bsms\b;1;1;38
-109006;Fermo;Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;2;1;81
+109006;Fermo;Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;2;1;81
 109006;Fermo;Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.pdf;misure_per_tipo;elettromedical\w*;1;1;138
 109006;Fermo;Fermo_2022_02_PianoDiEmergenzaComunaleFile1.pdf;disabilita;disabil\w*;4;3;58 152 153
-109006;Fermo;Fermo_2022_02_PianoDiEmergenzaComunaleFile1.pdf;disabilita;invalid\w*;1;1;57
+109006;Fermo;Fermo_2022_02_PianoDiEmergenzaComunaleFile1.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);1;1;57
 109006;Fermo;Fermo_2022_02_PianoDiEmergenzaComunaleFile1.pdf;disabilita;diversamente abil\w*;4;4;9 60 145 160
 109006;Fermo;Fermo_2022_02_PianoDiEmergenzaComunaleFile1.pdf;fragilita;fragil\w*;1;1;127
 109006;Fermo;Fermo_2022_02_PianoDiEmergenzaComunaleFile1.pdf;fragilita;non autosufficien\w*;1;1;57
@@ -422,10 +420,10 @@
 109006;Fermo;Fermo_2022_02_PianoDiEmergenzaComunaleFile1.pdf;tipo_intellettiva;autistic\w*;1;1;58
 109006;Fermo;Fermo_2022_02_PianoDiEmergenzaComunaleFile1.pdf;tipo_sanitaria;ossigeno[\s-]?terapi\w*;1;1;55
 109006;Fermo;Fermo_2022_02_PianoDiEmergenzaComunaleFile1.pdf;misure_per_tipo;\bsms\b;1;1;38
-109006;Fermo;Fermo_2022_02_PianoDiEmergenzaComunaleFile1.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;2;1;81
+109006;Fermo;Fermo_2022_02_PianoDiEmergenzaComunaleFile1.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;2;1;81
 109006;Fermo;Fermo_2022_02_PianoDiEmergenzaComunaleFile1.pdf;misure_per_tipo;elettromedical\w*;1;1;138
 109006;Fermo;Fermo_2022_03_PianoDiEmergenzaComunaleFile2.pdf;disabilita;disabil\w*;4;3;58 152 153
-109006;Fermo;Fermo_2022_03_PianoDiEmergenzaComunaleFile2.pdf;disabilita;invalid\w*;1;1;57
+109006;Fermo;Fermo_2022_03_PianoDiEmergenzaComunaleFile2.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);1;1;57
 109006;Fermo;Fermo_2022_03_PianoDiEmergenzaComunaleFile2.pdf;disabilita;diversamente abil\w*;4;4;9 60 145 160
 109006;Fermo;Fermo_2022_03_PianoDiEmergenzaComunaleFile2.pdf;fragilita;fragil\w*;1;1;127
 109006;Fermo;Fermo_2022_03_PianoDiEmergenzaComunaleFile2.pdf;fragilita;non autosufficien\w*;1;1;57
@@ -438,10 +436,10 @@
 109006;Fermo;Fermo_2022_03_PianoDiEmergenzaComunaleFile2.pdf;tipo_intellettiva;autistic\w*;1;1;58
 109006;Fermo;Fermo_2022_03_PianoDiEmergenzaComunaleFile2.pdf;tipo_sanitaria;ossigeno[\s-]?terapi\w*;1;1;55
 109006;Fermo;Fermo_2022_03_PianoDiEmergenzaComunaleFile2.pdf;misure_per_tipo;\bsms\b;1;1;38
-109006;Fermo;Fermo_2022_03_PianoDiEmergenzaComunaleFile2.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;2;1;81
+109006;Fermo;Fermo_2022_03_PianoDiEmergenzaComunaleFile2.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;2;1;81
 109006;Fermo;Fermo_2022_03_PianoDiEmergenzaComunaleFile2.pdf;misure_per_tipo;elettromedical\w*;1;1;138
 109006;Fermo;Fermo_2022_04_ManualeNormeComportamentaliFilePianoEmer.pdf;disabilita;disabil\w*;4;3;58 152 153
-109006;Fermo;Fermo_2022_04_ManualeNormeComportamentaliFilePianoEmer.pdf;disabilita;invalid\w*;1;1;57
+109006;Fermo;Fermo_2022_04_ManualeNormeComportamentaliFilePianoEmer.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);1;1;57
 109006;Fermo;Fermo_2022_04_ManualeNormeComportamentaliFilePianoEmer.pdf;disabilita;diversamente abil\w*;4;4;9 60 145 160
 109006;Fermo;Fermo_2022_04_ManualeNormeComportamentaliFilePianoEmer.pdf;fragilita;fragil\w*;1;1;127
 109006;Fermo;Fermo_2022_04_ManualeNormeComportamentaliFilePianoEmer.pdf;fragilita;non autosufficien\w*;1;1;57
@@ -454,7 +452,7 @@
 109006;Fermo;Fermo_2022_04_ManualeNormeComportamentaliFilePianoEmer.pdf;tipo_intellettiva;autistic\w*;1;1;58
 109006;Fermo;Fermo_2022_04_ManualeNormeComportamentaliFilePianoEmer.pdf;tipo_sanitaria;ossigeno[\s-]?terapi\w*;1;1;55
 109006;Fermo;Fermo_2022_04_ManualeNormeComportamentaliFilePianoEmer.pdf;misure_per_tipo;\bsms\b;1;1;38
-109006;Fermo;Fermo_2022_04_ManualeNormeComportamentaliFilePianoEmer.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;2;1;81
+109006;Fermo;Fermo_2022_04_ManualeNormeComportamentaliFilePianoEmer.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;2;1;81
 109006;Fermo;Fermo_2022_04_ManualeNormeComportamentaliFilePianoEmer.pdf;misure_per_tipo;elettromedical\w*;1;1;138
 038008;Ferrara;Ferrara_2023_01_PianoIntercomunale2023.pdf;disabilita;disabil\w*;1;1;105
 038008;Ferrara;Ferrara_2023_01_PianoIntercomunale2023.pdf;fragilita;fragil\w*;16;11;17 18 19 20 21 22 23 24 44 50 78
@@ -463,6 +461,7 @@
 038008;Ferrara;Ferrara_2023_01_PianoIntercomunale2023.pdf;ambigui_da_disambiguare;accessibil\w*;23;8;66 84 86 102 103 104 105 106
 038008;Ferrara;Ferrara_2023_01_PianoIntercomunale2023.pdf;altri_gruppi;anzian\w*;7;3;77 78 162
 038008;Ferrara;Ferrara_2023_01_PianoIntercomunale2023.pdf;misure_per_tipo;\bsms\b;20;8;17 37 51 68 110 111 112 151
+038008;Ferrara;Ferrara_2023_01_PianoIntercomunale2023.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;1;1;161
 038008;Ferrara;Ferrara_2023_01_PianoIntercomunale2023.pdf;misure_per_tipo;mezz\w*\s+idone\w*\s+al\s+trasporto;2;1;147
 038008;Ferrara;Ferrara_2023_01_PianoIntercomunale2023.pdf;misure_per_tipo;elettromedical\w*;1;1;87
 038008;Ferrara;Ferrara_2023_02_A1CensimentoElementiSensibiliERisorse.pdf;disabilita;disabil\w*;6;3;36 75 76
@@ -491,7 +490,6 @@
 040012;Forlì;Forli_2025_02_PianoComunaleDiProtezioneCivileVolume2.pdf;ambigui_da_disambiguare;accessibil\w*;2;1;44
 040012;Forlì;Forli_2025_02_PianoComunaleDiProtezioneCivileVolume2.pdf;tipo_motoria;allettat\w*;1;1;12
 040012;Forlì;Forli_2025_02_PianoComunaleDiProtezioneCivileVolume2.pdf;misure_per_tipo;\bsms\b;7;6;14 19 20 21 22 48
-040012;Forlì;Forli_2025_02_PianoComunaleDiProtezioneCivileVolume2.pdf;misure_per_tipo;salvavita;1;1;28
 060038;Frosinone;Frosinone_2026_01_Fascicolo1InquadramentoGenerale.pdf;disabilita;disabil\w*;1;1;11
 060038;Frosinone;Frosinone_2026_01_Fascicolo1InquadramentoGenerale.pdf;ambigui_da_disambiguare;vulnerabil\w*;3;2;7 27
 060038;Frosinone;Frosinone_2026_01_Fascicolo1InquadramentoGenerale.pdf;altri_gruppi;anzian\w*;1;1;11
@@ -547,7 +545,7 @@
 053011;Grosseto;Grosseto_2021_03_Allegato11ProcedureOperativeOrdigniBelli.pdf;fragilita;fragil\w*;1;1;7
 053011;Grosseto;Grosseto_2021_03_Allegato11ProcedureOperativeOrdigniBelli.pdf;altri_gruppi;anzian\w*;1;1;11
 053011;Grosseto;Grosseto_2021_04_Allegato1PianoDiEvacuazioneFiumeOmbroneR.pdf;disabilita;disabil\w*;14;11;26 31 61 62 67 69 72 73 75 83 84
-053011;Grosseto;Grosseto_2021_04_Allegato1PianoDiEvacuazioneFiumeOmbroneR.pdf;disabilita;portator\w+ di handicap;5;4;28 64 65 67
+053011;Grosseto;Grosseto_2021_04_Allegato1PianoDiEvacuazioneFiumeOmbroneR.pdf;disabilita;portator\w+\s+di\s+handicap;5;4;28 64 65 67
 053011;Grosseto;Grosseto_2021_04_Allegato1PianoDiEvacuazioneFiumeOmbroneR.pdf;fragilita;fragil\w*;14;12;39 62 64 65 66 67 71 72 73 74 75 84
 053011;Grosseto;Grosseto_2021_04_Allegato1PianoDiEvacuazioneFiumeOmbroneR.pdf;fragilita;non autosufficien\w*;28;22;24 31 32 33 41 42 43 44 45 46 61 63 64 65 66 67 69 72 73 75 83 84
 053011;Grosseto;Grosseto_2021_04_Allegato1PianoDiEvacuazioneFiumeOmbroneR.pdf;ambigui_da_disambiguare;vulnerabil\w*;2;2;10 18
@@ -570,16 +568,16 @@
 094023;Isernia;Isernia_s.d._01_PianoDiProtezioneCivileParteGenerale.pdf;tipo_uditiva;sord\w*;5;4;6 7 9 10
 094023;Isernia;Isernia_s.d._02_PianoComunaleDiProtezioneCivileLineament.pdf;disabilita;disabil\w*;1;1;2
 094023;Isernia;Isernia_s.d._02_PianoComunaleDiProtezioneCivileLineament.pdf;altri_gruppi;anzian\w*;1;1;2
-094023;Isernia;Isernia_s.d._03_PianoDiProtezioneCivileModelloDiInterven.pdf;disabilita;portator\w+ di handicap;1;1;34
+094023;Isernia;Isernia_s.d._03_PianoDiProtezioneCivileModelloDiInterven.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;34
 094023;Isernia;Isernia_s.d._03_PianoDiProtezioneCivileModelloDiInterven.pdf;ambigui_da_disambiguare;vulnerabil\w*;6;5;4 8 22 33 49
 094023;Isernia;Isernia_s.d._03_PianoDiProtezioneCivileModelloDiInterven.pdf;altri_gruppi;anzian\w*;2;2;34 35
 059011;Latina;Latina_2021_01_AllegatoAPianoComunaleLatinaProcedureDiE.pdf;disabilita;disabil\w*;7;7;8 18 28 40 42 52 60
-059011;Latina;Latina_2021_01_AllegatoAPianoComunaleLatinaProcedureDiE.pdf;disabilita;portator\w+ di handicap;1;1;35
+059011;Latina;Latina_2021_01_AllegatoAPianoComunaleLatinaProcedureDiE.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;35
 059011;Latina;Latina_2021_01_AllegatoAPianoComunaleLatinaProcedureDiE.pdf;fragilita;non autosufficien\w*;7;7;10 13 23 44 47 62 65
 059011;Latina;Latina_2021_01_AllegatoAPianoComunaleLatinaProcedureDiE.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;3
 059011;Latina;Latina_2021_01_AllegatoAPianoComunaleLatinaProcedureDiE.pdf;altri_gruppi;anzian\w*;9;9;8 18 28 35 40 42 52 56 60
 059011;Latina;Latina_2021_01_AllegatoAPianoComunaleLatinaProcedureDiE.pdf;misure_per_tipo;\bsms\b;1;1;58
-059011;Latina;Latina_2021_01_AllegatoAPianoComunaleLatinaProcedureDiE.pdf;misure_per_tipo;segnal\w*\s+(?:luminos|visiv)\w*;2;1;76
+059011;Latina;Latina_2021_01_AllegatoAPianoComunaleLatinaProcedureDiE.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:luminos|visiv)\w*;1;1;76
 059011;Latina;Latina_2021_02_AllegatoBOrganizzazioneERisorse05072021.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;36
 059011;Latina;Latina_2021_03_AllegatoCMaremotoTsunami.pdf;ambigui_da_disambiguare;vulnerabil\w*;4;3;12 14 15
 059011;Latina;Latina_2021_03_AllegatoCMaremotoTsunami.pdf;misure_per_tipo;\bsms\b;7;4;7 8 13 16
@@ -623,7 +621,7 @@
 098031;Lodi;Lodi_2022_03_RischioIndustriale89672KB.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;9
 098031;Lodi;Lodi_2022_03_RischioIndustriale89672KB.pdf;altri_gruppi;anzian\w*;2;2;5 6
 098031;Lodi;Lodi_2022_03_RischioIndustriale89672KB.pdf;misure_per_tipo;\bsms\b;6;3;3 12 14
-098031;Lodi;Lodi_2022_03_RischioIndustriale89672KB.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;1;1;25
+098031;Lodi;Lodi_2022_03_RischioIndustriale89672KB.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;1;1;25
 098031;Lodi;Lodi_2022_04_RischioTrasporti152MB.pdf;disabilita;disabil\w*;1;1;31
 098031;Lodi;Lodi_2022_04_RischioTrasporti152MB.pdf;ambigui_da_disambiguare;vulnerabil\w*;5;3;7 17 31
 098031;Lodi;Lodi_2022_04_RischioTrasporti152MB.pdf;ambigui_da_disambiguare;accessibil\w*;3;3;4 5 21
@@ -681,7 +679,6 @@
 020030;Mantova;Mantova_2024_PianoDiProtezioneCivileMantova2024Pdf10M.pdf;tipo_sanitaria;malatti\w*\s+(?:cronic|rar|degenerativ)\w*;1;1;174
 020030;Mantova;Mantova_2024_PianoDiProtezioneCivileMantova2024Pdf10M.pdf;misure_per_tipo;\bsms\b;2;1;185
 020030;Mantova;Mantova_2024_PianoDiProtezioneCivileMantova2024Pdf10M.pdf;misure_per_tipo;elettromedical\w*;2;1;173
-020030;Mantova;Mantova_2024_PianoDiProtezioneCivileMantova2024Pdf10M.pdf;misure_per_tipo;salvavita;1;1;173
 045010;Massa;Massa_2024_01_01RELAZIONEGENERALERELAZIONEGENERALEPECM.pdf;disabilita;disabil\w*;10;4;13 245 247 248
 045010;Massa;Massa_2024_01_01RELAZIONEGENERALERELAZIONEGENERALEPECM.pdf;fragilita;fragil\w*;1;1;227
 045010;Massa;Massa_2024_01_01RELAZIONEGENERALERELAZIONEGENERALEPECM.pdf;fragilita;non autosufficien\w*;4;4;2 15 245 247
@@ -742,7 +739,7 @@
 077014;Matera;Matera_2017_07_A21fSchedeDiCensimentoDegliAttraversamen.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;6
 077014;Matera;Matera_2017_09_A21hSchedeSiSintesiDelleZoneOmogeneoDelR.pdf;ambigui_da_disambiguare;vulnerabil\w*;81;55;3 7 8 9 10 12 13 15 16 18 19 21 22 24 25 27 28 30 31 33 34 36 37 39 40
 077014;Matera;Matera_2017_11_B11RelazioneDescrittivaDelModelloDiInter.pdf;disabilita;disabil\w*;4;2;71 74
-077014;Matera;Matera_2017_11_B11RelazioneDescrittivaDelModelloDiInter.pdf;disabilita;portator\w+ di handicap;1;1;7
+077014;Matera;Matera_2017_11_B11RelazioneDescrittivaDelModelloDiInter.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;7
 077014;Matera;Matera_2017_11_B11RelazioneDescrittivaDelModelloDiInter.pdf;fragilita;fragil\w*;1;1;97
 077014;Matera;Matera_2017_11_B11RelazioneDescrittivaDelModelloDiInter.pdf;fragilita;non autosufficien\w*;1;1;122
 077014;Matera;Matera_2017_11_B11RelazioneDescrittivaDelModelloDiInter.pdf;ambigui_da_disambiguare;vulnerabil\w*;10;8;5 7 10 18 92 120 127 129
@@ -751,7 +748,7 @@
 077014;Matera;Matera_2017_11_B11RelazioneDescrittivaDelModelloDiInter.pdf;altri_gruppi;anzian\w*;1;1;7
 077014;Matera;Matera_2017_11_B11RelazioneDescrittivaDelModelloDiInter.pdf;tipo_uditiva;sord\w*;1;1;15
 077014;Matera;Matera_2017_11_B11RelazioneDescrittivaDelModelloDiInter.pdf;misure_per_tipo;\bsms\b;1;1;101
-077014;Matera;Matera_2017_12_B12SchedeModelloAugustus.pdf;disabilita;portator\w+ di handicap;3;3;1 14 31
+077014;Matera;Matera_2017_12_B12SchedeModelloAugustus.pdf;disabilita;portator\w+\s+di\s+handicap;3;3;1 14 31
 077014;Matera;Matera_2017_12_B12SchedeModelloAugustus.pdf;fragilita;non autosufficien\w*;1;1;31
 077014;Matera;Matera_2017_12_B12SchedeModelloAugustus.pdf;ambigui_da_disambiguare;accessibil\w*;11;10;7 21 22 23 24 25 26 27 28 29
 077014;Matera;Matera_2017_12_B12SchedeModelloAugustus.pdf;accessibilita;barriere architettonich\w*;1;1;20
@@ -759,7 +756,7 @@
 077014;Matera;Matera_2017_12_B12SchedeModelloAugustus.pdf;tipo_motoria;deambulant\w*;2;1;14
 077014;Matera;Matera_2017_12_B12SchedeModelloAugustus.pdf;misure_per_tipo;trasport\w*\s+(?:special\w*|dedicat\w*|attrezzat\w*);1;1;16
 083048;Messina;Messina_2024_01_01PIANOPCME2023SEZ1RELAZIONEGENERALE.pdf;disabilita;disabil\w*;1;1;29
-083048;Messina;Messina_2024_01_01PIANOPCME2023SEZ1RELAZIONEGENERALE.pdf;disabilita;portator\w+ di handicap;2;1;55
+083048;Messina;Messina_2024_01_01PIANOPCME2023SEZ1RELAZIONEGENERALE.pdf;disabilita;portator\w+\s+di\s+handicap;2;1;55
 083048;Messina;Messina_2024_01_01PIANOPCME2023SEZ1RELAZIONEGENERALE.pdf;fragilita;fragil\w*;2;2;4 40
 083048;Messina;Messina_2024_01_01PIANOPCME2023SEZ1RELAZIONEGENERALE.pdf;ambigui_da_disambiguare;vulnerabil\w*;6;6;4 12 27 33 39 63
 083048;Messina;Messina_2024_01_01PIANOPCME2023SEZ1RELAZIONEGENERALE.pdf;altri_gruppi;stranier\w*;6;6;17 18 19 20 21 22
@@ -772,7 +769,7 @@
 083048;Messina;Messina_2024_02_02PIANOPCME2023SEZ2RISCHIOIDROGEOLOGICOE.pdf;altri_gruppi;anzian\w*;3;3;83 85 91
 083048;Messina;Messina_2024_02_02PIANOPCME2023SEZ2RISCHIOIDROGEOLOGICOE.pdf;tipo_motoria;deambulazion\w*;1;1;66
 083048;Messina;Messina_2024_02_02PIANOPCME2023SEZ2RISCHIOIDROGEOLOGICOE.pdf;misure_per_tipo;\bsms\b;8;7;40 51 53 54 58 59 67
-083048;Messina;Messina_2024_02_02PIANOPCME2023SEZ2RISCHIOIDROGEOLOGICOE.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;1;1;67
+083048;Messina;Messina_2024_02_02PIANOPCME2023SEZ2RISCHIOIDROGEOLOGICOE.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;1;1;67
 083048;Messina;Messina_2024_03_03PIANOPCME2023SEZ3RISCHIOSISMICO.pdf;disabilita;disabil\w*;2;2;33 36
 083048;Messina;Messina_2024_03_03PIANOPCME2023SEZ3RISCHIOSISMICO.pdf;fragilita;fragil\w*;1;1;36
 083048;Messina;Messina_2024_03_03PIANOPCME2023SEZ3RISCHIOSISMICO.pdf;fragilita;non autosufficien\w*;1;1;33
@@ -806,7 +803,7 @@
 083048;Messina;Messina_2024_11_10PIANOPCME2023SEZ10ALTRIRISCHI.pdf;misure_per_tipo;\bsms\b;1;1;35
 083048;Messina;Messina_2024_12_13PIANOPCME2023SEZ13PIANODELLEESERCITAZI.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;19
 083048;Messina;Messina_2024_14_15PIANOPCME2023SEZ15EMERGENZAEDISABILITA.pdf;disabilita;disabil\w*;59;11;1 2 3 4 5 6 8 9 10 11 12
-083048;Messina;Messina_2024_14_15PIANOPCME2023SEZ15EMERGENZAEDISABILITA.pdf;disabilita;invalid\w*;1;1;6
+083048;Messina;Messina_2024_14_15PIANOPCME2023SEZ15EMERGENZAEDISABILITA.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);1;1;6
 083048;Messina;Messina_2024_14_15PIANOPCME2023SEZ15EMERGENZAEDISABILITA.pdf;disabilita;diversamente abil\w*;2;2;5 13
 083048;Messina;Messina_2024_14_15PIANOPCME2023SEZ15EMERGENZAEDISABILITA.pdf;fragilita;fragil\w*;1;1;4
 083048;Messina;Messina_2024_14_15PIANOPCME2023SEZ15EMERGENZAEDISABILITA.pdf;fragilita;non autosufficien\w*;1;1;5
@@ -821,14 +818,14 @@
 083048;Messina;Messina_2024_14_15PIANOPCME2023SEZ15EMERGENZAEDISABILITA.pdf;tipo_intellettiva;(?:disabilit|disturb|deficit|menomazion)\w*\s+(?:intellettiv|psichic|cognitiv|mental)\w*;1;1;11
 083048;Messina;Messina_2024_14_15PIANOPCME2023SEZ15EMERGENZAEDISABILITA.pdf;misure_per_tipo;can[ei]\s+guida;1;1;11
 083048;Messina;Messina_2024_15_16PIANOPCME2023SEZ16PIANODELLEPROPOSTEMI.pdf;disabilita;disabil\w*;1;1;7
-083048;Messina;Messina_2024_15_16PIANOPCME2023SEZ16PIANODELLEPROPOSTEMI.pdf;disabilita;portator\w+ di handicap;1;1;7
+083048;Messina;Messina_2024_15_16PIANOPCME2023SEZ16PIANODELLEPROPOSTEMI.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;7
 083048;Messina;Messina_2024_15_16PIANOPCME2023SEZ16PIANODELLEPROPOSTEMI.pdf;fragilita;fragil\w*;4;3;2 14 15
 083048;Messina;Messina_2024_15_16PIANOPCME2023SEZ16PIANODELLEPROPOSTEMI.pdf;ambigui_da_disambiguare;vulnerabil\w*;3;2;6 7
 083048;Messina;Messina_2024_15_16PIANOPCME2023SEZ16PIANODELLEPROPOSTEMI.pdf;ambigui_da_disambiguare;accessibil\w*;4;2;5 6
 083048;Messina;Messina_2024_15_16PIANOPCME2023SEZ16PIANODELLEPROPOSTEMI.pdf;altri_gruppi;anzian\w*;1;1;7
 083048;Messina;Messina_2024_15_16PIANOPCME2023SEZ16PIANODELLEPROPOSTEMI.pdf;tipo_motoria;allettat\w*;1;1;7
 083048;Messina;Messina_2024_16_ElencoElaboratiIndiceDelPianoARPIANOPCME.pdf;disabilita;disabil\w*;2;2;1 9
-083048;Messina;Messina_2024_16_ElencoElaboratiIndiceDelPianoARPIANOPCME.pdf;disabilita;portator\w+ di handicap;1;1;9
+083048;Messina;Messina_2024_16_ElencoElaboratiIndiceDelPianoARPIANOPCME.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;9
 083048;Messina;Messina_2024_16_ElencoElaboratiIndiceDelPianoARPIANOPCME.pdf;ambigui_da_disambiguare;vulnerabil\w*;3;1;4
 036023;Modena;Modena_2024_PianoComunaleDiProtezioneCivile116PpAGG1.pdf;disabilita;disabil\w*;1;1;95
 036023;Modena;Modena_2024_PianoComunaleDiProtezioneCivile116PpAGG1.pdf;fragilita;fragil\w*;6;6;20 21 70 79 84 89
@@ -869,21 +866,21 @@
 091051;Nuoro;Nuoro_2024_06_NUORORELAZIONEGENERALE2024V1R3.pdf;altri_gruppi;anzian\w*;1;1;19
 091051;Nuoro;Nuoro_2024_06_NUORORELAZIONEGENERALE2024V1R3.pdf;misure_per_tipo;\bsms\b;11;3;15 42 46
 095038;Oristano;Oristano_2015_01_PianoDiProtezioneCivilePerRischioIdrauli.pdf;disabilita;disabil\w*;8;7;22 32 41 53 58 61 64
-095038;Oristano;Oristano_2015_01_PianoDiProtezioneCivilePerRischioIdrauli.pdf;disabilita;portator\w+ di handicap;1;1;22
+095038;Oristano;Oristano_2015_01_PianoDiProtezioneCivilePerRischioIdrauli.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;22
 095038;Oristano;Oristano_2015_01_PianoDiProtezioneCivilePerRischioIdrauli.pdf;fragilita;non autosufficien\w*;1;1;22
 095038;Oristano;Oristano_2015_01_PianoDiProtezioneCivilePerRischioIdrauli.pdf;ambigui_da_disambiguare;vulnerabil\w*;12;8;2 13 14 19 28 40 43 63
 095038;Oristano;Oristano_2015_01_PianoDiProtezioneCivilePerRischioIdrauli.pdf;ambigui_da_disambiguare;accessibil\w*;2;2;25 32
 095038;Oristano;Oristano_2015_01_PianoDiProtezioneCivilePerRischioIdrauli.pdf;altri_gruppi;anzian\w*;1;1;64
 095038;Oristano;Oristano_2015_01_PianoDiProtezioneCivilePerRischioIdrauli.pdf;misure_per_tipo;\bsms\b;3;3;48 50 52
 095038;Oristano;Oristano_2015_02_PianoDiProtezioneCivilePerRischioIncendi.pdf;disabilita;disabil\w*;22;14;14 15 16 17 18 25 30 39 42 44 47 48 49 50
-095038;Oristano;Oristano_2015_02_PianoDiProtezioneCivilePerRischioIncendi.pdf;disabilita;portator\w+ di handicap;2;2;14 48
+095038;Oristano;Oristano_2015_02_PianoDiProtezioneCivilePerRischioIncendi.pdf;disabilita;portator\w+\s+di\s+handicap;2;2;14 48
 095038;Oristano;Oristano_2015_02_PianoDiProtezioneCivilePerRischioIncendi.pdf;fragilita;non autosufficien\w*;2;2;14 48
 095038;Oristano;Oristano_2015_02_PianoDiProtezioneCivilePerRischioIncendi.pdf;ambigui_da_disambiguare;vulnerabil\w*;10;5;2 12 13 14 47
 095038;Oristano;Oristano_2015_02_PianoDiProtezioneCivilePerRischioIncendi.pdf;ambigui_da_disambiguare;accessibil\w*;2;2;23 54
 095038;Oristano;Oristano_2015_02_PianoDiProtezioneCivilePerRischioIncendi.pdf;altri_gruppi;anzian\w*;4;2;48 50
 095038;Oristano;Oristano_2015_02_PianoDiProtezioneCivilePerRischioIncendi.pdf;misure_per_tipo;\bsms\b;2;1;35
 028060;Padova;Padova_2023_01_Parte3RisorseEdElenchiProcedureVersioneO.pdf;disabilita;disabil\w*;25;18;8 32 61 66 70 71 72 73 74 75 76 77 78 79 80 81 82 97
-028060;Padova;Padova_2023_01_Parte3RisorseEdElenchiProcedureVersioneO.pdf;disabilita;portator\w+ di handicap;1;1;100
+028060;Padova;Padova_2023_01_Parte3RisorseEdElenchiProcedureVersioneO.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;100
 028060;Padova;Padova_2023_01_Parte3RisorseEdElenchiProcedureVersioneO.pdf;fragilita;fragil\w*;8;6;3 30 71 74 77 86
 028060;Padova;Padova_2023_01_Parte3RisorseEdElenchiProcedureVersioneO.pdf;fragilita;non autosufficien\w*;44;24;5 30 32 33 48 49 61 66 70 71 72 73 74 75 76 77 78 79 80 81 82 83 86 97
 028060;Padova;Padova_2023_01_Parte3RisorseEdElenchiProcedureVersioneO.pdf;ambigui_da_disambiguare;vulnerabil\w*;6;3;18 52 84
@@ -899,18 +896,18 @@
 028060;Padova;Padova_2023_01_Parte3RisorseEdElenchiProcedureVersioneO.pdf;lessico_datato;sordomut\w*;1;1;26
 028060;Padova;Padova_2023_01_Parte3RisorseEdElenchiProcedureVersioneO.pdf;misure_per_tipo;\bsms\b;7;4;8 20 44 77
 028060;Padova;Padova_2023_01_Parte3RisorseEdElenchiProcedureVersioneO.pdf;misure_per_tipo;elettromedical\w*;18;16;8 65 70 71 72 73 74 75 76 77 78 79 80 81 82 83
-028060;Padova;Padova_2023_01_Parte3RisorseEdElenchiProcedureVersioneO.pdf;misure_per_tipo;salvavita;2;2;34 100
+028060;Padova;Padova_2023_01_Parte3RisorseEdElenchiProcedureVersioneO.pdf;misure_per_tipo;(?:farmac|terapi|medicinal)\w*\s+salvavita;1;1;100
 028060;Padova;Padova_2023_02_Parte4GestioneEmergenzeIdraulicheAddendu.pdf;disabilita;disabil\w*;1;1;110
 028060;Padova;Padova_2023_02_Parte4GestioneEmergenzeIdraulicheAddendu.pdf;fragilita;fragil\w*;2;2;13 110
 028060;Padova;Padova_2023_02_Parte4GestioneEmergenzeIdraulicheAddendu.pdf;fragilita;non autosufficien\w*;4;2;28 110
 028060;Padova;Padova_2023_02_Parte4GestioneEmergenzeIdraulicheAddendu.pdf;misure_per_tipo;\bsms\b;16;10;3 5 15 27 35 36 38 41 42 110
 028060;Padova;Padova_2023_02_Parte4GestioneEmergenzeIdraulicheAddendu.pdf;misure_per_tipo;elettromedical\w*;1;1;110
-082053;Palermo;Palermo_2016_01_01PianoComunaleDiProtezioneCivileRelGenE.pdf;disabilita;portator\w+ di handicap;1;1;88
+082053;Palermo;Palermo_2016_01_01PianoComunaleDiProtezioneCivileRelGenE.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;88
 082053;Palermo;Palermo_2016_01_01PianoComunaleDiProtezioneCivileRelGenE.pdf;fragilita;fragil\w*;2;2;77 78
 082053;Palermo;Palermo_2016_01_01PianoComunaleDiProtezioneCivileRelGenE.pdf;ambigui_da_disambiguare;vulnerabil\w*;32;17;6 11 12 22 24 25 28 29 32 41 57 61 65 67 76 94 102
 082053;Palermo;Palermo_2016_01_01PianoComunaleDiProtezioneCivileRelGenE.pdf;ambigui_da_disambiguare;accessibil\w*;5;3;16 17 102
 082053;Palermo;Palermo_2016_01_01PianoComunaleDiProtezioneCivileRelGenE.pdf;misure_per_tipo;\bsms\b;2;1;75
-082053;Palermo;Palermo_2016_02_02RegolamentoPCComDiPalermoEd2016.pdf;disabilita;portator\w+ di handicap;1;1;10
+082053;Palermo;Palermo_2016_02_02RegolamentoPCComDiPalermoEd2016.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;10
 082053;Palermo;Palermo_2016_02_02RegolamentoPCComDiPalermoEd2016.pdf;ambigui_da_disambiguare;vulnerabil\w*;2;2;3 16
 082053;Palermo;Palermo_2016_02_02RegolamentoPCComDiPalermoEd2016.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;16
 082053;Palermo;Palermo_2016_02_02RegolamentoPCComDiPalermoEd2016.pdf;altri_gruppi;anzian\w*;2;2;10 13
@@ -920,12 +917,12 @@
 082053;Palermo;Palermo_2016_04_04PianoDellEmergenzaBOCCADIFALCOEdSET201.pdf;fragilita;non autosufficien\w*;1;1;59
 082053;Palermo;Palermo_2016_04_04PianoDellEmergenzaBOCCADIFALCOEdSET201.pdf;altri_gruppi;anzian\w*;4;3;45 49 65
 082053;Palermo;Palermo_2016_05_05PianoDiSalvaguardiaDellaPopolazioneEME.pdf;disabilita;disabil\w*;6;5;29 32 33 36 39
-082053;Palermo;Palermo_2016_05_05PianoDiSalvaguardiaDellaPopolazioneEME.pdf;disabilita;portator\w+ di handicap;1;1;27
+082053;Palermo;Palermo_2016_05_05PianoDiSalvaguardiaDellaPopolazioneEME.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;27
 082053;Palermo;Palermo_2016_05_05PianoDiSalvaguardiaDellaPopolazioneEME.pdf;fragilita;fragil\w*;2;2;20 23
 082053;Palermo;Palermo_2016_05_05PianoDiSalvaguardiaDellaPopolazioneEME.pdf;ambigui_da_disambiguare;vulnerabil\w*;3;1;28
 082053;Palermo;Palermo_2016_05_05PianoDiSalvaguardiaDellaPopolazioneEME.pdf;altri_gruppi;anzian\w*;3;3;27 29 43
 082053;Palermo;Palermo_2016_06_06PianoEsondazioneORETOEd2016.pdf;disabilita;disabil\w*;4;4;25 31 33 37
-082053;Palermo;Palermo_2016_06_06PianoEsondazioneORETOEd2016.pdf;disabilita;portator\w+ di handicap;1;1;23
+082053;Palermo;Palermo_2016_06_06PianoEsondazioneORETOEd2016.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;23
 082053;Palermo;Palermo_2016_06_06PianoEsondazioneORETOEd2016.pdf;ambigui_da_disambiguare;vulnerabil\w*;4;2;3 23
 082053;Palermo;Palermo_2016_06_06PianoEsondazioneORETOEd2016.pdf;altri_gruppi;anzian\w*;3;3;23 25 40
 034027;Parma;Parma_2024_01_RelazioneAlPiano4Capitoli.pdf;fragilita;fragil\w*;6;5;16 17 42 43 81
@@ -953,7 +950,7 @@
 034027;Parma;Parma_2024_08_Allegato31RelazioneRischioTrasportoMerci.pdf;ambigui_da_disambiguare;vulnerabil\w*;10;6;2 10 11 14 25 36
 034027;Parma;Parma_2024_08_Allegato31RelazioneRischioTrasportoMerci.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;32
 034027;Parma;Parma_2024_08_Allegato31RelazioneRischioTrasportoMerci.pdf;altri_gruppi;anzian\w*;1;1;14
-034027;Parma;Parma_2024_08_Allegato31RelazioneRischioTrasportoMerci.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;2;1;33
+034027;Parma;Parma_2024_08_Allegato31RelazioneRischioTrasportoMerci.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;2;1;33
 034027;Parma;Parma_2024_09_Allegato32RelazionePianoEmergenzaAeropor.pdf;ambigui_da_disambiguare;vulnerabil\w*;2;2;2 9
 ;Perugia;Perugia_2024_PianoComunaleDiProtezioneCivilePianoMult.pdf;fragilita;fragil\w*;1;1;10
 ;Perugia;Perugia_2024_PianoComunaleDiProtezioneCivilePianoMult.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;12
@@ -978,9 +975,8 @@
 033032;Piacenza;Piacenza_2024_RelazioneDelPianoDiProtezioneCivile20242.pdf;ambigui_da_disambiguare;accessibil\w*;3;3;117 118 130
 033032;Piacenza;Piacenza_2024_RelazioneDelPianoDiProtezioneCivile20242.pdf;altri_gruppi;anzian\w*;5;2;96 158
 033032;Piacenza;Piacenza_2024_RelazioneDelPianoDiProtezioneCivile20242.pdf;misure_per_tipo;\bsms\b;11;10;19 21 23 40 231 233 234 235 236 237
-033032;Piacenza;Piacenza_2024_RelazioneDelPianoDiProtezioneCivile20242.pdf;misure_per_tipo;segnal\w*\s+(?:luminos|visiv)\w*;1;1;49
+033032;Piacenza;Piacenza_2024_RelazioneDelPianoDiProtezioneCivile20242.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:luminos|visiv)\w*;1;1;49
 033032;Piacenza;Piacenza_2024_RelazioneDelPianoDiProtezioneCivile20242.pdf;misure_per_tipo;elettromedical\w*;1;1;224
-033032;Piacenza;Piacenza_2024_RelazioneDelPianoDiProtezioneCivile20242.pdf;misure_per_tipo;salvavita;1;1;224
 050026;Pisa;Pisa_2024_01_VOLAParteGenerale.pdf;disabilita;disabil\w*;25;10;3 23 25 35 47 48 49 50 51 53
 050026;Pisa;Pisa_2024_01_VOLAParteGenerale.pdf;fragilita;fragil\w*;2;2;3 35
 050026;Pisa;Pisa_2024_01_VOLAParteGenerale.pdf;fragilita;specifiche necessit\w*;3;1;35
@@ -1013,7 +1009,7 @@
 100005;Prato;Prato_2024_05_Allegato4RischioChimicoIndustriale.pdf;altri_gruppi;anzian\w*;1;1;53
 100005;Prato;Prato_2024_05_Allegato4RischioChimicoIndustriale.pdf;tipo_motoria;deambulant\w*;1;1;46
 100005;Prato;Prato_2024_05_Allegato4RischioChimicoIndustriale.pdf;misure_per_tipo;\bsms\b;4;4;13 60 61 62
-100005;Prato;Prato_2024_05_Allegato4RischioChimicoIndustriale.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;2;2;49 62
+100005;Prato;Prato_2024_05_Allegato4RischioChimicoIndustriale.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;2;2;49 62
 088009;Ragusa;Ragusa_2022_01_Allegato1AContattiInEmergenzaPdf.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;9
 088009;Ragusa;Ragusa_2022_05_ParteIRelazionegeneralePdf.pdf;disabilita;disabil\w*;3;3;7 12 76
 088009;Ragusa;Ragusa_2022_05_ParteIRelazionegeneralePdf.pdf;fragilita;fragil\w*;3;3;7 12 76
@@ -1028,7 +1024,7 @@
 088009;Ragusa;Ragusa_2022_13_Parte4RischiometeoPdf.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;54
 088009;Ragusa;Ragusa_2022_13_Parte4RischiometeoPdf.pdf;ambigui_da_disambiguare;accessibil\w*;8;8;22 25 26 29 43 46 47 50
 088009;Ragusa;Ragusa_2022_13_Parte4RischiometeoPdf.pdf;misure_per_tipo;\bsms\b;1;1;5
-088009;Ragusa;Ragusa_2022_13_Parte4RischiometeoPdf.pdf;misure_per_tipo;segnal\w*\s+(?:luminos|visiv)\w*;1;1;57
+088009;Ragusa;Ragusa_2022_13_Parte4RischiometeoPdf.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:luminos|visiv)\w*;1;1;57
 088009;Ragusa;Ragusa_2022_15_Allegato52Pdf.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;6
 088009;Ragusa;Ragusa_2022_18_Parte6RischioincidenterilevantePdf.pdf;disabilita;disabil\w*;3;3;22 24 27
 088009;Ragusa;Ragusa_2022_18_Parte6RischioincidenterilevantePdf.pdf;disabilita;diversamente abil\w*;1;1;18
@@ -1036,7 +1032,7 @@
 088009;Ragusa;Ragusa_2022_18_Parte6RischioincidenterilevantePdf.pdf;ambigui_da_disambiguare;vulnerabil\w*;7;3;8 12 21
 088009;Ragusa;Ragusa_2022_18_Parte6RischioincidenterilevantePdf.pdf;ambigui_da_disambiguare;accessibil\w*;4;4;24 25 41 48
 088009;Ragusa;Ragusa_2022_18_Parte6RischioincidenterilevantePdf.pdf;altri_gruppi;anzian\w*;7;7;12 18 21 22 24 27 28
-088009;Ragusa;Ragusa_2022_18_Parte6RischioincidenterilevantePdf.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;1;1;19
+088009;Ragusa;Ragusa_2022_18_Parte6RischioincidenterilevantePdf.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;1;1;19
 088009;Ragusa;Ragusa_2022_19_Allegato61ContattiRischioIncidenteRileva.pdf;fragilita;fragil\w*;2;2;2 24
 088009;Ragusa;Ragusa_2022_20_Parte7VigilanzasoccorsomarePdf.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;8
 088009;Ragusa;Ragusa_2022_20_Parte7VigilanzasoccorsomarePdf.pdf;altri_gruppi;stranier\w*;1;1;4
@@ -1067,14 +1063,13 @@
 039014;Ravenna;Ravenna_2022_PianoDiProtezioneCivileComunaleDiRavenna.pdf;misure_per_tipo;\bsms\b;20;19;34 35 36 55 248 257 258 260 297 329 332 369 379 380 381 382 383 384 385
 039014;Ravenna;Ravenna_2022_PianoDiProtezioneCivileComunaleDiRavenna.pdf;misure_per_tipo;elettromedical\w*;1;1;368
 080063;Reggio di Calabria;Reggio-di-Calabria_2023_01_RelazioneIllustrativaPianoProtezioneCivi.pdf;disabilita;disabil\w*;5;5;128 228 229 232 239
-080063;Reggio di Calabria;Reggio-di-Calabria_2023_01_RelazioneIllustrativaPianoProtezioneCivi.pdf;disabilita;portator\w+ di handicap;1;1;94
+080063;Reggio di Calabria;Reggio-di-Calabria_2023_01_RelazioneIllustrativaPianoProtezioneCivi.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;94
 080063;Reggio di Calabria;Reggio-di-Calabria_2023_01_RelazioneIllustrativaPianoProtezioneCivi.pdf;disabilita;diversamente abil\w*;3;3;156 160 165
 080063;Reggio di Calabria;Reggio-di-Calabria_2023_01_RelazioneIllustrativaPianoProtezioneCivi.pdf;fragilita;non autosufficien\w*;1;1;165
 080063;Reggio di Calabria;Reggio-di-Calabria_2023_01_RelazioneIllustrativaPianoProtezioneCivi.pdf;ambigui_da_disambiguare;vulnerabil\w*;23;20;25 27 61 70 71 86 93 94 100 104 110 126 139 142 162 179 182 186 220 246
 080063;Reggio di Calabria;Reggio-di-Calabria_2023_01_RelazioneIllustrativaPianoProtezioneCivi.pdf;ambigui_da_disambiguare;accessibil\w*;2;2;86 139
 080063;Reggio di Calabria;Reggio-di-Calabria_2023_01_RelazioneIllustrativaPianoProtezioneCivi.pdf;altri_gruppi;anzian\w*;12;7;94 128 228 229 232 234 239
 080063;Reggio di Calabria;Reggio-di-Calabria_2023_01_RelazioneIllustrativaPianoProtezioneCivi.pdf;altri_gruppi;stranier\w*;2;2;54 213
-080063;Reggio di Calabria;Reggio-di-Calabria_2023_01_RelazioneIllustrativaPianoProtezioneCivi.pdf;misure_per_tipo;salvavita;1;1;239
 080063;Reggio di Calabria;Reggio-di-Calabria_2023_04_All5SchedaDiRilevamento.pdf;fragilita;non autosufficien\w*;2;1;4
 080063;Reggio di Calabria;Reggio-di-Calabria_2023_04_All5SchedaDiRilevamento.pdf;altri_gruppi;anzian\w*;2;1;4
 080063;Reggio di Calabria;Reggio-di-Calabria_2023_04_All5SchedaDiRilevamento.pdf;altri_gruppi;stranier\w*;1;1;40
@@ -1088,11 +1083,11 @@
 ;Roma;Roma_2024_01_Fascicolo1InformazioniDiCarattereGeneral.pdf;altri_gruppi;stranier\w*;1;1;163
 ;Roma;Roma_2024_01_Fascicolo1InformazioniDiCarattereGeneral.pdf;misure_per_tipo;\bsms\b;2;2;155 161
 ;Roma;Roma_2024_01_Fascicolo1InformazioniDiCarattereGeneral.pdf;misure_per_tipo;elettromedical\w*;1;1;99
-;Roma;Roma_2024_01_Fascicolo1InformazioniDiCarattereGeneral.pdf;misure_per_tipo;salvavita;1;1;138
 ;Roma;Roma_2024_02_Fascicolo1InformazioniDiCarattereGeneral.pdf;disabilita;disabil\w*;1;1;34
 ;Roma;Roma_2024_02_Fascicolo1InformazioniDiCarattereGeneral.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;12
 ;Roma;Roma_2024_02_Fascicolo1InformazioniDiCarattereGeneral.pdf;altri_gruppi;anzian\w*;5;5;16 34 39 71 139
 ;Roma;Roma_2024_02_Fascicolo1InformazioniDiCarattereGeneral.pdf;altri_gruppi;stranier\w*;2;2;95 131
+;Roma;Roma_2024_02_Fascicolo1InformazioniDiCarattereGeneral.pdf;tipo_motoria;parapleg\w*;1;1;38
 ;Roma;Roma_2024_02_Fascicolo1InformazioniDiCarattereGeneral.pdf;tipo_uditiva;sord\w*;7;7;45 56 61 71 75 80 116
 ;Roma;Roma_2024_02_Fascicolo1InformazioniDiCarattereGeneral.pdf;tipo_visiva;ciech[ie]\b;1;1;37
 ;Roma;Roma_2024_02_Fascicolo1InformazioniDiCarattereGeneral.pdf;lessico_datato;sordomut\w*;4;4;45 61 80 116
@@ -1121,8 +1116,7 @@
 ;Roma;Roma_2024_08_Fascicolo6RischioIncidenteRilevante.pdf;fragilita;fragil\w*;6;4;35 36 56 57
 ;Roma;Roma_2024_08_Fascicolo6RischioIncidenteRilevante.pdf;ambigui_da_disambiguare;vulnerabil\w*;6;5;12 15 33 62 115
 ;Roma;Roma_2024_08_Fascicolo6RischioIncidenteRilevante.pdf;altri_gruppi;anzian\w*;1;1;15
-;Roma;Roma_2024_08_Fascicolo6RischioIncidenteRilevante.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;2;1;72
-;Roma;Roma_2024_08_Fascicolo6RischioIncidenteRilevante.pdf;misure_per_tipo;salvavita;1;1;106
+;Roma;Roma_2024_08_Fascicolo6RischioIncidenteRilevante.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;2;1;72
 ;Roma;Roma_2024_09_Fascicolo7RischioSismico.pdf;fragilita;fragil\w*;3;2;102 116
 ;Roma;Roma_2024_09_Fascicolo7RischioSismico.pdf;ambigui_da_disambiguare;vulnerabil\w*;23;14;6 8 14 15 41 46 56 57 58 62 63 67 76 101
 ;Roma;Roma_2024_09_Fascicolo7RischioSismico.pdf;ambigui_da_disambiguare;accessibil\w*;4;1;66
@@ -1136,8 +1130,6 @@
 ;Roma;Roma_2024_10_Fascicolo8AltriRischi.pdf;tipo_intellettiva;demenz\w*;1;1;196
 ;Roma;Roma_2024_10_Fascicolo8AltriRischi.pdf;tipo_sanitaria;malatti\w*\s+(?:cronic|rar|degenerativ)\w*;2;2;196 219
 ;Roma;Roma_2024_10_Fascicolo8AltriRischi.pdf;misure_per_tipo;\bsms\b;2;2;274 330
-;Roma;Roma_2024_10_Fascicolo8AltriRischi.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;1;1;274
-;Roma;Roma_2024_10_Fascicolo8AltriRischi.pdf;misure_per_tipo;salvavita;1;1;270
 029041;Rovigo;Rovigo_2022_PianoComunaleDiProtezioneCivileP0101010R.pdf;disabilita;disabil\w*;7;5;68 73 108 118 120
 029041;Rovigo;Rovigo_2022_PianoComunaleDiProtezioneCivileP0101010R.pdf;fragilita;fragil\w*;8;8;72 91 98 100 101 108 116 119
 029041;Rovigo;Rovigo_2022_PianoComunaleDiProtezioneCivileP0101010R.pdf;fragilita;non autosufficien\w*;13;9;73 75 98 100 101 107 116 119 121
@@ -1150,7 +1142,7 @@
 029041;Rovigo;Rovigo_2022_PianoComunaleDiProtezioneCivileP0101010R.pdf;tipo_sanitaria;malatti\w*\s+(?:cronic|rar|degenerativ)\w*;1;1;107
 029041;Rovigo;Rovigo_2022_PianoComunaleDiProtezioneCivileP0101010R.pdf;misure_per_tipo;\bsms\b;1;1;13
 029041;Rovigo;Rovigo_2022_PianoComunaleDiProtezioneCivileP0101010R.pdf;misure_per_tipo;elettromedical\w*;2;1;98
-029041;Rovigo;Rovigo_2022_PianoComunaleDiProtezioneCivileP0101010R.pdf;misure_per_tipo;salvavita;2;2;74 107
+029041;Rovigo;Rovigo_2022_PianoComunaleDiProtezioneCivileP0101010R.pdf;misure_per_tipo;(?:farmac|terapi|medicinal)\w*\s+salvavita;1;1;107
 090064;Sassari;Sassari_2020_01_ModelloDiInterventoAggiornatoConDelibera.pdf;fragilita;non autosufficien\w*;2;1;40
 090064;Sassari;Sassari_2020_01_ModelloDiInterventoAggiornatoConDelibera.pdf;ambigui_da_disambiguare;vulnerabil\w*;2;1;40
 090064;Sassari;Sassari_2020_01_ModelloDiInterventoAggiornatoConDelibera.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;36
@@ -1192,7 +1184,7 @@
 089017;Siracusa;Siracusa_2022_02_RE01ALLEGATO02COMPORTAMENTIDELLAPOPOLAZI.pdf;ambigui_da_disambiguare;vulnerabil\w*;3;3;5 23 29
 089017;Siracusa;Siracusa_2022_02_RE01ALLEGATO02COMPORTAMENTIDELLAPOPOLAZI.pdf;altri_gruppi;anzian\w*;1;1;6
 089017;Siracusa;Siracusa_2022_05_RE02RELAZIONERISCHIOSISMICO1.pdf;disabilita;disabil\w*;3;3;49 54 60
-089017;Siracusa;Siracusa_2022_05_RE02RELAZIONERISCHIOSISMICO1.pdf;disabilita;portator\w+ di handicap;1;1;54
+089017;Siracusa;Siracusa_2022_05_RE02RELAZIONERISCHIOSISMICO1.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;54
 089017;Siracusa;Siracusa_2022_05_RE02RELAZIONERISCHIOSISMICO1.pdf;fragilita;fragil\w*;1;1;12
 089017;Siracusa;Siracusa_2022_05_RE02RELAZIONERISCHIOSISMICO1.pdf;fragilita;non autosufficien\w*;2;2;49 54
 089017;Siracusa;Siracusa_2022_05_RE02RELAZIONERISCHIOSISMICO1.pdf;ambigui_da_disambiguare;vulnerabil\w*;37;18;2 5 6 7 12 13 14 20 21 24 26 27 30 32 33 48 52 55
@@ -1204,15 +1196,14 @@
 089017;Siracusa;Siracusa_2022_06_RE02ALLEGATO01LINEEGUIDARISCHIOSISMICOSC.pdf;tipo_motoria;(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+motor\w*;1;1;8
 089017;Siracusa;Siracusa_2022_06_RE02ALLEGATO01LINEEGUIDARISCHIOSISMICOSC.pdf;tipo_motoria;sedi\w*\s+a\s+rotelle;1;1;8
 089017;Siracusa;Siracusa_2022_06_RE02ALLEGATO01LINEEGUIDARISCHIOSISMICOSC.pdf;tipo_visiva;ipovedent\w*;1;1;8
-089017;Siracusa;Siracusa_2022_07_RE03RELAZIONERISCHIOIDROGEOLOGICOEIDRAUL.pdf;disabilita;portator\w+ di handicap;3;3;62 64 67
+089017;Siracusa;Siracusa_2022_07_RE03RELAZIONERISCHIOIDROGEOLOGICOEIDRAUL.pdf;disabilita;portator\w+\s+di\s+handicap;3;3;62 64 67
 089017;Siracusa;Siracusa_2022_07_RE03RELAZIONERISCHIOIDROGEOLOGICOEIDRAUL.pdf;fragilita;non autosufficien\w*;3;3;64 67 72
 089017;Siracusa;Siracusa_2022_07_RE03RELAZIONERISCHIOIDROGEOLOGICOEIDRAUL.pdf;ambigui_da_disambiguare;vulnerabil\w*;13;6;7 17 26 38 54 59
 089017;Siracusa;Siracusa_2022_07_RE03RELAZIONERISCHIOIDROGEOLOGICOEIDRAUL.pdf;ambigui_da_disambiguare;accessibil\w*;86;8;15 20 21 22 64 67 69 70
 089017;Siracusa;Siracusa_2022_07_RE03RELAZIONERISCHIOIDROGEOLOGICOEIDRAUL.pdf;tipo_motoria;allettat\w*;2;2;62 67
 089017;Siracusa;Siracusa_2022_07_RE03RELAZIONERISCHIOIDROGEOLOGICOEIDRAUL.pdf;misure_per_tipo;\bsms\b;1;1;41
-089017;Siracusa;Siracusa_2022_07_RE03RELAZIONERISCHIOIDROGEOLOGICOEIDRAUL.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;1;1;54
 089017;Siracusa;Siracusa_2022_07_RE03RELAZIONERISCHIOIDROGEOLOGICOEIDRAUL.pdf;misure_per_tipo;mezz\w*\s+idone\w*\s+al\s+trasporto;2;2;64 67
-089017;Siracusa;Siracusa_2022_08_RE04RELAZIONERISCHIOTSUNAMI.pdf;disabilita;portator\w+ di handicap;1;1;62
+089017;Siracusa;Siracusa_2022_08_RE04RELAZIONERISCHIOTSUNAMI.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;62
 089017;Siracusa;Siracusa_2022_08_RE04RELAZIONERISCHIOTSUNAMI.pdf;fragilita;fragil\w*;4;2;89 90
 089017;Siracusa;Siracusa_2022_08_RE04RELAZIONERISCHIOTSUNAMI.pdf;fragilita;non autosufficien\w*;2;2;62 64
 089017;Siracusa;Siracusa_2022_08_RE04RELAZIONERISCHIOTSUNAMI.pdf;ambigui_da_disambiguare;vulnerabil\w*;5;5;39 47 67 89 90
@@ -1221,7 +1212,7 @@
 089017;Siracusa;Siracusa_2022_08_RE04RELAZIONERISCHIOTSUNAMI.pdf;tipo_motoria;allettat\w*;1;1;62
 089017;Siracusa;Siracusa_2022_08_RE04RELAZIONERISCHIOTSUNAMI.pdf;misure_per_tipo;\bsms\b;2;1;40
 089017;Siracusa;Siracusa_2022_08_RE04RELAZIONERISCHIOTSUNAMI.pdf;misure_per_tipo;mezz\w*\s+idone\w*\s+al\s+trasporto;1;1;62
-089017;Siracusa;Siracusa_2022_09_RE05RELAZIONERISCHIOINCENDI.pdf;disabilita;portator\w+ di handicap;1;1;37
+089017;Siracusa;Siracusa_2022_09_RE05RELAZIONERISCHIOINCENDI.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;37
 089017;Siracusa;Siracusa_2022_09_RE05RELAZIONERISCHIOINCENDI.pdf;fragilita;non autosufficien\w*;3;2;35 39
 089017;Siracusa;Siracusa_2022_09_RE05RELAZIONERISCHIOINCENDI.pdf;ambigui_da_disambiguare;vulnerabil\w*;6;4;2 6 13 14
 089017;Siracusa;Siracusa_2022_09_RE05RELAZIONERISCHIOINCENDI.pdf;tipo_motoria;allettat\w*;1;1;37
@@ -1269,10 +1260,11 @@
 055032;Terni;Terni_2024_PianoComunaleMultirischioProtezioneCivil.pdf;tipo_visiva;non\s+vedent\w*;1;1;206
 055032;Terni;Terni_2024_PianoComunaleMultirischioProtezioneCivil.pdf;tipo_intellettiva;(?:disabilit|disturb|deficit|menomazion)\w*\s+(?:intellettiv|psichic|cognitiv|mental)\w*;3;3;204 207 238
 055032;Terni;Terni_2024_PianoComunaleMultirischioProtezioneCivil.pdf;misure_per_tipo;\bsms\b;10;5;86 110 112 118 119
+055032;Terni;Terni_2024_PianoComunaleMultirischioProtezioneCivil.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:luminos|visiv)\w*;1;1;215
 055032;Terni;Terni_2024_PianoComunaleMultirischioProtezioneCivil.pdf;misure_per_tipo;can[ei]\s+guida;1;1;206
 110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;disabilita;disabil\w*;15;13;225 255 260 301 475 538 544 573 582 589 603 607 634
-110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;disabilita;portator\w+ di handicap;2;2;541 632
-110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;disabilita;invalid\w*;4;3;491 677 678
+110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;disabilita;portator\w+\s+di\s+handicap;2;2;541 632
+110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);4;3;491 677 678
 110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;disabilita;diversamente abil\w*;1;1;554
 110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;fragilita;fragil\w*;11;7;241 261 532 541 542 544 607
 110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;fragilita;non autosufficien\w*;10;9;534 540 548 550 574 584 587 590 592
@@ -1286,16 +1278,16 @@
 110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;tipo_visiva;ciech[ie]\b;1;1;30
 110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;tipo_intellettiva;demenz\w*;1;1;44
 110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;misure_per_tipo;\bsms\b;6;3;277 286 506
-110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;2;2;571 573
+110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;2;2;571 573
 110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;misure_per_tipo;caregiver;3;2;666 667
 110009;Trani;Trani_2022_PianoProtezioneCivile2022PianoDiProtezio.pdf;misure_per_tipo;elettromedical\w*;1;1;599
 081021;Trapani;Trapani_2006_PianoComunaleDiProtezioneCivileEdizioneM.pdf;disabilita;disabil\w*;3;3;40 114 122
-081021;Trapani;Trapani_2006_PianoComunaleDiProtezioneCivileEdizioneM.pdf;disabilita;portator\w+ di handicap;2;2;3 70
+081021;Trapani;Trapani_2006_PianoComunaleDiProtezioneCivileEdizioneM.pdf;disabilita;portator\w+\s+di\s+handicap;2;2;3 70
 081021;Trapani;Trapani_2006_PianoComunaleDiProtezioneCivileEdizioneM.pdf;ambigui_da_disambiguare;vulnerabil\w*;21;10;31 43 45 58 65 66 67 68 72 167
 081021;Trapani;Trapani_2006_PianoComunaleDiProtezioneCivileEdizioneM.pdf;ambigui_da_disambiguare;accessibil\w*;2;2;129 131
 081021;Trapani;Trapani_2006_PianoComunaleDiProtezioneCivileEdizioneM.pdf;formati_accessibili;sottotitol\w*;1;1;27
 081021;Trapani;Trapani_2006_PianoComunaleDiProtezioneCivileEdizioneM.pdf;altri_gruppi;anzian\w*;6;6;3 26 27 40 70 114
-081021;Trapani;Trapani_2006_PianoComunaleDiProtezioneCivileEdizioneM.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;1;1;80
+081021;Trapani;Trapani_2006_PianoComunaleDiProtezioneCivileEdizioneM.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;1;1;80
 022205;Trento;Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento.pdf;disabilita;disabil\w*;5;5;70 109 114 151 152
 022205;Trento;Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento.pdf;disabilita;diversamente abil\w*;1;1;18
 022205;Trento;Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento.pdf;fragilita;fragil\w*;6;6;3 39 47 48 86 149
@@ -1313,7 +1305,8 @@
 022205;Trento;Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento.pdf;tipo_uditiva;sord\w*;4;3;12 20 124
 022205;Trento;Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento.pdf;tipo_visiva;(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+visiv\w*;1;1;153
 022205;Trento;Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento.pdf;tipo_visiva;ipovedent\w*;2;1;69
-022205;Trento;Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento.pdf;misure_per_tipo;segnal\w*\s+(?:luminos|visiv)\w*;1;1;69
+022205;Trento;Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:luminos|visiv)\w*;1;1;69
+022205;Trento;Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;1;1;144
 022205;Trento;Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento.pdf;misure_per_tipo;elettromedical\w*;3;3;34 47 135
 022205;Trento;Trento_2025_02_Allegato2aRisorseDisponibiliEdificiAreeU.pdf;ambigui_da_disambiguare;accessibil\w*;117;29;3 4 5 6 7 8 9 10 11 12 13 14 15 17 18 19 20 21 23 24 25 26 27 28 29
 022205;Trento;Trento_2025_02_Allegato2aRisorseDisponibiliEdificiAreeU.pdf;tipo_uditiva;sord\w*;7;2;22 23
@@ -1327,11 +1320,11 @@
 026086;Treviso;Treviso_2021_01_RELAZIONERELAZIONEP101010Pdf.pdf;altri_gruppi;anzian\w*;7;6;10 24 25 68 76 105
 026086;Treviso;Treviso_2021_01_RELAZIONERELAZIONEP101010Pdf.pdf;tipo_uditiva;sord\w*;1;1;109
 026086;Treviso;Treviso_2021_01_RELAZIONERELAZIONEP101010Pdf.pdf;misure_per_tipo;\bsms\b;1;1;129
-026086;Treviso;Treviso_2021_01_RELAZIONERELAZIONEP101010Pdf.pdf;misure_per_tipo;segnal\w*\s+(?:sonor|acustic)\w*;7;2;130 132
+026086;Treviso;Treviso_2021_01_RELAZIONERELAZIONEP101010Pdf.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;7;2;130 132
 026086;Treviso;Treviso_2021_01_RELAZIONERELAZIONEP101010Pdf.pdf;misure_per_tipo;elettromedical\w*;7;6;23 67 68 69 73 74
 032006;Trieste;Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUnic.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;55
 012133;Varese;Varese_2023_01_PPCOnlineVARESECompletoProtettoPrivacyPd.pdf;disabilita;disabil\w*;60;60;70 85 92 98 104 110 116 123 129 135 142 148 155 161 168 174 181 228 234 240 246 252 259 265 271
-012133;Varese;Varese_2023_01_PPCOnlineVARESECompletoProtettoPrivacyPd.pdf;disabilita;portator\w+ di handicap;60;60;70 85 92 98 104 110 116 123 129 136 142 148 155 161 168 174 181 228 234 240 246 252 259 265 271
+012133;Varese;Varese_2023_01_PPCOnlineVARESECompletoProtettoPrivacyPd.pdf;disabilita;portator\w+\s+di\s+handicap;60;60;70 85 92 98 104 110 116 123 129 136 142 148 155 161 168 174 181 228 234 240 246 252 259 265 271
 012133;Varese;Varese_2023_01_PPCOnlineVARESECompletoProtettoPrivacyPd.pdf;fragilita;fragil\w*;5;2;102 108
 012133;Varese;Varese_2023_01_PPCOnlineVARESECompletoProtettoPrivacyPd.pdf;ambigui_da_disambiguare;vulnerabil\w*;5;3;68 69 347
 012133;Varese;Varese_2023_01_PPCOnlineVARESECompletoProtettoPrivacyPd.pdf;ambigui_da_disambiguare;accessibil\w*;68;67;7 8 9 11 71 86 93 99 105 111 117 124 130 137 143 149 156 162 169 175 182 229 235 241 247
@@ -1357,11 +1350,11 @@
 012133;Varese;Varese_2023_02_RelazioneGeneralePdfPiano202249MB.pdf;misure_per_tipo;\bsms\b;1;1;30
 012133;Varese;Varese_2023_02_RelazioneGeneralePdfPiano202249MB.pdf;misure_per_tipo;can[ei]\s+guida;1;1;183
 012133;Varese;Varese_2023_02_RelazioneGeneralePdfPiano202249MB.pdf;misure_per_tipo;elettromedical\w*;2;2;93 142
-012133;Varese;Varese_2023_02_RelazioneGeneralePdfPiano202249MB.pdf;misure_per_tipo;salvavita;1;1;91
 027042;Venezia;Venezia_2026_03_QuadroDemograficoAllegato2QuadroDemograf.pdf;altri_gruppi;anzian\w*;4;3;25 27 28
 027042;Venezia;Venezia_2026_03_QuadroDemograficoAllegato2QuadroDemograf.pdf;altri_gruppi;stranier\w*;6;4;4 5 6 24
 027042;Venezia;Venezia_2026_06_AreeECentriDiAccoglienzaAllegato7AreeECe.pdf;disabilita;disabil\w*;4;3;31 32 49
 027042;Venezia;Venezia_2026_07_PianoIntegratoDegliInterventiInCasoDiAlt.pdf;ambigui_da_disambiguare;accessibil\w*;2;2;106 107
+027042;Venezia;Venezia_2026_07_PianoIntegratoDegliInterventiInCasoDiAlt.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;18;12;5 65 69 73 77 81 85 89 93 97 101 102
 103072;Verbania;Verbania_2017_01_PianoProtezioneCivile2016Allegato11AllaD.pdf;disabilita;disabil\w*;1;1;27
 103072;Verbania;Verbania_2017_01_PianoProtezioneCivile2016Allegato11AllaD.pdf;fragilita;fragil\w*;2;2;20 27
 103072;Verbania;Verbania_2017_01_PianoProtezioneCivile2016Allegato11AllaD.pdf;ambigui_da_disambiguare;vulnerabil\w*;26;10;4 13 14 15 16 17 18 20 33 41
@@ -1391,9 +1384,9 @@
 023091;Verona;Verona_2025_01_P0101010RelazioneParte1Pubblica.pdf;tipo_sanitaria;malatti\w*\s+(?:cronic|rar|degenerativ)\w*;1;1;115
 023091;Verona;Verona_2025_01_P0101010RelazioneParte1Pubblica.pdf;misure_per_tipo;\bsms\b;1;1;12
 023091;Verona;Verona_2025_01_P0101010RelazioneParte1Pubblica.pdf;misure_per_tipo;elettromedical\w*;2;1;107
-023091;Verona;Verona_2025_01_P0101010RelazioneParte1Pubblica.pdf;misure_per_tipo;salvavita;2;2;84 115
+023091;Verona;Verona_2025_01_P0101010RelazioneParte1Pubblica.pdf;misure_per_tipo;(?:farmac|terapi|medicinal)\w*\s+salvavita;1;1;115
 023091;Verona;Verona_2025_02_Parte3RisorseEdElenchiProcedure.pdf;disabilita;disabil\w*;30;23;9 24 32 57 64 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 98 121 124
-023091;Verona;Verona_2025_02_Parte3RisorseEdElenchiProcedure.pdf;disabilita;portator\w+ di handicap;1;1;101
+023091;Verona;Verona_2025_02_Parte3RisorseEdElenchiProcedure.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;101
 023091;Verona;Verona_2025_02_Parte3RisorseEdElenchiProcedure.pdf;fragilita;fragil\w*;13;7;3 24 25 68 71 74 87
 023091;Verona;Verona_2025_02_Parte3RisorseEdElenchiProcedure.pdf;fragilita;non autosufficien\w*;40;24;5 24 25 42 44 57 64 67 68 69 70 71 72 73 74 75 76 77 78 79 81 82 87 98
 023091;Verona;Verona_2025_02_Parte3RisorseEdElenchiProcedure.pdf;ambigui_da_disambiguare;vulnerabil\w*;14;5;15 48 84 85 86
@@ -1406,9 +1399,8 @@
 023091;Verona;Verona_2025_02_Parte3RisorseEdElenchiProcedure.pdf;tipo_motoria;allettat\w*;1;1;25
 023091;Verona;Verona_2025_02_Parte3RisorseEdElenchiProcedure.pdf;misure_per_tipo;\bsms\b;7;4;9 16 38 74
 023091;Verona;Verona_2025_02_Parte3RisorseEdElenchiProcedure.pdf;misure_per_tipo;elettromedical\w*;20;18;9 62 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82
-023091;Verona;Verona_2025_02_Parte3RisorseEdElenchiProcedure.pdf;misure_per_tipo;salvavita;2;2;25 101
+023091;Verona;Verona_2025_02_Parte3RisorseEdElenchiProcedure.pdf;misure_per_tipo;(?:farmac|terapi|medicinal)\w*\s+salvavita;1;1;101
 024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;disabilita;disabil\w*;5;5;9 27 35 59 67
-024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;disabilita;invalid\w*;1;1;26
 024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;fragilita;fragil\w*;13;6;2 26 28 29 30 67
 024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;fragilita;non autosufficien\w*;16;10;4 26 27 28 29 45 47 59 67 70
 024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;ambigui_da_disambiguare;vulnerabil\w*;14;5;16 50 71 72 73
@@ -1420,9 +1412,7 @@
 024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;tipo_motoria;allettat\w*;2;1;28
 024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;tipo_sanitaria;patologi\w*(?:\s+\w+){0,2}\s+invalidant\w*;1;1;26
 024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;misure_per_tipo;\bsms\b;7;3;6 9 39
-024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;misure_per_tipo;segnal\w*\s+(?:luminos|visiv)\w*;1;1;13
 024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;misure_per_tipo;elettromedical\w*;3;3;9 63 70
-024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;misure_per_tipo;salvavita;1;1;27
 024116;Vicenza;Vicenza_2026_02_PCPCPARTE3PROCEDURAOPERATIVAPERLAGESTION.pdf;fragilita;non autosufficien\w*;1;1;42
 024116;Vicenza;Vicenza_2026_02_PCPCPARTE3PROCEDURAOPERATIVAPERLAGESTION.pdf;ambigui_da_disambiguare;vulnerabil\w*;4;2;4 11
 024116;Vicenza;Vicenza_2026_02_PCPCPARTE3PROCEDURAOPERATIVAPERLAGESTION.pdf;ambigui_da_disambiguare;accessibil\w*;4;1;17
