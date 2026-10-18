@@ -345,3 +345,33 @@ il comportamento che il protocollo chiede quando l'errore è già avvenuto.
 *Lezione generale:* **verificare e agire devono essere due passi separati nel tempo**, non
 due comandi nella stessa riga. Finché la verifica può essere eseguita *insieme* all'azione,
 prima o poi lo sarà.
+
+### 15. Il lessico di ricerca veniva dal senso comune, non dalla norma
+
+Due termini della lista — `vulnerabil*` e `accessibil*` — facevano da soli **il 49% del
+carico di lettura** (2.160 pagine su 4.379) e **nessuno dei due parla di persone**: nei
+piani di protezione civile il primo significa vulnerabilità sismica degli edifici, il
+secondo raggiungibilità stradale.
+
+Il codebook l'aveva **già accertato** al §7, sul caso Ancona: «*le due sole parole che
+sembrano pertinenti significano altro: `vulnerabilità` è una proprietà strutturale degli
+edifici, `accessibilità` è la raggiungibilità stradale*». La lista dei termini, scritta
+dopo, ci è cascata comunque.
+
+**E c'era un secondo indizio che non ho raccolto**: il D.Lgs 1/2018, art. 18, parla di
+«persone in condizioni di **fragilità sociale** e con disabilità» e per le persone **non
+usa mai «vulnerabilità»**. Il vocabolario della norma diceva già quale parola cercare. La
+correzione terminologica sull'abstract (vedi `bibliografia/quadro_normativo.md`) e questo
+difetto sono **la stessa scoperta da due lati**, e non me ne ero accorto.
+
+*Cura:* i due termini spostati in un gruppo `ambigui_da_disambiguare` — continuano a essere
+contati, perché qualche occorrenza sociale c'è, ma non inquinano il gruppo della fragilità
+né il totale. Il carico scende da 4.379 a **2.219 pagine**.
+
+*Nessuna passata da rifare:* il conteggio è già per singolo termine, quindi la
+riclassificazione si applica ai dati esistenti. È il vantaggio della correzione della voce
+precedente.
+
+*Lezione generale:* **in una ricerca su un oggetto normato, i termini di ricerca si
+ricavano dal testo della norma.** Il senso comune sceglie le parole che *noi* useremmo, non
+quelle che l'oggetto usa — e quando le due divergono, si misura il rumore.

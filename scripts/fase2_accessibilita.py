@@ -69,12 +69,26 @@ MANIFEST = os.path.join(PIANI, '_manifest.csv')
 TERMINI = {
     'disabilita': [r'disabil\w*', r'portator\w+ di handicap', r'invalid\w*',
                    r'diversamente abil\w*'],
-    'fragilita': [r'fragil\w*', r'non autosufficien\w*', r'specifiche necessit\w*',
-                  r'vulnerabil\w*'],
+    # Il lessico lo detta la norma, non il senso comune. Il D.Lgs 1/2018,
+    # art. 18 c.1 lett. a), dice «persone in condizioni di FRAGILITA' SOCIALE
+    # e con disabilita'»: la parola «vulnerabilita'» per le persone non la usa.
+    # E nei piani «vulnerabilita'» significa quasi sempre proprieta' SISMICA
+    # DEGLI EDIFICI — il codebook lo aveva gia' accertato al §7 (caso Ancona).
+    # Era quindi il termine sbagliato due volte, e da solo faceva il 35% del
+    # carico di lettura. Spostato in un gruppo suo: si continua a contarlo,
+    # perche' qualche occorrenza sociale c'e', ma non inquina piu' il gruppo
+    # della fragilita' ne' il totale delle pagine da leggere.
+    'fragilita': [r'fragil\w*', r'non autosufficien\w*', r'specifiche necessit\w*'],
+    'ambigui_da_disambiguare': [r'vulnerabil\w*', r'accessibil\w*'],
     'formati_accessibili': [r'\bLIS\b', r'lingua dei segni', r'easy[ -]to[ -]read',
                             r'\bCAA\b', r'comunicazione aumentativa', r'braille',
                             r'sottotitol\w*', r'pittogramm\w*'],
-    'accessibilita': [r'accessibil\w*', r'barriere architettonich\w*'],
+    # Stesso problema, stessa cura: nei piani «accessibilita'» e' quasi sempre
+    # la RAGGIUNGIBILITA' STRADALE di edifici strategici e aree di emergenza
+    # (§7 del codebook, caso Ancona: «le due sole parole che sembrano
+    # pertinenti significano altro»). Fa il 14% del carico. Resta contata, ma
+    # separata. «barriere architettoniche» invece e' inequivoca e resta qui.
+    'accessibilita': [r'barriere architettonich\w*'],
     'altri_gruppi': [r'anzian\w*', r'minor\w+ (?:di eta|non accompagnat\w+)',
                      r'stranier\w*'],
     'procedure': [r'evacuazion\w* preventiv\w*', r'rete di prossimit\w*',
@@ -455,19 +469,24 @@ def main():
           'Pagine da leggere **per singolo termine**. L\'aggregato per gruppo'
           ' nascondeva che un solo termine puo pesare piu di tutti gli altri'
           ' insieme, e non sempre per la ragione giusta.', '',
-          '| Gruppo | Termine | file | occorrenze | pagine |',
-          '|---|---|---|---|---|']
-    for g in TERMINI:
-        righe = sorted((t for t in term if t['gruppo'] == g),
-                       key=lambda t: -t['pagine_distinte'])
-        for t_ in righe:
-            L += ['| `%s` | `%s` | %d | %d | %d |'
-                  % (g, t_['termine'], 1, t_['occorrenze'], t_['pagine_distinte'])]
-        if righe:
-            L += ['| **%s** | *totale* | %d | %d | **%d** |'
-                  % (g, len(set(t_['file'] for t_ in righe)),
-                     sum(t_['occorrenze'] for t_ in righe),
-                     sum(t_['pagine_distinte'] for t_ in righe))]
+          '| Gruppo | Termine | file | occorrenze | pagine | quota |',
+          '|---|---|---|---|---|---|']
+    # Si aggrega PER TERMINE. La prima versione stampava una riga per ogni
+    # coppia (file, termine): 1.019 righe e 49 KB, illeggibili. Il dettaglio
+    # per file resta in termini.csv, che e' il posto giusto per averlo.
+    per_termine = {}
+    for t_ in term:
+        k = (t_['gruppo'], t_['termine'])
+        v_ = per_termine.setdefault(k, {'occ': 0, 'pag': 0, 'file': set()})
+        v_['occ'] += int(t_['occorrenze'])
+        v_['pag'] += int(t_['pagine_distinte'])
+        v_['file'].add(t_['file'])
+    tutte = sum(v_['pag'] for v_ in per_termine.values()) or 1
+    for (g, termine), v_ in sorted(per_termine.items(),
+                                   key=lambda kv: -kv[1]['pag']):
+        L += ['| `%s` | `%s` | %d | %d | **%d** | %.1f%% |'
+              % (g, termine, len(v_['file']), v_['occ'], v_['pag'],
+                 100.0 * v_['pag'] / tutte)]
     tot_pag = sum(t['pagine_distinte'] for t in term)
     L += ['', '**Totale pagine da leggere: %d.** E questa, non il numero di'
           ' piani, la misura del lavoro che resta.' % tot_pag, '']

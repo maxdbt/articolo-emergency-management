@@ -96,21 +96,36 @@ canale di contatto. Un piano in scansione senza nessuno dei due è una doppia in
 
 **4.379 pagine** in totale. Ma la metà non riguarda le persone:
 
+**Due termini da soli facevano metà del lavoro, e nessuno dei due parla di persone:**
+
 | Termine | pagine | quota | |
 |---|---|---|---|
-| `vulnerabil*` | 1.536 | **35,1%** | ⚠️ in un piano di protezione civile è quasi sempre **vulnerabilità sismica degli edifici** |
-| `accessibil*` | 624 | **14,2%** | ⚠️ il codebook l'ha già accertato al §7 (caso Ancona): qui significa **raggiungibilità stradale** |
-| `anzian*` | 574 | 13,1% | pertinente |
-| `disabil*` | 529 | 12,1% | pertinente, ed è il termine centrale |
-| `fragil*` | 384 | 8,8% | pertinente |
-| `stranier*` | 234 | 5,3% | pertinente |
-| `non autosufficien*` | 229 | 5,2% | pertinente |
-| `portator* di handicap` | 101 | 2,3% | pertinente, e lessicalmente datato |
-| gli altri undici termini | 168 | 3,8% | |
+| `vulnerabil*` | 1.536 | **35,1%** | in un piano di protezione civile è quasi sempre **vulnerabilità sismica degli edifici** |
+| `accessibil*` | 624 | **14,2%** | il codebook l'aveva già accertato al §7 (caso Ancona): qui significa **raggiungibilità stradale** |
 
-**Togliendo i due termini ambigui il carico scende da 4.379 a circa 2.200 pagine.** È
-lavoro di settimane, non di mesi: **la codifica del contenuto entro gennaio è fattibile**,
-delegando in parallelo e partendo dai documenti più densi.
+Entrambi sono stati spostati in un gruppo `ambigui_da_disambiguare`: si continuano a
+contare, ma non inquinano più il carico. **Il lessico lo detta la norma, non il senso
+comune** — il D.Lgs 1/2018 parla di «persone in condizioni di **fragilità sociale**» e per
+le persone non usa mai «vulnerabilità». Era il termine sbagliato due volte.
+
+**Il carico reale è quindi 2.219 pagine, non 4.379 — la metà esatta:**
+
+| Termine | pagine | quota |
+|---|---|---|
+| `anzian*` | 574 | 25,9% |
+| `disabil*` | 529 | 23,8% |
+| `fragil*` | 384 | 17,3% |
+| `stranier*` | 234 | 10,5% |
+| `non autosufficien*` | 229 | 10,3% |
+| `portator* di handicap` | 101 | 4,6% |
+| `specifiche necessità` | 37 | 1,7% |
+| `diversamente abil*` | 33 | 1,5% |
+| `evacuazion* preventiv*` | 23 | 1,0% |
+| `SVEI` | 21 | 0,9% |
+| gli altri sette | 54 | 2,4% |
+
+È lavoro di settimane, non di mesi: **la codifica del contenuto entro gennaio è
+fattibile**, delegando in parallelo e partendo dai documenti più densi.
 
 Due termini valgono una nota a sé: **`SVEI`** compare 26 volte in 14 file e
 **`evacuazion* preventiv*`** 27 volte in 15 — entrambe procedure che le Indicazioni 2025
