@@ -34,14 +34,47 @@ import sys
 import time
 import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
+
+# --- conformita' a robots.txt -------------------------------------------
+# Stesso difetto che scarica.py aveva alla prima versione, e stessa cura: il
+# controllo c'era nelle istruzioni agli agenti ma non nel codice. Qui pesa di
+# piu', perche' 17 comuni su 109 hanno `robots_blocco` registrato: sapevamo
+# gia' che quegli host ci escludono. In dubbio NON si interroga.
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import audit_robots as _rb
+
+_cache_robots = {}
+
+
+def permesso(url):
+    """(consentito, motivo). Senza un robots.txt leggibile non si afferma la
+    conformita', quindi non si procede."""
+    host = urllib.parse.urlsplit(url).netloc
+    if host not in _cache_robots:
+        _cache_robots[host] = _rb.scarica_robots(host)
+    testo, nota = _cache_robots[host]
+    if testo is None:
+        return False, 'robots.txt non verificabile (%s)' % nota
+    percorso = urllib.parse.urlsplit(url).path or '/'
+    ok, regola = _rb.consentito(_rb.regole(testo), percorso)
+    if ok:
+        return True, ''
+    return False, 'escluso da robots.txt (regola: %s)' % (regola or '/')
+
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RACCOLTA = os.path.join(BASE, 'raccolta')
 SNAP = os.path.join(BASE, 'snapshot')
 
-UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
-      '(KHTML, like Gecko) Chrome/124.0 Safari/537.36')
+# Lo user-agent dichiara chi siamo. La versione precedente si spacciava per
+# Chrome: su un host che esclude i crawler di IA sarebbe stato un aggiramento
+# dell'esclusione, cioe' esattamente cio' che il codebook (§5, v1.14) vieta.
+# Un protocollo che vale solo finche' nessuno lo verifica non e' un protocollo,
+# e in un paper che misura la trasparenza altrui sarebbe insostenibile.
+UA = ('Ricerca-accademica-piani-emergenza/1.0 '
+      '(censimento inclusivita piani di protezione civile; contatto: max.dbt@gmail.com)')
 CONTATTO = 'max.dbt@gmail.com'
 TIMEOUT = 45
 PAUSA = 1.1
@@ -141,7 +174,7 @@ def main():
     if not os.path.isdir(SNAP):
         os.makedirs(SNAP)
 
-    stato, tot, morti, salvati = [], 0, 0, 0
+    stato, tot, morti, salvati, esclusi = [], 0, 0, 0, 0
     for p in sorted(glob.glob(os.path.join(RACCOLTA, '*.json'))):
         with io.open(p, encoding='utf-8') as fh:
             d = json.load(fh)
@@ -163,6 +196,20 @@ def main():
         print('%s %s — %d URL' % (cid, comune, len(lista)))
         for i, (campo, url) in enumerate(lista, 1):
             tot += 1
+            ok_robots, motivo = permesso(url)
+            if not ok_robots:
+                # NON e' un URL morto: e' un URL che non abbiamo il diritto di
+                # chiedere. Confonderlo con un 404 attribuirebbe al comune un
+                # difetto che e' nostro (R11), e gonfierebbe il decadimento.
+                esclusi += 1
+                print('   -- %-3s %-10s %s  [%s]' % ('', campo, url[:70], motivo))
+                r = {'id_comune': cid, 'comune': comune, 'campo': campo,
+                     'url': url, 'http': 'robots', 'content_type': '',
+                     'bytes': 0, 'sha256': '', 'file': '', 'nota': motivo,
+                     'data_snapshot': time.strftime('%Y-%m-%d')}
+                righe.append(r)
+                stato.append(r)
+                continue
             http, ctype, dati, err = preleva(url)
             time.sleep(PAUSA)
             nome, sha = '', ''
@@ -190,9 +237,16 @@ def main():
         scrivi(os.path.join(SNAP, '_stato.csv'), stato)
 
     print('\n--- R7: archiviazione locale ---')
-    print('  URL controllati: %d' % tot)
+    # Il denominatore del decadimento sono gli URL INTERROGATI, non quelli
+    # censiti: gli esclusi da robots non sono stati chiesti, quindi non si sa
+    # se siano vivi o morti e non possono entrare nella percentuale.
+    chiesti = tot - esclusi
+    print('  URL censiti:     %d' % tot)
+    print('  esclusi da robots.txt (non interrogati): %d' % esclusi)
+    print('  URL interrogati: %d' % chiesti)
     print('  copie salvate:   %d' % salvati)
-    print('  NON piu 200:     %d  (%.0f%%)' % (morti, 100.0 * morti / tot if tot else 0))
+    print('  NON piu 200:     %d  (%.0f%% degli interrogati)'
+          % (morti, 100.0 * morti / chiesti if chiesti else 0))
     if morti:
         print('\n  URL non piu raggiungibili — decadimento fra rilevazione e oggi:')
         for r in stato:
