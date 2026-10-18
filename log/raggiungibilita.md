@@ -11,100 +11,82 @@ Stadio 4 (`scripts/scarica.py`).
 
 ---
 
-## Il quadro
+## Il quadro — dal registro locale, che è quello autorevole
+
+I numeri qui sotto vengono dalla passata eseguita **da una rete domestica**. La
+passata in cloud dava cifre peggiori su tutta la linea, perché il nostro proxy
+non raggiungeva decine di host: era un limite nostro, non dei comuni (**R11**).
+La differenza fra i due registri è essa stessa la prova, ed è documentata come
+settima voce in `log/difetti_strumenti.md`.
 
 | Esito | n | % dei 368 | che cosa significa |
 |---|---|---|---|
-| **200** | **261** | 71% | la prova regge oggi |
-| **robots** | **97** | 26% | non interrogati. ⚠️ **Solo 20 sono esclusioni vere**: gli altri 77 sono `robots.txt` illeggibile, in maggioranza per un limite nostro. Vedi la correzione in fondo |
-| 403 | 1 | — | il server risponde, ma nega il documento |
-| 429 | 6 | — | limite di frequenza imposto **a noi** |
-| 0 (timeout) | 3 | — | nessuna risposta dopo due tentativi |
+| **200** | **291** | **79%** | la prova regge oggi, e **280 sono archiviate con hash** |
+| `robots` | 65 | 18% | non interrogati — ma per **tre cause diverse**, qui sotto |
+| 0 (nessuna risposta) | 10 | 3% | da ritentare |
+| 403 | 1 | — | il server risponde e nega |
+| 404 | 1 | — | documento rimosso |
 
-**Dei 271 URL effettivamente interrogati, 261 rispondono: il 96%.**
+## Le tre cause dietro i 65 «robots», che non sono la stessa cosa
 
-## Perché quattro righe e non un numero solo
+| n | causa | comuni | di chi è il limite |
+|---|---|---|---|
+| **20** | `Disallow: /` — **esclusione vera** | **6**: Alessandria, Asti, Macerata, Novara, Prato, Torino | **del comune**, ed è una scelta |
+| 22 | il `robots.txt` è servito come **pagina HTML** | 12: Ascoli Piceno, Belluno, Enna, Foggia, Forlì, Lodi, Messina, Palermo, Pistoia, Ragusa, Rovigo, Treviso | **del comune**, ma è una configurazione sbagliata, non una scelta |
+| 20 | il `robots.txt` risponde 403, 500 o non risponde | 10: Ancona, Aosta, Forlì, Livorno, Mantova, Napoli, Pistoia, Roma, Siracusa, Trani | **ambiguo** — può essere il WAF del comune o la nostra rete |
 
-La prima versione dello script stampava tutto ciò che non era `200` sotto
-l'etichetta «non più raggiungibili — decadimento della pubblicazione comunale».
-Erano **17 URL, il 6%**. È un numero falso, e nel modo peggiore: gonfia il
-risultato nella direzione che fa comodo alla tesi del paper.
+**L'esclusione deliberata riguarda 6 capoluoghi su 109.** Non un quarto, non 41.
 
-- **97 esclusi da `robots.txt` non sono morti.** Sono URL che non abbiamo il
-  diritto di chiedere. Contarli come decadimento attribuirebbe al comune un
-  limite che è nostro — è **R11** — su un quarto del campione.
-- **I 429 sono nostri.** Sei video YouTube di Trento: il limite di frequenza lo
-  impone la piattaforma a noi, non il comune ai cittadini. Al secondo tentativo
-  uno dei sette è tornato `200`, il che conferma la diagnosi.
-- **Un solo tentativo non basta.** Il protocollo prescrive due tentativi e lo
-  script ne faceva uno. Ritentando, **7 dei 17 falliti sono tornati `200`**:
-  Modena, Ancona, Perugia, Caltanissetta, Bergamo e due video. Senza il secondo
-  tentativo avremmo pubblicato sette comuni come «link morto» per un timeout.
+Dove la regola «in dubbio non si interroga» ci ferma senza che il comune abbia
+scelto nulla, l'URL resta da verificare **a mano, con un browser**: una persona
+non viola alcun `robots.txt`.
 
-Il decadimento misurabile oggi, dopo il secondo tentativo, è **4 URL su 271
-interrogati, l'1,5%** — e di quei quattro, tre sono timeout che vanno ritentati
-ancora prima di chiamarli morti.
-
-## I quattro casi aperti
+## I dodici URL che non rispondono
 
 | Comune | Campo | Esito | Lettura |
 |---|---|---|---|
-| **Milano** | `piano_url` | 403 | Coerente con il record: il piano è `attestato_non_pubblicato`. Il server risponde e nega. È un fatto sulla pubblicazione, non un link marcito |
-| **Savona** | `materiali_url` | timeout ×2 | Lo stesso host aveva già dato problemi in raccolta (catena TLS incompleta). Da ritentare da rete diversa |
-| **Forlì** | `piano_url` | timeout ×2 | ⚠️ **Il più importante da chiudere**: Forlì è l'esemplare dei risultati, il comune post-decreto che consultò cinque categorie di soggetti e nessuna associazione di disabilità. La sua prova principale deve reggere |
-| **Trani** | `piano_url` | timeout ×2 | Da ritentare |
-
-I tre timeout vanno ritentati **in locale**, da una rete diversa dalla nostra: se
-rispondono, il decadimento reale è **zero su 271**.
-
-## ⚠️ I «97 esclusi da robots.txt» erano tre cose diverse — correzione del 18/10
-
-**La prima stesura di questo file diceva:** «un quarto degli URL che citiamo come
-prova non è verificabile da un agente automatico, perché il `robots.txt` del
-comune lo esclude … in un paper sull'inclusività merita un paragrafo».
-
-**Era sbagliato**, e sovrastimato di circa cinque volte. I 97, letti nel campo
-`nota` invece che nel solo codice, sono:
-
-| n | `nota` | di chi è il limite |
-|---|---|---|
-| **20** | `escluso da robots.txt (regola: /)` | **del comune.** Esclusione vera |
-| 34 | `robots.txt non raggiungibile (URLError)` | quasi certamente **nostro** |
-| 22 | `HTTP 403 sul robots.txt` | probabilmente **nostro** (il proxy) |
-| 18 | `robots.txt non servito (pagina HTML)` | **del comune**, ma è una configurazione sbagliata, non un'esclusione |
-| 3 | `HTTP 500 sul robots.txt` | **del comune**, errore del server |
-
-**L'esclusione vera riguarda 20 URL su 368: il 5%, non il 26%.**
-
-La prova che i 56 «non raggiungibile» e «403» sono nostri: la passata eseguita
-**in locale**, da una rete domestica, ha salvato **280 copie** — più dei 271 URL
-che dal cloud eravamo riusciti anche solo a interrogare. Gli host che il nostro
-proxy non raggiungeva rispondono normalmente a un computer qualsiasi.
-
-**La regola operativa resta giusta: in dubbio non si interroga.** A essere
-sbagliato era il *resoconto*, che presentava come un fatto sui comuni ciò che in
-maggioranza era un limite del nostro ambiente di esecuzione — cioè **R11**, la
-regola che questo progetto ha scritto proprio per non commettere questo errore.
-
-*Che cosa resta di vero, in misura più modesta:* 20 capoluoghi escludono con
-`Disallow: /` i documenti di protezione civile che pubblicano, e altri 21 servono
-un `robots.txt` rotto. Sono **41 su 109**, un dato sull'accessibilità automatica
-che vale ancora un paragrafo — ma con questo perimetro, e dopo la verifica da
-rete domestica.
-
-🔄 **Numeri da riconfermare.** Quelli qui sopra vengono dal registro prodotto in
-cloud. Il registro autorevole è quello ricostruito in locale (368 righe, **280 con
-copia e hash**): quando sarà spinto, questa sezione va ricalcolata su quello.
-
-## Che cosa fare, in locale
+| **Viterbo** | `piano_url` | **404** | ⚠️ Conferma indipendente che il record va rifatto: l'URL del piano non esiste più. Era già segnalato come internamente contraddittorio |
+| **Milano** | `piano_url` | 403 | Coerente con il record (`attestato_non_pubblicato`): il server risponde e nega |
+| **Rimini** | 5 materiali | nessuna risposta | Cinque `node/` dello stesso sito: probabile indisponibilità temporanea, da ritentare |
+| **Forlì** | `piano_url` | nessuna risposta | ⚠️ **Il più importante da chiudere**: Forlì è l'esemplare dei risultati, il comune post-decreto che consultò cinque categorie di soggetti e nessuna associazione di disabilità |
+| **Savona** (×2), **Mantova**, **Potenza** | | nessuna risposta | Da ritentare |
 
 ```
-python -I scripts/snapshot.py --riprova-falliti   # chiude Savona, Forlì, Trani
-python -I scripts/snapshot.py                     # salva le COPIE, non solo lo stato
-git add snapshot/_stato.csv && git commit
+python -I scripts/snapshot.py --solo-verifica --riprova-falliti
 ```
 
-La passata fatta qui è `--solo-verifica`: ha accertato lo stato **senza salvare
-le copie**. Le copie sono il punto di R7 — quando fra un anno un revisore aprirà
-una nota e troverà un 404, la differenza fra «il comune non lo pubblicava» e «il
-comune l'ha tolto dopo» la fa solo una copia datata e con hash.
+## Che cosa si può dire nel paper, e con quale perimetro
+
+- **291 URL su 368 rispondono, e 280 sono archiviati con hash.** La base
+  probatoria regge.
+- **Sei capoluoghi escludono deliberatamente** i propri documenti di protezione
+  civile da qualunque accesso automatico.
+- **Dodici servono un `robots.txt` rotto.** Non è una scelta, è trascuratezza
+  tecnica — ma l'effetto sull'accessibilità automatica è lo stesso.
+- **Il decadimento dei link è basso**: un solo 404 accertato in tutto il
+  censimento, e per di più su un record già segnalato come da rifare.
+
+Non è il paragrafo che la prima stesura di questo file annunciava. È quello che
+i dati sostengono.
+
+## Perché le copie contano
+
+La passata locale ha salvato **280 copie con hash SHA-256**, in
+`snapshot/<id_comune>/`, con un `_index.csv` per comune. Il registro riassuntivo
+`snapshot/_stato.csv` è versionato; le copie no, perché sono molte e si
+rigenerano.
+
+Quando fra un anno un revisore aprirà una nota e troverà un 404, la differenza
+fra «il comune non lo pubblicava» e «il comune l'ha tolto dopo» la fa solo una
+copia datata e con impronta. È l'intero scopo di **R7**.
+
+⚠️ Il registro riassuntivo è ricostruibile dagli indici per comune senza
+toccare la rete:
+
+```
+python -I scripts/snapshot.py --ricostruisci-stato
+```
+
+Esiste perché un `git pull` lo ha già sovrascritto una volta, quando era un file
+ignorato (`log/difetti_strumenti.md`, voce 6). Ora è tracciato, quindi git
+segnalerebbe il conflitto invece di scrivere sopra.
