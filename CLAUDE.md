@@ -5,7 +5,7 @@ capoluogo** italiani rispetto alle *Indicazioni operative del Capo Dipartimento 
 Protezione Civile per la pianificazione degli interventi di protezione civile a favore di
 persone con specifiche necessità* (10 marzo 2025, G.U. n. 68 del 22 marzo 2025).
 
-**Stato: Fase 1 chiusa.** 109 comuni su 109, codebook v1.23, QA a 0 errori.
+**Stato: Fase 1 chiusa.** 109 comuni su 109, codebook v1.24, QA a 0 errori.
 Che cosa resta e perché: **`RUNBOOK.md`**, da leggere per primo.
 
 ---
