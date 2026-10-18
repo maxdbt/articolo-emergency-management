@@ -1,0 +1,95 @@
+# Difetti trovati nei nostri strumenti
+
+Registro dei difetti trovati **nel nostro codice e nel nostro vocabolario**, distinto dal
+registro delle decisioni di codifica (`log/arbitraggio.md`) e da quello delle versioni del
+codebook (§8).
+
+Esiste per una ragione metodologica. In una ricerca che misura la trasparenza e
+l'accessibilità delle amministrazioni, gli strumenti di misura vanno sottoposti alla stessa
+verifica dell'oggetto misurato — e questo registro è la prova che è stato fatto. Quasi tutti
+i difetti qui sotto erano **silenziosi**: non producevano errori, producevano numeri o file
+sbagliati senza protestare.
+
+---
+
+## 18 ottobre 2026 — cinque difetti in una sessione
+
+### 1. `soggetti_consultati` era una stringa in 26 record su 109
+
+Lo schema dichiara il campo come lista, ma il QA non verificava i tipi e `consolida.py`
+serializza le liste in JSON lasciando passare le stringhe grezze: la colonna del CSV era
+**eterogenea**, a volte un array e a volte testo libero. Difetto del pacchetto di replica,
+non dei dati.
+
+*Cura:* normalizzazione senza perdita (la stringa diventa l'unico elemento della lista;
+nessuno split euristico sui punti e virgola, che avrebbe spezzato il testo dentro le
+parentesi), verificata record per record. Nuovo controllo di tipo in `coerenza.py` sui
+quattro campi di lista, così non può ripetersi.
+
+### 2. `snapshot.py` si spacciava per Chrome e non leggeva `robots.txt`
+
+Lo user-agent era `Mozilla/5.0 … Chrome/124.0`. Su un host il cui `robots.txt` esclude i
+crawler di IA, presentarsi come un browser è **l'aggiramento che il codebook vieta** (§5,
+v1.14). E il controllo di `robots.txt` non c'era affatto.
+
+È lo **stesso difetto che `scarica.py` aveva alla prima versione**, dove costò 12 PDF
+scaricati da un comune che li escludeva. Il controllo stava nelle istruzioni agli agenti ma
+non nel codice. Qui pesava di più: 17 comuni su 109 hanno `robots_blocco` registrato,
+quindi avremmo interrogato host che **sapevamo** escluderci, con un UA camuffato.
+
+*Cura:* lo user-agent trasparente di `scarica.py` e lo stesso `permesso()`, regola
+invariata: in dubbio non si interroga.
+
+*Lezione generale:* **una regola che vive solo nel prompt degli agenti non è applicata.**
+Finché non è nel codice, è un'intenzione.
+
+### 3. Il tasso di decadimento dei link era gonfiato di quattro volte
+
+La prima passata di `snapshot.py` stampava tutto ciò che non era `200` come «decadimento
+della pubblicazione comunale»: **17 URL, il 6%**. Tre cause distinte nello stesso mucchio:
+
+- **97 URL esclusi da `robots.txt`** (il 26% del totale) non sono morti: sono URL che non
+  abbiamo il diritto di chiedere. Contarli come decadimento viola **R11** su un quarto del
+  campione;
+- **6 sono 429 di YouTube**: un limite che la piattaforma impone a noi, non il comune ai
+  cittadini;
+- **un solo tentativo non basta.** Il protocollo ne prescrive due e lo script ne faceva uno:
+  ritentando, **7 dei 17 falliti sono tornati `200`**.
+
+Decadimento reale dopo il secondo tentativo: **4 su 271 interrogati, l'1,5%**.
+
+⚠️ Il difetto gonfiava il numero **nella direzione che fa comodo alla tesi del paper**. È la
+classe di errore più pericolosa, perché non suona sbagliata quando la leggi.
+
+### 4. Il `.gitignore` buttava via i registri — due volte
+
+`snapshot/` escludeva la cartella, e **git non entra in una cartella esclusa**: la negazione
+`!snapshot/_stato.csv` non veniva mai valutata. Il commit che dichiarava di aver congelato
+la prova di raggiungibilità **non conteneva il file**. `git add -A` non protesta:
+semplicemente non aggiunge niente.
+
+Stessa forma per `piani/` e `materiali/`, che avrebbero fatto sparire `_manifest.csv` e
+`_cartografie.csv` — cioè la prova di quali 676 documenti sono stati acquisiti, da quali URL
+e con quale hash. Senza, il pacchetto di replica afferma e non permette di verificare.
+
+*Cura:* `cartella/*` invece di `cartella/`, così le voci sono valutate una per una e
+l'eccezione ha effetto. Verificato con file di prova, non per deduzione.
+
+*Lezione generale:* **l'esito di un commit non è la prova che il file sia entrato.** La
+prova è `git ls-files`.
+
+### 5. «Documentato» significava due cose diverse
+
+Non un difetto di codice ma di **vocabolario**: «coinvolgimento documentato» (il codice 2) e
+«zero documentato» (la forza dell'evidenza) usano la stessa parola su due assi ortogonali.
+Emerso leggendo i risultati, non codificando. Non produce dati sbagliati: produce **frasi
+sbagliate nel paper**. Chiarito nel codebook §3, v1.24.
+
+---
+
+## Come si usa questo registro
+
+Nel paper, la sezione sui metodi può dirlo in una riga: gli strumenti di raccolta sono stati
+verificati con lo stesso scrupolo dei dati, e i difetti trovati sono pubblici. In una
+ricerca che conta su `robots.txt` rispettati e su link che reggono fra un anno, è parte
+della validità del risultato, non una confessione.

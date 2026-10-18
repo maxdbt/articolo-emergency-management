@@ -28,6 +28,14 @@ In locale non c'è niente da configurare. Il primo comando è sempre:
 git pull origin master
 ```
 
+**Dove sta il progetto.** `C:\Users\07500932\Articolo Inclusive Emergency Plans\articolo-emergency-management`,
+spostato il 18/10/2026 fuori da `G:\Il mio Drive`. Il motivo: Google Drive sincronizza anche
+la cartella nascosta `.git`, e se lo fa mentre git sta scrivendo può corrompere la
+cronologia. Il trasloco è stato fatto **clonando da capo da GitHub** invece di spostare la
+cartella, così `.git` non è mai stato mosso; l'originale su Drive è stato rinominato e non
+va usato. I documenti di `piani/`, `materiali/` e `snapshot/` sono gli unici file che vanno
+copiati a mano, perché su GitHub non ci sono.
+
 ---
 
 ## Ordine di esecuzione
