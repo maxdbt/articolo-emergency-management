@@ -1,7 +1,11 @@
 # Documenti scaricati: possono pesare decine di GB, si rigenerano con scripts/scarica.py
 piani/
 materiali/
-snapshot/
+# `snapshot/` da solo NON funzionava: git non entra in una cartella esclusa,
+# quindi la negazione qui sotto non veniva mai applicata e `_stato.csv` restava
+# fuori dal repository nonostante l'eccezione. Con `snapshot/*` git valuta le
+# voci una per una e l'eccezione ha effetto.
+snapshot/*
 
 # Puntatori Google Drive, non hanno contenuto
 *.gdoc
