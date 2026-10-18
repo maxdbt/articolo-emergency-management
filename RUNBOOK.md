@@ -40,15 +40,22 @@ copiati a mano, perché su GitHub non ci sono.
 
 ## Ordine di esecuzione
 
-I passi 1 e 2 sono **urgenti e indipendenti** dal resto: ogni settimana di attesa perde
-prove. I passi dal 3 al 7 sono analitici e possono aspettare.
+**Fatto il 18/10/2026:** il passo 1 (registro di raggiungibilità congelato, 341 URL su 368)
+e una prima esecuzione del passo 2, che ha però rivelato tre difetti da correggere prima di
+rifarla.
 
 ```
-1. snapshot  →  2. scarico documenti        (urgenti: congelano le prove)
-3. OCR  →  4. gli 8 comuni bloccati da robots  →  5. Viterbo  →  6. i 18 a confidenza bassa
+1. snapshot ✅  →  2. scarico documenti ⚠️ da rifare dopo i fix
+                            ↓
+                   3. accessibilità dei documenti  (automatica, nessun giudizio umano)
+                            ↓
+4. OCR  →  5. gli 8 comuni bloccati da robots  →  6. Viterbo  →  7. i 18 a confidenza bassa
                                                                         ↓
-                                                      7. affidabilità sui 58 non nominati
+                                                      8. affidabilità sui 58 non nominati
 ```
+
+Il passo **3 non aspetta il 2**: gira sui documenti già scaricati e dà subito un risultato
+pubblicabile. Lo riesegui dopo aver corretto lo scarico, sui file giusti.
 
 ---
 
@@ -106,7 +113,72 @@ rinomina secondo la convenzione `<Slug>_<anno>[_NN]_<Argomento>.pdf`, calcola gl
 scrive `piani/_manifest.csv`. Lo staging è fuori da Google Drive: si sincronizza solo ciò
 che è validato.
 
-## 3. OCR delle delibere in scansione
+### ⚠️ Lo scarico è stato eseguito, e tre difetti vanno corretti prima di rifarlo
+
+Eseguito il 18/10/2026: **600 file**, di cui **131 non sono il documento che credevamo**.
+Diagnosi completa in `log/difetti_strumenti.md`, voci 11 e 12. I tre difetti, in ordine di
+gravità:
+
+**(a) Le ricette di piattaforma non vengono applicate.** Il codebook le documenta al §7 —
+`/++api++/` e `/@@download/file` per Plone, gli URL S3 per Municipium, `content/contents`
+per MyPortal — ed esistono esattamente per non chiedere l'URL della pagina e portarsi a casa
+il guscio della SPA. `scarica.py` non le usa. *Firma del problema:* i 17 file di **La
+Spezia** pesano tutti fra 411.310 e 411.450 byte, cioè la stessa pagina HTML con nomi
+diversi.
+
+**(b) `estensione()` battezza `.pdf` tutto ciò che non si dichiara altrimenti**
+(`default='.pdf'`), e sui portali moderni l'URL quasi mai porta un'estensione. Lo script
+poi ispeziona il contenuto, capisce che non è un PDF, scrive `formato = non_pdf` nel
+manifest — **e lascia il file con quel nome**. Il nome mente, e la verità sta in una colonna
+che nessuno a valle leggeva. Il file va salvato con l'estensione del formato **realmente
+ricevuto**.
+
+**(c) Un file marcato `non_pdf` viene pubblicato lo stesso.** Dovrebbe finire in
+quarantena, non in `piani/` accanto ai documenti veri.
+
+**I comuni da riscaricare** una volta corretto: Taranto (23 file), La Spezia (17), Forlì
+(11), Rimini (11), Trento (10, sono i video YouTube), Reggio nell'Emilia (9), Pesaro (5),
+più una coda di una trentina di comuni con uno o due file ciascuno.
+
+⚠️ **Finché non è fatto, su quei comuni non si afferma nulla riguardo ai documenti**: non
+li abbiamo mai avuti. Attribuire loro PDF malformati sarebbe **R11** applicato alla Fase 2.
+
+Da verificare anche i **21 `.zip` e l'`.xls`** marcati `non_pdf`: sono probabilmente
+documenti veri dentro un archivio, e vanno estratti invece che scartati.
+
+## 3. Misurare l'accessibilità dei documenti — `fase2_accessibilita.py`
+
+```
+python -m pip install pypdf fonttools
+python -I scripts/fase2_accessibilita.py                      # su piani/
+python -I scripts/fase2_accessibilita.py --cartella materiali
+python -I scripts/fase2_accessibilita.py --cartella snapshot  # le pagine HTML archiviate
+git add fase2/ && git commit && git push
+```
+
+**Perché per primo fra i passi di Fase 2.** È l'unico parametro **misurabile senza giudizio
+umano**: niente codebook, niente doppia codifica, niente arbitrato. La bozza di Fase 2 lo
+indica come «potenzialmente il risultato più efficace del paper» — quanto è accessibile il
+documento che pianifica l'inclusione — e si ottiene in minuti.
+
+Misura: PDF taggato (`/StructTreeRoot`), lingua dichiarata (`/Lang`), titolo nei metadati,
+testo estraibile o scansione, peso, pagine. Per i documenti **HTML** misura gli equivalenti:
+attributo `lang`, presenza di intestazioni, testo alternativo alle immagini. Un piano
+pubblicato in HTML **non è un errore**: per un lettore di schermo è spesso meglio di un PDF.
+
+⚠️ **Un PDF taggato non è un PDF accessibile.** La `/StructTreeRoot` è condizione necessaria
+e non sufficiente: Word e LibreOffice la inseriscono da sé, anche quando la struttura è
+inservibile. La prima passata dava il 51% di taggati, uniforme fra documenti di 5 e di 700
+pagine — un dato così piatto misura **quale software ha generato il file**, non una scelta.
+Va riportato come «hanno una struttura di tag», e per dire qualcosa sull'accessibilità vera
+servono controlli più fini (`/Alt` sulle figure, ordine di lettura, intestazioni).
+
+Lo script produce anche la **sonda di fattibilità** della codifica di contenuto: le
+occorrenze dei termini della disabilità **per singolo termine e con il numero di pagina**.
+La misura del lavoro che resta non è il numero di piani, è il **numero di pagine da
+leggere**, che lo script stampa.
+
+## 4. OCR delle delibere in scansione
 
 ```
 python -I scripts/ocr_delibere.py     # misura l'estraibilità e passa all'OCR le peggiori
@@ -123,7 +195,7 @@ non esiste — e la lettura dell'atto è ciò che converte un'assenza *osservata
 | **Novara** | delibera `non_reperibile` + PDF del piano senza trailer/xref e con font illeggibili. È anche un `post` che poggia su un'inferenza: va chiuso leggendo l'atto |
 | **Trieste** | la delibera è una scansione, **letta per rendering visivo**. Il punto chiave è già citato, ma l'elenco completo dei soggetti richiede OCR |
 
-## 4. Gli otto comuni dove `robots.txt` ci ha fermati
+## 5. Gli otto comuni dove `robots.txt` ci ha fermati
 
 **Perché serve una persona.** Il protocollo vieta di aggirare l'esclusione: niente cambio
 di user-agent, niente alias dell'host. Ma il divieto vale per i **crawler automatici** — un
@@ -147,7 +219,7 @@ l'esito negativo resta `nr`.
 Che cosa fare: aprire il sito nel browser, cercare il piano e la delibera, e se si trovano
 aggiornare il JSON del comune in `raccolta/` — poi rigenerare (passo 6 qui sotto).
 
-## 5. Rifare Viterbo da zero
+## 6. Rifare Viterbo da zero
 
 Il record fu scritto mentre il suo agente veniva terminato ed è **internamente
 contraddittorio**: le note dicono che il sito era irraggiungibile, ma `ostacoli_tecnici`
@@ -155,7 +227,7 @@ dice `nessuno`. Ho applicato la regola conservativa (`si` → `nr`) e l'ho segna
 di inventare un valore di ostacolo che nessuno aveva osservato. Va ricodificato
 integralmente, non corretto.
 
-## 6. I diciotto comuni a confidenza bassa
+## 7. I diciotto comuni a confidenza bassa
 
 L'Aquila, Potenza, Catanzaro, Salerno, Viterbo, Imperia, Milano, Monza, Asti, Novara,
 Lecce, Agrigento, Caltanissetta, Catania, Enna, Arezzo, Grosseto, Aosta.
@@ -179,7 +251,7 @@ E una chiude l'unico valore indeterminato dei 109:
   quasi certamente `post` — ma **R6-bis** impone di escludere che la revisione sia solo
   *adottata* mentre resta in vigore il piano 2015. Solo l'atto lo chiude.
 
-## 7. L'affidabilità, rifatta su basi valide
+## 8. L'affidabilità, rifatta su basi valide
 
 **Perché va rifatta.** La doppia codifica cieca sui 12 comuni del campione interim ha un
 difetto **strutturale**, non riparabile: il codebook **nomina 11 di quei 12 comuni** nei
