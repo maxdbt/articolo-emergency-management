@@ -92,6 +92,80 @@ def mb(path):
         return ''
 
 
+RE_TAG = re.compile(r'(?s)<(script|style|nav|header|footer)[^>]*>.*?</\1>',
+                    re.IGNORECASE)
+RE_OGNI_TAG = re.compile(r'<[^>]+>')
+RE_LANG = re.compile(r'<html[^>]*\blang\s*=\s*["\']?([A-Za-z-]+)', re.IGNORECASE)
+RE_TITOLO = re.compile(r'(?is)<title[^>]*>(.*?)</title>')
+RE_INTEST = re.compile(r'(?i)<h[1-6][\s>]')
+RE_IMG = re.compile(r'(?i)<img\b[^>]*>')
+RE_ALT = re.compile(r'(?i)\balt\s*=')
+
+
+def analizza_non_pdf(path):
+    """Un file che non comincia con %PDF puo' essere due cose OPPOSTE, e
+    confonderle falsa i risultati in entrambe le direzioni:
+
+    (a) il guscio HTML che il nostro scarico ha preso al posto del documento
+        — difetto NOSTRO, lo scarico va rifatto;
+    (b) il piano che il comune pubblica davvero come PAGINA HTML — formato
+        legittimo, e per l'accessibilita' spesso migliore di un PDF.
+
+    Scartarli tutti come in (a) perderebbe il contenuto di (b) e
+    classificherebbe come nostro errore una buona pratica del comune.
+    Qui si guarda dentro: se il testo e' sostanziale, il file viene ANALIZZATO
+    come documento, con le misure di accessibilita' che per l'HTML sono
+    diverse (attributo `lang`, intestazioni, testo alternativo).
+    """
+    m = {'file': os.path.basename(path), 'peso_mb': mb(path), 'pagine': '',
+         'pdf_taggato': 'nd', 'lingua_dichiarata': 'nd',
+         'titolo_metadato': 'nd', 'testo_estraibile': 'nd', 'caratteri': 0,
+         'caratteri_per_pagina': '', 'avvisi_font': 0, 'errore': ''}
+    try:
+        with io.open(path, 'rb') as fh:
+            grezzo = fh.read(6 * 1024 * 1024)
+    except OSError as e:
+        m['errore'] = 'non_leggibile: %s' % type(e).__name__
+        return m, []
+    testo_html = grezzo.decode('utf-8', 'replace')
+    if '<html' not in testo_html.lower() and '<!doctype' not in testo_html.lower():
+        m['errore'] = ('non_pdf_sconosciuto: ne PDF ne HTML, formato da'
+                       ' accertare')
+        return m, []
+
+    m['formato'] = 'html'
+    mlang = RE_LANG.search(testo_html)
+    m['lingua_dichiarata'] = 'si' if mlang else 'no'
+    mtit = RE_TITOLO.search(testo_html)
+    m['titolo_metadato'] = 'si' if (mtit and mtit.group(1).strip()) else 'no'
+    # Per l'HTML l'equivalente del PDF taggato sono le intestazioni: senza,
+    # un lettore di schermo non puo' navigare il documento.
+    m['pdf_taggato'] = 'si' if RE_INTEST.search(testo_html) else 'no'
+    img = RE_IMG.findall(testo_html)
+    con_alt = [i for i in img if RE_ALT.search(i)]
+    m['alt_immagini'] = ('non_applicabile' if not img else
+                         'completa' if len(con_alt) == len(img) else
+                         'parziale' if con_alt else 'nessuna')
+
+    nudo = RE_OGNI_TAG.sub(' ', RE_TAG.sub(' ', testo_html))
+    import html as _html
+    nudo = re.sub(r'\s+', ' ', _html.unescape(nudo)).strip()
+    m['caratteri'] = len(nudo)
+    m['pagine'] = 1
+    m['caratteri_per_pagina'] = len(nudo)
+    # Soglia dichiarata: sotto i 3.000 caratteri di testo utile una pagina non
+    # e' un piano di emergenza, e' un guscio o un menu. Non si decide che sia
+    # colpa nostra: si dice che e' da accertare.
+    if len(nudo) < 3000:
+        m['testo_estraibile'] = 'no_scansione'
+        m['errore'] = ('html_povero (%d caratteri): guscio di SPA o pagina di'
+                       ' servizio. Causa DA ACCERTARE: puo essere il nostro'
+                       ' scarico o il sito del comune' % len(nudo))
+        return m, []
+    m['testo_estraibile'] = 'si'
+    return m, [nudo]
+
+
 def analizza(path, avvisi=None):
     """Ritorna (metriche, testo_per_pagina). Non solleva mai: un PDF rotto e'
     un dato sul comune, non un motivo per fermare l'esecuzione."""
@@ -111,12 +185,7 @@ def analizza(path, avvisi=None):
     except OSError as e:
         testa = b''
     if not testa.startswith(b'%PDF'):
-        return ({'file': os.path.basename(path), 'peso_mb': mb(path),
-                 'pagine': '', 'pdf_taggato': 'nd', 'lingua_dichiarata': 'nd',
-                 'titolo_metadato': 'nd', 'testo_estraibile': 'nd',
-                 'caratteri': 0, 'caratteri_per_pagina': '', 'avvisi_font': 0,
-                 'errore': 'non_e_un_pdf (scarico da rifare, non un difetto '
-                           'del comune)'}, [])
+        return analizza_non_pdf(path)
     m = {'file': os.path.basename(path), 'peso_mb': mb(path),
          'pagine': '', 'pdf_taggato': 'nd', 'lingua_dichiarata': 'no',
          'titolo_metadato': 'no', 'testo_estraibile': 'nd',
@@ -287,7 +356,8 @@ def main():
     scrivi(os.path.join(OUT, 'accessibilita.csv'), acc,
            ['id_comune', 'comune', 'file', 'pagine', 'peso_mb', 'pdf_taggato',
             'lingua_dichiarata', 'titolo_metadato', 'testo_estraibile',
-            'caratteri', 'caratteri_per_pagina', 'avvisi_font', 'errore'])
+            'caratteri', 'caratteri_per_pagina', 'avvisi_font', 'formato',
+            'alt_immagini', 'errore'])
     scrivi(os.path.join(OUT, 'termini.csv'), term,
            ['id_comune', 'comune', 'file', 'gruppo', 'termine', 'occorrenze',
             'pagine_distinte', 'pagine'])
@@ -298,7 +368,9 @@ def main():
     # Tre esiti distinti, e tenerli separati e' il punto: un file che non e'
     # un PDF e' un nostro scarico da rifare, un PDF illeggibile e' un dato
     # sulla pubblicazione del comune.
-    non_pdf = [a for a in acc if a['errore'].startswith('non_e_un_pdf')]
+    html_ok = [a for a in acc if a.get('formato') == 'html' and not a['errore']]
+    non_pdf = [a for a in acc if a['errore'].startswith(('html_povero',
+                                                         'non_pdf_sconosciuto'))]
     rotti = [a for a in acc if a['errore'] and a not in non_pdf]
     def quota(campo, valore):
         v = sum(1 for a in ok if a.get(campo) == valore)
@@ -306,14 +378,20 @@ def main():
 
     L = ['# Fase 2 — accessibilita dei documenti e sonda di fattibilita', '',
          'Generato da `scripts/fase2_accessibilita.py`. **Non modificare a mano.**', '',
-         '%d file esaminati: **%d PDF leggibili**, %d PDF illeggibili, '
-         '%d non sono PDF.' % (n, len(ok), len(rotti), len(non_pdf)), '',
-         '⚠️ I %d «non sono PDF» sono gusci HTML, pagine di YouTube o viewer '
-         'di Google Drive salvati con estensione `.pdf` dallo Stadio 4: sono '
-         'un **nostro scarico da rifare**, non documenti rotti dei comuni. '
-         'Vanno riscaricati con la ricetta giusta per quella piattaforma '
-         '(il codebook le elenca al §7) prima di dire alcunche su quei '
-         'comuni.' % len(non_pdf) if non_pdf else '', '']
+         '%d file esaminati: **%d documenti leggibili**, %d PDF illeggibili, '
+         '%d senza contenuto utilizzabile.'
+         % (n, len(ok), len(rotti), len(non_pdf)), '',
+         ('%d file sono **documenti HTML con contenuto**, analizzati come '
+          'tali: per loro l\'accessibilita si misura su `lang`, intestazioni '
+          'e testo alternativo, non sui tag del PDF. Un piano pubblicato in '
+          'HTML non e un errore: per un lettore di schermo e spesso meglio '
+          'di un PDF.' % len(html_ok)) if html_ok else '', '',
+         ('⚠️ %d file non sono ne PDF ne HTML con contenuto: gusci di SPA, '
+          'pagine di servizio, viewer. **La causa e da accertare caso per '
+          'caso** — puo essere il nostro scarico che ha preso la pagina '
+          'invece del documento (ricette di piattaforma al §7 del codebook) '
+          'oppure il sito del comune. Finche non e accertata, su quei '
+          'documenti non si afferma nulla.' % len(non_pdf)) if non_pdf else '', '']
     L += ['## §5.5 Accessibilita del documento', '',
           '| Misura | n | % dei leggibili |', '|---|---|---|']
     for etich, campo, val in (('PDF taggato (`/StructTreeRoot`)', 'pdf_taggato', 'si'),
