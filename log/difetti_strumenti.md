@@ -294,3 +294,27 @@ funzione `out_per()` che da' a ogni cartella i propri file.
 *Lezione generale:* **il formato di un file non sta nel suo nome**, e un perimetro deciso
 dall'estensione decide anche che cosa non vedrai mai. Qui ha escluso per settimane un corpus
 che avevamo gia' in casa.
+
+### 13. La passata su `snapshot` ha sovrascritto quella su `piani`
+
+La correzione della voce 12(c) — la funzione `out_per()` che da' a ogni cartella i propri
+file di uscita — era stata committata, ma **non era ancora arrivata sulla macchina che
+eseguiva**. Le due passate sono state lanciate su una versione precedente, dove il nome dei
+file di uscita era fisso: la seconda ha sovrascritto la prima e **un'ora di elaborazione su
+437 documenti e' andata persa in silenzio**.
+
+Nessun errore, nessun avviso: i file c'erano, e solo guardando i nomi al loro interno
+(`04_www.comune.genova.it-…`, la convenzione degli snapshot di R7) si capiva che il
+contenuto non era quello atteso.
+
+*Responsabilita':* avevo indicato il `git pull` nei comandi, ma non ho verificato che la
+correzione fosse arrivata prima che la passata partisse. Una correzione committata non e'
+una correzione applicata.
+
+*Cura:* lo script ora **si ferma** se i file di uscita della cartella richiesta contengono
+risultati che sembrano venire da un'altra cartella, e dice che cosa spostare. E' la stessa
+forma di guardia che `affidabilita.py` ha per non rigenerare un file congelato.
+
+*Lezione generale:* **il lavoro lungo va protetto dal lavoro corto.** Una passata di un'ora
+non deve poter essere cancellata da una di trenta secondi senza che nessuno se ne accorga —
+e meno che mai in silenzio.

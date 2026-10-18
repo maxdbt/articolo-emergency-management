@@ -354,6 +354,23 @@ def main():
     # primi byte). Esclusi solo i nostri indici.
     INDICI = ('_manifest.csv', '_cartografie.csv', '_index.csv',
               '_stato.csv', '_sonda.md')
+    # Guardia: se i file di uscita esistono gia' e vengono da un'ALTRA
+    # cartella, ci si ferma. La protezione nasce da un danno reale: la
+    # passata su `snapshot` ha sovrascritto quella su `piani` perche' la
+    # correzione di `out_per` non era ancora arrivata sulla macchina che
+    # eseguiva, e un'ora di elaborazione e' andata persa in silenzio.
+    esistente = out_per('accessibilita.csv')
+    if os.path.isfile(esistente):
+        with io.open(esistente, encoding='utf-8-sig') as fh:
+            prima = next(csv.DictReader(fh, delimiter=';'), None)
+        if prima and prima.get('file', '').startswith(tuple('0123456789')) \
+                and os.path.basename(cartella) != 'snapshot':
+            print('ATTENZIONE: %s contiene risultati che sembrano venire da'
+                  ' `snapshot`,\nnon da `%s`. Sposta o cancella quel file'
+                  ' prima di proseguire, altrimenti\nquesta passata lo'
+                  ' sovrascrive.' % (esistente, cartella))
+            return
+
     pdf = sorted(f for f in glob.glob(os.path.join(cartella, '*', '*'))
                  if os.path.isfile(f) and os.path.basename(f) not in INDICI)
     if limite:
