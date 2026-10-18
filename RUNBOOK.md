@@ -148,6 +148,15 @@ documenti veri dentro un archivio, e vanno estratti invece che scartati.
 
 ## 3. Misurare l'accessibilità dei documenti — `fase2_accessibilita.py`
 
+> ⚠️ **Prima di lanciare una passata, sempre:**
+> ```
+> python -I scripts/fase2_autotest.py
+> ```
+> Dura meno di un secondo, non tocca nessun PDF, e deve dire «Tutti i controlli
+> passati». **Se fallisce, non si lancia la passata:** una passata spesa su uno strumento
+> difettoso va rifatta. Esiste perché cinque passate su `piani/` sono state spese così, e tre
+> erano evitabili — i difetti erano tutti verificabili senza eseguire niente.
+
 ```
 python -m pip install pypdf fonttools
 python -I scripts/fase2_accessibilita.py                      # su piani/

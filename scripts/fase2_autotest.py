@@ -1,0 +1,243 @@
+# -*- coding: utf-8 -*-
+"""Controlli sullo STRUMENTO di Fase 2, da eseguire PRIMA di una passata.
+
+    python -I scripts/fase2_autotest.py
+
+Dura meno di un secondo e non tocca nessun PDF: lavora su frasi costruite
+apposta. Esiste perche' il modo in cui i difetti dello strumento venivano
+trovati era sbagliato — si guardavano i numeri usciti, cioe' si pagava una
+passata per ogni svista. Cinque passate su `piani/` sono state spese cosi',
+e tre erano evitabili. Gli invarianti che seguono erano tutti verificabili
+senza eseguire niente.
+
+Che cosa verifica:
+
+  A. ogni pattern ha almeno una frase che DEVE trovarlo;
+  B. la trova anche se un a capo o una sillabazione la spezza — e' il modo
+     in cui un PDF presenta il testo, non un caso limite (voce 21);
+  C. nessuna frase-trappola produce un falso positivo;
+  D. per ogni tipo, i termini che identificano il GRUPPO e quelli che
+     identificano la MISURA non si intersecano, altrimenti l'incrocio si
+     conferma da solo (voce 20);
+  E. ogni pattern citato in TIPO_MISURA esiste in TERMINI;
+  F. i gruppi nominati in GRUPPI_PERSONE e GRUPPI_FUORI_CARICO esistono;
+  G. nessun pattern compare identico in due gruppi.
+
+Una frase positiva nuova si aggiunge quando si aggiunge un termine: il
+controllo A fallisce finche' non c'e', ed e' voluto.
+"""
+import importlib.util
+import os
+import re
+import sys
+
+QUI = os.path.dirname(os.path.abspath(__file__))
+
+
+def carica():
+    s = importlib.util.spec_from_file_location(
+        'fase2mod', os.path.join(QUI, 'fase2_accessibilita.py'))
+    mod = importlib.util.module_from_spec(s)
+    s.loader.exec_module(mod)
+    return mod
+
+
+# Una frase per pattern: deve essere trovata da QUEL pattern. Sono scritte
+# come comparirebbero in un piano, non come esempi di laboratorio.
+POSITIVI = {
+    r'disabil\w*': 'assistenza alle persone con disabilita',
+    r'portator\w+\s+di\s+handicap': 'i portatori di handicap residenti',
+    r'invalid(?:[oiae]\b|it[àa]\w*)': 'gli invalidi civili del territorio',
+    r'diversamente abil\w*': 'i cittadini diversamente abili',
+    r'fragil\w*': 'persone in condizioni di fragilita sociale',
+    r'non autosufficien\w*': 'anziani non autosufficienti',
+    r'specifiche necessit\w*': 'persone con specifiche necessita',
+    r'vulnerabil\w*': 'vulnerabilita sismica degli edifici',
+    r'accessibil\w*': 'accessibilita stradale delle aree',
+    r'\bLIS\b': 'interpreti LIS presenti al centro',
+    r'lingua dei segni': 'traduzione in lingua dei segni italiana',
+    r'easy[ -]to[ -]read': 'materiali in easy to read',
+    r'\bCAA\b': 'strumenti di CAA per la comunicazione',
+    r'comunicazione aumentativa': 'ricorso alla comunicazione aumentativa',
+    r'braille': 'opuscolo stampato in braille',
+    r'sottotitol\w*': 'video sottotitolati per la popolazione',
+    r'pittogramm\w*': 'legenda con pittogrammi',
+    r'barriere architettonich\w*': 'assenza di barriere architettoniche',
+    r'anzian\w*': 'gli anziani soli del quartiere',
+    r'minor\w+\s+(?:di\s+et[àa]|non\s+accompagnat\w+)':
+        'minori non accompagnati',
+    r'stranier\w*': 'cittadini stranieri residenti',
+    r'evacuazion\w* preventiv\w*': 'procedura di evacuazione preventiva',
+    r'rete di prossimit\w*': 'attivazione della rete di prossimita',
+    r'continuit\w* terapeutic\w*': 'garantire la continuita terapeutica',
+    r'\bSVEI\b': 'compilazione della scheda SVEI',
+    r'(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+motor\w*':
+        'persone con disabilita motoria',
+    r'mobilit\w*\s+ridott\w*': 'persone a mobilita ridotta',
+    r'deambulant\w*': 'soggetti non deambulanti',
+    r'deambulazion\w*': 'difficolta di deambulazione',
+    r'carrozzin\w*': 'utenti in carrozzina',
+    r'sedi\w*\s+a\s+rotelle': 'trasporto con sedia a rotelle',
+    r'allettat\w*': 'pazienti allettati al domicilio',
+    r'parapleg\w*': 'persone paraplegiche',
+    r'tetrapleg\w*': 'persone tetraplegiche',
+    r'(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+uditiv\w*':
+        'persone con disabilita uditiva',
+    r'sord\w*': 'le persone sorde del territorio',
+    r'non\s+udent\w*': 'i non udenti residenti',
+    r'ipoacus\w*': 'soggetti ipoacusici',
+    r'audioles\w*': 'persone audiolese',
+    r'(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+visiv\w*':
+        'persone con disabilita visiva',
+    r'non\s+vedent\w*': 'i non vedenti del comune',
+    r'ipovedent\w*': 'persone ipovedenti',
+    r'ciech[ie]\b': 'le persone cieche assistite',
+    r'cecit[àa]': 'condizione di cecita totale',
+    r'videoles\w*': 'persone videolese',
+    r'sordo[- ]?ciec\w*': 'persone sordocieche',
+    r'(?:disabilit|disturb|deficit|menomazion)\w*\s+'
+    r'(?:intellettiv|psichic|cognitiv|mental)\w*':
+        'persone con disabilita intellettiva',
+    r'ritardo\s+mental\w*': 'soggetti con ritardo mentale',
+    r'autism\w*': 'persone con autismo',
+    r'autistic\w*': 'bambini autistici',
+    r'demenz\w*': 'anziani con demenza senile',
+    r'alzheimer': 'malati di alzheimer',
+    r'patologi\w*(?:\s+\w+){0,2}\s+invalidant\w*':
+        'patologie con effetti invalidanti',
+    r'effett\w*\s+invalidant\w*': 'con effetti invalidanti permanenti',
+    r'malatti\w*\s+(?:cronic|rar|degenerativ)\w*': 'malattie croniche gravi',
+    r'ossigeno[\s-]?terapi\w*': 'pazienti in ossigenoterapia',
+    r'dialis\w*': 'pazienti in dialisi',
+    r'handicappat\w*': 'le persone handicappate del comune',
+    r'sordomut\w*': 'i sordomuti residenti',
+    r'minorat\w*': 'i minorati sensoriali',
+    r'subnormal\w*': 'soggetti subnormali',
+    r'\bsms\b': 'invio di SMS alla popolazione',
+    r'avvis\w*\s+testual\w*': 'avvisi testuali dedicati',
+    r'(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+'
+    r'(?:luminos|visiv)\w*': 'allarme luminoso nelle strutture',
+    r'(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+'
+    r'(?:sonor|acustic)\w*': 'segnale sonoro riconoscibile',
+    r'figur\w*\s+di\s+prossimit\w*': 'individuazione delle figure di prossimita',
+    r'mezz\w*\s+idone\w*\s+al\s+trasporto': 'mezzi idonei al trasporto di persone',
+    r'trasport\w*\s+(?:special\w*|dedicat\w*|attrezzat\w*)':
+        'servizio di trasporto attrezzato',
+    r'servizi\s+igienic\w*\s+accessibil\w*': 'servizi igienici accessibili',
+    r'interpretariato': 'servizio di interpretariato',
+    r'interpret\w*\s+(?:in\s+)?(?:lingua dei segni|LIS)':
+        'impiego di interpreti in lingua dei segni',
+    r'can[ei]\s+guida': 'ammessi i cani guida',
+    r'caregiver': 'presenza del caregiver familiare',
+    r'care\s+giver': 'presenza del care giver',
+    r'telesoccorso': 'servizio di telesoccorso attivo',
+    r'elettromedical\w*': 'apparecchiature elettromedicali salvavita',
+    r'(?:farmac|terapi|medicinal)\w*\s+salvavita':
+        'fornitura di farmaci salvavita',
+}
+
+# Frasi che NON devono produrre alcun riscontro, salvo i gruppi dichiarati.
+# Vengono dal linguaggio reale dei piani di protezione civile: sono le
+# parole che somigliano alle nostre e significano altro.
+TRAPPOLE = [
+    ('la motopompa e il gruppo elettrogeno di riserva', set()),
+    ('il vicolo cieco a nord del centro storico', set()),
+    ('prova in cieco sulla doppia codifica', set()),
+    ('impatto visivo dell opera sul paesaggio', set()),
+    ('segnale uditivo della sirena di allarme', set()),
+    ('la segnaletica luminosa di cantiere', set()),
+    ('la segnaletica verticale e orizzontale', set()),
+    ('la delibera e stata invalidata dal TAR', set()),
+    ('interruttore salvavita del quadro elettrico', set()),
+    ('la proposta e allettante per il Comune', set()),
+    ('trasporto pubblico locale su gomma', set()),
+    ('il rumore sordo di un crollo', {'tipo_uditiva'}),   # noto e accettato
+    ('vulnerabilita sismica degli edifici strategici',
+     {'ambigui_da_disambiguare'}),
+    ('accessibilita stradale delle aree di attesa',
+     {'ambigui_da_disambiguare'}),
+]
+
+# Sillabazione a fine riga: come il PDF spezza davvero le parole.
+SILLABATI = [
+    ('garantire la conti-\nnuita terapeutica', r'continuit\w* terapeutic\w*'),
+    ('persone con spe-\ncifiche necessita', r'specifiche necessit\w*'),
+    ('le persone sor-\nde del territorio', r'sord\w*'),
+]
+
+
+def main():
+    m = carica()
+    err = []
+
+    # E, F, G, D — gli invarianti strutturali
+    noti = set()
+    doppi = []
+    for g, ps in m.TERMINI.items():
+        for p in ps:
+            if p in noti:
+                doppi.append(p)
+            noti.add(p)
+    if doppi:
+        err.append('G: pattern ripetuti in piu gruppi: %s' % doppi)
+    for _, patt in m.TIPO_MISURA.values():
+        for p in patt:
+            if p not in noti:
+                err.append('E: `%s` citato in TIPO_MISURA ma assente da '
+                           'TERMINI' % p)
+    for g in list(m.GRUPPI_PERSONE) + list(m.GRUPPI_FUORI_CARICO):
+        if g not in m.TERMINI:
+            err.append('F: il gruppo `%s` non esiste in TERMINI' % g)
+    # D: il controllo che la voce 20 e' costata. Un termine che sta sia nel
+    # gruppo sia nella sua misura rende l'incrocio una tautologia.
+    for g, (_, patt) in m.TIPO_MISURA.items():
+        comune = set(m.TERMINI.get(g, [])) & set(patt)
+        if comune:
+            err.append('D: `%s` ha gli stessi termini come gruppo e come '
+                       'misura, l incrocio si conferma da solo: %s'
+                       % (g, sorted(comune)))
+
+    # A, B — ogni pattern trovato dalla sua frase, anche spezzata
+    for g, ps in m.TERMINI.items():
+        for p in ps:
+            frase = POSITIVI.get(p)
+            if frase is None:
+                err.append('A: nessuna frase positiva per `%s` (gruppo %s)'
+                           % (p, g))
+                continue
+            for etich, testo in (('piana', frase),
+                                 ('con a capo', frase.replace(' ', '\n'))):
+                trovati = [t for _, t, _, _, _ in m.conta_termini([testo])[0]]
+                if p not in trovati:
+                    err.append('B: `%s` non trova la propria frase %s: %r'
+                               % (p, etich, testo))
+    for testo, p in SILLABATI:
+        trovati = [t for _, t, _, _, _ in m.conta_termini([testo])[0]]
+        if p not in trovati:
+            err.append('B: `%s` non trova la frase sillabata %r' % (p, testo))
+
+    # C — le trappole
+    for testo, attesi in TRAPPOLE:
+        gruppi = set(g for g, _, _, _, _ in m.conta_termini([testo])[0])
+        di_troppo = gruppi - attesi
+        if di_troppo:
+            det = [(g, t) for g, t, _, _, _ in m.conta_termini([testo])[0]
+                   if g in di_troppo]
+            err.append('C: falso positivo su %r -> %s' % (testo, det))
+
+    if err:
+        print('STRUMENTO DIFETTOSO: %d controlli falliti.\n' % len(err))
+        for e in err:
+            print('  - %s' % e)
+        print('\nNon lanciare una passata finche non sono a zero: una passata'
+              '\nspesa su uno strumento difettoso va rifatta.')
+        return 1
+    print('Strumento di Fase 2: %d pattern, %d frasi positive, %d trappole,'
+          ' %d sillabati.' % (len(noti), len(POSITIVI), len(TRAPPOLE),
+                              len(SILLABATI)))
+    print('Tutti i controlli passati.')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())

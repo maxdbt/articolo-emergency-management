@@ -566,3 +566,45 @@ ora si trovano.
 precedenti di `fase2/RISULTATI_accessibilita.md` — fra cui «`specifiche necessità` compare
 56 volte in 20 file» e i conteggi di LIS, CAA e easy-to-read — sono **limiti inferiori per
 un motivo in più di quelli già dichiarati**.
+
+### 22. Cinque pattern difettosi, trovati da un controllo che doveva esistere dall'inizio
+
+*Trovati il 18/10/2026, dopo che Massimiliano ha fatto notare che era la **quinta** passata
+che gli facevo rifare.*
+
+Aveva ragione, e il conto è questo: cinque passate su `piani/`, di cui la prima e la seconda
+dovute a scoperte legittime (i file non-PDF, le pagine HTML ignorate) e **tre a sviste mie**,
+tutte trovate guardando i numeri usciti invece che lo strumento. Il difetto di metodo è uno
+solo: **si validava dopo l'esecuzione**, cioè si pagava una passata per ogni svista.
+
+Il più indifendibile è la voce 21: la mattina stessa, per leggere il testo delle Indicazioni,
+avevo scritto tre righe che toglievano la sillabazione e normalizzavano gli spazi — perché so
+che un PDF spezza le parole a fine riga. Poi ho scritto i pattern dello strumento vero con
+gli spazi letterali. **La cosa giusta fatta nello script usa-e-getta e non in quello che
+produce i numeri del paper.**
+
+*Cura:* `scripts/fase2_autotest.py`, da eseguire **prima** di ogni passata. Dura meno di un
+secondo, non tocca nessun PDF, lavora su frasi costruite apposta, e verifica sette
+invarianti: ogni pattern ha una frase che deve trovarlo; la trova anche spezzata da un a capo
+o da una sillabazione; nessuna frase-trappola produce falsi positivi; gruppo e misura non si
+intersecano (voce 20); i pattern citati esistono; i gruppi nominati esistono; nessun pattern
+è ripetuto. Il RUNBOOK lo mette come cancello, come `coerenza.py` lo è per i dati.
+
+**Al primo avvio ha trovato cinque difetti veri**, due dei quali non avevo visto rileggendo i
+77 pattern a mano:
+
+| | |
+|---|---|
+| `paraples\w*`, `tetraples\w*` | **non corrispondevano a nulla**: in italiano è *paraplegia*, non «paraplessia». Due pattern morti dalla nascita, il cui zero avremmo letto come un dato sui comuni |
+| `minor\w+ (?:di eta\|…)` | senza accento: non ha mai trovato «minori di **età**» |
+| `segnal\w*\s+(?:luminos\|visiv)\w*` | prendeva «**segnaletica** luminosa» e «segnaletica verticale» — segnaletica **stradale**, che nei piani abbonda — contandola come allarme accessibile per le persone sorde |
+| `invalid\w*` | prendeva «la delibera è stata **invalidata**» e «patologie **invalidanti**»: lessico amministrativo e clinico, contato come persone con disabilità |
+| `salvavita` | prendeva «**interruttore** salvavita», cioè il differenziale del quadro elettrico |
+
+I primi due **sotto**-contavano, gli altri tre **sopra**-contavano, e due dei tre
+sopra-contavano proprio sulle righe che il paper userà: il canale per le persone sorde e
+quello per chi ha bisogno di supporto sanitario.
+
+*Lezione generale, e vale oltre questo script:* **un controllo che si può scrivere prima di
+eseguire va scritto prima di eseguire.** Il costo di `fase2_autotest.py` è stato un'ora; il
+costo di non averlo scritto è stato tre passate e la pazienza di chi le ha lanciate.

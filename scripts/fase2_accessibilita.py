@@ -74,7 +74,11 @@ MANIFEST = os.path.join(PIANI, '_manifest.csv')
 # Gli stessi termini del §5.6 della bozza di Fase 2. L'ordine non conta,
 # il raggruppamento si': servono a misurare cose diverse.
 TERMINI = {
-    'disabilita': [r'disabil\w*', r'portator\w+ di handicap', r'invalid\w*',
+    # `invalid\w*` prendeva anche «la delibera e' stata invalidata» e
+    # «patologie invalidanti»: lessico amministrativo e clinico, non persone.
+    # Si accettano le sole forme che in italiano designano la persona.
+    'disabilita': [r'disabil\w*', r'portator\w+\s+di\s+handicap',
+                   r'invalid(?:[oiae]\b|it[àa]\w*)',
                    r'diversamente abil\w*'],
     # Il lessico lo detta la norma, non il senso comune. Il D.Lgs 1/2018,
     # art. 18 c.1 lett. a), dice «persone in condizioni di FRAGILITA' SOCIALE
@@ -96,7 +100,8 @@ TERMINI = {
     # pertinenti significano altro»). Fa il 14% del carico. Resta contata, ma
     # separata. «barriere architettoniche» invece e' inequivoca e resta qui.
     'accessibilita': [r'barriere architettonich\w*'],
-    'altri_gruppi': [r'anzian\w*', r'minor\w+ (?:di eta|non accompagnat\w+)',
+    'altri_gruppi': [r'anzian\w*',
+                     r'minor\w+\s+(?:di\s+et[àa]|non\s+accompagnat\w+)',
                      r'stranier\w*'],
     'procedure': [r'evacuazion\w* preventiv\w*', r'rete di prossimit\w*',
                   r'continuit\w* terapeutic\w*', r'\bSVEI\b'],
@@ -132,7 +137,7 @@ TERMINI = {
     'tipo_motoria': [r'(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+motor\w*',
                      r'mobilit\w*\s+ridott\w*', r'deambulant\w*',
                      r'deambulazion\w*', r'carrozzin\w*', r'sedi\w*\s+a\s+rotelle',
-                     r'allettat\w*', r'paraples\w*', r'tetraples\w*'],
+                     r'allettat\w*', r'parapleg\w*', r'tetrapleg\w*'],
     'tipo_uditiva': [r'(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+uditiv\w*',
                      r'sord\w*', r'non\s+udent\w*', r'ipoacus\w*',
                      r'audioles\w*'],
@@ -166,9 +171,15 @@ TERMINI = {
     # essere interpretato: «LIS: 2 comuni» non si legge senza sapere quanti
     # comuni nominano le persone sorde. Le misure qui sotto sono quelle che il
     # testo delle Indicazioni attacca espressamente a un tipo.
+    # `segnal\w*` prendeva «segnaletica luminosa» e «segnaletica verticale»:
+    # segnaletica STRADALE, che in un piano di protezione civile abbonda e
+    # non ha nulla a che vedere con un allarme accessibile. `segnal[ei]\b`
+    # tiene «segnale/segnali» ed esclude «segnaletica».
     'misure_per_tipo': [r'\bsms\b', r'avvis\w*\s+testual\w*',
-                        r'segnal\w*\s+(?:luminos|visiv)\w*',
-                        r'segnal\w*\s+(?:sonor|acustic)\w*',
+                        r'(?:segnal[ei]\b|segnalazion\w*|allarm\w*'
+                        r'|avvisator\w*)\s+(?:luminos|visiv)\w*',
+                        r'(?:segnal[ei]\b|segnalazion\w*|allarm\w*'
+                        r'|avvisator\w*)\s+(?:sonor|acustic)\w*',
                         r'figur\w*\s+di\s+prossimit\w*',
                         r'mezz\w*\s+idone\w*\s+al\s+trasporto',
                         r'trasport\w*\s+(?:special\w*|dedicat\w*|attrezzat\w*)',
@@ -176,7 +187,10 @@ TERMINI = {
                         r'interpretariato',
                         r'interpret\w*\s+(?:in\s+)?(?:lingua dei segni|LIS)',
                         r'can[ei]\s+guida', r'caregiver', r'care\s+giver',
-                        r'telesoccorso', r'elettromedical\w*', r'salvavita'],
+                        # «interruttore salvavita» e' il differenziale del
+                        # quadro elettrico, e nei piani compare davvero.
+                        r'telesoccorso', r'elettromedical\w*',
+                        r'(?:farmac|terapi|medicinal)\w*\s+salvavita'],
 }
 
 # Il gruppo nominato -> (etichetta, le misure che la norma gli associa).
@@ -190,10 +204,12 @@ TIPO_MISURA = {
                       r'servizi\s+igienic\w*\s+accessibil\w*']),
     'tipo_uditiva': ('sms o avvisi testuali, segnale luminoso, LIS, sottotitoli',
                      [r'\bsms\b', r'avvis\w*\s+testual\w*',
-                      r'segnal\w*\s+(?:luminos|visiv)\w*', r'\bLIS\b',
+                      r'(?:segnal[ei]\b|segnalazion\w*|allarm\w*'
+                      r'|avvisator\w*)\s+(?:luminos|visiv)\w*', r'\bLIS\b',
                       r'lingua dei segni', r'sottotitol\w*', r'interpretariato']),
     'tipo_visiva': ('segnale sonoro riconoscibile, braille',
-                    [r'segnal\w*\s+(?:sonor|acustic)\w*', r'braille',
+                    [r'(?:segnal[ei]\b|segnalazion\w*|allarm\w*'
+                     r'|avvisator\w*)\s+(?:sonor|acustic)\w*', r'braille',
                      r'can[ei]\s+guida']),
     'tipo_intellettiva': ('easy to read, CAA, figure di prossimita',
                           [r'easy[ -]to[ -]read', r'\bCAA\b',
@@ -201,7 +217,8 @@ TIPO_MISURA = {
                            r'figur\w*\s+di\s+prossimit\w*']),
     'tipo_sanitaria': ('apparecchiature elettromedicali, farmaci salvavita,'
                        ' continuita terapeutica',
-                       [r'elettromedical\w*', r'salvavita',
+                       [r'elettromedical\w*',
+                        r'(?:farmac|terapi|medicinal)\w*\s+salvavita',
                         r'continuit\w* terapeutic\w*']),
 }
 
