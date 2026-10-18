@@ -179,3 +179,25 @@ stampa il conteggio con il denominatore esplicito, non il tasso.
 che la produce.** Due delle otto voci di questo registro sono la stessa confusione fra «il
 comune ci esclude» e «non siamo riusciti a verificare», e la seconda è comparsa nella
 correzione della prima.
+
+### 9. Il filtro dei ritentativi trattava «robots» come un esito unico
+
+Terza comparsa della stessa confusione, in un terzo punto del codice.
+
+`--riprova-falliti` selezionava le righe con `http not in ('200', 'robots')`. Ma `robots` non
+è un esito unico: comprende sia l'**esclusione vera** (definitiva: la si chiude con un
+browser, non ritentando) sia il **`robots.txt` illeggibile** (transitorio: va ritentato come
+qualunque altro fallimento).
+
+*Caso d'origine:* i **cinque URL di Rimini**. Nella prima passata erano `http=0`
+(`TimeoutError`); nella seconda il `robots.txt` dell'host non era raggiungibile, quindi sono
+diventati `robots` — e da quel momento **il filtro ha smesso di ritentarli**, pur non essendo
+mai stati esclusi da nessuno. Nel terzo giro lo script annuncia «Ritento 5 URL» e Rimini non
+compare.
+
+*Cura:* il filtro considera definitivo solo `200` e `escluso da robots`.
+
+*Lezione generale:* **lo stesso difetto va cercato in ogni punto che legge quel valore.** Le
+voci 7, 8 e 9 sono la stessa confusione in tre luoghi diversi — il resoconto scritto, la riga
+di riepilogo, il filtro di selezione — e ogni correzione ne ha scoperto un'altra più avanti.
+Correggere l'occorrenza che si è vista non basta: bisogna cercare chi altro legge quel campo.

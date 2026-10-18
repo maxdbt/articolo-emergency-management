@@ -201,8 +201,19 @@ def main():
             return
         with io.open(vecchio, encoding='utf-8-sig') as fh:
             precedenti = list(csv.DictReader(fh, delimiter=';'))
-        da_riprovare = {r['url'] for r in precedenti
-                        if str(r['http']) not in ('200', 'robots')}
+        # `robots` NON e' un esito unico: un `robots.txt` che non siamo riusciti
+        # a LEGGERE non e' un'esclusione, e una riga del genere va ritentata
+        # come qualunque altro fallimento. Solo `escluso da robots` e' definitivo
+        # — e si chiude con un browser, non con un ritentativo.
+        # Caso d'origine: i 5 URL di Rimini, passati da `http=0` a `robots` per
+        # un robots.txt irraggiungibile, che il filtro escludeva dai ritentativi
+        # trattandoli come esclusioni.
+        def definitivo(r):
+            if str(r['http']) == '200':
+                return True
+            return 'escluso da robots' in (r['nota'] or '')
+
+        da_riprovare = {r['url'] for r in precedenti if not definitivo(r)}
         print('Ritento %d URL non risolti dalla passata precedente.\n'
               % len(da_riprovare))
 
