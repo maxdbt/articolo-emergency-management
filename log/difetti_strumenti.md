@@ -318,3 +318,30 @@ forma di guardia che `affidabilita.py` ha per non rigenerare un file congelato.
 *Lezione generale:* **il lavoro lungo va protetto dal lavoro corto.** Una passata di un'ora
 non deve poter essere cancellata da una di trenta secondi senza che nessuno se ne accorga —
 e meno che mai in silenzio.
+
+### 14. Lo stesso difetto di robots.txt, per la terza volta, in una ricerca bibliografica
+
+Una delle tre ricerche delegate del 18/10 ha dichiarato spontaneamente una violazione del
+protocollo: ha interrogato `link.springer.com/article/…` **mettendo il recupero di
+`robots.txt` e quello della pagina nello stesso comando**, cioè senza valutare il robots
+*prima* di interrogare l'host. Quel `robots.txt` dispone `Disallow: /` con un elenco chiuso
+di `Allow:` che **non comprende `/article/`**: l'accesso era escluso.
+
+L'agente ha **eliminato il file acquisito** e ha ricavato l'abstract dall'API Crossref, che
+è consentita. Conseguenza sostanziale registrata in
+`bibliografia/comunicazione_e_accessibilita.md`: le cifre del corpo di quell'articolo **non
+vanno usate** finché non sono recuperate per via consentita — il testo è CC-BY, quindi una
+copia aperta è ottenibile.
+
+⚠️ **È la terza comparsa dello stesso difetto in questo progetto**, dopo `scarica.py` e
+`snapshot.py` (voce 2). Non è una svista individuale: è la forma in cui l'errore si
+presenta sempre — **il controllo e l'azione nello stesso gesto**, dove il controllo non ha
+modo di fermare l'azione.
+
+*Nota positiva, e vale la pena dirlo:* l'agente ha dichiarato la violazione senza che
+nessuno gliela chiedesse, ha cancellato il materiale e ha indicato quali dati non usare. È
+il comportamento che il protocollo chiede quando l'errore è già avvenuto.
+
+*Lezione generale:* **verificare e agire devono essere due passi separati nel tempo**, non
+due comandi nella stessa riga. Finché la verifica può essere eseguita *insieme* all'azione,
+prima o poi lo sarà.
