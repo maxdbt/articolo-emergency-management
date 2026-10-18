@@ -1,6 +1,11 @@
 # Documenti scaricati: possono pesare decine di GB, si rigenerano con scripts/scarica.py
-piani/
-materiali/
+# I BYTE restano fuori, gli INDICI no: `_manifest.csv` (che file, da quale URL,
+# con quale hash) e `_cartografie.csv` (che cosa si e' scelto di non scaricare)
+# sono piccoli e sono la prova di che cosa e' stato acquisito e quando. Stessa
+# logica di `snapshot/_stato.csv`, stessa forma `cartella/*` perche' la
+# negazione abbia effetto.
+piani/*
+materiali/*
 # `snapshot/` da solo NON funzionava: git non entra in una cartella esclusa,
 # quindi la negazione qui sotto non veniva mai applicata e `_stato.csv` restava
 # fuori dal repository nonostante l'eccezione. Con `snapshot/*` git valuta le
@@ -23,7 +28,9 @@ __pycache__/
 Thumbs.db
 desktop.ini
 
-# il registro degli URL archiviati e piccolo e va versionato: e la prova
-# di che cosa era raggiungibile, e quando
+# i registri sono piccoli e vanno versionati: sono la prova di che cosa era
+# raggiungibile, che cosa e' stato acquisito, e quando
 !snapshot/_stato.csv
+!piani/_manifest.csv
+!piani/_cartografie.csv
 tmp_*/
