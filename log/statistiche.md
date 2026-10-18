@@ -4,7 +4,7 @@ Generato da `scripts/statistiche.py`. **Non modificare a mano.**
 
 **Comuni codificati: 109 su 109** (100% dell'universo).
 
-Popolazione coperta: **17.507.731 abitanti**, pari al 100% dei capoluoghi e a circa il 30% della popolazione italiana.
+Popolazione coperta: **17.507.731 abitanti**, pari al 100% dei capoluoghi e al **29.7%** della popolazione italiana (ISTAT POSAS, 1.1.2025: 58.943.464 residenti).
 
 ---
 

@@ -7,9 +7,17 @@ provincia recepiscano le *Indicazioni operative del Capo Dipartimento della Prot
 Civile per la pianificazione degli interventi di protezione civile a favore di persone con
 specifiche necessità* (10 marzo 2025, G.U. n. 68 del 22 marzo 2025).
 
-**Universo, non campione.** 109 comuni su 109, **17.507.731 abitanti**: il 100% dei
-capoluoghi e circa il 30% della popolazione italiana. Non c'è errore di campionamento da
-stimare: le distribuzioni sono descrizioni, non inferenze.
+**Enumerazione completa di uno strato, non un campione.** 109 capoluoghi su 109,
+**17.507.731 abitanti**: il 100% dei capoluoghi e il **29,7%** della popolazione italiana
+(ISTAT POSAS, 1.1.2025). Non c'è errore di campionamento da stimare e nessun caso è stato
+selezionato: le distribuzioni sono descrizioni esatte di questo strato, non inferenze.
+
+E lo strato è il **migliore possibile**: **l'1,4% dei comuni italiani** — 109 su 7.896 —
+ospita quasi il 30% della popolazione. Sono le amministrazioni con più personale, uffici e
+risorse tecniche, cioè quelle che hanno la maggiore capacità di adempiere. **Il deficit
+misurato qui è perciò una stima conservativa**: negli altri settemilasettecento comuni è
+ragionevole attendersi che sia più ampio. Verifica della cifra e procedura per rifarla in
+`log/popolazione_coperta.md`.
 
 ---
 

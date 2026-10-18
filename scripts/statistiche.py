@@ -72,12 +72,20 @@ def main():
          '**Comuni codificati: %d su %d** (%.0f%% dell\'universo).'
          % (n, len(frame), 100.0 * n / len(frame)), '']
 
+    # Denominatore nazionale: 58.943.464 residenti al 1.1.2025, ricavato
+    # sommando i 7.896 comuni di POSAS_2025_it_Comuni, cioe' LA STESSA SERIE da
+    # cui viene `abitanti` in frame.csv. Il valore era 58.940.000, preso da un
+    # comunicato (dato provvisorio): numeratore e denominatore di fonti diverse.
+    # Verifica e procedura in log/popolazione_coperta.md.
+    ITALIA_1_1_2025 = 58943464
     ab = sum(int(d['_frame'].get('abitanti', 0) or 0) for d in righe)
     abtot = sum(int(r.get('abitanti', 0) or 0) for r in frame.values())
     L += ['Popolazione coperta: **%s abitanti**, pari al %.0f%% dei capoluoghi '
-          'e a circa il %.0f%% della popolazione italiana.'
+          'e al **%.1f%%** della popolazione italiana (ISTAT POSAS, 1.1.2025: '
+          '%s residenti).'
           % (format(ab, ',').replace(',', '.'), 100.0 * ab / abtot,
-             100.0 * ab / 58940000), '']
+             100.0 * ab / ITALIA_1_1_2025,
+             format(ITALIA_1_1_2025, ',').replace(',', '.')), '']
 
     L += ['---', '', '## 1. La variabile dipendente: il coinvolgimento', '']
     c = collections.Counter(str(d.get('coinvolgimento_disabili', '')) for d in righe)
