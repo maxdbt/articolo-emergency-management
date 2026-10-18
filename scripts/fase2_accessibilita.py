@@ -222,6 +222,24 @@ TIPO_MISURA = {
                         r'continuit\w* terapeutic\w*']),
 }
 
+# I termini del lessico datato che NON stanno nel gruppo `lessico_datato`
+# perche' vivono gia' altrove: si citano per nome, e il nome deve restare
+# allineato. Stavano scritti a mano dentro il report, e quando i pattern sono
+# cambiati in TERMINI nessuno li ha aggiornati: il report ha continuato a
+# cercare `invalid\w*`, che non esisteva piu', e ha restituito ZERO IN
+# SILENZIO. Voce 23.
+LESSICO_DATATO_ALTROVE = (r'portator\w+\s+di\s+handicap',
+                          r'invalid(?:[oiae]\b|it[àa]\w*)',
+                          r'diversamente abil\w*')
+
+# Ogni pattern citato FUORI da TERMINI va elencato qui: `fase2_autotest.py`
+# verifica che esista ancora. Un riferimento morto non da' errore, da' uno
+# zero — che e' indistinguibile da un risultato.
+RIFERIMENTI_ESTERNI = {
+    'TIPO_MISURA': [p for _, patt in TIPO_MISURA.values() for p in patt],
+    'LESSICO_DATATO_ALTROVE': list(LESSICO_DATATO_ALTROVE),
+}
+
 # I gruppi che nominano PERSONE. Il carico di lettura si misura su questi:
 # `ambigui_da_disambiguare` ne sta fuori per costruzione (voce 15 dei
 # difetti), e le misure e i formati si leggono comunque ma non definiscono il
@@ -878,8 +896,7 @@ def main():
              len((generico - con_tipo) & tutti_com),
              len(tutti_com - generico - con_tipo)), '']
     datati = com_gruppo.get('lessico_datato', set())
-    for p_ in (r'portator\w+ di handicap', r'invalid\w*',
-               r'diversamente abil\w*'):
+    for p_ in LESSICO_DATATO_ALTROVE:
         datati |= com_term.get(p_, set())
     L += ['**Lessico datato:** %d comuni su %d usa almeno una fra'
           ' «handicappati», «portatori di handicap», «invalidi»,'

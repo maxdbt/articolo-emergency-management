@@ -180,11 +180,17 @@ def main():
             noti.add(p)
     if doppi:
         err.append('G: pattern ripetuti in piu gruppi: %s' % doppi)
-    for _, patt in m.TIPO_MISURA.values():
+    # E: ogni pattern citato fuori da TERMINI deve esistere ancora. Un
+    # riferimento morto non da' errore: da' uno zero, indistinguibile da un
+    # risultato. La prima versione controllava solo TIPO_MISURA, e i tre
+    # termini del lessico datato scritti a mano dentro il report sono rimasti
+    # a puntare a pattern che non esistevano piu' (voce 23). Ora si legge il
+    # registro, cosi' un riferimento nuovo e' coperto appena lo si dichiara.
+    for dove, patt in m.RIFERIMENTI_ESTERNI.items():
         for p in patt:
             if p not in noti:
-                err.append('E: `%s` citato in TIPO_MISURA ma assente da '
-                           'TERMINI' % p)
+                err.append('E: `%s` citato in %s ma assente da TERMINI'
+                           % (p, dove))
     for g in list(m.GRUPPI_PERSONE) + list(m.GRUPPI_FUORI_CARICO):
         if g not in m.TERMINI:
             err.append('F: il gruppo `%s` non esiste in TERMINI' % g)

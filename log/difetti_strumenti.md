@@ -608,3 +608,44 @@ quello per chi ha bisogno di supporto sanitario.
 *Lezione generale, e vale oltre questo script:* **un controllo che si può scrivere prima di
 eseguire va scritto prima di eseguire.** Il costo di `fase2_autotest.py` è stato un'ora; il
 costo di non averlo scritto è stato tre passate e la pazienza di chi le ha lanciate.
+
+### 23. Un riferimento morto non dà errore: dà uno zero, e lo zero sembra un risultato
+
+*Trovato il 18/10/2026 controllando se le tre previsioni fatte sulla passata si erano
+avverate. Due su tre no, e una delle due aveva questa causa.*
+
+La voce 22 ha corretto `invalid\w*` in `invalid(?:[oiae]\b|it[àa]\w*)` e
+`portator\w+ di handicap` in `portator\w+\s+di\s+handicap` dentro `TERMINI`. Ma il
+conteggio del **lessico datato**, nel generatore del report, cercava quei due termini
+**citandoli a mano con i nomi vecchi**:
+
+```python
+for p_ in (r'portator\w+ di handicap', r'invalid\w*', r'diversamente abil\w*'):
+    datati |= com_term.get(p_, set())
+```
+
+Un `dict.get` su una chiave che non esiste più non solleva nulla: restituisce l'insieme
+vuoto. La riga «**Lessico datato: 19 comuni su 72**» della passata del 18/10 è quindi
+**sbagliata per difetto** — mancano tutti i comuni che scrivono «portatori di handicap» e
+«invalidi», e la passata precedente ne contava 30.
+
+**È la forma più insidiosa di difetto che questo progetto abbia incontrato**, e vale la pena
+nominarla: un riferimento rotto a un pattern **non fallisce, impoverisce**. Non c'è
+eccezione, non c'è riga rossa; c'è un numero più piccolo, plausibile, che si legge come un
+dato sui comuni. È R11 nella sua forma peggiore — un difetto nostro che si traveste da
+reperto.
+
+*Perché il controllo della voce 22 non l'ha preso:* verificava i riferimenti di
+`TIPO_MISURA`, che è una struttura dichiarata, ma non i pattern **scritti a mano dentro il
+codice del report**. Il controllo era giusto e il suo perimetro no.
+
+*Cura:* i pattern citati fuori da `TERMINI` non si scrivono più a mano. Si dichiarano in
+`RIFERIMENTI_ESTERNI`, e `fase2_autotest.py` verifica che ciascuno esista ancora; la verifica
+legge il registro, quindi un riferimento nuovo è coperto appena lo si dichiara.
+*Verificato per regressione:* inserendo un riferimento fasullo, il controllo lo segnala.
+
+*Le altre due previsioni mancate non erano difetti*, ed è giusto metterlo a verbale:
+`uditiva` «da qualche parte nel comune» è rimasta a 17 nonostante la rimozione delle
+«segnaletiche luminose» perché quei comuni erano già dentro grazie a `sms`; e «solo lessico
+generico» è rimasto 19 perché i comuni che scrivono «invalidi» scrivono anche «disabili».
+Previsioni sbagliate, dati giusti.
