@@ -369,11 +369,11 @@ def main():
             print('    Non sono URL morti: sono URL che non abbiamo il diritto di'
                   ' chiedere. Li verifica una persona con il proprio browser.')
         if illeggibili:
-            print('\n  [ROBOTS ILLEGGIBILE] %d URL: il robots.txt non e stato'
-                  ' letto (non raggiungibile, 403, 500, o servito come HTML).'
-                  % len(illeggibili))
-            print('    NON sono esclusioni: in dubbio non si interroga, ma la'
-                  ' causa puo essere la nostra rete. Vedi il campo `nota`.')
+            print('\n  [ROBOTS IRRAGGIUNGIBILE] %d URL: il robots.txt risponde'
+                  ' 5xx o non risponde.' % len(illeggibili))
+            print('    Non e una scelta del comune ne una nostra prudenza:'
+                  ' l RFC 9309 tratta lo stato «irraggiungibile» come divieto'
+                  ' completo. Il campo `nota` dice la causa esatta.')
 
 
 def scrivi(path, righe):

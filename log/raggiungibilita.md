@@ -1,92 +1,105 @@
 # Stato di raggiungibilità degli URL citati — 18 ottobre 2026
 
-Prodotto da `python -I scripts/snapshot.py --solo-verifica`, poi
-`--riprova-falliti`. Il registro riga per riga è in `snapshot/_stato.csv`, che è
-versionato apposta: è la prova di **che cosa era raggiungibile, e quando**.
+Prodotto da `scripts/snapshot.py` **da una rete domestica**, in cinque passate: una
+completa e quattro di ritentativo mirato. Il registro riga per riga è in
+`snapshot/_stato.csv`, versionato apposta: è la prova di **che cosa era raggiungibile, e
+quando**.
 
-Perimetro: i **368 URL citati** come prova nei 109 record (`piano_url`,
-`coinvolgimento_url`, `impegno_url`, `materiali_url`, `archivio_url` e gli
-elenchi dei materiali), non il corpus documentale dei piani, che è compito dello
-Stadio 4 (`scripts/scarica.py`).
+Perimetro: i **368 URL citati come prova** nei 109 record (`piano_url`,
+`coinvolgimento_url`, `impegno_url`, `materiali_url`, `archivio_url` e gli elenchi dei
+materiali), non il corpus documentale dei piani, che è compito dello Stadio 4
+(`scripts/scarica.py`).
 
 ---
 
-## Il quadro — dal registro locale, che è quello autorevole
+## Il quadro
 
-I numeri qui sotto vengono dalla passata eseguita **da una rete domestica**. La
-passata in cloud dava cifre peggiori su tutta la linea, perché il nostro proxy
-non raggiungeva decine di host: era un limite nostro, non dei comuni (**R11**).
-La differenza fra i due registri è essa stessa la prova, ed è documentata come
-settima voce in `log/difetti_strumenti.md`.
+| Esito | n | % dei 368 |
+|---|---|---|
+| **200** | **341** | **93%** |
+| escluso da `robots.txt` (`Disallow: /`) | 20 | 5% |
+| `robots.txt` irraggiungibile → divieto per RFC 9309 | 4 | 1% |
+| 403 — il server risponde e nega | 1 | — |
+| 404 — documento rimosso | 1 | — |
+| nessuna risposta | 1 | — |
 
-| Esito | n | % dei 368 | che cosa significa |
-|---|---|---|---|
-| **200** | **291** | **79%** | la prova regge oggi, e **280 sono archiviate con hash** |
-| `robots` | 65 | 18% | non interrogati — ma per **tre cause diverse**, qui sotto |
-| 0 (nessuna risposta) | 10 | 3% | da ritentare |
-| 403 | 1 | — | il server risponde e nega |
-| 404 | 1 | — | documento rimosso |
+**Dei 344 URL che era lecito interrogare, 341 rispondono: il 99,1%.**
+**280 sono archiviati localmente con hash SHA-256.**
 
-## Le tre cause dietro i 65 «robots», che non sono la stessa cosa
+## Le tre cifre, e il perché di ciascuna
 
-| n | causa | comuni | di chi è il limite |
-|---|---|---|---|
-| **20** | `Disallow: /` — **esclusione vera** | **6**: Alessandria, Asti, Macerata, Novara, Prato, Torino | **del comune**, ed è una scelta |
-| 22 | il `robots.txt` è servito come **pagina HTML** | 12: Ascoli Piceno, Belluno, Enna, Foggia, Forlì, Lodi, Messina, Palermo, Pistoia, Ragusa, Rovigo, Treviso | **del comune**, ma è una configurazione sbagliata, non una scelta |
-| 20 | il `robots.txt` risponde 403, 500 o non risponde | 10: Ancona, Aosta, Forlì, Livorno, Mantova, Napoli, Pistoia, Roma, Siracusa, Trani | **ambiguo** — può essere il WAF del comune o la nostra rete |
+**341 raggiungibili.** La base probatoria del censimento regge. Non è un numero ottenuto
+al primo colpo: la prima passata ne dava 291, e quattro giri di ritentativo più
+l'allineamento del nostro strumento allo standard hanno recuperato i restanti cinquanta.
+Nessuno di quei cinquanta era un documento rimosso: erano limiti nostri.
 
-**L'esclusione deliberata riguarda 6 capoluoghi su 109.** Non un quarto, non 41.
+**20 URL esclusi, in 6 comuni.** `Disallow: /` nel `robots.txt`: **Alessandria, Asti,
+Macerata, Novara, Prato, Torino** escludono deliberatamente dall'accesso automatico i
+documenti di protezione civile che pubblicano. È l'unico dato di questo file che riguardi
+una scelta delle amministrazioni, e si chiude con una verifica umana: una persona che apre
+il sito con il proprio browser non viola alcun `robots.txt`.
 
-Dove la regola «in dubbio non si interroga» ci ferma senza che il comune abbia
-scelto nulla, l'URL resta da verificare **a mano, con un browser**: una persona
-non viola alcun `robots.txt`.
+**4 URL vietati dallo standard, non da noi.** Tre di **Roma** e uno di **Savona**, i cui
+`robots.txt` rispondono `HTTP 500` o non rispondono affatto. L'RFC 9309 tratta lo stato
+«irraggiungibile» come divieto completo. Non è una scelta del comune né una nostra
+prudenza: è la regola.
 
-## I dodici URL che non rispondono
+## I tre URL che non rispondono
 
-| Comune | Campo | Esito | Lettura |
-|---|---|---|---|
-| **Viterbo** | `piano_url` | **404** | ⚠️ Conferma indipendente che il record va rifatto: l'URL del piano non esiste più. Era già segnalato come internamente contraddittorio |
-| **Milano** | `piano_url` | 403 | Coerente con il record (`attestato_non_pubblicato`): il server risponde e nega |
-| **Rimini** | 5 materiali | nessuna risposta | Cinque `node/` dello stesso sito: probabile indisponibilità temporanea, da ritentare |
-| **Forlì** | `piano_url` | nessuna risposta | ⚠️ **Il più importante da chiudere**: Forlì è l'esemplare dei risultati, il comune post-decreto che consultò cinque categorie di soggetti e nessuna associazione di disabilità |
-| **Savona** (×2), **Mantova**, **Potenza** | | nessuna risposta | Da ritentare |
+| Comune | Esito | Lettura |
+|---|---|---|
+| **Viterbo** | **404** | Stabile su cinque tentativi. ⚠️ Conferma indipendente che il record va rifatto: il piano 2020 non è dove il comune dice che sia. Era già segnalato come internamente contraddittorio |
+| **Milano** | **403** | Stabile. Coerente con il record (`attestato_non_pubblicato`): il server risponde e nega. È un fatto sulla pubblicazione, non un link marcito |
+| **Potenza** | nessuna risposta | `http://` semplice con `?page_id=`: sa di sito molto vecchio. Da chiudere con il browser |
 
-```
-python -I scripts/snapshot.py --solo-verifica --riprova-falliti
-```
+## Il decadimento dei link è trascurabile
 
-## Che cosa si può dire nel paper, e con quale perimetro
+**Un solo 404 accertato su 368 URL**, e per di più su un record già segnalato come da
+rifare. È un risultato in sé, e va detto con il suo perimetro: i collegamenti citati
+reggono *oggi*, a pochi giorni dalla rilevazione. Nulla dice che reggeranno fra un anno —
+ed è esattamente per questo che esistono le copie locali.
 
-- **291 URL su 368 rispondono, e 280 sono archiviati con hash.** La base
-  probatoria regge.
-- **Sei capoluoghi escludono deliberatamente** i propri documenti di protezione
-  civile da qualunque accesso automatico.
-- **Dodici servono un `robots.txt` rotto.** Non è una scelta, è trascuratezza
-  tecnica — ma l'effetto sull'accessibilità automatica è lo stesso.
-- **Il decadimento dei link è basso**: un solo 404 accertato in tutto il
-  censimento, e per di più su un record già segnalato come da rifare.
+## Che cosa si può affermare nel paper
 
-Non è il paragrafo che la prima stesura di questo file annunciava. È quello che
-i dati sostengono.
+- **La base probatoria è solida**: 341 URL su 368 raggiungibili, 280 archiviati con
+  impronta crittografica.
+- **Sei capoluoghi su 109 escludono deliberatamente** i propri documenti di protezione
+  civile dall'accesso automatico. Un dato modesto ma pulito.
+- **Il decadimento dei collegamenti è trascurabile** nel breve periodo.
+
+⚠️ **Che cosa NON si può affermare, e perché.** Le prime stesure di questo file dicevano
+«il 6% dei link è morto» e «un quarto dei documenti è invisibile a qualunque verifica
+automatica». Erano entrambe false, prodotte da esiti diversi raccolti sotto la stessa
+etichetta, e **entrambe sbagliavano nella direzione che rafforza la tesi della ricerca**.
+La storia delle correzioni è in `log/difetti_strumenti.md`, voci 3 e 7-10. Vale la pena
+riportarla nei metodi: in un lavoro che misura la trasparenza altrui, mostrare come si è
+corretto il proprio strumento è parte dell'argomento.
 
 ## Perché le copie contano
 
-La passata locale ha salvato **280 copie con hash SHA-256**, in
-`snapshot/<id_comune>/`, con un `_index.csv` per comune. Il registro riassuntivo
-`snapshot/_stato.csv` è versionato; le copie no, perché sono molte e si
-rigenerano.
+280 copie con hash SHA-256 in `snapshot/<id_comune>/`, con un `_index.csv` per comune. Il
+registro riassuntivo è versionato; le copie no, perché sono molte e si rigenerano.
 
-Quando fra un anno un revisore aprirà una nota e troverà un 404, la differenza
-fra «il comune non lo pubblicava» e «il comune l'ha tolto dopo» la fa solo una
-copia datata e con impronta. È l'intero scopo di **R7**.
+Quando fra un anno un revisore aprirà una nota e troverà un 404, la differenza fra «il
+comune non lo pubblicava» e «il comune l'ha tolto dopo» la fa solo una copia datata e con
+impronta. È l'intero scopo di **R7**.
 
-⚠️ Il registro riassuntivo è ricostruibile dagli indici per comune senza
-toccare la rete:
+Il registro riassuntivo si ricostruisce dagli indici per comune senza toccare la rete:
 
 ```
 python -I scripts/snapshot.py --ricostruisci-stato
 ```
 
-Esiste perché un `git pull` lo ha già sovrascritto una volta, quando era un file
-ignorato (`log/difetti_strumenti.md`, voce 6). Ora è tracciato, quindi git
-segnalerebbe il conflitto invece di scrivere sopra.
+Esiste perché un `git pull` lo ha già sovrascritto una volta, quando era un file ignorato
+(`log/difetti_strumenti.md`, voce 6). Ora è tracciato.
+
+## Che cosa resta
+
+```
+python -I scripts/snapshot.py --solo-verifica --riprova-falliti   # Potenza
+python -I scripts/snapshot.py                                     # salva le copie aggiornate
+```
+
+E con il browser, a mano: i **20 URL dei sei comuni che ci escludono**, più **Potenza**,
+**Milano** e **Viterbo**. Sono 23 verifiche umane, ed è l'ultimo miglio che nessuno
+strumento automatico può percorrere al posto nostro — per scelta, non per limite.
