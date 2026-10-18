@@ -120,3 +120,30 @@ va tracciato, oppure tenuto fuori dalla cartella di lavoro di git.
 
 *Da dichiarare:* questo difetto l'ho causato io, dando un'istruzione (`git pull`) senza
 considerare che un file ignorato nella cartella di destinazione sarebbe stato sacrificato.
+
+### 7. «Escluso da robots.txt» comprendeva «non siamo riusciti a leggere robots.txt»
+
+Il registro di raggiungibilità contava **97 URL esclusi da `robots.txt`, il 26%**, e
+`log/raggiungibilita.md` li presentava come un fatto sull'accessibilità automatica dei
+documenti comunali, degno di un paragrafo del paper.
+
+Leggendo il campo `nota` invece del solo codice, i 97 sono **tre cose diverse**: 20
+esclusioni vere (`Disallow: /`), 56 fallimenti nel *leggere* il `robots.txt` (34 URLError,
+22 HTTP 403) e 21 `robots.txt` rotti del comune (18 serviti come pagina HTML, 3 errori 500).
+
+**L'esclusione vera è il 5%, non il 26%.**
+
+La prova che i 56 sono nostri: la passata eseguita **in locale** ha salvato **280 copie**,
+più dei 271 URL che dal cloud eravamo riusciti anche solo a interrogare. Quegli host
+rispondono normalmente a un computer qualsiasi; non rispondevano al nostro proxy.
+
+*La regola operativa era giusta — in dubbio non si interroga — ma il resoconto no.*
+Presentava come un fatto sui comuni ciò che in maggioranza era un limite del nostro
+ambiente: esattamente **R11**, la regola che questo progetto ha scritto per non commettere
+questo errore, violata nel riportare invece che nel codificare.
+
+*Lezione generale:* **un codice di esito che aggrega cause diverse mente, anche quando ogni
+singola riga è corretta.** Il dato stava nel campo `nota` fin dall'inizio: nessuno lo aveva
+letto. È la seconda volta in un giorno — dopo il tasso di decadimento — e **entrambe le
+volte l'errore andava nella direzione che rafforza la tesi del paper**. Non è un caso: è il
+verso in cui un ricercatore non controlla.

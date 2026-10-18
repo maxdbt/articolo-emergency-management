@@ -16,7 +16,7 @@ Stadio 4 (`scripts/scarica.py`).
 | Esito | n | % dei 368 | che cosa significa |
 |---|---|---|---|
 | **200** | **261** | 71% | la prova regge oggi |
-| **robots** | **97** | 26% | non interrogati: il `robots.txt` dell'host esclude il nostro agente |
+| **robots** | **97** | 26% | non interrogati. ⚠️ **Solo 20 sono esclusioni vere**: gli altri 77 sono `robots.txt` illeggibile, in maggioranza per un limite nostro. Vedi la correzione in fondo |
 | 403 | 1 | — | il server risponde, ma nega il documento |
 | 429 | 6 | — | limite di frequenza imposto **a noi** |
 | 0 (timeout) | 3 | — | nessuna risposta dopo due tentativi |
@@ -57,21 +57,44 @@ ancora prima di chiamarli morti.
 I tre timeout vanno ritentati **in locale**, da una rete diversa dalla nostra: se
 rispondono, il decadimento reale è **zero su 271**.
 
-## I 97 esclusi da robots.txt, che sono il dato più interessante
+## ⚠️ I «97 esclusi da robots.txt» erano tre cose diverse — correzione del 18/10
 
-Un quarto degli URL che citiamo come prova **non è verificabile da un agente
-automatico**, perché il `robots.txt` del comune lo esclude. Gli host coinvolti
-comprendono fra gli altri Torino, Palermo, Catania, Ragusa, Siracusa, Pordenone,
-Prato, Lodi, Enna e il portale regionale FVG.
+**La prima stesura di questo file diceva:** «un quarto degli URL che citiamo come
+prova non è verificabile da un agente automatico, perché il `robots.txt` del
+comune lo esclude … in un paper sull'inclusività merita un paragrafo».
 
-Non è un difetto della nostra rilevazione: è un **fatto sull'accessibilità
-automatica dei documenti di protezione civile italiani**, misurato senza volerlo.
-Quei documenti sono pubblici e leggibili da una persona con un browser, ma
-invisibili a qualunque indicizzazione, verifica o riuso automatico — comprese le
-tecnologie assistive che si appoggiano a servizi automatici.
+**Era sbagliato**, e sovrastimato di circa cinque volte. I 97, letti nel campo
+`nota` invece che nel solo codice, sono:
 
-In un paper sull'inclusività della comunicazione di emergenza merita un
-paragrafo, non una nota a piè di pagina.
+| n | `nota` | di chi è il limite |
+|---|---|---|
+| **20** | `escluso da robots.txt (regola: /)` | **del comune.** Esclusione vera |
+| 34 | `robots.txt non raggiungibile (URLError)` | quasi certamente **nostro** |
+| 22 | `HTTP 403 sul robots.txt` | probabilmente **nostro** (il proxy) |
+| 18 | `robots.txt non servito (pagina HTML)` | **del comune**, ma è una configurazione sbagliata, non un'esclusione |
+| 3 | `HTTP 500 sul robots.txt` | **del comune**, errore del server |
+
+**L'esclusione vera riguarda 20 URL su 368: il 5%, non il 26%.**
+
+La prova che i 56 «non raggiungibile» e «403» sono nostri: la passata eseguita
+**in locale**, da una rete domestica, ha salvato **280 copie** — più dei 271 URL
+che dal cloud eravamo riusciti anche solo a interrogare. Gli host che il nostro
+proxy non raggiungeva rispondono normalmente a un computer qualsiasi.
+
+**La regola operativa resta giusta: in dubbio non si interroga.** A essere
+sbagliato era il *resoconto*, che presentava come un fatto sui comuni ciò che in
+maggioranza era un limite del nostro ambiente di esecuzione — cioè **R11**, la
+regola che questo progetto ha scritto proprio per non commettere questo errore.
+
+*Che cosa resta di vero, in misura più modesta:* 20 capoluoghi escludono con
+`Disallow: /` i documenti di protezione civile che pubblicano, e altri 21 servono
+un `robots.txt` rotto. Sono **41 su 109**, un dato sull'accessibilità automatica
+che vale ancora un paragrafo — ma con questo perimetro, e dopo la verifica da
+rete domestica.
+
+🔄 **Numeri da riconfermare.** Quelli qui sopra vengono dal registro prodotto in
+cloud. Il registro autorevole è quello ricostruito in locale (368 righe, **280 con
+copia e hash**): quando sarà spinto, questa sezione va ricalcolata su quello.
 
 ## Che cosa fare, in locale
 
