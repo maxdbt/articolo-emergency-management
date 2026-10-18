@@ -93,3 +93,30 @@ Nel paper, la sezione sui metodi può dirlo in una riga: gli strumenti di raccol
 verificati con lo stesso scrupolo dei dati, e i difetti trovati sono pubblici. In una
 ricerca che conta su `robots.txt` rispettati e su link che reggono fra un anno, è parte
 della validità del risultato, non una confessione.
+
+### 6. Un `git pull` ha sovrascritto il registro in silenzio
+
+Il 18/10 la passata locale di `snapshot.py` era terminata e aveva scritto
+`snapshot/_stato.csv` **con gli hash delle copie salvate**. Un `git pull` successivo,
+che portava la versione prodotta in cloud dello stesso file, l'ha **sovrascritta senza
+alcun avviso**.
+
+Il meccanismo: la `.gitignore` di allora escludeva l'intera cartella `snapshot/`, quindi
+quel file era *ignorato*. **Git considera i file ignorati sacrificabili e li sovrascrive
+durante un checkout senza chiedere.** Se fosse stato un normale file non tracciato, git si
+sarebbe fermato con `would be overwritten by merge`. L'output del pull diceva
+`create mode 100644 snapshot/_stato.csv` — indistinguibile dalla creazione di un file nuovo.
+
+*Perché è recuperabile:* il pull ha toccato solo `_stato.csv`. Le copie e gli `_index.csv`
+per comune erano intatti, e contengono le stesse colonne, hash compresi.
+
+*Cura:* `scripts/snapshot.py --ricostruisci-stato` riassembla il registro dagli indici per
+comune, senza una sola richiesta ai server. E la `.gitignore` ora traccia `_stato.csv`, il
+che rende il file protetto: da qui in avanti git segnalerebbe il conflitto invece di
+scrivere sopra.
+
+*Lezione generale:* **un file ignorato non è un file al sicuro.** Ciò che conta come prova
+va tracciato, oppure tenuto fuori dalla cartella di lavoro di git.
+
+*Da dichiarare:* questo difetto l'ho causato io, dando un'istruzione (`git pull`) senza
+considerare che un file ignorato nella cartella di destinazione sarebbe stato sacrificato.

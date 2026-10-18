@@ -173,6 +173,25 @@ def main():
     # Ritenta solo gli URL che l'ultima passata non ha risolto, leggendoli da
     # _stato.csv. Una seconda passata completa rifarebbe 271 richieste per
     # controllarne 15: scortese verso i server comunali e inutile per noi.
+    # Ricostruisce _stato.csv dai _index.csv per comune, senza rete. Serve
+    # perche' _stato.csv e' un file che git puo' sovrascrivere in silenzio
+    # (vedi log/difetti_strumenti.md): gli hash delle copie salvate vivono
+    # anche negli indici per comune, quindi la prova non e' persa.
+    if '--ricostruisci-stato' in sys.argv:
+        righe = []
+        for ix in sorted(glob.glob(os.path.join(SNAP, '*', '_index.csv'))):
+            with io.open(ix, encoding='utf-8-sig') as fh:
+                righe.extend(csv.DictReader(fh, delimiter=';'))
+        if not righe:
+            print('Nessun _index.csv in %s: niente da ricostruire.' % SNAP)
+            return
+        scrivi(os.path.join(SNAP, '_stato.csv'), righe)
+        con_copia = sum(1 for r in righe if r.get('sha256'))
+        print('Ricostruito _stato.csv da %d indici: %d righe, %d con copia e hash.'
+              % (len(glob.glob(os.path.join(SNAP, '*', '_index.csv'))),
+                 len(righe), con_copia))
+        return
+
     solo_falliti = '--riprova-falliti' in sys.argv
     da_riprovare = set()
     if solo_falliti:
