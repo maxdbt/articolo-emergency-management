@@ -80,15 +80,17 @@ Le Indicazioni 2025 elencano i tipi in modo chiuso e, per ognuno, nominano la mi
 
 Comuni con almeno un documento leggibile: **79**.
 
-| Tipo (lessico della norma) | comuni che lo nominano | misura che la norma gli associa | comuni che la nominano |
-|---|---|---|---|
-| `motoria` | **5** | trasporto senza barriere, servizi igienici accessibili | **0** |
-| `uditiva` | **7** | sms o avvisi testuali, segnale luminoso, LIS, sottotitoli | **1** |
-| `visiva` | **3** | segnale sonoro riconoscibile, braille | **3** |
-| `intellettiva` | **5** | easy to read, CAA, figure di prossimita | **1** |
-| `sanitaria` | **14** | apparecchiature elettromedicali, farmaci salvavita, continuita terapeutica | **14** |
+| Tipo (lessico della norma) | comuni che lo nominano | misura che la norma gli associa | ...sulla **stessa pagina** | ...da qualche parte nel comune |
+|---|---|---|---|---|
+| `motoria` | **5** | trasporto senza barriere, servizi igienici accessibili | **0** | 0 |
+| `uditiva` | **7** | sms o avvisi testuali, segnale luminoso, LIS, sottotitoli | **1** | 1 |
+| `visiva` | **3** | segnale sonoro riconoscibile, braille | **3** | 3 |
+| `intellettiva` | **5** | easy to read, CAA, figure di prossimita | **1** | 1 |
+| `sanitaria` | **14** | apparecchiature elettromedicali, farmaci salvavita, continuita terapeutica | **14** | 14 |
 
-L ultima colonna conta i comuni che nominano **sia** il gruppo **sia** almeno una delle sue misure: e il numeratore che rende leggibile il conteggio dei formati accessibili. Resta un conteggio di parole, non una verifica che la misura sia operativa: quello e il lavoro di codifica, con la scala del §6 del codebook di Fase 2.
+**Le due ultime colonne sono due domande diverse, e la differenza fra loro e un dato.** La penultima chiede che il gruppo e la misura compaiano **sulla stessa pagina**: e il legame piu debole verificabile senza leggere, e la norma lo richiede espressamente («*invio di sms o avvisi testuali ALLE PERSONE con disabilita uditiva/sorde*»). L ultima li accetta ovunque nel comune, ed e **inaffidabile all insu**: `sms` da solo compare su centinaia di pagine dei piani come allertamento generico alla cittadinanza, senza alcun rapporto con le persone sorde. **Nel paper va la colonna stretta**; l altra serve solo a misurare quanto si sarebbe gonfiato il risultato.
+
+Entrambe restano conteggi di parole, non verifiche che la misura sia operativa: quello e il lavoro di codifica, con la scala del §6 del codebook di Fase 2.
 
 **Lessico datato:** 5 comuni su 79 usa almeno una fra «handicappati», «portatori di handicap», «invalidi», «sordomuti», «minorati», «diversamente abili». Il lessico e un indicatore in se (§5.6 del codebook di Fase 2): non misura la qualita della misura, misura l aggiornamento del documento.
 
