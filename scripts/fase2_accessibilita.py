@@ -1,0 +1,246 @@
+# -*- coding: utf-8 -*-
+"""
+Fase 2, §5.5 — Accessibilita' del documento stesso, e sonda di fattibilita'.
+
+Due cose, entrambe SENZA giudizio umano e senza rete:
+
+(a) ACCESSIBILITA' DEL PDF. Il codebook di Fase 2 la indica come «misurabile
+    automaticamente, e potenzialmente il risultato piu' efficace del paper»:
+    quanto e' accessibile il documento che pianifica l'inclusione. Qui si
+    misura, non si stima.
+
+(b) SONDA DI FATTIBILITA' sul resto della Fase 2. Conta, per ogni piano, le
+    occorrenze dei termini della disabilita' CON IL NUMERO DI PAGINA. Serve a
+    due scopi: dire se la codifica del contenuto e' trattabile (pochi passaggi
+    da leggere) o no (centinaia), e produrre l'indice dei passaggi da cui la
+    codifica partira', invece di dare 500 pagine a un agente.
+
+Non decide nulla sul contenuto: quello e' lavoro di codifica, con il suo
+codebook e la sua doppia codifica cieca.
+
+Uso:
+    python -I scripts/fase2_accessibilita.py
+    python -I scripts/fase2_accessibilita.py --cartella piani
+    python -I scripts/fase2_accessibilita.py --limite 20      # prova rapida
+
+Produce:
+    fase2/accessibilita.csv   una riga per file: §5.5 piu' le metriche di base
+    fase2/termini.csv         una riga per (file, termine): occorrenze e pagine
+    fase2/_sonda.md           la lettura dei due file, in prosa
+"""
+import csv
+import glob
+import io
+import os
+import re
+import sys
+
+BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PIANI = os.path.join(BASE, 'piani')
+OUT = os.path.join(BASE, 'fase2')
+MANIFEST = os.path.join(PIANI, '_manifest.csv')
+
+# Gli stessi termini del §5.6 della bozza di Fase 2. L'ordine non conta,
+# il raggruppamento si': servono a misurare cose diverse.
+TERMINI = {
+    'disabilita': [r'disabil\w*', r'portator\w+ di handicap', r'invalid\w*',
+                   r'diversamente abil\w*'],
+    'fragilita': [r'fragil\w*', r'non autosufficien\w*', r'specifiche necessit\w*',
+                  r'vulnerabil\w*'],
+    'formati_accessibili': [r'\bLIS\b', r'lingua dei segni', r'easy[ -]to[ -]read',
+                            r'\bCAA\b', r'comunicazione aumentativa', r'braille',
+                            r'sottotitol\w*', r'pittogramm\w*'],
+    'accessibilita': [r'accessibil\w*', r'barriere architettonich\w*'],
+    'altri_gruppi': [r'anzian\w*', r'minor\w+ (?:di eta|non accompagnat\w+)',
+                     r'stranier\w*'],
+    'procedure': [r'evacuazion\w* preventiv\w*', r'rete di prossimit\w*',
+                  r'continuit\w* terapeutic\w*', r'\bSVEI\b'],
+}
+
+RE_TERMINI = {g: [re.compile(p, re.IGNORECASE) for p in ps]
+              for g, ps in TERMINI.items()}
+
+
+def mb(path):
+    try:
+        return round(os.path.getsize(path) / (1024.0 * 1024.0), 2)
+    except OSError:
+        return ''
+
+
+def analizza(path):
+    """Ritorna (metriche, testo_per_pagina). Non solleva mai: un PDF rotto e'
+    un dato sul comune, non un motivo per fermare l'esecuzione."""
+    m = {'file': os.path.basename(path), 'peso_mb': mb(path),
+         'pagine': '', 'pdf_taggato': 'nd', 'lingua_dichiarata': 'no',
+         'titolo_metadato': 'no', 'testo_estraibile': 'nd',
+         'caratteri': 0, 'caratteri_per_pagina': '', 'errore': ''}
+    pagine = []
+    try:
+        from pypdf import PdfReader
+    except ImportError:
+        m['errore'] = 'pypdf non installato: pip install pypdf'
+        return m, pagine
+    try:
+        lettore = PdfReader(path)
+        if getattr(lettore, 'is_encrypted', False):
+            try:
+                lettore.decrypt('')
+            except Exception:
+                m['errore'] = 'cifrato'
+                return m, pagine
+        radice = lettore.trailer['/Root']
+        m['pdf_taggato'] = 'si' if '/StructTreeRoot' in radice else 'no'
+        m['lingua_dichiarata'] = 'si' if '/Lang' in radice else 'no'
+        meta = lettore.metadata or {}
+        titolo = (meta.get('/Title') or '').strip()
+        m['titolo_metadato'] = 'si' if titolo else 'no'
+        m['pagine'] = len(lettore.pages)
+        for p in lettore.pages:
+            try:
+                pagine.append(p.extract_text() or '')
+            except Exception:
+                pagine.append('')
+        m['caratteri'] = sum(len(t) for t in pagine)
+        if m['pagine']:
+            cpp = m['caratteri'] / float(m['pagine'])
+            m['caratteri_per_pagina'] = int(cpp)
+            # Soglie grossolane ma dichiarate: sotto 100 caratteri a pagina un
+            # documento testuale e' quasi certamente una scansione.
+            m['testo_estraibile'] = ('no_scansione' if cpp < 100 else
+                                     'parziale' if cpp < 500 else 'si')
+    except Exception as e:
+        m['errore'] = '%s: %s' % (type(e).__name__, str(e)[:120])
+    return m, pagine
+
+
+def conta_termini(pagine):
+    """[(gruppo, occorrenze, pagine_distinte, prime_pagine)]"""
+    out = []
+    for gruppo, regex in RE_TERMINI.items():
+        occ, pag = 0, set()
+        for i, testo in enumerate(pagine, 1):
+            if not testo:
+                continue
+            n = sum(len(r.findall(testo)) for r in regex)
+            if n:
+                occ += n
+                pag.add(i)
+        if occ:
+            out.append((gruppo, occ, len(pag), ' '.join(str(p) for p in sorted(pag)[:25])))
+    return out
+
+
+def scrivi(path, righe, campi):
+    with io.open(path, 'w', newline='', encoding='utf-8-sig') as fh:
+        w = csv.DictWriter(fh, fieldnames=campi, delimiter=';',
+                           lineterminator='\n', extrasaction='ignore')
+        w.writeheader()
+        w.writerows(righe)
+
+
+def main():
+    cartella = PIANI
+    if '--cartella' in sys.argv:
+        cartella = os.path.join(BASE, sys.argv[sys.argv.index('--cartella') + 1])
+    limite = None
+    if '--limite' in sys.argv:
+        limite = int(sys.argv[sys.argv.index('--limite') + 1])
+
+    if not os.path.isdir(cartella):
+        print('Manca %s. Lo Stadio 4 (scripts/scarica.py) non e stato eseguito'
+              ' qui, oppure questa e una sessione cloud.' % cartella)
+        return
+    if not os.path.isdir(OUT):
+        os.makedirs(OUT)
+
+    # Il manifest associa file -> comune. Senza, si lavora lo stesso: il nome
+    # del file comincia con lo slug del comune.
+    per_file = {}
+    if os.path.isfile(MANIFEST):
+        with io.open(MANIFEST, encoding='utf-8-sig') as fh:
+            for r in csv.DictReader(fh, delimiter=';'):
+                per_file[os.path.basename(r.get('file', ''))] = r
+
+    pdf = sorted(glob.glob(os.path.join(cartella, '*', '*.pdf')))
+    if limite:
+        pdf = pdf[:limite]
+    print('%d PDF da analizzare in %s\n' % (len(pdf), cartella))
+
+    acc, term = [], []
+    for i, p in enumerate(pdf, 1):
+        m, pagine = analizza(p)
+        rif = per_file.get(m['file'], {})
+        m['id_comune'] = rif.get('id_comune', '')
+        m['comune'] = rif.get('comune') or os.path.basename(os.path.dirname(p))
+        acc.append(m)
+        for gruppo, occ, npag, prime in conta_termini(pagine):
+            term.append({'id_comune': m['id_comune'], 'comune': m['comune'],
+                         'file': m['file'], 'gruppo': gruppo, 'occorrenze': occ,
+                         'pagine_distinte': npag, 'pagine': prime})
+        print('  %3d/%d  %-40s %5s pp  %-12s %s'
+              % (i, len(pdf), m['comune'][:40], m['pagine'],
+                 m['testo_estraibile'], m['errore']))
+
+    scrivi(os.path.join(OUT, 'accessibilita.csv'), acc,
+           ['id_comune', 'comune', 'file', 'pagine', 'peso_mb', 'pdf_taggato',
+            'lingua_dichiarata', 'titolo_metadato', 'testo_estraibile',
+            'caratteri', 'caratteri_per_pagina', 'errore'])
+    scrivi(os.path.join(OUT, 'termini.csv'), term,
+           ['id_comune', 'comune', 'file', 'gruppo', 'occorrenze',
+            'pagine_distinte', 'pagine'])
+
+    # --- la lettura, che e' il punto ---
+    n = len(acc)
+    ok = [a for a in acc if not a['errore']]
+    def quota(campo, valore):
+        v = sum(1 for a in ok if a.get(campo) == valore)
+        return v, (100.0 * v / len(ok) if ok else 0)
+
+    L = ['# Fase 2 — accessibilita dei documenti e sonda di fattibilita', '',
+         'Generato da `scripts/fase2_accessibilita.py`. **Non modificare a mano.**', '',
+         '%d PDF analizzati, %d leggibili, %d con errore.'
+         % (n, len(ok), n - len(ok)), '']
+    L += ['## §5.5 Accessibilita del documento', '',
+          '| Misura | n | % dei leggibili |', '|---|---|---|']
+    for etich, campo, val in (('PDF taggato (`/StructTreeRoot`)', 'pdf_taggato', 'si'),
+                              ('lingua dichiarata (`/Lang`)', 'lingua_dichiarata', 'si'),
+                              ('titolo nei metadati', 'titolo_metadato', 'si'),
+                              ('testo estraibile', 'testo_estraibile', 'si'),
+                              ('scansione senza testo', 'testo_estraibile', 'no_scansione')):
+        v, pc = quota(campo, val)
+        L += ['| %s | %d | %.0f%% |' % (etich, v, pc)]
+    pesi = sorted((a['peso_mb'] for a in ok if a['peso_mb'] != ''), reverse=True)
+    if pesi:
+        L += ['', 'Peso: mediana **%.1f MB**, massimo **%.1f MB**.'
+              % (pesi[len(pesi) // 2], pesi[0]), '']
+    pag = [a['pagine'] for a in ok if a['pagine'] != '']
+    if pag:
+        pag = sorted(pag)
+        L += ['Pagine: totale **%d**, mediana **%d**, massimo **%d**.'
+              % (sum(pag), pag[len(pag) // 2], pag[-1]), '']
+
+    L += ['', '## Sonda di fattibilita della codifica di contenuto', '',
+          'Pagine da leggere per gruppo di termini — e la stima del lavoro'
+          ' che la Fase 2 richiede.', '',
+          '| Gruppo | file che lo citano | occorrenze | pagine da leggere |',
+          '|---|---|---|---|']
+    for g in TERMINI:
+        righe = [t for t in term if t['gruppo'] == g]
+        L += ['| `%s` | %d | %d | %d |'
+              % (g, len(righe), sum(t['occorrenze'] for t in righe),
+                 sum(t['pagine_distinte'] for t in righe))]
+    tot_pag = sum(t['pagine_distinte'] for t in term)
+    L += ['', '**Totale pagine da leggere: %d.** E questa, non il numero di'
+          ' piani, la misura del lavoro che resta.' % tot_pag, '']
+
+    with io.open(os.path.join(OUT, '_sonda.md'), 'w', encoding='utf-8',
+                 newline='\n') as fh:
+        fh.write('\n'.join(L) + '\n')
+
+    print('\nScritti in %s: accessibilita.csv, termini.csv, _sonda.md' % OUT)
+    print('Pagine da leggere per la codifica di contenuto: %d' % tot_pag)
+
+
+if __name__ == '__main__':
+    main()
