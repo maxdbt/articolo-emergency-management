@@ -71,16 +71,12 @@ def mb(path):
 def analizza(path):
     """Ritorna (metriche, testo_per_pagina). Non solleva mai: un PDF rotto e'
     un dato sul comune, non un motivo per fermare l'esecuzione."""
+    from pypdf import PdfReader
     m = {'file': os.path.basename(path), 'peso_mb': mb(path),
          'pagine': '', 'pdf_taggato': 'nd', 'lingua_dichiarata': 'no',
          'titolo_metadato': 'no', 'testo_estraibile': 'nd',
          'caratteri': 0, 'caratteri_per_pagina': '', 'errore': ''}
     pagine = []
-    try:
-        from pypdf import PdfReader
-    except ImportError:
-        m['errore'] = 'pypdf non installato: pip install pypdf'
-        return m, pagine
     try:
         lettore = PdfReader(path)
         if getattr(lettore, 'is_encrypted', False):
@@ -140,6 +136,19 @@ def scrivi(path, righe, campi):
 
 
 def main():
+    # La dipendenza si verifica UNA VOLTA, prima di cominciare. La prima
+    # versione la provava dentro il ciclo e stampava lo stesso errore 437
+    # volte: un messaggio ripetuto non e' un messaggio, e' rumore che nasconde
+    # l'unica cosa da fare.
+    try:
+        import pypdf  # noqa: F401
+    except ImportError:
+        print('Manca la libreria pypdf, che serve a leggere la struttura dei'
+              ' PDF (/StructTreeRoot, /Lang, metadati).')
+        print('Installala e rilancia:\n')
+        print('    pip install pypdf\n')
+        return
+
     cartella = PIANI
     if '--cartella' in sys.argv:
         cartella = os.path.join(BASE, sys.argv[sys.argv.index('--cartella') + 1])
