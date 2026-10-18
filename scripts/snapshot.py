@@ -170,6 +170,22 @@ def main():
     uno = None
     if '--comune' in sys.argv:
         uno = sys.argv[sys.argv.index('--comune') + 1].zfill(6)
+    # Ritenta solo gli URL che l'ultima passata non ha risolto, leggendoli da
+    # _stato.csv. Una seconda passata completa rifarebbe 271 richieste per
+    # controllarne 15: scortese verso i server comunali e inutile per noi.
+    solo_falliti = '--riprova-falliti' in sys.argv
+    da_riprovare = set()
+    if solo_falliti:
+        vecchio = os.path.join(SNAP, '_stato.csv')
+        if not os.path.isfile(vecchio):
+            print('--riprova-falliti richiede un %s gia prodotto.' % vecchio)
+            return
+        with io.open(vecchio, encoding='utf-8-sig') as fh:
+            precedenti = list(csv.DictReader(fh, delimiter=';'))
+        da_riprovare = {r['url'] for r in precedenti
+                        if str(r['http']) not in ('200', 'robots')}
+        print('Ritento %d URL non risolti dalla passata precedente.\n'
+              % len(da_riprovare))
 
     if not os.path.isdir(SNAP):
         os.makedirs(SNAP)
@@ -183,6 +199,8 @@ def main():
             continue
         comune = d.get('comune') or cid
         lista = urls_di(d)
+        if solo_falliti:
+            lista = [(c, u) for c, u in lista if u in da_riprovare]
         if not lista:
             continue
         if len(lista) > MAX_URL_COMUNE:
@@ -233,7 +251,19 @@ def main():
         if righe and not solo_verifica:
             scrivi(os.path.join(sub, '_index.csv'), righe)
 
-    if stato:
+    if stato and solo_falliti:
+        # Il registro e' il documento, non l'ultima esecuzione: una passata
+        # parziale AGGIORNA le righe ritentate e conserva tutte le altre.
+        # Scriverci sopra i soli 15 URL ritentati distruggerebbe la prova dei
+        # 254 che rispondevano.
+        aggiornate = {r['url']: r for r in stato}
+        unione = [aggiornate.get(r['url'], r) for r in precedenti]
+        noti = {r['url'] for r in precedenti}
+        unione += [r for r in stato if r['url'] not in noti]
+        scrivi(os.path.join(SNAP, '_stato.csv'), unione)
+        print('\nRegistro aggiornato: %d righe, di cui %d ritentate.'
+              % (len(unione), len(stato)))
+    elif stato:
         scrivi(os.path.join(SNAP, '_stato.csv'), stato)
 
     print('\n--- R7: archiviazione locale ---')
@@ -247,14 +277,38 @@ def main():
     print('  copie salvate:   %d' % salvati)
     print('  NON piu 200:     %d  (%.0f%% degli interrogati)'
           % (morti, 100.0 * morti / chiesti if chiesti else 0))
-    if morti:
-        print('\n  URL non piu raggiungibili — decadimento fra rilevazione e oggi:')
-        for r in stato:
-            if r['http'] != 200:
-                print('    %-16s %-10s http=%-3s %s' % (
-                    r['comune'], r['campo'], r['http'], r['url'][:92]))
-        print('\n  Questi vanno sostituiti o documentati come morti: sono la misura')
-        print('  diretta del decadimento della pubblicazione comunale.')
+    # Tre esiti diversi che la prima versione stampava insieme sotto
+    # «non piu raggiungibili». Confonderli produce un numero falso: un 429 del
+    # nostro proxy e un 404 del comune non misurano la stessa cosa (R11).
+    def quelli(f):
+        return [r for r in stato if f(r)]
+
+    nostri = quelli(lambda r: str(r['http']) in ('429',))
+    incerti = quelli(lambda r: str(r['http']) == '0')
+    loro = quelli(lambda r: str(r['http']) not in ('200', 'robots', '429', '0'))
+
+    if loro:
+        print('\n  [COMUNE] Il server risponde, ma non con il documento —'
+              ' e un fatto sulla pubblicazione:')
+        for r in loro:
+            print('    %-16s %-10s http=%-4s %s' % (
+                r['comune'], r['campo'], r['http'], r['url'][:88]))
+    if incerti:
+        print('\n  [DA RITENTARE] Nessuna risposta (timeout o errore di rete).'
+              ' Un solo tentativo non basta:')
+        for r in incerti:
+            print('    %-16s %-10s %-14s %s' % (
+                r['comune'], r['campo'], r['nota'], r['url'][:84]))
+    if nostri:
+        print('\n  [NOSTRO] Limite di frequenza imposto a noi, NON un difetto del'
+              ' comune (R11): %d URL' % len(nostri))
+        print('    host: %s' % ', '.join(sorted({
+            urllib.parse.urlsplit(r['url']).netloc for r in nostri})))
+    if esclusi:
+        print('\n  [ROBOTS] %d URL non interrogati perche il robots.txt dell host'
+              ' esclude il nostro agente.' % esclusi)
+        print('    Non sono URL morti: sono URL che non abbiamo il diritto di'
+              ' chiedere. Vanno verificati da una persona con il proprio browser.')
 
 
 def scrivi(path, righe):
