@@ -262,3 +262,35 @@ leggibili, PDF illeggibili (dato sul comune), file che non sono PDF (scarico da 
 *Lezione generale:* **un'estensione non e' un formato**, e un controllo che esiste a monte
 (`formato = non_pdf` nel manifest) non serve a niente se chi sta a valle non lo legge. Lo
 Stadio 4 sapeva, la Fase 2 no.
+
+### 12. L'estensione decideva l'analisi, e l'analisi ignorava 280 pagine che avevamo
+
+Due domande dell'utente — «anche lo script che scaricava ha questi errori?» e «l'analisi
+viene fatta solo sui PDF o anche sulle pagine HTML?» — hanno scoperto che il problema era
+piu' a monte e piu' largo di quanto la voce 11 avesse accertato.
+
+**(a) `scarica.py` battezza `.pdf` tutto cio' che non si dichiara altrimenti.** La funzione
+`estensione()` ha `default='.pdf'`, e sui portali moderni l'URL quasi mai porta
+un'estensione. Lo script poi ispeziona il contenuto, capisce che non e' un PDF, scrive
+`formato = non_pdf` nel manifest — **e lascia il file con quel nome**. Il nome mente, e la
+verita' sta in una colonna che nessuno a valle leggeva. Inoltre lo Stadio 4 **non applica le
+ricette di piattaforma** che il codebook documenta al §7 (`/++api++/` e `/@@download/file`
+per Plone, gli URL S3 per Municipium, `content/contents` per MyPortal), che esistono
+esattamente per non prendere il guscio al posto del documento.
+
+**(b) L'analisi cercava `*.pdf`,** quindi saltava in silenzio **21 `.zip` e un `.xls`** —
+probabilmente documenti veri dentro un archivio — e, soprattutto, non guardava
+`snapshot/`, dove la passata di R7 aveva salvato **280 pagine HTML con hash**. Sono le
+fonti citate come prova, e per un comune che pubblica il piano *come pagina web* contengono
+il documento stesso. Le avevamo archiviate il giorno prima e non le stavamo leggendo.
+
+*Cura:* l'analisi non cerca piu' per estensione. Prende **tutti i file** e lascia decidere al
+contenuto, escludendo solo i nostri indici; e `--cartella snapshot` ora funziona.
+
+**(c) E una terza, trovata collaudando:** eseguire su `snapshot` sovrascriveva i risultati di
+`piani`. E' lo stesso difetto che `coerenza.py` aveva avuto, con la stessa cura — una
+funzione `out_per()` che da' a ogni cartella i propri file.
+
+*Lezione generale:* **il formato di un file non sta nel suo nome**, e un perimetro deciso
+dall'estensione decide anche che cosa non vedrai mai. Qui ha escluso per settimane un corpus
+che avevamo gia' in casa.

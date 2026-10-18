@@ -313,11 +313,25 @@ def main():
         limite = int(sys.argv[sys.argv.index('--limite') + 1])
 
     if not os.path.isdir(cartella):
-        print('Manca %s. Lo Stadio 4 (scripts/scarica.py) non e stato eseguito'
-              ' qui, oppure questa e una sessione cloud.' % cartella)
+        print('Manca %s. Lo Stadio 4 (scripts/scarica.py) o la passata di'
+              ' snapshot non sono\nstati eseguiti qui, oppure questa e una'
+              ' sessione cloud.' % cartella)
+        print('\nCartelle analizzabili: piani (predefinita), materiali,'
+              ' snapshot.')
+        print('   python -I scripts/fase2_accessibilita.py --cartella snapshot')
         return
     if not os.path.isdir(OUT):
         os.makedirs(OUT)
+
+    # Un file per cartella. Eseguirlo su `snapshot` non deve sovrascrivere i
+    # risultati di `piani`: e' lo stesso difetto che `coerenza.py` aveva e che
+    # la funzione `out_per` corregge li'. Due esecuzioni, due misure diverse,
+    # due file.
+    def out_per(nome):
+        base = os.path.basename(cartella.rstrip(os.sep)) or 'piani'
+        suff = '' if base == 'piani' else '_' + base
+        radice, est = os.path.splitext(nome)
+        return os.path.join(OUT, radice + suff + est)
 
     # Il manifest associa file -> comune. Senza, si lavora lo stesso: il nome
     # del file comincia con lo slug del comune.
@@ -332,7 +346,16 @@ def main():
     log_pypdf.addHandler(avvisi)
     log_pypdf.propagate = False      # non ristampare sul terminale
 
-    pdf = sorted(glob.glob(os.path.join(cartella, '*', '*.pdf')))
+    # NON si cerca per estensione. Lo Stadio 4 salva come `.pdf` qualunque
+    # cosa l'URL non dichiari altrimenti, quindi l'estensione non dice il
+    # formato: 109 dei file chiamati `.pdf` non lo sono, e 22 documenti veri
+    # hanno estensione `.zip` o `.xls` e sarebbero stati saltati in silenzio.
+    # Si prendono tutti i file e decide il contenuto (`analizza` guarda i
+    # primi byte). Esclusi solo i nostri indici.
+    INDICI = ('_manifest.csv', '_cartografie.csv', '_index.csv',
+              '_stato.csv', '_sonda.md')
+    pdf = sorted(f for f in glob.glob(os.path.join(cartella, '*', '*'))
+                 if os.path.isfile(f) and os.path.basename(f) not in INDICI)
     if limite:
         pdf = pdf[:limite]
     print('%d PDF da analizzare in %s\n' % (len(pdf), cartella))
@@ -353,12 +376,12 @@ def main():
               % (i, len(pdf), m['comune'][:40], m['pagine'],
                  m['testo_estraibile'], m['errore']))
 
-    scrivi(os.path.join(OUT, 'accessibilita.csv'), acc,
+    scrivi(out_per('accessibilita.csv'), acc,
            ['id_comune', 'comune', 'file', 'pagine', 'peso_mb', 'pdf_taggato',
             'lingua_dichiarata', 'titolo_metadato', 'testo_estraibile',
             'caratteri', 'caratteri_per_pagina', 'avvisi_font', 'formato',
             'alt_immagini', 'errore'])
-    scrivi(os.path.join(OUT, 'termini.csv'), term,
+    scrivi(out_per('termini.csv'), term,
            ['id_comune', 'comune', 'file', 'gruppo', 'termine', 'occorrenze',
             'pagine_distinte', 'pagine'])
 
@@ -432,7 +455,7 @@ def main():
     L += ['', '**Totale pagine da leggere: %d.** E questa, non il numero di'
           ' piani, la misura del lavoro che resta.' % tot_pag, '']
 
-    with io.open(os.path.join(OUT, '_sonda.md'), 'w', encoding='utf-8',
+    with io.open(out_per('_sonda.md'), 'w', encoding='utf-8',
                  newline='\n') as fh:
         fh.write('\n'.join(L) + '\n')
 
