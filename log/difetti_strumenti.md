@@ -201,3 +201,35 @@ compare.
 voci 7, 8 e 9 sono la stessa confusione in tre luoghi diversi — il resoconto scritto, la riga
 di riepilogo, il filtro di selezione — e ogni correzione ne ha scoperto un'altra più avanti.
 Correggere l'occorrenza che si è vista non basta: bisogna cercare chi altro legge quel campo.
+
+### 10. La nostra regola era più severa dello standard, e il costo era 40 URL
+
+Non un difetto di codice ma di **calibrazione**, e con un effetto misurabile sui risultati.
+
+La regola «in dubbio non si interroga» rifiutava di procedere ogni volta che il `robots.txt`
+non era leggibile: 403, 500, file servito come pagina HTML, errore di rete. L'**RFC 9309**,
+che codifica il protocollo robots, distingue invece i casi:
+
+| Stato del `robots.txt` | RFC 9309 | noi, prima |
+|---|---|---|
+| 4xx — «unavailable» | il crawler **può** accedere | rifiutavamo |
+| 5xx — «unreachable» | divieto completo | rifiutavamo ✓ |
+| servito come HTML | nessuna regola valida → nessuna restrizione | rifiutavamo |
+| errore di rete | irraggiungibile → divieto | rifiutavamo ✓ |
+
+**Il costo:** 44 URL non verificati, di cui una quarantina solo per la nostra severità. Fra
+questi i 403 dei bucket S3 e dei CDN — comportamento ordinario dell'infrastruttura, non una
+scelta del comune — e i `robots.txt` serviti come pagina HTML dai CMS comunali.
+
+Rifiutare in quei casi **inventa un divieto che il comune non ha espresso**, ed è il gemello
+di R11: come non si attribuisce al comune un ostacolo nostro, non gli si attribuisce una
+restrizione che non ha posto.
+
+*Cura:* `scripts/audit_robots.py` allineato all'RFC. Il 429 resta un rifiuto — è una
+richiesta di rallentare, non un permesso. Il divieto vero, `Disallow: /`, è intatto:
+verificato con un test che un robots vuoto consente e che `Disallow: /` blocca.
+
+⚠️ *Da confermare prima della pubblicazione:* l'interpretazione dell'RFC qui sopra viene da
+fonti che lo citano, non dal testo IETF originale. Va verificata su
+[datatracker.ietf.org/doc/rfc9309](https://datatracker.ietf.org/doc/rfc9309) prima di
+comparire nei metodi del paper.

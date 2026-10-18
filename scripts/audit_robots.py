@@ -46,16 +46,30 @@ def scarica_robots(host):
                     continue
                 ct = (r.headers.get('Content-Type') or '').lower()
                 testo = r.read(300 * 1024).decode('utf-8', 'replace')
-                # un robots.txt che e' in realta' una pagina HTML non vale
+                # Un robots.txt servito come pagina HTML non contiene regole
+                # valide. L'RFC 9309 prescrive di interpretare ciò che è
+                # interpretabile: da una pagina HTML non si ricava alcuna
+                # direttiva, quindi nessuna restrizione. Rifiutare equivarrebbe
+                # a inventare un divieto che il comune non ha espresso.
                 if 'html' in ct or testo.lstrip()[:1] == '<':
-                    return None, 'robots.txt non servito (pagina HTML)'
+                    return '', 'robots.txt servito come HTML: nessuna regola valida'
                 return testo, ''
         except urllib.error.HTTPError as e:
-            if e.code == 404:
-                return '', 'nessun robots.txt (404): tutto consentito'
-            return None, 'HTTP %s sul robots.txt' % e.code
+            # RFC 9309 §2.3.1.3 «Unavailable»: con uno stato 4xx il file e'
+            # indisponibile e il crawler PUO' accedere alle risorse. Vale per il
+            # 404 e vale per il 403, che e' il comportamento normale di un
+            # bucket S3 o di un CDN, non una scelta del comune.
+            # Eccezione: il 429 e' una richiesta di rallentare, non un permesso.
+            if e.code == 429:
+                return None, 'HTTP 429 sul robots.txt: rallentare, non procedere'
+            if 400 <= e.code < 500:
+                return '', 'robots.txt indisponibile (HTTP %s): RFC 9309, consentito' % e.code
+            # §2.3.1.4 «Unreachable»: con uno stato 5xx si assume il divieto
+            # completo. Qui restiamo severi perche' lo dice lo standard.
+            return None, 'HTTP %s sul robots.txt: irraggiungibile, divieto' % e.code
         except Exception as e:
             ultimo = type(e).__name__
+    # Errore di rete: il file non e' raggiungibile. Divieto, come per il 5xx.
     return None, 'robots.txt non raggiungibile (%s)' % ultimo
 
 
