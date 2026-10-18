@@ -453,7 +453,7 @@ def scrivi_cache(path, m, pagine):
 
 def conta_termini(pagine):
     """([(gruppo, termine, occorrenze, pagine_distinte, prime_pagine)],
-        {gruppo: set(pagine)})
+        {gruppo: set(pagine)}, {termine: set(pagine)})
 
     Conta PER SINGOLO TERMINE, non per gruppo. La prima versione aggregava, e
     l'aggregato nascondeva il problema: `vulnerabil*` stava nel gruppo
@@ -466,10 +466,13 @@ def conta_termini(pagine):
     stimato, e si puo' decidere quali termini valga la pena leggere.
 
     Ritorna anche l'INSIEME delle pagine per gruppo, che serve a sommare le
-    pagine una volta sola: vedi la voce 16 dei difetti.
+    pagine una volta sola (voce 17 dei difetti), e l'insieme per singolo
+    termine, che serve a chiedere se il gruppo e la misura che gli spetta
+    stanno sulla STESSA PAGINA (voce 18).
     """
     out = []
     per_gruppo = {}
+    per_termine = {}
     for gruppo, regex in RE_TERMINI.items():
         for r in regex:
             occ, pag = 0, set()
@@ -484,7 +487,8 @@ def conta_termini(pagine):
                 out.append((gruppo, r.pattern, occ, len(pag),
                             ' '.join(str(p) for p in sorted(pag)[:25])))
                 per_gruppo.setdefault(gruppo, set()).update(pag)
-    return out, per_gruppo
+                per_termine[r.pattern] = pag
+    return out, per_gruppo, per_termine
 
 
 def scrivi(path, righe, campi):
@@ -612,6 +616,9 @@ def main():
 
     acc, term = [], []
     da_cache = 0
+    # L'incrocio «nomina il gruppo» x «gli da' il canale», ai due livelli che
+    # vanno tenuti distinti: stessa pagina (stretto) e stesso comune (largo).
+    tipo_nominato, canale_pagina = {}, {}
     for i, p in enumerate(pdf, 1):
         pronto = None if ignora_cache else leggi_cache(p)
         if pronto:
@@ -623,7 +630,26 @@ def main():
         rif = per_file.get(m['file'], {})
         m['id_comune'] = rif.get('id_comune', '')
         m['comune'] = rif.get('comune') or os.path.basename(os.path.dirname(p))
-        righe, per_gruppo = conta_termini(pagine)
+        righe, per_gruppo, per_termine = conta_termini(pagine)
+        # La norma non dice «prevedere gli sms»: dice «invio di sms o avvisi
+        # testuali ALLE PERSONE con disabilita' uditiva/sorde». La misura
+        # conta se e' legata al gruppo. Contarla a livello di comune
+        # significava accettare che le persone sorde siano nominate a pagina
+        # 12 e gli sms a pagina 300 per ragioni scollegate: `sms` da solo
+        # compare su 450 pagine dei piani, quasi sempre come allertamento
+        # generico alla cittadinanza. Qui si chiede la COMPRESENZA SULLA
+        # STESSA PAGINA, che e' il legame piu' debole verificabile senza
+        # leggere, e si tiene anche il conteggio largo per confronto.
+        for g, (_, patt) in TIPO_MISURA.items():
+            pag_g = per_gruppo.get(g)
+            if not pag_g:
+                continue
+            tipo_nominato.setdefault(g, set()).add(m['comune'])
+            pag_mis = set()
+            for p_ in patt:
+                pag_mis |= per_termine.get(p_, set())
+            if pag_g & pag_mis:
+                canale_pagina.setdefault(g, set()).add(m['comune'])
         for gruppo, termine, occ, npag, prime in righe:
             term.append({'id_comune': m['id_comune'], 'comune': m['comune'],
                          'file': m['file'], 'gruppo': gruppo,
@@ -765,24 +791,33 @@ def main():
           'Comuni con almeno un documento leggibile: **%d**.' % len(tutti_com),
           '',
           '| Tipo (lessico della norma) | comuni che lo nominano | misura che'
-          ' la norma gli associa | comuni che la nominano |',
-          '|---|---|---|---|']
+          ' la norma gli associa | ...sulla **stessa pagina** | ...da qualche'
+          ' parte nel comune |',
+          '|---|---|---|---|---|']
     for g in ('tipo_motoria', 'tipo_uditiva', 'tipo_visiva',
               'tipo_intellettiva', 'tipo_sanitaria'):
         etich, patt = TIPO_MISURA[g]
-        chi = com_gruppo.get(g, set())
+        chi = tipo_nominato.get(g, set())
         con_misura = set()
         for p_ in patt:
             con_misura |= com_term.get(p_, set())
-        L += ['| `%s` | **%d** | %s | **%d** |'
+        L += ['| `%s` | **%d** | %s | **%d** | %d |'
               % (g.replace('tipo_', ''), len(chi), etich,
-                 len(chi & con_misura))]
-    L += ['', 'L ultima colonna conta i comuni che nominano **sia** il gruppo'
-          ' **sia** almeno una delle sue misure: e il numeratore che rende'
-          ' leggibile il conteggio dei formati accessibili. Resta un conteggio'
-          ' di parole, non una verifica che la misura sia operativa: quello e'
-          ' il lavoro di codifica, con la scala del §6 del codebook di Fase 2.',
-          '']
+                 len(canale_pagina.get(g, set())), len(chi & con_misura))]
+    L += ['', '**Le due ultime colonne sono due domande diverse, e la'
+          ' differenza fra loro e un dato.** La penultima chiede che il gruppo'
+          ' e la misura compaiano **sulla stessa pagina**: e il legame piu'
+          ' debole verificabile senza leggere, e la norma lo richiede'
+          ' espressamente («*invio di sms o avvisi testuali ALLE PERSONE con'
+          ' disabilita uditiva/sorde*»). L ultima li accetta ovunque nel'
+          ' comune, ed e **inaffidabile all insu**: `sms` da solo compare su'
+          ' centinaia di pagine dei piani come allertamento generico alla'
+          ' cittadinanza, senza alcun rapporto con le persone sorde. **Nel'
+          ' paper va la colonna stretta**; l altra serve solo a misurare'
+          ' quanto si sarebbe gonfiato il risultato.', '',
+          'Entrambe restano conteggi di parole, non verifiche che la misura'
+          ' sia operativa: quello e il lavoro di codifica, con la scala del §6'
+          ' del codebook di Fase 2.', '']
     datati = com_gruppo.get('lessico_datato', set())
     for p_ in (r'portator\w+ di handicap', r'invalid\w*',
                r'diversamente abil\w*'):
@@ -806,7 +841,15 @@ def main():
               'altrimenti i conteggi\ndi quei file vanno letti con cautela'
               ' (colonna `avvisi_font`).')
 
-    print('\nScritti in %s: accessibilita.csv, termini.csv, _sonda.md' % OUT)
+    # I nomi vanno chiesti a out_per(), non scritti fissi. Erano fissi, e la
+    # passata su `snapshot` annunciava di aver scritto `accessibilita.csv`
+    # mentre scriveva `accessibilita_snapshot.csv`: i suoi numeri sono stati
+    # letti come se fossero quelli dei piani. Voce 18 dei difetti.
+    print('\nScritti in %s:\n    %s\n    %s\n    %s'
+          % (OUT, os.path.basename(out_per('accessibilita.csv')),
+             os.path.basename(out_per('termini.csv')),
+             os.path.basename(out_per('_sonda.md'))))
+    print('\nCartella misurata: %s' % cartella)
     print('Pagine distinte da leggere (gruppi che nominano persone): %d'
           % tot_pag)
     print('Comprese misure, formati e procedure: %d' % tot_pert)

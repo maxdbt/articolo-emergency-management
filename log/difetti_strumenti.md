@@ -459,3 +459,56 @@ progetto quel relativo comincia con `..`: la cache **veniva scritta fuori** da
 scrivere dove non si crede di scrivere — e aggirava anche `.gitignore`. Corretto con
 appiattimento sotto `_fuori/` e una verifica di contenimento. **Trovato perché la prova
 end-to-end c'è stata**, non perché il codice fosse giusto.
+
+### 18. Il messaggio finale diceva di aver scritto file che non aveva scritto
+
+*Trovato il 18/10/2026, a valle di un falso allarme che ho dato io.*
+
+Lo script scrive un file per cartella — `accessibilita.csv` per `piani/`,
+`accessibilita_snapshot.csv` per `snapshot/` — ma il messaggio finale aveva i nomi **scritti
+fissi**: diceva sempre «*Scritti in …/fase2: accessibilita.csv, termini.csv, _sonda.md*»,
+anche quando scriveva i file con il suffisso. Non diceva nemmeno quale cartella aveva
+misurato.
+
+**Conseguenza reale.** Massimiliano ha lanciato le due passate che il RUNBOOK prescrive e mi
+ha riportato l'ultimo riepilogo — 195 pagine — credendo, come diceva il messaggio, che fosse
+quello dei piani. Io ho dedotto che il numero fosse **impossibile** (l'unione non può essere
+minore del termine più diffuso, 574) e ho sollevato l'allarme su un difetto nei dati che non
+c'era. Le cifre giuste erano due: **1.540 pagine per `piani/`**, 195 per le pagine HTML
+archiviate, dove un file è una pagina.
+
+L'allarme non è stato inutile — il vincolo aritmetico ha funzionato, e senza quel controllo
+avremmo pubblicato 195 come carico dei piani — ma **il tempo che è costato è colpa di un
+output che mentiva su che cosa aveva fatto.** In un progetto dove il messaggio dello script è
+spesso l'unica cosa che l'operatore vede, è un difetto di misura, non di cosmesi.
+
+*Cura:* i nomi si chiedono a `out_per()`, e il riepilogo stampa anche la cartella misurata.
+
+### 19. L'incrocio tipo × misura si accontentava della coincidenza, e gonfiava il risultato
+
+*Trovato nello stesso scambio, leggendo i conteggi veri.*
+
+La tabella «nomina il gruppo × gli dà il canale» della voce 16 contava i due fatti **a
+livello di comune**: bastava che da qualche parte nei documenti comparisse il gruppo e da
+qualche altra parte la misura. Sui dati veri `\bsms\b` compare su **450 pagine**, e nei
+piani di protezione civile «SMS» è quasi sempre l'allertamento generico alla cittadinanza.
+
+Quindi un comune che nomina le persone sorde a pagina 12 e gli SMS a pagina 300, per ragioni
+del tutto scollegate, risultava **aver dato il canale al gruppo uditivo**. È lo stesso
+difetto di `vulnerabil*` da un'altra porta: una parola che significa altro, contata come se
+significasse quel che ci serve. E **gonfiava nella direzione che fa comodo alla tesi del
+recepimento**, quindi è della specie peggiore.
+
+Il testo della norma dice esattamente dove sta il legame: «*invio di sms o avvisi testuali
+**alle persone** con disabilità uditiva/sorde*». La misura conta se è **legata al gruppo**.
+
+*Cura:* l'incrocio si fa sulla **compresenza nella stessa pagina** — il legame più debole
+verificabile senza leggere. Il conteggio largo resta in una seconda colonna, dichiarata
+inaffidabile all'insù, perché serve a una cosa sola: misurare quanto il risultato si sarebbe
+gonfiato. **Nel paper va la colonna stretta.**
+
+*Verificato su un caso costruito apposta:* un comune che nomina le persone sorde a pagina 1
+e gli SMS a pagina 3 entra nella colonna larga e **non** in quella stretta.
+
+*Nessuna passata lunga da rifare:* è la prima volta che la cache paga. Il ricalcolo dura
+minuti.
