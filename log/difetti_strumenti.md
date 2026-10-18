@@ -147,3 +147,35 @@ singola riga è corretta.** Il dato stava nel campo `nota` fin dall'inizio: ness
 letto. È la seconda volta in un giorno — dopo il tasso di decadimento — e **entrambe le
 volte l'errore andava nella direzione che rafforza la tesi del paper**. Non è un caso: è il
 verso in cui un ricercatore non controlla.
+
+### 8. Il riepilogo ripeteva l'errore della voce 7, e un ritentativo poteva impoverire il registro
+
+Due difetti trovati nell'output della seconda passata di ritentativo, **dentro il codice
+appena corretto per la voce 7**.
+
+**(a) La riga di riepilogo affermava un'esclusione che non c'era.** Stampava «5 URL non
+interrogati perché il `robots.txt` dell'host **esclude** il nostro agente» mentre il campo
+`nota` delle stesse righe diceva `robots.txt non raggiungibile (URLError)`. È esattamente la
+confusione della voce 7 — causa diversa, stessa etichetta — ripetuta nel resoconto da chi
+l'aveva appena diagnosticata.
+*Cura:* il riepilogo distingue ora `[ESCLUSI]` (scelta del comune) da
+`[ROBOTS ILLEGGIBILE]` (causa da accertare, forse nostra).
+
+**(b) Un secondo tentativo poteva sostituire un esito informativo con uno meno
+informativo.** A **Rimini** la prima passata aveva raggiunto i cinque URL (`http=0`,
+`TimeoutError`: sappiamo che l'host ha accettato la connessione e non ha risposto in tempo);
+la seconda non è riuscita nemmeno a leggere il `robots.txt`, quindi `http=robots`. La fusione
+sostituiva e basta, e il registro finiva per dire «bloccato da robots» di un host che invece
+avevamo interrogato.
+*Cura:* quando il nuovo esito differisce dal vecchio, la `nota` conserva il precedente
+(`[1o tentativo: http=0 TimeoutError]`). Nessuna regola di precedenza inventata: si
+conservano entrambi e decide chi legge.
+
+**(c)** Su una passata parziale la percentuale «NON più 200» è priva di senso, perché il
+denominatore sono i soli URL già falliti: dirà sempre una cifra alta (qui il 71%). Ora si
+stampa il conteggio con il denominatore esplicito, non il tasso.
+
+*Lezione generale:* **l'etichetta di un esito va riletta ogni volta che si tocca il codice
+che la produce.** Due delle otto voci di questo registro sono la stessa confusione fra «il
+comune ci esclude» e «non siamo riusciti a verificare», e la seconda è comparsa nella
+correzione della prima.

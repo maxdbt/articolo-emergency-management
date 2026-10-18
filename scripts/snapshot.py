@@ -275,7 +275,21 @@ def main():
         # parziale AGGIORNA le righe ritentate e conserva tutte le altre.
         # Scriverci sopra i soli 15 URL ritentati distruggerebbe la prova dei
         # 254 che rispondevano.
-        aggiornate = {r['url']: r for r in stato}
+        # Un secondo tentativo puo' essere MENO informativo del primo: a Rimini
+        # la prima passata aveva raggiunto gli URL (http=0, TimeoutError) e la
+        # seconda non ha nemmeno letto il robots.txt, cioe' http=robots. Se la
+        # riga nuova rimpiazzasse e basta, il registro direbbe «bloccato da
+        # robots» di un host che invece avevamo interrogato. L'esito precedente
+        # si conserva sempre nella nota.
+        aggiornate = {}
+        vecchie = {r['url']: r for r in precedenti}
+        for r in stato:
+            prima = vecchie.get(r['url'])
+            if prima is not None and str(prima['http']) != str(r['http']):
+                coda = ' [1o tentativo: http=%s %s]' % (
+                    prima['http'], (prima['nota'] or '').strip())
+                r = dict(r, nota=(r.get('nota') or '') + coda)
+            aggiornate[r['url']] = r
         unione = [aggiornate.get(r['url'], r) for r in precedenti]
         noti = {r['url'] for r in precedenti}
         unione += [r for r in stato if r['url'] not in noti]
@@ -294,8 +308,15 @@ def main():
     print('  esclusi da robots.txt (non interrogati): %d' % esclusi)
     print('  URL interrogati: %d' % chiesti)
     print('  copie salvate:   %d' % salvati)
-    print('  NON piu 200:     %d  (%.0f%% degli interrogati)'
-          % (morti, 100.0 * morti / chiesti if chiesti else 0))
+    if solo_falliti:
+        # Su una passata parziale la percentuale e' priva di senso: il
+        # denominatore sono i soli URL gia' falliti, quindi dira' sempre una
+        # cifra alta. Si stampa il conteggio, non il tasso.
+        print('  NON piu 200:     %d  (su %d ritentati: non e un tasso di'
+              ' decadimento)' % (morti, chiesti))
+    else:
+        print('  NON piu 200:     %d  (%.0f%% degli interrogati)'
+              % (morti, 100.0 * morti / chiesti if chiesti else 0))
     # Tre esiti diversi che la prima versione stampava insieme sotto
     # «non piu raggiungibili». Confonderli produce un numero falso: un 429 del
     # nostro proxy e un 404 del comune non misurano la stessa cosa (R11).
@@ -324,10 +345,24 @@ def main():
         print('    host: %s' % ', '.join(sorted({
             urllib.parse.urlsplit(r['url']).netloc for r in nostri})))
     if esclusi:
-        print('\n  [ROBOTS] %d URL non interrogati perche il robots.txt dell host'
-              ' esclude il nostro agente.' % esclusi)
-        print('    Non sono URL morti: sono URL che non abbiamo il diritto di'
-              ' chiedere. Vanno verificati da una persona con il proprio browser.')
+        # Separare le due cause: dire «l'host ci esclude» quando in realta' non
+        # siamo riusciti a LEGGERE il robots.txt e' lo stesso errore che la
+        # voce 7 di log/difetti_strumenti.md documenta, ripetuto nel riepilogo.
+        esclusi_veri = quelli(lambda r: str(r['http']) == 'robots'
+                              and 'escluso da robots' in (r['nota'] or ''))
+        illeggibili = quelli(lambda r: str(r['http']) == 'robots'
+                             and 'escluso da robots' not in (r['nota'] or ''))
+        if esclusi_veri:
+            print('\n  [ESCLUSI] %d URL: il robots.txt dell host **esclude** il'
+                  ' nostro agente. E una scelta del comune.' % len(esclusi_veri))
+            print('    Non sono URL morti: sono URL che non abbiamo il diritto di'
+                  ' chiedere. Li verifica una persona con il proprio browser.')
+        if illeggibili:
+            print('\n  [ROBOTS ILLEGGIBILE] %d URL: il robots.txt non e stato'
+                  ' letto (non raggiungibile, 403, 500, o servito come HTML).'
+                  % len(illeggibili))
+            print('    NON sono esclusioni: in dubbio non si interroga, ma la'
+                  ' causa puo essere la nostra rete. Vedi il campo `nota`.')
 
 
 def scrivi(path, righe):
