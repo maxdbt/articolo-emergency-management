@@ -111,19 +111,32 @@ def analizza(path):
 
 
 def conta_termini(pagine):
-    """[(gruppo, occorrenze, pagine_distinte, prime_pagine)]"""
+    """[(gruppo, termine, occorrenze, pagine_distinte, prime_pagine)]
+
+    Conta PER SINGOLO TERMINE, non per gruppo. La prima versione aggregava, e
+    l'aggregato nascondeva il problema: `vulnerabil*` stava nel gruppo
+    `fragilita` insieme a `fragil*` e `non autosufficien*`, ma in un piano di
+    protezione civile «vulnerabilita» e quasi sempre una proprieta' SISMICA
+    DEGLI EDIFICI, non una condizione sociale. Il codebook lo aveva gia'
+    documentato (§7, caso Ancona: «`vulnerabilita` e una proprieta' strutturale
+    degli edifici») e la lista dei termini ci e' cascata lo stesso.
+    Separando i termini il carico di lettura diventa misurabile invece che
+    stimato, e si puo' decidere quali termini valga la pena leggere.
+    """
     out = []
     for gruppo, regex in RE_TERMINI.items():
-        occ, pag = 0, set()
-        for i, testo in enumerate(pagine, 1):
-            if not testo:
-                continue
-            n = sum(len(r.findall(testo)) for r in regex)
-            if n:
-                occ += n
-                pag.add(i)
-        if occ:
-            out.append((gruppo, occ, len(pag), ' '.join(str(p) for p in sorted(pag)[:25])))
+        for r in regex:
+            occ, pag = 0, set()
+            for i, testo in enumerate(pagine, 1):
+                if not testo:
+                    continue
+                n = len(r.findall(testo))
+                if n:
+                    occ += n
+                    pag.add(i)
+            if occ:
+                out.append((gruppo, r.pattern, occ, len(pag),
+                            ' '.join(str(p) for p in sorted(pag)[:25])))
     return out
 
 
@@ -192,9 +205,10 @@ def main():
         m['id_comune'] = rif.get('id_comune', '')
         m['comune'] = rif.get('comune') or os.path.basename(os.path.dirname(p))
         acc.append(m)
-        for gruppo, occ, npag, prime in conta_termini(pagine):
+        for gruppo, termine, occ, npag, prime in conta_termini(pagine):
             term.append({'id_comune': m['id_comune'], 'comune': m['comune'],
-                         'file': m['file'], 'gruppo': gruppo, 'occorrenze': occ,
+                         'file': m['file'], 'gruppo': gruppo,
+                         'termine': termine, 'occorrenze': occ,
                          'pagine_distinte': npag, 'pagine': prime})
         print('  %3d/%d  %-40s %5s pp  %-12s %s'
               % (i, len(pdf), m['comune'][:40], m['pagine'],
@@ -205,7 +219,7 @@ def main():
             'lingua_dichiarata', 'titolo_metadato', 'testo_estraibile',
             'caratteri', 'caratteri_per_pagina', 'errore'])
     scrivi(os.path.join(OUT, 'termini.csv'), term,
-           ['id_comune', 'comune', 'file', 'gruppo', 'occorrenze',
+           ['id_comune', 'comune', 'file', 'gruppo', 'termine', 'occorrenze',
             'pagine_distinte', 'pagine'])
 
     # --- la lettura, che e' il punto ---
@@ -239,15 +253,22 @@ def main():
               % (sum(pag), pag[len(pag) // 2], pag[-1]), '']
 
     L += ['', '## Sonda di fattibilita della codifica di contenuto', '',
-          'Pagine da leggere per gruppo di termini — e la stima del lavoro'
-          ' che la Fase 2 richiede.', '',
-          '| Gruppo | file che lo citano | occorrenze | pagine da leggere |',
-          '|---|---|---|---|']
+          'Pagine da leggere **per singolo termine**. L\'aggregato per gruppo'
+          ' nascondeva che un solo termine puo pesare piu di tutti gli altri'
+          ' insieme, e non sempre per la ragione giusta.', '',
+          '| Gruppo | Termine | file | occorrenze | pagine |',
+          '|---|---|---|---|---|']
     for g in TERMINI:
-        righe = [t for t in term if t['gruppo'] == g]
-        L += ['| `%s` | %d | %d | %d |'
-              % (g, len(righe), sum(t['occorrenze'] for t in righe),
-                 sum(t['pagine_distinte'] for t in righe))]
+        righe = sorted((t for t in term if t['gruppo'] == g),
+                       key=lambda t: -t['pagine_distinte'])
+        for t_ in righe:
+            L += ['| `%s` | `%s` | %d | %d | %d |'
+                  % (g, t_['termine'], 1, t_['occorrenze'], t_['pagine_distinte'])]
+        if righe:
+            L += ['| **%s** | *totale* | %d | %d | **%d** |'
+                  % (g, len(set(t_['file'] for t_ in righe)),
+                     sum(t_['occorrenze'] for t_ in righe),
+                     sum(t_['pagine_distinte'] for t_ in righe))]
     tot_pag = sum(t['pagine_distinte'] for t in term)
     L += ['', '**Totale pagine da leggere: %d.** E questa, non il numero di'
           ' piani, la misura del lavoro che resta.' % tot_pag, '']
