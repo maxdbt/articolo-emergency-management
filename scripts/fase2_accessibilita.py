@@ -143,10 +143,15 @@ TERMINI = {
                           r'(?:intellettiv|psichic|cognitiv|mental)\w*',
                           r'ritardo\s+mental\w*', r'autism\w*', r'autistic\w*',
                           r'demenz\w*', r'alzheimer'],
+    # `elettromedical*` e `salvavita` stavano qui E fra le misure: il gruppo e
+    # il canale erano le stesse parole, e l'incrocio si confermava da se'
+    # (26 comuni su 31, contro 1 su 20 del gruppo uditivo). Restano contati,
+    # ma solo dal lato in cui la norma li mette — «assicurare la FORNITURA
+    # e/o il FUNZIONAMENTO di apparecchiature elettromedicali», cioe' la
+    # misura. Qui restano le CONDIZIONI, che sono il gruppo. Voce 20.
     'tipo_sanitaria': [r'patologi\w*(?:\s+\w+){0,2}\s+invalidant\w*',
                        r'effett\w*\s+invalidant\w*',
                        r'malatti\w*\s+(?:cronic|rar|degenerativ)\w*',
-                       r'elettromedical\w*', r'salvavita',
                        r'ossigeno[\s-]?terapi\w*', r'dialis\w*'],
     # Il lessico datato e' un indicatore in se' (§5.6 del codebook di Fase 2):
     # un piano che scrive «handicappati» nel 2024 dice qualcosa sul proprio
@@ -171,7 +176,7 @@ TERMINI = {
                         r'interpretariato',
                         r'interpret\w*\s+(?:in\s+)?(?:lingua dei segni|LIS)',
                         r'can[ei]\s+guida', r'caregiver', r'care\s+giver',
-                        r'telesoccorso'],
+                        r'telesoccorso', r'elettromedical\w*', r'salvavita'],
 }
 
 # Il gruppo nominato -> (etichetta, le misure che la norma gli associa).
@@ -470,6 +475,18 @@ def conta_termini(pagine):
     termine, che serve a chiedere se il gruppo e la misura che gli spetta
     stanno sulla STESSA PAGINA (voce 18).
     """
+    # Il testo si normalizza PRIMA di cercare, non pattern per pattern. In un
+    # PDF l'a capo cade dove capita, e la sillabazione spezza le parole a fine
+    # riga: «specifiche\nnecessita» e «conti-\nnuita terapeutica» non si
+    # trovano cercando con uno spazio letterale. Tutti i termini composti
+    # erano quindi sotto-contati, e fra loro c'e' `specifiche necessita`, che
+    # e' il titolo stesso delle Indicazioni. Si toglie la sillabazione, si
+    # riduce ogni sequenza di spazi a uno. Voce 21.
+    #
+    # Si fa QUI e non in `analizza`: nella cache il testo resta grezzo, cosi'
+    # cambiare la normalizzazione non costa una riestrazione.
+    pagine = [re.sub(r'\s+', ' ', re.sub(r'-\s*\n\s*', '', t or ''))
+              for t in pagine]
     out = []
     per_gruppo = {}
     per_termine = {}
@@ -818,6 +835,31 @@ def main():
           'Entrambe restano conteggi di parole, non verifiche che la misura'
           ' sia operativa: quello e il lavoro di codifica, con la scala del §6'
           ' del codebook di Fase 2.', '']
+    # Quanti tipi nomina ciascun comune: e' la domanda da cui e' nata questa
+    # misura, e la sua risposta diretta.
+    TIPI = ('tipo_motoria', 'tipo_uditiva', 'tipo_visiva',
+            'tipo_intellettiva', 'tipo_sanitaria')
+    con_tipo = set()
+    for g in TIPI:
+        con_tipo |= tipo_nominato.get(g, set())
+    generico = com_gruppo.get('disabilita', set()) | com_gruppo.get('fragilita', set())
+    dist = {}
+    for com in tutti_com:
+        k = sum(1 for g in TIPI if com in tipo_nominato.get(g, set()))
+        dist[k] = dist.get(k, 0) + 1
+    L += ['### Quanti tipi nomina ciascun comune', '',
+          '| tipi nominati | comuni |', '|---|---|']
+    for k in sorted(dist):
+        L += ['| %d | %d |' % (k, dist[k])]
+    L += ['', '**%d comuni su %d non nominano nemmeno un tipo.** Di questi,'
+          ' **%d** usano solo il lessico generico (`disabil*`, `fragil*`) e'
+          ' **%d** non nominano affatto la disabilita in questi termini.'
+          ' Nominare i tipi non e una raffinatezza lessicale: le misure che'
+          ' la norma prescrive sono **diverse per tipo**, e un piano che non'
+          ' distingue i gruppi non puo prescrivere misure distinte.'
+          % (len(tutti_com - con_tipo), len(tutti_com),
+             len((generico - con_tipo) & tutti_com),
+             len(tutti_com - generico - con_tipo)), '']
     datati = com_gruppo.get('lessico_datato', set())
     for p_ in (r'portator\w+ di handicap', r'invalid\w*',
                r'diversamente abil\w*'):

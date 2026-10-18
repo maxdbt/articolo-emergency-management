@@ -512,3 +512,57 @@ e gli SMS a pagina 3 entra nella colonna larga e **non** in quella stretta.
 
 *Nessuna passata lunga da rifare:* è la prima volta che la cache paga. Il ricalcolo dura
 minuti.
+
+### 20. La riga «sanitaria» dell'incrocio si confermava da sola
+
+*Trovato il 18/10/2026, controllando i primi numeri veri dell'incrocio.*
+
+Nella tabella tipo × misura le cinque righe davano 2, 1, 3, 1 e **26** comuni. Il 26 non era
+un risultato: `elettromedical*` e `salvavita` erano stati messi **sia** fra i termini che
+identificano il gruppo «condizioni che richiedono supporto sanitario o tecnologico» **sia**
+fra le misure che a quel gruppo spettano. «Nomina il gruppo» e «gli dà il canale» erano le
+**stesse parole**, quindi l'intersezione non poteva che essere piena. 26 su 31.
+
+Il controllo che l'ha fatto emergere è elementare e andava fatto prima di guardare i
+risultati: **i termini del gruppo e quelli della misura non devono intersecarsi.** Le altre
+quattro righe sono pulite — verificate una per una.
+
+*Cura:* i due termini restano contati, ma solo dal lato in cui li mette la norma —
+«*assicurare la fornitura e/o il funzionamento di apparecchiature elettromedicali*» è la
+misura, non la condizione. Nel gruppo restano le condizioni: patologie con effetti
+invalidanti, malattie croniche, dialisi, ossigenoterapia.
+
+*Reperto emerso dal controllo:* **`continuità terapeutica` compare in zero comuni** — ed è
+uno dei quattro obiettivi del decreto (§5.2 del codebook di Fase 2). Da verificare dopo la
+correzione della voce 21, che potrebbe averlo nascosto.
+
+### 21. Tutti i termini composti erano sotto-contati: lo spazio letterale e l'a capo
+
+*Trovato tirando il filo dello zero di `continuità terapeutica`.*
+
+Diversi pattern contenevano uno **spazio letterale**: `lingua dei segni`, `comunicazione
+aumentativa`, `specifiche necessità`, `rete di prossimità`, `easy to read`, `continuità
+terapeutica`, `portatori di handicap`. Ma nel testo estratto da un PDF l'a capo cade dove
+capita, e la sillabazione spezza le parole a fine riga: «*specifiche↵necessità*» e
+«*conti-↵nuità terapeutica*» **non si trovano** cercando con uno spazio.
+
+Ogni termine composto era quindi sotto-contato, in misura che dipende dall'impaginazione del
+documento — cioè **in modo non uniforme fra comuni**, il che è peggio di un errore costante.
+Fra i termini colpiti c'è `specifiche necessità`, che è il titolo stesso dell'atto di cui
+misuriamo l'attuazione.
+
+*Cura:* la normalizzazione si fa **sul testo, una volta, prima di cercare**, non pattern per
+pattern: si toglie la sillabazione di fine riga e si riduce ogni sequenza di spazi a uno.
+Correggere i pattern uno per uno avrebbe lasciato il difetto in agguato per il prossimo
+termine composto che qualcuno aggiunge.
+
+*Fatto in `conta_termini` e non in `analizza`, di proposito:* nella cache il testo resta
+grezzo, così cambiare la normalizzazione non costa una riestrazione.
+
+*Verificato su cinque casi costruiti apposta*, fra cui uno con sillabazione: tutti e cinque
+ora si trovano.
+
+*Avvertenza sulle cifre già pubblicate:* le occorrenze dei termini composti nelle versioni
+precedenti di `fase2/RISULTATI_accessibilita.md` — fra cui «`specifiche necessità` compare
+56 volte in 20 file» e i conteggi di LIS, CAA e easy-to-read — sono **limiti inferiori per
+un motivo in più di quelli già dichiarati**.
