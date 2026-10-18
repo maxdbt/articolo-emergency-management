@@ -178,6 +178,30 @@ occorrenze dei termini della disabilità **per singolo termine e con il numero d
 La misura del lavoro che resta non è il numero di piani, è il **numero di pagine da
 leggere**, che lo script stampa.
 
+### Questa passata va rifatta una volta, e una volta sola
+
+Due modifiche del 18/10/2026 (voci 16-17 dei difetti) cambiano che cosa la sonda misura, e
+richiedono di rileggere il testo:
+
+- **i cinque tipi di disabilità che la norma elenca** — motoria, uditiva, visiva,
+  intellettiva, supporto sanitario — più le misure che le Indicazioni attaccano a ciascuno,
+  e l'incrocio «nomina il gruppo» × «gli dà il canale». Prima si cercava solo `disabil*`, e
+  un piano che scrive «persone sorde» era invisibile;
+- **il totale delle pagine contate una volta sola** invece di una volta per termine.
+
+```
+python -I scripts/fase2_accessibilita.py            # ricostruisce la cache: è la passata lunga
+python -I scripts/fase2_accessibilita.py --cartella snapshot
+```
+
+⚠️ **Costa come le precedenti — ed è l'ultima che costa.** Il testo estratto finisce in
+`fase2/_cache/` (non versionata, si ricrea da `piani/`): da lì in avanti cambiare la lista
+dei termini e rilanciare **dura minuti**, perché si riconta su un testo già estratto. La
+cache serve anche da ripresa: se l'esecuzione si interrompe, basta rilanciarla e riparte da
+dove era, invece di ricominciare. Un documento riscaricato invalida da sé la propria voce
+(la validità è legata a dimensione e data del file). `--ignora-cache` forza la
+riestrazione completa.
+
 ## 4. OCR delle delibere in scansione
 
 ```

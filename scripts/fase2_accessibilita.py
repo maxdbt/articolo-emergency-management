@@ -22,6 +22,11 @@ Uso:
     python -I scripts/fase2_accessibilita.py
     python -I scripts/fase2_accessibilita.py --cartella piani
     python -I scripts/fase2_accessibilita.py --limite 20      # prova rapida
+    python -I scripts/fase2_accessibilita.py --ignora-cache   # riestrae tutto
+
+Il testo estratto si tiene in `fase2/_cache/` (non versionata). La prima
+passata costa come sempre; da li in avanti cambiare la lista dei termini e
+rilanciare dura minuti, e un'esecuzione interrotta riprende da dove era.
 
 Produce:
     fase2/accessibilita.csv   una riga per file: §5.5 piu' le metriche di base
@@ -30,7 +35,9 @@ Produce:
 """
 import csv
 import glob
+import gzip
 import io
+import json
 import logging
 import os
 import re
@@ -93,10 +100,136 @@ TERMINI = {
                      r'stranier\w*'],
     'procedure': [r'evacuazion\w* preventiv\w*', r'rete di prossimit\w*',
                   r'continuit\w* terapeutic\w*', r'\bSVEI\b'],
+    # --- I TIPI DI DISABILITA' ---------------------------------------------
+    # Fino alla v1 di questo script si cercava solo `disabil*`, `fragil*`,
+    # `non autosufficien*`: termini GENERICI. Un piano che scrive «persone
+    # sorde» o «non vedenti» senza mai scrivere «disabilita'» era invisibile
+    # alla sonda, e un piano che scrive «disabili» e chiude la questione era
+    # indistinguibile da uno che nomina i cinque tipi uno per uno. La seconda
+    # cosa e' il difetto piu' grave, perche' e' esattamente la differenza che
+    # la norma impone.
+    #
+    # La tassonomia non e' nostra: le Indicazioni 2025 la danno DUE VOLTE, e
+    # chiusa. Al §2.1 fra le condizioni da considerare nella pianificazione:
+    #   «persone con: - disabilita' MOTORIA; - disabilita' SENSORIALE (visiva,
+    #   uditiva); - disabilita' INTELLETTIVA E PSICHICA; - PATOLOGIE CON
+    #   EFFETTI INVALIDANTI; - condizioni che richiedono specifico SUPPORTO di
+    #   tipo assistenziale, sanitario, TECNOLOGICO»
+    # e al §2.2 fra le informazioni di base da acquisire:
+    #   «tipologia di disabilita' (motoria, sensoriale - visiva, uditiva-,
+    #   cognitiva, intellettiva e psichica)»
+    # Si misura quella, non un elenco di senso comune: e' la stessa regola che
+    # la voce 15 dei difetti ha stabilito a sue spese — in una ricerca su un
+    # oggetto normato i termini di ricerca si ricavano dal testo della norma.
+    #
+    # Prudenza nei pattern, in direzione del sotto-conteggio (R9): `motor*`,
+    # `visiv*` e `uditiv*` da soli in un piano di protezione civile sono
+    # «motopompa», «impatto visivo», «segnale uditivo», quindi si richiede il
+    # composto. `ciec*` da solo prende «vicolo cieco»: si accettano solo le
+    # forme che in italiano si usano per le persone (`ciechi`, `cieche`,
+    # `cecita`), perdendo «il cieco» al singolare. Meglio mancare un caso che
+    # contarne uno falso.
+    'tipo_motoria': [r'(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+motor\w*',
+                     r'mobilit\w*\s+ridott\w*', r'deambulant\w*',
+                     r'deambulazion\w*', r'carrozzin\w*', r'sedi\w*\s+a\s+rotelle',
+                     r'allettat\w*', r'paraples\w*', r'tetraples\w*'],
+    'tipo_uditiva': [r'(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+uditiv\w*',
+                     r'sord\w*', r'non\s+udent\w*', r'ipoacus\w*',
+                     r'audioles\w*'],
+    'tipo_visiva': [r'(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+visiv\w*',
+                    r'non\s+vedent\w*', r'ipovedent\w*', r'ciech[ie]\b',
+                    r'cecit[àa]', r'videoles\w*', r'sordo[- ]?ciec\w*'],
+    'tipo_intellettiva': [r'(?:disabilit|disturb|deficit|menomazion)\w*\s+'
+                          r'(?:intellettiv|psichic|cognitiv|mental)\w*',
+                          r'ritardo\s+mental\w*', r'autism\w*', r'autistic\w*',
+                          r'demenz\w*', r'alzheimer'],
+    'tipo_sanitaria': [r'patologi\w*(?:\s+\w+){0,2}\s+invalidant\w*',
+                       r'effett\w*\s+invalidant\w*',
+                       r'malatti\w*\s+(?:cronic|rar|degenerativ)\w*',
+                       r'elettromedical\w*', r'salvavita',
+                       r'ossigeno[\s-]?terapi\w*', r'dialis\w*'],
+    # Il lessico datato e' un indicatore in se' (§5.6 del codebook di Fase 2):
+    # un piano che scrive «handicappati» nel 2024 dice qualcosa sul proprio
+    # aggiornamento. `portator* di handicap`, `invalid*` e `diversamente
+    # abil*` restano nel gruppo `disabilita`, dove sono da sempre: si leggono
+    # da `termini.csv` per nome, non si duplicano qui.
+    'lessico_datato': [r'handicappat\w*', r'sordomut\w*', r'minorat\w*',
+                       r'subnormal\w*'],
+    # --- LE MISURE CHE LA NORMA ASSOCIA A CIASCUN TIPO --------------------
+    # Nominare il gruppo e dargli il canale sono due cose diverse, ed e' la
+    # distinzione che il risultato principale della Fase 2 richiede per
+    # essere interpretato: «LIS: 2 comuni» non si legge senza sapere quanti
+    # comuni nominano le persone sorde. Le misure qui sotto sono quelle che il
+    # testo delle Indicazioni attacca espressamente a un tipo.
+    'misure_per_tipo': [r'\bsms\b', r'avvis\w*\s+testual\w*',
+                        r'segnal\w*\s+(?:luminos|visiv)\w*',
+                        r'segnal\w*\s+(?:sonor|acustic)\w*',
+                        r'figur\w*\s+di\s+prossimit\w*',
+                        r'mezz\w*\s+idone\w*\s+al\s+trasporto',
+                        r'trasport\w*\s+(?:special\w*|dedicat\w*|attrezzat\w*)',
+                        r'servizi\s+igienic\w*\s+accessibil\w*',
+                        r'interpretariato',
+                        r'interpret\w*\s+(?:in\s+)?(?:lingua dei segni|LIS)',
+                        r'can[ei]\s+guida', r'caregiver', r'care\s+giver',
+                        r'telesoccorso'],
 }
+
+# Il gruppo nominato -> (etichetta, le misure che la norma gli associa).
+# Serve a produrre l'incrocio «nomina il gruppo» x «gli da' il canale». Ogni
+# pattern citato qui deve esistere in TERMINI, altrimenti non viene contato da
+# nessuna parte: `verifica_pattern()` lo controlla all'avvio.
+TIPO_MISURA = {
+    'tipo_motoria': ('trasporto senza barriere, servizi igienici accessibili',
+                     [r'mezz\w*\s+idone\w*\s+al\s+trasporto',
+                      r'trasport\w*\s+(?:special\w*|dedicat\w*|attrezzat\w*)',
+                      r'servizi\s+igienic\w*\s+accessibil\w*']),
+    'tipo_uditiva': ('sms o avvisi testuali, segnale luminoso, LIS, sottotitoli',
+                     [r'\bsms\b', r'avvis\w*\s+testual\w*',
+                      r'segnal\w*\s+(?:luminos|visiv)\w*', r'\bLIS\b',
+                      r'lingua dei segni', r'sottotitol\w*', r'interpretariato']),
+    'tipo_visiva': ('segnale sonoro riconoscibile, braille',
+                    [r'segnal\w*\s+(?:sonor|acustic)\w*', r'braille',
+                     r'can[ei]\s+guida']),
+    'tipo_intellettiva': ('easy to read, CAA, figure di prossimita',
+                          [r'easy[ -]to[ -]read', r'\bCAA\b',
+                           r'comunicazione aumentativa',
+                           r'figur\w*\s+di\s+prossimit\w*']),
+    'tipo_sanitaria': ('apparecchiature elettromedicali, farmaci salvavita,'
+                       ' continuita terapeutica',
+                       [r'elettromedical\w*', r'salvavita',
+                        r'continuit\w* terapeutic\w*']),
+}
+
+# I gruppi che nominano PERSONE. Il carico di lettura si misura su questi:
+# `ambigui_da_disambiguare` ne sta fuori per costruzione (voce 15 dei
+# difetti), e le misure e i formati si leggono comunque ma non definiscono il
+# carico.
+GRUPPI_PERSONE = ('disabilita', 'fragilita', 'tipo_motoria', 'tipo_uditiva',
+                  'tipo_visiva', 'tipo_intellettiva', 'tipo_sanitaria',
+                  'lessico_datato', 'altri_gruppi')
+GRUPPI_FUORI_CARICO = ('ambigui_da_disambiguare',)
 
 RE_TERMINI = {g: [re.compile(p, re.IGNORECASE) for p in ps]
               for g, ps in TERMINI.items()}
+
+
+def verifica_pattern():
+    """Un pattern citato in TIPO_MISURA ma assente da TERMINI non viene
+    contato da nessuna parte, e l'incrocio lo darebbe a zero senza dirlo: uno
+    zero che sembra un risultato sul comune ed e' un difetto nostro (R11)."""
+    noti = set()
+    for ps in TERMINI.values():
+        noti.update(ps)
+    mancanti = [p for _, ps in TIPO_MISURA.values() for p in ps
+                if p not in noti]
+    if mancanti:
+        print('DIFETTO nello script: questi pattern sono citati in'
+              ' TIPO_MISURA ma non\nesistono in TERMINI, quindi non vengono'
+              ' contati:')
+        for p in mancanti:
+            print('    %s' % p)
+        return False
+    return True
 
 
 def mb(path):
@@ -241,8 +374,86 @@ def analizza(path, avvisi=None):
     return m, pagine
 
 
+CACHE = os.path.join(OUT, '_cache')
+
+
+def via_cache(path):
+    """Il percorso della cache per un documento, SEMPRE dentro fase2/_cache.
+
+    La prima versione faceva `relpath(path, BASE)` e lo attaccava a CACHE. Per
+    un documento fuori dall'albero del progetto — una prova, `--cartella` su
+    un percorso assoluto — quel relativo comincia con `..`, e la cache veniva
+    scritta fuori dalla cartella prevista: la prova end-to-end si e' creata
+    `/home/user/tmp/...`, un albero nuovo di zecca, in silenzio. Scrivere dove
+    non si crede di scrivere e' il difetto 13 un'altra volta (la passata su
+    `snapshot` che sovrascrisse `piani`), e qui aggira anche `.gitignore`.
+    Fuori dall'albero si appiattisce il percorso e si tiene tutto sotto
+    `_fuori/`.
+    """
+    ap = os.path.abspath(path)
+    rel = os.path.relpath(ap, BASE)
+    if rel.startswith(os.pardir) or os.path.isabs(rel):
+        rel = os.path.join('_fuori', re.sub(r'[^A-Za-z0-9_.-]', '_',
+                                            ap.lstrip(os.sep)))
+    f = os.path.normpath(os.path.join(CACHE, rel + '.json.gz'))
+    if not f.startswith(os.path.normpath(CACHE) + os.sep):
+        return None          # non si scrive mai fuori: meglio senza cache
+    return f
+
+
+def leggi_cache(path):
+    """Il testo estratto, se e' gia' stato estratto da QUESTO file.
+
+    L'estrazione e' tutto il costo di questo script: ore, su 600 documenti.
+    Il conteggio dei termini invece costa secondi. Finche' le due cose stavano
+    insieme, cambiare un termine — che e' accaduto tre volte in due giorni e
+    accadra' ancora — significava rileggere ventimila pagine di PDF per
+    ricontare parole su un testo che non era cambiato. La cache separa il
+    costo dalla decisione: la prima passata dopo questa modifica costa come le
+    altre, le successive durano minuti. Serve anche da ripresa: un'esecuzione
+    interrotta a meta' riparte da dove era, invece di ricominciare.
+
+    La validita' si lega a dimensione e data del file, non al nome: un
+    documento riscaricato (i 25 comuni delle voci 11-12) invalida la sua voce
+    da se'.
+    """
+    f = via_cache(path)
+    if not f or not os.path.isfile(f):
+        return None
+    try:
+        st = os.stat(path)
+        with gzip.open(f, 'rt', encoding='utf-8') as fh:
+            d = json.load(fh)
+        if (d.get('v') != 1 or d.get('peso') != st.st_size
+                or d.get('mtime') != int(st.st_mtime)):
+            return None
+        return dict(d['metriche']), d['pagine']
+    except Exception:
+        return None          # una cache illeggibile e' una cache assente
+
+
+def scrivi_cache(path, m, pagine):
+    f = via_cache(path)
+    if not f:
+        return
+    try:
+        d = os.path.dirname(f)
+        if not os.path.isdir(d):
+            os.makedirs(d)
+        st = os.stat(path)
+        tmp = f + '.tmp'
+        with gzip.open(tmp, 'wt', encoding='utf-8') as fh:
+            json.dump({'v': 1, 'peso': st.st_size, 'mtime': int(st.st_mtime),
+                       'metriche': m, 'pagine': pagine}, fh)
+        os.replace(tmp, f)   # mai un file di cache a metà
+    except Exception as e:
+        print('      (cache non scritta per %s: %s)'
+              % (os.path.basename(path), e))
+
+
 def conta_termini(pagine):
-    """[(gruppo, termine, occorrenze, pagine_distinte, prime_pagine)]
+    """([(gruppo, termine, occorrenze, pagine_distinte, prime_pagine)],
+        {gruppo: set(pagine)})
 
     Conta PER SINGOLO TERMINE, non per gruppo. La prima versione aggregava, e
     l'aggregato nascondeva il problema: `vulnerabil*` stava nel gruppo
@@ -253,8 +464,12 @@ def conta_termini(pagine):
     degli edifici») e la lista dei termini ci e' cascata lo stesso.
     Separando i termini il carico di lettura diventa misurabile invece che
     stimato, e si puo' decidere quali termini valga la pena leggere.
+
+    Ritorna anche l'INSIEME delle pagine per gruppo, che serve a sommare le
+    pagine una volta sola: vedi la voce 16 dei difetti.
     """
     out = []
+    per_gruppo = {}
     for gruppo, regex in RE_TERMINI.items():
         for r in regex:
             occ, pag = 0, set()
@@ -268,7 +483,8 @@ def conta_termini(pagine):
             if occ:
                 out.append((gruppo, r.pattern, occ, len(pag),
                             ' '.join(str(p) for p in sorted(pag)[:25])))
-    return out
+                per_gruppo.setdefault(gruppo, set()).update(pag)
+    return out, per_gruppo
 
 
 def scrivi(path, righe, campi):
@@ -325,6 +541,9 @@ def main():
     limite = None
     if '--limite' in sys.argv:
         limite = int(sys.argv[sys.argv.index('--limite') + 1])
+    ignora_cache = '--ignora-cache' in sys.argv
+    if not verifica_pattern():
+        return
 
     if not os.path.isdir(cartella):
         print('Manca %s. Lo Stadio 4 (scripts/scarica.py) o la passata di'
@@ -392,25 +611,48 @@ def main():
     print('%d PDF da analizzare in %s\n' % (len(pdf), cartella))
 
     acc, term = [], []
+    da_cache = 0
     for i, p in enumerate(pdf, 1):
-        m, pagine = analizza(p, avvisi)
+        pronto = None if ignora_cache else leggi_cache(p)
+        if pronto:
+            m, pagine = pronto
+            da_cache += 1
+        else:
+            m, pagine = analizza(p, avvisi)
+            scrivi_cache(p, m, pagine)
         rif = per_file.get(m['file'], {})
         m['id_comune'] = rif.get('id_comune', '')
         m['comune'] = rif.get('comune') or os.path.basename(os.path.dirname(p))
-        acc.append(m)
-        for gruppo, termine, occ, npag, prime in conta_termini(pagine):
+        righe, per_gruppo = conta_termini(pagine)
+        for gruppo, termine, occ, npag, prime in righe:
             term.append({'id_comune': m['id_comune'], 'comune': m['comune'],
                          'file': m['file'], 'gruppo': gruppo,
                          'termine': termine, 'occorrenze': occ,
                          'pagine_distinte': npag, 'pagine': prime})
-        print('  %3d/%d  %-40s %5s pp  %-12s %s'
+        # Le pagine si contano UNA VOLTA. Vedi la voce 16 dei difetti.
+        u_pers, u_tutte = set(), set()
+        for g, pag in per_gruppo.items():
+            if g in GRUPPI_PERSONE:
+                u_pers |= pag
+            if g not in GRUPPI_FUORI_CARICO:
+                u_tutte |= pag
+        m['pagine_persone'] = len(u_pers)
+        m['pagine_pertinenti'] = len(u_tutte)
+        acc.append(m)
+        print('  %3d/%d  %-40s %5s pp  %-12s %s%s'
               % (i, len(pdf), m['comune'][:40], m['pagine'],
-                 m['testo_estraibile'], m['errore']))
+                 m['testo_estraibile'], m['errore'],
+                 ' (da cache)' if pronto else ''))
+
+    if da_cache:
+        print('\n%d file su %d letti dalla cache del testo (%s): nessuna'
+              ' riestrazione.' % (da_cache, len(pdf), CACHE))
 
     scrivi(out_per('accessibilita.csv'), acc,
            ['id_comune', 'comune', 'file', 'pagine', 'peso_mb', 'pdf_taggato',
             'lingua_dichiarata', 'titolo_metadato', 'testo_estraibile',
-            'caratteri', 'caratteri_per_pagina', 'avvisi_font', 'formato',
+            'caratteri', 'caratteri_per_pagina', 'pagine_persone',
+            'pagine_pertinenti', 'avvisi_font', 'formato',
             'alt_immagini', 'errore'])
     scrivi(out_per('termini.csv'), term,
            ['id_comune', 'comune', 'file', 'gruppo', 'termine', 'occorrenze',
@@ -487,9 +729,70 @@ def main():
         L += ['| `%s` | `%s` | %d | %d | **%d** | %.1f%% |'
               % (g, termine, len(v_['file']), v_['occ'], v_['pag'],
                  100.0 * v_['pag'] / tutte)]
-    tot_pag = sum(t['pagine_distinte'] for t in term)
-    L += ['', '**Totale pagine da leggere: %d.** E questa, non il numero di'
-          ' piani, la misura del lavoro che resta.' % tot_pag, '']
+    # Il totale NON e' la somma della colonna qui sopra. Quella somma conta
+    # una pagina tante volte quanti sono i termini che vi compaiono, e una
+    # pagina con «disabili» e «anziani» insieme vale due: e' il difetto 16.
+    # Le pagine vere si contano per file, sull'unione degli insiemi.
+    somma_termini = sum(t['pagine_distinte'] for t in term)
+    tot_pag = sum(a.get('pagine_persone') or 0 for a in acc)
+    tot_pert = sum(a.get('pagine_pertinenti') or 0 for a in acc)
+    L += ['', '⚠️ **La colonna `pagine` qui sopra non si somma.** Una pagina'
+          ' che contiene due termini compare in due righe: sommarle conta la'
+          ' stessa pagina due volte. La somma ingenua darebbe **%d**.'
+          % somma_termini, '',
+          '**Pagine distinte da leggere: %d** — unione degli insiemi, contate'
+          ' una volta per file, sui soli gruppi che nominano persone.'
+          % tot_pag, '',
+          'Comprendendo anche formati accessibili, misure per tipo, procedure'
+          ' e barriere architettoniche: **%d pagine**. Resta fuori'
+          ' `ambigui_da_disambiguare`.' % tot_pert, '']
+
+    # --- i tipi di disabilita', che e' la domanda che la norma pone ---------
+    com_term = {}
+    for t_ in term:
+        com_term.setdefault(t_['termine'], set()).add(t_['comune'])
+    com_gruppo = {}
+    for t_ in term:
+        com_gruppo.setdefault(t_['gruppo'], set()).add(t_['comune'])
+    tutti_com = set(a['comune'] for a in ok)
+    L += ['', '## I cinque tipi di disabilita, e se il piano da a ciascuno il'
+          ' suo canale', '',
+          'Le Indicazioni 2025 elencano i tipi in modo chiuso e, per ognuno,'
+          ' nominano la misura che gli serve. Sono due domande distinte:'
+          ' **il piano nomina il gruppo?** e **gli da il canale?** Un piano'
+          ' che scrive «disabili» e chiude la questione non puo fare ne una'
+          ' ne l altra.', '',
+          'Comuni con almeno un documento leggibile: **%d**.' % len(tutti_com),
+          '',
+          '| Tipo (lessico della norma) | comuni che lo nominano | misura che'
+          ' la norma gli associa | comuni che la nominano |',
+          '|---|---|---|---|']
+    for g in ('tipo_motoria', 'tipo_uditiva', 'tipo_visiva',
+              'tipo_intellettiva', 'tipo_sanitaria'):
+        etich, patt = TIPO_MISURA[g]
+        chi = com_gruppo.get(g, set())
+        con_misura = set()
+        for p_ in patt:
+            con_misura |= com_term.get(p_, set())
+        L += ['| `%s` | **%d** | %s | **%d** |'
+              % (g.replace('tipo_', ''), len(chi), etich,
+                 len(chi & con_misura))]
+    L += ['', 'L ultima colonna conta i comuni che nominano **sia** il gruppo'
+          ' **sia** almeno una delle sue misure: e il numeratore che rende'
+          ' leggibile il conteggio dei formati accessibili. Resta un conteggio'
+          ' di parole, non una verifica che la misura sia operativa: quello e'
+          ' il lavoro di codifica, con la scala del §6 del codebook di Fase 2.',
+          '']
+    datati = com_gruppo.get('lessico_datato', set())
+    for p_ in (r'portator\w+ di handicap', r'invalid\w*',
+               r'diversamente abil\w*'):
+        datati |= com_term.get(p_, set())
+    L += ['**Lessico datato:** %d comuni su %d usa almeno una fra'
+          ' «handicappati», «portatori di handicap», «invalidi»,'
+          ' «sordomuti», «minorati», «diversamente abili». Il lessico e un'
+          ' indicatore in se (§5.6 del codebook di Fase 2): non misura la'
+          ' qualita della misura, misura l aggiornamento del documento.'
+          % (len(datati), len(tutti_com)), '']
 
     with io.open(out_per('_sonda.md'), 'w', encoding='utf-8',
                  newline='\n') as fh:
@@ -504,7 +807,11 @@ def main():
               ' (colonna `avvisi_font`).')
 
     print('\nScritti in %s: accessibilita.csv, termini.csv, _sonda.md' % OUT)
-    print('Pagine da leggere per la codifica di contenuto: %d' % tot_pag)
+    print('Pagine distinte da leggere (gruppi che nominano persone): %d'
+          % tot_pag)
+    print('Comprese misure, formati e procedure: %d' % tot_pert)
+    print('La cache del testo e in %s: la prossima passata, se i documenti'
+          ' non cambiano,\ndura minuti. Non va su GitHub.' % CACHE)
 
 
 if __name__ == '__main__':

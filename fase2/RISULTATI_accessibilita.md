@@ -58,6 +58,16 @@ contenuto. Un piano potrebbe prevedere l'interpretariato senza usare l'acronimo.
 documenti che sono scansioni (sotto) sono **invisibili a questo conteggio**: il loro testo
 non esiste. La cifra è quindi un **limite inferiore**.
 
+⚠️ **E c'è un secondo motivo per cui è un limite inferiore, scoperto il 18/10/2026** (voce
+16 dei difetti). La sonda cercava solo termini **generici** — `disabil*`, `fragil*`, `non
+autosufficien*` — e non i tipi che la norma elenca uno per uno: un piano che scrive «persone
+sorde» o «non vedenti» senza mai scrivere «disabilità» **non compariva**. Soprattutto,
+mancava la domanda che rende leggibile questa tabella: **quanti comuni nominano le persone
+sorde?** Se nessuno le nomina, «LIS: 2» dice che il gruppo è assente dai piani; se molti le
+nominano e due sole prevedono la LIS, dice che il gruppo è nominato e lasciato senza canale.
+Sono due reperti diversi e solo il secondo è un'inadempienza a una prescrizione. La prossima
+passata produce l'incrocio.
+
 ## 2. L'accessibilità del documento che pianifica l'inclusione
 
 | Misura | n | % dei 402 leggibili |
@@ -93,6 +103,15 @@ guida AgID impongono, per un documento non accessibile, un sommario accessibile 
 canale di contatto. Un piano in scansione senza nessuno dei due è una doppia inadempienza.
 
 ## 3. La sonda: quante pagine resta da leggere davvero
+
+> ⚠️ **Le due cifre di questo paragrafo — 4.379 e 2.219 — sono sovrastime, e la ragione è
+> un difetto nostro** (voce 17 dei difetti, trovata il 18/10/2026). Erano la **somma** della
+> colonna «pagine» per termine, e quella somma conta una pagina tante volte quanti sono i
+> termini che vi compaiono: una pagina con «disabili» e «anziani» valeva due. Sul corpus di
+> prova il fattore è **2,75**. Il rapporto fra i termini resta valido — è la stessa misura
+> per tutti — ma **il totale va riletto dopo la prossima passata**, che lo calcola
+> sull'unione degli insiemi. La cifra vera sarà sensibilmente più bassa, cioè il lavoro che
+> resta è meno di quanto scritto qui.
 
 **4.379 pagine** in totale. Ma la metà non riguarda le persone:
 

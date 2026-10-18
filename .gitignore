@@ -38,3 +38,9 @@ tmp_*/
 # ambiente virtuale locale, si ricrea
 .venv/
 venv/
+
+# la cache del testo estratto dai piani: si ricrea da `piani/`, pesa come il
+# corpus, e contiene il testo integrale dei documenti. Resta locale come i
+# documenti da cui viene. I risultati (accessibilita.csv, termini.csv,
+# _sonda.md) si versionano: la cache no.
+fase2/_cache/

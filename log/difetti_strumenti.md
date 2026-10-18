@@ -375,3 +375,87 @@ precedente.
 *Lezione generale:* **in una ricerca su un oggetto normato, i termini di ricerca si
 ricavano dal testo della norma.** Il senso comune sceglie le parole che *noi* useremmo, non
 quelle che l'oggetto usa — e quando le due divergono, si misura il rumore.
+
+### 16. Il lessico era solo generico: un piano che dice «persone sorde» era invisibile
+
+*Trovato il 18/10/2026, su domanda di Massimiliano: «non sarebbe il caso di inserire tipi
+specifici di disabilità nella ricerca come ciechi, non vedenti, sordi ecc?»*
+
+La sonda cercava `disabil*`, `fragil*`, `non autosufficien*`, `portator* di handicap`,
+`invalid*`, `diversamente abil*`: **tutti termini generici**. Due conseguenze, e la seconda
+è peggiore della prima.
+
+**(a) Mancato recupero.** Un piano che scrive «persone sorde», «non vedenti», «mobilità
+ridotta» senza mai scrivere «disabilità» non compariva nella sonda, e le sue pagine non
+entravano nel carico di lettura. Il conteggio dei formati accessibili — LIS 2, braille 2,
+CAA 0 — è un **limite inferiore** anche per questa ragione, non solo per le scansioni.
+
+**(b) La distinzione che la norma impone non era misurabile.** Le Indicazioni 2025 elencano
+i tipi di disabilità **in modo chiuso**, due volte (§2.1 fra le condizioni da considerare,
+§2.2 fra le informazioni di base da acquisire), e **a ciascun tipo attaccano la misura che
+gli serve**: sms e avvisi testuali per le persone sorde, segnale sonoro riconoscibile per le
+persone cieche, LIS/CAA/easy-to-read per disabilità cognitiva e sensoriale, figure di
+prossimità per la disabilità intellettiva, trasporto senza barriere e servizi igienici
+accessibili per la disabilità motoria, elettromedicali e farmaci salvavita per le condizioni
+che richiedono supporto sanitario. Con solo `disabil*` **un piano che nomina i cinque tipi
+uno per uno era indistinguibile da uno che scrive «i disabili» e chiude la questione** — che
+è esattamente la differenza fra conformarsi alla norma e citarla.
+
+*Cura:* cinque gruppi nuovi (`tipo_motoria`, `tipo_uditiva`, `tipo_visiva`,
+`tipo_intellettiva`, `tipo_sanitaria`), un gruppo `misure_per_tipo` con le misure che la
+norma associa a ciascuno, e un gruppo `lessico_datato`. Il report produce l'incrocio
+**«nomina il gruppo» × «gli dà il canale»**, che è il numeratore senza il quale «LIS: 2
+comuni» non si interpreta.
+
+*La tassonomia non è nostra*, ed è la differenza con la voce 15: è stata ricavata
+interrogando il **testo ufficiale** delle Indicazioni, non la memoria. I pattern trovano nel
+testo della norma tutti e cinque i tipi; sette frasi-trappola prese dai piani
+(«motopompa», «vicolo cieco», «impatto visivo», «segnale uditivo della sirena») danno zero
+falsi positivi.
+
+*Prudenza dichiarata, in direzione del sotto-conteggio (R9):* `motor*`, `visiv*` e `udit*`
+da soli, in un piano di protezione civile, sono motopompe, impatto visivo e sirene: si
+richiede il composto con `disabilità / difficoltà / deficit / menomazione / minorazione`.
+`ciec*` da solo prende «vicolo cieco»: si accettano solo `ciechi`, `cieche`, `cecità`,
+**perdendo «il cieco» al singolare**. E «segnale uditivo» non è contato come misura per le
+persone cieche, perché nei piani è la sirena. Si manca qualche caso vero per non contarne
+uno falso.
+
+*Costa una passata intera*, l'ultima: vedi la cache della voce 17.
+
+### 17. Le pagine da leggere erano contate più volte, e la cache non esisteva
+
+*Trovato lo stesso giorno, scrivendo la correzione precedente.*
+
+Il totale «pagine da leggere» era `sum(pagine_distinte)` **sulle coppie (file, termine)**:
+una pagina che contiene «disabili» e «anziani» veniva contata **due volte**, una che
+contiene cinque termini cinque volte. Non era quindi un numero di pagine: era un numero di
+coppie pagina-termine. Sul corpus di prova la somma ingenua dà 11 dove le pagine distinte
+sono 4 — **un fattore 2,75**. Le cifre «4.379» e «2.219 pagine» pubblicate in
+`fase2/RISULTATI_accessibilita.md` sono quindi **sovrastime**, e l'aggiunta dei termini per
+tipo avrebbe peggiorato l'errore invece di scoprirlo.
+
+Questo errore gonfia il lavoro che resta, non la tesi — ma è lo stesso meccanismo: una
+somma che sembra un conteggio e non lo è.
+
+*Cura:* `conta_termini()` restituisce anche gli **insiemi** di pagine per gruppo; il totale
+è l'unione, contata una volta per file, e finisce in due colonne nuove di
+`accessibilita.csv` (`pagine_persone`, `pagine_pertinenti`). Il report dichiara entrambi i
+numeri e dice espressamente che la colonna per termine **non si somma**.
+
+*E la cura del costo.* L'estrazione del testo è tutto il tempo di questo script — ore, su
+600 documenti — mentre il conteggio dei termini costa secondi. Finché le due cose stavano
+insieme, **cambiare un termine significava rileggere ventimila pagine di PDF per ricontare
+parole su un testo immutato**: è accaduto tre volte in due giorni. Ora il testo estratto si
+tiene in `fase2/_cache/` (non versionata, si ricrea da `piani/`): la prima passata dopo
+questa modifica costa come le altre, **le successive durano minuti**, e un'esecuzione
+interrotta riprende da dove era invece di ricominciare — che è anche la cura del danno della
+voce 13.
+
+*Un difetto nel difetto, trovato dalla prova end-to-end:* la prima versione costruiva il
+percorso della cache con `relpath(path, BASE)`, e per un documento fuori dall'albero del
+progetto quel relativo comincia con `..`: la cache **veniva scritta fuori** da
+`fase2/_cache`, creando `/home/user/tmp/...` in silenzio. È il difetto 13 un'altra volta —
+scrivere dove non si crede di scrivere — e aggirava anche `.gitignore`. Corretto con
+appiattimento sotto `_fuori/` e una verifica di contenimento. **Trovato perché la prova
+end-to-end c'è stata**, non perché il codice fosse giusto.
