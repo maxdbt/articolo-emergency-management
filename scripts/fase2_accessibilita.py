@@ -31,9 +31,33 @@ Produce:
 import csv
 import glob
 import io
+import logging
 import os
 import re
 import sys
+
+
+class ContaAvvisi(logging.Handler):
+    """pypdf segnala via `logging` i font che non riesce a decodificare bene.
+    Lasciarli scorrere sul terminale e' due volte sbagliato: sommergono
+    l'output, e soprattutto nascondono che su QUEL file il testo estratto puo'
+    essere incompleto — quindi i caratteri contati e i termini cercati sono
+    inaffidabili. Qui si catturano, si contano per file e si scrivono nel CSV.
+    """
+
+    def __init__(self):
+        logging.Handler.__init__(self)
+        self.n = 0
+        self.font = 0
+
+    def emit(self, record):
+        self.n += 1
+        if 'fontTools' in record.getMessage():
+            self.font += 1
+
+    def azzera(self):
+        self.n = self.font = 0
+
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PIANI = os.path.join(BASE, 'piani')
@@ -68,14 +92,17 @@ def mb(path):
         return ''
 
 
-def analizza(path):
+def analizza(path, avvisi=None):
     """Ritorna (metriche, testo_per_pagina). Non solleva mai: un PDF rotto e'
     un dato sul comune, non un motivo per fermare l'esecuzione."""
     from pypdf import PdfReader
+    if avvisi is not None:
+        avvisi.azzera()
     m = {'file': os.path.basename(path), 'peso_mb': mb(path),
          'pagine': '', 'pdf_taggato': 'nd', 'lingua_dichiarata': 'no',
          'titolo_metadato': 'no', 'testo_estraibile': 'nd',
-         'caratteri': 0, 'caratteri_per_pagina': '', 'errore': ''}
+         'caratteri': 0, 'caratteri_per_pagina': '', 'avvisi_font': 0,
+         'errore': ''}
     pagine = []
     try:
         lettore = PdfReader(path)
@@ -107,6 +134,8 @@ def analizza(path):
                                      'parziale' if cpp < 500 else 'si')
     except Exception as e:
         m['errore'] = '%s: %s' % (type(e).__name__, str(e)[:120])
+    if avvisi is not None:
+        m['avvisi_font'] = avvisi.font
     return m, pagine
 
 
@@ -171,6 +200,23 @@ def main():
         print('e poi si lancia lo script con il python del venv.\n')
         return
 
+    # fontTools non e' obbligatoria, ma senza di essa pypdf non decodifica
+    # alcuni font CFF Type1 e il testo estratto da quei file e' INCOMPLETO:
+    # caratteri contati a vuoto e termini non trovati. Siccome entrambe le
+    # misure di questo script dipendono dal testo, l'assenza va detta prima di
+    # cominciare, non scoperta leggendo i risultati.
+    try:
+        import fontTools  # noqa: F401
+    except ImportError:
+        print('AVVERTENZA: fontTools non e installata.\n')
+        print('Senza, pypdf non decodifica alcuni font e il testo estratto da'
+              ' quei documenti\nrisulta incompleto: i caratteri contati e i'
+              ' termini cercati diventano inaffidabili.\n')
+        print('    python -m pip install fonttools\n')
+        print('Si puo proseguire lo stesso: i file colpiti sono contati nella'
+              ' colonna\n`avvisi_font` di accessibilita.csv. Ctrl-C per'
+              ' fermarsi e installarla.\n')
+
     cartella = PIANI
     if '--cartella' in sys.argv:
         cartella = os.path.join(BASE, sys.argv[sys.argv.index('--cartella') + 1])
@@ -193,6 +239,11 @@ def main():
             for r in csv.DictReader(fh, delimiter=';'):
                 per_file[os.path.basename(r.get('file', ''))] = r
 
+    avvisi = ContaAvvisi()
+    log_pypdf = logging.getLogger('pypdf')
+    log_pypdf.addHandler(avvisi)
+    log_pypdf.propagate = False      # non ristampare sul terminale
+
     pdf = sorted(glob.glob(os.path.join(cartella, '*', '*.pdf')))
     if limite:
         pdf = pdf[:limite]
@@ -200,7 +251,7 @@ def main():
 
     acc, term = [], []
     for i, p in enumerate(pdf, 1):
-        m, pagine = analizza(p)
+        m, pagine = analizza(p, avvisi)
         rif = per_file.get(m['file'], {})
         m['id_comune'] = rif.get('id_comune', '')
         m['comune'] = rif.get('comune') or os.path.basename(os.path.dirname(p))
@@ -217,7 +268,7 @@ def main():
     scrivi(os.path.join(OUT, 'accessibilita.csv'), acc,
            ['id_comune', 'comune', 'file', 'pagine', 'peso_mb', 'pdf_taggato',
             'lingua_dichiarata', 'titolo_metadato', 'testo_estraibile',
-            'caratteri', 'caratteri_per_pagina', 'errore'])
+            'caratteri', 'caratteri_per_pagina', 'avvisi_font', 'errore'])
     scrivi(os.path.join(OUT, 'termini.csv'), term,
            ['id_comune', 'comune', 'file', 'gruppo', 'termine', 'occorrenze',
             'pagine_distinte', 'pagine'])
@@ -276,6 +327,14 @@ def main():
     with io.open(os.path.join(OUT, '_sonda.md'), 'w', encoding='utf-8',
                  newline='\n') as fh:
         fh.write('\n'.join(L) + '\n')
+
+    colpiti = [a for a in acc if a.get('avvisi_font')]
+    if colpiti:
+        print('\n%d file su %d hanno font che pypdf non ha decodificato del'
+              ' tutto.' % (len(colpiti), len(acc)))
+        print('Il loro testo e incompleto: installa fonttools e rilancia, '
+              'altrimenti i conteggi\ndi quei file vanno letti con cautela'
+              ' (colonna `avvisi_font`).')
 
     print('\nScritti in %s: accessibilita.csv, termini.csv, _sonda.md' % OUT)
     print('Pagine da leggere per la codifica di contenuto: %d' % tot_pag)
