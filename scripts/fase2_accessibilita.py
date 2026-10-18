@@ -98,6 +98,25 @@ def analizza(path, avvisi=None):
     from pypdf import PdfReader
     if avvisi is not None:
         avvisi.azzera()
+    # Un file con estensione .pdf non e' un PDF. 131 dei 600 scaricati sono
+    # gusci HTML di SPA, pagine di YouTube o viewer di Google Drive: lo
+    # Stadio 4 li aveva gia' etichettati `non_pdf` nel manifest e li ha
+    # salvati lo stesso con quel nome. Interpretarli come PDF produceva
+    # `PdfStreamError` e li faceva sembrare DOCUMENTI ROTTI DEL COMUNE,
+    # mentre sono un difetto del nostro scarico (R11). Si riconoscono dai
+    # primi byte, senza dipendere dal manifest.
+    try:
+        with open(path, 'rb') as fh:
+            testa = fh.read(5)
+    except OSError as e:
+        testa = b''
+    if not testa.startswith(b'%PDF'):
+        return ({'file': os.path.basename(path), 'peso_mb': mb(path),
+                 'pagine': '', 'pdf_taggato': 'nd', 'lingua_dichiarata': 'nd',
+                 'titolo_metadato': 'nd', 'testo_estraibile': 'nd',
+                 'caratteri': 0, 'caratteri_per_pagina': '', 'avvisi_font': 0,
+                 'errore': 'non_e_un_pdf (scarico da rifare, non un difetto '
+                           'del comune)'}, [])
     m = {'file': os.path.basename(path), 'peso_mb': mb(path),
          'pagine': '', 'pdf_taggato': 'nd', 'lingua_dichiarata': 'no',
          'titolo_metadato': 'no', 'testo_estraibile': 'nd',
@@ -276,14 +295,25 @@ def main():
     # --- la lettura, che e' il punto ---
     n = len(acc)
     ok = [a for a in acc if not a['errore']]
+    # Tre esiti distinti, e tenerli separati e' il punto: un file che non e'
+    # un PDF e' un nostro scarico da rifare, un PDF illeggibile e' un dato
+    # sulla pubblicazione del comune.
+    non_pdf = [a for a in acc if a['errore'].startswith('non_e_un_pdf')]
+    rotti = [a for a in acc if a['errore'] and a not in non_pdf]
     def quota(campo, valore):
         v = sum(1 for a in ok if a.get(campo) == valore)
         return v, (100.0 * v / len(ok) if ok else 0)
 
     L = ['# Fase 2 — accessibilita dei documenti e sonda di fattibilita', '',
          'Generato da `scripts/fase2_accessibilita.py`. **Non modificare a mano.**', '',
-         '%d PDF analizzati, %d leggibili, %d con errore.'
-         % (n, len(ok), n - len(ok)), '']
+         '%d file esaminati: **%d PDF leggibili**, %d PDF illeggibili, '
+         '%d non sono PDF.' % (n, len(ok), len(rotti), len(non_pdf)), '',
+         '⚠️ I %d «non sono PDF» sono gusci HTML, pagine di YouTube o viewer '
+         'di Google Drive salvati con estensione `.pdf` dallo Stadio 4: sono '
+         'un **nostro scarico da rifare**, non documenti rotti dei comuni. '
+         'Vanno riscaricati con la ricetta giusta per quella piattaforma '
+         '(il codebook le elenca al §7) prima di dire alcunche su quei '
+         'comuni.' % len(non_pdf) if non_pdf else '', '']
     L += ['## §5.5 Accessibilita del documento', '',
           '| Misura | n | % dei leggibili |', '|---|---|---|']
     for etich, campo, val in (('PDF taggato (`/StructTreeRoot`)', 'pdf_taggato', 'si'),

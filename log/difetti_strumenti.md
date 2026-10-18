@@ -233,3 +233,32 @@ verificato con un test che un robots vuoto consente e che `Disallow: /` blocca.
 fonti che lo citano, non dal testo IETF originale. Va verificata su
 [datatracker.ietf.org/doc/rfc9309](https://datatracker.ietf.org/doc/rfc9309) prima di
 comparire nei metodi del paper.
+
+### 11. 131 file su 600 non sono PDF, e li stavamo per attribuire ai comuni
+
+Lo Stadio 4 ha scaricato 600 file. **131 non sono PDF**: gusci HTML di SPA, pagine di
+YouTube, viewer di Google Drive, salvati con estensione `.pdf`. La firma e' inequivocabile —
+i 17 file di **La Spezia** pesano tutti fra 411.310 e 411.450 byte, cioe' la stessa pagina
+con nomi diversi. La Spezia usa Plone/Volto, e il codebook ha la ricetta al §7
+(`/++api++/`, `/@@download/file`): lo scarico non l'ha applicata.
+
+**`scarica.py` se n'era accorto** e aveva scritto `formato = non_pdf` nel manifest. Li ha
+salvati lo stesso, e `fase2_accessibilita.py` li ha poi letti come PDF ottenendo
+`PdfStreamError`.
+
+⚠️ **Il rischio era di pubblicarli come documenti rotti dei comuni.** La prima passata
+diceva «437 PDF analizzati, 402 leggibili, 35 con errore», e quei 35 sembravano un dato
+sulla qualita' della pubblicazione comunale. Sono invece un difetto del nostro scarico: **R11
+un'altra volta**, su una misura che sarebbe finita nel paper.
+
+Comuni piu' colpiti: Taranto 23 (tutti da `taranto.infoalert365.it`), La Spezia 17,
+Forli' 11, Rimini 11, Trento 10 (video YouTube), Reggio nell'Emilia 9.
+
+*Cura:* `fase2_accessibilita.py` riconosce i non-PDF **dai primi byte** — non dal manifest,
+cosi' il controllo vale anche per file arrivati per altre vie — e li conta a parte, con
+un'etichetta che dice di chi e' il difetto. Il riepilogo ora distingue tre esiti: PDF
+leggibili, PDF illeggibili (dato sul comune), file che non sono PDF (scarico da rifare).
+
+*Lezione generale:* **un'estensione non e' un formato**, e un controllo che esiste a monte
+(`formato = non_pdf` nel manifest) non serve a niente se chi sta a valle non lo legge. Lo
+Stadio 4 sapeva, la Fase 2 no.
