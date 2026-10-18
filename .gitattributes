@@ -1,0 +1,19 @@
+# I file di testo di questo progetto usano LF, su qualunque sistema.
+#
+# Non e' una preferenza di stile. I CSV sono GENERATI dagli script con
+# `lineterminator='\n'` esplicito — scelta presa dopo che il terminatore `\r\n`
+# predefinito di `csv.writer` aveva prodotto un diff fantasma sull'intero
+# censimento. Se git convertisse i file in CRLF alla copia di lavoro, su Windows
+# rigenerarli produrrebbe di nuovo 254 righe «modificate» che in realta' sono
+# identiche, e nessuno riuscirebbe piu' a vedere le modifiche vere.
+#
+# `text=auto eol=lf` normalizza in ingresso e NON riconverte in uscita.
+* text=auto eol=lf
+
+# Binari: mai toccati.
+*.pdf   binary
+*.docx  binary
+*.png   binary
+*.jpg   binary
+*.zip   binary
+*.p7m   binary
