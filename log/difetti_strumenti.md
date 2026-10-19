@@ -649,3 +649,75 @@ legge il registro, quindi un riferimento nuovo è coperto appena lo si dichiara.
 «segnaletiche luminose» perché quei comuni erano già dentro grazie a `sms`; e «solo lessico
 generico» è rimasto 19 perché i comuni che scrivono «invalidi» scrivono anche «disabili».
 Previsioni sbagliate, dati giusti.
+
+### 24. La famiglia (3) non ha una causa sola, e la divergenza dei conteggi non era deduplica
+
+*Trovato il 19/10/2026 diagnosticando i sette comuni della famiglia (3) del RUNBOOK §2
+prima di toccare `scarica.py`. Due affermazioni che il RUNBOOK dava per probabili sono
+risultate false, e una delle due avrebbe indirizzato male la correzione.*
+
+**(a) «Probabile deduplica per hash»: no, è il `genere`.** Il RUNBOOK avvertiva che il
+manifest conta i tentativi e `piani/` i file conservati, e divergono molto — Taranto 23 → 1,
+Rimini 11 → 5, Trento 12 → 3 — ipotizzando una deduplica per hash. **Non esiste alcuna
+deduplica:** `pubblica()` copia tutto ciò che trova nello staging, e a Rimini cinque file
+con hash identico (66.841 byte ciascuno) sono stati pubblicati tutti e cinque. La causa è
+che il manifest contiene `piano` **e** `materiale` in un'unica tabella, mentre
+`piani/<Comune>/` ospita solo i `piano`: Taranto 23 = 1 piano + 22 materiali, Rimini
+11 = 5 + 6, Trento 12 = 3 + 9. Verificato su tutti i casi, la somma chiude sempre.
+*Perché conta:* l'ipotesi della deduplica suggeriva un difetto nel nostro scarico. Non
+c'era. Contare i file di un comune richiede di filtrare per `genere`, e chi non lo fa
+sottostima i tentativi o sovrastima le perdite.
+
+**(b) I sette comuni hanno tre cause diverse, e solo due sono i difetti (a)(b)(c).**
+
+| comuni | file di piano | causa accertata |
+|---|---|---|
+| La Spezia, Reggio nell'Emilia | 21 | guscio Plone 6/Volto. `robots.txt` **consente**: recuperabili con la ricetta del §7 |
+| Rimini | 5 | **nessun URL di file nei dati**: i cinque record di `piano_file_elenco` puntano tutti alla *stessa* pagina Drupal. Non è un difetto di `scarica.py` |
+| Rieti, Lecce, Barletta, Taranto | 8 | il comune pubblica su **Google Drive**, e il `robots.txt` di Google vieta ogni endpoint di download |
+
+**Su (b) prima riga — la ricetta funziona e non va indovinata.** Verificato con richieste
+di solo intervallo (`Range: bytes=0-511`), robots verificato prima:
+`…/piano-di-protezione-civile.pdf/@@download/file` su La Spezia restituisce `206`,
+`application/pdf`, `%PDF-1.7`, 12.111.257 byte. Su Reggio nell'Emilia lo stesso percorso dà
+**404**, perché il campo del file si chiama `file_principale` e non `file`. Il nome del campo
+**non si tira a indovinare**: il guscio HTML che abbiamo già scaricato contiene l'`href`
+giusto — `@@download/file` in tutti e 17 i gusci della Spezia, `@@download/file_principale`
+in tutti e 4 quelli di Reggio. La ricetta robusta è quindi *leggere il guscio e seguire il
+suo link di download*, non codificare i nomi dei campi; `/++api++/<percorso>` restituisce lo
+stesso dato in JSON (4.692 byte su La Spezia) e serve da conferma di piattaforma.
+
+**Su (b) terza riga — Google Drive è `robots_blocco`, e non si aggira.** `robots.txt` di
+`drive.google.com` dichiara `Allow: /file` e `Disallow: /`: la pagina
+`/file/d/<id>/view` che i comuni pubblicano è consentita, ma restituisce **il viewer**, e
+tutti gli endpoint che restituiscono i byte sono esclusi — `/uc` e `/drive-viewer/` su
+`drive.google.com`, e `drive.usercontent.google.com` ha `Disallow: /` secco. Anche
+`docs.google.com` lo stesso. **Non esiste una via conforme**: la ricetta
+`uc?export=download&id=` che si trova in giro è esattamente ciò che quel `robots.txt`
+vieta, e prenderla dal host dei contenuti sarebbe l'aggiramento che il §6 proibisce.
+⚠️ **E non è un ostacolo dei nostri strumenti: R11 non si applica.** Non è un limite di
+rete né dell'ambiente — è la conseguenza del **canale di pubblicazione che il comune ha
+scelto**. Un piano di emergenza comunale depositato su un servizio commerciale che esclude
+il recupero automatico è un fatto sulla reperibilità di quel piano, ed è un dato. Questi
+quattro comuni vanno dove il RUNBOOK §5 manda gli otto bloccati da robots: **revisione
+umana**, perché una persona che apre il viewer col proprio browser non è un crawler.
+
+**(c) E un avvertimento sul difetto (c) prima di correggerlo.** Mettere in quarantena tutto
+ciò che è marcato `non_pdf` **butterebbe via documenti veri**: i 22 materiali di Taranto, e
+quelli di Lecce e Barletta, sono pagine HTML di `infoalert365.it` — schede di autoprotezione,
+fra cui «Assistenza ai disabili», «Disabile cognitivo», «Disabile motorio», «Disabile
+sensoriale», cioè esattamente il materiale che la ricerca misura. `robots.txt` le consente.
+Sono HTML perché il comune le pubblica in HTML, e la voce 12 ha già stabilito che un piano
+pubblicato in HTML **non è un errore**. Il discriminante corretto non è «non è un PDF» ma
+**«è il documento o è il guscio che ne fa le veci»**: un guscio di SPA, un viewer, una
+pagina di cookie wall vanno in quarantena; una pagina di contenuto va salvata `.html` e
+analizzata come HTML. Separare i due casi con «formato ≠ pdf» sarebbe la voce 12(b) con il
+segno invertito — un perimetro deciso dall'estensione che stavolta scarta invece di
+includere.
+
+*Lezione generale:* **una famiglia di sintomi non è una famiglia di cause.** I sette comuni
+condividono il sintomo «file conservati, nessuno leggibile» e si sono rivelati tre problemi
+che richiedono tre interventi diversi — una ricetta di piattaforma, una ricerca di fonte
+(Stadio 2), e una revisione umana. Averli raggruppati per sintomo nel RUNBOOK era utile per
+contarli e sarebbe stato sbagliato per ripararli: una correzione di `scarica.py` ne recupera
+21 file su 34, e sugli altri 13 non può nulla.
