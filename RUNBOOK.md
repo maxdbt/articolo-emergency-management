@@ -177,9 +177,34 @@ molto** (Taranto: 23 righe nel manifest, 1 file; Rimini 11 → 5; Trento 12 → 
 deduplica per hash — gusci identici con nomi diversi collassano in un file solo. **Va
 verificato prima di interpretare qualunque conteggio di file.**
 
-**Se tutti e 25 si recuperano, il denominatore della Fase 2 passa da 72 a 97.** È la
-differenza fra «su 72 comuni» e «su 97 dei 109 capoluoghi», cioè fra un risultato parziale e
-il risultato del paper.
+### ⚠️ Il tetto del denominatore è 91, non 97
+
+*Correzione del 19/10/2026: il giorno prima avevo scritto 97, ed era sbagliato.*
+
+**Sei dei 25 sono `attestato_non_pubblicato`** — Agrigento, Caltanissetta, Cosenza, Enna,
+Pescara, Salerno. In quei comuni una pagina istituzionale viva attesta il piano **con numero
+e data dell'atto**, ma i documenti non sono pubblicati: non c'è nulla da scaricare, né oggi
+né dopo qualunque correzione di `scarica.py`. Tutti e sei stanno nelle famiglie (1) e (2)
+qui sopra, e vanno **esclusi dal denominatore con motivazione**, non inseguiti.
+
+I 109 capoluoghi si dividono quindi così, e la somma chiude:
+
+| | n | che cosa sono |
+|---|---|---|
+| già misurati in Fase 2 | **72** | |
+| **recuperabili** | **19** | il piano è pubblicato e il nostro scarico non l'ha preso |
+| `attestato_non_pubblicato` | **6** | il piano esiste, il comune non lo pubblica |
+| `piano_presente = nr` | **12** | nessun piano reperibile online |
+| **totale** | **109** | |
+
+**Il tetto raggiungibile della Fase 2 è dunque 91 comuni su 109.** I 18 esclusi non sono un
+buco del nostro lavoro: sono **un risultato della Fase 1**, e vanno riportati come tale —
+*18 capoluoghi su 109, il 16,5%, non rendono leggibile online un piano di emergenza*. Per
+una Fase 2 che misura il contenuto del documento sono fuori per costruzione: non si può
+codificare il contenuto di un documento che non esiste.
+
+⚠️ **Un caso dei 12 è ancora incerto: Viterbo**, che il RUNBOOK §6 prescrive di rifare da
+zero. Se il piano salta fuori, i numeri diventano 92 e 11.
 
 ⚠️ **Finché non è fatto, su quei comuni non si afferma nulla riguardo ai documenti**: non
 li abbiamo mai avuti. Attribuire loro PDF malformati sarebbe **R11** applicato alla Fase 2.

@@ -28,7 +28,12 @@ Stadio 4 registrato nelle voci 11-12 di `log/difetti_strumenti.md`, e **va corre
 pubblicare qualunque percentuale**.
 
 Tutte le cifre che seguono valgono su **72 comuni**, non su 109, e sono da rifare dopo il
-riscarico. Il denominatore vero del paper sarà 97.
+riscarico. **Il denominatore massimo raggiungibile è 91, non 97** (correzione del 19/10): dei
+25 mancanti, sei sono `attestato_non_pubblicato` — Agrigento, Caltanissetta, Cosenza, Enna,
+Pescara, Salerno — dove il piano esiste con numero e data dell'atto ma il comune non lo
+pubblica, quindi non c'è nulla da scaricare. Più i 12 senza piano reperibile, **18 capoluoghi
+su 109 restano fuori per costruzione, ed è un risultato della Fase 1, non un buco del nostro
+lavoro**: il 16,5% dei capoluoghi non rende leggibile online un piano di emergenza.
 
 ---
 
