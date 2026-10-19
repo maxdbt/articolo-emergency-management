@@ -95,7 +95,7 @@ ricerca fa davvero.
 
 ---
 
-## Una modifica in più, e va decisa consapevolmente
+## Una modifica in più — **decisa: restano fuori** (19/10/2026)
 
 **Ho tolto «the availability and use of (assistive) technologies in emergency situations»**
 dall'elenco dei parametri, e al suo posto l'ultimo parametro ora dice «targeted
@@ -108,9 +108,12 @@ assistiva in senso proprio (uno screen reader, un impianto a induzione magnetica
 allertamento accessibile), e non abbiamo un dato su di esse.
 
 Un abstract che promette un parametro assente è la cosa più facile da contestare in
-revisione, e la più costosa: mette in dubbio anche i parametri veri. **Se però esiste
-l'intenzione di misurarle nel paper**, la frase va rimessa — ma allora va messa anche nel
-codebook di Fase 2, che oggi non la prevede.
+revisione, e la più costosa: mette in dubbio anche i parametri veri.
+
+✅ **Decisione di Massimiliano, 19/10/2026: le tecnologie assistive restano fuori.** Non si
+rimettono nell'abstract e non si aggiungono al codebook di Fase 2. Se in sede di articolo
+qualcuno le rivuole, è una modifica al codebook con il suo numero di versione (regola 5), non
+una frase da reinserire nel testo.
 
 ---
 
