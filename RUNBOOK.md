@@ -1,11 +1,17 @@
 # Runbook — che cosa resta da fare, e perché va fatto in locale
 
-Stato al **18 ottobre 2026**: **Fase 1 chiusa, 109 comuni su 109.** Codebook v1.23,
+Stato al **19 ottobre 2026**: **Fase 1 chiusa, 109 comuni su 109.** Codebook v1.24,
 `scripts/coerenza.py` a 0 errori e 0 avvisi, `censimento_fase1.csv` e `log/statistiche.md`
 rigenerati, analisi in `RISULTATI_fase1.md`, sintesi in `SINTESI_esecutiva.md`.
 
-Quello che resta non è raccolta: è **congelare le prove**, chiudere le verifiche aperte e
-rifare l'affidabilità su basi valide.
+**Il 19/10/2026 lo Stadio 4 è stato rifatto da capo** con lo strumento corretto (voci 24-29
+di `log/difetti_strumenti.md`): manifest a 723 righe, `audit_robots.py` a 0 non conformi,
+archivi estratti, e le tre passate di accessibilità eseguite — **461 documenti di piano
+leggibili di 76 comuni**.
+
+Quello che resta non è quasi più raccolta automatica: è **la revisione umana dei 13 comuni
+che `robots.txt` e i viewer di terzi ci vietano**, chiudere le verifiche aperte e rifare
+l'affidabilità su basi valide. Il §2 dice chi sono e perché.
 
 ---
 
@@ -40,22 +46,27 @@ copiati a mano, perché su GitHub non ci sono.
 
 ## Ordine di esecuzione
 
-**Fatto il 18/10/2026:** il passo 1 (registro di raggiungibilità congelato, 341 URL su 368)
-e una prima esecuzione del passo 2, che ha però rivelato tre difetti da correggere prima di
-rifarla.
+**Fatto il 18/10/2026:** il passo 1, registro di raggiungibilità congelato, 341 URL su 368.
+**Fatto il 19/10/2026:** i passi 2 e 3, dopo aver corretto sette difetti dello scarico.
 
 ```
-1. snapshot ✅  →  2. scarico documenti ⚠️ da rifare dopo i fix
-                            ↓
-                   3. accessibilità dei documenti  (automatica, nessun giudizio umano)
-                            ↓
-4. OCR  →  5. gli 8 comuni bloccati da robots  →  6. Viterbo  →  7. i 18 a confidenza bassa
-                                                                        ↓
-                                                      8. affidabilità sui 58 non nominati
+1. snapshot ✅  →  2. scarico documenti ✅  →  2b. archivi estratti ✅
+                                                      ↓
+                                      3. accessibilità dei documenti ✅
+                                                      ↓
+4. OCR  →  5. i 21 comuni che una persona deve aprire  →  6. Viterbo  →  7. i 18 a confidenza bassa
+                                                                                ↓
+                                                              8. affidabilità sui 58 non nominati
 ```
 
-Il passo **3 non aspetta il 2**: gira sui documenti già scaricati e dà subito un risultato
-pubblicabile. Lo riesegui dopo aver corretto lo scarico, sui file giusti.
+⚠️ **Il passo 5 è diventato il collo di bottiglia, ed è l'unico che non si automatizza.**
+Erano 8 comuni, sono 21: gli otto bloccati da `robots.txt` del §5, più i 13 che il §2
+elenca — esclusioni di `robots.txt`, piani pubblicati su Google Drive, un `robots.txt` che
+risponde 500 e uno che si contraddice. Tutto il resto del lavoro di raccolta è fatto.
+
+⚠️ **Il passo 3 si può rilanciare a costo quasi nullo.** Il testo estratto sta in
+`fase2/_cache/`: cambiare la lista dei termini e rilanciare dura minuti. La passata che
+«costava» è stata spesa il 19/10 sul corpus corretto.
 
 ---
 
@@ -90,127 +101,170 @@ non un sottoprodotto tecnico.
 git add snapshot/_stato.csv && git commit -m "Stato di raggiungibilità al <data>"
 ```
 
-## 2. Acquisire i documenti — `scarica.py`
+## 2. Acquisire i documenti — `scarica.py` ✅ fatto il 19/10/2026
+
+*Questo paragrafo è stato riscritto il 19/10/2026. La versione precedente divideva i
+comuni mancanti in tre famiglie per causa, e **nessuna delle tre aveva la causa che le era
+attribuita**: la diagnosi è alle voci 24-29 di `log/difetti_strumenti.md`. Non era un errore
+di chi le aveva scritte — erano le cause plausibili con i dati di allora. Diventa un errore
+solo se le famiglie si usano per pianificare senza ridiagnosticarle quando lo strumento
+cambia.*
 
 ```
-python -I scripts/scarica.py --dry-run     # elenco di cosa farebbe, non tocca la rete
-python -I scripts/scarica.py               # scarica nello staging
-python -I scripts/scarica.py --pubblica    # staging validato -> piani/ e materiali/
-python -I scripts/audit_robots.py          # conformità robots.txt di quanto scaricato
+python -I scripts/scarica.py --dry-run                 # elenco, non tocca la rete
+python -I scripts/scarica.py                           # passata completa -> staging
+python -I scripts/scarica.py --comune 011015,034027    # uno o piu' comuni
+python -I scripts/scarica.py --integra                 # parziale -> manifest generale
+python -I scripts/scarica.py --pubblica                # staging validato -> piani/
+python -I scripts/estrai.py                            # apre gli archivi acquisiti
+python -I scripts/audit_robots.py                      # conformita' di quanto scaricato
 ```
 
-**Perché.** Senza i documenti la Fase 2 non esiste: la Fase 1 misura *chi ha partecipato*,
-la Fase 2 misura *che cosa c'è scritto nel piano*, e per quella servono i testi.
+**Stato.** Passata completa eseguita il 19/10/2026 con lo strumento corretto, più tre
+passate parziali (i comuni Plone, Lecco, gli otto oltre il vecchio tetto). **Manifest a 723
+righe**, `audit_robots.py` a **0 non conformi e 0 indeterminati** su 90 host, e
+`non_pdf` non esiste più come categoria. I 113 file superati della passata rotta del 18/10
+sono in `piani/_superati/` e `materiali/_superati/`: **spostati, non cancellati**, e potati
+dal perimetro della Fase 2.
 
-**Numeri verificati con il `--dry-run`:** **676 file testuali** da scaricare, su 1.862 URL
-censiti (1.689 file di piano in 88 comuni, 173 materiali in 55). La differenza sono le
-**cartografie**, che non vengono scaricate ma elencate in `piani/_cartografie.csv`: pesano
-moltissimo e per la Fase 1 non servono.
+### Che cosa ha cambiato lo strumento
 
-Lo script rispetta già i vincoli: tetto di 300 MB per comune e 40 MB per file,
-`robots.txt` verificato prima di ogni host e **in caso di dubbio non si scarica**,
-rinomina secondo la convenzione `<Slug>_<anno>[_NN]_<Argomento>.pdf`, calcola gli hash e
-scrive `piani/_manifest.csv`. Lo staging è fuori da Google Drive: si sincronizza solo ciò
-che è validato.
+Sette difetti corretti (voci 24-29). I tre che il RUNBOOK prevedeva:
 
-### ⚠️ Lo scarico è stato eseguito, e tre difetti vanno corretti prima di rifarlo
+- **le ricette di piattaforma** si applicano: se la risposta è una pagina dove si attendeva
+  un documento, si segue il link di download che la pagina stessa dichiara. Il nome del
+  campo **non è codificato a mano**, perché varia — `@@download/file` alla Spezia,
+  `@@download/file_principale` a Reggio nell'Emilia, dove il primo dà 404;
+- **il formato lo decide il contenuto**, non l'URL. `estensione()` non ha più un default, e
+  ciò che non si riconosce resta `.bin` famiglia `ignoto`, quindi si vede;
+- **la quarantena** in `<staging>/quarantena/`, che `--pubblica` non tocca.
 
-Eseguito il 18/10/2026: **600 file**, di cui **131 non sono il documento che credevamo**.
-Diagnosi completa in `log/difetti_strumenti.md`, voci 11 e 12. I tre difetti, in ordine di
-gravità:
+E quattro che sono emersi correggendoli, tutti silenziosi: `--comune` riscriveva il manifest
+generale cancellando gli altri 108 comuni; `--pubblica` copiava i residui di una passata
+precedente (**è così che i 131 gusci erano arrivati in `piani/`**, e la quarantena da sola
+non lo chiudeva); sei opuscoli di Lecco finivano sullo stesso nome e si sovrascrivevano; e
+tre «archivi» di Ragusa erano un `.xlsx` e due `.docx`, perché un OOXML *è* uno ZIP.
 
-**(a) Le ricette di piattaforma non vengono applicate.** Il codebook le documenta al §7 —
-`/++api++/` e `/@@download/file` per Plone, gli URL S3 per Municipium, `content/contents`
-per MyPortal — ed esistono esattamente per non chiedere l'URL della pagina e portarsi a casa
-il guscio della SPA. `scarica.py` non le usa. *Firma del problema:* i 17 file di **La
-Spezia** pesano tutti fra 411.310 e 411.450 byte, cioè la stessa pagina HTML con nomi
-diversi.
+⚠️ **Il discriminante della quarantena non è «non è un PDF».** È «è il documento, o è il
+guscio che ne fa le veci»: un guscio di SPA, un viewer di servizio terzo, una pagina vuota
+vanno in quarantena; **una pagina di contenuto in HTML è un documento legittimo e si
+conserva.** Quarantenare per estensione sarebbe il difetto 12 col segno invertito, e
+butterebbe via le schede di autoprotezione — «Assistenza ai disabili», «Disabile
+cognitivo», «Disabile motorio», «Disabile sensoriale» — che sono il materiale che la
+ricerca misura.
 
-**(b) `estensione()` battezza `.pdf` tutto ciò che non si dichiara altrimenti**
-(`default='.pdf'`), e sui portali moderni l'URL quasi mai porta un'estensione. Lo script
-poi ispeziona il contenuto, capisce che non è un PDF, scrive `formato = non_pdf` nel
-manifest — **e lascia il file con quel nome**. Il nome mente, e la verità sta in una colonna
-che nessuno a valle leggeva. Il file va salvato con l'estensione del formato **realmente
-ricevuto**.
+### Il tetto per file è 150 MB, non 40
 
-**(c) Un file marcato `non_pdf` viene pubblicato lo stesso.** Dovrebbe finire in
-quarantena, non in `piani/` accanto ai documenti veri.
+Alzato il 19/10/2026. La motivazione dei 40 MB — oltre quella soglia un PDF è una raccolta
+di tavole — non regge a 47 MB, e il tetto escludeva i piani di **Ancona (47,5 MB), Como
+(47,8), Ragusa (41,3), Bari (57,7), Reggio di Calabria (64) e Foggia (110)**.
+⚠️ **Bari e Foggia erano contati fra i comuni «senza URL da cui scaricare»:** per R11 un
+piano non acquisito per una nostra soglia non è un piano non pubblicato, e la soglia
+misurava noi attribuendolo a loro.
 
-### I 25 comuni da recuperare, e il perché di ciascuno
+⚠️ **Il tetto per comune, 300 MB, è ancora in vigore e ha morso su Pesaro**, saltando due
+archivi di allegati («Rischio Idrogeologico parte 1B» e «parte 2»). Pesaro è incompleto e
+lo dichiara `log/download.log`. È una seconda soglia con una sua motivazione: va decisa,
+non alzata di riflesso.
 
-*Ricavato dai dati il 19/10/2026 incrociando `censimento_fase1.csv`, `piani/_manifest.csv` e
-`fase2/accessibilita.csv`. Sostituisce l'elenco precedente, che mescolava problemi diversi.*
+### Gli archivi si estraggono — `estrai.py`
 
-Dei 109 comuni, **97 hanno un piano** secondo la Fase 1 (gli altri 12 non ce l'hanno: non è
-un problema di scarico). Di quei 97, la Fase 2 ne misura **72**. I 25 mancanti si dividono in
-tre famiglie, che richiedono **interventi diversi**:
+Un archivio è un documento che abbiamo e non possiamo leggere. `scripts/estrai.py` apre i
+21 archivi veri, riconosce il formato di ogni membro dal contenuto e **registra il
+contenuto nel manifest**, perché per la Fase 2 esista: **120 file estratti**, 0 membri
+rifiutati per percorso ostile. Ogni archivio in una cartella propria `<archivio>_estratto/`,
+e ogni membro con percorso assoluto, lettera di unità o `..` è **respinto, non
+normalizzato**.
 
-**(1) Mai tentati — zero righe nel manifest (13 comuni)**
-Agrigento, Alessandria, Bari, Caltanissetta, Enna, Foggia, Imperia, Macerata, Novara,
-Potenza, Salerno, Torino, Vibo Valentia.
-→ Non è un difetto di `scarica.py`: è che per questi comuni **non c'erano URL da cui
-scaricare**. Quattro sono `attestato_non_pubblicato` (Milano, Pescara, Salerno, Agrigento:
-il piano esiste, il comune non lo pubblica) e per quelli non c'è nulla da recuperare — vanno
-**esclusi dal denominatore con motivazione**, non riscaricati. Per gli altri va rifatta la
-ricerca della fonte, cioè **Stadio 2**, non lo Stadio 4.
+Per comune: **Forlì +63** — che la vecchia famiglia (4) dava a «2 file leggibili su 12», e
+i cui allegati erano tutti dentro archivi — Pesaro 49, Caserta 7, Reggio di Calabria 1.
 
-**(2) Tentati ma nessun file conservato (5 comuni)**
-Ancona (2 tentativi), Firenze (5), Cosenza (1), L'Aquila (1), Pescara (1).
-→ Qui `scarica.py` ha provato e non ha tenuto nulla. **Da diagnosticare uno per uno** prima
-di correggere: può essere il tetto di 40 MB per file (Ancona ha un PDF da 50 MB, noto), un
-404, o la deduplica per hash.
+⚠️ **Ventisei file di Pesaro sono `.p7m`**, PDF sotto firma CAdES. **Non vengono sbustati:**
+tirarne fuori il documento richiede di interpretare l'ASN.1, e la scorciatoia — cercare
+`%PDF` e tagliare all'ultimo `%%EOF` — è l'euristica che tronca un documento senza dirlo.
+Si registrano come `p7m_firmato`. Per quasi tutti esiste il PDF in chiaro accanto; **non**
+per «ALLEGATI GENERALI DI PIANO», che ha tre `.p7m` e nessun PDF: quella parte del piano di
+Pesaro resta illeggibile finché non si decide come sbustarla.
 
-**(3) File conservati ma nessuno leggibile (7 comuni)**
-La Spezia (17 file), Rimini (5), Reggio nell'Emilia (4), Rieti (4), Lecce (2), Barletta (1),
-Taranto (1).
-→ **Questi sì sono i tre difetti (a), (b) e (c).** Sono gusci di SPA scaricati al posto dei
-documenti. Si risolvono applicando le ricette di piattaforma del §7 del codebook.
+### I 21 comuni che hanno un piano e di cui non abbiamo il documento
 
-**(4) Parzialmente leggibili — non bloccanti, ma da rifare insieme (6 comuni)**
-Forlì (2 file leggibili su 12), Pesaro (1/6), Caserta (1/3), Trento (2/3), Ragusa (25/28),
-Messina (16/18).
-→ Sono già nel denominatore, ma con una parte dei documenti mancante: le loro cifre sono
-**limiti inferiori**.
+*Ricavato il 19/10/2026 incrociando `censimento_fase1.csv` e `piani/_manifest.csv`:
+97 comuni con `piano_presente = si`, meno i 76 che hanno almeno un documento di piano
+conservato.* **Sostituisce l'elenco dei «25 in tre famiglie», che non descriveva le cause
+reali.**
 
-⚠️ **Il manifest conta i tentativi, `piani/` i file conservati, e i due numeri divergono
-molto** (Taranto: 23 righe nel manifest, 1 file; Rimini 11 → 5; Trento 12 → 3). Probabile
-deduplica per hash — gusci identici con nomi diversi collassano in un file solo. **Va
-verificato prima di interpretare qualunque conteggio di file.**
+**(A) Fuori per costruzione — 6 comuni.** Agrigento, Caltanissetta, Cosenza, Enna, Pescara,
+Salerno: `attestato_non_pubblicato`, il piano esiste con numero e data dell'atto e il comune
+non lo pubblica. **Non c'è nulla da scaricare, né oggi né dopo qualunque correzione.** Si
+escludono dal denominatore con motivazione; l'unica via al contenuto è l'accesso civico.
 
-### ⚠️ Il tetto del denominatore è 91, non 97
+**(B) Serve una persona con un browser — 13 comuni.** Non è lavoro di codice, ed è il
+gruppo più grande:
 
-*Correzione del 19/10/2026: il giorno prima avevo scritto 97, ed era sbagliato.*
+| comuni | ostacolo |
+|---|---|
+| Torino (16 URL), Alessandria (14), Macerata (12), Novara (1), Firenze (1) | `robots.txt` **esclude** il percorso |
+| Barletta, Lecce, Rieti, Taranto | il comune pubblica su **Google Drive**, e Google vieta ogni endpoint di download |
+| Roma (12 URL) | `robots.txt` risponde **HTTP 500**: non verificabile, quindi non si scarica |
+| Venezia (7 URL) | `robots.txt` **bifronte**: due file diversi a richieste identiche |
+| Imperia, Potenza | nessun URL nei dati: serve lo **Stadio 2** |
 
-**Sei dei 25 sono `attestato_non_pubblicato`** — Agrigento, Caltanissetta, Cosenza, Enna,
-Pescara, Salerno. In quei comuni una pagina istituzionale viva attesta il piano **con numero
-e data dell'atto**, ma i documenti non sono pubblicati: non c'è nulla da scaricare, né oggi
-né dopo qualunque correzione di `scarica.py`. Tutti e sei stanno nelle famiglie (1) e (2)
-qui sopra, e vanno **esclusi dal denominatore con motivazione**, non inseguiti.
+Il divieto di `robots.txt` vale per i **crawler**: una persona che apre il sito col proprio
+browser non viola nulla. Questi 13 vanno insieme agli otto del §5 qui sotto, e il loro
+esito attuale **misura il nostro vincolo, non il comune** — per R11 non gli si attribuisce
+un deficit che è nostro.
 
-I 109 capoluoghi si dividono quindi così, e la somma chiude:
+⚠️ **Su Google Drive non si cerca una via d'uscita.** `drive.google.com` dichiara
+`Allow: /file` e `Disallow: /`: la pagina `/file/d/<id>/view` è consentita ma restituisce il
+viewer, e tutti gli endpoint che danno i byte sono esclusi — `/uc`, `/drive-viewer/`, e
+`drive.usercontent.google.com` ha `Disallow: /` secco. La ricetta `uc?export=download&id=`
+che si trova in giro **è esattamente ciò che quel `robots.txt` vieta**. E non è R11: è il
+canale di pubblicazione che il comune ha scelto, quindi è un dato sulla reperibilità del suo
+piano.
+
+**(C) Un ritentativo e due casi aperti — 2 comuni.** **Vibo Valentia**: l'unico URL
+registrato è un `/@@download/file_principale` che dà 404, ed è un percorso Plone dove il
+campo si chiama probabilmente `file`. Da riprovare leggendo il guscio, come fa ora il
+riscatto. **L'Aquila**: conserva solo un materiale, da riaprire.
+
+### Il tetto del denominatore, oggi
 
 | | n | che cosa sono |
 |---|---|---|
-| già misurati in Fase 2 | **72** | |
-| **recuperabili** | **19** | il piano è pubblicato e il nostro scarico non l'ha preso |
-| `attestato_non_pubblicato` | **6** | il piano esiste, il comune non lo pubblica |
-| `piano_presente = nr` | **12** | nessun piano reperibile online |
+| **con almeno un documento di piano** | **76** | misurabili in Fase 2 adesso |
+| recuperabili da una persona | 13 | `robots.txt`, Google Drive, Stadio 2 |
+| da riprovare o riaprire | 2 | Vibo Valentia, L'Aquila |
+| `attestato_non_pubblicato` | 6 | il piano esiste, il comune non lo pubblica |
+| `piano_presente = nr` | 12 | nessun piano reperibile online |
 | **totale** | **109** | |
 
-**Il tetto raggiungibile della Fase 2 è dunque 91 comuni su 109.** I 18 esclusi non sono un
-buco del nostro lavoro: sono **un risultato della Fase 1**, e vanno riportati come tale —
-*18 capoluoghi su 109, il 16,5%, non rendono leggibile online un piano di emergenza*. Per
-una Fase 2 che misura il contenuto del documento sono fuori per costruzione: non si può
-codificare il contenuto di un documento che non esiste.
+**Il tetto raggiungibile resta dunque 91** — 76 + 13 + 2 — e **90 se Venezia esce**, cioè se
+si accetta la variante restrittiva del suo `robots.txt`. **Quella decisione è aperta.** Se
+Viterbo (§6) salta fuori, i numeri diventano 92 e 11.
 
-⚠️ **Un caso dei 12 è ancora incerto: Viterbo**, che il RUNBOOK §6 prescrive di rifare da
-zero. Se il piano salta fuori, i numeri diventano 92 e 11.
+⚠️ **Finché i 13 non sono fatti, su quei comuni non si afferma nulla riguardo ai
+documenti:** non li abbiamo mai avuti, e attribuire loro PDF mancanti o malformati sarebbe
+R11 applicato alla Fase 2.
 
-⚠️ **Finché non è fatto, su quei comuni non si afferma nulla riguardo ai documenti**: non
-li abbiamo mai avuti. Attribuire loro PDF malformati sarebbe **R11** applicato alla Fase 2.
+### Due cose da decidere prima di codificarle
 
-Da verificare anche i **21 `.zip` e l'`.xls`** marcati `non_pdf`: sono probabilmente
-documenti veri dentro un archivio, e vanno estratti invece che scartati.
+**La ricetta Municipium.** Le tre pagine «Depliant sul rischio alluvione / incendio
+boschivo / industriale» di **Savona** sono conservate come contenuto HTML — e fanno bene a
+esserlo, hanno 3.261 caratteri di testo — ma **contengono il link S3 al PDF vero**
+(`municipium-images-production.s3-eu-west-1.amazonaws.com/s3/…`), che è la ricetta Municipium
+del codebook §7. Il riscatto non scatta perché quelle pagine non sono gusci.
+⚠️ **La regola non si scrive da sola:** «segui l'unico link a un documento che la pagina
+contiene» funziona per Savona e **sbaglierebbe su Rimini**, la cui pagina di piano linka
+`logo-comune-rimini.pdf`. Quale link di una pagina *sia* il documento è una scelta di
+misura, non un dettaglio di implementazione.
+
+**Il filtro delle cartografie manca `TAV_` e `microzonaz`.** `RE_CARTOGRAFIA` cerca `tav\.`,
+`tavola`, `tavole` e non riconosce `TAV_MICROZONAZ_SISMICA`: è il difetto della voce 21 —
+un pattern che intende una parola e ne cattura una sola scrittura. L'effetto noto è un file
+di **Treviso da 60,9 MB** che sta in `piani/` come documento di piano ed è cartografia.
+⚠️ Correggere il regex cambia che cosa si scarica **per tutti e 109 i comuni**, e il
+manifest diventerebbe incoerente con il filtro che lo ha prodotto: **si applica alla
+prossima passata completa, non a metà corpus.**
 
 ## 3. Misurare l'accessibilità dei documenti — `fase2_accessibilita.py`
 
@@ -253,29 +307,39 @@ occorrenze dei termini della disabilità **per singolo termine e con il numero d
 La misura del lavoro che resta non è il numero di piani, è il **numero di pagine da
 leggere**, che lo script stampa.
 
-### Questa passata va rifatta una volta, e una volta sola
+### Fatta il 19/10/2026 — e ora costa minuti
 
-Due modifiche del 18/10/2026 (voci 16-17 dei difetti) cambiano che cosa la sonda misura, e
-richiedono di rileggere il testo:
+Tre passate sul corpus corretto: **552 file di piano, 142 materiali, 324 snapshot**.
 
-- **i cinque tipi di disabilità che la norma elenca** — motoria, uditiva, visiva,
-  intellettiva, supporto sanitario — più le misure che le Indicazioni attaccano a ciascuno,
-  e l'incrocio «nomina il gruppo» × «gli dà il canale». Prima si cercava solo `disabil*`, e
-  un piano che scrive «persone sorde» era invisibile;
-- **il totale delle pagine contate una volta sola** invece di una volta per termine.
+| | file | leggibili | con struttura di tag | lingua | titolo | scansioni |
+|---|---|---|---|---|---|---|
+| piani (76 comuni) | 552 | 461 | **50%** | 52% | 36% | 39 |
+| materiali (51 comuni) | 142 | 142 | 73% | 61% | 65% | **37** |
+| snapshot | 324 | 324 | — | 71% | 78% | 116 |
 
-```
-python -I scripts/fase2_accessibilita.py            # ricostruisce la cache: è la passata lunga
-python -I scripts/fase2_accessibilita.py --cartella snapshot
-```
+**Il 50% di taggati conferma l'avvertenza qui sopra:** era 51% sul corpus rotto, è 50% su
+quello giusto, e resta piatto. Un dato così stabile misura **quale software ha generato il
+file**, non una scelta di accessibilità.
 
-⚠️ **Costa come le precedenti — ed è l'ultima che costa.** Il testo estratto finisce in
-`fase2/_cache/` (non versionata, si ricrea da `piani/`): da lì in avanti cambiare la lista
-dei termini e rilanciare **dura minuti**, perché si riconta su un testo già estratto. La
-cache serve anche da ripresa: se l'esecuzione si interrompe, basta rilanciarla e riparte da
-dove era, invece di ricominciare. Un documento riscaricato invalida da sé la propria voce
-(la validità è legata a dimensione e data del file). `--ignora-cache` forza la
-riestrazione completa.
+**I 37 materiali divulgativi che sono scansioni** sono il caso peggiore del dataset: sono
+pensati per i cittadini e sono illeggibili da uno screen reader. È il reperto più diretto
+che la Fase 2 produce.
+
+**Il lavoro di lettura che resta: 1.792 pagine distinte** sui piani (2.285 comprese misure,
+formati e procedure), 62 sui materiali, 182 sugli snapshot. È questa, non il numero di
+piani, la misura del costo della codifica di contenuto.
+
+⚠️ **Non si riporta la percentuale di tag di `snapshot`.** Su una riga HTML `pdf_taggato`
+significa «ha intestazioni», non «ha una `/StructTreeRoot`» — la scelta è giusta, il nome
+della colonna è lo stesso — e in quella passata convivono 208 righe HTML e 116 PDF: il 74%
+aggregato somma due grandezze sotto un'etichetta sola e **non significa niente** (voce 29).
+Da sistemare: due colonne con due nomi. E in `accessibilita_snapshot.csv` la colonna
+`comune` contiene l'**id_comune**, perché le cartelle di `snapshot/` sono nominate per id.
+
+**Novantuno file che lo strumento dichiara di non saper leggere** — e lo dichiara, che è il
+comportamento giusto: 21 archivi (ridondanti, il contenuto è estratto e analizzato a parte,
+e andrebbero esclusi dal perimetro), 26 `.p7m` firmati, ~44 documenti Office usciti dagli
+archivi di Forlì e Caserta. I `.docx` e `.xlsx` sono leggibili con poco, essendo ZIP di XML.
 
 ## 4. OCR delle delibere in scansione
 
@@ -293,14 +357,23 @@ non esiste — e la lettura dell'atto è ciò che converte un'assenza *osservata
 | **Fermo** | idem — ed è il caso della conferenza di servizi a 18 enti, il più ricco del dataset |
 | **Novara** | delibera `non_reperibile` + PDF del piano senza trailer/xref e con font illeggibili. È anche un `post` che poggia su un'inferenza: va chiuso leggendo l'atto |
 | **Trieste** | la delibera è una scansione, **letta per rendering visivo**. Il punto chiave è già citato, ma l'elenco completo dei soggetti richiede OCR |
+| **Bari** *(nuovo, 19/10)* | il **piano** è una scansione da 57,7 MB, acquisito solo dopo l'alzata del tetto. Non è una delibera: è l'intero piano, e senza OCR la Fase 2 non lo può leggere. ⚠️ Ed è un reperto in sé — un piano di emergenza comunale illeggibile a uno screen reader |
 
-## 5. Gli otto comuni dove `robots.txt` ci ha fermati
+## 5. I comuni che una persona deve aprire col proprio browser
 
 **Perché serve una persona.** Il protocollo vieta di aggirare l'esclusione: niente cambio
 di user-agent, niente alias dell'host. Ma il divieto vale per i **crawler automatici** — un
-essere umano che apre il sito con il proprio browser non viola nulla. In questi otto comuni
+essere umano che apre il sito con il proprio browser non viola nulla. In questi comuni
 il risultato attuale misura il nostro vincolo, non il comune, e per **R11** non si può
 attribuire loro un deficit che è nostro.
+
+⚠️ **Dal 19/10/2026 questo passo vale 21 comuni, non 8.** Agli otto qui sotto — dove manca
+il *dato di Fase 1* — si aggiungono i **13 del §2**, dove manca il *documento del piano*:
+Torino, Alessandria, Macerata, Novara e Firenze (percorsi esclusi da `robots.txt`),
+Barletta, Lecce, Rieti e Taranto (piano pubblicato su Google Drive, che vieta ogni endpoint
+di download), Roma (`robots.txt` risponde HTTP 500), Venezia (`robots.txt` bifronte), più
+Imperia e Potenza che richiedono lo Stadio 2. **È il collo di bottiglia del progetto e
+l'unico passo che non si automatizza.**
 
 | Comune | che cosa manca | gravità |
 |---|---|---|
