@@ -1,7 +1,7 @@
 # Codebook — Fase 1
 ### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
 
-**Versione 1.24 — CONGELATA** · 18 ottobre 2026
+**Versione 1.25 — CONGELATA** · 19 ottobre 2026
 Universo: 109 comuni capoluogo (`frame.csv`)
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
@@ -76,7 +76,17 @@ Decisione: **conta la natura del soggetto nominato, non il verbo**.
 - nomina **soltanto organi deliberanti** — Giunta, Consiglio, commissioni consiliari — e i **pareri di rito** (regolarità tecnica e contabile, conformità del Segretario) → `nessuna`. Sono l'amministrazione che verbalizza la propria procedura, e di chi abbia scritto il piano non dicono niente;
 - nomina una **struttura amministrativa** (Settore, Servizio, Dipartimento, U.O.A., Ufficio di protezione civile) come proponente, estensore o istruttore, oppure **qualunque soggetto esterno** → `atto`. Nominare l'ufficio risponde alla domanda della ricerca: la redazione è stata interna a quella struttura, e nessun soggetto esterno vi ha preso parte.
 
-*Perché non è una concessione:* il valore `atto` non significa «processo inclusivo», significa «l'assenza è constatabile». Un atto che dice «proposta del Dipartimento Protezione Civile» e non nomina nessun altro **documenta** che il piano è stato scritto dentro l'amministrazione. Il caso più forte del dataset è **Trieste**, la cui delibera non si limita a tacere: dichiara che il piano «pur non rientrando tra le fattispecie sottoposte a consultazione obbligatoria di cui all'art. 24 punto 9) del Regolamento» — l'amministrazione afferma che la consultazione non era dovuta, e non l'ha fatta.
+*Perché non è una concessione:* il valore `atto` non significa «processo inclusivo», significa «l'assenza è constatabile». Un atto che dice «proposta del Dipartimento Protezione Civile» e non nomina nessun altro **documenta** che il piano è stato scritto dentro l'amministrazione. ⚠️ **Correzione v1.25 — l'esempio di Trieste era una citazione troncata, e il troncamento ne rovesciava il senso.** Fino alla v1.24 questo paragrafo portava Trieste come «il caso più forte del dataset», scrivendo che la sua delibera «dichiara che il piano *pur non rientrando tra le fattispecie sottoposte a consultazione obbligatoria di cui all'art. 24 punto 9) del Regolamento*» e concludendo che «l'amministrazione afferma che la consultazione non era dovuta, **e non l'ha fatta**».
+
+La frase dell'atto **non finisce lì**. Letta per intero — OCR del 19/10/2026 e riscontro visivo su pag. 4 dell'atto — dice:
+
+> «dato atto che il presente atto, unitamente all'aggiornamento del "Piano comunale di emergenza di Protezione Civile", pur non rientrando tra le fattispecie sottoposte a consultazione obbligatoria di cui all'art. 24 punto 9) del Regolamento per il funzionamento delle Circoscrizioni di Decentramento, **è stato preventivamente trasmesso ai Consigli Circoscrizionali** al fine di dare contezza dei contenuti del documento succitato e la massima pubblicità dello stesso **stante l'importanza della tematica trattata**»
+
+L'amministrazione non dichiara di non aver consultato: dichiara che non era obbligata **e di aver trasmesso lo stesso**, motivandolo con l'importanza del tema. La conclusione «e non l'ha fatta» era nostra, non dell'atto.
+
+**Che cosa cambia e che cosa no.** La codifica di Trieste **non cambia**: i Consigli Circoscrizionali sono organi del decentramento comunale, non soggetti esterni né associazioni di rappresentanza, quindi `coinvolgimento_disabili` resta 0 e `coinvolgimento_evidenza_forza` resta `atto` per la struttura proponente. Cambia l'**esempio**: Trieste non è più il caso dell'assenza dichiarata, ed è anzi un comune che una forma di passaggio partecipativo l'ha fatta, pur fuori obbligo. Il caso da citare per «l'assenza constatabile» è un atto che nomina solo la struttura proponente e nessun altro — **Livorno** e **Savona** al §1 restano gli esempi puliti del discriminante.
+
+⚠️ **E la lezione di metodo, che vale oltre questo caso:** una citazione troncata a metà frase può dire l'opposto della fonte, e questa l'avevamo troncata **esattamente dove il senso si rovescia**. Le citazioni degli atti vanno chiuse su una frase intera o segnalate come parziali. Verbale in `log/arbitraggio.md`.
 
 ⚠️ **`delibera_stato` descrive l'atto da cui vengono i soggetti, non necessariamente l'atto di approvazione** *(v1.23)*. Ambiguità rivelata da **Caltanissetta**: il testo delle delibere di adozione e approvazione (G.C. 53 del 18/05/2022, C.C. 63 del 18/10/2022) non è stato recuperato, ma **un altro atto** pubblicato all'albo è stato letto per intero ed è quello che documenta il processo. Poiché la v1.13(c) ammette espressamente un atto diverso da quello di approvazione, `delibera_stato = letta` è corretto: il campo dice che **l'istruttoria da cui è tratto `soggetti_consultati` è stata letta**. Lo stato dell'atto di approvazione in quanto tale vive in `piano_anno_fonte` e in `note`. Senza questa precisazione lo stesso record sarebbe codificabile in due modi opposti.
 
@@ -596,6 +606,7 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 
 | Versione | Data | Modifica |
 |---|---|---|
+| **1.25** | **2026-10-19** | **Correzione di una citazione troncata nel §1.** La lettura integrale della delibera di Trieste (OCR + riscontro visivo) ha mostrato che l'esempio portato come «il caso più forte del dataset» citava mezza frase: l'atto dice che la consultazione non era obbligatoria **e che il piano è stato trasmesso lo stesso ai Consigli Circoscrizionali**. ⚠️ **Nessuna regola cambia e nessuna ri-codifica è imposta** — Trieste resta `coinvolgimento_disabili = 0`, `forza = atto` — ma cambia l'esempio che illustra il discriminante, e con esso ciò che il paper potrà affermare su quel comune. Aggiornati anche i record di **Napoli** e **Palermo** letti per intero: nessuna ri-codifica, due uffici e un funzionario in più fra i soggetti. Caso d'origine e verbale in `log/arbitraggio.md`. |
 | 0.1 | 2026-10-07 | prima stesura, pre-pilota |
 | **1.0** | **2026-10-08** | **Congelata dopo il pilota su 10 comuni.** 19 proposte adottate, 5 accorpate, 3 respinte. |
 | **1.1** | **2026-10-08** | Correzioni di schema dopo l'integrazione v1.0 dei 10 comuni del pilota. **Nessuna regola di codifica esistente è stata modificata**, tranne l'ampliamento del §2.4, che ha richiesto la ri-codifica di 1 comune (Pescara). |

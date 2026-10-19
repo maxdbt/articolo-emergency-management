@@ -661,3 +661,90 @@ di domanda. Per il paper è il punto da non lasciare implicito.
 - **Siracusa**: `soggetti_consultati` mescola l'istruttoria dell'atto e il capitolo 1
   «Redazione del piano» della Relazione Generale. Il codice non cambia, ma la provenienza
   dei soggetti va separata se il campo verrà usato come variabile.
+
+---
+
+## 19 ottobre 2026 — i tre atti letti per intero dopo l'OCR
+
+*Napoli, Trieste e Palermo avevano `delibera_stato = letta` sulla base di una lettura
+parziale. L'OCR del 19/10 ha reso disponibile il testo integrale, e il riscontro visivo
+sulle pagine rese in PNG ha permesso di citare alla lettera — l'OCR sbaglia su nomi e
+cifre e **non è una fonte citabile**: serve a trovare il passaggio, non a riempire le
+virgolette.*
+
+**Esito complessivo: nessuna ri-codifica.** Tutti e tre restano
+`coinvolgimento_disabili = 0` e `coinvolgimento_evidenza_forza = atto`. In nessuno dei tre
+atti compare un soggetto esterno all'amministrazione, un'associazione di rappresentanza o
+una consulta. Gli zeri reggono ora sulla **lettura integrale** e non più su una parziale:
+è un rafforzamento della cifra principale dei risultati, non un cambiamento.
+
+### Trieste — la citazione era troncata dove il senso si rovescia
+
+**Il problema.** Il record e il **codebook §1** citavano: «pur non rientrando tra le
+fattispecie sottoposte a consultazione obbligatoria di cui all'art. 24 punto 9) del
+Regolamento», glossando che «l'amministrazione afferma che la consultazione non era dovuta,
+**e non l'ha fatta**». Trieste era portato come «il caso più forte del dataset».
+
+**Che cosa dice la fonte.** Verificato a vista su pag. 4 dell'atto (p. 9 del PDF):
+
+> «dato atto che il presente atto, unitamente all'aggiornamento del "Piano comunale di
+> emergenza di Protezione Civile", pur non rientrando tra le fattispecie sottoposte a
+> consultazione obbligatoria di cui all'art. 24 punto 9) del Regolamento per il
+> funzionamento delle Circoscrizioni di Decentramento, **è stato preventivamente trasmesso
+> ai Consigli Circoscrizionali** al fine di dare contezza dei contenuti del documento
+> succitato e la massima pubblicità dello stesso **stante l'importanza della tematica
+> trattata**»
+
+La frase proseguiva, e il seguito dice l'opposto della glossa: l'amministrazione non
+dichiara di non aver consultato, dichiara di **non esservi stata obbligata e di aver
+trasmesso lo stesso**, motivandolo con l'importanza del tema.
+
+**Decisione.** Codifica invariata: i **Consigli Circoscrizionali sono organi del
+decentramento comunale**, non soggetti esterni né associazioni di rappresentanza. Per il
+discriminante v1.23 la trasmissione a un organo interno non è coinvolgimento, e
+`coinvolgimento_disabili` resta 0. `coinvolgimento_evidenza_forza` resta `atto` per la
+struttura proponente (Dipartimento Polizia Locale, Sicurezza e Protezione Civile).
+`soggetti_consultati` guadagna i Consigli Circoscrizionali.
+
+⚠️ **Che cosa cambia davvero: che cosa il paper può dire di Trieste.** Non è più il comune
+che dichiara di non aver consultato. È un comune che un passaggio partecipativo lo ha fatto,
+pur fuori obbligo, verso i propri organi di decentramento. Usarlo come esempio dell'assenza
+dichiarata sarebbe stato un errore di fatto in un punto che il codebook additava come il più
+solido. Codebook portato a **v1.25**, esempio corretto, registro §8 aggiornato.
+
+**Regola che ne esce** *(metodo, non codifica)*: una citazione di un atto si chiude **su una
+frase intera**, o si dichiara parziale. Questa era troncata esattamente al punto in cui il
+senso si inverte, e la troncatura non era visibile da dentro: la glossa sembrava coerente
+con il frammento.
+
+### Napoli — tre uffici interni in più, zero confermato
+
+Lettura integrale (41.650 caratteri) con riscontro visivo su pag. 6:
+
+> «che i sopra elencati documenti sono stati sottoposti alla preventiva valutazione
+> rispettivamente del Segretario Generale, per gli aspetti relativi al Regolamento, del
+> Servizo Sicurezza Geologica e Sottosuolo e del Servizio PRM Fognature ed Impianti idrici
+> per gli aspetti relativi al rischio idrogeologico ed idraulico»
+
+(«Servizo» è un refuso dell'originale, verificato a vista, non un errore dell'OCR.)
+
+Tutti e tre sono **uffici interni**: per il discriminante v1.23 l'atto nomina strutture
+amministrative e nessun soggetto esterno, quindi `atto` e zero **documentato**. Aggiunti a
+`soggetti_consultati`. ⚠️ Nell'atto compare anche «individuare le forme di partecipazione ed
+informazione della cittadinanza (Titolo VI)» del Regolamento: è **contenuto prescrittivo**,
+non istruttoria, e per R12 non documenta il processo — ma è un **lead di Fase 2**.
+Confidenza alzata da `media` ad `alta`: l'atto è ora letto per intero.
+
+### Palermo — il volontariato è contenuto del piano, non istruttoria
+
+Lettura integrale (17.449 caratteri) con riscontro visivo su pag. 5. Le «Organizzazioni di
+Volontariato» compaiono nell'elenco di ciò che il piano **prescrive** — l'Ufficio di PC
+svolge le attività «avvalendosi [...] delle Strutture Operative Comunali e di quelle di
+Supporto, nonché delle Organizzazioni di Volontariato e di imprese pubbliche e private» —
+cioè come struttura operativa **in emergenza**, non come soggetto consultato nella
+redazione. ⚠️ È esattamente il falso positivo che R2 e la lista nera del §4 vietano, e il
+lessico è quello giusto: per questo inganna.
+
+Decisione: nessun cambiamento. Aggiunto il funzionario estensore (ing. Antonino Moscato)
+accanto al dirigente proponente. Confidenza lasciata a `media`: resta aperta la **ratifica
+del Consiglio**, che questo atto non tocca.

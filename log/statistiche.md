@@ -236,9 +236,9 @@ Rilevato sui 694 documenti conservati in `piani/` e `materiali/`. Una scansione 
 
 | Valore | n | % |
 |---|---|---|
-| media | 73 | 67% |
+| media | 72 | 66% |
 | bassa | 25 | 23% |
-| alta | 11 | 10% |
+| alta | 12 | 11% |
 
 ### Ostacoli tecnici incontrati
 

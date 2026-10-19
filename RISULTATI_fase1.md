@@ -196,12 +196,22 @@ porterebbe a `nessuna`, e gli zeri documentati passerebbero da 40 a 38 (dal 39% 
   e privati nominati uno per uno — Prefettura, Regione, Provincia, Demanio, Questura,
   Carabinieri, Vigili del fuoco, Guardia di finanza, Guardia costiera, ARPAM, ASUR, gestori
   Seveso. Quando l'amministrazione vuole consultare in modo formale e tracciato, sa farlo.
-- **Trieste: l'esclusione messa a verbale.** È lo zero più forte del dataset, perché la
-  delibera non tace sulla consultazione: la **esclude espressamente**, dando atto che il
-  piano «pur non rientrando tra le fattispecie sottoposte a consultazione obbligatoria di
-  cui all'art. 24 punto 9) del Regolamento». L'amministrazione afferma che la consultazione
-  non era dovuta. *(Il PDF è una scansione, letta per rendering visivo: l'elenco completo dei
-  soggetti richiederebbe OCR.)*
+- **Trieste: una consultazione fuori obbligo, verso i propri organi.** ⚠️ *Questo punto è
+  stato riscritto il 19/10/2026: la versione precedente lo dava come «lo zero più forte del
+  dataset» sulla base di una citazione troncata a metà frase, e il seguito della frase dice
+  l'opposto.* Letto per intero con l'OCR e verificato a vista, l'atto dà conto che il piano,
+  «pur non rientrando tra le fattispecie sottoposte a consultazione obbligatoria di cui
+  all'art. 24 punto 9) del Regolamento per il funzionamento delle Circoscrizioni di
+  Decentramento, **è stato preventivamente trasmesso ai Consigli Circoscrizionali** al fine
+  di dare contezza dei contenuti del documento succitato e la massima pubblicità dello
+  stesso **stante l'importanza della tematica trattata**». L'amministrazione non dichiara di
+  non aver consultato: dichiara di non esservi stata obbligata e di aver trasmesso lo
+  stesso, motivandolo con l'importanza del tema. Il coinvolgimento di rappresentanti delle
+  persone con disabilità resta **zero** — i Consigli Circoscrizionali sono organi del
+  decentramento comunale, non associazioni di rappresentanza — ma Trieste **non è** il
+  comune che mette a verbale di non aver consultato, ed è semmai un caso di passaggio
+  partecipativo volontario verso organi interni. Verbale in `log/arbitraggio.md`, codebook
+  §1 corretto in v1.25.
 
 ---
 
