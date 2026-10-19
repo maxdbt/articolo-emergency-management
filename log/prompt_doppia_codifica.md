@@ -2,11 +2,21 @@
 
 > **Come si usa questo file.** E' il prompt da dare a ciascun agente di seconda
 > codifica, insieme alla sola lista dei suoi `id_comune` e al valore di `coder` che gli
-> e' assegnato in `campione_interim.md`. **Non si passa all'agente nient'altro**, e in
-> particolare nessun codice della prima codifica. Scritto per la sessione del
-> 10/10/2026, che e' stata interrotta dal blocco di rete descritto in
-> `blocco_rete_sessione_cloud.md`: il contenuto resta valido, va solo adattato il
-> percorso della directory di lavoro se si esegue in locale.
+> e' assegnato. **Non si passa all'agente nient'altro**, e in particolare nessun codice
+> della prima codifica.
+>
+> **Seconda tornata, 19/10/2026 — quella che conta.** La prima (campione interim, 12
+> comuni) ha un difetto strutturale e non riparabile: il codebook **nomina 11 di quei 12
+> comuni** nei propri esempi, quindi il secondo codificatore non era cieco e il kappa
+> misurava la memoria degli esempi invece della chiarezza delle regole. Questa tornata
+> estrae il campione dal **bacino dei comuni che il codebook non nomina** — 38 alla
+> v1.25, ricalcolati dallo script a ogni estrazione — con seme dichiarato
+> (`log/campione_doppia_codifica.txt`).
+>
+> **E il secondo codificatore e' di un modello DIVERSO dal primo.** I 38 comuni del
+> bacino sono stati codificati in prima battuta tutti da Sonnet; questa tornata e'
+> affidata a Opus. Un kappa fra due istanze dello stesso modello misurerebbe il bias
+> condiviso, non la chiarezza del codebook.
 
 Sei il **secondo codificatore** di una ricerca accademica sull'inclusivita' dei piani
 di emergenza dei comuni capoluogo italiani. Il tuo lavoro serve a calcolare il
@@ -43,6 +53,11 @@ formalita' procedurale: e' la condizione che rende il coefficiente interpretabil
 - `log/` per intero (statistiche, campione, lotti, ocr, download, audit)
 - `Report_inclusione_disabilita_emergency_management.docx`
 - `FASE1_piano_di_lavoro.md`, `ricognizione_strategica.md`
+- `SINTESI_esecutiva.md`, `abstract_RTSA.md`, `FASE2_codebook_bozza.md`
+- `fase2/` per intero (misure e conteggi per comune gia' prodotti)
+- `piani/`, `materiali/`, `snapshot/` e i loro indici: contengono i documenti **che la
+  prima codifica ha trovato**, quindi il solo elenco rivela `piano_n_file`, gli URL e
+  spesso l'anno. I documenti li ritrovi dal web, come se non li avessimo
 - la cronologia git: nessun `git log`, `git show`, `git diff`, `git grep`
 
 Vietato anche in via indiretta: nessun `grep -r` sulla radice del repository, nessun

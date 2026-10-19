@@ -20,6 +20,7 @@ import io
 import json
 import os
 import random
+import re
 import sys
 from collections import Counter
 
@@ -160,18 +161,69 @@ def leggi(cartella, filtro_coder=None):
     return out
 
 
-def estrai_campione(n):
+SEME_CIECO = 20261019   # seconda estrazione, dal bacino dei non nominati
+CODEBOOK = os.path.join(BASE, 'codebook.md')
+
+
+def bacino_non_nominati():
+    """(non_nominati, nominati): i comuni che il codebook NON cita.
+
+    Il campione interim aveva un difetto strutturale e non riparabile: il
+    codebook **nomina 11 dei suoi 12 comuni** nei propri esempi, quindi il
+    secondo codificatore non era cieco e il kappa misurava la memoria degli
+    esempi invece della chiarezza delle regole.
+
+    ⚠️ Il bacino si **restringe a ogni versione del codebook**, perche' ogni
+    regola nuova cita il suo caso d'origine: era 58 quando il RUNBOOK lo
+    scrisse, ed e' 38 alla v1.25. E' una tensione strutturale da dichiarare:
+    il codebook diventa piu' chiaro nominando casi, e ogni caso nominato
+    toglie un comune da quelli su cui la chiarezza si puo' misurare in cieco.
+    Per questo il bacino si **ricalcola** a ogni estrazione invece di essere
+    scritto a mano da qualche parte.
+
+    Il confronto e' su parola intera: senza, «Reggio» farebbe scattare sia
+    Reggio nell'Emilia sia Reggio di Calabria. In dubbio si considera
+    NOMINATO, cioe' si esclude dal bacino: e' la direzione conservativa."""
+    testo = io.open(CODEBOOK, encoding='utf-8').read()
     with io.open(FRAME, encoding='utf-8-sig') as fh:
-        ids = [r['id_comune'] for r in csv.DictReader(fh, delimiter=';')]
-    rnd = random.Random(SEME)
-    camp = sorted(rnd.sample(ids, n))
-    print('Campione per la doppia codifica (seme %d, n=%d):' % (SEME, n))
-    print(' '.join(camp))
+        righe = list(csv.DictReader(fh, delimiter=';'))
+    nominati, liberi = [], []
+    for r in righe:
+        confine = (r'(?<![A-Za-zÀ-ÿ])%s(?![A-Za-zÀ-ÿ])'
+                   % re.escape(r['comune']))
+        (nominati if re.search(confine, testo) else liberi).append(
+            (r['id_comune'], r['comune']))
+    return liberi, nominati
+
+
+def estrai_campione(n):
+    liberi, nominati = bacino_non_nominati()
+    if n > len(liberi):
+        print('Il bacino dei non nominati e\' di %d comuni: non se ne possono '
+              'estrarre %d.' % (len(liberi), n))
+        return
+    rnd = random.Random(SEME_CIECO)
+    camp = sorted(rnd.sample(liberi, n))
+    print('Bacino: %d comuni non nominati dal codebook (su 109; %d nominati).'
+          % (len(liberi), len(nominati)))
+    print('Campione cieco (seme %d, n=%d):' % (SEME_CIECO, n))
+    for cid, nome in camp:
+        print('   %s  %s' % (cid, nome))
     path = os.path.join(BASE, 'log', 'campione_doppia_codifica.txt')
     if not os.path.isdir(os.path.dirname(path)):
         os.makedirs(os.path.dirname(path))
-    io.open(path, 'w', encoding='utf-8').write(
-        'seme=%d n=%d\n%s\n' % (SEME, n, '\n'.join(camp)))
+    with io.open(path, 'w', encoding='utf-8') as fh:
+        fh.write('# Campione per la doppia codifica cieca\n')
+        fh.write('# Estratto da scripts/affidabilita.py --campione %d\n' % n)
+        fh.write('# seme=%d  bacino=%d non nominati dal codebook (v. '
+                 'bacino_non_nominati())\n' % (SEME_CIECO, len(liberi)))
+        fh.write('# I %d comuni nominati dal codebook sono esclusi: su di '
+                 'loro la cecita\' non e\' ottenibile.\n#\n' % len(nominati))
+        for cid, nome in camp:
+            fh.write('%s\t%s\n' % (cid, nome))
+        fh.write('#\n# BACINO COMPLETO (per chi volesse rifare l\'estrazione):\n')
+        for cid, nome in liberi:
+            fh.write('# %s\t%s\n' % (cid, nome))
     print('Scritto: %s' % path)
 
 
