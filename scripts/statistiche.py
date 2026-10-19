@@ -183,11 +183,42 @@ def main():
         buoni = [x for x in mr if x.get('esito') == 'pubblicato']
         quar = [x for x in mr if (x.get('esito') or '').startswith('quarantena')]
         if buoni:
-            c = collections.Counter(x['formato'] for x in buoni)
+            # ⚠️ La colonna `formato` del manifest viene da `pdf_tipo()` di
+            # `scarica.py`, che e' un'euristica e legge **solo i primi 3 MB**:
+            # su un PDF grande puo' non incontrare alcun font e dedurne una
+            # scansione. Sul piano di Bari (57,7 MB) ha detto `pdf_scansione`
+            # mentre il documento ha 1.379 pagine e 933 caratteri a pagina, e
+            # le due misure discordano su 46 file su 531. La misura valida e'
+            # quella di `fase2_accessibilita.py`, che apre il documento con
+            # `pypdf`: si usa quella quando c'e' (difetto 31).
+            vera = {}
+            acc = os.path.join(BASE, 'fase2', 'accessibilita.csv')
+            for p in (acc, os.path.join(BASE, 'fase2',
+                                        'accessibilita_materiali.csv')):
+                if not os.path.isfile(p):
+                    continue
+                with io.open(p, encoding='utf-8-sig') as fh:
+                    for x in csv.DictReader(fh, delimiter=';'):
+                        if x.get('testo_estraibile') in ('si', 'parziale',
+                                                         'no_scansione'):
+                            vera[x['file']] = {
+                                'si': 'pdf_testo', 'parziale': 'pdf_incerto',
+                                'no_scansione': 'pdf_scansione',
+                            }[x['testo_estraibile']] if x.get('formato') != \
+                                'html' else 'pagina_html'
+            def f_di(x):
+                return vera.get(os.path.basename(x['file']), x['formato'])
+            c = collections.Counter(f_di(x) for x in buoni)
+            n_vera = sum(1 for x in buoni
+                         if os.path.basename(x['file']) in vera)
             L += tab('Formato tecnico dei documenti acquisiti', c, len(buoni),
                      'Rilevato sui %d documenti conservati in `piani/` e '
                      '`materiali/`. Una scansione è inaccessibile a uno screen '
-                     'reader.' % len(buoni))
+                     'reader. Per %d di essi il formato viene dalla misura di '
+                     '`fase2_accessibilita.py`, che apre il documento; per i '
+                     'restanti dall\'euristica del manifest, che legge i primi '
+                     '3 MB e sui file grandi sbaglia (difetto 31).'
+                     % (len(buoni), n_vera))
         if quar:
             L += ['> **%d URL non hanno prodotto un documento** e sono in '
                   'quarantena: gusci di SPA, viewer di servizi terzi, formati '

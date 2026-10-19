@@ -357,7 +357,14 @@ non esiste — e la lettura dell'atto è ciò che converte un'assenza *osservata
 | **Fermo** | idem — ed è il caso della conferenza di servizi a 18 enti, il più ricco del dataset |
 | **Novara** | delibera `non_reperibile` + PDF del piano senza trailer/xref e con font illeggibili. È anche un `post` che poggia su un'inferenza: va chiuso leggendo l'atto |
 | **Trieste** | la delibera è una scansione, **letta per rendering visivo**. Il punto chiave è già citato, ma l'elenco completo dei soggetti richiede OCR |
-| **Bari** *(nuovo, 19/10)* | il **piano** è una scansione da 57,7 MB, acquisito solo dopo l'alzata del tetto. Non è una delibera: è l'intero piano, e senza OCR la Fase 2 non lo può leggere. ⚠️ Ed è un reperto in sé — un piano di emergenza comunale illeggibile a uno screen reader |
+
+⚠️ **Bari era stato messo in questa lista il 19/10 e non ci va: il suo piano NON è una
+scansione.** 1.379 pagine, 1.287.571 caratteri estraibili, 933 caratteri per pagina. Era
+stato classificato `pdf_scansione` da `pdf_tipo()` di `scarica.py`, che è un'euristica e
+legge **solo i primi 3 MB**: su un PDF da 57,7 MB può non incontrare alcun font e dedurne
+una scansione. La misura valida è quella di `fase2_accessibilita.py`, che legge il
+documento con `pypdf`. Errore messo a verbale alla voce 31; **le due misure discordano su
+46 file su 531**, e per qualunque affermazione vale la seconda.
 
 ## 5. I comuni che una persona deve aprire col proprio browser
 

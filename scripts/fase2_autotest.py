@@ -251,7 +251,8 @@ def main():
             io.open(p, 'w').close()
             atteso.add(p)
         for rel in ('_manifest.csv', '_superati/Comune/guscio.pdf',
-                    '_cache/Comune/testo.txt', 'Comune/_index.csv'):
+                    '_cache/Comune/testo.txt', 'Comune/_index.csv',
+                    'Comune/documento.pdf.ocr.txt'):
             p = os.path.join(prova, rel.replace('/', os.sep))
             os.makedirs(os.path.dirname(p), exist_ok=True)
             io.open(p, 'w').close()

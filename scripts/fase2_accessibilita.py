@@ -503,7 +503,7 @@ def analizza(path, avvisi=None):
          'pagine': '', 'pdf_taggato': 'nd', 'lingua_dichiarata': 'no',
          'titolo_metadato': 'no', 'testo_estraibile': 'nd',
          'caratteri': 0, 'caratteri_per_pagina': '', 'avvisi_font': 0,
-         'errore': ''}
+         'testo_da_ocr': 'no', 'caratteri_ocr': '', 'errore': ''}
     pagine = []
     try:
         lettore = PdfReader(path)
@@ -537,7 +537,46 @@ def analizza(path, avvisi=None):
         m['errore'] = '%s: %s' % (type(e).__name__, str(e)[:120])
     if avvisi is not None:
         m['avvisi_font'] = avvisi.font
+
+    # Il testo prodotto dal nostro OCR, se c'e', per la SONDA DEI TERMINI.
+    # ⚠️ `testo_estraibile` NON cambia, e le colonne di accessibilita'
+    # nemmeno: per lo screen reader di un cittadino quel documento resta una
+    # scansione, perche' il cittadino non ha il nostro OCR. Promuovere il
+    # verdetto attribuirebbe al comune un'accessibilita' che gli abbiamo
+    # costruito noi -- R11 col segno invertito. `testo_da_ocr` dice che il
+    # contenuto l'abbiamo letto per questa via, e che le citazioni da qui
+    # vanno riscontrate a vista.
+    if m['testo_estraibile'] in ('no_scansione', 'parziale'):
+        da_ocr = leggi_ocr(path)
+        if da_ocr:
+            pagine = da_ocr
+            m['testo_da_ocr'] = 'si'
+            m['caratteri_ocr'] = sum(len(t) for t in da_ocr)
     return m, pagine
+
+
+RE_PAGINA_OCR = re.compile(r'^--- pagina \d+ ---$', re.MULTILINE)
+
+
+def leggi_ocr(path):
+    """Le pagine di testo prodotte da `ocr_scansioni.py`, o None.
+
+    Il file sta accanto al documento come `<documento>.ocr.txt` e usa
+    `--- pagina N ---` come separatore, cosi' i numeri di pagina della sonda
+    restano quelli del documento."""
+    f = path + '.ocr.txt'
+    if not os.path.isfile(f):
+        return None
+    try:
+        with io.open(f, encoding='utf-8', errors='replace') as fh:
+            testo = fh.read()
+    except OSError:
+        return None
+    if len(testo.strip()) < 200:
+        return None
+    pezzi = RE_PAGINA_OCR.split(testo)
+    pezzi = [p for p in pezzi if p.strip()]
+    return pezzi or None
 
 
 CACHE = os.path.join(OUT, '_cache')
@@ -570,8 +609,8 @@ def via_cache(path):
 # Chi estrae il testo da che cosa, e a quale versione. Si alza il numero
 # quando cambia COME si estrae da quel formato: le voci di cache prodotte
 # dalla versione precedente si invalidano da se', e solo quelle.
-ESTRATTORI = {'pdf': 1, 'html': 1, 'ooxml': 1, 'p7m': 1, 'archivio': 1,
-              'ignoto': 1}
+ESTRATTORI = {'pdf': 1, 'pdf+ocr': 1, 'html': 1, 'ooxml': 1,
+              'p7m': 1, 'archivio': 1, 'ignoto': 1}
 # Gli estrattori che non sono cambiati con la voce 30: una voce di cache
 # vecchia, priva di marcatura, resta valida solo per questi.
 ESTRATTORI_INVARIATI = ('pdf/1', 'html/1')
@@ -586,7 +625,9 @@ def tag_estrattore(path):
     except OSError:
         return 'ignoto/%d' % ESTRATTORI['ignoto']
     if testa[:4] == b'%PDF':
-        nome = 'pdf'
+        # Il testo OCR affiancato cambia CHE COSA si legge da questo file:
+        # e' un estrattore diverso, e la cache deve accorgersene (voce 30).
+        nome = 'pdf+ocr' if os.path.isfile(path + '.ocr.txt') else 'pdf'
     elif path.lower().endswith('.p7m'):
         nome = 'p7m'
     elif testa[:2] == b'PK':
@@ -734,6 +775,9 @@ INDICI = ('_manifest.csv', '_cartografie.csv', '_index.csv',
 # significherebbe attribuire ai comuni dei PDF malformati che sono nostri
 # (R11, voce 11).
 POTA = ('_superati', '_cache', '__pycache__')
+# Prodotti NOSTRI affiancati ai documenti: non sono documenti del
+# comune e analizzarli conterebbe due volte lo stesso contenuto.
+SUFFISSI_NOSTRI = ('.ocr.txt',)
 
 
 def elenca_documenti(cartella):
@@ -754,7 +798,7 @@ def elenca_documenti(cartella):
         if os.path.abspath(radice) == os.path.abspath(cartella):
             continue          # gli indici stanno qui, i documenti no
         for f in file:
-            if f in INDICI:
+            if f in INDICI or f.lower().endswith(SUFFISSI_NOSTRI):
                 continue
             p = os.path.join(radice, f)
             if not os.path.isfile(p):
@@ -964,7 +1008,8 @@ def main():
     scrivi(out_per('accessibilita.csv'), acc,
            ['id_comune', 'comune', 'file', 'pagine', 'peso_mb', 'pdf_taggato',
             'lingua_dichiarata', 'titolo_metadato', 'testo_estraibile',
-            'caratteri', 'caratteri_per_pagina', 'pagine_persone',
+            'caratteri', 'caratteri_per_pagina', 'testo_da_ocr',
+            'caratteri_ocr', 'pagine_persone',
             'pagine_pertinenti', 'avvisi_font', 'formato',
             'alt_immagini', 'errore'])
     scrivi(out_per('termini.csv'), term,
