@@ -844,3 +844,75 @@ Entrambe **spontanee**, ed entrambe tengono:
 `verifica_cieca/` sono visibili ai secondi codificatori. Oggi non ha fatto danno; in una
 tornata in cui due secondi codificatori codificassero **lo stesso** comune lo farebbe. Il
 prompt va esteso prima della prossima tornata.
+
+### Le ambiguità segnalate dal lotto B (Latina, Chieti, Reggio di Calabria, Cagliari)
+
+**⚠️ Il disaccordo che conta: Reggio di Calabria, 0 contro 2.** Il secondo codificatore
+assegna **2** sulla base di un incontro del 27/03/2019 a Palazzo San Giorgio, convocato
+dall'Amministrazione per la «mappa sinottica delle persone con disabilità da integrare nel
+piano comunale», con Sindaco, Consigliere delegato alla PC, Don Orione, **AGEDI** e **FAND**:
+soggetti nominati, data certa, oggetto il piano, riscontro sul sito dell'associazione e su
+stampa locale. La prima codifica ha **0** con `forza = atto`, perché l'istruttoria della
+D.C.C. 84/2023 nomina solo l'Arch. Vazzana e gli uffici.
+
+⚠️ **Non è detto che uno dei due abbia torto: potrebbero avere ragione entrambi su cose
+diverse.** Il secondo codificatore lo dice meglio di come lo direbbe un arbitro —
+*«associazioni sentite nel 2019, assenti dal tavolo che ha scritto il piano, strumento ancora
+mancante quattro anni dopo»* — e registra che nel verbale un consigliere chiede «venga
+valutata **l'assenza** di questi due elementi». È il caso che mette alla prova la logica
+Grosseto (un coinvolgimento anteriore alla versione codificata) contro R12 (la fonte che
+documenta il processo tace). **Da arbitrare per primo: tocca la variabile dipendente.**
+
+**Nove ambiguità, di cui quattro nuove e sostanziali:**
+
+1. **`robots.txt` parziale per tipo di file.** Chieti vieta `Disallow: /*.pdf` lasciando
+   aperto l'HTML. Il §5 ragiona per host — si procede o non si procede — ma qui l'esclusione
+   colpisce **esattamente il corpus** e non il sito: si leggono le pagine e non si tocca un
+   solo documento, nemmeno in HEAD. Il codebook non prevede il caso.
+2. **Manca un valore per «documento esistito, pagina indice morta, vitalità non
+   verificabile»**: `documenti_vivi_pagina_morta` afferma che sono vivi, `solo_archivio` che
+   non lo sono, `non_verificato` è legato alla sola via dell'attestazione.
+3. **`coinvolgimento_fonte_tipo` quando il codice è 0 ma lo zero è *documentato*.** La v1.12
+   impone `nessuna` «quando il codice è 0 e non esiste una fonte»; a Latina e Cagliari il
+   codice è 0 **e la fonte c'è** — l'atto che elenca i soggetti senza associazioni. Usato
+   `delibera`. ⚠️ Due codificatori possono leggerlo in modo opposto, e **la variabile è
+   adiacente alla cifra principale dei risultati**.
+4. **`coordinamento_locale` e il tavolo tecnico di redazione** (Cagliari, 15/07/2025, con ASL
+   e 118 presenti). Letto restrittivamente → `nr`, perché non è la struttura che il Sindaco
+   istituisce *per la pianificazione a favore delle persone con specifiche necessità*; chi
+   guardasse le componenti invece della finalità scriverebbe `parziale`. ⚠️ Discriminante
+   proposto, da adottare: **conta il "per che cosa", non il "chi"**.
+5. **Un consigliere che verbalizza un'assenza è «una fonte che attesta l'assenza» ai fini di
+   R4?** A Reggio il verbale registra che la mappa sinottica manca: in senso letterale
+   aprirebbe a `censimento_persone = no`. Codificato `nr`, perché chi constata è un singolo
+   consigliere in dibattito politico e non l'amministrazione titolare dell'atto. Da decidere.
+6. **`impegno_inclusivo` non ha una soglia di evidenza**, mentre `piano_presente` ha «numero
+   e data» e il coinvolgimento ha il tetto del §7.3.
+7. **`piano_n_file` quando le cartografie stanno in archivi ZIP** (Reggio 2, Cagliari 8 da
+   58-98 MB): contati i link e non le tavole. ⚠️ La variabile diventa incomparabile fra un
+   comune che pubblica 288 link e uno che ne pubblica 8.
+8. **`piano_n_fascicoli` quando atto e pagina dichiarano elenchi diversi** — succede in tre
+   comuni su quattro.
+9. Materiale orfano di cui non si può accertare l'autore (Chieti), aggravato dal fatto che il
+   PDF non è apribile per robots, quindi `lis`/`caa`/`easy_to_read` restano non valutati.
+
+**Due ricette da promuovere al §5**, ricavate sul campo: l'API **Entando/Angular** di Cagliari
+(`/portale/api/plugins/advcontentsearch/contents.json`), e la nota che a Reggio la ricerca
+interna gira in **POST** su `/Home/Ricerca`, quindi non ricade nell'esclusione `/*?Search=`.
+
+#### Cecità — la stessa dichiarazione del lotto C, e la responsabilità è nostra
+
+Anche il lotto B ha elencato `verifica_cieca/` nella validazione finale, vedendo 7 record di
+altri comuni scritti dagli altri due secondi codificatori. Come per il lotto C: **non è la
+prima codifica**, nessuno dei suoi comuni compariva con un altro `coder`, e **tutti e quattro
+i suoi JSON erano già chiusi**. La misura non ne è toccata.
+
+⚠️ **Ma due codificatori indipendenti hanno fatto la stessa cosa, e questo non è una
+coincidenza: è un difetto del nostro incarico.** Il prompt dice di scrivere in una cartella
+condivisa e di validare il proprio lavoro, e non dice di non elencarla. La responsabilità è
+di chi ha scritto l'incarico, non di chi lo ha eseguito — ed è il motivo per cui entrambi
+l'hanno dichiarato invece di tacerlo. Il lotto B aggiunge l'osservazione più acuta: avendo
+visto sette record con i marginali schiacciati su `coinvolgimento = 0`, `coordinamento = nr`
+e `censimento = nr`, **la sua percezione della distribuzione può essere stata ancorata**, e
+su un dataset dove il paradosso di Cohen è già un problema quello è un elemento da pesare.
+Non tocca i suoi valori, già scritti; va dichiarato nel referto.

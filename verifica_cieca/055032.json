@@ -1,0 +1,75 @@
+{
+  "id_comune": "055032",
+  "comune": "Terni",
+
+  "piano_presente": "si",
+  "piano_reperimento": "pagina_viva",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno": "2024",
+  "piano_data_approvazione": "2024-12-03",
+  "piano_anno_fonte": "titolo_piano",
+  "piano_anno_incerto": "no",
+  "piano_anno_ultimo_stralcio": "2025",
+  "piano_anno_min": "",
+  "piano_url": "https://www.comune.terni.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/piano-comunale-multirischio-protezione-civile",
+  "piano_n_file": 1,
+  "piano_n_fascicoli": 5,
+  "piano_cartografie": 0,
+  "cartografie_stato": "esistenti_non_isolabili",
+  "piano_file_elenco": [
+    {"titolo": "Piano comunale di Protezione Civile Multirischio anno 2024 (5 volumi in un unico PDF, 3,73 MB; pubblicato anche in copia identica all'URL …/Piano%20comunale%20Protezione%20Civile%202024.pdf dalla pagina «Piano Multirischio 2024»)", "url": "https://www.comune.terni.it/system/files/documenti/Piano%20comunale%20Protezione%20Civile%202024_0.pdf", "tipo": "testuale"}
+  ],
+
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "«In risposta alla normativa regionale vigente e alle esigenze manifestate dall'amministrazione comunale è stato predisposto il nuovo Piano Comunale di Protezione Civile – Piano di Emergenza Comunale Multirischio. Il documento è frutto della collaborazione tra l'Ufficio Protezione Civile e A.N.C.I. Umbria Prociv» (cronaca del 03/12/2024 che riprende il comunicato dell'amministrazione).",
+  "coinvolgimento_url": "https://www.radiogalileo.it/politica/2024/12/03/197012-terni-il-consiglio-comunale-dice-si-al-nuovo-piano-di-protezione-civile",
+  "coinvolgimento_fonte_tipo": "stampa",
+  "coinvolgimento_evidenza_forza": "stampa",
+  "coinvolgimento_soggetti": "",
+  "delibera_url": "",
+  "delibera_stato": "non_reperibile",
+  "soggetti_consultati": [],
+
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+
+  "materiali_comunicativi": "si",
+  "materiali_livello": "opuscolo_dedicato",
+  "materiali_tipo": "opuscolo",
+  "materiali_url": "https://www.comune.terni.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/buone-pratiche-protezione-civile|https://www.comune.terni.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/punti-di-raccolta-della-popolazione",
+  "materiali_n": 2,
+  "materiali_ambito": "piano_generale",
+  "materiali_elenco": [
+    {"titolo": "Opuscolo «Buone pratiche protezione civile» (pagina propria sotto l'argomento Protezione civile, PDF 3,29 MB; 50.000 copie distribuite porta a porta dal 03/11/2025, norme comportamentali per terremoto, alluvione, frana, incendio e incendio industriale)", "url": "https://www.comune.terni.it/system/files/documenti/opuscolo%20informativo.pdf"},
+    {"titolo": "«Punti di raccolta della popolazione - Aree di attesa» (PDF 2,92 MB, pagina propria; il comunicato comunale lo dichiara allegato al vademecum distribuito alle famiglie). Indirizzi non riportati né aggregati, §6", "url": "https://www.comune.terni.it/system/files/documenti/aree%20di%20attesa%20per%20la%20popolazione.pdf"}
+  ],
+
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "nessuno",
+
+  "confidenza": "media",
+  "ostacoli_tecnici": "pdf_non_estraibile",
+  "data_accesso": "2026-10-19",
+  "note": "Sito Drupal 10 con tema AgID. ⚠️ Il robots.txt di www.comune.terni.it esclude /search/ (e /index.php/search/): la ricerca interna del sito, che il §5 indica come lo strumento a resa più alta, NON è stata usata per rispetto del protocollo; /ricerca e /sitemap.xml non esistono (404), quindi la navigazione è passata dalla pagina d'argomento /argomenti/protezione-civile e dalle sue 6 pagine di paginazione, più WebSearch. PIANO: «Piano comunale di Protezione Civile Multirischio anno 2024», un solo PDF di 3,73 MB che contiene 5 volumi (1 chiave di lettura e inquadramento normativo, 2 inquadramento generale e aree di protezione civile, 3 sistema comunale/COC/funzioni di supporto, 4 gestione dei rischi, 5 allegati, documenti e tavole riepilogative). Lo stesso file è pubblicato da due pagine distinte («Piano comunale multirischio protezione civile» e «Piano Multirischio 2024», file …2024_0.pdf e …2024.pdf, identici per dimensione): è un doppione editoriale, conteggiato una volta sola. ANNO E DATA: il Consiglio comunale ha approvato il «Nuovo Piano Comunale di Protezione Civile Multirischio. Approvazione» nella seduta del 03/12/2024 — fonte istituzionale: l'ordine del giorno della convocazione del Consiglio pubblicato dal Comune per quella data; la cronaca locale del 03/12/2024 riporta l'esito del voto (25 favorevoli, 3 astenuti). Il NUMERO dell'atto non è stato reperito: il Comune non espone un albo o un visualizzatore di delibere raggiungibile (gli host atti./albopretorio./trasparenza.comune.terni.it non risolvono in DNS) e due tentativi di ricerca non hanno prodotto l'atto. SEGNALO l'ambiguità di codifica che ne deriva: piano_presente è raggiunto per la VIA DOCUMENTO (il PDF è scaricabile), per la quale la precisazione v1.14 dice che gli estremi dell'atto non servono; ma piano_anno_fonte = 'delibera' richiede numero E data attestati, e io ho solo la data, quindi ho messo 'titolo_piano' (il documento e la pagina si intitolano «anno 2024») e ho comunque valorizzato piano_data_approvazione = 2024-12-03, che il §2.2 lega invece al caso fonte = delibera. Un codificatore che leggesse l'OdG del Consiglio come attestazione sufficiente metterebbe fonte = delibera. In ogni lettura il piano è PRE (03/12/2024, anteriore al 10/03/2025). R6(b): il 05/05/2025 il Consiglio ha approvato all'unanimità una «integrazione al piano comunale di protezione civile che adotta le Linee guida per la gestione del rischio vento per le alberature promosse dall'Anci» -> piano_anno_ultimo_stralcio = 2025 e piano_anno resta 2024. È esattamente la trappola che R6(b) previene: applicando R6(a) il comune sarebbe diventato 2025 e quindi potenzialmente 'post'. CARTOGRAFIE: il Volume 5 contiene «documenti e tavole riepilogative» e la «lista allegati», ma nessuna tavola è pubblicata come file autonomo -> piano_cartografie = 0 con cartografie_stato = esistenti_non_isolabili (v1.12). ZERO, e lo zero qui è OSSERVATO, non documentato: la delibera di approvazione non è reperibile, il piano non ha un capitolo constatativo su chi lo ha redatto (il Vol. 1 dice solo che «trae spunto ed è conforme alla vigente normativa» e «segue le linee guida messe a punto dalla Regione Umbria»), e l'unica fonte sul processo è il comunicato ripreso dalla stampa: «Il documento è frutto della collaborazione tra l'Ufficio Protezione Civile e A.N.C.I. Umbria Prociv» -> forza = stampa. La stessa fonte parla di «un sistema coordinato di azioni ed organismi in grado di cooperare … con il coinvolgimento delle Associazioni operanti nel settore sul territorio»: è la formula generica sul volontariato di protezione civile, che il §3 vale 0 e che la lista nera §4 (ODV di protezione civile, v1.23) esclude comunque. Nessuna associazione di rappresentanza della disabilità, nessuna consulta, nessun incontro. Ho lasciato soggetti_consultati vuoto PERCHÉ l'atto non è stato letto: valorizzarlo con i soggetti dichiarati dalla stampa gonfierebbe la quota di 'zeri documentati da un atto', che è la cifra principale dei risultati. MATERIALI: si, ed è il caso più solido dei miei quattro. L'opuscolo «Buone pratiche protezione civile» ha pagina propria sotto l'argomento Protezione civile, è prodotto del Comune (Area Protezione Civile, licenza aperta) e il comunicato del 31/10/2025 ne dichiara la distribuzione porta a porta in 50.000 copie a tutte le famiglie ternane, con le norme comportamentali per terremoto, alluvione, frana, incendio e incendio industriale; allegato il fascicolo delle aree di attesa. Entrambe le condizioni del discriminante editoriale §2.5 sono soddisfatte. ⚠️ LIMITE DICHIARATO: l'opuscolo (3,29 MB) e il fascicolo delle aree di attesa (2,92 MB) sono PDF di sola immagine — pdftotext estrae 2 byte — e in questo ambiente non ho né OCR né un rasterizzatore (solo pdftotext, nessun pdftoppm), e non ho eseguito scripts/ocr.ps1 come da consegna. Quindi NON ho potuto accertare la presenza di LIS, CAA, easy-to-read, braille o sottotitoli, e materiali_tipo resta 'opuscolo' per difetto: è un campo da riprendere in locale con OCR. Ho messo ostacoli_tecnici = pdf_non_estraibile perché la scansione senza strato testuale è un fatto sulla pubblicazione che riguarda anche il cittadino (nessuna lettura con screen reader di un opuscolo di protezione civile), e confidenza = media; la parte di R11 che riguarda me — l'assenza di OCR e di rasterizzatore — sta qui in note e non in ostacoli_tecnici. ESCLUSI dai materiali: le «Norme di comportamento per la popolazione esercitazione protezione civile» sono in realtà l'informativa del PIANO DI EMERGENZA ESTERNA dello stabilimento Arvedi AST S.p.A., redatta dalla Prefettura di Terni d'intesa con il Comune ai sensi del D.Lgs. 105/2015 (letta: il frontespizio porta Prefettura di Terni - Ufficio Territoriale del Governo): il §2.5 esclude i PEE Seveso e i materiali di altra istituzione, che per la v1.12 non valgono nemmeno 'no'. Esclusa anche la consultazione pubblica sul PEE Arvedi AST (avviso del 04/11/2024, osservazioni al Prefetto entro il 30/12/2024): è consultazione generica, senza riferimento alla disabilità (§4, v1.6), e riguarda un piano di altro ente. CENSIMENTO: nr con tipo 'nessuno'. Il piano prevede che «ogni ufficio, chiamato a rispondere alla propria Funzione di Supporto, dovrà provvedere semestralmente, in tempo di normalità, all'aggiornamento, alla condivisione e alla fruibilità dei dati (indirizzi, responsabili e contatti) riferiti agli ambiti di seguito riportati: - Anagrafica (elenchi persone fragili, disabili, over 80, etc.)» (Vol. 2, p. 9): è una previsione interna al piano, al futuro, che il §2.6 (v1.12, casi Venezia e Palermo) esclude espressamente dal valorizzare il campo; la annoto come lead di Fase 2. Nessun elenco nominativo è stato cercato, aperto, copiato o conservato: del passaggio ho registrato solo la previsione. Il Volume 5 contiene anche un elenco di CENTRI di assistenza alla disabilità e di residenze protette: sono strutture, non persone. COORDINAMENTO: nr, nessun atto del Sindaco che istituisca la struttura multi-attore; nelle funzioni di supporto del COC non siedono associazioni di rappresentanza. IMPEGNO: nr, nessun atto di indirizzo, progetto finanziato o convenzione sull'inclusività della pianificazione. LEAD DI FASE 2 (R1: non codificato): il Volume 5 del piano ha una sezione «DISABILITÀ» (pp. 9-14) con indicazioni di autoprotezione e di assistenza per disabilità motoria, uditiva, visiva e cognitiva — contenuto del piano, quindi Fase 2. OSSERVATORIO (§7.3): abiliaproteggere.net riferisce del piano multirischio approvato a dicembre 2024 «con misure per le persone vulnerabili e con disabilità»; quattro verifiche eseguite - datato dopo l'atto, fonte primaria TROVATA (il PDF del piano), nessun tempo futuro usato come prova, comune correttamente identificato - e nessuna affermazione di coinvolgimento: non produce codice.",
+  "coder": "doppia2-opus-A",
+  "query_log": [
+    "robots.txt https://www.comune.terni.it/robots.txt -> Drupal standard, Disallow: /search/ e /index.php/search/: ricerca interna NON usata",
+    "https://www.comune.terni.it/sitemap.xml, /sitemap_index.xml, /sitemap, /ricerca?q= -> tutti 404",
+    "https://www.comune.terni.it/argomenti/protezione-civile e le pagine ?page=0..5 (notizie, documenti, uffici dell'argomento)",
+    "pagine documento: /documento-tecnico-di-supporto/piano-comunale-multirischio-protezione-civile, /piano-multirischio-2024, /buone-pratiche-protezione-civile, /norme-di-comportamento-la-popolazione-esercitazione-protezione-civile, /punti-di-raccolta-della-popolazione",
+    "GET del piano (3,73 MB, testo estraibile 598 KB): letti indice, Vol. 1 «chiave di lettura», il passaggio sull'informazione alla popolazione e la previsione sull'anagrafica (R1: processo e non contenuto)",
+    "https://www.comune.terni.it/eventi/consiglio/convocazione-consiglio-comunale-0 -> OdG del 03/12/2024 con «Nuovo Piano Comunale di Protezione Civile Multirischio. Approvazione»",
+    "https://www.comune.terni.it/novita/notizie/cambia-il-piano-comunale-di-protezione-civile-tutela-degli-alberi (integrazione approvata il 05/05/2025)",
+    "https://www.comune.terni.it/novita/comunicati/protezione-civile-50-mila-depliant-accrescere-la-sicurezza-dei-ternani (31/10/2025)",
+    "https://www.comune.terni.it/novita/notizie/piano-di-emergenza-ast-la-partecipazione (consultazione PEE Arvedi AST)",
+    "GET dei materiali (R1-bis c): opuscolo%20informativo.pdf e aree%20di%20attesa%20per%20la%20popolazione.pdf -> PDF di sola immagine, pdftotext restituisce 2 byte; NORME COMPORTAMENTALI PER LA POPOLAZIONE.pdf letto (PEE Arvedi AST, Prefettura)",
+    "robots.txt di radiogalileo.it verificato (User-agent: * Allow: /) e lettura dell'articolo del 03/12/2024",
+    "WebSearch extended: 'Terni piano comunale protezione civile multirischio 2024 approvazione delibera consiglio comunale' e 'Terni comune protezione civile disabilità persone fragili censimento registro consulta associazioni emergenza'; WebSearch standard sull'albo pretorio per il numero della delibera (esito negativo)",
+    "DNS: atti.comune.terni.it, albopretorio.comune.terni.it, trasparenza.comune.terni.it non risolvono (nessun host di atti interrogabile)"
+  ]
+}
