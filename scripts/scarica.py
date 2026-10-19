@@ -50,10 +50,19 @@ CARTOGRAFIE = os.path.join(PIANI, '_cartografie.csv')
 LOG = os.path.join(BASE, 'log', 'download.log')
 
 TETTO_COMUNE = 300 * 1024 * 1024      # 300 MB per comune (politica A.5)
-# Tetto per singolo file. Oltre questa soglia un PDF non e' un testo da
-# analizzare ma una raccolta di tavole: nella prima esecuzione un singolo
-# file di Treviso pesava 321 MB. Si censisce senza scaricare.
-TETTO_FILE = 40 * 1024 * 1024
+# Tetto per singolo file, alzato da 40 a 150 MB il 19/10/2026.
+#
+# La motivazione dei 40 MB era che oltre quella soglia un PDF non e' un testo
+# da analizzare ma una raccolta di tavole, e nasceva da un file di Treviso che
+# pesava 321 MB. A 47 MB quella motivazione non regge: la passata completa ha
+# mostrato che il tetto escludeva il piano di Ancona (47,5 MB), Bari (57,7),
+# Como (47,8), Ragusa (41,3), Reggio di Calabria (64) e Foggia (110) -- e Bari
+# e Foggia erano contati fra i comuni "senza URL da cui scaricare".
+# ⚠️ Per R11 un piano non acquisito per una nostra soglia non e' un piano non
+# pubblicato: la soglia misurava noi e lo attribuiva a loro. 150 MB tiene
+# fuori i casi come il file da 321 MB di Treviso, che resta una raccolta di
+# tavole, senza escludere un piano di mezzo centinaio di megabyte.
+TETTO_FILE = 150 * 1024 * 1024
 PAUSA = 1.1                           # secondi tra richieste allo stesso dominio
 CONTATTO = 'max.dbt@gmail.com'
 UA = ('Ricerca-accademica-piani-emergenza/1.0 '

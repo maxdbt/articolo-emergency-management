@@ -6,13 +6,5 @@ Generato da `scripts/audit_robots.py`.
 
 | File controllati | Conformi | **Non conformi** | Indeterminati |
 |---|---|---|---|
-| 593 | 582 | **0** | 11 |
-
-## Indeterminati — `robots.txt` non leggibile
-
-Non si afferma la conformita' dove la regola non e' verificabile. Vanno trattati con prudenza e dichiarati.
-
-| Comune | host | motivo |
-|---|---|---|
-| Rimini | www.comune.rimini.it | robots.txt non raggiungibile (URLError) |
+| 603 | 603 | **0** | 0 |
 

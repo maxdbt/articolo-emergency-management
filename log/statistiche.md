@@ -168,15 +168,15 @@ Su 109 comuni codificati.
 
 ### Formato tecnico dei documenti acquisiti
 
-Rilevato sui 564 documenti conservati in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader.
+Rilevato sui 574 documenti conservati in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader.
 
 | Valore | n | % |
 |---|---|---|
-| pdf_testo | 412 | 73% |
+| pdf_testo | 417 | 73% |
 | pagina | 59 | 10% |
-| pdf_scansione | 41 | 7% |
+| pdf_scansione | 42 | 7% |
 | pdf_incerto | 30 | 5% |
-| archivio | 20 | 4% |
+| archivio | 24 | 4% |
 | documento | 2 | 0% |
 
 > **19 URL non hanno prodotto un documento** e sono in quarantena: gusci di SPA, viewer di servizi terzi, formati non testuali. **Non sono un dato sui comuni** — sono il perimetro di ciò che il nostro scarico non ha potuto acquisire, e la colonna `esito` del manifest dice per ciascuno il perché (R11).

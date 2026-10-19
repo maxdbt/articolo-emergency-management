@@ -915,3 +915,68 @@ disfa due volte.** Il RUNBOOK divideva i 25 comuni mancanti in tre famiglie per 
 tre, nessuna aveva la causa che le era attribuita. Non era un errore di chi le ha scritte —
 erano le cause plausibili con i dati di ieri. È un errore solo se le famiglie si usano per
 pianificare il lavoro senza ridiagnosticarle quando lo strumento cambia.
+
+### 27. Il tetto alzato a 150 MB: sei piani recuperati, e che cosa erano davvero i file grossi
+
+*19/10/2026. Il tetto per singolo file passa da 40 a 150 MB, e gli otto comuni che lo
+superavano vengono ri-scaricati. La motivazione del cambio è nel codice accanto alla
+costante, perché è lì che serve a chi la rileggerà.*
+
+**Esito:** 67 URL, 0 in quarantena, manifest da 593 a **603 righe**, `audit_robots.py`
+**0 non conformi e 0 indeterminati** su 603 file e 90 host. **76 comuni hanno ora almeno un
+documento di piano conservato** — la Fase 2 ne misurava 72 — e di questi **70 hanno almeno
+un PDF con testo estraibile**.
+
+**Ma «oltre il tetto» non significava una cosa sola, e va detto file per file.** Il vecchio
+tetto nascondeva quattro situazioni diverse sotto la stessa riga di log:
+
+| comune | che cos'era | che cosa è |
+|---|---|---|
+| **Ancona** 47,5 MB | `pdf_testo` | il piano, leggibile. Recuperato |
+| **Como** 47,8 MB | `pdf_testo` | «Relazione Tecnica Principale». Recuperato |
+| **Ragusa** 41,3 MB | `pdf_testo` | schede delle aree di attesa. Recuperato |
+| **Foggia** 110 MB | `pdf_testo` | ⚠️ il titolo dice **«bozza pubblicata»** |
+| **Bari** 57,7 MB | `pdf_scansione` | il piano **è una scansione**: serve OCR |
+| **Reggio di Calabria** 64 MB | `archivio` | uno ZIP di schede, da estrarre |
+| **Pesaro** 5 file, 40-91 MB | `archivio` | ZIP di allegati, da estrarre |
+| **Treviso** 60,9 MB | `pdf_testo` | ⚠️ `ALL2-3-4-TAV_MICROZONAZ_SISMICA`: **è cartografia** |
+
+Tre conseguenze, nessuna delle quali si chiude alzando una soglia:
+
+**(l) Il filtro delle cartografie manca `TAV_` e `microzonaz`.** `RE_CARTOGRAFIA` cerca
+`tav\.`, `tavola`, `tavole` — e non riconosce `TAV_MICROZONAZ_SISMICA`, cioè la stessa
+parola con un separatore diverso. **È la voce 21 un'altra volta** («lo spazio letterale e
+l'a capo»): un pattern che intende una parola e ne cattura una sola scrittura. Il file da
+60,9 MB di Treviso è perciò in `piani/` come documento di piano, e la Fase 2 lo conterà fra
+i documenti del piano di Treviso. ⚠️ **Non ho corretto il regex**, e la ragione è di
+perimetro: aggiungere termini al filtro cambia che cosa si scarica e che cosa si censisce
+**per tutti e 109 i comuni**, e il manifest diventerebbe incoerente con il filtro che lo ha
+prodotto. Una modifica al filtro si applica alla prossima passata completa, non a metà
+corpus. Nel frattempo il caso è noto e circoscritto a un file.
+
+**(m) Il tetto per comune, 300 MB, ha morso su Pesaro.** Due archivi — «Allegati Rischio
+Idrogeologico parte 1B» e «parte 2» — sono stati saltati con «tetto 300 MB raggiunto». È
+una **seconda soglia con una sua motivazione**, e non l'ho alzata da sola: Pesaro resta
+incompleto e lo dichiara il log. Per R11 vale lo stesso ragionamento del tetto per file —
+un allegato non acquisito per una nostra soglia non è un allegato non pubblicato.
+
+**(n) Ventiquattro archivi ZIP sono documenti che abbiamo e non possiamo leggere.** Il
+manifest li marca `archivio` e il log dice «da estrarre prima dell'analisi». Finché non si
+estraggono, per la Fase 2 non esistono — e fra loro c'è l'intero corpo degli allegati di
+Pesaro e le schede di Reggio di Calabria. ⚠️ **Conviene estrarli prima** della passata di
+`fase2_accessibilita.py`, non dopo: il RUNBOOK avverte che quella passata «costa come le
+precedenti ed è l'ultima che costa», e spenderla su un corpus incompleto significa
+spenderla due volte.
+
+**E due reperti da non perdere.** Il piano di **Bari** è una scansione da 57,7 MB: per la
+Fase 2 è un dato forte in sé — un piano di emergenza illeggibile a uno screen reader — e va
+nella lista dell'OCR accanto a Napoli, Fermo, Novara e Trieste. Il piano di **Foggia** si
+intitola «PPC Popolazione Foggia - Dicembre 2025 (bozza pubblicata)»: se è una bozza,
+**R6-bis** è in gioco — adottato non è approvato — e `piano_anno` di Foggia va verificato
+sull'atto, non sul file.
+
+*Lezione generale:* **una soglia è una misura su di noi che si traveste da misura su di
+loro.** I 40 MB non erano un errore quando sono stati scelti: erano una politica ragionevole
+contro le raccolte di tavole. Diventano un difetto nel momento in cui il loro effetto —
+«questo comune non ha un piano scaricabile» — viene letto come un fatto sul comune. Ed è
+successo: Bari e Foggia erano contati fra i comuni «senza URL da cui scaricare».
