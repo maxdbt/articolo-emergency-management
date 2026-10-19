@@ -721,3 +721,93 @@ che richiedono tre interventi diversi — una ricetta di piattaforma, una ricerc
 (Stadio 2), e una revisione umana. Averli raggruppati per sintomo nel RUNBOOK era utile per
 contarli e sarebbe stato sbagliato per ripararli: una correzione di `scarica.py` ne recupera
 21 file su 34, e sugli altri 13 non può nulla.
+
+### 25. I tre difetti di `scarica.py` corretti, e quattro trovati correggendoli
+
+*19/10/2026. La correzione dei difetti (a), (b) e (c) della voce 11 ha richiesto di
+collaudare il discriminante prima di spendere una passata, come la voce 22 prescrive. Il
+collaudo ha trovato un difetto nel discriminante stesso, e la passata ne ha scoperti altri
+tre nel codice che le sta intorno.*
+
+**Che cosa è stato corretto.**
+
+- **(a) le ricette di piattaforma.** `scarica.py` ora riconosce il guscio e segue il link di
+  download che il guscio stesso dichiara. Il nome del campo **non è codificato a mano**:
+  è `file` alla Spezia e `file_principale` a Reggio nell'Emilia, dove `/@@download/file`
+  risponde 404, e un elenco scritto a mano avrebbe sbagliato il secondo caso. Un solo
+  ritentativo, e il suo URL passa per `robots.txt` come qualunque altro — il riscatto non è
+  una scorciatoia al protocollo.
+- **(b) `estensione()` non ha più un default.** Il formato lo decide il contenuto ricevuto
+  (`formato_vero()`), e ciò che non si riconosce resta `.bin` con famiglia `ignoto`, quindi
+  si vede. Il nome del file porta l'estensione del formato **vero**.
+- **(c) la quarantena**, in `<staging>/quarantena/`, che `--pubblica` non tocca.
+
+**Esito della passata**, su La Spezia, Reggio nell'Emilia e **Parma** — il terzo non era
+nella famiglia (3) del RUNBOOK e usa la stessa piattaforma: **42 URL, 42 PDF veri, 0 in
+quarantena, 27 recuperati dalla ricetta**. I 21 file di piano che la voce 24 dava per
+recuperabili sono diventati 42 file fra piani e materiali, perché anche i materiali
+divulgativi di Reggio e di Parma erano gusci: i cinque opuscoli «Più pronti più sicuri»
+tradotti in russo, arabo e cinese sono documenti veri, e non li avevamo.
+
+#### I quattro difetti trovati correggendo
+
+**(d) Il mio discriminante quarantenava una pagina di contenuto.** La prima versione
+cercava i marcatori dei viewer **nel corpo** della pagina. Ha messo in quarantena la scheda
+«Come comportarsi in caso di alluvione» di Rimini — 8.063 caratteri di contenuto vero —
+soltanto perché incorpora un video di YouTube. *Cura:* il discriminante è l'**host**
+dell'URL, non un marcatore nel corpo: è la pagina *del servizio* che non è il documento,
+mentre una pagina di contenuto che incorpora un player resta contenuto.
+
+**(e) Il campione troncato gonfiava il testo visibile.** La misura del testo girava sui
+primi 400 KB, e il taglio spezzava uno `<script>` a metà: il regex dei blocchi bilanciati
+non lo riconosceva più e il **codice JavaScript veniva contato come testo**. Dieci pagine di
+YouTube da 178-236 caratteri passavano così per contenuto. *Cura:* si lavora su tutto il
+corpo e si scarta anche l'ultimo blocco non chiuso. ⚠️ È la forma della voce 23: nessun
+errore, un numero più grande e plausibile.
+
+**(f) `--comune` cancellava il manifest degli altri 108.** `scrivi_csv(MANIFEST, …)`
+riscriveva il manifest generale con le sole righe della passata: con `--comune` lo avrebbe
+ridotto da 600 righe a quelle di un comune, **in silenzio**. *Cura:* una passata parziale
+scrive `_manifest_parziale.csv` e dichiara di non aver toccato il manifest generale, che
+resta il prodotto di una passata completa e solo di quella.
+
+**(g) `--pubblica` pubblicava i residui di una passata precedente.** Lo staging sopravvive
+alle passate, e `--pubblica` copiava tutto ciò che vi trovava: a fronte di 42 file trattati
+ne ha pubblicati **595**, i 553 restanti essendo il residuo del 18/10 — gusci compresi.
+**È il meccanismo con cui i 131 gusci della voce 11 sono arrivati in `piani/`**, e la
+correzione (c) da sola non lo chiudeva. *Cura:* si pubblica solo ciò di cui il manifest
+della passata corrente risponde con `esito = pubblicato`. Nessuna riga, nessuna
+pubblicazione.
+
+#### Due cose accertate e non risolte, che non sono difetti nostri
+
+**Il `robots.txt` di Venezia non è deterministico.** `www.comune.venezia.it/robots.txt`
+serve **due file diversi** a richieste identiche — 976 byte e 3.553 byte, alternati, tre
+volte ciascuno su sei tentativi a un secondo di distanza. La variante lunga contiene
+`Disallow: /sites/comune.venezia.it/files/*`, la corta no, e i 7 file di piano di Venezia
+che abbiamo in `piani/` stanno esattamente sotto quel percorso. Per questo `audit_robots.py`
+li dà **non conformi** e la verifica diretta rifatta due minuti dopo li dà conformi: non è
+un bug del nostro codice, è l'host che risponde in due modi.
+⚠️ **Due conseguenze, e nessuna si decide da sola.** La prima: la regola di `permesso()` —
+«in dubbio non si scarica» — applicata a un host che si contraddice porta alla variante
+restrittiva, quindi alla rimozione dei 7 file, come fu per i 12 di Macerata; e Venezia
+esce dalla Fase 2, portando il tetto da 91 a 90. La seconda: `audit_robots.py` emette un
+verdetto che dipende da **quale variante gli è capitata**, e su un host non deterministico
+dovrebbe dire «variabile» invece di «non conforme». Entrambe restano aperte.
+⚠️ E un `robots.txt` che si contraddice **è a sua volta un dato sulla reperibilità**: un
+crawler conforme ottiene un permesso diverso a ogni richiesta.
+
+**`statistiche.py` pubblicherebbe un nostro difetto come un dato sui comuni.** Rigenerando
+`log/statistiche.md` compare una tabella «Formato tecnico dei documenti scaricati» che
+elenca `non_pdf 131, 22%` accanto a `pdf_scansione` e `pdf_testo`, sotto la frase «una
+scansione è inaccessibile a uno screen reader». Ma `non_pdf` non è un formato in cui un
+comune pubblica: è il nostro scarico che ha preso il guscio. **R11 di nuovo**, e stavolta in
+una tabella destinata al paper. Il file **non è stato committato**. Prima della prossima
+rigenerazione `statistiche.py` deve contare le sole righe con `esito = pubblicato` e
+riportare la quarantena a parte.
+
+*Lezione generale:* **correggere un difetto ne scopre altri nel codice che gli sta
+intorno.** I tre difetti della voce 11 erano nello scarico; il meccanismo che li faceva
+arrivare fino a `piani/` e fino a una tabella del paper stava altrove — in `--pubblica`, in
+`--comune`, in `statistiche.py` — e nessuno dei tre sarebbe emerso leggendo il codice dello
+scarico. Sono emersi eseguendolo e controllando i numeri che produce.

@@ -7,7 +7,12 @@ scarica i soli documenti TESTUALI in una cartella di staging locale,
 li rinomina secondo la convenzione, calcola l'hash e scrive il manifest.
 Le cartografie non vengono scaricate: finiscono in piani/_cartografie.csv.
 
-Convenzione:  <Slug>_<anno>[_<NN>]_<Argomento>.pdf
+Convenzione:  <Slug>_<anno>[_<NN>]_<Argomento><estensione del formato ricevuto>
+
+L'estensione non si indovina dall'URL: la decide il contenuto. Un file che
+arriva come pagina HTML dove si attendeva un documento non e' il documento, e
+finisce in quarantena invece che in piani/ -- ma una pagina di CONTENUTO in
+HTML e' un documento legittimo e si conserva (difetti 11, 12, 24).
 
 Lo staging e' FUORI da Google Drive: si sincronizza solo cio' che e' validato.
 
@@ -38,7 +43,9 @@ STAGING = os.path.join(os.environ.get('TEMP', os.path.join(BASE, '_staging')),
                        'em_piani_staging')
 PIANI = os.path.join(BASE, 'piani')
 MATERIALI = os.path.join(BASE, 'materiali')
+QUARANTENA = os.path.join(STAGING, 'quarantena')
 MANIFEST = os.path.join(PIANI, '_manifest.csv')
+PARZIALE = os.path.join(PIANI, '_manifest_parziale.csv')
 CARTOGRAFIE = os.path.join(PIANI, '_cartografie.csv')
 LOG = os.path.join(BASE, 'log', 'download.log')
 
@@ -48,8 +55,10 @@ TETTO_COMUNE = 300 * 1024 * 1024      # 300 MB per comune (politica A.5)
 # file di Treviso pesava 321 MB. Si censisce senza scaricare.
 TETTO_FILE = 40 * 1024 * 1024
 PAUSA = 1.1                           # secondi tra richieste allo stesso dominio
+CONTATTO = 'max.dbt@gmail.com'
 UA = ('Ricerca-accademica-piani-emergenza/1.0 '
-      '(censimento inclusivita piani di protezione civile; contatto: max.dbt@gmail.com)')
+      '(censimento inclusivita piani di protezione civile; contatto: %s)'
+      % CONTATTO)
 
 # titoli che indicano cartografia: non si scaricano, si censiscono
 RE_CARTOGRAFIA = re.compile(
@@ -79,12 +88,164 @@ def camel(s, maxlen=40):
     return out[:maxlen] or 'Documento'
 
 
-def estensione(url, default='.pdf'):
-    m = re.search(r'\.([A-Za-z0-9]{2,5})(?:[?#]|$)', url or '')
-    if m and m.group(1).lower() in ('pdf', 'doc', 'docx', 'odt', 'zip', 'rtf',
-                                    'htm', 'html', 'txt', 'xls', 'xlsx'):
-        return '.' + m.group(1).lower()
-    return default
+# Estensioni che nell'URL annunciano un documento. Servono a una sola cosa:
+# se il percorso finisce cosi' e il server risponde con una pagina HTML, quella
+# pagina NON e' il documento. E' il test deterministico del guscio.
+EST_DOCUMENTO = ('.pdf', '.doc', '.docx', '.odt', '.rtf', '.xls', '.xlsx',
+                 '.ods', '.ppt', '.pptx', '.odp')
+
+
+def estensione_annunciata(url):
+    """L'estensione che l'URL dichiara, o '' se non ne dichiara nessuna.
+    Non decide il formato del file: quello lo decide il contenuto ricevuto."""
+    m = re.search(r'(\.[A-Za-z0-9]{2,5})(?:[?#]|$)', url or '')
+    return m.group(1).lower() if m else ''
+
+
+def formato_vero(dati, ctype):
+    """(estensione, famiglia). Famiglia: 'documento', 'archivio', 'pagina',
+    'testo', 'ignoto'.
+
+    Decide dai primi byte, e usa il Content-Type soltanto per disambiguare
+    cio' che i byte non distinguono (gli OOXML sono tutti ZIP). Il difetto
+    12(a) nasceva dall'avere un default '.pdf': qui non c'e' alcun default,
+    e cio' che non si riconosce resta '.bin' con famiglia 'ignoto', quindi
+    si vede."""
+    c = (ctype or '').lower()
+    testa = dati[:8]
+    if testa[:4] == b'%PDF':
+        return '.pdf', 'documento'
+    if testa[:5] == b'{\\rtf':
+        return '.rtf', 'documento'
+    if testa[:4] == b'\xd0\xcf\x11\xe0':      # contenitore OLE2: doc/xls/ppt
+        for firma, est in (('excel', '.xls'), ('powerpoint', '.ppt')):
+            if firma in c:
+                return est, 'documento'
+        return '.doc', 'documento'
+    if testa[:2] == b'PK':
+        for firma, est in (('wordprocessingml', '.docx'),
+                           ('spreadsheetml', '.xlsx'),
+                           ('presentationml', '.pptx'),
+                           ('opendocument.text', '.odt'),
+                           ('opendocument.spreadsheet', '.ods'),
+                           ('opendocument.presentation', '.odp')):
+            if firma in c:
+                return est, 'documento'
+        return '.zip', 'archivio'             # da estrarre prima dell'analisi
+    if dati[4:8] == b'ftyp' or testa[:3] == b'ID3' or testa[:4] == b'RIFF':
+        # un audiovisivo non e' un documento testuale, e va detto: a Forli'
+        # un MP4 era stato salvato come .pdf (difetto 24)
+        return '.mp4' if dati[4:8] == b'ftyp' else '.bin', 'media'
+    inizio = dati[:1024].lstrip(b'\xef\xbb\xbf \t\r\n').lower()
+    if (inizio.startswith(b'<!doctype html') or inizio.startswith(b'<html')
+            or ('text/html' in c and b'<' in inizio)):
+        return '.html', 'pagina'
+    if inizio.startswith(b'<?xml'):
+        return '.xml', 'testo'
+    if 'text/plain' in c:
+        return '.txt', 'testo'
+    return '.bin', 'ignoto'
+
+
+# --- guscio o contenuto -------------------------------------------------
+# Il difetto 12(b) era un perimetro deciso dall'estensione, che escludeva
+# documenti veri. Mettere in quarantena tutto cio' che non e' un PDF sarebbe
+# lo stesso errore col segno invertito: le schede di autoprotezione di
+# infoalert365 ("Assistenza ai disabili", "Disabile cognitivo", "Disabile
+# motorio", "Disabile sensoriale") sono HTML perche' il comune le pubblica in
+# HTML, e sono esattamente il materiale che la ricerca misura. Il
+# discriminante non e' "non e' un PDF": e' "e' il documento, o e' il guscio
+# che ne fa le veci".
+# Servizi terzi la cui pagina E' l'interfaccia del servizio, non il documento:
+# il discriminante e' l'HOST dell'URL, non un marcatore nel corpo. Cercare il
+# marcatore nel corpo era sbagliato e il collaudo l'ha dimostrato: metteva in
+# quarantena la scheda "Come comportarsi in caso di alluvione" di Rimini --
+# 8.063 caratteri di contenuto vero -- soltanto perche' incorpora un video di
+# YouTube. Una pagina di contenuto che incorpora un player resta contenuto;
+# e' la pagina *del* servizio che non e' il documento.
+HOST_VIEWER = {
+    'drive.google.com': 'viewer di Google Drive',
+    'docs.google.com': 'viewer di Google Docs',
+    'drive.usercontent.google.com': 'viewer di Google Drive',
+    'www.youtube.com': 'pagina di YouTube',
+    'youtube.com': 'pagina di YouTube',
+    'youtu.be': 'pagina di YouTube',
+    'onedrive.live.com': 'viewer di OneDrive',
+    '1drv.ms': 'viewer di OneDrive',
+    'www.scribd.com': 'viewer di Scribd',
+    'issuu.com': 'viewer di Issuu',
+    'www.calameo.com': 'viewer di Calameo',
+}
+
+# Soglia di testo visibile sotto la quale una pagina non dice nulla. Non e' un
+# giudizio sul contenuto, e' il pavimento. Misurata sui casi noti: i gusci di
+# Plone stanno a 1.589-1.753 caratteri (la sola cornice del sito), il viewer
+# di Drive a 72-93, e la pagina di contenuto piu' povera del corpus a 4.141.
+# A 300 la soglia cattura "la pagina e' vuota" e non "la pagina e' breve" --
+# i gusci di Plone li prende la regola deterministica, non questa.
+TESTO_MINIMO = 300
+
+
+def testo_visibile(dati):
+    """Il testo che un lettore vedrebbe. Il taglio di uno <script> a meta'
+    farebbe contare il codice come testo, e il collaudo ha mostrato che
+    questo bastava a far passare per contenuto una pagina di YouTube da 178
+    caratteri: percio' si lavora su tutto il corpo e si butta via anche
+    l'ultimo blocco non chiuso."""
+    s = dati.decode('utf-8', 'replace')
+    s = re.sub(r'(?is)<(script|style|noscript|template)\b.*?</\1\s*>', ' ', s)
+    s = re.sub(r'(?is)<(script|style|noscript|template)\b.*\Z', ' ', s)
+    s = re.sub(r'(?s)<[^>]*\Z', ' ', s)
+    s = re.sub(r'(?s)<[^>]+>', ' ', s)
+    s = re.sub(r'&[a-zA-Z#0-9]{2,8};', ' ', s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def guscio(dati, url):
+    """Il motivo per cui questa pagina non e' il documento, o '' se lo e'
+    (o se e' un documento legittimamente pubblicato in HTML).
+
+    Tre regole, in ordine: le prime due si decidono sull'URL e sono
+    deterministiche, la terza e' una rete di sicurezza per i gusci che non
+    conosciamo ancora."""
+    est = estensione_annunciata(url)
+    if est in EST_DOCUMENTO:
+        # il percorso annuncia un file e il server ha risposto con una pagina:
+        # e' un catch-all. Prova inequivocabile, nessuna soglia di mezzo.
+        return 'percorso %s servito come pagina HTML' % est
+    host = urllib.parse.urlsplit(url).netloc.lower()
+    if host in HOST_VIEWER:
+        return HOST_VIEWER[host]
+    t = testo_visibile(dati[:2 * 1024 * 1024])
+    if len(t) < TESTO_MINIMO:
+        return 'pagina senza testo (%d caratteri)' % len(t)
+    return ''
+
+
+# Il guscio di Plone/Volto porta con se' il link al file vero, e il nome del
+# campo NON va indovinato: e' "file" alla Spezia e "file_principale" a Reggio
+# nell'Emilia, dove /@@download/file risponde 404. Si legge dal guscio.
+RE_PLONE = re.compile(rb"""["'](?P<u>[^"'<>\s]*?/@@download/[A-Za-z0-9_.-]+)["']""")
+
+
+def riscatta(dati, url):
+    """L'URL di download che il guscio dichiara, o None. E' la ricetta del
+    codebook §7 per Plone 6/Volto, applicata leggendo la pagina invece di
+    codificare a mano il nome del campo."""
+    candidati = []
+    for m in RE_PLONE.finditer(dati[:400 * 1024]):
+        u = urllib.parse.urljoin(url, m.group('u').decode('utf-8', 'replace'))
+        if u not in candidati:
+            candidati.append(u)
+    if not candidati:
+        return None
+    # fra piu' candidati si preferisce quello che prolunga il percorso
+    # chiesto: gli altri sono i download degli allegati elencati a margine.
+    percorso = urllib.parse.urlsplit(url).path
+    for u in candidati:
+        if urllib.parse.urlsplit(u).path.startswith(percorso):
+            return u
+    return candidati[0]
 
 
 # --- conformita' a robots.txt -------------------------------------------
@@ -132,9 +293,11 @@ def normalizza(url):
         p.fragment))
 
 
-def scarica(url, dest):
-    """Restituisce (dati, estensione_effettiva) o solleva Troppo_grande."""
-    req = urllib.request.Request(normalizza(url), headers={'User-Agent': UA})
+def scarica(url):
+    """(dati, content_type), oppure solleva Troppo_grande. Non scrive nulla e
+    non decide un nome: il nome lo decide il formato ricevuto, dopo."""
+    req = urllib.request.Request(normalizza(url),
+                                 headers={'User-Agent': UA, 'From': CONTATTO})
     with urllib.request.urlopen(req, timeout=120) as r:
         ctype = (r.headers.get('Content-Type') or '').lower()
         lung = r.headers.get('Content-Length')
@@ -144,30 +307,36 @@ def scarica(url, dest):
         if len(dati) > TETTO_FILE:
             raise Troppo_grande('oltre %d MB, troncato e scartato'
                                 % (TETTO_FILE // 1048576))
-    # l'estensione dichiarata dal server prevale su quella indovinata:
-    # diversi allegati erano archivi ZIP che venivano salvati come .pdf
-    vera = None
-    if 'zip' in ctype or dati[:2] == b'PK':
-        vera = '.zip'
-    elif 'pdf' in ctype or dati[:4] == b'%PDF':
-        vera = '.pdf'
-    with open(dest, 'wb') as fh:
-        fh.write(dati)
-    return dati, vera
+    return dati, ctype
+
+
+def prendi(url):
+    """('ok', dati, ctype) | ('grande', motivo, None) | ('errore', motivo, None).
+    Applica sempre la pausa di protocollo, qualunque sia l'esito."""
+    try:
+        dati, ctype = scarica(url)
+    except Troppo_grande as e:
+        time.sleep(PAUSA)
+        return 'grande', str(e), None
+    except (urllib.error.URLError, urllib.error.HTTPError, OSError,
+            UnicodeError) as e:
+        time.sleep(PAUSA)
+        return 'errore', str(e), None
+    time.sleep(PAUSA)
+    return 'ok', dati, ctype
 
 
 class Troppo_grande(Exception):
     pass
 
 
-def pdf_tipo(percorso):
-    """PDF con testo estraibile o scansione. Euristica senza dipendenze:
-    cerca gli operatori di testo nei flussi non compressi e il font embedded."""
-    try:
-        with open(percorso, 'rb') as fh:
-            blob = fh.read(3 * 1024 * 1024)
-    except OSError:
-        return ''
+def pdf_tipo(blob):
+    """PDF con testo estraibile o scansione. Euristica senza dipendenze: cerca
+    gli operatori di testo nei flussi non compressi e il font embedded.
+
+    Prende i byte e non un percorso, perche' ora il nome del file si decide
+    dopo aver riconosciuto il formato, e qui il file non e' ancora scritto."""
+    blob = blob[:3 * 1024 * 1024]
     if not blob.startswith(b'%PDF'):
         return 'non_pdf'
     ha_font = b'/Font' in blob
@@ -184,7 +353,11 @@ def main():
     dry = '--dry-run' in sys.argv
     solo = None
     if '--comune' in sys.argv:
-        solo = sys.argv[sys.argv.index('--comune') + 1].zfill(6)
+        # piu' id separati da virgola: una ricetta si collauda su tutti i
+        # comuni che la usano, non su uno alla volta
+        solo = set(x.strip().zfill(6) for x in
+                   sys.argv[sys.argv.index('--comune') + 1].split(',')
+                   if x.strip())
 
     if '--pubblica' in sys.argv:
         pubblica()
@@ -195,11 +368,14 @@ def main():
             os.makedirs(d)
 
     manifest, carto, log = [], [], []
+    visti = {}        # (comune, genere) -> {sha256: nome}
+    impronte = {}     # host -> [(bytes, nome)], per la diagnosi
+                      # dei gusci di dimensione quasi identica
     for p in sorted(glob.glob(os.path.join(RACCOLTA, '*.json'))):
         with io.open(p, encoding='utf-8') as fh:
             d = json.load(fh)
         cid = str(d.get('id_comune', '')).zfill(6)
-        if solo and cid != solo:
+        if solo and cid not in solo:
             continue
         comune = d.get('comune') or cid
         sl = slugifica(comune)
@@ -225,23 +401,23 @@ def main():
         for genere, v in testuali:
             if genere == 'piano':
                 n += 1
-            radice = STAGING if not dry else STAGING
-            sub = os.path.join(radice, 'piani' if genere == 'piano' else 'materiali', sl)
+            sub = os.path.join(STAGING, 'piani' if genere == 'piano'
+                               else 'materiali', sl)
             nn = ('_%02d' % n) if (genere == 'piano' and multi) else ''
-            nome = '%s_%s%s_%s%s' % (sl, anno, nn, camel(v.get('titolo')),
-                                     estensione(v['url']))
-            dest = os.path.join(sub, nome)
+            # il nome NON porta ancora un'estensione: la mette il formato
+            # realmente ricevuto. E' la cura del difetto 12(a).
+            base = '%s_%s%s_%s' % (sl, anno, nn, camel(v.get('titolo')))
 
             if dry:
-                print('  [DRY] %s  <-  %s' % (os.path.join(
-                    'piani' if genere == 'piano' else 'materiali', sl, nome), v['url']))
+                print('  [DRY] %s.<formato ricevuto>  <-  %s' % (os.path.join(
+                    'piani' if genere == 'piano' else 'materiali', sl, base),
+                    v['url']))
                 continue
 
             if tot_comune >= TETTO_COMUNE:
-                log.append('%s %s: tetto 300 MB raggiunto, saltato %s' % (cid, comune, nome))
+                log.append('%s %s: tetto 300 MB raggiunto, saltato %s'
+                           % (cid, comune, base))
                 continue
-            if not os.path.isdir(sub):
-                os.makedirs(sub)
             ok, motivo = permesso(v['url'])
             if not ok:
                 log.append('%s %s: NON SCARICATO, %s -> %s'
@@ -251,60 +427,171 @@ def main():
                               'url': v['url']})
                 continue
 
-            try:
-                dati, vera = scarica(v['url'], dest)
-            except Troppo_grande as e:
+            esito, dati, ctype = prendi(v['url'])
+            if esito == 'grande':
                 # non e' un errore: e' la politica. Si censisce senza scaricare.
                 carto.append({'id_comune': cid, 'comune': comune,
                               'titolo': '[oltre il tetto: %s] %s' % (
-                                  e, v.get('titolo', '')),
+                                  dati, v.get('titolo', '')),
                               'url': v['url']})
                 log.append('%s %s: oltre il tetto per file (%s), censito: %s'
-                           % (cid, comune, e, nome))
-                if os.path.isfile(dest):
-                    os.remove(dest)
-                time.sleep(PAUSA)
+                           % (cid, comune, dati, base))
                 continue
-            except (urllib.error.URLError, urllib.error.HTTPError, OSError,
-                    UnicodeError) as e:
-                log.append('%s %s: ERRORE %s -> %s' % (cid, comune, v['url'], e))
-                time.sleep(PAUSA)
+            if esito == 'errore':
+                log.append('%s %s: ERRORE %s -> %s' % (cid, comune, v['url'], dati))
                 continue
-            time.sleep(PAUSA)
 
-            # un archivio non e' un documento testuale: si conserva ma si
-            # segnala, perche' va aperto prima di poter essere analizzato
-            if vera and not nome.lower().endswith(vera):
-                nuovo = os.path.splitext(dest)[0] + vera
-                os.replace(dest, nuovo)
-                dest, nome = nuovo, os.path.basename(nuovo)
-            if vera == '.zip':
-                log.append('%s %s: archivio ZIP, da estrarre prima '
-                           'dell\'analisi: %s' % (cid, comune, nome))
+            url_usato, ricetta = v['url'], ''
+            ext, famiglia = formato_vero(dati, ctype)
+            motivo_guscio = guscio(dati, url_usato) if famiglia == 'pagina' else ''
+
+            # Riscatto: il guscio di Plone dichiara il link al file vero.
+            # Un solo tentativo, e il suo URL passa per robots.txt come
+            # qualunque altro -- il riscatto non e' una scorciatoia al
+            # protocollo.
+            if motivo_guscio:
+                alt = riscatta(dati, url_usato)
+                if alt and alt != url_usato:
+                    ok2, m2 = permesso(alt)
+                    if not ok2:
+                        log.append('%s %s: riscatto escluso da robots.txt (%s)'
+                                   ' -> %s' % (cid, comune, m2, alt))
+                    else:
+                        e2, d2, c2 = prendi(alt)
+                        if e2 != 'ok':
+                            log.append('%s %s: riscatto fallito su %s -> %s'
+                                       % (cid, comune, alt, d2))
+                        else:
+                            x2, f2 = formato_vero(d2, c2)
+                            g2 = guscio(d2, alt) if f2 == 'pagina' else ''
+                            if g2:
+                                motivo_guscio = g2
+                            else:
+                                dati, ctype, url_usato = d2, c2, alt
+                                ext, famiglia, motivo_guscio = x2, f2, ''
+                                ricetta = 'plone_@@download'
+                                log.append('%s %s: riscattato con la ricetta '
+                                           'Plone: %s' % (cid, comune, alt))
 
             tot_comune += len(dati)
+            sha = hashlib.sha256(dati).hexdigest()
+            impronte.setdefault(urllib.parse.urlsplit(url_usato).netloc,
+                                []).append((len(dati), base))
+
+            # Deduplica ESPLICITA. Il RUNBOOK la dava per esistente e non
+            # c'era: a Rimini cinque gusci identici erano stati pubblicati
+            # tutti e cinque. Ora un doppione si registra e non si pubblica.
+            chiave = (cid, genere)
+            if sha in visti.setdefault(chiave, {}):
+                nome = base + ext
+                stato = 'duplicato di %s' % visti[chiave][sha]
+                percorso_rel = ''
+                print('  == %8.1f KB  %s  [%s]'
+                      % (len(dati) / 1024.0, nome, stato))
+            else:
+                if motivo_guscio:
+                    stato = 'quarantena: %s' % motivo_guscio
+                    cartella = os.path.join(QUARANTENA, 'piani'
+                                            if genere == 'piano'
+                                            else 'materiali', sl)
+                elif famiglia in ('media', 'ignoto'):
+                    stato = ('quarantena: contenuto audiovisivo'
+                             if famiglia == 'media'
+                             else 'quarantena: formato non riconosciuto')
+                    cartella = os.path.join(QUARANTENA, 'piani'
+                                            if genere == 'piano'
+                                            else 'materiali', sl)
+                else:
+                    stato = 'pubblicato'
+                    cartella = sub
+                visti[chiave][sha] = base + ext
+                if not os.path.isdir(cartella):
+                    os.makedirs(cartella)
+                nome = base + ext
+                dest = os.path.join(cartella, nome)
+                with open(dest, 'wb') as fh:
+                    fh.write(dati)
+                percorso_rel = os.path.relpath(dest, STAGING).replace('\\', '/')
+                print('  %-2s %8.1f KB  %s%s'
+                      % ('OK' if stato == 'pubblicato' else '!!',
+                         len(dati) / 1024.0, nome,
+                         '' if stato == 'pubblicato' else '  [%s]' % stato))
+
+            if ext == '.zip':
+                log.append('%s %s: archivio ZIP, da estrarre prima '
+                           'dell\'analisi: %s' % (cid, comune, base + ext))
+
             manifest.append({
                 'id_comune': cid, 'comune': comune, 'genere': genere,
-                'file': os.path.relpath(dest, STAGING).replace('\\', '/'),
+                'file': percorso_rel,
                 'titolo': v.get('titolo', ''), 'url': v['url'],
-                'bytes': len(dati), 'sha256': hashlib.sha256(dati).hexdigest(),
-                'formato': pdf_tipo(dest), 'data_download': time.strftime('%Y-%m-%d'),
+                'url_scaricato': url_usato, 'ricetta': ricetta,
+                'bytes': len(dati), 'sha256': sha,
+                'formato': pdf_tipo(dati) if ext == '.pdf' else famiglia,
+                'estensione': ext, 'esito': stato,
+                'data_download': time.strftime('%Y-%m-%d'),
             })
-            print('  OK %8.1f KB  %s' % (len(dati) / 1024.0, nome))
 
     if dry:
         print('\nDry run: nessun file scaricato.')
         return
 
-    scrivi_csv(MANIFEST, manifest, ['id_comune', 'comune', 'genere', 'file', 'titolo',
-                                    'url', 'bytes', 'sha256', 'formato', 'data_download'])
-    scrivi_csv(CARTOGRAFIE, carto, ['id_comune', 'comune', 'titolo', 'url'])
+    # ⚠️ Una passata su un solo comune NON riscrive il manifest generale.
+    # Prima lo faceva, e con --comune lo riduceva alle righe di quel comune
+    # cancellando le altre senza dire niente: e' la forma di difetto della
+    # voce 23 -- non un errore, un impoverimento silenzioso. Il manifest
+    # generale e' il prodotto di una passata completa, e solo di quella.
+    campi = ['id_comune', 'comune', 'genere', 'file', 'titolo', 'url',
+             'url_scaricato', 'ricetta', 'bytes', 'sha256', 'formato',
+             'estensione', 'esito', 'data_download']
+    if solo:
+        scrivi_csv(PARZIALE, manifest, campi)
+        scrivi_csv(os.path.join(PIANI, '_cartografie_parziale.csv'), carto,
+                   ['id_comune', 'comune', 'titolo', 'url'])
+        print('\nPassata su un solo comune: scritto %s.' % os.path.basename(PARZIALE))
+        print('%s NON e\' stato toccato: lo riscrive solo una passata completa.'
+              % os.path.basename(MANIFEST))
+    else:
+        scrivi_csv(MANIFEST, manifest, campi)
+        scrivi_csv(CARTOGRAFIE, carto, ['id_comune', 'comune', 'titolo', 'url'])
+
+    # Diagnosi dei gusci che nessuna regola ha preso. La firma del difetto 11
+    # era questa e nessuno la cercava: i 17 file della Spezia pesavano tutti
+    # fra 411.310 e 411.450 byte, cioe' la stessa pagina con nomi diversi.
+    # Non produce quarantena -- sarebbe un giudizio su una coincidenza -- ma
+    # non puo' piu' passare in silenzio.
+    sospetti = []
+    for host, voci in sorted(impronte.items()):
+        if len(voci) < 3:
+            continue
+        for i in range(len(voci)):
+            vicini = [v for v in voci
+                      if abs(v[0] - voci[i][0]) <= max(1, voci[i][0] // 200)]
+            if len(vicini) >= 3:
+                sospetti.append((host, len(vicini), min(v[0] for v in vicini),
+                                 max(v[0] for v in vicini)))
+                break
+    for host, quanti, lo, hi in sospetti:
+        log.append('SOSPETTO GUSCIO: %s, %d file fra %d e %d byte (scarto '
+                   'sotto lo 0,5%%): verificare che non sia la stessa pagina '
+                   'con nomi diversi' % (host, quanti, lo, hi))
+
     with io.open(LOG, 'a', encoding='utf-8') as fh:
         for r in log:
             fh.write(r + '\n')
-    print('\n%d file in staging (%s)' % (len(manifest), STAGING))
+
+    pubbl = sum(1 for r in manifest if r['esito'] == 'pubblicato')
+    quar = sum(1 for r in manifest if r['esito'].startswith('quarantena'))
+    dupl = sum(1 for r in manifest if r['esito'].startswith('duplicato'))
+    risc = sum(1 for r in manifest if r['ricetta'])
+    print('\n%d URL trattati: %d in staging, %d in quarantena, %d duplicati'
+          % (len(manifest), pubbl, quar, dupl))
+    print('%d recuperati con una ricetta di piattaforma' % risc)
     print('%d cartografie censite e non scaricate' % len(carto))
     print('%d anomalie in log/download.log' % len(log))
+    if sospetti:
+        print('%d host con file di dimensione quasi identica: '
+              'cerca SOSPETTO GUSCIO nel log' % len(sospetti))
     print('\nControlla lo staging, poi: python -I scripts/scarica.py --pubblica')
 
 
@@ -318,8 +605,35 @@ def scrivi_csv(path, righe, campi):
 
 
 def pubblica():
-    """Sposta lo staging validato nella cartella di lavoro sincronizzata."""
-    n = 0
+    """Sposta lo staging validato nella cartella di lavoro sincronizzata.
+
+    La quarantena vive in STAGING/quarantena/ e non viene toccata: non e' una
+    dimenticanza, e' il difetto (c). Un file che non e' il documento non va in
+    piani/ accanto ai documenti veri, perche' a valle nessuno rilegge la
+    colonna del manifest che lo dichiarava -- e' la lezione della voce 11."""
+    # ⚠️ Si pubblica SOLO cio' di cui il manifest di questa passata risponde.
+    # Prima si pubblicava tutto cio' che si trovava nello staging, e lo
+    # staging sopravvive alle passate: una copia con --pubblica ha ricopiato
+    # 595 file di una passata precedente quando quella corrente ne aveva
+    # trattati 42. E' il meccanismo con cui i 131 gusci della voce 11 sono
+    # arrivati in piani/. Ora la pubblicazione e' legata al registro:
+    # nessuna riga, nessuna pubblicazione.
+    ammessi = {}
+    for percorso in (PARZIALE, MANIFEST):
+        if not os.path.isfile(percorso):
+            continue
+        with io.open(percorso, encoding='utf-8-sig') as fh:
+            for r in csv.DictReader(fh, delimiter=';'):
+                if r.get('esito') == 'pubblicato' and r.get('file'):
+                    ammessi[r['file']] = percorso
+        if percorso == PARZIALE and ammessi:
+            break      # una passata parziale pubblica solo i propri comuni
+    if not ammessi:
+        print('Nessun manifest con la colonna "esito" da cui attingere.')
+        print('Rilancia lo scarico: solo una passata del codice corrente '
+              'sa distinguere un documento da un guscio.')
+        return
+    n, mancanti = 0, 0
     for genere, dest_base in (('piani', PIANI), ('materiali', MATERIALI)):
         src_base = os.path.join(STAGING, genere)
         if not os.path.isdir(src_base):
@@ -328,12 +642,27 @@ def pubblica():
             for f in file:
                 src = os.path.join(radice, f)
                 rel = os.path.relpath(src, src_base)
+                chiave = os.path.join(genere, rel).replace('\\', '/')
+                if chiave not in ammessi:
+                    mancanti += 1
+                    continue
                 dst = os.path.join(dest_base, rel)
                 if not os.path.isdir(os.path.dirname(dst)):
                     os.makedirs(os.path.dirname(dst))
                 shutil.copy2(src, dst)
                 n += 1
+    if mancanti:
+        print('%d file nello staging non sono nel manifest di questa '
+              'passata: NON pubblicati (residuo di una passata precedente).'
+              % mancanti)
+    q = 0
+    for radice, _, file in os.walk(QUARANTENA):
+        q += len(file)
     print('%d file pubblicati in piani/ e materiali/' % n)
+    if q:
+        print('%d file in quarantena, NON pubblicati: %s' % (q, QUARANTENA))
+        print('Sono gusci, viewer o formati non riconosciuti. La colonna '
+              '"esito" del manifest dice per ciascuno il perche\'.')
 
 
 if __name__ == '__main__':
