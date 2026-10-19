@@ -1,0 +1,87 @@
+{
+  "id_comune": "099014",
+  "comune": "Rimini",
+
+  "piano_presente": "si",
+  "piano_reperimento": "pagina_viva",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno": "2025",
+  "piano_data_approvazione": "2025-04-15",
+  "piano_anno_fonte": "titolo_piano",
+  "piano_anno_incerto": "no",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "",
+  "piano_url": "https://www.comune.rimini.it/amministrazione/documenti-e-dati/atto-normativo/piano-comunale-protezione-civile",
+  "piano_n_file": 5,
+  "piano_n_fascicoli": 3,
+  "piano_cartografie": 13,
+  "cartografie_stato": "pubblicate",
+  "piano_file_elenco": [
+    {"titolo": "Relazione di Piano", "url": "https://comuneriminiit-my.sharepoint.com/:b:/g/personal/cloud_redazioneweb_comune_rimini_it/EefHnzx07F9En6LYigwS3Z0BOklQQchiPPstQp5lRM2VdA", "tipo": "testuale"},
+    {"titolo": "Edifici di valenza strategica", "url": "https://comuneriminiit-my.sharepoint.com/:b:/g/personal/cloud_redazioneweb_comune_rimini_it/EbDgXVPRpvRCsHzszb735pMBStL6oW8UiATsv7eSDEYghA", "tipo": "testuale"},
+    {"titolo": "Norme comportamentali", "url": "https://comuneriminiit-my.sharepoint.com/:b:/g/personal/cloud_redazioneweb_comune_rimini_it/EQL1g5P_0yxHsh754QU9auQB096UH0FSBh2h-7HxxzXj3Q", "tipo": "testuale"},
+    {"titolo": "Modulistica", "url": "https://comuneriminiit-my.sharepoint.com/:b:/g/personal/cloud_redazioneweb_comune_rimini_it/EebcEpG-51VKi5-Rb5RmrXIBpW5oB_E5kP_4D9V7esdoYg", "tipo": "testuale"},
+    {"titolo": "Anagrafica", "url": "https://comuneriminiit-my.sharepoint.com/:b:/g/personal/cloud_redazioneweb_comune_rimini_it/EWadJt36b9ZBgDOR8lam54IBa0ytPEO8eKiE0Izacevf8A", "tipo": "testuale"},
+    {"titolo": "13 tavole di piano (inquadramento amministrativo, viabilita, reticolo idrografico, scenari rischio idraulico/idrogeologico/costiero/sismico/maremoto/incendi boschivi, punti e zone critiche, bacini urbani, aree e strutture emergenza, viabilita di accesso)", "url": "https://www.comune.rimini.it/amministrazione/documenti-e-dati/atto-normativo/piano-comunale-protezione-civile", "tipo": "cartografia"}
+  ],
+
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "Dopo un percorso di confronto che ha coinvolto tutti i settori comunali e dopo la discussione e l'approvazione in commissione consiliare, il voto del consiglio comunale di ieri (30 voti favorevoli e 2 astenuti, nessun contrario) ha dato il via libera al nuovo piano di protezione civile.",
+  "coinvolgimento_url": "https://www.comune.rimini.it/novita/comunicati/il-consiglio-comunale-da-il-libera-al-nuovo-piano-di-protezione-civile-comunale",
+  "coinvolgimento_fonte_tipo": "news_comunale",
+  "coinvolgimento_evidenza_forza": "comunicato_comunale",
+  "coinvolgimento_soggetti": "",
+  "delibera_url": "",
+  "delibera_stato": "non_reperibile",
+  "soggetti_consultati": [
+    "tutti i settori comunali (percorso di confronto, dichiarazione del comunicato comunale)",
+    "III Commissione consiliare permanente (parere favorevole, 21 favorevoli e 7 astenuti)",
+    "Consiglio comunale (approvazione, 30 favorevoli e 2 astenuti)"
+  ],
+
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+
+  "materiali_comunicativi": "no",
+  "materiali_livello": "pagina_web_divulgativa",
+  "materiali_tipo": "pagina_web",
+  "materiali_url": "https://www.comune.rimini.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/protezione-civile-cosa-fare-caso-di",
+  "materiali_n": 14,
+  "materiali_ambito": "per_rischio",
+  "materiali_elenco": [
+    {"titolo": "Protezione Civile: Cosa fare in caso di... (pagina hub, U.O. Protezione civile e pubblica incolumita)", "url": "https://www.comune.rimini.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/protezione-civile-cosa-fare-caso-di"},
+    {"titolo": "13 schede web per rischio: Alluvioni, Temporali fulmini e trombe d'aria, Frane, Neve, Vento, Temperature estreme, Valanghe, Terremoto, Mareggiate e stato del mare, Maremoto, Incendio, Incendio boschivo, Pioggia che gela", "url": "https://www.comune.rimini.it/node/77060"}
+  ],
+
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "segnalazione_mono_rischio",
+
+  "confidenza": "media",
+  "ostacoli_tecnici": "robots_blocco",
+  "data_accesso": "2026-10-19",
+  "note": "Piano reperito da pagina viva di amministrazione trasparente ('Atto normativo' -> 'Piano comunale protezione civile'), che dichiara 'I documenti che compongono il Piano Comunale di Protezione Civile 2025 del Comune di Rimini' e ne elenca 19 link: Relazione di Piano, 13 tavole, 4 allegati (Edifici di valenza strategica, Norme comportamentali, Modulistica, Anagrafica) e la cartella completa. ⚠️ TUTTI i documenti del piano sono ospitati su comuneriminiit-my.sharepoint.com, host il cui robots.txt e 'User-Agent: * / Disallow: /': per il §5 come precisato in v1.15 questo esclude anche noi, quindi NESSUN documento e stato richiesto, nemmeno in HEAD, e ne esistenza ne dimensione sono state verificate. Il conteggio dei file e dei titoli viene dalla pagina indice, che R1-bis(a) ammette espressamente. Registro ostacoli_tecnici = robots_blocco: e una scelta di pubblicazione del comune (documenti istituzionali su un OneDrive personale dell'ufficio redazione web, non raggiungibile da strumenti automatici), non un limite dei nostri strumenti; per il cittadino con browser i link restano apribili, e questa e la ragione per cui NON ho usato piano_reperimento = non_verificato ne piano_n_file = 0: la pagina indice e viva e i file sono enumerati. Il comune va comunque segnalato per revisione umana sui contenuti dei documenti. Anno e data: il comunicato comunale del 16/04/2025 dichiara 'il voto del consiglio comunale di ieri' -> 15/04/2025, successivo al 10/03/2025, quindi POST Indicazioni operative; la revisione sostituisce il piano approvato nel 2021 ('Il Piano sostituisce integralmente il precedente approvato nel 2021'), quindi non e un caso R6(b) di stralcio ma una nuova approvazione consiliare del piano generale. ⚠️ Numero della deliberazione NON reperito: nessun albo pretorio o archivio delle delibere raggiunto (/amministrazione/agenda-sedute-del-consiglio -> 404; la ricerca interna del sito e vietata da robots.txt, che ha 'Disallow: /search/'), due WebSearch dedicate senza esito. Per questo piano_anno_fonte = titolo_piano e non 'delibera', che per la precisazione v1.6 richiede numero E data attestati. Da riprendere: recuperare la D.C.C. di aprile 2025. Coinvolgimento 0: l'unica fonte che parla del processo e il comunicato comunale, che attesta positivamente un percorso interno ('ha coinvolto tutti i settori comunali') piu commissione e consiglio; nessuna associazione di rappresentanza, nessun riferimento alla disabilita. La pagina 'Sintesi del nuovo Piano' definisce quei passaggi 'un processo partecipativo e istituzionale ampio, che ha coinvolto piu settori comunali e valorizzato il ruolo dei volontari': per il §3 e la lista nera del §4 (volontariato di protezione civile; consultazione generica) vale 0. Reperto da annotare, NON valorizzante: l'esercitazione del 22/03/2025 al Palacongressi, in collaborazione con la Protezione Civile del Comune, nell'ambito del congresso della Federazione Nazionale degli Ordini delle Professioni Infermieristiche, aveva per oggetto 'l'intercettazione precoce del soggetto fragile mediante l'utilizzo della scheda S.V.E.I, la scheda per la valutazione delle esigenze immediate della popolazione con disabilita o specifiche necessita'. Promotore e il C.I.V.E.S. (ODV infermieristica), i destinatari sono professionisti con un evento informativo, e nessuna associazione di rappresentanza compare: §4 (ODV di protezione civile; professionisti incaricati) -> non muove la scala. Materiali: l'unico PDF divulgativo ospitato e 'PROTEZIONE CIVILE IN FAMIGLIA' (/sites/default/files/2023-11/vademecum_pc_ita_12.pdf, 4,54 MB) con la sua versione inglese; aperto e verificato il frontespizio, e una 'Pubblicazione realizzata da Presidenza del Consiglio dei Ministri - Dipartimento della Protezione Civile, (c) PCM-DPC 2005, seconda edizione', cioe materiale generico di altra istituzione che il comune si limita a ospitare -> §2.5 lo esclude e per la v1.12 non vale nemmeno 'no'. Il prodotto comunale che esiste e invece la pagina 'Protezione Civile: Cosa fare in caso di...' con 13 schede web proprie (nodi del CMS comunale) su altrettanti rischi, redazionalmente messe a disposizione dei cittadini: prodotto trovato ma di livello pagina_web_divulgativa, che la mappatura deterministica del §2.5 pone sotto soglia -> 'no'. ⚠️ Dubbio dichiarato: il testo di quelle schede ricalca in parte la guida nazionale DPC; ho scelto 'no' e non 'nr' perche l'artefatto e una pagina del comune e non un documento altrui ospitato, ma il confine fra 'pagina comunale con testi di terzi' e 'materiale generico di altra istituzione' non e scritto. L'allegato di piano 'Norme comportamentali' sarebbe il candidato forte a opuscolo_dedicato (stesso artefatto del caso Belluno) ma (a) non e apribile per il blocco robots dell'host, (b) compare solo nell'elenco allegati della scheda del piano, che il §2.5 esclude espressamente in assenza di messa a disposizione editoriale: per R9 non lo conteggio e lo segnalo come lead. Coordinamento e censimento: il Comune gestisce ogni anno un 'Piano Caldo' con AUSL della Romagna, la Protezione Civile e il terzo settore, dentro il quale opera il 'Nucleo Fragilita Anziani' con supervisione telefonica quotidiana (30-35 chiamate al giorno) e numero dedicato per le segnalazioni. E una struttura multi-attore ma mono-rischio e stagionale: per la regola v1.12 (caso d'origine Palermo) non e la struttura di coordinamento delle Indicazioni -> coordinamento_locale = nr; e per il §2.6 il meccanismo mono-rischio non valorizza il censimento -> censimento_persone = nr con censimento_tipo = segnalazione_mono_rischio. Riguarda inoltre anziani, non persone con disabilita. Nessun elenco nominativo e stato aperto ne conservato. Altre fonti verificate: il piano provinciale e di ambito di Rimini approvato sul BUR Emilia-Romagna n. 287 del 20/11/2025 e atto della Provincia, quindi per il §2.2 non vale come piano comunale (annotato); l'osservatorio abiliaproteggere.net ha un post del 17/04/2025 che ripubblica il comunicato comunale, senza aggiungere evidenza (verifica dei tempi verbali e della datazione: nessun recupero).",
+  "coder": "doppia2-opus-C",
+  "query_log": [
+    "curl https://www.comune.rimini.it/robots.txt -> Drupal standard, 'Disallow: /search/' (ricerca interna vietata, non usata)",
+    "GET /sitemap.xml -> indice di 18 pagine; raccolte 35.354 URL e filtrate per protezione|emergenz",
+    "GET /amministrazione/documenti-e-dati/atto-normativo/piano-comunale-protezione-civile -> 200, elenco 19 documenti del Piano 2025",
+    "curl https://comuneriminiit-my.sharepoint.com/robots.txt -> 'User-Agent: * / Disallow: /' -> STOP su quell'host, nessun documento richiesto",
+    "GET /novita/comunicati/il-consiglio-comunale-da-il-libera-al-nuovo-piano-di-protezione-civile-comunale -> 200, data 16/04/2025, 'voto del consiglio comunale di ieri'",
+    "GET /amministrazione/documenti-e-dati/atto-normativo/sintesi-del-nuovo-piano-comunale-di-protezione -> 200, sintesi divulgativa in HTML + .pptx della presentazione pubblica",
+    "GET /amministrazione/documenti-e-dati/documento-tecnico-di-supporto/protezione-civile-cosa-fare-caso-di -> 200, 13 schede proprie per rischio",
+    "GET /node/77067 (Terremoto) -> 200, scheda comportamentale comunale",
+    "GET /amministrazione/documenti-e-dati/documento-tecnico-di-supporto/protezione-civile-famiglia -> 200, vademecum ITA + ENG",
+    "GET /sites/default/files/2023-11/vademecum_pc_ita_12.pdf -> 200, 4.763.455 byte; frontespizio: pubblicazione DPC 2005",
+    "GET /novita/notizie/anticiclone-africano-nessun-caso-di-emergenza-registrato-dal-nucleo-fragilita -> 200, Piano Caldo e Nucleo Fragilita Anziani",
+    "GET /novita/comunicati/esercitazione-di-protezione-civile-aperta-tutta-la-cittadinanza -> 200, esercitazione CIVES 22/03/2025, scheda S.V.E.I.",
+    "GET /amministrazione/agenda-sedute-del-consiglio -> 404",
+    "GET /novita/notizie/giovedi-10-aprile-seduta-del-consiglio-comunale -> 200 ma e un ordine del giorno del 2003",
+    "WebSearch extended 'Rimini deliberazione consiglio comunale aprile 2025 approvazione piano comunale protezione civile numero' -> nessun numero di atto",
+    "WebSearch extended 'Rimini piano protezione civile disabilita associazioni consulta' -> nessun coinvolgimento; piano provinciale sul BUR 287/2025"
+  ]
+}

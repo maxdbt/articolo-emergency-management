@@ -748,3 +748,23 @@ lessico è quello giusto: per questo inganna.
 Decisione: nessun cambiamento. Aggiunto il funzionario estensore (ing. Antonino Moscato)
 accanto al dirigente proponente. Confidenza lasciata a `media`: resta aperta la **ratifica
 del Consiglio**, che questo atto non tocca.
+
+## 19 ottobre 2026 — seconda tornata di doppia codifica, interrotta a 9/12
+
+Campione cieco di 12 comuni estratto dal bacino dei 38 non nominati dal codebook
+(seme 20261019, `log/campione_doppia_codifica.txt`), affidato a tre codificatori **Opus**
+— i primi codificatori dei 38 erano tutti Sonnet.
+
+**Interrotta dal limite di sessione del modello**, non da un problema di metodo. Sono stati
+scritti **9 record su 12**; mancano **Terni, Cagliari, Carbonia**. ⚠️ **Il κ non è stato
+calcolato e non va calcolato su 9**: un campione troncato dove si è fermato il fornitore non
+è un campione, e il coefficiente che ne uscirebbe non sarebbe interpretabile. I tre agenti
+possono riprendere da dove erano.
+
+**Dichiarazione di cecità.** Il codificatore del lotto C ha segnalato spontaneamente che un
+elenco della cartella di lavoro condivisa gli aveva mostrato nomi di file della sessione
+principale, precisando che **nessuno dei suoi quattro comuni vi compariva**, e ha spostato il
+proprio lavoro in una sottocartella isolata. La segnalazione è il comportamento che il prompt
+chiede («un disaccordo perso è meno grave di un accordo gonfiato di nascosto») e va messa a
+verbale: la cecità sui suoi comuni regge, ma il fatto che la cartella condivisa sia visibile
+agli agenti è un difetto dell'ambiente da correggere prima della prossima tornata.
