@@ -2,25 +2,25 @@
 
 Generato da `scripts/fase2_accessibilita.py`. **Non modificare a mano.**
 
-552 file esaminati: **459 documenti leggibili**, 0 PDF illeggibili, 93 senza contenuto utilizzabile.
+531 file esaminati: **465 documenti leggibili**, 26 PDF illeggibili, 40 senza contenuto utilizzabile.
 
 
 
-⚠️ 93 file non sono ne PDF ne HTML con contenuto: gusci di SPA, pagine di servizio, viewer. **La causa e da accertare caso per caso** — puo essere il nostro scarico che ha preso la pagina invece del documento (ricette di piattaforma al §7 del codebook) oppure il sito del comune. Finche non e accertata, su quei documenti non si afferma nulla.
+⚠️ 40 file non sono ne PDF ne HTML con contenuto: gusci di SPA, pagine di servizio, viewer. **La causa e da accertare caso per caso** — puo essere il nostro scarico che ha preso la pagina invece del documento (ricette di piattaforma al §7 del codebook) oppure il sito del comune. Finche non e accertata, su quei documenti non si afferma nulla.
 
 ## §5.5 Accessibilita del documento
 
 | Misura | n | % dei leggibili |
 |---|---|---|
-| PDF taggato (`/StructTreeRoot`) | 228 | 50% |
+| PDF taggato (`/StructTreeRoot`) | 228 | 49% |
 | lingua dichiarata (`/Lang`) | 240 | 52% |
-| titolo nei metadati | 163 | 36% |
-| testo estraibile | 403 | 88% |
+| titolo nei metadati | 164 | 35% |
+| testo estraibile | 409 | 88% |
 | scansione senza testo | 37 | 8% |
 
 Peso: mediana **1.4 MB**, massimo **110.0 MB**.
 
-Pagine: totale **25051**, mediana **20**, massimo **1383**.
+Pagine: totale **25057**, mediana **19**, massimo **1383**.
 
 
 ## Sonda di fattibilita della codifica di contenuto
@@ -35,7 +35,7 @@ Pagine da leggere **per singolo termine**. L'aggregato per gruppo nascondeva che
 | `disabilita` | `disabil\w*` | 143 | 1088 | **663** | 10.9% |
 | `misure_per_tipo` | `\bsms\b` | 124 | 1289 | **485** | 7.9% |
 | `fragilita` | `fragil\w*` | 105 | 642 | **442** | 7.2% |
-| `fragilita` | `non autosufficien\w*` | 93 | 440 | **339** | 5.6% |
+| `fragilita` | `non autosufficien\w*` | 94 | 442 | **340** | 5.6% |
 | `altri_gruppi` | `stranier\w*` | 53 | 351 | **272** | 4.5% |
 | `misure_per_tipo` | `elettromedical\w*` | 31 | 170 | **160** | 2.6% |
 | `disabilita` | `portator\w+\s+di\s+handicap` | 35 | 133 | **131** | 2.1% |
@@ -96,11 +96,11 @@ Pagine da leggere **per singolo termine**. L'aggregato per gruppo nascondeva che
 | `tipo_sanitaria` | `effett\w*\s+invalidant\w*` | 1 | 1 | **1** | 0.0% |
 | `lessico_datato` | `subnormal\w*` | 1 | 1 | **1** | 0.0% |
 
-⚠️ **La colonna `pagine` qui sopra non si somma.** Una pagina che contiene due termini compare in due righe: sommarle conta la stessa pagina due volte. La somma ingenua darebbe **6102**.
+⚠️ **La colonna `pagine` qui sopra non si somma.** Una pagina che contiene due termini compare in due righe: sommarle conta la stessa pagina due volte. La somma ingenua darebbe **6103**.
 
-**Pagine distinte da leggere: 1792** — unione degli insiemi, contate una volta per file, sui soli gruppi che nominano persone.
+**Pagine distinte da leggere: 1793** — unione degli insiemi, contate una volta per file, sui soli gruppi che nominano persone.
 
-Comprendendo anche formati accessibili, misure per tipo, procedure e barriere architettoniche: **2285 pagine**. Resta fuori `ambigui_da_disambiguare`.
+Comprendendo anche formati accessibili, misure per tipo, procedure e barriere architettoniche: **2286 pagine**. Resta fuori `ambigui_da_disambiguare`.
 
 
 ## I cinque tipi di disabilita, e se il piano da a ciascuno il suo canale

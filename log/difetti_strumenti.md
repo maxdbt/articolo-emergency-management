@@ -1102,3 +1102,92 @@ sbagliati. Queste due riguardano due colonne che contengono il dato giusto sotto
 un'etichetta che ne promette un altro — e sono il tipo di difetto che non si vede eseguendo
 lo strumento, perché lo strumento funziona: si vede solo leggendo che cosa significa la
 colonna e confrontandolo con come la si sta usando.
+
+### 30. La cache non sapeva che lo strumento era cambiato, e Vibo Valentia è protetto
+
+*19/10/2026, ripulendo il perimetro della Fase 2 e riprovando Vibo Valentia.*
+
+#### Vibo Valentia non è recuperabile, e non è un difetto nostro
+
+L'unico URL registrato è un `/@@download/file_principale` che risponde 404, e la voce 26
+ipotizzava il nome del campo sbagliato — alla Spezia si chiama `file`. **Verificato: non è
+quello.** La pagina Plone genitrice risponde `200` e il suo testo dice:
+
+> «Non autorizzato. You are not authorized to access this resource. Stai provando ad
+> accedere ad una risorsa protetta, per favore accedi al sito.»
+
+Il documento esiste come oggetto Plone e **non è pubblico**; il 404 sull'endpoint di
+download è il modo in cui Plone nasconde un contenuto protetto. Non si tenta alcuna
+autenticazione. ⚠️ **È un dato sulla reperibilità del piano, non un limite dei nostri
+strumenti:** il comune pubblica la pagina del piano e tiene il documento dietro un
+controllo di accesso. Va trattato come i sei `attestato_non_pubblicato` — esiste, non è
+consultabile — e non come un ritentativo da rifare. Nel manifest Vibo Valentia ha **zero
+righe**, quindi nessun dato è da correggere.
+
+⚠️ **E una pagina di «non autorizzato» non è un guscio secondo nessuna delle tre regole
+del discriminante** (voce 24): ha 852 caratteri di testo, l'URL non annuncia un documento e
+l'host non è un viewer. Se un giorno un URL del genere finisse in
+`piano_file_elenco`, verrebbe conservata come contenuto. Non ho aggiunto una regola a
+parole chiave — «non autorizzato», «accesso negato» — perché cercare frasi nel testo di una
+pagina è fragile e un piano può citarle: **che cosa conti come «il comune non lo pubblica»
+e che cosa come «abbiamo preso una pagina di servizio» è una scelta di misura**, e va
+decisa prima di essere codificata.
+
+#### (t) La cache si invalidava sul file, non su chi aveva estratto
+
+Il difetto più insidioso della giornata. Aggiungendo la lettura dei `.docx` e `.xlsx`, i
+file non erano cambiati — era cambiato il **codice** — e `leggi_cache()` legava la validità
+a dimensione e data del documento. La passata ha risposto:
+
+```
+531 file su 531 letti dalla cache del testo: nessuna riestrazione.
+Pagine distinte da leggere: 1792
+```
+
+**Il codice nuovo non è girato**, e il numero identico a prima si leggeva come una
+conferma. È la forma della voce 23 — nessun errore, nessuna riga rossa, un dato plausibile
+— aggravata dal fatto che qui il numero *non cambiando* sembrava dire «non c'era niente da
+guadagnare», mentre diceva «non ho guardato».
+
+*Cura:* ogni voce di cache porta il **tag dell'estrattore** che l'ha prodotta —
+`pdf/1`, `html/1`, `ooxml/1`, `p7m/1`, `archivio/1`, `ignoto/1` — e si invalida se
+l'estrattore che competerebbe a quel file oggi non è quello marcato. Si alza il numero
+quando cambia *come* si estrae da un formato, e **si invalidano solo le voci di quel
+formato**: non serve rifare la passata lunga per una modifica che tocca 44 file. Le voci
+scritte prima di questa correzione, prive di marcatura, restano valide solo per `pdf/1` e
+`html/1`, che sono gli estrattori non toccati.
+
+*Effetto reale:* rifatta la passata, **1.793 pagine da leggere invece di 1.792**. Un
+documento Office in più contiene lessico della disabilità. Un guadagno minuscolo — e il
+punto non è la sua dimensione: è che senza la correzione non avremmo saputo se fosse
+minuscolo o grande.
+
+#### (u) E un'etichetta che mandava a cercare il difetto dove non era
+
+`Numeri-telefonici-rubrica-diga-Ridracoli.ods`, uscito da un archivio di Forlì, veniva
+dichiarato `archivio_non_estratto: lanciare scripts/estrai.py` — su un file che non ha
+niente da estrarre. `ooxml_tipo()` riconosceva gli OOXML e non gli OpenDocument, mentre
+`scarica.dentro_il_contenitore()` li riconosceva: **la stessa domanda con due risposte
+diverse in due script.** Ora l'ODF è riconosciuto e letto: 10.115 caratteri di testo.
+
+#### Che cosa resta illeggibile, e perché
+
+| | n | perché |
+|---|---|---|
+| `.doc` legacy, un `.xls` | **38** | contenitori OLE2 binari: servono `olefile`/`antiword`, non bastano gli strumenti standard. Sono la «Modulistica fac-simile» di Forlì, cioè moduli, non testo di piano |
+| `.p7m` | 26 | buste CAdES, voce 28 |
+| `html_povero` nei materiali | 30 | sotto i 3.000 caratteri, causa **da accertare** |
+
+⚠️ **Due soglie rispondono a due domande diverse, e vanno citate come tali.** `scarica.py`
+usa 300 caratteri per decidere *se la pagina è il documento o il suo guscio*;
+`fase2_accessibilita.py` usa 3.000 per decidere *se c'è abbastanza testo da analizzare*.
+Una pagina di 1.800 caratteri è quindi «contenuto» per il primo e «povera» per il secondo,
+e **non è una contraddizione**: è il motivo per cui 30 materiali conservati non entrano
+nelle misure di contenuto. Chi leggesse i due numeri come la stessa grandezza concluderebbe
+che uno dei due script sbaglia.
+
+*Lezione generale:* **una cache è una promessa che niente è cambiato, e non sa che cosa
+sia "niente".** Era legata al documento perché il documento era l'unica cosa che si pensava
+potesse cambiare. Dal momento in cui lo strumento è diventato la cosa che cambia più spesso
+— sette volte in due giorni — la promessa era falsa e nessuno l'avrebbe saputo, perché una
+cache che risponde di sì non lascia traccia.

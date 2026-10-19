@@ -35,6 +35,7 @@ Produce:
 """
 import csv
 import glob
+import zipfile
 import gzip
 import io
 import json
@@ -289,6 +290,108 @@ RE_IMG = re.compile(r'(?i)<img\b[^>]*>')
 RE_ALT = re.compile(r'(?i)\balt\s*=')
 
 
+def ooxml_tipo(path):
+    """'.docx', '.xlsx', '.odt', '.ods' o '' guardando l'indice dello ZIP.
+    Un documento Office moderno E' uno ZIP: la differenza sta nei nomi che
+    contiene.
+
+    L'OpenDocument c'e' perche' senza di lui `Numeri-telefonici-rubrica-diga-
+    Ridracoli.ods`, uscito da un archivio di Forli', veniva dichiarato
+    «archivio_non_estratto» — un'etichetta che chiede di lanciare `estrai.py`
+    su un file che non ha niente da estrarre. Un'etichetta sbagliata manda a
+    cercare il difetto dove non e'."""
+    try:
+        with zipfile.ZipFile(path) as z:
+            nomi = set(z.namelist())
+            if 'mimetype' in nomi:
+                mt = z.read('mimetype').decode('ascii', 'replace')
+                for firma, est in (('opendocument.text', '.odt'),
+                                   ('opendocument.spreadsheet', '.ods'),
+                                   ('opendocument.presentation', '.odp')):
+                    if firma in mt:
+                        return est
+    except (zipfile.BadZipFile, OSError, ValueError, EOFError, KeyError):
+        return ''
+    if '[Content_Types].xml' not in nomi:
+        return ''
+    if any(n.startswith('word/') for n in nomi):
+        return '.docx'
+    if any(n.startswith('xl/') for n in nomi):
+        return '.xlsx'
+    return ''
+
+
+RE_PARAGRAFO = re.compile(r'</w:p\s*>', re.IGNORECASE)
+RE_CELLA = re.compile(r'<(?:t|si)\b[^>]*>(.*?)</(?:t|si)\s*>',
+                      re.IGNORECASE | re.DOTALL)
+
+
+def analizza_ooxml(path, m, est):
+    """Il testo di un .docx o .xlsx, per la sonda dei termini.
+
+    Esistono perche' gli allegati di Forli' e Caserta sono usciti dagli
+    archivi come documenti Office e lo strumento li dava per «formato da
+    accertare»: sono documenti di piano, e il lessico della disabilita' ci
+    sta dentro come in un PDF.
+
+    ⚠️ Le colonne di accessibilita' del PDF restano `nd` e non valgono zero:
+    `/StructTreeRoot`, `/Lang` e il titolo nei metadati sono proprieta' di un
+    PDF, e un .docx non ne ha di equivalenti misurabili allo stesso modo. Un
+    `nd` dice «non applicabile», non «assente»: contarlo come assenza
+    gonfierebbe il deficit di accessibilita' con una misura che non abbiamo
+    fatto.
+    """
+    m['formato'] = est.lstrip('.')
+    try:
+        with zipfile.ZipFile(path) as z:
+            nomi = z.namelist()
+            pezzi = []
+            if est in ('.odt', '.ods', '.odp'):
+                for n in nomi:
+                    if n in ('content.xml', 'styles.xml'):
+                        xml = z.read(n).decode('utf-8', 'replace')
+                        xml = re.sub(r'</text:[ph][^>]*>', '\n', xml)
+                        pezzi.append(RE_OGNI_TAG.sub(' ', xml))
+            elif est == '.docx':
+                for n in nomi:
+                    if n == 'word/document.xml' or n.startswith(
+                            ('word/header', 'word/footer', 'word/footnotes')):
+                        xml = z.read(n).decode('utf-8', 'replace')
+                        xml = RE_PARAGRAFO.sub('\n', xml)
+                        pezzi.append(RE_OGNI_TAG.sub(' ', xml))
+            else:
+                for n in nomi:
+                    if n == 'xl/sharedStrings.xml' or n.startswith(
+                            'xl/worksheets/'):
+                        xml = z.read(n).decode('utf-8', 'replace')
+                        pezzi.extend(RE_CELLA.findall(xml))
+            titolo = ''
+            if 'docProps/core.xml' in nomi:
+                core = z.read('docProps/core.xml').decode('utf-8', 'replace')
+                mt = re.search(r'<dc:title[^>]*>(.*?)</dc:title>', core,
+                               re.DOTALL)
+                titolo = (mt.group(1).strip() if mt else '')
+    except (zipfile.BadZipFile, OSError, KeyError, ValueError) as e:
+        m['errore'] = 'ooxml_illeggibile: %s' % type(e).__name__
+        return m, []
+
+    import html as _html
+    testo = _html.unescape(RE_OGNI_TAG.sub(' ', ' '.join(pezzi)))
+    testo = re.sub(r'[ \t]+', ' ', testo).strip()
+    m['titolo_metadato'] = 'si' if titolo else 'no'
+    m['caratteri'] = len(testo)
+    m['testo_estraibile'] = 'si' if len(testo) > 200 else 'no'
+    # Un documento Office non ha pagine: il numero di pagina che la sonda
+    # riporta per questi file significa «il documento intero», e va detto
+    # invece di far credere che sia una pagina.
+    m['pagine'] = 1
+    m['caratteri_per_pagina'] = len(testo)
+    if len(testo) <= 200:
+        m['errore'] = 'ooxml_senza_testo (%d caratteri)' % len(testo)
+        return m, []
+    return m, [testo]
+
+
 def analizza_non_pdf(path):
     """Un file che non comincia con %PDF puo' essere due cose OPPOSTE, e
     confonderle falsa i risultati in entrambe le direzioni:
@@ -314,6 +417,29 @@ def analizza_non_pdf(path):
     except OSError as e:
         m['errore'] = 'non_leggibile: %s' % type(e).__name__
         return m, []
+    # «Ne PDF ne HTML» erano 91 file, e non erano una cosa sola: 21
+    # contenitori, 26 buste firmate e ~44 documenti Office. Chiamarli tutti
+    # «formato da accertare» nascondeva che per tre di quei quattro casi
+    # sappiamo benissimo che fare (voce 29).
+    if path.lower().endswith('.p7m'):
+        m['formato'] = 'p7m'
+        m['errore'] = ('p7m_firmato: PDF sotto firma CAdES. Non si sbusta a '
+                       'indovinare dove comincia il PDF: voce 28')
+        return m, []
+    if grezzo[:2] == b'PK':
+        est = ooxml_tipo(path)
+        if est:
+            return analizza_ooxml(path, m, est)
+        if os.path.isdir(os.path.splitext(path)[0] + '_estratto'):
+            m['formato'] = 'archivio_estratto'
+            m['errore'] = ('archivio_estratto: il contenuto e analizzato nei '
+                           'file di <nome>_estratto/, il contenitore no')
+            return m, []
+        m['formato'] = 'archivio'
+        m['errore'] = ('archivio_non_estratto: lanciare scripts/estrai.py '
+                       'prima di questa passata')
+        return m, []
+
     testo_html = grezzo.decode('utf-8', 'replace')
     if '<html' not in testo_html.lower() and '<!doctype' not in testo_html.lower():
         m['errore'] = ('non_pdf_sconosciuto: ne PDF ne HTML, formato da'
@@ -441,6 +567,37 @@ def via_cache(path):
     return f
 
 
+# Chi estrae il testo da che cosa, e a quale versione. Si alza il numero
+# quando cambia COME si estrae da quel formato: le voci di cache prodotte
+# dalla versione precedente si invalidano da se', e solo quelle.
+ESTRATTORI = {'pdf': 1, 'html': 1, 'ooxml': 1, 'p7m': 1, 'archivio': 1,
+              'ignoto': 1}
+# Gli estrattori che non sono cambiati con la voce 30: una voce di cache
+# vecchia, priva di marcatura, resta valida solo per questi.
+ESTRATTORI_INVARIATI = ('pdf/1', 'html/1')
+
+
+def tag_estrattore(path):
+    """Quale estrattore compete a questo file, al suo numero di versione.
+    Legge pochi byte: deve costare meno che riestrarre."""
+    try:
+        with io.open(path, 'rb') as fh:
+            testa = fh.read(1024)
+    except OSError:
+        return 'ignoto/%d' % ESTRATTORI['ignoto']
+    if testa[:4] == b'%PDF':
+        nome = 'pdf'
+    elif path.lower().endswith('.p7m'):
+        nome = 'p7m'
+    elif testa[:2] == b'PK':
+        nome = 'ooxml' if ooxml_tipo(path) else 'archivio'
+    else:
+        inizio = testa.lstrip(b'\xef\xbb\xbf \t\r\n').lower()
+        nome = ('html' if inizio.startswith((b'<!doctype', b'<html'))
+                else 'ignoto')
+    return '%s/%d' % (nome, ESTRATTORI[nome])
+
+
 def leggi_cache(path):
     """Il testo estratto, se e' gia' stato estratto da QUESTO file.
 
@@ -456,6 +613,13 @@ def leggi_cache(path):
     La validita' si lega a dimensione e data del file, non al nome: un
     documento riscaricato (i 25 comuni delle voci 11-12) invalida la sua voce
     da se'.
+
+    ⚠️ **E si lega all'ESTRATTORE che l'ha prodotta** (voce 30). Legarla al
+    solo file non bastava: aggiungendo la lettura dei .docx e .xlsx, i file
+    cambiati non erano i documenti ma il codice, e la cache ha risposto «531
+    su 531, nessuna riestrazione» — il codice nuovo non e' girato e la
+    passata ha detto di essere andata bene. E' la forma della voce 23: non un
+    errore, un numero identico a prima che sembrava una conferma.
     """
     f = via_cache(path)
     if not f or not os.path.isfile(f):
@@ -466,6 +630,16 @@ def leggi_cache(path):
             d = json.load(fh)
         if (d.get('v') != 1 or d.get('peso') != st.st_size
                 or d.get('mtime') != int(st.st_mtime)):
+            return None
+        atteso = tag_estrattore(path)
+        marcato = d.get('estrattore')
+        if marcato is None:
+            # Voce scritta prima della voce 30. Si accetta solo se
+            # l'estrattore che le competerebbe oggi e' uno di quelli NON
+            # cambiati da allora: per gli altri si riestrae, che e' il punto.
+            if atteso not in ESTRATTORI_INVARIATI:
+                return None
+        elif marcato != atteso:
             return None
         return dict(d['metriche']), d['pagine']
     except Exception:
@@ -484,6 +658,7 @@ def scrivi_cache(path, m, pagine):
         tmp = f + '.tmp'
         with gzip.open(tmp, 'wt', encoding='utf-8') as fh:
             json.dump({'v': 1, 'peso': st.st_size, 'mtime': int(st.st_mtime),
+                       'estrattore': tag_estrattore(path),
                        'metriche': m, 'pagine': pagine}, fh)
         os.replace(tmp, f)   # mai un file di cache a metà
     except Exception as e:
@@ -573,7 +748,7 @@ def elenca_documenti(cartella):
     decide anche che cosa non vedrai mai (voce 12).
     `fase2_autotest.py` verifica questo perimetro su un albero finto.
     """
-    trovati = []
+    trovati, saltati = [], []
     for radice, cartelle, file in os.walk(cartella):
         cartelle[:] = [c for c in cartelle if c not in POTA]
         if os.path.abspath(radice) == os.path.abspath(cartella):
@@ -582,8 +757,23 @@ def elenca_documenti(cartella):
             if f in INDICI:
                 continue
             p = os.path.join(radice, f)
-            if os.path.isfile(p):
-                trovati.append(p)
+            if not os.path.isfile(p):
+                continue
+            # Un contenitore il cui contenuto e' GIA' estratto e' ridondante:
+            # i suoi documenti sono qui accanto, in <nome>_estratto/, e
+            # contarlo due volte sarebbe contare un allegato come documento
+            # proprio piu' come membro. Si salta SOLO se la cartella esiste:
+            # un archivio non estratto resta nel perimetro e lo strumento
+            # dira' di lanciare estrai.py, perche' nulla di non esaminato
+            # deve sparire in silenzio.
+            if os.path.isdir(os.path.splitext(p)[0] + '_estratto'):
+                saltati.append(p)
+                continue
+            trovati.append(p)
+    if saltati:
+        print('%d contenitori saltati perche gia estratti: i loro documenti'
+              ' sono nel perimetro come file di <nome>_estratto/.'
+              % len(saltati))
     return sorted(trovati)
 
 
