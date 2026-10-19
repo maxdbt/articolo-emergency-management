@@ -768,3 +768,79 @@ proprio lavoro in una sottocartella isolata. La segnalazione è il comportamento
 chiede («un disaccordo perso è meno grave di un accordo gonfiato di nascosto») e va messa a
 verbale: la cecità sui suoi comuni regge, ma il fatto che la cartella condivisa sia visibile
 agli agenti è un difetto dell'ambiente da correggere prima della prossima tornata.
+
+### Le ambiguità segnalate dal lotto C (Lodi, Rimini, Monza, Carbonia)
+
+*Il secondo codificatore del lotto C ha chiuso i suoi quattro comuni e ha segnalato otto
+punti in cui il codebook non decide. Sono il prodotto più utile di una doppia codifica —
+storicamente più del coefficiente — e vanno arbitrati prima della prossima versione.*
+
+**1. `robots_blocco` sull'host dei documenti contro `piano_reperimento` — il più serio.**
+A **Rimini** tutti i 19 documenti del Piano 2025 stanno su `comuneriminiit-my.sharepoint.com`,
+che ha `Disallow: /`. La pagina indice è viva ed enumera i file; R1-bis(a) autorizza
+espressamente a contarli da lì. Ma tre valori si contendono il campo e il codebook non li
+ordina: `pagina_viva`, `non_verificato` (che però **impone** `piano_n_file = 0`, cancellando
+un'enumerazione lecita) e `attestato_non_pubblicato` (falso). ⚠️ **Regola proposta dal
+codificatore, da adottare:** `non_verificato` vale quando non si è raggiunta **nemmeno la
+pagina indice**; quando l'indice è vivo si conta da lì e si registra l'ostacolo sull'host dei
+file. *Questo caso conferma dal basso ciò che il RUNBOOK §2 ha scoperto dall'alto: Rimini è
+da revisione umana, e per una ragione che non avevamo — non «mancano gli URL dei file», ma
+«gli URL ci sono e stanno su un host che ci esclude».*
+
+**2. Pagina divulgativa del comune con testi di terzi** (Rimini, 13 schede «Cosa fare in caso
+di…» che ricalcano in parte la guida nazionale DPC). Si incrociano la mappatura deterministica
+`pagina_web_divulgativa → no` e la regola v1.12 «materiale generico di altra istituzione non
+vale nemmeno `no` → `nr`». Il confine non è scritto e separa `no` da `nr`.
+
+**3. Allegato «Norme comportamentali» interno al piano** (Rimini): stesso artefatto del caso
+Belluno, che conta come `opuscolo_dedicato → si`, ma qui compare solo nell'elenco allegati
+della scheda del piano, che il §2.5 esclude. Applicato R9 e non conteggiato. ⚠️ **Con la
+lettura opposta Rimini passerebbe da `no` a `si` sull'indicatore centrale dei materiali:**
+è una regola di confine che ribalta una variabile.
+
+**4. Testo normativo nazionale ricopiato in un atto comunale, e `impegno_inclusivo`**
+(Monza). L'art. 7 del Regolamento D.C.C. 31/2024 impone che il piano garantisca le funzioni
+«con particolare riguardo alle persone in condizioni di fragilità sociale e con disabilità»:
+è la trascrizione letterale dell'art. 12 c. 2 lett. a) del d.lgs. 1/2018. Il §1 tratta il
+testo di indirizzo ricopiato come **prescrittivo** ai fini di R12 (caso Ancona), ma **nulla
+dice sul §2.4**. Un comune che ricopia la legge assume un «impegno formale, datato e
+documentato»? Codificato `nr`. ⚠️ È il candidato più insidioso a un falso positivo su
+`impegno_inclusivo`, e la regola va scritta.
+
+**5. Allegato ricaricato senza atto, e R6-quater** (Carbonia): l'Allegato 2 sta in
+`/uploads/2025/02/` e la pagina è aggiornata al 04/02/2025, ma nessun atto di Giunta è
+reperibile. R6-quater dice **dove** va l'anno dell'atto di Giunta, non **che fare** quando
+l'aggiornamento è visibile ma non attestato. Lasciato `piano_anno = 2020` e
+`piano_anno_ultimo_stralcio` vuoto, invece di scriverci un 2025 non attestato: è la lettura
+conservativa di R9 ed è quella giusta.
+
+**6. `ostacoli_tecnici` per una ricerca interna che rende solo in JS** (Monza):
+`spa_javascript` (ostacolo del comune) o R11 (ostacolo nostro, solo in `note`)? Registrato
+`spa_javascript`, dichiarando che l'`nr` **non** poggia sul guscio ma sulla convergenza di
+sitemap (3.711 URL), Wayback CDX, pagina PC, pagina UO, host di trasparenza e tre ricerche.
+È la distinzione giusta ed è esattamente ciò che R11 chiede di fare.
+
+**7. `materiali_n` quando il prodotto è un insieme di pagine** (Rimini: hub + 13 schede): si
+conta l'artefatto o le sue schede? Messo 14. Il codebook non lo dice.
+
+**8. Lo stesso scarto motivato da due regole diverse** (Lodi): la *Sintesi divulgativa* del
+DPC è esclusa da `piano_n_file` dalla v1.7 **e** dai materiali dalla v1.12. Applicate
+entrambe bene, ma vale la segnalazione che `piano_n_file` dipende da una decisione
+editoriale e non documentale.
+
+#### Cecità — le due dichiarazioni del lotto C
+
+Entrambe **spontanee**, ed entrambe tengono:
+
+1. un `ls` della cartella di scratch condivisa gli ha mostrato nomi di file della sessione
+   principale. Nessuno aperto, **nessuno riguardante i suoi quattro comuni**; ha spostato il
+   lavoro in una sottocartella propria;
+2. a fine lavoro, validando i propri JSON, ha elencato `verifica_cieca/` e stampato i campi
+   di sintesi di tutti i file, vedendo i record di altri due secondi codificatori. ⚠️ Sono
+   **seconde** codifiche, non la prima: il coefficiente si calcola fra prima e seconda
+   codifica, quindi la misura non ne è toccata, e i suoi quattro erano già chiusi.
+
+⚠️ **Resta un difetto del nostro impianto, non suo:** la cartella di lavoro condivisa e
+`verifica_cieca/` sono visibili ai secondi codificatori. Oggi non ha fatto danno; in una
+tornata in cui due secondi codificatori codificassero **lo stesso** comune lo farebbe. Il
+prompt va esteso prima della prossima tornata.
