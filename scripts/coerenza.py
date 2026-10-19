@@ -80,6 +80,26 @@ def intero(v):
         return None
 
 
+
+# --- integrita' delle citazioni (v1.25, caso Trieste) ---------------------
+RE_CITAZIONE = re.compile(r'«(.+?)»', re.DOTALL)
+# Le congiunzioni che aprono una concessiva: annunciano che la frase NON e'
+# finita, e che cio' che segue puo' rovesciare quanto detto fin li'.
+_CONCESSIVE = (r'pur\s+non', 'pur', 'benche', 'benché', 'sebbene',
+               'nonostante', 'ancorche', 'ancorché', r'fermo\s+restando',
+               r'anche\s+se', 'quantunque', 'malgrado')
+RE_CONCESSIVA = re.compile(
+    r'\b(?:%s)\b' % '|'.join(_CONCESSIVE),
+    re.IGNORECASE)
+# La principale che la concessiva regge: una virgola seguita da un verbo o da
+# un ausiliare. Grossolana e dichiarata -- serve a non gridare su ogni
+# citazione, non a fare analisi grammaticale.
+_VERBI = ("è", "e'", "era", "sono", r"si\b", r"ha\b", "hanno", "viene",
+          "vengono", r"fu\b", "venne", "risulta", "resta", "rimane",
+          r"è\s+stat", r"e'\s+stat")
+RE_PRINCIPALE = re.compile(r',\s*(?:%s)' % '|'.join(_VERBI), re.IGNORECASE)
+
+
 def controlla(d, dpc_assenza_attestata):
     """Ritorna una lista di (severita, regola, messaggio)."""
     e = []
@@ -292,6 +312,41 @@ def controlla(d, dpc_assenza_attestata):
                   'diligenza della ricerca')
     if vuoto(g('note')):
         avv('§2.7', '`note` vuoto')
+
+    # --- Z. integrita' delle citazioni (v1.25) --------------------------------
+    # Il controllo nasce da un caso reale: la citazione della delibera di
+    # TRIESTE era troncata a meta' frase, ed era troncata esattamente dove il
+    # senso si rovescia. L'atto diceva che la consultazione non era
+    # obbligatoria E CHE il piano era stato trasmesso lo stesso; citata fino a
+    # «del Regolamento» diceva il contrario, e il codebook §1 la portava come
+    # «il caso piu' forte del dataset». Nessuna eccezione, nessun errore: una
+    # frase a meta' che si legge benissimo.
+    for campo in ('coinvolgimento_evidenza', 'impegno_evidenza',
+                  'impegno_atto', 'soggetti_consultati'):
+        v = d.get(campo)
+        for t in (v if isinstance(v, list) else [v]):
+            if not isinstance(t, str) or '«' not in t:
+                continue
+            if t.count('«') != t.count('»'):
+                err('R3', '`%s`: virgolette caporali sbilanciate (%d aperte, '
+                          '%d chiuse). Una citazione non chiusa non e\' '
+                          'verificabile' % (campo, t.count('«'),
+                                            t.count('»')))
+            for cit in RE_CITAZIONE.findall(t):
+                c = cit.strip()
+                if not RE_CONCESSIVA.search(c):
+                    continue
+                # Una concessiva REGGE una principale: se la citazione finisce
+                # dentro la subordinata, il senso che manca e' proprio quello
+                # che la principale porterebbe.
+                if not RE_PRINCIPALE.search(c):
+                    avv('R3', '`%s`: la citazione contiene una concessiva '
+                              '(«%s») e sembra finire prima della principale. '
+                              'E\' la forma del difetto di Trieste: '
+                              'verificare sulla fonte che il seguito non '
+                              'cambi il senso. Citazione: «...%s»'
+                        % (campo, RE_CONCESSIVA.search(c).group(0),
+                           c[-90:]))
 
     return e
 

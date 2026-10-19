@@ -1318,3 +1318,64 @@ tenuta nei numeri.** Tre dei quattro difetti qui sopra nascono dal confondere du
 si assomigliano: «non è leggibile da una macchina» con «non è una scansione», «il nostro
 testo» con «il testo del comune», «il protocollo ci ferma» con «il documento non c'è».
 Ogni volta la cura è la stessa: due nomi per due cose.
+
+### 33. Cercata in tutto il dataset la troncatura di Trieste: ce n'era una sola
+
+*19/10/2026, dopo la voce 32. Se una citazione troncata a metà frase ha retto fino a
+diventare «il caso più forte del dataset», la domanda ovvia è quante altre ce ne siano.*
+
+**Esito: una, ed era quella.** Cercando la **firma esatta** del difetto — una citazione che
+contiene una congiunzione concessiva (`pur`, `benché`, `sebbene`, `nonostante`, `fermo
+restando`, `anche se`…) e si chiude prima della principale che quella concessiva regge —
+in tutte le citazioni di tutti e 109 i record **c'è un solo riscontro**, ed è Trieste, già
+corretto.
+
+**E sulla fetta che pesa, la cifra regge.** Dei **40 record con zero documentato da atto**
+— la cifra principale dei risultati — le citazioni segnalate da un triage più largo sono
+**5**, e nessuna è una troncatura: sono frammenti brevi di entità nominate dentro una frase
+(«Regione Toscana», «Provincia di Lucca», «Organizzazioni di Volontariato», e il «Servizo»
+che è il refuso dell'originale di Napoli). Nessuna di esse regge un codice da sola.
+
+**Un riscontro che vale più della ricerca negativa: Verona.** Ha **lo stesso fatto di
+Trieste** — il piano «è stato inviato preventivamente a tutte le 8 Circoscrizioni e alla
+Provincia di Verona. Visti i pareri favorevoli delle Circoscrizioni 1, 2, 3, 4, 5, 6, 7, 8»
+— ed era **già codificato `coinvolgimento_disabili = 0`, `forza = atto`**, perché le
+Circoscrizioni sono organi del decentramento comunale. La lettura corretta di Trieste è
+quindi **coerente con il resto del dataset**: era l'esempio del codebook a essere
+l'anomalia, non la codifica. Due codificatori diversi, davanti allo stesso fatto, avevano
+deciso allo stesso modo; solo la glossa dell'esempio si era allontanata dalla fonte.
+
+#### (z) Il controllo che ho scritto non controllava niente
+
+*Difetto mio, trovato dal collaudo per regressione, e il più istruttivo della giornata.*
+
+Ho aggiunto a `coerenza.py` due controlli: virgolette caporali sbilanciate (errore) e
+concessiva-senza-principale (avviso). Il primo ha funzionato subito. Il secondo, messo alla
+prova ri-troncando apposta la citazione di Trieste, **non ha segnalato nulla**.
+
+La causa: nel sorgente c'era un **carattere di backspace reale, `0x08`**, al posto di `\b`.
+Un mio heredoc di shell aveva interpretato `\b` prima che arrivasse al file. Il risultato è
+un pattern che **compila senza errori**, gira su tutti i record e non trova mai niente:
+
+```
+pattern: '\x08(pur\\s+non|pur\x08|benche|...)\x08'
+```
+
+⚠️ **Un controllo che non scatta mai è peggio che non avere controllo**, perché certifica.
+`coerenza.py` avrebbe stampato «0 errori, 0 avvisi» su un dataset non verificato, e quello
+zero sarebbe stato letto come una verifica superata — esattamente la forma della voce 23,
+applicata stavolta allo strumento che dovrebbe scoprirla.
+
+*Cura:* le alternative del pattern sono dichiarate in una tupla di stringhe raw e il `\b` è
+costruito nel codice, non scritto a mano in un punto che una shell può toccare; e i
+caratteri di controllo sono stati ripuliti dall'intero file (ce n'erano **tre**).
+*Verificato per regressione in entrambi i sensi:* ri-troncando la citazione di Trieste il
+cancello dà «0 errori, 1 avvisi» e nomina la concessiva; togliendo la chiusura di una
+citazione dà «1 errori». Ripristinati i dati, torna a 0 e 0.
+
+*Lezione generale:* **un controllo va collaudato facendolo fallire.** Questo è stato scritto
+da chi aveva appena trovato il difetto che doveva intercettare, su un caso noto, e non
+intercettava nulla. L'unico modo per saperlo era rimettere il difetto e guardare se il
+cancello si chiudeva. Il registro ha già due voci — la 22 e la 23 — su pattern che
+riferivano a nulla; questa è la terza, e la prima in cui il pattern rotto stava **dentro il
+controllo che doveva proteggere dagli altri**.
