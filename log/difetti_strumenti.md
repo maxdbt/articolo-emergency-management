@@ -1042,3 +1042,63 @@ cercarli. La profondità è rimasta a due livelli ed è diventata sbagliata il g
 abbiamo creato una sottocartella. Il controllo non esisteva perché il perimetro non aveva
 mai sbagliato: ora esiste, e la prossima volta che la struttura delle cartelle cambia il
 cancello lo dice prima della passata invece che dopo.
+
+### 29. La passata di Fase 2 sul corpus corretto, e due colonne che dicono due cose
+
+*19/10/2026. Tre passate — `piani`, `materiali`, `snapshot` — sul corpus ricostruito.
+552 + 142 + 324 file. `snapshot` è stato letto per intero dalla cache: 324 su 324, nessuna
+riestrazione.*
+
+**Esito sui piani:** 552 file di 76 comuni, **461 leggibili**. Dei 461: **50% con una
+struttura di tag** (230 sì, 231 no), **52% con la lingua dichiarata**, **36% con un titolo
+nei metadati**; 403 con testo estraibile, **39 scansioni**, 19 parziali.
+⚠️ Il 50% di taggati conferma l'avvertenza del RUNBOOK: era 51% sul corpus rotto, è 50% su
+quello giusto, e resta **piatto** — un dato così stabile misura quale software ha generato
+il file, non una scelta di accessibilità. Va riportato come «hanno una struttura di tag».
+
+**Sui materiali:** 142 file di 51 comuni, 73% taggati, 61% con lingua, 65% con titolo, e
+**37 scansioni su 142**. ⚠️ Un materiale divulgativo che è una scansione è il caso peggiore
+del dataset: è pensato per i cittadini ed è illeggibile da uno screen reader.
+
+**Il lavoro che resta da leggere**, che è la misura vera del costo della codifica di
+contenuto: **1.792 pagine distinte** sui piani (2.285 comprese misure, formati e
+procedure), 62 sui materiali, 182 sugli snapshot.
+
+#### (r) Novantuno file che lo strumento non sa leggere, e il nome dell'errore lo dice
+
+`non_pdf_sconosciuto: né PDF né HTML, formato da accertare`, 91 righe. Non è un difetto
+nascosto — lo strumento lo dichiara, ed è esattamente il comportamento giusto — ma va
+scomposto, perché le tre cause chiedono tre cose diverse:
+
+- **21 archivi ZIP**: sono i contenitori, e il loro contenuto è già stato estratto e
+  analizzato a parte. Per lo strumento sono un formato ignoto; in realtà sono **ridondanti**.
+  Andrebbero esclusi dal perimetro, non accertati;
+- **26 `.p7m`**: PDF sotto firma CAdES (voce 28), da sbustare o da dichiarare;
+- **~44 documenti Office**, `.doc`, `.xls`, `.docx`, `.ods`, usciti dagli archivi di Forlì e
+  Caserta. `.docx` e `.xlsx` sono leggibili con poco (sono ZIP di XML); `.doc` e `.xls`
+  legacy no.
+
+#### (s) Due colonne della stessa tabella misurano due cose diverse
+
+**`pdf_taggato` su una riga HTML significa «ha intestazioni»**, non «ha una
+`/StructTreeRoot`»: la riga 330 dello script assegna `si` se `RE_INTEST` trova
+un'intestazione nel testo HTML. È la scelta giusta — per un lettore di schermo gli
+equivalenti sono quelli — ma **il nome della colonna è lo stesso**, e nella passata su
+`snapshot` le due misure convivono: 208 righe HTML e 116 PDF. ⚠️ **La percentuale
+aggregata del 74% su `snapshot` non significa niente**, perché somma due grandezze sotto
+un'etichetta sola. Le due passate su `piani` e `materiali` sono invece quasi tutte PDF e la
+cifra regge. *Da fare:* o due colonne con due nomi, o una colonna in più che dica quale
+misura è stata applicata. Non l'ho cambiato perché cambia lo schema dei CSV di uscita e i
+numeri già citati.
+
+**E in `accessibilita_snapshot.csv` la colonna `comune` contiene l'id_comune**, mentre
+`id_comune` è vuota — perché le cartelle di `snapshot/` sono nominate per id e non per
+nome. Chi unisse quel CSV al censimento sul campo `comune` non troverebbe nulla, o peggio
+troverebbe corrispondenze sbagliate.
+
+*Lezione generale:* **i difetti di oggi non sono più nei dati, sono nei nomi.** Le prime
+ventotto voci di questo registro riguardano file sbagliati, numeri sbagliati, perimetri
+sbagliati. Queste due riguardano due colonne che contengono il dato giusto sotto
+un'etichetta che ne promette un altro — e sono il tipo di difetto che non si vede eseguendo
+lo strumento, perché lo strumento funziona: si vede solo leggendo che cosa significa la
+colonna e confrontandolo con come la si sta usando.
