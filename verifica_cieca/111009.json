@@ -1,0 +1,81 @@
+{
+  "id_comune": "111009",
+  "comune": "Carbonia",
+
+  "piano_presente": "si",
+  "piano_reperimento": "pagina_viva",
+  "piano_tipo_documento": "piano_completo",
+  "piano_anno": "2020",
+  "piano_data_approvazione": "2020-11-24",
+  "piano_anno_fonte": "delibera",
+  "piano_anno_incerto": "no",
+  "piano_anno_ultimo_stralcio": "",
+  "piano_anno_min": "",
+  "piano_url": "https://www.comune.carbonia.su.it/novita/piano-di-protezione-civile-comunale/",
+  "piano_n_file": 4,
+  "piano_n_fascicoli": 4,
+  "piano_cartografie": 0,
+  "cartografie_stato": "esistenti_non_isolabili",
+  "piano_file_elenco": [
+    {"titolo": "Piano di Protezione civile Carbonia", "url": "https://www.comune.carbonia.su.it/wp-content/uploads/2024/07/Piano_di_Protezione_civile_Carbonia.pdf-1.pdf", "tipo": "testuale"},
+    {"titolo": "Allegato 1 - Inquadramento territoriale generale", "url": "https://www.comune.carbonia.su.it/wp-content/uploads/2024/07/ALLEGATO_1._Inquadramento_territoriale_generale.pdf.pdf", "tipo": "testuale"},
+    {"titolo": "Allegato 2 (inquadramento territoriale strategico, scenari di evento e modello di intervento)", "url": "https://www.comune.carbonia.su.it/wp-content/uploads/2025/02/Allegato-2.pdf", "tipo": "testuale"},
+    {"titolo": "Allegato 3 - Censimento risorse e contatti", "url": "https://www.comune.carbonia.su.it/wp-content/uploads/2024/07/ALLEGATO_3._Censimento__risorse_e_contatti.pdf-2.pdf", "tipo": "testuale"},
+    {"titolo": "Cartografia (archivio .rar, contiene le tavole del piano)", "url": "https://www.comune.carbonia.su.it/wp-content/uploads/2024/07/3.-Cartografia.rar", "tipo": "cartografia"}
+  ],
+
+  "coinvolgimento_disabili": 0,
+  "coinvolgimento_evidenza": "ATTESO che con determinazione n. 38 del 28 settembre 2017 del Responsabile della Polizia locale e stato affidato alla ditta Di.Val. srls l'incarico per la redazione del piano di emergenza e protezione civile del Comune di Carbonia come da D.G.C. di indirizzo n. 26 del 06 giugno 2017.",
+  "coinvolgimento_url": "https://www.comune.carbonia.su.it/wp-content/uploads/2024/07/deliberazione-CC-n.-54-del-24.11.2020.pdf",
+  "coinvolgimento_fonte_tipo": "delibera",
+  "coinvolgimento_evidenza_forza": "atto",
+  "coinvolgimento_soggetti": "",
+  "delibera_url": "https://www.comune.carbonia.su.it/wp-content/uploads/2024/07/deliberazione-CC-n.-54-del-24.11.2020.pdf",
+  "delibera_stato": "letta",
+  "soggetti_consultati": [
+    "Ufficio Polizia Municipale del Comune di Carbonia (redattore della proposta di deliberazione n. 143 del 13.11.2020)",
+    "Responsabile della Polizia locale (determinazione n. 38 del 28/09/2017 di affidamento)",
+    "ditta Di.Val. srls, Ovindoli (AQ) - affidataria della redazione del piano, che ha trasmesso il Piano e i tre allegati",
+    "2^ Commissione consiliare (esame il mattino della seduta, come dichiarato in aula dal suo Presidente)",
+    "Consiglio comunale (13 favorevoli, 4 contrari, 17 votanti)",
+    "pareri di regolarita tecnica e contabile ex art. 49 TUEL"
+  ],
+
+  "impegno_inclusivo": "nr",
+  "impegno_tipo": "nessuno",
+  "impegno_evidenza": "",
+  "impegno_url": "",
+  "impegno_atto": "",
+
+  "materiali_comunicativi": "nr",
+  "materiali_livello": "nessuno",
+  "materiali_tipo": "nessuno",
+  "materiali_url": "",
+  "materiali_n": 0,
+  "materiali_ambito": "non_applicabile",
+  "materiali_elenco": [],
+
+  "coordinamento_locale": "nr",
+  "coordinamento_componenti": "non_applicabile",
+  "censimento_persone": "nr",
+  "censimento_tipo": "nessuno",
+
+  "confidenza": "alta",
+  "ostacoli_tecnici": "nessuno",
+  "data_accesso": "2026-10-19",
+  "note": "Piano reperito dalla pagina viva /novita/piano-di-protezione-civile-comunale/ (pagina gestita dalla Polizia Locale, ultimo aggiornamento 04/02/2025), raggiunta da /argomento/protezione-civile/ a sua volta trovata con la ricerca interna '?s=piano+comunale+di+protezione+civile'. La pagina pubblica otto link: la deliberazione, il Piano, tre allegati, due archivi .rar di cartografie e un PDF sui comportamenti in caso di incendio. Anno e data da atto letto integralmente: DELIBERAZIONE DEL CONSIGLIO COMUNALE n. 54 del 24/11/2020, 'APPROVAZIONE DEL NUOVO PIANO DI PROTEZIONE CIVILE DEL COMUNE DI CARBONIA' (approvazione consiliare, quindi organo competente ai sensi dell'art. 12 c.4 d.lgs. 1/2018, come l'atto stesso richiama). Il piano sostituisce quello approvato con D.C.C. n. 36 del 20/04/2016, citato in premessa. piano_n_file = 4: si contano il Piano e i tre allegati, e si ESCLUDONO per la regola v1.7 la deliberazione di approvazione, l'archivio 'Cartografie regionali' (prodotto della Regione, non corpus del piano comunale) e il PDF 'Incendi - Comportamento e cautele'. Cartografie: l'atto elenca quattro tavole trasmesse dall'affidataria - Carta generale e delle aree di Protezione Civile, Carta dello scenario di rischio incendio e incendio interfaccia, Carta dello scenario di rischio idraulico, Carta dello scenario di rischio idrogeologico - ma sul sito esistono come UNICO archivio .rar non espanso: esistono e sono pubblicate, non sono isolabili come link, quindi cartografie_stato = esistenti_non_isolabili con conteggio 0 (il numero dichiarato dall'atto, 4, resta in nota). Coinvolgimento 0 e ZERO DOCUMENTATO: la delibera e stata letta per intero e la sua istruttoria nomina chi ha redatto il piano - l'Ufficio Polizia Municipale come proponente e la ditta Di.Val. srls come affidataria della redazione (determinazione n. 38 del 28/09/2017 su indirizzo D.G.C. n. 26 del 06/06/2017) - piu il passaggio in 2^ commissione e in Consiglio. Nessuna associazione di rappresentanza, nessun riferimento alla disabilita, alla fragilita o a persone con specifiche necessita in tutto l'atto: le due sole occorrenze di 'associazion' sono (a) il dispositivo che prevede di 'dare ampia diffusione del nuovo Piano Comunale di protezione Civile alla popolazione, agli uffici comunali ed agli Enti ed Associazioni interessati' - informazione a VALLE, che il §4 esclude espressamente e che non vale nemmeno 1 - e (b) un riferimento generico. Per il discriminante organo/ufficio della v1.23 la forza e 'atto' (sono nominati una struttura amministrativa e un soggetto esterno, non soltanto organi deliberanti). ⚠️ Reperto sulla qualita del processo, che vale la pena verbalizzare: in aula due consigliere contestano che il piano 'non e passato attraverso la commissione competente e non e stato condiviso con i consiglieri', e il Presidente della 2^ commissione dichiara 'di averlo esaminato in mattinata in sede di commissione e di essersi astenuto dalla votazione'. Non muove il codice - non riguarda la rappresentanza della disabilita - ma documenta un'istruttoria partecipativa debole anche verso il consiglio. ⚠️ Punto aperto su piano_anno, deciso conservativamente: l'Allegato 2 e caricato in /wp-content/uploads/2025/02/ e la pagina e aggiornata al 04/02/2025, mentre gli altri file stanno in /2024/07/. La delibera 54/2020 stabilisce che 'eventuali prossime variazioni che comportino modifiche/integrazioni al Piano di Protezione Civile per l'aggiornamento dei dati e delle dotazioni vengano recepite con provvedimento della Giunta Comunale', quindi un aggiornamento di Giunta del solo Allegato 2 e esattamente l'ipotesi di R6-quater. NON ho trovato alcun atto di Giunta che lo attesti (ricerca interna su 'piano protezione civile aggiornamento giunta' -> 0 risultati; WebSearch dedicata -> nulla), e il percorso di upload e per il §2.2 un proxy debole della data che non vale a valorizzare l'anno: quindi piano_anno resta 2020, piano_anno_ultimo_stralcio resta VUOTO (non lo riempio con un 2025 non attestato) e il caso va allo Stadio 3. Materiali: l'unico artefatto divulgativo pubblicato e 'Incendi - Comportamento e cautele' (/wp-content/uploads/2024/06/, 817 KB), aperto e letto integralmente per l'eccezione R1-bis(c): e intitolato 'Per una Cultura della Sicurezza - COMPORTAMENTI E CAUTELE IN CASO D'INCENDIO', parla di 'nostra Regione', rimanda al sito SardegnaProtezioneCivile e alle 'Prescrizioni regionali antincendi vigenti', non contiene UN SOLO dato del territorio di Carbonia e non porta firma comunale: e materiale generico di altra istituzione (Regione Sardegna) che il comune si limita a ospitare, quindi per il §2.5 come chiarito in v1.12 non e un prodotto comunale sotto soglia ma assenza di prodotto -> materiali_comunicativi = nr con materiali_livello = nessuno, e l'artefatto resta annotato qui. Nessun altro materiale: ricerca interna su 'opuscolo emergenza' -> 0 risultati. Coordinamento e censimento: nulla di pertinente. La ricerca interna su 'protezione civile disabilita' restituisce 3 risultati tutti estranei (concerti e una pagina di criteri), su 'persone fragili emergenza' due avvisi del sociale ('Sine Limes', buoni servizio per persone con limitazione dell'autonomia) che non hanno alcun legame con la protezione civile: §4, affidamento di servizi non legato al piano. Reperto non valorizzante: 'Linee guida per l'erogazione di contributi e rimborsi alle associazioni di volontariato di protezione civile', G.C. n. 114 del 31/05/2024 - volontariato di protezione civile, non rappresentanza della disabilita (§4, prima riga della lista nera). Entrambi i campi restano nr e non no, perche nessuna fonte attesta l'assenza (R4). L'Allegato 3 si intitola 'Censimento risorse e contatti': per R1 non e stato aperto (e contenuto del piano) e il titolo indica risorse e contatti, non persone; non e stato conservato ne citato alcun elenco nominativo. Host: www.comune.carbonia.su.it ha robots.txt Yoast con 'User-agent: * / Disallow:' (nessuna esclusione) e sitemap_index.xml; nessun ostacolo tecnico, tutte le richieste 200.",
+  "coder": "doppia2-opus-C",
+  "query_log": [
+    "curl https://www.comune.carbonia.su.it/robots.txt -> 200, 'User-agent: * / Disallow:' (nessuna esclusione)",
+    "GET /?s=piano+comunale+di+protezione+civile -> 200, 39 risultati (tutti avvisi di allerta) + topic 'Protezione civile'",
+    "GET /argomento/protezione-civile/ -> 200, link 'Piano di Protezione civile comunale'",
+    "GET /novita/piano-di-protezione-civile-comunale/ -> 200, 8 link: delibera, piano, 3 allegati, 2 .rar, PDF incendi",
+    "GET /wp-content/uploads/2024/07/deliberazione-CC-n.-54-del-24.11.2020.pdf -> 200, 114.694 byte; pdftotext integrale (13.198 caratteri), istruttoria e dibattito letti",
+    "GET /wp-content/uploads/2024/06/Incendi-Comportamento-e-cautele.pdf -> 200, 817.422 byte; pdftotext integrale: materiale Regione Sardegna, nessun dato di Carbonia",
+    "GET /?s=protezione+civile+disabilita -> 3 risultati, nessuno pertinente",
+    "GET /?s=opuscolo+emergenza -> 0 risultati",
+    "GET /?s=piano+protezione+civile+aggiornamento+giunta -> 0 risultati",
+    "GET /?s=persone+fragili+emergenza -> 2 risultati (avviso 'Sine Limes', estraneo alla protezione civile)",
+    "WebSearch extended 'Carbonia piano protezione civile 2025 aggiornamento delibera giunta disabilita persone fragili emergenza' -> nessun atto di aggiornamento; emerse le linee guida contributi ODV di PC, G.C. 114 del 31/05/2024"
+  ]
+}

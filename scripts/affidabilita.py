@@ -246,6 +246,101 @@ def estrai_campione(n):
     print('Scritto: %s' % path)
 
 
+def avvertenza_cohen(a, b, comuni):
+    """L'avvertenza sul paradosso di Cohen: la SPIEGAZIONE e' generale, i
+    NUMERI sono di questa tornata e si calcolano.
+
+    Erano scritti a mano con i valori del campione interim -- «tutti e 12 i
+    comuni», «92%», «kappa 0,000» -- e sulla tornata cieca sarebbero stati
+    numeri di un altro campione sotto l'etichetta di questo."""
+    degeneri = []
+    for campo in NOMINALI + ORDINALI:
+        coppie = [(str(a[c].get(campo, '')), str(b[c].get(campo, '')))
+                  for c in comuni]
+        st = concordanza(coppie)
+        if st['degenere']:
+            degeneri.append((campo, st))
+    testa = ('> **1. Il kappa di Cohen non e affidabile quando un marginale e '
+             'costante**, e non per un difetto dei dati. Il kappa stima la '
+             'concordanza attesa per caso dai marginali dei due codificatori; '
+             'quando un codificatore assegna la stessa categoria a **tutti** i '
+             'casi, la concordanza attesa diventa uguale a quella osservata e '
+             'il coefficiente collassa a 0 qualunque sia l\'accordo reale. E '
+             'il **paradosso di Cohen**. Si riportano percio sempre anche '
+             '**AC1 di Gwet** e **Brennan-Prediger**, costruiti per resistere '
+             'alla prevalenza estrema, e la concordanza osservata grezza.')
+    if not degeneri:
+        return testa + ('\n>\n> In questa tornata **nessun marginale e '
+                        'degenere**: il kappa e interpretabile su tutte le '
+                        'variabili, e concorda con gli altri due coefficienti.')
+    voci = ', '.join('`%s` (accordo %.0f%%, kappa %s)'
+                     % (c, 100 * st['po'],
+                        ('%.3f' % st['cohen']) if st['cohen'] is not None
+                        else 'non definito')
+                     for c, st in degeneri)
+    return testa + ('\n>\n> In questa tornata il marginale e costante su '
+                    '**%d variabili su %d**: %s. Su quelle il kappa **non va '
+                    'letto**.' % (len(degeneri), len(NOMINALI) + len(ORDINALI),
+                                  voci))
+
+
+def intestazione_tornata():
+    """Come e' stato estratto il campione di QUESTA tornata, dai dati."""
+    if _cart == 'verifica':
+        return ('Campione interim estratto con seme fisso **20261010** dai '
+                'comuni gia codificati (`log/campione_interim.md`).')
+    liberi, nominati = bacino_non_nominati()
+    return ('Campione estratto con seme **%d** dal bacino dei **%d comuni che '
+            'il codebook NON nomina** (su 109; ne nomina %d). Bacino completo '
+            'e campione in `log/campione_doppia_codifica.txt`, rifacibile. '
+            'Primi codificatori: Sonnet; secondi codificatori: Opus — un '
+            'coefficiente fra due istanze dello stesso modello misurerebbe il '
+            'bias condiviso, non la chiarezza del codebook.'
+            % (SEME_CIECO, len(liberi), len(nominati)))
+
+
+def avvertenza_cecita(comuni):
+    """L'avvertenza 2 dice cose OPPOSTE nelle due tornate, e va detta giusta.
+
+    Nella prima la cecita' era parziale e i coefficienti sono gonfiati verso
+    l'alto; nella seconda e' piena, ed e' tutto il punto della tornata."""
+    if _cart == 'verifica':
+        return ('> **2. La cecita di questo campione e parziale, per un '
+                'difetto di disegno.** Il protocollo impone al secondo '
+                'codificatore di leggere integralmente il codebook, ma il '
+                'codebook documenta i propri casi d\'origine e nomina **11 dei '
+                '12 comuni** del campione, in alcuni casi col codice '
+                'assegnato. I coefficienti sono quindi **gonfiati verso '
+                'l\'alto** in misura disomogenea. Dettaglio e rimedio in '
+                '`log/arbitraggio.md`.')
+    liberi, nominati = bacino_non_nominati()
+    nomi_campione = set(c for c in comuni)
+    dentro = [n for i, n in nominati if i in nomi_campione]
+    if dentro:
+        return ('> **2. ⚠️ La cecita e COMPROMESSA**: il codebook nomina %d '
+                'comuni di questo campione (%s). Non doveva succedere: il '
+                'campione e estratto dal bacino dei non nominati, quindi o il '
+                'codebook e cambiato dopo l\'estrazione, o il bacino e stato '
+                'calcolato male. **Rifare l\'estrazione prima di usare questi '
+                'numeri.**' % (len(dentro), ', '.join(sorted(dentro))))
+    return ('> **2. La cecita di questo campione e PIENA**, ed e il motivo per '
+            'cui esiste questa tornata. Nessuno dei %d comuni e nominato dal '
+            'codebook, verificato al momento del calcolo. La prima tornata '
+            'aveva il difetto opposto — il codebook nominava 11 dei suoi 12 '
+            'comuni — e i suoi coefficienti erano gonfiati verso l\'alto.\n>\n'
+            '> ⚠️ **Tensione strutturale da dichiarare nel paper:** il bacino '
+            'si restringe a ogni versione del codebook, perche ogni regola '
+            'nuova cita il suo caso d\'origine. Era 58 comuni quando il RUNBOOK '
+            'lo scrisse, e **%d** alla v1.25. Il codebook diventa piu chiaro '
+            'nominando casi, e ogni caso nominato toglie un comune da quelli '
+            'su cui la chiarezza si puo misurare in cieco.\n>\n'
+            '> ⚠️ **n = %d e un campione sottile.** Con cosi pochi casi '
+            'l\'intervallo di confidenza di un coefficiente e largo e un solo '
+            'disaccordo lo sposta di molto: serve a decidere se ricodificare, '
+            'non a essere citato come se fosse stabile.'
+            % (len(comuni), len(liberi), len(comuni)))
+
+
 def main():
     if '--campione' in sys.argv:
         estrai_campione(int(sys.argv[sys.argv.index('--campione') + 1]))
@@ -288,33 +383,22 @@ def main():
             nome, tipo, st['n'], num(st['po']), num(st['cohen']),
             num(st['ac1']), num(st['bp']), lettura(st))
 
+    # ⚠️ L'intestazione e le avvertenze descrivono LA TORNATA ESEGUITA, e si
+    # ricavano dai dati invece di essere scritte a mano. Erano fisse sulla
+    # prima tornata — seme 20261010, `campione_interim.md`, «la cecita' e'
+    # parziale» — e sulla tornata cieca avrebbero prodotto numeri corretti
+    # sotto un'etichetta falsa. E' la voce 29: il dato giusto con il nome di
+    # un altro.
     righe = ['# Affidabilita della codifica — Fase 1', '',
-             'Doppia codifica cieca su **%d comuni**, campione interim estratto con '
-             'seme fisso **20261010** dai comuni gia codificati '
-             '(`log/campione_interim.md`).' % len(comuni),
+             'Tornata: **%s**.' % TORNATA,
+             'Doppia codifica cieca su **%d comuni**.' % len(comuni),
+             intestazione_tornata(),
              'Soglia di accettabilita adottata: **0,70**.', '',
              '> ⚠️ **Due avvertenze da leggere prima dei numeri.**',
              '>',
-             '> **1. Il kappa di Cohen e inutilizzabile su tre delle quattro '
-             'variabili nominali di questo campione**, e non per un difetto dei dati. '
-             'Il kappa stima la concordanza attesa per caso dai marginali dei due '
-             'codificatori; quando un codificatore assegna la stessa categoria a '
-             '**tutti** i casi, la concordanza attesa diventa uguale a quella '
-             'osservata e il coefficiente collassa a 0 qualunque sia l\'accordo '
-             'reale. E il **paradosso di Cohen**. Qui la prima codifica assegna lo '
-             'stesso valore a tutti e 12 i comuni su `piano_presente`, '
-             '`coordinamento_locale` e `censimento_persone`: l\'accordo osservato e '
-             'il **92%**, il kappa **0,000**. Si riportano quindi anche **AC1 di '
-             'Gwet** e **Brennan-Prediger**, costruiti per resistere alla '
-             'prevalenza estrema, e la concordanza osservata grezza.',
+             avvertenza_cohen(a, b, comuni),
              '>',
-             '> **2. La cecita di questo campione e parziale, per un difetto di '
-             'disegno.** Il protocollo impone al secondo codificatore di leggere '
-             'integralmente il codebook, ma il codebook documenta i propri casi '
-             'd\'origine e nomina **11 dei 12 comuni** del campione, in alcuni casi '
-             'col codice assegnato. I coefficienti sono quindi **gonfiati verso '
-             'l\'alto** in misura disomogenea. Dettaglio e rimedio in '
-             '`log/arbitraggio.md`.', '',
+             avvertenza_cecita(comuni), '',
              '## Coefficienti', '',
              '| Variabile | Tipo | n | accordo | Cohen | Gwet AC1 | Brennan-Prediger | Lettura |',
              '|---|---|---|---|---|---|---|---|']
