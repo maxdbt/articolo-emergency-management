@@ -166,7 +166,39 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 
 Su 109 comuni codificati.
 
-> ⚠️ **`_manifest.csv` precede la correzione dei difetti dello scarico** (voci 11, 12, 24, 25) e non ha la colonna `esito`: non è possibile distinguere i documenti dai gusci scaricati al loro posto, e la tabella dei formati è perciò omessa. Si rigenera con una passata completa di `scripts/scarica.py`.
+### Formato tecnico dei documenti acquisiti
+
+Rilevato sui 564 documenti conservati in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader.
+
+| Valore | n | % |
+|---|---|---|
+| pdf_testo | 412 | 73% |
+| pagina | 59 | 10% |
+| pdf_scansione | 41 | 7% |
+| pdf_incerto | 30 | 5% |
+| archivio | 20 | 4% |
+| documento | 2 | 0% |
+
+> **19 URL non hanno prodotto un documento** e sono in quarantena: gusci di SPA, viewer di servizi terzi, formati non testuali. **Non sono un dato sui comuni** — sono il perimetro di ciò che il nostro scarico non ha potuto acquisire, e la colonna `esito` del manifest dice per ciascuno il perché (R11).
+
+**Materiali divulgativi che sono scansioni** — pensati per i cittadini e illeggibili da una macchina:
+
+- Belluno — `Belluno_2025_NormeComportamentaliPianoProtezioneCivil.pdf`
+- Ravenna — `Ravenna_2022_ManualeProtCivRischioAllagamentoDeiSotto.pdf`
+- Ravenna — `Ravenna_2022_ManualeProtCivRischioBlackoutElettrico.pdf`
+- Ravenna — `Ravenna_2022_ManualeProtCivRischioEventiMeteoriciInte.pdf`
+- Ravenna — `Ravenna_2022_ManualeProtCivRischioIdropotabile.pdf`
+- Ravenna — `Ravenna_2022_ManualeProtCivRischioIncendiBoschivi.pdf`
+- Ravenna — `Ravenna_2022_ManualeProtCivRischioIndustriale.pdf`
+- Ravenna — `Ravenna_2022_ManualeProtCivRischioMaremoto.pdf`
+- Ravenna — `Ravenna_2022_ManualeProtCivRischioMeteomarino.pdf`
+- Ravenna — `Ravenna_2022_ManualeProtCivRischioOndateDiCalore.pdf`
+- Ravenna — `Ravenna_2022_ManualeProtCivRischioSismico.pdf`
+- Ravenna — `Ravenna_2022_ManualeProtCivRischioTrasportoMerciPeric.pdf`
+- Terni — `Terni_2024_AreeDiAttesaPerLaPopolazioneVolantino15x.pdf`
+- Matera — `Matera_2017_EmergenzaNeveBrochure2AlcuniConsigliInCa.pdf`
+- Palermo — `Palermo_2016_RischioIdraulicoAlluvioneOpuscoloIllustr.pdf`
+- Fermo — `Fermo_2022_ManualeNormeComportamentali.pdf`
 
 ---
 

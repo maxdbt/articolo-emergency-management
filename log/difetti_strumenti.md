@@ -811,3 +811,107 @@ intorno.** I tre difetti della voce 11 erano nello scarico; il meccanismo che li
 arrivare fino a `piani/` e fino a una tabella del paper stava altrove — in `--pubblica`, in
 `--comune`, in `statistiche.py` — e nessuno dei tre sarebbe emerso leggendo il codice dello
 scarico. Sono emersi eseguendolo e controllando i numeri che produce.
+
+### 26. La passata completa: due difetti ancora, e le famiglie (1) e (2) ridiagnosticate
+
+*19/10/2026, passata completa su 676 URL con il codice corretto. Le somme chiudono:
+676 = 593 trattati + 51 esclusi da `robots.txt` + 12 con `robots.txt` non verificabile
++ 12 oltre il tetto per file + 8 errori di rete.*
+
+**Esito:** 593 righe, **564 documenti conservati**, 19 in quarantena, 10 duplicati,
+27 riscattati dalla ricetta Plone. `non_pdf` non esiste più come categoria: i formati sono
+412 `pdf_testo`, 59 pagine HTML di contenuto, 41 scansioni, 30 `pdf_incerto`, 20 archivi,
+2 documenti non-PDF. I **113 file superati** della passata del 18/10 — fra cui i gusci
+salvati con nome `.pdf` — sono stati **spostati** in `piani/_superati/` e
+`materiali/_superati/`, non cancellati: l'operazione resta reversibile e i byte restano
+come reperto. `audit_robots.py` dà **0 non conformi**, dove stamattina erano 7.
+
+#### Due difetti trovati dalla passata
+
+**(h) Sei documenti di Lecco finivano sullo stesso nome e si sovrascrivevano.** Il
+contatore `_NN` si applicava ai soli `piano`, e `camel()` tronca il titolo a 40 caratteri:
+i sei opuscoli «Norme di comportamento del cittadino in caso di…» di Lecco collassavano su
+`Lecco_2024_NormeDiComportamentoDelCittadinoInCasoDi.pdf`, e **ne sopravviveva uno**.
+Cinque documenti distinti perduti in silenzio — e **c'erano anche nella passata del 18/10**,
+che infatti ha 600 righe di manifest e 595 percorsi distinti. È una seconda causa, del
+tutto indipendente, della divergenza fra manifest e `piani/` che la voce 24 aveva attribuito
+al `genere`: il `genere` la spiegava quasi tutta, non tutta.
+*Cura:* un guardiano di unicità al momento della scrittura — se il percorso è già assegnato
+si aggiunge `_02`, `_03`. Vale per ogni genere e per ogni causa di collisione, e non cambia
+i nomi dove collisione non c'è. Lecco ri-scaricato: i sei opuscoli ci sono tutti.
+
+**(i) `--pubblica` dava la precedenza al manifest parziale, e ha pubblicato 42 file su 564.**
+Difetto mio, introdotto stamattina con la correzione (g): la regola «il parziale vince»
+non sa quale passata sia l'ultima, e il parziale della passata sui tre comuni Plone era
+rimasto sul disco. *Cura:* fra i due manifest vince il più **recente**, e `--pubblica` lo
+dichiara con la data. ⚠️ Nessun danno al dato — i file mancanti non erano pubblicati, non
+erano pubblicati di sbagliato — ma è la terza volta in una giornata che un criterio di
+precedenza fisso si rivela sbagliato appena esistono due passate.
+
+**E uno strumento nuovo, `--integra`.** L'alternativa era peggiore in due modi opposti:
+lasciare che `--comune` riscrivesse il manifest generale (difetto f), o rifare una passata
+completa su 87 host per correggere i file di un comune solo. `--integra` sostituisce nel
+manifest generale le righe dei comuni ri-trattati, e stampa i conteggi prima e dopo —
+`593 righe -> 593 (12 sostituite da 12 nuove)`. Un merge che non si può verificare non vale
+più di una sovrascrittura.
+
+#### Venezia: il protocollo ha deciso da sé
+
+La passata ha interrogato `www.comune.venezia.it/robots.txt` e ha pescato la **variante
+restrittiva** (voce 25), che esclude `/sites/comune.venezia.it/files/*`: ha rifiutato tutti
+e 7 i file di piano, e `piani/Venezia/` ora ne conserva zero — i 7 sono fra i 113 superati.
+Non è stata una decisione presa a mano: è `permesso()` che applica «in dubbio non si
+scarica». ⚠️ **La conseguenza sul denominatore resta però una decisione da prendere:**
+Venezia non ha più documenti di piano e per la Fase 2 è fuori, portando il tetto da 91 a
+**90**. E resta vero che un `robots.txt` non deterministico è **a sua volta un dato sulla
+reperibilità**: un crawler conforme ottiene un permesso diverso a ogni richiesta.
+
+#### Le famiglie (1) e (2) del RUNBOOK §2 vanno riscritte
+
+La diagnosi della voce 24 aveva già mostrato che la famiglia (3) non aveva una causa sola.
+La passata completa fa lo stesso alle altre due, e stavolta la causa non è mai «non c'erano
+URL»:
+
+**Famiglia (2), i cinque «tentati ma nessun file conservato».** Ora hanno tutti dei
+documenti — ma **solo materiali, zero piani**: Ancona 2 flyer, Firenze 5 opuscoli di
+rischio, Cosenza 1 guida, L'Aquila una pagina di campagna, Pescara una «Sintesi Piano
+Emergenziale» in HTML. Per la Fase 1 è un guadagno (i materiali valorizzano `lis`, `caa`,
+`easy_to_read`); per la Fase 2, che misura il contenuto del piano, **il piano manca
+ancora**. La causa è una sola e la conosciamo: **il tetto di 40 MB per file.**
+
+**Il tetto di 40 MB è l'ostacolo rimasto più grande, ed è nostro.** Dodici file lo hanno
+superato in questa passata: **Foggia 110 MB, Reggio di Calabria 64, Bari 57,7, Como 47,8,
+Ancona 47,5, Ragusa 41,3**, più Treviso e cinque file di Pesaro. ⚠️ **Fra questi, Bari e
+Foggia stanno nella famiglia (1)**, dove il RUNBOOK scrive «non c'erano URL da cui
+scaricare»: ce n'erano, e il piano è stato censito e non scaricato per una nostra politica.
+Il tetto nasce da una ragione vera — «oltre 40 MB un PDF non è un testo da analizzare ma
+una raccolta di tavole», e un file di Treviso pesava 321 MB — ma a 47 MB quella ragione non
+regge più: il piano di Ancona è plausibilmente un piano. **Per R11 un piano non acquisito
+per una nostra soglia non è un piano non pubblicato**, e finché la soglia resta dov'è quei
+comuni non si possono dichiarare fuori.
+
+**Famiglia (1), gli altri.** Quattro sono **esclusi da `robots.txt`**, non privi di URL:
+**Torino 16 URL, Alessandria 14, Macerata 12, Novara 1**. Per il codebook è un ostacolo del
+comune e un dato sulla sua reperibilità, non un limite nostro: vanno dove il RUNBOOK §5
+manda gli otto bloccati da robots, in **revisione umana**, non allo Stadio 2. **Vibo
+Valentia** è un caso a sé e probabilmente a un carattere di distanza: l'unico URL registrato
+è un `/@@download/file_principale` che risponde 404, ed è un percorso Plone — alla Spezia il
+campo si chiama `file`, e la voce 24 ha accertato che il nome del campo varia fra
+installazioni. Da riprovare leggendo il guscio, come fa ora il riscatto.
+
+**E una terza ricetta da applicare: Municipium.** Le tre pagine «Depliant sul rischio
+alluvione / incendio boschivo / industriale» di **Savona** sono state conservate come
+contenuto HTML — e fanno bene a esserlo, hanno 3.261 caratteri di testo — ma **contengono il
+link S3 al PDF vero** (`municipium-images-production.s3-eu-west-1.amazonaws.com/s3/…`), che
+è esattamente la ricetta Municipium del codebook §7. Il riscatto non è scattato perché
+quelle pagine non sono gusci secondo nessuna delle tre regole. ⚠️ **E qui la regola non si
+scrive da sola:** «segui l'unico link a un documento che la pagina contiene» funziona per
+Savona e **sbaglierebbe** su Rimini, la cui pagina di piano linka
+`logo-comune-rimini.pdf`. Decidere quale link di una pagina *è* il documento è una scelta
+di misura, non un dettaglio di implementazione, e va decisa prima di essere codificata.
+
+*Lezione generale:* **una famiglia definita dal sintomo si disfa appena la si guarda, e si
+disfa due volte.** Il RUNBOOK divideva i 25 comuni mancanti in tre famiglie per causa; delle
+tre, nessuna aveva la causa che le era attribuita. Non era un errore di chi le ha scritte —
+erano le cause plausibili con i dati di ieri. È un errore solo se le famiglie si usano per
+pianificare il lavoro senza ridiagnosticarle quando lo strumento cambia.

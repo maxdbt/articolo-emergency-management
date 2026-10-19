@@ -363,12 +363,18 @@ def main():
         pubblica()
         return
 
+    if '--integra' in sys.argv:
+        integra()
+        return
+
     for d in (STAGING, PIANI, MATERIALI, os.path.dirname(LOG)):
         if not os.path.isdir(d):
             os.makedirs(d)
 
     manifest, carto, log = [], [], []
     visti = {}        # (comune, genere) -> {sha256: nome}
+    usati = set()     # percorsi gia' assegnati: due documenti
+                      # diversi non condividono un nome
     impronte = {}     # host -> [(bytes, nome)], per la diagnosi
                       # dei gusci di dimensione quasi identica
     for p in sorted(glob.glob(os.path.join(RACCOLTA, '*.json'))):
@@ -507,8 +513,21 @@ def main():
                 visti[chiave][sha] = base + ext
                 if not os.path.isdir(cartella):
                     os.makedirs(cartella)
+                # ⚠️ Due documenti diversi non possono finire sullo stesso
+                # nome. Il contatore _NN si applicava ai soli piani, e
+                # `camel()` tronca il titolo a 40 caratteri: i SEI opuscoli
+                # "Norme di comportamento del cittadino in caso di..." di
+                # Lecco collassavano su un unico file e si sovrascrivevano,
+                # lasciandone uno. Cinque documenti perduti in silenzio, e
+                # c'erano anche nella passata del 18/10.
                 nome = base + ext
                 dest = os.path.join(cartella, nome)
+                k = 2
+                while dest in usati:
+                    nome = '%s_%02d%s' % (base, k, ext)
+                    dest = os.path.join(cartella, nome)
+                    k += 1
+                usati.add(dest)
                 with open(dest, 'wb') as fh:
                     fh.write(dati)
                 percorso_rel = os.path.relpath(dest, STAGING).replace('\\', '/')
@@ -604,6 +623,45 @@ def scrivi_csv(path, righe, campi):
         w.writerows(righe)
 
 
+def integra():
+    """Porta le righe di `_manifest_parziale.csv` nel manifest generale,
+    sostituendo quelle dei comuni che la passata parziale ha ri-trattato.
+
+    Esiste perche' l'alternativa era peggiore in due modi opposti: lasciare
+    che `--comune` riscrivesse il manifest generale (e cancellasse gli altri
+    108 comuni in silenzio), o rifare una passata completa su 87 host per
+    correggere i file di un comune solo. Qui la sostituzione e' esplicita,
+    circoscritta ai comuni della passata parziale, e dichiara i conteggi
+    prima e dopo: un merge che non si puo' verificare non vale piu' di una
+    sovrascrittura."""
+    if not os.path.isfile(PARZIALE):
+        print('Nessun %s da integrare.' % os.path.basename(PARZIALE))
+        return
+    if not os.path.isfile(MANIFEST):
+        print('Nessun manifest generale: una passata completa lo crea.')
+        return
+    with io.open(PARZIALE, encoding='utf-8-sig') as fh:
+        nuove = list(csv.DictReader(fh, delimiter=';'))
+    with io.open(MANIFEST, encoding='utf-8-sig') as fh:
+        lettore = csv.DictReader(fh, delimiter=';')
+        campi = list(lettore.fieldnames or [])
+        vecchie = list(lettore)
+    if set(campi) != set(nuove[0].keys() if nuove else campi):
+        print('Le colonne dei due manifest non coincidono: il generale '
+              'precede la correzione dello scarico. Rifai una passata '
+              'completa invece di integrare.')
+        return
+    comuni = sorted(set(r['id_comune'] for r in nuove))
+    tenute = [r for r in vecchie if r['id_comune'] not in set(comuni)]
+    unite = sorted(tenute + nuove, key=lambda r: (r['id_comune'], r['file']))
+    print('Comuni ri-trattati: %s' % ', '.join(
+        sorted(set(r['comune'] for r in nuove))))
+    print('Manifest generale: %d righe -> %d (%d sostituite da %d nuove)'
+          % (len(vecchie), len(unite), len(vecchie) - len(tenute), len(nuove)))
+    scrivi_csv(MANIFEST, unite, campi)
+    print('Scritto %s.' % os.path.basename(MANIFEST))
+
+
 def pubblica():
     """Sposta lo staging validato nella cartella di lavoro sincronizzata.
 
@@ -618,16 +676,23 @@ def pubblica():
     # trattati 42. E' il meccanismo con cui i 131 gusci della voce 11 sono
     # arrivati in piani/. Ora la pubblicazione e' legata al registro:
     # nessuna riga, nessuna pubblicazione.
+    # Fra manifest generale e parziale vince il piu' RECENTE, e lo si dice.
+    # Dare la precedenza al parziale era sbagliato: dopo una passata completa
+    # il parziale resta sul disco, e la pubblicazione si e' limitata ai 42
+    # file di tre comuni mentre la passata ne aveva validati 564. Un criterio
+    # di precedenza fisso non sa quale passata e' l'ultima; la data lo sa.
+    candidati = [p for p in (MANIFEST, PARZIALE) if os.path.isfile(p)]
     ammessi = {}
-    for percorso in (PARZIALE, MANIFEST):
-        if not os.path.isfile(percorso):
-            continue
+    if candidati:
+        percorso = max(candidati, key=os.path.getmtime)
+        print('Manifest di riferimento: %s (%s)'
+              % (os.path.basename(percorso),
+                 time.strftime('%Y-%m-%d %H:%M',
+                               time.localtime(os.path.getmtime(percorso)))))
         with io.open(percorso, encoding='utf-8-sig') as fh:
             for r in csv.DictReader(fh, delimiter=';'):
                 if r.get('esito') == 'pubblicato' and r.get('file'):
                     ammessi[r['file']] = percorso
-        if percorso == PARZIALE and ammessi:
-            break      # una passata parziale pubblica solo i propri comuni
     if not ammessi:
         print('Nessun manifest con la colonna "esito" da cui attingere.')
         print('Rilancia lo scarico: solo una passata del codice corrente '
