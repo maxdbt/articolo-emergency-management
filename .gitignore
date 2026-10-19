@@ -45,3 +45,8 @@ venv/
 # _sonda.md) si versionano: la cache no.
 fase2/_cache/
 !piani/_manifest_parziale.csv
+
+# I documenti recuperati a mano sono byte come quelli di piani/: restano fuori.
+# L'indice di che cosa e' stato recuperato vive nel manifest, che e' versionato.
+recupero_manuale/*
+!recupero_manuale/LEGGIMI.txt
