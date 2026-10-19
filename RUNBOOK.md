@@ -136,9 +136,50 @@ ricevuto**.
 **(c) Un file marcato `non_pdf` viene pubblicato lo stesso.** Dovrebbe finire in
 quarantena, non in `piani/` accanto ai documenti veri.
 
-**I comuni da riscaricare** una volta corretto: Taranto (23 file), La Spezia (17), Forlì
-(11), Rimini (11), Trento (10, sono i video YouTube), Reggio nell'Emilia (9), Pesaro (5),
-più una coda di una trentina di comuni con uno o due file ciascuno.
+### I 25 comuni da recuperare, e il perché di ciascuno
+
+*Ricavato dai dati il 19/10/2026 incrociando `censimento_fase1.csv`, `piani/_manifest.csv` e
+`fase2/accessibilita.csv`. Sostituisce l'elenco precedente, che mescolava problemi diversi.*
+
+Dei 109 comuni, **97 hanno un piano** secondo la Fase 1 (gli altri 12 non ce l'hanno: non è
+un problema di scarico). Di quei 97, la Fase 2 ne misura **72**. I 25 mancanti si dividono in
+tre famiglie, che richiedono **interventi diversi**:
+
+**(1) Mai tentati — zero righe nel manifest (13 comuni)**
+Agrigento, Alessandria, Bari, Caltanissetta, Enna, Foggia, Imperia, Macerata, Novara,
+Potenza, Salerno, Torino, Vibo Valentia.
+→ Non è un difetto di `scarica.py`: è che per questi comuni **non c'erano URL da cui
+scaricare**. Quattro sono `attestato_non_pubblicato` (Milano, Pescara, Salerno, Agrigento:
+il piano esiste, il comune non lo pubblica) e per quelli non c'è nulla da recuperare — vanno
+**esclusi dal denominatore con motivazione**, non riscaricati. Per gli altri va rifatta la
+ricerca della fonte, cioè **Stadio 2**, non lo Stadio 4.
+
+**(2) Tentati ma nessun file conservato (5 comuni)**
+Ancona (2 tentativi), Firenze (5), Cosenza (1), L'Aquila (1), Pescara (1).
+→ Qui `scarica.py` ha provato e non ha tenuto nulla. **Da diagnosticare uno per uno** prima
+di correggere: può essere il tetto di 40 MB per file (Ancona ha un PDF da 50 MB, noto), un
+404, o la deduplica per hash.
+
+**(3) File conservati ma nessuno leggibile (7 comuni)**
+La Spezia (17 file), Rimini (5), Reggio nell'Emilia (4), Rieti (4), Lecce (2), Barletta (1),
+Taranto (1).
+→ **Questi sì sono i tre difetti (a), (b) e (c).** Sono gusci di SPA scaricati al posto dei
+documenti. Si risolvono applicando le ricette di piattaforma del §7 del codebook.
+
+**(4) Parzialmente leggibili — non bloccanti, ma da rifare insieme (6 comuni)**
+Forlì (2 file leggibili su 12), Pesaro (1/6), Caserta (1/3), Trento (2/3), Ragusa (25/28),
+Messina (16/18).
+→ Sono già nel denominatore, ma con una parte dei documenti mancante: le loro cifre sono
+**limiti inferiori**.
+
+⚠️ **Il manifest conta i tentativi, `piani/` i file conservati, e i due numeri divergono
+molto** (Taranto: 23 righe nel manifest, 1 file; Rimini 11 → 5; Trento 12 → 3). Probabile
+deduplica per hash — gusci identici con nomi diversi collassano in un file solo. **Va
+verificato prima di interpretare qualunque conteggio di file.**
+
+**Se tutti e 25 si recuperano, il denominatore della Fase 2 passa da 72 a 97.** È la
+differenza fra «su 72 comuni» e «su 97 dei 109 capoluoghi», cioè fra un risultato parziale e
+il risultato del paper.
 
 ⚠️ **Finché non è fatto, su quei comuni non si afferma nulla riguardo ai documenti**: non
 li abbiamo mai avuti. Attribuire loro PDF malformati sarebbe **R11** applicato alla Fase 2.
