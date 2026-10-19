@@ -916,3 +916,53 @@ visto sette record con i marginali schiacciati su `coinvolgimento = 0`, `coordin
 e `censimento = nr`, **la sua percezione della distribuzione può essere stata ancorata**, e
 su un dataset dove il paradosso di Cohen è già un problema quello è un elemento da pesare.
 Non tocca i suoi valori, già scritti; va dichiarato nel referto.
+
+### Le ambiguità segnalate dal lotto A (La Spezia, Brescia, Parma, Terni)
+
+**⚠️ La richiesta di arbitraggio principale: un impegno al coinvolgimento dichiarato dentro
+un capitolo prescrittivo del piano.** A **La Spezia** il par. 0.2.4.11 afferma al presente
+indicativo: «Durante la stesura e l'aggiornamento del Piano, il Comune collabora attivamente
+con i servizi socio-sanitari locali, gli enti del Terzo Settore e **le associazioni di
+rappresentanza delle persone disabili**». ⚠️ **Alla lettera è la definizione del codice 1.**
+
+Il secondo codificatore ha scelto **0**, con tre argomenti: il capitolo è programmatico
+(prosegue «Di seguito è delineato uno schema procedurale…», «Viene istituito un
+coordinamento…»), è l'analogo di Ancona sotto R12, e il cap. 0.2.1 «Il gruppo di lavoro»
+dello stesso piano elenca **solo uffici comunali**.
+
+✅ **La prima codifica aveva scelto 0 anch'essa, in modo indipendente.** Su uno dei confini
+più difficili del codebook, due codificatori ciechi di modelli diversi hanno deciso allo
+stesso modo e con argomenti compatibili: è un riscontro di chiarezza dello strumento, non un
+disaccordo. Ma **la regola non è scritta**, e il codebook deve dire espressamente se il
+codice 1 possa poggiare su un capitolo prescrittivo del piano. Finché non lo dice, quel caso
+è deciso dal giudizio e non dalla regola.
+
+**Il reperto di Parma, secondo punto da arbitrare.** Il servizio «118: il soccorso è su
+misura» (05/04/2024) nasce da AUSL, AOU, 118 Emilia Ovest, Comune, CSV Emilia, Consorzio di
+Solidarietà Sociale e **23 associazioni e cooperative che si occupano di disabilità**, con
+auto-mappatura volontaria operativa. Ha tutte e tre le componenti del §2.6 ed è **operativo**,
+ma non è istituito dal Sindaco per la pianificazione di protezione civile: codificato
+`nr`/`nr`. Con l'analogia Bologna (convenzione bilaterale AUSL = `parziale`) diventerebbe
+`parziale`/`si`.
+
+**Le altre otto, in breve:** il confine fra *ospitare* e *riconfezionare* materiale di
+un'altra istituzione — e il lotto contiene i due lati dello stesso caso, Brescia che pubblica
+il vademecum nazionale (`nr`) e La Spezia che ne ha riconfezionato **gli stessi testi** in
+una brochure propria con prefazioni del Sindaco (`si`); l'allegato divulgativo senza pagina
+propria (Brescia), dove la mappatura v1.12 non ha un livello per «prodotto trovato ma senza
+messa a disposizione editoriale»; il comitato tutto interno istituito dal Sindaco che include
+il Settore Welfare (Parma); R6(a) contro R6(b) per un «aggiornamento» approvato dal Consiglio;
+`piano_anno_fonte` quando si ha la **data istituzionale ma non il numero** dell'atto (Terni);
+il discriminante organo/ufficio quando l'atto dice «gli uffici competenti» senza nominarli
+(La Spezia); il confine degli «atti amministrativi allegati» in `piano_n_file`, che a Parma
+vale 27 contro 8; e R11 contro `pdf_non_estraibile` per un opuscolo in sola immagine.
+
+⚠️ **E un riscontro sul protocollo, da segnalare in positivo:** il lotto A ha verificato
+`robots.txt` prima di ogni host, ha rilevato che a Terni la ricerca interna è esclusa e **non
+l'ha usata**, e ha applicato R11 due volte senza produrre `nr` — un reset di connessione e il
+guscio Plone sulle HEAD, entrambi annotati in `note` e non in `ostacoli_tecnici`. È
+esattamente il comportamento che la regola prescrive.
+
+**Terni resta da riprendere in locale con l'OCR:** opuscolo e fascicolo aree di attesa sono
+scansioni, quindi `lis`, `caa`, `easy_to_read`, `braille` e `sottotitoli` restano non
+accertati su quel comune.
