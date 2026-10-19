@@ -1379,3 +1379,65 @@ intercettava nulla. L'unico modo per saperlo era rimettere il difetto e guardare
 cancello si chiudeva. Il registro ha già due voci — la 22 e la 23 — su pattern che
 riferivano a nulla; questa è la terza, e la prima in cui il pattern rotto stava **dentro il
 controllo che doveva proteggere dagli altri**.
+
+### 34. `soggetti_consultati` conteneva un soggetto dove l'atto ne nominava cinque
+
+*19/10/2026, chiudendo i casi aperti del RUNBOOK. Il difetto è emerso da una domanda
+laterale — quanti dei 40 zeri documentati reggono su un soggetto esterno e quanti su un
+ufficio interno — e si è rivelato più grosso della domanda.*
+
+Il §2.3 definisce `soggetti_consultati` come «l'elenco **letterale** dei soggetti che l'atto
+dichiara coinvolti nell'istruttoria» e aggiunge che **«è il campo che rende lo zero
+documentabile — un elenco che non contiene associazioni di rappresentanza è la prova
+dell'assenza, non la sua mancanza»**.
+
+In **sei record su quaranta** quel campo conteneva **un solo soggetto**, mentre
+`coinvolgimento_evidenza`, nello stesso record, ne nominava altri — alcuni **esterni**
+all'amministrazione:
+
+| comune | `soggetti_consultati` diceva | l'evidenza nominava anche |
+|---|---|---|
+| Pistoia | Giunta comunale | Regione Toscana, Settore Sistema Regionale di PC, Commissione Tecnica regionale |
+| Vicenza | Assessore Tosetto | Commissione Tecnica **Provinciale** (osservazioni del 25/11/2025) |
+| Verbania | Assessore Alba | **Geologa Angelica Sassi** (redazione, determina 1275/2015), Commissione LL.PP. |
+| Brescia | Presidenti dei Consigli di Quartiere | rappresentanti delle realtà sociali e di categoria, **Risorse e Ambiente s.r.l.** |
+| Forlì | Comitati Territoriali di Quartiere | Associazioni di Volontariato di PC, **Ordini delle Professioni tecniche**, C.O.C., 1ª Commissione |
+| Latina | personale interno | **tecnici volontari delle associazioni di PC**, Autorità provinciali |
+
+⚠️ **Nessun codice cambia** — in nessuno di quei soggetti c'è un'associazione di
+rappresentanza delle persone con disabilità, e lo zero regge. **Cambia che cosa il campo
+dimostra:** un elenco incompleto non è «la prova dell'assenza», perché non si sa se manchi
+l'associazione o manchi la riga. E chiunque analizzasse il campo da solo — per contare
+soggetti esterni, o per cercarvi una sigla della disabilità — otterrebbe risposte sbagliate
+su sei comuni.
+
+*Cura:* i sei campi sono stati completati **dalla loro stessa evidenza**, senza consultare
+fonti nuove. Il dato era già in casa, nel campo accanto.
+
+#### La sensibilità che ne è uscita è il risultato più importante della verifica
+
+Il RUNBOOK e `RISULTATI_fase1.md` dichiaravano una sensibilità di **due casi** sul
+discriminante organo/ufficio (v1.23): Pistoia e Palermo «sul confine», con gli zeri
+documentati da 40 a 38. **Era sbagliata in entrambe le direzioni.**
+
+- **Quei due non sono sul confine.** L'atto di Palermo, letto per intero oggi, nomina
+  l'Ufficio di PC come proponente *con dirigente e funzionario estensore*: è il centro della
+  regola. Pistoia nomina la Regione Toscana, cioè un soggetto **esterno**: regge sul ramo
+  più solido.
+- **La sensibilità vera è di tredici casi.** Rileggendo a mano tutti e 40 i
+  `soggetti_consultati`, quelli il cui `atto` poggia **unicamente** su strutture e organi
+  interni sono **Como, Udine, Trieste, Parma, Reggio nell'Emilia, Bologna, Roma, Napoli,
+  Palermo, Agrigento, Siracusa, Prato, Crotone**. Con la lettura restrittiva gli zeri
+  documentati passano da **40 a 27**, dal 39% al 26%.
+
+⚠️ È la sensibilità più grande dichiarata nel lavoro: **la cifra principale dipende da come
+si legge una sola regola.** Dichiarata in `RISULTATI_fase1.md` con i nomi dei tredici, perché
+un revisore possa rifare il conto. ⚠️ **Ed è la classificazione di un solo lettore**: il
+codebook avverte che qui lo screening automatico non è affidabile, quindi è stata fatta a
+mano, e per la stessa ragione andrebbe doppia-codificata.
+
+*Lezione generale:* **un campo riassuntivo si degrada senza che nessuno lo noti.**
+`soggetti_consultati` è nato come l'elenco completo e in sei record è diventato
+«il soggetto principale», perché chi compilava aveva già scritto tutto nell'evidenza accanto
+e il campo sembrava una ripetizione. Non lo era: era la forma strutturata di quel testo, ed
+è la forma, non il testo, che il paper conta.

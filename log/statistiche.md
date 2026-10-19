@@ -93,9 +93,9 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| pre | 78 | 72% |
+| pre | 79 | 72% |
 | post | 19 | 17% |
-| non determinato | 11 | 10% |
+| non determinato | 10 | 9% |
 | 2025 indeterminato | 1 | 1% |
 
 ### I piani post-decreto, uno per uno
@@ -236,9 +236,9 @@ Rilevato sui 694 documenti conservati in `piani/` e `materiali/`. Una scansione 
 
 | Valore | n | % |
 |---|---|---|
-| media | 72 | 66% |
+| media | 70 | 64% |
 | bassa | 25 | 23% |
-| alta | 12 | 11% |
+| alta | 14 | 13% |
 
 ### Ostacoli tecnici incontrati
 

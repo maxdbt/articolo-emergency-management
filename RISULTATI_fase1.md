@@ -176,12 +176,38 @@ tutto, dei quali 40 sono zeri). La precisazione v1.13 stabilisce che un atto il 
 procedura e non documenta chi ha redatto il piano: vale `nessuna`. **Esito: 42 su 42
 confermati, nessuna ri-codifica. Il 39% tiene.** Verbale in `log/arbitraggio.md`.
 
-⚠️ **Sensibilità da dichiarare.** Il discriminante che la rilettura ha reso necessario
-(codebook v1.23) è *organo o ufficio*: un atto che nomina una **struttura amministrativa**
-come proponente o estensore documenta il processo, uno che nomina **solo organi deliberanti
-e pareri di rito** non lo documenta. Due casi — **Pistoia** e **Palermo** — stanno sul
-confine: tengono con questa lettura, ma un revisore che adottasse quella restrittiva li
-porterebbe a `nessuna`, e gli zeri documentati passerebbero da 40 a 38 (dal 39% al 37%).
+⚠️ **Sensibilità da dichiarare, e vale molto più di quanto avevamo scritto.** Il
+discriminante che la rilettura ha reso necessario (codebook v1.23) è *organo o ufficio*: un
+atto che nomina una **struttura amministrativa** come proponente o estensore documenta il
+processo, uno che nomina **solo organi deliberanti e pareri di rito** non lo documenta.
+
+*Fino al 19/10/2026 questo paragrafo dichiarava una sensibilità di due casi — Pistoia e
+Palermo, «40 → 38». Era sbagliata in entrambe le direzioni, e la rilettura a mano dei 40
+`soggetti_consultati` lo ha mostrato.*
+
+- **Quei due casi non sono sul confine.** La lettura integrale dell'atto di **Palermo** (OCR
+  del 19/10) nomina l'Ufficio di Protezione Civile e Sicurezza come proponente **con il
+  dirigente e il funzionario estensore**: è il centro della regola, non il suo bordo. E
+  l'istruttoria di **Pistoia** nomina la **Regione Toscana** e il **Settore Sistema
+  Regionale di Protezione Civile** — soggetti *esterni* all'amministrazione comunale —
+  quindi regge sul ramo più solido del discriminante, non su quello dell'ufficio.
+- **La sensibilità vera è di tredici casi.** Adottando la lettura restrittiva — *solo un
+  soggetto esterno documenta il processo; un ufficio che nomina sé stesso dice chi ha
+  scritto, non chi è stato sentito* — cadono i record il cui `atto` poggia unicamente su
+  strutture e organi interni: **Como, Udine, Trieste, Parma, Reggio nell'Emilia, Bologna,
+  Roma, Napoli, Palermo, Agrigento, Siracusa, Prato, Crotone**. Gli zeri documentati
+  passerebbero da **40 a 27** (dal 39% al 26%).
+
+⚠️ **È la sensibilità più grande dichiarata in questo lavoro, e va riportata come tale:** la
+cifra principale dei risultati dipende da come si legge una sola regola. Non la risolviamo
+scegliendo noi la lettura — la dichiariamo, e diamo i nomi dei tredici comuni perché un
+revisore possa rifare il conto.
+
+*Come è stato ottenuto, e il suo limite:* i 40 `soggetti_consultati` sono stati riletti **a
+mano**, uno per uno, perché il codebook stesso avverte che qui lo screening automatico non
+è affidabile — distinguere «Servizio Protezione Civile della Regione» (esterno) da
+«Servizio Protezione Civile del Comune» (interno) richiede di leggere la stringa. La
+classificazione è quindi di **un solo lettore** e andrebbe doppia-codificata come il resto.
 
 ### I tre reperti che il codice 0 non riesce a contenere
 
