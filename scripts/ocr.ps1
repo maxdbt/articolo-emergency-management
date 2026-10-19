@@ -69,19 +69,58 @@ $pdf = Await ([Windows.Data.Pdf.PdfDocument]::LoadFromFileAsync($file)) ([Window
 $tot = [Math]::Min($pdf.PageCount, $MaxPagine)
 Write-Host "  $([System.IO.Path]::GetFileName($In)): $($pdf.PageCount) pagine, ne leggo $tot a $Larghezza px"
 
+# Il motore OCR di Windows rifiuta le immagini oltre MaxImageDimension, e su
+# una tavola di grande formato la larghezza di 2200 px produce un'altezza che
+# lo supera: "Image dimensions are too large!". Tre tavole del piano di Pesaro
+# si erano perse cosi' -- e con $ErrorActionPreference = 'Stop' l'eccezione
+# faceva perdere TUTTO il documento, non la singola pagina.
+$MaxDim = 4000
+try { $MaxDim = [int][Windows.Media.Ocr.OcrEngine]::MaxImageDimension } catch { }
+
 $sb = New-Object System.Text.StringBuilder
+$saltate = 0
 for ($i = 0; $i -lt $tot; $i++) {
     $pagina = $pdf.GetPage($i)
-    $flusso = New-Object Windows.Storage.Streams.InMemoryRandomAccessStream
-    $opz = New-Object Windows.Data.Pdf.PdfPageRenderOptions
-    $opz.DestinationWidth = [uint32]$Larghezza
-    AwaitVoid ($pagina.RenderToStreamAsync($flusso, $opz))
-    $dec = Await ([Windows.Graphics.Imaging.BitmapDecoder]::CreateAsync($flusso)) ([Windows.Graphics.Imaging.BitmapDecoder])
-    $bmp = Await ($dec.GetSoftwareBitmapAsync()) ([Windows.Graphics.Imaging.SoftwareBitmap])
-    $ris = Await ($motore.RecognizeAsync($bmp)) ([Windows.Media.Ocr.OcrResult])
-    [void]$sb.AppendLine("--- pagina $($i + 1) ---")
-    [void]$sb.AppendLine($ris.Text)
-    $flusso.Dispose()
+    # La larghezza di partenza tiene conto delle proporzioni della pagina: si
+    # riduce finche' anche il lato lungo sta nel limite del motore.
+    $dim = $pagina.Size
+    $largo = [Math]::Min($Larghezza, $MaxDim)
+    if ($dim.Width -gt 0 -and $dim.Height -gt 0) {
+        $rapporto = $dim.Height / $dim.Width
+        if ($rapporto -gt 1) {
+            $largo = [Math]::Min($largo, [int]($MaxDim / $rapporto))
+        }
+    }
+    $fatto = $false
+    foreach ($w in @($largo, [int]($largo * 0.6), [int]($largo * 0.35), 800)) {
+        if ($w -lt 200) { continue }
+        try {
+            $flusso = New-Object Windows.Storage.Streams.InMemoryRandomAccessStream
+            $opz = New-Object Windows.Data.Pdf.PdfPageRenderOptions
+            $opz.DestinationWidth = [uint32]$w
+            AwaitVoid ($pagina.RenderToStreamAsync($flusso, $opz))
+            $dec = Await ([Windows.Graphics.Imaging.BitmapDecoder]::CreateAsync($flusso)) ([Windows.Graphics.Imaging.BitmapDecoder])
+            $bmp = Await ($dec.GetSoftwareBitmapAsync()) ([Windows.Graphics.Imaging.SoftwareBitmap])
+            $ris = Await ($motore.RecognizeAsync($bmp)) ([Windows.Media.Ocr.OcrResult])
+            [void]$sb.AppendLine("--- pagina $($i + 1) ---")
+            [void]$sb.AppendLine($ris.Text)
+            $flusso.Dispose()
+            $fatto = $true
+            break
+        } catch {
+            if ($flusso) { try { $flusso.Dispose() } catch { } }
+        }
+    }
+    if (-not $fatto) {
+        # La pagina si dichiara, non si perde in silenzio: chi legge il testo
+        # deve sapere che li' manca qualcosa.
+        [void]$sb.AppendLine("--- pagina $($i + 1) ---")
+        [void]$sb.AppendLine("[OCR non riuscito su questa pagina]")
+        $saltate++
+    }
+}
+if ($saltate -gt 0) {
+    Write-Host "  ATTENZIONE: $saltate pagine su $tot non riconosciute"
 }
 
 [System.IO.File]::WriteAllText($Out, $sb.ToString(), [System.Text.UTF8Encoding]::new($false))

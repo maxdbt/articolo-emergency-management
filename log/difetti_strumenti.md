@@ -1191,3 +1191,130 @@ sia "niente".** Era legata al documento perché il documento era l'unica cosa ch
 potesse cambiare. Dal momento in cui lo strumento è diventato la cosa che cambia più spesso
 — sette volte in due giorni — la promessa era falsa e nessuno l'avrebbe saputo, perché una
 cache che risponde di sì non lascia traccia.
+
+### 31. Avevo detto che il piano di Bari era una scansione. Non lo è
+
+*19/10/2026. Errore mio, scritto nel RUNBOOK §4, nella voce 27 e detto all'utente.
+Corretto in tutti e tre i posti.*
+
+Il piano di Bari ha **1.379 pagine, 1.287.571 caratteri estraibili, 933 caratteri per
+pagina**, `testo_estraibile = si`. L'avevo dato per una scansione da 57,7 MB da mandare
+all'OCR accanto a Napoli, Fermo, Novara e Trieste.
+
+**La causa:** mi sono fidato della colonna `formato` del manifest, che viene da
+`pdf_tipo()` di `scarica.py`. Quella funzione è un'euristica dichiarata — cerca `/Font` e
+gli operatori di testo nei flussi non compressi — e legge **solo i primi 3 MB**. Su un PDF
+da 57,7 MB può non incontrare alcun font e dedurne una scansione.
+
+⚠️ **E non è un caso isolato: le due misure discordano su 46 file su 531**, in entrambe le
+direzioni, e la direzione conferma la causa:
+
+- **25 file**: `scarica` dice scansione, `fase2` dice testo estraibile. Sono **i grandi** —
+  Bari 57,7 MB, Belluno 26,4, Bologna 20,9, Ragusa 20,2, Frosinone 11,4, Trento 10,2: il
+  campione di 3 MB non arriva ai font;
+- **21 file**: `scarica` dice testo, `fase2` dice scansione. Sono quasi tutti **monopagina**
+  — tavole e planimetrie dove un `/Font` c'è (il cartiglio) ma il corpo non ha testo.
+
+La misura valida è quella di `fase2_accessibilita.py`, che apre il documento con `pypdf` e
+conta i caratteri realmente estratti. `pdf_tipo()` resta utile come etichetta rapida durante
+lo scarico, **e non va usata per affermare nulla**.
+
+*Conseguenza concreta, trovata cercandola:* `statistiche.py` costruiva la tabella «Formato
+tecnico dei documenti acquisiti» proprio su quella colonna. Il «41 `pdf_scansione`, 7%» che
+avevo committato poche ore prima era la misura debole; le scansioni vere sono **44**. Ora
+`statistiche.py` prende il formato dalla misura di Fase 2 dove c'è — 609 documenti su 694 —
+e **dichiara nella nota per quanti lo fa e perché per gli altri no**.
+
+*Lezione generale:* **un'euristica dichiarata resta un'euristica anche quando è scritta in
+una colonna.** `pdf_tipo` non ha mai promesso di essere esatta: il suo stesso docstring dice
+«euristica senza dipendenze». Il difetto non è nella funzione, è nell'avere letto il suo
+output come un fatto perché stava in un CSV accanto a dati misurati. Una colonna non porta
+con sé il grado di affidabilità di chi l'ha riempita, e due misure della stessa cosa nello
+stesso dataset vanno confrontate prima di citarne una.
+
+### 32. L'OCR fatto: 1,48 milioni di caratteri, e quattro difetti lungo la strada
+
+*19/10/2026. 44 scansioni, 838 pagine, più gli atti.*
+
+**Esito.** `scripts/ocr_scansioni.py` (nuovo) ha prodotto il testo di **tutte e 44** le
+scansioni, 838 pagine, **1.469.027 caratteri**, dai file su disco e **senza toccare la
+rete**. Il testo sta accanto al documento come `<documento>.ocr.txt` e
+`fase2_accessibilita.py` lo usa da sé.
+
+**Che cosa ha aggiunto davvero:** 36 documenti di piano e 7 materiali hanno ora un testo che
+prima non c'era, e in **14 piani più 3 materiali** contengono pagine pertinenti alla
+ricerca. Le pagine da leggere passano da 1.792 a **1.838**, le pertinenti da 2.286 a
+**2.345**. I comuni in cui il lessico della disabilità **compare solo grazie all'OCR**:
+**Avellino, Caserta, Fermo, Matera, Pesaro, Siracusa** sui piani, **Avellino, Cosenza,
+Fermo** sui materiali. In quei comuni, senza OCR, avremmo misurato un'assenza che era
+soltanto illeggibilità.
+
+⚠️ **E ciò che l'OCR NON cambia.** `testo_estraibile` resta `no_scansione` su tutti e 43, e
+le colonne di accessibilità non si muovono. Verificato sui dati, non solo inteso: lo screen
+reader di un cittadino non ha il nostro OCR, e promuovere il verdetto attribuirebbe al
+comune un'accessibilità che gli abbiamo costruito noi — **R11 col segno invertito**. La
+colonna nuova `testo_da_ocr` dice che il contenuto l'abbiamo letto per quella via, e che le
+citazioni da lì **vanno riscontrate a vista**: nel collaudo «Polizia Municipale» è uscito
+«Polizia IMIunicipale» e un numero di telefono era inventato per metà.
+
+#### Gli atti
+
+Dei quattro che il RUNBOOK §4 mandava all'OCR, due sono fatti e due non ne avevano bisogno
+o non si potevano fare:
+
+- **Napoli** — OCR riuscito, **41.650 caratteri**: l'istruttoria completa è ora leggibile;
+- **Trieste** — OCR riuscito, **15.990 caratteri**: l'elenco completo dei soggetti;
+- **Fermo** — ⚠️ **non serviva: la delibera è nativamente estraibile, 91.904 caratteri.**
+  Il RUNBOOK la dava `pdf_non_estraibile`. È plausibilmente lo stesso errore della voce 31,
+  a monte;
+- **Novara** — non ha un `delibera_url`: la delibera è `non_reperibile`, quindi non c'è
+  nulla da scaricare. Resta aperta come era.
+
+E **un atto in più non previsto: Palermo**, OCR riuscito, 17.449 caratteri. Palermo è uno
+dei casi aperti del RUNBOOK — la ratifica del Consiglio, e uno dei due atti sul confine
+organo/ufficio della v1.23: quel testo è esattamente ciò che serve per chiuderlo.
+
+⚠️ **I testi OCR degli atti stanno nello staging in `TEMP`**, perché così è progettato
+`ocr_delibere.py`, e il referto ne registra i percorsi. **Sono effimeri:** una pulizia di
+`TEMP` li cancella, e andrebbero riprodotti. Chi li deve leggere li legga prima.
+
+#### I quattro difetti trovati facendolo
+
+**(v) `ocr_delibere.py` non verificava `robots.txt`, e usava uno user-agent di browser.**
+⚠️ **Quarta occorrenza dello stesso difetto nel progetto** — `scarica.py` e `snapshot.py`
+(voce 2), la ricerca bibliografica (voce 14), e questo. Lo user-agent di browser è ammesso
+dal codebook §5, perché alcuni WAF bloccano quello di ricerca, **ma solo dopo la verifica**
+e con l'header `From`: senza la verifica non è una scelta tecnica, è un aggiramento. *Cura:*
+verifica per host con cache, pausa di protocollo, e un esito **distinto** — «non scaricato
+(protocollo)» non è «non scaricabile», perché per R11 non sono la stessa cosa. Nella passata
+ha fermato 4 atti: Torino e Firenze esclusi da `robots.txt`, Savona e Lecce con un
+`robots.txt` irraggiungibile, dove «in dubbio non si scarica».
+
+**(w) Il mio selettore proponeva l'OCR di 16 pagine HTML.** Il `--dry-run` l'ha mostrato
+prima che costasse: in `accessibilita.csv` `testo_estraibile = no_scansione` vale **sia**
+«è una scansione» **sia** «non c'è abbastanza testo», e su una pagina HTML significa la
+seconda. È l'etichetta-per-due-cose della voce 29, incontrata da un'altra parte. *Cura:* si
+decide dai primi byte del file, non dalla colonna.
+
+**(x) Una pagina troppo grande faceva perdere tutto il documento.** Tre tavole del piano di
+Pesaro — `C2`, `N3`, `S3 - Modello Intervento` — davano «Image dimensions are too large!
+Check MaxImageDimension»: il motore OCR di Windows rifiuta le immagini oltre un limite, e a
+2200 px di larghezza una tavola di grande formato lo supera. Con
+`$ErrorActionPreference = 'Stop'` l'eccezione **abortiva l'intero file**, non la pagina.
+*Cura:* la larghezza di partenza si calcola dalle proporzioni della pagina e dal limite
+dichiarato dal motore, si ritenta a scalare, e una pagina che non si riconosce **si dichiara
+nel testo** (`[OCR non riuscito su questa pagina]`) invece di sparire. Le tre tavole ora
+danno 8.149, 13.214 e 7.734 caratteri. *Verificato:* 44 su 44, zero senza esito.
+
+**(y) E un reperto: l'esclusione di Prato non è totale.** La sua delibera è stata scaricata
+— conformemente — da `pubblicazioneatti.comune.prato.it`, un **terzo host che non ci
+esclude**, mentre `www.comune.prato.it` e `protezionecivile.comune.prato.it` nominano cinque
+agenti Claude con `Disallow: /`. È esattamente ciò che la regola v1.13 prescrive («si cerca
+solo su host privi di esclusione») e vale come lead per il RUNBOOK §5: su Prato c'è una via
+aperta che non avevamo battuto.
+
+*Lezione generale:* **l'OCR non produce dati, produce leggibilità — e la differenza va
+tenuta nei numeri.** Tre dei quattro difetti qui sopra nascono dal confondere due cose che
+si assomigliano: «non è leggibile da una macchina» con «non è una scansione», «il nostro
+testo» con «il testo del comune», «il protocollo ci ferma» con «il documento non c'è».
+Ogni volta la cura è la stessa: due nomi per due cose.

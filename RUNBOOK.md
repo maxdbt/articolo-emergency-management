@@ -353,10 +353,11 @@ non esiste — e la lettura dell'atto è ciò che converte un'assenza *osservata
 
 | Comune | situazione |
 |---|---|
-| **Napoli** | delibera letta ma `pdf_non_estraibile`: l'istruttoria completa resta fuori |
-| **Fermo** | idem — ed è il caso della conferenza di servizi a 18 enti, il più ricco del dataset |
-| **Novara** | delibera `non_reperibile` + PDF del piano senza trailer/xref e con font illeggibili. È anche un `post` che poggia su un'inferenza: va chiuso leggendo l'atto |
-| **Trieste** | la delibera è una scansione, **letta per rendering visivo**. Il punto chiave è già citato, ma l'elenco completo dei soggetti richiede OCR |
+| **Napoli** | ✅ **fatto il 19/10**: OCR riuscito, 41.650 caratteri. L'istruttoria completa è leggibile |
+| **Fermo** | ✅ **non serviva**: la delibera è nativamente estraibile, 91.904 caratteri. Era dato `pdf_non_estraibile`, plausibilmente per lo stesso errore della voce 31 |
+| **Novara** | delibera `non_reperibile`, quindi **non c'è alcun URL da scaricare**: resta aperta. È anche un `post` che poggia su un'inferenza, e va chiuso leggendo l'atto |
+| **Trieste** | ✅ **fatto il 19/10**: OCR riuscito, 15.990 caratteri, l'elenco completo dei soggetti |
+| **Palermo** *(non previsto)* | ✅ OCR riuscito, 17.449 caratteri. Serve a chiudere due casi aperti: la ratifica del Consiglio e il confine organo/ufficio della v1.23 |
 
 ⚠️ **Bari era stato messo in questa lista il 19/10 e non ci va: il suo piano NON è una
 scansione.** 1.379 pagine, 1.287.571 caratteri estraibili, 933 caratteri per pagina. Era

@@ -29,34 +29,34 @@ Pagine da leggere **per singolo termine**. L'aggregato per gruppo nascondeva che
 
 | Gruppo | Termine | file | occorrenze | pagine | quota |
 |---|---|---|---|---|---|
-| `altri_gruppi` | `anzian\w*` | 31 | 43 | **42** | 24.3% |
-| `ambigui_da_disambiguare` | `vulnerabil\w*` | 26 | 44 | **38** | 22.0% |
-| `disabilita` | `disabil\w*` | 26 | 47 | **29** | 16.8% |
-| `fragilita` | `non autosufficien\w*` | 8 | 11 | **10** | 5.8% |
-| `fragilita` | `fragil\w*` | 7 | 8 | **8** | 4.6% |
-| `misure_per_tipo` | `\bsms\b` | 7 | 8 | **8** | 4.6% |
-| `misure_per_tipo` | `(?:farmac|terapi|medicinal)\w*\s+salvavita` | 6 | 7 | **7** | 4.0% |
-| `misure_per_tipo` | `elettromedical\w*` | 6 | 11 | **6** | 3.5% |
-| `ambigui_da_disambiguare` | `accessibil\w*` | 5 | 6 | **5** | 2.9% |
-| `tipo_uditiva` | `sord\w*` | 4 | 4 | **4** | 2.3% |
-| `altri_gruppi` | `stranier\w*` | 3 | 4 | **3** | 1.7% |
-| `fragilita` | `specifiche necessit\w*` | 1 | 2 | **2** | 1.2% |
-| `misure_per_tipo` | `(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:luminos|visiv)\w*` | 2 | 2 | **2** | 1.2% |
-| `tipo_motoria` | `(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+motor\w*` | 1 | 1 | **1** | 0.6% |
-| `formati_accessibili` | `lingua dei segni` | 1 | 1 | **1** | 0.6% |
-| `lessico_datato` | `sordomut\w*` | 1 | 1 | **1** | 0.6% |
-| `disabilita` | `portator\w+\s+di\s+handicap` | 1 | 1 | **1** | 0.6% |
-| `procedure` | `evacuazion\w* preventiv\w*` | 1 | 1 | **1** | 0.6% |
-| `disabilita` | `diversamente abil\w*` | 1 | 1 | **1** | 0.6% |
-| `accessibilita` | `barriere architettonich\w*` | 1 | 1 | **1** | 0.6% |
-| `tipo_visiva` | `non\s+vedent\w*` | 1 | 1 | **1** | 0.6% |
-| `misure_per_tipo` | `can[ei]\s+guida` | 1 | 1 | **1** | 0.6% |
+| `altri_gruppi` | `anzian\w*` | 34 | 47 | **45** | 23.8% |
+| `ambigui_da_disambiguare` | `vulnerabil\w*` | 27 | 48 | **39** | 20.6% |
+| `disabilita` | `disabil\w*` | 29 | 60 | **34** | 18.0% |
+| `fragilita` | `fragil\w*` | 8 | 10 | **10** | 5.3% |
+| `fragilita` | `non autosufficien\w*` | 8 | 11 | **10** | 5.3% |
+| `misure_per_tipo` | `\bsms\b` | 8 | 9 | **9** | 4.8% |
+| `misure_per_tipo` | `elettromedical\w*` | 7 | 13 | **8** | 4.2% |
+| `misure_per_tipo` | `(?:farmac|terapi|medicinal)\w*\s+salvavita` | 6 | 7 | **7** | 3.7% |
+| `ambigui_da_disambiguare` | `accessibil\w*` | 6 | 7 | **6** | 3.2% |
+| `tipo_uditiva` | `sord\w*` | 4 | 4 | **4** | 2.1% |
+| `altri_gruppi` | `stranier\w*` | 3 | 4 | **3** | 1.6% |
+| `fragilita` | `specifiche necessit\w*` | 1 | 2 | **2** | 1.1% |
+| `accessibilita` | `barriere architettonich\w*` | 2 | 2 | **2** | 1.1% |
+| `misure_per_tipo` | `(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:luminos|visiv)\w*` | 2 | 2 | **2** | 1.1% |
+| `tipo_motoria` | `(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+motor\w*` | 1 | 1 | **1** | 0.5% |
+| `formati_accessibili` | `lingua dei segni` | 1 | 1 | **1** | 0.5% |
+| `lessico_datato` | `sordomut\w*` | 1 | 1 | **1** | 0.5% |
+| `disabilita` | `portator\w+\s+di\s+handicap` | 1 | 1 | **1** | 0.5% |
+| `procedure` | `evacuazion\w* preventiv\w*` | 1 | 1 | **1** | 0.5% |
+| `disabilita` | `diversamente abil\w*` | 1 | 1 | **1** | 0.5% |
+| `tipo_visiva` | `non\s+vedent\w*` | 1 | 1 | **1** | 0.5% |
+| `misure_per_tipo` | `can[ei]\s+guida` | 1 | 1 | **1** | 0.5% |
 
-⚠️ **La colonna `pagine` qui sopra non si somma.** Una pagina che contiene due termini compare in due righe: sommarle conta la stessa pagina due volte. La somma ingenua darebbe **173**.
+⚠️ **La colonna `pagine` qui sopra non si somma.** Una pagina che contiene due termini compare in due righe: sommarle conta la stessa pagina due volte. La somma ingenua darebbe **189**.
 
-**Pagine distinte da leggere: 62** — unione degli insiemi, contate una volta per file, sui soli gruppi che nominano persone.
+**Pagine distinte da leggere: 70** — unione degli insiemi, contate una volta per file, sui soli gruppi che nominano persone.
 
-Comprendendo anche formati accessibili, misure per tipo, procedure e barriere architettoniche: **84 pagine**. Resta fuori `ambigui_da_disambiguare`.
+Comprendendo anche formati accessibili, misure per tipo, procedure e barriere architettoniche: **95 pagine**. Resta fuori `ambigui_da_disambiguare`.
 
 
 ## I cinque tipi di disabilita, e se il piano da a ciascuno il suo canale
@@ -84,7 +84,7 @@ Entrambe restano conteggi di parole, non verifiche che la misura sia operativa: 
 | 0 | 35 |
 | 1 | 6 |
 
-**35 comuni su 41 non nominano nemmeno un tipo.** Di questi, **20** usano solo il lessico generico (`disabil*`, `fragil*`) e **15** non nominano affatto la disabilita in questi termini. Nominare i tipi non e una raffinatezza lessicale: le misure che la norma prescrive sono **diverse per tipo**, e un piano che non distingue i gruppi non puo prescrivere misure distinte.
+**35 comuni su 41 non nominano nemmeno un tipo.** Di questi, **23** usano solo il lessico generico (`disabil*`, `fragil*`) e **12** non nominano affatto la disabilita in questi termini. Nominare i tipi non e una raffinatezza lessicale: le misure che la norma prescrive sono **diverse per tipo**, e un piano che non distingue i gruppi non puo prescrivere misure distinte.
 
 **Lessico datato:** 3 comuni su 41 usa almeno una fra «handicappati», «portatori di handicap», «invalidi», «sordomuti», «minorati», «diversamente abili». Il lessico e un indicatore in se (§5.6 del codebook di Fase 2): non misura la qualita della misura, misura l aggiornamento del documento.
 
