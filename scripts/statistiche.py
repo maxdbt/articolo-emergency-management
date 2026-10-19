@@ -166,11 +166,36 @@ def main():
     if os.path.isfile(man):
         with io.open(man, encoding='utf-8-sig') as fh:
             mr = list(csv.DictReader(fh, delimiter=';'))
-        c = collections.Counter(x['formato'] for x in mr)
-        L += tab('Formato tecnico dei documenti scaricati', c, len(mr),
-                 'Rilevato sui %d file in `piani/` e `materiali/`. Una scansione '
-                 'è inaccessibile a uno screen reader.' % len(mr))
-        scan = [x for x in mr if x['formato'] == 'pdf_scansione'
+        # ⚠️ Solo le righe che hanno prodotto un documento. Prima si contavano
+        # tutte, e la tabella elencava `non_pdf 131, 22%` accanto a
+        # `pdf_scansione` sotto la frase «una scansione è inaccessibile a uno
+        # screen reader»: ma `non_pdf` non è un formato in cui un comune
+        # pubblica, è il nostro scarico che ha preso il guscio della pagina.
+        # È R11 in una tabella destinata al paper (difetto 25).
+        if mr and 'esito' not in mr[0]:
+            L += ['> ⚠️ **`_manifest.csv` precede la correzione dei difetti '
+                  'dello scarico** (voci 11, 12, 24, 25) e non ha la colonna '
+                  '`esito`: non è possibile distinguere i documenti dai gusci '
+                  'scaricati al loro posto, e la tabella dei formati è '
+                  'perciò omessa. Si rigenera con una passata completa di '
+                  '`scripts/scarica.py`.', '']
+            mr = []
+        buoni = [x for x in mr if x.get('esito') == 'pubblicato']
+        quar = [x for x in mr if (x.get('esito') or '').startswith('quarantena')]
+        if buoni:
+            c = collections.Counter(x['formato'] for x in buoni)
+            L += tab('Formato tecnico dei documenti acquisiti', c, len(buoni),
+                     'Rilevato sui %d documenti conservati in `piani/` e '
+                     '`materiali/`. Una scansione è inaccessibile a uno screen '
+                     'reader.' % len(buoni))
+        if quar:
+            L += ['> **%d URL non hanno prodotto un documento** e sono in '
+                  'quarantena: gusci di SPA, viewer di servizi terzi, formati '
+                  'non testuali. **Non sono un dato sui comuni** — sono il '
+                  'perimetro di ciò che il nostro scarico non ha potuto '
+                  'acquisire, e la colonna `esito` del manifest dice per '
+                  'ciascuno il perché (R11).' % len(quar), '']
+        scan = [x for x in buoni if x['formato'] == 'pdf_scansione'
                 and x['genere'] == 'materiale']
         if scan:
             L += ['**Materiali divulgativi che sono scansioni** — pensati per i '

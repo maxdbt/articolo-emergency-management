@@ -166,6 +166,8 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 
 Su 109 comuni codificati.
 
+> ⚠️ **`_manifest.csv` precede la correzione dei difetti dello scarico** (voci 11, 12, 24, 25) e non ha la colonna `esito`: non è possibile distinguere i documenti dai gusci scaricati al loro posto, e la tabella dei formati è perciò omessa. Si rigenera con una passata completa di `scripts/scarica.py`.
+
 ---
 
 ## 4. I requisiti organizzativi delle Indicazioni 2025
