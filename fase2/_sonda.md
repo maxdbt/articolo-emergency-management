@@ -126,5 +126,5 @@ Entrambe restano conteggi di parole, non verifiche che la misura sia operativa: 
 
 **28 comuni su 72 non nominano nemmeno un tipo.** Di questi, **19** usano solo il lessico generico (`disabil*`, `fragil*`) e **9** non nominano affatto la disabilita in questi termini. Nominare i tipi non e una raffinatezza lessicale: le misure che la norma prescrive sono **diverse per tipo**, e un piano che non distingue i gruppi non puo prescrivere misure distinte.
 
-**Lessico datato:** 19 comuni su 72 usa almeno una fra «handicappati», «portatori di handicap», «invalidi», «sordomuti», «minorati», «diversamente abili». Il lessico e un indicatore in se (§5.6 del codebook di Fase 2): non misura la qualita della misura, misura l aggiornamento del documento.
+**Lessico datato:** 29 comuni su 72 usa almeno una fra «handicappati», «portatori di handicap», «invalidi», «sordomuti», «minorati», «diversamente abili». Il lessico e un indicatore in se (§5.6 del codebook di Fase 2): non misura la qualita della misura, misura l aggiornamento del documento.
 
