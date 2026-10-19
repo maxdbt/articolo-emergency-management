@@ -26,9 +26,28 @@ from collections import Counter
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RACCOLTA = os.path.join(BASE, 'raccolta')
-VERIFICA = os.path.join(BASE, 'verifica')
+# ⚠️ Le due tornate di doppia codifica NON si sommano: la prima (campione
+# interim, cecita' parziale) e la seconda (campione cieco dai non nominati)
+# misurano cose diverse, e metterle nello stesso calcolo darebbe un numero che
+# non significa niente. Vivono in cartelle diverse e scrivono referti diversi.
+# E' la lezione della voce 13: due sorgenti, due uscite, mai una sola.
+TORNATE = {
+    'verifica': ('affidabilita.md',
+                 'campione interim (cecita PARZIALE: il codebook nomina 11 '
+                 'dei 12 comuni)'),
+    'verifica_cieca': ('affidabilita_cieca.md', 'campione cieco estratto dal '
+                       'bacino dei comuni che il codebook non nomina'),
+}
+_cart = 'verifica'
+if '--verifica' in sys.argv:
+    _cart = sys.argv[sys.argv.index('--verifica') + 1].strip('/' + chr(92))
+if _cart not in TORNATE:
+    raise SystemExit('Cartella di verifica sconosciuta: %r. Attese: %s'
+                     % (_cart, ', '.join(TORNATE)))
+VERIFICA = os.path.join(BASE, _cart)
 FRAME = os.path.join(BASE, 'frame.csv')
-OUT = os.path.join(BASE, 'affidabilita.md')
+OUT = os.path.join(BASE, TORNATE[_cart][0])
+TORNATA = TORNATE[_cart][1]
 SEME = 20261007   # seme fisso: il campione deve essere riproducibile e dichiarabile
 
 NOMINALI = ['piano_presente', 'materiali_comunicativi',
