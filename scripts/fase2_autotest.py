@@ -27,6 +27,7 @@ Una frase positiva nuova si aggiunge quando si aggiunge un termine: il
 controllo A fallisce finche' non c'e', ed e' voluto.
 """
 import importlib.util
+import io
 import os
 import re
 import sys
@@ -230,6 +231,37 @@ def main():
             det = [(g, t) for g, t, _, _, _ in m.conta_termini([testo])[0]
                    if g in di_troppo]
             err.append('C: falso positivo su %r -> %s' % (testo, det))
+
+    # D — il perimetro dei file. Il controllo nasce da un difetto reale: il
+    # perimetro era un glob a due livelli, e i 120 file estratti dagli
+    # archivi stanno al terzo (difetto 28). Una passata sarebbe stata spesa
+    # senza di loro, e nulla l'avrebbe segnalato -- lo strumento avrebbe
+    # detto "N file analizzati" e il numero sarebbe sembrato giusto. Qui si
+    # verifica il perimetro su un albero finto, senza toccare `piani/`.
+    import shutil
+    import tempfile
+    prova = tempfile.mkdtemp(prefix='fase2_perimetro_')
+    try:
+        atteso = set()
+        for rel in ('Comune/documento.pdf',
+                    'Comune/archivio_estratto/allegato.pdf',
+                    'Comune/archivio_estratto/giu/ancora.pdf'):
+            p = os.path.join(prova, rel.replace('/', os.sep))
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            io.open(p, 'w').close()
+            atteso.add(p)
+        for rel in ('_manifest.csv', '_superati/Comune/guscio.pdf',
+                    '_cache/Comune/testo.txt', 'Comune/_index.csv'):
+            p = os.path.join(prova, rel.replace('/', os.sep))
+            os.makedirs(os.path.dirname(p), exist_ok=True)
+            io.open(p, 'w').close()
+        visti = set(m.elenca_documenti(prova))
+        if visti != atteso:
+            err.append('D: il perimetro dei file non e\' quello atteso. '
+                       'Mancano %r, di troppo %r'
+                       % (sorted(atteso - visti), sorted(visti - atteso)))
+    finally:
+        shutil.rmtree(prova, ignore_errors=True)
 
     if err:
         print('STRUMENTO DIFETTOSO: %d controlli falliti.\n' % len(err))

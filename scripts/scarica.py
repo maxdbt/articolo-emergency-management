@@ -36,6 +36,7 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
+import zipfile
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RACCOLTA = os.path.join(BASE, 'raccolta')
@@ -111,6 +112,34 @@ def estensione_annunciata(url):
     return m.group(1).lower() if m else ''
 
 
+def dentro_il_contenitore(dati):
+    """L'estensione di un OOXML o di un ODF riconosciuta dall'indice dello
+    ZIP, o '' se e' un archivio qualunque. Un documento Office moderno E' uno
+    ZIP: la differenza sta nei nomi che contiene, non nell'header."""
+    try:
+        with zipfile.ZipFile(io.BytesIO(dati)) as z:
+            nomi = set(z.namelist())
+    except (zipfile.BadZipFile, OSError, ValueError, EOFError):
+        return ''
+    if 'mimetype' in nomi:                     # OpenDocument
+        for firma, est in (('opendocument.text', '.odt'),
+                           ('opendocument.spreadsheet', '.ods'),
+                           ('opendocument.presentation', '.odp')):
+            try:
+                with zipfile.ZipFile(io.BytesIO(dati)) as z:
+                    if firma in z.read('mimetype').decode('ascii', 'replace'):
+                        return est
+            except (KeyError, zipfile.BadZipFile, OSError):
+                break
+    if '[Content_Types].xml' not in nomi:
+        return ''
+    for prefisso, est in (('word/', '.docx'), ('xl/', '.xlsx'),
+                          ('ppt/', '.pptx')):
+        if any(n.startswith(prefisso) for n in nomi):
+            return est
+    return ''
+
+
 def formato_vero(dati, ctype):
     """(estensione, famiglia). Famiglia: 'documento', 'archivio', 'pagina',
     'testo', 'ignoto'.
@@ -140,6 +169,14 @@ def formato_vero(dati, ctype):
                            ('opendocument.presentation', '.odp')):
             if firma in c:
                 return est, 'documento'
+        # Il Content-Type non basta: tre allegati di Ragusa sono un .xlsx e
+        # due .docx che il server serviva senza dichiararlo, e li avevamo
+        # presi per archivi da estrarre. Un OOXML o un ODF E' uno ZIP, ma
+        # dice dentro di se' che cos'e': si guarda, invece di fidarsi
+        # dell'header.
+        est = dentro_il_contenitore(dati)
+        if est:
+            return est, 'documento'
         return '.zip', 'archivio'             # da estrarre prima dell'analisi
     if dati[4:8] == b'ftyp' or testa[:3] == b'ID3' or testa[:4] == b'RIFF':
         # un audiovisivo non e' un documento testuale, e va detto: a Forli'

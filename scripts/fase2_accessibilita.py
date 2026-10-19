@@ -551,6 +551,42 @@ def scrivi(path, righe, campi):
         w.writerows(righe)
 
 
+# I nostri indici: non sono documenti e non si analizzano.
+INDICI = ('_manifest.csv', '_cartografie.csv', '_index.csv',
+          '_stato.csv', '_sonda.md')
+# Cartelle di servizio da potare. `_superati` contiene i 113 file della
+# passata rotta del 18/10, gusci compresi: rimetterli nell'analisi
+# significherebbe attribuire ai comuni dei PDF malformati che sono nostri
+# (R11, voce 11).
+POTA = ('_superati', '_cache', '__pycache__')
+
+
+def elenca_documenti(cartella):
+    """Tutti i file analizzabili sotto `cartella`, a qualunque profondita'.
+
+    Il perimetro era `glob(cartella, '*', '*')`, cioe' esattamente due
+    livelli, e i 120 file estratti dagli archivi stanno al terzo: la passata
+    si sarebbe spesa senza di loro, che e' il motivo per cui li abbiamo
+    estratti (voce 28). Si scende quindi a qualunque profondita' e si potano
+    le cartelle di servizio PER NOME, perche' una discesa ricorsiva ingenua
+    rimetterebbe dentro `_superati`. Un perimetro deciso dalla profondita'
+    decide anche che cosa non vedrai mai (voce 12).
+    `fase2_autotest.py` verifica questo perimetro su un albero finto.
+    """
+    trovati = []
+    for radice, cartelle, file in os.walk(cartella):
+        cartelle[:] = [c for c in cartelle if c not in POTA]
+        if os.path.abspath(radice) == os.path.abspath(cartella):
+            continue          # gli indici stanno qui, i documenti no
+        for f in file:
+            if f in INDICI:
+                continue
+            p = os.path.join(radice, f)
+            if os.path.isfile(p):
+                trovati.append(p)
+    return sorted(trovati)
+
+
 def main():
     # La dipendenza si verifica UNA VOLTA, prima di cominciare. La prima
     # versione la provava dentro il ciclo e stampava lo stesso errore 437
@@ -641,8 +677,6 @@ def main():
     # hanno estensione `.zip` o `.xls` e sarebbero stati saltati in silenzio.
     # Si prendono tutti i file e decide il contenuto (`analizza` guarda i
     # primi byte). Esclusi solo i nostri indici.
-    INDICI = ('_manifest.csv', '_cartografie.csv', '_index.csv',
-              '_stato.csv', '_sonda.md')
     # Guardia: se i file di uscita esistono gia' e vengono da un'ALTRA
     # cartella, ci si ferma. La protezione nasce da un danno reale: la
     # passata su `snapshot` ha sovrascritto quella su `piani` perche' la
@@ -660,8 +694,19 @@ def main():
                   ' sovrascrive.' % (esistente, cartella))
             return
 
-    pdf = sorted(f for f in glob.glob(os.path.join(cartella, '*', '*'))
-                 if os.path.isfile(f) and os.path.basename(f) not in INDICI)
+    # ⚠️ Il perimetro era `*/*`, cioe' esattamente due livelli, e due cose
+    # sono cambiate sotto i piedi a questa riga il 19/10/2026:
+    #   - i 120 file estratti dagli archivi stanno in
+    #     `piani/<Comune>/<archivio>_estratto/`, al terzo livello, e un glob
+    #     a due livelli non li vede: la passata si sarebbe spesa senza di
+    #     loro, che e' il motivo per cui li abbiamo estratti (difetto 28);
+    #   - i 113 file superati della passata rotta sono stati spostati in
+    #     `piani/_superati/`, e una discesa ricorsiva ingenua li
+    #     rimetterebbe nell'analisi: sono i gusci che la voce 11 ha scoperto.
+    # Quindi: si scende a qualunque profondita', e si POTANO le cartelle di
+    # servizio per nome. Un perimetro deciso dalla profondita' decide anche
+    # che cosa non vedrai mai (voce 12).
+    pdf = elenca_documenti(cartella)
     if limite:
         pdf = pdf[:limite]
     print('%d PDF da analizzare in %s\n' % (len(pdf), cartella))

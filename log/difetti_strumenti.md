@@ -980,3 +980,65 @@ loro.** I 40 MB non erano un errore quando sono stati scelti: erano una politica
 contro le raccolte di tavole. Diventano un difetto nel momento in cui il loro effetto —
 «questo comune non ha un piano scaricabile» — viene letto come un fatto sul comune. Ed è
 successo: Bari e Foggia erano contati fra i comuni «senza URL da cui scaricare».
+
+### 28. Gli archivi estratti, e il perimetro che li avrebbe resi invisibili
+
+*19/10/2026. L'estrazione dei 24 archivi ha trovato due cose prima di cominciare e una
+terza che avrebbe sprecato la passata lunga di Fase 2.*
+
+**(o) Tre «archivi» erano documenti Office.** `Allegato 1C Valutazione aree emergenza`,
+`Allegato 5.3` e `Allegato 6.2 Messaggi alla popolazione in emergenza` di **Ragusa** sono
+un `.xlsx` e due `.docx`, e li avevamo classificati `.zip` da estrarre. La causa è un
+limite del mio `formato_vero` di stamattina: un OOXML **è** uno ZIP, e il riconoscimento si
+fidava del `Content-Type` per distinguerli — che su quel server non lo dichiara.
+*Cura:* `dentro_il_contenitore()` guarda l'indice dello ZIP: `[Content_Types].xml` più un
+ramo `word/`, `xl/` o `ppt/` identificano un OOXML, il membro `mimetype` un OpenDocument.
+Si guarda dentro invece di fidarsi dell'intestazione — che è la regola di tutta la
+giornata, applicata un livello più in basso. I tre file sono stati rinominati; gli archivi
+veri sono **21**, non 24.
+
+**(p) Ventisei file dentro gli archivi di Pesaro sono `.p7m`**, cioè PDF avvolti in una
+firma CAdES. **Non li ho sbustati**, e la ragione è esplicita: tirare fuori il documento
+richiede di interpretare l'ASN.1 della busta, e l'alternativa scorciatoia — cercare `%PDF`
+e tagliare all'ultimo `%%EOF` — è il tipo di euristica che tronca un documento **senza
+dire niente**. Si registrano come `p7m_firmato` e si dichiarano. ⚠️ Per la maggior parte
+degli allegati di Pesaro esiste il `.pdf` in chiaro accanto al `.p7m`; **non** per
+«ALLEGATI GENERALI DI PIANO», che contiene tre `.p7m` e nessun PDF: quella parte del piano
+di Pesaro resta illeggibile finché non si decide come sbustarla.
+
+**Esito dell'estrazione:** **120 file**, nessun membro rifiutato per percorso ostile,
+manifest da 603 a **723 righe**. 34 `pdf_testo`, 12 scansioni, 9 `pdf_incerto`, 39
+documenti Office, 26 `.p7m`. Per comune: **Forlì 63** — che la famiglia (4) del RUNBOOK
+dava a «2 file leggibili su 12», e i cui allegati erano tutti dentro archivi — Pesaro 49,
+Caserta 7, Reggio di Calabria 1. Gli archivi si aprono ciascuno in una cartella propria
+`<archivio>_estratto/`, e ogni membro con percorso assoluto, lettera di unità o `..` è
+rifiutato invece di essere normalizzato: un percorso ostile non si corregge, si respinge.
+
+**(q) E il difetto che avrebbe sprecato la passata: il perimetro dei file.**
+`fase2_accessibilita.py` elencava i documenti con
+`glob.glob(os.path.join(cartella, '*', '*'))`, cioè **esattamente due livelli**. I 120 file
+appena estratti stanno al terzo, in `piani/<Comune>/<archivio>_estratto/`: la passata li
+avrebbe **saltati in silenzio**, avrebbe stampato «N file analizzati» e il numero sarebbe
+sembrato giusto. Avremmo estratto gli archivi per niente, e lo avremmo scoperto confrontando
+i conteggi, se a qualcuno fosse venuto in mente di confrontarli.
+
+⚠️ **E la correzione ovvia era a sua volta sbagliata.** Una discesa ricorsiva ingenua
+rimette nell'analisi `piani/_superati/`, dove stanno i 113 file della passata rotta del
+18/10, **gusci compresi**: attribuirebbe ai comuni dei PDF malformati che sono nostri, cioè
+la voce 11 un'altra volta. Il perimetro corretto scende a qualunque profondità **e pota le
+cartelle di servizio per nome**.
+
+*Cura:* l'elenco è ora una funzione sola, `elenca_documenti()`, e
+**`fase2_autotest.py` la verifica su un albero finto** — un documento al secondo livello,
+due al terzo e al quarto dentro `_estratto`, più un indice, un file in `_superati` e uno in
+`_cache` che non devono comparire. *Verificato per regressione in entrambi i modi di
+rompersi:* togliendo `_superati` dalla potatura il controllo segnala il file di troppo,
+tornando al glob a due livelli segnala i tre mancanti.
+
+*Lezione generale:* **un perimetro non si accorge di essere diventato stretto.** La voce 12
+aveva già corretto un perimetro deciso dall'estensione, e la cura — «si prendono tutti i
+file e decide il contenuto» — era giusta e si applicava a *quali* file, non a *dove*
+cercarli. La profondità è rimasta a due livelli ed è diventata sbagliata il giorno in cui
+abbiamo creato una sottocartella. Il controllo non esisteva perché il perimetro non aveva
+mai sbagliato: ora esiste, e la prossima volta che la struttura delle cartelle cambia il
+cancello lo dice prima della passata invece che dopo.
