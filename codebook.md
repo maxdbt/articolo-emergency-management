@@ -499,6 +499,152 @@ Tutti incontrati nel pilota. **Nessuno di questi vale come coinvolgimento o come
 
 ---
 
+#### v1.26 — le altre decisioni dell'arbitraggio del 20/10/2026
+
+*Dalla doppia codifica cieca. I tre secondi codificatori hanno segnalato 27 punti in cui il
+codebook non decide: sei riguardavano i materiali e sono al §2.5, le restanti sono qui. Dove
+non è detto altro, sono **chiarimenti additivi** e non impongono ri-codifica.*
+
+##### Coinvolgimento
+
+**Il codice 1 non si appoggia a un capitolo prescrittivo del piano.** Un piano può affermare
+al presente indicativo che il Comune «collabora attivamente con … le associazioni di
+rappresentanza delle persone disabili»: alla lettera è la definizione del codice 1. **Non
+vale.** Un capitolo programmatico dichiara una *prassi*, non un *fatto*: dice che cosa il
+comune fa di regola, non chi è stato coinvolto per questo piano. È la stessa decisione che
+R12 prende per `coinvolgimento_evidenza_forza` sul capitolo di indirizzo copiato dalla
+D.G.R., estesa alla scala del §3.
+*Test:* il codice 1 richiede un'affermazione su un coinvolgimento **avvenuto**, al passato o
+con un riferimento temporale; una dichiarazione di prassi al presente vale **0**.
+✅ *Riscontro:* nel caso d'origine il piano dichiara la collaborazione al par. 0.2.4.11, e il
+capitolo «Il gruppo di lavoro» dello stesso piano elenca **solo uffici comunali**. Prima e
+seconda codifica hanno scelto **0** in modo indipendente, con argomenti compatibili: la regola
+mancava ma il giudizio ha tenuto.
+
+**Una formula generica non nomina una struttura.** Il discriminante organo/ufficio della
+v1.23 richiede che l'atto **nomini** una struttura amministrativa. «Gli uffici competenti
+hanno provveduto alla redazione», senza indicare quale, **non la nomina**: è una formula di
+rito e vale `nessuna`, come i pareri di regolarità. Se la struttura è identificabile solo
+dall'intestazione dell'atto, si annota e non si promuove il rango.
+*(Verificato sui dati: nessun record attuale poggia su una formula di questo tipo.)*
+
+⚠️ **`coinvolgimento_fonte_tipo` quando il codice è 0 ma lo zero è *documentato*.** La v1.12
+impone `nessuna` «quando il codice è 0 e non esiste una fonte», e due codificatori l'hanno
+letta in modo opposto. **Decisione: il campo descrive la fonte del CODICE, e uno zero
+documentato una fonte ce l'ha.** Vale quindi l'invariante, d'ora in poi controllato da
+`scripts/coerenza.py`:
+
+> `coinvolgimento_evidenza_forza = nessuna` **se e solo se** `coinvolgimento_fonte_tipo = nessuna`.
+
+Un atto letto che elenca i soggetti senza associazioni è la **prova dell'assenza** e si
+registra come `delibera`; `nessuna` resta per lo zero *osservato*, dove nessuna fonte sul
+processo è stata letta. Allinea nove record, senza cambiare alcun codice.
+
+##### §2.6 — coordinamento e censimento
+
+**Conta il "per che cosa", non il "chi".** Una struttura multi-attore con componente
+sanitaria e sociale non vale `coordinamento_locale` solo perché ne ha le componenti: il §2.6
+misura la struttura che l'amministrazione istituisce **per la pianificazione a favore delle
+persone con specifiche necessità**. Un tavolo tecnico di redazione del piano con ASL e 118,
+un comitato di protezione civile composto di soli dirigenti comunali (anche includendo il
+Welfare), un servizio sanitario territoriale nato da una convenzione fra aziende sanitarie e
+terzo settore — per quanto operativo e per quanto rilevante — **non sono quella struttura**.
+Si codifica `nr` e si annota: sono reperti che il codice 0 non contiene, e vanno nei
+risultati come tali.
+⚠️ *Il caso più forte incontrato nella tornata* è un servizio di soccorso «su misura» nato
+dalla collaborazione fra due aziende sanitarie, il 118, il comune, un centro servizi per il
+volontariato e **ventitré associazioni e cooperative che si occupano di disabilità**, con
+auto-mappatura volontaria operativa. Ha tutte e tre le componenti del §2.6, è reale e
+funziona — e non è istituito per la pianificazione di protezione civile. Codificarlo
+`parziale` gonfierebbe l'indicatore con una cosa che la norma non chiede; non riportarlo
+nasconderebbe il risultato più interessante di quel comune. Va in `note` e nei risultati.
+
+**Un consigliere che verbalizza un'assenza non è «una fonte che attesta l'assenza» ai sensi di
+R4.** Chi constata in un dibattito consiliare è un singolo eletto, non l'amministrazione
+titolare dell'atto: l'esito negativo resta `nr`. La dichiarazione si annota ed è un reperto
+forte — un'assenza messa a verbale in Consiglio — ma non promuove il codice a `no`.
+
+##### §2.2 — anno, fonte, conteggi
+
+**`piano_anno_fonte = delibera` richiede numero *e* data.** Quando una fonte istituzionale
+attesta la data della seduta di approvazione ma non il numero dell'atto, la fonte non è la
+delibera: si valorizza `piano_data_approvazione` e `piano_anno_fonte` scende al rango
+successivo disponibile. ⚠️ Il controllo di `coerenza.py` che lega `fonte = delibera` alla
+presenza di `piano_data_approvazione` resta, ma **non basta**: la data senza numero non
+promuove il rango.
+
+**Un aggiornamento approvato dal Consiglio è una nuova approvazione (R6-a), non uno stralcio
+(R6-b), salvo che l'atto stesso lo qualifichi come integrazione parziale.** Il discriminante è
+l'oggetto dell'atto: «approvazione del nuovo piano» → R6-a; «integrazione del piano vigente
+su un rischio o una materia» → R6-b, e l'anno va in `piano_anno_ultimo_stralcio`.
+
+**Un aggiornamento visibile ma non attestato non sposta nulla.** Se un allegato risulta
+ricaricato — percorso con anno e mese recenti, pagina aggiornata — ma nessun atto è
+reperibile, `piano_anno` e `piano_anno_ultimo_stralcio` **non si toccano**: scriverci un anno
+non attestato sarebbe un'inferenza vietata da R2. Si annota e si segnala allo Stadio 4.
+
+**`piano_n_file` conta i documenti del piano, non gli atti né le tavole impacchettate.** Tre
+casi, una regola: gli **atti amministrativi e i modelli-tipo allegati** restano fuori (v1.7) —
+in un comune della tornata la differenza è 27 contro 8; un **archivio compresso** si conta
+come **un** elemento e il suo contenuto si registra in `note`, perché contare le tavole che
+contiene renderebbe la variabile incomparabile fra un comune che pubblica 288 link e uno che
+ne pubblica 8; e quando **l'atto e la pagina dichiarano elenchi diversi** — succede spesso —
+si codifica sul **corpus inventariato** e lo scarto si annota, perché `piano_n_file` misura
+che cosa è pubblicato, non che cosa è stato deliberato.
+
+##### §5 — `robots.txt`, reperimento, R11
+
+⚠️ **Un `robots.txt` può escludere per TIPO di file, e il §5 ragionava solo per host.** Una
+regola come `Disallow: /*.pdf` lascia aperto il sito e chiude **esattamente il corpus**: si
+leggono le pagine, non si tocca un documento, nemmeno in `HEAD`. **Decisione:** è
+un'esclusione a tutti gli effetti e si registra `robots_blocco`, ma si dichiara che colpisce
+i **documenti** e non il sito — è il caso in cui il recupero manuale rende di più, perché
+una persona verifica in trenta secondi ciò che a noi è vietato.
+
+⚠️ **L'host dell'indice e l'host dei file possono avere permessi diversi, e il reperimento si
+codifica sull'indice.** Quando la pagina indice è viva ed enumera i documenti, ma i file
+stanno su un host che ci esclude, vale `piano_reperimento = pagina_viva`: si contano i file
+**dall'indice**, come R1-bis(a) autorizza, e l'ostacolo si registra in `ostacoli_tecnici`.
+`non_verificato` resta per il caso in cui **non si è raggiunta nemmeno la pagina indice**: la
+v1.21 lo legava alla sola via dell'attestazione, e questa estensione lo chiarisce.
+*Motivo:* `non_verificato` impone `piano_n_file = 0`, e azzerare un'enumerazione lecita
+distruggerebbe un dato che abbiamo.
+
+**Serve distinguere «il documento è esistito, l'indice è morto, la vitalità non è
+verificabile».** `documenti_vivi_pagina_morta` afferma che i file sono vivi,
+`solo_archivio` che non lo sono: quando non si può accertare, si usa `solo_archivio` con
+`ostacoli_tecnici` che dice perché, e si dichiara in `note` che la non-vitalità **non è
+verificata**. Il valore nuovo non si introduce finché un secondo caso non lo richiede.
+
+**R11 contro `spa_javascript` e `pdf_non_estraibile`: il confine è l'esperienza del
+cittadino.** Un portale la cui ricerca interna funziona solo in JavaScript è un ostacolo
+**del comune** (`spa_javascript`), perché un cittadino con uno screen reader incontra lo
+stesso muro; l'assenza di un rasterizzatore o di OCR nel nostro ambiente è un ostacolo
+**nostro** e va solo in `note`. Allo stesso modo un opuscolo pubblicato come immagine è
+`pdf_non_estraibile` — un fatto sulla pubblicazione — mentre la nostra incapacità di leggerlo
+non lo è. ⚠️ Quando l'`nr` poggia su un ostacolo di questo tipo, va dichiarato **su che cosa
+poggia davvero**: nella tornata un codificatore ha registrato `spa_javascript` precisando che
+l'`nr` si fondava sulla convergenza di sitemap, Wayback CDX e tre ricerche, non sul guscio. È
+il modo corretto di applicare R11.
+
+##### §2.4 — `impegno_inclusivo`
+
+⚠️ **Il testo della norma ricopiato in un atto comunale non è un impegno del comune.** Un
+regolamento che trascrive l'art. 12 c. 2 lett. a) del d.lgs. 1/2018 — «con particolare
+riguardo alle persone in condizioni di fragilità sociale e con disabilità» — **recepisce un
+obbligo, non ne assume uno**. Vale `nr`. È il candidato più insidioso a un falso positivo su
+questa variabile, perché il lessico è esattamente quello giusto, ed è la stessa logica del
+boilerplate di fornitore e del testo da template regionale.
+
+**E `impegno_inclusivo` ha ora una soglia di evidenza,** che prima non aveva mentre
+`piano_presente` e il coinvolgimento ce l'hanno: **atto identificabile con numero o data, e
+fonte istituzionale leggibile**. Una delibera o mozione di cui si conoscano gli estremi da una
+fonte istituzionale **non apribile**, con l'approvazione riferita solo dalla stampa, non
+basta: per analogia con R10 una fonte non estraibile non promuove il rango. Si annota e si
+segnala allo Stadio 3.
+
+---
+
 ## 5. Protocollo di ricerca *(riscritto: la versione 0.1 era in parte inefficace)*
 
 > **Correzione di fondo.** L'operatore `site:` di WebSearch **non viene applicato in modo affidabile**: restituisce risultati di altri comuni, o zero per il dominio richiesto. Lo hanno riscontrato in modo indipendente due agenti su tre. Il passo 1 della v0.1 era quindi inefficace e va sostituito.
@@ -702,7 +848,7 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 
 | Versione | Data | Modifica |
 |---|---|---|
-| **1.26** | **2026-10-20** | **Dopo la doppia codifica cieca: `materiali_comunicativi` ha fallito la verifica per la seconda volta** (concordanza 0,667, AC1 0,533), con i quattro disaccordi in tutte e quattro le direzioni. La mappatura deterministica della v1.12 funzionava ma agiva un gradino sopra il punto di disaccordo: non *quale soglia applicare a un prodotto*, ma **che cosa sia un prodotto del comune**. Tre decisioni nuove al §2.5 — il colophon come test di responsabilita editoriale, l'estensione dell'eccezione dei materiali orfani al prodotto presente solo nell'elenco allegati, e `nr` quando l'autore non e accertabile — piu la regola di conteggio di `materiali_n`. ⚠️ **Impone la RI-CODIFICA di `materiali_comunicativi`, `materiali_livello`, `materiali_tipo` e `materiali_n` su tutti e 109 i comuni.** Verbale e disaccordi in `log/arbitraggio.md`, coefficienti in `affidabilita_cieca.md`. |
+| **1.26** | **2026-10-20** | **Dopo la doppia codifica cieca: `materiali_comunicativi` ha fallito la verifica per la seconda volta** (concordanza 0,667, AC1 0,533), con i quattro disaccordi in tutte e quattro le direzioni. La mappatura deterministica della v1.12 funzionava ma agiva un gradino sopra il punto di disaccordo: non *quale soglia applicare a un prodotto*, ma **che cosa sia un prodotto del comune**. Tre decisioni nuove al §2.5 — il colophon come test di responsabilita editoriale, l'estensione dell'eccezione dei materiali orfani al prodotto presente solo nell'elenco allegati, e `nr` quando l'autore non e accertabile — piu la regola di conteggio di `materiali_n`. ⚠️ **Impone la RI-CODIFICA di `materiali_comunicativi`, `materiali_livello`, `materiali_tipo` e `materiali_n` su tutti e 109 i comuni.** Arbitrate nella stessa sessione anche le **altre 21 ambiguita** segnalate dai tre codificatori: il codice 1 non si appoggia a un capitolo prescrittivo del piano; una formula generica non nomina una struttura; l invariante fra `coinvolgimento_evidenza_forza` e `coinvolgimento_fonte_tipo`, ora controllato; il discriminante del §2.6 — conta il *per che cosa*, non il *chi*; un consigliere che verbalizza un assenza non attesta ai sensi di R4; `fonte = delibera` richiede numero *e* data; un aggiornamento visibile ma non attestato non sposta `piano_anno`; le tre regole di conteggio di `piano_n_file`; il `robots.txt` che esclude per **tipo di file**; il reperimento si codifica sull **indice** quando l host dei file ci esclude; il confine fra R11 e gli ostacoli del comune; e per il §2.4 il testo della norma ricopiato vale `nr`, piu una soglia di evidenza che prima mancava. Verbale e disaccordi in `log/arbitraggio.md`, coefficienti in `affidabilita_cieca.md`. |
 | **1.25** | **2026-10-19** | **Correzione di una citazione troncata nel §1.** La lettura integrale della delibera di Trieste (OCR + riscontro visivo) ha mostrato che l'esempio portato come «il caso più forte del dataset» citava mezza frase: l'atto dice che la consultazione non era obbligatoria **e che il piano è stato trasmesso lo stesso ai Consigli Circoscrizionali**. ⚠️ **Nessuna regola cambia e nessuna ri-codifica è imposta** — Trieste resta `coinvolgimento_disabili = 0`, `forza = atto` — ma cambia l'esempio che illustra il discriminante, e con esso ciò che il paper potrà affermare su quel comune. Aggiornati anche i record di **Napoli** e **Palermo** letti per intero: nessuna ri-codifica, due uffici e un funzionario in più fra i soggetti. Caso d'origine e verbale in `log/arbitraggio.md`. |
 | 0.1 | 2026-10-07 | prima stesura, pre-pilota |
 | **1.0** | **2026-10-08** | **Congelata dopo il pilota su 10 comuni.** 19 proposte adottate, 5 accorpate, 3 respinte. |

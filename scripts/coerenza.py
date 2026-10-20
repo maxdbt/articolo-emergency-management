@@ -313,6 +313,25 @@ def controlla(d, dpc_assenza_attestata):
     if vuoto(g('note')):
         avv('§2.7', '`note` vuoto')
 
+    # --- Y. forza e fonte del coinvolgimento (v1.26) --------------------------
+    # Due codificatori ciechi hanno letto in modo opposto la v1.12, che impone
+    # `fonte_tipo = nessuna` «quando il codice e 0 e non esiste una fonte». Uno
+    # zero DOCUMENTATO una fonte ce l'ha -- l'atto che elenca i soggetti senza
+    # associazioni -- ed e' la prova dell'assenza, non la sua mancanza. La
+    # v1.26 fissa l'invariante; qui si controlla.
+    forza = g('coinvolgimento_evidenza_forza')
+    fonte = g('coinvolgimento_fonte_tipo')
+    if forza == 'nessuna' and fonte not in ('nessuna', ''):
+        avv('v1.26', '`coinvolgimento_evidenza_forza = nessuna` ma '
+                     '`coinvolgimento_fonte_tipo = %r`: se nessuna fonte '
+                     'documenta il processo, non ce ne puo essere una per il '
+                     'codice' % fonte)
+    if forza not in ('nessuna', '') and fonte in ('nessuna', ''):
+        avv('v1.26', '`coinvolgimento_evidenza_forza = %s` ma '
+                     '`coinvolgimento_fonte_tipo = %r`: una fonte che '
+                     'documenta il processo e una fonte, e va nominata'
+                     % (forza, fonte))
+
     # --- Z. integrita' delle citazioni (v1.25) --------------------------------
     # Il controllo nasce da un caso reale: la citazione della delibera di
     # TRIESTE era troncata a meta' frase, ed era troncata esattamente dove il

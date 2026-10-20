@@ -14,9 +14,9 @@ Popolazione coperta: **17.507.731 abitanti**, pari al 100% dei capoluoghi e al *
 
 | Valore | n | % |
 |---|---|---|
-| 0 | 103 | 94% |
+| 0 | 102 | 94% |
+| 2 | 4 | 4% |
 | 1 | 3 | 3% |
-| 2 | 3 | 3% |
 
 ### La natura dello zero
 
@@ -24,20 +24,20 @@ Popolazione coperta: **17.507.731 abitanti**, pari al 100% dei capoluoghi e al *
 
 | | n | % degli zeri |
 |---|---|---|
-| Zeri totali | 103 | 100% |
-| di cui con una qualche evidenza | 77 | 75% |
-| di cui **documentati da un atto** | 40 | 39% |
+| Zeri totali | 102 | 100% |
+| di cui con una qualche evidenza | 76 | 75% |
+| di cui **documentati da un atto** | 39 | 38% |
 | per **assenza di tracce** | 26 | 25% |
 
 ### Forza dell'evidenza
 
 | Valore | n | % |
 |---|---|---|
-| atto | 42 | 39% |
+| atto | 41 | 38% |
 | nessuna | 34 | 31% |
 | piano_capitolo_redazione | 26 | 24% |
 | comunicato_comunale | 6 | 6% |
-| stampa | 1 | 1% |
+| stampa | 2 | 2% |
 
 ### Stato della delibera di approvazione
 
