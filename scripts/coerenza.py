@@ -351,6 +351,55 @@ def controlla(d, dpc_assenza_attestata):
     return e
 
 
+# --- la riserva di verifica (20/10/2026) -----------------------------------
+RISERVA = os.path.join(BASE, 'log', 'riserva_verifica.md')
+CODEBOOK_MD = os.path.join(BASE, 'codebook.md')
+RE_RISERVATO = re.compile(r'^[|]\s*`(\d{6})`\s*\|\s*([^|]+?)\s*\|\s*$',
+                          re.MULTILINE)
+
+
+def controlla_riserva():
+    """I comuni della riserva non devono comparire per nome nel codebook.
+
+    E' il controllo che rende la riserva una regola invece di un proposito. Il
+    codebook cita il caso d'origine di ogni regola -- ed e' la sua forza -- ma
+    ogni nome citato toglie un comune da quelli su cui la chiarezza si puo'
+    misurare in cieco: il bacino era 58, poi 38, e l'arbitraggio del 20/10 lo
+    porta a 26. Senza una riserva protetta, fra qualche versione la verifica
+    piu' importante sullo strumento diventa impossibile proprio perche' lo
+    strumento e' migliorato.
+
+    Un comune riservato puo' benissimo essere un caso d'origine: il codebook
+    descrive il caso SENZA nominarlo, e il nome vive in log/arbitraggio.md,
+    che il prompt del secondo codificatore vieta di leggere.
+    """
+    if not (os.path.isfile(RISERVA) and os.path.isfile(CODEBOOK_MD)):
+        return []
+    testo_riserva = io.open(RISERVA, encoding='utf-8').read()
+    i = testo_riserva.find('## I ')
+    riservati = RE_RISERVATO.findall(testo_riserva[i:] if i >= 0
+                                     else testo_riserva)
+    if not riservati:
+        return [('ERRORE', 'riserva', 'log/riserva_verifica.md non elenca '
+                 'nessun comune: la riserva esiste come file e non come dato')]
+    cb = io.open(CODEBOOK_MD, encoding='utf-8').read()
+    fuori = []
+    for cid, nome in riservati:
+        confine = (r'(?<![A-Za-zÀ-ÿ])%s(?![A-Za-zÀ-ÿ])'
+                   % re.escape(nome))
+        if re.search(confine, cb):
+            fuori.append(('ERRORE', 'riserva',
+                          '`codebook.md` nomina **%s** (%s), che sta nella '
+                          'riserva di verifica. Un comune riservato puo '
+                          'benissimo essere un caso di origine, ma il '
+                          'codebook deve descriverlo SENZA nominarlo: il nome '
+                          'va in log/arbitraggio.md, che il secondo '
+                          'codificatore non puo leggere. Vedi '
+                          'log/riserva_verifica.md'
+                          % (nome, cid)))
+    return fuori
+
+
 def main():
     cartella = sys.argv[1] if len(sys.argv) > 1 else 'raccolta'
     percorso = os.path.join(BASE, cartella)
@@ -394,6 +443,16 @@ def main():
         for sev, regola, msg in esiti:
             dettaglio.append('- **[%s]** `%s` — %s' % (sev, regola, msg))
         dettaglio.append('')
+
+    # La riserva e' un vincolo sul CODEBOOK, non sui record: si controlla una
+    # volta, non per comune, e solo quando si guarda la codifica vera.
+    if cartella == 'raccolta':
+        for sev, regola, msg in controlla_riserva():
+            tot_err += 1
+            dettaglio.append('### Riserva di verifica')
+            dettaglio.append('')
+            dettaglio.append('- **[%s]** `%s` — %s' % (sev, regola, msg))
+            dettaglio.append('')
 
     righe.append('**Esito: %d errori e %d avvisi su %d comuni.**'
                  % (tot_err, tot_avv, len(files)))
