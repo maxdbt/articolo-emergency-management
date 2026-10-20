@@ -1,7 +1,7 @@
 # Codebook — Fase 1
 ### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
 
-**Versione 1.25 — CONGELATA** · 19 ottobre 2026
+**Versione 1.26 — CONGELATA** · 20 ottobre 2026
 Universo: 109 comuni capoluogo (`frame.csv`)
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
@@ -271,6 +271,102 @@ Il valore di `materiali_livello` conserva comunque il fenomeno, che è interessa
 ⚠️ *Caso d'origine, e va riportato nel paper perché tocca la cifra più delicata della ricerca:* ad **Ascoli Piceno** la registrazione del convegno del 04/12/2024 ha **interpretariato LIS** (interpreti nominati) e sottotitoli, e la D.C.C. 18/2025 la presenta come adempimento dell'obbligo di informazione alla popolazione — «la cui registrazione […] è fornita di traduzione nel Linguaggio Italiano dei Segni». Non è contata, perché il convegno era rivolto a **professionisti con crediti formativi** (CFP ingegneri e architetti), non alla cittadinanza.
 
 **Conseguenza sulla formulazione del risultato.** La frase «un solo materiale in LIS su 109 comuni» va detta con il suo perimetro: *fra i materiali comunicativi inventariati* ce n'è uno (Trento). Esiste un **secondo artefatto in LIS** nell'universo — questa registrazione — che la soglia esclude, e che il comune stesso presenta come informazione alla popolazione. Tacerlo renderebbe il dato più forte di quanto sia; dichiararlo lo rende verificabile. I casi sono due su 109, non uno, e il confine fra loro è questa regola.
+
+#### ⚠️ v1.26 — la variabile ha fallito due volte, e la v1.12 aveva corretto lo strato sbagliato
+
+*Arbitraggio del 20/10/2026, dalla doppia codifica cieca sui comuni non nominati.*
+
+`materiali_comunicativi` era **la variabile meno affidabile** della tornata interim —
+concordanza 0,750, coefficienti intorno a 0,63 — e la v1.12 rispose scrivendo la mappatura
+deterministica `materiali_livello → materiali_comunicativi`. **Nella tornata cieca è andata
+peggio: concordanza 0,667, AC1 0,533, Brennan-Prediger 0,500, e quattro disaccordi su
+cinque cadono di nuovo qui.**
+
+⚠️ **E i quattro disaccordi vanno in tutte e quattro le direzioni** — `nr`/`si`, `si`/`no`,
+`no`/`si`, `nr`/`no`. Non c'è un codificatore più severo dell'altro: **è la regola che non
+decide**. La mappatura della v1.12 funziona — nessun disaccordo cade sul passaggio
+livello → soglia — ma agiva un gradino sopra il punto in cui i codificatori si dividono:
+non *quale soglia applicare a un prodotto*, ma **che cosa sia un prodotto del comune**.
+
+Le tre decisioni che seguono stanno tutte su quel gradino.
+
+##### (a) Ospitare o riconfezionare: decide il colophon, non l'originalità del testo
+
+Il caso è arrivato **con entrambi i lati nello stesso lotto**, ed è il più istruttivo della
+tornata. **Brescia** pubblica il vademecum nazionale del Dipartimento della Protezione Civile
+— colophon verificato, © PCM-DPC — e il secondo codificatore ha scritto `nr`. **La Spezia**
+ha preso **gli stessi testi** e ne ha fatto una brochure 2026 con copertina propria,
+prefazioni del Sindaco e dell'Assessore e distribuzione locale: `si`. Stesso contenuto,
+codici opposti, ed entrambe le letture difendibili con il testo attuale.
+
+**Decisione: conta la responsabilità editoriale assunta, non l'originalità del testo.** La
+ricerca misura lo *sforzo comunicativo del comune*, e stampare e distribuire alla propria
+popolazione un prodotto che porta la propria identità **è** uno sforzo comunicativo, anche
+quando i testi vengono da altri. Ospitare il PDF di un'altra istituzione non lo è.
+
+**Test operativo — il colophon.** Si guarda chi l'artefatto dichiara come editore:
+- porta l'identità del comune (copertina, logo, prefazione di un organo comunale, nota di
+  stampa) → **è un prodotto comunale**, e vale la mappatura del livello;
+- porta il colophon di un'altra istituzione ed è solo scaricabile da una pagina comunale →
+  **ospitato**, `nr` con `materiali_livello = nessuno`.
+
+È lo stesso criterio che già distingue i pieghevoli regionali generati per quel comune (che
+contano) dal vademecum nazionale (che non conta), reso verificabile su un attributo che si
+legge invece che su un giudizio di originalità.
+
+##### (b) Un prodotto esiste ma non è messo a disposizione: è `no`, non si scarta
+
+Due casi dello stesso tipo: il quaderno didattico di **Brescia**, con esercizi e contenuti sul
+proprio territorio, dichiarato *componente del piano* e presente solo nell'elenco allegati; e
+le «Norme comportamentali» di **Rimini**, anch'esse solo nell'elenco allegati della scheda del
+piano. Il §2.5 escludeva l'elenco allegati del piano, e il risultato era che un prodotto
+divulgativo vero spariva del tutto.
+
+**Decisione: è esattamente il caso che l'eccezione dei materiali orfani (v1.7) era nata per
+coprire, e l'eccezione si estende.** Un prodotto divulgativo rintracciabile **solo**
+nell'elenco allegati di un documento tecnico vale **`no` con il livello valorizzato**: il
+prodotto esiste — e questo è un dato sul comune — ma **non è offerto alla popolazione**, e
+questo è il dato che la soglia misura. Non vale `nr`, perché `nr` significa «nulla trovato»,
+ed è falso; non vale `si`, perché nessun cittadino lo incontra.
+
+⚠️ **Conseguenza immediata:** su **Brescia** la seconda codifica aveva ragione — `no` — e la
+prima va corretta.
+
+##### (c) Quando l'autore non è accertabile, non si afferma un prodotto comunale
+
+A **Chieti** un vademecum era offerto dalla pagina comunale di protezione civile accanto a
+prodotti sicuramente comunali, ma **il PDF non è apribile** — il `robots.txt` del comune
+esclude `Disallow: /*.pdf` — quindi il colophon non si legge e il test (a) non si esercita.
+
+**Decisione: `nr`, per R9.** Fra `no` («prodotto comunale trovato, sotto soglia») e `nr`
+(«nessun prodotto comunale accertato») il codice più basso è `nr`, e la regola conservativa
+impone il più basso quando il dubbio non è risolvibile. L'artefatto si annota, e
+`ostacoli_tecnici` registra perché non è stato possibile accertarlo.
+⚠️ **Da non confondere con (b):** là il prodotto è accertato e non è offerto; qui non è
+accertato che sia un prodotto. Sono due assenze diverse e vanno codificate diversamente.
+
+##### (d) `materiali_n` quando il prodotto è un insieme di pagine
+
+Si contano **gli artefatti che il comune presenta come prodotti distinti**, non i contenitori.
+Una pagina-indice che raccoglie schede e non ha contenuto proprio **non si conta**: a Rimini
+le schede «Cosa fare in caso di…» sono 13, non 14.
+
+##### ⚠️ Questa è una RI-CODIFICA, non un chiarimento
+
+Le decisioni (a), (b) e (c) cambiano l'esito su artefatti che in 109 comuni sono stati
+valutati con una regola che non li discriminava. **`materiali_comunicativi`,
+`materiali_livello`, `materiali_tipo` e `materiali_n` vanno rivisti su tutti e 109**, e la
+revisione si fa in gran parte sull'evidenza già nei record — `materiali_elenco` conserva
+titoli e URL — senza tornare sul web se non dove il colophon non è stato registrato.
+
+⚠️ **E una cosa va detta sul nostro processo, non solo sulla regola.** Questa variabile ha
+fallito la verifica **due volte di seguito**. La prima risposta è stata una mappatura
+deterministica che ha eliminato i disaccordi su *un* passaggio e lasciato intatti quelli sul
+passaggio precedente, e nessuno se n'è accorto perché la mappatura **sembrava** la correzione
+giusta: era verificabile, era esplicita, chiudeva i tre disaccordi osservati. Solo una seconda
+misura, su un campione diverso e davvero cieco, ha mostrato che il problema stava altrove.
+**Una correzione che chiude i disaccordi osservati non è per ciò stesso la correzione del
+difetto che li ha prodotti.**
 
 ### 2.6 Altri requisiti delle Indicazioni operative 2025
 
@@ -606,6 +702,7 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 
 | Versione | Data | Modifica |
 |---|---|---|
+| **1.26** | **2026-10-20** | **Dopo la doppia codifica cieca: `materiali_comunicativi` ha fallito la verifica per la seconda volta** (concordanza 0,667, AC1 0,533), con i quattro disaccordi in tutte e quattro le direzioni. La mappatura deterministica della v1.12 funzionava ma agiva un gradino sopra il punto di disaccordo: non *quale soglia applicare a un prodotto*, ma **che cosa sia un prodotto del comune**. Tre decisioni nuove al §2.5 — il colophon come test di responsabilita editoriale, l'estensione dell'eccezione dei materiali orfani al prodotto presente solo nell'elenco allegati, e `nr` quando l'autore non e accertabile — piu la regola di conteggio di `materiali_n`. ⚠️ **Impone la RI-CODIFICA di `materiali_comunicativi`, `materiali_livello`, `materiali_tipo` e `materiali_n` su tutti e 109 i comuni.** Verbale e disaccordi in `log/arbitraggio.md`, coefficienti in `affidabilita_cieca.md`. |
 | **1.25** | **2026-10-19** | **Correzione di una citazione troncata nel §1.** La lettura integrale della delibera di Trieste (OCR + riscontro visivo) ha mostrato che l'esempio portato come «il caso più forte del dataset» citava mezza frase: l'atto dice che la consultazione non era obbligatoria **e che il piano è stato trasmesso lo stesso ai Consigli Circoscrizionali**. ⚠️ **Nessuna regola cambia e nessuna ri-codifica è imposta** — Trieste resta `coinvolgimento_disabili = 0`, `forza = atto` — ma cambia l'esempio che illustra il discriminante, e con esso ciò che il paper potrà affermare su quel comune. Aggiornati anche i record di **Napoli** e **Palermo** letti per intero: nessuna ri-codifica, due uffici e un funzionario in più fra i soggetti. Caso d'origine e verbale in `log/arbitraggio.md`. |
 | 0.1 | 2026-10-07 | prima stesura, pre-pilota |
 | **1.0** | **2026-10-08** | **Congelata dopo il pilota su 10 comuni.** 19 proposte adottate, 5 accorpate, 3 respinte. |
