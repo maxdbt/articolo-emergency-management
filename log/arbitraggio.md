@@ -1042,3 +1042,34 @@ corretto che non lo sia: applicare un classificatore sbagliato a 57 record avreb
 una variabile peggiore di quella che vogliamo riparare. Serve prima il test sulla
 dichiarazione di edizione, e per i 7 comuni i cui materiali non sono su disco — pagine HTML,
 host che ci escludono — il test **non è esercitabile affatto** e va dichiarato come limite.
+
+## 23 ottobre 2026 — chiusa la ri-codifica dei materiali
+
+*Nove casi letti uno per uno, dopo che il triage li aveva isolati. La ri-codifica che la
+v1.26 imponeva su 109 comuni si chiude con **un cambio di codice e quattro di livello**.*
+
+| comune | esito | perché |
+|---|---|---|
+| **Lecco** | `si` → **`no`** | sei schede che non nominano mai il comune e parlano a «il tuo Comune»: materiale **generico**. Non `nr`, perché il prodotto c'è e la selezione dei rischi — valanghe, frane, incendio boschivo — è aderente a un capoluogo alpino |
+| **Gorizia, Pordenone, Trieste, Udine** | livello → `pieghevole_template_sovracomunale` | copyright della Regione FVG su contenuto comunale: il valore esisteva e mancava |
+| **Ferrara, Firenze** | confermati | hanno materiali territoriali; le schede generiche accanto non concorrono |
+| **Matera, Palermo, Parma, Reggio nell'Emilia** | confermati | la maggioranza dei file nomina il comune; a Matera una brochure dichiara «realizzata dall'**Amministrazione Comunale**» |
+| **L'Aquila** | confermato, con limite | l'unico artefatto è un **articolo di stampa** sulla campagna, non la campagna: `lis`, `caa`, `easy_to_read`, `braille`, `sottotitoli` restano **non accertati** |
+| **Ragusa** | confermato, con reperto | il dominio che ospitava il materiale è **in vendita**: l'artefatto non esiste più |
+
+**E sette comuni non valutabili, dichiarati come tali** — Alessandria, Forlì, Macerata,
+Padova, Roma, Torino, Vicenza: i loro materiali non sono stati acquisiti, quindi il test
+della v1.27 non è esercitabile e il codice **non poggia su un esame dell'artefatto**. Va nei
+risultati come limite del censimento, non come dato sui comuni.
+
+⚠️ **La distribuzione si è mossa pochissimo** — da 32/25/52 a 31/26/52 fra `si`, `no` e `nr`
+— e vale la pena dirlo, perché la v1.26 era stata scritta temendo il contrario. **Il corpus
+non conferma il timore** che aveva generato la regola: nessun comune risultava accreditato
+per materiale di altri, e l'unico artefatto genuinamente di terzi che il colophon ha trovato
+— i pieghevoli FVG — è un caso che il codebook già sapeva riconoscere.
+
+**Il valore della tornata non è nel numero che cambia, è in ciò che ora è verificabile.**
+Prima, `materiali_comunicativi` poggiava su un giudizio non riproducibile — ed è per questo
+che due codificatori ciechi non concordavano. Ora ogni record ha, accanto al codice, la prova
+che lo regge: quanti file nominano il comune su quanti leggibili, quale colophon, e quali
+comuni non si possono valutare affatto.

@@ -133,8 +133,8 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 | Valore | n | % |
 |---|---|---|
 | nr | 52 | 48% |
-| si | 32 | 29% |
-| no | 25 | 23% |
+| si | 31 | 28% |
+| no | 26 | 24% |
 
 ### Livello del materiale
 

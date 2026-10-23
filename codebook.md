@@ -1,7 +1,7 @@
 # Codebook — Fase 1
 ### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
 
-**Versione 1.26 — CONGELATA** · 20 ottobre 2026
+**Versione 1.27 — CONGELATA** · 23 ottobre 2026
 Universo: 109 comuni capoluogo (`frame.csv`)
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
@@ -363,6 +363,67 @@ accertato che sia un prodotto. Sono due assenze diverse e vanno codificate diver
 Si contano **gli artefatti che il comune presenta come prodotti distinti**, non i contenitori.
 Una pagina-indice che raccoglie schede e non ha contenuto proprio **non si conta**: a Rimini
 le schede «Cosa fare in caso di…» sono 13, non 14.
+
+##### ⚠️ v1.27 — il colophon scende a criterio dirimente, il territorio sale a test primario
+
+*Correzione della v1.26 dopo averla provata sul corpus, 23/10/2026. La regola (a) chiedeva
+una prova che i documenti quasi mai contengono.*
+
+**Il colophon esiste su 6 file su 142.** Un test primario che decide il 4% dei casi non è un
+test primario: applicato come la v1.26 lo scriveva, lascerebbe indecisi i nove decimi del
+corpus. Il criterio che decide davvero il §2.5 **ce l'aveva già** — *«se l'artefatto dice
+qualcosa di quel territorio o è materiale generale»* — e decide 37 record su 57.
+
+**L'ordine corretto è questo:**
+
+1. **Test primario — specificità territoriale.** L'artefatto dice qualcosa di *quel*
+   territorio — nomina il comune, le sue aree, i suoi rischi caratteristici — oppure è
+   materiale valido ovunque. ⚠️ **Il nome del comune va cercato nelle varianti con cui il
+   comune nomina se stesso**: i documenti dicono «Reggio Emilia» dove l'anagrafe dice
+   «Reggio nell'Emilia», e «Comune dell'Aquila» dove dice «L'Aquila».
+2. **Criterio dirimente — il colophon**, dove c'è: una dichiarazione di edizione
+   («Pubblicazione realizzata da…», «a cura di…», «©») prevale, in entrambe le direzioni.
+   ⚠️ Vale come dichiarazione del comune anche la formula senza nome proprio — «realizzata
+   dall'**Amministrazione Comunale**» — quando l'artefatto è pubblicato dal comune stesso.
+
+⚠️ **E il colophon non è dirimente quando contraddice il contenuto.** I pieghevoli delle aree
+di attesa di quattro capoluoghi del Friuli portano «Copyright 2017 - Regione Autonoma Friuli
+Venezia Giulia» **e nominano il proprio comune in tutti i file**: sono template regionali
+compilati con i dati di quel comune, cioè esattamente ciò che la **v1.3** riconosce come
+prodotto che conta. Il valore da usare è `pieghevole_template_sovracomunale`, che esiste
+proprio per questo. **Un copyright sovracomunale su un contenuto comunale non declassa il
+prodotto**: declassarlo sarebbe stato contraddire una regola di questo stesso codebook.
+
+##### L'eccezione «`no` con `opuscolo_dedicato`» si estende al materiale generico
+
+Il §2.5 già ammette `no` con `opuscolo_dedicato` per i **materiali orfani** — il prodotto
+esiste ma il cittadino non lo raggiunge. La stessa forma copre ora un secondo caso:
+
+> **Un opuscolo prodotto o pubblicato dal comune il cui contenuto è generico e non riferito a
+> quel territorio vale `no`, con il livello valorizzato.**
+
+Non vale `si`, perché non misura uno sforzo comunicativo *su quel territorio*; non vale `nr`,
+perché un prodotto c'è e la sua pubblicazione è un fatto. *Caso d'origine:* un capoluogo con
+sei schede «Norme di comportamento in caso di…» che parlano al lettore di «**il tuo Comune**»
+e lo rimandano a «consultare il Piano di Protezione Civile Comunale» — cioè sono scritte per
+un lettore qualunque, in un comune qualunque. ⚠️ La selezione dei rischi è però aderente al
+territorio (valanghe, frane, incendio boschivo in un capoluogo alpino): è un indizio di cura
+locale, e per questo il codice è `no` e non `nr`.
+
+##### Quando l'artefatto non è il materiale ma il suo resoconto
+
+Se l'unica evidenza è un **articolo di stampa** che descrive una campagna comunale, il
+prodotto esiste e la fonte lo attesta, ma **noi non abbiamo l'artefatto**: il codice può
+restare, e i campi di accessibilità del materiale — `lis`, `caa`, `easy_to_read`, `braille`,
+`sottotitoli` — restano **non accertati**, mai valorizzati a zero. Un campo vuoto perché non
+abbiamo guardato non è un campo che dice «assente», ed è R11 applicato ai materiali.
+
+##### Che cosa resta non valutabile, e si dichiara
+
+Per i comuni i cui materiali **non sono su disco** — pagine HTML non archiviate, host che ci
+escludono — il test non è esercitabile affatto. Si lascia il codice come è, si annota, e **si
+dichiara nei risultati**: sono i casi in cui la nostra misura sui materiali non ha un
+fondamento documentale, ed è un limite del censimento, non un dato sul comune.
 
 ##### ⚠️ Questa è una RI-CODIFICA, non un chiarimento
 
@@ -861,6 +922,7 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 
 | Versione | Data | Modifica |
 |---|---|---|
+| **1.27** | **2026-10-23** | **Correzione della v1.26 dopo averla provata sul corpus.** Il test del colophon, che la v1.26 aveva fatto primario, **esiste su 6 file su 142**: scende a criterio dirimente dove c'e, e il test primario diventa la specificita territoriale, che il §2.5 enunciava gia e che decide 37 record su 57. ⚠️ **E il colophon non e dirimente quando contraddice il contenuto**: i pieghevoli di quattro capoluoghi FVG portano il copyright della Regione e nominano il proprio comune in tutti i file — sono template compilati con i dati di quel comune, che la v1.3 riconosce come prodotti validi, e il valore giusto e `pieghevole_template_sovracomunale`. Estesa l'eccezione «`no` con `opuscolo_dedicato`» al materiale **generico** prodotto dal comune; aggiunta la regola per quando l'evidenza e un resoconto di stampa invece dell'artefatto; dichiarato non valutabile il caso in cui i materiali non siano acquisiti. **Ri-codifica: 1 comune cambia codice, 4 cambiano livello.** Triage e prove in `scripts/materiali_triage.py`, verbale alla voce 35. |
 | **1.26** | **2026-10-20** | **Dopo la doppia codifica cieca: `materiali_comunicativi` ha fallito la verifica per la seconda volta** (concordanza 0,667, AC1 0,533), con i quattro disaccordi in tutte e quattro le direzioni. La mappatura deterministica della v1.12 funzionava ma agiva un gradino sopra il punto di disaccordo: non *quale soglia applicare a un prodotto*, ma **che cosa sia un prodotto del comune**. Tre decisioni nuove al §2.5 — il colophon come test di responsabilita editoriale, l'estensione dell'eccezione dei materiali orfani al prodotto presente solo nell'elenco allegati, e `nr` quando l'autore non e accertabile — piu la regola di conteggio di `materiali_n`. ⚠️ **Impone la RI-CODIFICA di `materiali_comunicativi`, `materiali_livello`, `materiali_tipo` e `materiali_n` su tutti e 109 i comuni.** Arbitrate nella stessa sessione anche le **altre 21 ambiguita** segnalate dai tre codificatori: il codice 1 non si appoggia a un capitolo prescrittivo del piano; una formula generica non nomina una struttura; l invariante fra `coinvolgimento_evidenza_forza` e `coinvolgimento_fonte_tipo`, ora controllato; il discriminante del §2.6 — conta il *per che cosa*, non il *chi*; un consigliere che verbalizza un assenza non attesta ai sensi di R4; `fonte = delibera` richiede numero *e* data; un aggiornamento visibile ma non attestato non sposta `piano_anno`; le tre regole di conteggio di `piano_n_file`; il `robots.txt` che esclude per **tipo di file**; il reperimento si codifica sull **indice** quando l host dei file ci esclude; il confine fra R11 e gli ostacoli del comune; e per il §2.4 il testo della norma ricopiato vale `nr`, piu una soglia di evidenza che prima mancava. Verbale e disaccordi in `log/arbitraggio.md`, coefficienti in `affidabilita_cieca.md`. |
 | **1.25** | **2026-10-19** | **Correzione di una citazione troncata nel §1.** La lettura integrale della delibera di Trieste (OCR + riscontro visivo) ha mostrato che l'esempio portato come «il caso più forte del dataset» citava mezza frase: l'atto dice che la consultazione non era obbligatoria **e che il piano è stato trasmesso lo stesso ai Consigli Circoscrizionali**. ⚠️ **Nessuna regola cambia e nessuna ri-codifica è imposta** — Trieste resta `coinvolgimento_disabili = 0`, `forza = atto` — ma cambia l'esempio che illustra il discriminante, e con esso ciò che il paper potrà affermare su quel comune. Aggiornati anche i record di **Napoli** e **Palermo** letti per intero: nessuna ri-codifica, due uffici e un funzionario in più fra i soggetti. Caso d'origine e verbale in `log/arbitraggio.md`. |
 | 0.1 | 2026-10-07 | prima stesura, pre-pilota |
