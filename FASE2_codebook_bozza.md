@@ -4,7 +4,7 @@
 **Versione 0.1 — BOZZA, non congelata** · 12 ottobre 2026
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
-> **Stato e avvertenza.** Scritta in una sessione **senza accesso di rete** (verbale in `log/blocco_rete_sessione_cloud.md`), quindi **nessun piano è stato aperto e il testo del decreto non è stato riletto**. L'impalcatura dei requisiti è ricavata dal §A.1 di `FASE1_piano_di_lavoro.md`, che li elenca, e dalle D.G.R. marchigiane documentate nel §7.5 del codebook di Fase 1. **Prima del congelamento va fatto il passo che qui manca:** rileggere il decreto e numerare ogni requisito sull'articolato reale. I punti che dipendono da quella verifica sono marcati **[DA VERIFICARE SUL DECRETO]**.
+> **Stato e avvertenza.** Scritta in una sessione **senza accesso di rete** (verbale in `log/blocco_rete_sessione_cloud.md`), quindi **nessun piano è stato aperto e il testo del decreto non è stato riletto**. L'impalcatura dei requisiti è ricavata dal §A.1 di `FASE1_piano_di_lavoro.md`, che li elenca, e dalle D.G.R. marchigiane documentate nel §7.5 del codebook di Fase 1. **Quel passo e’ stato fatto il 23 ottobre 2026** e le marcature **[DA VERIFICARE SUL DECRETO]** sono sciolte: il PDF ufficiale e’ stato scaricato da `protezionecivile.gov.it` e i §5.2, §5.3 e §5.3-bis sono rinumerati sull’articolato reale, con le citazioni verificate. ⚠️ **Resta vero tutto il resto dell’avvertenza: nessun piano e’ ancora stato letto**, e i §5.4-§5.7 non hanno visto un caso reale.
 >
 > La Fase 1 ha congelato il codebook **dopo** un pilota su 10 comuni e lo ha poi corretto 11 volte sul contatto con i casi reali. Questa bozza non ha ancora visto un solo piano: va trattata come un'ipotesi di struttura, non come uno strumento.
 
@@ -119,29 +119,87 @@ Si codifica il **prevalente** e si registra la presenza di ciascuno. È la varia
 | `pagine_totali` · `caratteri_estratti` | interi, dallo script |
 | `sezioni_pertinenti` | lista `{titolo, pagina_inizio, pagina_fine}` |
 
-### 5.2 I quattro obiettivi del decreto **[DA VERIFICARE SUL DECRETO]**
+### 5.2 I quattro obiettivi del decreto — **verificati sul §1, 23/10/2026**
 
-Scala 0-3 per ciascuno (§6), più evidenza e riferimento di pagina.
+Il §1 *Obiettivi della pianificazione* ne elenca **quattro, e solo quattro**. La bozza li aveva
+indovinati tutti; la verifica ne corregge la denominazione del primo, che è più largo di come lo
+chiamavamo. Scala 0-3 per ciascuno (§6), più evidenza e riferimento di pagina.
 
-| Campo | Obiettivo |
+| Campo | Obiettivo, nei termini del decreto |
 |---|---|
-| `ob_accessibilita_informazioni` | accessibilità delle informazioni |
-| `ob_applicabilita_misure` | applicabilità delle misure |
-| `ob_sistemazione_alloggiativa` | sistemazione alloggiativa adeguata |
-| `ob_continuita_terapeutica` | continuità terapeutica |
+| `ob_accessibilita_informazioni` | «*l'accessibilità dei contenuti del piano di protezione civile **e delle informazioni alla popolazione in ordinario e in fase di emergenza**, affinché siano adottati i comportamenti corretti da parte della popolazione*» |
+| `ob_applicabilita_misure` | «*l'applicabilità delle misure di tutela della popolazione previste nei piani di protezione civile alle persone con specifiche necessità*» |
+| `ob_sistemazione_alloggiativa` | «*l'adeguata sistemazione alloggiativa per le persone con specifiche necessità, nel caso si renda necessario il trasferimento della popolazione di un territorio colpito da un evento calamitoso*» |
+| `ob_continuita_terapeutica` | «*la continuità o il ripristino di protocolli terapeutici e/o riabilitativi*» |
 
-### 5.3 Gli otto requisiti operativi **[DA VERIFICARE SUL DECRETO]**
+⚠️ **Il primo obiettivo ha due oggetti, non uno**: i contenuti *del piano* e le informazioni *alla
+popolazione*, le seconde in ordinario **e** in emergenza. Un piano accessibile che non comunica
+nulla alla popolazione soddisfa metà dell'obiettivo, e la codifica deve poterlo dire: si codifica
+l'obiettivo sul minore dei due — R9 della Fase 1, conservatività — annotando quale dei due manca.
 
-| Campo | Requisito | Nota di codifica |
+### 5.3 I requisiti operativi — **rinumerati sull'articolato reale, 23/10/2026**
+
+⚠️ **La verifica ha spostato più di quanto confermasse.** La bozza elencava otto requisiti ricavati
+da un piano di lavoro e da D.G.R. regionali, senza aprire il decreto. Sull'articolato reale: sei
+sono veri e vanno rinominati o precisati, uno si sdoppia, **uno non esiste**.
+
+| Campo | § del decreto | Requisito, e che cosa lo rende graduabile |
 |---|---|---|
-| `req_coordinamento` | struttura di coordinamento istituita dal Sindaco con terzo settore e associazioni di rappresentanza | si incrocia con `coordinamento_locale` della Fase 1: lì misurato come fatto pubblico, qui come previsione del piano. **La divergenza fra i due è informativa** |
-| `req_reti_prossimita` | reti di prossimità | |
-| `req_dati` | dati aggregati in pianificazione, personali in emergenza | la distinzione è il cuore del requisito: un piano che usa dati personali in pianificazione **non** è conforme, è un problema |
-| `req_censimento_risorse` | censimento delle **risorse accessibili** | da non confondere con il censimento delle **persone** (`censimento_persone`, Fase 1): sono due requisiti distinti e qui si misura il primo |
-| `req_comunicazione_accessibile` | sottotitoli, LIS, CAA, easy to read | il cuore della ricerca. Si codifica per **formato**, con un campo per ciascuno |
-| `req_formazione_esercitazioni` | formazione ed esercitazioni con partecipazione delle persone con disabilità | si applica F3: partecipare o esserne oggetto |
-| `req_scheda_svei` | scheda SVEI | **[DA VERIFICARE]** denominazione e contenuto esatti |
-| `req_evacuazioni_preventive` | evacuazioni preventive | |
+| `req_coordinamento` | **2.1.2** | «*Il Sindaco provvede alla costituzione di un coordinamento locale*» nell'ambito della funzione di supporto sanità e assistenza sociale del COC. ⚠️ Il decreto **ne nomina la composizione, in cinque voci**: servizio sanitario territoriale; servizi sociali dei Comuni; Enti del Terzo Settore e volontariato socioassistenziale e di protezione civile; **associazioni di rappresentanza delle persone con disabilità**; medici di medicina generale e pediatri di libera scelta. Il requisito si gradua su **quante delle cinque il piano nomina**, non sulla sola esistenza del coordinamento. Si incrocia con `coordinamento_locale` della Fase 1: lì misurato come fatto pubblico, qui come previsione del piano, e **la divergenza fra i due è informativa** |
+| `req_reti_supporto` | **2.1.3** | ⚠️ **Rinominato**: il decreto le chiama «*reti di supporto*», non «reti di prossimità» — la prossimità è l'*ambito* in cui si organizzano, «*quartiere, municipio, ambito*». «*La rete di supporto costituisce il punto di riferimento per la verifica delle condizioni e la valutazione delle prime necessità assistenziali in caso di evento calamitoso*» |
+| `req_dati` | **2.2** | ⚠️ **La distinzione aggregato/personale è nel testo alla lettera**, e la bozza aveva ragione: «*In fase di pianificazione dell'attività, si ritiene possibile effettuare attività di trattamento del dato personale (anche particolare) in forma anonima, potendosi utilizzare dati meramente numerici e non anagrafici e formule generiche (es. soggetti non deambulanti) funzionali a tale fase, senza specificazioni in merito a patologie*», mentre «*in una eventuale fase emergenziale, potranno essere integrati con dati personali anche particolari*». Il requisito comprende l'**auto segnalazione**, che il §2.2 nomina come via di individuazione. Un piano che tratta dati nominativi in pianificazione **non è conforme**: è un reperto, e si annota |
+| `req_censimento_risorse` | **2.3** | Tre categorie che il decreto dichiara necessarie — strutture sociosanitarie con «*capacità di accoglienza di persone con elevata e molto elevata intensità di sostegno*»; strutture alberghiere, campeggi e villaggi turistici «*privi di barriere architettoniche utilizzabili come alloggio provvisorio di emergenza*»; mezzi di trasporto accessibili con ente di provenienza, capacità e personale addetto — più una consigliata, le professionalità socioassistenziali reperibili sul territorio. Si gradua sulle tre necessarie. ⚠️ Da non confondere con il censimento delle **persone** (`censimento_persone`, Fase 1): sono due requisiti distinti e qui si misura il primo |
+| `req_informazione_sul_piano` | **2.4** | ⚠️ **Nuovo, per sdoppiamento**: il §2.4 non è il piano di comunicazione, è la **diffusione del piano stesso**, che «*per essere noto alla popolazione interessata deve essere diffuso nelle forme più efficaci*». Il decreto elenca le forme: incontri con la popolazione, pubblicazione online, prodotti specifici per le scuole, presentazioni pubbliche, pubblicazioni dedicate, **segnaletica che indichi le aree di emergenza**. È anche **l'ancoraggio normativo del nostro §5.5**: il decreto rinvia alle *Linee guida sull'accessibilità degli strumenti informatici del 10 gennaio 2020* e alla *legge n. 4 del 9 gennaio 2004*, e prescrive che «*le immagini devono essere descritte con un'alternativa testuale, i video sottotitolati, gli allegati devono essere riportati in un formato accessibile*» e che il piano sia «*facilmente rintracciabile e identificabile, possibilmente raggiungibile dall'home page del sito web istituzionale*» |
+| `req_piano_comunicazione` | **3.1-3.2** | ⚠️ **L'altra metà dello sdoppiamento**: la comunicazione in ordinario e in emergenza, che «*è opportuno […] sia pianificata nel dettaglio; quindi, descritta in un **documento specifico** che ne chiarisca fasi e azioni*». Il requisito è soddisfatto in pieno solo da un documento dedicato, non da un paragrafo che ne dichiara l'intenzione |
+| `req_formazione_esercitazioni` | **2.5.1-2.5.2** | Confermato, e in due parti distinte: percorsi formativi che prevedano «*uno spazio dedicato ai temi della disabilità e dell'inclusione sociale, nonché la trattazione dei contenuti etici e giuridici*», con formatori cercati «*nell'ambito dell'associazionismo di rappresentanza delle persone con disabilità*», ed esercitazioni che considerino «*anche le tematiche del presente documento*». Si applica F3: **partecipare o esserne oggetto** |
+| `req_valutazione_necessita` | **4** | ⚠️ **Riformulato, e la bozza lo aveva sbagliato.** Il §4 **non chiede che il piano contenga la scheda SVEI**: chiede che «*si devono realizzare dei presidi dei servizi sociosanitari competenti per territorio (infermieri delle Aziende Sanitarie Locali dedicati ai servizi domiciliari, assistenti sociali) **nelle aree di emergenza** per la valutazione sistematica delle priorità e delle modalità di sostegno*», e **rinvia** alla direttiva PCM 7 gennaio 2019 per la SVEI. Il nome SVEI compare tre volte in tutto il decreto: due nel titolo della direttiva 2019 citata, una nel glossario. Il requisito è il **presidio di valutazione**; la menzione della scheda è *uno* degli indicatori, non il requisito |
+
+⚠️ **`req_evacuazioni_preventive` è stato eliminato: non è nel decreto.** La radice «evacuaz» compare
+**una volta sola** in tutto il testo, al §2.4, e non come requisito di pianificazione ma come
+contenuto da comunicare: «*favorendo la conoscenza dei rischi e delle risorse presenti sul
+territorio, delle procedure da adottare in caso di evacuazione dalle proprie abitazioni*». Le
+evacuazioni preventive sono un tema reale della pianificazione di protezione civile, ma **non di
+questo atto**, e misurarle come requisito delle Indicazioni 2025 avrebbe attribuito ai comuni
+l'inadempienza a una prescrizione inesistente. È l'errore che la Fase 1 chiama R2 — non si
+inferisce — applicato allo strumento invece che al dato. Se il tema interessa, va misurato come
+**variabile descrittiva** dichiarata extra-decreto, mai come requisito.
+
+### 5.3-bis Correzione al §5.4-bis: la tassonomia è aperta, e il decreto lo dice
+
+La verifica conferma **che entrambi gli elenchi dei tipi di disabilità esistono alla lettera**, ma
+corregge dove stanno e, soprattutto, che cosa sono.
+
+**Dove stanno.** Il §5.4-bis attribuisce l'elenco in cinque voci al «§2.1»: è sbagliato. Sta nella
+**premessa non numerata** del documento — la sezione che ne dichiara lo scopo, prima del §1
+*Obiettivi* — e non in un paragrafo sulle attività. L'elenco in quattro voci, «*tipologia di
+disabilità (motoria, sensoriale - visiva, uditiva-, cognitiva, intellettiva e psichica)*», sta
+correttamente al **§2.2**, fra le informazioni di base da acquisire.
+
+⚠️ **Che cosa sono, ed è qui l'errore che conta.** Il §5.4-bis scrive: «*la tassonomia non è
+nostra: le Indicazioni 2025 la danno due volte, e chiusa*». **Il decreto dice l'opposto**, e lo dice
+due volte attorno all'elenco stesso:
+
+> «*non è possibile definire in modo schematico a priori categorie di popolazione che per diverse
+> ragioni sono più suscettibili alle conseguenze di un evento calamitoso*»
+
+e, subito dopo l'elenco:
+
+> «*La casistica riportata non intende esaurire la complessità legata alla vulnerabilità in
+> emergenza, che dipende dal contesto, e che pertanto richiede l'approfondimento in loco*»
+
+**La tassonomia è dichiaratamente aperta.** Per la codifica cambia poco — i cinque campi
+`tipo_*` restano, perché sono le categorie che il decreto nomina e sulle quali attacca le misure —
+ma per l'interpretazione cambia molto: **un piano che nomina categorie che il decreto non elenca
+non si allontana dalla norma, la segue.** I cinque campi misurano la copertura delle categorie
+nominate dall'atto, non l'esaustività del piano, e un campo aggiuntivo in forma libera
+(`tipi_ulteriori`) registra le categorie che il piano aggiunge: sono un **indizio di
+approfondimento in loco**, cioè esattamente ciò che la premessa chiede, e vanno lette in positivo.
+
+*Perché l'errore era inevitabile e perché va a verbale:* il §5.4-bis è stato scritto in una
+sessione senza rete, citando l'elenco da un piano di lavoro interno. L'elenco era giusto; la
+qualifica «chiusa» era nostra, e il decreto la contraddice nella riga precedente. È la terza volta
+in questo progetto che una citazione presa da un nostro documento invece che dalla fonte ribalta
+il senso della fonte — v1.25 su Trieste, v1.27 sul colophon, e questa.
 
 ### 5.4 Comunicazione accessibile — dettaglio per formato
 
@@ -253,7 +311,7 @@ Da riempire col pilota. Quelle che la Fase 1 permette già di prevedere:
 
 ## 9. Che cosa serve decidere prima del pilota
 
-1. **Rileggere il decreto** e numerare i requisiti sull'articolato reale, sciogliendo i **[DA VERIFICARE SUL DECRETO]**. Finché non è fatto, i §5.2 e §5.3 sono un'ipotesi.
+1. ~~**Rileggere il decreto** e numerare i requisiti sull’articolato reale.~~ **Fatto il 23/10/2026.** Esito: i quattro obiettivi del §5.2 confermati alla lettera; dei requisiti del §5.3, sei rinominati o precisati, uno sdoppiato (§2.4 diffusione del piano ≠ §3 piano di comunicazione), **uno eliminato perché non esiste nel decreto** (`req_evacuazioni_preventive`). Corretta al §5.3-bis la qualifica «chiusa» della tassonomia dei tipi di disabilità: il decreto la dichiara non esaustiva.
 2. **Il punteggio aggregato**: somma semplice dei requisiti, media, o indice pesato? Un indice pesato richiede di giustificare i pesi, e la letteratura non ne offre di consolidati. *Proposta:* pubblicare la **somma non pesata** come misura principale, con i profili per requisito a fianco, e il punteggio al netto dei template (F2) come misura di robustezza.
 3. **Il campione.** Leggere 100+ piani interi è un lavoro diverso dalla Fase 1. *Proposta:* pilota su 8-10 piani scelti per massima varianza — i 5 capoluoghi marchigiani (quasi-esperimento), i piani post-decreto, e 2-3 pre-decreto come controllo — poi decidere se scalare a tutti gli eleggibili o a un campione stratificato.
 4. **Accesso civico**, già aperto nella Fase 1 (`valutazione_critica.md`): per i comuni `attestato_non_pubblicato` è l'unica via al contenuto, e trasformerebbe un'esclusione in un dato. Decisione da prendere con l'utente.

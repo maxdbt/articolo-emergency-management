@@ -100,7 +100,27 @@ comuni:
   **Corrisponde esattamente al campo `coordinamento_componenti` del codebook.**
 - §2.2 acquisizione delle informazioni, anche tramite **auto-segnalazione**;
 - §2.3 ricognizione delle risorse; §2.4 diffusione e accessibilità del piano;
-- §2.5 formazione ed esercitazioni; §3 piano di comunicazione; §4 **Scheda SVEI**.
+- §2.5 formazione ed esercitazioni; §3 piano di comunicazione;
+- ⚠️ §4 **non è «Scheda SVEI»**, come questa voce diceva fino al 23/10/2026. È
+  *«Valutazione delle necessità assistenziali in situazione di emergenza»*, e prescrive
+  «*presidi dei servizi sociosanitari competenti per territorio […] nelle aree di emergenza
+  per la valutazione sistematica delle priorità*», **rinviando** alla direttiva PCM 7 gennaio
+  2019 per la scheda SVEI. Il nome SVEI compare tre volte in tutto l'atto: due nel titolo
+  della direttiva 2019 citata, una nel glossario. Il requisito è il presidio, non la scheda.
+
+> **Verificato sulla fonte il 23 ottobre 2026**, e non più su una lettura di seconda mano.
+> Il PDF ufficiale è archiviato in `bibliografia/fonti/indicazioni_operative_2025-03-10.pdf`
+> (409.306 byte, sha256 `b23d87b3…618d70`), scaricato da `protezionecivile.gov.it` con
+> `robots.txt` verificato. L'articolato reale è: **§1** Obiettivi della pianificazione —
+> **§2** Attività (2.1.1 livello regionale · 2.1.2 livello locale · 2.1.3 reti di supporto ·
+> 2.2 informazioni rilevanti · 2.3 ricognizione delle risorse · 2.4 l'informazione sul Piano ·
+> 2.5 formazione e 2.5.1/2.5.2 esercitazioni) — **§3** Comunicazione e informazione in
+> ordinario e in emergenza (3.1 obiettivi · 3.2 pianificazione) — **§4** Valutazione delle
+> necessità assistenziali — **Glossario**. Preceduti da una **premessa non numerata** che
+> contiene l'elenco dei tipi di disabilità e dichiara, due volte, che la casistica **non è
+> esaustiva**: «*non è possibile definire in modo schematico a priori categorie di
+> popolazione*», «*La casistica riportata non intende esaurire la complessità*».
+> La ricodifica dei requisiti sta in `FASE2_codebook_bozza.md` §5.2, §5.3 e §5.3-bis.
 
 ## 4. Letteratura — i cinque titoli per la cornice teorica
 
