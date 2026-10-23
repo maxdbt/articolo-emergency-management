@@ -34,8 +34,8 @@ Popolazione coperta: **17.507.731 abitanti**, pari al 100% dei capoluoghi e al *
 | Valore | n | % |
 |---|---|---|
 | atto | 41 | 38% |
-| nessuna | 34 | 31% |
-| piano_capitolo_redazione | 26 | 24% |
+| nessuna | 35 | 32% |
+| piano_capitolo_redazione | 25 | 23% |
 | comunicato_comunale | 6 | 6% |
 | stampa | 2 | 2% |
 

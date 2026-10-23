@@ -10,7 +10,7 @@ popolazione dei capoluoghi e circa il **30%** di quella italiana · aggiornato a
 > `raccolta/`, che sono la fonte di verità. **Il QA è a 0 errori** (`scripts/coerenza.py`).
 >
 > ⚠️ **Verifiche aperte che possono spostare i numeri**, elencate in `log/arbitraggio.md`:
-> la rilettura dei **42 record** con `coinvolgimento_evidenza_forza = atto` — di cui **40
+> la rilettura dei **41 record** con `coinvolgimento_evidenza_forza = atto` — di cui **39
 > sono zeri**, ed è su quei 40 che poggia la quota di assenza *documentata* — secondo la
 > precisazione v1.13, e i **25 comuni a confidenza bassa** da riprendere allo Stadio 3. Il
 > codice 2 di **Trento** è stato arbitrato il 13/10/2026 e **confermato**: la regola che ne
@@ -163,9 +163,12 @@ Dei 103 zeri, la qualità dell'evidenza si distribuisce così:
 | **`atto`** | **40** | la delibera è stata letta ed **elenca** i soggetti dell'istruttoria, senza associazioni di rappresentanza. *L'assenza è constatata* |
 | `piano_capitolo_redazione` | 23 | il piano dichiara chi lo ha **scritto**, non chi è stato sentito |
 | `comunicato_comunale` / `stampa` | 6 | fonte comunale o giornalistica |
-| **`nessuna`** | **34** | nessuna fonte sul processo è stata letta. *L'assenza è solo osservata* |
+| **`nessuna`** | **35** | nessuna fonte sul processo è stata letta. *L'assenza è solo osservata* |
 
-**Il 39% degli zeri è documentato da un atto; il 33% non ha alcuna fonte sul processo.** La
+**Il 38% degli zeri è documentato da un atto; il 34% non ha alcuna fonte sul processo.**
+*(Cifre rigenerate il 23/10/2026: 102 zeri in tutto, 39 con `forza = atto`, 35 con
+`nessuna`. Si ricavano da `censimento_fase1.csv`, che è generato: se divergono da qui, è
+questo testo a essere vecchio.)* La
 seconda cifra è il limite più serio del censimento e va dichiarata come tale: non dice che
 quei comuni non hanno coinvolto nessuno, dice che non siamo riusciti a leggere l'atto —
 portali in 503, host che escludono i crawler, atti pubblicati senza numero.
@@ -196,7 +199,7 @@ Palermo, «40 → 38». Era sbagliata in entrambe le direzioni, e la rilettura a
   scritto, non chi è stato sentito* — cadono i record il cui `atto` poggia unicamente su
   strutture e organi interni: **Como, Udine, Trieste, Parma, Reggio nell'Emilia, Bologna,
   Roma, Napoli, Palermo, Agrigento, Siracusa, Prato, Crotone**. Gli zeri documentati
-  passerebbero da **40 a 27** (dal 39% al 26%).
+  passerebbero da **39 a 26** (dal 38% al 25%).
 
 ⚠️ **È la sensibilità più grande dichiarata in questo lavoro, e va riportata come tale:** la
 cifra principale dei risultati dipende da come si legge una sola regola. Non la risolviamo

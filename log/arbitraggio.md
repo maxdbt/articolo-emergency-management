@@ -966,3 +966,38 @@ esattamente il comportamento che la regola prescrive.
 **Terni resta da riprendere in locale con l'OCR:** opuscolo e fascicolo aree di attesa sono
 scansioni, quindi `lis`, `caa`, `easy_to_read`, `braille` e `sottotitoli` restano non
 accertati su quel comune.
+
+## 23 ottobre 2026 — i dieci record che l'invariante ha scoperto
+
+*L'invariante `coinvolgimento_evidenza_forza = nessuna` ⟺ `coinvolgimento_fonte_tipo =
+nessuna`, introdotto dalla v1.26 perché due codificatori ciechi lo avevano letto in modo
+opposto, ha segnalato dieci record. Nessuno era un errore di codice; otto erano campi
+disallineati, e **due erano qualcosa di peggio**.*
+
+**Le otto correzioni di allineamento.** Sondrio (l'atto è letto e nomina il professionista →
+`delibera`); Bolzano e Rovigo (il frontespizio del piano nomina l'estensore → la fonte è il
+piano, `altro`); Foggia e Bari (il capitolo sulla pianificazione partecipata è **boilerplate
+di fornitore**, v1.17 — lo stesso paragrafo nei piani di due comuni sulla stessa piattaforma
+— quindi non è una fonte); Brindisi (un avviso di partecipazione annuncia che si *potrà*
+partecipare: prescrittivo, non constatativo); Enna (la delibera è letta e non dichiara
+soggetti: per R12 la forza è `nessuna`, e allora non c'è fonte del codice).
+
+⚠️ **I due reperti: Catanzaro e Oristano dichiaravano `forza = piano_capitolo_redazione` con
+il campo `coinvolgimento_evidenza` VUOTO.** Una fonte affermata e non esibita. Per R3 un
+codice senza prova non regge, e la forza scende a `nessuna`: lo zero di quei due comuni è
+**osservato**, non documentato. Non erano fra i 40 zeri documentati da atto, quindi la cifra
+principale non ne è toccata — ma la quota di zeri *senza alcuna fonte*, che è il limite più
+serio dichiarato nei risultati, era **sottostimata di due**.
+
+⚠️ **E una promozione sbagliata, fermata dal cancello.** Avevo portato **Cremona** a
+`forza = atto`, perché un resoconto consiliare cita l'affidamento del servizio di ingegneria,
+cioè un soggetto esterno. `coerenza.py` ha risposto che `forza = atto` richiede
+`delibera_stato = letta`, e lì vale `bloccata_da_robots`: **l'atto non è stato letto**.
+Riportata a `nessuna`. Promuoverla avrebbe anche cancellato dai dati il blocco robots, che
+per Cremona **è un risultato** — è uno dei comuni che escludono nominalmente gli agenti
+Claude. Il controllo ha fatto esattamente il suo mestiere su chi l'aveva scritto.
+
+**Effetto complessivo sui risultati:** gli zeri documentati da atto restano **39** su 102
+(38%), quelli senza alcuna fonte salgono da 33 a **35** (34%). `RISULTATI_fase1.md` è
+allineato, e il paragrafo ora dichiara che le cifre si ricavano da `censimento_fase1.csv`,
+che è generato: se divergeranno, sarà il testo a essere vecchio.
