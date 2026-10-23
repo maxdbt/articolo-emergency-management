@@ -292,12 +292,23 @@ Le tre decisioni che seguono stanno tutte su quel gradino.
 
 ##### (a) Ospitare o riconfezionare: decide il colophon, non l'originalità del testo
 
-Il caso è arrivato **con entrambi i lati nello stesso lotto**, ed è il più istruttivo della
-tornata. **Brescia** pubblica il vademecum nazionale del Dipartimento della Protezione Civile
-— colophon verificato, © PCM-DPC — e il secondo codificatore ha scritto `nr`. **La Spezia**
-ha preso **gli stessi testi** e ne ha fatto una brochure 2026 con copertina propria,
-prefazioni del Sindaco e dell'Assessore e distribuzione locale: `si`. Stesso contenuto,
-codici opposti, ed entrambe le letture difendibili con il testo attuale.
+Un secondo codificatore ha incontrato **i due lati dello stesso caso nello stesso lotto**:
+un comune che pubblica il vademecum nazionale del Dipartimento della Protezione Civile — con
+il colophon di quello — e un altro che ne ha preso **gli stessi testi** per farne una
+brochure propria, con copertina, prefazioni del Sindaco e dell'Assessore e distribuzione
+locale. Stesso contenuto, codici opposti, ed entrambe le letture difendibili con il testo
+della v1.25.
+
+⚠️ **Correzione del 23/10/2026, da dichiarare.** Nella prima stesura di questa regola i due
+lati erano attribuiti per nome a due comuni, prendendoli dal referto del codificatore
+**senza verificarli sui file che abbiamo in casa**. Verificati: i materiali del primo comune
+in `materiali/` portano la dicitura «Pubblicazione realizzata da [Servizio comunale] del
+Comune di …», cioè sono **prodotti comunali con colophon esplicito**, non il vademecum
+nazionale — il codificatore cieco aveva evidentemente trovato un artefatto diverso, su una
+pagina che la prima codifica non aveva usato. **La regola resta valida e l'esempio no**, e
+l'errore è lo stesso della v1.25 su Trieste: *una citazione presa da un resoconto invece che
+dalla fonte*. I nomi restano in `log/arbitraggio.md`, dove si può verificare chi ha visto
+che cosa.
 
 **Decisione: conta la responsabilità editoriale assunta, non l'originalità del testo.** La
 ricerca misura lo *sforzo comunicativo del comune*, e stampare e distribuire alla propria
@@ -329,8 +340,10 @@ prodotto esiste — e questo è un dato sul comune — ma **non è offerto alla 
 questo è il dato che la soglia misura. Non vale `nr`, perché `nr` significa «nulla trovato»,
 ed è falso; non vale `si`, perché nessun cittadino lo incontra.
 
-⚠️ **Conseguenza immediata:** su **Brescia** la seconda codifica aveva ragione — `no` — e la
-prima va corretta.
+⚠️ **La conseguenza sul comune del caso (b) va decisa sui file, non sul referto**, dopo la
+correzione qui sopra: la regola dice che il prodotto esiste e non è offerto, ma quale dei due
+artefatti il comune renda disponibile va verificato sull'artefatto. Verbale in
+`log/arbitraggio.md`.
 
 ##### (c) Quando l'autore non è accertabile, non si afferma un prodotto comunale
 

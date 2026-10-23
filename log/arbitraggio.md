@@ -1001,3 +1001,44 @@ Claude. Il controllo ha fatto esattamente il suo mestiere su chi l'aveva scritto
 (38%), quelli senza alcuna fonte salgono da 33 a **35** (34%). `RISULTATI_fase1.md` è
 allineato, e il paragrafo ora dichiara che le cifre si ricavano da `censimento_fase1.csv`,
 che è generato: se divergeranno, sarà il testo a essere vecchio.
+
+## 23 ottobre 2026 — il test del colophon non si automatizza come l'avevo scritto
+
+*Provando ad applicare la regola (a) della v1.26 ai 57 record con un artefatto, due cose
+sono andate storte, e una è mia.*
+
+**1. Il rilevatore cercava menzioni, non colophon.** Avevo scritto uno strumento che cerca
+nei primi 2.500 caratteri del documento i nomi di altre istituzioni — DPC, Regione,
+Prefettura, Presidenza del Consiglio — e classifica come «ospitato» ciò che li contiene.
+Classificava `terzi` tre comuni. **Verificati uno per uno sul testo: sbagliati tutti e tre.**
+Uno è un opuscolo che rimanda espressamente al *proprio* piano comunale; uno è il piano di
+allontanamento **di quel comune** per il rischio vulcanico, che cita lo stato di emergenza
+nazionale perché è il presupposto giuridico dell'allontanamento; il terzo è un leaflet
+comunale su un rischio industriale che cita la normativa di settore.
+
+⚠️ **Un testo che nomina la Presidenza del Consiglio non è per ciò stesso pubblicato dalla
+Presidenza del Consiglio.** Il test del colophon richiede la **dichiarazione di edizione** —
+«Pubblicazione realizzata da…», «a cura di…», «©», «edito da» — e il contenuto che segue,
+non la presenza di un nome istituzionale da qualche parte nel testo. Lo strumento va
+riscritto su quella forma; il classificatore attuale è stato **scartato senza applicarlo**.
+
+**2. E l'esempio che avevo messo nel codebook era preso da un referto, non dalla fonte.**
+La v1.26 illustrava la regola con due comuni nominati, uno dei quali «pubblica il vademecum
+nazionale con il colophon del DPC». ⚠️ **I file di quel comune che abbiamo in
+`materiali/` dicono il contrario**: «Pubblicazione realizzata da [Servizio comunale] del
+Comune di …». Sono prodotti comunali con colophon esplicito. Il codificatore cieco aveva
+trovato un artefatto diverso, su una pagina che la prima codifica non aveva usato — cosa
+legittima e anzi interessante — ma **io ho scritto nel codebook il suo resoconto invece di
+aprire i nostri file**.
+
+⚠️ **È esattamente l'errore della v1.25 su Trieste, ripetuto da me tre giorni dopo averlo
+messo a verbale**, e vale la pena dirlo senza attenuarlo: la lezione «non citare un
+resoconto al posto della fonte» era stata scritta, archiviata, e non ha impedito la
+ripetizione. L'esempio è corretto nel codebook, i nomi restano qui dove si possono
+verificare, e **la regola non cambia**: cambia solo il caso che la illustra.
+
+**Dove resta il lavoro.** La ri-codifica dei materiali sui 109 **non è stata fatta** ed è
+corretto che non lo sia: applicare un classificatore sbagliato a 57 record avrebbe prodotto
+una variabile peggiore di quella che vogliamo riparare. Serve prima il test sulla
+dichiarazione di edizione, e per i 7 comuni i cui materiali non sono su disco — pagine HTML,
+host che ci escludono — il test **non è esercitabile affatto** e va dichiarato come limite.
