@@ -707,6 +707,28 @@ def integra():
     scrivi_csv(MANIFEST, unite, campi)
     print('Scritto %s.' % os.path.basename(MANIFEST))
 
+    # ⚠️ Il censimento delle cartografie va integrato insieme al manifest.
+    # Finche' non lo faceva, una passata su un comune lasciava le sue
+    # cartografie nel file parziale e il censimento generale restava quello
+    # vecchio: le 13 tavole di un comune ri-trattato sparivano dal conto
+    # senza che nessuno se ne accorgesse, perche' nessuno guarda un file che
+    # si chiama "parziale".
+    cart_parz = os.path.join(PIANI, '_cartografie_parziale.csv')
+    if os.path.isfile(cart_parz) and os.path.isfile(CARTOGRAFIE):
+        with io.open(cart_parz, encoding='utf-8-sig') as fh:
+            nuove_c = list(csv.DictReader(fh, delimiter=';'))
+        with io.open(CARTOGRAFIE, encoding='utf-8-sig') as fh:
+            lettore = csv.DictReader(fh, delimiter=';')
+            campi_c = list(lettore.fieldnames or [])
+            vecchie_c = list(lettore)
+        tenute_c = [r for r in vecchie_c if r['id_comune'] not in set(comuni)]
+        unite_c = sorted(tenute_c + nuove_c,
+                         key=lambda r: (r['id_comune'], r.get('titolo', '')))
+        print('Cartografie censite: %d righe -> %d (%d sostituite da %d)'
+              % (len(vecchie_c), len(unite_c),
+                 len(vecchie_c) - len(tenute_c), len(nuove_c)))
+        scrivi_csv(CARTOGRAFIE, unite_c, campi_c)
+
 
 def pubblica():
     """Sposta lo staging validato nella cartella di lavoro sincronizzata.

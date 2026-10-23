@@ -1493,3 +1493,59 @@ divulgativo a un dominio di terzi, e quel dominio è in vendita.
 v1.26 è stata scritta la sera, guardando due casi; il corpus ha risposto il giorno dopo che
 la prova richiesta non esiste. Il costo è stato basso solo perché la ri-codifica non era
 ancora partita.
+
+### 36. Tre difetti trovati recuperando il piano di Prato, e uno ha buttato via l'OCR
+
+*23/10/2026, Stadio 2. Prato pubblica il piano su un host che ci esclude nominalmente, ma lo
+pubblica **anche** come allegati dell'atto su `pubblicazioneatti.comune.prato.it`, che non ci
+esclude — ed era già l'host da cui la delibera era stata letta.*
+
+**Il reperto prima dei difetti.** La serie degli allegati va da `_2` a `_28`, e il record ne
+enumerava **6**. Letti i file acquisiti: gli **Allegati 1-11 sono documenti** — fino a 146
+pagine — e i **12-24 sono tavole**. Fra i cinque allegati che non avevamo ci sono
+⭐ **«Allegato 9 — Informazione alla popolazione»** e ⭐ **«Allegato 11 — Protezione civile a
+misura di bambino»**: esattamente i documenti che la Fase 2 cerca, su un comune che la Fase 1
+dava a confidenza bassa. Prato passa da 6 a **12 documenti di piano acquisiti**.
+
+**(a) I titoli dedotti hanno aggirato il filtro delle cartografie.** Non conoscendo i titoli,
+li avevo dedotti dallo schema dei nomi («Allegato 17»), verificato su quattro documenti. Lo
+schema era giusto — ma `RE_CARTOGRAFIA` **lavora sui titoli**, e «Allegato 17» non dice che è
+una tavola: tredici cartografie sono state scaricate quando la politica è di censirle senza
+scaricarle. *Cura:* titoli corretti sui file acquisiti e passata rifatta; le 13 tavole sono
+ora nel censimento. ⚠️ **Lezione: un filtro che decide sui titoli è cieco ai titoli
+segnaposto**, e un segnaposto non è neutro — disattiva le regole che su quel campo poggiano.
+
+**(b) `--integra` univa il manifest e non il censimento delle cartografie.** Dopo una passata
+su un comune, le sue cartografie restavano in `_cartografie_parziale.csv` e il censimento
+generale restava quello vecchio: le 13 tavole di Prato **sparivano dal conto** senza che
+nessuno se ne accorgesse, perché nessuno guarda un file che si chiama «parziale». *Cura:*
+`--integra` integra entrambi e stampa i conteggi prima e dopo (1.261 → 1.274).
+
+**(c) ⚠️ Lo strumento che sposta i file superati ha spostato 44 sidecar OCR.** `superati.py`
+sposta in `_superati/` ciò che il manifest non riconosce. I file `<documento>.ocr.txt` **non
+sono nel manifest per costruzione** — non sono documenti del comune, sono il *nostro*
+prodotto — e sono stati spostati tutti: **l'OCR di un'intera giornata**, 44 file, incluso
+quello che rende leggibili le scansioni di Avellino e Pesaro.
+
+Rimessi a posto, e lo strumento corretto. ⚠️ **Me ne sono accorto solo perché il conteggio
+nominava comuni che non c'entravano con il lavoro in corso** — «Pesaro 12, Avellino 9» in una
+passata su Prato — e sono andato a vedere. Senza quella incongruenza visibile, 44 file
+sarebbero spariti in silenzio e la Fase 2 avrebbe ricominciato a misurare quelle scansioni
+come illeggibili. *Lezione:* **uno strumento che cancella in base a una lista deve escludere
+esplicitamente ciò che in quella lista non può esserci**, invece di trattare l'assenza come
+una condanna.
+
+#### E due ostacoli registrati che non sono più veri
+
+- **Potenza** era «403 a ogni richiesta, compreso `/robots.txt`». Oggi `robots.txt` si legge
+  ed è permissivo e `https://www.comune.potenza.it/` risponde **200**: ⚠️ **era lo schema** —
+  `http://` fallisce, `https://` funziona, e l'URL registrato è quello `http`. La pagina del
+  piano resta però un guscio da 17 caratteri di testo. **Lo Stadio 2 è ora possibile** e non
+  lo era: va fatto.
+- **Imperia** era «anche robots bloccato». Oggi `robots.txt` si legge ed è permissivo, ma la
+  pagina risponde **403**: è un WAF, e non si aggira. La situazione è più netta e **non più
+  favorevole**: resta revisione umana.
+
+*Lezione generale:* **un ostacolo registrato invecchia.** Due note su tre dicevano qualcosa
+che oggi è falso, e in un caso la differenza era fra «impossibile» e «possibile». Prima di
+dichiarare un comune irraggiungibile conviene riprovare, e datare ciò che si scrive.

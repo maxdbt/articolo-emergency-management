@@ -6,5 +6,13 @@ Generato da `scripts/audit_robots.py`.
 
 | File controllati | Conformi | **Non conformi** | Indeterminati |
 |---|---|---|---|
-| 603 | 603 | **0** | 0 |
+| 729 | 711 | **0** | 18 |
+
+## Indeterminati — `robots.txt` non leggibile
+
+Non si afferma la conformita' dove la regola non e' verificabile. Vanno trattati con prudenza e dichiarati.
+
+| Comune | host | motivo |
+|---|---|---|
+| Messina | cloud.comune.messina.it | robots.txt non raggiungibile (ConnectionResetError) |
 

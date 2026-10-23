@@ -169,16 +169,16 @@ Su 109 comuni codificati.
 
 ### Formato tecnico dei documenti acquisiti
 
-Rilevato sui 694 documenti conservati in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader. Per 609 di essi il formato viene dalla misura di `fase2_accessibilita.py`, che apre il documento; per i restanti dall'euristica del manifest, che legge i primi 3 MB e sui file grandi sbaglia (difetto 31).
+Rilevato sui 700 documenti conservati in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader. Per 609 di essi il formato viene dalla misura di `fase2_accessibilita.py`, che apre il documento; per i restanti dall'euristica del manifest, che legge i primi 3 MB e sui file grandi sbaglia (difetto 31).
 
 | Valore | n | % |
 |---|---|---|
-| pdf_testo | 484 | 70% |
-| pagina_html | 59 | 9% |
+| pdf_testo | 489 | 70% |
+| pagina_html | 59 | 8% |
 | pdf_scansione | 44 | 6% |
 | documento | 38 | 5% |
 | p7m_firmato | 26 | 4% |
-| pdf_incerto | 22 | 3% |
+| pdf_incerto | 23 | 3% |
 | archivio | 21 | 3% |
 
 > **19 URL non hanno prodotto un documento** e sono in quarantena: gusci di SPA, viewer di servizi terzi, formati non testuali. **Non sono un dato sui comuni** — sono il perimetro di ciò che il nostro scarico non ha potuto acquisire, e la colonna `esito` del manifest dice per ciascuno il perché (R11).
