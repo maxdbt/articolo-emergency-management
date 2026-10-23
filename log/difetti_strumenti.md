@@ -1441,3 +1441,55 @@ mano, e per la stessa ragione andrebbe doppia-codificata.
 «il soggetto principale», perché chi compilava aveva già scritto tutto nell'evidenza accanto
 e il campo sembrava una ripetizione. Non lo era: era la forma strutturata di quel testo, ed
 è la forma, non il testo, che il paper conta.
+
+### 35. Il test del colophon chiedeva una prova che il corpus non ha, e non è sempre dirimente
+
+*23/10/2026, costruendo lo strumento per la ri-codifica dei materiali che la v1.26 impone.*
+
+**(a) Il colophon esiste su 6 file su 142.** La v1.26 aveva fatto della dichiarazione di
+edizione il **test primario** per stabilire se un materiale è un prodotto del comune.
+Cercandola nel corpus: sei file su centoquarantadue. ⚠️ **Non è lo strumento a essere
+debole, è la regola a chiedere una prova che i documenti quasi mai contengono** — un test
+primario che decide il 4% dei casi non è un test primario. Il criterio che funziona il
+codebook ce l'aveva già al §2.5, la **specificità territoriale**, e decide 37 record su 57.
+*Cura:* il colophon scende a **criterio dirimente dove esiste**, la specificità territoriale
+sale a test primario (v1.27).
+
+**(b) E il colophon non è dirimente nemmeno dove esiste.** Lo strumento ha classificato
+«ospitato» quattro comuni del Friuli, i cui pieghevoli delle aree di attesa portano
+«Copyright 2017 - Regione Autonoma Friuli Venezia Giulia». ⚠️ **Ma tutti e quattro nominano
+il proprio comune in tutti i file: sono template regionali compilati con i dati di quel
+comune**, e il codebook alla **v1.3** li riconosce espressamente come prodotti che contano.
+Applicando il colophon come verdetto avrei declassato quattro comuni **contro una regola
+esistente del codebook**. Sono stati ri-livellati a `pieghevole_template_sovracomunale`, che
+è il valore che il codebook ha per quell'esatto artefatto e che mancava.
+
+⚠️ **È il motivo per cui lo strumento è un triage e non un classificatore**, e vale la pena
+dirlo: il gruppo «da leggere» non è una resa, è il posto dove va ciò che le prove non
+decidono. Un classificatore avrebbe prodotto quattro ri-codifiche sbagliate in silenzio.
+
+**(c) Il test falliva sul nome proprio del soggetto che doveva riconoscere.** Cercava il nome
+di `frame.csv` — «Reggio nell'Emilia» — mentre i documenti del comune dicono «Reggio Emilia».
+Cinque opuscoli che nominano il comune risultavano non nominarlo. *Cura:* si cercano le
+varianti con cui un comune nomina se stesso.
+
+**(d) E una sostituzione che non ha sostituito niente.** La correzione (c) è stata scritta
+con un `replace` su stringa che **non ha agganciato**, e lo script ha continuato a usare il
+regex vecchio: la funzione nuova c'era, non era chiamata. Me ne sono accorto solo perché il
+risultato non cambiava e sono andato a vedere il sorgente. ⚠️ È la terza forma della voce 23
+in questo registro — un riferimento che non fallisce, impoverisce — e qui la lezione è
+specifica: **un `replace` senza `assert` è una modifica che può non avvenire.**
+
+#### Un reperto, non un difetto: un materiale comunale è sparito
+
+Il materiale «Rischio Zero» di **Ragusa** era ospitato su `www.rischiozero.eu`. Quel dominio
+oggi risponde: *«This domain is available for purchase»*. ⚠️ L'artefatto **non esiste più**,
+e il codice non cambia perché era valido alla data di accesso — ma il fatto va nei risultati
+come misura del decadimento della pubblicazione, che è uno dei dati che la ricerca produce
+(R7). È il caso peggiore della categoria: un comune aveva affidato un proprio materiale
+divulgativo a un dominio di terzi, e quel dominio è in vendita.
+
+*Lezione generale:* **una regola si collauda sul corpus prima di scriverla, non dopo.** La
+v1.26 è stata scritta la sera, guardando due casi; il corpus ha risposto il giorno dopo che
+la prova richiesta non esiste. Il costo è stato basso solo perché la ri-codifica non era
+ancora partita.

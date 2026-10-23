@@ -143,7 +143,8 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 | nessuno | 52 | 48% |
 | opuscolo_dedicato | 34 | 31% |
 | pagina_web_divulgativa | 18 | 17% |
-| modulistica_autoprotezione | 5 | 5% |
+| pieghevole_template_sovracomunale | 4 | 4% |
+| modulistica_autoprotezione | 1 | 1% |
 
 ### Ambito del materiale
 
@@ -271,7 +272,7 @@ Una variabile costante non può essere né dipendente né predittore.
 | `piano_presente` | 2 | sì |
 | `piano_reperimento` | 8 | sì |
 | `materiali_comunicativi` | 3 | sì |
-| `materiali_livello` | 4 | sì |
+| `materiali_livello` | 5 | sì |
 | `impegno_inclusivo` | 2 | sì |
 | `coordinamento_locale` | 2 | sì |
 | `censimento_persone` | 2 | sì |
