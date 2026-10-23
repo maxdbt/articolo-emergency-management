@@ -44,6 +44,39 @@ copiati a mano, perché su GitHub non ci sono.
 
 ---
 
+## Stato al 23 ottobre 2026 — dove siamo, in venti righe
+
+**Fase 1: chiusa, verificata, e per la prima volta *misurata*.** 109/109, codebook **v1.27**,
+`coerenza.py` a 0 errori e 0 avvisi. Risultati: **19 piani post-2025** su 79 pre, 1
+indeterminato, 10 senza anno; sul coinvolgimento **102 zeri**, 3 al codice 1, 4 al codice 2,
+nessun 3; sui materiali **31 `si`, 26 `no`, 52 `nr`**. Degli zeri, **39 sono documentati da
+un atto (38%)** e **35 non hanno alcuna fonte (34%)**.
+
+**La doppia codifica cieca è fatta, ed è la novità che conta.** Campione di 12 estratto dai
+comuni che il codebook non nomina, secondi codificatori **Opus** contro primi **Sonnet**,
+referto congelato in `affidabilita_cieca.md`. Esito: `piano_anno` **12/12 identici**,
+`piano_presente` perfetto, e sulla **variabile dipendente AC1 di Gwet 0,962**.
+⚠️ **`materiali_comunicativi` invece ha fallito** (0,667, AC1 0,533) **per la seconda volta**,
+ed è stato ricodificato con le v1.26-27 — con esito piccolo: una variabile, non il dataset.
+
+**Fase 2: gli input ci sono, il contenuto no.** 700 documenti acquisiti, **76 comuni con un
+documento di piano**, accessibilità misurata (50% con struttura di tag, 39 scansioni),
+**1.838 pagine da leggere** per la codifica di contenuto, che non è iniziata.
+
+**Il registro dei difetti è a 36 voci** e 134 commit. È materiale supplementare del paper.
+
+### Che cosa resta, in ordine
+
+1. **Stadio 2 su L'Aquila** (portale SPA, `robots.txt` consente, il sito risponde) **e su
+   Potenza** (⚠️ ora possibile: era `http://` a fallire, `https://` risponde).
+2. **La revisione umana dei 21 comuni** che `robots.txt`, i WAF e i viewer di terzi ci
+   vietano: è il collo di bottiglia, ed è in `RECUPERO_MANUALE.md` con gli URL.
+3. **La codifica di contenuto della Fase 2**, 1.838 pagine: è il lavoro grosso.
+4. Gli archivi `.p7m` di Pesaro, i 38 `.doc` legacy, il tetto di 300 MB per comune, il filtro
+   delle cartografie che manca `TAV_` — tutti dichiarati nel registro.
+
+---
+
 ## Ordine di esecuzione
 
 **Fatto il 18/10/2026:** il passo 1, registro di raggiungibilità congelato, 341 URL su 368.
