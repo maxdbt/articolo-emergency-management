@@ -47,6 +47,42 @@ più di un'assenza osservata da uno script.
 
 ---
 
+# ⚠️ Da dove cominciare, se hai mezz'ora
+
+*Aggiornato il 23/10/2026. **Tutti e dodici i comuni qui sotto hanno zero documenti di piano
+acquisiti**: ognuno che recuperi ne aggiunge uno al denominatore della Fase 2, che oggi è 76
+su 109. Non c'è un ordine obbligato, ma c'è un ordine conveniente — i primi quattro sono
+**14 file in tutto**.*
+
+| | comune | file | ostacolo |
+|---|---|---|---|
+| 1 | **Firenze** | **1** | l'host degli atti ci esclude, il sito no |
+| 2 | **Novara** | **3** | `Disallow: /` |
+| 3 | **Lecce** | **3** | Google Drive |
+| 4 | **Barletta** | **7** | Google Drive |
+| 5 | **Torino** | 8 | `Disallow: /` |
+| 6 | **Roma** | 10 | `robots.txt` risponde HTTP 500 |
+| 7 | **Alessandria** | 11 | `Disallow: /` |
+| 8 | **Macerata** | 13 | cartella `/wp-content/blogs.dir/78/files/` esclusa |
+| 9 | **Rieti** | 13 | Google Drive |
+| 10 | **Venezia** | 59 | `robots.txt` bifronte — ⚠️ richiede anche una **decisione**, v. sotto |
+| 11 | **Taranto** | 72 | Google Drive |
+| 12 | **Imperia** | (15, da enumerare) | ⚠️ **WAF 403**: vedi sotto, è il caso più scomodo |
+
+⚠️ **Imperia è stata spostata qui il 23/10**, dalla sezione «quello che posso fare io». La
+verifica di quel giorno ha mostrato che `robots.txt` oggi è leggibile e permissivo **ma la
+pagina risponde 403**: è un WAF, e non si aggira. I 15 file erano stati contati dalla pagina
+indice, che noi non possiamo più aprire: servirebbe che tu aprissi
+https://trasparenza.comune.imperia.it/page/28/details/1272/piano-di-protezione-civile.html
+e scaricassi ciò che elenca.
+
+**Quando serve:** non è bloccante. La codifica di contenuto della Fase 2 può partire sui 76
+comuni che abbiamo, e i comuni che recuperi dopo si aggiungono costando pochi minuti ciascuno
+— il testo già estratto resta in cache. Conviene però che siano dentro **prima che la
+codifica di contenuto si chiuda**, perché è da lì che escono i numeri del paper.
+
+---
+
 # A. I nove comuni dove `robots.txt` ci ferma sul piano
 
 *Ostacolo **del comune**, non nostro: è una scelta di configurazione del loro sito. Questi
@@ -139,9 +175,10 @@ nominano cinque agenti Claude. Lì posso arrivarci io: dimmi solo se vuoi che ci
 Tre comuni hanno **zero URL** nei dati: non è un blocco, è che la ricerca della fonte non ha
 prodotto nulla. Posso rifarla io (Stadio 2), ed è lavoro automatico a tutti gli effetti:
 
-- **Imperia** — https://trasparenza.comune.imperia.it/page/28/details/1272/piano-di-protezione-civile.html
-- **Potenza** — http://www.comune.potenza.it/?page_id=17332
+- **Potenza** — ⚠️ **ora possibile**: verificato il 23/10 che l'ostacolo registrato non c'era
+  più. Era lo **schema**: `http://` fallisce, `https://www.comune.potenza.it/` risponde 200
 - **L'Aquila** — https://www.comune.laquila.it/index.php?id_sezione=1151&nome=emergenza-piano-di-p+rotezione-civile
+  (portale che rende in JavaScript: serve trovare l'API dietro la pagina)
 
 Non l'ho ancora fatto perché in questo momento tre agenti stanno facendo la doppia codifica
 cieca e il protocollo del progetto dice di non superare i 2-3 in parallelo. **Appena rientrano
