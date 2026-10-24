@@ -1549,3 +1549,54 @@ una condanna.
 *Lezione generale:* **un ostacolo registrato invecchia.** Due note su tre dicevano qualcosa
 che oggi è falso, e in un caso la differenza era fra «impossibile» e «possibile». Prima di
 dichiarare un comune irraggiungibile conviene riprovare, e datare ciò che si scrive.
+
+---
+
+### 37. Il dossier di Fase 2 leggeva la cache a vista, e contava una prova sola per quattro
+
+*24 ottobre 2026, `scripts/fase2_dossier.py`, trovato al primo collaudo del pilota.*
+
+Lo strumento nuovo costruisce il dossier delle evidenze percorrendo
+`fase2/_cache/piani/<Comune>/*.json.gz`. Sembra ovvio, ed è sbagliato: **la cache conserva
+anche le voci dei file superati**, che non sono più nel manifest e i cui byte stanno in
+`_superati/`.
+
+**Come si è visto.** Il pilota attribuiva a **Fermo 760 pagine**, mentre il censimento gliene
+dà 271. In cache ci sono quattro file da **esattamente 164 pagine ciascuno** —
+`01_RelazionePianoDiEmergenzaComunale2022`, `02_PianoDiEmergenzaComunaleFile1`,
+`03_PianoDiEmergenzaComunaleFile2`, `04_ManualeNormeComportamentaliFilePianoEmer` — e i tre
+ultimi sono lo **stesso documento** del primo sotto altro nome, cioè il difetto di Lecco (sei
+documenti su un nome) visto dal lato opposto.
+
+⚠️ **Il danno non era il conteggio, era la citazione.** Un passo che compare quattro volte in
+un dossier si legge come quattro riscontri indipendenti, e il §9 del codebook di Fase 2 fa
+poggiare ogni codice non nullo su una citazione: lo strumento stava preparando, in silenzio,
+prove gonfiate di un fattore quattro proprio nei comuni con più file. Su Pesaro ne escludeva
+10, su Fermo 3.
+
+**Corretto** facendo filtrare la cache contro `fase2/accessibilita.csv`, che è l'esito della
+passata gated dall'autotest, e stampando ogni file scartato con il suo nome invece di
+scartarlo in silenzio. Dove `accessibilita.csv` manca, lo strumento **lo dichiara** e non
+finge di aver filtrato.
+
+*È lo stesso difetto di `--pubblica` in `scarica.py`*, che pubblicava 595 file perché si
+fidava del disco invece del manifest, e la lezione è la terza volta identica: **la fonte di
+verità è l'indice, non la cartella.** Il disco conserva anche ciò che abbiamo smesso di
+riconoscere, ed è giusto che lo conservi — ma uno strumento che lo legge a vista eredita tutti
+gli errori che abbiamo già corretto.
+
+#### Un sospetto che il controllo ha smentito, e vale registrarlo
+
+Lo stesso filtro escludeva **cinque PDF di Rimini** — `RelazioneDiPiano.pdf`,
+`EdificiDiValenzaStrategica.pdf`, `NormeComportamentali.pdf`, `Modulistica.pdf`,
+`Anagrafica.pdf` — mentre il manifest riconosce per Rimini soltanto un `.html` da 2.398
+caratteri. Sembrava la perdita di un piano intero, e ho smesso di costruire dossier per
+andare a vedere. **Non lo era:** in cache ognuno di quei file ha `pagine=1` e **0 caratteri**,
+cioè erano gusci salvati con estensione `.pdf`, ed erano stati spostati in `_superati/`
+correttamente. Rimini ha davvero soltanto un guscio, con `errore = html_povero … Causa DA
+ACCERTARE`, e in Fase 2 è `no_non_estraibile`.
+
+⚠️ Lo annoto perché **un controllo che smentisce il sospetto vale quanto uno che lo conferma**:
+senza questa riga, il prossimo che vede cinque PDF di Rimini in `_superati/` ripeterà la
+stessa indagine. Per il pilota Rimini era stato scelto come caso degenere e il suo posto è
+passato a **Lecco**, 11 pagine, il piano con testo più piccolo del corpus.
