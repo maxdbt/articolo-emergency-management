@@ -14,6 +14,28 @@ Pagine con testo in cache: **418**, su 13 file.
 
 ---
 
+## Dove il piano nomina le persone (§8.2)
+
+### `pop_disabilita`
+*8.2 - dove il piano nomina le persone, in qualunque forma*
+
+riscontri: **122** su 85 pagine distinte - termini: vulnerabil* (45), minor* (26), anzian* (14), fragil* (12), disabil* (8), non autosufficien* (5), persone con ridotta autonomia (2), ridotta autonomia (2)
+
+- **p. 3** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *vulnerabil**
+  > compone di due parti: una prima parte di carattere preliminare; che introduce al Piano di Emergenza ed alla materia della gestione del rischio territoriale, chiarendo sinteticamente i concetti di pericolosità, vulnerabilità e sensibilità, esposizione e rischio e contestualizza il Piano di Emergenza Comunale dai punto di vista normativo e programmatico; una seconda parte di analisi territoriale {costruzione del quadro
+- **p. 9** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *vulnerabil**
+  > a" di disastro che mette in evidenza come gli effetti della crisi {scatenata da un agente d'"mpatto} siano già potenzialmente insiti nel sistema sociale colpito, il quale manifeste, per così dire, una quota di vulnerabilità specifica per ogni emergenza„ 12,1 Definizione del «rischio" secondo i concetti di Pericolosità, Vulnerabilità ed Esposizione Appare utile chiarire che di "rischio» non si parla in termini assolut
+- **p. 13** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *vulnerabil**
+  > 'Area Strategia (o Sala Decisioni) nella quale afferiscono i soggetti preposti a prendere decisioni e di una Sala Operativa, strutturata in funzioni di supporto. È presieduto dal Sindaco. È ubicato in area non vulnerabile e di facile accesso. Manufatti, sistemi, infrastrutture o persone esposte sul territorio interessato dall'evento. Situazione di crisi derivante dal verificarsi -di eventi calamitosi. L'emergenza com
+- **p. 14** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *vulnerabil**
+  > abilità che categorie di elementi a rischio in un sito vengano danneggiate al verificarsi di un evento calamitoso in un arco temporale definito. II Rischio si calcola attraverso la valutazione di pericolosità, vulnerabilità ed esposizione, Tutto ciò che pub essere utilizzato nell'affrontare le situazioni di emergenza, in termini di materiali, mezzi, attrezzature, persone, strutture, ecc, È la figura professionale che
+- **p. 33** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *vulnerabil**
+  > gico e sismico, a procedure di stima e valutazione che verranno descritte nel prosieguo che si basano su conoscenze e procedure scientifiche che tengono conto dei dati censuari (istat, 2011) relativamente alla vulnerabilità del costruito e all'esposizione della popolazione con i dati di pericolosità desumibili dai centri di competenza nazionali (INGV} e dagli enti sovracomunali (ex AdB Liri-Garigliano•Volturno, Provi
+- **p. 35** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *minor**
+  > ortare per tipologia tali dati nei vari database cartografici* L'aggiornamento cartografico, con la viabilità principale aggiornata ha poi consentito di dividere il territorio comunale in elementi territoriali minori pari a 691 (isolati principali). Unità di Crisi Locali 11CL II territorio amministrativo del Comune di Avellino era organizzato sulla base di 7 circoscrizioni comunali; i PEC precedenti, infatti, avevano
+
+---
+
 ## Requisiti operativi (§5.3)
 
 ### `req_coordinamento`
@@ -329,9 +351,9 @@ riscontri: **1** su 1 pagine distinte - termini: salvavita (1)
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **233 su 418** (56%).
+Pagine intercettate da almeno un termine: **256 su 418** (61%).
 
-⚠️ Il complemento - **185 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **162 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

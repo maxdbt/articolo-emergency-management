@@ -1,0 +1,237 @@
+{
+ "comune": "Ancona",
+ "codificatore": "Sonnet, secondo codificatore cieco, lotto A",
+ "data_codifica": "2026-10-24",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Il piano elenca formati e canali accessibili (LIS, Braille, CAA, pagine web accessibili) ma tutti al 'dovranno', come indirizzo, e dichiara le misure per la disabilita' 'da definire' (F1: rinvio = codice minimo). Soggetto concreto solo per la Funzione sanita' che 'supporta le attivita' di informazione ... con particolare riguardo ai soggetti con fragilita''. Quindi 1, non 2.",
+   "citazioni": [
+    {
+     "pagina": 175,
+     "testo": "Per la comunicazione in tempo ordinario verso una utenza ampliata si dovranno utilizzare tra gli altri, scrittura Braille, audio video con traduzioni in LIS e sottotitolazione, testi in Comunicazione Alternativa Aumentativa (CAA)",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 384,
+     "testo": "s upporta le attività di informazione alla popolazione, con particolare riguardo ai soggetti con fragilità e alle loro famiglie",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 187,
+     "testo": "La presente pianificazione comunale di protezione civile comprende le attività di assistenza alla popolazione con fragilità sociale, disabilità e la tutela dei minori che sono da definire, in maniera coordinata con i servizi sociali comunali, i servizi sanitari territoriali e le associazioni di categoria delle persone con disabilità",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 1,
+   "motivo": "Stesse funzioni di supporto del modello di intervento che in altri piani valgono 2 (verifica presenza vulnerabili, volontari per assistiti a domicilio, evacuazione assistiti), ma qui il piano dichiara che l'assistenza alla disabilita' e' 'da definire' (F1) e rinvia a un allegato di indirizzi regionali. Scelgo 1 per R9. INCERTO 1/2: e' il punto piu' contestabile della mia codifica di Ancona.",
+   "citazioni": [
+    {
+     "pagina": 187,
+     "testo": "La presente pianificazione comunale di protezione civile comprende le attività di assistenza alla popolazione con fragilità sociale, disabilità e la tutela dei minori che sono da definire, in maniera coordinata con i servizi sociali comunali, i servizi sanitari territoriali e le associazioni di categoria delle persone con disabilità",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 388,
+     "testo": "coo rdina l’eventuale evacuazione degli assistiti in collaborazione con Organizzazioni di Volontariato locali",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 396,
+     "testo": "col labora nel contattare gli assistiti a domicilio, o loro familiari e supporta l’esecuzione dell’eventuale ordine di evacuazione",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Le strutture ricettive 'devono essere accessibili alle persone con disabilita'' (indirizzo, nessun soggetto) e la Funzione sanita' 'concorre ai criteri di scelta' dell'alloggio degli assistiti: ma l'assistenza e' 'da definire'. 1; incerto 1/2.",
+   "citazioni": [
+    {
+     "pagina": 243,
+     "testo": "Le aree di emergenza e le strutture ricettive devono essere accessibili alle persone con disabilità.",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 388,
+     "testo": "con corre ai criteri di scelta per l’idonea destinazione alloggiativa degli assistiti con disabilità o specifiche necessità",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Nominata solo come monitoraggio nello scenario black-out (forma passiva, senza responsabile) e come criticita' (dipendenza da apparecchi elettrici) e censimento da fare ('dovra''). Nessun protocollo. 1, non 0 perche' il tema e' nominato in modo specifico.",
+   "citazioni": [
+    {
+     "pagina": 144,
+     "testo": "Inoltre verrà attuato un continuo monitoraggio della situazione con particolare riferimento alle strutture sensibili, in particolare strutture socio sanitarie, nonché ai pazienti con apparecchiature elettromedicali a domicilio.",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 240,
+     "testo": "Il censimento dovrà considerare anche i soggetti dipendenti da app arecchiature elettromedicali a domicilio",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "C'e' la Funzione sanita'/assistenza sociale nel COC e il testo suggerisce di rinominarla 'e disabilita'' (rinomina solo suggerita = non fatta, §7.1). L'elenco di associazioni e' la Consulta REGIONALE (L.R. 18/1996), non un coordinamento comunale. Nessun coordinamento locale costituito dal Sindaco.",
+   "citazioni": [
+    {
+     "pagina": 239,
+     "testo": "si suggerisce di utilizzare una differente definizione per tale funzione, modificandola in funzione di supporto “Sanità – veterinaria – assistenza sociale – disabilità”",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 240,
+     "testo": "è stata istituita la Consulta regionale per la Disabilità (art. 6), di cui fanno parte le seguenti associazioni",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 1,
+   "motivo": "'Rete di supporto' compare 4 volte ma solo in testo di indirizzo: come criticita' assente ('l'assenza di una rete di supporto territoriale'), come 'dovra' curare i rapporti' e come rete che 'puo' essere rafforzata'. Nessun soggetto/procedura propri del comune. Incerto 0/1: l'assenza dichiarata vale come reperto, ma il requisito e' nominato come principio. Scelto 1 perche' 0 richiede che il piano non contenga nulla.",
+   "citazioni": [
+    {
+     "pagina": 238,
+     "testo": "l’assenza di una rete di supporto territoriale alle strutture comunali, individuata durante la fase di pianificazione",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 242,
+     "testo": "Tale rete di supporto può essere rafforzata attraverso la stipula di accordi formali di collaborazione per garantire l’assistenza e/o soccorso alle persone con disabilità in caso di em ergenza",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Censimento e protezione dei dati trattati a lungo (Garante, D.Lgs 196/2003, fonti dei dati) ma come inquadramento giuridico e indirizzo ('e' fondamentale', 'dovra considerare'). Operativamente: il Servizio sanitario e le Prefetture trasmettono i dati ai Comuni e la Funzione assistenza aggiorna il censimento dei soggetti vulnerabili (modello di intervento): potrebbe valere 2, ma il piano dice 'da definire'. Nessuna distinzione aggregato/personale ne' auto segnalazione. Incerto 1/2.",
+   "citazioni": [
+    {
+     "pagina": 239,
+     "testo": "Per poter pianificare un intervento nei confronti delle per sone con disabilità, Ł fondamentale conoscere dove vivono e quali sono le loro necessità specifiche. Per questa ragione Ł di particolare importanza avere un censimento delle persone disabili",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 188,
+     "testo": "il Servizio Sanitario Regionale e le Prefetture - Uffici Territoriali del Governo, riguardo alle vulnerabilità specifiche quali ad esempio: migranti, persone presso case rifugio, minori non accompagnati, trasmettono ai Comuni i dati della popolazione vulnerabile nel rispetto della normativa sulla privacy",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 386,
+     "testo": "aggi orna in tempo reale il censimento della popolazione presente nelle aree a rischio, con particolare riferimento ai soggetti vulnerabili",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Il piano pone come obiettivo 'l'identificazione delle risorse disponibili' (alloggi, mezzi di trasporto speciali, personale specializzato), cioe' tre voci ma come obiettivo da perseguire; nessun elenco di strutture sociosanitarie o alloggi senza barriere (le liste di alberghi/campeggi di p.14 sono statistica economica del territorio, non ricognizione di accessibilita'). Il 'campeggi' del dossier e' un falso positivo (statistica ATECO).",
+   "citazioni": [
+    {
+     "pagina": 188,
+     "testo": "l’identificazione delle risorse disponibili sul territorio di competenza per assicurare le necessità alla popolazione vulnerabile (ad esempio: alloggi, mezzi di trasporto speciali, personale specializzato)",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 1,
+   "motivo": "Il testo prescrive, in forma di indirizzo ('deve esistere', 'devono essere promosse'), versioni accessibili del piano (lingua dei segni, braille, file sonoro) e iniziative di diffusione: manca soggetto responsabile e manca un'azione gia' fatta. Riferimento alla pubblicazione sul sito ma senza L.4/2004.",
+   "citazioni": [
+    {
+     "pagina": 244,
+     "testo": "Il Piano di emergenza deve essere consultabile dalla popolazione, in forma cartacea direttamente nella sede del Comune oppure in formato elettronico dal sito web del Comune o tramite applicazione su smartphone, e per quanto attiene alle persone con disabilità deve esistere in versioni accessibili, quali lingua dei segni, in braille o in formato di file sonoro.",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 175,
+     "testo": "la realizzazione di pagine web sul sito internet istituzionale contenenti documenti digitali accessibili anche a persone con disabilità sensoriali (visiva ed uditiva) e a persone con disabilità cognitive",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    }
+   ]
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "Comunicazione in emergenza descritta (Funzione stampa, strumenti, tipi di pubblico incl. disabilita') ma al 'dovra' e come necessita' ('si sottolinea la necessita' che i Comuni prevedano ... procedure specifiche'). Nessun documento dedicato con fasi e azioni.",
+   "citazioni": [
+    {
+     "pagina": 242,
+     "testo": "A tal proposito si sottolinea la necessità che i Comuni prevedano n el piano di emergenza procedure specifiche per allertare, informare e comunicare con le persone con disabilità",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 205,
+     "testo": "il Comune dovrà identificare i propri obiettivi e procedere all’individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana, popolazione di lingua straniera, persone con disabilità, stakeholder, giornalisti)",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 1,
+   "motivo": "Solo 'Ulteriori suggerimenti' (corsi per operatori, incontri con persone con disabilita' e rappresentanti, esercitazioni con evacuazione): enunciato senza soggetto, tempi o attuazione. Non 0 perche' il tema e' nominato esplicitamente; non 2 perche' e' un suggerimento.",
+   "citazioni": [
+    {
+     "pagina": 244,
+     "testo": "Creare corsi per gli operatori di protezione civile sulle tecniche d i soccorso a persone con disabilità con relativo approfondimento sulle tipologie di disabilità esistenti",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 244,
+     "testo": "Organizzare incontri formativi e informativi che coinvolgano le pe rsone con disabilità e i loro rappresentanti circa il piano di emergenza comunale e i rischi presenti sul territorio, n onchØ esercitazioni e dimostrazioni pratiche che prevedano l’evacuazione",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    }
+   ]
+  },
+  "req_valutazione_necessita": {
+   "codice": 2,
+   "motivo": "Nel modello di intervento la Funzione sanita' 'favorisce, nelle strutture preposte all'accoglienza, la valutazione socio-sanitaria ... attraverso la scheda SVEI' e predispone una sede con psicologi e assistenti sociali: soggetto, luogo, strumento. Non 3 (nessun tempo/indicatore). La rinuncia a 2 per la clausola 'da definire' non mi pare applicabile: questa e' valutazione dei bisogni nelle strutture di accoglienza, non l'assistenza alla disabilita'. Incerto 1/2.",
+   "citazioni": [
+    {
+     "pagina": 388,
+     "testo": "favorisce, nelle strutture preposte all’accoglienza (aree e centri assistenza), la valutazione socio-sanitaria per le persone assistite attraverso l’utilizzo della scheda per la Valutazione delle esigenze immediate (SVEI)",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    },
+    {
+     "pagina": 388,
+     "testo": "p redispone una sede con psicologi, assistenti sociali, ogni altro tipo di personale idoneo per l’assistenza alla popolazione colpita",
+     "file": "Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC"
+    }
+   ]
+  }
+ },
+ "formati": {
+  "fmt_lis": "previsto_futuro",
+  "fmt_sottotitoli": "previsto_futuro",
+  "fmt_caa": "previsto_futuro",
+  "fmt_easy_to_read": "previsto_futuro",
+  "fmt_braille": "previsto_futuro",
+  "fmt_lingua_straniera": "previsto_futuro",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 1,
+  "tipo_uditiva": 1,
+  "tipo_visiva": 1,
+  "tipo_intellettiva": 1,
+  "tipo_sanitaria": 1
+ },
+ "lessico_datato": {
+  "presente": "si",
+  "termini": [
+   "invalidi (in 'invalidi da infortuni sul lavoro', p.239; borderline: descrive una categoria associativa)"
+  ]
+ },
+ "orientamento_misure": "assistenziale",
+ "confidenza": "media",
+ "note": "CASO F1 PURO: il piano scrive che le misure per fragilita'/disabilita' sono 'da definire' (p.187) e rinvia a 'Allegato 2' di indirizzi regionali (cap. 4.2.E e pp.236-244 del PDF); misure_rinviate=si. Tutto il capitolo sulla disabilita' (pp.238-244) e' linguaggio di indirizzo regionale (DGR Marche): 'si suggerisce', 'dovra', 'e' fortemente consigliato', 'Ulteriori suggerimenti', criticita' elencate = cio' che manca. Il modello di intervento (pp.384-408) e' testo identico a quello che ho visto per un altro comune marchigiano (candidato F2 template regionale). Formati: tutti previsto_futuro perche' al 'dovranno/devono' senza soggetto (p.175 LIS, sottotitoli, CAA, Braille, 'linguaggio semplificato' per easy-to-read; p.175 'deve essere pervista la traduzione in altre lingue'); la classificazione previsto_futuro vs prescritto per 'deve esistere' e' incerta. fmt_pittogrammi: 'Usa segnali semplici o simboli' (p.233) e' consiglio al soccorritore: assente. Il dossier segnala 'nessun riscontro' per easy_to_read: l'ho ricavato da 'linguaggio semplificato' (p.175). Falsi positivi smontati: prossimita (11 su 15 geografici, tra cui 'prossimita' da confini di altro stato' dello stabilimento Seveso), campeggi/villaggi turistici (statistica ATECO delle strutture ricettive, p.14), scuole/Chiesa (elenchi di edifici), 'invalidi' in ANMIC/ANICI/ANMIL/ANMIG (denominazioni di enti, §7.3: p.240) e la Consulta regionale (15 associazioni = L.R. 18/1996, non coordinamento comunale), 'garante' (parere del Garante privacy citato come norma), 'forma aggregata' (comuni associati), 'ossigeno' (inventario Seveso), 'elettromedicali' p.365 (negozi di ortopedia) e p.14 (conteggio esercizi), 'registro' (registri di volontari/mezzi), 'censimento della popolazione' (ISTAT/evacuati). Il piano contiene un elenco di enti (p.365) con nomi e indirizzi di negozi: non riportato. Tipi: tutti 1 perche' nominati nella tassonomia p.238 e collegati a formati o criticita' senza misura operativa comunale. Orientamento: misure assistenziali; il testo di indirizzo auspica 'protagonismo' e tavoli di lavoro partecipati (p.238, 242) ma sono indirizzi, non misure comunali."
+}

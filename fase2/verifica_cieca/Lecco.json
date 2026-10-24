@@ -1,0 +1,93 @@
+{
+ "comune": "Lecco",
+ "codificatore": "Sonnet, secondo codificatore cieco, lotto A",
+ "data_codifica": "2026-10-24",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": "nr",
+   "motivo": "In piani/ ci sono solo sei volantini 'Norme di comportamento' (11 pagine), non il piano comunale: l'assenza e' nostra, non del comune (R11). Non determinabile.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": "nr",
+   "motivo": "In piani/ ci sono solo sei volantini 'Norme di comportamento' (11 pagine), non il piano comunale: l'assenza e' nostra, non del comune (R11). Non determinabile.",
+   "citazioni": []
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": "nr",
+   "motivo": "In piani/ ci sono solo sei volantini 'Norme di comportamento' (11 pagine), non il piano comunale: l'assenza e' nostra, non del comune (R11). Non determinabile.",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": "nr",
+   "motivo": "In piani/ ci sono solo sei volantini 'Norme di comportamento' (11 pagine), non il piano comunale: l'assenza e' nostra, non del comune (R11). Non determinabile.",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": "nr",
+   "motivo": "In piani/ ci sono solo sei volantini 'Norme di comportamento' (11 pagine), non il piano comunale: l'assenza e' nostra, non del comune (R11). Non determinabile.",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": "nr",
+   "motivo": "In piani/ ci sono solo sei volantini 'Norme di comportamento' (11 pagine), non il piano comunale: l'assenza e' nostra, non del comune (R11). Non determinabile.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": "nr",
+   "motivo": "In piani/ ci sono solo sei volantini 'Norme di comportamento' (11 pagine), non il piano comunale: l'assenza e' nostra, non del comune (R11). Non determinabile.",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": "nr",
+   "motivo": "In piani/ ci sono solo sei volantini 'Norme di comportamento' (11 pagine), non il piano comunale: l'assenza e' nostra, non del comune (R11). Non determinabile.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": "nr",
+   "motivo": "In piani/ ci sono solo sei volantini 'Norme di comportamento' (11 pagine), non il piano comunale: l'assenza e' nostra, non del comune (R11). Non determinabile.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": "nr",
+   "motivo": "In piani/ ci sono solo sei volantini 'Norme di comportamento' (11 pagine), non il piano comunale: l'assenza e' nostra, non del comune (R11). Non determinabile.",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": "nr",
+   "motivo": "In piani/ ci sono solo sei volantini 'Norme di comportamento' (11 pagine), non il piano comunale: l'assenza e' nostra, non del comune (R11). Non determinabile.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": "nr",
+   "motivo": "In piani/ ci sono solo sei volantini 'Norme di comportamento' (11 pagine), non il piano comunale: l'assenza e' nostra, non del comune (R11). Non determinabile.",
+   "citazioni": []
+  }
+ },
+ "formati": {
+  "fmt_lis": "nr",
+  "fmt_sottotitoli": "nr",
+  "fmt_caa": "nr",
+  "fmt_easy_to_read": "nr",
+  "fmt_braille": "nr",
+  "fmt_lingua_straniera": "nr",
+  "fmt_pittogrammi": "nr",
+  "fmt_segnale_sonoro": "nr"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "lessico_datato": {
+  "presente": "nr",
+  "termini": []
+ },
+ "orientamento_misure": "nr",
+ "confidenza": "alta (sulla non-codificabilita)",
+ "note": "Corpus = 6 volantini di norme di comportamento (campagna nazionale tipo Io non rischio), 11 pagine. Nei volantini: 'Aiuta gli anziani e le persone con disabilita che si trovano nell'edificio' (p.2, Lecco_2024_02) e 'Verifica se vi sono persone che necessitano assistenza, in particolar modo bambini, anziani e persone disabili' (p.2, Lecco_2024_01): orientamento assistenziale, ma sono consigli al cittadino, non misure del comune (7.4/7.2) e non vale come codifica del piano. Il piano comunale non e' nel corpus: tutto nr."
+}

@@ -112,6 +112,20 @@ def main():
     w('> estrema, e la colonna `deg.` segnala i marginali degeneri, dove il '
       'kappa **non va letto**.')
     w('')
+    w('> ⚠️⚠️ **E un avvertimento sui pesi quadratici, che su QUESTO strumento '
+      'rendono i coefficienti ingannevoli.** Con quattro categorie il peso di')
+    w('> un disaccordo di un passo e 1 - 1/9 = **0,889**: un codificatore che '
+      'dice 1 dove l\'altro dice 2 conta quasi come un accordo. Ma il §6 del')
+    w('> codebook dice che **proprio quel passo** separa l\'adempimento '
+      'formale dalla pianificazione ed e «il discriminante del paper». I pesi')
+    w('> quadratici attenuano quindi esattamente l\'errore che qui conta piu '
+      'di tutti, e un AC1 «molto buono» puo convivere con un accordo esatto')
+    w('> del 40%. **La colonna da leggere su questo strumento e `esatto`**, e '
+      'il §3 di questo rapporto; il coefficiente pesato va riportato ma non')
+    w('> puo essere il numero di testa. Questo e il rovescio del paradosso di '
+      'Cohen: la' + ' dove il caso faceva sembrare cattivo un accordo '
+      'buono, qui il peso fa sembrare buono un accordo cattivo.')
+    w('')
 
     # ---- 1. per gruppo e per variabile, scala ordinale
     disaccordi = []

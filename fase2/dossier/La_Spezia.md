@@ -14,6 +14,28 @@ Pagine con testo in cache: **1894**, su 17 file.
 
 ---
 
+## Dove il piano nomina le persone (§8.2)
+
+### `pop_disabilita`
+*8.2 - dove il piano nomina le persone, in qualunque forma*
+
+riscontri: **396** su 271 pagine distinte - termini: vulnerabil* (125), anzian* (70), minor* (62), fragil* (61), disabil* (43), inclusiv* (17), non autosufficien* (6), specifiche necessita (5)
+
+- **p. 4** (`La-Spezia_2026_01_PianoDiProtezioneCivileComunale.pd`) - *vulnerabil**
+  > ...................................................... 111 0.5.1.5. Risorse Territoriali ............................................................................................................ 111 0.5.1.6. Risorse Vulnerabili ........................................................................................................... 111 0.5.1.7. Risorse potenzialmente coinvolte nelle aree di rischio ..........
+- **p. 5** (`La-Spezia_2026_01_PianoDiProtezioneCivileComunale.pd`) - *vulnerabil**
+  > oni sul patrimonio arboreo in contesto urbano ............................................ 267 1.3.0.3. Analisi pericolosità: il vento ............................................................................................. 269 1.3.0.4. Analisi vulnerabilità degli elemenƟ esposƟ: propensione al cedimento ......................... 273 1.3.0.5. Analisi del danno .................................................
+- **p. 8** (`La-Spezia_2026_01_PianoDiProtezioneCivileComunale.pd`) - *fragil**
+  > ari di utilizzo di IT-alert .................................................................................... 634 6.4.5. Messaggio IT-alert: il soggetto responsabile dell’invio del messaggio IT-alert ........ 634 6.5 Condizioni di fragilità ...................................................................................................... 639 6.6 Psicologia dell'Emergenza ....................................
+- **p. 8** (`La-Spezia_2026_01_PianoDiProtezioneCivileComunale.pd`) - *minor**
+  > ............................................................................... 550 5.8. PROCEDURA AREE PRIMO SOCCORSO .................................................................. 562 5.9. STATO DI EMERGENZA MINORI ................................................................................. 572 5.9.1. Linee guida ...........................................................................................
+- **p. 3** (`La-Spezia_2026_01_PianoDiProtezioneCivileComunale.pd`) - *fragil**
+  > ............................................... 43 0.2.4.10. Distribuzione di vademecum e materiali informaƟvi ...................................................... 43 0.2.4.11. Pianiﬁcazione d’emergenza per persone fragili e con speciﬁche necessità .................... 44 0.2.4.12. Pianiﬁcazione d’emergenza per la tutela degli animali ................................................... 49 0.2.5. STRUTTURA OPERA
+- **p. 4** (`La-Spezia_2026_01_PianoDiProtezioneCivileComunale.pd`) - *minor**
+  > ......... 113 0.6.2. AREE DI RICOVERO: FUNZIONE E CARATTERISTICHE .................................... 151 0.6.3. AREE DI AMMASSAMENTO: FUNZIONE E REQUISITI........................................ 159 0.6.4. AREA DEDICATA AI MINORI: CONTINUITÀ DIDATTICA E SUPPORTO PSICO- SOCIALE .......................................................................................................................... 163 0.6.5. AR
+
+---
+
 ## Requisiti operativi (§5.3)
 
 ### `req_coordinamento`
@@ -394,9 +416,9 @@ nessuno dei 10 termini datati compare.
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **745 su 1894** (39%).
+Pagine intercettate da almeno un termine: **838 su 1894** (44%).
 
-⚠️ Il complemento - **1149 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **1056 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

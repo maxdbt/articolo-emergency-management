@@ -119,6 +119,26 @@ REQUISITI = collections.OrderedDict([
          'area di accoglienza', 'aree di accoglienza'])),
 ])
 
+# ⚠️ DIFETTO 40. Il §8.2 del codebook prescrive un elenco di termini di
+# ricerca, e nella prima implementazione -- 231 termini organizzati per
+# requisito -- erano andati persi proprio i piu' importanti: su 231 nessuno era
+# `disabil*`, `specifiche necessita`, `fragil*`, `inclusiv*`, `anzian*` o
+# `vulnerabil*` come termine a se. La sonda non cercava la parola che nomina la
+# popolazione che questa ricerca studia, e i dossier risultavano muti proprio
+# sui piani che la trattano. Questo gruppo e' l'elenco del §8.2, alla lettera:
+# non si organizza per requisito, perche' serve a dire DOVE il piano parla
+# delle persone, prima di chiedersi che cosa preveda.
+POPOLAZIONE = collections.OrderedDict([
+    ('pop_disabilita', (
+        '8.2 - dove il piano nomina le persone, in qualunque forma',
+        ['disabil*', 'specifiche necessita', 'specifiche esigenze',
+         'esigenze specifiche', 'fragil*', 'non autosufficien*',
+         'inclusiv*', 'anzian*', 'minor*', 'vulnerabil*',
+         'persone con ridotta autonomia', 'ridotta autonomia',
+         'categorie vulnerabili', 'soggetti vulnerabili',
+         'popolazione vulnerabile', 'portatori di interesse'])),
+])
+
 OBIETTIVI = collections.OrderedDict([
     ('ob_accessibilita_informazioni', [
         'accessibilita', 'informazione accessibile', 'comprensibile',
@@ -186,6 +206,34 @@ def normalizza(s):
     """abbassa, toglie accenti e comprime gli spazi: la ricerca deve trovare
     'disabilità' scritto 'disabilita', 'DISABILITÀ' e 'disabilitÃ '."""
     return re.sub(r'\s+', ' ', senza_accenti(s))
+
+
+def pattern(termine):
+    """Il pattern di ricerca di UN termine, normalizzato.
+
+    ⚠️ Unica in tutto il progetto: `fase2_cerca.py` la importa da qui. Prima
+    aveva una regola propria -- sottostringa nuda -- e cercava nello stesso
+    corpus con criteri diversi dal dossier: 'LIS' vi corrispondeva a
+    'Legislazione' (difetto 39, trovato dal secondo codificatore cieco, che per
+    aggirarlo si era scritto uno script proprio). Due strumenti che interrogano
+    lo stesso corpus con due regole diverse sono un difetto in se'.
+
+    Regola: un termine che finisce con '*' e' un PREFISSO voluto ('sord*' deve
+    prendere sordo, sordi, sordita'); ogni altro si chiude con \\b, cosi' 'app'
+    prende "APP, ecc." e non "approvvigionamento" (difetto 38). Ritorna None
+    per un termine vuoto.
+    """
+    tn = normalizza(termine)
+    prefisso = tn.endswith('*')
+    nudo = tn.rstrip('* ').strip()
+    if not nudo:
+        return None
+    pat = re.escape(nudo)
+    if re.match(r'^[a-z0-9]', nudo):
+        pat = r'\b' + pat
+    if not prefisso and nudo[-1].isalnum():
+        pat = pat + r'\b'
+    return pat
 
 
 def file_ammessi():
@@ -259,15 +307,9 @@ def cerca(pagine, termini):
             # voluto ('sord*' deve prendere sordo, sordi, sordita'); tutti
             # gli altri si chiudono con \b, cosi' 'app' prende "APP, ecc." e
             # non "approvvigionamento".
-            prefisso = tn.endswith('*')
-            nudo = tn.rstrip('* ').strip()
-            if not nudo:
+            pat = pattern(tn)
+            if pat is None:
                 continue
-            pat = re.escape(nudo)
-            if re.match(r'^[a-z0-9]', nudo):
-                pat = r'\b' + pat
-            if not prefisso and nudo[-1].isalnum():
-                pat = pat + r'\b'
             for m in re.finditer(pat, norm):
                 a = max(0, m.start() - FINESTRA // 2)
                 estratto = re.sub(r'\s+', ' ',
@@ -303,7 +345,9 @@ def scrivi_dossier(comune, cartella):
     w('')
 
     toccate_tutte = set()
-    for titolo, gruppo in [('Requisiti operativi (§5.3)', REQUISITI),
+    for titolo, gruppo in [
+            ('Dove il piano nomina le persone (§8.2)', POPOLAZIONE),
+            ('Requisiti operativi (§5.3)', REQUISITI),
                            ('Obiettivi (§5.2)', OBIETTIVI),
                            ('Formati accessibili (§5.4)', FORMATI),
                            ('Tipi di disabilita (§5.4-bis)', TIPI)]:

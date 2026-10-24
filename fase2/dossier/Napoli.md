@@ -14,6 +14,28 @@ Pagine con testo in cache: **473**, su 2 file.
 
 ---
 
+## Dove il piano nomina le persone (§8.2)
+
+### `pop_disabilita`
+*8.2 - dove il piano nomina le persone, in qualunque forma*
+
+riscontri: **28** su 22 pagine distinte - termini: vulnerabil* (11), minor* (9), soggetti vulnerabili (3), non autosufficien* (3), fragil* (2)
+
+- **p. 256** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *minor**
+  > ondigliano 7 secondaria 2898 VIA MONTELLO Miano 7 secondaria 2899 VIA MONVISO Secondigliano 7 secondaria 2901 VIALE DELLE NEBULOSE Secondigliano 7 secondaria 2902 VIA NUOVO TEMPIO S.Pietro a Patierno 7 secondaria 2903 VIA PRIVATA DELL' ORSA MINORE Secondigliano 7 second aria 2904 VIA DELL' ORTIGARA Secondigliano 7 secondaria 2905 VIA DEGLI ORTOLANI S.Pietro a Patierno 7 secondaria 2906 VICO PACE Miano 7 secondaria 29
+- **p. 139** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *minor**
+  > Comando 3 Via De Giaxa Vincenzo 5 081 7957111 8 17959001 S.3.7.1.06 Polizia Locale: Settore Legale 3 Via Raimondi Pietro 19 081 7959133 081 7957290 S.3.7.1.07 Nucleo Mobilità Turistica 3 Via De Giaxa Vin cenzo 5 0817959029 S.3.7.1.08 Ufficio Minori 4 Via Poerio Alessandro 21 0810 172800 0817957232 S.3.7.1.09 Nucleo Interventi Speciali (NIS) 4 Via Poerio Alessandro 21 0817955208 0817952931 S.3.7.1.10 VIII U.O. Mercat
+- **p. 6** (`Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioI`) - *minor**
+  > ersone, le cose e il patrimonio ambientale- piani urgenti di emergenza contenenti le misure per la salvaguardia dell'incolumità delle popolazioni interessate, compreso il preallertamento, l'allarme e la messa in salvo preventiva. Di non minore rilievo, in riferimento alle attività ed ai provvedimenti da adottarsi per contrastare gli effetti dei fenomeni alluvionali, sono i contributi delle Direttive della Preside
+- **p. 6** (`Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioI`) - *vulnerabil**
+  > omma 5, ha inoltre stabilito che entro sei mesi dall'adozione dei provvedimenti citati, gli organi di protezione civile provvedano a predisporre, per le aree a rischio idrogeologico -con priorità assegnata a quelle in cui la maggiore vulnerabilità del territorio e' connessa con più elevati pericoli per le persone, le cose e il patrimonio ambientale- piani urgenti di emergenza contenenti le misure per la salvaguar
+- **p. 21** (`Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioI`) - *minor**
+  > i tombini), sulle forniture (interruzione per rottura condotte) e con fenomeni di allagamento delle strade, dei sottopassi e dei piani terreni e cantinati. Tali condizioni possono ingenerare anche frane con colate rapide di fango;  in caso di pioggia di minore intensità per periodi di tempo lunghi (arco temporale che supera le 6 ore), i dissesti più frequenti determinano frane, dilavamenti con invasione di fango
+- **p. 33** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *fragil**
+  > io, l’uso di tecniche agricole p oco rispettose dell’ambiente, l’estrazione di materiali dalle cave, di fluidi (acqua e gas) dal s ottosuolo, la mancata manutenzione dei costoni, dei versanti e dei corsi d’acqua, possono infatti aggravare l’instabilità e la fragilità del territorio. Il concetto di rischio idrogeologico esprime il num ero atteso di perdite di vite umane, di feriti, di danni a proprietà, di distru
+
+---
+
 ## Requisiti operativi (§5.3)
 
 ### `req_coordinamento`
@@ -294,9 +316,9 @@ riscontri: **2** su 2 pagine distinte - termini: ciech* (2)
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **149 su 473** (32%).
+Pagine intercettate da almeno un termine: **161 su 473** (34%).
 
-⚠️ Il complemento - **324 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **312 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

@@ -14,6 +14,28 @@ Pagine con testo in cache: **169**, su 1 file.
 
 ---
 
+## Dove il piano nomina le persone (§8.2)
+
+### `pop_disabilita`
+*8.2 - dove il piano nomina le persone, in qualunque forma*
+
+riscontri: **48** su 34 pagine distinte - termini: minor* (16), vulnerabil* (10), anzian* (7), disabil* (4), persone con ridotta autonomia (3), ridotta autonomia (3), non autosufficien* (3), fragil* (1)
+
+- **p. 3** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *vulnerabil**
+  > .................................................................................... 56 9.1 - Scenari di rischio ................................................................................................ 57 9.1.1 - Analisi della Vulnerabilità del sistema antropico e valutazione del Danno .................57 9.1.2 - Valutazione della Popolazione coinvolta sull’intero territorio comunale .....................6
+- **p. 29** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *minor**
+  > arpino nero (Ostrya carpinifolia), dove il cerro (Quercus cerris) è sempre più raro ed è molto più comune la roverella ( Quercus pubescens ), insieme a orniello ( Fraxinus ornus ), acero campestre ( Acer campestre ), olmo campestre ( Ulmus minor). Il carattere residuale di una certa "mediterraneità" di alcune formazioni è dato dalla presenza di Phyl lirea media, alaterno ( Rhamnus alaternus ), alloro ( Laurus nobi
+- **p. 22** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *minor**
+  > siderazione la di rezione del vento e la sua intens ità, giacché da questo (in quanto vettore di ossigeno) dipende l’evolu zione e la pericolosit à dell’incendio. Per quant o riguarda i venti le maggiori intensità, seppur a minor frequenza, sono ra ggiunte dal vento di NNE (“ Bora”) e dal vento di SE (Scirocco) che convogliano rispettivamente aria fr edda continentale settentrionale e aria calda e umida meridiona
+- **p. 25** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *minor**
+  > nviene la Typha angustifolia. La vegetazione pascolativa, rinveni bile anche lungo la fa lesia ma in situazio ni di stabilità si arricchisce di specie particolarm ente termofile: vedovino marittima ( Scabiosas marittima ), perlina minore (Bartsia trixago), lino spinato (Linum trigynum) e trifoglio angustifoglio (Trifolium angustifolium). - nelle zone più asciutte, assolate e calde, riparate dai venti freddi, è pr
+- **p. 112** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *minor**
+  > ariga: rischio molto elevato, nel periodo estivo, per la maggiore presenza di flora erbacea secca. Inoltre l’assenza di copertura arborea aumenta l’ev aporazione dei suoli. Difficoltà di spegnimento meno accentuata della precedente per minore quantità del combustibile. - Bosco deciduo misto : rischio alquanto elevato nel periodo estivo per la scarsa concentrazione d’acqua nei tessuti fogliari e la presenza di pia
+- **p. 23** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *minor**
+  > ustificano ambienti a maggiore energia del rilievo e, complessivamente, una incidenza del 30% delle aree con boschi o con colture arboree. La continuità del paesaggio è interrotta dalla valle del Fiume Foglia e quella minore del Torrente Arzilla. L’area collinare pesarese mostra indici climatic i compatibili con la s ua collocazione litoranea e con l’aumento delle quote e delle distanz e dal mare. Appartiene all
+
+---
+
 ## Requisiti operativi (§5.3)
 
 ### `req_coordinamento`
@@ -313,9 +335,9 @@ riscontri: **5** su 5 pagine distinte - termini: ossigen* (5)
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **104 su 169** (62%).
+Pagine intercettate da almeno un termine: **116 su 169** (69%).
 
-⚠️ Il complemento - **65 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **53 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

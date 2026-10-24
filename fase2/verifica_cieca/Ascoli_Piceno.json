@@ -1,0 +1,220 @@
+{
+ "comune": "Ascoli Piceno",
+ "codificatore": "Sonnet, secondo codificatore cieco, lotto A",
+ "data_codifica": "2026-10-24",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Codificato sul minore dei due oggetti (§5.2). Informazione alla popolazione: messaggistica profilata per disabilita' gia' descritta con sistema (app Municipium) e soggetto, sarebbe 2. Contenuti del piano: solo 'protocolli da sottoscrivere' con stakeholder per una 'divulgazione accessibile' (futuro, nessuna procedura) e nessuna misura sull'accessibilita' del documento: 1. Incerto 1/2, sceso per R9.",
+   "citazioni": [
+    {
+     "pagina": 4,
+     "testo": "la predisposizione protocolli da sottoscrive con gli stakeholder del territorio finalizzati all’implementazione di occasioni capillari, e diffuse nel tempo, per promuovere una divulgazione accessibile dei contenuti del presente Piano e delle azioni conseguenti, rispetto anche alle esigenze delle persone con disabilità",
+     "file": "Ascoli-Piceno_2025_02_Allegato0RelazioneIntroduttiva"
+    },
+    {
+     "pagina": 4,
+     "testo": "invio mirato a seconda dei dati di profilazione (ad esempio se esiste disabilità o altra vulnerabilità il sistema terrà conto di questo) in multipiattaforma",
+     "file": "Ascoli-Piceno_2025_02_Allegato0RelazioneIntroduttiva"
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "La Funzione Sanita' e assistenza sociale ha compiti con soggetto e azione per le persone con disabilita' (individuazione, contatto a domicilio, volontari per trasporto, supporto all'evacuazione), piu' Safety Card e schede di accessibilita' delle aree. Ci sarebbe l'allegato attuativo del livello 3 (Safety Card, schede), ma le schede sono modelli vuoti e la Safety Card e' strumento volontario: scendo a 2 (incerto 2/3).",
+   "citazioni": [
+    {
+     "pagina": 10,
+     "testo": "coo rdina l’eventuale evacuazione degli assistiti in collaborazione con Organizzazioni di Volontariato locali",
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento"
+    },
+    {
+     "pagina": 10,
+     "testo": "col labora nel contattare gli assistiti a domicilio, o loro familiari e supporta l’esecuzione dell’eventuale ordine di evacuazione",
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento"
+    },
+    {
+     "pagina": 10,
+     "testo": "verifica la disponibilità delle Organizzazioni di Volontariato locali, individuate in fase di pianificazione, per il trasporto e l’assistenza alle persone ricoverate nelle strutture sanitarie o assistiti nelle proprie abitazioni (es malati gravi, allettati, disabili, ecc.)",
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "C'e' un compito esplicito con soggetto: la Funzione sanita' concorre ai criteri di scelta della destinazione alloggiativa per assistiti con disabilita', e l'Allegato 6 prevede schede di criticita' di accessibilita' delle aree di ricovero. Non 3: nessun elenco di alloggi accessibili visibile (Allegato 3 'Tabelle e numeri' assente dal corpus).",
+   "citazioni": [
+    {
+     "pagina": 10,
+     "testo": "con corre ai criteri di scelta per l’idonea destinazione alloggiativa degli assistiti con disabilità o specifiche necessità",
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento"
+    },
+    {
+     "pagina": 2,
+     "testo": "SCHEDE CRITICITÀ E INDICAZIONI PER L’ACCESSIBILITÀ E SICUREZZA DELLE AREE DI RICOVERO",
+     "file": "Ascoli-Piceno_2025_05_Allegato6SchedeCriticita"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Nessun protocollo di continuita' o ripristino terapeutico: la Safety Card raccoglie piano terapeutico, farmaci ed elettromedicali come informazioni per i soccorritori e la Funzione sanita' predispone un servizio farmaceutico, ma niente sulla continuita' delle terapie delle persone. Incerto 1/2.",
+   "citazioni": [
+    {
+     "pagina": 2,
+     "testo": "le persone possono inserire informazioni rela6ve ai farmaci che assumono (piano terapeu6co), all’u6lizzo di ausili, apparecchi ele0romedicali, alimentazione (ad esempio per coloro che hanno un impianto PEG)",
+     "file": "Ascoli-Piceno_2025_07_Allegato8LaSafetyCard"
+    },
+    {
+     "pagina": 7,
+     "testo": "p redispone, se necessario, un servizio farmaceutico per l’emergenza",
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "Esiste la Funzione Sanita' e assistenza sociale nel COC e si prevedono convenzioni future con ETS, ma non un coordinamento locale con composizione (servizi sociosanitari + associazioni di rappresentanza delle persone con disabilita' + MMG). Le convenzioni sono al futuro.",
+   "citazioni": [
+    {
+     "pagina": 5,
+     "testo": "A seguito dell’adozione del PPCC saranno stabilite le modalità di coinvolgimento/collaborazione di enti del terzo settore ed altri portatori d’interesse per la condivisione di risorse materiali e immateriali",
+     "file": "Ascoli-Piceno_2025_08_Allegato9EsempioAtti"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 1,
+   "motivo": "Nessuna 'rete di supporto' nominata. Analogo funzionale: contatto con assistiti a domicilio o familiari con volontariato (Funzione sanita') e, nella Safety Card, i contatti dei familiari e degli assistenti personali. Non organizzata per quartiere/ambito, quindi 1. Incerto 0/1/2.",
+   "citazioni": [
+    {
+     "pagina": 10,
+     "testo": "col labora nel contattare gli assistiti a domicilio, o loro familiari e supporta l’esecuzione dell’eventuale ordine di evacuazione",
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento"
+    },
+    {
+     "pagina": 3,
+     "testo": "Famigliari conviventi e/o di riferimento [nome cognome contatto]",
+     "file": "Ascoli-Piceno_2025_07_Allegato8LaSafetyCard"
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 2,
+   "motivo": "Raccolta volontaria ('profilazione volontaria', cioe' auto segnalazione, nominata dal 2.2) tramite app e Safety Card, piu' compito della Funzione sanita' di individuare i cittadini con disabilita'. Soggetto e procedura: 2. Non 3 (nessuna distinzione aggregato/personale in pianificazione, nessuna scadenza di aggiornamento). Reperto: la Safety Card contiene dati sanitari nominativi volontari. Incerto 2/3.",
+   "citazioni": [
+    {
+     "pagina": 3,
+     "testo": "Procedure che consentano il supporto migliore alla popolazione con vulnerabilità, anche tramite profilazione volontaria , specifica formazione e preparazione tramite apposite “safety card”",
+     "file": "Ascoli-Piceno_2025_02_Allegato0RelazioneIntroduttiva"
+    },
+    {
+     "pagina": 9,
+     "testo": "s upporta l’individuazione dei cittadini coinvolti con particolare riferimento a quel li con disabilità permanenti o temporanee e con specifiche necessità sociosanitarie",
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento"
+    },
+    {
+     "pagina": 2,
+     "testo": "La scheda in formato Word editabile può essere scaricata proﬁlandosi sull’app Municipium.",
+     "file": "Ascoli-Piceno_2025_07_Allegato8LaSafetyCard"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Il piano nomina solo in forma programmatica i mezzi di trasporto per persone con disabilita' e le figure specializzate come contributi da acquisire con convenzioni future; manca ogni ricognizione di strutture sociosanitarie o alloggi senza barriere. LIMITE: Allegato 3 'Tabelle e numeri', Allegato 5 e la Relazione generale non sono nel corpus, quindi 1 e' un minimo e non un 0 certo; confidenza bassa.",
+   "citazioni": [
+    {
+     "pagina": 5,
+     "testo": "enti e associazioni potranno condividere: mezzi per il trasporto delle persone con disabilità; educatori e figure specializzate nell’assistenza/comunicazione con persone con disabilità; organizzazione di eventi informativi accessibili rivolti alla popolazione",
+     "file": "Ascoli-Piceno_2025_08_Allegato9EsempioAtti"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 1,
+   "motivo": "Sono previsti protocolli con stakeholder per divulgare in modo accessibile il piano e ci sono sistema GIS online e app, ma al futuro e senza la parte di accessibilita' della pubblicazione (nulla su L.4/2004, alt text, sottotitoli). La cartellonistica (Allegato 2) non e' nel corpus.",
+   "citazioni": [
+    {
+     "pagina": 4,
+     "testo": "promuovere una divulgazione accessibile dei contenuti del presente Piano e delle azioni conseguenti, rispetto anche alle esigenze delle persone con disabilità",
+     "file": "Ascoli-Piceno_2025_02_Allegato0RelazioneIntroduttiva"
+    }
+   ]
+  },
+  "req_piano_comunicazione": {
+   "codice": 2,
+   "motivo": "Il sistema di messaggistica multipiattaforma profilata e' descritto per uso ordinario ed emergenza, con soggetto (Amministrazione, piattaforma) e modalita' (SMS, notifiche vocali, mail). Non e' un documento specifico di comunicazione con fasi e azioni (rinvia alla relazione generale, assente), quindi non 3. Incerto 1/2.",
+   "citazioni": [
+    {
+     "pagina": 4,
+     "testo": "la piattaforma (MUNICIPIUM di Maggioli) consentirà di dare informazioni alla popolazione (che abbia deciso di profilarsi) con invio mirato a seconda dei dati di profilazione",
+     "file": "Ascoli-Piceno_2025_02_Allegato0RelazioneIntroduttiva"
+    },
+    {
+     "pagina": 4,
+     "testo": "tale sistema oltre alle operazioni in emergenza (anche per il cosiddetto fondamentale “early warning” ) e esercitazioni, potrà essere usato anche nelle informazioni alla popolazione correlate ad esempio a disagi",
+     "file": "Ascoli-Piceno_2025_02_Allegato0RelazioneIntroduttiva"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 3,
+   "motivo": "Allegato 7 e' un piano di formazione dedicato alla gestione inclusiva: destinatari, tre livelli, 10 moduli per tipo di disabilita', moduli di addestramento, aggiornamento annuale: soggetto, procedura, tempi e allegato attuativo = 3. Riserva: non dice che i formatori vengano dall'associazionismo delle persone con disabilita' ne' prevede esercitazioni con loro (parte esercitazioni solo generica). Incerto 2/3.",
+   "citazioni": [
+    {
+     "pagina": 3,
+     "testo": "Saranno pianificati corsi di aggiornamento annuali per le diverse professionalità con la stessa modalità. I moduli relativi al tema della sicurezza inclusiva prevedono attività di addestramento alla gestione dell’emergenza in presenza.",
+     "file": "Ascoli-Piceno_2025_06_Allegato7PianoDiFormazione"
+    },
+    {
+     "pagina": 4,
+     "testo": "Il modulo sulla sicurezza prevede 4 ore di attività esperienziale (max 30 partecipanti, replicabile).",
+     "file": "Ascoli-Piceno_2025_06_Allegato7PianoDiFormazione"
+    }
+   ]
+  },
+  "req_valutazione_necessita": {
+   "codice": 2,
+   "motivo": "La Funzione sanita' favorisce nelle strutture di accoglienza la valutazione socio-sanitaria con la scheda SVEI e predispone una sede con psicologi e assistenti sociali: soggetto, luogo e strumento. Non 3 (nessun tempo/indicatore) e il presidio non e' descritto in termini di infermieri ASL nelle aree di emergenza.",
+   "citazioni": [
+    {
+     "pagina": 10,
+     "testo": "favorisce, nelle strutture preposte all’accoglienza (aree e centri assistenza), la valutazione socio-sanitaria per le persone assistite attraverso l’utilizzo della scheda per la Valutazione delle esigenze immediate (SVEI)",
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento"
+    },
+    {
+     "pagina": 10,
+     "testo": "p redispone una sede con psicologi, assistenti sociali, ogni altro tipo di personale idoneo per l’assistenza alla popolazione colpita",
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento"
+    }
+   ]
+  }
+ },
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 2,
+  "tipo_uditiva": 1,
+  "tipo_visiva": 1,
+  "tipo_intellettiva": 1,
+  "tipo_sanitaria": 2
+ },
+ "lessico_datato": {
+  "presente": "no",
+  "termini": []
+ },
+ "orientamento_misure": "misto",
+ "confidenza": "media",
+ "note": "CORPUS PARZIALE: in piani/ ci sono 9 file (103 pagine: Elenco, Allegati 0,1,4,6,7,8,9,10). Mancano la Relazione generale, Allegato 2 (cartellonistica), 3 (tabelle e numeri), 5 (schede censimento aree) e gli Elab cartografici. Per questo req_censimento_risorse e req_informazione_sul_piano sono minimi, non zeri certi. Tipi: tipo_motoria=2 (trasporto con volontari di allettati/disabili, p.10 Allegato 4; schede accessibilita' aree; Allegato 1 p.19 'Per soccorrere un disabile motorio'); uditiva/visiva/intellettiva=1: nominate con consigli ai soccorritori (Allegato 1 pp.18-19) e moduli formativi (Allegato 7 pp.5-6), ma nessuna misura operativa del Comune specifica per tipo (niente LIS/SMS dedicati/segnale sonoro/CAA) e consigli a terzi non valgono come misura (§7.4); tipo_sanitaria=2 (allettati, malati gravi, specifiche necessita' sociosanitarie, servizio farmaceutico, Safety Card con elettromedicali): il dossier dava 'nessun riscontro' ma e' un falso negativo lessicale. fmt_lingua_straniera: 'tenendo in considerazione l'eventuale presenza di persone di lingua straniera' (Allegato 4 pp.13, 22, 30) e' attenzione generica non un formato tradotto: assente (borderline, stessa scelta fatta per Avellino). fmt_pittogrammi: 'Usa segnali semplici o simboli facilmente comprensibili' (Allegato 1 p.19) e' consiglio al soccorritore, non formato del piano: assente. Falsi positivi smontati: 'accessibilita' (19 riscontri: molti sono accessibilita' viaria delle aree, §7.2), 'segnaletica' (segnaletica stradale in nebbia), 'scuole' (edifici inagibili), 'registro'/'censimento della popolazione' (volontari, mezzi, popolazione evacuata), 'sollevatore' e 'carrozzina' nella Safety Card (fac-simile con dati fittizi, non copiati qui), 'coc/c.o.c.' non e' il coordinamento del 2.1.2. Il fac-simile della Safety Card contiene dati personali simulati: non riportati. Orientamento: misto, autoprotettivo (Safety Card compilata dalla persona, profilazione volontaria) piu' assistenziale (volontari, trasporto); nessun elemento partecipativo (rappresentanza o co-progettazione) oltre ai protocolli futuri con stakeholder."
+}

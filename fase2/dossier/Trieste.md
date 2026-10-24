@@ -14,6 +14,22 @@ Pagine con testo in cache: **59**, su 1 file.
 
 ---
 
+## Dove il piano nomina le persone (§8.2)
+
+### `pop_disabilita`
+*8.2 - dove il piano nomina le persone, in qualunque forma*
+
+riscontri: **3** su 3 pagine distinte - termini: minor* (3)
+
+- **p. 35** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *minor**
+  > . The measures for safeguarding the population against foreseeable events are aimed at moving them away from the danger areas, with particular regard to people with reduced autonomy (the elderly, the disabled, minors). For this purpose, the Mayor will give instructions to his/her Municipal Division of the Civil Protection Department with regard to assistance to be given to the population in the waiting areas and in t
+- **p. 47** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *minor**
+  > f underpasses or sewage and urban draining system-related crisis situations, especially if these concern pumping systems and water-draining systems, the clogging and possible overflowing of ditches, canals and minor streams without embankments, the sudden flooding of fords, underpasses or sections of ordinary roads. Particular attention must be paid to any temporary structures such as scaffolding, tents, suspended lo
+- **p. 41** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *minor**
+  > it). The regional monitoring networks are linked to both the national networks and to those of the neighbouring regions and nations of Austria and Slovenia in order to achieve a reliable assessment of both the minor earthquakes located within our region, as well as the events of a higher magnitude also in the cases of epicentres located outside the regional territory. The automatic detection of a tremor, carried out
+
+---
+
 ## Requisiti operativi (§5.3)
 
 ### `req_coordinamento`
@@ -187,9 +203,9 @@ nessuno dei 10 termini datati compare.
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **10 su 59** (17%).
+Pagine intercettate da almeno un termine: **13 su 59** (22%).
 
-⚠️ Il complemento - **49 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **46 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

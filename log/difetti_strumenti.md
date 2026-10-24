@@ -1642,3 +1642,74 @@ plausibili, 42 riscontri su un requisito di comunicazione non stupiscono — e s
 leggendo i passi uno per uno per codificare il primo comune. È la ragione per cui il §9.3
 prescrive un pilota su 8-10 piani invece di partire dai 76, e la ragione per cui la Fase 1 ha
 corretto il suo codebook 11 volte dopo il pilota e non durante la produzione.
+
+---
+
+### 39. `fase2_cerca.py` cercava per sottostringa, e «LIS» corrispondeva a «Legislazione»
+
+*24 ottobre 2026, trovato dal secondo codificatore cieco.*
+
+Il difetto 38 è stato corretto in `fase2_dossier.py` e **non** in `fase2_cerca.py`, che cercava
+`re.escape(termine)` nudo. Nella ricerca puntuale `LIS` corrispondeva quindi a
+«**L**eg**is**lazione», `app` ad «approvvigionamento». ⚠️ **Il difetto ha fatto deviare dal
+protocollo chi lo usava:** un codificatore si è scritto uno script proprio per aggirarlo, e un
+altro ha segnalato che `--finestra` veniva letto anche come termine di ricerca («TERMINE: 700»
+nell'output).
+
+Corretto promuovendo la costruzione del pattern a funzione unica, `pattern()`, che i due
+script ora condividono. *Lezione:* **due strumenti che interrogano lo stesso corpus con due
+regole diverse sono un difetto in sé**, a prescindere da quale delle due regole sia giusta —
+e correggerne uno solo è il modo di crearlo.
+
+---
+
+### 40. ⚠️ La sonda non cercava la parola «disabilità»
+
+*24 ottobre 2026. Il difetto più grave trovato in questo progetto, e l'ho trovato solo perché
+il secondo codificatore cieco ha segnalato che il dossier di un comune era «quasi muto su un
+piano che recepisce il decreto».*
+
+Il §8.2 del codebook di Fase 2 prescrive i termini di ricerca, ed è un elenco esplicito:
+
+> `disabil*`, `fragil*`, `non autosufficien*`, **`specifiche necessità`**, `inclusiv*`,
+> `anzian*`, `minor*`, `LIS`, `lingua dei segni`, `easy to read`, `CAA`, `braille`,
+> `sottotitol*`, `accessibil*`, `barriere architettoniche`, `SVEI`, …
+
+**Ne ho implementati 231, organizzati per requisito, e ho perso per strada proprio quelli.**
+Verificato: su 231 termini, **nessuno** è `disabil*`, `specifiche necessità`, `fragil*`,
+`inclusiv*`, `anzian*`, `minor*` o `vulnerabil*` come termine a sé. `disabil` compare soltanto
+dentro locuzioni composte — `disabilita motoria`, `trasporto di persone con disabilita` — e
+`specifiche necessità`, che è **la formula con cui il decreto nomina la popolazione che questa
+ricerca studia**, non compare mai.
+
+**Che cosa è costato.** I dossier sono sistematicamente incompleti sulla cosa che contano:
+
+- su un comune il dossier non intercettava il gruppo di chiamata per le utenze con un abitante
+  con disabilità, né il compito della funzione sanitaria che unisce SVEI e disabilità;
+- su un altro non intercettava le tre funzioni di supporto che trattano la disabilità;
+- su un altro ancora `tipo_sanitaria` risultava senza riscontri mentre due allegati parlano di
+  allettati, malati gravi, elettromedicali e PEG;
+- su un altro `fmt_easy_to_read` risultava a zero mentre il piano dice «linguaggio
+  semplificato».
+
+I codificatori ciechi hanno compensato con ricerche puntuali a mano, **e questo è a sua volta
+un problema**: hanno compensato in misura e in direzioni diverse, quindi una parte dei
+disaccordi fra i due codificatori non misura l'ambiguità della scala ma **la diversa capacità
+di rimediare a un difetto dello strumento**.
+
+**Conseguenze, dichiarate.**
+
+1. ⚠️ **La codifica del pilota va rifatta** dopo aver rigenerato i dossier con il lessico del
+   §8.2. I codici attuali restano in archivio come prima tornata, non si cancellano, ma non
+   sono la misura.
+2. ⚠️ **L'accordo del 24/10 non misura la riproducibilità della scala**: misura la
+   riproducibilità della scala *più* il rumore introdotto da un indice incompleto. Il suo
+   valore è diagnostico, non psicometrico, e il rapporto lo dice in testa.
+3. Il §8.2 era giusto e scritto prima. **Il difetto non è nel codebook, è nel fatto che non ho
+   verificato la mia implementazione contro il codebook** — che è lo stesso errore, in forma
+   di codice, delle citazioni prese da un nostro documento invece che dalla fonte (v1.25 su
+   Trieste, v1.27 sul colophon, il §5.4-bis sulla tassonomia «chiusa»). **Quarta volta.**
+
+*Come si evita la quinta:* un controllo automatico che confronti l'elenco dei termini
+implementati con l'elenco prescritto dal §8.2 e **falisca** se un termine prescritto non c'è.
+Scritto in `scripts/fase2_autotest.py` come verifica aggiuntiva.

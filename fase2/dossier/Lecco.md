@@ -14,6 +14,26 @@ Pagine con testo in cache: **11**, su 6 file.
 
 ---
 
+## Dove il piano nomina le persone (§8.2)
+
+### `pop_disabilita`
+*8.2 - dove il piano nomina le persone, in qualunque forma*
+
+riscontri: **5** su 3 pagine distinte - termini: disabil* (2), anzian* (2), vulnerabil* (1)
+
+- **p. 2** (`Lecco_2024_01_NormeDiComportamento.pdf`) - *anzian**
+  > este persone ai soccorritori; • Subito dopo allontana dall’area in frana. Può esservi il rischio di altri movimen del terreno; • Veriﬁca se vi sono persone che necessitano assistenza, in parcolar modo bambini, anziani e persone disabili; • Le frane possono spesso provocare la ro!ura di linee ele!riche, del gas e dell’acqua, insieme all’interruzione di strade e ferrovie. Segnala eventuali interruzioni alle aut
+- **p. 2** (`Lecco_2024_01_NormeDiComportamento.pdf`) - *disabil**
+  > ccorritori; • Subito dopo allontana dall’area in frana. Può esservi il rischio di altri movimen del terreno; • Veriﬁca se vi sono persone che necessitano assistenza, in parcolar modo bambini, anziani e persone disabili; • Le frane possono spesso provocare la ro!ura di linee ele!riche, del gas e dell’acqua, insieme all’interruzione di strade e ferrovie. Segnala eventuali interruzioni alle autorità competen;
+- **p. 1** (`Lecco_2024_02_NormeDiComportamento.pdf`) - *vulnerabil**
+  > i e ai pon, le strade con forte pendenza e in generale tu*e le zone più basse rispe*o al territorio circostante. • La forza dell’acqua può danneggiare anche gli ediﬁci e le infrastru*ure (pon, terrapieni, argini) e quelli più vulnerabili potrebbero cedere o crollare improvvisamente. Anche tu, con semplici azioni, puoi contribuire a ridurre il rischio alluvione: • Rispe*a l’ambiente e se vedi riﬁu ingombran
+- **p. 2** (`Lecco_2024_02_NormeDiComportamento.pdf`) - *disabil**
+  > la vita. • Non uscire assolutamente per me*ere al sicuro l’automobile. • Se  trovi in un locale seminterrato o al piano terra, sali ai piani superiori. • Evita l’ascensore: si può bloccare. • Aiuta gli anziani e le persone con disabilità che si trovano nell’ediﬁcio. • Chiudi il gas e disa+va l’impianto ele*rico. • Non toccare impian e apparecchi ele*rici con mani o piedi bagna. • Non bere acqua dal rubine*o
+- **p. 2** (`Lecco_2024_02_NormeDiComportamento.pdf`) - *anzian**
+  > al sicuro i beni: rischi la vita. • Non uscire assolutamente per me*ere al sicuro l’automobile. • Se  trovi in un locale seminterrato o al piano terra, sali ai piani superiori. • Evita l’ascensore: si può bloccare. • Aiuta gli anziani e le persone con disabilità che si trovano nell’ediﬁcio. • Chiudi il gas e disa+va l’impianto ele*rico. • Non toccare impian e apparecchi ele*rici con mani o piedi bagna. • No
+
+---
+
 ## Requisiti operativi (§5.3)
 
 ### `req_coordinamento`
@@ -175,9 +195,9 @@ nessuno dei 10 termini datati compare.
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **8 su 11** (73%).
+Pagine intercettate da almeno un termine: **10 su 11** (91%).
 
-⚠️ Il complemento - **3 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **1 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

@@ -42,14 +42,17 @@ def main(argv):
     pagine = fd.pagine_di(cartella, comune.replace('-', ' '))
     print('pagine lette: %d\n' % len(pagine))
     for t in termini:
-        tn = fd.normalizza(t)
+        pat = fd.pattern(t)
         print('=' * 72)
-        print('TERMINE: %s' % t)
+        print('TERMINE: %s   (pattern: %s)' % (t, pat))
         print('=' * 72)
+        if pat is None:
+            print('  termine vuoto, salto\n')
+            continue
         n_tot = 0
         for nome, n, testo in pagine:
             norm = fd.normalizza(testo)
-            for m in re.finditer(re.escape(tn), norm):
+            for m in re.finditer(pat, norm):
                 a = max(0, m.start() - finestra // 3)
                 est = re.sub(r'\s+', ' ', testo[a:a + finestra]).strip()
                 sys.stdout.buffer.write(

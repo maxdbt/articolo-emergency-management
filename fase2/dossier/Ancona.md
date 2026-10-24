@@ -14,6 +14,28 @@ Pagine con testo in cache: **407**, su 1 file.
 
 ---
 
+## Dove il piano nomina le persone (§8.2)
+
+### `pop_disabilita`
+*8.2 - dove il piano nomina le persone, in qualunque forma*
+
+riscontri: **126** su 68 pagine distinte - termini: disabil* (27), vulnerabil* (25), minor* (20), fragil* (16), anzian* (9), specifiche necessita (9), non autosufficien* (9), soggetti vulnerabili (3)
+
+- **p. 220** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *disabil**
+  > scire assolutamente per mettere al sicuro l’automobile. • Se ti trovi in un locale seminterrato o al piano terra, sali ai piani superiori. • Evita l’ascensore: si può bloccare. • Aiuta gli anziani e le persone con disabilità che si trovano nell’edificio. • Chiudi il gas e disattiva l’impianto elettrico. • Non toccare impianti e apparecchi elettrici con mani o piedi bagnati. • Non bere acqua dal rubinetto: potrebbe es
+- **p. 220** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *anzian**
+  > : rischi la vita. • Non uscire assolutamente per mettere al sicuro l’automobile. • Se ti trovi in un locale seminterrato o al piano terra, sali ai piani superiori. • Evita l’ascensore: si può bloccare. • Aiuta gli anziani e le persone con disabilità che si trovano nell’edificio. • Chiudi il gas e disattiva l’impianto elettrico. • Non toccare impianti e apparecchi elettrici con mani o piedi bagnati. • Non bere acqua d
+- **p. 221** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *disabil**
+  > orritori; • Subito dopo allontanati dall’area in frana. Può esservi il rischio di altri movimenti del terreno; • Verifica se vi sono persone che necessitano assistenza, in particolar modo bambini, anziani e persone disabili; • Le frane possono spesso provocare la rottura di linee elettriche, del gas e dell’acqua, insieme all’interruzione di strade e ferrovie. Segnala eventuali interruzioni alle autorità competenti; •
+- **p. 221** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *anzian**
+  > te persone ai soccorritori; • Subito dopo allontanati dall’area in frana. Può esservi il rischio di altri movimenti del terreno; • Verifica se vi sono persone che necessitano assistenza, in particolar modo bambini, anziani e persone disabili; • Le frane possono spesso provocare la rottura di linee elettriche, del gas e dell’acqua, insieme all’interruzione di strade e ferrovie. Segnala eventuali interruzioni alle auto
+- **p. 231** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *vulnerabil**
+  > frammenti impattando sui tetti degli edifici potrebbero causare danni, perforando i tetti stessi e i solai sottostanti, così determinando anche pericolo per le persone: pertanto, non disponendo di informazioni precise sulla vulnerabilità delle singole strutture, si può affermare che sono piø sicuri i piani piø bassi degli edifici; • All’interno degli edifici i posti strutturalmente più sicuri dove posizionarsi nel co
+- **p. 232** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *vulnerabil**
+  > venzione della tua Asl. Per avere informazioni attendibili e aggiornate sulla vaccinazione e sulla malattia • Informati se rientri nelle categorie a rischio per cui Ł consigliata la vaccinazione: alcuni soggetti sono piø vulnerabili di altri al virus • Ricorri alla vaccinazione solo dopo avere consultato il tuo medico o la tua Asl. La vaccinazione protegge dal virus, ma per alcuni soggetti può essere sconsigliata • C
+
+---
+
 ## Requisiti operativi (§5.3)
 
 ### `req_coordinamento`
@@ -408,9 +430,9 @@ riscontri: **8** su 8 pagine distinte - termini: elettromedical* (4), ossigen* (
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **265 su 407** (65%).
+Pagine intercettate da almeno un termine: **274 su 407** (67%).
 
-⚠️ Il complemento - **142 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **133 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

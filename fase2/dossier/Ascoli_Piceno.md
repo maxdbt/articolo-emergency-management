@@ -14,6 +14,28 @@ Pagine con testo in cache: **103**, su 9 file.
 
 ---
 
+## Dove il piano nomina le persone (§8.2)
+
+### `pop_disabilita`
+*8.2 - dove il piano nomina le persone, in qualunque forma*
+
+riscontri: **68** su 40 pagine distinte - termini: disabil* (18), vulnerabil* (11), specifiche necessita (7), inclusiv* (6), fragil* (6), non autosufficien* (6), anzian* (5), specifiche esigenze (2)
+
+- **p. 7** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *vulnerabil**
+  > informazioni; ➢ aggi orna costantemente gli scenari di rischio in base alle informazioni che riceve dai vari componenti del Sistema (es. SOUP, Prefettura, Volontariato, Cittadini, ecc…) ; ➢ i ndividua le zone più vulnerabili sul territorio alla luce dell’evolversi dei fenomeni; ➢ p ropone le varie soluzioni tecniche atte a prevenire i danni do vuti all’ eventuale evoluzione dell’evento, attivando il personale comunal
+- **p. 9** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *specifiche necessita*
+  > on la Funzione Censimento Danni a persone e cose ed il servizio Anagrafe Comunale; ➢ s upporta l’individuazione dei cittadini coinvolti con particolare riferimento a quel li con disabilità permanenti o temporanee e con specifiche necessità sociosanitarie; ➢ v erifica la disponibilità delle Organizzazioni di Volontariato locali, individuate in fase di pianificazione, per il trasporto e l’assistenza alle persone ricove
+- **p. 10** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *specifiche necessita*
+  > covero/Accoglienza e nelle eventuali strutture di ricovero per l’allestimento dei Posti Medici Avanzati PMA; ➢ con corre ai criteri di scelta per l’idonea destinazione alloggiativa degli assistiti con disabilità o specifiche necessità; ➢ f avorisce, nelle strutture preposte all’accoglienza (aree e centri assistenza), la valutazione socio-sanitaria per le persone assistite attraverso l’utilizzo della scheda per la Val
+- **p. 12** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *non autosufficien**
+  > i evacuazione della popolazione delle aree colpite e quelle a rischio; ➢ col labora con la Funzione Sanità, assistenza sociale e Veterinaria per l’invio di squadre di volontari sanitari presso le abitazioni delle persone non autosufficienti; ➢ col labora con la Funzione Tecnica e di Valutazione per garantire l’assistenza della popolazione evacuata nelle relative aree di ricovero; ➢ p rovvede al censimento della popol
+- **p. 18** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *disabil**
+  > dinamento e il mantenimento dei contatti tra il COC, insieme ad altri centri operativi eventualmente attivati, e la centrale dell’Emergenza Sanitaria di riferimento; ➢ con tribuisce alla segnalazione delle persone disabili disperse, ai fini delle operazioni di ricerca e salvataggio; ➢ col labora nelle attività di censimento dei feriti, dei dispersi, dei senza tetto e delle eventuali vittime in coordinamento con la Fu
+- **p. 19** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *fragil**
+  > e: − i l monitoraggio del territorio, − l a predisposizione delle aree di attesa e dei centri di accoglienza, − i l supporto all’evacuazione della popolazione con particolare attenzione ai bambini e alle persone fragili, compreso il loro spostamento dalle Aree di Attesa alle Aree e Strutture di Ricovero/Accoglienza; − l a diffusione delle comunicazioni alla popolazione; ➢ i nvia quindi i volontari richiesti dalle alt
+
+---
+
 ## Requisiti operativi (§5.3)
 
 ### `req_coordinamento`
@@ -321,9 +343,9 @@ nessuno dei 10 termini datati compare.
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **75 su 103** (73%).
+Pagine intercettate da almeno un termine: **78 su 103** (76%).
 
-⚠️ Il complemento - **28 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **25 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

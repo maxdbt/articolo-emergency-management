@@ -1,0 +1,219 @@
+{
+ "comune": "Avellino",
+ "codificatore": "Sonnet, secondo codificatore cieco, lotto A",
+ "data_codifica": "2026-10-24",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Esiste una campagna informativa dedicata alle persone con disabilita' (soggetto: Funzione F2), ma al futuro e senza formati; l'accessibilita' del piano stesso non e' trattata. Codificato sul minore dei due oggetti (R9): 1, non 2.",
+   "citazioni": [
+    {
+     "pagina": 26,
+     "testo": "La Funzione r-2 Sanità, Assistenza Sociale e Veterinaria provvederà a una specifica campagna di informazione dedicata alle persone con disabilità e fragilità, per garantire la massima efficienza in caso di emergenza",
+     "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz"
+    },
+    {
+     "pagina": 25,
+     "testo": "individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana, persone con disabilita, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate",
+     "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz"
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Misure con priorita' e soggetto: allontanamento con priorita' alle persone con ridotta autonomia, verifica del ricovero, squadre di volontari presso abitazioni di non autosufficienti, trasporto comunale della popolazione piu' debole. Non 3: nessun tempo/indicatore. Non 1: ci sono soggetti e azioni.",
+   "citazioni": [
+    {
+     "pagina": 15,
+     "testo": "le misure di salvaguardia consistono nell'allontanamento della popolazione dalla zona di pericolo, con priorità per le persone con ridotta autonomia, ovvero disabili* anziani, bambini",
+     "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz"
+    },
+    {
+     "pagina": 25,
+     "testo": "Verifica la presenza di inabili/fragili tra la popolazione colpita e provvede al loro aiuto e/o ricovero in caso di necessità",
+     "file": "Avellino_2024_03_1COCCentroOperativoComunale"
+    },
+    {
+     "pagina": 37,
+     "testo": "coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti",
+     "file": "Avellino_2024_05_3RIRischioMeteoIdrogeologico"
+    },
+    {
+     "pagina": 12,
+     "testo": "organizzare i mezzi di trasporto comunali per il trasferimento della popolazione più debole, dalle aree di attesa, alle aree di ricovero ed accoglienza",
+     "file": "Avellino_2024_04_2RSRischioSismico"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Il piano riconosce che le strutture di ricovero coperte sono insufficienti e che quelle per la popolazione vulnerabile 'andranno integrate' (futuro/indirizzo); l'unica attribuzione e' 'verifica il ricovero ... con particolare riguardo per i disabili/fragili', senza alloggi accessibili. Incerto 1/2; sceso per R9.",
+   "citazioni": [
+    {
+     "pagina": 64,
+     "testo": "Queste strutture risultano necessarie per quelle fasce di popolazione più vulnerabile {con fragilità disabilità, anziani, minori, ecc.} e andranno integrate immediatamente nel piano",
+     "file": "Avellino_2024_01_ElaboratoAParteGenerale"
+    },
+    {
+     "pagina": 25,
+     "testo": "Verifica il ricovero della popolazione da evacuare, comunicando eventuali necessità alla Prefettura, con particolare riguardo per i disabili/fragili",
+     "file": "Avellino_2024_03_1COCCentroOperativoComunale"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 2,
+   "motivo": "Compito esplicito di verifica dei soggetti con cure salvavita e fornitura di medicinali, piu' servizio farmaceutico e protocolli per urgenze mediche in capo a F2. Niente apparecchiature elettromedicali ne' protocolli riabilitativi, quindi non 3. Incerto 1/2: il soggetto nella pagina sismica e' implicito (COC).",
+   "citazioni": [
+    {
+     "pagina": 12,
+     "testo": "provvedere all'immediata verifica delle condizioni dei soggetti non autosufficienti o che necessitano di cure salvavita, per provvedere alla fornitura di medicinali e cure e i relativi supporti necessari",
+     "file": "Avellino_2024_04_2RSRischioSismico"
+    },
+    {
+     "pagina": 25,
+     "testo": "Predispone i protocolli procedurali per urgenze mediche in emergenza; Predispone un servizio farmaceutico per l'emergenza",
+     "file": "Avellino_2024_03_1COCCentroOperativoComunale"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "motivo": "Assistenza a disabilita' e fragilita' attuata in modo coordinato da F2, F3, F9 con servizi sociali, servizi sanitari territoriali e associazioni delle persone con disabilita' (tre-quattro delle cinque voci del 2.1.2; mancano i MMG). Non e' un coordinamento locale formalmente istituito: incerto 1/2. Testo verosimilmente da linee guida regionali.",
+   "citazioni": [
+    {
+     "pagina": 16,
+     "testo": "va garantita l'assistenza alla popolazione con fragilità sociale, con disabilità e la tutela dei minori; questa va attuata in maniera coordinata dalle funzioni F2, F3 e F9 con il supporto dei servizi sociali del comune di Avellino. interagendo con i servizi sanitari territoriali e le associazioni di categoria de le persone con disabilità",
+     "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 1,
+   "motivo": "Nessuna 'rete di supporto' nominata (i 25 riscontri di 'prossimita' sono geografici, §7.2). Esistono squadre di volontari presso le abitazioni dei non autosufficienti, analogo funzionale ma non organizzato come rete di quartiere. Incerto 0/1/2; scelto 1.",
+   "citazioni": [
+    {
+     "pagina": 37,
+     "testo": "coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti",
+     "file": "Avellino_2024_05_3RIRischioMeteoIdrogeologico"
+    },
+    {
+     "pagina": 13,
+     "testo": "relativi agli anziani ed alle persone non autosufficienti che necessitano di assistenza, programmando gli interventi con le associazioni di volontariato e in funzione dello scenario di rischio",
+     "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz"
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 2,
+   "motivo": "F2 'effettua e mantiene aggiornato il censimento' delle categorie vulnerabili e delle necessita' assistenziali, con riferimento alla privacy: soggetto e procedura. Manca la distinzione aggregato/personale e l'auto segnalazione, e un 'elenco dei cittadini' in tempo di pace e' non conforme al 2.2 (reperto). Incerto 1/2.",
+   "citazioni": [
+    {
+     "pagina": 25,
+     "testo": "Effettua e mantiene aggiornato il censimento delle categorie di popolazione vulnerabile presenti sul territorio comunale e delle specifiche necessità assistenziali in caso di emergenza",
+     "file": "Avellino_2024_03_1COCCentroOperativoComunale"
+    },
+    {
+     "pagina": 9,
+     "testo": "dovrà essere predisposto tempo di pace\" un elenco dei cittadini che hanno bisogno di un supporto ed il livello di autonomia per consentire un adeguato intervento in emergenza",
+     "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz"
+    },
+    {
+     "pagina": 16,
+     "testo": "nel rispetto della normativa sulla privacy, il Comune è in possesso dei dati sulla popolazione vulnerabile, in mancanza la funzione F2 {che aggiorna i dati periodicamente) richiede tali dati al Servizio Sanitario Regionale e alla Prefettura",
+     "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 2,
+   "motivo": "F2 identifica alloggi, mezzi di trasporto speciali e personale specializzato per la popolazione vulnerabile: soggetto e compito, ma senza strutture sociosanitarie ad alta intensita' ne' requisito di assenza di barriere, e senza elenco di risorse. Non 3.",
+   "citazioni": [
+    {
+     "pagina": 25,
+     "testo": "Identifica le risorse disponibili sul territorio di competenza (alloggi, mezzi di trasporto specialit personale specializzato) per le necessità della popolazione vulnerabile",
+     "file": "Avellino_2024_03_1COCCentroOperativoComunale"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 1,
+   "motivo": "Sono nominate forme di diffusione (depliant, App, sito web, cartellonistica) ma in elenco di azioni a breve termine/indirizzo, senza accessibilita' della pubblicazione (nulla su AgID, L.4/2004, alt text). Incerto 1/2.",
+   "citazioni": [
+    {
+     "pagina": 43,
+     "testo": "Informazione alla popolazione (deplionts, App, sito WEB, ecco; Identificazione con adeguata cartellonistica delle Aree di Emergenza del PEC",
+     "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz"
+    },
+    {
+     "pagina": 26,
+     "testo": "resta fondamentale l'identificazione attraverso adeguata cartellonistica delle Aree di Emergenza del PEC, il loro corretto utilizzo in emergenza, e la realizzazione e distribuzione di materiale informativo alla popolazione$ anche attraverso App o siti tematici dedicati",
+     "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz"
+    }
+   ]
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "C'e' una sezione 2.3 Informazione e Formazione con fase preventiva e di emergenza e l'individuazione dei tipi di pubblico (disabilita inclusa), ma non un documento specifico di comunicazione con fasi e azioni. Resta enunciato/programmatico.",
+   "citazioni": [
+    {
+     "pagina": 25,
+     "testo": "Il Comune inoltre identifica i propri obiettivi e procede all'individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana, persone con disabilita, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate",
+     "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Formazione ed esercitazioni sono trattate (par. 2.2, 2.3) ma in nessun passo con la disabilita' o l'inclusione come tema, ne' con associazioni di persone con disabilita' come formatori o partecipanti; la ricerca puntuale di 'disabil*' non lo intercetta. Confidenza media per copertura sonda 56%.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "Nessun presidio sociosanitario (infermieri ASL, assistenti sociali) nelle aree di emergenza ne' SVEI. Resta la verifica di F2 della presenza di fragili tra i colpiti e l'assistenza sanitaria nelle aree di attesa: analogo debole.",
+   "citazioni": [
+    {
+     "pagina": 25,
+     "testo": "Verifica la presenza di inabili/fragili tra la popolazione colpita e provvede al loro aiuto e/o ricovero in caso di necessità",
+     "file": "Avellino_2024_03_1COCCentroOperativoComunale"
+    },
+    {
+     "pagina": 17,
+     "testo": "coordina l'assistenza sanitaria presso le aree di attesa e di accoglienza",
+     "file": "Avellino_2024_06_4RIBRischioIncendiBoschiviEDiInterf"
+    }
+   ]
+  }
+ },
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 2,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 2
+ },
+ "lessico_datato": {
+  "presente": "si",
+  "termini": [
+   "portatori di handicap",
+   "inabili",
+   "patologie inabilitanti",
+   "diversamente abili"
+  ]
+ },
+ "orientamento_misure": "assistenziale",
+ "confidenza": "media",
+ "note": "13 file, 418 pagine, copertura sonda 56%. tipo_motoria=2: 'i volontari devono adoperarsi per aiutare l'evacuazione delle persone con difficoltà di deambulazione (diversamente abiti, anziani, ecc.)' (p.10, Avellino_2024_06_4RIBRischioIncendiBoschiviEDiInterf); tipo_sanitaria=2 sulle cure salvavita (p.12 sismico). Uditiva/visiva/intellettiva: nessun riscontro nemmeno con ricerca puntuale. fmt_lingua_straniera: unico riscontro (p.17 incendi, 'tenendo in considerazione l'eventuale presenza di persone di lingua straniera') e' un'attenzione generica, non un formato: assente (incerto). fmt_segnale_sonoro: la sirena compare solo nel PEE Seveso ME.RES (allarme generale, fuori perimetro): assente. Falsi positivi smontati: prossimita (25 riscontri tutti geografici), campeggi (aree di golena/incendi), presidio (territoriale/operativo), scuole (aree polifunzionali), accessibilita (viaria), censimento della popolazione (evacuati), banca dati (IFFI). Il testo delle funzioni F2/F3/F9 e' verosimilmente da linee guida regionali (DGR Campania 146/2018): F2 non applicata. Orientamento: persone con disabilita' sempre complemento oggetto (aiuto, ricovero, trasferimento); associazioni di categoria solo come interlocutori; nessun piano individuale."
+}

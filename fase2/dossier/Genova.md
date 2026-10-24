@@ -14,6 +14,28 @@ Pagine con testo in cache: **639**, su 8 file.
 
 ---
 
+## Dove il piano nomina le persone (§8.2)
+
+### `pop_disabilita`
+*8.2 - dove il piano nomina le persone, in qualunque forma*
+
+riscontri: **128** su 113 pagine distinte - termini: vulnerabil* (60), minor* (30), anzian* (14), specifiche necessita (6), fragil* (6), inclusiv* (5), disabil* (4), portatori di interesse (2)
+
+- **p. 4** (`Genova_2026_01_PianoDiProtezioneCivileComunaleRelazi`) - *specifiche necessita*
+  > dei piani di protezione civile”; Il Decreto del Capo Dipartimento n. 387 del 10 marzo 2025 “Indicazioni operative del Capo del Dipartimento per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità”; Il Decreto del Capo del Dipartimento n. 167 del 21 gennaio 2026 “Indicazioni operative in materia di soccorso e assistenza agli animali”; L’art. 6 della Legge Regione Liguri
+- **p. 132** (`Genova_2026_01_PianoDiProtezioneCivileComunaleRelazi`) - *anzian**
+  > essi al mare ........................................................................................................................................................................................- 46 - Scheda 10: Alloggi protetti per anziani e alloggi di inclusione sociale .........................................................................................................................................- 47 -
+- **p. 9** (`Genova_2026_08_SchemaOperativoPerOndateDiCaloreConEf`) - *anzian**
+  > Territoriali - Direttore Servizi alla Persona - Responsabile U.O. Comunicazione - Responsabile U.O. Servizi Civici - Responsabile Sezione Protezione Civile e Pubblica Incolumità - Responsabile del Dipartimento Assistenza Anziani dell’Azienda Sanitaria Genovese - Rappresentante delle Organizzazioni di Volontariato o loro delegati. Se ritenuto necessario, dopo la valutazione della situazione in atto, il Comitato Comu
+- **p. 11** (`Genova_2026_01_PianoDiProtezioneCivileComunaleRelazi`) - *vulnerabil**
+  > .............................................. - 10 - 2.2.2. Classificazione degli Elementi Esposti ....................................................................................... - 12 - 2.2.3. Caratterizzazione della Vulnerabilità ......................................................................................... - 13 - 2.2.4. Definizione del Danno potenziale ........................................
+- **p. 9** (`Genova_2026_02_PianoDiProtezioneCivileComunalePianoO`) - *vulnerabil**
+  > erni, con valore normativo e riconducibili all’individuazione della Pericolosità;  La mappatura e banche dati degli Elementi Esposti, sia di provenienza interna all’amministrazione sia di provenienza esterna, con eventual i informazioni riguardo la Vulnerabilità degli stessi;  La mappatura del Rischio conseguente le attività di definizione degli Scenari di Rischio svolte dagli uffici della Direzione Protezione C
+- **p. 2** (`Genova_2026_04_SchemaOperativoPerRischioNivologicoDC`) - *vulnerabil**
+  > ............................... - 8 - 1.4 MAPPATURA DELLA PERICOLOSITÀ .................................................................................................... - 10 - 1.5 CLASSIFICAZIONE DEGLI ELEMENTI ESPOSTI, DELLA VULNERABILITÀ E DEL DANNO .......................... - 10 - 1.6 DETERMINAZIONE DELLE CLASSI DI RISCHIO .....................................................................................
+
+---
+
 ## Requisiti operativi (§5.3)
 
 ### `req_coordinamento`
@@ -322,9 +344,9 @@ nessuno dei 10 termini datati compare.
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **424 su 639** (66%).
+Pagine intercettate da almeno un termine: **470 su 639** (74%).
 
-⚠️ Il complemento - **215 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **169 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

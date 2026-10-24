@@ -14,6 +14,28 @@ Pagine con testo in cache: **268**, su 5 file.
 
 ---
 
+## Dove il piano nomina le persone (§8.2)
+
+### `pop_disabilita`
+*8.2 - dove il piano nomina le persone, in qualunque forma*
+
+riscontri: **42** su 27 pagine distinte - termini: vulnerabil* (12), minor* (6), disabil* (6), anzian* (6), popolazione vulnerabile (4), fragil* (3), categorie vulnerabili (2), specifiche necessita (2)
+
+- **p. 6** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *minor**
+  > ato. La predisposizione di una costruzione a essere danneggiata si definisce, invece, vulnerabilità. Quanto più un edificio è vulnerabile, maggiori saranno le conseguenze di un terremoto, Infine, la maggiore o minore presenza di beni esposti al rischio, la possibilità cioè di subire la perdita di vite umane, danni economici e al patrimonio culturale, è definita esposizione. L'Italia ha una pericolosità sismica medio-
+- **p. 12** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *fragil**
+  > o disboscamento, l'uso di tecniche agricole poco rispettose dell'ambiente e la mancata manutenzione dei versanti e dei corsi d'acqua hanno sicuramente aggravato il dissesto e messo ulteriormente in evidenza la fragilità del territorio italiano, aumentando l'esposizione ai fenomeni e quindi il rischio stesso. Link utile: www.allertameteo.regione.marche.it/ REGIONE MARCHE CALLEPTA METEO-IOPO TI AVVISA CHE POTESTI TQOVA
+- **p. 4** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *disabil**
+  > O METEO-IDROGEOLOGICO Pag. 15 - 16 RISCHIO METEO-NEVE Pag. 17-18 RISCO INCENDI BOSCHIVI Pag. 19 - 20 RISCHIO INQUINAMENTO COSTIERO DA IDROCARBURI Pag. 21 - 33 ALTRE TIPOLOGIE DI RISCHIO Pag. 34 -35 EMERGENZA E DISABILITÀ Pag. 36 SEGNALETICA POPOLAZIONE Pag. 37 KIT Dl EMERGENZA IN CASO Dl EVACUAZIONE Pag. 38 SISTEMA Dl ALLERTAMENTO PER LA POPOLAZIONE NUMERO Dl EMERGENZA UNICO EUROPEO 112 Pag. 39 Pag. 40 - 41 CONTATTI
+- **p. 6** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *fragil**
+  > di vite umane, danni economici e al patrimonio culturale, è definita esposizione. L'Italia ha una pericolosità sismica medio-alta (per frequenza e intensità dei fenomeni), una vulnerabilità molto elevata (per fragilità del patrimonio edilizio, infrastrutturale, industriale, produttivo e dei servizi) e un'esposizione altissima (per densità abitativa e presenza di un patrimonio storico, artistico e monumentale unico a
+- **p. 6** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *vulnerabil**
+  > RISCHIO SISMICO II rischio sismico determinato dalla combinazione di pericolosità, vulnerabilità ed esposizione è la misura dei danni attesi in un intervallo di tempo, in base al tipo di sismicità, di resistenza delle costruzioni e di antropizzazione (natura, qualità e quantità dei beni esposti). La pericolosità sismica di un territorio è data dalla frequenza e dalla forza dei terremoti che lo interessano, ovvero da
+- **p. 16** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *anzian**
+  > DURANTE LE NEVICATE: • Evita di circolare sulla rete stradale se non per reali e urgenti necessità; • verifica le piccole esigenze di famigliari con particolari problematiche (anziani, bambini, ecc.) e cerca di risolverle evitando di sovraccaricare gli enti preposti alla gestione dell'emergenza; • contatta i numeri telefonici di soccorso solo in caso di situazioni che comportano un effettivo pericolo; • tieniti aggi
+
+---
+
 ## Requisiti operativi (§5.3)
 
 ### `req_coordinamento`
@@ -334,9 +356,9 @@ riscontri: **7** su 7 pagine distinte - termini: ossigen* (4), elettromedical* (
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **133 su 268** (50%).
+Pagine intercettate da almeno un termine: **142 su 268** (53%).
 
-⚠️ Il complemento - **135 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **126 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima
