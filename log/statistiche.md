@@ -247,8 +247,8 @@ Un ostacolo tecnico riduce la probabilità di trovare prove *di qualunque cosa*:
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 62 | 57% |
-| robots_blocco | 18 | 17% |
+| nessuno | 59 | 54% |
+| robots_blocco | 21 | 19% |
 | spa_javascript | 8 | 7% |
 | waf_403 | 8 | 7% |
 | sito_in_migrazione | 6 | 6% |

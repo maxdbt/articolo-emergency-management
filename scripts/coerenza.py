@@ -377,6 +377,83 @@ RE_RISERVATO = re.compile(r'^[|]\s*`(\d{6})`\s*\|\s*([^|]+?)\s*\|\s*$',
                           re.MULTILINE)
 
 
+def file_di_piano_acquisiti():
+    """Quanti file di piano il manifest riconosce, per comune normalizzato.
+
+    ⚠️ La normalizzazione serve: il manifest nomina le cartelle senza accenti
+    e con il trattino (`Forli`, `Reggio-nell-Emilia`) mentre i record usano il
+    nome vero. Un primo tentativo di questo conteggio, fatto indovinando i
+    nomi di cartella, dichiarava zero file su cinque comuni che ne hanno
+    centinaia di pagine."""
+    import csv
+    import unicodedata
+
+    def chiave(n):
+        n = unicodedata.normalize('NFD', str(n))
+        n = ''.join(c for c in n if unicodedata.category(c) != 'Mn')
+        return re.sub(r'[^a-z0-9]', '', n.lower())
+
+    conta = {}
+    percorso = os.path.join('piani', '_manifest.csv')
+    if not os.path.isfile(percorso):
+        return None
+    with io.open(percorso, encoding='utf-8-sig') as fh:
+        for r in csv.DictReader(fh, delimiter=';'):
+            f = (r.get('file') or '').replace('\\', '/')
+            if r.get('esito') != 'pubblicato' or not f.startswith('piani/'):
+                continue
+            parti = f.split('/')
+            if len(parti) < 3:
+                continue
+            k = chiave(parti[1])
+            conta[k] = conta.get(k, 0) + 1
+    return conta
+
+
+def controlla_acquisizione():
+    """Un comune con file di piano ENUMERATI e NULLA acquisito deve dichiarare
+    un ostacolo. Vedi il verbale del 25/10/2026: senza questo controllo, tre
+    comuni affermavano insieme di non avere ostacoli e di non avere documenti,
+    e in nessuna tabella si distinguevano da un comune letto davvero."""
+    import unicodedata
+
+    def chiave(n):
+        n = unicodedata.normalize('NFD', str(n))
+        n = ''.join(c for c in n if unicodedata.category(c) != 'Mn')
+        return re.sub(r'[^a-z0-9]', '', n.lower())
+
+    import glob
+    record = []
+    for p in sorted(glob.glob(os.path.join('raccolta', '*.json'))):
+        try:
+            with io.open(p, encoding='utf-8') as fh:
+                record.append(json.load(fh))
+        except Exception:
+            continue
+    acq = file_di_piano_acquisiti()
+    if acq is None:
+        return [('AVV', 'acquisizione_senza_manifest',
+                 'piani/_manifest.csv assente: il controllo '
+                 'enumerati-contro-acquisiti non e\' stato esercitato')]
+    esiti = []
+    for d in record:
+        n = intero(d.get('piano_n_file'))
+        if not n or n <= 0:
+            continue
+        if acq.get(chiave(d.get('comune')), 0) > 0:
+            continue
+        ost = (d.get('ostacoli_tecnici') or '').strip()
+        if ost in ('', 'nessuno'):
+            esiti.append(('ERR', 'enumerati_senza_ostacolo',
+                          '%s: piano_n_file = %d ma nessun file di piano nel '
+                          'manifest e ostacoli_tecnici = %r. Se non abbiamo '
+                          'acquisito nulla, l\'ostacolo va dichiarato: '
+                          'altrimenti un limite nostro si traveste da dato '
+                          'sul comune (R11).'
+                          % (d.get('comune'), n, ost or 'vuoto')))
+    return esiti
+
+
 def controlla_riserva():
     """I comuni della riserva non devono comparire per nome nel codebook.
 
@@ -466,6 +543,17 @@ def main():
     # La riserva e' un vincolo sul CODEBOOK, non sui record: si controlla una
     # volta, non per comune, e solo quando si guarda la codifica vera.
     if cartella == 'raccolta':
+        esiti_acq = controlla_acquisizione()
+        if esiti_acq:
+            dettaglio.append('### Acquisizione: enumerati e non acquisiti')
+            dettaglio.append('')
+            for sev, regola, msg in esiti_acq:
+                if sev == 'ERR':
+                    tot_err += 1
+                else:
+                    tot_avv += 1
+                dettaglio.append('- **[%s]** `%s` - %s' % (sev, regola, msg))
+            dettaglio.append('')
         for sev, regola, msg in controlla_riserva():
             tot_err += 1
             dettaglio.append('### Riserva di verifica')
