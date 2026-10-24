@@ -6,19 +6,22 @@ Generato da `scripts/ocr_scansioni.py`. Nessuna richiesta di rete: lavora sui fi
 
 | Comune | documento | pagine | lette | caratteri | esito |
 |---|---|---|---|---|---|
-| Caserta | `Caserta_2015_01_133631057141OOgraficoPianoEvacuazioneEmergenza.pdf` | 1 | 1 | 24 | senza esito: testo vuoto |
-| Caserta | `Caserta_2015_03_PianoComunalePerLaGestioneDelleEmergenze1.pdf` | 130 | 130 | 142771 | riuscito |
-| Firenze | `Firenze_2024_02_C24CartaOperativaAIB.pdf` | 1 | 1 | 130 | senza esito: testo vuoto |
-| Firenze | `Firenze_2024_03_C26CartaAreeEmergenza.pdf` | 1 | 1 | 2835 | riuscito |
-| Firenze | `Firenze_2024_05_C28AreeDiAttesaDallaPopolazione.pdf` | 1 | 1 | 836 | riuscito |
-| Firenze | `Firenze_2024_06_C29AreaDiAmmassamentoSoccorritoriERisorse.pdf` | 1 | 1 | 354 | riuscito |
-| Firenze | `Firenze_2024_07_C30CartaCentriDiAccoglienzaTemporanea.pdf` | 1 | 1 | 644 | riuscito |
-| Firenze | `Firenze_2024_08_C32CartaSediDiAssocazioniDiVolontariatoDiProte.pdf` | 1 | 1 | 1366 | riuscito |
-| Massa | `Massa_2024_13_SolvayChimicaItaliaMsALL12.pdf` | 2 | 2 | 2764 | riuscito |
-| Massa | `Massa_2024_14_SolvayChimicaItaliaMsALL13.pdf` | 1 | 1 | 932 | riuscito |
-| Massa | `Massa_2024_17_SolvayChimicaItaliaMsALL4.pdf` | 1 | 1 | 26 | senza esito: testo vuoto |
-| Venezia | `Venezia_2026_05_Allegato4PEEPortoMarghera.pdf` | 122 | 122 | 183731 | riuscito |
+| Alessandria | `P001000669-003000-C1.pdf` | 1 | 1 | 1166 | riuscito |
+| Alessandria | `P001000669-004000-C2.pdf` | 1 | 1 | 1165 | riuscito |
+| Alessandria | `P001000669-005000-TavA.pdf` | 1 | 1 | 164 | senza esito: testo vuoto |
+| Alessandria | `P001000669-006000-TavA1.pdf` | 1 | 1 | 353 | riuscito |
+| Alessandria | `P001000669-007000-TavA2-2.pdf` | 1 | 1 | 286 | riuscito |
+| Alessandria | `P001000669-008000-TavA3.pdf` | 1 | 1 | 409 | riuscito |
+| Alessandria | `P001000669-009000-TavA4.pdf` | 1 | 1 | 340 | riuscito |
+| Alessandria | `P001000669-010000-TavB.pdf` | 1 | 1 | 729 | riuscito |
+| Alessandria | `P001000669-017000-TavD1.pdf` | 1 | 1 | 596 | riuscito |
+| Alessandria | `P001000669-018000-TavD2-Tanaro.pdf` | 1 | 1 | 604 | riuscito |
+| Alessandria | `P001000669-019000-TavD3-Bormida.pdf` | 1 | 1 | 613 | riuscito |
+| Alessandria | `P001000669-020000-TavD4-RioLovassina.pdf` | 1 | 1 | 412 | riuscito |
+| Alessandria | `P001000669-021000-TavD5-RioLoreto.pdf` | 1 | 1 | 375 | riuscito |
+| Alessandria | `P001000669-022000-TavolaD.pdf` | 1 | 1 | 578 | riuscito |
+| Novara | `Novara_2025_01_TestoPianoProtezioneCivile.pdf` | 133 | 133 | 8114 | riuscito |
 
-9 riusciti, 3 senza esito, 44 gia' presenti e non rifatti.
+14 riusciti, 1 senza esito, 56 gia' presenti e non rifatti.
 
 I testi stanno accanto ai documenti come `<documento>.ocr.txt` e `fase2_accessibilita.py` li usa da se' per la sonda dei termini, lasciando `testo_estraibile = no_scansione` perche' il documento del comune resta una scansione.

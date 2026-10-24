@@ -14,7 +14,7 @@ contenuto c'è e ci manca per un dettaglio tecnico.
 | comune | file | che cosa è successo |
 |---|---|---|
 | **Barletta** | `Wetransfer...PianoEmergenzaComunale2023...` | **0 byte.** Il download da WeTransfer non ha prodotto nulla. Barletta resta senza piano acquisito |
-| **Novara** | `testoPianoProtezioneCivile.pdf` | **PDF troncato**: 2,1 MB senza `%%EOF` né `startxref`. L'ho **riparato** con pymupdf e ne ho recuperate 133 pagine, ma la riparazione perde alcune immagini e la riga di manifest lo dichiara (`ricetta = recupero_manuale+riparato_pymupdf`). Una copia integra sarebbe meglio |
+| **Novara** | `testoPianoProtezioneCivile.pdf` | **PDF troncato e NON recuperabile.** 2,1 MB senza `%%EOF` né `startxref`. Ho provato a ripararlo e **non ha funzionato**: il troncamento ha portato via **i font**, non solo la tabella degli oggetti (`pdftotext` dice «font resource is not a dictionary», «No font in show»). Senza font né l'estrazione né l'OCR possono produrre il testo: l'OCR della versione riparata ha reso 61 caratteri a pagina di puro rumore. ⚠️ **Serve una copia integra**: è l'unica via |
 
 L'originale troncato di Novara è conservato in `piani/_superati/Novara/` con suffisso
 `.troncato`: non si cancella, è il reperto di che cosa è arrivato.
