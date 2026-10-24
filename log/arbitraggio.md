@@ -1073,3 +1073,135 @@ Prima, `materiali_comunicativi` poggiava su un giudizio non riproducibile — ed
 che due codificatori ciechi non concordavano. Ora ogni record ha, accanto al codice, la prova
 che lo regge: quanti file nominano il comune su quanti leggibili, quale colophon, e quali
 comuni non si possono valutare affatto.
+
+---
+
+# Il pilota della Fase 2 — 24 ottobre 2026
+
+**Dieci piani, scelti per massima varianza e non a sorte**, come il §9.3 della bozza
+prescrive. La scelta e il suo motivo, perché il campione del pilota non è un campione e va
+dichiarato come tale:
+
+| comune | perché è nel pilota |
+|---|---|
+| **Ancona**, **Ascoli Piceno** | i due marchigiani del 2025, **dopo** le linee guida regionali sulla disabilità del giugno 2024 |
+| **Pesaro** (2023), **Fermo** (2022) | gli altri due marchigiani, che quelle linee guida **precedono**: è l'esperimento naturale dentro la regione |
+| **Genova** | `coinvolgimento_disabili = 2`, il più alto, e piano post-decreto: serviva a vedere la cella «processo presente» |
+| **La Spezia** | il piano più grande del corpus, 1894 pagine: prova di carico |
+| **Napoli** | il più vecchio (2012), controllo pre-decreto |
+| **Avellino** | dominato dall'OCR: due terzi del testo viene dalle scansioni |
+| **Trieste** | copertura della sonda più bassa: il caso «zero pagine pertinenti» |
+| **Lecco** | il piano con meno testo, 11 pagine: caso degenere |
+
+*Rimini era stato scelto come caso degenere e sostituito da Lecco: i suoi «PDF» hanno zero
+caratteri, erano gusci con estensione `.pdf` già spostati in `_superati/`, e non è
+codificabile.*
+
+## Che cosa il pilota ha cambiato nello strumento
+
+**Quattro difetti, due dei quali spingevano i codici verso l'alto.** Nessuno era visibile nei
+numeri aggregati; tutti sono emersi leggendo i passi per codificare.
+
+1. **Difetto 37** — il dossier leggeva la cache a vista e includeva i file **superati**. Su
+   Fermo tre copie dello stesso documento da 164 pagine: ogni passo compariva quattro volte,
+   e un passo ripetuto quattro volte in un dossier si legge come quattro prove indipendenti.
+2. **Difetto 38** — la sonda apriva solo il confine sinistro: `\bapp` prendeva
+   «**app**rovvigionamento», `social` prendeva «assistenti **social**i», `garante` prendeva
+   «**garante**ndolo». Su Ascoli Piceno `req_informazione_sul_piano` passava da 15 riscontri
+   veri a 42. ⚠️ **Lo strumento stava per spingere verso l'alto tutti i requisiti di tutti i
+   76 comuni, cioè nella direzione che fa comodo alla tesi.**
+3. Nel correggerlo: **`invalid*` intercettava «patologie con effetti invalidanti»**, che è la
+   formula **neutra del decreto**. Un comune che cita l'atto alla lettera risultava con
+   lessico datato.
+4. **`fase2_eleggibilita.py`**, scritto dopo Lecco, ha avuto a sua volta un difetto:
+   dichiarava `nessun_testo` su cinque comuni con centinaia di pagine, perché il manifest
+   nomina le cartelle «Ascoli-Piceno» e `accessibilita.csv` «Ascoli Piceno». Una bandiera
+   falsa su un diagnostico di eleggibilità è peggio di nessun diagnostico, perché inviterebbe
+   a mettere `nr` dove il testo c'è.
+
+**E il §7 è passato da sette voci previste a una trentina trovate**, ognuna con il caso
+d'origine. La classe più insidiosa è quella dei **nomi propri negli allegati censuari**, che
+colpisce in proporzione alla mole del censimento e quindi penalizza l'interpretazione proprio
+dei piani più documentati.
+
+## I tre reperti che il pilota consegna all'analisi
+
+### 1. Ancona e Ascoli Piceno: lo stesso template, due esiti opposti
+
+I due condividono **il medesimo testo operativo marchigiano** — la parte dei modelli di
+intervento è identica, SVEI compresa — e la differenza è tutta in ciò che ciascuno vi ha
+aggiunto. **Ascoli** tre allegati che attuano: un piano di formazione in moduli per tipo di
+disabilità, una safety card personale, schede sull'accessibilità delle aree di emergenza, più
+la profilazione volontaria dei cittadini. **Ancona** un capitolo dottrinale di sette pagine al
+futuro deontico, che elenca fra le criticità proprio le cose che mancano.
+
+**La prova non è un giudizio, è un rapporto:** la p. 243 di Ancona prescrive di mappare le aree
+di emergenza con i requisiti di accessibilità e i servizi igienici accessibili, e **0 delle 58
+schede d'area ne ha uno.** La distinzione fra prescrivere e pianificare, che il §6 colloca fra
+il codice 1 e il 2, qui è misurata su un denominatore invece di essere asserita.
+
+⚠️ **E il template sposta i codici.** La SVEI sta nel testo regionale, identica nei due comuni:
+`req_valutazione_necessita = 3` in entrambi è corretto — la misura c'è — ma **non è un atto
+autonomo del comune**, e nell'analisi va trattato come effetto del template (F2), non come
+variazione fra comuni. Lo stesso vale per i marchigiani che restano da codificare.
+
+### 2. L'inclusività non è un asse unico: ce ne sono almeno due
+
+| comune | recepimento organizzativo | accessibilità comunicativa |
+|---|---|---|
+| **Genova** 2026 | alto: coordinamento locale, SVEI, governo del dato con CAD e AgID | **zero**: nessuno degli otto formati |
+| **Ascoli Piceno** 2025 | medio | alta su formazione, **ma LIS, sottotitoli e braille a zero** |
+| **La Spezia** 2026 | medio | **alta e per canale**: audio, alta leggibilità, sottotitoli, lingua dei segni |
+| **Avellino** 2024 | medio | zero |
+
+Genova è un piano del 2026 che cita il decreto, ne traduce il §2.1.2 in un compito numerato e
+raccoglie le schede SVEI, e **non prevede un solo formato accessibile**, benché il §2.2 del
+decreto nomini espressamente LIS, CAA ed easy to read. Ascoli Piceno ha un modulo formativo
+intero sulle persone sorde **e non prevede la LIS**.
+
+> **Se il profilo regge sui 76, la Fase 2 non misura una «inclusività» e non va sommata in un
+> indice unico.** Misura almeno due dimensioni indipendenti, e la decisione va presa **prima**
+> dell'analisi, non dopo aver visto quale indice dà il risultato migliore. È il punto 9.2 della
+> bozza, che il pilota rende urgente.
+
+### 3. Il caso modale, e la cella centrale del disegno
+
+**Avellino** è il profilo che probabilmente domina i 76: un piano grande, recente,
+tecnicamente competente, **operativo su tutto ciò che non riguarda le persone con specifiche
+necessità** e a zero su tutto ciò che le riguarda. Non è scritto male: è scritto per una
+popolazione indifferenziata.
+
+**La Spezia** è l'esemplare della cella che l'ipotesi sostantiva vuole testare: piano del 2026,
+contenuto il più ricco del corpus, e `coinvolgimento_disabili = 0` in Fase 1 — **nessuna
+associazione di rappresentanza ha partecipato**. È il «recepimento tecnocratico» nella sua
+forma più pura. ⚠️ E il coinvolgimento della Fase 1 **non predice** il contenuto: Genova ha
+coinvolgimento 2 e somma 17, La Spezia ha 0 e somma 17.
+
+## Due campi da sistemare prima dei 76
+
+- **`ob_applicabilita_misure` vale 2 in nove casi su nove.** Costante, quindi senza
+  informazione: ogni piano di protezione civile ha misure di tutela con soggetto e procedura, e
+  nessuno le gradua fino a tempi e indicatori. O si riscrive il criterio del 3 in modo
+  raggiungibile, o si dichiara requisito di soglia e si tiene fuori dalla somma.
+- **`req_coordinamento` vale 2 in sette casi su nove**, perché il COC con la funzione «sanità e
+  assistenza sociale» esiste in ogni piano italiano dal Metodo Augustus. La variabile
+  informativa non è il codice ma **`componenti_decreto_nominate`**, che va da 0 (Trieste,
+  Napoli) a 5 (Ancona, ma nel capitolo di indirizzo): va promosso a variabile propria.
+
+## Che cosa resta aperto, dichiarato
+
+1. **Il punteggio aggregato** (§9.2), ora con un argomento in più: vedi reperto 2.
+2. **`nr` non è zero.** Il quadro esclude i `nr` dalla somma e dichiara il denominatore, perché
+   sommarli come zero attribuirebbe al comune un deficit nostro (R11). Due somme con `su`
+   diverso **non sono confrontabili**, e l'analisi deve dirlo.
+3. **Doppia codifica cieca** sul pilota, con un modello diverso, come il §8.5 prescrive: la
+   scala 0-3 è più interpretativa di quelle della Fase 1, e il confine 1/2 — che è il
+   discriminante del paper — non è ancora stato messo alla prova da un secondo codificatore.
+   **Da fare prima dei 76, non dopo.**
+4. **Pesaro**: `req_censimento_risorse` a confidenza bassa per i 26 `.p7m` e gli archivi non
+   interamente in cache. Va riaperto.
+5. **I quattro comuni FVG**: denominatore delle pagine da dimezzare, e sonda da riaprire sul
+   lessico inglese prima di codificare uno zero.
+6. **Lecco**: `piano_n_file = 6` in Fase 1 conta sei volantini di norme di comportamento come
+   file di piano. Il campo misura ciò che abbiamo acquisito e non mente, ma per la Fase 2 è
+   fuorviante. Una correzione in Fase 1 richiede il suo verbale e non è stata fatta qui.

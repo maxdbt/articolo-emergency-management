@@ -1,5 +1,38 @@
 # Runbook — che cosa resta da fare, e perché va fatto in locale
 
+## Stato al 24 ottobre 2026 — la Fase 2 e' cominciata
+
+**Il decreto e' stato verificato sulla fonte** (23/10) e il codebook di Fase 2 e' alla
+versione **0.2**: i §5.2 e §5.3 sono rinumerati sull'articolato reale, un requisito su otto
+e' stato eliminato perche' non esiste nel decreto, e il PDF ufficiale e' archiviato in
+`bibliografia/fonti/`.
+
+**Il pilota su 10 piani e' chiuso** (24/10). I record stanno in `fase2/codifica/*.json`, il
+quadro in `fase2/QUADRO_codifica.md` (generato), il verbale in `log/arbitraggio.md`.
+Strumenti nuovi: `fase2_dossier.py`, `fase2_cerca.py`, `fase2_eleggibilita.py`,
+`fase2_quadro.py`.
+
+**Quattro difetti trovati dal pilota**, due dei quali spingevano i codici verso l'alto: voci
+**37** e **38** di `log/difetti_strumenti.md`. E il §7 del codebook di Fase 2 e' passato da
+sette falsi positivi previsti a una trentina trovati.
+
+⚠️ **I 66 comuni restanti non si codificano ancora.** Prima vanno chiuse tre cose, nell'ordine:
+
+1. **La doppia codifica cieca del pilota** con un modello diverso (§8.5). La scala 0-3 e' piu'
+   interpretativa di quelle della Fase 1 e il confine 1/2 -- che e' il discriminante del paper
+   -- non e' ancora stato messo alla prova da un secondo codificatore.
+2. **Le due decisioni sui campi senza varianza**: `ob_applicabilita_misure` vale 2 in nove casi
+   su nove, `req_coordinamento` in sette su nove.
+3. **La decisione sul punteggio aggregato** (§9.2), che il pilota rende urgente: Genova e La
+   Spezia mostrano che recepimento organizzativo e accessibilita' comunicativa sono due assi
+   indipendenti, e sommarli in un indice unico perderebbe il reperto.
+
+**Da fare a mano** (nulla di bloccante): i 14 file di `RECUPERO_MANUALE.md`, e L'Aquila, dove
+il piano e' stato LOCALIZZATO ma l'API richiede un token che l'ambiente ha negato -- ostacolo
+nostro, R11, nessun codice cambia.
+
+---
+
 Stato al **19 ottobre 2026**: **Fase 1 chiusa, 109 comuni su 109.** Codebook v1.24,
 `scripts/coerenza.py` a 0 errori e 0 avvisi, `censimento_fase1.csv` e `log/statistiche.md`
 rigenerati, analisi in `RISULTATI_fase1.md`, sintesi in `SINTESI_esecutiva.md`.
