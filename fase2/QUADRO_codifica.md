@@ -1,0 +1,87 @@
+# Quadro della codifica di Fase 2
+
+**GENERATO** da `scripts/fase2_quadro.py`: non si modifica a mano, si modificano i JSON in `fase2/codifica/` e si rigenera.
+
+Comuni codificati: **10**.
+
+> ⚠️ **La somma e' non pesata e i `nr` sono esclusi, non contati come zero.** Un `nr` dice che non abbiamo guardato, non che il comune
+> non ha fatto: sommarlo come zero gli attribuirebbe un deficit nostro, che e' R11. La colonna `su` dichiara su quanti campi la
+> somma e' calcolata, e due somme con `su` diverso non sono confrontabili.
+
+## Requisiti (§5.3), scala 0-3
+
+| comune | anno | p/p | F1 | coordiname | reti_suppo | dati | censimento | informazio | piano_comu | formazione | valutazion | somma | su |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Genova | 2026 | post | 2 | 2 | 1 | 3 | 2 | 2 | 3 | 2 | 2 | **17** | 8 |
+| La Spezia | 2026 | post | 0 | 2 | 2 | 1 | 2 | 2 | 3 | 2 | 3 | **17** | 8 |
+| Ascoli Piceno | 2025 | pre | 1 | 2 | 0 | 3 | 1 | 2 | 2 | 3 | 3 | **16** | 8 |
+| Fermo | 2022 | pre | 0 | 2 | 1 | 2 | 2 | 2 | 2 | 1 | 1 | **13** | 8 |
+| Ancona | 2025 | post | 0 | 2 | 1 | 1 | 1 | 1 | 2 | 1 | 3 | **12** | 8 |
+| Avellino | 2024 | pre | 0 | 2 | 0 | 1 | 1 | 2 | 2 | 2 | 1 | **11** | 8 |
+| Pesaro | 2023 | pre | 0 | 2 | 0 | 1 | 1 | 1 | 2 | 1 | 2 | **10** | 8 |
+| Napoli | 2012 | pre | 0 | 1 | 0 | 1 | 0 | 1 | 2 | 1 | 1 | **7** | 8 |
+| Trieste | 2024 | pre | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 1 | 0 | **4** | 8 |
+| Lecco | 2024 | pre | 0 | nr | nr | nr | nr | nr | nr | nr | nr | - | 0 |
+
+## Obiettivi (§5.2), scala 0-3
+
+| comune | accessibilit | applicabilit | sistemazione | continuita_t | somma |
+|---|---|---|---|---|---|
+| Ancona | 1 | 2 | 1 | 1 | **5** |
+| Ascoli Piceno | 3 | 2 | 2 | 1 | **8** |
+| Avellino | 1 | 2 | 2 | 0 | **5** |
+| Fermo | 1 | 2 | 1 | 2 | **6** |
+| Genova | 1 | 2 | 2 | 1 | **6** |
+| La Spezia | 3 | 2 | 2 | 2 | **9** |
+| Lecco | nr | nr | nr | nr | - |
+| Napoli | 1 | 2 | 2 | 0 | **5** |
+| Pesaro | 1 | 2 | 2 | 1 | **6** |
+| Trieste | 0 | 1 | 2 | 0 | **3** |
+
+## Formati accessibili (§5.4)
+
+`pr` = prescritto · `pa` = prescritto_attuato · `as` = assente · `nr` = non rilevato
+
+| comune | lis | sottotito | caa | easy_to_r | braille | lingua_st | pittogram | segnale_s | n. pr |
+|---|---|---|---|---|---|---|---|---|---|
+| Ancona | pr | pr | pr | as | pr | pr | as | as | 5 |
+| Ascoli Piceno | as | as | as | as | as | pr | pr | as | 2 |
+| Avellino | as | as | as | as | as | pr | as | as | 1 |
+| Fermo | as | as | as | as | as | pr | as | as | 1 |
+| Genova | as | as | as | as | as | pr | as | as | 1 |
+| La Spezia | pr | pr | as | pr | as | pr | pr | pr | 6 |
+| Lecco | nr | nr | nr | nr | nr | nr | nr | nr | 0 |
+| Napoli | as | as | as | as | as | as | as | as | 0 |
+| Pesaro | as | as | as | as | as | pr | as | as | 1 |
+| Trieste | as | as | as | as | as | as | as | as | 0 |
+
+## Tipi di disabilita (§5.4-bis), scala 0-3
+
+| comune | motoria | uditiva | visiva | intellettiv | sanitaria | somma | nominati |
+|---|---|---|---|---|---|---|---|
+| Ancona | 1 | 1 | 1 | 1 | 1 | **5** | 5 |
+| Ascoli Piceno | 3 | 2 | 2 | 2 | 0 | **9** | 4 |
+| Avellino | 0 | 0 | 0 | 0 | 0 | **0** | 0 |
+| Fermo | 1 | 0 | 0 | 1 | 2 | **4** | 3 |
+| Genova | 0 | 0 | 0 | 1 | 0 | **1** | 1 |
+| La Spezia | 2 | 3 | 3 | 2 | 2 | **12** | 5 |
+| Lecco | nr | nr | nr | nr | nr | - | 0 |
+| Napoli | 0 | 0 | 0 | 0 | 0 | **0** | 0 |
+| Pesaro | 0 | 0 | 0 | 0 | 0 | **0** | 0 |
+| Trieste | 0 | 0 | 0 | 0 | 0 | **0** | 0 |
+
+## Qualita della codifica
+
+| comune | pagine | copertura sonda | confidenza | template |
+|---|---|---|---|---|
+| Ancona | 407 | 65% | alta | si |
+| Ascoli Piceno | 103 | 73% | media-alta | None |
+| Avellino | 418 | 56% | media | no |
+| Fermo | 268 | 50% | media-alta | parziale |
+| Genova | 639 | 66% | alta | no |
+| La Spezia | 1894 | 39% | media-alta | no |
+| Lecco | 11 | 73% | alta | nr |
+| Napoli | 473 | 32% | media | no |
+| Pesaro | 169 | 62% | media | parziale |
+| Trieste | 59 | 17% | alta | si |
+

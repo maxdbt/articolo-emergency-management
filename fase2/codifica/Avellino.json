@@ -1,0 +1,50 @@
+{
+ "id_comune": "064008",
+ "comune": "Avellino",
+ "regione": "Campania",
+ "piano_anno": "2024",
+ "piano_pre_post_2025": "pre",
+ "coinvolgimento_disabili_fase1": 0,
+
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "pagine_totali": 418,
+ "n_file": 13,
+ "pagine_intercettate_sonda": 233,
+ "codificatore": "Opus 5 (primo codificatore), pilota",
+ "data_codifica": "2026-10-24",
+ "codebook_versione": "FASE2 bozza 0.2 (post-verifica del decreto del 23/10)",
+ "nota_acquisizione": "Caso del pilota scelto come DOMINATO DALL'OCR: 387.151 caratteri da estrazione diretta e 774.768 da OCR delle scansioni, cioe' due terzi del testo viene dall'OCR fatto il 20/10. Senza quell'OCR questo comune avrebbe avuto un terzo del suo contenuto, e i codici sarebbero stati piu' bassi. E' la prova che l'OCR non era un lusso.",
+
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {"codice": 1, "motivo": "14 riscontri, di cui 7 il titolo 'norme di comportamento' e 4 'accessibilita' non verificati come riferiti all'informazione. Nessun formato accessibile. Enunciato.", "citazioni": []},
+  "ob_applicabilita_misure": {"codice": 2, "motivo": "189 riscontri su 112 pagine, con le persone non autosufficienti nominate 5 volte dentro procedure di funzione. Non 3: nessun tempo, risorsa o indicatore dedicato.", "citazioni": []},
+  "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "87 riscontri: aree di accoglienza individuate (16), ricovero (33), tendopoli, posti letto. Pianificazione operativa per la popolazione generale, nessun attributo di accessibilita'.", "citazioni": []},
+  "ob_continuita_terapeutica": {"codice": 0, "motivo": "Sei riscontri complessivi (apparecchiature 2, farmaci 2, terapi* 2), nessuno verificato come continuita' terapeutica, e un solo riscontro di 'salvavita' nei tipi. Nessun protocollo, nessuna procedura per apparecchiature elettromedicali a domicilio.", "citazioni": []}
+ },
+
+ "requisiti": {
+  "req_coordinamento": {"codice": 2, "componenti_decreto_nominate": ["servizi_sociali", "servizio_sanitario_territoriale"], "motivo": "COC strutturato con 20 riscontri di 'funzione di supporto' e la formula esatta 'sanita' e assistenza sociale' una volta, piu' 16 di 'assistenza sociale'. Due componenti su cinque; terzo settore nominato una volta sola e non in questa funzione. Nessuna associazione di rappresentanza, nessun MMG o pediatra, nessun coordinamento locale nel senso del §2.1.2.", "citazioni": []},
+  "req_reti_supporto": {"codice": 0, "motivo": "Tutti e 25 i riscontri sono il termine 'prossimita' in senso geografico, zero su rete di supporto, rete di prossimita', vicinato, caregiver, capacita' sociale e figure di prossimita'. E' il profilo che il pilota ha visto piu' spesso: 'prossimita' e' una parola della geologia, non della pianificazione sociale.", "citazioni": []},
+  "req_dati": {"codice": 1, "motivo": "14 riscontri: 9 di censimento della popolazione (nei passi letti, popolazione evacuata), 4 di banca dati, 1 di privacy. Nessuna acquisizione di informazioni sulle persone con specifiche necessita', nessuna auto segnalazione.", "citazioni": []},
+  "req_censimento_risorse": {"codice": 1, "motivo": "⚠️ 13 dei 16 riscontri sono 'campeggi' e appartengono alla classe di falsi positivi dei consigli di comportamento al cittadino ('se vivi in una casa mobile, roulotte, prefabbricato, campeggio, cerca riparo'). Restano una casa di riposo e un albergo. Nessuna delle tre categorie del §2.3 e' censita nella forma richiesta.", "citazioni": []},
+  "req_informazione_sul_piano": {"codice": 2, "motivo": "39 riscontri con sito web, pubblicato sul sito, segnaletica (4) e assemblee pubbliche: la diffusione e' prevista con piu' di un canale. ⚠️ I 17 riscontri di 'scuole' e i 10 di 'app' non sono stati verificati uno per uno. Non 3: nessun riferimento all'accessibilita' della pubblicazione.", "citazioni": []},
+  "req_piano_comunicazione": {"codice": 2, "motivo": "91 riscontri con allertamento (36), informazione alla popolazione (30), addetto stampa (10), portavoce, sportello e numero verde: la funzione comunicazione e' operativa e articolata. Non 3: nessun documento specifico.", "citazioni": []},
+  "req_formazione_esercitazioni": {"codice": 2, "motivo": "74 riscontri con formazione (32), esercitazioni (22+9), corsi di formazione (2), addestramento (5) e sensibilizzazione (4): e' il profilo di un comune che pianifica davvero la formazione. ⚠️ Nulla di cio' che ho letto la collega alle persone con disabilita': F3 non soddisfatto, e il codice 2 vale per la pianificazione formativa, non per la formazione inclusiva.", "citazioni": []},
+  "req_valutazione_necessita": {"codice": 1, "motivo": "⚠️ 63 degli 82 riscontri sono 'presidio', che nei passi letti e' il presidio territoriale di monitoraggio, non il presidio sociosanitario. Restano 2 infermieri e 1 triage, non verificati come collocati nelle aree di emergenza. Nessuna SVEI, su un piano del 2024 e quindi successivo di cinque anni al DPCM che la introduce.", "citazioni": []}
+ },
+
+ "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "prescritto", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente", "note": "Zero formati accessibili su otto. I 4 riscontri di 'sirena' non sono stati verificati come formato di allerta e non sono codificati: su Napoli la stessa parola era un toponimo."},
+
+ "tipi_disabilita": {"tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0, "tipo_intellettiva": 0, "tipo_sanitaria": 0, "tipi_ulteriori": [], "note": "Nessun tipo nominato. L'unico riscontro di 'deambulazione' e uno di 'salvavita' non sono stati verificati come riferiti a persone. L'unica categoria usata e' 'non autosufficienti'."},
+
+ "lessico_datato": {"presente": "no", "termini": []},
+
+ "orientamento_misure": "assistenziale",
+ "testo_da_template": "no",
+ "misure_rinviate": {"si_no": "no", "citazione": ""},
+
+ "confidenza": "media",
+ "ostacoli_tecnici": "nessuno",
+ "note": "Il caso MODALE del pilota, e per questo utile: un piano del 2024, grande (418 pagine), tecnicamente competente e operativo su tutto cio' che non riguarda le persone con specifiche necessita' -- comunicazione 2, formazione 2, alloggi 2, misure 2 -- e a zero o a uno su tutto cio' che le riguarda: nessun tipo di disabilita' nominato, nessun formato accessibile, nessuna rete di supporto, nessun dato, nessun presidio di valutazione. Non e' un piano scritto male: e' un piano scritto per una popolazione indifferenziata. Se i 76 somigliano ad Avellino, il risultato della Fase 2 e' questo profilo, e i casi come La Spezia e Ascoli Piceno sono l'eccezione da spiegare. CONFIDENZA media: copertura della sonda 56%, e i due terzi del testo vengono dall'OCR, con i margini di errore che l'OCR porta."
+}
