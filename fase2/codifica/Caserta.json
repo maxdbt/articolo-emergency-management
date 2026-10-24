@@ -1,0 +1,73 @@
+{
+ "id_comune": "061022",
+ "comune": "Caserta",
+ "regione": "Campania",
+ "piano_anno": "2015",
+ "piano_pre_post_2025": "pre",
+ "coinvolgimento_disabili_fase1": 0,
+
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "livello_documento": "comunale",
+ "pagine_totali": 133,
+ "n_file": 1,
+ "pagine_intercettate_sonda": 102,
+ "acquisizione": "recupero_manuale",
+ "nota_acquisizione": "⚠️ Il piano era inaccessibile al nostro protocollo (WAF 403) e il recupero manuale lo ha portato. Le sue 133 pagine erano inoltre una SCANSIONE a zero caratteri: sono leggibili grazie all'OCR del 25/10, che ne ha prodotti 142.771. Senza recupero manuale E senza OCR questo comune sarebbe stato un non-dato.",
+ "codificatore": "Opus 5 (primo codificatore)",
+ "data_codifica": "2026-10-25",
+ "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
+
+ "reperto_principale": {
+  "titolo": "Il campo di accessibilita' c'e' nelle schede, e non e' compilato in nessuna",
+  "misura": "24 schede di struttura o area riconosciute (dal campo «Capacita' ricettiva»). 9 hanno il campo «Accessibilita' port[atori] Invalidi», 22 hanno «Servizi igienici». Schede in cui il campo accessibilita' risulta VALORIZZATO: 0 su 9.",
+  "citazione": {"pagina": 111, "file": "Caserta_2015_03_PianoComunalePerLaGestioneDelleEmergenze", "testo": "Caratteristiche dell'area: Altitudine (s.l.m.) Tipologia dell'area Tipologia del Suolo Destinazione d'uso Superficie Coperta SI NO Accessibilita' port. Invalidi Capacita' ricettiva NO evacuati NO posti tenda att. NO posti container att. Strutture a servizio dell'area Tipo struttura Servizi igienici Mensa o Ristorante"},
+  "perche_conta": "⚠️ Da leggere ACCANTO al reperto di Ancona, e insieme dicono piu' di ciascuno da solo. Ancona (2025) PRESCRIVE di mappare le aree con i requisiti di accessibilita' e non ha il campo in nessuna delle 58 schede. Caserta (2015) HA il campo in 9 schede su 24 e non lo compila in nessuna. Due strade opposte -- la prescrizione senza lo strumento, lo strumento senza la rilevazione -- e lo stesso esito: zero aree di cui si sappia se una persona con disabilita' possa usarle. Il problema non e' ignorare il requisito, e' non fare la ricognizione.",
+  "limite_di_questa_misura": "⚠️ Il testo viene da OCR e le caselle di spunta non si OCRizzano bene: «non compilato» potrebbe in parte essere «non riconosciuto». L'OCR cattura le X in altri campi della stessa scheda (si legge «x SI L NO» per la superficie coperta), quindi la lettura e' plausibile, ma la confidenza su questo singolo conteggio e' MEDIA e va dichiarata nel paper."
+ },
+
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {"codice": 1, "motivo": "Dieci riscontri di 'accessibilita' e nessuno riguarda l'informazione: sono tutti requisiti delle AREE (sicurezza, funzionalita', accessibilita', ampiezza) oppure il campo delle schede. E' l'avvertenza del §7.2 confermata. Zero formati accessibili su otto.", "citazioni": [{"pagina": 95, "file": "Caserta_2015_03_PianoComunalePerLaGestioneDelleEmergenze", "testo": "Ai requisiti di sicurezza, funzionalita' e accessibilita' tali aree dovranno aggiungere anche l'ampiezza"}]},
+  "ob_applicabilita_misure": {"codice": 2, "motivo": "81 riscontri, 73 dei quali 'assistenza alla popolazione': il piano e' costruito attorno a quella funzione. Non 3: nessuna misura differenziata per le persone con specifiche necessita', nessun tempo o indicatore.", "citazioni": []},
+  "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "52 riscontri con ricovero (27) e posti letto (24), e le strutture ricettive censite «in situazione ordinaria». ⚠️ Non 3 proprio per il reperto principale: le strutture sono censite e il loro attributo di accessibilita' non e' rilevato, quindi l'ADEGUATEZZA che il §1 chiede non e' documentata per nessuna.", "citazioni": [{"pagina": 95, "file": "Caserta_2015_03_PianoComunalePerLaGestioneDelleEmergenze", "testo": "esigenze di alloggiamento temporaneo della popolazione sono alberghi, edifici pubblici, strutture potenzialmente ricettive, censite in situazione ordinarie"}]},
+  "ob_continuita_terapeutica": {"codice": 0, "motivo": "Due riscontri non verificati (apparecchiature, terapi*), nessun protocollo, nessun farmaco salvavita, nessuna apparecchiatura elettromedicale riferita a persone. Zero documentato su 133 pagine battute.", "citazioni": []}
+ },
+
+ "requisiti": {
+  "req_coordinamento": {"codice": 1, "componenti_decreto_nominate": ["servizi_sociali"], "motivo": "Tre riscontri in tutto: due 'C.O.C.' e un 'servizi sociali'. Su un piano di 133 pagine e' un COC nominato, non descritto: nessuna funzione di supporto articolata, nessuna delle altre quattro componenti del §2.1.2.", "citazioni": []},
+  "req_reti_supporto": {"codice": 0, "motivo": "Zero riscontri su 11 termini, su 133 pagine interamente battute. Zero documentato.", "citazioni": []},
+  "req_dati": {"codice": 0, "motivo": "Zero riscontri su 21 termini. Nessun censimento delle persone, nessuna auto segnalazione, nessun riferimento alla protezione dei dati. Zero documentato ed e' notevole su un piano che censisce minuziosamente le strutture.", "citazioni": []},
+  "req_censimento_risorse": {"codice": 1, "motivo": "⚠️ Zero riscontri sui 24 termini del §2.3, e insieme 24 schede di struttura compilate: il censimento delle risorse ESISTE come pratica ma non usa nessuna delle categorie che il decreto richiede. Nessuna struttura sociosanitaria, nessuna capacita' per alta intensita' di sostegno, nessun mezzo accessibile, e l'unico attributo pertinente -- il campo accessibilita' -- non e' compilato. Codice 1: la ricognizione c'e', quella che il §2.3 chiede no.", "citazioni": []},
+  "req_informazione_sul_piano": {"codice": 1, "motivo": "Tre riscontri: due 'scuole' e una 'pubblicazione del piano'. Nessuna procedura di diffusione, nessun riferimento all'accessibilita' della pubblicazione.", "citazioni": []},
+  "req_piano_comunicazione": {"codice": 2, "motivo": "62 riscontri, 59 dei quali 'allertamento': il sistema di allertamento e' il cuore di questo piano e ha procedure. Piu' un numero verde. Non 3: nessun documento specifico, e nessuna attenzione a chi non puo' ricevere un allertamento convenzionale -- zero formati accessibili.", "citazioni": []},
+  "req_formazione_esercitazioni": {"codice": 1, "motivo": "Cinque riscontri su 133 pagine e nessun collegamento alle persone con disabilita'. F3 non soddisfatto.", "citazioni": []},
+  "req_valutazione_necessita": {"codice": 1, "motivo": "Un solo riscontro, 'infermieri'. Nessun presidio sociosanitario nelle aree di emergenza, nessuna SVEI (piano del 2015, anteriore al DPCM 2019), nessun assistente sociale collocato. Enunciato al massimo.", "citazioni": []}
+ },
+
+ "formati": {
+  "fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente", "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente",
+  "note": "Zero su otto, su 133 pagine OCRizzate e battute dalla sonda. ⚠️ Pesa particolarmente qui: il piano e' costruito sull'allertamento (59 riscontri) e non prevede un solo canale per chi non sente un allarme sonoro o non legge un messaggio."
+ },
+
+ "tipi_disabilita": {
+  "tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0,
+  "tipo_intellettiva": 0, "tipo_sanitaria": 0, "tipi_ulteriori": [],
+  "note": "⚠️ Zero su tutti e cinque, e due soli riscontri in tutto il piano su `pop_disabilita`: un 'fragil*' e un 'vulnerabil*'. Caserta e' uno dei tre comuni del corpus che, su un piano INTERO E LETTO, non nomina mai `disabil*`. L'unico luogo in cui la disabilita' compare e' il campo «Accessibilita' port. Invalidi» delle schede -- cioe' in un modulo prestampato, e vuoto."
+ },
+
+ "lessico_datato": {
+  "presente": "si", "termini": ["Invalidi (nel campo «Accessibilita' port. Invalidi» delle schede)"],
+  "avvertenza": "⚠️ Caso da arbitrare, come il «contrassegno parcheggio invalidi» di Fermo: e' l'intestazione di un campo di un MODULO prestampato, probabilmente di derivazione regionale o del Metodo Augustus, non una scelta lessicale del redattore. Dichiarato con la citazione e segnalato: se il codebook esclude i nomi di istituti e moduli, questo scende a 'no'."
+ },
+
+ "orientamento_misure": "assistenziale",
+ "testo_da_template": "parziale",
+ "misure_rinviate": {"si_no": "no", "citazione": ""},
+
+ "confidenza": "media",
+ "ostacoli_tecnici": "nessuno",
+ "note": "Piano del 2015, il piu' vecchio dei 18 nuovi insieme a Enna (2016). Profilo: forte sull'allertamento, minuzioso sul censimento delle STRUTTURE, muto sulle PERSONE -- req_dati a zero documentato, zero tipi di disabilita', zero formati. CONFIDENZA MEDIA per due ragioni dichiarate: il testo viene interamente da OCR, e il conteggio del campo accessibilita' non compilato dipende dal riconoscimento delle caselle di spunta, che l'OCR fa in modo incerto."
+}

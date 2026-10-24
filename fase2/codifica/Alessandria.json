@@ -1,0 +1,126 @@
+{
+ "id_comune": "006003",
+ "comune": "Alessandria",
+ "regione": "Piemonte",
+ "piano_anno": "2022",
+ "piano_pre_post_2025": "pre",
+ "coinvolgimento_disabili_fase1": 0,
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "livello_documento": "comunale",
+ "pagine_totali": 331,
+ "n_file": 10,
+ "pagine_intercettate_sonda": 145,
+ "acquisizione": "recupero_manuale",
+ "nota_acquisizione": "⚠️ Alessandria era uno dei tre comuni con file ENUMERATI, nulla acquisito e `ostacoli_tecnici = nessuno`, cioe' una contraddizione che nessun controllo vedeva. La causa, verificata il 25/10: il suo host esclude nominalmente ClaudeBot, Claude-SearchBot e anthropic-ai. Il recupero manuale ha portato 10 file piu' tre archivi, estratti in 18 voci.",
+ "codificatore": "Opus 5 (primo codificatore)",
+ "data_codifica": "2026-10-25",
+ "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Quattro riscontri, di cui uno 'comprensibile' e due il titolo «norme di comportamento». Zero formati accessibili. Enunciato.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "56 riscontri, e fra questi OTTO occorrenze di «misure di tutela», che e' la formula esatta del §1 del decreto. ⚠️ Sono pero' intestazioni di capitolo delle schede di rischio -- «9 Misure di tutela in caso di allerta per previsione» -- con procedure rivolte a tutta la popolazione, non alle persone con specifiche necessita'. Codice 2 come pianificazione operativa; la coincidenza lessicale col decreto non aggiunge nulla.",
+   "citazioni": [
+    {
+     "pagina": 28,
+     "file": "Alessandria_2022_04_DefinitivoScheda01FTanaro",
+     "testo": "9 Misure di tutela in caso di allerta per previsione ALLERTA PER PREVISIONE ATTIVITA' VERDE // GIALLA - Verifica reperibilita' dei responsabili Funzioni di Supporto - Avviso alla popolazione attraverso i canali ritenuti opportuni - Monitoraggio in remoto idrometri e pluviometri"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "30 riscontri con ricovero (13), posti letto (7), accoglienza (6) e alloggio (4), e le case di riposo censite sette volte. Non 3: nessun attributo di accessibilita'.",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Quattro riscontri (apparecchiature 2, riabilitativ*, farmaci) non verificati come procedura di continuita'. Enunciato.",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "componenti_decreto_nominate": [
+    "servizi_sociali",
+    "enti_terzo_settore"
+   ],
+   "motivo": "COC con 18 riscontri, 'assistenza sociale' quattro volte, terzo settore una. Due componenti su cinque; non risulta il coordinamento locale del §2.1.2 ne' le associazioni di rappresentanza.",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Tutti e cinque i riscontri di 'prossimita' sono geografici. Zero documentato.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Sette riscontri: tre 'banca dati', TRE 'forma aggregata' che sono il falso positivo delle funzioni attivate in forma aggregata (§7.2), e un 'elenco delle persone' non aperto oltre il contesto minimo. Nessuna acquisizione sulle persone con specifiche necessita', nessuna auto segnalazione.",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": 2,
+   "motivo": "11 riscontri con case di riposo (7) e strutture alberghiere (4): le strutture sociosanitarie e gli alloggi sono censiti, due delle tre categorie del §2.3. Mancano l'attributo di assenza di barriere su entrambe, i mezzi accessibili e la capacita' per alta intensita' di sostegno.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 2,
+   "motivo": "25 riscontri con scuole (20), assemblee pubbliche, sito web e istituzionale, segnaletica: la diffusione ha piu' canali, comprese le assemblee che il §2.4 nomina. Non 3: nessun riferimento all'accessibilita' della pubblicazione.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 2,
+   "motivo": "47 riscontri con allertamento (30), informazione alla popolazione (12), informazione preventiva (3), ufficio stampa. Non 3: nessun documento specifico.",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 2,
+   "motivo": "20 riscontri con formazione (12), addestramento (3), esercitazioni (3) e sensibilizzazione (2): la formazione e' pianificata. ⚠️ Nessun collegamento alle persone con disabilita': F3 non soddisfatto, il 2 vale per la pianificazione formativa.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "Sette riscontri: cinque 'presidio' (sul corpus territoriale od ospedaliero) e DUE 'valutazione delle esigenze' non verificati nel contesto. Nessuna SVEI, nessun presidio sociosanitario collocato nelle aree, nessun infermiere o assistente sociale. R9: 1 e non 2.",
+   "citazioni": []
+  }
+ },
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente",
+  "note": "Sette su otto assenti su 331 pagine. L'unico riscontro, 'inglese', non e' verificato come formato del materiale informativo."
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 0,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 0,
+  "tipi_ulteriori": [],
+  "note": "⚠️ Zero su tutti e cinque, su 331 pagine. E insieme il piano nomina la popolazione 57 volte (minor* 29, vulnerabil* 21, disabil* 3): e' il divario piu' ampio del lotto fra NOMINARE la popolazione e DISTINGUERE le sue esigenze. Il piano sa che esistono persone vulnerabili e non distingue un solo tipo di esigenza."
+ },
+ "lessico_datato": {
+  "presente": "no",
+  "termini": []
+ },
+ "orientamento_misure": "assistenziale",
+ "testo_da_template": "no",
+ "misure_rinviate": {
+  "si_no": "no",
+  "citazione": ""
+ },
+ "confidenza": "media",
+ "ostacoli_tecnici": "nessuno",
+ "note": "Profilo operativo medio e uniforme -- cinque requisiti su otto a 2 -- con accessibilita' comunicativa e tipi di disabilita' a zero. E' il profilo di Avellino, cioe' quello che il pilota indica come modale, confermato su un altro comune grande. CONFIDENZA MEDIA: copertura della sonda 44% su 331 pagine, e 186 pagine non intercettate da nessun termine."
+}
