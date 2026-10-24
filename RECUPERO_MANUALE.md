@@ -6,6 +6,39 @@ l'elenco di ciò che un crawler conforme non può fare e un cittadino con un bro
 
 ---
 
+## AGGIUNTI IL 25/10/2026 — due capoluoghi che il campo `ostacoli_tecnici` non dichiarava
+
+Trovati rispondendo alla tua domanda «da cosa sono dovuti questi errori». Il loro ostacolo
+era registrato in `log/download.log` e **non** nel record, quindi non comparivano in questa
+lista. Ora `coerenza.py` rende quella combinazione un errore.
+
+| comune | che cosa c'è | ostacolo verificato il 25/10 |
+|---|---|---|
+| **Torino** | 8 PDF: relazione del PCPC 2020, allegati 01, 02, 03, 06, 07, «Misure di autoprotezione», più 8 pagine «cosa fare» per rischio. Base: `protezionecivile.comune.torino.it` | `User-agent: ClaudeBot` → `Disallow: /` su tutto l'host |
+| **Alessandria** | 11 file: relazione tecnica generale (110 p.), piani per rischio idraulico-idrogeologico (44 p.), sismico (51 p.), industriale-tecnologico (46 p.), 3 schede bacino, 4 allegati (3 zip + 1 pdf). Base: `www.comune.alessandria.it/schede-informative/piano-comunale-protezione-civile` | `ClaudeBot`, `Claude-SearchBot` e `anthropic-ai` → `Disallow: /` |
+
+⚠️ **Torino è prioritario**: è il quarto comune più popoloso del campione e il suo zero su
+`coinvolgimento_disabili` poggia oggi su `forza = nessuna`, cioè su nessuna fonte letta.
+
+**Taranto** resta non recuperabile per questa via: la relazione e le 71 tavole stanno su
+Google Drive, che vieta il download ai crawler. Una persona può scaricarle dal browser.
+
+### Le cartografie: non servono
+
+Per la misura dell'inclusività **le tavole cartografiche non aggiungono nulla** e pesano:
+`_cartografie.csv` esiste proprio per registrare che cosa si è scelto di non scaricare, e
+quella scelta è documentata, non un buco. Salta senza remore tutto ciò che è `TAV_`, carte di
+pericolosità, microzonazione sismica, planimetrie.
+
+⚠️ **Con una sola eccezione, che non è cartografia anche se sta fra le tavole:** le **schede
+delle aree di emergenza**, quelle con i campi compilati (superficie, capienza, servizi,
+accessibilità). Sono il punto in cui si misura se le aree sono utilizzabili da una persona con
+disabilità, e su un capoluogo del pilota il reperto principale è stato proprio che 0 schede su
+58 avevano un campo di accessibilità. Se le trovi come allegato separato, servono.
+Degli indirizzi non riportiamo nulla, come sempre.
+
+---
+
 ## Perché serve una persona, e perché non è un aggiramento
 
 Il divieto di `robots.txt` vale per i **crawler automatici**. Una persona che apre un sito
