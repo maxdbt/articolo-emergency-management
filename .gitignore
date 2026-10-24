@@ -12,6 +12,10 @@ materiali/*
 # voci una per una e l'eccezione ha effetto.
 snapshot/*
 
+# Gli atti recuperati a mano: byte come quelli di piani/, restano fuori.
+# Il manifest, versionato, dice quali sono e con quale hash.
+atti/*
+
 # Puntatori Google Drive, non hanno contenuto
 *.gdoc
 *.gsheet
