@@ -2,7 +2,7 @@
 
 Generato da `scripts/fase2_accessibilita.py`. **Non modificare a mano.**
 
-698 file esaminati: **621 documenti leggibili**, 29 PDF illeggibili, 48 senza contenuto utilizzabile.
+697 file esaminati: **621 documenti leggibili**, 28 PDF illeggibili, 48 senza contenuto utilizzabile.
 
 
 
@@ -29,10 +29,10 @@ Pagine da leggere **per singolo termine**. L'aggregato per gruppo nascondeva che
 
 | Gruppo | Termine | file | occorrenze | pagine | quota |
 |---|---|---|---|---|---|
-| `ambigui_da_disambiguare` | `vulnerabil\w*` | 272 | 3477 | **2179** | 27.2% |
+| `ambigui_da_disambiguare` | `vulnerabil\w*` | 274 | 3481 | **2181** | 27.2% |
 | `ambigui_da_disambiguare` | `accessibil\w*` | 214 | 1408 | **1004** | 12.5% |
-| `disabilita` | `disabil\w*` | 184 | 1951 | **941** | 11.8% |
-| `altri_gruppi` | `anzian\w*` | 194 | 1224 | **882** | 11.0% |
+| `disabilita` | `disabil\w*` | 184 | 1951 | **941** | 11.7% |
+| `altri_gruppi` | `anzian\w*` | 200 | 1230 | **888** | 11.1% |
 | `fragilita` | `fragil\w*` | 140 | 834 | **571** | 7.1% |
 | `misure_per_tipo` | `\bsms\b` | 153 | 1428 | **562** | 7.0% |
 | `fragilita` | `non autosufficien\w*` | 119 | 590 | **431** | 5.4% |
@@ -96,11 +96,11 @@ Pagine da leggere **per singolo termine**. L'aggregato per gruppo nascondeva che
 | `tipo_sanitaria` | `effett\w*\s+invalidant\w*` | 1 | 1 | **1** | 0.0% |
 | `lessico_datato` | `subnormal\w*` | 1 | 1 | **1** | 0.0% |
 
-⚠️ **La colonna `pagine` qui sopra non si somma.** Una pagina che contiene due termini compare in due righe: sommarle conta la stessa pagina due volte. La somma ingenua darebbe **8006**.
+⚠️ **La colonna `pagine` qui sopra non si somma.** Una pagina che contiene due termini compare in due righe: sommarle conta la stessa pagina due volte. La somma ingenua darebbe **8014**.
 
-**Pagine distinte da leggere: 2434** — unione degli insiemi, contate una volta per file, sui soli gruppi che nominano persone.
+**Pagine distinte da leggere: 2440** — unione degli insiemi, contate una volta per file, sui soli gruppi che nominano persone.
 
-Comprendendo anche formati accessibili, misure per tipo, procedure e barriere architettoniche: **3067 pagine**. Resta fuori `ambigui_da_disambiguare`.
+Comprendendo anche formati accessibili, misure per tipo, procedure e barriere architettoniche: **3073 pagine**. Resta fuori `ambigui_da_disambiguare`.
 
 
 ## I cinque tipi di disabilita, e se il piano da a ciascuno il suo canale
