@@ -6,6 +6,25 @@ l'elenco di ciò che un crawler conforme non può fare e un cittadino con un bro
 
 ---
 
+## ⚠️ DA RIPRENDERE: due file arrivati rotti
+
+Non sono errori tuoi di scelta, sono due trasferimenti falliti. Li segnalo perché il
+contenuto c'è e ci manca per un dettaglio tecnico.
+
+| comune | file | che cosa è successo |
+|---|---|---|
+| **Barletta** | `Wetransfer...PianoEmergenzaComunale2023...` | **0 byte.** Il download da WeTransfer non ha prodotto nulla. Barletta resta senza piano acquisito |
+| **Novara** | `testoPianoProtezioneCivile.pdf` | **PDF troncato**: 2,1 MB senza `%%EOF` né `startxref`. L'ho **riparato** con pymupdf e ne ho recuperate 133 pagine, ma la riparazione perde alcune immagini e la riga di manifest lo dichiara (`ricetta = recupero_manuale+riparato_pymupdf`). Una copia integra sarebbe meglio |
+
+L'originale troncato di Novara è conservato in `piani/_superati/Novara/` con suffisso
+`.troncato`: non si cancella, è il reperto di che cosa è arrivato.
+
+⚠️ **Nessuno dei due può produrre uno zero su Novara o Barletta.** Il troncamento è avvenuto
+nel trasferimento, non nella pubblicazione del comune: per R11 un nostro limite non diventa un
+dato sul comune.
+
+---
+
 ## AGGIUNTI IL 25/10/2026 — due capoluoghi che il campo `ostacoli_tecnici` non dichiarava
 
 Trovati rispondendo alla tua domanda «da cosa sono dovuti questi errori». Il loro ostacolo
