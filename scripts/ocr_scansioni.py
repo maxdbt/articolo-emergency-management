@@ -57,7 +57,15 @@ def scansioni(sorgenti):
         cartella = ('materiali' if 'materiali' in referto else 'piani')
         with io.open(p, encoding='utf-8-sig') as fh:
             for r in csv.DictReader(fh, delimiter=';'):
-                if r['testo_estraibile'] != 'no_scansione':
+                # ⚠️ `no_mojibake` (voce 41) e' un candidato all'OCR esattamente
+                # come `no_scansione`: in entrambi i casi il documento non e'
+                # leggibile dal livello testuale e i glifi sono sulla pagina.
+                # Senza questa riga il file con i font privi di ToUnicode
+                # restava fuori dall'OCR e quindi non letto da nessuno, che e'
+                # il modo in cui il difetto 41 sarebbe sopravvissuto alla
+                # propria correzione.
+                if r['testo_estraibile'] not in ('no_scansione',
+                                                 'no_mojibake'):
                     continue
                 trovati = glob.glob(os.path.join(BASE, cartella, '*',
                                                  r['file']))

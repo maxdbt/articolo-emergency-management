@@ -2,7 +2,7 @@
 
 Generato da `scripts/fase2_accessibilita.py`. **Non modificare a mano.**
 
-698 file esaminati: **622 documenti leggibili**, 28 PDF illeggibili, 48 senza contenuto utilizzabile.
+698 file esaminati: **621 documenti leggibili**, 29 PDF illeggibili, 48 senza contenuto utilizzabile.
 
 
 
@@ -15,12 +15,12 @@ Generato da `scripts/fase2_accessibilita.py`. **Non modificare a mano.**
 | PDF taggato (`/StructTreeRoot`) | 312 | 50% |
 | lingua dichiarata (`/Lang`) | 326 | 52% |
 | titolo nei metadati | 247 | 40% |
-| testo estraibile | 536 | 86% |
+| testo estraibile | 535 | 86% |
 | scansione senza testo | 63 | 10% |
 
 Peso: mediana **1.4 MB**, massimo **110.0 MB**.
 
-Pagine: totale **34298**, mediana **17**, massimo **1383**.
+Pagine: totale **34165**, mediana **17**, massimo **1383**.
 
 
 ## Sonda di fattibilita della codifica di contenuto
@@ -107,7 +107,7 @@ Comprendendo anche formati accessibili, misure per tipo, procedure e barriere ar
 
 Le Indicazioni 2025 elencano i tipi in modo chiuso e, per ognuno, nominano la misura che gli serve. Sono due domande distinte: **il piano nomina il gruppo?** e **gli da il canale?** Un piano che scrive «disabili» e chiude la questione non puo fare ne una ne l altra.
 
-Comuni con almeno un documento leggibile: **93**.
+Comuni con almeno un documento leggibile: **92**.
 
 | Tipo (lessico della norma) | comuni che lo nominano | misura che la norma gli associa | ...sulla **stessa pagina** | ...da qualche parte nel comune |
 |---|---|---|---|---|
@@ -125,14 +125,14 @@ Entrambe restano conteggi di parole, non verifiche che la misura sia operativa: 
 
 | tipi nominati | comuni |
 |---|---|
-| 0 | 30 |
+| 0 | 29 |
 | 1 | 26 |
 | 2 | 18 |
 | 3 | 10 |
 | 4 | 6 |
 | 5 | 3 |
 
-**30 comuni su 93 non nominano nemmeno un tipo.** Di questi, **21** usano solo il lessico generico (`disabil*`, `fragil*`) e **9** non nominano affatto la disabilita in questi termini. Nominare i tipi non e una raffinatezza lessicale: le misure che la norma prescrive sono **diverse per tipo**, e un piano che non distingue i gruppi non puo prescrivere misure distinte.
+**29 comuni su 92 non nominano nemmeno un tipo.** Di questi, **21** usano solo il lessico generico (`disabil*`, `fragil*`) e **8** non nominano affatto la disabilita in questi termini. Nominare i tipi non e una raffinatezza lessicale: le misure che la norma prescrive sono **diverse per tipo**, e un piano che non distingue i gruppi non puo prescrivere misure distinte.
 
-**Lessico datato:** 47 comuni su 93 usa almeno una fra «handicappati», «portatori di handicap», «invalidi», «sordomuti», «minorati», «diversamente abili». Il lessico e un indicatore in se (§5.6 del codebook di Fase 2): non misura la qualita della misura, misura l aggiornamento del documento.
+**Lessico datato:** 47 comuni su 92 usa almeno una fra «handicappati», «portatori di handicap», «invalidi», «sordomuti», «minorati», «diversamente abili». Il lessico e un indicatore in se (§5.6 del codebook di Fase 2): non misura la qualita della misura, misura l aggiornamento del documento.
 
