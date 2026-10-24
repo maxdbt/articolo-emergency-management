@@ -21,7 +21,23 @@ import fase2_dossier as fd      # noqa: E402  (riuso il filtro e la cache)
 
 
 def main(argv):
-    voci = [a for a in argv[1:] if not a.startswith('--')]
+    # ⚠️ DIFETTO 42. La prima versione prendeva come termini tutti gli
+    # argomenti che non iniziano con '--', e quindi includeva anche il VALORE
+    # di `--finestra`: `--finestra 500` faceva cercare «500» come parola, con
+    # risultati che sembravano veri e non lo erano. L'ha segnalato il secondo
+    # codificatore cieco del lotto B («compare TERMINE: 700 nell'output») e io
+    # non l'ho corretto; me ne sono accorto una seconda volta ricontrollando
+    # il pilota, quando una ricerca di «disabil» ha restituito passi pieni di
+    # «2.500» e «VIA ... 500».
+    # Lezione: un difetto segnalato e non corretto torna, e la seconda volta
+    # costa piu' della prima perche' nel frattempo ci si e' fidati dei suoi
+    # risultati.
+    salta = set()
+    for i, a in enumerate(argv):
+        if a.startswith('--') and i + 1 < len(argv):
+            salta.add(i + 1)
+    voci = [a for i, a in enumerate(argv)
+            if i >= 1 and not a.startswith('--') and i not in salta]
     if len(voci) < 2:
         print(__doc__)
         return 1

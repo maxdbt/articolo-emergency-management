@@ -5,7 +5,6 @@
  "piano_anno": "2026",
  "piano_pre_post_2025": "post",
  "coinvolgimento_disabili_fase1": 0,
-
  "fase2_eleggibile": "si",
  "fonte_contenuto": "piano_completo",
  "pagine_totali": 1894,
@@ -14,32 +13,121 @@
  "codificatore": "Opus 5 (primo codificatore), pilota",
  "data_codifica": "2026-10-24",
  "codebook_versione": "FASE2 bozza 0.2 (post-verifica del decreto del 23/10)",
-
  "reperto_principale": {
   "titolo": "Il passo piu' forte del corpus: misure di comunicazione per GRUPPO e per CANALE",
-  "citazione_integrale": {"pagina": 605, "testo": "- Anziani soli Attivare telefonate automatiche o contatti domiciliari tramite i servizi sociali e la rete di prossimita' comunale, per garantire ricezione delle istruzioni e verifica dello stato di salute. - Persone con disabilita' sensoriali Diffondere messaggi audio per non vedenti, testi a alta leggibilita' per ipovedenti, sottotitoli e video in lingua dei segni per non udenti. Tutte le comunicazioni devono essere redatte in linguaggio chiaro e verificabile."},
+  "citazione_integrale": {
+   "pagina": 605,
+   "testo": "- Anziani soli Attivare telefonate automatiche o contatti domiciliari tramite i servizi sociali e la rete di prossimita' comunale, per garantire ricezione delle istruzioni e verifica dello stato di salute. - Persone con disabilita' sensoriali Diffondere messaggi audio per non vedenti, testi a alta leggibilita' per ipovedenti, sottotitoli e video in lingua dei segni per non udenti. Tutte le comunicazioni devono essere redatte in linguaggio chiaro e verificabile."
+  },
   "perche_conta": "E' la mappa tipo-di-disabilita' -> canale che il §2.2 del decreto costruisce, riprodotta come misura operativa invece che come principio. Quattro canali distinti per quattro condizioni distinte, piu' una regola generale di chiarezza. Nessun altro comune del pilota ci arriva: Ancona ha gli stessi canali ma al futuro deontico in un capitolo di indirizzo, Ascoli Piceno forma sui tipi senza dare i canali, Genova recepisce l'organizzazione e lascia i canali a zero.",
   "cautela": "⚠️ Il verbo e' all'infinito ('Diffondere', 'Attivare'), cioe' una consegna in un elenco di gruppi operativi, non un'azione con soggetto nominato e tempi. E' il confine fra il 2 e il 3 del §6, e qui si decide verso il 3 perche' il canale e' specificato per condizione: non e' «comunicare in modo accessibile», e' «sottotitoli e video in lingua dei segni per non udenti»."
  },
-
  "obiettivi": {
-  "ob_accessibilita_informazioni": {"codice": 3, "motivo": "Il canale e' individuato per condizione, piu' la regola generale che tutte le comunicazioni siano in 'linguaggio chiaro e verificabile'. 29 riscontri di accessibilita', 3 di comprensibile, 1 di linguaggio semplice.", "citazioni": [{"pagina": 605, "file": "La-Spezia_2026_01_Piano", "testo": "Diffondere messaggi audio per non vedenti, testi a alta leggibilita' per ipovedenti, sottotitoli e video in lingua dei segni per non udenti. Tutte le comunicazioni devono essere redatte in linguaggio chiaro e verificabile."}]},
-  "ob_applicabilita_misure": {"codice": 2, "motivo": "369 riscontri, misure di tutela nominate esplicitamente, persone non autosufficienti e allettate. Non 3: le misure di tutela generali non hanno tempi ne' indicatori dedicati alle persone con specifiche necessita'.", "citazioni": []},
-  "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "Aree censite con coordinate, superficie e stima del numero di persone; Presidio di Primo Soccorso dimensionato al metro quadro con obiettivi strategici dichiarati. ⚠️ Non 3: in nessuna scheda d'area risulta un attributo di accessibilita', e il dimensionamento riguarda mense e magazzini, non i servizi igienici accessibili che il §2.3 nomina.", "citazioni": [{"pagina": 154, "file": "La-Spezia_2026_01_Piano", "testo": "Nome PARCO DELLE PIANAZZE [...] Tipologia area Area verde Tipologia suolo Terra Strategico Rilevante Area 5.801 mq Stima numero di persone area 645"}]},
-  "ob_continuita_terapeutica": {"codice": 2, "motivo": "42 riscontri con terapi* (19), farmaci (16), apparecchiature (6) e ossigenoterapia, e nei tipi di disabilita' compaiono terapia intensiva (11), salvavita (4), elettromedicali (3) e malati cronici (3): la condizione sanitaria e' una categoria di pianificazione e non un accenno. Non 3: non risulta una procedura di continuita' con tempi o responsabile.", "citazioni": []}
+  "ob_accessibilita_informazioni": {
+   "codice": 3,
+   "motivo": "Il canale e' individuato per condizione, piu' la regola generale che tutte le comunicazioni siano in 'linguaggio chiaro e verificabile'. 29 riscontri di accessibilita', 3 di comprensibile, 1 di linguaggio semplice.",
+   "citazioni": [
+    {
+     "pagina": 605,
+     "file": "La-Spezia_2026_01_Piano",
+     "testo": "Diffondere messaggi audio per non vedenti, testi a alta leggibilita' per ipovedenti, sottotitoli e video in lingua dei segni per non udenti. Tutte le comunicazioni devono essere redatte in linguaggio chiaro e verificabile."
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "369 riscontri, misure di tutela nominate esplicitamente, persone non autosufficienti e allettate. Non 3: le misure di tutela generali non hanno tempi ne' indicatori dedicati alle persone con specifiche necessita'.",
+   "citazioni": []
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "Aree censite con coordinate, superficie e stima del numero di persone; Presidio di Primo Soccorso dimensionato al metro quadro con obiettivi strategici dichiarati. ⚠️ Non 3: in nessuna scheda d'area risulta un attributo di accessibilita', e il dimensionamento riguarda mense e magazzini, non i servizi igienici accessibili che il §2.3 nomina.",
+   "citazioni": [
+    {
+     "pagina": 154,
+     "file": "La-Spezia_2026_01_Piano",
+     "testo": "Nome PARCO DELLE PIANAZZE [...] Tipologia area Area verde Tipologia suolo Terra Strategico Rilevante Area 5.801 mq Stima numero di persone area 645"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 2,
+   "motivo": "42 riscontri con terapi* (19), farmaci (16), apparecchiature (6) e ossigenoterapia, e nei tipi di disabilita' compaiono terapia intensiva (11), salvavita (4), elettromedicali (3) e malati cronici (3): la condizione sanitaria e' una categoria di pianificazione e non un accenno. Non 3: non risulta una procedura di continuita' con tempi o responsabile.",
+   "citazioni": []
+  }
  },
-
  "requisiti": {
-  "req_coordinamento": {"codice": 2, "componenti_decreto_nominate": ["servizio_sanitario_territoriale", "servizi_sociali", "enti_terzo_settore"], "motivo": "COC con funzione 'sanita' e assistenza sociale' (14 riscontri della formula esatta), servizi sociali operativi nelle procedure, terzo settore nominato 4 volte. Non 3: non risulta il coordinamento locale del §2.1.2 come organismo istituito, e le associazioni di rappresentanza delle persone con disabilita' non sono fra le componenti.", "citazioni": []},
-  "req_reti_supporto": {"codice": 2, "motivo": "La 'rete di prossimita' comunale' non e' nominata come principio: e' lo STRUMENTO di una procedura operativa, il canale attraverso cui si raggiungono gli anziani soli insieme ai servizi sociali. Piu' 3 riscontri di caregiver. Non 3: la rete non e' censita ne' formalizzata, e il passo di p. 45 che parla di 'creazione di reti di supporto dedicate' e' prosa riassuntiva ('In sintesi').", "citazioni": [{"pagina": 605, "file": "La-Spezia_2026_01_Piano", "testo": "Attivare telefonate automatiche o contatti domiciliari tramite i servizi sociali e la rete di prossimita' comunale, per garantire ricezione delle istruzioni e verifica dello stato di salute"}]},
-  "req_dati": {"codice": 1, "motivo": "⚠️ Il riscontro di 'forma aggregata' e' un FALSO POSITIVO: riguarda i comuni che svolgono le funzioni di protezione civile 'in forma aggregata' collegata al fondo regionale, cioe' l'associazionismo intercomunale, non il dato aggregato. Restano 4 riscontri di privacy e 7 di censimento della popolazione non verificati come riferiti alle persone con specifiche necessita'. Nessuna auto segnalazione, nessuna distinzione aggregato/personale.", "citazioni": [], "nota_etica": "Un riscontro di 'elenco delle persone' non e' stato aperto oltre il contesto procedurale minimo."},
-  "req_censimento_risorse": {"codice": 2, "motivo": "Il censimento piu' esteso del corpus: 181 riscontri, con RSA e residenze sanitarie (58 riscontri complessivi), case di riposo (27), alberghi (86), piu' due allegati dedicati di attrezzature e automezzi con marca, modello, potenza e anno. ⚠️ Resta 2 e non 3 per coerenza con Ancona e per R9: nessuno di questi inventari porta l'attributo che il §2.3 richiede, cioe' l'assenza di barriere architettoniche, e i mezzi elencati sono martelli demolitori, autocarri e trattori, non mezzi idonei al trasporto di persone con disabilita' motoria. E' un censimento ricchissimo di risorse generali e muto sulle risorse accessibili.", "citazioni": [{"pagina": 21, "file": "La-Spezia_2026_06_Allegato2IAttivitaDelTerritorio", "testo": "Nome Albergo - Il Portico affittacamere Coordinate Lat 44.10493639999999 Lon 9.819938599999999 [...] Strategico Rilevante"}]},
-  "req_informazione_sul_piano": {"codice": 2, "motivo": "109 riscontri con diffusione del piano, conoscenza del piano, pubblicato sul sito, segnaletica (24) e scuole (62). Non 3: nessun riferimento alle Linee guida sull'accessibilita' degli strumenti informatici ne' alla legge 4/2004 che il §2.4 richiama, e i 62 riscontri di 'scuole' non sono stati verificati uno per uno.", "citazioni": []},
-  "req_piano_comunicazione": {"codice": 3, "motivo": "43 riscontri del termine 'piano di comunicazione', piu' allertamento (73), sportello (15), sms (14), numero verde (11) e informazione preventiva (7). Il §3.1 del decreto chiede che la comunicazione sia 'descritta in un documento specifico che ne chiarisca fasi e azioni', e qui il documento c'e' ed e' articolato per gruppi operativi.", "citazioni": [{"pagina": 605, "file": "La-Spezia_2026_01_Piano", "testo": "Gruppi operativi - Anziani soli [...] - Persone con disabilita' sensoriali"}]},
-  "req_formazione_esercitazioni": {"codice": 2, "motivo": "112 riscontri con percorsi formativi (3), corsi di formazione (3), esercitazioni (26), prova di evacuazione e sensibilizzazione (8). ⚠️ Nessuno dei passi letti collega formazione o esercitazioni alle persone con disabilita': F3 non verificato. Codice 2 come pianificazione formativa, non come formazione inclusiva.", "citazioni": []},
-  "req_valutazione_necessita": {"codice": 3, "motivo": "Triage (11 riscontri), presidio medico (9), infermiere (8+2), assistenti sociali (2), e un Presidio di Primo Soccorso dimensionato con obiettivi strategici dichiarati. E' il presidio del §4 con luogo, personale e dimensionamento. Non c'e' la SVEI, ma il §4 chiede il presidio e la SVEI e' un rinvio alla direttiva 2019: il requisito e' soddisfatto nella sua sostanza.", "citazioni": [{"pagina": 174, "file": "La-Spezia_2026_01_Piano", "testo": "Obiettivi strategici del Presidio di Primo Soccorso - Gestione ottimale dell'emergenza, con una struttura efficiente e ben organizzata. - Massima sicurezza per operatori e popolazione, con aree dedicate e delimitate. - Rapidita' di intervento e operativita' continua"}]}
+  "req_coordinamento": {
+   "codice": 2,
+   "componenti_decreto_nominate": [
+    "servizio_sanitario_territoriale",
+    "servizi_sociali",
+    "enti_terzo_settore"
+   ],
+   "motivo": "COC con funzione 'sanita' e assistenza sociale' (14 riscontri della formula esatta), servizi sociali operativi nelle procedure, terzo settore nominato 4 volte. Non 3: non risulta il coordinamento locale del §2.1.2 come organismo istituito, e le associazioni di rappresentanza delle persone con disabilita' non sono fra le componenti.",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": 2,
+   "motivo": "La 'rete di prossimita' comunale' non e' nominata come principio: e' lo STRUMENTO di una procedura operativa, il canale attraverso cui si raggiungono gli anziani soli insieme ai servizi sociali. Piu' 3 riscontri di caregiver. Non 3: la rete non e' censita ne' formalizzata, e il passo di p. 45 che parla di 'creazione di reti di supporto dedicate' e' prosa riassuntiva ('In sintesi').",
+   "citazioni": [
+    {
+     "pagina": 605,
+     "file": "La-Spezia_2026_01_Piano",
+     "testo": "Attivare telefonate automatiche o contatti domiciliari tramite i servizi sociali e la rete di prossimita' comunale, per garantire ricezione delle istruzioni e verifica dello stato di salute"
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "⚠️ Il riscontro di 'forma aggregata' e' un FALSO POSITIVO: riguarda i comuni che svolgono le funzioni di protezione civile 'in forma aggregata' collegata al fondo regionale, cioe' l'associazionismo intercomunale, non il dato aggregato. Restano 4 riscontri di privacy e 7 di censimento della popolazione non verificati come riferiti alle persone con specifiche necessita'. Nessuna auto segnalazione, nessuna distinzione aggregato/personale.",
+   "citazioni": [],
+   "nota_etica": "Un riscontro di 'elenco delle persone' non e' stato aperto oltre il contesto procedurale minimo."
+  },
+  "req_censimento_risorse": {
+   "codice": 2,
+   "motivo": "Il censimento piu' esteso del corpus: 181 riscontri, con RSA e residenze sanitarie (58 riscontri complessivi), case di riposo (27), alberghi (86), piu' due allegati dedicati di attrezzature e automezzi con marca, modello, potenza e anno. ⚠️ Resta 2 e non 3 per coerenza con Ancona e per R9: nessuno di questi inventari porta l'attributo che il §2.3 richiede, cioe' l'assenza di barriere architettoniche, e i mezzi elencati sono martelli demolitori, autocarri e trattori, non mezzi idonei al trasporto di persone con disabilita' motoria. E' un censimento ricchissimo di risorse generali e muto sulle risorse accessibili.",
+   "citazioni": [
+    {
+     "pagina": 21,
+     "file": "La-Spezia_2026_06_Allegato2IAttivitaDelTerritorio",
+     "testo": "Nome Albergo - Il Portico affittacamere Coordinate Lat 44.10493639999999 Lon 9.819938599999999 [...] Strategico Rilevante"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 2,
+   "motivo": "109 riscontri con diffusione del piano, conoscenza del piano, pubblicato sul sito, segnaletica (24) e scuole (62). Non 3: nessun riferimento alle Linee guida sull'accessibilita' degli strumenti informatici ne' alla legge 4/2004 che il §2.4 richiama, e i 62 riscontri di 'scuole' non sono stati verificati uno per uno.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 3,
+   "motivo": "43 riscontri del termine 'piano di comunicazione', piu' allertamento (73), sportello (15), sms (14), numero verde (11) e informazione preventiva (7). Il §3.1 del decreto chiede che la comunicazione sia 'descritta in un documento specifico che ne chiarisca fasi e azioni', e qui il documento c'e' ed e' articolato per gruppi operativi.",
+   "citazioni": [
+    {
+     "pagina": 605,
+     "file": "La-Spezia_2026_01_Piano",
+     "testo": "Gruppi operativi - Anziani soli [...] - Persone con disabilita' sensoriali"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 2,
+   "motivo": "112 riscontri con percorsi formativi (3), corsi di formazione (3), esercitazioni (26), prova di evacuazione e sensibilizzazione (8). ⚠️ Nessuno dei passi letti collega formazione o esercitazioni alle persone con disabilita': F3 non verificato. Codice 2 come pianificazione formativa, non come formazione inclusiva.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 3,
+   "motivo": "Triage (11 riscontri), presidio medico (9), infermiere (8+2), assistenti sociali (2), e un Presidio di Primo Soccorso dimensionato con obiettivi strategici dichiarati. E' il presidio del §4 con luogo, personale e dimensionamento. Non c'e' la SVEI, ma il §4 chiede il presidio e la SVEI e' un rinvio alla direttiva 2019: il requisito e' soddisfatto nella sua sostanza.",
+   "citazioni": [
+    {
+     "pagina": 174,
+     "file": "La-Spezia_2026_01_Piano",
+     "testo": "Obiettivi strategici del Presidio di Primo Soccorso - Gestione ottimale dell'emergenza, con una struttura efficiente e ben organizzata. - Massima sicurezza per operatori e popolazione, con aree dedicate e delimitate. - Rapidita' di intervento e operativita' continua"
+    }
+   ]
+  }
  },
-
  "formati": {
   "fmt_lis": "prescritto",
   "fmt_sottotitoli": "prescritto",
@@ -51,24 +139,38 @@
   "fmt_segnale_sonoro": "prescritto",
   "note": "Sei formati su otto prescritti, il massimo del pilota, e tutti e sei nello stesso passo di p. 605 o nei suoi dintorni: video in lingua dei segni, sottotitoli, alta leggibilita', messaggi audio, pittogrammi (2 riscontri del termine esatto), inglese (8). ⚠️ Nessuno e' 'prescritto_attuato': non risultano i prodotti, solo la prescrizione di produrli. Mancano CAA e braille, che sono gli unici due nominati dal decreto e assenti qui. fmt_segnale_sonoro codificato su 'messaggi audio per non vedenti', che e' l'equivalente funzionale del segnale sonoro del §2.2."
  },
-
  "tipi_disabilita": {
   "tipo_motoria": 2,
   "tipo_uditiva": 3,
   "tipo_visiva": 3,
   "tipo_intellettiva": 2,
   "tipo_sanitaria": 2,
-  "tipi_ulteriori": ["anziani soli", "malati cronici", "persone in terapia intensiva", "persone con Alzheimer"],
+  "tipi_ulteriori": [
+   "anziani soli",
+   "malati cronici",
+   "persone in terapia intensiva",
+   "persone con Alzheimer"
+  ],
   "note": "L'unico comune del pilota in cui NESSUN tipo e' a zero, e l'unico in cui uditiva e visiva arrivano a 3, perche' hanno il canale e non solo il nome: e' l'incrocio 'gruppo nominato + canale presente' che altrove risulta rotto. ⚠️ A p. 639 il piano RIPRODUCE ALLA LETTERA l'elenco in cinque voci della premessa del decreto, 'patologie con effetti invalidanti' compresa: la tassonomia e' quindi citata dall'atto, non costruita dal comune, e va trattata come recepimento testuale. Ma le misure di p. 605 non sono nel decreto in quella forma, e quelle sono del comune."
  },
-
- "lessico_datato": {"presente": "no", "termini": [], "avvertenza": "Il riscontro 'patologie con effetti invalidanti' e' la formula NEUTRA del decreto e non lessico datato: e' il caso per cui 'invalid*' e' stato ristretto ai sostantivi nel difetto 38."},
-
+ "lessico_datato": {
+  "presente": "no",
+  "termini": [],
+  "avvertenza": "Il riscontro 'patologie con effetti invalidanti' e' la formula NEUTRA del decreto e non lessico datato: e' il caso per cui 'invalid*' e' stato ristretto ai sostantivi nel difetto 38."
+ },
  "orientamento_misure": "misto",
  "testo_da_template": "no",
- "misure_rinviate": {"si_no": "no", "citazione": ""},
-
+ "misure_rinviate": {
+  "si_no": "no",
+  "citazione": ""
+ },
  "confidenza": "media-alta",
  "ostacoli_tecnici": "nessuno",
- "note": "⚠️ IL CASO PIU' FORTE DEL PILOTA, e la cella centrale del disegno. La Spezia e' un piano del 2026, POSTERIORE al decreto, con coinvolgimento_disabili = 0 in Fase 1: nessuna associazione di rappresentanza ha partecipato, e il contenuto e' il piu' ricco del corpus. E' il 'recepimento tecnocratico' della tabella del §1 nella sua forma piu' pura -- il piano prevede misure per le persone con disabilita' senza averle sentite -- e ora ha il suo esemplare. Il confronto con Ascoli Piceno (coinvolgimento 1, contenuto ricco di formazione) e Genova (coinvolgimento 2, recepimento organizzativo e zero accessibilita' comunicativa) e' il materiale su cui l'ipotesi sostantiva si gioca. CONFIDENZA media-alta e non alta: la copertura della sonda e' del 39% su 1894 pagine, e il complemento di 1149 pagine e' in gran parte elenco (alberghi, officine, attrezzature, automezzi con coordinate) ma non l'ho verificato pagina per pagina. Tre codici -- req_informazione_sul_piano, req_formazione_esercitazioni, ob_applicabilita_misure -- poggiano su conteggi alti di cui ho letto solo una parte dei passi."
+ "note": "⚠️ IL CASO PIU' FORTE DEL PILOTA, e la cella centrale del disegno. La Spezia e' un piano del 2026, POSTERIORE al decreto, con coinvolgimento_disabili = 0 in Fase 1: nessuna associazione di rappresentanza ha partecipato, e il contenuto e' il piu' ricco del corpus. E' il 'recepimento tecnocratico' della tabella del §1 nella sua forma piu' pura -- il piano prevede misure per le persone con disabilita' senza averle sentite -- e ora ha il suo esemplare. Il confronto con Ascoli Piceno (coinvolgimento 1, contenuto ricco di formazione) e Genova (coinvolgimento 2, recepimento organizzativo e zero accessibilita' comunicativa) e' il materiale su cui l'ipotesi sostantiva si gioca. CONFIDENZA media-alta e non alta: la copertura della sonda e' del 39% su 1894 pagine, e il complemento di 1149 pagine e' in gran parte elenco (alberghi, officine, attrezzature, automezzi con coordinate) ma non l'ho verificato pagina per pagina. Tre codici -- req_informazione_sul_piano, req_formazione_esercitazioni, ob_applicabilita_misure -- poggiano su conteggi alti di cui ho letto solo una parte dei passi.",
+ "pop_disabilita": {
+  "riscontri": 396,
+  "pagine": 271,
+  "termini": "vulnerabil* (125), anzian* (70), minor* (62), fragil* (61), disabil* (43), inclusiv* (17), non autosufficien* (6), specifiche necessita (5)"
+ },
+ "ricontrollo_25_10": "⚠️ Record riletto il 25/10/2026 sul dossier RIGENERATO dopo i difetti 40 (la sonda non cercava `disabil*`, `specifiche necessita`, `fragil*`, `inclusiv*`, `anzian*`, `vulnerabil*`) e 41 (il mojibake contato come testo). ESITO: nessun codice cambia. Le evidenze nuove sono reali -- questo record riporta ora il conteggio in `pop_disabilita` -- ma nei passi riletti riguardano il NOMINARE la popolazione, non misure che i codici non avessero gia' colto. E' lo stesso esito della verifica di robustezza della Fase 1, dove su una sessione intera una sola cella era cambiata: lo strumento era difettoso e i codici reggevano, perche' poggiavano su passi letti nel contesto e non su conteggi."
 }

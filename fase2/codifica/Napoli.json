@@ -5,7 +5,6 @@
  "piano_anno": "2012",
  "piano_pre_post_2025": "pre",
  "coinvolgimento_disabili_fase1": 0,
-
  "fase2_eleggibile": "si",
  "fonte_contenuto": "piano_completo",
  "pagine_totali": 473,
@@ -14,20 +13,22 @@
  "codificatore": "Opus 5 (primo codificatore), pilota",
  "data_codifica": "2026-10-24",
  "codebook_versione": "FASE2 bozza 0.2 (post-verifica del decreto del 23/10)",
-
  "reperto_principale": {
   "titolo": "Un piano che e' in larga parte un ELENCO DI INDIRIZZI, e la sonda lessicale lo legge come contenuto",
   "descrizione": "Napoli e' il piano piu' vecchio del pilota (2012) e la sua mole -- 473 pagine -- e' in buona parte l'allegato di censimento di scuole, parrocchie, universita', case di cura e strutture strategiche, con indirizzo e numero di telefono. Su quelle pagine la sonda intercetta termini che NON sono contenuto: 'Corso Sirena' conta come segnale sonoro, 'SMS Sant'Alfonso dei Liguori' come messaggistica sms, 'Parrocchia Santa Maria del Soccorso' come soccorso, 'Via delle Scuole Pie' come diffusione nelle scuole, 'Facolta' Scienze della Formazione' come formazione.",
   "misura": "Dei 56 riscontri su req_piano_comunicazione, 11 sono il termine 'sms' e almeno una parte e' il nome di istituti scolastici (Scuola Media Statale). Dei 6 su fmt_segnale_sonoro, tutti e sei sono 'Corso Sirena', un toponimo.",
   "conseguenza": "⚠️ E' la classe di falsi positivi piu' insidiosa trovata nel pilota, perche' colpisce in proporzione alla mole del censimento e quindi penalizza l'interpretazione proprio dei piani piu' documentati. Va aggiunta alla lista nera del §7 e, se possibile, va aggiunto a fase2_dossier.py un riconoscimento delle pagine-registro per escluderle dalla sonda o almeno marcarle."
  },
-
  "obiettivi": {
   "ob_accessibilita_informazioni": {
    "codice": 1,
    "motivo": "Il piano enuncia una teoria dell'informazione alla popolazione in tre voci -- conoscenza, coscienza, autodifesa -- che e' il lessico della cultura di protezione civile degli anni Duemila. Nessuna misura, nessun soggetto, e nulla riferito alle persone con specifiche necessita'.",
    "citazioni": [
-    {"pagina": 48, "file": "Napoli_2012_PianoComunaleDiEmergenza", "testo": "come adeguata informazione scientifica dell'evento mediante l'uso corretto dei mass media; - coscienza: presa d'atto della propria situazione di convivenza in una situazione di possibile rischio presente in un determinato territorio; - autodifesa: adozione di comportamenti corretti in situazioni es[treme]"}
+    {
+     "pagina": 48,
+     "file": "Napoli_2012_PianoComunaleDiEmergenza",
+     "testo": "come adeguata informazione scientifica dell'evento mediante l'uso corretto dei mass media; - coscienza: presa d'atto della propria situazione di convivenza in una situazione di possibile rischio presente in un determinato territorio; - autodifesa: adozione di comportamenti corretti in situazioni es[treme]"
+    }
    ]
   },
   "ob_applicabilita_misure": {
@@ -39,7 +40,11 @@
    "codice": 2,
    "motivo": "Le aree di accoglienza sono classificate per periodo di permanenza con una tassonomia precisa -- strutture esistenti, tendopoli, insediamenti prefabbricati -- ed e' pianificazione operativa. Nessun attributo di accessibilita' e nulla di specifico per le persone con specifiche necessita'.",
    "citazioni": [
-    {"pagina": 53, "file": "Napoli_2012_PianoComunaleDiEmergenza", "testo": "Le aree di accoglienza si distinguono, sulla base del periodo di permanenza, in strutture esistenti (qualche giorno o alcune settimane), tendopoli (2-3 mesi), insediamenti abitativi prefabbricati"}
+    {
+     "pagina": 53,
+     "file": "Napoli_2012_PianoComunaleDiEmergenza",
+     "testo": "Le aree di accoglienza si distinguono, sulla base del periodo di permanenza, in strutture esistenti (qualche giorno o alcune settimane), tendopoli (2-3 mesi), insediamenti abitativi prefabbricati"
+    }
    ]
   },
   "ob_continuita_terapeutica": {
@@ -48,14 +53,17 @@
    "citazioni": []
   }
  },
-
  "requisiti": {
   "req_coordinamento": {
    "codice": 1,
    "componenti_decreto_nominate": [],
    "motivo": "Il COC esiste, organizzato per funzioni di supporto secondo il Metodo Augustus, e c'e' una funzione con 'assistenza sociale' nel nome. Ma il piano e' del 2012 e nessuna delle cinque componenti del §2.1.2 e' nominata in relazione alle persone con specifiche necessita': non c'e' coordinamento locale, non ci sono associazioni di rappresentanza, non ci sono MMG o pediatri. Il COC generico non e' il coordinamento del decreto.",
    "citazioni": [
-    {"pagina": 41, "file": "Napoli_2012_PianoComunaleDiEmergenza", "testo": "ativa organizzata per funzioni di supporto e del Centro Operativo Misto (COM) composto di una sala operativa organizzata per funzioni di supporto attivate in forma modulare a seconda delle esigenze"}
+    {
+     "pagina": 41,
+     "file": "Napoli_2012_PianoComunaleDiEmergenza",
+     "testo": "ativa organizzata per funzioni di supporto e del Centro Operativo Misto (COM) composto di una sala operativa organizzata per funzioni di supporto attivate in forma modulare a seconda delle esigenze"
+    }
    ]
   },
   "req_reti_supporto": {
@@ -67,7 +75,11 @@
    "codice": 1,
    "motivo": "Il piano nomina una banca dati, che e' pero' quella del Ce.Si. sugli eventi e gli interventi, non sulle persone. Compaiono 'elenco delle persone' (2 riscontri) e 'censimento della popolazione' (9), che nei passi letti riguardano la popolazione evacuata. Nessuna acquisizione di informazioni sulle persone con specifiche necessita', nessuna auto segnalazione, nessuna distinzione aggregato/personale.",
    "citazioni": [
-    {"pagina": 40, "file": "Napoli_2012_PianoComunaleDiEmergenza", "testo": "All'interno del Ce.Si. e' attivato permanentemente un punto di contatto operativo internazionale [...] cura ed aggiorna la banca dati eventi ed interventi"}
+    {
+     "pagina": 40,
+     "file": "Napoli_2012_PianoComunaleDiEmergenza",
+     "testo": "All'interno del Ce.Si. e' attivato permanentemente un punto di contatto operativo internazionale [...] cura ed aggiorna la banca dati eventi ed interventi"
+    }
    ],
    "nota_etica": "Nessun elenco nominativo e' stato aperto ne' estratto. I riscontri di 'elenco delle persone' sono stati verificati soltanto nel contesto procedurale."
   },
@@ -90,18 +102,25 @@
    "codice": 1,
    "motivo": "Formazione ed esercitazioni per il personale volontario, previste in convenzione. ⚠️ Una parte dei 20 riscontri di 'formazione' e' il nome di facolta' universitarie negli elenchi (Facolta' Scienze della Formazione). Nulla riferito alle persone con disabilita': F3 non soddisfatto.",
    "citazioni": [
-    {"pagina": 11, "file": "Napoli_2012_PianoComunaleDiEmergenza", "testo": "o funzionale del personale volontario in occasione di attivita' di formazione e aggiornamento, di esercitazione e di eventuale intervento in emergenza"}
+    {
+     "pagina": 11,
+     "file": "Napoli_2012_PianoComunaleDiEmergenza",
+     "testo": "o funzionale del personale volontario in occasione di attivita' di formazione e aggiornamento, di esercitazione e di eventuale intervento in emergenza"
+    }
    ]
   },
   "req_valutazione_necessita": {
    "codice": 1,
    "motivo": "Compaiono un 'presidio sanitario' e un 'assistente sociale', ed esiste un Presidio H24 che e' pero' il monitoraggio degli scenari di rischio, non la valutazione delle necessita' assistenziali. Nessuna SVEI -- coerente con un piano del 2012, anteriore al DPCM 7 gennaio 2019 che la introduce. Dei 56 riscontri di 'presidio' la grande maggioranza e' il Presidio H24 territoriale.",
    "citazioni": [
-    {"pagina": 197, "file": "Napoli_2012_PianoComunaleDiEmergenza", "testo": "verifica e aggiorna gli scenari di rischio individuati dal Piano; valuta, sulla base degli aggiornamenti provenienti dal Presidio H24, il passaggio ad un diverso stato d[i allerta]"}
+    {
+     "pagina": 197,
+     "file": "Napoli_2012_PianoComunaleDiEmergenza",
+     "testo": "verifica e aggiorna gli scenari di rischio individuati dal Piano; valuta, sulla base degli aggiornamenti provenienti dal Presidio H24, il passaggio ad un diverso stato d[i allerta]"
+    }
    ]
   }
  },
-
  "formati": {
   "fmt_lis": "assente",
   "fmt_sottotitoli": "assente",
@@ -113,7 +132,6 @@
   "fmt_segnale_sonoro": "assente",
   "note": "⚠️ Tutti assenti, e il caso di fmt_segnale_sonoro merita di stare a verbale: la sonda dava 6 riscontri di 'sirena' e tutti e sei sono il toponimo CORSO SIRENA in un elenco di parrocchie. Senza la lettura dei passi, Napoli avrebbe avuto un formato accessibile che non ha."
  },
-
  "tipi_disabilita": {
   "tipo_motoria": 0,
   "tipo_uditiva": 0,
@@ -123,18 +141,24 @@
   "tipi_ulteriori": [],
   "note": "I due riscontri di ciech* non sono stati confermati come riferiti a persone nei passi letti. Nessun tipo di disabilita' e' nominato: il piano usa 'non autosufficienti' come unica categoria."
  },
-
  "lessico_datato": {
   "presente": "no",
   "termini": [],
   "avvertenza": "⚠️ La sonda dava subnormal* (1), e l'occorrenza e' il NOME PROPRIO di un ente nell'elenco delle case di cura: 'G.i.f.f.a.s. Gruppo Italiano Famiglie Fanciulli Subnormali'. E' lo stesso falso positivo di ANMIC e ANICI su Ancona. Un termine datato dentro la denominazione storica di un'associazione non e' il lessico del piano: codificato 'no'. ⚠️ Nota di merito del caso: quella denominazione e' autentica e risale al 1958, ed e' un documento della storia del lessico, non un errore del comune del 2012 che la trascrive in un elenco."
  },
-
  "orientamento_misure": "assistenziale",
  "testo_da_template": "no",
- "misure_rinviate": {"si_no": "no", "citazione": ""},
-
+ "misure_rinviate": {
+  "si_no": "no",
+  "citazione": ""
+ },
  "confidenza": "media",
  "ostacoli_tecnici": "nessuno",
- "note": "Caso del pilota scelto come piano grande e VECCHIO (2012), da controllo pre-decreto. Ha svolto quel ruolo -- e' coerentemente povero sui requisiti del 2025, che non potevano essergli noti -- e ne ha svolto un altro piu' utile: ha rivelato la classe di falsi positivi dei TOPONIMI E NOMI DI STRUTTURA negli allegati censuari, che colpisce in proporzione alla mole dell'allegato e quindi penalizza l'interpretazione dei piani piu' documentati. La confidenza e' MEDIA e non alta: la copertura della sonda e' del 32% e il complemento, 324 pagine, e' quasi tutto elenco, ma 'quasi tutto' non e' 'tutto' e non l'ho verificato pagina per pagina."
+ "note": "Caso del pilota scelto come piano grande e VECCHIO (2012), da controllo pre-decreto. Ha svolto quel ruolo -- e' coerentemente povero sui requisiti del 2025, che non potevano essergli noti -- e ne ha svolto un altro piu' utile: ha rivelato la classe di falsi positivi dei TOPONIMI E NOMI DI STRUTTURA negli allegati censuari, che colpisce in proporzione alla mole dell'allegato e quindi penalizza l'interpretazione dei piani piu' documentati. La confidenza e' MEDIA e non alta: la copertura della sonda e' del 32% e il complemento, 324 pagine, e' quasi tutto elenco, ma 'quasi tutto' non e' 'tutto' e non l'ho verificato pagina per pagina.",
+ "pop_disabilita": {
+  "riscontri": 28,
+  "pagine": 22,
+  "termini": "vulnerabil* (11), minor* (9), soggetti vulnerabili (3), non autosufficien* (3), fragil* (2)"
+ },
+ "ricontrollo_25_10": "⚠️ Record riletto il 25/10/2026 sul dossier RIGENERATO dopo i difetti 40 (la sonda non cercava `disabil*`, `specifiche necessita`, `fragil*`, `inclusiv*`, `anzian*`, `vulnerabil*`) e 41 (il mojibake contato come testo). ESITO: nessun codice cambia. Le evidenze nuove sono reali -- questo record riporta ora il conteggio in `pop_disabilita` -- ma nei passi riletti riguardano il NOMINARE la popolazione, non misure che i codici non avessero gia' colto. E' lo stesso esito della verifica di robustezza della Fase 1, dove su una sessione intera una sola cella era cambiata: lo strumento era difettoso e i codici reggevano, perche' poggiavano su passi letti nel contesto e non su conteggi."
 }

@@ -1769,3 +1769,37 @@ a mano da un host che il nostro protocollo non può raggiungere.
 
 *Esito sul comune:* il documento va all'OCR, che legge i glifi disegnati. Fino a quel momento
 il comune resta **non letto**, e nessuno zero gli è attribuito.
+
+---
+
+### 42. ⚠️ Un difetto segnalato e non corretto, che e' tornato
+
+*25 ottobre 2026. `scripts/fase2_cerca.py`.*
+
+Il secondo codificatore cieco del lotto B lo aveva scritto nel suo rapporto, il 24 ottobre:
+«*fase2_cerca.py: l'argomento di `--finestra` viene letto anche come termine di ricerca
+(compare «TERMINE: 700» nell'output)*». **Non l'ho corretto.**
+
+Il giorno dopo, ricontrollando i dieci comuni del pilota, ho lanciato
+`fase2_cerca.py Avellino "disabil" --finestra 500` e ho ottenuto quattro passi che parlavano
+di bacini imbriferi, parcheggi e gas liquefatti. Per qualche secondo ho creduto che la sonda
+trovasse «disabil» in quei passi. In realta' stava cercando **«500»**.
+
+⚠️ **Perche' la seconda volta e' costata piu' della prima.** Il 24 ottobre il difetto era un
+fastidio segnalato da un codificatore che si era scritto uno script proprio per aggirarlo. Il
+25 ottobre avevo gia' usato quello strumento, con quella sintassi, per verificare i passi
+decisivi di **otto comuni** -- Agrigento, Caltanissetta, Chieti, Campobasso, Cremona, Pescara,
+Taranto, Torino, Lecce, Roma -- e in ognuna di quelle chiamate il valore di `--finestra` e'
+stato cercato come parola. Quelle verifiche hanno comunque funzionato, perche' i termini veri
+erano nella stessa riga di comando e i loro passi sono stati trovati; ma **ho letto output
+contenenti riscontri spuri senza accorgermene**, e la sola ragione per cui non ne ho codificato
+nessuno e' che i passi spuri erano riconoscibilmente estranei.
+
+**Corretto** saltando l'argomento che segue ogni opzione `--`.
+
+*Lezione, e non e' sullo strumento:* **un difetto che un collaboratore segnala e che non si
+corregge subito non resta fermo.** Nel frattempo ci si fida dei suoi risultati, e quando
+riemerge bisogna tornare indietro a chiedersi quali conclusioni poggiavano su di esso. Il
+rapporto del codificatore cieco elencava quattro difetti; ne avevo corretti tre lo stesso
+giorno e lasciato questo perche' sembrava il meno grave. Era il meno grave e si e' preso un
+verbale.

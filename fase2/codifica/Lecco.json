@@ -5,7 +5,6 @@
  "piano_anno": "2024",
  "piano_pre_post_2025": "pre",
  "coinvolgimento_disabili_fase1": 0,
-
  "fase2_eleggibile": "no_parziale",
  "fonte_contenuto": "estratto",
  "pagine_totali": 11,
@@ -14,49 +13,122 @@
  "codificatore": "Opus 5 (primo codificatore), pilota",
  "data_codifica": "2026-10-24",
  "codebook_versione": "FASE2 bozza 0.2 (post-verifica del decreto del 23/10)",
-
  "reperto_principale": {
   "titolo": "Cio' che abbiamo in piani/ per Lecco non e' il piano: sono i volantini per il cittadino, e sono gli stessi file di materiali/",
   "misura": "I 6 file in piani/Lecco hanno gli STESSI URL dei 6 file in materiali/Lecco. Sono le schede 'norme di comportamento' per idrogeologico, idraulico, incendio boschivo, sismico, industriale e valanghe: 11 pagine in tutto.",
   "conseguenza": "Lecco NON e' codificabile in Fase 2 sul contenuto del piano, perche' il piano non e' fra i documenti acquisiti. fase2_eleggibile = no_parziale. ⚠️ Codificare questi 11 fogli produrrebbe zeri su tutta la riga e li attribuirebbe al PIANO di Lecco, che e' esattamente l'errore che R11 vieta: l'assenza e' nostra, non del comune.",
   "ricaduta_su_fase1": "⚠️ Da verificare in Fase 1: piano_n_file = 6 per Lecco conta sei volantini di norme di comportamento come file di piano. Il campo misura cio' che abbiamo acquisito e non mente, ma per la Fase 2 e' fuorviante e va letto insieme a questo record. Non e' stato modificato qui: una correzione in Fase 1 richiede il suo verbale."
  },
-
  "obiettivi": {
-  "ob_accessibilita_informazioni": {"codice": "nr", "motivo": "Il piano non e' fra i documenti acquisiti: §6, 'se la lettura e' parziale si usa nr, non 0'.", "citazioni": []},
-  "ob_applicabilita_misure": {"codice": "nr", "motivo": "Come sopra.", "citazioni": []},
-  "ob_sistemazione_alloggiativa": {"codice": "nr", "motivo": "Come sopra.", "citazioni": []},
-  "ob_continuita_terapeutica": {"codice": "nr", "motivo": "Come sopra.", "citazioni": []}
+  "ob_accessibilita_informazioni": {
+   "codice": "nr",
+   "motivo": "Il piano non e' fra i documenti acquisiti: §6, 'se la lettura e' parziale si usa nr, non 0'.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": "nr",
+   "motivo": "Come sopra.",
+   "citazioni": []
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": "nr",
+   "motivo": "Come sopra.",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": "nr",
+   "motivo": "Come sopra.",
+   "citazioni": []
+  }
  },
-
  "requisiti": {
-  "req_coordinamento": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_reti_supporto": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_dati": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_censimento_risorse": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_informazione_sul_piano": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_piano_comunicazione": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_formazione_esercitazioni": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_valutazione_necessita": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []}
+  "req_coordinamento": {
+   "codice": "nr",
+   "motivo": "Piano non acquisito.",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": "nr",
+   "motivo": "Piano non acquisito.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": "nr",
+   "motivo": "Piano non acquisito.",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": "nr",
+   "motivo": "Piano non acquisito.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": "nr",
+   "motivo": "Piano non acquisito.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": "nr",
+   "motivo": "Piano non acquisito.",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": "nr",
+   "motivo": "Piano non acquisito.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": "nr",
+   "motivo": "Piano non acquisito.",
+   "citazioni": []
+  }
  },
-
  "osservazioni_sui_volantini": {
   "nota": "I volantini SONO codificabili, ma come materiali comunicativi e non come piano, ed e' una misura diversa. Cio' che si vede sugli 11 fogli: nessun formato accessibile (zero riscontri su LIS, CAA, easy to read, braille, sottotitoli, pittogrammi, segnale sonoro), nessun tipo di disabilita' nominato, e il solo riscontro di accessibilita' informativa e' il titolo ricorrente 'Norme di comportamento' con il rinvio ai canali web e social istituzionali.",
-  "citazione": {"pagina": 1, "file": "Lecco_2024_01_NormeDiComportamento.pdf", "testo": "Tieni costantemente informato sull'evoluzione della situazione e sulle indicazioni fornite dalle Autorita' responsabili dell'emergenza anche attraverso i canali web e social istituzionali"},
+  "citazione": {
+   "pagina": 1,
+   "file": "Lecco_2024_01_NormeDiComportamento.pdf",
+   "testo": "Tieni costantemente informato sull'evoluzione della situazione e sulle indicazioni fornite dalle Autorita' responsabili dell'emergenza anche attraverso i canali web e social istituzionali"
+  },
   "avvertenza": "Questi volantini risultano inoltre DUPLICATI fra piani/ e materiali/, quindi contarli in entrambe le misure li conterebbe due volte."
  },
-
- "formati": {"fmt_lis": "nr", "fmt_sottotitoli": "nr", "fmt_caa": "nr", "fmt_easy_to_read": "nr", "fmt_braille": "nr", "fmt_lingua_straniera": "nr", "fmt_pittogrammi": "nr", "fmt_segnale_sonoro": "nr", "note": "nr e non 'assente': l'assenza e' nei volantini, non nel piano, e i due non sono la stessa cosa."},
-
- "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr", "tipi_ulteriori": [], "note": "Come sopra."},
-
- "lessico_datato": {"presente": "nr", "termini": []},
-
+ "formati": {
+  "fmt_lis": "nr",
+  "fmt_sottotitoli": "nr",
+  "fmt_caa": "nr",
+  "fmt_easy_to_read": "nr",
+  "fmt_braille": "nr",
+  "fmt_lingua_straniera": "nr",
+  "fmt_pittogrammi": "nr",
+  "fmt_segnale_sonoro": "nr",
+  "note": "nr e non 'assente': l'assenza e' nei volantini, non nel piano, e i due non sono la stessa cosa."
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr",
+  "tipi_ulteriori": [],
+  "note": "Come sopra."
+ },
+ "lessico_datato": {
+  "presente": "nr",
+  "termini": []
+ },
  "orientamento_misure": "nr",
  "testo_da_template": "nr",
- "misure_rinviate": {"si_no": "nr", "citazione": ""},
-
+ "misure_rinviate": {
+  "si_no": "nr",
+  "citazione": ""
+ },
  "confidenza": "alta",
  "ostacoli_tecnici": "nessuno",
- "note": "Caso del pilota scelto come piano con TESTO PIU' PICCOLO del corpus (11 pagine), per provare lo strumento sul caso degenere. Il ruolo che ha svolto e' un altro e piu' utile: ha mostrato che 'il piano con meno testo' puo' semplicemente non essere un piano. Lo strumento, applicato senza guardare, avrebbe prodotto otto zeri e li avrebbe attribuiti a Lecco. La lezione per la passata sui 76: PRIMA di codificare va verificato che i file di piani/ siano il piano, e un segnale forte e' l'identita' degli URL con materiali/. Un controllo automatico di questa condizione va aggiunto a fase2_dossier.py."
+ "note": "Caso del pilota scelto come piano con TESTO PIU' PICCOLO del corpus (11 pagine), per provare lo strumento sul caso degenere. Il ruolo che ha svolto e' un altro e piu' utile: ha mostrato che 'il piano con meno testo' puo' semplicemente non essere un piano. Lo strumento, applicato senza guardare, avrebbe prodotto otto zeri e li avrebbe attribuiti a Lecco. La lezione per la passata sui 76: PRIMA di codificare va verificato che i file di piani/ siano il piano, e un segnale forte e' l'identita' degli URL con materiali/. Un controllo automatico di questa condizione va aggiunto a fase2_dossier.py.",
+ "pop_disabilita": {
+  "riscontri": 5,
+  "pagine": 3,
+  "termini": "disabil* (2), anzian* (2), vulnerabil* (1)"
+ },
+ "ricontrollo_25_10": "⚠️ Record riletto il 25/10/2026 sul dossier RIGENERATO dopo i difetti 40 (la sonda non cercava `disabil*`, `specifiche necessita`, `fragil*`, `inclusiv*`, `anzian*`, `vulnerabil*`) e 41 (il mojibake contato come testo). ESITO: nessun codice cambia. Le evidenze nuove sono reali -- questo record riporta ora il conteggio in `pop_disabilita` -- ma nei passi riletti riguardano il NOMINARE la popolazione, non misure che i codici non avessero gia' colto. E' lo stesso esito della verifica di robustezza della Fase 1, dove su una sessione intera una sola cella era cambiata: lo strumento era difettoso e i codici reggevano, perche' poggiavano su passi letti nel contesto e non su conteggi."
 }

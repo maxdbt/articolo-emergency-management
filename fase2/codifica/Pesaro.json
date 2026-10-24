@@ -5,7 +5,6 @@
  "piano_anno": "2023",
  "piano_pre_post_2025": "pre",
  "coinvolgimento_disabili_fase1": 0,
-
  "fase2_eleggibile": "si",
  "fonte_contenuto": "piano_completo",
  "pagine_totali": 169,
@@ -14,43 +13,137 @@
  "codificatore": "Opus 5 (primo codificatore), pilota",
  "data_codifica": "2026-10-24",
  "codebook_versione": "FASE2 bozza 0.2 (post-verifica del decreto del 23/10)",
-
  "reperto_principale": {
   "titolo": "I Posti Medici Avanzati nelle aree di accoglienza sono il presidio del §4, e ci sono prima del decreto",
   "descrizione": "La Funzione Sanita', Assistenza Sociale e Veterinaria «Predispone ed invia squadre miste (medici, infermieri e volontari) nei Posti Medici Avanzati previsti (aree di accoglienza) per assicurare l'assistenza sanitaria» e «Predispone ed invia i volontari, tramite le indicazioni dell'ASUR, presso le abitazioni di persone non autosufficienti e/o bisognose di assistenza».",
   "perche_conta": "E' la sostanza del §4 del decreto -- presidi sociosanitari nelle aree di emergenza per la valutazione e il sostegno -- in un piano del 2023 che precede il decreto di due anni. Conferma che il requisito del §4 non e' un'innovazione del 2025 ma la codificazione di una pratica, e questo e' precisamente cio' che la domanda di ricerca chiede: quanto di cio' che l'atto ha reso esplicito era gia' presente."
  },
-
  "obiettivi": {
-  "ob_accessibilita_informazioni": {"codice": 1, "motivo": "Nove riscontri, sette dei quali sono il titolo 'norme di comportamento'. Due riscontri di accessibilita' non verificati come riferiti all'informazione. Nessun formato accessibile.", "citazioni": []},
-  "ob_applicabilita_misure": {"codice": 2, "motivo": "Misure operative per funzione, con le persone non autosufficienti nominate tre volte e raggiunte a domicilio.", "citazioni": [{"pagina": 83, "file": "Pesaro_2023_01_RelazioneGenerale", "testo": "Predispone ed invia i volontari, tramite le indicazioni dell'ASUR, presso le abitazioni di persone non autosufficienti e/o bisognose di assistenza"}]},
-  "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "Accoglienza con 34 riscontri, ricovero con 10, aree individuate e un alloggio provvisorio. Nessun attributo di accessibilita'.", "citazioni": []},
-  "ob_continuita_terapeutica": {"codice": 1, "motivo": "⚠️ Tutti e cinque i riscontri di ossigen* sono FALSI POSITIVI chimici: l'ossigeno come comburente negli scenari di incendio boschivo e l'ossigeno gas liquefatto nell'inventario Seveso di uno stabilimento. Restano tre riscontri di 'apparecchiature' e uno di terapi*, non verificati come continuita' terapeutica. L'assistenza sanitaria nei Posti Medici Avanzati garantisce un presidio, non la continuita' di protocolli.", "citazioni": []}
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Nove riscontri, sette dei quali sono il titolo 'norme di comportamento'. Due riscontri di accessibilita' non verificati come riferiti all'informazione. Nessun formato accessibile.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Misure operative per funzione, con le persone non autosufficienti nominate tre volte e raggiunte a domicilio.",
+   "citazioni": [
+    {
+     "pagina": 83,
+     "file": "Pesaro_2023_01_RelazioneGenerale",
+     "testo": "Predispone ed invia i volontari, tramite le indicazioni dell'ASUR, presso le abitazioni di persone non autosufficienti e/o bisognose di assistenza"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "Accoglienza con 34 riscontri, ricovero con 10, aree individuate e un alloggio provvisorio. Nessun attributo di accessibilita'.",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "⚠️ Tutti e cinque i riscontri di ossigen* sono FALSI POSITIVI chimici: l'ossigeno come comburente negli scenari di incendio boschivo e l'ossigeno gas liquefatto nell'inventario Seveso di uno stabilimento. Restano tre riscontri di 'apparecchiature' e uno di terapi*, non verificati come continuita' terapeutica. L'assistenza sanitaria nei Posti Medici Avanzati garantisce un presidio, non la continuita' di protocolli.",
+   "citazioni": []
+  }
  },
-
  "requisiti": {
-  "req_coordinamento": {"codice": 2, "componenti_decreto_nominate": ["servizio_sanitario_territoriale", "servizi_sociali"], "motivo": "Funzione Sanita', Assistenza Sociale e Veterinaria con compiti propri e dettagliati, in raccordo con l'ASUR. Due componenti su cinque: nessuna associazione di rappresentanza, nessun MMG o pediatra, nessun terzo settore nominato in questa funzione.", "citazioni": [{"pagina": 83, "file": "Pesaro_2023_01_RelazioneGenerale", "testo": "2. Funzione Sanita', Assistenza Sociale e Veterinaria Predispone ed invia squadre miste (medici, infermieri e volontari) nei Posti Medici Avanzati previsti (aree di accoglienza) per assicurare l'assistenza sanitaria"}]},
-  "req_reti_supporto": {"codice": 0, "motivo": "Tutti e nove i riscontri di 'prossimita' sono geografici. Nessuna rete di supporto, nessun ambito di prossimita', nessun caregiver, nessun vicinato.", "citazioni": []},
-  "req_dati": {"codice": 1, "motivo": "Tre riscontri soltanto: due di censimento della popolazione e uno di banca dati, nessuno riferito alle persone con specifiche necessita'. ⚠️ Contrasto notevole con Fermo, che nella stessa regione e un anno prima ha un paragrafo 'Popolazione vulnerabile' con dati aggregati.", "citazioni": []},
-  "req_censimento_risorse": {"codice": 1, "motivo": "Un solo riscontro su 24 termini, 'alloggio provvisorio'. Nessuna delle tre categorie del §2.3 e' censita. ⚠️ Avvertenza sul denominatore: Pesaro ha 26 file .p7m e 10 archivi ZIP esclusi dal dossier, e il censimento delle risorse potrebbe stare in quegli allegati. La confidenza su questo codice e' BASSA.", "citazioni": []},
-  "req_informazione_sul_piano": {"codice": 1, "motivo": "Sito web e sito istituzionale nominati una volta ciascuno, segnaletica una volta, 'conoscenza del piano' una volta. Otto riscontri di 'scuole' non verificati come diffusione. Nessuna procedura di diffusione.", "citazioni": []},
-  "req_piano_comunicazione": {"codice": 2, "motivo": "Allertamento con 21 riscontri, informazione preventiva, ufficio stampa, numero verde e sms: struttura operativa presente. Nessun documento specifico.", "citazioni": []},
-  "req_formazione_esercitazioni": {"codice": 1, "motivo": "Formazione (11) ed esercitazioni (6), nulla riferito alle persone con disabilita'. F3 non soddisfatto.", "citazioni": []},
-  "req_valutazione_necessita": {"codice": 2, "motivo": "Vedi reperto_principale: Posti Medici Avanzati nelle aree di accoglienza con squadre miste di medici, infermieri e volontari, piu' le visite domiciliari alle persone non autosufficienti tramite ASUR. Soggetto, luogo e procedura. Non 3: nessuno strumento di valutazione, nessuna SVEI, benche' il piano sia del 2023 e il DPCM che la introduce sia del 2019.", "citazioni": [{"pagina": 83, "file": "Pesaro_2023_01_RelazioneGenerale", "testo": "Predispone ed invia squadre miste (medici, infermieri e volontari) nei Posti Medici Avanzati previsti (aree di accoglienza) per assicurare l'assistenza sanitaria"}]}
+  "req_coordinamento": {
+   "codice": 2,
+   "componenti_decreto_nominate": [
+    "servizio_sanitario_territoriale",
+    "servizi_sociali"
+   ],
+   "motivo": "Funzione Sanita', Assistenza Sociale e Veterinaria con compiti propri e dettagliati, in raccordo con l'ASUR. Due componenti su cinque: nessuna associazione di rappresentanza, nessun MMG o pediatra, nessun terzo settore nominato in questa funzione.",
+   "citazioni": [
+    {
+     "pagina": 83,
+     "file": "Pesaro_2023_01_RelazioneGenerale",
+     "testo": "2. Funzione Sanita', Assistenza Sociale e Veterinaria Predispone ed invia squadre miste (medici, infermieri e volontari) nei Posti Medici Avanzati previsti (aree di accoglienza) per assicurare l'assistenza sanitaria"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Tutti e nove i riscontri di 'prossimita' sono geografici. Nessuna rete di supporto, nessun ambito di prossimita', nessun caregiver, nessun vicinato.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Tre riscontri soltanto: due di censimento della popolazione e uno di banca dati, nessuno riferito alle persone con specifiche necessita'. ⚠️ Contrasto notevole con Fermo, che nella stessa regione e un anno prima ha un paragrafo 'Popolazione vulnerabile' con dati aggregati.",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Un solo riscontro su 24 termini, 'alloggio provvisorio'. Nessuna delle tre categorie del §2.3 e' censita. ⚠️ Avvertenza sul denominatore: Pesaro ha 26 file .p7m e 10 archivi ZIP esclusi dal dossier, e il censimento delle risorse potrebbe stare in quegli allegati. La confidenza su questo codice e' BASSA.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 1,
+   "motivo": "Sito web e sito istituzionale nominati una volta ciascuno, segnaletica una volta, 'conoscenza del piano' una volta. Otto riscontri di 'scuole' non verificati come diffusione. Nessuna procedura di diffusione.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 2,
+   "motivo": "Allertamento con 21 riscontri, informazione preventiva, ufficio stampa, numero verde e sms: struttura operativa presente. Nessun documento specifico.",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 1,
+   "motivo": "Formazione (11) ed esercitazioni (6), nulla riferito alle persone con disabilita'. F3 non soddisfatto.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 2,
+   "motivo": "Vedi reperto_principale: Posti Medici Avanzati nelle aree di accoglienza con squadre miste di medici, infermieri e volontari, piu' le visite domiciliari alle persone non autosufficienti tramite ASUR. Soggetto, luogo e procedura. Non 3: nessuno strumento di valutazione, nessuna SVEI, benche' il piano sia del 2023 e il DPCM che la introduce sia del 2019.",
+   "citazioni": [
+    {
+     "pagina": 83,
+     "file": "Pesaro_2023_01_RelazioneGenerale",
+     "testo": "Predispone ed invia squadre miste (medici, infermieri e volontari) nei Posti Medici Avanzati previsti (aree di accoglienza) per assicurare l'assistenza sanitaria"
+    }
+   ]
+  }
  },
-
- "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "prescritto", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente", "note": "Zero formati accessibili. I tre riscontri di 'sirena' non sono stati verificati come formato di allerta e non sono codificati."},
-
- "tipi_disabilita": {"tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0, "tipo_intellettiva": 0, "tipo_sanitaria": 0, "tipi_ulteriori": [], "note": "Nessun tipo nominato. L'unica categoria usata e' 'persone non autosufficienti e/o bisognose di assistenza'. ⚠️ L'unico riscontro di ciech* e i cinque di ossigen* sono falsi positivi non riferiti a persone (vedi ob_continuita_terapeutica)."},
-
- "lessico_datato": {"presente": "no", "termini": []},
-
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente",
+  "note": "Zero formati accessibili. I tre riscontri di 'sirena' non sono stati verificati come formato di allerta e non sono codificati."
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 0,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 0,
+  "tipi_ulteriori": [
+   "persone con ridotta autonomia (anziani, disabili, bambini)"
+  ],
+  "note": "Nessun tipo nominato. L'unica categoria usata e' 'persone non autosufficienti e/o bisognose di assistenza'. ⚠️ L'unico riscontro di ciech* e i cinque di ossigen* sono falsi positivi non riferiti a persone (vedi ob_continuita_terapeutica). ⚠️ RICONTROLLO 25/10: col lessico corretto emergono due passi che la sonda vecchia non vedeva -- «Particolare riguardo sara' dato alle persone con ridotta autonomia (anziani, disabili e bambini)» e, attribuito a una funzione, «organizzare adeguata assistenza durante l'allontanamento preventivo della popolazione, con particolare riguardo alle persone con ridotta autonomia». Confermano ob_applicabilita_misure = 2 e non lo alzano: nessun tipo e' distinto, la categoria e' una sola e aggregata."
+ },
+ "lessico_datato": {
+  "presente": "no",
+  "termini": []
+ },
  "orientamento_misure": "assistenziale",
  "testo_da_template": "parziale",
  "template_comuni_condivisi": [],
- "misure_rinviate": {"si_no": "no", "citazione": ""},
-
+ "misure_rinviate": {
+  "si_no": "no",
+  "citazione": ""
+ },
  "confidenza": "media",
  "ostacoli_tecnici": "p7m_firmato|archivio_non_estratto",
- "note": "Caso del pilota scelto per il NUMERO DI FILE (50) e la presenza di OCR. ⚠️ CONFIDENZA MEDIA e non alta per una ragione dichiarata: 10 file di Pesaro sono esclusi dal dossier come superati, e il comune ha 26 .p7m non apribili e archivi ZIP il cui contenuto non e' interamente in cache. Il censimento delle risorse (codice 1) potrebbe stare la' dentro. Questo codice va riaperto quando i .p7m saranno trattati, ed e' annotato nel RUNBOOK fra i casi aperti. Insieme a Fermo (2022), Pesaro (2023) forma il gruppo marchigiano PRE-linee guida regionali del giugno 2024, contro Ancona e Ascoli Piceno (2025) che le seguono: il profilo dei due gruppi e' nettamente diverso e il confronto e' il reperto principale del pilota."
+ "note": "Caso del pilota scelto per il NUMERO DI FILE (50) e la presenza di OCR. ⚠️ CONFIDENZA MEDIA e non alta per una ragione dichiarata: 10 file di Pesaro sono esclusi dal dossier come superati, e il comune ha 26 .p7m non apribili e archivi ZIP il cui contenuto non e' interamente in cache. Il censimento delle risorse (codice 1) potrebbe stare la' dentro. Questo codice va riaperto quando i .p7m saranno trattati, ed e' annotato nel RUNBOOK fra i casi aperti. Insieme a Fermo (2022), Pesaro (2023) forma il gruppo marchigiano PRE-linee guida regionali del giugno 2024, contro Ancona e Ascoli Piceno (2025) che le seguono: il profilo dei due gruppi e' nettamente diverso e il confronto e' il reperto principale del pilota.",
+ "pop_disabilita": {
+  "riscontri": 48,
+  "pagine": 34,
+  "termini": "minor* (16), vulnerabil* (10), anzian* (7), disabil* (4), persone con ridotta autonomia (3), ridotta autonomia (3), non autosufficien* (3), fragil* (1)"
+ },
+ "ricontrollo_25_10": "⚠️ Record riletto il 25/10/2026 sul dossier RIGENERATO dopo i difetti 40 (la sonda non cercava `disabil*`, `specifiche necessita`, `fragil*`, `inclusiv*`, `anzian*`, `vulnerabil*`) e 41 (il mojibake contato come testo). ESITO: nessun codice cambia. Le evidenze nuove sono reali -- questo record riporta ora il conteggio in `pop_disabilita` -- ma nei passi riletti riguardano il NOMINARE la popolazione, non misure che i codici non avessero gia' colto. E' lo stesso esito della verifica di robustezza della Fase 1, dove su una sessione intera una sola cella era cambiata: lo strumento era difettoso e i codici reggevano, perche' poggiavano su passi letti nel contesto e non su conteggi."
 }

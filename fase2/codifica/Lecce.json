@@ -1,0 +1,77 @@
+{
+ "id_comune": "075035",
+ "comune": "Lecce",
+ "regione": "Puglia",
+ "piano_anno": "2023",
+ "piano_pre_post_2025": "pre",
+ "coinvolgimento_disabili_fase1": 0,
+
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "livello_documento": "comunale",
+ "pagine_totali": 1415,
+ "pagine_comunali": 1369,
+ "pagine_provinciali": 46,
+ "n_file": 3,
+ "pagine_intercettate_sonda": 850,
+ "acquisizione": "recupero_manuale",
+ "nota_acquisizione": "Lecce era `tls_invalido` con 2 file enumerati e nulla acquisito. Il recupero manuale ne ha portati 3, per 1.415 pagine.",
+ "codificatore": "Opus 5 (primo codificatore)",
+ "data_codifica": "2026-10-25",
+ "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
+
+ "reperto_principale": {
+  "titolo": "Il piano che nomina la disabilita' piu' di ogni altro: 155 occorrenze",
+  "misura": "`disabil*` compare 155 volte su 1.415 pagine, cioe' tre volte piu' del secondo classificato (La Spezia, 43) e quindici volte piu' della mediana. In tutto il piano nomina la popolazione 325 volte, il massimo del corpus.",
+  "perche_conta": "⚠️ E insieme: `tipo_uditiva` e' a ZERO -- nessuna occorrenza su cinque termini, nessuna persona sorda nominata in 1.415 pagine -- e zero formati accessibili verificati su otto. Lecce e' il caso estremo del reperto centrale della Fase 2: si puo' scrivere «disabilita'» centocinquantacinque volte senza prevedere un solo canale per raggiungere chi non sente o non vede.",
+  "cosa_resta_da_verificare": "⚠️ Su 1.415 pagine con 155 occorrenze del termine centrale, questa codifica NON e' una lettura esaustiva: e' una codifica di primo passaggio. I 130 riscontri di 'accessibilita' e i 24 di 'presidio sanitario' sono i due luoghi dove una lettura completa potrebbe alzare piu' di un codice, e vanno riaperti prima di portare Lecce nel paper."
+ },
+
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {"codice": 1, "motivo": "150 riscontri, 130 dei quali 'accessibilita'. ⚠️ NON codifico su quel conteggio: su un piano di 1.415 pagine quel termine e' quasi certamente raggiungibilita' viaria delle aree e delle strade (§7.2), e non ho verificato le 130 occorrenze. Zero formati accessibili verificati su otto, quindi l'accessibilita' dell'informazione non risulta comunque. ⚠️ CODICE DA RIAPRIRE: e' il campo su cui una lettura esaustiva potrebbe cambiare piu' facilmente il verdetto.", "citazioni": []},
+  "ob_applicabilita_misure": {"codice": 2, "motivo": "440 riscontri su 317 pagine, con le persone non autosufficienti nominate 15 volte dentro procedure. Non 3: nessun tempo, risorsa o indicatore dedicato.", "citazioni": []},
+  "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "151 riscontri con ricovero (71) e accoglienza (55), piu' le case di riposo censite sei volte e due 'barriere architettoniche' non verificati come attributo. Non 3: l'attributo di accessibilita' non risulta rilevato su nessuna struttura.", "citazioni": []},
+  "ob_continuita_terapeutica": {"codice": 2, "motivo": "30 riscontri con apparecchiature (22) e farmaci (5): la dipendenza da apparecchi e' una categoria di pianificazione, e 22 riscontri sono il valore piu' alto del corpus. Non 3: nessuna procedura con responsabile o tempi, nessun protocollo terapeutico.", "citazioni": []}
+ },
+
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "componenti_decreto_nominate": ["servizio_sanitario_territoriale", "servizi_sociali", "enti_terzo_settore"],
+   "motivo": "276 riscontri, con la formula esatta «sanita' e assistenza sociale» 40 volte come nome di funzione -- il valore piu' alto del corpus -- piu' assistenza sociale (46), servizi sociali (3), terzo settore (1). Tre componenti su cinque. Non 3: non risulta il coordinamento locale del §2.1.2 come organismo, ne' le associazioni di rappresentanza, ne' MMG o pediatri.",
+   "citazioni": []
+  },
+  "req_reti_supporto": {"codice": 0, "motivo": "45 dei 46 riscontri sono 'prossimita' geografica, uno e' 'vicinato'. Nessuna rete di supporto, nessun caregiver, nessuna figura di prossimita' su 1.415 pagine. Zero documentato.", "citazioni": []},
+  "req_dati": {"codice": 2, "motivo": "23 riscontri, e la composizione e' la piu' ricca del corpus: nove 'censimento della popolazione', quattro 'privacy', due 'elenco delle persone', DUE 'non deambulant*' -- che e' la formula ESATTA con cui il §2.2 del decreto esemplifica le «formule generiche» ammesse in pianificazione -- un 'dati personali', una 'schedatura'. La presenza congiunta del censimento, della protezione dei dati e della formula generica indica un trattamento consapevole. ⚠️ Non 3: non ho verificato nel contesto se la distinzione fra pianificazione ed emergenza sia dichiarata. ⚠️ Nota etica: i due 'elenco delle persone' non sono stati aperti oltre il contesto procedurale minimo.", "citazioni": []},
+  "req_censimento_risorse": {"codice": 2, "motivo": "32 riscontri con case di riposo (6), RSA (1), villaggi turistici (1), DUE 'barriere architettoniche' e una 'pedana'. ⚠️ FALSO POSITIVO SMONTATO, e importante: i due 'automezzi attrezzati' NON sono mezzi per il trasporto di persone con disabilita' motoria -- sono mezzi con ALTOPARLANTI che diffondono un messaggio preregistrato su nastro per l'allarme industriale. Il termine era nel mio lessico come trasporto accessibile ed e' da correggere. I 19 'campeggi' sono quasi certamente consigli al cittadino. Resta la 'pedana', che va verificata.", "citazioni": [{"pagina": 685, "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023", "testo": "Le comunicazioni diramate con automezzi attrezzati, che dovrebbero raggiungere la cittadinanza [...] dovranno diffondere un messaggio preregistrato su nastro"}]},
+  "req_informazione_sul_piano": {"codice": 2, "motivo": "121 riscontri con app (24), segnaletica (22), sito web (17), sito istituzionale (12), 'pubblicato sul sito' (3) e assemblee pubbliche: la diffusione ha quasi tutti i canali che il §2.4 elenca. Non 3: nessun riferimento alle Linee guida sull'accessibilita' ne' alla legge 4/2004.", "citazioni": []},
+  "req_piano_comunicazione": {"codice": 2, "motivo": "172 riscontri con allertamento (75), informazione alla popolazione (64), social (10), ufficio stampa (9), numero verde (7). Non 3: il termine 'piano di comunicazione' non compare, e non risulta il documento specifico che il §3.1 chiede.", "citazioni": []},
+  "req_formazione_esercitazioni": {"codice": 2, "motivo": "76 riscontri con formazione (39), esercitazioni (19+8), addestramento (6), corsi e percorsi formativi. ⚠️ Nessun passo letto la collega alle persone con disabilita', che su un piano con 155 occorrenze di `disabil*` e' il contrasto piu' stridente del corpus: F3 non soddisfatto. ⚠️ CODICE DA RIAPRIRE.", "citazioni": []},
+  "req_valutazione_necessita": {"codice": 2, "motivo": "VENTIQUATTRO 'presidio sanitario' -- il valore piu' alto del corpus -- piu' sei 'triage' e un 'assistente sociale': gli elementi del §4 ci sono in abbondanza. ⚠️ Non 3 per due ragioni: il riscontro di SVEI e' una CITAZIONE nell'elenco delle norme di riferimento a p. 35, identica a quella di Taranto, non la scheda adottata (§7.1: citare l'atto non e' recepirlo); e non ho verificato nel contesto che i 24 presidi sanitari siano collocati nelle aree di emergenza con personale sociosanitario, che e' cio' che il §4 richiede. ⚠️ CODICE DA RIAPRIRE: e' il piu' probabile 3 non riconosciuto del corpus.", "citazioni": [{"pagina": 35, "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023", "testo": "Direttiva del Presidente del Consiglio dei Ministri del 7 gennaio 2019 Concorso dei medici delle Aziende Sanitarie Locali nei Centri Operativi Comunali ed Intercomunali, l'impiego degli infermieri ASL per l'assistenza alla popolazione e la Scheda SVEI per la valutazione delle esigenze immediate della popolazione assistita"}]}
+ },
+
+ "formati": {
+  "fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente", "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto", "fmt_pittogrammi": "prescritto",
+  "fmt_segnale_sonoro": "assente",
+  "note": "⚠️ fmt_pittogrammi e' 'prescritto' su cinque riscontri del termine esatto, NON VERIFICATI nel contesto: su un piano con cartografia estesa i pittogrammi possono essere la simbologia delle tavole. CODICE DA RIAPRIRE. I venti 'stranieri' sono quasi certamente statistica demografica. ⚠️ Il reperto resta: su 1.415 pagine e 155 occorrenze di `disabil*`, nessun formato accessibile verificato."
+ },
+
+ "tipi_disabilita": {
+  "tipo_motoria": 1, "tipo_uditiva": 0, "tipo_visiva": 1,
+  "tipo_intellettiva": 1, "tipo_sanitaria": 1,
+  "tipi_ulteriori": ["persone non deambulanti", "persone con Alzheimer"],
+  "note": "⚠️ Il profilo piu' paradossale del corpus. Lecce nomina `disabil*` 155 volte e distingue quattro tipi su cinque -- motoria (carrozzina, sedia a rotelle, deambulazione), visiva (ciechi, non vedenti), intellettiva (Alzheimer, cognitiva), sanitaria -- e le persone SORDE non compaiono mai: zero su cinque termini. Il gruppo che dipende interamente dal canale informativo e' l'unico assente, su un piano che parla di disabilita' piu' di ogni altro. Nessuno dei quattro tipi nominati ha un canale."
+ },
+
+ "lessico_datato": {"presente": "no", "termini": []},
+
+ "orientamento_misure": "assistenziale",
+ "testo_da_template": "no",
+ "misure_rinviate": {"si_no": "no", "citazione": ""},
+
+ "confidenza": "bassa",
+ "ostacoli_tecnici": "nessuno",
+ "note": "⚠️ CONFIDENZA BASSA, e lo dichiaro invece di nasconderlo. Lecce e' il piano che nomina la disabilita' piu' di ogni altro -- 155 occorrenze -- e questa e' una codifica di PRIMO PASSAGGIO su 1.415 pagine con copertura della sonda al 60%: quattro codici sono esplicitamente da riaprire (ob_accessibilita_informazioni sui 130 riscontri, req_valutazione_necessita sui 24 presidi sanitari, req_formazione, fmt_pittogrammi). E' il comune su cui una lettura esaustiva ha piu' probabilita' di cambiare il verdetto, e portarlo nel paper con questi codici sarebbe scorretto. Due falsi positivi comunque accertati e utili: gli «automezzi attrezzati» sono mezzi con altoparlanti, e la SVEI e' una citazione in bibliografia."
+}

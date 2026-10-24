@@ -1,0 +1,67 @@
+{
+ "id_comune": "027042",
+ "comune": "Venezia",
+ "regione": "Veneto",
+ "piano_anno": "2026",
+ "piano_pre_post_2025": "post",
+ "coinvolgimento_disabili_fase1": 0,
+
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "livello_documento": "comunale",
+ "pagine_totali": 549,
+ "n_file": 10,
+ "pagine_intercettate_sonda": 211,
+ "acquisizione": "recupero_manuale",
+ "nota_acquisizione": "⚠️ Venezia era `waf_403` con 59 file ENUMERATI -- il numero piu' alto del corpus -- e nulla acquisito. Il recupero manuale ne ha portati 10 su 59, per 549 pagine. ⚠️ Il denominatore e' quindi parziale: abbiamo un sesto dei file che la pagina indice elenca, e i codici bassi su questo comune vanno letti sapendolo. Il PEE di Porto Marghera, 122 pagine, e' leggibile grazie all'OCR del 25/10 (183.731 caratteri).",
+ "codificatore": "Opus 5 (primo codificatore)",
+ "data_codifica": "2026-10-25",
+ "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
+
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {"codice": 1, "motivo": "Tre riscontri su 549 pagine: due 'accessibilita' non verificati e un «norme di comportamento». Zero formati accessibili su otto. ⚠️ Su un corpus parziale (10 file su 59) questo codice e' un minimo, non un accertamento.", "citazioni": []},
+  "ob_applicabilita_misure": {"codice": 2, "motivo": "68 riscontri con soccorso (36) e assistenza alla popolazione (18) dentro procedure. ⚠️ Zero riscontri di 'non autosufficient*' e di 'allettat*' su 549 pagine: le misure di tutela non nominano le persone con specifiche necessita'. Non 3.", "citazioni": []},
+  "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "16 riscontri su 549 pagine -- la densita' piu' bassa del corpus -- con accoglienza (10) e ricovero (4). Tre alberghi e una 'pedana' censiti. Su un piano del 2026 e' quasi nulla, e nessun attributo di accessibilita'.", "citazioni": []},
+  "ob_continuita_terapeutica": {"codice": 1, "motivo": "Tre riscontri, piu' cinque 'ossigen*' fra i tipi che vanno verificati: su un PEE industriale l'ossigeno e' spesso un gas di processo, come su Pesaro. Enunciato al massimo.", "citazioni": []}
+ },
+
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "componenti_decreto_nominate": [],
+   "motivo": "41 riscontri, tutti il COC come sigla: nessuna funzione di supporto nominata, nessuna 'assistenza sociale', nessun 'servizi sociali', nessun terzo settore. ⚠️ ZERO delle cinque componenti del §2.1.2, che su un piano del 2026 posteriore al decreto e' un reperto. Il COC esiste come struttura, non come coordinamento per l'assistenza alle persone con specifiche necessita'.",
+   "citazioni": []
+  },
+  "req_reti_supporto": {"codice": 0, "motivo": "Tre riscontri, tutti 'prossimita' geografica. Zero documentato.", "citazioni": []},
+  "req_dati": {"codice": 1, "motivo": "Tre riscontri, e la composizione e' insolita: un 'censimento della popolazione', una 'privacy' e un GDPR -- l'unico riscontro del regolamento europeo in tutto il corpus. Il tema della protezione dei dati e' quindi nominato, ma non c'e' acquisizione di informazioni sulle persone con specifiche necessita' ne' auto segnalazione. Enunciato.", "citazioni": []},
+  "req_censimento_risorse": {"codice": 1, "motivo": "Quattro riscontri su 549 pagine: tre alberghi e una 'pedana' non verificata. Nessuna delle tre categorie del §2.3 censita nella forma richiesta. ⚠️ Codice da leggere sul corpus parziale.", "citazioni": []},
+  "req_informazione_sul_piano": {"codice": 2, "motivo": "29 riscontri con scuole (15), sito web (9), 'pubblicato sul sito' (2), sito istituzionale (2) e assemblee pubbliche: la diffusione ha piu' canali. Non 3: nessun riferimento all'accessibilita' della pubblicazione.", "citazioni": []},
+  "req_piano_comunicazione": {"codice": 2, "motivo": "127 riscontri -- la densita' piu' alta del corpus su questo requisito -- con allertamento (46), informazione alla popolazione (41), ufficio stampa (23), sms (8). E' il punto forte di Venezia. Non 3: nessun documento specifico, e nessun canale per chi non riceve un sms o non sente una sirena.", "citazioni": []},
+  "req_formazione_esercitazioni": {"codice": 1, "motivo": "11 riscontri su 549 pagine, con sei esercitazioni e tre formazione. Nessun collegamento alle persone con disabilita': F3 non soddisfatto.", "citazioni": []},
+  "req_valutazione_necessita": {"codice": 1, "motivo": "16 riscontri: 14 'presidio' non qualificato, un 'triage', un 'presidio sanitario'. Nessuna SVEI su un piano del 2026, nessun presidio sociosanitario collocato nelle aree, nessun infermiere o assistente sociale. R9: 1.", "citazioni": []}
+ },
+
+ "formati": {
+  "fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente", "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto", "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente",
+  "note": "Sette su otto assenti. L'unico 'stranieri' non e' verificato come formato. ⚠️ Su un corpus parziale questi zeri sono minimi dichiarati, non accertamenti: 49 dei 59 file enumerati non li abbiamo."
+ },
+
+ "tipi_disabilita": {
+  "tipo_motoria": 1, "tipo_uditiva": 0, "tipo_visiva": 0,
+  "tipo_intellettiva": 0, "tipo_sanitaria": 1, "tipi_ulteriori": [],
+  "note": "Due tipi su cinque, nominati una volta ciascuno, nessuno con un canale. ⚠️ Il piano nomina la popolazione 79 volte, ma 56 sono `minor*`: togliendo i minori restano 23 riscontri su 549 pagine, e `disabil*` compare tre volte. E' uno dei profili piu' poveri del corpus su un piano del 2026 posteriore al decreto."
+ },
+
+ "lessico_datato": {"presente": "no", "termini": []},
+
+ "orientamento_misure": "assistenziale",
+ "testo_da_template": "no",
+ "misure_rinviate": {"si_no": "no", "citazione": ""},
+
+ "confidenza": "bassa",
+ "ostacoli_tecnici": "nessuno",
+ "note": "⚠️ CONFIDENZA BASSA per una ragione sola e dichiarata: il corpus e' PARZIALE. La pagina indice di Venezia enumera 59 file di piano e ne abbiamo dieci. Ogni zero e ogni 1 su questo comune e' un MINIMO, non un accertamento, e Venezia non puo' entrare in nessun conteggio di assenza -- compreso quello dei comuni che non nominano la disabilita' -- senza questa avvertenza. Cio' che si puo' dire e' che sui dieci file che abbiamo il COC non nomina NESSUNA delle cinque componenti del §2.1.2, su un piano del 2026 posteriore al decreto, e che il punto forte e' la comunicazione (127 riscontri, la densita' piu' alta del corpus). ⚠️ Venezia resta in RECUPERO_MANUALE: i 49 file mancanti sono la priorita' piu' alta del corpus per numero."
+}
