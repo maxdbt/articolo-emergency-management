@@ -1,7 +1,7 @@
 # Dossier di evidenze - Fase 2
 ## Venezia
 
-Pagine con testo in cache: **428**, su 10 file.
+Pagine con testo in cache: **549**, su 10 file.
 
 > ⚠️ **Come si legge.** Ogni passo e' citato ALLA LETTERA con il suo
 > numero di pagina: la citazione del codebook si copia da qui, non si
@@ -19,20 +19,20 @@ Pagine con testo in cache: **428**, su 10 file.
 ### `pop_disabilita`
 *8.2 - dove il piano nomina le persone, in qualunque forma*
 
-riscontri: **61** su 61 pagine distinte - termini: minor* (54), anzian* (3), disabil* (3), specifiche esigenze (1)
+riscontri: **79** su 76 pagine distinte - termini: minor* (56), vulnerabil* (14), anzian* (5), disabil* (3), specifiche esigenze (1)
 
 - **p. 27** (`Venezia_2026_03_Allegato2QuadroDemografico.pdf`) - *anzian**
   > 0,6 26,6 62,3 11,2 45,5 183,3 37,3 57,7 23,7 63,4 12,9 Comune 48,7 273,3 46,6 63,7 28,3 61,1 10,4 Indice di vecchiaia: rapporto percentuale tra pop. in età 65 e oltre e la pop. in età 0-14 Indice di dipendenza anziani: rapporto percentuale tra pop. In età 65 e oltre e la pop. in età attiva (15-64 anni) Indice di dipendenza strutturale: rapporto percentuale tra pop. in età non attiva (0-14 anni e oltre 64 anni) e la p
-- **p. 26** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *minor**
-  > ei giorni feriali dalle ore 8:45 alle 13, per consentire la formulazione e la pubblicazione della previsione ufficiale delle 10:30, ed eventuali aggiornamenti. 7.2.3 Marea prevista maggiore o uguale a +90 cm e minore di +100 cm Percentuale di allagamento del suolo pubblico cittadino calpestabile: compresa tra 2% e 5%. Il Presidio Operativo si attiva due ore prima del raggiungimento previsto della soglia di 90 cm e re
-- **p. 27** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *minor**
-  > onsecutivi o giornate consecutive con estremali al di sopra della soglia di 100cm, la programmazione dei Presidi Operativi per gli eventi più importanti avrà la precedenza rispetto a quella dei Presidi degli estremali minori. Inoltre, la presenza dei tecnici nella giornata dell’evento previsto potrà portare a una modifica rispetto alla declinazione dei Presidi Operativi Piano Comunale di Protezione Civile – Revisione
-- **p. 107** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *minor**
-  > entuali danneggiamenti 9.1.4 Pontili di sbarco e imbarco sospesi in caso di superamento di una soglia di marea Pontili di sbarco e imbarco sospesi in caso di superamento di una soglia di marea Indicazione Quota Descrizione Minore o uguale -60 cm Minore o uguale -50 cm Impraticabilità dei pontili del Ferry Boat di Punta Sabbioni Maggiore o uguale +85 cm Si sospende S. Marcuola “B” Sinistro ponente causa impraticabilit
-- **p. 112** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *minor**
-  > rea indicate o per altre situazioni mareali Interferenze positive e negative tra servizi erogati da soggetti diversi per le soglie di marea indicate o per altre situazioni mareali Indicazione Quota Descrizione Minore o uguale -80 cm Ordinanze della Capitaneria di Porto Maggiore o uguale +110 cm Ordinanze della Capitaneria di Porto Piano Comunale di Protezione Civile – Revisione 2025 ALLEGATO 9 – Piano Integrato degli
-- **p. 116** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *minor**
-  > rea indicate o per altre situazioni mareali Interferenze positive e negative tra servizi erogati da soggetti diversi per le soglie di marea indicate o per altre situazioni mareali Indicazione Quota Descrizione Minore o uguale -50 cm Nessuna segnalazione Maggiore o uguale +120 cm Nessuna segnalazione Piano Comunale di Protezione Civile – Revisione 2025 ALLEGATO 9 – Piano Integrato degli interventi in caso di alta e ba
+- **p. 3** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *vulnerabil**
+  > Geomorfologiche 2.1.3 Risorse Idriche di N. da C. 2.4. 2.1.4 Dati meteo, perturbazioni geofisiche, 2.1.4.1. Meteo 2.1.4.2. Rischio ceraunico* 2.1.4.3. Rischio sismico 2.1.5 Rischio idrogeologico 2.1.6 Elementi vulnerabili 2.1.6.1 Dati Demografici meteo-marine e cerauniche* 2.1.6.2 Edifici rilevanti, strategici e sensibili 2.2. Strutture Strategiche 2.2.1. Infrastrutture stradali, ferroviarie, aeroportuali, portuali a
+- **p. 18** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *vulnerabil**
+  > di PORTO MARGHERA 10/04/2024 Pagina 17 LEGENDA P'ba-to Con•wn.alo TAVOLA 16 A RISCHIO IDRAULICO PGRA Figura 1: Mappa del rischio idraulico (tratto dal Piano di Gestione del Rischio di Alluvioni) 2.1.6 Elementi vulnerabili 2.1.6.1 Dati Demografici Composizione della popolazione totale residente della municipalità di Marghera- Comune di Venezia: dato aggiornato al 31/12/2023. Maschi 14.181 Femmine 14.004 Totale 28185 M
+- **p. 42** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *minor**
+  > ente e caratterizzata da possibili danni, anche gravi ed irreversibili, per persone mediamente sane che non adottino misure di autoprotezione e da possibile letalità per gli individui maggiormente vulnerabili (minori, anziani, ecc.) • zona di attenzione, ove gli effetti sono possibili e generalmente non gravi per soggetti particolarmente vulnerabili, ma di sensibile rilevanza ai fini del turbamento della popolazione.
+- **p. 42** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *vulnerabil**
+  > a alla precedente e caratterizzata da possibili danni, anche gravi ed irreversibili, per persone mediamente sane che non adottino misure di autoprotezione e da possibile letalità per gli individui maggiormente vulnerabili (minori, anziani, ecc.) • zona di attenzione, ove gli effetti sono possibili e generalmente non gravi per soggetti particolarmente vulnerabili, ma di sensibile rilevanza ai fini del turbamento della
+- **p. 60** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *vulnerabil**
+  > ona portuale di Marghera (ovvero qualunque manifestazione di fuoco che si verifichi all'interno dei magazzini portuali o degli stabilimenti o depositi costieri soggetti alla giurisdizione marittima e nei punti vulnerabili del porto, particolarmente lungo le banchine) oltre alle procedure previste nel presente Piano ed al ruolo di coordinamento della Prefettura nell'applicazione dello stesso, si farà riferimento anche
 
 ---
 
@@ -41,20 +41,20 @@ riscontri: **61** su 61 pagine distinte - termini: minor* (54), anzian* (3), dis
 ### `req_coordinamento`
 *2.1.2 - coordinamento locale costituito dal Sindaco*
 
-riscontri: **38** su 35 pagine distinte - termini: coc (30), centro operativo comunale (8)
+riscontri: **41** su 38 pagine distinte - termini: coc (32), centro operativo comunale (8), c.o.c (1)
 
+- **p. 56** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *coc*
+  > RH IA SOSPENSONE C'RCOtAZtONE FERROVIARIA se NECC.SSAB*O LA SOSPENSIONE ENERGIA ELETTRICA ALLARME ALLA POLIZIA LOCALE OEI. OONTESA CON IA POPOLAZIONE INTERESAtA RICHIAMANDO LE NORME DA ADCITAHE INIJCATE ATTIVA COC ADOTTA LE CAUTELATIVE NELLA ZONA ATTENZIONE LE cn 117. FRONTIERA € LOCALE che INFORMA LA CAPITANERIA Dl PORTO GARANTfSŒ LA CHIUSURA CANCELLI IN ALFIANO ORGANIZZA FLUSSO VEICOLARE INVIA PÈFSONALE VIG\LA E CO
+- **p. 12** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *coc*
+  > 10/04/2024 Pagina 11 1.6 Glossario Termine- Acronimo ALLARME ATTENZIONE Area di Attenzione Area di danno Area di im atto BLEVE (Bowling Liquid Expanding Vapor Explosion): CANCELLO ccs coc COM CTR DPI DSS DTS FIREBALL FLASH-FIRE GESTORE IMPIANTO INCIDENTE PAC /PCA PEE PIANO di EMERGENZA ESTERNA POLO INDUSTRIALE di PORTO MARGHERA Definizione Situazione in cui l'incidente richiede l'intervento dei V V.F. e può coinvolg
+- **p. 58** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *c.o.c*
+  > itinerari alternativi; valutata la situazione e d'intesa con il Prefetto, informa la popolazione interessata secondo le modalità previste dal presente Piano; si reca al C.C.S. attivato dal Prefetto; attiva il C.O.C. provvisto delle funzioni di supporto ritenute opportune; richiama le norme comportamentali da adottare durante l'emergenza secondo le modalità indicate al successivo Capitolo 6 "Informazione alla popolaz
 - **p. 6** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *coc*
   > per l'attività di informazione alla popolazione Attiva il volontariato di protezione civile Raccoglie le informazioni necessarie a valutare l'emergenza Sindaco Valuta le informazioni ricevute Decreta l’attivazione del COC COC Attiva i sistemi di informazione alla popolazione Si rapporta con le forze e le strutture operative presenti nel territorio per il coordinamento delle attività di gestione e superamento dell'em
 - **p. 7** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *coc*
   > er l'attività di informazione alla popolazione Attiva il volontariato di protezione civile Raccoglie le informazioni necessarie a valutare l'emergenza Sindaco Valuta le informazioni ricevute Decreta l’attivazione del COC COC Attiva i sistemi di informazione alla popolazione Si rapporta con le forze e le strutture operative presenti nel territorio per il coordinamento delle attività di gestione e superamento dell'eme
 - **p. 22** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *coc*
   > l'attività di informazione alla popolazione Attiva il volontariato di protezione civile Raccoglie le informazioni necessarie a valutare l'emergenza Sindaco Valuta le informazioni ricevute Decreta l’attivazione del COC COC Attiva i sistemi di informazione alla popolazione Si rapporta con le forze e le strutture operative presenti nel territorio per il coordinamento delle attività di assistenza alla popolazione FASE D
-- **p. 27** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *coc*
-  > del caso convoca il CPDC Comando VVF Fornisce consulenza tecnica al Prefetto e al Sindaco Sindaco Viene informato dal Prefetto Qualora costituito il COM o il CPDC,presenzia o invia un proprio delegato Attiva il COC COC Attiva i sistemi di informazione alla popolazione Si rapporta con il CPDC per il coordinamento delle attività di informazione e assistenza alla popolazione FASE DI SUPERAMENTO DELL'EMERGENZA Sindaco I
-- **p. 35** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *coc*
-  > r l'attività di informazione alla popolazione Attiva il volontariato di protezione civile Raccoglie le informazioni necessarie a valutare l'emergenza Sindaco Valuta le informazioni ricevute Decreta l’attivazione del COC COC Attiva i sistemi di informazione alla popolazione Si rapporta con le forze e le strutture operative presenti nel territorio per il coordinamento delle attività di assistenza alla popolazione Info
-- **p. 36** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *coc*
-  > r l'attività di informazione alla popolazione Attiva il volontariato di protezione civile Raccoglie le informazioni necessarie a valutare l'emergenza Sindaco Valuta le informazioni ricevute Decreta l’attivazione del COC COC Attiva i sistemi di informazione alla popolazione Si rapporta con le forze e le strutture operative presenti nel territorio per il coordinamento delle attività di assistenza alla popolazione Info
 
 ### `req_reti_supporto`
 *2.1.3 - reti di supporto e ambiti di prossimita*
@@ -83,82 +83,88 @@ riscontri: **3** su 2 pagine distinte - termini: censimento della popolazione (1
 ### `req_censimento_risorse`
 *2.3 - ricognizione delle risorse: strutture sociosanitarie, alloggi senza barriere, mezzi accessibili*
 
-riscontri: **1** su 1 pagine distinte - termini: pedana (1)
+riscontri: **4** su 4 pagine distinte - termini: albergo (3), pedana (1)
 
+- **p. 74** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *albergo*
+  > ole/Asili Centro Commerciale Centro Commerciale Centro Commerciale Centro Commerciale Centro Commerciale Centro Commerciale Centro Commerciale Ufficio Pubblico Chiesa Chiesa Cinema Musei Ricoveri per Anziani - ALBERGO Altro - Altro - Altro - Altro - Altro - Altro - Servizi/Utilities Tipo RISTORANTE ALBERGO ALBERGO AGRITURISMO ALBERGO AGRITURISMO Denominazione SCUOLA MEDIA MALCONTENTA PANORAMA SME METRO ITALIA CASH AN
+- **p. 94** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *albergo*
+  > el Veneto Hilton Garden Inn Scuole elementari Lombardo Radice Sede di Mestre Università Ca' Foscari II Gazzettino Hotel Alverì Venezia Cam in Villa Poste Polizia Postale Regione Veneto Casa er le ferie alle la Albergo delle Rose Hotel Guidi NH Laguna Palace une Distanza (m) 0 100 700 700 700 750 750 750 800 800 1000 1400 1400 1400 1500 1600 1600 1800 1800 1800 1900 2000 2000 2000 Distanza (m) 0 0 0 0 90 100 500 800 1
+- **p. 103** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *albergo*
+  > a in m Distanza (m) 200 Distanza in m Distanza (m) o o 10 200 180 350 Direzione s Tipo Zone Costiere o mare Denominazione Laguna di Venezia Direzione Strutture strategiche (Ospedali, scuole, caserme, ecc) Tipo Albergo Scuole/asili In rastrutture stradali, Tipo Strada Provinciale Raccordo ferroviario Strada Statale Porto Commerciale Denominazione Albergo Palladio Scuola elementare erroviarie, aero ortuali, ortuali Den
 - **p. 137** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *pedana*
   > frumento e ingresso: spostare le colonnine per tendiflex e la cartellonistica in biglietteria (se museo chiuso) o in prima sala del Museo dell'Opera (se museo aperto), al lato sinistro transennando l'area. Cortile: spostare la cartellonistica e sollevarla. Caffetteria: Spostare la pedana dell'uscita sul portico. Sottoscala Giganti e deposito dietro al sottoscala: sollevare il materiale ivi conservato
 
 ### `req_informazione_sul_piano`
 *2.4 - diffusione del Piano e accessibilita della sua pubblicazione*
 
-riscontri: **14** su 13 pagine distinte - termini: sito web (9), scuole (3), pubblicato sul sito (1), sito istituzionale (1)
+riscontri: **29** su 28 pagine distinte - termini: scuole (15), sito web (9), sito istituzionale (2), pubblicato sul sito (2), assemblee pubbliche (1)
 
-- **p. 3** (`Venezia_2026_08_Allegato7AreeECentriDiAsistenza.pdf`) - *scuole*
-  > 38. Palestra scolastica Dante Alighieri San Marco, 3042 39. Palestra scolastica R. Michiel Dorsoduro, 1184 40. Palestra scolastica Zambelli Dorosduro, 2403 41. Palestra scolastica Duca d’Aosta Fondamenta de le scuole 373 , Giudecca 42. Centro sportivo S. Biagio Fondamenta del Rio 2, Giudecca 43. Campo calcio Saccafisola Campo Chiesa 3, Giudecca 44. Palestra scolastica Pisani Via Sandro Gallo 34, lido 45. Palestra Ol
-- **p. 68** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *sito web*
-  > Chioggia - Capitaneria di Porto Chioggia - Protezione Civile 48 ore MessaggioBreve, email, chiamata diretta si Chioggia – Polizia Locale 48 ore MessaggioBreve, email, chiamata diretta si Rai VE – sicurezza interna 12 ore Sito web, MessaggioBreve, email, web dedicato si Azioni di allertamento da intraprendere Piano Comunale di Protezione Civile – Revisione 2025 ALLEGATO 9 – Piano Integrato degli interventi in ca
-- **p. 93** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *sito web*
-  > Soggetto da contattare Anticipo Orario Modalità FineEvento previsto della soglia dei 120cm MessaggioBreve Rai VE – sicurezza interna 12 ore prima del superamento previsto della soglia dei 115cm Sito web, MessaggioBreve, email, web dedicato si Azioni di allertamento da intraprendere Azioni di allertamento da intraprendere Anticipo Orario Modalità Pre-allerta marea Possibilmente 1 giorno prima dell’estremale pr
-- **p. 97** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *sito web*
-  > Soggetto da contattare Anticipo Orario Modalità FineEvento previsto della soglia dei 120cm MessaggioBreve Rai VE – sicurezza interna 12 ore prima del superamento previsto della soglia dei 115cm Sito web, MessaggioBreve, email, web dedicato si Azioni di allertamento da intraprendere Azioni di allertamento da intraprendere Anticipo Orario Modalità Pre-allerta marea Possibilmente 1 giorno prima dell’estremale pr
-- **p. 101** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *sito web*
-  > gia – Polizia Locale 48 ore prima del superamento previsto della soglia dei 120cm Email, Chiamata diretta, MessaggioBreve si Rai VE – sicurezza interna 12 ore prima del superamento previsto della soglia dei 115cm Sito web, MessaggioBreve, email, web dedicato si Azioni di allertamento da intraprendere Azioni di allertamento da intraprendere Anticipo Orario Modalità Pre-allerta marea Possibilmente 1 giorno pr
-- **p. 89** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *sito web*
-  > – Polizia Locale 48 ore prima del superamento previsto della soglia dei 120cm Email, Chiamata diretta, MessaggioBreve si Rai VE – sicurezza interna 12 ore prima del superamento previsto della soglia dei 115cm Sito web, MessaggioBreve, email, web dedicato si Azioni di allertamento da intraprendere Azioni di allertamento da intraprendere Anticipo Orario Modalità Pre-allerta marea Possibilmente 1 giorno prima
+- **p. 6** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *assemblee pubbliche*
+  > rministeriale 29 settembre 2016, n. 200, sono stati assolti tramite il Comune di Venezia gli adempimenti relativi alla pubblicazione e alla consultazione della popolazione nonché alla informazione, in apposite assemblee pubbliche, circa i contenuti salienti del piano e dei comportamenti cautelativi da adottare in caso di incidente rilevante; Tenuto conto delle osservazioni pervenute dalla cittadinanza; Acquisito, pre
+- **p. 64** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *sito istituzionale*
+  > informative sull'evoluzione dell'evento incidentale, accompagnate da maggiori dettagli, saranno riportate sulla scorta delle informazioni fornite al Comune da Vigili del Fuoco, ARPAV e ULSS, sull'home page del sito istituzionale www.comune.venezia.it e sui canali social del Comune di Venezia. II Comune di Venezia potrà informare la cittadinanza anche mediante dei messaggi vocali inviati ai numeri di telefonia fissa e
+- **p. 70** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *scuole*
+  > IANO di EMERGENZA ESTERNA POLO INDUSTRIALE di PORTO MARGHERA 1.1) Edifici rilevanti 10/04/2024 Pagina 69 RCON to - Bioraffirièrio di Porto Mqrqhera 'sola nuova dene Tresse MOS MIRA Porco San Giuliano • LEGENDA Scuole Stadi Strutture Sanibrie Case Cura Edifici Rilevand Generici Cenùi Commen:iali Base Cartogratka; OSM StiV1dard 1.000 DIRETTORE: Dot. MARCO AGOSTINI Progettista: Filbpo Cammmata Email: PEC: QUARTO D'ALTIN
+- **p. 77** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *scuole*
+  > 000 Direzione so s Distanza in m 1000 1400 1800 1800 1800 Fiumi, Torrenti, Ro e Aree Protette dalla normativa Fiumi, Torrenti, Ro e Fiumi, Torrenti, Ro e Fiumi, Torrenti, Rogge Strutture strategiche (Ospedali, scuole, caserme, ecc) Centro commerciale Hotel Hotel Centro commerciale Cinema Chiesa Ufficio ubblico Ufficio ubblico Scuole/asili Ufficio ubblico Ristorante Ufficio ubblico Chiesa Hotel/Ristorante Aree ricreat
+- **p. 82** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *scuole*
+  > lte Grandi Loc. Malcontenta Distanza m 240 1700 1230 Direzione SE s s Distanza in m 800 1800 1800 2000 Fiumi, Torrenti, Ro e Fiumi, Torrenti, Ro e Aree Protette dalla normativa Strutture strategiche (Ospedali, scuole, caserme, ecc) Hotel Cinema Centro commerciale Ufficio ubblico Chiesa Scuole/asili Chiesa Ufficio ubblico Aree ricreative/ im ianti s Centro commerciale Ufficio ubblico Ristorante Centro commerciale Uffi
+- **p. 103** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *scuole*
+  > ontenta Malcontenta Distanza in m Distanza (m) 200 Distanza in m Distanza (m) o o 10 200 180 350 Direzione s Tipo Zone Costiere o mare Denominazione Laguna di Venezia Direzione Strutture strategiche (Ospedali, scuole, caserme, ecc) Tipo Albergo Scuole/asili In rastrutture stradali, Tipo Strada Provinciale Raccordo ferroviario Strada Statale Porto Commerciale Denominazione Albergo Palladio Scuola elementare erroviarie
 
 ### `req_piano_comunicazione`
 *3 - comunicazione e informazione in ordinario e in emergenza*
 
-riscontri: **96** su 70 pagine distinte - termini: allertamento (39), informazione alla popolazione (29), ufficio stampa (23), social (4), informazione preventiva (1)
+riscontri: **127** su 89 pagine distinte - termini: allertamento (46), informazione alla popolazione (41), ufficio stampa (23), sms (8), social (6), informazione preventiva (3)
 
-- **p. 23** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *allertamento*
-  > Maremoto è gestito mediante il SiAM (Sistema Allertamento Maremoti) che fornisce le indicazioni del livello di allerta, dei territori interessati e dell'orario in cui si stima che il fenomeno raggiunga la costa. In caso di allarme per rischio tsunami decretato dal Sindaco o da suo delegato, il Dirigente competente sul CPSM ha facoltà di attivare ogni canale informativo e di avviso a disposizione per segnalare l’event
-- **p. 7** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *ufficio stampa*
-  > uta le informazioni ricevute Informa il Dirigente Dirigente Valuta le informazioni ricevute Dichiara il passaggio alla Fase di Attenzione Dispone l'attività di informazione alla popolazione Reperibile Contatta l'Ufficio Stampa per l'attività di informazione alla Popolazione Informa il volontariato Volontariato Verifica l'efficienza di mezzi e attrezzature FASE DI ALLARME Reperibile Viene informato che il fenomeno de
-- **p. 11** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *informazione alla popolazione*
-  > 0°C Informa la PO PO Valuta le informazioni ricevute Se del caso, informa il Dirigente Dirigente Valuta le informazioni ricevute Se del caso, dichiara il passaggio al la Fase di Attenzione Dispone l'attività di informazione alla popolazione Definisce le modalità di attivazione del Piano neve Reperibile Contatta il COTV per l'attivazione del Piano neve Contatta l'Ufficio Stampa per l'attività di informazione alla pop
-- **p. 22** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *informazione alla popolazione*
-  > rigente Dirigente Valuta le informazioni ricevute Se del caso, dichiara la Fase di Allarme Informa il Sindaco, anche per il tramite del suo Capo di Gabinetto Dispone l'attivazione della UOPC Dispone l'attività di informazione alla popolazione UOPC Contatta l'Ufficio Stampa per l'attività di informazione alla popolazione Attiva il volontariato di protezione civile Raccoglie le informazioni necessarie a valutare l'eme
-- **p. 22** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *ufficio stampa*
-  > ute Se del caso, dichiara la Fase di Allarme Informa il Sindaco, anche per il tramite del suo Capo di Gabinetto Dispone l'attivazione della UOPC Dispone l'attività di informazione alla popolazione UOPC Contatta l'Ufficio Stampa per l'attività di informazione alla popolazione Attiva il volontariato di protezione civile Raccoglie le informazioni necessarie a valutare l'emergenza Sindaco Valuta le informazioni ricevute
-- **p. 28** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *ufficio stampa*
-  > aluta le informazioni ricevute Se del caso, dichiara la Fase di Allarme Informa il Sindaco, anche per il tramite del suo Capo di Gabinetto Dispone l'attivazione della UOPC Dispone l'attività di informazione alla popolazione UOPC Contatta l'Ufficio Stampa per l'attività di informazione alla popolazione Attiva il volontariato di protezione civile Raccoglie le informazioni necessarie a valutare l'emergenza Sindaco Valu
+- **p. 7** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *informazione alla popolazione*
+  > mo allegato. Riferimento paragrafi 1.5 Riferimenti normativi 2.1.6 elementi vulnerabili 2.4.1 3V Sigma 4.2.3.1 Cancelli Stradali 5.3.3 La Prefettura 5.3.411 Comando dei VVF 5.3.18 Autorità Sistema Portuale 6.3 Informazione alla popolazione 6.4 informazione di emergenza Note Aggiornato dato demografico e aggiunte attività economiche presenti Data modifica 10/04/2024 10/04/2024 Inserite informazioni su attività in 10/0
+- **p. 10** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *informazione alla popolazione*
+  > ile e le Politiche del Mare del 7 Dicembre 2022, concernente Linee guida per la predisposizione del piano di emergenza esterna degli stabilimenti industriali a rischio di incidente rilevante, linee guida per l'informazione alla popolazione e indirizzi per la sperimentazione dei piani di emergenza esterna, pubblicata nella G.U. n. 31 del 7 febbraio 2023; D.M. 29 settembre 2016, n. 200 Regolamento consultazione popolaz
+- **p. 46** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *sms*
+  > nformazioni che riguardano data e ora dell'evento, l'azienda e l'impianto interessato, la tipologia dell'evento e delle sostanze coinvolte, la direzione e la velocità del vento, possono essere ricevute tramite SMS ( contenente un link ad un documento pdf), e-mail, PEC e Canale Telegram. La Prefettura raccoglie e aggiorna le utenze a cui inviare le informative e le inoltra al Servizio di Protezione Civile del Comune p
+- **p. 52** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *informazione alla popolazione*
+  > opolitana); tenere costantemente informato, fino alla cessazione dell'evento, il Prefetto ed il Sindaco sull'azione di soccorso in atto e sull'evoluzione dell'evento per consentire, sentita Arpav, una corretta informazione alla popolazione e per l'assunzione di idonee misure a tutela della salute pubblica; II Comandante dei Vigili del Fuoco può valutare il passaggio allo stato di allarme sulla base delle informazioni
+- **p. 54** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *sms*
+  > la sorveglianza post incidentale (follow up). 3.3 Livello di Allarme IA fase GESTORE ATTIVA PEI INFORMA LA SALA OPERATIVA EZI SIMAGE AGGIORNA - TRAMITE LA SALA OPERATIVA tZ1 SiMAGE evotuZ10NE iCESSAZIONE INVIA sms A SIMAGE INFORMA TELEFON'CAMENTE RICHEOE INFORMA ATTIVA CAMPIONAMENTO PASSIVO -SU ARPAV PORTO REGIONE leSlNOACO- C.T.R. AVVISA ENTRO S COMUNICAZIONE DELLO STATO OI ALLARME ATTIVA LE SIRENE { se NON A CONTAT
+- **p. 55** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *sms*
+  > ile il Centro di Coordinamento Soccorsi presso la Sala Operativa allertando tutte le componenti della Protezione Civile; nel frattempo i referenti dei diversi enti, non appena ricevuta l'informativa con SIRI o SMS, devono considerarsi convocati presso la Sala Operativa; se necessario, su richiesta del DTS, richiede a Enav, tramite la Polaria il blocco della circolazione aerea; se necessario, su richiesta del DTS, ric
 
 ### `req_formazione_esercitazioni`
 *2.5 - formazione e esercitazioni, con le persone con disabilita*
 
-riscontri: **6** su 5 pagine distinte - termini: esercitazioni (3), formazione (2), addestramento (1)
+riscontri: **11** su 9 pagine distinte - termini: esercitazioni (6), formazione (3), addestramento (1), esercitazione (1)
 
+- **p. 3** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *esercitazioni*
+  > NA POLO INDUSTRIALE di PORTO MARGHERA Sommario DECRETO Dl APPROVAZIONE 1. PREMESSA 1.1 Revisioni ed aggiornamenti 1.2 Elenco distribuzione 1.3 Scopi — Finalità 1.4 Riferimenti normativi (elenco di massima) 1.5 Esercitazioni 1.6 Glossario 2. PARTE GENERALE 2.1 Inquadramento Territoriale 2.1.1 Coordinate Geografiche 2.1.2 Caratteristiche Geomorfologiche 2.1.3 Risorse Idriche di N. da C. 2.4. 2.1.4 Dati meteo, perturbaz
+- **p. 11** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *esercitazione*
+  > e l'efficienza dei soggetti chiamati alla sua attuazione; a tal fine saranno organizzate esercitazioni in ordine di complessità crescente. Per quanto previsto dalla Parte 3 delle Linee Guida 2021, i livelli di esercitazione potranno essere: • Livello A - per posti di comando (tipo Table Top, TTX) parziale: consente il confronto sulle procedure di intervento dei singoli enti e strutture, di testare il flusso delle com
+- **p. 41** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *formazione*
+  > lla fuoriuscita di una sostanza tossica o pericolosa allo stato gassoso o liquido da un impianto di produzione, da un deposito o da un mezzo di trasporto di sostanze tossiche e/o inquinanti, con la conseguente formazione di una nube tossica, la cui pericolosità è strettamente correlata a: proprietà chimico - fisiche della sostanza; quantità fuoriuscita; concentrazione della stessa; distanza dal punto di emissione; co
+- **p. 7** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *esercitazioni*
+  > ed efficace nell'affrontare in modo tempestivo le situazioni di emergenza, a seguito di: • modifiche impiantistiche e/o gestionali agli stabilimenti; • verificarsi di quasi incidenti e/o incidenti rilevanti; • esercitazioni che abbiano evidenziato la necessità di migliorare le azioni previste dal PEE. L'aggiornamento è curato dalla Prefettura in collaborazione con gli Enti e le Istituzioni che hanno partecipato alla
+- **p. 11** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *esercitazioni*
+  > PIANO di EMERGENZA ESTERNA POLO INDUSTRIALE di PORTO MARGHERA 1.5 Esercitazioni 10/04/2024 Pagina 10 II PEE deve essere verificato ad intervalli appropriati e comunque non superiori a 3 anni per testare l'efficacia e l'efficienza dei soggetti chiamati alla sua attuazione; a tal fine saranno organizzate esercitazioni in ordine di complessità crescente. Per quanto previsto dalla Parte 3 delle Linee Guida 2021, i livel
 - **p. 12** (`Venezia_2026_02_Allegato1Normativa225.pdf`) - *formazione*
   > sicurezza sul lavoro sono applicate tenendo conto delle particolari esigenze che caratterizzano le attività e gli interventi svolti dai volontari della Protezione Civile e che questi sono equiparati ai lavoratori solo nei seguenti ambiti:  necessità di svolgere attività di formazione, informazione, addestramento e controllo sanitario;  la necessità di ricevere attrezzature e dispositivi di protezione
-- **p. 12** (`Venezia_2026_02_Allegato1Normativa225.pdf`) - *addestramento*
-  > applicate tenendo conto delle particolari esigenze che caratterizzano le attività e gli interventi svolti dai volontari della Protezione Civile e che questi sono equiparati ai lavoratori solo nei seguenti ambiti:  necessità di svolgere attività di formazione, informazione, addestramento e controllo sanitario;  la necessità di ricevere attrezzature e dispositivi di protezione individuale idonei per lo
-- **p. 9** (`Venezia_2026_02_Allegato1Normativa225.pdf`) - *formazione*
-  > di coordinamenti territoriali del volontariato; • effettuare attività esercitative sulla base di scenari che coinvolgano almeno l’ambito interessato, operando con coordinamenti a scala di ambito; • attuare la formazione, conformemente agli indirizzi regionali, rivolta al volontariato, agli amministratori ed ai funzionari degli enti locali; • attuare iniziative finalizzate alla diffusione della cultur
-- **p. 8** (`Venezia_2026_02_Allegato1Normativa225.pdf`) - *esercitazioni*
-  > rischi presenti sul rispettivo territorio, sulle norme comportamentali da osservare e sulle misure di autoprotezione da assumere in situazioni di pericolo, anche attraverso le attività educative nelle scuole, la comunicazione e le esercitazioni, conformemente ai contenuti del piano comunale Con riferimento alle responsabilità del il Sindaco, in qualità di autorità territoriale di protezione civile
-- **p. 14** (`Venezia_2026_02_Allegato1Normativa225.pdf`) - *esercitazioni*
-  > lle attività di prevenzione e soccorso;  definire preventive ed adeguate campagne informative alla popolazione in ordine, sia ai possibili scenari di rischio, sia ai corretti comportamenti da adottare;  prevedere periodiche esercitazioni necessarie a verificare l’efficacia delle misure di emergenza adottate. LA DIRETTIV A DELLA PRESIDENZA DEL CONSIGLIO DEI MINISTRI 9 NOVEMBRE 2012 In combinato
-- **p. 5** (`Venezia_2026_02_Allegato1Normativa225.pdf`) - *esercitazioni*
-  > omportamenti consapevoli e misure di autoprotezione da parte dei cittadini; l’informazione alla popolazione sui possibili scenari di rischio e le relative norme di comportamento, nonché sulla pianificazione di protezione civile; la promozione e l’organizzazione di esercitazioni ed altre attività addestrative e formative. La gestione dell’emergenza consiste nell’insieme integrato e coo
 
 ### `req_valutazione_necessita`
 *4 - presidi di valutazione delle necessita assistenziali*
 
-riscontri: **10** su 10 pagine distinte - termini: presidio (10)
+riscontri: **16** su 14 pagine distinte - termini: presidio (14), triage (1), presidio sanitario (1)
 
-- **p. 25** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *presidio*
-  > r. 3.2 Definizione delle stazioni mareografiche di riferimento), tenuto conto dell'impatto della marea sulla città, sui suoi servizi e sulle ripercussioni nelle attività pubbliche e private. 7.1 Definizione di Presidio Operativo Si definisce “Presidio Operativo” l’insieme di tutte le attività direttamente funzionali alla formulazione e pubblicazione della previsione del livello di marea e al monitoraggio dell'evento
-- **p. 26** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *presidio*
-  > È garantito il Presidio Operativo nei giorni feriali dalle ore 8:45 alle 13, per consentire la formulazione e la pubblicazione della previsione ufficiale delle 10:30, ed eventuali aggiornamenti. 7.2.3 Marea prevista maggiore o uguale a +90 cm e minore di +100 cm Percentuale di allagamento del suolo pubblico cittadino calpestabile: compresa tra 2% e 5%. Il Presidio Operativo si attiva due ore prima del raggiungimento
-- **p. 27** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *presidio*
-  > maggiore di +115 cm Percentuale di allagamento del suolo pubblico cittadino calpestabile: maggiore del 20% Si garantisce la pubblicazione di una previsione entro le ore 21:30 del giorno precedente l’evento. ll Presidio Operativo si attiva 2 ore prima del raggiungimento previsto della soglia di 90 cm o comunque almeno 4 ore prima del superamento della soglia di 110 cm e resta attivo sino al rientro del valore di mar
-- **p. 4** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *presidio*
-  > ...................................................................... 24 7 Declinazione degli interventi del CPSM...................................................................................................... 25 7.1 Definizione di Presidio Operativo........................................................................................................ 25 7.2 Declinazione dei Presidi Operativi..............
-- **p. 121** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *presidio*
-  > guale +140 cm In previsione di una quota di marea eccezionale si prefigura la fase di allarme in cui altre realtà operative si attiveranno per quanto di competenza. Su indicazione del COC, predisposizione di quanto necessario per attivare il presidio di alcune zone della città considerate a rischio, per limitare l’accesso al Centro Storico, o per prestare assistenza nelle Isole (Burano Murano, Pellestrina, ecc.)
-- **p. 120** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *presidio*
-  > CA) nel Comune di Venezia, e sue eventuali modificazioni. Maggiore o uguale +85 cm In previsione di una quota di marea uguale o superiore a +80cm il CPSM informa il COTV della Polizia Locale per permettere di organizzare il presidio nelle aree di posa in opera delle passerelle con riferimento ai percorsi pedonali prestabiliti dall’Atlante delle passerelle e delle aree soggette a scavo o al lavori alla pavimen
+- **p. 11** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *presidio*
+  > volino un impiego coordinato delle risorse in emergenza, con lo scopo di verificare le tempistiche di attivazione e le criticità connesse all'attivazione. Non si prevedono azioni reali sul territorio se non il presidio dei centri operativi attivati. In particolare si prevede l'attivazione dei centri operativi e della rete di telecomunicazioni per garantire lo scambio delle informazioni tra i centri stessi, senza la m
+- **p. 38** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *presidio*
+  > riale Deposito e trasferimento di Prodotti 172590 petroliferi di categoria A e di categoria C. Recapiti interni Quali ica Direttore e Gestore Reperibile responsabile emergenza Reperibile responsabile emergenza Presidio H24 Descrizione dell'attività nome xxxxxxx xxxxxxx xxxxxxx xxxxxxx xxxxxxx Tel. isso xxxxxxx xxxxxxx xxxxxxx xxxxxxx cell xxxxxxx xxxxxxx xxxxxxx xxxxxxx xxxxxxx xxxxxxx xxxxxxx xxxxxxx xxxxxxx xxxxxxx
+- **p. 57** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *triage*
+  > ione, se applicabili. si avvale del Centro Antiveleni di riferimento e delle banche dati internazionali per determinare l'eventuale necessità di terapie antidotiche. II personale sanitario sul posto procede al triage sanitario dei coinvolti, al primo trattamento sulla scena delle condizioni tempo dipendenti e all'individuazione della/e patologia/e prevalenti, aggiornando costantemente la COI 18 e/o il Posto Comando (
+- **p. 57** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *presidio*
+  > elefonico della Centrale Operativa Venezia Emergenza (CO 118), in caso di sospetta o accertata presenza di feriti o in presenza di situazioni potenzialmente evolutive che rendano opportuno stabilire in loco un presidio sanitario, anche per l'assistenza ai soccorritori. La CO 118 raccoglie informazioni volte a stimare la dimensione sanitaria dell'evento: l'esatta localizzazione, il tipo di incidente, la presenza di pe
+- **p. 57** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *presidio sanitario*
+  > elefonico della Centrale Operativa Venezia Emergenza (CO 118), in caso di sospetta o accertata presenza di feriti o in presenza di situazioni potenzialmente evolutive che rendano opportuno stabilire in loco un presidio sanitario, anche per l'assistenza ai soccorritori. La CO 118 raccoglie informazioni volte a stimare la dimensione sanitaria dell'evento: l'esatta localizzazione, il tipo di incidente, la presenza di pe
+- **p. 58** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *presidio*
+  > sive informazioni circa le condizioni dei feriti ospedalizzati (ivi compresi quelli autopresentati) saranno richieste ai Presidi Ospedalieri esclusivamente dalla COI 18 (Pronto Soccorso e/o Direzione Medica di Presidio) che li trasmetterà alla Prefettura — Sala Operativa del Centro di Coordinamento Soccorsi. 5.3.6 La Questura Ricevuta la notizia di attivazione del PEE dal Prefetto, la Questura, in base alle informazi
 
 ---
 
@@ -166,8 +172,10 @@ riscontri: **10** su 10 pagine distinte - termini: presidio (10)
 
 ### `ob_accessibilita_informazioni`
 
-riscontri: **2** su 2 pagine distinte - termini: norme di comportamento (1), accessibilita (1)
+riscontri: **3** su 3 pagine distinte - termini: accessibilita (2), norme di comportamento (1)
 
+- **p. 63** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *accessibilita*
+  > i informatici (es. pubblicando sulla pagina web della Prefettura nonché nell'albo pretorio del Comune interessato), le informazioni in merito alla pianificazione in atto, in modo tale da assicurarne la massima accessibilità agli interessati e consentendo quindi, la possibilità di presentare osservazioni, proposte o richieste relativamente a quanto forma oggetto della consultazione. Le informazioni sono messe a dispos
 - **p. 107** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *accessibilita*
   > ospende Zattere “B” ponente per assenza passerelle di collegamento all’impianto. Maggiore o uguale +125 cm Rialto Banca d’Italia “C” E D” non sono più agibili gli ingressi agli impianti e alla biglietteria, viene mantenuta l’accessibilità dell’impianto dalle uscite sino a 140 cm Maggiore o uguale +140 cm Potranno essere utilizzati per i servizi di emergenza i seguenti impianti: • Arsenale • Burano Piano Comunale d
 - **p. 5** (`Venezia_2026_02_Allegato1Normativa225.pdf`) - *norme di comportamento*
@@ -175,42 +183,44 @@ riscontri: **2** su 2 pagine distinte - termini: norme di comportamento (1), acc
 
 ### `ob_applicabilita_misure`
 
-riscontri: **45** su 37 pagine distinte - termini: soccorso (20), assistenza alla popolazione (17), messa in sicurezza (6), evacuazione (2)
+riscontri: **68** su 55 pagine distinte - termini: soccorso (36), assistenza alla popolazione (18), evacuazione (7), messa in sicurezza (7)
 
-- **p. 12** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *soccorso*
-  > tto a Venezia in funzione della previsione di marea e/o in conseguenza al valore raggiunto. Attori e -nello stesso momento- destinatari del presente documento sono tutti coloro che erogano servizi di: pubblico soccorso, pubblica sicurezza, gestione delle emergenze, trasporti pubblici, gestione del bene pubblico, musei civici, pubblica istruzione. Il documento si compone di 4 sezioni così articolate: 1. la prima sezio
-- **p. 26** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *assistenza alla popolazione*
-  > i Sindaco Presenzia o invia un proprio delegato al CPDC Attiva il COC Comandante PL Presenzia o invia un proprio delegato al CPDC COC Si rapporta con il CPDC per il coordinamento delle attività di informazione e assistenza alla popolazione FASE DI SUPERAMENTO DELL'EMERGENZA Sindaco Informato dal Prefetto della fine della Fase di Allarme, decreta la chiusura del COC COC Informa la cittadinanza Piano Comunale di Prote
-- **p. 27** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *assistenza alla popolazione*
-  > ostituito il COM o il CPDC,presenzia o invia un proprio delegato Attiva il COC COC Attiva i sistemi di informazione alla popolazione Si rapporta con il CPDC per il coordinamento delle attività di informazione e assistenza alla popolazione FASE DI SUPERAMENTO DELL'EMERGENZA Sindaco Informato dal Prefetto della fine della Fase di Allarme, decreta la chiusura del COC COC Informa la cittadinanza Piano Comunale di Protez
-- **p. 24** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *assistenza alla popolazione*
-  > va il COC COC Attiva i sistemi di informazione alla popolazione Si rapporta con il CCS qualora costituito, o con le forze e le strutture operative presenti nel territorio, per il coordinamento delle attività di assistenza alla popolazione. FASE DI SUPERAMENTO DELL'EMERGENZA Sindaco Informato dal Prefetto della fine della Fase di Allarme, decreta la chiusura del COC COC Informa la cittadinanza Piano Comunale di Prot
-- **p. 25** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *assistenza alla popolazione*
-  > Prefetto Presenzia o invia un proprio delegato al CPDC Attiva il COC Comandante PL Presenzia o invia un proprio delegato al CPDC COC Si rapporta con il CPDC per il coordinamento delle attività di informazione e assistenza alla popolazione FASE DI SUPERAMENTO DELL'EMERGENZA Sindaco Informato dal Prefetto della fine della Fase di Allarme, decreta la chiusura del COC COC Informa la cittadinanza Piano Comunale di Prote
-- **p. 29** (`Venezia_2026_06_Allegato5ProcedureOperative.pdf`) - *assistenza alla popolazione*
-  > Si rapporta con il CCS qualora costituito, o con le forze e le strutture operative presenti nel territorio, per il coordinamento delle attività di assistenza alla popolazione. FASE DI SUPERAMENTO DELL'EMERGENZA COC / Centro di Coordinamento Verifica il termine della fase emergenziale Informa la popolazione Sindaco Decreta la chiusura del COC Decreta la chiusura del Centro di Coordinamento Piano Comunale di Protezio
+- **p. 9** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *soccorso*
+  > O INDUSTRIALE di PORTO MARGHERA PER CONOSCENZA 10/04/2024 Pagina 8 INDIRIZZI PEC ENTI Dipartimento della Protezione Civile Ministero Interno Gabinetto SEDE Roma Roma Dipartimento dei Vigili del Fuoco, del Roma Soccorso Pubblico e della Difesa Civile Ministero della Salute Ministero dell' Ambiente e della Roma Sicurezza Roma Roma protezionecivile@pec.governo.it gabinetto@pec.interno.it ufficio.gabinetto@cert.vigilfuoc
+- **p. 12** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *soccorso*
+  > iammabile confinato sottoposto a temperatura elevate Posto di interdizione all'area dell'incidente presidiato dalle FF.O. Centro Coordinamento Soccorsi: Organo di coordinamento degli interventi di assistenza e soccorso costituito presso la Sala Unica della Prefettura Centro O erativo Comunale: resieduto dal Sindaco Centro Operativo Misto in caso di emer enza sul territorio di più comuni Comitato Tecnico Regionale: Or
+- **p. 44** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *soccorso*
+  > come evento percepibile all'esterno degli stabilimenti, il Gestore dello Stabilimento informa la Sala Operativa EZI/SIMAGE che a sua volta informa telefonicamente il 115 dei V V.F per gli interventi tecnici di soccorso pubblico e l'ARPAV quale Ente preposto ad effettuare analisi, rilievi e misurazioni finalizzate all'identificazione delle sostanze coinvolte ed alla quantificazione del rischio sulle matrici ambientali
+- **p. 45** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *soccorso*
+  > Stabilimento richiede l'intervento dei V V.F. 1. 2. 3. II Gestore dello Stabilimento informa la Sala Operativa EZI/SIMAGE che a sua volta informa telefonicamente il 115 dei V V.F. per gli interventi tecnici di soccorso pubblico e l' ARPAV quale Ente preposto ad effettuare analisi, rilievi e misurazioni finalizzate all'identificazione delle sostanze coinvolte ed alla quantificazione del rischio sulle matrici ambiental
+- **p. 47** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *soccorso*
+  > POLO INDUSTRIALE di PORTO MARGHERA 4.2.3 Viabilità 10/04/2024 Pagina 46 Durante il periodo dell'emergenza, è prevista la regolamentazione dei flussi di traffico lungo le vie di fuga e dell'accesso dei mezzi di soccorso nelle zone a rischio attraverso la predisposizione di "cancelli", che impediscano l'accesso a persone non autorizzate come da allegato Piano Viabilità — Allegato 3A. Per quanto riguarda la zona limitro
+- **p. 53** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *soccorso*
+  > TELEFONICAMENTESE COINVOLTA ZONA NE ENAV SIMAGE ARPAV VIGILI DEL FUOCO 'L PREFETTO LA SINDACO LA CAPITANERIA Dl PORTO IL PRESIDENTE DELLA REGIONE ILSINDACO METROPOLITANO C.T.R. INFORMANO co 118 INVIANO SQUADRE SOCCORSO DTS COSTITUISCE CICL PER I SOCCORSI INFORMANO SULLE CARATTERISTICHE DELCINCIDENTE INFORMANO SULL'EVOLUZIONE SENTITA ARPAV INFORMANO PUO' VALUTARE PASSAGGIO ALLO STATO Dl ALLARME PROPONE L'ATTIVAZIONE D
 
 ### `ob_sistemazione_alloggiativa`
 
-riscontri: **12** su 10 pagine distinte - termini: accoglienza (6), ricovero (4), alloggio (1), posti letto (1)
+riscontri: **16** su 14 pagine distinte - termini: accoglienza (10), ricovero (4), alloggio (1), posti letto (1)
 
+- **p. 22** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *accoglienza*
+  > ia S.p.A. di riconoscere, sulla base della programmazione delle proprie attività commerciali, ulteriori giornate di utilizzo degli accosti realizzati dal Commissario Crociere Venezia al gestore del servizio di accoglienza passeggeri, Venezia Terminal Nelle Passeggeri giornate in S.p.A.. cui previsto l'arrivo delle navi da crociera l'accosto per le navi e le aree a terra necessarie allo svolgimento sono resi disponibi
+- **p. 45** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *accoglienza*
+  > RPAV o dei VV.F., procede all'invio di un messaggio tramite la piattaforma SIRI al Prefetto e a tutti gli altri soggetti individuati nel PEE, compresa Venezia Terminal Passeggeri S.p.A. gestore del servizio di accoglienza passeggeri delle navi da crociera. I V V F informano immediatamente la CO 118 per la determinazione dei possibili rischi per la salute e l'eventuale allerta ai servizi ospedalieri e territoriali del
+- **p. 62** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *accoglienza*
+  > te in cui è previsto l'arrivo di tali navi, l'accosto per le navi e le aree a terra necessarie allo svolgimento sono nella disponibilità del gestore del delle operazioni e dei servizi ai passeggeri servizio di accoglienza passeggeri Venezia Terminal Passeggeri S.p.A. (V. T.P.). La Venezia Terminal Passeggeri S.p.A., in caso di attivazione del Piano di Emergenza Esterna, effettua attività di coordinamento ai fini dell
+- **p. 44** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *accoglienza*
+  > o di ARPAV o dei VV.F., procede all'invio di un messaggio tramite la piattaforma SIRI al Prefetto e agli altri soggetti individuati nel PEE, compresa Venezia Terminal Passeggeri S.p.A. gestore del servizio di accoglienza passeggeri delle navi da crociera. II Prefetto assume il coordinamento della gestione dell'emergenza al fine di consentire un'attivazione preventiva delle strutture, affinché si tengano pronte a int
 - **p. 13** (`Venezia_2026_02_Allegato1Normativa225.pdf`) - *alloggio*
   > i attesa e delle aree di ricovero della popolazione;  l’individuazione delle situazioni di pericolo e la prima messa in sicurezza delle popolazione, anche disponendone l’evacuazione;  l’assistenza sanitaria ai feriti;  la distribuzione dei pasti e l’assegnazione di un alloggio alternativo alla popolazione “senza tetto”;  la continua informazione alla popolazione sulla situazione e sui comportamenti da adottar
 - **p. 139** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *accoglienza*
   > Fondamenta • Museo Correr: Istallazione della paratia in dotazione sulla porta ascensore al piano terra • Museo del Vetro: Mettere in sicurezza gli arredi e i materiali presenti in atrio. Prevedere un accesso controllato della sede con personale dedicato all’accoglienza. Bloccare l’ascensore al Primo Piano. Interdire l’accesso al giardino. • Casa del Goldoni: Predisporre le paratie. Maggiore o uguale +120 cm • Ca
-- **p. 172** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *accoglienza*
-  > il collegamento dal pontile Actv della fermata Ferrovia S.Lucia all’area sopraelevata antistante la stazione ferroviaria. Ciò in quanto l’interno della Stazione è individuato quale luogo di allestimento di apposito Centro di Accoglienza da parte della Protezione Civile; alla stessa quota verrà mantenuto il percorso “rampa gradini accesso biglietteria Actv - pontile Actv di S.Chiara, a Piazzale Roma. Il percorso v
-- **p. 173** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *ricovero*
-  > nore o uguale Nessuna segnalazione Maggiore o uguale +85cm Eventuali cantieri fissi o mobili, gestiti da privati o da enti pubblici, potrebbero creare impedimento o ostacolo al posizionamento dei percorsi o al ricovero/accatastamento del materiale. Ordinanze che modifichino la viabilità pedonale o navale nei canali interni, se non comunicate per tempo, potrebbero generare impedimento ai servizi erogati da Veritas
-- **p. 175** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *ricovero*
-  > Indicazione Quota Descrizione Minore o uguale - - Maggiore o uguale 90 cm Eventuali cantieri fissi o mobili, gestiti da privati o da enti pubblici, potrebbero creare impedimento o ostacolo al posizionamento dei percorsi o al ricovero/accatastamento del materiale. Ordinanze che modifichino la viabilità pedonale o navale nei canali interni, se non comunicate per tempo, potrebbero generare impedimento ai servizi er
-- **p. 13** (`Venezia_2026_02_Allegato1Normativa225.pdf`) - *ricovero*
-  > tura ed eventualmente chiedendo l’ausilio delle componenti e delle strutture di Protezione Civile presenti e operanti sul territorio, spetta:  l’individuazione della sede più idonea per l’ubicazione del Centro Operativo Comunale, delle aree di attesa e delle aree di ricovero della popolazione;  l’individuazione delle situazioni di pericolo e la prima messa in sicurezza delle popolazione, anche disponendone l’
 
 ### `ob_continuita_terapeutica`
 
-riscontri: **2** su 2 pagine distinte - termini: apparecchiature (2)
+riscontri: **3** su 3 pagine distinte - termini: apparecchiature (2), terapi* (1)
 
+- **p. 57** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *terapi**
+  > olti. concorda con i Vigili del Fuoco le modalità di decontaminazione, se applicabili. si avvale del Centro Antiveleni di riferimento e delle banche dati internazionali per determinare l'eventuale necessità di terapie antidotiche. II personale sanitario sul posto procede al triage sanitario dei coinvolti, al primo trattamento sulla scena delle condizioni tempo dipendenti e all'individuazione della/e patologia/e preva
 - **p. 159** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *apparecchiature*
   > raprendere a seguito dell’effettivo superamento delle soglie indicate Indicazione Quota Descrizione Maggiore o uguale +115 cm Istallazione delle paratie stagne disponibili in caso di emergenza a Palazzo. Spostamento mobilio e apparecchiature tecniche piano terra. Comunicazione ad eventuali ditte esterne della situazione di alta marea. La Direzione provvederà ad informare le strutture operative della sede sugli ag
 - **p. 138** (`Venezia_2026_10_Allegato9PianoIntegratoDegliInterven`) - *apparecchiature*
@@ -280,8 +290,14 @@ riscontri: **1** su 1 pagine distinte - termini: motoria (1)
 
 ### `tipo_sanitaria`
 
-riscontri: **2** su 2 pagine distinte - termini: ossigen* (2)
+riscontri: **5** su 5 pagine distinte - termini: ossigen* (5)
 
+- **p. 39** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *ossigen**
+  > ribuzione dei gas tecnici, sono utilizzati i seguenti impianti: • Impianto di frazionamento aria AL/6 Booster aria e gruppi di riciclo Sezione frazionamento aria ed Argon grezzo Sezione stoccaggio e spedizione Ossigeno liquido Sezione stoccaggio e spedizione Argon liquido Sezione stoccaggio e spedizione Azoto liquido Piazzole di carico automezzi. Recapiti interni Qualifica Gestore/Direttore Resp. Produzione RSPP ASPP
+- **p. 106** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *ossigen**
+  > stribuzione dei gas tecnici, sono utilizzati i seguenti impianti: Impianto di frazionamento aria AL/6 Booster aria e gruppi di riciclo Sezione frazionamento aria ed Argon grezzo Sezione stoccaggio e spedizione Ossigeno liquido Sezione stoccaggio e spedizione Argon liquido Sezione stoccaggio e spedizione Azoto liquido Piazzole di carico automezzi. Risorse idriche su er iciali Nome Canale Brentelle Laguna di Venezia Di
+- **p. 31** (`Venezia_2026_05_Allegato4PEEPortoMarghera.pdf`) - *ossigen**
+  > xx xxxxxxx xxxxxxx e-mail xxxxxxx xxxxxxx xxxxxxx xxxxxxx L'attività dello stabilimento consiste nella produzione di acetoncianidrina, a partire da acido cianidrico (ottenuto per sintesi da ammoniaca, metano e ossigeno) ed acetone in presenza di dietilammina (DEA). L'acetoncianidrina viene trasferita via ferrocisterne allo stabilimento ALTUGLAS di Rho per la produzione di metilmetacrilato e di polimetilmetacrilato.
 - **p. 6** (`Venezia_2026_04_Allegato3AziendeSeveso.pdf`) - *ossigen**
   > ito gas compressi tra cui gas infiammabili quali Idrogeno, Propano e Acetilene. - Deposito gasolio per trazione dedicato ai carrelli elevatori. - Officine di manutenzione. Le sostanze pericolose detenute sono: • Ossigeno: circa 1100 t. Comburente: Può provocare o aggravare un incendio. Allo stato refrigerato può provocare ustioni o lesioni criogeniche. L'esposizione alle fiamme può causare la rottura o l'esplosi
 - **p. 5** (`Venezia_2026_04_Allegato3AziendeSeveso.pdf`) - *ossigen**
@@ -297,9 +313,9 @@ nessuno dei 10 termini datati compare.
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **161 su 428** (38%).
+Pagine intercettate da almeno un termine: **211 su 549** (38%).
 
-⚠️ Il complemento - **267 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **338 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

@@ -526,7 +526,32 @@ def analizza(path, avvisi=None):
             except Exception:
                 pagine.append('')
         m['caratteri'] = sum(len(t) for t in pagine)
-        if m['pagine']:
+        # ⚠️ DIFETTO 41. Contare i caratteri non basta: bisogna guardare se
+        # sono LEGGIBILI. Il piano di un capoluogo estraeva 162.129 caratteri
+        # ed erano per il 94% caratteri di sostituzione, perche' i font del PDF
+        # non hanno una mappa ToUnicode: il testo si disegna sullo schermo e
+        # non si estrae. Il censimento lo registrava come `testo_estraibile =
+        # si` con 162.129 caratteri, e la sonda dei termini non trovava nulla:
+        # il comune sarebbe risultato un piano LEGGIBILE che non nomina mai la
+        # disabilita', cioe' uno ZERO DOCUMENTATO, quando in realta' non lo
+        # avevamo letto affatto. E' il modo piu' subdolo in cui un limite
+        # nostro diventa un dato sul comune (R11), perche' passa attraverso un
+        # conteggio che sembra sano.
+        tutto = ''.join(pagine)
+        if tutto:
+            illeggibili = sum(1 for c in tutto
+                              if c == '�' or 0xE000 <= ord(c) <= 0xF8FF)
+            m['quota_illeggibile'] = round(illeggibili / float(len(tutto)), 3)
+        if m.get('quota_illeggibile', 0) > 0.25:
+            m['testo_estraibile'] = 'no_mojibake'
+            m['errore'] = ('testo_illeggibile (%.0f%% di caratteri di '
+                           'sostituzione): i font non hanno una mappa '
+                           'ToUnicode. Il documento NON e\' stato letto: '
+                           'serve OCR, e i caratteri contati non sono testo'
+                           % (m['quota_illeggibile'] * 100))
+            m['caratteri'] = 0
+            m['caratteri_per_pagina'] = 0
+        elif m['pagine']:
             cpp = m['caratteri'] / float(m['pagine'])
             m['caratteri_per_pagina'] = int(cpp)
             # Soglie grossolane ma dichiarate: sotto 100 caratteri a pagina un
@@ -609,11 +634,13 @@ def via_cache(path):
 # Chi estrae il testo da che cosa, e a quale versione. Si alza il numero
 # quando cambia COME si estrae da quel formato: le voci di cache prodotte
 # dalla versione precedente si invalidano da se', e solo quelle.
-ESTRATTORI = {'pdf': 1, 'pdf+ocr': 1, 'html': 1, 'ooxml': 1,
+# 'pdf' passa a 2 con la voce 41: il controllo del mojibake cambia
+# `testo_estraibile` e `caratteri`, quindi la cache vecchia non vale.
+ESTRATTORI = {'pdf': 2, 'pdf+ocr': 2, 'html': 1, 'ooxml': 1,
               'p7m': 1, 'archivio': 1, 'ignoto': 1}
 # Gli estrattori che non sono cambiati con la voce 30: una voce di cache
 # vecchia, priva di marcatura, resta valida solo per questi.
-ESTRATTORI_INVARIATI = ('pdf/1', 'html/1')
+ESTRATTORI_INVARIATI = ('html/1',)
 
 
 def tag_estrattore(path):
@@ -1009,7 +1036,7 @@ def main():
            ['id_comune', 'comune', 'file', 'pagine', 'peso_mb', 'pdf_taggato',
             'lingua_dichiarata', 'titolo_metadato', 'testo_estraibile',
             'caratteri', 'caratteri_per_pagina', 'testo_da_ocr',
-            'caratteri_ocr', 'pagine_persone',
+            'caratteri_ocr', 'quota_illeggibile', 'pagine_persone',
             'pagine_pertinenti', 'avvisi_font', 'formato',
             'alt_immagini', 'errore'])
     scrivi(out_per('termini.csv'), term,

@@ -1713,3 +1713,59 @@ di rimediare a un difetto dello strumento**.
 *Come si evita la quinta:* un controllo automatico che confronti l'elenco dei termini
 implementati con l'elenco prescritto dal §8.2 e **falisca** se un termine prescritto non c'è.
 Scritto in `scripts/fase2_autotest.py` come verifica aggiuntiva.
+
+---
+
+### 41. ⚠️ Centosessantaduemila caratteri che non erano testo
+
+*25 ottobre 2026. Il difetto più subdolo del progetto, perché passa attraverso un conteggio
+che sembra sano.*
+
+Il piano di un capoluogo, arrivato dal recupero manuale, estraeva **162.129 caratteri** su 133
+pagine. Il censimento lo registrava come `testo_estraibile = si`, 1.219 caratteri a pagina:
+un documento testuale esemplare. La sonda dei termini non trovava **nulla**: zero riscontri su
+tutti e 231 i termini, copertura 0%.
+
+**I caratteri erano, per il 94%, caratteri di sostituzione.** I font di quel PDF non hanno una
+mappa `ToUnicode`: il testo si disegna correttamente sullo schermo e non si estrae. Ogni
+glifo diventa `U+FFFD`.
+
+#### Perché era grave
+
+Un piano «leggibile» che non nomina mai la disabilità è, per il codebook, uno **zero
+documentato**: abbiamo letto e non c'era. Un piano che non siamo riusciti a leggere è un `nr`.
+Il difetto trasformava il secondo nel primo, **in silenzio e con un numero a quattro cifre a
+garantirlo**. È R11 nella sua forma peggiore: non un codice sbagliato, ma una misura di
+leggibilità che certifica una lettura mai avvenuta.
+
+E si sarebbe propagato: quel comune avrebbe contribuito al conteggio «comuni che non nominano
+mai la disabilità», che è uno dei reperti descrittivi della Fase 2.
+
+#### Come si è visto, e perché per caso
+
+Non dal conteggio — 162.129 caratteri non insospettiscono nessuno — ma dalla **copertura della
+sonda allo 0%** su un piano di 62 pagine. Zero riscontri su 231 termini è implausibile, e
+l'implausibilità ha fatto aprire il testo. ⚠️ Lo stesso meccanismo del difetto 37: me ne sono
+accorto perché un numero *accanto* a quello sbagliato non tornava.
+
+#### La correzione
+
+In `fase2_accessibilita.py`: si misura la **quota di caratteri illeggibili** — `U+FFFD` e
+l'area a uso privato `U+E000`–`U+F8FF`, dove finiscono i font senza mappa — e sopra il 25%
+il verdetto diventa `testo_estraibile = no_mojibake`, `caratteri = 0`, con l'errore che
+dichiara la percentuale. Nuova colonna `quota_illeggibile` su ogni file, perché la soglia sia
+contestabile da un revisore invece che nascosta nel codice.
+
+`ESTRATTORI['pdf']` passa da 1 a 2 e `pdf/1` esce da `ESTRATTORI_INVARIATI`: il verdetto è
+cambiato, quindi tutta la cache va riestratta. È il meccanismo costruito dopo il difetto 30,
+che qui ha funzionato come doveva.
+
+#### Quanto era diffuso
+
+**Un file su 698**, al 94%. Battuto tutto il corpus: nessun altro documento supera il 25% di
+caratteri illeggibili. Il difetto esisteva da sempre nello strumento e non aveva mai colpito,
+perché serve un PDF con font privi di `ToUnicode` — ed è arrivato con il primo documento preso
+a mano da un host che il nostro protocollo non può raggiungere.
+
+*Esito sul comune:* il documento va all'OCR, che legge i glifi disegnati. Fino a quel momento
+il comune resta **non letto**, e nessuno zero gli è attribuito.

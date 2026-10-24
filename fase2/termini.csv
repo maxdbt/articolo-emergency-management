@@ -21,6 +21,7 @@
 006003;Alessandria;Alessandria_2022_07_PianoComunale2022RelazioneTecnicaGenerale.pdf;ambigui_da_disambiguare;vulnerabil\w*;17;7;3 43 45 46 50 77 106
 006003;Alessandria;Alessandria_2022_07_PianoComunale2022RelazioneTecnicaGenerale.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;103
 006003;Alessandria;Alessandria_2022_07_PianoComunale2022RelazioneTecnicaGenerale.pdf;misure_per_tipo;\bsms\b;1;1;58
+006003;Alessandria;Rischio-industriale-Allegato-1.pdf;misure_per_tipo;\bsms\b;2;1;6
 042002;Ancona;Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC.pdf;disabilita;disabil\w*;132;27;3 14 143 163 164 172 175 180 187 188 205 216 220 221 232 233 237 238 239 240 241 242 243 244 387
 042002;Ancona;Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);5;2;239 240
 042002;Ancona;Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC.pdf;fragilita;fragil\w*;19;16;3 125 143 150 151 187 188 205 234 237 238 244 384 385 388 397
@@ -360,6 +361,9 @@
 061022;Caserta;Caserta-relazione-2015-vol-04.pdf;procedure;evacuazion\w* preventiv\w*;7;5;34 35 36 54 55
 061022;Caserta;Caserta-relazione-2015-vol-04.pdf;tipo_motoria;allettat\w*;1;1;35
 061022;Caserta;Caserta-relazione-2015-vol-04.pdf;misure_per_tipo;\bsms\b;2;2;32 33
+061022;Caserta;Caserta_2015_03_PianoComunalePerLaGestioneDelleEmergenze1.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);9;9;111 112 113 114 115 116 117 118 119
+061022;Caserta;Caserta_2015_03_PianoComunalePerLaGestioneDelleEmergenze1.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;28
+061022;Caserta;Caserta_2015_03_PianoComunalePerLaGestioneDelleEmergenze1.pdf;ambigui_da_disambiguare;accessibil\w*;10;10;95 111 112 113 114 115 116 117 118 119
 087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;disabilita;disabil\w*;2;2;42 89
 087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;disabilita;portator\w+\s+di\s+handicap;2;2;44 71
 087015;Catania;Catania_2025_01_PianoComunaleDiProtezioneCivile.pdf;fragilita;fragil\w*;2;2;46 48
@@ -627,6 +631,8 @@
 038008;Ferrara;Ferrara_2023_09_A521AnalisiCondizioneLimitePerEmergenzaF.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;1
 038008;Ferrara;Ferrara_2023_10_A53ModelloInterventoRischioSismicoMasiTo.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;1
 038008;Ferrara;Ferrara_2023_12_A54ModelloInterventoRischioSismicoVoghie.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;1
+048017;Firenze;Firenze_2024_03_C26CartaAreeEmergenza.pdf;altri_gruppi;anzian\w*;1;1;1
+048017;Firenze;Firenze_2024_07_C30CartaCentriDiAccoglienzaTemporanea.pdf;altri_gruppi;anzian\w*;1;1;1
 048017;Firenze;Firenze_2024_11_P03AllertaRischioIdraulico.pdf;misure_per_tipo;\bsms\b;5;3;1 2 3
 048017;Firenze;Firenze_2024_12_P04AllertaRischioIdrogeologico.pdf;misure_per_tipo;\bsms\b;5;3;1 2 3
 048017;Firenze;Firenze_2024_13_P05AllertaRischioTemporali.pdf;misure_per_tipo;\bsms\b;5;3;1 2 3
@@ -1837,6 +1843,11 @@
 012133;Varese;Varese_2023_02_RelazioneGeneralePdfPiano202249MB.pdf;misure_per_tipo;elettromedical\w*;2;2;93 142
 027042;Venezia;Venezia_2026_03_Allegato2QuadroDemografico.pdf;altri_gruppi;anzian\w*;4;3;25 27 28
 027042;Venezia;Venezia_2026_03_Allegato2QuadroDemografico.pdf;altri_gruppi;stranier\w*;6;4;4 5 6 24
+027042;Venezia;Venezia_2026_05_Allegato4PEEPortoMarghera.pdf;ambigui_da_disambiguare;vulnerabil\w*;15;14;3 7 18 42 60 73 74 77 82 87 93 98 103 111
+027042;Venezia;Venezia_2026_05_Allegato4PEEPortoMarghera.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;63
+027042;Venezia;Venezia_2026_05_Allegato4PEEPortoMarghera.pdf;altri_gruppi;anzian\w*;2;2;42 74
+027042;Venezia;Venezia_2026_05_Allegato4PEEPortoMarghera.pdf;misure_per_tipo;\bsms\b;12;8;46 53 54 55 62 63 64 65
+027042;Venezia;Venezia_2026_05_Allegato4PEEPortoMarghera.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;1;1;27
 027042;Venezia;Venezia_2026_08_Allegato7AreeECentriDiAsistenza.pdf;disabilita;disabil\w*;4;3;31 32 49
 027042;Venezia;Venezia_2026_10_Allegato9PianoIntegratoDegliInterventiInCasoDi.pdf;ambigui_da_disambiguare;accessibil\w*;2;2;106 107
 027042;Venezia;Venezia_2026_10_Allegato9PianoIntegratoDegliInterventiInCasoDi.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;18;12;5 65 69 73 77 81 85 89 93 97 101 102
