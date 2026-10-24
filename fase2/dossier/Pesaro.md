@@ -19,7 +19,7 @@ Pagine con testo in cache: **169**, su 1 file.
 ### `req_coordinamento`
 *2.1.2 - coordinamento locale costituito dal Sindaco*
 
-riscontri: **48** su 34 pagine distinte - termini: c.o.c (21), centro operativo comunale (10), funzione di supporto (10), assistenza sociale (5), coc (2)
+riscontri: **47** su 33 pagine distinte - termini: c.o.c (21), centro operativo comunale (10), funzione di supporto (10), assistenza sociale (5), coc (1)
 
 - **p. 43** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *funzione di supporto*
   > ga e dell'accesso dei mezzi di soccorso nelle zone a rischio, attraverso la predisposizione di "cancelli", che impediscono l'accesso a persone non autorizzate. Il Piano di Emergenza prevede, per il settore viabilità e trasporti, una specifica funzione di supporto che si occupa del coordinamento delle Strutture Operative locali (Vigili del fuoco, Polizia Municipale, Forze dell’Ordine ed Enti gestori delle strade di
@@ -55,10 +55,8 @@ riscontri: **9** su 9 pagine distinte - termini: prossimita (9)
 ### `req_dati`
 *2.2 - informazioni sulla popolazione: aggregate in pianificazione, personali in emergenza; auto segnalazione*
 
-riscontri: **4** su 4 pagine distinte - termini: censimento della popolazione (2), garante (1), banca dati (1)
+riscontri: **3** su 3 pagine distinte - termini: censimento della popolazione (2), banca dati (1)
 
-- **p. 16** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *garante*
-  > da condurre sulla spiaggia in quanto, s ebbene si sviluppi par allelamente alla linea di co sta, garantisce comunque una distanza media dalla battigia di 40÷50 m. che, nella porzione più prossima al limite comunale di Fano, si assottiglia fino a ca. 20 m, garantendo pertanto la ci rcolazione dei mezzi pesanti. Risulta invece più problematica per la pianificazione di interventi da terra, la zona di ponent e, a mo
 - **p. 87** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *censimento della popolazione*
   > rme. 9. Funzione Assistenza alla popolazione e danni a persone  Garantisce l’assistenza alla popolaz ione nelle aree di attesa, dur ante il trasporto e nei centri di accoglienza;  Attiva il personale incaricato per il censimento della popolazione nelle ar ee di attesa e nei centri di accoglienza attraverso una specifica modulistica. Durante questa fase la popolazione dovrà lasciare le proprie abitazioni e
 - **p. 76** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *banca dati*
@@ -69,48 +67,46 @@ riscontri: **4** su 4 pagine distinte - termini: censimento della popolazione (2
 ### `req_censimento_risorse`
 *2.3 - ricognizione delle risorse: strutture sociosanitarie, alloggi senza barriere, mezzi accessibili*
 
-riscontri: **2** su 2 pagine distinte - termini: alloggio provvisorio (1), campeggi (1)
+riscontri: **1** su 1 pagine distinte - termini: alloggio provvisorio (1)
 
 - **p. 59** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *alloggio provvisorio*
   > '80 (Braga et al. 1982, 1985) sulla base dei rilevamenti dei danni a seguito dei terremoti de ll’Irpinia del 1980 e que llo Abruzzese-Laziale del 1984. I dati sui rilevamenti dei danni e sul num ero di abitanti a cui la Regione Marche ha dato un alloggio provvisorio perché le loro abitazioni risultavano inagibi li (totalmente o parzialmente) a seguito del terremoto umbro-marc higiano del 1997 most rano come la MP
-- **p. 70** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *campeggi*
-  > mponenti familiari, che possibilmente deve contenere: torcia elettrica con pile di riserva, candele e fi ammiferi, radio portatile con scorta di pile, telefonino, dinamo per consentir e ricarica manuale di batterie, fornellino a gas da campeggio, cartella personale del tipo impermeabile contenente documenti (fotocopie dei documenti d’identit à dei componenti della famiglia , ricette, valori personali, ecc.), s
 
 ### `req_informazione_sul_piano`
 *2.4 - diffusione del Piano e accessibilita della sua pubblicazione*
 
-riscontri: **61** su 57 pagine distinte - termini: app (49), scuole (8), conoscenza del piano (1), segnaletica (1), sito web (1), sito istituzionale (1)
+riscontri: **12** su 11 pagine distinte - termini: scuole (8), conoscenza del piano (1), segnaletica (1), sito web (1), sito istituzionale (1)
 
-- **p. 26** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *app*
-  > i sclerofille sempreverdi e caducifoglie che rappresentano un aspetto peculiare della vegetazione boschiva della penisola, in quanto sono l’incontro tra le specie arboree caducifoglie tem perate e la flora del mondo mediterraneo, con apparato fogliare persistente. La veget azione forestale è prevalentemente me sofila nell’area litoranea: la scarpata costiera, ad esempio, è ricoperta da arbusti quali ginestre ed A
-- **p. 37** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *app*
-  > rremoti che si s ono generati nel territorio marchigi ano è necessario ricordare quelli con epicentro nelle regioni limitrofe ma che hanno pr odotto danni anche nelle Marche, fino ad arrivare alle recenti sequenze sismiche dell’Appennino Umbro-Marchigian o del settembre-ottobre 1997, dell’agosto 2016 di Amatrice e dell’ottobre 2016 di Visso. Norcia ad esempio è stata colpit a il 14 Gennaio 1703 da uno dei terre m
 - **p. 56** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *scuole*
   > delle aree in terne (giardini, piazzali, parcheggi, …) di pertinenza delle strutture scolastiche gestite dall’ Amministrazione comunale si rimanda allo specifico allegato, fornito dal Comune di Pesaro, nel quale è riportato l’elenco delle scuole comunali suddivise per quartiere, con evidenziate le ditte di riferimento, la disponibilità di mezzi meccanici e di eventuali maestranze fornite dai gruppi di volontariat
-- **p. 161** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *app*
-  > ue sotterranee, nelle acque marine e nei sedimenti marini ad un livello uguale o inferiore ai valori delle concentrazioni soglia di rischio (CSR) (D.Lgs. n.152/2006 parte IV Titolo V articoli 242 e seguenti). La bonifica si intende applicata alle matrici ambientali suolo, sottosuolo, acque superficiali e acque di falda, acque marine e sedimenti marini. Nel caso specifico delle spiagge anche gli arenili sommersi r
-- **p. 23** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *app*
-  > alla valle del Fiume Foglia e quella minore del Torrente Arzilla. L’area collinare pesarese mostra indici climatic i compatibili con la s ua collocazione litoranea e con l’aumento delle quote e delle distanz e dal mare. Appartiene alla zona fitoclimatica del “piano basso collinare” (Biondi, 1991), esteso fino alla costa nella metà settentrionale della regione. I limiti e la distribuzione della vegetazione sono f
-- **p. 75** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *app*
-  > mento di argini ad o pera della corrente di piena nel passaggio da una sponda esterna alla successiva, come ad esempio sull’area della ex Cava, topograficamente depressa, come in prossimità del laghetto in Località C. Cast elli. Le aree inondate appaiono talora come zone umide, in alcuni casi con canali di esond azione ed argini sfondati. Il suolo si presenta spesso intensamente fessurato, nei periodi successivi
+- **p. 46** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *scuole*
+  > giorna costantemente la situazione circa l'efficienza delle reti di distribuzione al fine di ga rantire la continuità nell’erogazione e la sicurezza delle reti di servizio. Deve inoltre verificare l’esistenza e l’efficacia di piani di evacuazione delle scuole. 7.2.6. Funzione Censimento danni, persone, cose Il responsabile organizz a e predispone le squadre di tecnic i che, al verificarsi dell’evento, effettu
+- **p. 69** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *sito web*
+  > stessa redazione del presen te Piano e la sua divulgaz ione presso la popolazione attraverso i mezzi ritenuti più idon ei, come la pubblicazi one all’Albo Pretorio, la creazione di opuscoli inviati alle famiglie, l’inserimento nel sito web del Comune, costituisce un ’informazione preventiva rispondente ai principi della Protezione Civile in merito alla tutela delle persone e cose. La divulgazione raggiunge al
+- **p. 166** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *scuole*
+  > gato B) parte IV, nonché le attività di recupero consistenti nella messa in riserva di rifiuti di cui al punto R13 dell’Allegato C parte IV D.Lgs. n.152/2006. Strutture effimere: edifici presso i quali di regola si svolgono atti vità ordinarie (scuole, palestre ecc.), mentre in emergenza diventano sede di centri operativi. Valore esposto (W): rappresenta il valore economico o il numero di unità relative ad og
+- **p. 56** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *segnaletica*
+  > al flusso veicolare ordinario ma esclusivamente in presenza delle seguenti condizioni: - le Amministrazioni rispettivamente interessate (ANAS, Provincia e Amministrazioni Comunali), dovranno aver previamente posizionato la segnaletica in corrispondenza dei punti di diramazione; - in presenza di neve le stesse Amministrazioni dovranno garantire la transitabilità dei tratti stradali di competenza; - la Provinc
+- **p. 80** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *scuole*
+  > t via S. Marino 26 H R3 443639 107 Parcheggi Adriatic Arena 27 I R4 555792 0 Impianti Polivalenti Comunali 9 L R4 685516 71 Campo Calcetto Case Bruciate 29 M R4 220821 4 Campo calcio Villa S. Martino 24 N R3 282002 0 / / P R4 89696 3 Piazzale Scuole Dante Alighieri 44 Piazzale Europa 45 S R4 216753 13 Piazza A. Fava 12 Campi Polivalenti Viale Trento 19 BACINO T. GENICA 1 R4 17536 1 Piazzale scuola S. Marta 4
 
 ### `req_piano_comunicazione`
 *3 - comunicazione e informazione in ordinario e in emergenza*
 
-riscontri: **41** su 33 pagine distinte - termini: allertamento (21), social (8), informazione alla popolazione (6), informazione preventiva (2), sms (2), ufficio stampa (1), numero verde (1)
+riscontri: **33** su 29 pagine distinte - termini: allertamento (21), informazione alla popolazione (6), informazione preventiva (2), sms (2), ufficio stampa (1), numero verde (1)
 
 - **p. 3** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *informazione alla popolazione*
   > Attivazioni in emergenza ................................................................................... 64 9.2.1 - Procedure operative standard ....................................................................................65 9.3 - Informazione alla popolazione ........................................................................... 67 9.3 .1 - Informazione preventiva .................................
 - **p. 2** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *informazione alla popolazione*
   > .................... 41 6.2 - Salvaguardia della popolazione ......................................................................... 42 6.3 - Rapporti tra le istituzioni ..................................................................................... 42 6.4 - Informazione alla popolazione ........................................................................... 42 6.5 - Ripristino della viabilità e dei t
-- **p. 2** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *social*
-  > .... 44 7.2 - Sistema di Comando e Controllo ....................................................................... 44 7.2.1. Funzione Tecnica e di Pianificazione ..........................................................................45 7.2.2. Funzione Sanità, Assistenza Sociale e Veterinaria .....................................................45 7.2.3. Funzione Volontariato .................................
 - **p. 3** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *informazione preventiva*
   > - Procedure operative standard ....................................................................................65 9.3 - Informazione alla popolazione ........................................................................... 67 9.3 .1 - Informazione preventiva ............................................................................................68 9.3.2 - Informazione in emergenza .....................
 - **p. 4** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *allertamento*
   > ........128 13.2 - Attivazione in Emergenza .............................................................................. 139 13.2.1 - Fase operativa di Allarme .......................................................................................143 13.3 - Procedure di Allertamento della Popolazione ................................................ 148 13.4 - Modello di Intervento e Principali Attività ........
 - **p. 55** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *allertamento*
   > , la Direzione del 7° Tronco, previo par ere del Centro Operativo Autostr adale, d’intesa con il Prefetto, il Dipartimento per le Politiche Integrate di Sicurezza e per la Protezione Civile della Regione Marche e gli Enti Locali interessati, attraverso l’allertamento de lla Sala Operativa Unific ata Permanente (S.O.U.P.) della Regione Marche e della Sala Operativa Integrat a (S.O.I.) della Provincia di Pesaro e U
+- **p. 69** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *ufficio stampa*
+  > aco renderà edotta la popolazione di qu anto avvenuto, delle contromisure assunte e dei comporta menti da adottare al fine di ridurre, se no n evitare totalmente, l’esposizione delle persone e cose al pericolo. A ta l fine si avvarrà del pr oprio Ufficio Stampa per acquisire la collaborazione dei mass media, oppure di altri sistem i, quali, ad esempio, l’uso di altoparlanti da parte della Polizia Municipale e de
 
 ### `req_formazione_esercitazioni`
 *2.5 - formazione e esercitazioni, con le persone con disabilita*
@@ -171,7 +167,7 @@ riscontri: **9** su 9 pagine distinte - termini: norme di comportamento (7), acc
 
 ### `ob_applicabilita_misure`
 
-riscontri: **65** su 43 pagine distinte - termini: soccorso (18), evacuazione (13), assistenza alla popolazione (11), allontanamento (10), messa in sicurezza (10), non autosufficient (3)
+riscontri: **65** su 43 pagine distinte - termini: soccorso (18), evacuazione (13), assistenza alla popolazione (11), allontanamento (10), messa in sicurezza (10), non autosufficient* (3)
 
 - **p. 3** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *evacuazione*
   > ..............................................................51 8.5.3- Fase di allarme ............................................................................................................51 8.6 - Piano di intervento ed evacuazione ................................................................... 53 8.7 - Aree di sosta ......................................................................................
@@ -205,20 +201,16 @@ riscontri: **50** su 39 pagine distinte - termini: accoglienza (34), ricovero (1
 
 ### `ob_continuita_terapeutica`
 
-riscontri: **6** su 6 pagine distinte - termini: apparecchiature (3), farmaci (2), terapi (1)
+riscontri: **4** su 4 pagine distinte - termini: apparecchiature (3), terapi* (1)
 
-- **p. 70** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *terapi*
+- **p. 70** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *terapi**
   > artella personale del tipo impermeabile contenente documenti (fotocopie dei documenti d’identit à dei componenti della famiglia , ricette, valori personali, ecc.), set di pronto soccorso (m edicinali indispensabili per ma lati o persone in terapia), vestiario (vestiti impermeabili, biancheria in tima, scarpe possibilment e alte), coperte o sacco a pelo, coltellino multiuso, cibi in sc atola o non deperibili ed a
 - **p. 165** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *apparecchiature*
   > oggette ad uso pubblico o sulle spiagge marittime e lacuali e sulle rive dei corsi d'acqua (D.Lgs. 152/2006). Rimozione meccanica : l’attività tesa a rimuovere l’inquinamento dalla zona dello sversamento o dalle zone inquinate utilizzando apparecchiature e sistemi meccanici specifici. Rischio (R): è il valore atteso delle perdite umane, dei feriti, dei danni alle proprietà e delle perturbazioni alle attività ec
-- **p. 86** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *farmaci*
-  > itazioni di persone non autosufficienti e/o bisognose di assistenza;  Invia in ogni area di accoglienza un medico il quale può rilasciare le necessarie prescrizioni mediche di emergenza;  Assicura l’apertura delle farmacie necessarie al superamento dell’emergenza;  Coordina le attività di messa in sicurezza del patrimonio zootecnico a rischio. 3. Funzione Volontariato  Coordina le squadre di volont ari i
 - **p. 73** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *apparecchiature*
   > le, rinchiuderli in luoghi sicuri.  Collaborare a mantenere le strade sgombre per il passaggio dei vicoli d’emergenza. IN FABBRICA, IN OFFICINA, IN UFFICIO  Spegnere i motori e togliere l’energia.  Chiudere tutti gli impianti, le apparecchiature e tutte le alimentazioni. A SCUOLA  Mantenere la calma.  Ricordare sempre che la scuola ha un Piano di Emergenza.  Seguire le istruzioni dell’insegnant
 - **p. 66** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *apparecchiature*
   > amente i censimenti delle risorse (aree, strutture, materiali, mezzi, associazioni di volontariato ecc.) -Effettuare sopralluoghi nelle aree di attesa, di accoglienza e di ammassamento soccorsi -Verificare il funzionamento delle apparecchiature radio -Organizzare e svolgere esercitazioni -Realizzare campagne informative per la popolazione sulle norme di comportamento in caso di evento sismico
-- **p. 52** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *farmaci*
-  > ntiene i rapporti con le component i sanitarie locali al fine di organizzare una adeguata assistenza della popolazione, con particolare riguardo alle persone con ridotta autonomia (anziani, disabili e bambini);  Accerta la possibilità di accesso alle farmacie e alle strutture sanitarie;  Coordina le attività di messa in sicurezza del patrimonio zootecnico a rischio.
 
 ---
 
@@ -226,16 +218,11 @@ riscontri: **6** su 6 pagine distinte - termini: apparecchiature (3), farmaci (2
 
 ### `fmt_lis`
 
-riscontri: **2** su 2 pagine distinte - termini: lis (2)
-
-- **p. 23** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *lis*
-  > rse tipologie pedologiche poco evolute in genere collocate nelle aree pendenti e in erosione, sia su rilievi con bosco, sia su su bstrati argillosi. Nonostante la diffu sione di calcareniti come substrati pedogenetici e l’azione di lisciviazione da parte delle acque percolanti, non sono presenti suoli non calcarei o poco saturi chimicamente; si trovano invece suoli ca lcarei con carbonati di pr ecipitazione. Da se
-- **p. 157** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *lis*
-  > nto abbastanza improbabile e comunque ridotto nella estensione poiché un eventuale sversamento di prodotto verrebbe immediatamente rilevato e contenuto con i sistemi di sicurezza interni del deposito. Non si prevedono rea listicamente conseguenze all’esterno del deposito per questo tipo di incidente; nel caso, assai improbabile, di inc endio di un cospicuo sversamento gli effetti sarebbero analoghi ma su scal
+**nessun riscontro lessicale** su 5 termini cercati.
 
 ### `fmt_sottotitoli`
 
-**nessun riscontro lessicale** su 2 termini cercati.
+**nessun riscontro lessicale** su 1 termini cercati.
 
 ### `fmt_caa`
 
@@ -285,9 +272,9 @@ riscontri: **3** su 3 pagine distinte - termini: sirena (3)
 
 ### `tipo_visiva`
 
-riscontri: **1** su 1 pagine distinte - termini: ciech (1)
+riscontri: **1** su 1 pagine distinte - termini: ciech* (1)
 
-- **p. 35** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *ciech*
+- **p. 35** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *ciech**
   > enti sono rappresentate da una serie di faglie inverse (thrust) situate al bor do esterno al prisma di accrezione appenninico e non ancora mappate con certezza; tali fag lie non arrivano ad interessare la superficie (cioè sono così dette “cieche”) ma si ipotizza guidino la crescita dell’anticlinale costiera ed inducano la nascita e il progressivo sviluppo di strutture plicative nei terrazzi fluviali e costieri (M
 
 ### `tipo_intellettiva`
@@ -296,39 +283,39 @@ riscontri: **1** su 1 pagine distinte - termini: ciech (1)
 
 ### `tipo_sanitaria`
 
-riscontri: **5** su 5 pagine distinte - termini: ossigeno (5)
+riscontri: **5** su 5 pagine distinte - termini: ossigen* (5)
 
-- **p. 22** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *ossigeno*
+- **p. 22** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *ossigen**
   > lori di umidità relativa media, inferi ori al 64%, sono raggiunti nei mesi estivi (giugno, luglio, agosto). Da tenere in considerazione la di rezione del vento e la sua intens ità, giacché da questo (in quanto vettore di ossigeno) dipende l’evolu zione e la pericolosit à dell’incendio. Per quant o riguarda i venti le maggiori intensità, seppur a minor frequenza, sono ra ggiunte dal vento di NNE (“ Bora”) e dal v
-- **p. 19** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *ossigeno*
+- **p. 19** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *ossigen**
   > e riscalda il combustibile, lo fa essiccare e lo porta vi cino alla temperatura di accensione, dall’umidità relativa che influenza il contenuto di acqua nel combustibile e infine dal vento che apporta grandi quantità di aria e quindi di ossigeno per la combustione, essicca i materiali vegetali facendo evaporare l’acqua, trasporta i tizzoni ed impone la direzi one e la velocità di avanzamento dell’incendio. E’ s
-- **p. 111** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *ossigeno*
+- **p. 111** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *ossigen**
   > uti delle piante, che può variare dal 2 al 200% nei tessuti morti, in dipendenza delle condizi oni atmosferiche ed in particolar modo dell'umidità relativa dell'aria; - dal vento, che oltre a favorire I'afflusso de ll'ossigeno, quale comburente, determina I'avanzamento della linea del fuoco, provoca il preriscaldamento del materiale legnoso e quindi nuovi punti d'inizio e di continuazione del fuoco; - dalla qu
-- **p. 110** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *ossigeno*
+- **p. 110** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *ossigen**
   > o di Monitoraggio predis posto, per il periodo estivo, dalla regione Marche. 12.2 – Scenari di rischio L'incendio del bosco è un processo rapidissimo di decomposizione, che avvi ene solo in presenza del combustibile, tipo materiale vegetale, ossigeno, ed una piccola quantità di calore ad alto potenziale (innesco), che determina lo sviluppo a catena del processo stesso ed una situazione predisponente il fenome
-- **p. 156** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *ossigeno*
+- **p. 156** (`Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf`) - *ossigen**
   > max. detenuta o prevista (tonnellate) Requisiti di soglia inferiore (tonnellate) Requisiti di soglia superiore (tonnellate) GPL Gas liquefatto P2 Gas infiammabili 0,025 50 200 Acetilene Gas liquefatto P2 Ga s infiammabili 0,100 5 50 Ossigeno Gas liquefatto P4 Gas comburenti 0,100 200 2.000 Gasolio Liquido P5c Liquidi infiammabili E2 Pericoloso per l'ambiente acquatico, categoria
 
 ---
 
 ## Lessico datato (§5.4-bis)
 
-**presente**: inabil (2), diversamente abil (1)
+**presente**: inabil* (2), diversamente abil* (1)
 
-- **p. 71** - *diversamente abil*
+- **p. 71** - *diversamente abil**
   > erruttore generale del gas fuor i dall’abitazione ed in questo caso chiuderlo. Riferire tale not izia ai VV.F. od altro personale specializzato;  verificare se vi siano per sone che necessitano di a ssistenza (bambini, anziani, persone diversamente abili, ecc.). 9.5 - Cosa fare in caso di terremoto Misure Preventive  Informarsi sulla classificazi one sismica del Comune in cui si risiede per cono
-- **p. 90** - *inabil*
+- **p. 90** - *inabil**
   > n messaggi diffusi da altoparlanti; - con un suono di sirena prolungato. - Staccare l'interruttore centrale dell'energia elettrica e chiu dere la valvola del gas; - Evitare la confusione, mantenere la calma, rassicurare i più agitati, aiutare le persone inabili e gli anziani; - Raggiungere a piedi le aree di attesa previste dal Piano; - Evitare l'uso dell'automobile; - usare il telefono solo per casi di effet
-- **p. 124** - *inabil*
+- **p. 124** - *inabil**
   > seguenti modalità:  dalla radio e dalle televisioni locali;  con messaggi diffusi da altoparlanti;  staccare l'interruttore centrale dell'energia elettrica e chiudere la valvola del gas;  evitare la confusione, mantenere la calma, rassicurare i più agitati, aiutare le persone inabili e gli anziani;  raggiungere a piedi le aree di attesa previste dal Piano;  evitare l'uso dell'automobile;
 
 ---
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **117 su 169** (69%).
+Pagine intercettate da almeno un termine: **104 su 169** (62%).
 
-⚠️ Il complemento - **52 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **65 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

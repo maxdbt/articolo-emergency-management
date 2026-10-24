@@ -39,16 +39,7 @@ Pagine con testo in cache: **11**, su 6 file.
 ### `req_informazione_sul_piano`
 *2.4 - diffusione del Piano e accessibilita della sua pubblicazione*
 
-riscontri: **4** su 4 pagine distinte - termini: app (4)
-
-- **p. 1** (`Lecco_2024_06_NormeDiComportamento.pdf`) - *app*
-  > mento, specialmente nelle ore più calde; • Evita l’araversamento di zone sospee come pendii aper#, canaloni, zone soovento; • Quando # muovi u#lizza i pun# più sicuri del terreno, come rocce e tra pianeggian#; • Equipaggia# di un apparecchio di ricerca in valanga (ARVA), di una sonda leggera per l’individuazione del punto esao in cui si trova la persona sepolta e di una pala per potere rimuovere velocemente
-- **p. 1** (`Lecco_2024_04_NormeDiComportamento.pdf`) - *app*
-  > iorare i collegamen fra pare e solai: per fare la scelta giusta, fa consigliare da un tecnico esperto. Da solo • Allontana mobili pesan da le o divani. • Fissa alle pare scaﬀali, librerie e altri mobili al. • Appendi quadri e specchi con ganci chiusi, che impediscano loro di staccarsi dalla parete. • Me gli ogge pesan sui ripiani bassi delle scaﬀalature; su quelli al, puoi ﬁssare gli ogge con il na
-- **p. 2** (`Lecco_2024_02_NormeDiComportamento.pdf`) - *app*
-  > o al piano terra, sali ai piani superiori. • Evita l’ascensore: si può bloccare. • Aiuta gli anziani e le persone con disabilità che si trovano nell’ediﬁcio. • Chiudi il gas e disa+va l’impianto ele*rico. • Non toccare impian e apparecchi ele*rici con mani o piedi bagna. • Non bere acqua dal rubine*o: potrebbe essere contaminata. • Limita l’uso del cellulare: tenere libere le linee facilita i soccorsi. • Ti
-- **p. 1** (`Lecco_2024_01_NormeDiComportamento.pdf`) - *app*
-  > o ad altri ogge* che, rimbalzando,  potrebbero colpire; • Non soﬀermar so!o pali o tralicci: potrebbero crollare o cadere; • Non avvicinar al ciglio di una frana perché è instabile; • Se stai percorrendo una strada e  imba* in una frana appena caduta, cerca di segnalare il pericolo alle altre automobili che potrebbero sopraggiungere.
+**nessun riscontro lessicale** su 22 termini cercati.
 
 ### `req_piano_comunicazione`
 *3 - comunicazione e informazione in ordinario e in emergenza*
@@ -124,7 +115,7 @@ riscontri: **7** su 6 pagine distinte - termini: soccorso (5), evacuazione (1), 
 
 ### `fmt_sottotitoli`
 
-**nessun riscontro lessicale** su 2 termini cercati.
+**nessun riscontro lessicale** su 1 termini cercati.
 
 ### `fmt_caa`
 
@@ -178,15 +169,15 @@ riscontri: **7** su 6 pagine distinte - termini: soccorso (5), evacuazione (1), 
 
 ## Lessico datato (§5.4-bis)
 
-nessuno dei 9 termini datati compare.
+nessuno dei 10 termini datati compare.
 
 ---
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **9 su 11** (82%).
+Pagine intercettate da almeno un termine: **8 su 11** (73%).
 
-⚠️ Il complemento - **2 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **3 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

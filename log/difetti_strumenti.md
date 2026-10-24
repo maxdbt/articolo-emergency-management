@@ -1600,3 +1600,45 @@ ACCERTARE`, e in Fase 2 è `no_non_estraibile`.
 senza questa riga, il prossimo che vede cinque PDF di Rimini in `_superati/` ripeterà la
 stessa indagine. Per il pilota Rimini era stato scelto come caso degenere e il suo posto è
 passato a **Lecco**, 11 pagine, il piano con testo più piccolo del corpus.
+
+---
+
+### 38. La sonda apriva solo il confine sinistro, e «approvvigionamento» contava come «APP»
+
+*24 ottobre 2026, `scripts/fase2_dossier.py`, trovato codificando il primo comune del pilota.*
+
+Il termine `'app '` era scritto con lo spazio finale **di proposito**, per non intercettare le
+parole che cominciano per «app». Poi il codice faceva `re.escape(tn.strip())` — e `strip()`
+buttava via esattamente lo spazio che serviva. Il pattern risultante, `\bapp`, apriva il
+confine **sinistro** e lasciava quello destro aperto.
+
+**Che cosa contava per davvero.** Su Ascoli Piceno:
+
+| campo | prima | dopo | il termine colpevole |
+|---|---|---|---|
+| `req_informazione_sul_piano` | 42 riscontri | **15** | `app` da 31 a 4: prendeva «**app**rovvigionamento», «**app**osite», «**app**ositi» |
+| `req_piano_comunicazione` | 34 riscontri | **17** | `social` da 19 a 2: prendeva «assistenti **social**i» e «socio-sanitaria» |
+| `req_dati` | 15 riscontri | 14 | `garante` prendeva «**garante**ndolo alle fasce più deboli», cioè il verbo |
+| copertura di Trieste | 39% | **17%** | due terzi dei riscontri erano spuri |
+
+⚠️ **Il danno non era il conteggio: era che i riscontri gonfiati sono la base delle
+citazioni.** Il §9 del codebook di Fase 2 fa poggiare ogni codice non nullo su una citazione,
+e un requisito che si presenta con 31 riscontri invita a codificarlo più alto di uno che se ne
+presenta con 4. Lo strumento stava per spingere **verso l'alto** tutti i requisiti di tutti i
+76 comuni, cioè nella direzione che fa comodo alla tesi.
+
+**Corretto** così: un termine che finisce con `*` è un **prefisso voluto** — `sord*` deve
+prendere sordo, sordi, sordità — e ogni altro termine si chiude con `\b`. Marcati i 15
+prefissi intenzionali, con `assert` su ciascuna sostituzione invece di un `replace` a vista,
+che in questo progetto ha già fallito una volta in silenzio.
+
+Nel marcare i prefissi è emersa una seconda trappola: ⚠️ **`invalid*` nel lessico datato
+intercettava «patologie con effetti invalidanti», che è la formula neutra del decreto stesso.**
+Un comune che cita l'atto alla lettera risultava così con lessico datato. Ristretto a
+`invalidi` e `invalido`, i sostantivi.
+
+*Perché il pilota esiste.* Questo difetto non si vedeva nella passata — i numeri erano
+plausibili, 42 riscontri su un requisito di comunicazione non stupiscono — e si è visto solo
+leggendo i passi uno per uno per codificare il primo comune. È la ragione per cui il §9.3
+prescrive un pilota su 8-10 piani invece di partire dai 76, e la ragione per cui la Fase 1 ha
+corretto il suo codebook 11 volte dopo il pilota e non durante la produzione.

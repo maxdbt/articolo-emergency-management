@@ -50,30 +50,18 @@ riscontri: **2** su 2 pagine distinte - termini: censimento della popolazione (1
 ### `req_informazione_sul_piano`
 *2.4 - diffusione del Piano e accessibilita della sua pubblicazione*
 
-riscontri: **18** su 18 pagine distinte - termini: app (18)
+riscontri: **1** su 1 pagine distinte - termini: app (1)
 
-- **p. 1** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *app*
-  > t and prevention programme and it is the tool that allows the authorities to prepare and co-ordinate rescue operations to protect the population and property in an area at risk. Its aim is to guarantee, by all appropriate means, the maintenance of an adequate standard of "civic" life, which has been jeopardised by a situation involving serious physical and psychological discomfort. The plan is divided into three fund
-- **p. 8** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *app*
-  > rmation relating to areas affected by hydraulic risks mainly derives from the Hydrogeological Structure Plan (PAI) regarding river basins of national, inter-regional and regional interest that have been either approved, being prepared and/or updated (Projects, Variations) pursuant to legislation of both a national (Leg. Decree No. 152/2006) and/or regional nature (Regional Law No. 16/2002) and this data is periodical
-- **p. 10** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *app*
-  > ts Industrial-related Hazards These are industries classified under the Major Accident Hazard regulations (MAH), which provides, for each plant covered, that an External Emergency Plan (EEP) is to be drawn up, approved by the Prefect (Leg. Decree No. 105 dated 26th June 2015 as amended.) Legislative Decree No. 105/2015 divides the plants into two categories, based on the amount of hazardous substances they contain, a
-- **p. 13** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *app*
-  > riferimento, invece, agli aspetti specifici derivanti dal trasporto di materie radioattive e fissili, e dal rinvenimento di sorgenti orfane, si fa rinvio alle pianificazioni settoriali di protezione civile già approvate in questa provincia (rispettivamente, edizione 2009 del 05/01/2010, e edizione 2008 del 04/01/2008). Fonte: Prefettura di Trieste Prov.TS - Piano di emergenza provinciale per il trasporto di materie r
-- **p. 15** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *app*
-  > Approvazione del “Piano strategico regionale di preparazione e risposta a una pandemia influenzale” nel Friuli Venezia Giulia 2021-2023. Le Aziende sanitarie dovranno redigere il proprio Piano Pandemico Aziendale entro 6 mesi . La pandemia, definita come un’epidemia globale con tendenza a diffondersi ovunque, generata da virus influenzali per i quali non vi è alcuna immunità preesistente nella popolazione generale, p
-- **p. 35** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *app*
-  > ors). For this purpose, the Mayor will give instructions to his/her Municipal Division of the Civil Protection Department with regard to assistance to be given to the population in the waiting areas and in the appropriate hospitalisation areas identified by the Plan ( A – Emergency Areas ) requesting necessary support from the higher-level bodies through the ROR. With regard to unforeseeable events, it will be of par
+- **p. 44** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *app*
+  > //www.protezionecivile.gov.it/jcms/it/allertamento_meteo_idro.wp. The Regional Alert is posted on the http://www.protezionecivile.fvg.it website and can be consulted via both smartphone and tablet using the MoPiC app available for Android and iOS systems. This Alert is also sent via text message to the service cell phones assigned to each Municipal Civil Protection Team at the numbers shown in section A – Emergency c
 
 ### `req_piano_comunicazione`
 *3 - comunicazione e informazione in ordinario e in emergenza*
 
-riscontri: **4** su 3 pagine distinte - termini: social (2), allertamento (2)
+riscontri: **3** su 3 pagine distinte - termini: social (2), allertamento (1)
 
 - **p. 40** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *social*
   > shelter areas. Residents must be made aware of the existence of waiting areas in advance by means of the distribution of information leaflets as well as drills involving volunteers and the population and other social activities. Outdoor areas and shelter buildings for the population Indoor areas or shelter buildings in relation to the type of event will be arranged using the references and indications collected in th
-- **p. 44** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *allertamento*
-  > ://cfd.protezionecivile.fvg.it. . These documents constitute the national bulletins published daily by the Central Operations Centre, which can be consulted on the page: http://www.protezionecivile.gov.it/jcms/it/allertamento_meteo_idro.wp. The Regional Alert is posted on the http://www.protezionecivile.fvg.it website and can be consulted via both smartphone and tablet using the MoPiC app available for Android and iO
 - **p. 44** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *social*
   > veness of preventive actions performed by public service employees and citizens. To this end, the Alert is also disseminated through the Regional Division of the Civil Protection Department’s Twitter and Facebook social media channels. Piano delle emergenze di PROTEZIONE CIVILE Trieste Stampato il 19/10/2026 Pagina 6 di 20
 - **p. 58** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *allertamento*
@@ -135,14 +123,11 @@ riscontri: **2** su 1 pagine distinte - termini: ricovero (1), accoglienza (1)
 
 ### `fmt_lis`
 
-riscontri: **1** su 1 pagine distinte - termini: lis (1)
-
-- **p. 44** (`Trieste_2024_PianoComunaleDiEmergenzaDiTriestePDFUni`) - *lis*
-  > issued by the Regional Division of the Civil Protection Department through the ROR to the Municipalities and other interested bodies, via registered e-mail and via conventional e-mail to the emergency addresses listed in section A – General data. The alert level is indicated by means of a colour code for the four alert zones into which the regional territory is divided. The alert zone which each municipality belongs
+**nessun riscontro lessicale** su 5 termini cercati.
 
 ### `fmt_sottotitoli`
 
-**nessun riscontro lessicale** su 2 termini cercati.
+**nessun riscontro lessicale** su 1 termini cercati.
 
 ### `fmt_caa`
 
@@ -196,15 +181,15 @@ riscontri: **1** su 1 pagine distinte - termini: lis (1)
 
 ## Lessico datato (§5.4-bis)
 
-nessuno dei 9 termini datati compare.
+nessuno dei 10 termini datati compare.
 
 ---
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **23 su 59** (39%).
+Pagine intercettate da almeno un termine: **10 su 59** (17%).
 
-⚠️ Il complemento - **36 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **49 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

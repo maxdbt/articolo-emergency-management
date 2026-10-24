@@ -1,0 +1,215 @@
+{
+ "id_comune": "044007",
+ "comune": "Ascoli Piceno",
+ "regione": "Marche",
+ "piano_anno": "2025",
+ "piano_pre_post_2025": "pre",
+ "coinvolgimento_disabili_fase1": 1,
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "pagine_totali": 103,
+ "n_file": 9,
+ "pagine_intercettate_sonda": 75,
+ "codificatore": "Opus 5 (primo codificatore), pilota",
+ "data_codifica": "2026-10-24",
+ "codebook_versione": "FASE2 bozza 0.2 (post-verifica del decreto del 23/10)",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 3,
+   "motivo": "Non e' un enunciato: c'e' un allegato dedicato all'accessibilita' delle aree di emergenza (Allegato 6) e un piano di formazione (Allegato 7) che fa dell'accessibilita' un prerequisito. Codice 3 per la presenza di allegati attuativi.",
+   "citazioni": [
+    {
+     "pagina": 2,
+     "file": "Ascoli-Piceno_2025_05_Allegato6SchedeCriticitaEIndic",
+     "testo": "SCHEDE CRITICITA' E INDICAZIONI PER L'ACCESSIBILITA' E LA SICUREZZA DELLE AREE DI EMERGENZA Ai fini della reale possibilita' di utilizzo da parte dei cittadini delle aree di emergenza messe a disposizione della popolazione, e' necessario valutare le condizioni di tali aree rispetto alla raggiungibilita', accessibilita' e sicurezza considerando le esigenze dei soggetti maggiormente vulnerabili"
+    },
+    {
+     "pagina": 2,
+     "file": "Ascoli-Piceno_2025_06_Allegato7PianoDiFormazionePerL",
+     "testo": "L'accessibilita' e' il prerequisito per un corretto funzionamento delle procedure e previsioni del piano. L'ambiente, fisico, sociale e virtuale, puo' facilitare la partecipazione e l'inclusione"
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Le misure di tutela nominano i soggetti vulnerabili con funzione responsabile e procedura, ma la gradazione resta operativa e non verificabile: non ci sono tempi, indicatori o risorse dedicate.",
+   "citazioni": [
+    {
+     "pagina": 18,
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento",
+     "testo": "Organizzazioni di Volontariato locali, individuate in fase di pianificazione, per il trasporto e l'assistenza alle persone ricoverate nelle strutture sanitarie o assistiti nelle proprie abitazioni (es malati gravi, allettati, disabili, ecc.); collabora con le strutture sanitarie per l'assistenza alle persone non autosufficienti"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "Disponibilita' di alloggio presso centri, aree di accoglienza e strutture ricettive individuate nel Piano, con funzione responsabile. Non 3: non risulta un requisito di assenza di barriere architettoniche su quelle strutture, che e' cio' che il §1 del decreto chiede con 'adeguata'.",
+   "citazioni": [
+    {
+     "pagina": 8,
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento",
+     "testo": "si assicura della reale disponibilita' di alloggio presso i centri, le aree di accoglienza e le strutture ricettive individuate nel Piano"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Garantisce la funzionalita' di almeno una farmacia e nomina l'assistenza sociosanitaria di base, ma non c'e' nulla su protocolli terapeutici, farmaci salvavita o apparecchiature elettromedicali: il termine 'tipo_sanitaria' non ha alcun riscontro su 8 termini. Enunciato, non misura.",
+   "citazioni": [
+    {
+     "pagina": 10,
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento",
+     "testo": "supporta la riorganizzazione dell'assistenza sanitaria e dell'assistenza socio-sanitaria di base; garantisce la funzionalita' di almeno una farmacia, che sia in propria sede se agibile o che venga allestita in una struttura provvisoria"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "componenti_decreto_nominate": [
+    "servizio_sanitario_territoriale",
+    "servizi_sociali"
+   ],
+   "componenti_decreto_assenti": [
+    "associazioni_rappresentanza_disabilita",
+    "medici_medicina_generale_pediatri"
+   ],
+   "componenti_decreto_rinviate": [
+    "enti_terzo_settore"
+   ],
+   "motivo": "Il COC esiste con una Funzione Assistenza alla popolazione dotata di procedura e compiti sostanziali, quindi non e' la semplice rinomina che il §7 declassa a 1. Ma delle cinque componenti che il §2.1.2 nomina il piano ne nomina due: AST e assistenti sociali. Le associazioni di rappresentanza delle persone con disabilita' NON compaiono (0 occorrenze) e i medici di medicina generale nemmeno (0 occorrenze). Il terzo settore e' RINVIATO a dopo l'adozione, quindi F1.",
+   "citazioni": [
+    {
+     "pagina": 6,
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento",
+     "testo": "supporta le attivita' di informazione alla popolazione, con particolare riguardo ai soggetti con fragilita' e alle loro famiglie"
+    },
+    {
+     "pagina": 5,
+     "file": "Ascoli-Piceno_2025_08_Allegato9EsempioAttiDelSindacoEMod",
+     "testo": "A seguito dell'adozione del PPCC saranno stabilite le modalita' di coinvolgimento/collaborazione di enti del terzo settore ed altri portatori d'interesse per la condivisione di risorse materiali e immateriali. Questa sezione sara' dunque aggiornata"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Zero riscontri su 11 termini cercati su TUTTE le 103 pagine: 'rete di supporto', 'rete di prossimita', 'prossimita', 'vicinato', 'caregiver', 'capacita sociale', 'figure di prossimita'. La sonda e' esaustiva per termine, quindi questo e' un 0 documentato e non un nr. Il piano nomina i familiari degli assistiti a domicilio, che non e' l'infrastruttura sociale formalizzata del §2.1.3.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 3,
+   "motivo": "Qui il piano fa qualcosa di raro: la PROFILAZIONE VOLONTARIA dei cittadini, cioe' l'auto segnalazione che il §2.2 nomina, con una scheda personale e un allegato attuativo (Allegato 8, la safety card). Soggetto, procedura e allegato: codice 3. NOTA ETICA: non e' stato aperto ne' citato alcun elenco nominativo; si cita la procedura, non le persone.",
+   "citazioni": [
+    {
+     "pagina": 4,
+     "file": "Ascoli-Piceno_2025_02_Allegato0RelazioneIntroduttiva",
+     "testo": "particolare attenzione e' stata posta a dare il migliore supporto alla popolazione con disabilita' ed altre vulnerabilita', a partire come detto dalla profilazione (volontaria) dei cittadini che permette peraltro la scelta del migliore modo di comunicazione diretta verso di loro, passando per la realizzazione di scheda personale contenente tutte le informazioni idonee per facilitare il soccorso ed attivare un'assistenza commisurata alle specifiche esigenze"
+    },
+    {
+     "pagina": 8,
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento",
+     "testo": "aggiorna in tempo reale il censimento della popolazione presente nelle aree a rischio, con particolare riferimento ai soggetti vulnerabili"
+    }
+   ],
+   "avvertenza": "Il piano NON distingue esplicitamente dati aggregati in pianificazione da dati personali in emergenza, come il §2.2 prescrive, e non richiama il Garante: l'unico riscontro del termine 'garante' era il verbo 'garantendolo'. La distinzione resta non accertata, non negativa."
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Le tre categorie che il §2.3 dichiara necessarie non risultano censite. I riscontri su 'campeggi' sono FALSI POSITIVI: sono consigli di comportamento al cittadino ('In campeggio, durante il temporale...'), non ricognizione di risorse. 'Barriere architettoniche' compare in avvisi comportamentali e 'sollevatore' nella safety card. Esiste pero' il modello di convenzione per condividere 'mezzi per il trasporto delle persone con disabilita', che e' un enunciato di intenzione: codice 1.",
+   "citazioni": [
+    {
+     "pagina": 5,
+     "file": "Ascoli-Piceno_2025_08_Allegato9EsempioAttiDelSindacoEMod",
+     "testo": "A titolo esemplificativo enti e associazioni potranno condividere: mezzi per il trasporto delle persone con disabil"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 2,
+   "motivo": "Il piano prevede messaggistica multipiattaforma personalizzata per profilo utente e nomina sito istituzionale e APP fra i canali, con funzione responsabile. Non 3: nessun riferimento alle Linee guida AgID del 10/1/2020 ne' alla legge 4/2004, che il §2.4 richiama, e nessuna procedura di verifica dell'accessibilita' della pubblicazione.",
+   "citazioni": [
+    {
+     "pagina": 3,
+     "file": "Ascoli-Piceno_2025_02_Allegato0RelazioneIntroduttiva",
+     "testo": "Sara' utilizzato una modalita' di messaggistica multipiattaforma integrata al piano che permettera' la comunicazione rapida ed efficiente verso la popolazione per tutti gli aspetti di protezione civile, personalizzata per il profilo dell'utente"
+    }
+   ]
+  },
+  "req_piano_comunicazione": {
+   "codice": 2,
+   "motivo": "C'e' una Funzione Stampa e Comunicazione ai cittadini con compiti dettagliati e un addetto stampa con cadenza quotidiana. Non 3 perche' manca il DOCUMENTO SPECIFICO che il §3.1 chiede: la comunicazione e' un capitolo di procedure, non un piano di comunicazione a se'.",
+   "citazioni": [
+    {
+     "pagina": 22,
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento",
+     "testo": "l'addetto stampa redige quotidianamente bollettini riassuntivi dei dati raccolti, da consegnare ai referenti dei mass-media (giornali on-line, televisioni e radio locali) in occasione dei briefing serali"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 3,
+   "motivo": "Il caso piu' forte del comune: un ALLEGATO INTERO di piano di formazione (Allegato 7) articolato in moduli per tipo di disabilita' -- motoria, udito, vista, neurodivergenza, disabilita' cognitive -- con contenuti su barriere e facilitatori. Allegato attuativo dedicato: codice 3.",
+   "citazioni": [
+    {
+     "pagina": 5,
+     "file": "Ascoli-Piceno_2025_06_Allegato7PianoDiFormazionePerL",
+     "testo": "Panoramica sugli ausili piu' utilizzati dalle persone con disabilita' motoria per la mobilita' e per favorire gli spostamenti dalla carrozzina (es: sollevatori). Barriere e facilitatori nella relazione, nell'ambiente, nei servizi: esempi e casi studio Modulo 03 Facilitatori e barriere sensopercettivi: l'udito"
+    },
+    {
+     "pagina": 6,
+     "file": "Ascoli-Piceno_2025_06_Allegato7PianoDiFormazionePerL",
+     "testo": "Modulo 07 Facilitatori per le persone con disabilita' cognitive Considerare le specifiche necessita' di persone con disabilita' cognitive, inclusa la necessita' di accompagnamento e ausili"
+    }
+   ],
+   "avvertenza": "F3 non e' stato possibile applicare in modo conclusivo: il piano di formazione TRATTA le persone con disabilita' come contenuto, e non risulta dai passi letti che esse partecipino come formatrici, benche' il decreto suggerisca di cercare i formatori 'nell'ambito dell'associazionismo di rappresentanza'. Da verificare leggendo l'Allegato 7 per intero."
+  },
+  "req_valutazione_necessita": {
+   "codice": 3,
+   "motivo": "La scheda SVEI e' nominata e collocata: la valutazione sociosanitaria avviene nelle strutture di accoglienza, con psicologi e assistenti sociali, cioe' il presidio che il §4 chiede. Soggetto, luogo e strumento: codice 3.",
+   "citazioni": [
+    {
+     "pagina": 10,
+     "file": "Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento",
+     "testo": "favorisce, nelle strutture preposte all'accoglienza (aree e centri assistenza), la valutazione socio-sanitaria per le persone assistite attraverso l'utilizzo della scheda per la Valutazione delle esigenze immediate (SVEI); supporta la riorganizzazione dell'assistenza sanitaria e dell'assistenza socio-sanitaria di base; predispone una sede con psicologi, assistenti sociali, ogni altro tipo di personale idoneo per l'assistenza alla popolazione colpita"
+    }
+   ]
+  }
+ },
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto",
+  "fmt_pittogrammi": "prescritto",
+  "fmt_segnale_sonoro": "assente",
+  "note": "fmt_lingua_straniera e' 'prescritto' e non 'prescritto_attuato': la Funzione Stampa deve tenere conto della 'eventuale presenza di persone di lingua straniera' ma nessuno strumento e' individuato. fmt_pittogrammi poggia su 'Usa segnali semplici o simboli facilmente comprensibili', che e' un'istruzione al soccorritore, non un formato del materiale: codice debole, da rileggere."
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 3,
+  "tipo_uditiva": 2,
+  "tipo_visiva": 2,
+  "tipo_intellettiva": 2,
+  "tipo_sanitaria": 0,
+  "tipi_ulteriori": [
+   "neurodivergenza (autismo, ADHD)",
+   "disabilita' invisibili e dinamiche",
+   "pluridisabilita' progressiva da patologie neurodegenerative"
+  ],
+  "note": "I 'tipi ulteriori' non sono uno scostamento dalla norma: la premessa del decreto dichiara che 'la casistica riportata non intende esaurire la complessita'' e chiede 'l'approfondimento in loco'. Qui vanno letti in positivo (§5.3-bis). tipo_uditiva e visiva sono 2 e non 3 perche' il piano NOMINA e FORMA su quei gruppi ma non da' loro il canale: LIS, sottotitoli e braille hanno zero riscontri. E' l'incrocio che il §5.4-bis prevede, e questo e' il caso che lo dimostra."
+ },
+ "lessico_datato": {
+  "presente": "no",
+  "termini": []
+ },
+ "orientamento_misure": "misto",
+ "misure_rinviate": {
+  "si_no": "si",
+  "citazione": "A seguito dell'adozione del PPCC saranno stabilite le modalita' di coinvolgimento/collaborazione di enti del terzo settore"
+ },
+ "confidenza": "media-alta",
+ "ostacoli_tecnici": "nessuno",
+ "note": "Caso del pilota, e caso FORTE. Ascoli Piceno e' uno dei cinque capoluoghi marchigiani che hanno linee guida regionali sulla disabilita' dal giugno 2024, e il piano lo mostra: tre allegati dedicati (6 accessibilita' delle aree di emergenza, 7 piano di formazione per tipo di disabilita', 8 safety card personale) e la profilazione volontaria dei cittadini. Con coinvolgimento_disabili=1 in Fase 1, e' un candidato alla cella 'recepimento tecnocratico' della tabella del §1: contenuto ricco, processo quasi assente. ATTENZIONE: la confidenza non e' alta perche' tre codici (req_formazione F3, fmt_pittogrammi, req_dati sulla distinzione aggregato/personale) poggiano su passi che vanno riletti nel contesto dell'allegato intero, non sull'estratto. || RIVERIFICATO dopo il difetto 38 (sonda col confine destro aperto): i riscontri sono scesi da 42 a 15 su req_informazione_sul_piano e da 34 a 17 su req_piano_comunicazione, ma NESSUN codice cambia, perche' tutti poggiavano su passi letti nel contesto e non sul numero di riscontri. Il codice di req_dati poggia su 'profilazione volontaria', trovato con fase2_cerca.py e non dalla sonda."
+}

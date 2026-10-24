@@ -42,7 +42,7 @@ riscontri: **28** su 20 pagine distinte - termini: c.o.c (11), coc (7), assisten
 ### `req_dati`
 *2.2 - informazioni sulla popolazione: aggregate in pianificazione, personali in emergenza; auto segnalazione*
 
-riscontri: **15** su 14 pagine distinte - termini: censimento della popolazione (8), registro (4), banca dati (2), garante (1)
+riscontri: **14** su 14 pagine distinte - termini: censimento della popolazione (8), registro (4), banca dati (2)
 
 - **p. 10** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *registro*
   > spostamento dalle Aree di Attesa alle Aree e Strutture di Ricovero/Accoglienza; − l a diffusione delle comunicazioni alla popolazione; ➢ i nvia quindi i volontari richiesti dalle altre Funzioni tenendo aggiornato un registro sulle attività svolte e le destinazioni assegnate; ➢ coo rdina le attività logistiche affidate al volontariato (montaggio tende, distribuzione pasti, etc.), in coordinamento con la Funzione Logis
@@ -60,30 +60,20 @@ riscontri: **15** su 14 pagine distinte - termini: censimento della popolazione 
 ### `req_censimento_risorse`
 *2.3 - ricognizione delle risorse: strutture sociosanitarie, alloggi senza barriere, mezzi accessibili*
 
-riscontri: **6** su 6 pagine distinte - termini: campeggi (3), barriere architettoniche (2), sollevatore (1)
+riscontri: **3** su 3 pagine distinte - termini: barriere architettoniche (2), sollevatore (1)
 
 - **p. 18** (`Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamento`) - *barriere architettoniche*
   > enza - comunali, scolastici, luogo di lavoro - prestando attenzione agli aspetti che possono essere cruciali per il soccorso alle persone d isabili per non avere incertezze nel gestire la tua situazione • Informati sulla dislocazione delle principali barriere architettoniche presenti nella tua zona - scale, gradini, strettoie, barriere percettive -. Sono tutti ostacoli per un’eventuale evacuazione • Favorisci l
-- **p. 9** (`Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamento`) - *campeggi*
-  > e non è p ossibile, in un’automobile, tenendo presente che in luoghi molto ampi e piatti, come le spiagge, si Ł maggiormente esposti. • Liberati di ombrelli, ombrelloni, canne da pesca e qualsiasi alt ro oggetto appuntito di medie o grandi dimensioni. In campeggio • Durante il temporale, Ł bene ripararsi in una struttura in muratura, come i servizi del camping o, in manc anza di questi, all’interno dell’automo
-- **p. 16** (`Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamento`) - *campeggi*
-  > poni ulteriori protezioni davanti a finestre e vetrate. • Fai entrare in casa gli animali domestici. • Chiudi il gas e disattiva il quadro elettrico se gli impianti sono ai piani bassi. • Se vivi in una casa mobile (roulotte, prefabbricato, campeggio) cerca riparo in un ed ificio sicuro. • Tieni a portata di mano: documenti, farmaci indispensabili, bat terie, torcia elettrica, radio a pile, cellulare, acqua in
 - **p. 19** (`Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamento`) - *barriere architettoniche*
   > nto coercitivo se questo costituisce l’unica soluzio ne possibile. Per soccorrere un disabile motorio • Se la persona può allontanarsi mediante l’uso di una sedia a rotelle , assicurati che il percorso sia libero da eventuali barriere architettoniche. • In presenza di ostacoli, quali scale o gradini, aiutala a superarli in questo modo: posizionati dietro la carrozzina, impugna le maniglie della sedia inclina
-- **p. 11** (`Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamento`) - *campeggi*
-  > 10 ROVESCI DI PIOGGIA E GRANDINE QUANDO COSA FARE DURANTE All’aperto Per lo svolgimento di attività nelle vicinanze di un corso d’acqua (anch e un semplice pic -nic) o per scegliere l’area per un campeggio: • scegli una zona a debita distanza dal letto del torrente e adeguatamente ri alzata rispetto al livello del torrente stesso, oltre che sufficientemente distan te da pendii ripidi o poco stabili: intens
 - **p. 6** (`Ascoli-Piceno_2025_07_Allegato8LaSafetyCardELineeGui`) - *sollevatore*
   > upporti in dotazione all’ausilio e secondo le indicazioni dei familiari affinché ciò non causi traumi. Non sempre è indicato fissare il capo in maniera rigida poiché se la persona ha necessità di Ausili mobilità Carrozzina posturale basculante utilizzata con inclinazione massima. Ausili ambientali Sollevatore
 
 ### `req_informazione_sul_piano`
 *2.4 - diffusione del Piano e accessibilita della sua pubblicazione*
 
-riscontri: **42** su 34 pagine distinte - termini: app (31), segnaletica (4), scuole (3), sito web (2), sito istituzionale (2)
+riscontri: **15** su 12 pagine distinte - termini: app (4), segnaletica (4), scuole (3), sito web (2), sito istituzionale (2)
 
-- **p. 13** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *app*
-  > con le altre funzioni preposte al trasporto della popolazione verso le Aree di Ricovero/Accoglienza; ➢ val uta la necessità e, se necessario, chiede supporto ad altri Enti per l’im piego di mezzi speciali per l’approvvigionamento di carburanti, alimenti e generi di prima necessità in località isolate; ➢ f ornisce supporto alle l’attività di avviso ed informazione alla popolazion e sui comportamenti da seguire. La Fun
-- **p. 17** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *app*
-  > rdina con i Sindaci dei Comuni limitrofi eventualmente coinvolti dal sisma; ➢ d ispone il monitoraggio e la sorveglianza delle aree colpite dal sisma al fine di verificare le prime attività di soccorso e messa in sicurezza da approntare; ➢ as sicura il soccorso e l’assistenza alla popolazione; ➢ at tiva i mezzi per l’informazione di emergenza alla popolazione con le modalità che l’Amministrazione comunale riterrà più
 - **p. 20** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *scuole*
   > a quelli strategici; ➢ ti ene aggiornati registri contenenti dati sul numero di edifici inagibili e/o fortemente compromessi e la loro ubicazione; ➢ v aluta i tempi di ripresa delle attività negli edifici pubblici come scuole o altri uffici coinvolti; ➢ comp ila apposite “schede di rilevamento danni” e valuta, insieme alla Funzione Tecnica e di Valutazione, l’eventuale necessità di predisporre ordinanze di sgombero e
 - **p. 6** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *app*
@@ -92,24 +82,28 @@ riscontri: **42** su 34 pagine distinte - termini: app (31), segnaletica (4), sc
   > funzione Assistenza alla popolazione, cura la diramazione dei messaggi di allarme alla popolazione e le misure di autoprotezione da adottare; ➢ aggi orna la situazione tramite i canali principali (es. comunicati stampa, radio locali, sito istituzionale, APP, ecc.). FASE DI ALLARME Il Sindaco ➢ Att iva il C.O.C. in configurazione integrale come previsto dal Piano, comunicando l’attivazione alla Regione Marche secondo
 - **p. 8** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *app*
   > alla popolazione, cura la diramazione dei messaggi di allarme alla popolazione e le misure di autoprotezione da adottare; ➢ aggi orna la situazione tramite i canali principali (es. comunicati stampa, radio locali, sito istituzionale, APP, ecc.). FASE DI ALLARME Il Sindaco ➢ Att iva il C.O.C. in configurazione integrale come previsto dal Piano, comunicando l’attivazione alla Regione Marche secondo le modalità previst
+- **p. 6** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *sito istituzionale*
+  > on la funzione Telecomunicazione d’emergenza, verifica la funzionalità dei sistemi di allarme predisposti per gli avvisi alla popolazione; ➢ comu nica la situazione tramite i canali principali (es. comunicati stampa, radio locali, sito istituzionale, APP, ecc.). FASE DI PREALLARME Il Sindaco ➢ Att iva il C.O.C., nella configurazione che riterrà piø opportuna, comunicando l’attivazione alla Regione Marche secondo le
+- **p. 13** (`Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamento`) - *segnaletica*
+  > glianti e sono studiati per avere u n’emissione molto contenuta verso l’alto, così da proiettare il proprio raggio luminoso verso il su olo, dove la nebbia Ł piø rada o scompare. I fendinebbia anteriori sono ottimi per migliorare la visibi lità della segnaletica orizzontale (le strisce divisorie della carreggiata o quelle laterali), m a possono essere insufficienti per visualizzare eventuali ostacoli presenti sul
 
 ### `req_piano_comunicazione`
 *3 - comunicazione e informazione in ordinario e in emergenza*
 
-riscontri: **34** su 30 pagine distinte - termini: social (19), informazione alla popolazione (8), allertamento (4), addetto stampa (2), sms (1)
+riscontri: **17** su 16 pagine distinte - termini: informazione alla popolazione (8), allertamento (4), social (2), addetto stampa (2), sms (1)
 
-- **p. 19** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *social*
-  > ➢ p redispone una sede con psicologi, assistenti sociali, ogni altro tipo di personale idoneo per l’assistenza alla popolazione colpita; ➢ gara ntisce la funzionalità di almeno una farmacia, che sia in propria sede se agibile o che venga allestita in una struttura provvisoria; ➢ col labora col Servizio Veterinario dell’AST di riferimento al fine della messa in sicurezza del patrimonio zootecnico e della gestione dell
 - **p. 22** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *addetto stampa*
   > uazione in atto, tenendo in considerazione l’eventuale presenza di persone di lingua straniera; ➢ d iffonde gli ordini di evacuazione dettati dal Sindaco; ➢ ge stisce la comunicazione ufficiale delle notizie; ➢ l ’addetto stampa redige quotidianamente bollettini riassuntivi dei dati raccolti, da consegnare ai referenti dei mass-media (giornali on-line, televisioni e radio locali) in occasione dei briefing serali e de
-- **p. 10** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *social*
-  > lla scheda per la Valutazione delle esigenze immediate (SVEI); ➢ s upporta la riorganizzazione dell’assistenza sanitaria e dell’assistenza socio- sanitaria di base; ➢ p redispone una sede con psicologi, assistenti sociali, ogni altro tipo di personale idoneo per l’assistenza alla popolazione colpita; ➢ gara ntisce la funzionalità di almeno una farmacia, che sia in propria sede se agibile o che venga allestita in una
 - **p. 13** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *addetto stampa*
   > e alla situazione in atto, tenendo in considerazione l’eventuale presenza di persone di lingua straniera; ➢ d iffonde gli ordini di evacuazione dettati dal Sindaco; ➢ ge stisce la comunicazione ufficiale delle notizie; ➢ l ’addetto stampa r edige quotidianamente bollettini riassuntivi dei dati raccolti, da consegnare ai referenti dei mass-media (giornali on-line, televisioni e radio locali) in occasione dei briefing
 - **p. 24** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *informazione alla popolazione*
   > o esemplificate le attività che i Comuni possono porre in atto, in quanto responsabili dell’attivazione dei primi soccorsi alla popolazione e degli interventi urgenti necessari a fronteggiare l'emergenza nonchØ della informazione alla popolazione secondo quanto previsto dall’Art. 12 della legge D.Lgs. n. 1/2018. Tali azioni costituiscono delle attività esemplificative ma non esaustive, che l’Amministrazione comunale
 - **p. 6** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *informazione alla popolazione*
   > ➢ s upporta le attività di informazione alla popolazione, con particolare riguardo ai soggetti con fragilità e alle loro famiglie. La Funzione Vol ontariato ➢ A ttiva e tiene i contatti con le Organizzazioni di volontariato che operano nel territorio; ➢ ri chiede al Coordinatore del Gruppo Comunale, in contatto con tutte le Organizzazioni, la formazione delle squadre dei Volontari di Protezione Civile; ➢ o rganizza
+- **p. 17** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *informazione alla popolazione*
+  > he i Comuni possono porre in atto nelle diverse fasi operative, in quanto responsabili dell’attivazione dei primi soccorsi alla popolazione e degli interventi urgenti necessari a fronteggiare l'emergenza nonché della informazione alla popolazione secondo quanto previsto dall’Art. 12 della legge D.Lgs. n. 1/2018. Tali azioni costituiscono delle attività esemplificative ma non esaustive, che l’Amministrazione comuna
+- **p. 2** (`Ascoli-Piceno_2025_02_Allegato0RelazioneIntroduttiva`) - *informazione alla popolazione*
+  > e consentire si intervento rapido nel territorio ma anche evitare errori che possono rivelarsi letali per il territorio come scelta di pianificazione o di intervento , oltre naturalmente alla importanza fondamentale della informazione alla popolazione efficace Va considerato, solo per fare un esempio non esaustivo, che le variazioni climatiche sono ormai una realtà da anni, specie per gli effetti locali che colpi
 
 ### `req_formazione_esercitazioni`
 *2.5 - formazione e esercitazioni, con le persone con disabilita*
@@ -170,7 +164,7 @@ riscontri: **26** su 25 pagine distinte - termini: accessibilita (19), norme di 
 
 ### `ob_applicabilita_misure`
 
-riscontri: **80** su 36 pagine distinte - termini: soccorso (22), evacuazione (19), assistenza alla popolazione (13), messa in sicurezza (11), allontanamento (7), non autosufficient (6), allettat (2)
+riscontri: **80** su 36 pagine distinte - termini: soccorso (22), evacuazione (19), assistenza alla popolazione (13), messa in sicurezza (11), allontanamento (7), non autosufficient* (6), allettat* (2)
 
 - **p. 6** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *soccorso*
   > econdo le modalità previste dal Decreto SPC n. 179/2021 costantemente la propria fase operativa ed ogni passaggio di fase; ➢ a ttiva le misure di pronto intervento per contrastare gli effetti sul territorio; ➢ a ssicura l’eventuale soccorso ed assistenza alla popolazione interessata dall’evento; ➢ as sicura l’informazione alla popolazione attraverso metodi efficaci che favoriscono la diffusione delle comunicazioni (m
@@ -204,12 +198,8 @@ riscontri: **47** su 27 pagine distinte - termini: ricovero (20), accoglienza (1
 
 ### `ob_continuita_terapeutica`
 
-riscontri: **8** su 8 pagine distinte - termini: farmaci (7), apparecchiature (1)
+riscontri: **6** su 6 pagine distinte - termini: farmaci (5), apparecchiature (1)
 
-- **p. 10** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *farmaci*
-  > stenza socio- sanitaria di base; ➢ p redispone una sede con psicologi, assistenti sociali, ogni altro tipo di personale idoneo per l’assistenza alla popolazione colpita; ➢ gara ntisce la funzionalità di almeno una farmacia, che sia in propria sede se agibile o che venga allestita in una struttura provvisoria; ➢ col labora col Servizio Veterinario dell’AST di riferimento al fine della messa in sicurezza del patrimonio
-- **p. 19** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *farmaci*
-  > ➢ p redispone una sede con psicologi, assistenti sociali, ogni altro tipo di personale idoneo per l’assistenza alla popolazione colpita; ➢ gara ntisce la funzionalità di almeno una farmacia, che sia in propria sede se agibile o che venga allestita in una struttura provvisoria; ➢ col labora col Servizio Veterinario dell’AST di riferimento al fine della messa in sicurezza del patrimonio zootecnico e della gestione dell
 - **p. 15** (`Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamento`) - *farmaci*
   > temperatura corporea può aumentare fino a valori così elevati da danneggi are organi vitali. La capacità di termoregolazione di una persona Ł condizionata da fattori come l’ età, le condizioni di salute, l’assunzione di farmaci. I soggetti a rischio sono: le p ersone anziane o non autosufficienti, le persone che assumono regolarmente farmaci, i neonati e i bambin i piccoli, chi fa esercizio fisico o svolge un lav
 - **p. 2** (`Ascoli-Piceno_2025_07_Allegato8LaSafetyCardELineeGui`) - *farmaci*
@@ -218,6 +208,10 @@ riscontri: **8** su 8 pagine distinte - termini: farmaci (7), apparecchiature (1
   > mali domestici. • Chiudi il gas e disattiva il quadro elettrico se gli impianti sono ai piani bassi. • Se vivi in una casa mobile (roulotte, prefabbricato, campeggio) cerca riparo in un ed ificio sicuro. • Tieni a portata di mano: documenti, farmaci indispensabili, bat terie, torcia elettrica, radio a pile, cellulare, acqua in bottiglia. • Limita l’uso del cellulare. Tenere libere le linee facilita i soccorsi.
 - **p. 9** (`Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamento`) - *apparecchiature*
   > no in lamiera metallica. Se invece sei in tenda e ti Ł impossibile ripararti altrove: • Evita di toccare le strutture metalliche e le pareti della tenda; • Evita il contatto con oggetti metallici collegati all’impianto elettrico (è comunque bene disalimentare le apparecchiature elettriche); • Isolati dal terreno con qualsiasi materiale isolante a disposizione. In casa • Il rischio fulmini Ł fortemente ridotto
+- **p. 5** (`Ascoli-Piceno_2025_07_Allegato8LaSafetyCardELineeGui`) - *farmaci*
+  > AMBITO ESIGENZE Informazioni Indicazioni per il soccorritore DISTURBI URINARI E/O SFINTERICI Fare clic o toccare qui per immettere il testo. Fare clic o toccare qui per immettere il testo. Ausili e dispositivi Fare clic o toccare qui per immettere il testo. FARMACI Fare clic o toccare qui per immettere il testo. Fare clic o toccare qui per immettere il testo. Piano Terapeutico Fare clic o toccare qui p
+- **p. 8** (`Ascoli-Piceno_2025_07_Allegato8LaSafetyCardELineeGui`) - *farmaci*
+  > ER BOCCA NEMMENO ACQUA. Per idratare somministrare acqua da sondino con apposita siringa in dotazione. DISTURBI URINARI E/O SFINTERICI Urine: utilizza pannolone (6 cambi al giorno) Intestino: svuotamento manuale NESSUNA Ausili e dispositivi Pannoloni FARMACI 1. Formidol capsule 2. Milex compresse 10mg 3. Tipitol capsule 300mg 4. Biresal compresse 5. 4 amino piridina capsule 6. Tipitol capsule 3
 
 ---
 
@@ -229,7 +223,7 @@ riscontri: **8** su 8 pagine distinte - termini: farmaci (7), apparecchiature (1
 
 ### `fmt_sottotitoli`
 
-**nessun riscontro lessicale** su 2 termini cercati.
+**nessun riscontro lessicale** su 1 termini cercati.
 
 ### `fmt_caa`
 
@@ -271,11 +265,11 @@ riscontri: **1** su 1 pagine distinte - termini: simboli (1)
 
 ### `tipo_motoria`
 
-riscontri: **10** su 6 pagine distinte - termini: carrozzina (4), allettat (2), sedia a rotelle (1), disabilita motoria (1), motoria (1), deambulazione (1)
+riscontri: **10** su 6 pagine distinte - termini: carrozzina (4), allettat* (2), sedia a rotelle (1), disabilita motoria (1), motoria (1), deambulazione (1)
 
-- **p. 18** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *allettat*
+- **p. 18** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *allettat**
   > rganizzazioni di Volontariato locali, individuate in fase di pianificazione, per il trasporto e l’assistenza alle persone ricoverate nelle strutture sanitarie o assistiti nelle proprie abitazioni (es malati gravi, allettati, disabili, ecc.); ➢ col labora con le strutture sanitarie per l’assistenza alle persone non autosufficienti; ➢ col labora nel contattare gli assistiti a domicilio, o loro familiari e supporta l’e
-- **p. 10** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *allettat*
+- **p. 10** (`Ascoli-Piceno_2025_04_Allegato4ModelliDiIntervento.p`) - *allettat**
   > strutture sanitarie o assistiti nelle proprie abitazioni (es malati gravi, allettati, disabili, ecc.); ➢ col labora con le strutture sanitarie per l’assistenza alle persone non autosufficienti; ➢ col labora nel contattare gli assistiti a domicilio, o loro familiari e supporta l’esecuzione dell’eventuale ordine di evacuazione; ➢ v aluta la predisposizione delle ordinanze ai fini dell’interdizione preventiva dell’u
 - **p. 5** (`Ascoli-Piceno_2025_06_Allegato7PianoDiFormazionePerL`) - *disabilita motoria*
   > Limitazioni temporane o permanenti, lievi o gravi, anche in forma associata ad altre disabilità (ad esempio pluridisabilità progressiva come esito di patologie neurodegenerative). Panoramica sugli ausili più utilizzati dalle persone con disabilità motoria per la mobilità e per favorire gli spostamenti dalla carrozzina (es: sollevatori). Barriere e facilitatori nella relazione, nell’ambiente, nei servizi: esempi e
@@ -304,13 +298,13 @@ riscontri: **1** su 1 pagine distinte - termini: visiva (1)
 
 ### `tipo_intellettiva`
 
-riscontri: **3** su 2 pagine distinte - termini: cognitiv (2), autism (1)
+riscontri: **3** su 2 pagine distinte - termini: cognitiv* (2), autism* (1)
 
-- **p. 6** (`Ascoli-Piceno_2025_06_Allegato7PianoDiFormazionePerL`) - *autism*
+- **p. 6** (`Ascoli-Piceno_2025_06_Allegato7PianoDiFormazionePerL`) - *autism**
   > eurodivergenza: modalità diverse di percepire ed elaborare gli stimoli esterni, di relazionarsi con gli altri e con l’ambiente. Nozioni base e specifiche necessità esprimibili da persone neurodivergenti, tra cui persone con autismo, ADHD e altre. Modalità e strumenti di comunicazione e di relazione. La comunicazione per immagini. Barriere e facilitatori nella relazione, nell’ambiente, nei servizi. Esempi e ca
-- **p. 6** (`Ascoli-Piceno_2025_06_Allegato7PianoDiFormazionePerL`) - *cognitiv*
+- **p. 6** (`Ascoli-Piceno_2025_06_Allegato7PianoDiFormazionePerL`) - *cognitiv**
   > modulo rende evidenti gli aspetti necessari a garantire la piena fruibilità considerando tali esigenze Disabilità invisibili e dinamiche, barriere e facilitatori. Esempi e casi studio. Modulo 07 Facilitatori per le persone con disabilità cognitive Considerare le specifiche necessità di persone con disabilità cognitive, inclusa la necessità di accompagnamento e ausili. Esigenze connesse alle patologie prev
-- **p. 18** (`Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamento`) - *cognitiv*
+- **p. 18** (`Ascoli-Piceno_2025_03_Allegato1AvvisiDiComportamento`) - *cognitiv**
   > rsona disabile perchØ le sia possibi le reagire anche autonomamente, nei limiti delle sue capacità, all’emergenza • Individua almeno un’eventuale via di fuga accessibile verso un luogo sicuro, per non dover improvvisare nel momento del pericolo Per soccorrere un disabile cognitivo
 
 ### `tipo_sanitaria`
@@ -321,15 +315,15 @@ riscontri: **3** su 2 pagine distinte - termini: cognitiv (2), autism (1)
 
 ## Lessico datato (§5.4-bis)
 
-nessuno dei 9 termini datati compare.
+nessuno dei 10 termini datati compare.
 
 ---
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **82 su 103** (80%).
+Pagine intercettate da almeno un termine: **75 su 103** (73%).
 
-⚠️ Il complemento - **21 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **28 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

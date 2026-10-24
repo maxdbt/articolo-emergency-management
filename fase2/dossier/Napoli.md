@@ -19,20 +19,20 @@ Pagine con testo in cache: **473**, su 2 file.
 ### `req_coordinamento`
 *2.1.2 - coordinamento locale costituito dal Sindaco*
 
-riscontri: **34** su 24 pagine distinte - termini: funzione di supporto (10), centro operativo comunale (9), coc (8), assistenza sociale (4), c.o.c (3)
+riscontri: **31** su 21 pagine distinte - termini: funzione di supporto (10), centro operativo comunale (9), coc (5), assistenza sociale (4), c.o.c (3)
 
-- **p. 259** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *coc*
-  > IMITERO A CHIAIANO Chiaiano 8 secondaria 3067 VIA CIMITERO A SCAMPIA Scampia 8 secondaria 3068 VIA CINQUE ANTONIO Chiaiano 8 secondaria 3069 VIA CIRCUMVALLAZIONE Scampia 8 secondaria 3070 VIA CISTERNE VECCHIE Piscinola 8 secondaria 3071 VIA COCCHIA ALDO Chiaiano 8 secondaria 3072 STRADA COMUNALE CUPA COGNUOLO Chiaiano 8 secondaria 3073 VIA COMPAGNA FRANCESCO Piscinola 8 secondaria 3074 VIA COMPAGNONE LUIGI Piscinola
-- **p. 266** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *coc*
-  > 3390 VIA NERVA Soccavo 9 secondaria 3391 VIA NERVI PIERLUIGI Pianura 9 secondaria 3392 VIA NOTTE EMILIO Pianura 9 secondaria 3393 VIA VICINALE OBBIENDOLO Pianura 9 secondaria 3394 VIA OCCHIALINI GIUSEPPE Pianura 9 secondaria 3395 VIA ORAZIO COCLITE Soccavo 9 secondaria 3396 VIA DETTA PACIFICO Soccavo 9 secondaria 3398 VIA PADULA FABRIZIO Soccavo 9 secondaria 3399 VIA VICINALE PALAZZIELLO Soccavo 9 secondaria 3401 VI
-- **p. 269** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *coc*
-  > I GIOVANNI Fuorigrotta 10 secondaria 3548 VIA CIARAVOLO VINCENZO Fuorigrotta 10 secondaria 3549 VIA CICERONE Bagnoli 10 secondaria 3550 VIA CINCINNATO Fuorigrotta 10 secondaria 3551 VIA VICINALE CUPA CINTIA Fuorigrotta 10 secondaria 3553 VIA COCCHIA ENRICO Fuorigrotta 10 secondaria 3554 PIAZZA COLONNA MARCANTONIO Fuorigrotta 10 secondari a 3555 TRAVERSA 1^ CONSALVO Fuorigrotta 10 secondaria 3556 TRAVERSA 2^ CONSALVO
 - **p. 41** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *coc*
   > ativa organizzata per funzioni di supp orto e del Centro Operativo Misto (COM) composto di una sala operativa organizzata per funz ioni di supporto attivate in forma modulare a seconda delle esigenze derivanti dall’attività di s upporto ai COC. Per i piccoli comuni montani l’attività di coordinamento intercomunale può esser e svolta all’interno della comunità montana che può coincidere con il limite operativo pre
 - **p. 41** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *centro operativo comunale*
   > i soccorso, di assistenza e informazione alla popolazione colpita sono affidati al Sindaco, quale autorità di protezione civile a livello comunale (art. 15 L.225 / 92). La risposta di protezione civile è garantita attraverso l’istituzione di un Centro Operativo Comunale (COC) strutturato s econdo un’area strategia, nella quale si riuniscono i responsabili degli Enti e delle strutt ure operative comunali per defi
 - **p. 59** (`Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioI`) - *funzione di supporto*
   > glie riferite ai sistemi di allertamento locale o peggioramento della situazione nei punti critici monitorati dai presidi territoriali. In fase di allarme, il Dirigente dell’U.O.A. Protezione Civile assume il ruolo di funzione di supporto 1 e impegna il Presidio H24 di Protezione Civile nelle attività della struttura di coordinamento. In questa fase, ricevuta la comunicazione e sentito il Responsabile della Funz
+- **p. 10** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *centro operativo comunale*
+  > e nazionale e provinciale di Protezione Civile; c. gestione delle attività di primo intervento del Presidio H24; d. raccordo operativo con le strutture preposte all’emergenza e soccorso; e. supporto ai lavori dell’Unità di Crisi Comunale, de l Centro Operativo Comunale e del Centro Operativo Misto (C.O.M. n. 1) di cui al decr eto prefettizio 27 maggio 2005 prot. 9824/C/13D/Area III; f. gestione del sistema info
+- **p. 44** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *funzione di supporto*
+  > Funzioni di supporto Le Funzioni di supporto costituiscono l’organizzazi one delle risposte, distinte per settori di attività e di intervento, che occorre dare alle div erse esigenze operative di Protezione Civile. Per ogni funzione di supporto si individua un responsab ile che, relativamente al proprio settore, in situazione ordinaria provvede all’aggiornamento dei dati e delle procedure, in emergenza coordina
+- **p. 8** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *funzione di supporto*
+  > rotezione Civile, all o scopo di garantire la puntuale attuazione sia in condizioni ordinarie che in emergenza, delle det erminazioni del Comitato Interdirezionale ed Interdipartimentale ovvero dell’Unità di Crisi. 4. Il Responsabile di ciascuna funzione di supporto di area decisionale dell’Ente individuerà, tra i funzionari dell’Amministrazione Comunale in possess o dei requisiti e delle esperienze necessarie
 
 ### `req_reti_supporto`
 *2.1.3 - reti di supporto e ambiti di prossimita*
@@ -55,20 +55,20 @@ riscontri: **8** su 8 pagine distinte - termini: prossimita (8)
 ### `req_dati`
 *2.2 - informazioni sulla popolazione: aggregate in pianificazione, personali in emergenza; auto segnalazione*
 
-riscontri: **18** su 16 pagine distinte - termini: censimento della popolazione (9), registro (4), banca dati (2), elenco delle persone (2), garante (1)
+riscontri: **17** su 15 pagine distinte - termini: censimento della popolazione (9), registro (4), banca dati (2), elenco delle persone (2)
 
 - **p. 40** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *banca dati*
   > clei di intervento in Italia ed all’estero. All’interno del Ce.Si. è attivato permanentemente u n punto di contatto operativo internazionale che mantiene costantemente i rapport i con le organizzazioni internazionali di protezione civile; cura ed aggiorna la banca dati e venti ed interventi di tutte le emergenze verificatesi sul territorio nazionale dal 1945 ad o ggi; gestisce un sistema informativo territoriale
 - **p. 52** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *banca dati*
   > con il la Polizia Locale direttamente sui luoghi dell’evento. Per la costituzione degli elenchi e dei soggetti pr ivati coinvolti a qualsiasi titolo nelle attività d i emergenza di Protezione Civile e per l’aggiornament o costante della banca dati e delle attività di Protezione Civile, l’ufficio di Protezione Civile i n collaborazione con il Servizio competente per il web comunale, predispone uno “sportello” ac
-- **p. 57** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *garante*
-  > nelle forme e nei modi secondo quanto previsto dalla norma. La procedura di attivazione del sistema di comando e controllo è finalizzata a disciplinare il flusso delle informazioni nell’ambito del complesso sistema di risposta di protezione civile, garantendo che i diversi livelli di comando e respo nsabilità abbiano tempi rapidi le informazioni necessarie a poter attivare le misure per la salvaguardia della po
 - **p. 51** (`Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioI`) - *elenco delle persone*
   > H nelle immediate vicinanze Per l’archiviazione ed il continuo aggiornamento dei dati è stato elaborato un apposito database in formato access.   I dati raccolti dovranno essere oggetto di successivo approfondimento mirante a individuare l’elenco delle persone residenti. Detto approfondimento sarà sviluppato con il concorso del competente servizio anagrafe. Nelle more della concreta disponibilità delle info
 - **p. 53** (`Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioI`) - *registro*
   > e provvede a pubblicare l’avviso sulle paline informative. Le comunicazioni vengono inoltrate per via fax o posta elettronica certificata, senza ulteriori adempimenti. Le comunicazioni telefoniche vengono annotate su apposito registro complete di data, ora e debitamente controfirmate. Al fine di monitorare l’evoluzione dei fenomeni previsti, la Protezione Civile resta in preallerta e presta la massima attenzion
 - **p. 55** (`Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioI`) - *registro*
   > egionale ed i VV.F. e verificando i siti web specializzati nelle previsioni meteo. Le comunicazioni vengono inoltrate per via fax o posta elettronica certificata, senza ulteriori adempimenti. Le comunicazioni telefoniche vengono annotate su apposito registro complete di data, ora e debitamente controfirmate. Nella fase di preallarme, l’Unità di Crisi persegue i seguenti obiettivi attraverso l’attività delle fu
+- **p. 51** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *censimento della popolazione*
+  > rme attravers o i media ed il sito web comunale sarà assicurata, sentito il Sindaco, dal Dipartimento di Gabinetto per il tramite dei servizi preposti sull a base del foglio notizia predisposto dalla struttura di coordinamento operativo. III.2.3.2 Censimento della popolazione Per garantire l’efficacia delle operazioni di allon tanamento della popolazione e la relativa assistenza, è necessario disporre del ce
 
 ### `req_censimento_risorse`
 *2.3 - ricognizione delle risorse: strutture sociosanitarie, alloggi senza barriere, mezzi accessibili*
@@ -78,25 +78,25 @@ riscontri: **18** su 16 pagine distinte - termini: censimento della popolazione 
 ### `req_informazione_sul_piano`
 *2.4 - diffusione del Piano e accessibilita della sua pubblicazione*
 
-riscontri: **88** su 79 pagine distinte - termini: app (72), sito web (8), scuole (3), sito istituzionale (2), conoscenza del piano (1), segnaletica (1), pubblicato sul sito (1)
+riscontri: **19** su 17 pagine distinte - termini: sito web (8), scuole (3), app (3), sito istituzionale (2), conoscenza del piano (1), segnaletica (1), pubblicato sul sito (1)
 
-- **p. 163** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *app*
-  > le S.6.2.009 Parr. Di Santa Brigida 1 Via S. Brigida 72 0815 523793 S.6.2.010 P.Maria SS.del Buon Consiglio a Posillipo 1 Via Posillipo 257 0817691435 S.6.2.011 Parr.Sacro Cuore 1 Corso Vittorio Emanuele 649 081664966 S.6.2.012 Parr.S.Maria Apparente Cenacolo 1 Corso Vittorio Emanuele 605 081400751 S.6.2.EDIFICI DI CULTO (Fonte: Curie di Napoli e Pozzuoli) ID DENOMINAZIONE MUNICIPALITA' UBICAZIONE (N.B. dal foglio ST
-- **p. 203** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *app*
-  > a 287 VICOLETTO S.GUIDO Chiaia 1 secondaria 290 VIA S.LUISA DI MARILLAC Chiaia 1 secondaria 291 FONDACO S.MARIA A CAPPELLA VECCHIA S.Ferdinando 1 se condaria 292 VICO S.MARIA A CAPPELLA VECCHIA S.Ferdinando 1 secon daria 293 GRADONI S.MARIA APPARENTE Chiaia 1 secondaria 294 SALITA S.MARIA APPARENTE Chiaia 1 secondaria 295 TRAVERSA S.MARIA APPARENTE Chiaia 1 secondaria 296 VICO S.MARIA APPARENTE Chiaia 1 secondaria 29
 - **p. 272** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *scuole*
   > oli 10 secondaria 3703 VIA SCARFOGLIO EDUARDO Bagnoli 10 secondaria 3704 VIA SCEVOLA MUZIO Fuorigrotta 10 secondaria 3705 VIA DEGLI SCIPIONI Fuorigrotta 10 secondaria 3706 VIA SCOGNAMIGLIO GUGLIELMO Fuorigrotta 10 secondari a 3707 VIA DELLE SCUOLE PIE Fuorigrotta 10 secondaria 3708 PIAZZA SENECA Bagnoli 10 secondaria 3709 VIA SIBILLA Bagnoli 10 secondaria 3710 VIA SIGNORELLI PIETRO NAPOLI Fuorigrotta 10 seconda ria 3
-- **p. 69** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *app*
-  > Diana" 1 Via Giordano Bruno (ang. Via T.Campanella) 0172880 60 bambini S.0.1.02 "Margherita di Savoia" (1°Circolo C.) 1 Via S. Maria in Portico 22 660202 60 bambini S.0.1.03 Poerio 1 Via Bisignano 7646690 30 bambini S.0.1.04 Rocco Jemma 2 Via Appulo Guglielmo 16/18 5441468 36 bambini S.0.1.05 Cairoli 2 Via S.Giuseppe dei Nudi 1 19706854 60 b ambini S.0.1.06 Fanciulli 2 Corso Vittorio Emanuele 456 19811755 60 bambini
-- **p. 98** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *app*
-  > anso Giambattista C 269798 59 123 S.0.4.1.024 IC 32° - Campo delMoricino Umberto I 2 Piazza Pepe Guglielmo 7 C 284126 230 S.0.4.1.025 IC 32° - Campo delMoricino Caduti di Via Fani 2 Piazza S. Eligio 106 C 5545021 S.0.4.1.026 IC 6° Fava De Simone 2 Via Appulo Guglielmo 10 C 5442101 S.0.4.1.027 IC 6° Fava Fava 2 Vico delle Trone a Materdei 14/b C 5441471 S.0.4.1.028 IC 6° Fava Flavio Gioia 2 Salita S. Raffaele 59 C 54
-- **p. 205** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *app*
-  > ILIPPO Mercato 2 secondaria 392 VIA AMATO DI MONTECASSINO Avvocata 2 secondaria 393 PIAZZA AMMIRATO SCIPIONE Avvocata 2 secondaria 395 VIA DELL' ANNUNZIATA Pendino 2 secondaria 396 VIA ANTINORI ANTONIO LUDOVICO Avvocata 2 secondaria 397 VIA APPULO GUGLIELMO Avvocata 2 secondaria 398 VIA ARCUCCI ANGELILLO Avvocata 2 secondaria 399 VIA NUOVA ARMIERI Pendino 2 secondaria 400 VIA ARTE DELLA LANA Pendino 2 secondaria 401
+- **p. 178** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *scuole*
+  > edeo 8 0 815702617 S.6.2.203 Del Buon Pastore e di S.Franc.da Paola 10 Via Delle Legioni 10 0812394324 S.6.2.204 Parr.Madonna del Carmine e S.Pasquale Baylon 10 Via Di Pozzuoli 60 0817620037 S.6.2.205 Parr.S.Giuseppe Calasanzio 10 Via Delle Scuole Pie 2 0815935560 S.6.2.206 Parr.S.Giuseppe Confessore 10 Via Beccadelli Antonio 96 0815700271 S.6.2.207 Parr.Santa Maria Immacolata 10 Via Leopardi Giacomo 128 0812390625
+- **p. 24** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *app*
+  > “albero delle possibilità” che deve essere il più possibile predeterminato. È il caso di sottolineare che il Piano deve essere redatto comunque sulla base delle conoscenze possed ute al momento: un piano “speditivo” è meglio che nessun piano. App ena possibile, si farà una revisione del Piano, lo si migliorerà, lo si completerà con dati aggiornati e studi più approfon diti3. Sulla base di tali indicazioni, gli el
+- **p. 52** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *sito web*
+  > vile e per l’aggiornament o costante della banca dati e delle attività di Protezione Civile, l’ufficio di Protezione Civile i n collaborazione con il Servizio competente per il web comunale, predispone uno “sportello” accessibile tramite il sito web, dedicato all’acquisizione delle informazioni inoltrate direttamente dai citta dini relative a situazioni e condizioni che necessitano particolare assistenza, alla pr
+- **p. 21** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *app*
+  > Settore Programmazione Interventi di Protezione Civ ile sul Territorio ed il Comune di Napoli – U.O.A. Protezione Civile, con successive deliberazi oni di G.R. n. 643/2006 e n. 1223/2008 e di G.C. n. 4309/2007, è stata autorizzata la stipula di app osita Convenzione Quadro, Repertoriata con n. 80858 del 23 marzo 2010, di attuazione del Programm a Quinquennale per il potenziamento e la riorganizzazione di struttu
+- **p. 51** (`Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioI`) - *sito web*
+  > ilizzando il Volontariato, i Servizi comunali interessati, la Polizia Locale in coordinamento con le altre Forze dell’Ordine e con i Vigili del Fuoco. La gestione delle informazioni di allarme attraverso i media ed il sito web comunale sarà assicurata, sentito il Sindaco, dal Dipartimento di Gabinetto per il tramite dei servizi preposti sulla base del foglio notizia predisposto dalla struttura di coordinamento o
 
 ### `req_piano_comunicazione`
 *3 - comunicazione e informazione in ordinario e in emergenza*
 
-riscontri: **66** su 51 pagine distinte - termini: allertamento (26), informazione alla popolazione (14), sms (11), social (10), informazione preventiva (2), sportello (2), comunicazione in emergenza (1)
+riscontri: **56** su 47 pagine distinte - termini: allertamento (26), informazione alla popolazione (14), sms (11), informazione preventiva (2), sportello (2), comunicazione in emergenza (1)
 
 - **p. 92** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *sms*
   > mune.napoli.it) RIFERIMENTI TIPOLOGIA INTER TOPONIMO Tel. 081 - CAPACITA' RICETTIVA - N. STUDENTI S.0.4.SCUOLA MEDIA INFERIORE - OBBLIGO ID DENOMINAZIONE PLESSO MUNICIPALITA' UBICAZIONE (N.B. dal foglio STRADARIO) CIVICO PROPRIETA' S.0.4.14 SMS Sant'Alfonso Dei Liguori Bice Zona 4 Via Della Piazzolla 36 C 7806679 857 S.0.4.15 SMS Sogliano Sogliano 4 Via Bellini 77 C 269224 520 S.0.4.16 SMS Belvedere Belvedere 5 Vi
@@ -114,20 +114,20 @@ riscontri: **66** su 51 pagine distinte - termini: allertamento (26), informazio
 ### `req_formazione_esercitazioni`
 *2.5 - formazione e esercitazioni, con le persone con disabilita*
 
-riscontri: **28** su 23 pagine distinte - termini: formazione (20), esercitazione (3), esercitazioni (3), addestramento (2)
+riscontri: **27** su 23 pagine distinte - termini: formazione (20), esercitazione (3), esercitazioni (3), addestramento (1)
 
 - **p. 117** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *formazione*
   > ENSIMENTO EDIFICI STRATEGICI SCHEDA N. S.0.9. UNIVERSITA' (FACOLTA' UMANISTICHE) U.O.A. Protezione Civile (Fonti: unina.it,unina2.it, unisob.na.it, uniparthenope.it, iuo.it ) S.0.9.13 Universita' Suor Orsola Benincasa Facolta' Scienze Della Formazione 2 Corso Vittorio Emanuele 292 081 2521111 S.0.9.14 Università Degli Studi Orientale Facolta' Di Lettere e Filosofia 2 Via Melisurgo 44 081 6909344 S.0.9.15 Università
 - **p. 14** (`Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioI`) - *formazione*
   > torio napoletano sono state prodotte prevalentemente dall'attività vulcanica della caldera dei Campi Flegrei e subordinatamente da quella della Somma-Vesuvio. L'ossatura del sottosuolo della città di Napoli è costituita dalla formazione del Tufo Giallo Napoletano, sia nella sua facies litificata di colore giallastro, sia nella sua facies incoerente, di colore grigio. Il passaggio verso la facies incoerente è molt
-- **p. 55** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *addestramento*
-  > omponenti e le strutture operative che intervengono nei soccorsi. Di fondamentale rilevanz a è anche l’organizzazione di periodiche esercitazioni di protezione civile con la popolazio ne e i soccorritori per passare dalla “cultura del manuale” alla “cultura dell’addestramento12”. L’esercitazione è il mezzo, fondamentale, per tener e aggiornate sia le conoscenze del territorio, che l’adeguatezza delle risorse (uo
 - **p. 11** (`Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioI`) - *formazione*
   > chio , quale strumento generale di intervento per la gestione e mitigazione del rischio idrogeologico, che deve contenere le misure di manutenzione del territorio, il programma di intervento sul reticolo idrografico, il piano di formazione e informazione della popolazione, il piano di delocalizzazione dei manufatti in aree a rischio, il piano di abbattimento dei manufatti abusivi ed infine gli interventi struttu
 - **p. 21** (`Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioI`) - *formazione*
   > rritorio del Comune di Napoli:  in caso di pioggia di notevole intensità in un arco temporale ridotto (compreso in genere tra 0 e 6 ore), i dissesti più frequenti interessano il sistema fognario e quello idrico con ripercussioni sul solido stradale (formazione di buche, voragini, avvallamenti, espulsione delle coperture dei tombini), sulle forniture (interruzione per rottura condotte) e con fenomeni di allagame
 - **p. 74** (`Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioI`) - *formazione*
   > ione aggettante della parte soprastante e in alcuni casi (costoni a mare dell'estrema propaggine della collina di Posillipo), frane dell'ordine di diverse migliaia di metri cubi, per scivolamento lungo superfici, anche di neo-formazione, variamente inclinate e disposte a franapoggio. Posto al margine ovest dell’area di intervento 1, vi è lo sperone roccioso, interamente in tufo giallo napoletano, del Promontorio
+- **p. 85** (`Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioI`) - *formazione*
+  > ssi detritici e allagamenti localizzati per insufficienze della rete di drenaggio artificiale o naturale secondaria. Lo scenario di rischio ipotizza fenomeni di sovrappressione dei sistemi fognari con ruscellamento e formazione di avvallamenti e voragini stradali, che possono innescare il coinvolgimento di opere di sostegno. Detti fenomeni possono interessare in particolare l’area del Parco Comola Ricci ad ovest
 
 ### `req_valutazione_necessita`
 *4 - presidi di valutazione delle necessita assistenziali*
@@ -164,7 +164,7 @@ riscontri: **3** su 3 pagine distinte - termini: norme di comportamento (2), com
 
 ### `ob_applicabilita_misure`
 
-riscontri: **94** su 57 pagine distinte - termini: soccorso (28), evacuazione (19), assistenza alla popolazione (19), messa in sicurezza (18), allontanamento (7), non autosufficient (3)
+riscontri: **94** su 57 pagine distinte - termini: soccorso (28), evacuazione (19), assistenza alla popolazione (19), messa in sicurezza (18), allontanamento (7), non autosufficient* (3)
 
 - **p. 173** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *soccorso*
   > ria della Rotonda 5 Via Castellino Pietro 67 0815602495 S.6.2.136 Parr.S.Gennaro al Vomero 5 Via Bernini Gianlo renzo 55 0815569167 S.6.2.137 Parr. Santa Maria Antesaecula 5 Via Fontana Domenico 113 0815468181 S.6.2.138 Parr.Santa Maria del Soccorso 5 Piazzetta Arenella 4 0815787585 S.6.2.139 Parr. S.Maria della Libera 5 Via Belvedere 113 0815798406 S.6.2.140 Parr. Beata Vergine Immacolata 5 Piazza Dell' Immacolata 1
@@ -198,10 +198,8 @@ riscontri: **42** su 24 pagine distinte - termini: accoglienza (24), aree di acc
 
 ### `ob_continuita_terapeutica`
 
-riscontri: **2** su 2 pagine distinte - termini: apparecchiature (1), farmaci (1)
+riscontri: **1** su 1 pagine distinte - termini: apparecchiature (1)
 
-- **p. 119** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *farmaci*
-  > ) (Fonti: unina.it, unina2.it, unisob.na.it, uniparthenope.it, iuo.it ) S.0.9.13 Università Degli Studi Federico II Facolta' di Scienze Biotecnologiche 5 Via Pansini Sergio 5 081 2537200 S.0.9.14 Università Degli Studi Federico II Facoltà di Farmacia 5 Via Montesano Domenico 49 081 2537 200 S.0.9.15 Università Degli Studi Federico II Facoltà di Medicina e Chirurgia 5 Via Pansini 5 081 5475330 S.0.9.16 Università Deg
 - **p. 11** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *apparecchiature*
   > o funzionale del personale volontario in occasione di attività di formazione e aggiornamento, di esercitazione e di e ventuale intervento in emergenza. Per l'attività della Centrale possono essere stipulate convenzioni per l'ampliamento ed il miglior funzionamento delle apparecchiature e per la formaz ione e l'aggiornamento del personale,
 
@@ -215,7 +213,7 @@ riscontri: **2** su 2 pagine distinte - termini: apparecchiature (1), farmaci (1
 
 ### `fmt_sottotitoli`
 
-**nessun riscontro lessicale** su 2 termini cercati.
+**nessun riscontro lessicale** su 1 termini cercati.
 
 ### `fmt_caa`
 
@@ -268,11 +266,11 @@ riscontri: **6** su 6 pagine distinte - termini: sirena (6)
 
 ### `tipo_visiva`
 
-riscontri: **2** su 2 pagine distinte - termini: ciech (2)
+riscontri: **2** su 2 pagine distinte - termini: ciech* (2)
 
-- **p. 217** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *ciech*
+- **p. 217** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *ciech**
   > NARO A MATERDEI Avvocata 2 secondaria 966 VICO S.GENNARO A MATERDEI Avvocata 2 secondaria 967 VICO S.GERONIMO Porto 2 secondaria 968 VICO S.GERONIMO S.Giuseppe 2 secondaria 969 VICOLETTO S.GERONIMO Porto 2 secondaria 970 VICO S.GERONIMO DEI CIECHI Porto 2 secondaria 971 VIA S.GIACOMO S.Giuseppe 2 secondaria 972 VICOLETTO S.GIORGIO AI MANNESI Pendino 2 secondaria 973 VIA S.GIOVANNI A MARE Pendino 2 secondaria 974 VIA
-- **p. 112** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *ciech*
+- **p. 112** (`Napoli_2012_01_RegolamentoComunaleDiProtezioneCivile`) - *ciech**
   > nini I.P.I.A. 1 Via Arco Mirelli 19A 681408 682 109 S.0.7.03 Palizzi Ist. D'Arte 1 Piazzetta Salazar Demetri o 6 7647471 7645775 7648739 S.0.7.04 D'Este I.P.S.C.T. 2 Via Savarese Giacomo 60 26858 4 268741 5631974 S.0.7.05 Colosimo I.P.I.A. (Ciechi) 3 Via S.Teresa degli Scalzi 36 5446346 5441437 5645696 S.0.7.06 Salvator Rosa / Caracciolo I.P.S.C.T. 3 Via S.M aria Antesaecula 52 299864 454625 440355 S.0.7.07 Caselli
 
 ### `tipo_intellettiva`
@@ -287,18 +285,18 @@ riscontri: **2** su 2 pagine distinte - termini: ciech (2)
 
 ## Lessico datato (§5.4-bis)
 
-**presente**: subnormal (1)
+**presente**: subnormal* (1)
 
-- **p. 125** - *subnormal*
+- **p. 125** - *subnormal**
   > ntia – Parco San Paolo 081-7661552 S.2.2.24 Day Surgery Center sas 9 Via Comunale Cintia 28 081-7281808 S.2.2.25 Casa di Cura S.Stefano 10 Via Michelangelo da Caravaggio 228 081-624984 S.2.2.26 G.i.f.f.a.s. Gruppo Italiano Famiglie Fanciulli Subnormali 10 Via Coroglio 10/B 081 7623684 PGE/PC Piano Comunale di Emergenza - Allegati 57
 
 ---
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **179 su 473** (38%).
+Pagine intercettate da almeno un termine: **149 su 473** (32%).
 
-⚠️ Il complemento - **294 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **324 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

@@ -65,11 +65,11 @@ REQUISITI = collections.OrderedDict([
         '2.2 - informazioni sulla popolazione: aggregate in pianificazione, '
         'personali in emergenza; auto segnalazione',
         ['auto segnalazione', 'autosegnalazione', 'auto-segnalazione',
-         'dato aggregato', 'dati aggregati', 'forma aggregata', 'anonim',
+         'dato aggregato', 'dati aggregati', 'forma aggregata', 'anonim*',
          'dati personali', 'dati sensibili', 'privacy', 'gdpr',
          'regolamento 679', 'garante', 'anagrafe della fragilita',
          'anagrafe delle fragilita', 'banca dati', 'censimento della '
-         'popolazione', 'elenco delle persone', 'non deambulanti',
+         'popolazione', 'elenco delle persone', 'non deambulant*',
          'registro', 'schedatura'])),
     ('req_censimento_risorse', (
         '2.3 - ricognizione delle risorse: strutture sociosanitarie, '
@@ -88,7 +88,7 @@ REQUISITI = collections.OrderedDict([
         ['diffusione del piano', 'conoscenza del piano',
          'pubblicazione del piano', 'pubblicato sul sito',
          'sito web', 'sito istituzionale', 'applicazioni mobili',
-         'app ', 'accessibilita dei contenuti', 'alternativa testuale',
+         'app', 'accessibilita dei contenuti', 'alternativa testuale',
          'formato accessibile', 'legge 4/2004', 'legge n. 4',
          'linee guida sull accessibilita', 'agid',
          'segnaletica', 'incontri con la popolazione',
@@ -127,7 +127,7 @@ OBIETTIVI = collections.OrderedDict([
     ('ob_applicabilita_misure', [
         'misure di tutela', 'evacuazione', 'soccorso',
         'assistenza alla popolazione', 'allontanamento',
-        'messa in sicurezza', 'non autosufficient', 'allettat']),
+        'messa in sicurezza', 'non autosufficient*', 'allettat*']),
     ('ob_sistemazione_alloggiativa', [
         'sistemazione alloggiativa', 'alloggio', 'area di accoglienza',
         'aree di accoglienza', 'tendopoli', 'struttura ricettiva',
@@ -136,20 +136,20 @@ OBIETTIVI = collections.OrderedDict([
         'protocollo terapeutico', 'continuita terapeutica',
         'farmaci salvavita', 'farmaci', 'elettromedical',
         'dialisi', 'ossigenoterapia', 'apparecchiature',
-        'riabilitativ', 'terapi']),
+        'riabilitativ*', 'terapi*']),
 ])
 
 FORMATI = collections.OrderedDict([
     ('fmt_lis', ['lis', 'lingua dei segni', 'interprete lis',
                  'lis tattile', 'interpretariato']),
-    ('fmt_sottotitoli', ['sottotitol', 'sottotitolat']),
+    ('fmt_sottotitoli', ['sottotitol*']),
     ('fmt_caa', ['caa', 'comunicazione aumentativa']),
     ('fmt_easy_to_read', ['easy to read', 'easy-to-read', 'lettura facile',
                           'linguaggio facile', 'alta leggibilita']),
     ('fmt_braille', ['braille']),
     ('fmt_lingua_straniera', ['lingua straniera', 'lingue straniere',
                               'inglese', 'stranieri', 'mediatore culturale']),
-    ('fmt_pittogrammi', ['pittogramm', 'simboli', 'icone']),
+    ('fmt_pittogrammi', ['pittogramm*', 'simboli', 'icone']),
     ('fmt_segnale_sonoro', ['segnale sonoro', 'avviso sonoro', 'sirena',
                             'allarme acustico']),
 ])
@@ -157,24 +157,24 @@ FORMATI = collections.OrderedDict([
 TIPI = collections.OrderedDict([
     ('tipo_motoria', ['disabilita motoria', 'motoria', 'carrozzina',
                       'sedia a rotelle', 'deambulazione', 'non deambulant',
-                      'allettat', 'ridotta mobilita']),
-    ('tipo_uditiva', ['disabilita uditiva', 'uditiva', 'sord', 'ipoacus',
+                      'allettat*', 'ridotta mobilita']),
+    ('tipo_uditiva', ['disabilita uditiva', 'uditiva', 'sord*', 'ipoacus*',
                       'non udenti']),
-    ('tipo_visiva', ['disabilita visiva', 'visiva', 'ciech', 'ipovedent',
+    ('tipo_visiva', ['disabilita visiva', 'visiva', 'ciech*', 'ipovedent*',
                      'non vedenti']),
     ('tipo_intellettiva', ['disabilita intellettiva', 'intellettiva',
-                           'cognitiv', 'psichica', 'autism',
+                           'cognitiv*', 'psichica', 'autism*',
                            'disturbo dello spettro', 'demenza',
                            'alzheimer']),
-    ('tipo_sanitaria', ['elettromedical', 'dialisi', 'ossigeno',
+    ('tipo_sanitaria', ['elettromedical*', 'dialisi', 'ossigen*',
                         'salvavita', 'patologie con effetti invalidanti',
                         'malati cronici', 'terapia intensiva',
                         'supporto tecnologico']),
 ])
 
-LESSICO_DATATO = ['handicappat', 'sordomut', 'minorat', 'invalid',
+LESSICO_DATATO = ['handicappat*', 'sordomut*', 'minorat*', 'invalidi', 'invalido',
                   'portatori di handicap', 'portatore di handicap',
-                  'diversamente abil', 'subnormal', 'inabil']
+                  'diversamente abil*', 'subnormal*', 'inabil*']
 
 
 def senza_accenti(s):
@@ -249,10 +249,25 @@ def cerca(pagine, termini):
         norm = normalizza(testo)
         for t in termini:
             tn = normalizza(t)
-            # confine di parola dove il termine e' alfanumerico, cosi' 'app '
-            # non prende 'appartamento' e 'lis' non prende 'listino'
-            pat = (r'\b%s' % re.escape(tn.strip())
-                   if re.match(r'^[a-z0-9]', tn) else re.escape(tn))
+            # ⚠️ DIFETTO 38. La versione precedente faceva `tn.strip()` e
+            # apriva soltanto il confine SINISTRO: `\bapp` intercettava
+            # "approvvigionamento", "apposite", "appositi", e
+            # req_informazione_sul_piano risultava con 31 riscontri del
+            # termine 'app' quando ne aveva due veri. Lo spazio finale che
+            # doveva distinguerli era proprio quello che strip() buttava via.
+            # Regola attuale: un termine che finisce con '*' e' un PREFISSO
+            # voluto ('sord*' deve prendere sordo, sordi, sordita'); tutti
+            # gli altri si chiudono con \b, cosi' 'app' prende "APP, ecc." e
+            # non "approvvigionamento".
+            prefisso = tn.endswith('*')
+            nudo = tn.rstrip('* ').strip()
+            if not nudo:
+                continue
+            pat = re.escape(nudo)
+            if re.match(r'^[a-z0-9]', nudo):
+                pat = r'\b' + pat
+            if not prefisso and nudo[-1].isalnum():
+                pat = pat + r'\b'
             for m in re.finditer(pat, norm):
                 a = max(0, m.start() - FINESTRA // 2)
                 estratto = re.sub(r'\s+', ' ',

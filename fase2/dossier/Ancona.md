@@ -19,7 +19,7 @@ Pagine con testo in cache: **407**, su 1 file.
 ### `req_coordinamento`
 *2.1.2 - coordinamento locale costituito dal Sindaco*
 
-riscontri: **107** su 76 pagine distinte - termini: c.o.c (56), assistenza sociale (15), coc (13), centro operativo comunale (9), funzione di supporto (5), servizi sociali (3), medici di medicina generale (2), pediatri di libera scelta (2)
+riscontri: **106** su 75 pagine distinte - termini: c.o.c (56), assistenza sociale (15), coc (12), centro operativo comunale (9), funzione di supporto (5), servizi sociali (3), medici di medicina generale (2), pediatri di libera scelta (2)
 
 - **p. 384** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *c.o.c*
   > sistemi di allarme predisposti per gli avvisi alla popolazione; ➢ comu nica la situazione tramite i canali principali (es. comunicati stampa, radio locali, sito istituzionale, APP, ecc.). FASE DI PREALLARME Il Sindaco ➢ Att iva il C.O.C., nella configurazione che riterrà piø opportuna, comunicando l’attivazione alla Regione Marche secondo le modalità previste dal Decreto SPC n. 179/2021 ed alla Prefettura competente
@@ -29,10 +29,10 @@ riscontri: **107** su 76 pagine distinte - termini: c.o.c (56), assistenza socia
   > nanziario ➢ comu nica alla Regione e alla Prefettura l’entità di eventuali danni a persone o cose sulla base delle informazioni ricevute dalla Funzione Censimento danni a persone o cose; ➢ co llabora all’interno del COC n ella predisposizione della modulistica, delle ordinanze e del protocollo; ➢ coa diuva le altre Funzioni di supporto al fine di garantire la regolarità contabile e amministrativa degli atti correlat
 - **p. 396** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *coc*
   > indaco, il Prefetto e le altre autorità di Protezione Civile, se presenti, sulle attività di propria competenza e mantiene il raccordo con le altre strutture eventualmente operanti sul territorio (es. COM/COI, COC dei comuni limitrofi, SOUP, SOI eventualmente attivata); ➢ coo rdina le valutazioni e il monitoraggio degli eventi connessi al sisma (es. frane, liquefazione, collasso di cavità sotterranee), quantificando
-- **p. 378** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *coc*
-  > IA ESINO 60 Asilo Nido Privato "Il mondo dei piccoli" Asilo nido Struttura sensibile 22 5 VIA SEPPILLI 5 Asilo Nido Privato "Bimbopoli" Asilo nido Struttura sensibile 23 0 PIAZZALE MARTELLI Asilo Nido Privato "Albero delle Coccole" Asilo nido Struttura sensibile 24 8 VIA BUOZZI 8 Centro Infanzia Privato "La tana sul tetto" www.latanasultetto.it Asilo nido Struttura sensibile 25 26 VIA SACRIPANTI 26B Centro Infanzia
 - **p. 388** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *coc*
   > il Sindaco, il Prefetto e le altre autorità di Protezione Civile, se presenti, sulle attività di propria competenza e mantiene il raccordo con le altre strutture eventualmente operanti sul territorio (es. COM/COI, COC dei comuni limitrofi, SOUP, SOI eventualmente attivata). La Funzione Volontariato ➢ Ri chiede al coordinatore del Gruppo Comunale la formazione delle squadre dei Volontari di Protezione Civile; ➢ at t
+- **p. 399** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *coc*
+  > finanziario ➢ comu nica alla Regione e alla Prefettura l’en tità di eventuali danni a persone o cose sulla base delle informazioni ricevute dalla Funzione Censimento danni a persone o cose; ➢ col labora all’interno del COC nella predisposizione della modulistica, delle ordinanze e del protocollo; ➢ coa diuva le altre funzioni di supporto al fine di garantire la regolarità contabile e amministrativa degli atti corre
 
 ### `req_reti_supporto`
 *2.1.3 - reti di supporto e ambiti di prossimita*
@@ -55,7 +55,7 @@ riscontri: **15** su 15 pagine distinte - termini: prossimita (11), rete di supp
 ### `req_dati`
 *2.2 - informazioni sulla popolazione: aggregate in pianificazione, personali in emergenza; auto segnalazione*
 
-riscontri: **32** su 26 pagine distinte - termini: registro (9), censimento della popolazione (9), garante (4), dati personali (4), banca dati (2), privacy (2), forma aggregata (1), dati sensibili (1)
+riscontri: **29** su 25 pagine distinte - termini: registro (9), censimento della popolazione (9), dati personali (4), banca dati (2), privacy (2), forma aggregata (1), dati sensibili (1), garante (1)
 
 - **p. 388** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *registro*
   > spostamento dalle Aree di Attesa alle Aree e Strutture di Ricovero/Accoglienza; − l a diffusione delle comunicazioni alla popolazione; ➢ i nvia quindi i volontari richiesti dalle altre Funzioni tenendo aggiornato un registro sulle attività svolte e le destinazioni assegnate; ➢ coo rdina le attività logistiche affidate al volontariato (montaggio tende, distribuzione pasti, etc.), in coordinamento con la Funzione Logis
@@ -65,64 +65,64 @@ riscontri: **32** su 26 pagine distinte - termini: registro (9), censimento dell
   > tamento dalle Aree di Attesa alle Aree e Strutture di Ricovero/Accoglienza; − l a diffusione delle comunicazioni alla popolazione; ➢ i nvia quindi i volontari richiesti dalle altre Funzioni tenendo aggiornato un registro sulle attività svolte e le destinazioni assegnate; ➢ coo rdina le attività logistiche affidate al volontariato (montaggio tende, distribuzione pasti, etc.), in coordinamento con la Funzione Logistica
 - **p. 399** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *censimento della popolazione*
   > ri presso le abitazioni delle persone non autosufficienti; ➢ col labora con la Funzione Tecnica e di Valutazione per garantire l’assistenza della popolazione evacuata nelle relative aree di ricovero; ➢ p rovvede al censimento della popolazione evacuata ed aggiorna registri in cui sono riportate le destinazioni presso le Aree di Ricovero/Accoglienza di ogni famiglia evacuata; ➢ col labora con le altre funzioni alla pr
-- **p. 14** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *garante*
-  > stituto di ricovero e cura a carattere scientifico per anziani (INRCA) che svolge attività di ricerca e assistenza nei confronti della popolazione anziana nell'ambito della programmazione e della normativa sanitario regionale, garantendo la coerenza tra le attività medesime e privilegiando progetti di ricerca in sinergia con strutture analoghe pubbliche e private, regionali, nazionali e internazionali. In particolar
 - **p. 398** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *registro*
   > onamento delle reti di distribuzione raccogliendo le notizie circa gli eventuali danni subiti dalle reti; ➢ al lerta le Ditte di supporto preventivamente individuate per assicurare il pronto intervento; ➢ cu ra un registro con i dati relativi all’ubicazione dell’interruzione del servizio, le cause dell’interruzione, la gravità (se riattivabile o meno nelle 24 ore successive) e una valutazione sui danni indotti; ➢ s
+- **p. 386** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *censimento della popolazione*
+  > tori dei servizi di telecomunicazione e delle associazioni dei radioamatori. La Funzione Assistenza alla popolazione ➢ s i attiva per fornire la prima assistenza alla popolazione colpita; ➢ aggi orna in tempo reale il censimento della popolazione presente nelle aree a rischio, con particolare riferimento ai soggetti vulnerabili; ➢ s i assicura della reale disponibilità di alloggio presso i centri, le aree di accog
 
 ### `req_censimento_risorse`
 *2.3 - ricognizione delle risorse: strutture sociosanitarie, alloggi senza barriere, mezzi accessibili*
 
-riscontri: **13** su 10 pagine distinte - termini: campeggi (4), barriere architettoniche (4), villaggi turistici (1), struttura alberghiera (1), case di riposo (1), alloggio provvisorio (1), servizi igienici accessibili (1)
+riscontri: **10** su 7 pagine distinte - termini: barriere architettoniche (4), campeggi (1), villaggi turistici (1), struttura alberghiera (1), case di riposo (1), alloggio provvisorio (1), servizi igienici accessibili (1)
 
 - **p. 232** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *barriere architettoniche*
   > , scolastici, luogo di lavoro - prestando attenzione agli aspetti che possono essere cruciali per il soccorso alle persone disabili per non avere incertezze nel gestire la tua situazione • Informati sulla dislocazione delle principali barriere architettoniche presenti nella tua zona - scale, gradini, strettoie, barriere percettive -. Sono tutti ostacoli per un’eventuale evacuazione • Favorisci la collaborazione attiv
-- **p. 230** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *campeggi*
-  > tezioni davanti a finestre e vetrate. • Fai entrare in casa gli animali domestici. • Chiudi il gas e disattiva il quadro elettrico se gli impianti sono ai piani bassi. • Se vivi in una casa mobile (roulotte, prefabbricato, campeggio) cerca riparo in un edificio sicuro. • Tieni a portata di mano: documenti, farmaci indispensabili, batterie, torcia elettrica, radio a pile, cellulare, acqua in bottiglia. • Limita l’uso
-- **p. 223** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *campeggi*
-  > nendo presente che in luoghi molto ampi e piatti, come le spiagge, si Ł maggiormente esposti. • Liberati di ombrelli, ombrelloni, canne da pesca e qualsiasi altro oggetto appuntito di medie o grandi dimensioni. In campeggio • Du rante il temporale, Ł bene ripararsi in una struttura in muratura, come i servizi del camping o, in manc anza di questi, all’interno dell’automobile. Non è invece indicato cercare riparo in
 - **p. 14** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *campeggi*
   > comune di Ancona è suddivisa in: esercizi alberghieri (ATECO 55.1) che comprendono tutti gli alberghi (da 5 stelle a 1 stella e residenze turistico -alberghiere); in esercizi extra – alberghieri (ATECO 55.2) quali campeggi, villaggi turistici, alloggi in affitto gestiti in forma imprenditoriale, agriturismi, ostelli per la gioventù, case per ferie, rifugi di montagna e altri esercizi); in esercizi extra – alberghi
 - **p. 14** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *villaggi turistici*
   > Ancona è suddivisa in: esercizi alberghieri (ATECO 55.1) che comprendono tutti gli alberghi (da 5 stelle a 1 stella e residenze turistico -alberghiere); in esercizi extra – alberghieri (ATECO 55.2) quali campeggi, villaggi turistici, alloggi in affitto gestiti in forma imprenditoriale, agriturismi, ostelli per la gioventù, case per ferie, rifugi di montagna e altri esercizi); in esercizi extra – alberghieri (ATECO
-- **p. 225** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *campeggi*
-  > ROVESCI DI PIOGGIA E GRANDINE QUANDO COSA FARE DURANTE All’aperto Per lo svolgimento di attività nelle vicinanze di un corso d’acqua (anche un semplice pic -nic) o per scegliere l’area per un campeggio: • scegli una zona a debita distanza dal letto del torrente e adeguatamente rialzata rispetto al livello del torrente stesso, oltre che sufficientemente distante da pendii ripidi o poco stabili: intensi scrosci di
+- **p. 233** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *barriere architettoniche*
+  > o se questo costituisce l’unica soluzion e possibile. Per soccorrere un disabile motorio • Se la persona può allontanarsi mediante l’uso di una sedia a rotelle, assicurati che il percorso sia libero da eventuali barriere architettoniche. • In presenza di ostacoli, quali scale o gradini, aiutala a superarli in questo modo: posizionati dietro la carrozzina, impugna le maniglie della sedia inclinandola all’ indietr
+- **p. 238** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *barriere architettoniche*
+  > all’emergenza; 2. l’assenza di una rete di supporto territoriale alle strutture comunali, individuata durante la fase di pianificazione; 3. le modalità per garantire efficaci allertamenti e comunicazioni in emergenza; 4. la presenza di barriere architettoniche che limitano o annullano la possibilità di raggiungere un luogo sicuro in modo autonomo e la mancata individuazione e mappatura di aree/siti di emergenza/
+- **p. 238** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *alloggio provvisorio*
+  > e con disabilità L’esperienza di un disastro per persone con disabilità può essere più acuta e di più lunga durata rispetto al resto della popolazione. Queste persone possono riscontrare differenze di accesso all’alloggio provvisorio e al soccorso e sono spesso escluse dalla piena partecipazione ai processi di pianifi cazione. In caso di terremoto, ad esempio, una persona su una sedia a rotelle non può rifugiar
 
 ### `req_informazione_sul_piano`
 *2.4 - diffusione del Piano e accessibilita della sua pubblicazione*
 
-riscontri: **132** su 112 pagine distinte - termini: app (98), scuole (12), segnaletica (9), sito web (8), conoscenza del piano (2), sito istituzionale (2), assemblee pubbliche (1)
+riscontri: **41** su 32 pagine distinte - termini: scuole (12), segnaletica (9), sito web (8), app (7), conoscenza del piano (2), sito istituzionale (2), assemblee pubbliche (1)
 
-- **p. 220** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *app*
-  > li ai piani superiori. • Evita l’ascensore: si può bloccare. • Aiuta gli anziani e le persone con disabilità che si trovano nell’edificio. • Chiudi il gas e disattiva l’impianto elettrico. • Non toccare impianti e apparecchi elettrici con mani o piedi bagnati. • Non bere acqua dal rubinetto: potrebbe essere contaminata. • Limita l’uso del cellulare: tenere libere le linee facilita i soccorsi. • Tieniti informato su c
-- **p. 365** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *app*
-  > IO VIA PIAVE 34 60124 ANCONA -AN COMMERCIO AL DETTAGLIO DI PROTESIACUSTICHE E ACCESSORI ISTITUTO ACUSTICO ITALFON S.A.S. DI FABBIETTI CARLO & C. PIAZZA ROMA 13 60100 ANCONA -AN 071/55295 COMMERCIO AL MINUTO DI APPARECCHI PERELETTROACUSTICI ED ELETTROMEDICALI LABORATORIO ORTOPEDICO DURANTI DI DURANTI MARCO VIA XXIX SETTEMBRE 2 60100 ANCONA -AN 071/56334 MECCANICO ORTOPEDICO. COMMERCIO ALMINUTO DI ARTICOLI ORTOPEDICI M
 - **p. 372** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *scuole*
   > Scuole/Asili Istituto comprensivo Posatora 1.480 SO Scuole/Asili Istituto comprensivo Ancona Archi 1.310 E Scuole/Asili Istituto comprensivo Ancona Grazie 1.600 SE Scuole/Asili Istituto comprensivo Novelli Natalucci 1.200 NE Scuole/Asili Istituto comprensivo Augusto Scocchera 2.000 E Chiesa S. AGOSTINO 830 NE Chiesa S. MARIA DELLE GRAZIE 2.000 SE Chiesa SS NOME DI GESU' 1.190 NE Chiesa SS PELLEGRINO E TERESA 1.170 NE
-- **p. 391** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *app*
-  > con le altre funzioni preposte al trasporto della popolazione verso le Aree di Ricovero/Accoglienza; ➢ val uta la necessità e, se necessario, chiede supporto ad altri Enti per l’im piego di mezzi speciali per l’approvvigionamento di carburanti, alimenti e generi di prima necessità in località isolate; ➢ f ornisce supporto alle l’attività di avviso ed informazione alla popolazion e sui comportamenti da seguire. La Fun
-- **p. 395** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *app*
-  > ina con i Sindaci dei Comuni limitrofi eventualmente coinvolti dal sisma; ➢ dispone il monitoraggio e la sorveglianza delle aree colpite dal sisma al fine di verificare le prime attività di soccorso e messa in sicurezza da approntare; ➢ assicura il soccorso e l’assistenza alla popolazione; ➢ attiva i mezzi per l’informazione di emergenza alla popolazione con le modalità che l’Amministrazione comunale riterrà più oppo
 - **p. 398** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *scuole*
   > a quelli strategici; ➢ ti ene aggiornati registri contenenti dati sul numero di edifici inagibili e/o fortemente compromessi e la loro ubicazione; ➢ v aluta i tempi di ripresa delle attività negli edifici pubblici come scuole o altri uffici coinvolti; ➢ comp ila apposite “schede di rilevamento danni” e valuta, insieme alla Funzione Tecnica e di Valutazione, l’eventuale necessità di predisporre ordinanze di sgombero e
+- **p. 384** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *app*
+  > omunicazione d’emergenza, verifica la funzionalità dei sistemi di allarme predisposti per gli avvisi alla popolazione; ➢ comu nica la situazione tramite i canali principali (es. comunicati stampa, radio locali, sito istituzionale, APP, ecc.). FASE DI PREALLARME Il Sindaco ➢ Att iva il C.O.C., nella configurazione che riterrà piø opportuna, comunicando l’attivazione alla Regione Marche secondo le modalità previste da
+- **p. 386** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *sito istituzionale*
+  > funzione Assistenza alla popolazione, cura la diramazione dei messaggi di allarme alla popolazione e le misure di autoprotezione da adottare; ➢ aggi orna la situazione tramite i canali principali (es. comunicati stampa, radio locali, sito istituzionale, APP, ecc.). FASE DI ALLARME Il Sindaco ➢ Att iva il C.O.C. in configurazione integrale come previsto dal Piano, comunicando l’attivazione alla Regione Marche secondo
+- **p. 386** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *app*
+  > alla popolazione, cura la diramazione dei messaggi di allarme alla popolazione e le misure di autoprotezione da adottare; ➢ aggi orna la situazione tramite i canali principali (es. comunicati stampa, radio locali, sito istituzionale, APP, ecc.). FASE DI ALLARME Il Sindaco ➢ Att iva il C.O.C. in configurazione integrale come previsto dal Piano, comunicando l’attivazione alla Regione Marche secondo le modalità previst
+- **p. 384** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *sito istituzionale*
+  > on la funzione Telecomunicazione d’emergenza, verifica la funzionalità dei sistemi di allarme predisposti per gli avvisi alla popolazione; ➢ comu nica la situazione tramite i canali principali (es. comunicati stampa, radio locali, sito istituzionale, APP, ecc.). FASE DI PREALLARME Il Sindaco ➢ Att iva il C.O.C., nella configurazione che riterrà piø opportuna, comunicando l’attivazione alla Regione Marche secondo le
 
 ### `req_piano_comunicazione`
 *3 - comunicazione e informazione in ordinario e in emergenza*
 
-riscontri: **102** su 81 pagine distinte - termini: social (33), allertamento (31), informazione alla popolazione (22), numero verde (5), sms (3), addetto stampa (3), informazione preventiva (2), sportello (1)
+riscontri: **76** su 61 pagine distinte - termini: allertamento (31), informazione alla popolazione (22), social (7), numero verde (5), sms (3), addetto stampa (3), informazione preventiva (2), sportello (1)
 
-- **p. 367** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *social*
-  > SEZIONE A1 - INFORMAZIONI GENERALI (pubblico) 1. RAGIONE SOCIALE E UBICAZIONE DELLO STABILIMENTO Nome della societa' SOL S.P.A. Denominazione STABILIMENTO DI ANCONA dello stabilimento Regione MARCHE Provincia Ancona Comune Ancona Indirizzo Via Vanoni, 5 CAP 60125 Telefono 071202206 Fax 071201985 Indirizzo PEC qsa@pec.sol.it SEDE LEGALE Regione LOMBARDIA Provincia Monza e della Brianza Comune Monza Indirizzo Via Borga
-- **p. 397** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *social*
-  > ➢ p redispone una sede con psicologi, assistenti sociali, ogni altro tipo di personale idoneo per l’assistenza alla popolazione colpita; ➢ gara ntisce la funzionalità di almeno una farmacia, che sia in propria sede se agibile o che venga allestita in una struttura provvisoria; ➢ col labora col Servizio Veterinario dell’AST di riferimento al fine della messa in sicurezza del patrimonio zootecnico e della gestione dell
 - **p. 400** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *addetto stampa*
   > uazione in atto, tenendo in considerazione l’eventuale presenza di persone di lingua straniera; ➢ d iffonde gli ordini di evacuazione dettati dal Sindaco; ➢ ge stisce la comunicazione ufficiale delle notizie; ➢ l ’addetto stampa redige quotidianamente bollettini riassuntivi dei dati raccolti, da consegnare ai referenti dei mass-media (giornali on-line, televisioni e radio locali) in occasione dei briefing serali e de
 - **p. 231** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *informazione alla popolazione*
   > inare l’evacuazione secondo il Piano di emergenza esterno prestabilito, che fornisce anche indicazioni relative alle modalità di allontanamento e ai luoghi di raccolta. • Segui le indicazioni contenute nelle schede di informazione alla popolazione distribuite dal sindaco per conoscere le misure di sicurezza da adottare e le norme di comportamento • Rifugiati in un luogo chiuso per ridurre l’esposizione alle sostanze
-- **p. 388** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *social*
-  > lla scheda per la Valutazione delle esigenze immediate (SVEI); ➢ s upporta la riorganizzazione dell’assistenza sanitaria e dell’assistenza socio- sanitaria di base; ➢ p redispone una sede con psicologi, assistenti sociali, ogni altro tipo di personale idoneo per l’assistenza alla popolazione colpita; ➢ gara ntisce la funzionalità di almeno una farmacia, che sia in propria sede se agibile o che venga allestita in una
 - **p. 391** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *addetto stampa*
   > e alla situazione in atto, tenendo in considerazione l’eventuale presenza di persone di lingua straniera; ➢ d iffonde gli ordini di evacuazione dettati dal Sindaco; ➢ ge stisce la comunicazione ufficiale delle notizie; ➢ l ’addetto stampa r edige quotidianamente bollettini riassuntivi dei dati raccolti, da consegnare ai referenti dei mass-media (giornali on-line, televisioni e radio locali) in occasione dei briefing
+- **p. 384** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *informazione alla popolazione*
+  > ➢ s upporta le attività di informazione alla popolazione, con particolare riguardo ai soggetti con fragilità e alle loro famiglie. La Funzione Volontariato ➢ A ttiva e tiene i contatti con le Organizzazioni di volontariato che operano nel territorio; ➢ ri chiede al Coordinatore del Gruppo Comunale, in contatto con tutte le Organizzazioni, la formazione delle squadre dei Volontari di Protezione Civile; ➢ o rganizza,
+- **p. 3** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *allertamento*
+  > ....................................................................... 138 4.2 GLI ELEMENTI STRATEGICI ....................................................................................................................................... 140 4.2.A IL SISTEMA DI ALLERTAMENTO .............................................................................................................................140 4.2.B I CEN
+- **p. 4** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *informazione alla popolazione*
+  > ZIONE, AGGIORNAMENTO, REVISIONE E VALUTAZIONE DEI PIANI DI PROTEZIONE CIVILE ……………......... 195 LA PARTECIPAZIONE DEI CITTADINI ALL’ATTIVITÀ DI PIANIFICAZIONE DI PROTEZIONE CIVILE ................................. 196 INFORMAZIONE ALLA POPOLAZIONE .................................................................................................................... 197 CONCLUSIONI ....................................
 
 ### `req_formazione_esercitazioni`
 *2.5 - formazione e esercitazioni, con le persone con disabilita*
@@ -183,7 +183,7 @@ riscontri: **29** su 27 pagine distinte - termini: accessibilita (13), norme di 
 
 ### `ob_applicabilita_misure`
 
-riscontri: **194** su 112 pagine distinte - termini: evacuazione (61), soccorso (50), assistenza alla popolazione (31), allontanamento (22), messa in sicurezza (19), non autosufficient (9), allettat (2)
+riscontri: **194** su 112 pagine distinte - termini: evacuazione (61), soccorso (50), assistenza alla popolazione (31), allontanamento (22), messa in sicurezza (19), non autosufficient* (9), allettat* (2)
 
 - **p. 217** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *soccorso*
   > ili dove sono contenuti piatti e bicchieri, in modo che non si aprano durante la scossa • Impara dove sono e com e si chiudono i rubinetti di gas, acqua e l’interruttore generale della luce • Tieni in casa una cassetta di pronto soccorso, una torcia elettrica, una radio a pile, e assicurati che ognuno sappia dove sono • Informati se esiste e cosa prevede il Piano di prot ezione civile del tuo Comune: se non c’è, pret
@@ -217,20 +217,20 @@ riscontri: **182** su 124 pagine distinte - termini: ricovero (85), accoglienza 
 
 ### `ob_continuita_terapeutica`
 
-riscontri: **16** su 13 pagine distinte - termini: farmaci (8), elettromedical (4), apparecchiature (3), dialisi (1)
+riscontri: **7** su 7 pagine distinte - termini: apparecchiature (3), farmaci (3), dialisi (1)
 
-- **p. 365** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *farmaci*
-  > FARMACIE e SANITARIE - DENOMINAZIONE INDIRIZZO CAP COMUNE TELEFONO ATTIVITA' FARMACIA ANCONA DI ANCONA D.SSA PAOLA CORSO AMENDOLA 5 60123 ANCONA -AN 071/204142 FARMACIA COMMERCIO AL MINUTO DI ARTICOLIANNESSI A FARMACIA FARMACIA CENTRALE DR. PANGRAZI BRUNO VIA GRAMSCI 1 60121 ANCONA -AN 071/202746 FARMACIA E COMMERCIO AL MINUTO DIARTICOLI ANNESSI FARMACIA DEL PIANO DI DELLA PERGOLA FRANCA PIAZZA UGO BASSI 7 60127 ANCO
-- **p. 365** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *elettromedical*
-  > COMMERCIO AL DETTAGLIO DI PROTESIACUSTICHE E ACCESSORI ISTITUTO ACUSTICO ITALFON S.A.S. DI FABBIETTI CARLO & C. PIAZZA ROMA 13 60100 ANCONA -AN 071/55295 COMMERCIO AL MINUTO DI APPARECCHI PERELETTROACUSTICI ED ELETTROMEDICALI LABORATORIO ORTOPEDICO DURANTI DI DURANTI MARCO VIA XXIX SETTEMBRE 2 60100 ANCONA -AN 071/56334 MECCANICO ORTOPEDICO. COMMERCIO ALMINUTO DI ARTICOLI ORTOPEDICI MAYFON S.R.L. PIAZZA CAVOUR 8 6012
-- **p. 388** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *farmaci*
-  > stenza socio- sanitaria di base; ➢ p redispone una sede con psicologi, assistenti sociali, ogni altro tipo di personale idoneo per l’assistenza alla popolazione colpita; ➢ gara ntisce la funzionalità di almeno una farmacia, che sia in propria sede se agibile o che venga allestita in una struttura provvisoria; ➢ col labora col Servizio Veterinario dell’AST di riferimento al fine della messa in sicurezza del patrimonio
-- **p. 397** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *farmaci*
-  > ➢ p redispone una sede con psicologi, assistenti sociali, ogni altro tipo di personale idoneo per l’assistenza alla popolazione colpita; ➢ gara ntisce la funzionalità di almeno una farmacia, che sia in propria sede se agibile o che venga allestita in una struttura provvisoria; ➢ col labora col Servizio Veterinario dell’AST di riferimento al fine della messa in sicurezza del patrimonio zootecnico e della gestione dell
 - **p. 230** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *farmaci*
   > Chiudi il gas e disattiva il quadro elettrico se gli impianti sono ai piani bassi. • Se vivi in una casa mobile (roulotte, prefabbricato, campeggio) cerca riparo in un edificio sicuro. • Tieni a portata di mano: documenti, farmaci indispensabili, batterie, torcia elettrica, radio a pile, cellulare, acqua in bottiglia. • Limita l’uso del cellulare. Tenere libere le linee facilita i soccorsi. • Anche se il fenomeno ti
 - **p. 223** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *apparecchiature*
   > e ti Ł impossibile ripararti altrove: • Evita di toccare le strutture metalliche e le pareti della tenda; • Evita il contatto con oggetti metallici collegati all’impianto elettrico (è comunque bene disalimentare le apparecchiature elettriche); • Isolati dal terreno con qualsiasi materiale isolante a disposizione. In casa • Il rischio fulmini Ł fortemente ridotto, segui comunque alcune semplici regole durante il tem
+- **p. 229** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *farmaci*
+  > emperatura corporea può aumentare fino a valori così elevati da danneggiare organi vitali. La capacità di termoregolazione di una persona Ł condizionata da fattori come l’età, le condizioni di salute, l’assunzione di farmaci. I soggetti a rischio sono: le persone anziane o non autosufficienti, le persone che assumono regolarmente farmaci, i neonati e i bambini piccoli, chi fa esercizio fisico o svolge un lavoro i
+- **p. 144** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *apparecchiature*
+  > sità di presidiare gli incroci dotati di semafori. Inoltre verrà attuato un continuo monitoraggio della situazione con particolare riferimento alle strutture sensibili, in particolare strutture socio sanitarie, nonché ai pazienti con apparecchiature elettromedicali a domicilio. Verranno quindi presi contatti con le emittenti radio a livello locale per la diffusione delle informazioni utili alle popolazioni coinv
+- **p. 238** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *dialisi*
+  > lazzo. Le persone sorde o non vedenti potrebbero non riconoscere un pericolo o non sentire istruzioni verbali, che intimino l’evacuazione. Per di piø, le persone che dipendono da attrezzature elettriche (macchine per la dialisi, ventilatori, …) potrebbero trovarsi in difficoltà nel caso in cui la corrente elettrica venisse a mancare durante un’emergenza. La fase di assistenza e soccorso ad una persona con disab
+- **p. 81** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *apparecchiature*
+  > no periodicamente i movimenti dei vetrini sistemati sugli angoli degli edifici. In questo caso, se le torrette evidenziano importanti spostamenti dei vetrini rispetto alle rilevazioni dei periodi precedenti, scatta la segnalazione alle apparecchiature apposite. Infine il sistema di monitoraggio attraverso una misurazione in profondità per mezzo delle colonne parametriche infisse perpendicolarmente nel terreno.
 
 ---
 
@@ -238,20 +238,18 @@ riscontri: **16** su 13 pagine distinte - termini: farmaci (8), elettromedical (
 
 ### `fmt_lis`
 
-riscontri: **3** su 3 pagine distinte - termini: lis (2), lingua dei segni (1)
+riscontri: **2** su 2 pagine distinte - termini: lis (1), lingua dei segni (1)
 
 - **p. 175** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *lis*
   > necessario con linguaggio semplificato e/o in comunicazione alternativa aumentativa; l’organizzazione di incontri pubblici con la cittadinanza accessibili anche a persone con disabilità uditiva mediante la presenza di interpreti in LIS e sottotitolazione ; l’utilizzo di mezzi di diffusione quali stampa e media locali; la realizzazione di pagine web sul sito internet istituzionale contenenti documenti digitali
 - **p. 244** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *lingua dei segni*
   > amente nella sede del Comune oppure in formato elettronico dal sito web del Comune o tramite applicazione su smartphone, e per quanto attiene alle persone con disabilità deve esistere in versioni accessibili, quali lingua dei segni, in braille o in formato di file sonoro. Devono essere promosse iniziative per informare la popolazione sui rischi del territorio e sul Piano di emergenza comunale, attraverso: -
-- **p. 366** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *lis*
-  > ANNA LISA AN PROFUMERIA E COSMESI E DI ARTICOLI SANITARI
 
 ### `fmt_sottotitoli`
 
-riscontri: **1** su 1 pagine distinte - termini: sottotitol (1)
+riscontri: **1** su 1 pagine distinte - termini: sottotitol* (1)
 
-- **p. 175** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *sottotitol*
+- **p. 175** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *sottotitol**
   > ario con linguaggio semplificato e/o in comunicazione alternativa aumentativa; l’organizzazione di incontri pubblici con la cittadinanza accessibili anche a persone con disabilità uditiva mediante la presenza di interpreti in LIS e sottotitolazione ; l’utilizzo di mezzi di diffusione quali stampa e media locali; la realizzazione di pagine web sul sito internet istituzionale contenenti documenti digitali access
 
 ### `fmt_caa`
@@ -312,13 +310,13 @@ riscontri: **1** su 1 pagine distinte - termini: simboli (1)
 
 ### `tipo_motoria`
 
-riscontri: **8** su 5 pagine distinte - termini: sedia a rotelle (2), motoria (2), allettat (2), carrozzina (1), disabilita motoria (1)
+riscontri: **8** su 5 pagine distinte - termini: sedia a rotelle (2), motoria (2), allettat* (2), carrozzina (1), disabilita motoria (1)
 
-- **p. 396** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *allettat*
+- **p. 396** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *allettat**
   > rganizzazioni di Volontariato locali, individuate in fase di pianificazione, per il trasporto e l’assistenza alle persone ricoverate nelle strutture sanitarie o assistiti nelle proprie abitazioni (es malati gravi, allettati, disabili, ecc.); ➢ col labora con le strutture sanitarie per l’assistenza alle persone non autosufficienti; ➢ col labora nel contattare gli assistiti a domicilio, o loro familiari e supporta l’e
 - **p. 233** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *carrozzina*
   > l’uso di una sedia a rotelle, assicurati che il percorso sia libero da eventuali barriere architettoniche. • In presenza di ostacoli, quali scale o gradini, aiutala a superarli in questo modo: posizionati dietro la carrozzina, impugna le maniglie della sedia inclinandola all’ indietro di circa 45° e affronta l’ostacolo, mantenendo la posizione inclinata fino a che non raggiungi un luogo sicuro e in piano. • Ri cor
-- **p. 388** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *allettat*
+- **p. 388** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *allettat**
   > strutture sanitarie o assistiti nelle proprie abitazioni (es malati gravi, allettati, disabili, ecc.); ➢ col labora con le strutture sanitarie per l’assistenza alle persone non autosufficienti; ➢ col labora nel contattare gli assistiti a domicilio, o loro familiari e supporta l’esecuzione dell’eventuale ordine di evacuazione; ➢ v aluta la predisposizione delle ordinanze ai fini dell’interdizione preventiva dell’u
 - **p. 233** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *sedia a rotelle*
   > l’i ncolumità fisica della persona. Ricorri all’intervento coercitivo se questo costituisce l’unica soluzion e possibile. Per soccorrere un disabile motorio • Se la persona può allontanarsi mediante l’uso di una sedia a rotelle, assicurati che il percorso sia libero da eventuali barriere architettoniche. • In presenza di ostacoli, quali scale o gradini, aiutala a superarli in questo modo: posizionati dietro la c
@@ -329,43 +327,43 @@ riscontri: **8** su 5 pagine distinte - termini: sedia a rotelle (2), motoria (2
 
 ### `tipo_uditiva`
 
-riscontri: **6** su 4 pagine distinte - termini: sord (3), uditiva (2), disabilita uditiva (1)
+riscontri: **6** su 4 pagine distinte - termini: sord* (3), uditiva (2), disabilita uditiva (1)
 
-- **p. 240** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *sord*
+- **p. 240** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *sord**
   > IONALE MUTILATI E INVALIDI DEL LAVORO), ANMIG (ASSOCIAZIONE NAZIONALE FRA MUTILATI E INVALIDI DI GUERRA), ANVCG (ASSOCIAZIONE NAZIONALE VITTIME CIVILI DI GUERRA), APM (ASSOCIAZIONE PARAPLEGICI DELLE MARCHE), ENS (ENTE NAZIONALE SORDI), Gruppo Solidarietà, Lega del Filo d’Oro, UIC (UNIONE ITALIANA CIECHI E DEGLI IPOVEDENTI), UILDM (UNIONE ITALIANA LOTTA ALLA DISTROFIA MUSCOLARE) di Ancona e di Colbordolo , UNMS (U
-- **p. 238** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *sord*
+- **p. 238** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *sord**
   > ai processi di pianifi cazione. In caso di terremoto, ad esempio, una persona su una sedia a rotelle non può rifugiarsi sotto un banco o un tavo lo, nØ correre in strada passando dalle scale di un palazzo. Le persone sorde o non vedenti potrebbero non riconoscere un pericolo o non sentire istruzioni verbali, che intimino l’evacuazione. Per di piø, le persone che dipendono da attrezzature elettriche (macchine per
 - **p. 175** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *disabilita uditiva*
   > tini informativi, realizzati in forma accessibile ed ove necessario con linguaggio semplificato e/o in comunicazione alternativa aumentativa; l’organizzazione di incontri pubblici con la cittadinanza accessibili anche a persone con disabilità uditiva mediante la presenza di interpreti in LIS e sottotitolazione ; l’utilizzo di mezzi di diffusione quali stampa e media locali; la realizzazione di pagine web sul si
 - **p. 175** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *uditiva*
   > ativi, realizzati in forma accessibile ed ove necessario con linguaggio semplificato e/o in comunicazione alternativa aumentativa; l’organizzazione di incontri pubblici con la cittadinanza accessibili anche a persone con disabilità uditiva mediante la presenza di interpreti in LIS e sottotitolazione ; l’utilizzo di mezzi di diffusione quali stampa e media locali; la realizzazione di pagine web sul sito internet
-- **p. 243** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *sord*
+- **p. 243** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *sord**
   > trezzature o componenti; c) la mancanza di accorgimenti e segnalazioni che permettono l’orientamento e la riconoscibilità dei luoghi e delle fonti di pericolo per chiunque e in particolare per i non vedenti, per gli ipovedenti e per i sordi. A titolo di esempio, Ł fortemente consigliato dotare tali aree di segnali Braille e la creazione di documenti in formati facilmente leggibili e comprensibili, il supporto d
 - **p. 238** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *uditiva*
   > con disabilità durante un ’emergenza è molto delicata e complessa. La complessità di questa fase Ł legata anche al fatto che esistono differenti tipologi e di disabilità, quali: - Disabilità motoria; - Disabilità sensoriale: uditiva e visiva; - Disabilità intellettiva; - Disabilità psichica. Gli elementi che possono determinare le criticità dell’emergenza in presenza di persone con disabilità dipendono da:
 
 ### `tipo_visiva`
 
-riscontri: **7** su 4 pagine distinte - termini: visiva (2), non vedenti (2), ipovedent (2), ciech (1)
+riscontri: **7** su 4 pagine distinte - termini: visiva (2), non vedenti (2), ipovedent* (2), ciech* (1)
 
 - **p. 238** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *non vedenti*
   > essi di pianifi cazione. In caso di terremoto, ad esempio, una persona su una sedia a rotelle non può rifugiarsi sotto un banco o un tavo lo, nØ correre in strada passando dalle scale di un palazzo. Le persone sorde o non vedenti potrebbero non riconoscere un pericolo o non sentire istruzioni verbali, che intimino l’evacuazione. Per di piø, le persone che dipendono da attrezzature elettriche (macchine per la dial
 - **p. 175** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *visiva*
   > LIS e sottotitolazione ; l’utilizzo di mezzi di diffusione quali stampa e media locali; la realizzazione di pagine web sul sito internet istituzionale contenenti documenti digitali accessibili anche a persone con disabilità sensoriali (visiva ed uditiva) e a persone con disabilità cognitive; la creazione di uno sportello informativo presso una sede locale istituzionale. Il tutto al fine di fornire utili indicazi
-- **p. 243** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *ipovedent*
+- **p. 243** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *ipovedent**
   > azione di parti, attrezzature o componenti; c) la mancanza di accorgimenti e segnalazioni che permettono l’orientamento e la riconoscibilità dei luoghi e delle fonti di pericolo per chiunque e in particolare per i non vedenti, per gli ipovedenti e per i sordi. A titolo di esempio, Ł fortemente consigliato dotare tali aree di segnali Braille e la creazione di documenti in formati facilmente leggibili e comprensi
 - **p. 243** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *non vedenti*
   > oda e s icura utilizzazione di parti, attrezzature o componenti; c) la mancanza di accorgimenti e segnalazioni che permettono l’orientamento e la riconoscibilità dei luoghi e delle fonti di pericolo per chiunque e in particolare per i non vedenti, per gli ipovedenti e per i sordi. A titolo di esempio, Ł fortemente consigliato dotare tali aree di segnali Braille e la creazione di documenti in formati facilmente
 - **p. 238** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *visiva*
   > ilità durante un ’emergenza è molto delicata e complessa. La complessità di questa fase Ł legata anche al fatto che esistono differenti tipologi e di disabilità, quali: - Disabilità motoria; - Disabilità sensoriale: uditiva e visiva; - Disabilità intellettiva; - Disabilità psichica. Gli elementi che possono determinare le criticità dell’emergenza in presenza di persone con disabilità dipendono da: 1. la manc
-- **p. 240** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *ciech*
+- **p. 240** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *ciech**
   > FRA MUTILATI E INVALIDI DI GUERRA), ANVCG (ASSOCIAZIONE NAZIONALE VITTIME CIVILI DI GUERRA), APM (ASSOCIAZIONE PARAPLEGICI DELLE MARCHE), ENS (ENTE NAZIONALE SORDI), Gruppo Solidarietà, Lega del Filo d’Oro, UIC (UNIONE ITALIANA CIECHI E DEGLI IPOVEDENTI), UILDM (UNIONE ITALIANA LOTTA ALLA DISTROFIA MUSCOLARE) di Ancona e di Colbordolo , UNMS (UNIONE NAZIONALE MUTILATI PER SERVIZIO). Particolare rilievo assum
 
 ### `tipo_intellettiva`
 
-riscontri: **6** su 4 pagine distinte - termini: cognitiv (2), intellettiva (2), disabilita intellettiva (1), psichica (1)
+riscontri: **6** su 4 pagine distinte - termini: cognitiv* (2), intellettiva (2), disabilita intellettiva (1), psichica (1)
 
-- **p. 175** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *cognitiv*
+- **p. 175** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *cognitiv**
   > di diffusione quali stampa e media locali; la realizzazione di pagine web sul sito internet istituzionale contenenti documenti digitali accessibili anche a persone con disabilità sensoriali (visiva ed uditiva) e a persone con disabilità cognitive; la creazione di uno sportello informativo presso una sede locale istituzionale. Il tutto al fine di fornire utili indicazioni sul piano di emergenza comunale, sui risch
 - **p. 240** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *intellettiva*
   > ZIONE ITALIANA CENTRI GIARDINAGGIO), ALITO (ASSOCIAZIONE DI VOLONTARIATO PER LA TUTELA DELLA SALUTE DEI BAMBINI HANSENIANI – TBC – AIDS DEL TERZO MONDO), ANFFAS (ASSOCIAZIONE NAZIONALE FAMIGLIE DI PERSONE CON DISABILITA’ INTELLETTIVA E/O RELAZIONALE), ANICI (ASSOCIAZIONE NAZIONALE INVALIDI CIVILI E CITTADINI ANZIANI), ANIEP (ASSOCIAZIONE NAZIONALE PER LA PROMOZIONE E LA DIFESA DEI DIRITTI DELLE PERSONE DISABILI
@@ -375,44 +373,44 @@ riscontri: **6** su 4 pagine distinte - termini: cognitiv (2), intellettiva (2),
   > rgenza è molto delicata e complessa. La complessità di questa fase Ł legata anche al fatto che esistono differenti tipologi e di disabilità, quali: - Disabilità motoria; - Disabilità sensoriale: uditiva e visiva; - Disabilità intellettiva; - Disabilità psichica. Gli elementi che possono determinare le criticità dell’emergenza in presenza di persone con disabilità dipendono da: 1. la mancanza di un censimento
 - **p. 238** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *psichica*
   > omplessa. La complessità di questa fase Ł legata anche al fatto che esistono differenti tipologi e di disabilità, quali: - Disabilità motoria; - Disabilità sensoriale: uditiva e visiva; - Disabilità intellettiva; - Disabilità psichica. Gli elementi che possono determinare le criticità dell’emergenza in presenza di persone con disabilità dipendono da: 1. la mancanza di un censimento territoriale delle persone
-- **p. 232** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *cognitiv*
+- **p. 232** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *cognitiv**
   > le reagire anche autonomamente, nei limiti delle sue capacità, all’emergenza • Individua almeno un’eventuale via di fuga accessibile verso un luogo sicuro, per non dover improvvisare nel momento del pericolo Per soccorrere un disabile cognitivo
 
 ### `tipo_sanitaria`
 
-riscontri: **8** su 8 pagine distinte - termini: elettromedical (4), ossigeno (3), dialisi (1)
+riscontri: **8** su 8 pagine distinte - termini: elettromedical* (4), ossigen* (3), dialisi (1)
 
-- **p. 365** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *elettromedical*
+- **p. 365** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *elettromedical**
   > COMMERCIO AL DETTAGLIO DI PROTESIACUSTICHE E ACCESSORI ISTITUTO ACUSTICO ITALFON S.A.S. DI FABBIETTI CARLO & C. PIAZZA ROMA 13 60100 ANCONA -AN 071/55295 COMMERCIO AL MINUTO DI APPARECCHI PERELETTROACUSTICI ED ELETTROMEDICALI LABORATORIO ORTOPEDICO DURANTI DI DURANTI MARCO VIA XXIX SETTEMBRE 2 60100 ANCONA -AN 071/56334 MECCANICO ORTOPEDICO. COMMERCIO ALMINUTO DI ARTICOLI ORTOPEDICI MAYFON S.R.L. PIAZZA CAVOUR 8 6012
-- **p. 375** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *ossigeno*
+- **p. 375** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *ossigen**
   > co. Molto solubile in acqua cui conferisce una netta basicità. l'ammoniaca anidra si presenta nei recipienti come gas liquefatto per pressione. N. CAS :7664-41-7 N. EC :231-635-3 N. della sostanza :007-001-00-5 25. Ossigeno - ALTRO - SOSTANZE PERICOLOSE - Ossigeno: Gas criogenico liquefatto per temperatura e stoccato in serbatoio criogenico. N. CAS :7782-44-7 N. EC :231-956-9 N. della sostanza :008-001-00-8 15. Idro
-- **p. 144** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *elettromedical*
+- **p. 144** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *elettromedical**
   > re gli incroci dotati di semafori. Inoltre verrà attuato un continuo monitoraggio della situazione con particolare riferimento alle strutture sensibili, in particolare strutture socio sanitarie, nonché ai pazienti con apparecchiature elettromedicali a domicilio. Verranno quindi presi contatti con le emittenti radio a livello locale per la diffusione delle informazioni utili alle popolazioni coinvolte e verranno
 - **p. 238** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *dialisi*
   > lazzo. Le persone sorde o non vedenti potrebbero non riconoscere un pericolo o non sentire istruzioni verbali, che intimino l’evacuazione. Per di piø, le persone che dipendono da attrezzature elettriche (macchine per la dialisi, ventilatori, …) potrebbero trovarsi in difficoltà nel caso in cui la corrente elettrica venisse a mancare durante un’emergenza. La fase di assistenza e soccorso ad una persona con disab
-- **p. 240** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *elettromedical*
+- **p. 240** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *elettromedical**
   > 4 Il censimento dovrà considerare anche i soggetti dipendenti da app arecchiature elettromedicali a domicilio e va sottolineato che la loro autonomia in termini temporali Ł fortemente legata alla tipologia di apparecchiatura utilizzata: in linea di massima i tempi di intervento possono variare dalle 1-2 ore fino a lle 24 ore. Risulta utile ricordare, inoltre, che nella Regione Marche, a seguito de lla entrata
-- **p. 14** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *elettromedical*
+- **p. 14** (`Ancona_2025_PianoemergenzaAnconaPdfPianoDiEmergenzaC`) - *elettromedical**
   > ediatri libera scelta visionabili al seguente link: - https://serviziweb.asur.marche.it/mmgpls/index.php?com=ANCONA N el comune di Ancona sono presenti n. 29 farmacie e n. 10 esercizi commerciali di articoli sanitari/ortopedici/elettromedicali. Le ubicazioni e contatti sono contenuti in Allegato 5. Istituti Penitenziari Nel comune di Ancona sono presenti n. 2 istituti penitenziari: Casa Circondariale “Ancon
 
 ---
 
 ## Lessico datato (§5.4-bis)
 
-**presente**: invalid (2)
+**presente**: invalidi (2)
 
-- **p. 239** - *invalid*
+- **p. 239** - *invalidi*
   > - strutture sanitarie delle Aree Vaste ASUR territorialmente competenti; - MMG (medici di medicina generale) e PLS (pediatri di libera scelta); - Associazioni di categoria (rappresentanti delle persone con disabilità motorie e sensoriali, persone anziane con disabilità moderate, invalidi da infortuni sul lavoro, …); - Organizzazioni di volontariato.
-- **p. 240** - *invalid*
+- **p. 240** - *invalidi*
   > VOLONTARIATO PER LA TUTELA DELLA SALUTE DEI BAMBINI HANSENIANI – TBC – AIDS DEL TERZO MONDO), ANFFAS (ASSOCIAZIONE NAZIONALE FAMIGLIE DI PERSONE CON DISABILITA’ INTELLETTIVA E/O RELAZIONALE), ANICI (ASSOCIAZIONE NAZIONALE INVALIDI CIVILI E CITTADINI ANZIANI), ANIEP (ASSOCIAZIONE NAZIONALE PER LA PROMOZIONE E LA DIFESA DEI DIRITTI DELLE PERSONE DISABILI), ANMIC (ASSOCIAZIONE NAZIONALE MUTILATI E INVALIDI CIVILI)
 
 ---
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **286 su 407** (70%).
+Pagine intercettate da almeno un termine: **265 su 407** (65%).
 
-⚠️ Il complemento - **121 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **142 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

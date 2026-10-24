@@ -19,7 +19,7 @@ Pagine con testo in cache: **418**, su 13 file.
 ### `req_coordinamento`
 *2.1.2 - coordinamento locale costituito dal Sindaco*
 
-riscontri: **150** su 88 pagine distinte - termini: coc (76), centro operativo comunale (33), funzione di supporto (20), assistenza sociale (16), c.o.c (2), servizi sociali (1), terzo settore (1), sanita e assistenza sociale (1)
+riscontri: **148** su 88 pagine distinte - termini: coc (75), centro operativo comunale (32), funzione di supporto (20), assistenza sociale (16), c.o.c (2), servizi sociali (1), terzo settore (1), sanita e assistenza sociale (1)
 
 - **p. 13** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *c.o.c*
   > el territorio e protezione civile. L'elenco, organizzato in ordine alfabetico, è volutamente limitato ai termini ritenuti di maggior rilevanza. DEFINIZIONI ALLERTA ALLARME AREE Dl EMERGENZA ATTENZIONE CANCELLO c.o.c. Centro Operativo Comunale ELEMENTI A RISCHIO EMERGENZA ESPOSIZIONE EVENTO Segnale che scatta al verificarsi del superamento delle soglie di rischio, in caso di pericolo grave ed immediato per l'incolumit
@@ -55,7 +55,7 @@ riscontri: **25** su 25 pagine distinte - termini: prossimita (25)
 ### `req_dati`
 *2.2 - informazioni sulla popolazione: aggregate in pianificazione, personali in emergenza; auto segnalazione*
 
-riscontri: **18** su 17 pagine distinte - termini: censimento della popolazione (9), banca dati (4), garante (4), privacy (1)
+riscontri: **14** su 14 pagine distinte - termini: censimento della popolazione (9), banca dati (4), privacy (1)
 
 - **p. 53** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *banca dati*
   > er il censimento dei fenomeni franosi utilizza la raccolta di dati storici e d'archivio, l'aerofotointerpretazione (che presenta dei limiti oggettivi nelle zone urbanizzate} e raramente i rilievi sul campo. La Banca dati dell'Inventario IFFI è costituita da una cartografia informatizzata e dal relativo database alfanumerico e iconografico contenente le informazioni sulle frane censite in Italia. Le scala adottata per
@@ -63,66 +63,66 @@ riscontri: **18** su 17 pagine distinte - termini: censimento della popolazione 
   > i di categoria de le persone con disabilità, anche con il contributo della Regione sulla base della pianificazione sanitaria della Regione Campaniai Per le suddette finalità, nel rispetto della normativa sulla privacy, il Comune è in possesso dei dati sulla popolazione vulnerabile, in mancanza la funzione F2 {che aggiorna i dati periodicamente) richiede tali dati al Servizio Sanitario Regionale e alla Prefettura • Uf
 - **p. 19** (`Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz`) - *censimento della popolazione*
   > nua di alcune parti essenziali, quali nomi dei responsabili, funzioni di emergenza e reperibili, struttura di comando-controjlo (COC— UCI), cartografie scenari di rischio, logistico per gli evacuati, risorse e censimento della popolazione fragile (anziani, minori e disabili), Aggiornamento Periodico e valutazione L'aggiornamento del Piano di Emergenza del Comune di Avellino stato concepito come uno strumento dinamico
-- **p. 21** (`Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz`) - *garante*
-  > ione dell'attività va elaborato il proprio Modello di Intervento mentre nella fase di svolgimento dell'esercitazione partecipano alla attività i vari centri operativi e di coordinamento presenti sul territorio garantendo, laddove previsto. l'impiego delle proprie risorse. Punto 5 Indirizzi PEC 2021 la direttiva aggiorna e sostituisce quanto previsto dalla "Circolare riguardante la programmazione e l'organizzazione de
 - **p. 38** (`Avellino_2024_03_1COCCentroOperativoComunale.pdf`) - *censimento della popolazione*
   > e tecnici comunali per il presidio delle aree di attesa e di quelle di assistenza alla popolazione (accoglienza e/o ricovero} previste nel PEC in funzione del dimensionamento e dei residenti stimati* Attiva il censimento della popolazione nelle aree di attesa e delle famiglie senza tetto nei centri di accoglienza attraverso una specifica modulistica, possibilmente informatizzata e crea un archivio per le richieste de
-- **p. 41** (`Avellino_2024_03_1COCCentroOperativoComunale.pdf`) - *garante*
-  > iettivi generali del PEC e quelli specifici riportati nei modelli di intervento dei vari rischi* al fine di provvedere al soccorso e all'assistenza della popolazione colpita dall'evento e superare l'emergenza, garantendo la pubblica e privata incolumità. Generalmente, per garantire il funzionamento minimo del COC in una qualsiasi situazione di emergenza, è necessario attivare almeno immediatamente {nelle prime ore de
+- **p. 10** (`Avellino_2024_05_3RIRischioMeteoIdrogeologico.pdf`) - *banca dati*
+  > ivile 1/2018 Manuale Operativo PCM 10/2007 - DPCM 30/04/2021 IFFI Carta Inventario dei Fenomeni Franosi (ISPRA) vemno.lt/comone/settari/pro teÀ0t}eciviife L'inventario dei Fenomeni Franosi in Italia OFFI} è la banca dati nazionale e ufficiale sulle frane. È realizzata dall'ISPRA in collaborazione con le Regioni e Province Autonome (art. 6 comma g della L. 132/20161. La necessità di creare un Inventario nazionale dell
+- **p. 14** (`Avellino_2024_05_3RIRischioMeteoIdrogeologico.pdf`) - *banca dati*
+  > gione Campania. L'indice di classe VI è stato attribuito ai 212 comuni a rischio di colata rapida di fango e ai comuni in aree collinari e montane per i quali risulta registrato almeno un evento di frana nella banca dati AVI del CNR-GNDCI. II territorio dei Comune di Avellino ricade nella Zona di Allerta 3 Bacini Idrografici aggregati (bacini costieri* Sarno, Sabato e Irno 1619 Km21, Penisola Sorrentino•AmaJfïtana, M
 
 ### `req_censimento_risorse`
 *2.3 - ricognizione delle risorse: strutture sociosanitarie, alloggi senza barriere, mezzi accessibili*
 
-riscontri: **19** su 18 pagine distinte - termini: campeggi (16), case di riposo (1), casa di riposo (1), albergo (1)
+riscontri: **16** su 15 pagine distinte - termini: campeggi (13), case di riposo (1), casa di riposo (1), albergo (1)
 
 - **p. 56** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *campeggi*
   > rimenti utili alla popolazione in caso di incendio boschivi; comportamenti che devano essere assunti dalla popolazione in caso di incendio boschivo; individuazione eventuali siti sensibili particolari (esempio campeggi, depositi di esplosivo, siti industriali di materiali pericolosi, discariche, ecc.) in caso di incendio boschivo; azioni che il Comune mette in atto a seguito dell'allertamento del sistema di Protezion
-- **p. 33** (`Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz`) - *campeggi*
-  > esci di pioggia e grandine All'aperto rom mne-ave/f.inoft/romune/settorï/protezionecïvile Per lo svolgimento Ci attività nelle vicinanze di cafS0 d'acqua (anche semplice pic„nic) o per scegliere l'area per uri campeggio: scegli una zona a debita distanza dal letto del torrente e adeguatamente rialzata rispetto at del torrente stesso, oltre ehë sufficientemente distante da pendii ripidi o poco stabili'. intensi scrose
-- **p. 35** (`Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz`) - *campeggi*
-  > n'automobile, tenendo presente che in luoghi molto ampi e Piatti, si maggiormente esposti, Liberati di ernbrelli, ombreltoni, canne da pesca e qualsiasi altro oggetto appuntito di medie 0 grandi dimensioni, In campeggio Durante il temporale, è bene ripararsi in una struttura in muratura, come i servizi del camping o, in mancanza di questi, alfinterno dell'automobile. Non u invece indicato cercare riparo in roulotte o
-- **p. 36** (`Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz`) - *campeggi*
-  > tezioni davanti a finestre e vetrate- Fai entrare in casa animali da mestici. Chiudi il gas e disattiva il quadro elettrico se impianti sono ai piani bassi„ Se vivi in una casa mobile {roulotte, prefabbricato, campeggio) cerca riparo in un edificio sicuro. Tieni 3 portata di mano,t menti, farmaci indispensabili, batterie, torcia elettrica, radio a pile, cellulare, acqua in bottiglia. Limita del cellulare, Tenere libe
 - **p. 43** (`Avellino_2024_03_1COCCentroOperativoComunale.pdf`) - *casa di riposo*
   > ; strutture operative {Prefettura, Provincia, Regione, VVFF, Carabinieri, Guardia di Finanza, Esercito, ecc.}; civici residenti; depositi/magazzini/sedi comunali; scuole, ospedali, strutture sanitarie; albergo/casa di riposo/chiesa/convento/monastero; eliporti. Elementi Lineari limiti amministrativi; viabilità comunale principale di piano; infrastrutture di trasporto (autostrade, strade statali, provinciali e comunal
 - **p. 43** (`Avellino_2024_03_1COCCentroOperativoComunale.pdf`) - *albergo*
   > toraggio; strutture operative {Prefettura, Provincia, Regione, VVFF, Carabinieri, Guardia di Finanza, Esercito, ecc.}; civici residenti; depositi/magazzini/sedi comunali; scuole, ospedali, strutture sanitarie; albergo/casa di riposo/chiesa/convento/monastero; eliporti. Elementi Lineari limiti amministrativi; viabilità comunale principale di piano; infrastrutture di trasporto (autostrade, strade statali, provinciali e
+- **p. 38** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *case di riposo*
+  > sanitarie (Ospedale. cliniche private, presidi sanitari. farmacie) Eliporto Luoghi per l'istruzione (scuole dell'infanzia, primarie, secondarie di 1 e 2 grado} Luoghi di aggregazione di massa (centri sociali, case di riposo, alberghi, palestre, centri culturali, centri commerciali, luoghi di culto, centri di riabilitazione, altri uffici pubblici, ecc.} Enti gestori infrastrutture IEnel, Sidigas, Alto Calore, Telecom
+- **p. 5** (`Avellino_2024_11_Allegato05PuntiDiCrisiProtezioneCiv`) - *campeggi*
+  > con possibilità di insorgenza di fenomeni da sifonamento Guadi pericolosi per i quali è necessaria chiusura preventiva Sottopassi e tratti stradali soggetti ad allagamento o a deposito di fenomeni di trasporto solido Aree di golena frequentate (es. campeggi, aree verdi etc.) F. OSSERVAZIONI GEOMORFOLOGICHE DA STIMARE IN CAMPO FRANA 1. Lunghezza e ampiezza: Fare clic qui per immettere testo. 2. Pro
+- **p. 13** (`Avellino_2024_11_Allegato05PuntiDiCrisiProtezioneCiv`) - *campeggi*
+  > con possibilità di insorgenza di fenomeni da sifonamento Guadi pericolosi per i quali è necessaria chiusura preventiva Sottopassi e tratti stradali soggetti ad allagamento o a deposito di fenomeni di trasporto solido Aree di golena frequentate (es. campeggi, aree verdi etc.) F. OSSERVAZIONI GEOMORFOLOGICHE DA STIMARE IN CAMPO FRANA 1. Lunghezza e ampiezza: Fare clic qui per immettere testo. 2. Pro
 
 ### `req_informazione_sul_piano`
 *2.4 - diffusione del Piano e accessibilita della sua pubblicazione*
 
-riscontri: **167** su 148 pagine distinte - termini: app (138), scuole (17), sito web (5), segnaletica (4), sito istituzionale (1), assemblee pubbliche (1), pubblicato sul sito (1)
+riscontri: **39** su 29 pagine distinte - termini: scuole (17), app (10), sito web (5), segnaletica (4), sito istituzionale (1), assemblee pubbliche (1), pubblicato sul sito (1)
 
 - **p. 4** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *sito web*
   > o; II funzionamento del Piano; • Le modalità di diffusione delle informazioni e degli allarmi; • Le norme comportamentali prima, durante e dopo l'emergenza. Informazione preventiva tesercitazioni, segnaletica, sito web, APP, ecc.} Informazione in emergenza {megafonor tadio/TV* APP - web application per smartphone o tablet* ecco PROCEDURE E MODELLO Dl INTERVENTO • individuare le competenze; • individuare le responsabi
-- **p. 15** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *app*
-  > ite da eventi calamitosi agni forma di prima. assistenza. Struttura di comando e controllo in sede locale. Struttura tecnica che affianca le funzioni di supporto del COC, Probabilità che un elemento a rischio, appartenente ad una categoria di elementi aventi specifiche qualità di risposta all'evento, subisca un danno secondo una predeterminata scala di graduazione del danno al verificarsi di un evento calamitoso di a
-- **p. 16** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *app*
-  > T, Autorità di Bacino Distrettuale, Dataset Aggregati Strutturali DPCN* ecc.). II Servizio Comunale di Protezione Civile del Comune di Avellino è stato istituito sulla base del Regolamento di Protezione Civile approvato con delibera di 43 del 03/05/200Z il servizio è composto dal Sindaco, dal Comitato Comunale di Protezione Civile, dall'Unità Operativa di Protezione Civile (Servizio di Protezione civile e Pubblica In
-- **p. 19** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *app*
-  > le; la formazione degli operatoti del Sistema. Sono importanti attività di prevenzione non strutturale anche l'informazione popolazione, la diffusione delio conoscenza e dena cultura delia protezione civile, l'applicazione e l'aggiornamento della normativa di settore, la promozione e l'organizzazione di esercitazioni a ogni livello territoriale. Le attività di prevenzione strutturale di protezione civile prevedono, i
-- **p. 26** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *app*
-  > io nozionale della protezione civile Art. 12- DL 1/2018 1. Lo svolgimento, in ombito comunale, dene attività di pianificazione di protezione civije e dj direzione dei soccorsi con riferimento alle strutture di appartenenza, è funzione fondamentale dei Comuni 2. Per IO svolgimento della funzione di cui al comma I, i Comuni, anche in forma associata, nonché in attuazione dell'articolo I, comma I, della legge 7 aprile 2
-- **p. 31** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *app*
-  > ida e funzionale, Nata come risposta a decenni di cattiva amministrazione delle emergenze è stata attuata per la prima volta nella gestione del terremoto Umbria e Marche 1997 e viene puntualmente riproposta ed applicata con ottimi risultati, dato il bisogno di unitarietà e semplicità negli indirizzi della pian'ficazione di emergenza. II metodo Augustus, oltre a fornire un indirizzo per la pianificazione di emergenza,
+- **p. 4** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *app*
+  > ionamento del Piano; • Le modalità di diffusione delle informazioni e degli allarmi; • Le norme comportamentali prima, durante e dopo l'emergenza. Informazione preventiva tesercitazioni, segnaletica, sito web, APP, ecc.} Informazione in emergenza {megafonor tadio/TV* APP - web application per smartphone o tablet* ecco PROCEDURE E MODELLO Dl INTERVENTO • individuare le competenze; • individuare le responsabilità; • de
+- **p. 53** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *sito istituzionale*
+  > rovato DYPYC,M. del 12/12/2006 Gazzetta Ufficiale del 28/05/2007 n. 122 e successivamente con DPCM del 07/04/2011 per i comuni di cui all'allegato B. Pubblicato su Gazzetta Ufficiale del 15/11/2011 n. 266, sul sito istituzionale sono pubblicati gli ultimi aggiornamenti, in formato vettoriale (aggv 31/12/2020}. Sulla base di elementi quali l'intensità, la probabilità di accadimento dell'evento, il danno e la vulnerabi
+- **p. 61** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *scuole*
+  > otezione Civilei Si sottolinea inoltre che una delle caratteristiche principali di tali dree è quella della polifunzionalità; pertanto, sono utilizzabili per lo svolgimento di altre attività {mercati, camping, scuole, parcheggi, parchi, ecc...} durante i periodi ordinari (in tempo di pace). Oati e Aree come da progetto realizzato con i fondi POC 2014/2020 Pianificazione di emergenza comunale/intercomunale di protezio
+- **p. 64** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *scuole*
+  > uindi progettati in classe d'uso IV secondo la normativa sismica vigente NTC2018. emergenza l'eventuale fabbisogno potrebbe essere soddisfatto con rutilizzo delle strutture di ûccogjienzû esistentP0 (palestre, scuole, palazzetto, alberghi, ecc.), i! cui utilizzo è subordinato alla verifica di sicurezza e dell'agibilità post evento su indicazione dei responsabili della gestione dell'emergenza* Alla data odierna il Com
+- **p. 69** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *scuole*
+  > tare vicoli* strettoie. edifici pericolanti, ecc.). Le aree di attesa individuate nel PEC si distinguono da quel e di attesa/ammassamento personale e pubblico in prossimità di ogni singola struttura {ospedale, scuole, uffici, etc.} la cui individuazione compete al responsabile della sicurezza della struttura così come specificato nel piano di evacuazione interno ad ogni singolo ente o struttura, Resta inteso che le a
 
 ### `req_piano_comunicazione`
 *3 - comunicazione e informazione in ordinario e in emergenza*
 
-riscontri: **117** su 89 pagine distinte - termini: allertamento (36), social (32), informazione alla popolazione (30), addetto stampa (10), informazione preventiva (4), sportello (1), portavoce (1), numero verde (1)
+riscontri: **91** su 71 pagine distinte - termini: allertamento (36), informazione alla popolazione (30), addetto stampa (10), social (6), informazione preventiva (4), sportello (1), portavoce (1), numero verde (1)
 
 - **p. 3** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *informazione alla popolazione*
   > II volume A e in parte quello B prevedono, inoltre, l'organizzazione delle attività di monitoraggio e delle politiche di prevenzione dei rischi territoriali, le quali si attuano anche attraverso una sezione di informazione alla popolazione; a questi due VOIUmI sono allegati una serie di tavole tematiche in cui sono rappresentate sia le caratteristiche generali del territorio comunale che la distribuzione delle infras
 - **p. 4** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *informazione preventiva*
   > di base del rischio che insiste sul proprio territorio; II funzionamento del Piano; • Le modalità di diffusione delle informazioni e degli allarmi; • Le norme comportamentali prima, durante e dopo l'emergenza. Informazione preventiva tesercitazioni, segnaletica, sito web, APP, ecc.} Informazione in emergenza {megafonor tadio/TV* APP - web application per smartphone o tablet* ecco PROCEDURE E MODELLO Dl INTERVENTO • i
-- **p. 8** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *social*
-  > ure di emergenza, dell'attività di monitoraggio del territorio e dell'assistenza olla popolazione, La fase di analisi dei fenomeni, naturali e non, da considerarsi potenziali fonti di pericolo per la struttura sociale e territoriale va considerata come propedeutica alla stesura del Piano Operativo. II presente elaborato si propone come piano "multi-rischio% ovvero il compendio dei rischi considerati possibill II Pian
-- **p. 12** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *social*
-  > tosi, siano adeguatamente formati per instaurare legami di fiducia con soggetti esposti o potenzialmente esposti; per perseguire tale obiettivo, il Piano di Emergenza Comunale prevede di verificare il contesto sociale e culturale dei destinatari delle comunicazioni relative ai rischi, per meglio tarare le caratteristiche e i contenuti della propria informazione senza limitarsi ad utilizzare la casualità del[occasione
-- **p. 13** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *social*
-  > A ESPOSIZIONE EVENTO Segnale che scatta al verificarsi del superamento delle soglie di rischio, in caso di pericolo grave ed immediato per l'incolumità delle persone o in caso di possibili danni alle strutture sociali e territoriali. In genere esprime una sequenza di gravità delle fasi di emergenza (attenzi one-preallarme-allarmel. Stato di attività del sistema di protezione civile dovuto al rischio connesso con l'ev
 - **p. 20** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *informazione alla popolazione*
   > po per assicurare il soccorso e l'assistenza alle comunità colpite da una calamità e agli animali, Comprende inoltre la realizzazione di interventi urgenti, il ricorso a procedure semplificate e le attività di informazione alla popolazione. Gli eventi emergenziali di protezione civile legati a calamità di origine naturale o all'attività, umana, sono suddivisi in eventi che {artr 7 —c. 1— DL 1/2018}: a) emergenze conn
+- **p. 50** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *allertamento*
+  > erale, siano esse superficiali* in forma liquida o solida, o sotterraneer Le manifestazioni più tipiche di fenomeni idrogeologici sono frane, alluvioni, erosioni costiere, subsidenze e valanghe. Nel sistema di allertamento il rischio è differenziato e definito come: II rischio idrogeologico, che corrisponde agli effetti indotti sul territorio dal superamento dei livelli pluviometrici critici lungo i versanti, dei liv
+- **p. 70** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *informazione alla popolazione*
+  > so consapevole di tali aree da parte dei cittadini* con una adeguata gestione ad opera dei componenti del sistema di protezione civile comunale. Infine, è bene sottolineare quanto sia fondamentale una corretta informazione alla popolazione, tramite esercitazioni specifiche per area di attesa/UCL al fine di validare il modello di progetto, con lo scopo di sensibilizzare e aumentare la consapevolezza dei rischi e delle
+- **p. 5** (`Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz`) - *informazione alla popolazione*
+  > lla struttura di protezione civile costituita ai sensi di quanto previsto nell'ambito della pianificazione di cui all'articolo 18, comma I, lettera b); b} deilo svolgimento, a cura del Comune, dell'attività di informazione alla popolazione sugli scenari di rischio, sulla pianificazione di protezione civile e sulle situazioni di pericolo determinate dai rischi naturali o derivanti dall'attività dell'uomo; c) del coord
 
 ### `req_formazione_esercitazioni`
 *2.5 - formazione e esercitazioni, con le persone con disabilita*
@@ -183,7 +183,7 @@ riscontri: **14** su 14 pagine distinte - termini: norme di comportamento (7), a
 
 ### `ob_applicabilita_misure`
 
-riscontri: **189** su 112 pagine distinte - termini: soccorso (77), evacuazione (37), assistenza alla popolazione (33), messa in sicurezza (24), allontanamento (13), non autosufficient (5)
+riscontri: **189** su 112 pagine distinte - termini: soccorso (77), evacuazione (37), assistenza alla popolazione (33), messa in sicurezza (24), allontanamento (13), non autosufficient* (5)
 
 - **p. 6** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *messa in sicurezza*
   > ronte di eventuali azioni intraprese dallo stesso Comune di Avellino per migliorare le condizioni di sicurezza del territorio comunale e delle infrastrutture (monitoraggio dei rischi prevedibili, mitigazione e messa in sicurezza}, Introduzione al concetto di rischio territoriale, ovvero la descrizione sintetica dei principi che stanno alla base della pianificazione dell'emergenza; questa sezione si prefigge di sintet
@@ -217,10 +217,8 @@ riscontri: **87** su 45 pagine distinte - termini: ricovero (33), accoglienza (3
 
 ### `ob_continuita_terapeutica`
 
-riscontri: **8** su 8 pagine distinte - termini: farmaci (4), apparecchiature (2), terapi (2)
+riscontri: **6** su 6 pagine distinte - termini: apparecchiature (2), farmaci (2), terapi* (2)
 
-- **p. 38** (`Avellino_2024_01_ElaboratoAParteGenerale.pdf`) - *farmaci*
-  > di Regione Campania Vigili del Fuoco Polizia Esercito, Carabinieri, Questura Sedi Ministero dell'interno Sedi Volontariato e Misericordia Sedi strutture sanitarie (Ospedale. cliniche private, presidi sanitari. farmacie) Eliporto Luoghi per l'istruzione (scuole dell'infanzia, primarie, secondarie di 1 e 2 grado} Luoghi di aggregazione di massa (centri sociali, case di riposo, alberghi, palestre, centri culturali, cent
 - **p. 10** (`Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz`) - *apparecchiature*
   > ne di acqua, elettricità* gas e servizi telefonici, Oltre a garantire IO smaltimento dei rifiuti, Tutto quanto sopra va effettuato sia provvedendo a riparazioni urgenti e prowisorie, sia mediante l'utilizzo di apparecchiature di emergenza (per es. gruppi elettrogeni, autoclavi, etc.), sia provvedendo con mezzi alternativi di erogazione {per es. autobotti, etc.) avvalendosi per questo di personale specializzato addett
 - **p. 35** (`Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz`) - *apparecchiature*
@@ -229,8 +227,10 @@ riscontri: **8** su 8 pagine distinte - termini: farmaci (4), apparecchiature (2
   > iudi il gas e disattiva il quadro elettrico se impianti sono ai piani bassi„ Se vivi in una casa mobile {roulotte, prefabbricato, campeggio) cerca riparo in un edificio sicuro. Tieni 3 portata di mano,t menti, farmaci indispensabili, batterie, torcia elettrica, radio a pile, cellulare, acqua in bottiglia. Limita del cellulare, Tenere libere le linee facilita i soccorsi. Anche se Lil fenomeno ti sembra in attenuazione
 - **p. 37** (`Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz`) - *farmaci*
   > e la temperatura corporea può aumentare fino a valori cosi elevati da danneggiare organi vitalis La capacità di termoregolazione di una persona è condizionata da fattori come l'età, le condizioni di salute, di farmaci- I soggetti a rischio sono: persone amiane o non autosufficienti, le persone che -assumono regolarmente farmaci, i neonati e i bambini piccoli. chi fa esercizio fisico o svolge un lavoro intenso all'ari
-- **p. 25** (`Avellino_2024_03_1COCCentroOperativoComunale.pdf`) - *farmaci*
-  > di riferimento, curerà inoltre la disponibilità degli enti sanitari specializzati e non, i posti letto, le attrezzature sanitarie specializzate, personale e mezzi sanitari in servizio sul territorio comunale, farmacie e depositi di medicinali, mezzi della Misericordia, della Croce Rossa Italiana, del 118 e delle altre associazioni di volontariato che operano nel settore sanitario, il responsabile ha il compito di ma
+- **p. 8** (`Avellino_2024_08_6RinRischioIndustriale.pdf`) - *terapi**
+  > quale sono prevedibili sui presenti danni irreversibili; 72 Zona di danno (raggio m 270) areo nello quale sono prevedibili donni gravi non irreversibili, comunque do richiedere intervento di pronto soccorso e terapia; Zona di attenzione (raggio m 550) areo nella quale sono prevedibili solo effetti di disogio- 07i4 Distanza di protezione (raggio m 5000) areo del territorio circosttjntë ove siano presenti ricettori se
+- **p. 21** (`Avellino_2024_13_Allegato08PEEMERESSrl23052003Notifi`) - *terapi**
+  > sicuro impatto (raggio m 75) area nella quale sono prevedibili sui presenti danni irreversibili; 7.2 Zona di danno (raggio m 270) area nella quale sono prevedibili danni gravi non i rreversibili, comunque da richiedere intervento di pronto soccorso e terapia; 7.3 Zona di attenzione (raggio m 550) area nella quale sono prevedibili solo effetti di disagio. 7.4 Distanza di protezione (raggio m 5000) area
 
 ---
 
@@ -238,14 +238,11 @@ riscontri: **8** su 8 pagine distinte - termini: farmaci (4), apparecchiature (2
 
 ### `fmt_lis`
 
-riscontri: **1** su 1 pagine distinte - termini: lis (1)
-
-- **p. 22** (`Avellino_2024_02_ElaboratoBLineamentiDellaPianificaz`) - *lis*
-  > legge; la valutazione dei risultati {debriefing post-esercitativo sul raggiungimento degli obiettivi e definizione delie lezioni apprese). Tutte le attività sopra elencate devono essere richiamate nella check-list del debriefing dell'esercitazione, al fine di meglio verificare l'organizzazione e la pian*ficazione effettuata da tLltti gli enti coinvolti, Le attività sviluppate nell'esercitazione sono raccolte e descr
+**nessun riscontro lessicale** su 5 termini cercati.
 
 ### `fmt_sottotitoli`
 
-**nessun riscontro lessicale** su 2 termini cercati.
+**nessun riscontro lessicale** su 1 termini cercati.
 
 ### `fmt_caa`
 
@@ -317,13 +314,13 @@ riscontri: **1** su 1 pagine distinte - termini: salvavita (1)
 
 ## Lessico datato (§5.4-bis)
 
-**presente**: inabil (3), portatori di handicap (2)
+**presente**: inabil* (3), portatori di handicap (2)
 
 - **p. 9** - *portatori di handicap*
   > i, effettuate le prime valutazioni diagnostiche insieme alla stabilizzazione dei pazienti da smistare, secondo le esigenze mediche. verso i più vicini nosocomi„ Assistenza a persone anziane, bambini e soggetti portatori di handicap, da effettuarsi sotto il coordinamento della Funzione di supporto $'assistenza alla attivata all'interno del COC- Particolare riguardo deve essere dato alle persone con ridotta autonomia.
-- **p. 20** - *inabil*
+- **p. 20** - *inabil**
   > to degli elenchi delle persone, de le famiglie e degli animali presenti nelle aree a rischio e di tutti i dati necessari per raggiornamento del PEC; h} l'aggiornamento degli elenchi delle persone con patologie inabil'tanti, che vivono sole, delle SCUOIe. ospedali, case di cura, centri anziani, industrie chimiche, ecc.. i} ogni ulteriore dato utile e indispensabile per la gestione dell'emergenz0 il soccorso e l'assist
-- **p. 25** - *inabil*
+- **p. 25** - *inabil**
   > le aree di attesa un medico che nelEa prirna fase pub rilasciare prescrizioni mediche alla popolazione; Contatta gli ospedali per avere la situazione delle disponibilità di posti letto; Verifica la presenza di inabili/fragili tra la popolazione colpita e provvede al loro aiuto e/o ricovero in caso di necessità; Allestisce e cura i posti letto dei centri di soccorso nelle aree di protezione civile; Cura le attività di
 - **p. 11** - *portatori di handicap*
   > i, effettuate le prime valutazioni diagnostiche insieme alla stabilizzazione dei pazienti da smistare, secondo le esigenze mediche, verso i più vicini nosocomi; Assistenza a persone anziane, bambini e soggetti portatori di handicap, da effettuarsi sotto il coordinamento della Funzione di supporto F2 e F9 "assistenza alla popolazione" del COC; Riattivazione delle telecomunicazioni e/o installazione di una rete alterna
@@ -332,9 +329,9 @@ riscontri: **1** su 1 pagine distinte - termini: salvavita (1)
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **275 su 418** (66%).
+Pagine intercettate da almeno un termine: **233 su 418** (56%).
 
-⚠️ Il complemento - **143 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **185 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

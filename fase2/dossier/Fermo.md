@@ -19,7 +19,7 @@ Pagine con testo in cache: **268**, su 5 file.
 ### `req_coordinamento`
 *2.1.2 - coordinamento locale costituito dal Sindaco*
 
-riscontri: **51** su 37 pagine distinte - termini: centro operativo comunale (27), coc (13), c.o.c (5), assistenza sociale (2), funzione di supporto (1), sanita e assistenza sociale (1), servizi sociali (1), associazioni di rappresentanza (1)
+riscontri: **49** su 35 pagine distinte - termini: centro operativo comunale (27), coc (12), c.o.c (5), assistenza sociale (2), funzione di supporto (1), sanita e assistenza sociale (1), servizi sociali (1)
 
 - **p. 24** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *coc*
   > to di questo tipo, il Sindaco si raccorda con il Prefetto e con esso stabilisce la pianificazione operativa In base alla pianificazione operativa stabilita, il Sindaco: 1. convoca il Centro Operativo Comunale (COC); 2 si raccorda con la Prefettura e la Sala Operativa Unificata Permanente; 3 informa la popolazione; 4. provvede a predisporre le misure necessarie in caso di eventuale necessità di interdizione ed evacuaz
@@ -27,12 +27,12 @@ riscontri: **51** su 37 pagine distinte - termini: centro operativo comunale (27
   > a mondiale. In caso di evento di questo tipo, il Sindaco si raccorda con il Prefetto e con esso stabilisce la pianificazione operativa In base alla pianificazione operativa stabilita, il Sindaco: 1. convoca il Centro Operativo Comunale (COC); 2 si raccorda con la Prefettura e la Sala Operativa Unificata Permanente; 3 informa la popolazione; 4. provvede a predisporre le misure necessarie in caso di eventuale necessità
 - **p. 26** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *centro operativo comunale*
   > interruzione degli impianti di riscaldamento o refrigerazione presso le strutture sensibili le civili abitazioni. In caso di emergenza, derivata dalla interruzione dei servizi essenziali, il Sindaco convoca il Centro Operativo Comunale. In caso di crisi idrica, al fine di posizionare un numero adeguato di autobotti per la fornitura di acqua potabile alla popolazione, possono essere utilizzate le aree di emergenza pre
-- **p. 35** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *associazioni di rappresentanza*
-  > re 10N0N RISCHIO Se sei una persona con disabilità Crea una rete di supporto che possa aiutarti in caso di emergenza: familiari, vicini di casar amici, colleghi, medico di base, organizzazioni di volontariato, associazioni di rappresentanzar ecc. Cosa fare FINi DA SUBITO Per approfondimenti, consulta il sito: ABILI A PROTEGGERE https://www.abiliaprotegge re.net/emergenza-e- disabilita/ IONON RISCHIO So sei uno person
 - **p. 40** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *coc*
   > MARCHE Enel ciip CONTATTI UTILI Comando Polizia Locale Fermo 0734 284 600 Protezione Civile - Sala Operativa Fermo Ordinario lun-ven 0734 284 700 Su attivazione COC 24h Protezione Civile Regione Marche S.O.U.P 0718064163 Ordinario 24h Segnalazioni guasti elettricità - ENEL 803 500 Arpa Marche - Dipartimento di Fermo Segnalazioni 0734 6089470 Email: arpam.dipartimentofermo@ambientemarche.it Segnalazioni guasti rete i
 - **p. 19** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *c.o.c*
   > o colpito, ed è costituito da un’Area Strategia, nella quale afferiscono i soggetti preposti a prendere decisioni, e da una Sala Operativa, stru tturata in funzioni di supporto. La DI.COMA.C. (Direzione Comando e Controllo) esercita, sul luogo dell’evento, il coordinamento nazionale; il C.C.S. (Centro Coordinamento Soccorsi) gestisce gli interventi a livello provinciale attraverso il coordinamento dei C.O.I. (Cen
+- **p. 19** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *centro operativo comunale*
+  > o, ed è costituito da un’Area Strategia, nella quale afferiscono i soggetti preposti a prendere decisioni, e da una Sala Operativa, stru tturata in funzioni di supporto. La DI.COMA.C. (Direzione Comando e Controllo) esercita, sul luogo dell’evento, il coordinamento nazionale; il C.C.S. (Centro Coordinamento Soccorsi) gestisce gli interventi a livello provinciale attraverso il coordinamento dei C.O.I. (Centro Oper
 
 ### `req_reti_supporto`
 *2.1.3 - reti di supporto e ambiti di prossimita*
@@ -55,7 +55,7 @@ riscontri: **7** su 7 pagine distinte - termini: prossimita (6), rete di support
 ### `req_dati`
 *2.2 - informazioni sulla popolazione: aggregate in pianificazione, personali in emergenza; auto segnalazione*
 
-riscontri: **4** su 4 pagine distinte - termini: registro (1), censimento della popolazione (1), banca dati (1), garante (1)
+riscontri: **3** su 3 pagine distinte - termini: registro (1), censimento della popolazione (1), banca dati (1)
 
 - **p. 81** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *censimento della popolazione*
   > li il quale comunica il cessato allarme ed autorizza l’eventuale rientro della popolazione presso le proprie zone di residenza; – l’apertura dei cancelli e il ripristino del traffico veicolare di concerto con le Forze dell’Ordine preposte; – l’informazione alla popolazione ed ai mass-media sull’evento accaduto; – censimento e comunicazione alla Prefettura ed alla Provincia degli eventuali danni subiti; – il ri
@@ -63,58 +63,52 @@ riscontri: **4** su 4 pagine distinte - termini: registro (1), censimento della 
   > ze d’onda calcolate per ciascun tempo di ritorno per la regione Marche: – Tr 20 – 1,79 m; – Tr 100 – 2.45 m; – Tr>100m “scarsa probabilità di alluvioni o scenari di eventi estremi” - Per il tempo di ritorno con “scarsa probabilità di alluvioni o scenari di eventi estremi”, non definito numericamente dalla norma, non si ritiene possibile elaborare statistiche attendibili stante la ridotta serie temporale dei da
 - **p. 78** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *registro*
   > Urbanistica, Patrimonio, Contratti e Appalti Via Mazzini, 4 – 63900 Fermo (FM) – Tel. 0734.2841 – Fax 0734.284293 77 per il livello di allerta Arancione sia Rosso). Il rischio maremoto è definibile anche sulla base della storicità registrata nell’area costiera fermana. A seguito del sism
-- **p. 2** (`Fermo_2022_07_RischioInquinamentoCostieroModuloOpera`) - *garante*
-  > erano; eliminare il prodotto spiaggiato e non spostarlo involontariamente in aree non contaminate; salvaguardare gli ecosistemi senza peggiorarne la situazone; raggiungere la massima tempestività di intervento garantendo la piena soddisfazione dei precedenti tre punti.
 
 ### `req_censimento_risorse`
 *2.3 - ricognizione delle risorse: strutture sociosanitarie, alloggi senza barriere, mezzi accessibili*
 
-riscontri: **4** su 4 pagine distinte - termini: campeggi (2), casa famiglia (1), barriere architettoniche (1)
+riscontri: **2** su 2 pagine distinte - termini: casa famiglia (1), barriere architettoniche (1)
 
 - **p. 34** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *barriere architettoniche*
   > disabilità Comunica al Comune quali sono le tue esigenze. Fornisci i tuoi contatti cosi da ricevere assistenza adeguata in caso di evento. IONON Cosa fare RISCHIO Sc sci una persona con disabilità Individua le barriere architettoniche dei luoghi che frequenti che possono rappresentare un ostacolo in situazioni di emergenzai Verifica che in questi luoghi siano installati sistemi di allarme adatti alla tua disabilità:
-- **p. 157** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *campeggi*
-  > che offre percorsi a bassa resistenza, e quindi privilegiati, alla diffusione delle cariche elettriche: il fulmine, infatti, può causare gravi danni anche per folgorazione indiretta, dovuta alla dispersione della scarica che si trasmette fino ad alcune decine di metri dal punto colpito direttamente; • esci immediatamente dall’acqua; • allontanati dalla riva, così come dal bordo di una piscina all’aperto; • lib
 - **p. 57** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *casa famiglia*
   > 17 20 33 57 188 147 56 518 Valtenna- Campiglione 80 59 144 201 720 339 151 1694 Valtenna - contrade 24 18 26 49 194 127 65 503 Valtenna - Girola 32 22 49 79 232 135 51 600 TOT COMPLESSIVO 1509 1139 2661 4337 14770 8680 3325 36421 2.4.2 Popolazione vulnerabile Il Settore Servizi Socio-Sanitari del Comune di Fermo stima la presenza di n. 46 persone che fruiscono del Servizio di Assistenza Domiciliare alla
-- **p. 89** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *campeggi*
-  > rio di rischio idraulico e gravitativo AREE A RISCHIO ESONDAZIONE ESONDAZIONE R3_ELEVATO (PAI) N° CODICE AREA Località ESTENSIONE mq TOTALE da EVACUARE 1 E-23-001 8 La Madonnetta 49.696 0 2 E-21-001 1 Fornace (Sant’Elpidio a Mare) 527.013 0 ESONDAZIONE R4_MOLTO ELEVATO (PAI) N° CODICE AREA Località ESTENSIONE mq TOTALE da EVACUARE 1 E-24-0001 Fosso della Torre 121.693 50* 2 E-23-0001 Ferrovia-
 
 ### `req_informazione_sul_piano`
 *2.4 - diffusione del Piano e accessibilita della sua pubblicazione*
 
-riscontri: **199** su 181 pagine distinte - termini: app (178), scuole (9), sito web (6), segnaletica (5), pubblicato sul sito (1)
+riscontri: **22** su 20 pagine distinte - termini: scuole (9), sito web (6), segnaletica (5), pubblicato sul sito (1), app (1)
 
 - **p. 4** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *segnaletica*
   > CO Pag. 15 - 16 RISCHIO METEO-NEVE Pag. 17-18 RISCO INCENDI BOSCHIVI Pag. 19 - 20 RISCHIO INQUINAMENTO COSTIERO DA IDROCARBURI Pag. 21 - 33 ALTRE TIPOLOGIE DI RISCHIO Pag. 34 -35 EMERGENZA E DISABILITÀ Pag. 36 SEGNALETICA POPOLAZIONE Pag. 37 KIT Dl EMERGENZA IN CASO Dl EVACUAZIONE Pag. 38 SISTEMA Dl ALLERTAMENTO PER LA POPOLAZIONE NUMERO Dl EMERGENZA UNICO EUROPEO 112 Pag. 39 Pag. 40 - 41 CONTATTI UTILI Pag. 42 -44 O
-- **p. 17** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *app*
-  > nno. Le condizioni ambientali e climatiche della penisola italiana favoriscono lo sviluppo di focolai principalmente in due stagioni dell'anno, Nelle regioni settentrionali dell'arco alpino ma anche nelle zone appenniniche in alta quota gli incendi boschivi si sviluppano prevalentemente nella stagione invernale-primaverile, la più siccitosa, quando la vegetazione è stata seccata dal gelo. Mentre in estate i frequenti
-- **p. 26** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *app*
-  > aso di blackout o crisi idrica sono connesse a: l,incidenti stradali in orario notturno per la mancata illuminazione delle reti viarie e/o guasto degli impianti semaforici; 2, interruzione del funzionamento di apparecchiature elettromedicali; 3,malfunzionamento dei generatori di emergenza presso i presidi ospedalieri; 4, interruzione delle reti di comunicazione; 5,interruzione della distribuzione di acqua potabile; 6
-- **p. 28** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *app*
-  > k-out rendesse inefficace l'allarme; • Se esci di casa, porta con te le chiavi anche se rimane qualcuno dentro, perché il citofono potrebbe non funzionare; • Non utilizzare dispositivi elettrici, • Se possiedi apparecchi elettromedicali* limitane l'utilizzo, perché potrebbero danneggiarsi irreparabilmente; • Se sei alla guida, fai particolare attenzione agli incroci: i semafori potrebbero non funzionare improvvisamen
-- **p. 30** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *app*
-  > spirarne anche pochissime quantità può portare alla morte. I pericoli del monossido di carbonio MSI di testa Quindi: Nausea Affanno Collasso Vertigini • Fai controllare periodicamente da tecnici qualificati le apparecchiature per il riscaldamento, per l'acqua calda e per la cottura di cibi a fiamma libera; • non addormentarti in locali con camini o bracieri accesi. (ATTENZIONE NON SPEGNERE IL BRACIERE CON L'ACQUA, VI
-- **p. 31** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *app*
-  > o è più leggero dell'aria, si stratifica verso l'alto nei pressi dei solai o dei tetti ed è più facilmente eliminabile in caso di perdite. • FUGA GAS apri tutte le finestre; non accendere e non spegnere luci o apparecchi elettrici; non suonare campanelli *non provocare fiamme e scintille; non usare telefoni fissi e cellulari, torce e altri apparecchi elettrici e a batteria; chiudi il gas dal contatore; • disattiva l'
+- **p. 36** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *segnaletica*
+  > one civile, esse devono avere dimensioni sufficienti ad accogliere un buon numero di abitanti. Possono essere considerati come luoghi di ricovero anche alberghi, ostelli e altre strutture ricettive coperte. 36 SEGNALETICA PER LA OIL PROTEZIONE CIVILE AREA Dl ATTESA SICURA Punto di infamazlone e di assistenza AREAOIATESA 1 PIAZZALE 09' 41*N e PROTEZIONE CIVILE AREA Dl EMERGENZA AREA Dl AMMASSAMENTO SOCCORRITORI E RISO
+- **p. 39** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *app*
+  > NUMERO Dl EMERGENZA UNICO EUROPEO 112 90 SCARICA l'App "112 Where ARE U", l'applicazione che ti permette di chiamare il Numero di Emergenza Europeo 112, inviando automaticamente i tuoi dati di localizzazione e altre informazioni utili ai soccorsi* II Numero di Emergenza Europeo 112 è stato istituito per dare a tutti i cittadini europei un solo numero per le loro richieste: Soccorso Sanitario, Vigili del Fuoco, Forze
+- **p. 42** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *sito web*
+  > orto organizzativo e operativo agli organi competenti in caso di necessità. RECAPITI E CONTATTI EMAIL: Centralino Comune di Fermo Tel. 0734 2841 URP(Ufficio relazioni con il pubblico) Email: urp@comunefermo.it Sito Web Comune Di Fermo www.comunefermo.it Servizio di Protezione Civile Sito: www.protezionecivilefermo.it Email istituzionale: ufficio.protezionecivile@comune.fermo.it Email Sala Operativa (SOLO EMERGENZE):
+- **p. 43** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *sito web*
+  > il proprio aiuto in caso di necessità, è possibile iscriversi al Gruppo Comunale di Protezione Civile.Per conoscere i requisiti, le modalità di adesione e scaricare la modulistica, è sufficiente consultare il sito web istituzionale del Comune di Fermo (sezione "Protezione volontari, in possesso dei requisiti previsti dal regolamento, verranno impiegati tenendo conto delle disponibilità, nonché delle esperienze matur
+- **p. 26** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *scuole*
+  > terminandone durata ed estensione territoriale. Tale stato prevede la nomina di un Commissario delegato con potere di ordinanza. Stoccaggio: le attività di smaltimento consistenti nelle operazioni di deposito preliminare di rifiuti di cui al punto D15 dell’Allegato B) parte IV, nonché le attività di recupero consistenti nella messa in riserva di rifiuti di cui al punto R13 dell’Allegato C parte IV D. Lgs. n.152/
 
 ### `req_piano_comunicazione`
 *3 - comunicazione e informazione in ordinario e in emergenza*
 
-riscontri: **58** su 54 pagine distinte - termini: social (20), informazione alla popolazione (17), allertamento (16), sms (2), numero verde (2), informazione preventiva (1)
+riscontri: **38** su 34 pagine distinte - termini: informazione alla popolazione (17), allertamento (16), sms (2), numero verde (2), informazione preventiva (1)
 
 - **p. 4** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *allertamento*
   > NQUINAMENTO COSTIERO DA IDROCARBURI Pag. 21 - 33 ALTRE TIPOLOGIE DI RISCHIO Pag. 34 -35 EMERGENZA E DISABILITÀ Pag. 36 SEGNALETICA POPOLAZIONE Pag. 37 KIT Dl EMERGENZA IN CASO Dl EVACUAZIONE Pag. 38 SISTEMA Dl ALLERTAMENTO PER LA POPOLAZIONE NUMERO Dl EMERGENZA UNICO EUROPEO 112 Pag. 39 Pag. 40 - 41 CONTATTI UTILI Pag. 42 -44 ORGANIZZAZIONE DEL COMUNE Dl FERMO "I modelli comportamentali possono salvare le vite. I cit
 - **p. 38** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *allertamento*
   > SISTEMA Dl ALLERTAMENTO PER LA POPOLAZIONE Paddg Paddy è la nuova piattaforma digitale che utilizza tecnologie informatiche applicate al web per fornire un prodotto specifico per la Protezione Civile che potrà così informare i cittadini in maniera preventiva e, in caso di allertamento, comunicare in maniera smart. Con Paddy la Protezione Civile del Comune di Fermo, può pubblicare sul sito ufficiale dedicato e in qua
-- **p. 29** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *social*
-  > NORMALITA' LIVELLO 1 (GIALLO) Sono previste temperature elevate che non rawesentano un rischio par la salute della pcpolaziorw ma che tnssono precedere condizioni di rischio. PREALLERTA DEI SERVIZI SANITARI E SOCIALI LIVELLO 2 IARANCIONE) Som previste temperature e meteorologiche a rischio in particolare per i sottosisteni di persone suscettibili, ALLERTA DEI 2 SERVIZI SANITARI E SOCIALI LIVELLO 3 {ROSSO) ONDATA OI
-- **p. 20** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *social*
-  > possa determinare l’attivazione di strutture operative di protezione civile. In situazioni di emergenza si attiva come Sala Operativa a livello nazionale. Commissario delegato : è l’incaricato da parte del Consiglio dei Ministri per l’attuazione degli interventi di emergenza conseguenti alla dichiarazione dello stato di emergenza (eventi di tipo “c” - art. 2, L.225/92). Continuit à amministrativa: il mantenimento
 - **p. 82** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *allertamento*
   > orizzontale: allontanarsi dalla spiaggia e dirigersi verso l’entroterra raggiungendo poi le apposite aree poste in zona sicura in accordo con quanto previsto dal presente Piano; – allontanamento verticale: portarsi ai piani alti delle abitazioni ed attendere soccorsi (da attuare solo nel caso di ingressione marina simultanea o immediatamente successiva all’evento sismico e di evidente impossibilità a praticare u
 - **p. 12** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *allertamento*
   > 8 - Definizione e finalità del Servizio nazionale della protezione Civile Rischio idrogeologico; – Legge 3 agosto 1998, n. 267 'Conversione in legge, con modificazioni, del decreto - legge 11 giugno 1998, n. 180, recante misure urgenti per la prevenzione del rischio idrogeologico ed a favore delle zone colpite da disastri franosi nella regione Campania'; – Presidenza del Consiglio dei Ministri, Direttiva 27 feb
+- **p. 16** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *allertamento*
+  > l decreto del Capo del dipartimento della protezione civile del 12 gennaio 2012; – Direttiva del Ca po del Dipartimento della Protezione Civile n. 1099 del 31 marzo 2015: Indicazioni operative inerenti La determinazione dei criteri generali l'individuazione dei Centri Operativi di Coordinamento e delle Aree di Emergenza; – Nota del Capo Dipartimento della Protezione Civile del 10 febbraio 2016: Indicazioni Oper
+- **p. 17** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *allertamento*
+  > 018 “Manifestazioni pubbliche: precisazioni sull’attivazione e l’impiego del volontariato di protezione civile”; – D.P.C.M. 02/10/2018, “Indicazioni alle Componenti ed alle Strutture operative del Servizio nazionale di protezione civile per l’aggiornamento delle pianificazioni di protezione civile per il rischio maremoto”; – D.P.G.R. 08/11/2018, n.302 ““Modif ica del Decreto 160/Pres del 19/12/2016 “Direttiva P
 
 ### `req_formazione_esercitazioni`
 *2.5 - formazione e esercitazioni, con le persone con disabilita*
@@ -137,7 +131,7 @@ riscontri: **17** su 15 pagine distinte - termini: formazione (13), esercitazion
 ### `req_valutazione_necessita`
 *4 - presidi di valutazione delle necessita assistenziali*
 
-riscontri: **13** su 10 pagine distinte - termini: presidio (8), presidio sanitario (3), assistenza domiciliare (1), infermieri (1)
+riscontri: **12** su 9 pagine distinte - termini: presidio (8), presidio sanitario (3), assistenza domiciliare (1)
 
 - **p. 17** (`Fermo_2022_07_RischioInquinamentoCostieroModuloOpera`) - *presidio*
   > elimitazione area di operazione sito di stoccaggio temporaneo percorso mezzi meccanici per il trasporto dei rifiuti percorso pedonale di accesso all'area ingresso pedonale all'area stazione di decontaminazione presidio sanitario spazio manovra automezzi sito di stoccaggio 1 intermedio 1 sala comando magazzino area di riposo perimetro areîiiiqmnata delimitazione area di operazione spazio manovra automezzi spazio manov
@@ -149,8 +143,8 @@ riscontri: **13** su 10 pagine distinte - termini: presidio (8), presidio sanita
   > eratori. Le dimensioni dei moduli individuati tengono conto della natura della costa, delle infrastrutture presenti, della tipologia delle tecniche adottabili, e di tutti i fattori che possano influire sulle modalità operative come i sottopassi e gli accessi alle aree di stoccaggio. Il Modulo deve prevedere: – via di entrata / uscita pedonale e via di entrata / uscita carrabile; – stazione di decontaminazione
 - **p. 127** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *presidio sanitario*
   > eratori. Le dimensioni dei moduli individuati tengono conto della natura della costa, delle infrastrutture presenti, della tipologia delle tecniche adottabili, e di tutti i fattori che possano influire sulle modalità operative come i sottopassi e gli accessi alle aree di stoccaggio. Il Modulo deve prevedere: – via di entrata / uscita pedonale e via di entrata / uscita carrabile; – stazione di decontaminazione
-- **p. 111** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *infermieri*
-  > 110 impiegate sotto il coordinamento del Responsabile del Servizio o suo delegato (Coordinatore del Gruppo di Volontariato della Protezione Civile comunale facente funzione all’interno del COC), per le seguenti esigenze: – Soccorso ad automobilisti in difficoltà o bloccati; – Rimozione rami sulla sede stradale; – Spargimento sale e ghiaietto agli accessi delle strutture sanitarie; – Trasporto generi di
+- **p. 57** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *assistenza domiciliare*
+  > 128 1489 Marina Palmense 43 20 64 106 354 262 85 934 Torre di Palme- centro 2 1 9 11 55 34 13 125 Torre di Palme- contrade 17 20 33 57 188 147 56 518 Valtenna- Campiglione 80 59 144 201 720 339 151 1694 Valtenna - contrade 24 18 26 49 194 127 65 503 Valtenna - Girola 32 22 49 79 232 135 51 600 TOT COMPLESSIVO 1509 1139 2661 4337 14770 8680 3325 36421 2.4.2 Popolazione vulnerabile Il Settore Servizi So
 
 ---
 
@@ -209,20 +203,20 @@ riscontri: **18** su 16 pagine distinte - termini: ricovero (14), accoglienza (4
 
 ### `ob_continuita_terapeutica`
 
-riscontri: **14** su 12 pagine distinte - termini: apparecchiature (9), elettromedical (3), ossigenoterapia (1), farmaci (1)
+riscontri: **11** su 11 pagine distinte - termini: apparecchiature (9), ossigenoterapia (1), farmaci (1)
 
-- **p. 26** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *elettromedical*
-  > o crisi idrica sono connesse a: l,incidenti stradali in orario notturno per la mancata illuminazione delle reti viarie e/o guasto degli impianti semaforici; 2, interruzione del funzionamento di apparecchiature elettromedicali; 3,malfunzionamento dei generatori di emergenza presso i presidi ospedalieri; 4, interruzione delle reti di comunicazione; 5,interruzione della distribuzione di acqua potabile; 6,interruzione de
 - **p. 26** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *apparecchiature*
   > aso di blackout o crisi idrica sono connesse a: l,incidenti stradali in orario notturno per la mancata illuminazione delle reti viarie e/o guasto degli impianti semaforici; 2, interruzione del funzionamento di apparecchiature elettromedicali; 3,malfunzionamento dei generatori di emergenza presso i presidi ospedalieri; 4, interruzione delle reti di comunicazione; 5,interruzione della distribuzione di acqua potabile; 6
-- **p. 28** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *elettromedical*
-  > sse inefficace l'allarme; • Se esci di casa, porta con te le chiavi anche se rimane qualcuno dentro, perché il citofono potrebbe non funzionare; • Non utilizzare dispositivi elettrici, • Se possiedi apparecchi elettromedicali* limitane l'utilizzo, perché potrebbero danneggiarsi irreparabilmente; • Se sei alla guida, fai particolare attenzione agli incroci: i semafori potrebbero non funzionare improvvisamente. CRISI E
 - **p. 30** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *apparecchiature*
   > spirarne anche pochissime quantità può portare alla morte. I pericoli del monossido di carbonio MSI di testa Quindi: Nausea Affanno Collasso Vertigini • Fai controllare periodicamente da tecnici qualificati le apparecchiature per il riscaldamento, per l'acqua calda e per la cottura di cibi a fiamma libera; • non addormentarti in locali con camini o bracieri accesi. (ATTENZIONE NON SPEGNERE IL BRACIERE CON L'ACQUA, VI
 - **p. 35** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *farmaci*
   > abiliaprotegge re.net/emergenza-e- disabilita/ IONON RISCHIO So sei uno persona con disabilità Organizza un kit che contenga tutto ciò che può esserti utile nelle prime ore di un'emergenza, senza dimenticare i farmaci o gli ausili di cui hai bisogno. 35 IONON RISCHIO cr•.t Se sci una persona con disabilità Chiedi al Comune o a un'associazione locale di protezione civile a quali rischi è esposto il territorio in cui v
 - **p. 120** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *apparecchiature*
   > are”, con piattaforme “off-shore”, a circa 3-4 km dal tratto di costa comprensivo tra le città di Civitanova Marche e Porto Sant’Elpidio, ad una profondità di circa 13 km. Queste postazioni sono collegate mediante “ Sea lines” e “flow lines” con la centrale, situata in località San Marco alle Paludi (Comune di Fermo), che è costituita principalmente dalle installazioni necessarie all’estrazione, al trattamento,
+- **p. 157** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *apparecchiature*
+  > erto; • liberati di ombrelli, ombrelloni, canne da pesca e qualsiasi altro oggetto appuntito di medie o grandi dimensioni. In campeggio Durante il temporale, è preferibile ripararsi in una struttura in muratura, come i servizi del camping. Se ti trovi all'interno di tende e ti è impossibile ripararti altrove: • evita di toccare le strutture metalliche e le pareti della tenda; • evita il contatto con oggetti
+- **p. 55** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *ossigenoterapia*
+  > cole cisterne Settore sud -est centro storico a quota 290 m Sei settori rettangolari altezza 4,75 m lunghezza 14,30 m, larghezza 4,50 m Opera idraulica Conservatorio- Carmine 2.3.4 Insediamenti produttivi Le zone produttive più importanti sono concentrate nelle aree di: – Girola Valtenna; – San Marco alle Paludi (dove è anche localizzato un impianto di stoccaggio idrocarburi – vedi paragrafo 3.6); –
 
 ---
 
@@ -230,21 +224,15 @@ riscontri: **14** su 12 pagine distinte - termini: apparecchiature (9), elettrom
 
 ### `fmt_lis`
 
-riscontri: **1** su 1 pagine distinte - termini: lis (1)
-
-- **p. 65** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *lis*
-  > ata personale docente studenti Tot max affollamento 1 ITI "Montani" Triennio Centro Storico Via Montani 7 12 60 604 676 2 ITI "Montani" Museo Miti Centro Storico Via Marchionni 35 25 2 1 28 3 ITI "Montani" Chimica Centro Storico L.go Seta 2 6 19 27 4 ITI "Montani" Convitto Centro Storico Via Marconi 35 34 16 240 290 5 ITI "Montani" Meccanica Centro Storico L.go Seta 9 30 152 191 6 ITI “Montani” E
+**nessun riscontro lessicale** su 5 termini cercati.
 
 ### `fmt_sottotitoli`
 
-**nessun riscontro lessicale** su 2 termini cercati.
+**nessun riscontro lessicale** su 1 termini cercati.
 
 ### `fmt_caa`
 
-riscontri: **1** su 1 pagine distinte - termini: caa (1)
-
-- **p. 164** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *caa*
-  > di Ancona - READINESS Agenda Strategica, Ancona, 26 Giugno 2019; - DIVULGAZIONE DATI DI MONITORAGGIO E RISULTATI PROGETTO LIFE PRIMES , Ancona 4 dicembre 2018 (Le attività del Centro Funzionale nell’ambito del sistema di allertamento - Paolo Sandroni, Regione Marche - Responsabile Centro Funzionale; La Rete di Moni toraggio Regionale (Rete MIR) Graziano Candelaresi, Regione Marche - Referente Tecnico Rete MIR;
+**nessun riscontro lessicale** su 2 termini cercati.
 
 ### `fmt_easy_to_read`
 
@@ -312,43 +300,43 @@ riscontri: **1** su 1 pagine distinte - termini: ridotta mobilita (1)
 
 ### `tipo_sanitaria`
 
-riscontri: **7** su 7 pagine distinte - termini: ossigeno (4), elettromedical (3)
+riscontri: **7** su 7 pagine distinte - termini: ossigen* (4), elettromedical* (3)
 
-- **p. 26** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *elettromedical*
+- **p. 26** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *elettromedical**
   > o crisi idrica sono connesse a: l,incidenti stradali in orario notturno per la mancata illuminazione delle reti viarie e/o guasto degli impianti semaforici; 2, interruzione del funzionamento di apparecchiature elettromedicali; 3,malfunzionamento dei generatori di emergenza presso i presidi ospedalieri; 4, interruzione delle reti di comunicazione; 5,interruzione della distribuzione di acqua potabile; 6,interruzione de
-- **p. 28** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *elettromedical*
+- **p. 28** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *elettromedical**
   > sse inefficace l'allarme; • Se esci di casa, porta con te le chiavi anche se rimane qualcuno dentro, perché il citofono potrebbe non funzionare; • Non utilizzare dispositivi elettrici, • Se possiedi apparecchi elettromedicali* limitane l'utilizzo, perché potrebbero danneggiarsi irreparabilmente; • Se sei alla guida, fai particolare attenzione agli incroci: i semafori potrebbero non funzionare improvvisamente. CRISI E
-- **p. 33** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *ossigeno*
+- **p. 33** (`Fermo_2022_05_ManualeNormeComportamentali46PpImmagin`) - *ossigen**
   > endi causati da liquidi infiammabili. Lo spegnimento avviene tramite il soffocamento ed il raffreddamento delle sostanze: la schiuma forma, infatti, una specie di pellicola protettiva, che separa il fuoco dall'ossigeno. ESTINTORE A COz: L'estintore a C02 utilizza l'anidride carbonica come sostanza estinguente, presente alllinterno del dispositivo in stato liquido e compresso. Gli estintori a C02 sono perfetti per fuo
-- **p. 55** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *ossigeno*
+- **p. 55** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *ossigen**
   > cole cisterne Settore sud -est centro storico a quota 290 m Sei settori rettangolari altezza 4,75 m lunghezza 14,30 m, larghezza 4,50 m Opera idraulica Conservatorio- Carmine 2.3.4 Insediamenti produttivi Le zone produttive più importanti sono concentrate nelle aree di: – Girola Valtenna; – San Marco alle Paludi (dove è anche localizzato un impianto di stoccaggio idrocarburi – vedi paragrafo 3.6); –
-- **p. 89** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *ossigeno*
+- **p. 89** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *ossigen**
   > tà ESTENSIONE mq TOTALE da EVACUARE 1 E-23-001 8 La Madonnetta 49.696 0 2 E-21-001 1 Fornace (Sant’Elpidio a Mare) 527.013 0 ESONDAZIONE R4_MOLTO ELEVATO (PAI) N° CODICE AREA Località ESTENSIONE mq TOTALE da EVACUARE 1 E-24-0001 Fosso della Torre 121.693 50* 2 E-23-0001 Ferrovia-Foce (destra) 456.111 111* 3 E-23-0007 Quartiere Salvano 478.689 240 STRUTTURE SENSIBILI *Campeggio Verdemare *Campe
-- **p. 138** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *elettromedical*
+- **p. 138** (`Fermo_2022_01_RelazionePianoDiEmergenzaComunale2022.`) - *elettromedical**
   > Via Mazzini, 4 – 63900 Fermo (FM) – Tel. 0734.2841 – Fax 0734.284293 137 3.6.5 Interruzione erogazione dei servizi essenziali Le principali criticità a cui si deve far fronte in caso di blackout o crisi idrica out sono connesse a: – incidenti stradali in orario notturno per la mancata illuminazione delle reti viarie e/o guasto degli im
 
 ---
 
 ## Lessico datato (§5.4-bis)
 
-**presente**: diversamente abil (4), invalid (1), inabil (1)
+**presente**: diversamente abil* (4), invalidi (1), inabil* (1)
 
-- **p. 9** - *diversamente abil*
+- **p. 9** - *diversamente abil**
   > Urbanistica, Patrimonio, Contratti e Appalti Via Mazzini, 4 – 63900 Fermo (FM) – Tel. 0734.2841 – Fax 0734.284293 8 SCHEDE AREE DI AMMASSAMENTO - 01.Parcheggio Cimitero - 02.Chiesa San Tommaso - 03.Parcheggio Palestra Via Leti - 04.Parcheggio Multisala Super 8 Campiglione - 05. Girola -
-- **p. 57** - *invalid*
+- **p. 57** - *invalidi*
   > VO 1509 1139 2661 4337 14770 8680 3325 36421 2.4.2 Popolazione vulnerabile Il Settore Servizi Socio-Sanitari del Comune di Fermo stima la presenza di n. 46 persone che fruiscono del Servizio di Assistenza Domiciliare alla data del 31 -12-2015 in quanto in condizione di totale o parziale non autosufficienza. Le strutture casa famiglia femminile e casa famiglia maschile ospitano in totale n° 8 persone con pr
-- **p. 60** - *diversamente abil*
+- **p. 60** - *diversamente abil**
   > Urbanistica, Patrimonio, Contratti e Appalti Via Mazzini, 4 – 63900 Fermo (FM) – Tel. 0734.2841 – Fax 0734.284293 59 COGITO SOCIETA’ COOPERATIVA SOCIALE Denominazione Localizzazione Ospiti Equipe Note Cogito società cooperativa sociale Via Valloscura, 47 30 2 Progetta e gestisce
-- **p. 145** - *diversamente abil*
+- **p. 145** - *diversamente abil**
   > ORSI DENOMINAZIONE AREA COORDINATE INDIRIZZO SUP. mq 01.Parcheggio Cimitero 43°10’19N 13°44’21E Viale Trento Contrada Mossa 4.400 02.Chiesa San Tommaso 43°13’49N 13°46’71E Via Ugo la Malfa 7.440 03.Parcheggio Palestra Via Leti 43°10’08N 13°44’14E Via Giuseppe Leti 3.300 04.Parcheggio Multisala Super 8 Campiglione 43°10’54N 13°40’52E Strada Provinciale Ete Morto 5.800 05.Girola 43°9’33N
 
 ---
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **207 su 268** (77%).
+Pagine intercettate da almeno un termine: **133 su 268** (50%).
 
-⚠️ Il complemento - **61 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **135 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima
