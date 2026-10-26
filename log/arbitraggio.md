@@ -1296,6 +1296,8 @@ dipendente finirebbe per misurare quanto bene un comune scrive i propri impegni.
 
 ## Che cosa cambia nel quadro
 
-Pescara scende da 16 a 15, Taranto da 14 a 13, Lecce resta 14 — un codice sale e nessuno scende
-fra i requisiti. Le confidenze salgono: Lecce da bassa a media, Taranto da media a media-alta,
+Pescara scende da 16 a 15, Taranto da 14 a 13, e Lecce SALE da 14 a 15, perche' `req_dati`
+passa da 2 a 3 e nessun altro requisito scende. ⚠️ *Nella prima stesura di questo verbale avevo
+scritto «Lecce resta 14» nella stessa frase in cui dicevo che un codice sale: una contraddizione
+interna, corretta il 26/10 subito dopo aver letto il quadro rigenerato.* Le confidenze salgono: Lecce da bassa a media, Taranto da media a media-alta,
 perché i codici che poggiavano su conteggi non letti ora poggiano su letture.
