@@ -44,18 +44,16 @@ compare in questa tabella la prescrive e non la produce, o la produce e non lo a
 | La Spezia | `fmt_lingua_straniera` | prescritto | non valutabile (materiali nr) | prescritto e non riscontrato fra i materiali |
 | La Spezia | `fmt_pittogrammi` | prescritto | non valutabile (materiali nr) | prescritto e non riscontrato fra i materiali |
 | Lecce | `fmt_lingua_straniera` | prescritto | non valutabile (materiali no) | prescritto e non riscontrato fra i materiali |
-| Lecce | `fmt_pittogrammi` | prescritto | non valutabile (materiali no) | prescritto e non riscontrato fra i materiali |
 | Napoli | `fmt_lingua_straniera` | assente | prodotto | ⚠️ prodotto dal comune e NON previsto dal piano: il prodotto esiste fuori dalla pianificazione |
 | Pesaro | `fmt_lingua_straniera` | prescritto | non valutabile (materiali nr) | prescritto e non riscontrato fra i materiali |
 | Pescara | `fmt_lingua_straniera` | prescritto | non valutabile (materiali no) | prescritto e non riscontrato fra i materiali |
 | Roma | `fmt_lis` | prescritto | non rilevato | prescritto e non riscontrato fra i materiali |
 | Roma | `fmt_lingua_straniera` | prescritto | prodotto | ✅ prescritto nel piano E prodotto: e la catena chiusa |
 | Taranto | `fmt_lingua_straniera` | prescritto | non valutabile (materiali no) | prescritto e non riscontrato fra i materiali |
-| Taranto | `fmt_pittogrammi` | prescritto | non valutabile (materiali no) | prescritto e non riscontrato fra i materiali |
 | Torino | `fmt_lingua_straniera` | prescritto | non valutabile (materiali no) | prescritto e non riscontrato fra i materiali |
 | Trento | `fmt_lis` | prescritto_attuato | prodotto | ✅✅ **CATENA PIENA**: il piano lo dichiara ATTUATO e i materiali lo confermano prodotto |
 | Trento | `fmt_lingua_straniera` | prescritto | prodotto | ✅ prescritto nel piano E prodotto: e la catena chiusa |
 | Venezia | `fmt_lingua_straniera` | prescritto | non valutabile (materiali no) | prescritto e non riscontrato fra i materiali |
 
-Righe: **30**.
+Righe: **28**.
 

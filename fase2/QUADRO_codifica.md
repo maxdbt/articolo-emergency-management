@@ -16,14 +16,14 @@ Comuni codificati: **29**.
 | Genova | 2026 | post | 2 | 2 | 1 | 3 | 2 | 2 | 3 | 2 | 2 | **17** | 8 |
 | La Spezia | 2026 | post | 0 | 2 | 2 | 1 | 2 | 2 | 3 | 2 | 3 | **17** | 8 |
 | Ascoli Piceno | 2025 | pre | 1 | 2 | 0 | 3 | 1 | 2 | 2 | 3 | 3 | **16** | 8 |
-| Pescara | 2026 | post | 0 | 3 | 3 | 1 | 1 | 2 | 3 | 2 | 1 | **16** | 8 |
-| Lecce | 2023 | pre | 0 | 2 | 0 | 2 | 2 | 2 | 2 | 2 | 2 | **14** | 8 |
-| Taranto | 2023 | pre | 0 | 2 | 0 | 2 | 2 | 2 | 2 | 2 | 2 | **14** | 8 |
+| Lecce | 2023 | pre | 0 | 2 | 0 | 3 | 2 | 2 | 2 | 2 | 2 | **15** | 8 |
+| Pescara | 2026 | post | 0 | 3 | 2 | 1 | 1 | 2 | 3 | 2 | 1 | **15** | 8 |
 | Agrigento | 2022 | pre | 0 | 2 | 1 | 3 | 1 | 1 | 2 | 1 | 2 | **13** | 8 |
 | Campobasso | 2026 | post | 0 | 2 | 0 | 1 | 2 | 2 | 2 | 2 | 2 | **13** | 8 |
 | Cremona | 2024 | pre | 0 | 2 | 1 | 1 | 2 | 2 | 2 | 1 | 2 | **13** | 8 |
 | Fermo | 2022 | pre | 0 | 2 | 1 | 2 | 2 | 2 | 2 | 1 | 1 | **13** | 8 |
 | Firenze | 2024 | pre | 0 | 2 | 0 | 1 | 2 | 2 | 2 | 1 | 3 | **13** | 8 |
+| Taranto | 2023 | pre | 0 | 2 | 0 | 1 | 2 | 2 | 2 | 2 | 2 | **13** | 8 |
 | Alessandria | 2022 | pre | 0 | 2 | 0 | 1 | 2 | 2 | 2 | 2 | 1 | **12** | 8 |
 | Ancona | 2025 | post | 0 | 2 | 1 | 1 | 1 | 1 | 2 | 1 | 3 | **12** | 8 |
 | Macerata | 2021 | pre | 0 | 2 | 0 | 2 | 1 | 2 | 2 | 2 | 1 | **12** | 8 |
@@ -97,7 +97,7 @@ Comuni codificati: **29**.
 | Firenze | as | as | as | as | as | pr | as | as | 1 |
 | Genova | as | as | as | as | as | pr | as | as | 1 |
 | La Spezia | pr | pr | as | pr | as | pr | pr | pr | 6 |
-| Lecce | as | as | as | as | as | pr | pr | as | 2 |
+| Lecce | as | as | as | as | as | pr | as | as | 1 |
 | Lecco | nr | nr | nr | nr | nr | nr | nr | nr | 0 |
 | Macerata | as | as | as | as | as | as | as | as | 0 |
 | Napoli | as | as | as | as | as | as | as | as | 0 |
@@ -105,7 +105,7 @@ Comuni codificati: **29**.
 | Pescara | as | as | as | as | as | pr | as | as | 1 |
 | Rieti | as | as | as | as | as | as | as | as | 0 |
 | Roma | pr | as | as | as | as | pr | as | as | 2 |
-| Taranto | as | as | as | as | as | pr | pr | as | 2 |
+| Taranto | as | as | as | as | as | pr | as | as | 1 |
 | Torino | as | as | as | as | as | pr | as | as | 1 |
 | Trento | pa | as | as | as | as | pr | as | as | 2 |
 | Trieste | as | as | as | as | as | as | as | as | 0 |
@@ -165,7 +165,7 @@ Comuni codificati: **29**.
 | Firenze | 257 | 72% | media-alta | no |
 | Genova | 639 | 66% | alta | no |
 | La Spezia | 1894 | 39% | media-alta | no |
-| Lecce | 1415 | 60% | bassa | no |
+| Lecce | 1415 | 60% | media | no |
 | Lecco | 11 | 73% | alta | nr |
 | Macerata | 453 | 38% | media | parziale |
 | Napoli | 473 | 32% | media | no |
@@ -173,7 +173,7 @@ Comuni codificati: **29**.
 | Pescara | 510 | 52% | media-alta | no |
 | Rieti | 330 | 41% | media | no |
 | Roma | 2128 | 53% | media | no |
-| Taranto | 918 | 61% | media | no |
+| Taranto | 918 | 61% | media-alta | no |
 | Torino | 572 | 55% | media | no |
 | Trento | 197 | 76% | alta | no |
 | Trieste | 59 | 17% | alta | si |

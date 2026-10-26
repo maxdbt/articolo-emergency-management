@@ -1205,3 +1205,97 @@ coinvolgimento 2 e somma 17, La Spezia ha 0 e somma 17.
 6. **Lecco**: `piano_n_file = 6` in Fase 1 conta sei volantini di norme di comportamento come
    file di piano. Il campo misura ciò che abbiamo acquisito e non mente, ma per la Fase 2 è
    fuorviante. Una correzione in Fase 1 richiede il suo verbale e non è stata fatta qui.
+
+---
+
+# La riapertura degli undici codici dichiarati aperti — 26 ottobre 2026
+
+*Undici codici erano stati segnati «DA RIAPRIRE» al momento della codifica, perché poggiavano
+su conteggi di cui avevo letto una frazione dei passi. Riaperti tutti.*
+
+## Lo strumento che mancava
+
+Su un piano di 1.415 pagine `accessibilita` compare 137 volte. Leggerne tre e decidere è un
+campionamento non dichiarato; leggerle tutte a mano non è praticabile.
+`scripts/fase2_classifica.py` classifica **ogni** occorrenza per senso, in base alle parole del
+contesto, e restituisce una distribuzione invece di un aneddoto. Non decide il codice: dice su
+quale frazione del conteggio poggerebbe, e stampa per esteso le occorrenze delle categorie che
+contano e quelle che non ha saputo classificare.
+
+## Esito: due codici scendono, uno sale, otto confermati
+
+| comune | codice | prima | dopo | perché |
+|---|---|---|---|---|
+| **Lecce** | `req_dati` | 2 | **3** | trovata la procedura che mancava |
+| **Lecce** | `fmt_pittogrammi` | prescritto | **assente** | sono i pittogrammi ADR |
+| **Taranto** | `req_dati` | 2 | **1** | la privacy non riguarda le persone |
+| **Taranto** | `fmt_pittogrammi` | prescritto | **assente** | ADR anche qui |
+| **Pescara** | `req_reti_supporto` | 3 | **2** | arbitraggio: misura programmata, non operante |
+| Lecce | `ob_accessibilita_informazioni` | 1 | 1 | **2 occorrenze su 137** riguardano persone |
+| Lecce | `req_valutazione_necessita` | 2 | 2 | i 64 «presidio sanitario» sono voci di schede |
+| Lecce | `req_formazione_esercitazioni` | 2 | 2 | nessun legame con la disabilità |
+| Taranto | `ob_accessibilita_informazioni` | 1 | 1 | **2 su 63** |
+| Roma | `req_dati` | 1 | 1 | **0 su 41** «banca dati» riguardano persone |
+| Roma | `req_formazione_esercitazioni` | 2 | 2 | **1 su 127**, ed è un falso positivo |
+| Roma | `ob_accessibilita_informazioni` | 2 | 2 | poggia sul passo dei video LIS, non sul conteggio |
+
+## I falsi positivi che la riapertura ha accertato
+
+- ⚠️ **`accessibilita` è il nome di una funzione di supporto.** Lecce ha nel COC una
+  **«funzione Accessibilità e mobilità»**: ecco perché il termine compare 137 volte. È una
+  classe nuova — la parola come *denominazione di una funzione* — e si aggiunge ai toponimi del
+  §7.3.
+- ⚠️ **I «pittogrammi» dei piani grandi sono quelli dell'ADR**, il trasporto di merci
+  pericolose. Su Lecce 6 su 6, su Taranto 4 su 7 più la codifica internazionale delle sostanze.
+  Due comuni su due: è una regola, non un caso.
+- Su Roma, l'unica delle 127 occorrenze di `formazione` in contesto di disabilità è «*la
+  formazione e l'addestramento del personale*» di uno stabilimento ai sensi dell'art. 20 Seveso.
+
+## Due reperti nuovi
+
+**Lecce** — le schede tecniche dell'Allegato A hanno, per ogni struttura, il campo
+**`n.disabili`** accanto a `n.persone età>70 anni`, `n.persone età<10 anni`, `Piani
+interrati/seminterrati` e `Via di accesso`. ⚠️ **Nessun altro comune del corpus ha un campo che
+conti le persone con disabilità presenti in una struttura.** Se sia compilato non è
+determinabile: le schede sono tabelle dense e l'estrazione perde la struttura delle celle. Ho
+tentato la misura, ha dato «581 campi valorizzati su 121 pagine», e **l'ho scartata**: in quelle
+tabelle le cifre sono coordinate e numeri di telefono. È la terza volta in tre giorni che un
+conteggio plausibile si rivela privo di significato, e la sola difesa è stata chiedersi che cosa
+contassero quelle cifre.
+
+**Taranto** — un **allarme a doppio canale** sui sottopassi: pannelli a messaggio variabile con
+«SOTTOPASSO ALLAGATO» e un pittogramma rosso, **più una sirena**. Raggiunge di fatto sia chi non
+sente sia chi non vede, ed è l'unico dispositivo del corpus che lo fa. ⚠️ Ma il piano non lo
+presenta come accessibilità e non nomina nessun gruppo: è sicurezza viaria. Non alza i codici —
+*il codice misura ciò che il piano prevede PER le persone con specifiche necessità, non ciò che
+per caso funziona anche per loro* — e la distinzione va dichiarata, perché un lettore potrebbe
+legittimamente contarlo.
+
+## L'arbitraggio di Pescara, e una regola nuova
+
+Pescara dispone la costituzione della rete di supporto «**nell'arco di un anno dall'approvazione
+del presente PPC in CC**», con la composizione (comprese le associazioni di rappresentanza) e il
+regolamento di funzionamento. Soggetto, procedura e **tempi**: per la lettera del §6 è il codice
+3. Ma la rete non esiste ancora, e il §7.1 mette i rinvii fra i falsi positivi.
+
+**Deciso: codice 2.** Il codice 3 del §6 è «come 2, più…», e il codice 2 chiede una misura che
+dica *chi fa che cosa*: una misura la cui esecuzione è interamente futura dice *chi dovrà fare
+che cosa*.
+
+⚠️ **E la ragione che pesa più della lettera del §6:** su questo corpus la quasi totalità dei
+piani promette. Se la scala assegnasse il massimo a una promessa con una scadenza, premierebbe
+la qualità della **redazione** invece di quella della **pianificazione**, e la variabile
+dipendente finirebbe per misurare quanto bene un comune scrive i propri impegni.
+
+> **Regola nuova, da portare nel codebook.** `misura_programmata`: una misura con soggetto
+> responsabile, procedura **e** termine, la cui esecuzione è futura, vale **2** — mai 3, perché
+> non è operante; mai 1, perché il rinvio è delimitato e il contenuto non è lasciato da definire.
+> Il discriminante con F1 è se sia rinviato il **contenuto** (F1, codice 1) o soltanto
+> l'**esecuzione** (misura programmata, codice 2). *Caso d'origine:* la rete di supporto di
+> Pescara.
+
+## Che cosa cambia nel quadro
+
+Pescara scende da 16 a 15, Taranto da 14 a 13, Lecce resta 14 — un codice sale e nessuno scende
+fra i requisiti. Le confidenze salgono: Lecce da bassa a media, Taranto da media a media-alta,
+perché i codici che poggiavano su conteggi non letti ora poggiano su letture.
