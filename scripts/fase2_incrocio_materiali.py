@@ -122,7 +122,14 @@ def main():
             nei_mat = ('prodotto' if k in prod else
                        ('non rilevato' if mat_c == 'si' else
                         'non valutabile (materiali %s)' % mat_c))
-            if v2 in ATTUATO and k not in prod:
+            if v2 in ATTUATO and k in prod:
+                # ⚠️ Il caso piu' forte possibile, e la prima versione di
+                # questo script NON lo stampava: cadeva nel ramo finale e
+                # veniva saltato. Il controllo scritto per non perdere la
+                # catena chiusa perdeva proprio quella completa.
+                lettura = ('✅✅ **CATENA PIENA**: il piano lo dichiara '
+                           'ATTUATO e i materiali lo confermano prodotto')
+            elif v2 in ATTUATO and k not in prod:
                 lettura = ('⚠️ il piano lo dichiara ATTUATO e i materiali non '
                            'lo trovano: va declassato o dichiarato')
             elif k in prod and v2 in PRESCRITTO:

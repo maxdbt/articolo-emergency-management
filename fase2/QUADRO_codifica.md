@@ -2,7 +2,7 @@
 
 **GENERATO** da `scripts/fase2_quadro.py`: non si modifica a mano, si modificano i JSON in `fase2/codifica/` e si rigenera.
 
-Comuni codificati: **28**.
+Comuni codificati: **29**.
 
 > ⚠️ **La somma e' non pesata e i `nr` sono esclusi, non contati come zero.** Un `nr` dice che non abbiamo guardato, non che il comune
 > non ha fatto: sommarlo come zero gli attribuirebbe un deficit nostro, che e' R11. La colonna `su` dichiara su quanti campi la
@@ -12,6 +12,7 @@ Comuni codificati: **28**.
 
 | comune | anno | p/p | F1 | coordiname | reti_suppo | dati | censimento | informazio | piano_comu | formazione | valutazion | somma | su |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Trento | 2025 | 2025 | 2 | 3 | 1 | 3 | 2 | 3 | 2 | 2 | 2 | **18** | 8 |
 | Genova | 2026 | post | 2 | 2 | 1 | 3 | 2 | 2 | 3 | 2 | 2 | **17** | 8 |
 | La Spezia | 2026 | post | 0 | 2 | 2 | 1 | 2 | 2 | 3 | 2 | 3 | **17** | 8 |
 | Ascoli Piceno | 2025 | pre | 1 | 2 | 0 | 3 | 1 | 2 | 2 | 3 | 3 | **16** | 8 |
@@ -70,6 +71,7 @@ Comuni codificati: **28**.
 | Roma | 2 | 2 | 2 | 2 | **8** |
 | Taranto | 1 | 2 | 2 | 1 | **6** |
 | Torino | 1 | 2 | 2 | 2 | **7** |
+| Trento | 3 | 3 | 2 | 2 | **10** |
 | Trieste | 0 | 1 | 2 | 0 | **3** |
 | Venezia | 1 | 2 | 1 | 1 | **5** |
 | Vibo Valentia | nr | nr | nr | nr | - |
@@ -105,6 +107,7 @@ Comuni codificati: **28**.
 | Roma | pr | as | as | as | as | pr | as | as | 2 |
 | Taranto | as | as | as | as | as | pr | pr | as | 2 |
 | Torino | as | as | as | as | as | pr | as | as | 1 |
+| Trento | pa | as | as | as | as | pr | as | as | 2 |
 | Trieste | as | as | as | as | as | as | as | as | 0 |
 | Venezia | as | as | as | as | as | pr | as | as | 1 |
 | Vibo Valentia | nr | nr | nr | nr | nr | nr | nr | nr | 0 |
@@ -138,6 +141,7 @@ Comuni codificati: **28**.
 | Roma | 1 | 1 | 1 | 1 | 2 | **6** | 5 |
 | Taranto | 1 | 0 | 1 | 1 | 1 | **4** | 4 |
 | Torino | 2 | 1 | 1 | 1 | 2 | **7** | 5 |
+| Trento | 3 | 2 | 1 | 0 | 2 | **8** | 4 |
 | Trieste | 0 | 0 | 0 | 0 | 0 | **0** | 0 |
 | Venezia | 1 | 0 | 0 | 0 | 1 | **2** | 2 |
 | Vibo Valentia | nr | nr | nr | nr | nr | - | 0 |
@@ -171,6 +175,7 @@ Comuni codificati: **28**.
 | Roma | 2128 | 53% | media | no |
 | Taranto | 918 | 61% | media | no |
 | Torino | 572 | 55% | media | no |
+| Trento | 197 | 76% | alta | no |
 | Trieste | 59 | 17% | alta | si |
 | Venezia | 549 | 38% | bassa | no |
 | Vibo Valentia | 3 | 67% | alta | nr |

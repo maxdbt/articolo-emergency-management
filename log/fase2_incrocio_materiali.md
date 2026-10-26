@@ -53,7 +53,9 @@ compare in questa tabella la prescrive e non la produce, o la produce e non lo a
 | Taranto | `fmt_lingua_straniera` | prescritto | non valutabile (materiali no) | prescritto e non riscontrato fra i materiali |
 | Taranto | `fmt_pittogrammi` | prescritto | non valutabile (materiali no) | prescritto e non riscontrato fra i materiali |
 | Torino | `fmt_lingua_straniera` | prescritto | non valutabile (materiali no) | prescritto e non riscontrato fra i materiali |
+| Trento | `fmt_lis` | prescritto_attuato | prodotto | ✅✅ **CATENA PIENA**: il piano lo dichiara ATTUATO e i materiali lo confermano prodotto |
+| Trento | `fmt_lingua_straniera` | prescritto | prodotto | ✅ prescritto nel piano E prodotto: e la catena chiusa |
 | Venezia | `fmt_lingua_straniera` | prescritto | non valutabile (materiali no) | prescritto e non riscontrato fra i materiali |
 
-Righe: **28**.
+Righe: **30**.
 
