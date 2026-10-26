@@ -102,7 +102,7 @@ Comuni codificati: **28**.
 | Pesaro | as | as | as | as | as | pr | as | as | 1 |
 | Pescara | as | as | as | as | as | pr | as | as | 1 |
 | Rieti | as | as | as | as | as | as | as | as | 0 |
-| Roma | pa | as | as | as | as | pr | as | as | 2 |
+| Roma | pr | as | as | as | as | pr | as | as | 2 |
 | Taranto | as | as | as | as | as | pr | pr | as | 2 |
 | Torino | as | as | as | as | as | pr | as | as | 1 |
 | Trieste | as | as | as | as | as | as | as | as | 0 |
@@ -135,7 +135,7 @@ Comuni codificati: **28**.
 | Pesaro | 0 | 0 | 0 | 0 | 0 | **0** | 0 |
 | Pescara | 1 | 1 | 1 | 1 | 1 | **5** | 5 |
 | Rieti | 0 | 1 | 0 | 0 | 1 | **2** | 2 |
-| Roma | 1 | 2 | 1 | 1 | 2 | **7** | 5 |
+| Roma | 1 | 1 | 1 | 1 | 2 | **6** | 5 |
 | Taranto | 1 | 0 | 1 | 1 | 1 | **4** | 4 |
 | Torino | 2 | 1 | 1 | 1 | 2 | **7** | 5 |
 | Trieste | 0 | 0 | 0 | 0 | 0 | **0** | 0 |

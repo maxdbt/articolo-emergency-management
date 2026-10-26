@@ -1,5 +1,26 @@
 # Runbook — che cosa resta da fare, e perché va fatto in locale
 
+## ⚠️ PRIORITA' AGGIUNTA IL 26/10/2026: Trento
+
+Trento e' **l'unico dei 109 comuni che ha prodotto materiali in LIS**: otto video sul piano di
+protezione civile, pubblicati il 19/11/2025, realizzati con l'**ENS** e il Tavolo Graziella
+Anesi, registrati in Fase 1 con otto URL (`materiali_tipo = opuscolo|video|lis|lingua_straniera`).
+Ha anche `coinvolgimento_disabili = 2`, uno dei quattro piu' alti del campione.
+
+**E non e' ancora codificato in Fase 2**, benche' i suoi 198 pagine di piano siano in cache e
+leggibili. E' il caso piu' importante dei 66 restanti, per due ragioni:
+
+1. e' il solo comune in cui si puo' verificare se il piano **prescriva** il formato che il
+   comune **produce**, cioe' se la catena si chiuda. Su 24 comuni codificati la catena si
+   chiude una volta sola, e per la lingua straniera;
+2. con `coinvolgimento = 2` e materiali in LIS realizzati **con l'ENS**, e' il candidato piu'
+   forte alla cella «processo presente + contenuto ricco» della tabella del §1 — la sola cella
+   del disegno che nessun caso ha ancora occupato.
+
+Il controllo che mancava e' ora in `scripts/fase2_incrocio_materiali.py` (voce 43 dei difetti).
+
+---
+
 ## Stato al 24 ottobre 2026 — la Fase 2 e' cominciata
 
 **Il decreto e' stato verificato sulla fonte** (23/10) e il codebook di Fase 2 e' alla

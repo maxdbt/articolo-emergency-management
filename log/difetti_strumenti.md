@@ -1803,3 +1803,61 @@ riemerge bisogna tornare indietro a chiedersi quali conclusioni poggiavano su di
 rapporto del codificatore cieco elencava quattro difetti; ne avevo corretti tre lo stesso
 giorno e lasciato questo perche' sembrava il meno grave. Era il meno grave e si e' preso un
 verbale.
+
+---
+
+### 43. ⚠️ Avevo confrontato la Fase 2 con se stessa
+
+*26 ottobre 2026, su segnalazione dell'utente: «mi sembra che ci siano anche Trento e La
+Spezia che hanno contenuti LIS».*
+
+Avevo scritto, codificando Roma, che i suoi video in LIS erano «il primo formato accessibile
+attuato del corpus» e che Roma era «l'unico comune in cui un gruppo -- le persone sorde -- ha
+sia il nome sia il canale». **Entrambe le affermazioni erano false**, e l'errore non e' di
+lettura: avevo confrontato Roma soltanto dentro i 24 record di Fase 2, **dimenticando che la
+Fase 1 ha una rilevazione dei MATERIALI che misura esattamente gli stessi formati.**
+
+Il dato era in archivio da due settimane. Il record di Trento ha
+`materiali_tipo = opuscolo|video|lis|lingua_straniera`, `materiali_n = 8`, l'URL della pagina
+comunale e gli otto URL dei video: **otto video in Lingua dei segni italiana sul piano di
+protezione civile**, pubblicati il 19/11/2025, realizzati con l'**ENS** e il Tavolo Graziella
+Anesi. E il verbale di quel record dice, alla lettera, che e' l'«**unico lis dei 109**».
+
+#### Che cosa ha prodotto l'errore, oltre a due frasi sbagliate
+
+Su Roma `fmt_lis` era stato codificato **`prescritto_attuato`** perche' il piano elenca i
+«video LIS» fra i canali «attivati dal DPC di Roma Capitale». Ma la rilevazione dei materiali
+della Fase 1 su Roma dice: «*Non risultano versioni LIS, easy-to-read, CAA o braille*», e
+aggiunge che la verifica non era esercitabile perche' i due PDF rispondevano **503**.
+
+Quindi: il piano dichiara il canale, i materiali non lo trovano, e la ricerca dei materiali
+era a sua volta impedita. ⚠️ **`prescritto_attuato` affermava piu' di quanto fosse
+verificato**, ed e' lo stesso difetto -- valorizzare cio' che non si e' visto -- che la v1.27
+ha vietato per i materiali di cui si ha solo il resoconto. Corretto a `prescritto`, e
+`tipo_uditiva` da 2 a 1.
+
+#### La correzione dello strumento
+
+`scripts/fase2_incrocio_materiali.py` incrocia i formati del PIANO (Fase 2) con quelli
+PRODOTTI (Fase 1) e stampa le discrepanze. Le due fasi restano separate -- il piano che
+prescrive non e' il comune che produce, ed e' per questo che i dati stanno in campi diversi --
+ma **un'affermazione del tipo «questo comune e' l'unico che ha la LIS» attraversa le due fasi,
+e ora c'e' un controllo che la verifica su entrambe.**
+
+#### E il risultato che l'incrocio consegna, che e' migliore della frase sbagliata
+
+| | |
+|---|---|
+| comuni su 109 che hanno **prodotto** un formato accessibile | **7** |
+| di questi, con la **LIS** | **1**, Trento, con otto video realizzati con l'ENS |
+| gli altri sei | soltanto `lingua_straniera` |
+| catene chiuse fra i 24 comuni codificati — il piano lo prescrive **e** il comune lo produce | **1**, e per il formato meno impegnativo: Roma, lingua straniera |
+
+**Mai per LIS, CAA, braille, sottotitoli o easy-to-read.** Dodici righe di discrepanza su
+Ancona, La Spezia, Lecce, Roma e Taranto dicono la stessa cosa: prescritto nel piano, non
+riscontrato fra i materiali.
+
+*Lezione:* un dataset diviso in fasi invita a ragionare per fase, e le affermazioni di
+unicita' sono proprio quelle che non si possono fare dentro una fase sola. ⚠️ **E l'ha visto
+l'utente, non il mio controllo**: Trento non e' ancora codificato in Fase 2 e per questo non
+era nel quadro che avevo davanti. Il quadro non e' il dataset.

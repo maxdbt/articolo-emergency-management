@@ -5,7 +5,6 @@
  "piano_anno": "2024",
  "piano_pre_post_2025": "pre",
  "coinvolgimento_disabili_fase1": 0,
-
  "fase2_eleggibile": "si",
  "fonte_contenuto": "piano_completo",
  "livello_documento": "comunale",
@@ -17,59 +16,128 @@
  "codificatore": "Opus 5 (primo codificatore)",
  "data_codifica": "2026-10-25",
  "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
-
  "reperto_principale": {
-  "titolo": "I video in LIS fra i canali informativi ATTIVATI: il primo formato accessibile attuato del corpus",
-  "citazione": {"pagina": 268, "file": "Roma_2024_03_PPC20242RischioIdraulico", "testo": "i principali comportamenti di prevenzione e di autoprotezione, nonche' sulla possibile evoluzione degli eventi attesi, utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)"},
-  "perche_conta": "⚠️ Su 25 comuni codificati e' il PRIMO caso in cui un formato accessibile non e' prescritto per il futuro ma elencato fra i canali «attivati». Tutti gli altri comuni che nominano la LIS -- Ancona, La Spezia -- la pongono al futuro deontico o come misura da realizzare. Qui i video in LIS stanno nell'elenco operativo dei mezzi con cui si informa la popolazione durante una fase di allerta.",
+  "titolo": "I video in LIS fra i canali informativi dichiarati attivi, e la Fase 1 dice che non ci sono",
+  "citazione": {
+   "pagina": 268,
+   "file": "Roma_2024_03_PPC20242RischioIdraulico",
+   "testo": "i principali comportamenti di prevenzione e di autoprotezione, nonche' sulla possibile evoluzione degli eventi attesi, utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)"
+  },
+  "perche_conta": "⚠️ RISCRITTO IL 26/10. Il valore di questo passo non e' che Roma attui la LIS -- non lo sappiamo e la Fase 1 suggerisce il contrario -- ma che il piano AFFERMI un canale che la rilevazione dei materiali non trova. E' una discrepanza fra cio' che un piano dichiara di avere e cio' che e' verificabile dall'esterno, e come tale e' un reperto sulla trasparenza, non sull'accessibilita'. ⚠️ Va trattata con cautela nei due sensi: i materiali di Roma erano in 503 al momento della rilevazione, quindi l'assenza riscontrata in Fase 1 e' a sua volta non conclusiva (R11). La formulazione corretta e': il piano dichiara i video LIS fra i canali attivi; noi non li abbiamo trovati; nessuna delle due cose chiude la questione.",
   "limite": "⚠️ Non abbiamo l'artefatto: i video non sono fra i documenti acquisiti, e la v1.27 del codebook di Fase 1 prescrive che quando l'unica evidenza e' il resoconto di un prodotto i campi di accessibilita' del materiale restino NON ACCERTATI. Qui l'evidenza e' piu' forte di un resoconto -- e' il piano stesso che dichiara il canale attivo -- ma resta una dichiarazione del comune su se stesso, e come tale va riportata."
  },
-
  "obiettivi": {
-  "ob_accessibilita_informazioni": {"codice": 2, "motivo": "I video in LIS fra i canali attivati, piu' tre 'comprensibile' e quattro 'comportamenti corretti'. E' un canale individuato e nominato dentro una procedura di fase: soggetto (il DPC di Roma Capitale) e mezzo. ⚠️ Non 3: un solo formato su otto, nessun riferimento alle Linee guida sull'accessibilita' ne' alla legge 4/2004, e i 10 riscontri di 'accessibilita' su 2.128 pagine non sono stati verificati.", "citazioni": [{"pagina": 268, "file": "Roma_2024_03_PPC20242RischioIdraulico", "testo": "utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)"}]},
-  "ob_applicabilita_misure": {"codice": 2, "motivo": "600 riscontri su 467 pagine, il valore assoluto piu' alto del corpus, con 211 'assistenza alla popolazione'. ⚠️ Solo CINQUE 'non autosufficient*' su 2.128 pagine: in rapporto alla mole, le persone con specifiche necessita' quasi non compaiono nelle procedure. Non 3.", "citazioni": []},
-  "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "278 riscontri con accoglienza (171), ricovero (30), alloggio (30). Non 3: nessun attributo di accessibilita' sulle strutture, e due soli 'sollevatore' su 2.128 pagine.", "citazioni": []},
-  "ob_continuita_terapeutica": {"codice": 2, "motivo": "26 riscontri con farmaci (21), piu' elettromedical* (3), salvavita (3) e supporto tecnologico (2) fra i tipi: il tema e' presente come categoria di pianificazione. Non 3: nessuna procedura con responsabile o tempi, nessun protocollo terapeutico.", "citazioni": []}
+  "ob_accessibilita_informazioni": {
+   "codice": 2,
+   "motivo": "I video in LIS fra i canali attivati, piu' tre 'comprensibile' e quattro 'comportamenti corretti'. E' un canale individuato e nominato dentro una procedura di fase: soggetto (il DPC di Roma Capitale) e mezzo. ⚠️ Non 3: un solo formato su otto, nessun riferimento alle Linee guida sull'accessibilita' ne' alla legge 4/2004, e i 10 riscontri di 'accessibilita' su 2.128 pagine non sono stati verificati.",
+   "citazioni": [
+    {
+     "pagina": 268,
+     "file": "Roma_2024_03_PPC20242RischioIdraulico",
+     "testo": "utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)"
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "600 riscontri su 467 pagine, il valore assoluto piu' alto del corpus, con 211 'assistenza alla popolazione'. ⚠️ Solo CINQUE 'non autosufficient*' su 2.128 pagine: in rapporto alla mole, le persone con specifiche necessita' quasi non compaiono nelle procedure. Non 3.",
+   "citazioni": []
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "278 riscontri con accoglienza (171), ricovero (30), alloggio (30). Non 3: nessun attributo di accessibilita' sulle strutture, e due soli 'sollevatore' su 2.128 pagine.",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 2,
+   "motivo": "26 riscontri con farmaci (21), piu' elettromedical* (3), salvavita (3) e supporto tecnologico (2) fra i tipi: il tema e' presente come categoria di pianificazione. Non 3: nessuna procedura con responsabile o tempi, nessun protocollo terapeutico.",
+   "citazioni": []
+  }
  },
-
  "requisiti": {
   "req_coordinamento": {
    "codice": 2,
-   "componenti_decreto_nominate": ["servizio_sanitario_territoriale", "servizi_sociali", "enti_terzo_settore"],
+   "componenti_decreto_nominate": [
+    "servizio_sanitario_territoriale",
+    "servizi_sociali",
+    "enti_terzo_settore"
+   ],
    "motivo": "647 riscontri, il massimo assoluto del corpus, con il terzo settore nominato 47 volte -- il valore piu' alto -- piu' assistenza sociale (50) e servizi sociali (20). Tre componenti su cinque. Non 3: non risulta il coordinamento locale del §2.1.2 come organismo, ne' le associazioni di rappresentanza, ne' MMG o pediatri. ⚠️ I conteggi vanno letti sulla mole: 647 riscontri su 2.128 pagine sono 0,30 per pagina, meno della densita' di comuni molto piu' piccoli.",
    "citazioni": []
   },
-  "req_reti_supporto": {"codice": 0, "motivo": "⚠️ FALSO POSITIVO SMONTATO, e vale per tutti e tre i riscontri di «reti di supporto»: non sono reti sociali ma «una banca dati geografici sulle reti di supporto alla gestione dell'emergenza», cioe' le reti dei SERVIZI ESSENZIALI -- acqua, luce, gas -- censite tramite le aziende erogatrici. Il passo e' ripetuto identico in tre volumi di rischio, che e' il motivo dei tre riscontri. Restano 67 'prossimita' geografici e un 'vicinato'. Zero documentato.", "citazioni": [{"pagina": 111, "file": "Roma_2024_01_PPC20241InformazioneGenerale", "testo": "Acquisisce informazioni sulle caratteristiche e criticita' delle forniture di servizi essenziali tramite le aziende erogatrici e predispone una banca dati geografici sulle reti di supporto alla gestione dell'emergenza"}]},
-  "req_dati": {"codice": 1, "motivo": "57 riscontri, ma 30 sono 'banca dati' che nei passi letti riguardano i servizi essenziali e la cartografia, 17 'censimento della popolazione' nei passi letti riferito agli evacuati, quattro 'privacy'. ⚠️ Nessun passo letto collega l'acquisizione di dati alle persone con specifiche necessita'. Il codice va riaperto: su 57 riscontri una verifica esaustiva potrebbe trovare altro.", "citazioni": []},
-  "req_censimento_risorse": {"codice": 1, "motivo": "16 riscontri su 2.128 pagine: strutture alberghiere (10), RSA (3), case di riposo (1) e DUE 'sollevatore'. ⚠️ E' la densita' piu' bassa del corpus, e nessuna delle tre categorie del §2.3 e' censita nella forma richiesta: nessun attributo di assenza di barriere, nessun mezzo accessibile, nessuna capacita' per alta intensita' di sostegno. I due 'sollevatore' non sono verificati come risorsa censita.", "citazioni": []},
-  "req_informazione_sul_piano": {"codice": 2, "motivo": "128 riscontri con 'diffusione del piano', 'conoscenza del piano', 'pubblicato sul sito' (5), sito istituzionale (14), segnaletica (16). Gli 84 'scuole' non sono verificati come diffusione. Non 3: nessun riferimento alle Linee guida sull'accessibilita' ne' alla legge 4/2004 che il §2.4 richiama.", "citazioni": []},
-  "req_piano_comunicazione": {"codice": 2, "motivo": "315 riscontri con allertamento (114), informazione alla popolazione (94), ufficio stampa (45), social (38). ⚠️ Non 3: nessun documento specifico risulta, e il termine 'piano di comunicazione' non compare mai su 2.128 pagine, cosa notevole per una struttura comunicativa di questa ampiezza.", "citazioni": []},
-  "req_formazione_esercitazioni": {"codice": 2, "motivo": "143 riscontri con formazione (104) ed esercitazioni (25+9). ⚠️ Nessun passo letto collega formazione o esercitazioni alle persone con disabilita': F3 non soddisfatto, e su 104 riscontri di 'formazione' la verifica non e' esaustiva.", "citazioni": []},
-  "req_valutazione_necessita": {"codice": 2, "motivo": "Nove 'triage' su 2.128 pagine piu' 150 'presidio' non qualificato. Il triage e' l'elemento del §4 presente; mancano la SVEI (piano del 2024, DPCM del 2019), il presidio sociosanitario collocato nelle aree, gli infermieri e gli assistenti sociali. R9: 2 e non 3.", "citazioni": []}
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "⚠️ FALSO POSITIVO SMONTATO, e vale per tutti e tre i riscontri di «reti di supporto»: non sono reti sociali ma «una banca dati geografici sulle reti di supporto alla gestione dell'emergenza», cioe' le reti dei SERVIZI ESSENZIALI -- acqua, luce, gas -- censite tramite le aziende erogatrici. Il passo e' ripetuto identico in tre volumi di rischio, che e' il motivo dei tre riscontri. Restano 67 'prossimita' geografici e un 'vicinato'. Zero documentato.",
+   "citazioni": [
+    {
+     "pagina": 111,
+     "file": "Roma_2024_01_PPC20241InformazioneGenerale",
+     "testo": "Acquisisce informazioni sulle caratteristiche e criticita' delle forniture di servizi essenziali tramite le aziende erogatrici e predispone una banca dati geografici sulle reti di supporto alla gestione dell'emergenza"
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "57 riscontri, ma 30 sono 'banca dati' che nei passi letti riguardano i servizi essenziali e la cartografia, 17 'censimento della popolazione' nei passi letti riferito agli evacuati, quattro 'privacy'. ⚠️ Nessun passo letto collega l'acquisizione di dati alle persone con specifiche necessita'. Il codice va riaperto: su 57 riscontri una verifica esaustiva potrebbe trovare altro.",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "16 riscontri su 2.128 pagine: strutture alberghiere (10), RSA (3), case di riposo (1) e DUE 'sollevatore'. ⚠️ E' la densita' piu' bassa del corpus, e nessuna delle tre categorie del §2.3 e' censita nella forma richiesta: nessun attributo di assenza di barriere, nessun mezzo accessibile, nessuna capacita' per alta intensita' di sostegno. I due 'sollevatore' non sono verificati come risorsa censita.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 2,
+   "motivo": "128 riscontri con 'diffusione del piano', 'conoscenza del piano', 'pubblicato sul sito' (5), sito istituzionale (14), segnaletica (16). Gli 84 'scuole' non sono verificati come diffusione. Non 3: nessun riferimento alle Linee guida sull'accessibilita' ne' alla legge 4/2004 che il §2.4 richiama.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 2,
+   "motivo": "315 riscontri con allertamento (114), informazione alla popolazione (94), ufficio stampa (45), social (38). ⚠️ Non 3: nessun documento specifico risulta, e il termine 'piano di comunicazione' non compare mai su 2.128 pagine, cosa notevole per una struttura comunicativa di questa ampiezza.",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 2,
+   "motivo": "143 riscontri con formazione (104) ed esercitazioni (25+9). ⚠️ Nessun passo letto collega formazione o esercitazioni alle persone con disabilita': F3 non soddisfatto, e su 104 riscontri di 'formazione' la verifica non e' esaustiva.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 2,
+   "motivo": "Nove 'triage' su 2.128 pagine piu' 150 'presidio' non qualificato. Il triage e' l'elemento del §4 presente; mancano la SVEI (piano del 2024, DPCM del 2019), il presidio sociosanitario collocato nelle aree, gli infermieri e gli assistenti sociali. R9: 2 e non 3.",
+   "citazioni": []
+  }
  },
-
  "formati": {
-  "fmt_lis": "prescritto_attuato",
-  "fmt_sottotitoli": "assente", "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente", "fmt_braille": "assente",
-  "fmt_lingua_straniera": "prescritto", "fmt_pittogrammi": "assente",
+  "fmt_lis": "prescritto",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto",
+  "fmt_pittogrammi": "assente",
   "fmt_segnale_sonoro": "assente",
-  "note": "⚠️ Il PRIMO `prescritto_attuato` del corpus su 25 comuni, e insieme sei formati su otto assenti. Roma nomina le persone SORDE sette volte -- il valore piu' alto del corpus -- e ha i video in LIS; e non ha sottotitoli, ne' braille, ne' CAA, ne' easy to read, ne' segnale sonoro, su 2.128 pagine. Il canale esiste per un gruppo e per uno solo. I sei 'sirena' non sono verificati come formato mirato."
+  "note": "⚠️ CORREZIONE DEL 26/10/2026, su segnalazione dell'utente. Avevo codificato `fmt_lis = prescritto_attuato` e scritto che Roma era «il primo formato accessibile attuato del corpus» e «l'unico comune in cui un gruppo ha nome e canale». Sbagliato due volte.\n(1) Il codice scende a `prescritto`. Il piano elenca i «video LIS» fra i canali «attivati dal DPC di Roma Capitale», ma la rilevazione dei MATERIALI della Fase 1 su Roma dice l'opposto: «Non risultano versioni LIS, easy-to-read, CAA o braille», e aggiunge che la verifica non era esercitabile perche' i due PDF dei materiali rispondevano 503. Quindi non abbiamo l'artefatto, e la sola fonte e' l'autodichiarazione del piano. `prescritto_attuato` affermava piu' di quanto fosse verificato.\n(2) Roma NON e' l'unico comune con la LIS, e non e' nemmeno il piu' forte: TRENTO ha OTTO VIDEO IN LIS del piano di protezione civile, pubblicati il 19/11/2025 su una pagina dedicata, realizzati con l'ENS e il Tavolo Graziella Anesi, e il record di Fase 1 li registra come `materiali_tipo = opuscolo|video|lis|lingua_straniera` con `materiali_livello = opuscolo_dedicato` e otto URL. Quel record dice anche, alla lettera, che e' l'«unico lis dei 109». Trento non e' ancora codificato in Fase 2.\nGli altri sette formati restano assenti."
  },
-
  "tipi_disabilita": {
-  "tipo_motoria": 1, "tipo_uditiva": 2, "tipo_visiva": 1,
-  "tipo_intellettiva": 1, "tipo_sanitaria": 2, "tipi_ulteriori": [],
-  "note": "⚠️ Tutti e cinque nominati, e tipo_uditiva e' 2 perche' e' l'unico gruppo del corpus intero che ha NOME e CANALE insieme: sette riscontri di `sord*` e i video in LIS. E' l'unico caso in cui l'incrocio «gruppo nominato, canale presente» si chiude. tipo_sanitaria e' 2 su elettromedicali, salvavita e supporto tecnologico. Gli altri tre sono nominati una volta e senza canale."
+  "tipo_motoria": 1,
+  "tipo_uditiva": 1,
+  "tipo_visiva": 1,
+  "tipo_intellettiva": 1,
+  "tipo_sanitaria": 2,
+  "tipi_ulteriori": [],
+  "note": "Tutti e cinque i tipi nominati. ⚠️ CORRETTO IL 26/10: avevo scritto che tipo_uditiva era 2 perche' Roma era «l'unico gruppo del corpus intero con nome e canale insieme». Non e' vero -- Trento ha otto video in LIS del piano, verificati in Fase 1 con otto URL -- e su Roma il canale e' dichiarato dal piano e non riscontrato. tipo_uditiva scende a 1: sette riscontri di `sord*` sono il NOME del gruppo, e il canale resta non accertato."
  },
-
- "lessico_datato": {"presente": "no", "termini": []},
-
+ "lessico_datato": {
+  "presente": "no",
+  "termini": []
+ },
  "orientamento_misure": "misto",
  "testo_da_template": "no",
- "misure_rinviate": {"si_no": "no", "citazione": ""},
-
+ "misure_rinviate": {
+  "si_no": "no",
+  "citazione": ""
+ },
  "confidenza": "media",
  "ostacoli_tecnici": "nessuno",
- "note": "⚠️ Il caso piu' importante del lotto per una ragione sola: e' l'unico comune del corpus in cui un formato accessibile risulta ATTIVO e non prescritto, e l'unico in cui un gruppo -- le persone sorde -- ha sia il nome sia il canale. Tutto il resto e' il profilo modale su scala gigantesca: conteggi altissimi in valore assoluto e densita' per pagina fra le piu' basse, cinque soli 'non autosufficient*' su 2.128 pagine, il censimento delle risorse accessibili a 1. CONFIDENZA MEDIA e tre codici da riaprire (req_dati su 57 riscontri, req_formazione su 104, ob_accessibilita su 10 'accessibilita'): su un documento di 2.128 pagine con copertura della sonda al 53% ho letto una frazione dei passi, e i conteggi NON sono confrontabili con quelli dei piani piccoli senza normalizzare per pagina."
+ "note": "⚠️ CORRETTO IL 26/10 su segnalazione dell'utente: avevo presentato Roma come l'unico comune con un formato accessibile ATTIVO e l'unico con un gruppo che ha nome e canale. Entrambe le affermazioni erano sbagliate, e l'errore di metodo e' che avevo confrontato Roma soltanto dentro i 24 record di Fase 2, ignorando che la Fase 1 ha una rilevazione dei MATERIALI che registra i formati accessibili -- e che su Trento registra otto video in LIS. Quello che resta di Roma e' una discrepanza fra piano e materiali, che e' un reperto diverso e piu' debole. Tutto il resto e' il profilo modale su scala gigantesca: conteggi altissimi in valore assoluto e densita' per pagina fra le piu' basse, cinque soli 'non autosufficient*' su 2.128 pagine, il censimento delle risorse accessibili a 1. CONFIDENZA MEDIA e tre codici da riaprire (req_dati su 57 riscontri, req_formazione su 104, ob_accessibilita su 10 'accessibilita'): su un documento di 2.128 pagine con copertura della sonda al 53% ho letto una frazione dei passi, e i conteggi NON sono confrontabili con quelli dei piani piccoli senza normalizzare per pagina."
 }
