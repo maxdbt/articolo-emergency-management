@@ -1,7 +1,7 @@
 # Codebook della Fase 2 — BOZZA
 ### Valutazione del contenuto dei piani rispetto alle Indicazioni operative 2025
 
-**Versione 0.2 — BOZZA, non congelata** · 12 ottobre 2026; decreto verificato il 23 ottobre, **pilota su 10 piani il 24 ottobre**
+**Versione 0.3 — BOZZA, non congelata** · 12 ottobre 2026; decreto verificato il 23 ottobre, **pilota su 10 piani il 24 ottobre, 29 comuni codificati e riapertura degli undici codici aperti il 26 ottobre**
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
 > **Stato e avvertenza.** Scritta in una sessione **senza accesso di rete** (verbale in `log/blocco_rete_sessione_cloud.md`), quindi **nessun piano è stato aperto e il testo del decreto non è stato riletto**. L'impalcatura dei requisiti è ricavata dal §A.1 di `FASE1_piano_di_lavoro.md`, che li elenca, e dalle D.G.R. marchigiane documentate nel §7.5 del codebook di Fase 1. **Quel passo e’ stato fatto il 23 ottobre 2026** e le marcature **[DA VERIFICARE SUL DECRETO]** sono sciolte: il PDF ufficiale e’ stato scaricato da `protezionecivile.gov.it` e i §5.2, §5.3 e §5.3-bis sono rinumerati sull’articolato reale, con le citazioni verificate. ⚠️ **Resta vero tutto il resto dell’avvertenza: nessun piano e’ ancora stato letto**, e i §5.4-§5.7 non hanno visto un caso reale.
@@ -280,114 +280,201 @@ Unica scala 0-3 per tutti i requisiti e gli obiettivi, per rendere i punteggi so
 
 **Il codice 0 richiede che il piano sia stato letto per intero** sulle sezioni pertinenti. Se la lettura è parziale si usa `nr`, non 0. È la trasposizione della distinzione fra assenza documentata e assenza osservata del §3 della Fase 1.
 
+⚠️ **E il codice 0 richiede che la sonda sia esaustiva sul termine, non che il dossier copra
+tutte le pagine.** La sonda cerca ogni termine su ogni pagina: una copertura del dossier al 40%
+significa che il 60% delle pagine non contiene *nessuno* dei termini, non che non sia stato
+cercato. Lo 0 su un requisito i cui termini sono stati cercati su tutte le pagine è
+**documentato**; il `nr` resta per il documento che non c'è o non è leggibile.
+
+### 6.1 ⚠️ `misura_programmata`: soggetto, procedura e termine, con esecuzione futura
+
+*Regola nuova, 26 ottobre 2026. Caso d'origine nel registro del §10.*
+
+Un piano può disporre una misura che **non esiste ancora** e darsi i mezzi per farla: nominare
+il soggetto responsabile, descrivere la procedura, fissare un **termine**. Il §6 letteralmente
+la porterebbe a **3**, perché i «tempi» sono fra gli elementi che il codice 3 richiede. Il §7.1
+la porterebbe a **1**, perché è un rinvio.
+
+> **Vale 2.** Mai 3, perché il codice 3 è «come 2, più…» e il codice 2 chiede una misura che
+> dica *chi fa che cosa*: una misura la cui esecuzione è interamente futura dice *chi dovrà
+> fare che cosa*. Mai 1, perché il rinvio è delimitato e il contenuto non è lasciato da
+> definire.
+
+**Il discriminante con F1 è che cosa viene rinviato:**
+
+| | rinviato | codice |
+|---|---|---|
+| **F1, rinvio** | il **contenuto** — «le misure saranno definite in coordinamento con le associazioni» | **1** |
+| **misura programmata** | soltanto l'**esecuzione** — contenuto, soggetto e termine sono scritti | **2** |
+
+⚠️ **E la ragione che pesa più della lettera del §6, da dichiarare nel paper.** Su questo corpus
+la quasi totalità dei piani promette. Se la scala assegnasse il massimo a una promessa con una
+scadenza, premierebbe la qualità della **redazione** invece di quella della **pianificazione**,
+e la variabile dipendente finirebbe per misurare quanto bene un comune scrive i propri impegni.
+R9 esiste per questo.
+
 ---
 
-## 7. Lista nera dei falsi positivi — **riscritta sul pilota, 24 ottobre 2026**
+## 7. Lista nera dei falsi positivi — **29 comuni codificati, 26 ottobre 2026**
 
-*Le voci che seguono non sono previsioni: ognuna è stata trovata leggendo i dieci piani del
-pilota, e ciascuna porta il caso che l'ha prodotta. Sono raggruppate per **meccanismo**, perché
-il meccanismo è ciò che si ripresenterà sugli altri 66 comuni.*
+*Nessuna voce è una previsione: ognuna è stata trovata leggendo i piani, e porta il caso che
+l'ha prodotta. Sono raggruppate per **meccanismo**, perché è il meccanismo che si ripresenterà
+sui 65 comuni restanti.*
 
 ### 7.1 Il testo c'è, ma è di indirizzo e non di piano
 
 | Trappola | Perché non vale | Caso d'origine |
 |---|---|---|
-| Capitolo che descrive che cosa un piano **dovrebbe** contenere | Il tempo verbale lo dichiara: «si dovranno utilizzare», «dovranno essere creati», «è fortemente consigliato», «devono essere promosse iniziative». Nessun soggetto, nessuna procedura: **codice 1** | **Ancona**, pp. 238-244, sette pagine che citano perfino un autore |
-| Il capitolo di indirizzo elenca fra le **criticità** proprio ciò che manca | «la mancanza di un censimento territoriale», «l'assenza di una rete di supporto territoriale»: è una dichiarazione di assenza, e vale come reperto, non come requisito soddisfatto | **Ancona** p. 238 |
-| **Rinomina** della funzione di supporto suggerita e non fatta | «si suggerisce di utilizzare una differente definizione per tale funzione»: la rinomina da sola era già codice 1 nella v1.0 di questa lista, e ora è documentata | **Ancona** p. 239 |
-| Composizione di un organismo **regionale** letta come composizione del coordinamento comunale | L'elenco di quindici associazioni di Ancona è la Consulta regionale per la Disabilità istituita dalla L.R. Marche 18/1996, non il coordinamento di Ancona | **Ancona** p. 240 |
-| Il decreto **citato** fra le fonti o riassunto in una scheda | Citare l'atto non è recepirlo: serve la misura. ⚠️ Ma attenzione al rovescio: Genova cita il decreto **e** ne traduce il §2.1.2 in un compito numerato. La citazione non squalifica, semplicemente non basta | **Genova** pp. 4, 40, 87 |
-| Tassonomia dei tipi di disabilità **ripresa alla lettera** dal decreto | La Spezia riproduce l'elenco in cinque voci della premessa, «patologie con effetti invalidanti» compresa: è recepimento testuale, e va distinto dalle misure che il comune costruisce da sé | **La Spezia** p. 639 |
+| Capitolo che descrive che cosa un piano **dovrebbe** contenere | Il tempo verbale lo dichiara: «si dovranno utilizzare», «è fortemente consigliato», «devono essere promosse iniziative». Nessun soggetto, nessuna procedura: **codice 1** | sette pagine che citano perfino un autore |
+| Il capitolo di indirizzo elenca fra le **criticità** proprio ciò che manca | «la mancanza di un censimento territoriale», «l'assenza di una rete di supporto»: è una dichiarazione di assenza, e vale come reperto | lo stesso comune |
+| **Rinomina** della funzione di supporto suggerita e non fatta | «si suggerisce di utilizzare una differente definizione per tale funzione» | lo stesso comune |
+| Composizione di un organismo **regionale** letta come composizione del coordinamento comunale | un elenco di quindici associazioni era la Consulta regionale per la Disabilità istituita da una legge regionale del 1996 | lo stesso comune |
+| Il decreto **citato** fra le fonti o riassunto in una scheda | Citare l'atto non è recepirlo. ⚠️ Attenzione al rovescio: un comune cita il decreto **e** ne traduce il §2.1.2 in un compito numerato. La citazione non squalifica, semplicemente non basta | due comuni |
+| ⚠️ **La SVEI nell'elenco delle norme di riferimento** | Su due piani grandi l'unico riscontro di `svei` è dentro la bibliografia normativa, fra le direttive richiamate. È la forma più insidiosa della trappola precedente, perché il termine è specialistico e sembra una prova | due comuni, stessa pagina di elenco |
+| Tassonomia dei tipi di disabilità **ripresa alla lettera** dal decreto | va distinta dalle misure che il comune costruisce da sé | un comune riproduce l'elenco in cinque voci della premessa |
+| ⚠️ **Il piano riproduce la premessa del decreto sulla non esaustività** | «il lavoro non esaurisce la complessità legata alla vulnerabilità in emergenza» è quasi alla lettera la premessa dell'atto: è recepimento testuale e, su un piano del 2025, un indizio di data | un comune |
 
 ### 7.2 La parola c'è, ma significa un'altra cosa
 
-⚠️ **È la classe più numerosa, e la più facile da non vedere.** Su dieci comuni ha prodotto
-falsi positivi in quasi tutti i campi.
+⚠️ **È la classe più numerosa, e la più facile da non vedere.** Su 29 comuni ha prodotto falsi
+positivi in quasi tutti i campi. Dove il conteggio è alto, la via è
+`scripts/fase2_classifica.py`, che classifica **ogni** occorrenza per senso invece di
+campionarne tre.
 
-| Termine | Che cosa intercetta davvero | Caso |
+| Termine | Che cosa intercetta davvero | Misurato |
 |---|---|---|
-| `accessibilità` | **raggiungibilità viaria o informatica**: aree «accessibili anche con grandi veicoli», dati «accessible online». Era già l'avvertenza del §7.6 della Fase 1, ora confermata anche in inglese | **Genova** p. 31, **Trieste** pp. 40, 42 |
-| `prossimità` | **geografia e geologia**: eventi sismici «in prossimità del territorio comunale», la piezometrica della falda «in prossimità del piano campagna», navi nucleari «in prossimità del porto». ⚠️ Su Avellino tutti e 25 i riscontri | **Avellino**, **Napoli** p. 139, **Trieste** p. 12, **Pesaro** |
-| `presidio` | **presidio territoriale di monitoraggio** o **presidio ospedaliero**, non il presidio sociosanitario del §4. Su Genova 85 riscontri su 111, su Avellino 63 su 82 | **Genova** p. 146, **Avellino**, **Fermo** p. 138 |
-| `ossigeno` | **chimica della combustione** negli scenari di incendio boschivo e **inventari Seveso**: «vettore di ossigeno», «Ossigeno Gas liquefatto P4 Gas comburenti». Su Pesaro tutti e cinque i riscontri | **Pesaro** pp. 19, 22, 110, 156 |
-| `forma aggregata` | **comuni in forma associata** collegata al fondo regionale, non il dato aggregato del §2.2 | **La Spezia** p. 724 |
-| `AgID` | **governo del dato**: Codice dell'Amministrazione Digitale, principio once-only, interoperabilità, cloud qualificato. **Non** l'accessibilità della pubblicazione, che è ciò che il §2.4 richiama con le Linee guida del 10/1/2020 e la legge 4/2004 | **Genova** pp. 27, 125, 126 |
-| `visiva` | **identità visiva** della segnaletica | **Genova** p. 32 |
-| `deambulazione` | la difficoltà di deambulazione delle **autovetture** nell'acqua di ruscellamento | **Genova** p. 32 |
-| `garante` | il verbo **garantire**: «garantendolo alle fasce più deboli» | **Ascoli Piceno** p. 30 |
-| `campeggi`, `barriere architettoniche` | **consigli di comportamento al cittadino**: «in campeggio, durante il temporale, è bene ripararsi», «informati sulla dislocazione delle barriere architettoniche presenti nella tua zona». Non è ricognizione di risorse. Su Avellino 13 riscontri su 16 | **Avellino**, **Ascoli Piceno** pp. 9, 11, 16, 18 |
-| `registro`, `censimento della popolazione` | il registro dei **volontari** o dei **mezzi**, e il censimento della popolazione **evacuata**: non l'acquisizione di informazioni sulle persone con specifiche necessità | **Ascoli Piceno** pp. 10, 11, 20, **Napoli** |
-| `formazione` | la **formazione di ghiaccio** sulle strade, la **formazione delle squadre** di volontari | **Ancona** p. 226 |
+| `accessibilità` | **raggiungibilità viaria o informatica**: aree «accessibili anche con grandi veicoli», dati «accessible online», «maggiore accessibilità viabilistica» | su un piano **84 occorrenze su 137 (61%)** sono viarie e **2 (1,5%)** riguardano persone; su un altro **2 su 63** |
+| `prossimità` | **geografia e geologia**: eventi sismici «in prossimità del territorio», la piezometrica della falda, navi nucleari in prossimità del porto | su un comune **25 su 25**, su un altro **37 su 37** |
+| `presidio` | **presidio territoriale di monitoraggio** o **presidio ospedaliero**, non il presidio sociosanitario del §4 | 85 su 111, 63 su 82, 150 su 187 |
+| ⚠️ `presidio sanitario` | **una tipologia di struttura censita** nelle schede tecniche, con indirizzo, telefono e referente: «Presidio sanitario - Ambulatorio» | 64 occorrenze su un comune, tutte voci di scheda |
+| `banca dati` | **il database GIS del piano**, in CSV e shapefile | **28 su 41 (68%)**, e **zero** riferite a persone |
+| `formazione` | la **formazione di ghiaccio**, la **formazione delle squadre** di volontari, le **formazioni geologiche**, e la **formazione del personale di stabilimento** ai sensi dell'art. 20 Seveso | su un piano **1 occorrenza su 127** era in contesto di disabilità, ed era quella Seveso |
+| ⚠️ `pittogrammi` | i **pittogrammi di pericolo ADR** del trasporto di merci pericolose | **6 su 6** su un comune, **4 su 7** su un altro: due su due, è una regola |
+| `ossigeno` | **chimica della combustione** negli incendi boschivi e **inventari Seveso** | 5 su 5 su un comune |
+| `forma aggregata` | le **funzioni del CCS attivate in forma aggregata**, oppure i **comuni in forma associata** collegata al fondo regionale | quattro comuni |
+| `AgID` | **governo del dato**: CAD, principio once-only, interoperabilità, cloud qualificato. **Non** l'accessibilità della pubblicazione | un comune, 3 su 3 |
+| ⚠️ `CAA` | **Centri di Coordinamento d'Ambito**, che sostituiranno i COM. L'acronimo è identico a Comunicazione Aumentativa Alternativa | un piano provinciale |
+| ⚠️ `reti di prossimità` | la **riforma dell'assistenza sanitaria territoriale**: ospedali e case della comunità, telemedicina, PNRR | un comune |
+| ⚠️ `reti di supporto` | le **reti dei servizi essenziali** — acqua, luce, gas — censite tramite le aziende erogatrici | un comune, 3 su 3, passo ripetuto in tre volumi |
+| ⚠️ `automezzi attrezzati` | mezzi con **altoparlanti** che diffondono un messaggio preregistrato, non trasporto accessibile | un comune |
+| ⚠️ `specifiche necessità` | «le specifiche necessità **della popolazione**» di una circoscrizione, «specifiche necessità **tecnico-operative**». ⚠️ **Anche la formula chiave del decreto può essere un falso positivo** | un comune, 2 su 2 |
+| `privacy`, `dati personali` | una **dichiarazione generale** sul trattamento dei dati inseriti nel piano (RGPD), i dati dei **dispersi** nelle ricerche, la **schedatura dei beni culturali** | un comune, 4 su 4 |
+| `visiva` | **identità visiva** della segnaletica | un comune |
+| `deambulazione` | la difficoltà di deambulazione delle **autovetture** nell'acqua di ruscellamento | un comune |
+| `garante` | il verbo **garantire**: «garantendolo alle fasce più deboli» | un comune |
+| `campeggi`, `barriere architettoniche` | **consigli di comportamento al cittadino**: «in campeggio, durante il temporale», «informati sulla dislocazione delle barriere nella tua zona» | su un comune 13 su 16 |
+| `registro`, `censimento della popolazione` | il registro dei **volontari** o dei **mezzi**, e il censimento della popolazione **evacuata** | ricorrente su tutto il corpus |
+| `sirena` | un **toponimo**, oppure l'allarme generico non mirato | vedi §7.3 |
 
 ### 7.3 ⚠️ I nomi propri, e gli elenchi che li contengono
 
-**È il meccanismo più insidioso del pilota**, perché colpisce **in proporzione alla mole
-dell'allegato censuario** e quindi penalizza l'interpretazione proprio dei piani più
-documentati. Un piano di 473 pagine in gran parte di indirizzi e telefoni offre alla sonda
-centinaia di occorrenze che non sono contenuto.
+**È il meccanismo che colpisce in proporzione alla mole dell'allegato censuario**, e penalizza
+quindi l'interpretazione proprio dei piani più documentati.
 
-| Occorrenza | Che cos'è | Caso |
-|---|---|---|
-| `sirena` × 6 | **Corso Sirena**, un toponimo in un elenco di parrocchie. Senza la lettura dei passi, Napoli avrebbe avuto un formato di allerta sonoro che non ha | **Napoli** p. 174 |
-| `sms` | **S.M.S. = Scuola Media Statale** negli elenchi di edifici scolastici | **Napoli** p. 92 |
-| `soccorso` | **Parrocchia Santa Maria del Soccorso** | **Napoli** p. 173 |
-| `scuole` | **Via delle Scuole Pie** | **Napoli** p. 272 |
-| `formazione` | **Facoltà di Scienze della Formazione**, **Centro di Formazione Professionale** | **Napoli** p. 117, **Trieste** p. 32 |
-| `invalidi` | **ANMIC**, **ANICI**, **ANMIL**, **ANMIG**: le denominazioni delle associazioni | **Ancona** pp. 239, 240 |
-| `subnormali` | **«G.i.f.f.a.s. — Gruppo Italiano Famiglie Fanciulli Subnormali»** in un elenco di case di cura | **Napoli** p. 125 |
+| Occorrenza | Che cos'è |
+|---|---|
+| `sirena` × 6 | **Corso Sirena**, un toponimo in un elenco di parrocchie |
+| `sms` | **S.M.S. = Scuola Media Statale** negli elenchi di edifici scolastici |
+| `soccorso` | **Parrocchia Santa Maria del Soccorso** |
+| `scuole` | **Via delle Scuole Pie** |
+| `formazione` | **Facoltà di Scienze della Formazione**, **Centro di Formazione Professionale** |
+| ⚠️ `braille` | **LUNGADIGE BRAILLE**, una strada, nell'elenco dei cancelli viari. *Sarebbe stato il secondo formato accessibile del comune più accessibile del corpus* |
+| `invalidi` | **ANMIC**, **ANICI**, **ANMIL**, **ANMIG**: le denominazioni delle associazioni |
+| `subnormali` | **«Gruppo Italiano Famiglie Fanciulli Subnormali»** in un elenco di case di cura |
 
 > **La regola.** Un termine dentro la **denominazione di un ente, di una via o di una
-> struttura** non è lessico del piano, e non vale né come misura né come lessico datato. Vale
-> anche per il lessico datato in senso stretto: la denominazione del Giffas è autentica e
-> risale al 1958, ed è un documento della storia del lessico italiano della disabilità, non un
-> errore del comune del 2012 che la trascrive in un elenco di strutture.
->
-> ⚠️ **E un caso da arbitrare, non ancora deciso:** «contrassegno parcheggio **invalidi**» su
-> Fermo è la denominazione di un **istituto giuridico**, non di un ente. Se i nomi propri sono
-> esclusi, lo sono anche i nomi degli istituti? Per ora dichiarato nel record di Fermo con la
-> citazione e segnalato come aperto.
+> struttura** non è lessico del piano, e non vale né come misura né come lessico datato.
+
+### 7.3-bis ⚠️ La parola come nome di una funzione o di un campo
+
+*Classe nuova, trovata il 26/10 nella riapertura.* Non è un nome proprio e non è un senso
+diverso: è il termine usato come **etichetta di una struttura organizzativa o di un campo di un
+modulo**.
+
+- **`accessibilità` come nome di una funzione di supporto.** Un comune ha nel COC una
+  **«funzione Accessibilità e mobilità»**: il termine compare 137 volte perché è il nome di chi
+  lo esercita, e ogni procedura di fase lo ripete. Il conteggio misura l'organigramma, non la
+  misura.
+- **`Accessibilità port. Invalidi` e `n.disabili` come campi di una scheda.** Due comuni hanno
+  nelle schede delle strutture un campo che riguarda le persone con disabilità. ⚠️ **Il campo
+  che esiste non è il dato che c'è**: su uno dei due il campo è presente in 9 schede su 24 e non
+  risulta compilato in nessuna. Il codice si assegna sul dato, non sul modulo.
 
 ### 7.4 ⚠️ L'onere rovesciato sulla persona con disabilità
 
-La v1.0 di questa lista aveva già «*Aiuta i disabili e gli anziani del tuo edificio*» come
-misura rivolta a terzi. Il pilota ha trovato il **rovescio**, e merita una voce propria:
+La prima versione aveva già «*Aiuta i disabili e gli anziani del tuo edificio*» come misura
+rivolta a terzi. Il rovescio merita una voce propria:
 
-> **Fermo**, p. 35 del manuale di norme comportamentali, ripreso dalla campagna nazionale «Io
-> non rischio»: «*Se sei una persona con disabilità: **Crea una rete di supporto** che possa
-> aiutarti in caso di emergenza: familiari, vicini di casa, amici, colleghi, medico di base,
-> organizzazioni di volontariato, associazioni di rappresentanza*», e poi «*Organizza un
-> kit*», «*Chiedi al Comune o a un'associazione locale*».
+> Un manuale di norme comportamentali, ripreso dalla campagna nazionale «Io non rischio»:
+> «*Se sei una persona con disabilità: **Crea una rete di supporto** che possa aiutarti in caso
+> di emergenza*», e poi «*Organizza un kit*», «*Chiedi al Comune o a un'associazione locale*».
 
 Il §2.1.3 del decreto mette lo sviluppo delle reti di supporto in capo al **Comune**. Qui il
 compito è trasferito alla persona che la rete dovrebbe proteggere. **Non è una misura del
-comune**, è orientamento `autoprotettivo`, e vale **codice 1** sul requisito, mai 2.
-*E l'unica occorrenza di «rete di supporto» in tutto il piano di Fermo è questa.*
+comune**, è orientamento `autoprotettivo`, e vale **codice 1**, mai 2.
 
 ### 7.5 Dove la sonda non arriva, e come si dichiara
 
-| Situazione | Che cosa si fa |
+| Situazione | Che cosa si fa | Misurato |
+|---|---|---|
+| Il documento è **bilingue** | Quattro piani di un portale regionale hanno circa metà pagine per lingua. ⚠️ **Il denominatore va dimezzato** e la sonda va riaperta sul lessico dell'altra lingua prima di codificare uno 0 | 4 comuni |
+| ⚠️ Il documento è il piano **PROVINCIALE** | Non è il piano comunale: `fase2_eleggibile = no_parziale`, requisiti `nr`, e si valorizza `copertura_sovracomunale = si`. La sussidiarietà è una variabile dichiarata, non una fusione | **2 comuni su 94 hanno solo il provinciale; 8 hanno entrambi i livelli**, e per quelli ogni citazione va presa dal file comunale |
+| `piani/` **non contiene il piano** | I file di `piani/` hanno gli stessi URL di `materiali/`: sono volantini. Si codifica **`nr` su tutto**, non zero. `scripts/fase2_eleggibilita.py` batte questa condizione su tutto il corpus | 1 comune |
+| Il corpus è **parziale** | Un comune enumera 59 file di piano e ne abbiamo dieci: ogni zero è un **minimo dichiarato**, e il comune non entra in nessun conteggio di assenza | 1 comune, `confidenza = bassa` |
+| Allegati **non apribili** | `.p7m` e archivi non estratti: il codice resta a confidenza bassa e **va riaperto**, non chiuso | 1 comune |
+| ⚠️ Il testo è **mojibake** | Font privi di mappa `ToUnicode`: il documento estrae caratteri e non è leggibile. Vale `nr`, mai 0, e la colonna `quota_illeggibile` lo rende verificabile | 1 file su 698 |
+| ⚠️ Una **tabella densa** | Nelle schede tecniche l'estrazione perde la struttura delle celle: un conteggio automatico dei campi valorizzati confonde il dato con coordinate e numeri di telefono. **Non si misura**, si dichiara | 1 comune |
+
+### 7.6 ⚠️ Due campi quasi senza varianza, ora misurati su 25 comuni
+
+| Variabile | Distribuzione | Modale |
+|---|---|---|
+| `ob_applicabilita_misure` | 1:1 · **2:23** · 3:1 | **2 nel 92% dei casi** |
+| `req_piano_comunicazione` | 1:1 · **2:21** · 3:3 | 2 nell'84% |
+| `ob_sistemazione_alloggiativa` | 1:3 · **2:21** · 3:1 | 2 nell'84% |
+| `req_coordinamento` | 1:4 · **2:19** · 3:2 | 2 nel 76% |
+| `ob_accessibilita_informazioni` | 0:2 · **1:19** · 2:1 · 3:3 | 1 nel 76% |
+
+**La diagnosi del pilota è confermata e precisata.** `ob_applicabilita_misure` è praticamente
+costante: ogni piano di protezione civile ha misure di tutela con un soggetto e una procedura, e
+quasi nessuno le gradua fino a tempi e indicatori. *Decisione da prendere prima dell'analisi:*
+o si riscrive il criterio del 3 in modo raggiungibile, o si dichiara **requisito di soglia** e
+si tiene fuori dalla somma.
+
+Su `req_coordinamento` la variabile informativa non è il codice ma **`componenti_decreto_nominate`**,
+che va da 0 a 4 e distingue il COC generico dal coordinamento del §2.1.2.
+
+**I campi che discriminano bene**, e su cui la somma dovrebbe poggiare:
+`req_valutazione_necessita` (0:1 · 1:11 · 2:9 · 3:4), `req_dati` (0:2 · 1:15 · 2:3 · 3:5),
+`req_censimento_risorse` (0:2 · 1:12 · 2:11), `ob_continuita_terapeutica` (0:6 · 1:10 · 2:9).
+
+### 7.7 ⚠️ Il controllo che attraversa le due fasi
+
+*Aggiunto il 26/10 dopo un errore.* Il piano che **prescrive** un formato accessibile non è il
+comune che lo **produce**: i due dati stanno in fasi diverse, ed è giusto che ci stiano. Ma
+un'affermazione del tipo «*questo comune è l'unico che ha la LIS*» attraversa le due fasi, e
+dentro una fase sola non si può fare.
+
+`scripts/fase2_incrocio_materiali.py` incrocia i formati del §5.4 con `materiali_tipo` della
+Fase 1 e stampa le discrepanze. Esito su 29 comuni codificati e 109 rilevati:
+
+| | |
 |---|---|
-| Il documento è **bilingue** | I quattro piani del portale regionale FVG hanno circa metà pagine in italiano e metà in inglese (Trieste 29 e 30, Gorizia 20 e 27, Pordenone 20 e 22, Udine 25 e 20). ⚠️ **Il denominatore delle pagine va dimezzato**, altrimenti quei comuni appaiono grandi il doppio; e la sonda italiana va riaperta sul lessico inglese prima di codificare uno zero |
-| `piani/` **non contiene il piano** | Su **Lecco** i sei file di `piani/` hanno gli stessi URL dei sei di `materiali/`: sono volantini di norme di comportamento, 11 pagine. Si codifica **`nr` su tutto**, non zero: l'assenza è nostra. `scripts/fase2_eleggibilita.py` batte questa condizione su tutto il corpus, e Lecco è l'unico caso |
-| Allegati **non apribili** | Pesaro ha 26 `.p7m` e archivi il cui contenuto non è tutto in cache: il suo `req_censimento_risorse` resta a confidenza bassa e **va riaperto**, non chiuso |
-| Copertura della sonda bassa | Si dichiara nel record e si abbassa la `confidenza`. Su La Spezia la copertura è 39% su 1894 pagine e tre codici poggiano su conteggi di cui ho letto solo una parte dei passi: `confidenza = media-alta`, non alta |
+| comuni su 109 che hanno **prodotto** un formato accessibile | **7** |
+| di questi, con la **LIS** | **1**, con otto video realizzati con l'ENS |
+| gli altri sei | soltanto `lingua_straniera` |
+| **catene piene** — il piano lo dichiara attuato **e** i materiali lo confermano | **1**, e riguarda la LIS |
+| catene chiuse sulla lingua straniera | 3 |
+| celle formato-comune sui 25 codificati | **172 `assente`, 27 `prescritto`, 1 `prescritto_attuato`** |
 
-### 7.6 ⚠️ Due campi che nel pilota non hanno varianza
+⚠️ **Quell'ultima riga è il risultato della Fase 2 in una riga.** Su duecento celle, una sola
+registra un formato accessibile che esista.
 
-Non è una trappola della sonda ma un problema dello **strumento**, e va deciso prima della
-passata sui 76.
-
-- **`ob_applicabilita_misure` vale 2 in nove casi su nove.** Ogni piano di protezione civile
-  ha misure di tutela della popolazione con un soggetto e una procedura, e nessuno le gradua
-  fino a tempi e indicatori. Un campo costante non porta informazione: o si riscrive il
-  criterio del 3 in modo raggiungibile, o si dichiara come **requisito di soglia** e si tiene
-  fuori dalla somma.
-- **`req_coordinamento` vale 2 in sette casi su nove.** La causa è nota: il COC con una
-  funzione «sanità e assistenza sociale» esiste in ogni piano italiano dal Metodo Augustus, e
-  il codice 2 lo premia. ⚠️ **La variabile informativa non è il codice, è il campo
-  `componenti_decreto_nominate`**, che va da 0 (Trieste, Napoli) a 5 (Ancona, ma nel capitolo
-  di indirizzo). *Proposta:* portare quel conteggio a variabile propria e usarlo nell'analisi
-  al posto del codice, dichiarando il perché.
+⚠️ **E la regola che ne segue:** `prescritto_attuato` si assegna solo se l'artefatto è
+riscontrato **fuori dal piano**. L'autodichiarazione del piano — «fra i canali attivati» — non
+basta: su un comune il piano elencava i video LIS fra i canali attivi e la rilevazione dei
+materiali non ne trovava nessuno. Vale `prescritto`, e la discrepanza si dichiara: è un reperto
+sulla trasparenza, non sull'accessibilità.
 
 ---
 
