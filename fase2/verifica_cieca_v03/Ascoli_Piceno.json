@@ -1,0 +1,209 @@
+{
+  "comune": "Ascoli Piceno",
+  "codificatore": "Sonnet, secondo codificatore cieco, strumento v0.3, lotto A",
+  "data_codifica": "2026-10-27",
+  "codebook_versione": "0.3 (copia redatta)",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 2. L'obiettivo ha due oggetti e si codifica sul minore (R9). Contenuti del piano: l'accessibilita' e' dichiarata come dovere ('realmente un piano accessibile') e demandata a protocolli con 'stakeholder' ancora da sottoscrivere, senza soggetto ne' procedura per il formato del documento. Informazioni alla popolazione: messaggistica Municipium mirata sul profilo, ma al futuro ('consentira'') e senza termine, quindi non e' una misura programmata secondo 6.1. Manca dunque il criterio 2 sul primo oggetto. Non e' 0: contenuto dedicato esiste. Citazioni da Allegato 0 (pagina interna al file).",
+      "citazioni": [
+        {
+          "pagina": 3,
+          "testo": "va posta particolare attenzione affinché il piano sia realmente un piano accessibile, che si innesti in un sistema accessibile"
+        },
+        {
+          "pagina": 4,
+          "testo": "la predisposizione protocolli da sottoscrive con gli stakeholder del territorio finalizzati all’implementazione di occasioni capillari, e diffuse nel tempo, per promuovere una divulgazione accessibile dei contenuti del presente Piano"
+        }
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Codice 2 e non 1 ne' 3. Criterio 2 applicato: soggetto (Funzione Sanita', assistenza sociale e Veterinaria del COC) + procedura (verifica delle persone vulnerabili, contatto degli assistiti a domicilio, evacuazione coordinata con il volontariato, SVEI in accoglienza). Non e' 3: nessun tempo, indicatore o risorsa dedicata; gli allegati 6 e 8 sono modelli non compilati e valutarli come 'allegato attuativo' e' dubbio, quindi si scende (R9). Cautela: Allegato 4 p. 5 dichiara le azioni 'esemplificative ma non esaustive' che l'Amministrazione 'eventualmente puo' adottare' (testo da template regionale, F2).",
+      "citazioni": [
+        {
+          "pagina": 7,
+          "testo": "verifica la presenza delle persone vulnerabili nelle aree a rischio e si assicura che vengano messi in sicurezza"
+        },
+        {
+          "pagina": 10,
+          "testo": "coordina l’eventuale evacuazione degli assistiti in collaborazione con Organizzazioni di Volontariato locali"
+        },
+        {
+          "pagina": 10,
+          "testo": "contattare gli assistiti a domicilio, o loro familiari e supporta l’esecuzione dell’eventuale ordine di evacuazione"
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 2: la Funzione Sanita' 'concorre ai criteri di scelta' per la destinazione alloggiativa di chi ha disabilita' o specifiche necessita', ma non c'e' procedura ne' censimento di strutture accessibili; l'Allegato 6 e' una scheda vuota di rilevazione e dichiara che le aree di attesa sono 'per la maggior parte impraticabili' per queste persone. Non e' 0 perche' il tema e' nominato con un soggetto.",
+      "citazioni": [
+        {
+          "pagina": 10,
+          "testo": "l’idonea destinazione alloggiativa degli assistiti con disabilità o specifiche necessità"
+        },
+        {
+          "pagina": 2,
+          "testo": "Per le persone con disabilità, gli anziani, i bambini e le persone con specifiche necessità, legate a condizioni di salute particolari o altre esigenze, le aree di attesa sono per la maggior parte impraticabili"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 0 ne' 2. Esiste contenuto: la Safety Card prevede campi su farmaci, piano terapeutico, apparecchi elettromedicali, respirazione, e la Funzione Sanita' garantisce una farmacia di emergenza. Non e' 2: nessun soggetto responsabile di assicurare la continuita' terapeutica (la scheda e' compilata dalla persona e serve a informare il soccorritore), nessuna procedura di ripristino. Nel dubbio fra 1 e 2 si scende.",
+      "citazioni": [
+        {
+          "pagina": 2,
+          "testo": "le persone possono inserire informazioni relative ai farmaci che assumono (piano terapeutico), all’utilizzo di ausili, apparecchi elettromedicali"
+        },
+        {
+          "pagina": 10,
+          "testo": "la funzionalità di almeno una farmacia, che sia in propria sede se agibile o che venga allestita in una struttura provvisoria"
+        }
+      ]
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 0 ne' 2. Il COC ha la Funzione Sanita', assistenza sociale e Veterinaria, ma non e' costituito alcun 'coordinamento locale' ai sensi del 2.1.2 con composizione. L'unico cenno alla componente terzo settore e' un rinvio di contenuto (F1): le modalita' 'saranno stabilite'. Criterio 1 (nominato senza soggetto ne' procedura) e non 2. Associazioni di rappresentanza: compaiono solo come tipologia nel campo di una scheda vuota, che non conta (7.3-bis).",
+      "citazioni": [
+        {
+          "pagina": 5,
+          "testo": "A seguito dell’adozione del PPCC saranno stabilite le modalità di coinvolgimento/collaborazione di enti del terzo settore ed altri portatori d’interesse per la condivisione di risorse materiali e immateriali."
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 2: l'Allegato 6 prevede nelle schede delle aree una sezione 'reti collaborative di supporto' (con una riga per le associazioni di familiari e/o persone con disabilita'), ma e' un campo di modulo non compilato, senza soggetto che lo compili ne' procedura di verifica delle condizioni e prime necessita' dopo l'evento. Il campo che esiste non e' il dato che c'e' (7.3-bis): potrebbe essere 0. Incerto fra 0 e 1: la sezione e' nominata dal piano come strumento, ma e' un campo di modulo.",
+      "citazioni": [
+        {
+          "pagina": 8,
+          "testo": "RETI COLLABORATIVE DI SUPPORTO PRESENTI NELLA ZONA DI PERTINENZA DELL’AREA DI ATTESA"
+        }
+      ]
+    },
+    "req_dati": {
+      "codice": 2,
+      "motivo": "Codice 2 e non 1 ne' 3. Criterio 2 applicato: l'auto segnalazione e' una procedura con soggetto (il Comune 'mette a disposizione') e passi (profilazione volontaria sull'app Municipium, download, caricamento della Safety Card nel proprio profilo). Non e' 3: non c'e' tempo, indicatore o procedura di aggiornamento; ritenere l'Allegato 8 un 'allegato attuativo' e' dubbio, quindi si scende (R9). Reperto: i dati personali sanitari sono raccolti in fase ordinaria, in tensione con il 2.2 (aggregato in pianificazione). Non citati i dati del fac simile.",
+      "citazioni": [
+        {
+          "pagina": 2,
+          "testo": "La scheda in formato Word editabile può essere scaricata profilandosi sull’app Municipium."
+        },
+        {
+          "pagina": 4,
+          "testo": "la profilazione (volontaria) dei cittadini che permette peraltro la scelta del migliore modo di comunicazione diretta verso di loro"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 2: il piano enumera il tipo di risorse (mezzi per il trasporto di persone con disabilita', educatori, eventi accessibili) ma le convenzioni sono rinviate nel contenuto (F1), e la Funzione Sanita' 'verifica la disponibilita'' del volontariato per il trasporto di disabili senza capacita', ente o personale. Nessuna delle tre categorie del 2.3 (sociosanitarie, alloggi senza barriere, mezzi accessibili) e' censita con i dati richiesti.",
+      "citazioni": [
+        {
+          "pagina": 5,
+          "testo": "A titolo esemplificativo enti e associazioni potranno condividere: mezzi per il trasporto delle persone con disabilità; educatori e figure specializzate nell’assistenza/comunicazione con persone con disabilità"
+        },
+        {
+          "pagina": 9,
+          "testo": "la disponibilità delle Organizzazioni di Volontariato locali, individuate in fase di pianificazione, per il trasporto e l’assistenza alle persone ricoverate"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 2: il piano e' pubblicato online come WebGIS (una delle forme del 2.4), ma non dichiara l'accessibilita' della pubblicazione (alternative testuali, formato accessibile); la divulgazione accessibile e' affidata a protocolli futuri con 'stakeholder' non specificati e senza termine. Mancano soggetto e procedura sul punto che il requisito misura. Non e' 0: la diffusione del piano e' nominata.",
+      "citazioni": [
+        {
+          "pagina": 4,
+          "testo": "promuovere una divulgazione accessibile dei contenuti del presente Piano e delle azioni conseguenti, rispetto anche alle esigenze delle persone con disabilità"
+        },
+        {
+          "pagina": 3,
+          "testo": "La pubblicazione WebGIS del PPCC di Ascoli Piceno è accessibile al seguente link"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 2: nessun documento specifico di comunicazione ne' dedicato alle persone con specifiche necessita'; il sistema Municipium e' descritto al futuro ('consentira''), senza termine, quindi non e' misura programmata (6.1: manca il termine) e vale come enunciato con strumento. La Funzione Stampa 'considera' le persone di lingua straniera senza procedura. Non e' 0.",
+      "citazioni": [
+        {
+          "pagina": 4,
+          "testo": "se esiste disabilità o altra vulnerabilità il sistema terrà conto di questo) in multipiattaforma ovvero a scelta della amministrazione sia tramite SMS che anche attraverso i sistemi di messaggistica multimediale"
+        },
+        {
+          "pagina": 22,
+          "testo": "tenendo in considerazione l’eventuale presenza di persone di lingua straniera"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 2,
+      "motivo": "Codice 2 e non 1 ne' 3. Criterio 1 richiede assenza di soggetto, procedura E risorsa: qui ci sono procedura (tre livelli, moduli, in presenza/remoto) e risorse (10 moduli, 4 ore, max 30 partecipanti) e un target definito; il soggetto che eroga e' solo il 'PPC' (implicito, il Comune). Applicato criterio 2. Non e' 3 per 6.1: la formazione e' una proposta i cui programmi 'saranno poi declinati', esecuzione futura, nessun termine datato ('aggiornamento annuale' e' periodicita'); nel dubbio si scende. Esercitazioni: solo il modulo 10 con addestramento esperienziale, senza persone con disabilita' come partecipanti (F3). Formatori dall'associazionismo non previsti.",
+      "citazioni": [
+        {
+          "pagina": 2,
+          "testo": "A questo scopo il PPC prevede una specifica formazione per la gestione inclusiva di strumenti, procedure, modalità di comunicazione, contenuti informativi, strutture, servizi e relazioni."
+        },
+        {
+          "pagina": 4,
+          "testo": "Il modulo sulla sicurezza prevede 4 ore di attività esperienziale (max 30 partecipanti, replicabile)."
+        },
+        {
+          "pagina": 3,
+          "testo": "Saranno pianificati corsi di aggiornamento annuali per le diverse professionalità con la stessa modalità."
+        }
+      ]
+    },
+    "req_valutazione_necessita": {
+      "codice": 2,
+      "motivo": "Codice 2 e non 1 ne' 3. Criterio 2: soggetto (Funzione Sanita') e procedura (valutazione socio-sanitaria con la SVEI nelle strutture di accoglienza, sede con psicologi e assistenti sociali). Non e' la SVEI della bibliografia (7.1): e' una prescrizione operativa nel modello di intervento. Non e' 3: nessun tempo o indicatore. Cautela: il testo e' del modello esemplificativo (Allegato 4 p. 5) e non indica infermieri ASL.",
+      "citazioni": [
+        {
+          "pagina": 10,
+          "testo": "nelle strutture preposte all’accoglienza (aree e centri assistenza), la valutazione socio-sanitaria per le persone assistite attraverso l’utilizzo della scheda per la Valutazione delle esigenze immediate (SVEI)"
+        },
+        {
+          "pagina": 10,
+          "testo": "una sede con psicologi, assistenti sociali, ogni altro tipo di personale idoneo per l’assistenza alla popolazione colpita"
+        }
+      ]
+    }
+  },
+  "componenti_decreto_nominate": 1,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "prescritto",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": 2,
+    "tipo_uditiva": 1,
+    "tipo_visiva": 1,
+    "tipo_intellettiva": 1,
+    "tipo_sanitaria": 2
+  },
+  "confidenza": "media",
+  "da_riaprire": [
+    "ob_accessibilita_informazioni",
+    "ob_applicabilita_misure",
+    "ob_continuita_terapeutica",
+    "req_coordinamento",
+    "req_reti_supporto",
+    "req_dati",
+    "req_formazione_esercitazioni",
+    "fmt_lingua_straniera"
+  ],
+  "ostacoli_tecnici": "corpus parziale: la Relazione Generale e gli Allegati 2, 3, 5 non sono tra i 9 file acquisiti (Allegato 0 rinvia alla Relazione Generale 'nelle prime pagine' per la descrizione delle disabilita'); estrazione con sostituzioni di caratteri negli Allegati 6-8",
+  "note": "Corpus costituito da allegati (0,1,4,6,7,8,9,10); tutti i codici sono quindi minimi dichiarati. Nessun requisito e' codificato 0: dove non c'era contenuto nel corpus si sarebbe usato nr, ma ogni campo ha almeno un riscontro. Allegato 4 = modelli di intervento da template regionale (DGR 148/2018, F2) con preambolo di azioni 'esemplificative'. Allegato 1 = avvisi di comportamento del Dipartimento (non misure del Comune). Allegato 8 contiene un fac simile con dati simulati: non citato. Pagine = numero di pagina interno al file indicato dal dossier (Allegato 0 p.3-4, Allegato 4, 7, 8 e 9). Orientamento prevalente nelle misure: misto (assistenziale in Allegato 4; autoprotettivo nella Safety Card). Formati: pittogrammi e segnale sonoro compaiono solo come consigli ai cittadini nell'Allegato 1 e non come formato del Comune: assente. componenti_decreto_nominate = 1 (solo il terzo settore, in forma di rinvio); servizi sociali e sanitari sono funzioni del COC, non membri di un coordinamento costituito."
+}

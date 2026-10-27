@@ -446,7 +446,7 @@ def main(argv):
     else:
         voluti = [a for a in argv[1:] if not a.startswith('--')]
     if not voluti:
-        print(__doc__)
+        sys.stdout.buffer.write(__doc__.encode('utf-8', 'replace'))
         print('disponibili: %s' % ', '.join(sorted(disponibili)))
         return 1
     fatti = 0

@@ -1301,3 +1301,136 @@ passa da 2 a 3 e nessun altro requisito scende. ⚠️ *Nella prima stesura di q
 scritto «Lecce resta 14» nella stessa frase in cui dicevo che un codice sale: una contraddizione
 interna, corretta il 26/10 subito dopo aver letto il quadro rigenerato.* Le confidenze salgono: Lecce da bassa a media, Taranto da media a media-alta,
 perché i codici che poggiavano su conteggi non letti ora poggiano su letture.
+
+---
+
+# Gli undici atti recuperati a mano — 27 ottobre 2026
+
+*Il piano di lavoro diceva: «gli 11 atti già recuperati a mano sono in `atti/` e letti da
+`scripts/leggi_atti.py`: nessuno ha ancora mosso un codice. Vanno arbitrati uno per uno, a
+partire da Torino». Due terzi di quella frase erano sbagliati.*
+
+## ⚠️ Nove degli undici erano già stati letti
+
+Gli undici file riguardano sette comuni, e per **cinque** di questi
+`delibera_stato` era già `letta`: l'atto era stato letto via URL in Fase 1, e il suo contenuto
+è già nel record.
+
+| comune | file | stato prima | che cosa aggiunge |
+|---|---|---|---|
+| Torino | 2 | `letta` | ⚠️ **niente**: il primo è l'atto già letto, il secondo è una **D.G.R. della Regione Piemonte**, non un atto del comune |
+| Cosenza | 1 | `letta` | niente |
+| Enna | 1 | `letta` | niente: è la G.M. 43/2025 già letta |
+| Prato | 2 | `letta` | niente |
+| Vibo Valentia | 2 | `letta` | niente |
+| **Firenze** | **2** | `bloccata_da_waf` | **l'atto, per la prima volta** |
+| **Barletta** | **1** | `attestata_non_raggiungibile` | **l'atto, per la prima volta** |
+
+## ⚠️ E la decisione su Torino era già stata presa, il 13 ottobre
+
+Avevo annunciato come arbitrato aperto il passo della DEL 102/2021 sul **Disability Manager**
+della Città. Quel passo è in `coinvolgimento_evidenza` di Torino **da prima**, e la regola che
+lo governa è nel §4 del codebook **dalla v1.22**:
+
+> «**Disability Manager** o referente interno sulla disabilità nominato nell'istruttoria —
+> è l'amministrazione che parla a sé stessa: il codice 1 richiede un'affermazione di
+> coinvolgimento di soggetti **esterni**. Non vale nemmeno 1.»
+
+E la voce del registro dice anche perché fu scritta: il caso ricorre in **quattro** comuni —
+Torino, Alessandria, Treviso, Cosenza — e tutti e quattro i codificatori avevano già
+convergito su 0 senza che la regola esistesse. *Lezione:* avevo letto il referto degli atti e
+non il codebook. Un piano di lavoro che riapre una decisione chiusa costa quanto uno che ne
+chiude una aperta troppo presto.
+
+## I due esiti, e sono opposti con la stessa regola
+
+### Firenze — lo zero passa da osservato a documentato
+
+La D.C. 31/2024 (14 pp.) **descrive l'istruttoria e ne nomina i soggetti**: la procedura
+regionale toscana — «*istruttoria, entro 60 gg dalla ricezione, del settore protezione civile
+della regione in raccordo con l'ufficio di protezione civile della provincia/città
+metropolitana*» — e il piano è approvato «*successivamente al recepimento delle osservazioni di
+Regione Toscana e Città Metropolitana*». Nessuna associazione di rappresentanza.
+
+Le associazioni compaiono una volta sola, nel dispositivo di trasmissione **dopo**
+l'approvazione, e sono «*associazioni di volontariato e soccorso presenti sul territorio
+comunale*»: informazione a valle e volontariato di protezione civile, due cose che il §3 e il §4
+tengono fuori dalla scala.
+
+**`coinvolgimento_evidenza_forza` da `comunicato_comunale` a `atto`. Il codice resta 0.**
+
+⚠️ `delibera_stato` passa da `bloccata_da_waf` a `letta`, e il valore di partenza era già
+dichiarato come inesatto nel record: il meccanismo reale era il `robots.txt` di
+`accessoconcertificato.comune.fi.it`, «*User-agent: \* Disallow: /*». **L'ostacolo era nostro per
+protocollo, non del comune** (R11), e una persona con un browser lo ha rimosso in un minuto.
+
+### Barletta — lo zero passa da osservato a documentato, dopo una mia correzione
+
+La G.C. 4 del 19/01/2024 (6 pp.) approva la revisione della sezione sul rischio idraulico
+finanziata dal POR Puglia. Nomina il «*ufficio proponente (servizio protezione civile)*» come
+proponente della revisione, il parere tecnico favorevole del responsabile, e ricostruisce l'iter
+del finanziamento regionale (avviso D.D. 276 e 306/2020, graduatoria D.D. 124 e 423/2021).
+Nessuna associazione di rappresentanza, nessun riferimento alla disabilità.
+
+**`coinvolgimento_evidenza_forza` da `nessuna` a `atto`. Il codice resta 0.**
+
+⚠️ **Avevo deciso `nessuna`, invocando R12, e ho dovuto correggermi.** Il ragionamento era: l'atto
+riguarda il finanziamento e tace sulla *redazione*, quindi è una fonte solida ma muta sul
+processo. Ma il §3 ha già il discriminante, scritto alla **v1.23** dopo la rilettura dei 42
+record con `forza = atto`:
+
+> «il discriminante **organo o ufficio** — nominare una struttura amministrativa come proponente
+> o estensore vale `atto`, nominare soltanto organi deliberanti e pareri di rito vale `nessuna`»
+
+Un «ufficio proponente» nominato è precisamente il primo caso. R12 riguarda l'atto **muto**, e
+questo non lo è.
+
+La prova che la regola scritta funziona meglio del mio ragionamento è **Savona**, dove porta
+all'esito opposto e corretto: lì l'atto nomina la *Giunta comunale* come proponente della
+proposta deliberativa e la *Terza Commissione consiliare* per il parere — organi deliberanti e
+pareri di rito — e la forza resta `nessuna`.
+
+⚠️ Il file del **piano** di Barletta recuperato a mano è invece di **0 byte**: il piano resta non
+acquisito.
+
+## L'inferenza che i due casi suggerivano, e che è falsa
+
+Avevo scritto, quando credevo che Barletta restasse `nessuna`, che i due casi suggerivano un
+rendimento scarso dal leggere le 46 delibere mancanti. ⚠️ **Era falso due volte.** Barletta
+documenta, e comunque dei **51** atti letti **43** danno `forza = atto`, cioè l'**84%**. Le
+delibere non reperite restano il margine di miglioramento più grande della Fase 1.
+
+## Un'invariante nuova, che non ha trovato niente
+
+`scripts/coerenza.py` ora esercita `controlla_atto_muto()`: un atto `letta` con
+`forza = nessuna` **deve** citare R12 nelle note o nell'evidenza. Sono quattro casi — Savona,
+Enna, Lecco, Barletta — e **tutti e quattro la citavano già**.
+
+Il controllo nasce comunque, e da un mio errore di lettura: su Savona il campo
+`soggetti_consultati` ha tre voci, l'ultima delle quali dice alla lettera che l'atto «*non
+elenca altri soggetti né consultazioni esterne: solo l'iter istituzionale interno*». Letto così,
+sembrava la condizione della v1.9 per uno zero documentato, e per qualche minuto l'ho trattato
+come un errore da correggere **verso `atto`**. Era invece R12 applicato bene: l'atto nomina
+l'iter di approvazione, non la redazione.
+
+⚠️ **La correzione che stavo per fare andava nella direzione che fa comodo alla tesi** — più
+zeri documentati significa un'assenza più solidamente accertata — e la sola difesa è stata
+chiedersi *che cosa* l'atto elencasse. Il controllo esiste perché quella difesa non deve
+dipendere da chi codifica.
+
+## ⚠️ E la «regola nuova» che volevo scrivere era già scritta
+
+Dai tre casi avevo ricavato un discriminante — *l'atto documenta solo se descrive la redazione o
+l'istruttoria e ne enumera i soggetti; l'iter di approvazione non è la redazione* — e stavo per
+portarlo nel codebook come chiarimento additivo con un alzamento di versione.
+
+**È la v1.23, scritta il 13 ottobre**, in forma più precisa della mia: il discriminante non è
+*redazione contro approvazione* ma *ufficio contro organo*, e la differenza non è sottile —
+è esattamente ciò su cui avevo sbagliato Barletta. **Nessun alzamento di versione: il codebook
+non va toccato.**
+
+*Lezione, e si ripete tre volte in un pomeriggio.* Su Torino avevo riaperto una decisione chiusa
+alla v1.22; su Barletta avevo ragionato contro una regola della v1.23; e qui stavo per scriverne
+una terza che esisteva già. In tutti e tre i casi avevo letto il referto degli strumenti e non il
+codebook. ⚠️ **Un codebook di mille righe con un registro di ventisette versioni non si ricorda:
+si consulta**, e il momento per consultarlo è *prima* di chiamare qualcosa una decisione aperta.

@@ -454,6 +454,51 @@ def controlla_acquisizione():
     return esiti
 
 
+def controlla_atto_muto():
+    """Un atto LETTO con `forza = nessuna` deve dichiarare R12.
+
+    E' la coppia di valori che dice: l'atto c'era, lo abbiamo letto, e non
+    documenta il processo. E' legittima — R12 esiste per questo — ma e' anche
+    indistinguibile, in una tabella, da una semplice dimenticanza di
+    valorizzare `forza` dopo aver letto l'atto.
+
+    ⚠️ Il controllo nasce da Savona il 27/10/2026. Il suo
+    `soggetti_consultati` contiene tre voci, la terza delle quali dice alla
+    lettera che l'atto non elenca consultazioni esterne: la condizione della
+    v1.9 per uno zero documentato sembrava soddisfatta, e per qualche minuto
+    l'ho trattata come un errore da correggere verso `atto`. E' invece R12
+    applicato bene — l'atto nomina soltanto l'iter di approvazione, non la
+    redazione — ma il record non lo diceva, e la quota di «zeri documentati da
+    un atto» e' la cifra principale dei risultati: una correzione in quella
+    direzione fa sempre comodo alla tesi, ed e' per questo che la ragione va
+    scritta nel record e non nella testa di chi codifica."""
+    import glob
+    esiti = []
+    for p in sorted(glob.glob(os.path.join('raccolta', '*.json'))):
+        try:
+            with io.open(p, encoding='utf-8') as fh:
+                d = json.load(fh)
+        except Exception:
+            continue
+        if d.get('delibera_stato') != 'letta':
+            continue
+        if (d.get('coinvolgimento_evidenza_forza') or 'nessuna') != 'nessuna':
+            continue
+        testo = '%s %s' % (d.get('note') or '', d.get('coinvolgimento_evidenza')
+                           or '')
+        if 'R12' in testo:
+            continue
+        esiti.append(('ERR', 'atto_letto_forza_nessuna',
+                      '%s: delibera_stato = letta e '
+                      'coinvolgimento_evidenza_forza = nessuna, ma ne\' le '
+                      'note ne\' coinvolgimento_evidenza citano R12. Se '
+                      'l\'atto e\' muto sul processo va detto; altrimenti e\' '
+                      'un\'omissione, e uno zero documentato e\' stato '
+                      'contato come osservato (o viceversa).'
+                      % d.get('comune')))
+    return esiti
+
+
 def controlla_riserva():
     """I comuni della riserva non devono comparire per nome nel codebook.
 
@@ -548,6 +593,17 @@ def main():
             dettaglio.append('### Acquisizione: enumerati e non acquisiti')
             dettaglio.append('')
             for sev, regola, msg in esiti_acq:
+                if sev == 'ERR':
+                    tot_err += 1
+                else:
+                    tot_avv += 1
+                dettaglio.append('- **[%s]** `%s` - %s' % (sev, regola, msg))
+            dettaglio.append('')
+        esiti_muto = controlla_atto_muto()
+        if esiti_muto:
+            dettaglio.append('### Atti letti che non documentano il processo')
+            dettaglio.append('')
+            for sev, regola, msg in esiti_muto:
                 if sev == 'ERR':
                     tot_err += 1
                 else:

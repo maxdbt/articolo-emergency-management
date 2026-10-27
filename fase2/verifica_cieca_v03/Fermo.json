@@ -1,0 +1,171 @@
+{
+  "comune": "Fermo",
+  "codificatore": "Sonnet, secondo codificatore cieco, strumento v0.3, lotto C",
+  "data_codifica": "2026-10-27",
+  "codebook_versione": "0.3 (copia redatta)",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 0,
+      "motivo": "Applicato il §5.2: l'obiettivo ha due oggetti e si codifica sul minore. (a) Contenuti del piano: nessun riferimento ad accessibilita' del documento (formati, testo alternativo); la pubblicazione 'in formato scaricabile' e' diffusione, non accessibilita'. (b) Informazione alla popolazione: l'allegato 'Manuale' ha una sezione 'Emergenza e disabilita' con consigli alla persona (orientamento autoprotettivo, 7.4), senza formati accessibili ne' soggetto responsabile: varrebbe 1. Il minore dei due e' 0, e quindi 0; se si codificasse sulla meta' presente sarebbe 1. Incertezza dichiarata. Il Manuale e' segnalato dagli strumenti come materiale, ma il piano (p.148) lo dichiara allegato: vedi note.",
+      "citazioni": []
+    },
+    "ob_applicabilita_misure": {
+      "codice": 1,
+      "motivo": "Non e' 0: esistono misure puntuali per persone con necessita' in tre scenari (mareggiate, neve, ondate di calore). Non e' 2 (criterio applicato: soggetto responsabile + procedura, in modo che le misure del piano siano applicate a queste persone): nel rischio mareggiate le persone a ridotta mobilita' 'dovranno essere allontanate' senza soggetto ne' modalita' (p.99); nel rischio neve il trasporto di personale medico a persone con patologie segnalate dalla ASUR ha un soggetto (volontariato sotto il Responsabile del Servizio) ma e' confinato a uno scenario e a una categoria sanitaria (p.111); nell'ondata di calore il trasferimento e' 'eventuale' e rimesso a 'individuare le soluzioni' (p.138). Manca un'applicazione sistematica alle persone con necessita' nei modelli di intervento sismico/idrogeologico/maremoto. Nel dubbio si scende (R9).",
+      "citazioni": [
+        {
+          "pagina": 99,
+          "testo": "nella fase di preallarme dovranno essere allontanati dall’area a rischio o posti ai piani alti delle proprie abitazioni i soggetti più vulnerabili, quali le persone a ridotta mobilità e gli anziani"
+        },
+        {
+          "pagina": 111,
+          "testo": "Trasporto personale medico e infermieristico presso abitazioni di persone con patologie segnalate dai competenti Servizi della ASUR"
+        },
+        {
+          "pagina": 138,
+          "testo": "il Responsabile della Funzione 2 provvede al monitoraggio delle situazioni che necessitano di attenzione e, di concerto con il Responsabile della Funzione 9, ad individuare le soluzioni per un eventuale trasferimento temporaneo della popolazione a rischio"
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Non e' 0: la p.138 prevede un trasferimento temporaneo delle categorie vulnerabili presso strutture di accoglienza (refrigerate) con due funzioni nominate. Non e' 2 (criterio applicato: soggetto + procedura): il trasferimento e' 'eventuale', le soluzioni sono da 'individuare', e la sistemazione non e' pensata per persone con specifiche necessita' (nessun alloggio senza barriere, nessuna struttura sociosanitaria con capacita' di accoglienza ad alta intensita' di sostegno). Il resto del piano (aree di ricovero/centri di accoglienza, p.19) e' generico per la popolazione.",
+      "citazioni": [
+        {
+          "pagina": 138,
+          "testo": "ad individuare le soluzioni per un eventuale trasferimento temporaneo della popolazione a rischio presso strutture di accoglienza refrigerate."
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Non e' 0: il piano nomina fra le criticita' del blackout 'l'interruzione del funzionamento di apparecchiature elettromedicali' e prevede (neve) il trasporto di personale medico a persone con patologie. Non e' 2 (criterio applicato: soggetto + procedura per la continuita' di protocolli terapeutici): la criticita' e' elencata senza misura di risposta, e il trasporto di personale medico e' una misura per uno scenario senza dire come si garantisca o si ripristini una terapia. Nel dubbio si scende.",
+      "citazioni": [
+        {
+          "pagina": 138,
+          "testo": "Le principali criticità a cui si deve far fronte in caso di blackout o crisi idrica out sono connesse a: [...] – interruzione del funzionamento di apparecchiature elettromedicali;"
+        },
+        {
+          "pagina": 111,
+          "testo": "Trasporto personale medico e infermieristico presso abitazioni di persone con patologie segnalate dai competenti Servizi della ASUR;"
+        }
+      ]
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Non e' 0: il COC ha una funzione 'Sanita' e assistenza sociale' con responsabile (Dirigente Servizi Socio Sanitari) e un compito sulle categorie vulnerabili. Non e' 2 (criterio applicato: soggetto + procedura per il coordinamento locale del 2.1.2): la funzione e' quella ordinaria del metodo Augustus, non un 'coordinamento locale' costituito dal Sindaco; il compito e' enunciato in una riga senza procedura; delle cinque componenti del decreto sono nominati il servizio sanitario territoriale e i servizi sociali (2/5); mancano associazioni di rappresentanza, Terzo Settore socioassistenziale, MMG/pediatri. Il coordinamento locale con la composizione del decreto non e' costituito.",
+      "citazioni": [
+        {
+          "pagina": 30,
+          "testo": "2.1 Sanità e assistenza sociale Facilita il raccordo tra il Comune e le varie componenti territoriali del Servizio Sanitario Nazionale. Raccoglie le informazioni e coordina gli interventi a favore delle categorie vulnerabili della popolazione."
+        },
+        {
+          "pagina": 29,
+          "testo": "2 Sanità, assistenza sociale (2.1) Assistenza veterinaria (2.2) Dirigente Servizi Socio Sanitari (2.1) Dirigente Ambiente (2.2)"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 1,
+      "motivo": "Applicata la regola 7.4: l'unico riscontro e' nel Manuale, dove il compito di creare la rete di supporto e' trasferito alla persona con disabilita'. Non e' misura del comune, e' orientamento autoprotettivo: vale 1, mai 2. Non e' 0 solo perche' il tema e' nominato. Gli altri riscontri di 'prossimita' sono geografici (7.2).",
+      "citazioni": [
+        {
+          "pagina": 35,
+          "testo": "Se sei una persona con disabilità Crea una rete di supporto che possa aiutarti in caso di emergenza: familiari, vicini di casa, amici, colleghi, medico di base, organizzazioni di volontariato, associazioni di rappresentanza, ecc."
+        }
+      ]
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "Non e' 0: il piano ha dati aggregati e numerici sulla popolazione vulnerabile (conteggi per servizio, non anagrafici), conformi alla fase di pianificazione del 2.2, piu' un invito alla persona a comunicare le proprie esigenze (auto segnalazione) nel Manuale. Non e' 2 (criterio applicato: soggetto + procedura): c'e' un soggetto che stima (Settore Servizi Socio-Sanitari) ma nessuna procedura di raccolta, aggiornamento o canale di auto segnalazione ('Comunica al Comune'); il dato e' del 2015 e il piano dice che il numero e' 'fluttuante'. Nessun dato nominativo riscontrato (reperto negativo). Dubbio fra 1 e 2: si scende.",
+      "citazioni": [
+        {
+          "pagina": 57,
+          "testo": "Il Settore Servizi Socio-Sanitari del Comune di Fermo stima la presenza di n. 46 persone che fruiscono del Servizio di Assistenza Domiciliare alla data del 31 -12-2015 in quanto in condizione di totale o parziale non autosufficienza."
+        },
+        {
+          "pagina": 34,
+          "testo": "Se sei una persona con disabilità Comunica al Comune quali sono le tue esigenze. Fornisci i tuoi contatti cosi da ricevere assistenza adeguata in caso di evento."
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Non e' 0: il piano censisce strutture di assistenza, riabilitazione, residenziali sociosanitarie con ospiti ed equipe (non indirizzi riportati qui). Non e' 2 (criterio applicato: soggetto + procedura sulle tre categorie necessarie del 2.3): le tabelle sono un elenco di servizi esistenti, non una ricognizione della capacita' di accoglienza in emergenza ad alta intensita' di sostegno; non c'e' censimento di alloggi/alberghi senza barriere ne' di mezzi di trasporto accessibili; nessuna procedura. Si scende.",
+      "citazioni": [
+        {
+          "pagina": 57,
+          "testo": "Sono censite anche le seguenti strutture di assistenza e/o riabilitazione di competenza comunale: Denominazione Localizzazione Ospiti Note"
+        },
+        {
+          "pagina": 58,
+          "testo": "Denominazione Localizzazione Ospiti Equipe Note Comunità di Capodarco [...] Disabilità fisica"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 2,
+      "motivo": "Criterio 2 applicato (soggetto + procedura): il soggetto e' il Servizio Protezione Civile, la procedura e' fatta di incontri periodici con popolazione e scuole, pubblicazione sul sito in formato scaricabile, segnaletica delle aree di attesa e planimetria online: tre delle forme elencate dal 2.4. Non e' 3: 'periodicamente' non e' un termine, nessun indicatore, nessun aggiornamento procedurato; non e' dimostrata l'accessibilita' del formato (testo alternativo, ecc.) che il 2.4 prescrive. Non e' 1 perche' sono scritti chi fa che cosa e con quale canale.",
+      "citazioni": [
+        {
+          "pagina": 148,
+          "testo": "Il materiale viene utilizzato negli incontri che il Servizio Protezione Civile provvede ad organizzare periodicamente con la popolazione e le istituzioni scolastiche. Esso viene pubblicato sul sito web istituzionale in formato scaricabile"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "Non e' 0: ci sono tabelle di avvisi per fase e un sistema di allertamento (Paddy, nel Manuale). Non e' 2 (criterio applicato: soggetto + procedura): il soggetto e' 'le Autorita' di Protezione Civile', generico; il testo e' ripreso dal sito del DPC (dichiarato); non esiste il 'documento specifico' del 3.1-3.2 che chiarisca fasi e azioni in ordinario e in emergenza, ne' alcuna azione per persone con specifiche necessita' (SMS testuali per sordi, ecc.). Dubbio 1/2: si scende.",
+      "citazioni": [
+        {
+          "pagina": 149,
+          "testo": "Le seguenti tabelle sono state redatte secondo le informazioni fornite dal sito web del Dipartimento della Protezione Civile. FASE AVVISI PER LA POPOLAZIONE [...] La fase di allarme sarà comunicata dalle Autorità di Protezione Civile secondo le seguenti modalità: • dalla radio e dalle televisioni locali"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "Non e' 1: nessun passaggio nomina formazione o esercitazioni in connessione con disabilita' o inclusione; le occorrenze di 'formazione' (13) e 'esercitazioni' (2) sono generiche (definizione di attivita' addestrativa, formazione dei volontari, riferimenti normativi) e non toccano il tema. Sonda eseguita su tutte le pagine del piano e dell'allegato; lo 0 e' documentato, non nr.",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "Non e' 1: nessun presidio sociosanitario nelle aree di emergenza ne' valutazione delle priorita'. 'presidio sanitario' e 'presidio' sono il modulo operativo per l'inquinamento costiero e i presidi ospedalieri (falsi positivi 7.2); SVEI assente. Sonda esaustiva sul termine.",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 2,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": 1,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 1,
+    "tipo_sanitaria": 1
+  },
+  "confidenza": "media",
+  "da_riaprire": [
+    "ob_accessibilita_informazioni",
+    "ob_applicabilita_misure",
+    "ob_continuita_terapeutica",
+    "req_coordinamento",
+    "req_dati",
+    "req_piano_comunicazione",
+    "tipo_motoria",
+    "tipo_intellettiva",
+    "tipo_sanitaria"
+  ],
+  "ostacoli_tecnici": "Manuale norme comportamentali (46 pp.) estratto in parte con OCR rumoroso; fmt_lingua_straniera: le occorrenze di 'stranieri' sono demografiche (p.67), nessuna traduzione.",
+  "note": "Corpus: 5 file, 268 pagine in cache; l'eleggibilita' segnala parzialmente_materiale(1/5): il Manuale norme comportamentali coincide con un materiale. Ho comunque tenuto il Manuale come fonte perche' il piano (p.148) lo dichiara allegato; i codici che poggiano SOLO sul Manuale sono req_reti_supporto (1) (la meta' 'informazione alla popolazione' di ob_accessibilita_informazioni, che porterebbe a 1). Se il Manuale fosse escluso: req_reti_supporto sarebbe 0, ob_accessibilita_informazioni resterebbe 0, req_dati resterebbe 1 (dato aggregato a p.57). tipi_disabilita: non e' chiaro se il valore 0-3 misuri la sola menzione o la misura associata; ho codificato menzione + eventuale misura, scendendo nel dubbio. Lessico datato presente ('diversamente abili', 'invalidi', 'persone inabili'). Nessun elenco nominativo di persone incontrato; le tabelle di strutture non sono state riportate negli indirizzi. Confidenza media: il gradino 1/2 e' stato deciso nel dubbio per sei campi."
+}

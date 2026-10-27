@@ -39,7 +39,7 @@ def main(argv):
     voci = [a for i, a in enumerate(argv)
             if i >= 1 and not a.startswith('--') and i not in salta]
     if len(voci) < 2:
-        print(__doc__)
+        sys.stdout.buffer.write(__doc__.encode('utf-8', 'replace'))
         return 1
     comune, termini = voci[0], voci[1:]
     finestra = 600

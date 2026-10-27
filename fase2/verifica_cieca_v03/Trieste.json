@@ -1,0 +1,120 @@
+{
+  "comune": "Trieste",
+  "codificatore": "Sonnet, secondo codificatore cieco, strumento v0.3, lotto A",
+  "data_codifica": "2026-10-27",
+  "codebook_versione": "0.3 (copia redatta)",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 0,
+      "motivo": "Non e' 1 perche' ne' il piano ne' le informazioni alla popolazione sono resi accessibili ad alcun titolo: le sole informazioni alla popolazione (p. 35) sono generiche, senza formati, canali o destinatari con specifiche necessita'. Sonda su entrambe le lingue (it: disabil*, accessib*, lingua*; en: disab*, accessib*, language*, braille, sound*, sub-title*): nessun riscontro in senso di accessibilita' per le persone (4 pagine 'accessib*' sono viarie/informatiche).",
+      "citazioni": []
+    },
+    "ob_applicabilita_misure": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 2: le persone 'with reduced autonomy (the elderly, the disabled, minors)' sono nominate come destinatari prioritari dell'allontanamento, ma criterio 2 (soggetto + procedura specifici) non c'e': l'istruzione del Sindaco alla Divisione riguarda l'assistenza alla popolazione in generale nelle aree di attesa. Non e' 0 perche' il gruppo e' nominato in un principio di piano.",
+      "citazioni": [
+        {
+          "pagina": 35,
+          "testo": "The measures for safeguarding the population against foreseeable events are aimed at moving them away from the danger areas, with particular regard to people with reduced autonomy (the elderly, the disabled, minors)."
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 0,
+      "motivo": "Non e' 1 perche' le aree di attesa/ricovero (p. 17, 35) sono per la popolazione in generale, senza alcun riferimento ad alloggio per persone con specifiche necessita'. Le due pagine con 'hospitalisation areas' non qualificano per le persone con necessita'. Sonda su it/en (alberghi, hotel, strutture, accoglienza) senza riscontri pertinenti.",
+      "citazioni": []
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 0,
+      "motivo": "Nessun riscontro in it/en su terapeut*, therap*, farmac*, drug*, oxygen, medic*: il piano letto in entrambe le lingue non contiene nulla sul tema.",
+      "citazioni": []
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 0,
+      "motivo": "Esiste solo il COC e il Sindaco come autorita' (p. 5, 35): nessun coordinamento locale per persone con specifiche necessita' nell'ambito della funzione sanita' e assistenza sociale. Nessuna delle cinque componenti nominata; 'Psychologists' Association' fra le associazioni di volontariato PC (p. 35 ca.) non e' associazione di rappresentanza ne' coordinamento.",
+      "citazioni": []
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "'prossimita'' compare una volta come prossimita' al porto (p. 12), falso positivo per senso (7.2). Nessuna rete di supporto.",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 0,
+      "motivo": "'censimento della popolazione' e' il censimento ISTAT 2011 (p. 5) e 'banca dati' e' ARPA FVG (p. 32): falsi positivi (7.2). Nessun dato aggregato o personale su persone con specifiche necessita', nessuna autosegnalazione.",
+      "citazioni": []
+    },
+    "req_censimento_risorse": {
+      "codice": 0,
+      "motivo": "Nessun riscontro su strutture sociosanitarie, alloggi senza barriere, mezzi di trasporto accessibili (dossier: 24 termini, sonda anche in inglese: hotel*, transport* non pertinenti).",
+      "citazioni": []
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 2: il piano enuncia che il cittadino deve conoscere i contenuti del piano e che i residenti devono essere informati delle aree di attesa tramite volantini ed esercitazioni, ma e' un 'must be made aware' senza soggetto ne' procedura; nessun cenno ad accessibilita' della pubblicazione. Non e' 0 perche' la diffusione del piano e' nominata. Incerto fra 0 e 1 perche' non e' diffusione accessibile: nel dubbio si scende, ma qui il principio e' esplicito.",
+      "citazioni": [
+        {
+          "pagina": 40,
+          "testo": "Residents must be made aware of the existence of waiting areas in advance by means of the distribution of information leaflets as well as drills involving volunteers and the population and other social activities."
+        },
+        {
+          "pagina": 35,
+          "testo": "Contents of the Emergency Plan relating to the area in which He/she resides;"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 2: la comunicazione in emergenza e' nominata come principio ('By what means and in what way information, alerts and alarms will be disseminated') e le allerte regionali sono diffuse via app/social/sms ai gruppi operativi (p. 44), ma nessun documento specifico di comunicazione ne' soggetto/procedura per la popolazione. Non e' 0 perche' esiste contenuto sul tema.",
+      "citazioni": [
+        {
+          "pagina": 35,
+          "testo": "By what means and in what way information, alerts and alarms will be disseminated."
+        },
+        {
+          "pagina": 44,
+          "testo": "the Alert is also disseminated through the Regional Division of the Civil Protection Department's Twitter and Facebook social media channels."
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "Le esercitazioni sono previste (p. 37) anche con la popolazione, ma senza persone con disabilita', senza formatori dall'associazionismo, senza temi di disabilita'. Non e' 1 perche' il requisito del decreto e' specifico sulla disabilita' e il piano non la nomina in quel contesto; 'formazione' p. 32 e' un Centro di Formazione Professionale (7.3). Nel dubbio si scende (R9).",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "'presidio' p. 15 e' presidio degli incroci per la viabilita' (7.2). Nessun presidio sociosanitario nelle aree di emergenza, nessuna SVEI.",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 0,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": 0,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 0
+  },
+  "confidenza": "media",
+  "da_riaprire": [
+    "ob_applicabilita_misure",
+    "req_informazione_sul_piano",
+    "req_piano_comunicazione",
+    "req_formazione_esercitazioni"
+  ],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Documento bilingue (it/en), stimate: it pp. 9-32 e 57-61, en pp. 1-8 e 33-56. Applicato 7.5: sonda ripetuta con lessico inglese (disab*, handicap*, vulnerab*, elderly, deaf, blind, wheelchair, braille, sound*, siren*, therap*, hospital*, volunteer*, train*) e italiano (disabil*, invalid*, anzian*, fragil*, autosufficien*, sord*, cieche, farmac*, terapeut*, associazion*, esercitazion*) sull'intero testo. Unico riscontro persone: 'the elderly, the disabled, minors' p. 35 e 'young or elderly people' p. 56 (persone scomparse, non pertinente). Il testo e' in gran parte schede/elenchi (aree, scuole, GPS) e capitoli generali di rischio; copertura dossier 22% ma sonda esaustiva su termine. La dicitura 'must' e 'will' della p. 35/37 e' di indirizzo da template regionale FVG (F2), non verificabile qui."
+}

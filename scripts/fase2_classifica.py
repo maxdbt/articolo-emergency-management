@@ -72,7 +72,7 @@ def main(argv):
         voci.append(a)
         i += 1
     if len(voci) < 2:
-        print(__doc__)
+        sys.stdout.buffer.write(__doc__.encode('utf-8', 'replace'))
         print('sensi disponibili per --mostra: %s' % ', '.join(SENSI))
         return 1
     comune, termine = voci[0], voci[1]

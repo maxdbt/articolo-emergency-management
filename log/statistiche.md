@@ -26,17 +26,17 @@ Popolazione coperta: **17.507.731 abitanti**, pari al 100% dei capoluoghi e al *
 |---|---|---|
 | Zeri totali | 102 | 100% |
 | di cui con una qualche evidenza | 76 | 75% |
-| di cui **documentati da un atto** | 39 | 38% |
+| di cui **documentati da un atto** | 41 | 40% |
 | per **assenza di tracce** | 26 | 25% |
 
 ### Forza dell'evidenza
 
 | Valore | n | % |
 |---|---|---|
-| atto | 41 | 38% |
-| nessuna | 35 | 32% |
+| atto | 43 | 39% |
+| nessuna | 34 | 31% |
 | piano_capitolo_redazione | 25 | 23% |
-| comunicato_comunale | 6 | 6% |
+| comunicato_comunale | 5 | 5% |
 | stampa | 2 | 2% |
 
 ### Stato della delibera di approvazione
@@ -45,11 +45,11 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| letta | 49 | 45% |
+| letta | 51 | 47% |
 | non_reperibile | 46 | 42% |
 | bloccata_da_robots | 6 | 6% |
-| attestata_non_raggiungibile | 3 | 3% |
-| bloccata_da_waf | 3 | 3% |
+| attestata_non_raggiungibile | 2 | 2% |
+| bloccata_da_waf | 2 | 2% |
 | non_cercata | 2 | 2% |
 
 ---
