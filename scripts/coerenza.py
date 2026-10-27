@@ -599,12 +599,20 @@ def main():
                     tot_avv += 1
                 dettaglio.append('- **[%s]** `%s` - %s' % (sev, regola, msg))
             dettaglio.append('')
+        # ⚠️ `python -I` implica `-P`, quindi la cartella dello script NON
+        # entra in sys.path e l'import va reso esplicito. Senza questa riga
+        # l'import falliva e il controllo delle cifre degradava a un avviso:
+        # un controllo che non parte e' un controllo che non c'e', e per questo
+        # l'esito di un import fallito e' ERR e non AVV.
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
         try:
             import cifre_prosa
             esiti_cifre = cifre_prosa.controlla()
         except Exception as e:
-            esiti_cifre = [('AVV', 'cifre_prosa_non_eseguito',
-                            'scripts/cifre_prosa.py non eseguibile: %r' % e)]
+            esiti_cifre = [('ERR', 'cifre_prosa_non_eseguito',
+                            'scripts/cifre_prosa.py non eseguibile, quindi le '
+                            'cifre delle analisi NON sono state verificate: '
+                            '%r' % e)]
         if esiti_cifre:
             dettaglio.append('### Cifre scritte a mano nelle analisi')
             dettaglio.append('')
