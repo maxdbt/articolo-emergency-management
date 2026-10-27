@@ -2,7 +2,17 @@
 
 **GENERATO** da `scripts/fase2_affidabilita.py`: non si modifica a mano.
 
+Secondo codificatore: `fase2/verifica_cieca`.
+
+> ⚠️⚠️ **QUESTA TORNATA NON MISURA LA RIPRODUCIBILITA' DELLA SCALA.** Lo strumento cieco con cui e' stata prodotta era redatto da uno script che
+> cancellava gli **enunciati di regola** insieme ai verdetti sui casi (difetto 44 in `log/difetti_strumenti.md`): il §7.1 — che dice che un testo
+> di indirizzo privo di soggetto e procedura vale 1 e non 2, cioe **la regola del gradino 1/2** — e il §6.1 per intero erano in bianco, come
+> «il CODICE-OMESSO e' come 2, piu'...». L'accordo qui sotto e' quindi fra un codificatore che aveva la regola e uno che non l'aveva, e **non va
+> citato come affidabilita' dello strumento**. La tornata valida e' quella fatta con la copia redatta da `scripts/fase2_redigi_strumento.py`.
+
 Comuni confrontati: **10** (Ancona, Ascoli Piceno, Avellino, Fermo, Genova, La Spezia, Lecco, Napoli, Pesaro, Trieste).
+
+⚠️ Codificati da uno solo e quindi esclusi: primo codificatore ['Agrigento', 'Alessandria', 'Caltanissetta', 'Campobasso', 'Caserta', 'Chieti', 'Cremona', 'Enna', 'Firenze', 'Lecce', 'Macerata', 'Pescara', 'Rieti', 'Roma', 'Taranto', 'Torino', 'Trento', 'Venezia', 'Vibo Valentia']; secondo nessuno.
 
 > ⚠️ **Perche tre coefficienti e non il solo kappa.** Il kappa di Cohen stima la concordanza attesa dai marginali dei due codificatori: quando
 > un codificatore usa una sola categoria su tutti i casi, la concordanza attesa coincide con quella osservata e il kappa collassa a 0

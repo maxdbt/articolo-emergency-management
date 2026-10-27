@@ -1861,3 +1861,74 @@ riscontrato fra i materiali.
 unicita' sono proprio quelle che non si possono fare dentro una fase sola. ⚠️ **E l'ha visto
 l'utente, non il mio controllo**: Trento non e' ancora codificato in Fase 2 e per questo non
 era nel quadro che avevo davanti. Il quadro non e' il dataset.
+
+### 44. ⚠️ La redazione dello strumento cieco cancellava le regole insieme ai verdetti
+
+*27 ottobre 2026. Trovato promuovendo a `scripts/fase2_redigi_strumento.py` lo script di
+lavoro che aveva prodotto la copia cieca del 24 ottobre.*
+
+La doppia codifica cieca richiede che il secondo codificatore riceva **lo stesso strumento**
+senza le informazioni che identificano il caso o suggeriscono il codice. Il §7 del codebook di
+Fase 2 e' scritto sui casi codificati, quindi la copia cieca va redatta. Fra le sostituzioni
+c'era questa:
+
+```python
+re.sub(r'(?:vale|valgono|codice|codici)\s+\*{0,2}[0-3]\*{0,2}', 'CODICE-OMESSO', t)
+```
+
+Pensata per i verdetti su casi identificabili — «[comune], [pagina] ... codice 1» — ha invece
+cancellato **sette enunciati di regola**, perche' una regola di codifica si scrive con le
+stesse parole di un verdetto:
+
+| dove | che cosa e' diventato |
+|---|---|
+| §6, lettura integrale | «**Il CODICE-OMESSO richiede** che il piano sia stato letto per intero» |
+| §6, esaustivita' della sonda | «E il **CODICE-OMESSO richiede** che la sonda sia esaustiva» |
+| §6.1, la regola nuova per intero | «il **CODICE-OMESSO** e' come 2, piu'... e il **CODICE-OMESSO** chiede una misura che dica chi fa che cosa» |
+| ⚠️ §7.1, il capitolo di indirizzo | «Nessun soggetto, nessuna procedura: **CODICE-OMESSO**» |
+| §7.4, l'onere rovesciato | «e vale **CODICE-OMESSO**, mai 2» |
+| §4/F1, le esercitazioni | «partecipare alla progettazione **CODICE-OMESSO**» |
+
+#### Perche' questo non e' un difetto cosmetico
+
+⚠️ **Il §7.1 e' la regola del gradino 1/2**: dice che un testo di indirizzo, privo di soggetto
+e di procedura, vale 1 e non 2. Il §6.1 e' l'altra meta' della stessa regola, dal lato della
+misura programmata. Nella copia del 24 ottobre entrambe erano in bianco.
+
+Quindi **l'accordo di 0,438 sul confine 1/2 del pilota non misurava la riproducibilita' della
+scala**: era un confronto fra un codificatore che aveva la regola del gradino e uno che non
+l'aveva. Lo scopo dichiarato della redazione era il contrario — tenere i meccanismi e togliere
+solo cio' che identifica, *perche' altrimenti l'accordo misurerebbe la differenza fra avere e
+non avere lo strumento invece che fra i codificatori*. La redazione ha prodotto esattamente la
+situazione che era stata scritta per evitare.
+
+⚠️ **La direzione non si spiega cosi', e va detto.** Il disaccordo osservato era che io
+codificavo 2 dove il secondo codificatore codificava 1, in conteggio 26 contro 7. Togliere il
+§7.1 e il §7.4 — che impongono il **codice 1** — avrebbe spinto il secondo codificatore verso
+l'**alto**, non verso il basso. Il difetto rende dunque il numero inutilizzabile, ma **non**
+spiega l'asimmetria: quella resta da misurare con lo strumento integro, ed e' il motivo per cui
+la Fase A rifa' la verifica prima di codificare i 65.
+
+#### La correzione
+
+La regex e' stata rimossa, non riscritta: nel codebook v0.3 **un verdetto su caso
+identificabile non esiste piu'** — i nomi dei comuni sono cancellati leggendoli da
+`raccolta/` (non piu' da una lista battuta a mano, che dimentica un comune e lo lascia in
+chiaro), la colonna «caso d'origine» e' tagliata e i §7.6, §7.7 e §9 sono omessi. Cio' che
+restava di «codice N» erano soltanto regole.
+
+E `collaudo()` ora controlla **i due versi**: che le sezioni con gli esiti non siano
+sopravvissute, *e che i quattro enunciati di regola che contengono un codice ci siano ancora,
+alla lettera*. Lo script non scrive nulla se uno dei due controlli fallisce.
+
+#### Che cosa la promozione a script versionato ha impedito
+
+Il §7.7 — l'incrocio fra le fasi — e' nato il 26 ottobre, dopo il pilota. Porta la riga «su
+duecento celle una sola registra un formato accessibile che esista»: il prior piu' forte del
+documento. Lo script di lavoro del 24 ottobre non lo tagliava, perche' non esisteva.
+⚠️ **Uno strumento di misura derivato, ricostruito a mano a ogni tornata, invecchia nel verso
+sbagliato: la fonte cresce e la redazione resta quella di prima.**
+
+*Lezione:* in una redazione per cecita' ci sono due errori possibili e opposti — lasciar
+passare un esito, e cancellare una regola — e un controllo che guarda solo il primo e' meta'
+del controllo. Qui il secondo e' costato il numero centrale della verifica di affidabilita'.

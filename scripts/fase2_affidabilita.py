@@ -18,8 +18,15 @@ almeno un codificatore ha detto 1 o 2 e li analizza da solo.
 
 Scrive `log/fase2_affidabilita.md`. GENERATO: non si modifica a mano.
 
-Uso:  python -I scripts/fase2_affidabilita.py
+⚠️ **La tornata del 24 ottobre e' inutilizzabile, e il rapporto lo dichiara.** Lo
+strumento cieco di quel giorno era stato prodotto da una redazione che
+cancellava gli enunciati di regola insieme ai verdetti (difetto 44): il §7.1 —
+che e' la regola del gradino 1/2 — e il §6.1 erano in bianco. L'accordo
+misurato era fra un codificatore che aveva la regola e uno che non l'aveva.
+
+Uso:  python -I scripts/fase2_affidabilita.py [--secondo CARTELLA] [--fuori FILE]
 """
+import argparse
 import collections
 import glob
 import io
@@ -75,11 +82,36 @@ def fmt(x, cifre=3):
     return '-' if x is None else ('%.*f' % (cifre, x)).replace('.', ',')
 
 
+VIZIATA = os.path.join('fase2', 'verifica_cieca')
+AVVISO_VIZIATA = (
+    '> ⚠️⚠️ **QUESTA TORNATA NON MISURA LA RIPRODUCIBILITA\' DELLA SCALA.** Lo '
+    'strumento cieco con cui e\' stata prodotta era redatto da uno script che\n'
+    '> cancellava gli **enunciati di regola** insieme ai verdetti sui casi '
+    '(difetto 44 in `log/difetti_strumenti.md`): il §7.1 — che dice che un '
+    'testo\n'
+    '> di indirizzo privo di soggetto e procedura vale 1 e non 2, cioe' + ' '
+    '**la regola del gradino 1/2** — e il §6.1 per intero erano in bianco, '
+    'come\n'
+    '> «il CODICE-OMESSO e\' come 2, piu\'...». L\'accordo qui sotto e\' quindi '
+    'fra un codificatore che aveva la regola e uno che non l\'aveva, e **non '
+    'va\n'
+    '> citato come affidabilita\' dello strumento**. La tornata valida e\' '
+    'quella fatta con la copia redatta da '
+    '`scripts/fase2_redigi_strumento.py`.')
+
+
 def main():
-    a, b = carica(PRIMO), carica(SECONDO)
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--secondo', default=SECONDO,
+                    help='cartella del secondo codificatore (cieco)')
+    ap.add_argument('--fuori', default=FUORI)
+    arg = ap.parse_args()
+    secondo, fuori_md = arg.secondo, arg.fuori
+
+    a, b = carica(PRIMO), carica(secondo)
     comuni = sorted(set(a) & set(b))
     if not comuni:
-        print('nessun comune in comune fra %s e %s' % (PRIMO, SECONDO))
+        print('nessun comune in comune fra %s e %s' % (PRIMO, secondo))
         print('primo: %s' % sorted(a))
         print('secondo: %s' % sorted(b))
         return 1
@@ -91,6 +123,11 @@ def main():
     w('**GENERATO** da `scripts/fase2_affidabilita.py`: non si modifica a '
       'mano.')
     w('')
+    w('Secondo codificatore: `%s`.' % secondo.replace(os.sep, '/'))
+    w('')
+    if os.path.normpath(secondo) == os.path.normpath(VIZIATA):
+        w(AVVISO_VIZIATA)
+        w('')
     w('Comuni confrontati: **%d** (%s).' % (len(comuni), ', '.join(comuni)))
     solo_a = sorted(set(a) - set(b))
     solo_b = sorted(set(b) - set(a))
