@@ -10,9 +10,10 @@ popolazione dei capoluoghi e circa il **30%** di quella italiana · aggiornato a
 > `raccolta/`, che sono la fonte di verità. **Il QA è a 0 errori** (`scripts/coerenza.py`).
 >
 > ⚠️ **Verifiche aperte che possono spostare i numeri**, elencate in `log/arbitraggio.md`:
-> la rilettura dei **41 record** con `coinvolgimento_evidenza_forza = atto` — di cui **39
-> sono zeri**, ed è su quei 40 che poggia la quota di assenza *documentata* — secondo la
-> precisazione v1.13, e i **25 comuni a confidenza bassa** da riprendere allo Stadio 3. Il
+> i **25 comuni a confidenza bassa** da riprendere allo Stadio 3. La rilettura dei record con
+> `coinvolgimento_evidenza_forza = atto` secondo la precisazione v1.13 è **chiusa**
+> (13/10/2026, 42 su 42 confermati); oggi i record `atto` sono **43**, di cui **41 zeri**, ed è
+> su quei 41 che poggia la quota di assenza *documentata*. Il
 > codice 2 di **Trento** è stato arbitrato il 13/10/2026 e **confermato**: la regola che ne
 > è nata è R13, codebook v1.22.
 
@@ -98,7 +99,7 @@ interessante è che cosa c'è dentro, e chi l'ha scritto.
 
 ---
 
-## 3. Il processo: 103 zeri su 109
+## 3. Il processo: 102 zeri su 109
 
 | Codice | Etichetta | n |
 |---|---|---|
@@ -156,25 +157,25 @@ dissentire. Il codice 3 era raggiungibile, ed è rimasto vuoto.
 
 ### Assenza documentata o assenza osservata: la distinzione che regge la revisione
 
-Dei 103 zeri, la qualità dell'evidenza si distribuisce così:
+Dei 102 zeri, la qualità dell'evidenza si distribuisce così:
 
 | Forza dell'evidenza sul processo | n | significato |
 |---|---|---|
-| **`atto`** | **40** | la delibera è stata letta ed **elenca** i soggetti dell'istruttoria, senza associazioni di rappresentanza. *L'assenza è constatata* |
-| `piano_capitolo_redazione` | 23 | il piano dichiara chi lo ha **scritto**, non chi è stato sentito |
-| `comunicato_comunale` / `stampa` | 6 | fonte comunale o giornalistica |
-| **`nessuna`** | **35** | nessuna fonte sul processo è stata letta. *L'assenza è solo osservata* |
+| **`atto`** | **41** | la delibera è stata letta ed **elenca** i soggetti dell'istruttoria, senza associazioni di rappresentanza. *L'assenza è constatata* |
+| `piano_capitolo_redazione` | 22 | il piano dichiara chi lo ha **scritto**, non chi è stato sentito |
+| `comunicato_comunale` / `stampa` | 5 | fonte comunale o giornalistica |
+| **`nessuna`** | **34** | nessuna fonte sul processo è stata letta. *L'assenza è solo osservata* |
 
-**Il 38% degli zeri è documentato da un atto; il 34% non ha alcuna fonte sul processo.**
-*(Cifre rigenerate il 23/10/2026: 102 zeri in tutto, 39 con `forza = atto`, 35 con
-`nessuna`. Si ricavano da `censimento_fase1.csv`, che è generato: se divergono da qui, è
-questo testo a essere vecchio.)* La
+**Il 40% degli zeri è documentato da un atto; il 33% non ha alcuna fonte sul processo.**
+*(Cifre al 27/10/2026, verificate contro i record da `scripts/cifre_prosa.py`, che fallisce se
+questo testo e `raccolta/` divergono. Fino a quella data erano state corrette a mano, e non
+tutte: la riga dei materiali qui sotto era vecchia di un arbitraggio.)* La
 seconda cifra è il limite più serio del censimento e va dichiarata come tale: non dice che
 quei comuni non hanno coinvolto nessuno, dice che non siamo riusciti a leggere l'atto —
 portali in 503, host che escludono i crawler, atti pubblicati senza numero.
 
-✅ **I 42 record `atto` sono stati riletti a mano, uno per uno** (13/10/2026; 42 record in
-tutto, dei quali 40 sono zeri). La precisazione v1.13 stabilisce che un atto il quale elenchi
+✅ **I record `atto` sono stati riletti a mano, uno per uno** (13/10/2026; allora 42 record, 40
+dei quali zeri; oggi 43 e 41, per i due atti recuperati a mano il 26/10). La precisazione v1.13 stabilisce che un atto il quale elenchi
 **solo** «proposta della Giunta, parere della Commissione consiliare» verbalizza la propria
 procedura e non documenta chi ha redatto il piano: vale `nessuna`. **Esito: 42 su 42
 confermati, nessuna ri-codifica. Il 39% tiene.** Verbale in `log/arbitraggio.md`.
@@ -276,7 +277,7 @@ domanda.
 A **Pescara** il parere viene dalla Commissione consiliare «Politiche Sociali e della
 Salute», e non ne risulta alcuna osservazione sul tema.
 
-### E in 42 atti letti, nessuno motiva l'esclusione
+### E in 43 atti letti, nessuno motiva l'esclusione
 
 Nessuno dei 42 atti che documentano il processo attesta di avere *deliberatamente escluso* la
 rappresentanza, e nessuno spiega perché non l'abbia coinvolta. L'assenza è constatabile ma
@@ -318,7 +319,7 @@ sull'anno cancellerebbe la distinzione proprio nel 2025: Ascoli approva il 18/02
 | **struttura di coordinamento** istituita dal Sindaco con terzo settore e associazioni | **0 `si`**, 2 `parziale` (Bologna, Bari), 107 `nr` |
 | **censimento** delle persone con specifiche necessità, operativo | 4 `si`, 105 `nr` |
 | **impegno formale** alla pianificazione inclusiva | 5 `si`, 104 `nr` |
-| **materiali comunicativi** rivolti alla popolazione | 32 `si`, 25 `no` (sotto soglia), 52 `nr` |
+| **materiali comunicativi** rivolti alla popolazione | 31 `si`, 26 `no` (sotto soglia), 52 `nr` |
 
 **Nessun comune su 109 ha la struttura di coordinamento completa.** I due `parziale` sono
 legami bilaterali col sistema sanitario — la convenzione di Bologna con l'Azienda USL e

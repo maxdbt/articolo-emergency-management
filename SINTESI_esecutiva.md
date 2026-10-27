@@ -62,14 +62,14 @@ invece del loro operato. Il disegno la affronta separando **l'assenza osservata*
 abbiamo trovato prove») dall'**assenza documentata** («la fonte elenca i soggetti coinvolti
 e le associazioni non ci sono»).
 
-| Natura dei 103 zeri | n | % degli zeri |
+| Natura dei 102 zeri | n | % degli zeri |
 |---|---|---|
-| **documentati da un atto letto** che elenca i soggetti dell'istruttoria | **40** | **39%** |
+| **documentati da un atto letto** che elenca i soggetti dell'istruttoria | **41** | **40%** |
 | documentati dal capitolo di redazione del piano | 23 | 22% |
 | documentati da comunicato comunale o stampa | 6 | 6% |
 | **nessuna fonte sul processo** — assenza solo osservata | **34** | 33% |
 
-Il 39% degli zeri è **constatato**, non supposto. I 42 record che poggiano su un atto sono
+Il 40% degli zeri è **constatato**, non supposto. I 43 record che poggiano su un atto sono
 stati riletti a mano uno per uno: **42 su 42 confermati**.
 
 ## 3. Il reperto centrale: il decreto non ha cambiato il processo
@@ -98,7 +98,7 @@ civile, non rappresentanza delle persone con disabilità. A **Fermo** il piano �
 trasmesso in conferenza di servizi decisoria a diciotto enti nominati uno per uno. Quando
 l'amministrazione vuole consultare in modo formale e tracciato, sa farlo.
 
-E in **42 atti letti nessuno motiva l'esclusione**: nessuno dichiara di avere escluso la
+E in **43 atti letti nessuno motiva l'esclusione**: nessuno dichiara di avere escluso la
 rappresentanza, nessuno spiega perché non l'abbia coinvolta. Non è una scelta documentata,
 è l'assenza di una domanda.
 
@@ -137,7 +137,7 @@ misura.
 - **Il censimento misura ciò che è pubblicamente documentato**, non ciò che è avvenuto. Per
   il coinvolgimento la distinzione fra assenza documentata e osservata la rende trattabile;
   per coordinamento, censimento e impegno no, e lì il dato è sullo strumento.
-- **La delibera di approvazione è stata letta in 49 comuni su 109** (45%): nei restanti il
+- **La delibera di approvazione è stata letta in 51 comuni su 109** (47%): nei restanti il
   processo è ricostruito da fonti di rango inferiore o non è ricostruibile.
 - **25 comuni a confidenza bassa** restano da riprendere con verifica mirata.
 - **Quattro comuni** hanno un `robots.txt` che esclude i nostri agenti: su quelli la

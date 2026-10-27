@@ -13,25 +13,46 @@
       "codice": 2,
       "motivo": "Criterio 2 applicato (soggetto + procedura: chi fa che cosa): sono scritte misure specifiche per persone con ridotta autonomia in piu' scenari, con soggetto e azione, all'indicativo presente: priorita' nell'allontanamento (Elab. B), F2 che verifica la presenza di inabili/fragili e ne cura aiuto o ricovero (COC), Sindaco/COC che coordina squadre di volontari presso le abitazioni di persone non autosufficienti (idrogeologico), volontari che aiutano l'evacuazione di chi ha difficolta' di deambulazione (incendi). Non e' 3 (criterio non soddisfatto: tempi, risorse dedicate, indicatore, procedura di aggiornamento dedicata alla misura): l'aggiornamento semestrale riguarda i dati in generale, non la misura; e le squadre di volontari presuppongono un gruppo comunale che il piano dichiara non esistere ancora (COC p.26), cio' che riduce la verificabilita'. Non e' 1 perche' soggetto e azione sono scritti.",
       "citazioni": [
-        {"pagina": 15, "testo": "le misure di salvaguardia consistono nell'allontanamento della popolazione dalla zona di pericolo, con priorità per le persone con ridotta autonomia, ovvero disabili, anziani, bambini."},
-        {"pagina": 25, "testo": "Verifica la presenza di inabili/fragili tra la popolazione colpita e provvede al loro aiuto e/o ricovero in caso di necessità;"},
-        {"pagina": 37, "testo": "Il Sindaco/COC: (Funzioni F1-F2-F3-F7.F9) [...] coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti;"}
+        {
+          "pagina": 15,
+          "testo": "le misure di salvaguardia consistono nell'allontanamento della popolazione dalla zona di pericolo, con priorità per le persone con ridotta autonomia, ovvero disabili, anziani, bambini."
+        },
+        {
+          "pagina": 25,
+          "testo": "Verifica la presenza di inabili/fragili tra la popolazione colpita e provvede al loro aiuto e/o ricovero in caso di necessità;"
+        },
+        {
+          "pagina": 37,
+          "testo": "Il Sindaco/COC: (Funzioni F1-F2-F3-F7.F9) [...] coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti;"
+        }
       ]
     },
     "ob_sistemazione_alloggiativa": {
       "codice": 1,
       "motivo": "Non e' 0: la F2 ha il compito di identificare alloggi e mezzi speciali per la popolazione vulnerabile e di verificare il ricovero con riguardo ai disabili/fragili. Non e' 2 (criterio applicato: soggetto + procedura): l'identificazione e' un compito senza risultato; il piano ammette che la capacita' di ricovero coperta e' 'insufficiente' e che le strutture per le fasce vulnerabili 'andranno integrate' (futuro, F1); non c'e' alcuna struttura accessibile individuata. Si scende.",
       "citazioni": [
-        {"pagina": 64, "testo": "Queste strutture risultano necessarie per quelle fasce di popolazione più vulnerabile (con fragilità disabilità, anziani, minori, ecc.) e andranno integrate immediatamente nel piano al fine di potenziare la risposta"},
-        {"pagina": 25, "testo": "Verifica il ricovero della popolazione da evacuare, comunicando eventuali necessità alla Prefettura, con particolare riguardo per i disabili/fragili;"}
+        {
+          "pagina": 64,
+          "testo": "Queste strutture risultano necessarie per quelle fasce di popolazione più vulnerabile (con fragilità disabilità, anziani, minori, ecc.) e andranno integrate immediatamente nel piano al fine di potenziare la risposta"
+        },
+        {
+          "pagina": 25,
+          "testo": "Verifica il ricovero della popolazione da evacuare, comunicando eventuali necessità alla Prefettura, con particolare riguardo per i disabili/fragili;"
+        }
       ]
     },
     "ob_continuita_terapeutica": {
       "codice": 1,
       "motivo": "Non e' 0: il modello sismico prescrive la verifica dei soggetti 'che necessitano di cure salvavita' e la fornitura di medicinali, cure e supporti. Non e' 2 (criterio applicato: soggetto + procedura): la riga e' una fra molte operazioni prioritarie del Sindaco, senza procedura (chi fornisce, come si individuano, come si ripristina una terapia riabilitativa), solo nello scenario sismico; la F2 deve 'predisporre' protocolli e servizio farmaceutico (da fare). Dubbio fra 1 e 2: si scende.",
       "citazioni": [
-        {"pagina": 12, "testo": "provvedere all'immediata verifica delle condizioni dei soggetti non autosufficienti o che necessitano di cure salvavita, per provvedere alla fornitura di medicinali e cure e i relativi supporti necessari;"},
-        {"pagina": 25, "testo": "Predispone i protocolli procedurali per urgenze mediche in emergenza; Predispone un servizio farmaceutico per l'emergenza;"}
+        {
+          "pagina": 12,
+          "testo": "provvedere all'immediata verifica delle condizioni dei soggetti non autosufficienti o che necessitano di cure salvavita, per provvedere alla fornitura di medicinali e cure e i relativi supporti necessari;"
+        },
+        {
+          "pagina": 25,
+          "testo": "Predispone i protocolli procedurali per urgenze mediche in emergenza; Predispone un servizio farmaceutico per l'emergenza;"
+        }
       ]
     }
   },
@@ -40,8 +61,14 @@
       "codice": 2,
       "motivo": "Criterio 2 applicato (soggetto + procedura): l'assistenza alla popolazione con disabilita' e' attribuita in modo coordinato alle funzioni F2, F3, F9 con i servizi sociali, interagendo con servizi sanitari territoriali e associazioni di categoria delle persone con disabilita'; la scheda COC della F2 elenca compiti (censimento, risorse, raccordo con F3 e F9). Componenti del decreto nominate: servizi sociali, servizio sanitario territoriale, associazioni di rappresentanza, volontariato (F3): 4 su 5, manca MMG/pediatri. Non e' 3: nessun tempo, nessuna procedura di aggiornamento del coordinamento in se'. Dubbio 1/2 perche' non e' un 'coordinamento locale' costituito dal Sindaco come organismo ma un coordinamento fra funzioni; e perche' il testo ricalca la traccia regionale (testo da template: la F2 sembra fatta propria nella scheda COC). Si assegna 2 sulla presenza di soggetto e compiti.",
       "citazioni": [
-        {"pagina": 16, "testo": "va garantita l'assistenza alla popolazione con fragilità sociale, con disabilità e la tutela dei minori; questa va attuata in maniera coordinata dalle funzioni F2, F3 e F9 con il supporto dei servizi sociali del comune di Avellino, interagendo con i servizi sanitari territoriali e le associazioni di categoria delle persone con disabilità"},
-        {"pagina": 25, "testo": "Effettua e mantiene aggiornato il censimento delle categorie di popolazione vulnerabile presenti sul territorio comunale e delle specifiche necessità assistenziali in caso di emergenza"}
+        {
+          "pagina": 16,
+          "testo": "va garantita l'assistenza alla popolazione con fragilità sociale, con disabilità e la tutela dei minori; questa va attuata in maniera coordinata dalle funzioni F2, F3 e F9 con il supporto dei servizi sociali del comune di Avellino, interagendo con i servizi sanitari territoriali e le ..."
+        },
+        {
+          "pagina": 25,
+          "testo": "Effettua e mantiene aggiornato il censimento delle categorie di popolazione vulnerabile presenti sul territorio comunale e delle specifiche necessità assistenziali in caso di emergenza"
+        }
       ]
     },
     "req_reti_supporto": {
@@ -53,30 +80,48 @@
       "codice": 1,
       "motivo": "Non e' 0: il piano dichiara che il Comune e' in possesso dei dati sulla popolazione vulnerabile, che la F2 li aggiorna e in mancanza li richiede al SSR e alla Prefettura; prevede un elenco dei cittadini con bisogno di supporto e livello di autonomia, e l'aggiornamento semestrale degli elenchi di persone con patologie invalidanti. Non e' 2 (criterio applicato: soggetto + procedura conforme al 2.2): gli strumenti descritti sono elenchi di persone gia' in fase di pianificazione, cioe' nominativi, e non dati aggregati; il codebook dice che un piano che tratta dati nominativi in pianificazione 'non e' conforme: e' un reperto'. Non c'e' auto segnalazione. Il codebook non dice se il reperto abbassa il codice: si scende (vedi ambiguita'). Nessun elenco e' stato aperto o citato.",
       "citazioni": [
-        {"pagina": 16, "testo": "il Comune è in possesso dei dati sulla popolazione vulnerabile, in mancanza la funzione F2 (che aggiorna i dati periodicamente) richiede tali dati al Servizio Sanitario Regionale e alla Prefettura"},
-        {"pagina": 9, "testo": "dovrà essere predisposto in tempo di pace un elenco dei cittadini che hanno bisogno di un supporto ed il livello di autonomia per consentire un adeguato intervento in emergenza."}
+        {
+          "pagina": 16,
+          "testo": "il Comune è in possesso dei dati sulla popolazione vulnerabile, in mancanza la funzione F2 (che aggiorna i dati periodicamente) richiede tali dati al Servizio Sanitario Regionale e alla Prefettura"
+        },
+        {
+          "pagina": 9,
+          "testo": "dovrà essere predisposto in tempo di pace un elenco dei cittadini che hanno bisogno di un supporto ed il livello di autonomia per consentire un adeguato intervento in emergenza."
+        }
       ]
     },
     "req_censimento_risorse": {
       "codice": 1,
       "motivo": "Non e' 0: la F2 deve identificare alloggi, mezzi di trasporto speciali e personale specializzato per la popolazione vulnerabile (le categorie del 2.3 sono quasi riprese). Non e' 2 (criterio applicato: soggetto + procedura che produca il dato): c'e' il soggetto ma il piano non riporta nessuna struttura sociosanitaria ad alta intensita', nessun alloggio senza barriere, nessun mezzo accessibile con capacita'; il compito e' enunciato e il dato non c'e' (come in 7.3-bis: il codice si assegna sul dato, non sul modulo). Il piano ammette inoltre l'insufficienza del ricovero coperto. Si scende.",
       "citazioni": [
-        {"pagina": 25, "testo": "Identifica le risorse disponibili sul territorio di competenza (alloggi, mezzi di trasporto speciali, personale specializzato) per le necessità della popolazione vulnerabile;"}
+        {
+          "pagina": 25,
+          "testo": "Identifica le risorse disponibili sul territorio di competenza (alloggi, mezzi di trasporto speciali, personale specializzato) per le necessità della popolazione vulnerabile;"
+        }
       ]
     },
     "req_informazione_sul_piano": {
       "codice": 1,
       "motivo": "Non e' 0: sono previsti incontri periodici, App/siti tematici, cartellonistica delle aree di emergenza, scuole e una campagna F2 dedicata alle persone con disabilita'. Non e' 2 (criterio applicato: soggetto + procedura): il lessico e' deontico ('deve organizzare', 'dovranno', 'provvedera'') e le azioni compaiono come 'azioni a breve termine' da realizzare, senza termine datato ne' soggetto per ciascuna (non e' una misura programmata ai sensi del §6.1: manca il termine); non e' dimostrata alcuna accessibilita' del formato di pubblicazione. Si scende.",
       "citazioni": [
-        {"pagina": 26, "testo": "La Funzione F2 Sanità, Assistenza Sociale e Veterinaria provvederà a una specifica campagna di informazione dedicata alle persone con disabilità e fragilità, per garantire la massima efficienza in caso di emergenza"},
-        {"pagina": 43, "testo": "Informazione alla popolazione (depliants, App, sito WEB, ecc.); Identificazione con adeguata cartellonistica delle Aree di Emergenza del PEC;"}
+        {
+          "pagina": 26,
+          "testo": "La Funzione F2 Sanità, Assistenza Sociale e Veterinaria provvederà a una specifica campagna di informazione dedicata alle persone con disabilità e fragilità, per garantire la massima efficienza in caso di emergenza"
+        },
+        {
+          "pagina": 43,
+          "testo": "Informazione alla popolazione (depliants, App, sito WEB, ecc.); Identificazione con adeguata cartellonistica delle Aree di Emergenza del PEC;"
+        }
       ]
     },
     "req_piano_comunicazione": {
       "codice": 1,
       "motivo": "Non e' 0: il piano distingue informazione preventiva e in emergenza, prevede un addetto stampa e la segmentazione del pubblico (compresi 'persone con disabilita'') per definire azioni di comunicazione. Non e' 2 (criterio applicato: soggetto + procedura): la segmentazione e' un principio ('procede all'individuazione dei tipi di pubblico') senza azioni per persone con specifiche necessita'; non esiste il 'documento specifico' del 3.1-3.2; il testo ricalca le linee guida regionali. Si scende.",
       "citazioni": [
-        {"pagina": 25, "testo": "Il Comune inoltre identifica i propri obiettivi e procede all'individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana, persone con disabilita, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate"}
+        {
+          "pagina": 25,
+          "testo": "Il Comune inoltre identifica i propri obiettivi e procede all'individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana, persone con disabilita, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate"
+        }
       ]
     },
     "req_formazione_esercitazioni": {
@@ -88,20 +133,30 @@
       "codice": 1,
       "motivo": "Non e' 0: la F2 invia un medico nelle aree di attesa e verifica la presenza di inabili/fragili fra la popolazione colpita per aiuto o ricovero (una valutazione di necessita' con soggetto), e il PMA ha medici e infermieri. Non e' 2 (criterio applicato: soggetto + procedura del presidio del §4): non e' un presidio dei servizi sociosanitari (infermieri ASL dei servizi domiciliari, assistenti sociali) nelle aree di emergenza per la valutazione sistematica delle priorita'; 'presidio' e' in massima parte presidio territoriale (7.2); SVEI assente. Dubbio, si scende.",
       "citazioni": [
-        {"pagina": 25, "testo": "Invia nelle aree di attesa un medico che nella prima fase può rilasciare prescrizioni mediche alla popolazione; [...] Verifica la presenza di inabili/fragili tra la popolazione colpita e provvede al loro aiuto e/o ricovero in caso di necessità;"}
+        {
+          "pagina": 25,
+          "testo": "Invia nelle aree di attesa un medico che nella prima fase può rilasciare prescrizioni mediche alla popolazione; [...] Verifica la presenza di inabili/fragili tra la popolazione colpita e provvede al loro aiuto e/o ricovero in caso di necessità;"
+        }
       ]
     }
   },
   "componenti_decreto_nominate": 4,
   "formati": {
-    "fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente",
-    "fmt_easy_to_read": "assente", "fmt_braille": "assente",
-    "fmt_lingua_straniera": "prescritto", "fmt_pittogrammi": "assente",
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "prescritto",
+    "fmt_pittogrammi": "assente",
     "fmt_segnale_sonoro": "assente"
   },
   "tipi_disabilita": {
-    "tipo_motoria": 1, "tipo_uditiva": 0, "tipo_visiva": 0,
-    "tipo_intellettiva": 0, "tipo_sanitaria": 1
+    "tipo_motoria": 1,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 1
   },
   "confidenza": "media",
   "da_riaprire": [

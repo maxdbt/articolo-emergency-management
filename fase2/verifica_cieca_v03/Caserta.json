@@ -1,0 +1,147 @@
+{
+  "comune": "Caserta",
+  "codificatore": "Sonnet, secondo codificatore cieco, strumento v0.3, lotto A",
+  "data_codifica": "2026-10-27",
+  "codebook_versione": "0.3 (copia redatta)",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 0,
+      "motivo": "Non e' 1: le 18 occorrenze di 'accessibil*' (8 nei volumi, 10 nel Piano per la gestione delle emergenze) sono tutte raggiungibilita' viaria, accessibilita' della sede COC o campo 'Accessibilita' port. Invalidi' di una scheda (7.2, 7.3-bis); l'informazione alla popolazione e' generica (preventiva e in emergenza) senza formati, canali o destinatari con specifiche necessita'. Letti tutti e quattro i volumi della Relazione 2015 (lettura diretta, il dossier non li comprende) e il Piano per la gestione delle emergenze. Non e' 0 per mancata lettura: la sonda e' esaustiva sul termine.",
+      "citazioni": []
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Codice 2 e non 1 ne' 3. Criterio 2 applicato: soggetto (referente della funzione Sanita', assistenza sociale e veterinaria) + procedura (verifica la presenza di persone a ridotta mobilita' o non autosufficienti e invia personale; avvisa le famiglie dei disabili e mette a disposizione volontari; coordina l'evacuazione dei disabili; ne cura il ritorno). Non e' 3: nessun tempo, indicatore, risorsa dedicata ne' aggiornamento specifico. Cautela: testo del modello di intervento standard (Augustus/DPC, F2) con campi vuoti ('Il Sindaco di ... (o suo delegato)').",
+      "citazioni": [
+        {
+          "pagina": 35,
+          "testo": "[vol-04] Verifica la presenza di persone a ridotta mobilità o non autosufficienti e, nel caso, i nvia personale tecnico qualificato."
+        },
+        {
+          "pagina": 8,
+          "testo": "[vol-04] Avvisa telefonicamente le famiglie dei disabili da trasferire fuori dalle aree a rischio, mettendo loro a disposizione dei volontari per gli eventuali preparativi."
+        },
+        {
+          "pagina": 11,
+          "testo": "[vol-04] Coordina le operazioni di evacuazione dei disabili con i volontari."
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 0 ne' 2: fra i dati di base da individuare compaiono le 'strutture di accoglienza per categorie di popolazione speciali' (case di riposo, centri di riabilitazione), ma e' un elenco di dati da mappare in un capitolo di lineamenti (7.1) senza soggetto ne' procedura di sistemazione; il campo 'Accessibilita' port. Invalidi' delle schede delle aree di ricovero e' un campo di modulo e non vale come dato (7.3-bis). Nel dubbio fra 0 e 1 si e' scelto 1 perche' il contenuto e' nominato; incerto.",
+      "citazioni": [
+        {
+          "pagina": 16,
+          "testo": "[vol-01] Individuazione cartografica, riferimenti telefonici di strutture di accoglienza per categorie di popolazione speciali (case di riposo per anziani, centri di riabilitazione, ecc.)."
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 0 ne' 2: le 'terapie in corso' sono nominate fra le esigenze per cui puo' servire assistenza, ma nell'elenco ipotetico 'alcune o tutte le seguenti attivita'', senza soggetto, procedura o risorsa; la reperibilita' delle farmacie e la guardia medica sono generiche per la popolazione. Nel dubbio fra 1 e 2 si scende.",
+      "citazioni": [
+        {
+          "pagina": 14,
+          "testo": "[vol-03] assistenza ai cittadini con esigenze specifiche e/o particolari per motivi di salute, terapie in corso, ridotta mobilità ecc."
+        }
+      ]
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 0,
+      "motivo": "Non e' 1: non e' costituito alcun coordinamento locale per le persone con specifiche necessita'. Esiste la funzione di supporto Sanita', assistenza sociale e veterinaria nel COC e un cenno ai servizi sociali che coordinano l'assistenza alla popolazione dopo il sisma, ma non sono la composizione del 2.1.2 e non si nomina alcuna associazione di rappresentanza; ho letto la funzione di supporto come non equivalente al coordinamento locale (punto ambiguo). Componenti nominate per il coordinamento: nessuna.",
+      "citazioni": []
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "Nessuna rete di supporto o di prossimita' per persone con specifiche necessita': i soli riscontri sono reti di telecomunicazione e di servizi. Il volontariato per il trasporto e l'assistenza alle fasce deboli (vol-01 p. 57) e' una risorsa della funzione Sanita', non una rete di verifica delle condizioni e prime necessita'; non e' 1 per questo.",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 2: la funzione Assistenza alla popolazione 'deve' censire le categorie deboli, la loro dislocazione e i fabbisogni nella prima fase dell'emergenza (tempistica coerente col 2.2: dati personali in emergenza), ma e' formulazione di lineamenti/indirizzo ('deve provvedere'), senza distinzione fra dato aggregato in pianificazione e dato personale, senza auto segnalazione e senza procedura. Il criterio 2 (chi fa che cosa) e' dubbio: scendo (R9). Reperto: nessun elenco nominativo presente nel corpus letto.",
+      "citazioni": [
+        {
+          "pagina": 27,
+          "testo": "[vol-01] Deve, altresì, provvedere ad un censimento degli appartenenti alle categorie deboli o a particolare rischio, della loro dislocazione e dei loro immediati fabbisogni specifici nella prima fase dell’emergenza."
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 2: censimenti generici di strutture ricettive e di organizzazioni di volontariato per il trasporto e l'assistenza di malati gravi/fasce deboli, ma senza i criteri del 2.3 (capacita' per alta intensita' di sostegno, alloggi senza barriere, mezzi accessibili con ente, capacita' e personale). Non e' 0 perche' un censimento di risorse con soggetto (Sindaco/funzione) e' scritto.",
+      "citazioni": [
+        {
+          "pagina": 42,
+          "testo": "[vol-01] allertando le associazioni volontariato individuate in fase di pianificazione per il trasporto e l’assistenza alla popolazione presente nelle strutture sanitarie e nelle abitazioni in cui sono presenti malati “gravi”"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 2: la diffusione del piano e' un obiettivo dichiarato (far conoscere ai cittadini gli elementi salienti del PEC; informazione preventiva sulle disposizioni del Piano), con una campagna a incontri pubblici e materiale informativo ma solo nello scenario Vesuvio e per il Sindaco in generale; nessuna accessibilita' della pubblicazione, nessun formato. Non e' 0.",
+      "citazioni": [
+        {
+          "pagina": 2,
+          "testo": "[Piano di emergenza comunale, file 01] Far conoscere ai cittadini gli elementi salienti dello stesso PEC"
+        },
+        {
+          "pagina": 48,
+          "testo": "[vol-04] promuovere una campagna di sensibilizzazione della cittadinanza sui rischi e sulle modalità di comportamento in caso di emergenza, mediante incontri pubblici (scuole, luoghi di lavoro, ecc.) e diffusione di materiale informativo"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "Codice 1 e non 2: la comunicazione in ordinario e in emergenza e' descritta come due fasi di informazione al pubblico (preventiva e in emergenza) con contenuto dei messaggi, ma come principio, senza documento specifico, soggetto ne' procedura per le persone con specifiche necessita'. Non e' 0.",
+      "citazioni": [
+        {
+          "pagina": 31,
+          "testo": "[vol-01] L ’informazione al pubblico avviene in due fasi: a) Preventiva. In questa fase, il cittadino deve essere messo a conoscenza"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "Il piano prevede aggiornamento, esercitazioni periodiche 'anche con la popolazione' (vol-01 p. 30, 87) e formazione del personale, ma mai sul tema della disabilita' ne' con persone con disabilita' come soggetti (F3). Non e' 1 perche' il requisito del decreto e' specifico sulla disabilita'; chi lo leggesse come 'esercitazioni nominate' darebbe 1: punto ambiguo. Nel dubbio si scende (R9).",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "Non e' 1: la funzione Sanita' dispone un posto medico avanzato nelle aree di attesa (p. vol-04 35) ma e' soccorso sanitario ai feriti, non presidio di valutazione sistematica delle priorita' e delle modalita' di sostegno; nessuna SVEI ne' infermieri/assistenti sociali nelle aree. I servizi sociali sono attivati per l'assistenza (vol-03 p. 14-15) senza valutazione. Nel dubbio fra 0 e 1 si scende.",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 0,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "prescritto",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": 2,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 1
+  },
+  "confidenza": "media",
+  "da_riaprire": [
+    "ob_sistemazione_alloggiativa",
+    "ob_continuita_terapeutica",
+    "req_coordinamento",
+    "req_dati",
+    "req_formazione_esercitazioni",
+    "req_valutazione_necessita",
+    "fmt_lingua_straniera"
+  ],
+  "ostacoli_tecnici": "R11 sugli strumenti: fase2_dossier.py e fase2_cerca.py leggono solo i *.json.gz di primo livello e NON le sottocartelle *_estratto; i quattro volumi della Relazione di piano 2015 (211 pagine) e le tavole T06/T07/T12 sono quindi fuori dal dossier. Letti direttamente dalla cache (fase2/_cache/piani/Caserta/*_estratto). Il file Terremotocaserta.ppsx (archivio non estratto) non e' stato letto. Il testo e' OCR con errori.",
+  "note": "Piano 2015 (ott. 2015), precedente alle Indicazioni 2025: ci si aspetta assenza di recepimento. Corpus: 4 volumi Relazione (rif. e normativa; analisi territoriale; lineamenti-analisi funzionale; modello di intervento) + Piano per la gestione delle emergenze (130 p., in gran parte schede di aree/strutture) + sintesi di 3 p. Lessico datato: 'portatori di handicap' (vol-01 p.21); 'invalidi' compare solo come campo di scheda (7.3-bis, non conta). Il testo e' in larga parte modello standard DPC/Augustus (F2). Presente un censimento delle categorie deboli previsto in emergenza; nessun elenco nominativo incontrato. Pagine citate = pagina interna del file indicato tra parentesi quadre. 'vulnerabil*' ha 61 riscontri nei volumi: classificati a mano, ~85% vulnerabilita' strutturale/territoriale; quelli su persone (vol-01 p.42, 50, 52, 53, 57; vol-04 p.48) sono 'soggetti/popolazione con particolari vulnerabilita''."
+}

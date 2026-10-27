@@ -599,6 +599,22 @@ def main():
                     tot_avv += 1
                 dettaglio.append('- **[%s]** `%s` - %s' % (sev, regola, msg))
             dettaglio.append('')
+        try:
+            import cifre_prosa
+            esiti_cifre = cifre_prosa.controlla()
+        except Exception as e:
+            esiti_cifre = [('AVV', 'cifre_prosa_non_eseguito',
+                            'scripts/cifre_prosa.py non eseguibile: %r' % e)]
+        if esiti_cifre:
+            dettaglio.append('### Cifre scritte a mano nelle analisi')
+            dettaglio.append('')
+            for sev, regola, msg in esiti_cifre:
+                if sev == 'ERR':
+                    tot_err += 1
+                else:
+                    tot_avv += 1
+                dettaglio.append('- **[%s]** `%s` - %s' % (sev, regola, msg))
+            dettaglio.append('')
         esiti_muto = controlla_atto_muto()
         if esiti_muto:
             dettaglio.append('### Atti letti che non documentano il processo')

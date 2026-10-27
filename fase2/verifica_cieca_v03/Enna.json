@@ -13,8 +13,14 @@
       "codice": 1,
       "motivo": "Gradino 1/2. Le persone con necessita' compaiono in tre righe di procedure generiche (COC che verifica la necessita' di evacuare precauzionalmente 'disabili, anziani che vivono soli'; Funzione 2 che coordina squadre di volontari presso le abitazioni di persone non autosufficienti; contatti per spostamenti di degenti e disabili). Criterio 1 applicato: la misura e' nominata con un soggetto generico ma senza procedura (nessuna individuazione di chi sono le persone, nessun mezzo, nessun passaggio); il criterio 2 chiede soggetto E procedura, e qui la procedura e' un solo verbo. Per R9 nel dubbio si scende. Orientamento assistenziale (persona come oggetto di soccorso). Non e' 0 perche' esistono tre contenuti dedicati alle persone.",
       "citazioni": [
-        {"pagina": 34, "testo": "verificare immediatamente la necessità di evacuare precauzionalmente dall’area interessata disabili, anziani che vivono soli, bambini, infermi;"},
-        {"pagina": 29, "testo": "coordina le squadre di volontari presso le abitazioni di persone non autosufficienti e/o bisognose di assistenza;"}
+        {
+          "pagina": 34,
+          "testo": "verificare immediatamente la necessità di evacuare precauzionalmente dall’area interessata disabili, anziani che vivono soli, bambini, infermi;"
+        },
+        {
+          "pagina": 29,
+          "testo": "coordina le squadre di volontari presso le abitazioni di persone non autosufficienti e/o bisognose di assistenza;"
+        }
       ]
     },
     "ob_sistemazione_alloggiativa": {
@@ -30,9 +36,14 @@
   },
   "requisiti": {
     "req_coordinamento": {
-      "codice": 0,
-      "motivo": "Il COC ha la Funzione 2 'Sanita', assistenza sociale e veterinaria' con referenti ASP, ma e' l'organigramma standard del COC, non il coordinamento locale per le persone con specifiche necessita' del §2.1.2. Non e' 1 perche' non c'e' alcun enunciato di un coordinamento di questo tipo; le associazioni di rappresentanza delle persone con disabilita' non sono nominate (l'UIC compare solo in un elenco di edifici/strutture, §7.3).",
-      "citazioni": []
+      "codice": 1,
+      "motivo": "Gradino 1/2. Criterio 1 applicato: il COC ha la funzione standard 'Sanita', assistenza sociale e veterinaria' (referenti ASP) che 'coordina le squadre di volontari presso le abitazioni di persone non autosufficienti' e mantiene contatti con strutture sanitarie e volontariato sanitario: e' un compito sparso dentro una funzione generica, non il coordinamento locale per le persone con specifiche necessita' del §2.1.2 (nessuna composizione, nessuna sede di raccordo, associazioni di rappresentanza delle persone con disabilita' non nominate: l'UIC compare solo in un elenco di strutture, §7.3). Il criterio 2 chiederebbe soggetto e procedura di coordinamento per queste persone. Dubbio 0/1: lo avevo inizialmente a 0, lo porto a 1 per coerenza con la lettura della funzione 2 che il piano stesso fa; da riaprire.",
+      "citazioni": [
+        {
+          "pagina": 29,
+          "testo": "coordina le squadre di volontari presso le abitazioni di persone non autosufficienti e/o bisognose di assistenza;"
+        }
+      ]
     },
     "req_reti_supporto": {
       "codice": 0,
@@ -40,10 +51,13 @@
       "citazioni": []
     },
     "req_dati": {
-      "codice": 1,
-      "motivo": "Gradino 1/2. Criterio 1 applicato: il piano riporta dati ISTAT aggregati per la popolazione (con una colonna 'Disabili', i cui valori nella riga estratta non sono allineabili alle intestazioni) e dice che 'l'aggiornamento annuale dell'elenco delle persone non autosufficienti sara' a cura della Funzione n. 10': c'e' un soggetto e una cadenza, ma nessuna procedura di acquisizione, nessuna fonte, nessuna auto-segnalazione, nessuna distinzione aggregato/personale. Il criterio 2 (soggetto e procedura) non e' soddisfatto. Non e' 0 perche' esiste un dato e un soggetto. Reperto: non risulta se 'elenco' sia nominativo; non l'ho aperto e non ne ho estratto nulla.",
+      "codice": 2,
+      "motivo": "Gradino 1/2. Criterio 2 applicato, con dubbio: il piano riporta dati ISTAT aggregati per la popolazione (con una colonna 'Disabili') e attribuisce a un soggetto (Funzione 10) l'aggiornamento annuale dell'elenco delle persone non autosufficienti: soggetto e cadenza ci sono. Non e' 1 perche' soggetto e procedura di aggiornamento sono scritti; non e' 3: nessun protocollo, fonte, ne' auto-segnalazione, e l'elenco non e' descritto (non e' detto se sia nominativo ne' come si costituisca). Reperto: i valori della riga riportata non sono allineabili alle intestazioni. Se l'unica frase si ritenesse insufficiente varrebbe 1 (R9).",
       "citazioni": [
-        {"pagina": 9, "testo": "L’aggiornamento annuale dell’elenco delle persone non autosufficienti sarà a cura della Funzione n. 10, “Assistenza alla popolazione”."}
+        {
+          "pagina": 9,
+          "testo": "L’aggiornamento annuale dell’elenco delle persone non autosufficienti sarà a cura della Funzione n. 10, “Assistenza alla popolazione”."
+        }
       ]
     },
     "req_censimento_risorse": {
@@ -55,14 +69,20 @@
       "codice": 1,
       "motivo": "Gradino 1/2. Criterio 1 applicato: la diffusione e' scritta come raccomandazione ('si ritiene doveroso', 'si consiglia la massima divulgazione') con forme indicate (pubblicazione sul sito, Io non rischio, incontri, scuole) ma senza soggetto responsabile ne' procedura ne' tempi: e' il tipo di capitolo di indirizzo del §7.1. Il criterio 2 non e' soddisfatto. Nessuna accessibilita' della pubblicazione (testo alternativo, formato accessibile).",
       "citazioni": [
-        {"pagina": 140, "testo": "Pertanto si ritiene doveroso una corretta informazione degli scenari di rischio qui proposte , le cui tematiche devono essere estese a tutta la popolazione residente, attraverso la pubblicazione degli elaborati sul sito ufficiale del comune di Enna"}
+        {
+          "pagina": 140,
+          "testo": "Pertanto si ritiene doveroso una corretta informazione degli scenari di rischio qui proposte , le cui tematiche devono essere estese a tutta la popolazione residente, attraverso la pubblicazione degli elaborati sul sito ufficiale del comune di Enna"
+        }
       ]
     },
     "req_piano_comunicazione": {
       "codice": 1,
       "motivo": "Gradino 1/2. Il §4.6 descrive il sistema di allerta (Ufficio PC con volontari, pagina Facebook, app comunale, IT-alert) con un soggetto, ma e' la comunicazione generica di allertamento, non un piano di comunicazione in ordinario e in emergenza, e non c'e' alcun documento specifico (la sola menzione di 'piano di comunicazione' a p. 138 e' un rinvio a un documento che non e' nel piano). Criterio 1 applicato; il criterio 2 non regge perche' non considera le specifiche necessita' ne' le fasi. Per R9 si scende. Non e' 0 perche' esiste una sezione di comunicazione di emergenza.",
       "citazioni": [
-        {"pagina": 94, "testo": "In caso di disastro imminente, sarà compito dell’Ufficio di Protezione Civile coadiuvato alle varie associazioni di volontariato operanti sul territorio Ennese, di avvertire la popolazione attraverso messaggi sonori da effettuare per le vie dei centri abitati."}
+        {
+          "pagina": 94,
+          "testo": "In caso di disastro imminente, sarà compito dell’Ufficio di Protezione Civile coadiuvato alle varie associazioni di volontariato operanti sul territorio Ennese, di avvertire la popolazione attraverso messaggi sonori da effettuare per le vie dei centri abitati."
+        }
       ]
     },
     "req_formazione_esercitazioni": {
@@ -76,19 +96,32 @@
       "citazioni": []
     }
   },
-  "componenti_decreto_nominate": 1,
+  "componenti_decreto_nominate": 2,
   "formati": {
-    "fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente",
-    "fmt_easy_to_read": "assente", "fmt_braille": "assente",
-    "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente",
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
     "fmt_segnale_sonoro": "assente"
   },
   "tipi_disabilita": {
-    "tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0,
-    "tipo_intellettiva": 0, "tipo_sanitaria": 1
+    "tipo_motoria": 0,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 1
   },
   "confidenza": "media-alta",
-  "da_riaprire": ["ob_applicabilita_misure", "req_dati", "req_piano_comunicazione", "req_informazione_sul_piano"],
+  "da_riaprire": [
+    "ob_applicabilita_misure",
+    "req_coordinamento",
+    "req_dati",
+    "req_piano_comunicazione",
+    "req_informazione_sul_piano"
+  ],
   "ostacoli_tecnici": "nessuno",
-  "note": "Un solo file (relazione generale del piano 2025, 141 pagine), testo estraibile; 67 pagine non intercettate da nessun termine ma la sonda e' esaustiva sui termini (§6). Il piano ha un solo lessico per le persone: 'disabili', 'non autosufficienti', 'infermi', 'portatori di handicap' (p. 10, lessico datato, in un elenco di edifici sensibili). tipo_sanitaria=1 poggia sul solo 'non autosufficienti e/o bisognose di assistenza' con squadre di volontari (stesso ragionamento di ob_applicabilita_misure). tipo_visiva=0: l'UIC compare solo in un elenco di enti/strutture (§7.3). Le norme di comportamento a p. 99 e 101 ('Aiuta gli anziani e le persone con disabilita' che si trovano nell'edificio') sono orientamento assistenziale, scritte per il cittadino, non misure del comune. Orientamento complessivo: assistenziale. componenti_decreto_nominate=1 (solo ASP come servizio sanitario, referente di Funzione 2) e' una lettura mia: il codebook non dice se le componenti vadano contate fuori da un coordinamento esplicito."
+  "note": "Un solo file (relazione generale del piano 2025, 141 pagine), testo estraibile; 67 pagine non intercettate da nessun termine ma la sonda e' esaustiva sui termini (§6). Il piano ha un solo lessico per le persone: 'disabili', 'non autosufficienti', 'infermi', 'portatori di handicap' (p. 10, lessico datato, in un elenco di edifici sensibili). tipo_sanitaria=1 poggia sul solo 'non autosufficienti e/o bisognose di assistenza' con squadre di volontari (stesso ragionamento di ob_applicabilita_misure). tipo_visiva=0: l'UIC compare solo in un elenco di enti/strutture (§7.3). Le norme di comportamento a p. 99 e 101 ('Aiuta gli anziani e le persone con disabilita' che si trovano nell'edificio') sono orientamento assistenziale, scritte per il cittadino, non misure del comune. Orientamento complessivo: assistenziale. componenti_decreto_nominate=2 (ASP come servizio sanitario e il volontariato sanitario/di protezione civile nominati nella funzione 2) e' una lettura mia: il codebook non dice se le componenti vadano contate fuori da un coordinamento esplicito."
 }
