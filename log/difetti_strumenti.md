@@ -2044,3 +2044,76 @@ sostituire.
 *Lezione:* una correzione di sicurezza va collaudata **al negativo** prima di dichiararla fatta,
 perché il suo modo normale di fallire è silenzioso. E vale per tutte e tre: la differenza fra un
 controllo e un controllo che gira non si vede guardando il codice.
+
+### 48. ⚠️ La terza forma di mojibake: 94 pagine dichiarate leggibili, zero lette
+
+*28 ottobre 2026. Trovato dal secondo codificatore cieco del lotto B, che non riconosceva il
+piano nel dossier ed è andato a rifare l'OCR per conto proprio.*
+
+Il difetto 41 ha insegnato che contare i caratteri non basta: bisogna guardare se sono
+leggibili. Il controllo che ne è nato cerca **due** forme di mojibake — il carattere di
+sostituzione `U+FFFD` e l'area di uso privato `U+E000-U+F8FF` — e sono le due che si vedono
+quando un PDF dichiara un font privo di mappa `ToUnicode`.
+
+**Ne esiste una terza.** Un font con codifica propria può mappare i glifi sui **codici di
+controllo C0**, da `0x01` a `0x1F`. Il piano principale di un capoluogo:
+
+| | |
+|---|---|
+| caratteri estratti | **250.792** |
+| di cui caratteri di controllo | **187.255 (75%)** |
+| caratteri `U+FFFD` | **0** |
+| caratteri dell'area di uso privato | **0** |
+| `quota_illeggibile` registrata | **0.0** |
+| `testo_estraibile` registrato | **`si`** |
+
+⚠️ **Novantaquattro pagine dichiarate leggibili, di cui non era stata letta una parola.** La
+pagina 10 estrae `\x13\x01\x11\x11\r\x13\x01)\x07\x08...`: non sono caratteri sbagliati, non
+sono nemmeno caratteri.
+
+**Ed è di nuovo il meccanismo R11 nella sua forma peggiore**, la stessa del difetto 41: un
+limite nostro che attraversa un conteggio sano e arriva in tabella come un fatto sul comune. La
+sonda non trovava nessun termine su quelle 94 pagine, e il comune sarebbe risultato un piano
+leggibile che non nomina mai la disabilità, cioè uno **zero documentato**.
+
+⚠️ **Perché il dossier non lo ha mostrato.** `pagine_di()` scarta le pagine **vuote**, non
+quelle di spazzatura: le 94 pagine sono entrate nel conteggio delle pagine intercettate e non in
+quello dei passi, perché nessun termine corrispondeva. Il dossier di quel comune citava solo
+allegati — e uno dei due più citati era il PEE Seveso di un polo industriale, **fuori
+perimetro**. Il codificatore cieco se ne è accorto, non l'ha usato per nessun codice, e ha
+rifatto l'OCR.
+
+#### Quanti file, e il reperto che nessuno cercava
+
+Rimisurata la cache intera: **13 file sopra il 25%, su quattro comuni.**
+
+| comune | file | illeggibilità |
+|---|---|---|
+| ⚠️ **Siena** | 6 file, fra cui le procedure per la gestione dei rischi (80.186 caratteri) | 64-74% |
+| **Venezia** | il piano principale, in due copie acquisite | 70% |
+| Caserta | 3 tavole | 35% |
+| Ferrara | 2 allegati sul rischio chimico-industriale | 30-31% |
+
+**Siena non era ancora codificata**, e sei dei suoi file — comprese le procedure — sarebbero
+entrati nella Fase B come testo. È il guadagno vero di aver messo la verifica cieca *prima*
+della codifica dei 65 e non dopo.
+
+#### La correzione, e il collaudo che è costato due tentativi
+
+Il calcolo è estratto in `quota_illeggibile()` dentro `fase2_accessibilita.py`, e conta tutte e
+tre le forme; a capo, ritorno a capo, tabulazione e form feed restano leciti, perché in
+un'estrazione separano celle e pagine e contarli renderebbe illeggibile ogni documento
+tabellare.
+
+Il controllo **I** di `fase2_autotest.py` lo collauda sulle tre forme e, al verso opposto, su un
+testo italiano con tabulazioni e a capo.
+
+> ⚠️ **La prima versione del controllo I ricopiava la formula invece di chiamarla.** Avrebbe
+> verificato l'idea di chi lo scriveva e non il codice che gira — ed è esattamente il modo in cui
+> oggi tre controlli sono passati senza guardare niente: `coerenza.py` che non importava
+> `cifre_prosa`, le regex delle credenziali col byte di backspace, e questo. Per questo la
+> funzione è stata estratta: perché il collaudo potesse chiamare **quella**.
+>
+> Collaudato al negativo: aggiunti i quattro codici di controllo del campione ai caratteri
+> leciti, il controllo I fallisce con «il mojibake per controlli C0 non e rilevato (quota 0.00)»;
+> ripristinati, passa.

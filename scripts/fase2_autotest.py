@@ -186,6 +186,35 @@ def main():
     d = carica_dossier()
     err = []
 
+    # I — le tre forme di mojibake devono essere tutte contate.
+    #
+    # Il difetto 41 copriva il carattere di sostituzione U+FFFD e l'area di
+    # uso privato. Il difetto 48 ha mostrato la terza: un font con codifica
+    # propria che mappa i glifi sui codici di CONTROLLO C0. Su un capoluogo
+    # era il 75% di un piano di 94 pagine, con `quota_illeggibile = 0.0` e
+    # `testo_estraibile = si`: un documento dichiarato leggibile di cui non
+    # era stata letta una parola, cioe' un limite nostro travestito da zero
+    # documentato del comune (R11).
+    #
+    # Si collauda la funzione di conteggio sulle tre forme e, al verso
+    # opposto, su un testo italiano normale con a capo e tabulazioni: quelli
+    # in un'estrazione sono legittimi e contarli renderebbe illeggibile ogni
+    # documento tabellare.
+    for nome, testo, atteso_alto in [
+        ('sostituzione U+FFFD', '����������������������������������������piano', True),
+        ('area di uso privato', '\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000piano', True),
+        ('controlli C0', '\x01\x07\x0b\x15' * 10 + 'p', True),
+        ('testo italiano con a capo e tabulazioni',
+         'Funzione 2\tSanita e assistenza sociale\nIl Sindaco provvede alla costituzione del COC.\r\nProcedure\tallegato 3\x0c', False),
+    ]:
+        q = m.quota_illeggibile(testo)
+        if atteso_alto and q <= 0.25:
+            err.append('I: il mojibake per %s non e rilevato (quota %.2f)'
+                       % (nome, q))
+        if not atteso_alto and q > 0.25:
+            err.append('I: falso positivo di illeggibilita su %s (quota %.2f)'
+                       % (nome, q))
+
     # H — le credenziali trovate nei piani non devono uscire dagli strumenti.
     #
     # Caso d'origine, 27 ottobre 2026: un piano comunale conteneva in chiaro

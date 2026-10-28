@@ -392,6 +392,37 @@ def analizza_ooxml(path, m, est):
     return m, [testo]
 
 
+ILLEGGIBILI_LECITI = '\n\r\t\x0c'
+
+
+def quota_illeggibile(testo):
+    """Frazione di caratteri che NON sono testo, da 0 a 1.
+
+    Tre forme di mojibake, trovate in tre momenti diversi:
+
+      - il carattere di sostituzione U+FFFD (difetto 41);
+      - l'area di uso privato U+E000-U+F8FF (difetto 41);
+      - i codici di CONTROLLO C0 (difetto 48), quando un font ha una
+        codifica propria e mappa i glifi su 0x01-0x1F.
+
+    Le prime due si vedono quando il PDF dichiara un font privo di mappa
+    `ToUnicode`. La terza no: il documento estrae caratteri che non sono
+    nemmeno caratteri, e un conteggio ingenuo li chiama testo. Su un
+    capoluogo erano il 75% di un piano di 94 pagine, con
+    `quota_illeggibile = 0.0` e `testo_estraibile = si`.
+
+    ⚠️ A capo, ritorno a capo, tabulazione e form feed sono leciti: in
+    un'estrazione separano celle e pagine, e contarli renderebbe
+    illeggibile ogni documento tabellare.
+    """
+    if not testo:
+        return 0.0
+    n = sum(1 for c in testo
+            if c == '�' or 0xE000 <= ord(c) <= 0xF8FF
+            or (ord(c) < 32 and c not in ILLEGGIBILI_LECITI))
+    return n / float(len(testo))
+
+
 def analizza_non_pdf(path):
     """Un file che non comincia con %PDF puo' essere due cose OPPOSTE, e
     confonderle falsa i risultati in entrambe le direzioni:
@@ -539,9 +570,28 @@ def analizza(path, avvisi=None):
         # conteggio che sembra sano.
         tutto = ''.join(pagine)
         if tutto:
-            illeggibili = sum(1 for c in tutto
-                              if c == '�' or 0xE000 <= ord(c) <= 0xF8FF)
-            m['quota_illeggibile'] = round(illeggibili / float(len(tutto)), 3)
+            # ⚠️ DIFETTO 48, e il 41 non lo copriva. La prima versione
+            # contava il carattere di sostituzione U+FFFD e l'area di uso
+            # privato: sono le due forme di mojibake che si vedono quando il
+            # PDF dichiara un font senza mappa ToUnicode. Ma ne esiste una
+            # terza, e su un capoluogo era il 75% del documento: un font con
+            # codifica propria che mappa i glifi sui codici di CONTROLLO C0,
+            # da 0x01 a 0x1F. Quel piano estraeva 250.792 caratteri, zero
+            # U+FFFD, zero area privata, `quota_illeggibile = 0.0` e
+            # `testo_estraibile = si`: 94 pagine dichiarate leggibili di cui
+            # non era stata letta una parola. I tre codificatori ciechi non
+            # lo hanno visto nel dossier -- il dossier scarta le pagine
+            # vuote, non quelle di spazzatura -- e uno di loro se ne e'
+            # accorto rifacendo l'OCR per conto proprio.
+            #
+            # Si contano quindi anche i controlli C0, esclusi a capo,
+            # ritorno a capo, tabulazione e form feed, che in
+            # un'estrazione sono legittimi. Il calcolo sta in
+            # `quota_illeggibile()` perche' `fase2_autotest.py` collauda
+            # QUELLA funzione: un collaudo che ricopia la formula verifica
+            # l'idea di chi lo scrive, non il codice che gira, ed e' il modo
+            # in cui tre controlli sono passati oggi senza guardare nulla.
+            m['quota_illeggibile'] = round(quota_illeggibile(tutto), 3)
         if m.get('quota_illeggibile', 0) > 0.25:
             m['testo_estraibile'] = 'no_mojibake'
             m['errore'] = ('testo_illeggibile (%.0f%% di caratteri di '
