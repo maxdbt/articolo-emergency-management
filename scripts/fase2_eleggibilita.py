@@ -32,7 +32,9 @@ Uso:  python -I scripts/fase2_eleggibilita.py
 """
 import collections
 import csv
+import glob
 import io
+import json
 import os
 import re
 import sys
@@ -98,13 +100,41 @@ def main():
     if piano is None:
         return 2
     metriche = collections.defaultdict(lambda: [0, 0, 0])
+    # ⚠️ Le pagine ILLEGGIBILI si contano a parte, e sono il caso che questo
+    # script ha mancato. Un documento mojibake ha pagine e caratteri che il
+    # censimento registra, e le tre metriche sopra lo fanno sembrare un piano
+    # lungo e leggibile: su un capoluogo erano 94 pagine su 94. Nessuna delle
+    # bandiere esistenti lo intercettava, perche' tutte guardano se il testo
+    # c'e' e non se e' testo.
+    illeggibili = collections.defaultdict(lambda: [0, 0])   # [file, pagine]
     if os.path.isfile(ACCESS):
         for r in csv.DictReader(io.open(ACCESS, encoding='utf-8-sig'),
                                 delimiter=';'):
-            m = metriche[chiave(r['comune'])]
+            k = chiave(r['comune'])
+            m = metriche[k]
             m[0] += num(r['pagine'])
             m[1] += num(r['caratteri'])
             m[2] += num(r['caratteri_ocr'])
+            if (r.get('testo_estraibile') or '') == 'no_mojibake':
+                illeggibili[k][0] += 1
+                illeggibili[k][1] += num(r['pagine'])
+
+    # ⚠️ E il corpus PARZIALE, l'altro caso mancato. `piano_n_file` dice
+    # quanti file di piano il comune ENUMERA; il manifest dice quanti ne
+    # abbiamo. Quando il secondo e' molto piu' piccolo del primo, ogni zero su
+    # quel comune e' un minimo dichiarato e non un accertamento (§7.5 del
+    # codebook di Fase 2), e il dossier non lo dice: mostra con sicurezza i
+    # file che ha.
+    enumerati = {}
+    for p in sorted(glob.glob(os.path.join('raccolta', '*.json'))):
+        try:
+            with io.open(p, encoding='utf-8') as fh:
+                d = json.load(fh)
+        except Exception:
+            continue
+        n = d.get('piano_n_file')
+        if isinstance(n, int) and n > 0:
+            enumerati[chiave(d.get('comune'))] = n
 
     righe = []
     for comune in sorted(piano):
@@ -121,6 +151,26 @@ def main():
             bandiere.append('nessun_testo')
         elif pag < SOGLIA_PAGINE and (car + ocr) < SOGLIA_CARATTERI:
             bandiere.append('troppo_corto(%dp,%dc)' % (pag, car + ocr))
+        nill, pill = illeggibili.get(chiave(comune), [0, 0])
+        if nill and pag and pill >= 0.30 * pag:
+            bandiere.append('mojibake(%df,%dp su %dp)' % (nill, pill, pag))
+        elif nill:
+            bandiere.append('mojibake(%df,%dp)' % (nill, pill))
+        # ⚠️ Soglia al 25%, e NON al 60% come nella prima versione, dove la
+        # bandiera si accendeva su 28 comuni su 94 e quindi non diceva piu'
+        # niente. La ragione non e' la taratura: e' che non so che cosa conti
+        # il denominatore. `piano_n_file` include le tavole cartografiche, che
+        # sono deliberatamente fuori perimetro, e su un comune vale **2357**
+        # mentre `piani/_cartografie.csv` gliene attribuisce 171: la
+        # differenza non e' spiegata, e sottrarre le cartografie non la
+        # chiude. Una bandiera il cui denominatore non e' compreso e' peggio
+        # di nessuna bandiera, perche' viene tarata invece che capita. Al 25%
+        # resta accesa dove il segnale e' comunque netto, e il confondimento
+        # e' dichiarato in coda al rapporto.
+        enun = enumerati.get(chiave(comune))
+        if enun and len(url_piano) < 0.25 * enun:
+            bandiere.append('corpus_molto_parziale(%d/%d file enumerati)'
+                            % (len(url_piano), enun))
         chiavi = [re.sub(r'[^a-z]', '', n.lower()) for n in url_piano]
         if chiavi and all(any(k in c for k in NOMI_MATERIALE) for c in chiavi):
             bandiere.append('solo_norme')
@@ -139,7 +189,15 @@ def main():
             ('%-22s %5d %7d %10d  %s\n'
              % (comune[:22], nf, pag, car, ' + '.join(bandiere))
              ).encode('utf-8', 'replace'))
-    coda = ('\nNessuna di queste bandiere e\' una condanna. Dicono soltanto '
+    coda = ('\n⚠️ `corpus_molto_parziale` confronta i file di piano che '
+            'abbiamo con `piano_n_file`,\nche include le tavole '
+            'cartografiche: e\' un indizio, non una misura della lacuna.\n'
+            'Su un comune il denominatore vale 2357 mentre '
+            '`piani/_cartografie.csv` gliene\nattribuisce 171, e la '
+            'differenza non e\' spiegata. La soglia e\' al 25% per questo:\n'
+            'al 60% la bandiera si accendeva su 28 comuni su 94 e non diceva '
+            'piu\' niente.\n'
+            '\nNessuna di queste bandiere e\' una condanna. Dicono soltanto '
             'che il comune\nva APERTO prima di codificarlo, perche\' gli zeri '
             'che produrrebbe\npotrebbero essere nostri e non suoi (R11).\n')
     sys.stdout.buffer.write(coda.encode('utf-8', 'replace'))
