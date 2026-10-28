@@ -1932,3 +1932,115 @@ sbagliato: la fonte cresce e la redazione resta quella di prima.**
 *Lezione:* in una redazione per cecita' ci sono due errori possibili e opposti — lasciar
 passare un esito, e cancellare una regola — e un controllo che guarda solo il primo e' meta'
 del controllo. Qui il secondo e' costato il numero centrale della verifica di affidabilita'.
+
+### 45. ⚠️ Il dossier non entrava nelle sottocartelle della cache: 810 pagine invisibili
+
+*27 ottobre 2026. Trovato dal secondo codificatore cieco del lotto A, che su un comune ha
+cercato il piano, non lo ha trovato nel dossier, ed è andato a leggerlo nella cache.*
+
+`scripts/estrai.py` scompatta gli archivi allegati ai piani e mette i PDF estratti in
+sottocartelle `<file>_estratto/`. `pagine_di()` in `fase2_dossier.py` cercava con
+
+```python
+glob.glob(os.path.join(comune_cartella, '*.json.gz'))
+```
+
+cioè **un solo livello**. Tutto ciò che stava in una sottocartella era invisibile al dossier, a
+`fase2_cerca.py` e a `fase2_classifica.py`, che leggono tutti da qui.
+
+| comune | pagine viste | pagine invisibili | file | era già codificato |
+|---|---|---|---|---|
+| Reggio di Calabria | 452 | 241 | 1 | no |
+| ⚠️ **Caserta** | **133** | **210** | 7 | **sì** |
+| Forlì | 156 | 182 | 63 | no |
+| ⚠️ **Pesaro** | **169** | **138** | 49 | **sì** |
+| Alessandria | 331 | 39 | 18 | sì |
+
+**810 pagine in tutto, e su Caserta la parte invisibile è più grande di quella letta.** Il
+codificatore cieco ha scritto che «il vero piano è la Relazione 2015 in quattro volumi, che gli
+strumenti non leggono»: 211 pagine, interamente dentro le sottocartelle. Il dossier di Caserta
+descriveva un grafico di evacuazione, un PDF di tre pagine e una ventina di tavole.
+
+⚠️ **I file erano regolarmente nel manifest**: `fase2/accessibilita.csv` elenca
+`Caserta-relazione-2015-vol-01.pdf` e i suoi tre fratelli, con pagine e caratteri. Non era un
+problema di acquisizione — era il dossier che non li cercava. Il filtro introdotto dal
+difetto 37, che esiste per escludere i file superati, li avrebbe ammessi tutti.
+
+**È il difetto 37 al rovescio.** Il 37 leggeva la cache a vista e includeva i file superati:
+troppo. Il 45 ne legge un solo livello: troppo poco. La stessa funzione, in due direzioni
+opposte, a due giorni di distanza.
+
+**Correzione:** il glob è ricorsivo di un livello, e le pagine tornano. Caserta passa da 133 a
+**343**, Pesaro da 169 a **307**, Alessandria da 331 a **370**.
+
+⚠️ **Conseguenza sui dati, da dichiarare:** i codici di **Caserta, Pesaro e Alessandria** sono
+stati assegnati su un corpus incompleto e **vanno riaperti**. E per il confronto di
+affidabilità, su Caserta i due codificatori hanno letto **corpora diversi** — io il dossier
+parziale, il codificatore cieco anche i volumi — quindi quel comune non misura un disaccordo
+fra codificatori.
+
+---
+
+### 46. ⚠️ La credenziale di una casella PEC, ricopiata in un file versionato
+
+*27 ottobre 2026. Segnalato dal secondo codificatore cieco del lotto A, che l'ha vista nel
+dossier e non l'ha riportata.*
+
+Il piano di un comune contiene, in una procedura di allerta, l'**identificativo e la password in
+chiaro** di una casella PEC della protezione civile comunale, dentro l'istruzione operativa su
+come confermare la lettura di un messaggio al sistema regionale.
+
+La sonda ha intercettato quella pagina per un altro motivo, il dossier ha ricopiato il passo con
+il suo contesto, e il dossier è versionato: **la credenziale è in tre commit**. Il repository è
+**privato**, quindi l'esposizione è rimasta quella dell'account — ma il meccanismo non dipendeva
+da questo, e un repository di replicazione nasce per diventare pubblico.
+
+⚠️ **Perché la regola non copriva il caso.** Il §6 del codebook di Fase 1 vieta di conservare
+**elenchi nominativi** di persone con disabilità, e il protocollo dei dossier ha un passo che
+registra la posizione di un elenco senza estrarne il testo. Una credenziale operativa non è un
+elenco nominativo, e per questo non era coperta. *Un segreto trovato in un documento pubblico
+resta un segreto, e ricopiarlo in un file più cercabile e più leggibile dell'originale è un
+danno che aggiungiamo noi.*
+
+**Correzione:** `oscura()` in `fase2_dossier.py`, chiamata **alla sorgente** — dentro
+`pagine_di()`, su ogni pagina che entra — e non ai punti in cui un passo viene stampato.
+
+> ⚠️ La prima versione faceva proprio questo, e la credenziale è ricomparsa al primo punto di
+> uscita che avevo dimenticato. I punti di uscita sono più di due e ne nascono altri; il
+> percorso di lettura è uno, e lo condividono dossier, `fase2_cerca.py` e
+> `fase2_classifica.py`.
+
+---
+
+### 47. ⚠️ La correzione del difetto 46 non funzionava, e nulla lo diceva
+
+*Lo stesso giorno, mezz'ora dopo.*
+
+Rigenerato il dossier, la password era ancora lì. Le tre espressioni regolari erano compilate,
+non sollevavano nulla, e non mordevano mai:
+
+```
+'(\x08(?:PW|PWD|PASSWORD|PASS|P\\.?W\\.?)\\s*[:=]\\s*)\\S+'
+```
+
+`\x08`. Passando le regex attraverso uno script di modifica, **`\b` è diventato un byte di
+BACKSPACE vero** — il carattere di controllo 0x08 — e il pattern chiedeva un carattere che in un
+PDF non esiste. `re.compile` lo accetta senza una parola.
+
+⚠️ **È il guasto che avevo appena finito di descrivere altrove.** Nello stesso pomeriggio avevo
+scritto in `scripts/cifre_prosa.py` che «un controllo che non morde è un controllo che non c'è»
+e avevo messo quel caso fra gli errori; e nello stesso pomeriggio `coerenza.py` non eseguiva il
+controllo delle cifre perché `python -I` non mette la cartella dello script in `sys.path`, e
+l'errore degradava a un avviso. Tre volte lo stesso meccanismo: **una verifica che esiste,
+sembra attiva, e non guarda nulla.**
+
+**Correzione:** il controllo **H** in `scripts/fase2_autotest.py`, che gira in meno di un secondo
+su frasi costruite apposta e verifica i due versi — che tre credenziali di forma diversa
+spariscano, **e** che tre frasi innocue che contengono le parole «password», «identificato» e
+«ID» non vengano toccate. Senza quel controllo l'unica prova era rigenerare un dossier e cercare
+la password a mano, che è precisamente il modo di lavorare che `fase2_autotest.py` esiste per
+sostituire.
+
+*Lezione:* una correzione di sicurezza va collaudata **al negativo** prima di dichiararla fatta,
+perché il suo modo normale di fallire è silenzioso. E vale per tutte e tre: la differenza fra un
+controllo e un controllo che gira non si vede guardando il codice.

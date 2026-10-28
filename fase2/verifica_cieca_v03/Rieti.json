@@ -8,22 +8,38 @@
       "codice": 1,
       "motivo": "Gradino 1/2. Il §5.2 impone di codificare sul minore dei due oggetti. Contenuti del piano: l'unico riscontro e' che il sito web del Comune, dove il piano e' consultabile, 'segue' linee guida di usabilita' e accessibilita' (la Circolare del 2001, non quelle del 2020 ne' la legge 4/2004 che il decreto richiama): e' un enunciato di principio sul canale di pubblicazione, senza soggetto responsabile, senza formato accessibile del piano, senza testo alternativo o versione accessibile. Informazioni alla popolazione in emergenza: nessuna previsione per persone con deficit sensoriali o cognitivi (allarmi acustici, porta a porta, comunicati). Criterio 1 applicato; il criterio 2 non e' soddisfatto. Non e' 0 solo per l'enunciato sul sito: dubbio 0/1 in da_riaprire, risolto a 1 perche' il termine e' nominato esplicitamente (R9 non obbliga a scendere a 0 quando l'enunciato c'e').",
       "citazioni": [
-        {"pagina": 254, "file": "PEC principale (PDF)", "testo": "La progettazione, realizzazione e gestione del sito web segue le “Linee guida per l’organizzazione, l’usabilità e l’accessibilità dei siti web delle pubbliche amministrazioni” (Circ. 13 marzo 2001, n. 3)"}
+        {
+          "pagina": 254,
+          "file": "PEC principale (PDF)",
+          "testo": "La progettazione, realizzazione e gestione del sito web segue le “Linee guida per l’organizzazione, l’usabilità e l’accessibilità dei siti web delle pubbliche amministrazioni” (Circ. 13 marzo 2001, n. 3)"
+        }
       ]
     },
     "ob_applicabilita_misure": {
       "codice": 2,
       "motivo": "Gradino 1/2 e 2/3. Criterio 2 applicato: le procedure per stato di attivazione e per rischio (Allegato I) assegnano alla funzione Sanita', assistenza sociale e veterinaria compiti sulle persone non autosufficienti con soggetto e procedura: individuare le abitazioni a rischio 'tramite indicazioni dei servizi sociali o dell'AUSL', attivare volontari per il trasporto, coordinare squadre presso le abitazioni; in preallarme, individuare la dislocazione della popolazione con ridotta autonomia. Non e' 1 perche' c'e' chi fa che cosa e la fonte del dato. Non e' 3: nessun termine proprio, risorse dedicate (mezzi accessibili) o indicatore; le fasi di attivazione sono i grilletti generali, e il testo e' ripetuto identico per ogni rischio. Per R9 non si sale. Orientamento assistenziale (persone come oggetto di trasporto e controllo).",
       "citazioni": [
-        {"pagina": 16, "file": "Allegato I Procedure (PDF)", "testo": "Individua, tramite indicazioni dei servizi sociali o dell’AUSL, le abitazioni a rischio in cui sono presenti persone non autosufficienti Attiva i volontari necessari per il trasporto di persone non autosufficienti"},
-        {"pagina": 36, "file": "Allegato I Procedure (PDF)", "testo": "Aggiorna il censimento della popolazione presente nelle aree a rischio Individua la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini)"}
+        {
+          "pagina": 16,
+          "file": "Allegato I Procedure (PDF)",
+          "testo": "Individua, tramite indicazioni dei servizi sociali o dell’AUSL, le abitazioni a rischio in cui sono presenti persone non autosufficienti Attiva i volontari necessari per il trasporto di persone non autosufficienti"
+        },
+        {
+          "pagina": 36,
+          "file": "Allegato I Procedure (PDF)",
+          "testo": "Aggiorna il censimento della popolazione presente nelle aree a rischio Individua la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini)"
+        }
       ]
     },
     "ob_sistemazione_alloggiativa": {
       "codice": 1,
       "motivo": "Gradino 1/2. Criterio 1 applicato: aree di accoglienza, tendopoli e strutture di ricovero (schede con posti letto, servizi igienici, allacci) sono per la popolazione indifferenziata e non riportano alcun campo di accessibilita' per persone con disabilita'. L'unico passo che tocca le persone con necessita' e' il trasferimento 'in idonee strutture di accoglienza' (scenario neve) per diversamente abili e altri, senza dire quali strutture sono idonee ne' come si verifichi. Il soggetto c'e' (funzione Sanita') ma manca la procedura e il criterio di adeguatezza: criterio 2 non soddisfatto. Non e' 0 perche' l'obiettivo e' nominato con un compito.",
       "citazioni": [
-        {"pagina": 49, "file": "Allegato I Procedure (PDF)", "testo": "Provvede a tenere sotto controllo le situazioni particolarmente disagiate che in caso di neve possono aggravarsi quali diversamente abili, anziani, persone residenti in strutture di emergenza o abitazioni isolate e persone senza fissa dimora Provvede in caso di necessità al loro trasferimento in idonee strutture di accoglienza"}
+        {
+          "pagina": 49,
+          "file": "Allegato I Procedure (PDF)",
+          "testo": "Provvede a tenere sotto controllo le situazioni particolarmente disagiate che in caso di neve possono aggravarsi quali diversamente abili, anziani, persone residenti in strutture di emergenza o abitazioni isolate e persone senza fissa dimora Provvede in caso di necessità al loro trasferimento in ido"
+        }
       ]
     },
     "ob_continuita_terapeutica": {
@@ -37,8 +53,16 @@
       "codice": 1,
       "motivo": "Gradino 1/2. Criterio 1 applicato: il COC ha la funzione standard 'Sanita', assistenza sociale e veterinaria' con un referente (il dirigente del settore servizi sociali) che 'coordina l'attivita' delle diverse componenti sanitarie locali (medici di base, personale 118)' e puo' convocare il responsabile dei servizi sociali; ma il piano non descrive un coordinamento locale costituito dal Sindaco per le persone con specifiche necessita', ne' la sua composizione, ne' una sede di raccordo con le associazioni di rappresentanza (l'ENS compare solo come voce di un registro delle strutture assistenziali, §7.3). Il criterio 2 chiederebbe un soggetto e una procedura di coordinamento per queste persone: ci sono solo compiti sparsi dentro la funzione generica. Dubbio 1/2 in da_riaprire; si scende per R9.",
       "citazioni": [
-        {"pagina": 33, "file": "Allegato I Procedure (PDF)", "testo": "Coordina l’attività delle diverse componenti sanitarie locali (medici di base, personale 118) Assicura l’assistenza sanitaria e psicologica agli evacuati Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti"},
-        {"pagina": 18, "file": "Allegato I Procedure (PDF)", "testo": "ed inoltre, potrebbe convocare: Responsabile del servizio demografico, Responsabile dei servizi sociali, Responsabili dei servizi essenziali comunali"}
+        {
+          "pagina": 33,
+          "file": "Allegato I Procedure (PDF)",
+          "testo": "Coordina l’attività delle diverse componenti sanitarie locali (medici di base, personale 118) Assicura l’assistenza sanitaria e psicologica agli evacuati Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti"
+        },
+        {
+          "pagina": 18,
+          "file": "Allegato I Procedure (PDF)",
+          "testo": "ed inoltre, potrebbe convocare: Responsabile del servizio demografico, Responsabile dei servizi sociali, Responsabili dei servizi essenziali comunali"
+        }
       ]
     },
     "req_reti_supporto": {
@@ -50,8 +74,16 @@
       "codice": 2,
       "motivo": "Gradino 1/2. Criterio 2 applicato: soggetto (la funzione Sanita' e assistenza sociale) e procedura con fonte (individuare le abitazioni con non autosufficienti 'tramite indicazioni dei servizi sociali o dell'AUSL') piu' l'aggiornamento del censimento della popolazione nelle aree a rischio e l'individuazione della popolazione con ridotta autonomia. Non e' 1 perche' soggetto e fonte sono scritti. Non e' 3: nessun termine proprio, protocollo, formato ne' periodicita'. Il piano non distingue dati aggregati da personali e non prevede auto-segnalazione; la raccolta e' al momento dell'attivazione, che il §2.2 consente per la fase emergenziale. Dubbio 1/2: la procedura e' ripetuta uguale in ogni scenario e non descrive i dati.",
       "citazioni": [
-        {"pagina": 16, "file": "Allegato I Procedure (PDF)", "testo": "Individua, tramite indicazioni dei servizi sociali o dell’AUSL, le abitazioni a rischio in cui sono presenti persone non autosufficienti"},
-        {"pagina": 36, "file": "Allegato I Procedure (PDF)", "testo": "Aggiorna il censimento della popolazione presente nelle aree a rischio Individua la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini)"}
+        {
+          "pagina": 16,
+          "file": "Allegato I Procedure (PDF)",
+          "testo": "Individua, tramite indicazioni dei servizi sociali o dell’AUSL, le abitazioni a rischio in cui sono presenti persone non autosufficienti"
+        },
+        {
+          "pagina": 36,
+          "file": "Allegato I Procedure (PDF)",
+          "testo": "Aggiorna il censimento della popolazione presente nelle aree a rischio Individua la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini)"
+        }
       ]
     },
     "req_censimento_risorse": {
@@ -63,16 +95,32 @@
       "codice": 1,
       "motivo": "Gradino 1/2. Criterio 1 applicato: il Cap. 7 enuncia la diffusione dei piani come 'impegno primario del Comune' e 'divulgazione dei piani almeno nelle loro parti sostanziali' e indica manifesti, opuscoli e sito (dove il PEC 'sara' possibile consultare liberamente'), ma sono formule di indirizzo ('sara' necessario', 'sono individuate le migliori strategie') con soggetto generico (il Comune) e senza procedura, tempi o prodotti; manca ogni previsione di accessibilita' della pubblicazione (testo alternativo, formati accessibili). Il criterio 2 non e' soddisfatto per la diffusione del piano. Dubbio 1/2: 'Ufficio comunale di protezione civile' e' un soggetto nominato per la comunicazione esterna, ma non per la diffusione del piano. Per R9 si scende.",
       "citazioni": [
-        {"pagina": 252, "file": "PEC principale (PDF)", "testo": "Risulta, pertanto, di importanza fondamentale il coinvolgimento della cittadinanza sia attraverso un’azione di sensibilizzazione in merito alle diverse problematiche di carattere tecnico – operativo, sia attraverso una divulgazione dei piani di Protezione civile, almeno nelle loro parti sostanziali."},
-        {"pagina": 254, "file": "PEC principale (PDF)", "testo": "sarà possibile consultare liberamente il P.E.C. all’indirizzo internet https://www.comune.rieti.it/piano-comunale-protezionecivile"}
+        {
+          "pagina": 252,
+          "file": "PEC principale (PDF)",
+          "testo": "Risulta, pertanto, di importanza fondamentale il coinvolgimento della cittadinanza sia attraverso un’azione di sensibilizzazione in merito alle diverse problematiche di carattere tecnico – operativo, sia attraverso una divulgazione dei piani di Protezione civile, almeno nelle loro parti sostanziali."
+        },
+        {
+          "pagina": 254,
+          "file": "PEC principale (PDF)",
+          "testo": "sarà possibile consultare liberamente il P.E.C. all’indirizzo internet https://www.comune.rieti.it/piano-comunale-protezionecivile"
+        }
       ]
     },
     "req_piano_comunicazione": {
       "codice": 2,
       "motivo": "Gradino 1/2. Criterio 2 applicato: il Cap. 7 articola la comunicazione in tre tempi (preventiva, emergenza, post-emergenza), distingue interna ed esterna, la lega alle fasi di attivazione del piano (attenzione, preallarme, allarme, rientro) e assegna i soggetti (Polizia Locale, home page del sito, Ufficio comunale di protezione civile, Sindaco per il comunicato) e i canali (altoparlanti, porta a porta, avvisi, sito, Facebook, YouTube). Non e' 1 perche' soggetti e procedure sono scritti. Non e' 3: non e' un documento specifico, non ha tempi ne' indicatori, e non considera persone con deficit sensoriali o cognitivi ne' stranieri (nessun canale accessibile). Il codice misura la comunicazione, non la sua inclusivita'.",
       "citazioni": [
-        {"pagina": 252, "file": "PEC principale (PDF)", "testo": "comunicazione esterna, nella quale sono presenti tutti i tipi di comunicazione da trasferire alla popolazione. Trattandosi di una comunicazione che può essere fornita solo da una struttura operante h 24, in primo impatto deve essere garantita dalla Polizia Locale, dalla pubblicazione sulla Home Page del sito WEB"},
-        {"pagina": 255, "file": "PEC principale (PDF)", "testo": "vengono utilizzati dispositivi di allarme (altoparlanti montati sulle autovetture o altri sistemi acustici) e/o comunicazioni porta a porta, utilizzando il Volontariato e la Polizia Locale"}
+        {
+          "pagina": 252,
+          "file": "PEC principale (PDF)",
+          "testo": "comunicazione esterna, nella quale sono presenti tutti i tipi di comunicazione da trasferire alla popolazione. Trattandosi di una comunicazione che può essere fornita solo da una struttura operante h 24, in primo impatto deve essere garantita dalla Polizia Locale, dalla pubblicazione sulla Home Page"
+        },
+        {
+          "pagina": 255,
+          "file": "PEC principale (PDF)",
+          "testo": "vengono utilizzati dispositivi di allarme (altoparlanti montati sulle autovetture o altri sistemi acustici) e/o comunicazioni porta a porta, utilizzando il Volontariato e la Polizia Locale"
+        }
       ]
     },
     "req_formazione_esercitazioni": {
@@ -88,17 +136,30 @@
   },
   "componenti_decreto_nominate": 4,
   "formati": {
-    "fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente",
-    "fmt_easy_to_read": "assente", "fmt_braille": "assente",
-    "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente",
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
     "fmt_segnale_sonoro": "assente"
   },
   "tipi_disabilita": {
-    "tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0,
-    "tipo_intellettiva": 0, "tipo_sanitaria": 1
+    "tipo_motoria": 0,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 1
   },
   "confidenza": "media",
-  "da_riaprire": ["ob_accessibilita_informazioni", "req_coordinamento", "req_dati", "req_informazione_sul_piano", "req_valutazione_necessita"],
+  "da_riaprire": [
+    "ob_accessibilita_informazioni",
+    "req_coordinamento",
+    "req_dati",
+    "req_informazione_sul_piano",
+    "req_valutazione_necessita"
+  ],
   "ostacoli_tecnici": "Il corpus ha 6 file letti dal dossier (piano principale in PDF e in docx, Allegato I Procedure in PDF e in docx, Schemi ordinanze, elenco materiali) e 4 file 'superati' esclusi dal dossier; i docx non hanno numeri di pagina (tutto 'p. 1'), quindi le citazioni sono prese dai PDF. Nessun documento illeggibile.",
   "note": "Piano 2025 (revisione del dicembre 2023) di impianto regionale standard: 255+ pagine di piano e un Allegato I di procedure per stato di attivazione e per rischio, con testo ripetuto identico per scenario (probabile template, F2). 194 pagine non intercettate da alcun termine ma la sonda e' esaustiva sui termini. componenti_decreto_nominate=4 conta: servizio sanitario (AUSL, 118), servizi sociali comunali, volontariato (Gruppo comunale, CRI) e medici di base, nominati nella funzione Sanita' ma non come composizione di un coordinamento; le associazioni di rappresentanza non sono nominate (l'ENS e' una voce di registro, §7.3). Il piano non contiene elenchi nominativi: ci sono solo recapiti dei referenti di funzione (non riportati). Lessico datato: 'diversamente abili' (Allegato I, p. 49). tipo_sanitaria=1 poggia su 'pazienti gravi'/'non autosufficienti' senza apparecchiature, farmaci o continuita'. tipo_uditiva=0: l'ENS e' solo un ente in un registro. Orientamento complessivo: assistenziale, nessuna componente partecipativa o autoprotettiva per le persone con disabilita'."
 }

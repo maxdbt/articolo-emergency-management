@@ -1,7 +1,7 @@
 # Dossier di evidenze - Fase 2
 ## Alessandria
 
-Pagine con testo in cache: **331**, su 7 file.
+Pagine con testo in cache: **370**, su 24 file.
 
 > ⚠️ **Come si legge.** Ogni passo e' citato ALLA LETTERA con il suo
 > numero di pagina: la citazione del codebook si copia da qui, non si
@@ -19,20 +19,20 @@ Pagine con testo in cache: **331**, su 7 file.
 ### `pop_disabilita`
 *8.2 - dove il piano nomina le persone, in qualunque forma*
 
-riscontri: **57** su 50 pagine distinte - termini: minor* (29), vulnerabil* (21), disabil* (3), anzian* (2), soggetti vulnerabili (1), fragil* (1)
+riscontri: **65** su 56 pagine distinte - termini: minor* (29), vulnerabil* (23), anzian* (8), disabil* (3), soggetti vulnerabili (1), fragil* (1)
 
-- **p. 19** (`Alessandria_2022_03_DefinitivoPianoDiEmergenzaRischi`) - *vulnerabil**
-  > engono conto della possibilità dell’individuo, in circostante non sfavorevoli, di allontanarsi spontaneamente dal cam po di irraggiamento. Il valore di soglia indicato p er i possibili danni alle strutture rappresenta un limite minimo, applic abile ad obiettivi particolarmente vulnerabili, qua li serbatoi atmosferici, pannellature in laminato, ecc., e per esposizioni di lunga durata. Per obiettivi meno vul nerabil
-- **p. 22** (`Alessandria_2022_03_DefinitivoPianoDiEmergenzaRischi`) - *minor**
-  > causa della maggiore estensione territori ale l’evacuazione risulterebbe di difficile realizzazione e, in considerazione del fatto che que sta zona è raggiunta da valori di impatto (concentrazione, irraggiamento termico) minori, il rifugio al chiuso risulterebbe sufficientemente efficace. Eventuali luoghi di elevata concentrazione di persone vulnerabili dovrebbero essere presi in particolare considerazione per p
-- **p. 3** (`Alessandria_2022_07_PianoComunale2022RelazioneTecnic`) - *vulnerabil**
-  > __________________ __________________________________ 43 3.1.2 Scenario di pericolosità ____________________ ___________________________________ 44 3.1.3 Scenario elementi esposti ___________________ __________________________________ 44 3.1.4 Vulnerabilità _______________________________ ________________________________ 45 3.1.5 Determinazione del Danno ____________________ ________________________________ 46 3
-- **p. 106** (`Alessandria_2022_07_PianoComunale2022RelazioneTecnic`) - *vulnerabil**
-  > una efficace autodifesa, obiettivo fondamentale di ogni sistema di Protezione Civile e condizione indispensabile per agevolare tutte le operazioni di intervento e di soccorso. Una corretta informazione porta anche ad attenuare una delle principali vulnerabilità che condizionano l'efficacia degli interventi della Pro tezione Civile nella gestione delle emergenze: la vulnerabilità dovuta al comportamento errato ch
-- **p. 15** (`Alessandria_2022_03_DefinitivoPianoDiEmergenzaRischi`) - *vulnerabil**
-  > ilità tra l'urbanizzazione e la presenza degli stabilimenti stessi che si determina attraverso un elaborato tecnico “ Rischio Incidenti Rilevanti, RIR ” articolato in tre fasi. − individuazione degli elementi territoriali ed ambie ntali vulnerabili, cioè danneggiabili dall’evento incidentale preso in considerazione. − determinazione delle aree di danno, cioè nella stes ura di una mappa di rischio per ogni event
-- **p. 17** (`Alessandria_2022_07_PianoComunale2022RelazioneTecnic`) - *fragil**
-  > , delle attività di protezione civile e della risposta operativa per la gestione degli eventi calamitosi previsti o in atto, garantendo l’effettività delle funzioni da svolgere con particolare riguardo alle persone in condizioni di fragilità sociale e con disabilità, in relazione agli ambiti ottimali di cui all'artic olo 11, comma 3, definiti su base provinciale e comunale, quest'ultimo anche in forma aggregata
+- **p. 1** (`P001000669-003000-C1.pdf`) - *anzian**
+  > scia di vulnerabilità per Metanodotto 100 m Sottopassi/sovrapassi Cavalcavia Passaggi a livello @ Sottopasso Municipio (O ospedale Elementi urbani benzinaio cabina elettrica campo sportivo campo tennis CD casa anziani chiesa cimitero Cimitero terreno piscina scuoia Zone industriali Artigianale Commerciale Industriale 0.5 scala 1:15.000 Mappe di Base OpenStreetMap OpenStreerMop. Cartografia pubblicata Con CC BY•SA (he
+- **p. 1** (`P001000669-003000-C1.pdf`) - *vulnerabil**
+  > i Viabilità ••aaaa• Autostrade — Strade Provinciali Carta dello scenario incidenti infrastrutture di trasporto energetico LEGENDA Viabilità comunale principale Ferrovie Gallerie ferroviarie Oleodotto Fascia di vulnerabilità per Oleodotto 100 m Metanodotto Fascia di vulnerabilità per Metanodotto 100 m Sottopassi/sovrapassi Cavalcavia Passaggi a livello @ Sottopasso Municipio (O ospedale Elementi urbani benzinaio cabin
+- **p. 1** (`P001000669-004000-C2.pdf`) - *vulnerabil**
+  > ia Laghi artificiali Viabilità — Strade Provinciali Carta dello scenario incidenti infrastrutture di trasporto energetico LEGENDA Viabilità comunale principale Ferrovie Gallerie ferroviarie Oleodotto Fascia di vulnerabilità per Oleodotto 100 m Metanodotto Fascia di vulnerabilità per Metanodotto 100 m Sottopassi/sovrapassi Cavalcavia Passaggi a livello • Sottopasso MuniCiPi0 (O ospedale Elementi urbani benzinaio cabin
+- **p. 1** (`P001000669-004000-C2.pdf`) - *anzian**
+  > Fascia di vulnerabilità per Metanodotto 100 m Sottopassi/sovrapassi Cavalcavia Passaggi a livello • Sottopasso MuniCiPi0 (O ospedale Elementi urbani benzinaio cabina elettrica campo sportivo campo tennis casa anziani chiesa cimitero Cimitero terreno piscina scuoia Zone industriali Artigianale Commerciale Industriale 0.5 scala 1:15.000 Mappe di Base OpenStreet&fap e fondazione OpenStreetMap. pubb/kata co" CC BY- SA {
+- **p. 1** (`P001000669-017000-TavD1.pdf`) - *anzian**
+  > artmciali ViabiO @ 118 casa anziani cimtero 02 Città di Alessandria di Civile PIANO COMUNALE Dl PROTEZIONE CIVILE Carta dello scenario rischio idraulico - Fiume Tanaro e Bormida periti) I osi di alluvioni elevata (tv. 10/20) ProbaNIità di alluvioni meda (tr. B di a I RJvioni 50 — A liœari A areali 7212 Area di frana quiescente di esondazione a o Frane da PRG Aree esondabili da fascia A fascia B fascia C Storitamerte
+- **p. 1** (`P001000669-018000-TavD2-Tanaro.pdf`) - *anzian**
+  > artmciali ViabiO @ 118 casa anziani cimtero .AM06 02 AVO 7 A MOJ Città di Alessandria di Civile PIANO COMUNALE Dl PROTEZIONE CIVILE Carta dello scenario rischio idraulico - Fiume Tanaro periti) I osi di alluvioni elevata (tv. 10/20) ProbaNIità di alluvioni meda (tr. B di a I RJvioni 50 — A liœari A areali 7212 Area di frana quiescente di esondazione a o Frane da PRG Aree esondabili da fascia A fascia B fascia C Stor
 
 ---
 
@@ -41,7 +41,7 @@ riscontri: **57** su 50 pagine distinte - termini: minor* (29), vulnerabil* (21)
 ### `req_coordinamento`
 *2.1.2 - coordinamento locale costituito dal Sindaco*
 
-riscontri: **18** su 14 pagine distinte - termini: coc (5), c.o.c (4), assistenza sociale (4), centro operativo comunale (3), terzo settore (1), funzione di supporto (1)
+riscontri: **22** su 18 pagine distinte - termini: coc (9), c.o.c (4), assistenza sociale (4), centro operativo comunale (3), terzo settore (1), funzione di supporto (1)
 
 - **p. 50** (`Alessandria_2022_01_DEFINITIVOPianoDiEmergenzaRischi`) - *coc*
   > interruzione dei co llegamenti telefonici, si devono recare, automaticamente e nel più breve tempo possibile, presso la sede del Centro Operativo Comunale. 4.2 Procedure di attivazione del sistema di comando e controllo L’attivazione del COC viene effettuata dal coordina tore al manifestarsi dell’evento, qualora l’intensi tà della scossa sia maggiore del 3 grado della scala Richter, e comunque se gli effetti de
@@ -75,7 +75,7 @@ riscontri: **5** su 5 pagine distinte - termini: prossimita (5)
 ### `req_dati`
 *2.2 - informazioni sulla popolazione: aggregate in pianificazione, personali in emergenza; auto segnalazione*
 
-riscontri: **7** su 6 pagine distinte - termini: banca dati (3), forma aggregata (3), elenco delle persone (1)
+riscontri: **13** su 12 pagine distinte - termini: banca dati (9), forma aggregata (3), elenco delle persone (1)
 
 - **p. 15** (`Alessandria_2022_01_DEFINITIVOPianoDiEmergenzaRischi`) - *banca dati*
   > io , si riportano le massime intensità macrosismiche osservate nei comuni della provincia di Alessandria . I dati sono tratti dallo studio “Massime intensità macrosismiche osservate nei comuni italia ni” 3 valutate a partire dalla banca dati macrosismici del GNDT e dai dati del Catalogo dei F orti Terremoti in Italia di ING/SGA. Lo studio, redatto nel 1996, è stato elaborato per conto del D ipartimento della Prot
@@ -111,7 +111,7 @@ riscontri: **11** su 7 pagine distinte - termini: case di riposo (7), strutture 
 ### `req_informazione_sul_piano`
 *2.4 - diffusione del Piano e accessibilita della sua pubblicazione*
 
-riscontri: **25** su 24 pagine distinte - termini: scuole (20), sito web (2), assemblee pubbliche (1), segnaletica (1), sito istituzionale (1)
+riscontri: **26** su 25 pagine distinte - termini: scuole (20), sito web (3), assemblee pubbliche (1), segnaletica (1), sito istituzionale (1)
 
 - **p. 23** (`Alessandria_2022_03_DefinitivoPianoDiEmergenzaRischi`) - *scuole*
   > sure di sicurezza e sul comportamento da tenere in caso di incidente rilevante, sono fornite d’ufficio dal Sindaco , nella forma più idonea, a tutte le persone ed a q ualsiasi struttura e area frequentata dal pubblico, compresi scuole e ospedali , che possono essere colpiti da un incidente rilevante verificatosi in uno degli stabilimenti, nonché a tutti gli stabi limenti ad esso adiacenti soggetti a possibile ef
@@ -129,7 +129,7 @@ riscontri: **25** su 24 pagine distinte - termini: scuole (20), sito web (2), as
 ### `req_piano_comunicazione`
 *3 - comunicazione e informazione in ordinario e in emergenza*
 
-riscontri: **47** su 41 pagine distinte - termini: allertamento (30), informazione alla popolazione (12), informazione preventiva (3), sms (1), ufficio stampa (1)
+riscontri: **51** su 43 pagine distinte - termini: allertamento (30), informazione alla popolazione (14), informazione preventiva (3), sms (2), ufficio stampa (1), social (1)
 
 - **p. 21** (`Alessandria_2022_03_DefinitivoPianoDiEmergenzaRischi`) - *informazione preventiva*
   > ata la fondamentale importanza, ai fini della protez ione, che in questa zona ricopre il comportamento della popolazione, dovrebbe essere previsto un sistema di allertamento che avverta la popolazione dell’insorgenza del pericolo ed un’azione di informazione preventiva particolarmente attiva e capillare. Per i punti particolarmente vul nerabili, sarebbe auspicabile prevedere azioni specifiche di formazione e di a
@@ -186,10 +186,12 @@ riscontri: **7** su 7 pagine distinte - termini: presidio (5), valutazione delle
 
 ### `ob_accessibilita_informazioni`
 
-riscontri: **4** su 4 pagine distinte - termini: norme di comportamento (2), comprensibile (1), comportamenti corretti (1)
+riscontri: **5** su 5 pagine distinte - termini: norme di comportamento (3), comprensibile (1), comportamenti corretti (1)
 
 - **p. 12** (`Alessandria_2022_03_DefinitivoPianoDiEmergenzaRischi`) - *comprensibile*
   > i derivanti da eventi naturali, quali ad esempio terremoti o inondazioni; • maggiore informazione alla popolazione in coerenza con la Direttiva sull’accesso del pubblico all’informazione ambientale (Dir. 2003/4/EC): chiara e comprensibile, tempestiva, “non-tecnica”, accessibile in forma elettronica. • ampliamento ed integrazione delle richieste agli St ati membri in materia di misure di controllo, anche mutuand
+- **p. 2** (`Rischio-industriale-Allegato-2.pdf`) - *norme di comportamento*
+  > zioni relative alle modali tà di allontanamento e ai luoghi di raccolta.  Segui le indicazioni contenute nelle schede di inf ormazione alla popolazione distribuite dal sindaco per conoscere le misure di sicurezza da adottare e le norme di comportamento  Rifugiati in un luogo chiuso per ridurre l'esposiz ione alle sostanze tossiche emesse dallo stabilimento  Chiudi porte e finestre proteggendo gli spiragli
 - **p. 107** (`Alessandria_2022_07_PianoComunale2022RelazioneTecnic`) - *comportamenti corretti*
   > Città di Alessandria Servizio Protezione civile PIANO COMUNALE DI PROTEZIONE CIVILE – RELAZIONE TECNICA GENERALE - 107/110 - Perché l'informazione sia efficace, venga ricordata, porti a comportamenti corretti ed assunti spontaneamente dai cittadini, verrà fornita in modo adeguato e costante, sia nei momenti di non emergenza che in quelli di emergenza. Le tipologie nelle quali l'attività informativa può esse
 - **p. 8** (`Alessandria_2022_07_PianoComunale2022RelazioneTecnic`) - *norme di comportamento*
@@ -199,7 +201,7 @@ riscontri: **4** su 4 pagine distinte - termini: norme di comportamento (2), com
 
 ### `ob_applicabilita_misure`
 
-riscontri: **56** su 45 pagine distinte - termini: assistenza alla popolazione (18), soccorso (15), misure di tutela (8), messa in sicurezza (7), evacuazione (6), allontanamento (2)
+riscontri: **59** su 47 pagine distinte - termini: assistenza alla popolazione (19), soccorso (15), misure di tutela (8), evacuazione (7), messa in sicurezza (7), allontanamento (3)
 
 - **p. 2** (`Alessandria_2022_04_DefinitivoScheda01FTanaro.pdf`) - *misure di tutela*
   > .................................................................. 26 8 Livelli di allerta ......................................................................................................................................... 27 9 Misure di tutela in caso di allerta per previsione .................................................................................... 28 10 Procedura di allertamento interna a segui
@@ -216,8 +218,10 @@ riscontri: **56** su 45 pagine distinte - termini: assistenza alla popolazione (
 
 ### `ob_sistemazione_alloggiativa`
 
-riscontri: **30** su 16 pagine distinte - termini: ricovero (13), posti letto (7), accoglienza (6), alloggio (4)
+riscontri: **31** su 17 pagine distinte - termini: ricovero (13), posti letto (7), accoglienza (7), alloggio (4)
 
+- **p. 1** (`P001000669-010000-TavB.pdf`) - *accoglienza*
+  > CT03 CT04 CT06 SCUOLA RODARI ISTITUTO VOCHIERI SCUOLA CARETTA CAMPO SCUOLA ALESSANDRIA PALESTRA SCUOLA MORANDO PALESTRA SCUOLA PLANA PALESTRA SCUOLA STRANEO PALESTRA PENSO GIOCO CUOIA ALLIEVI Dl POLIZIA CENTRO ACCOGLIENZA CENTRO ACCOGLIENZA CENTRO ACCOGLIENZA CENTRO TEMPORANEO CENTRO TEMPORANEO CENTRO TEMPORANEO CENTRO TEMPORANEO CENTRO TEMPORANEO ENTRO TEMPORANEO ATOS ATOI ALES" Città di Alessandria PIANO COMUNALE D
 - **p. 17** (`Alessandria_2022_03_DefinitivoPianoDiEmergenzaRischi`) - *posti letto*
   > ndice fondiario 1 di edificazione sia superiore a 4,5 m3/m 2 ; Luoghi di concentrazione di persone con limitata ca pacità di mobilità – ad esempio ospedali, case di cura, ospizi, asili, scuole inferiori, ecc. (oltre 25 posti letto o 100 persone presenti); Luoghi soggetti ad affollamento rilevante all’apert o – ad esempio mercati stabili o altre destinazioni commerciali, ecc. (oltre 500 persone presenti) CATEGO
 - **p. 92** (`Alessandria_2022_07_PianoComunale2022RelazioneTecnic`) - *posti letto*
@@ -228,8 +232,6 @@ riscontri: **30** su 16 pagine distinte - termini: ricovero (13), posti letto (7
   > ione Nelle risorse alloggiative, che possono essere utilizzate per il ricovero di popolazione, rientrano le strutture alberghiere, le scuole, le case di riposo e tutte le altre infrastrutture che possono essere dotate di posti letto, servizi igienici e mensa. Le strutture di ricovero individuate sul territorio (nell’ambito degli scenari di rischio individuati, ad esclusione del rischio terremoto), sono elenc
 - **p. 23** (`Alessandria_2022_02_DefinitivoPianoDiEmergenzaRischi`) - *posti letto*
   > one Nelle risorse alloggiative, che possono essere util izzate per il ricovero di popolazione, rientrano le strutture alberghiere, le scuole, le case di riposo e tutte le altre infrastrutture che possono essere dotate di posti letto, servizi igienici e mensa. Le strutture di ricovero individuate sul territorio (nell’ambito degli scenari di rischio individuati, ad esclusione del rischio terremoto), sono elen
-- **p. 27** (`Alessandria_2022_02_DefinitivoPianoDiEmergenzaRischi`) - *accoglienza*
-  > ezione Civile PIANO COMUNALE DI PROTEZIONE CIVILE – PIANO DI EMERGENZA RISCHIO IDRAULICO – IDROGEOLOGICO Pagina 27 di 44 6.1.5 Aree di attesa o raccolta della popolazione (meeting point) - AT Sono aree di prima accoglienza, individuate in piaz ze o comunque luoghi aperti e sicuri, ove la popolazione riceverà le prime informazioni sull'eve nto, i primi generi di conforto in attesa dell'eventuale allestimento
 
 ### `ob_continuita_terapeutica`
 
@@ -317,9 +319,9 @@ nessuno dei 10 termini datati compare.
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **145 su 331** (44%).
+Pagine intercettate da almeno un termine: **166 su 370** (45%).
 
-⚠️ Il complemento - **186 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **204 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

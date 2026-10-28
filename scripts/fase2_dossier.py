@@ -208,6 +208,41 @@ def normalizza(s):
     return re.sub(r'\s+', ' ', senza_accenti(s))
 
 
+CREDENZIALI = [
+    # ⚠️ Un piano comunale conteneva, a una pagina sulle procedure di allerta,
+    # l'ID e la PASSWORD di una casella PEC della protezione civile, in
+    # chiaro. Il dossier l'ha ricopiata e il repository l'ha versionata: tre
+    # commit. Il repository e' privato, quindi l'esposizione e' rimasta quella
+    # dell'account, ma il meccanismo non dipendeva da questo -- e un
+    # repository di replicazione nasce per diventare pubblico.
+    #
+    # La regola del §6 del codebook di Fase 1 vieta di conservare elenchi
+    # nominativi; una credenziale operativa non e' un elenco nominativo, e
+    # per questo non era coperta. Lo e' ora: un segreto trovato in un
+    # documento pubblico resta un segreto, e ricopiarlo in un file piu'
+    # indicizzabile dell'originale e' un danno che aggiungiamo noi.
+    (re.compile(r'(\b(?:PW|PWD|PASSWORD|PASS|P\.?W\.?)\s*[:=]\s*)\S+',
+                re.I), r'[CREDENZIALE OSCURATA]'),
+    (re.compile(r'(\bID\s*[:=]\s*)[\w.+-]+@[\w.-]+', re.I),
+     r'[CREDENZIALE OSCURATA]'),
+    (re.compile(r'(\b(?:utenza|username|user|codice di accesso)\s*[:=]\s*)'
+                r'\S+', re.I), r'[CREDENZIALE OSCURATA]'),
+]
+
+
+def oscura(testo):
+    """Toglie dai passi le credenziali operative trovate nei piani.
+
+    ⚠️ Non e' una misura di sicurezza: e' una misura di non-amplificazione. Il
+    segreto resta nel PDF del comune, e li' non possiamo farci nulla; quello
+    che possiamo non fare e' ricopiarlo in un dossier versionato, cercabile e
+    piu' leggibile dell'originale. Vale per i dossier e, poiche'
+    `fase2_cerca.py` importa da qui, anche per le ricerche puntuali."""
+    for rx, sost in CREDENZIALI:
+        testo = rx.sub(sost, testo)
+    return testo
+
+
 def pattern(termine):
     """Il pattern di ricerca di UN termine, normalizzato.
 
@@ -267,7 +302,16 @@ def pagine_di(comune_cartella, comune):
     fuori = []
     attesi = (AMMESSI or {}).get(comune)
     scartati = []
-    for g in sorted(glob.glob(os.path.join(comune_cartella, '*.json.gz'))):
+    # ⚠️ RICORSIVO, e per un difetto costato 810 pagine (difetto 45). Gli
+    # archivi estratti da `scripts/estrai.py` finiscono in sottocartelle
+    # `<file>_estratto/`, e un glob di un solo livello non le vedeva: su un
+    # comune le pagine invisibili erano PIU' di quelle lette -- 210 contro
+    # 133 -- e il piano vero, una relazione in quattro volumi, era tutto la'
+    # dentro. I file erano regolarmente nel manifest: non era un problema di
+    # acquisizione, era il dossier che non li cercava.
+    percorsi = sorted(glob.glob(os.path.join(comune_cartella, '*.json.gz'))
+                      + glob.glob(os.path.join(comune_cartella, '*', '*.json.gz')))
+    for g in percorsi:
         try:
             d = json.load(gzip.open(g, 'rt', encoding='utf-8'))
         except Exception as e:
@@ -279,7 +323,13 @@ def pagine_di(comune_cartella, comune):
             continue
         for i, t in enumerate(d.get('pagine') or [], 1):
             if t and t.strip():
-                fuori.append((nome, i, t))
+                # ⚠️ Si oscura ALLA SORGENTE, non a ogni punto di uscita.
+                # La prima versione chiamava oscura() sui due punti in cui il
+                # dossier stampa un passo, e la credenziale e' ricomparsa:
+                # i punti di uscita sono piu' di due, e ne nascono altri.
+                # Qui passa TUTTO cio' che gli strumenti leggono -- dossier,
+                # fase2_cerca, fase2_classifica -- e una sola chiamata li copre.
+                fuori.append((nome, i, oscura(t)))
     if scartati:
         print('  [superati, esclusi dal dossier] %s: %d file -> %s'
               % (comune, len(scartati),

@@ -1,7 +1,7 @@
 # Dossier di evidenze - Fase 2
 ## Firenze
 
-Pagine con testo in cache: **257**, su 35 file.
+Pagine con testo in cache: **262**, su 40 file.
 
 > ⚠️ **Come si legge.** Ogni passo e' citato ALLA LETTERA con il suo
 > numero di pagina: la citazione del codebook si copia da qui, non si
@@ -19,7 +19,7 @@ Pagine con testo in cache: **257**, su 35 file.
 ### `pop_disabilita`
 *8.2 - dove il piano nomina le persone, in qualunque forma*
 
-riscontri: **54** su 49 pagine distinte - termini: minor* (25), vulnerabil* (14), disabil* (6), anzian* (4), fragil* (3), non autosufficien* (1), esigenze specifiche (1)
+riscontri: **56** su 51 pagine distinte - termini: minor* (25), vulnerabil* (14), anzian* (6), disabil* (6), fragil* (3), non autosufficien* (1), esigenze specifiche (1)
 
 - **p. 100** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *minor**
   > 100 Scuole statali ID Denominazione Tipologia Quartiere 144 Ist. Rieduc. Minori G. Meucci Scuola Primaria 1 Centro Storico 9 Salvemini Istituto Tecnico per Geometri 1 Centro Storico 10 Salvemini-D’Aosta Istituto Superiore 1 Centro Storico 11 Duca D’Aosta Istituto Tecnico Commerciale 1 Centro Storico 114 Gino Capponi - Sez. Dip. L.C. Mac Istituto Magistrale 1 Centro Storico 115 Rossini Scuola Infanzia 1 Centro Storico
@@ -167,8 +167,10 @@ riscontri: **7** su 6 pagine distinte - termini: esercitazioni (4), formazione (
 ### `req_valutazione_necessita`
 *4 - presidi di valutazione delle necessita assistenziali*
 
-riscontri: **79** su 75 pagine distinte - termini: presidio (72), aree di accoglienza (4), svei (1), valutazione delle esigenze (1), esigenze immediate (1)
+riscontri: **80** su 76 pagine distinte - termini: presidio (72), aree di accoglienza (4), infermieri (1), svei (1), valutazione delle esigenze (1), esigenze immediate (1)
 
+- **p. 1** (`Firenze_2024_08_C32CartaSediDiAssocazioniDiVolontari`) - *infermieri*
+  > nza Antincendi Boschivi Sezione Arcetri Fondazione Corpo Italiano di Soccorso dell'Ordine di Malta Venerabile Confraternita della Misericordia del Galluzzo Croce Rossa Italiana Comitato di Firenze Coodinamento Infermieri Volontari Emergenza Sanitaria CIVES ATA-PC Firenze Contraternita della Misericordia di Rifredi Venerabile Arciconfraternita della Misericordia di Firenze AVS Fratellanza Popolare di Peretola Associaz
 - **p. 103** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *presidio*
   > ione 2 Campo di Marte 4 La Chiocciola 5 Rifredi 18 Assistenza psichiatrica - Centro diurno Fili e Colori 5 Rifredi Centri riabilitazione privati ID Denominazione Quartiere 13 Istituto reumatologico Munari 2 Campo di Marte 11 Presidio Marconi 2 Campo di Marte Ospedali v1 ID Denominazione Quartiere 0 Villa delle Terme - Divisione Marconi 2 Campo di Marte 13 Villa Maria Teresa hospital 5 Rifredi Ospedali v2 ID Denominaz
 - **p. 104** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *presidio*
@@ -179,8 +181,6 @@ riscontri: **79** su 75 pagine distinte - termini: presidio (72), aree di accogl
   > ambito del Servizio nazionale della protezione civile I comuni provvedono con continuità: a) all’attuazione, in ambito comunale delle attività di prevenzione dei rischi, in particolare, per quanto attiene alle attivita’ di presidio territoriale, sulla base dei criteri fissati dalla direttiva di cui all’articolo 18, comma 4, come recepiti dai diversi ordinamenti regionali; b) all’adozione di tutti i provvedimenti,
 - **p. 129** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *svei*
   > tenza è necessario garantire la fruibilità di tutti i servizi erogati e la continuità assistenziale (attraverso personale ASL) ai soggetti in condizione di fragilità. Per questa modalità vengono utilizzate delle schede (schede SVEI) per la valutazione delle esigenze immediate della popolazione assistita che consentono di selezionare quei cittadini che per fragilità necessitano di strutture di accoglienza diverse.
-- **p. 129** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *valutazione delle esigenze*
-  > sario garantire la fruibilità di tutti i servizi erogati e la continuità assistenziale (attraverso personale ASL) ai soggetti in condizione di fragilità. Per questa modalità vengono utilizzate delle schede (schede SVEI) per la valutazione delle esigenze immediate della popolazione assistita che consentono di selezionare quei cittadini che per fragilità necessitano di strutture di accoglienza diverse. La protezion
 
 ---
 
@@ -205,37 +205,37 @@ riscontri: **13** su 13 pagine distinte - termini: accessibilita (12), norme di 
 
 ### `ob_applicabilita_misure`
 
-riscontri: **69** su 54 pagine distinte - termini: soccorso (23), evacuazione (21), assistenza alla popolazione (13), messa in sicurezza (10), non autosufficient* (1), allontanamento (1)
+riscontri: **70** su 55 pagine distinte - termini: soccorso (24), evacuazione (21), assistenza alla popolazione (13), messa in sicurezza (10), non autosufficient* (1), allontanamento (1)
 
 - **p. 145** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *soccorso*
   > 145 Elenco abbreviazioni 118 118 Firenze Soccorso AIO Aree Idrologiche Omogenee ANPAs Associazione Nazionale Pubbliche Assistenze AO Aree Omogenee AALL Aziende Locali AdF Aeroporto di Firenze ANAS Gestore della rete stradale ed autostradale italiana di interesse nazionale ARPAT Agenzia Regionale per la Protezione Ambientale della Toscana ASF Azienda Sanitaria di Firenze ASL Azienda Sanitaria Locale CFR Centro Funzion
 - **p. 146** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *soccorso*
   > ettronica Certificata PM Polizia Municipale RTRT Rete Telematica Regione Toscana RT Regione Toscana SGC Strada di Grande Comunicazione SOC Sala Operativa Comunale SS Strada Statale SAS Servizi alla Strada SAST Soccorso Alpino e Speleologico Toscano SGC FiPiLi Strada Grande Comunicazione Firenze Pisa Livorno Silfi Società Illuminazione Firenze SOPI Sala Operativa Provinciale Integrata SOUP Sala Operativa Unificata Per
+- **p. 1** (`Firenze_2024_08_C32CartaSediDiAssocazioniDiVolontari`) - *soccorso*
+  > di Misericordia di Badia a Ripoli Pubblica Assistenza Humanitas Firenze Confraternita di Misericordia di Firenze Est - Varlungo VAB - Vigilanza Antincendi Boschivi Sezione Arcetri Fondazione Corpo Italiano di Soccorso dell'Ordine di Malta Venerabile Confraternita della Misericordia del Galluzzo Croce Rossa Italiana Comitato di Firenze Coodinamento Infermieri Volontari Emergenza Sanitaria CIVES ATA-PC Firenze Contrat
 - **p. 135** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *assistenza alla popolazione*
   > asporti, Circolazione e Viabilità • Funzione 7 Telecomunicazioni e Informatica • Funzione 8 Servizi essenziali, Valutazione e Censimento Danni • Funzione 9 Coordinamento Strutture Forze Operative • Funzione 10 Assistenza alla Popolazione e Attività scolastica • Funzione 11 Amministrativa 1.3 Unità di crisi L’Unità di Crisi Comunale (UdC) è organo tecnico-operativo di cui si avvale il sindaco nella veste di autorità
 - **p. 13** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *assistenza alla popolazione*
   > noscenza di protezione civile nonché le attività di previsione e prevenzione non strutturali. La competente struttura di protezione civile comunale, in caso di emergenza, attiva e dirige, le attività di soccorso e di assistenza alla popolazione. Il Piano si struttura in tre parti: • Parte I - Analisi territoriale • Parte II - Analisi dei rischi • Parte III - Organizzazione comunale e modello d’intervento L’approva
 - **p. 130** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *assistenza alla popolazione*
   > ltri enti e strutture. Tuttavia in alcuni casi gli eventi possono assumere caratteristiche tali (o per estensione o per magnitudo) tali da richiedere il coinvolgimento del sistema di PC per supporto logistico ed assistenza alla popolazione. Per ciascuna di queste casistiche sono state elaborate procedure specifiche in allegato. 7.1 Rischio Ambientale Le diverse tipologie di inquinamento e relative al rischio ambie
-- **p. 135** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *soccorso*
-  > Crisi Comunale (UdC) è organo tecnico-operativo di cui si avvale il sindaco nella veste di autorità comunale di protezione civile. L’UdC è composta dai rappresentanti delle strutture/ servizi che concorrono al soccorso e al superamento dell’emergenza, i cui componenti sono soggetti qualificati con delega di potere decisionale e che si avvalgono delle loro strutture operative al fine di dare attuazione alle strateg
 
 ### `ob_sistemazione_alloggiativa`
 
-riscontri: **50** su 38 pagine distinte - termini: ricovero (23), accoglienza (20), aree di accoglienza (4), tendopoli (2), struttura ricettiva (1)
+riscontri: **52** su 40 pagine distinte - termini: ricovero (23), accoglienza (22), aree di accoglienza (4), tendopoli (2), struttura ricettiva (1)
 
+- **p. 1** (`Firenze_2024_03_C26CartaAreeEmergenza.pdf`) - *accoglienza*
+  > RVIZIO PROTEZIONE CIVILE Are e di Emergenza 0 PIANO COMUNALE Dl PROEZIONE CIVILE Ali. C26 Rev.3 Legenda Centri di Assistenza Aree di Assistenza Aree di Attesa Aree Ammassamento Soccorritori e Risorse Centri di Accoglienza Temporanea Centri di Assistenza AAt2 AMI CAO 1 CA03 CA04 CAOS CAO 7 CAO 8 CAO 9 CAIO CA12 CA14 CA15 CA18 CA20 CA21 CA22 CAZ 3 CA25 CA26 CA27 CA28 CA29 CA30 CA31 CA32 CA33 Palestra scuola Lavagnini/P
 - **p. 98** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *accoglienza*
   > 98 Aree di attesa ID Denominazione Quartiere 15 AT12 Parcheggio via Senese 3 Gavinana - Galluzzo Centri di accoglienza temporanea ID Denominazione Quartiere 5 Struttura polivalente Misericordia del Galluzzo 3 Gavinana - Galluzzo 3 Misericordia di Rifredi Centro Anziani 5 Rifredi Centri di assistenza ID Denominazione Quartiere 3 Palestra Scuola Carducci 2 Campo di Marte 7 Palestra Scuola Villani 3 Gavinana - Galluzzo
+- **p. 1** (`Firenze_2024_07_C30CartaCentriDiAccoglienzaTemporane`) - *accoglienza*
+  > COMUNE Dl FIRENZE SERVIZIO PROTEZIONE CIVILE Centri di Accoglienza Temporanea PIANO COMUNALE Dl PROEZIONE CIVILE Ali. C30 Rev. I Legenda Centri Accoglienza Temporanea Confine Quartiere Centri di Accoglienza Temporanea CTOI CT02 CT03 CT04 CT05 CT06 CT07 CT08 Sede Misericordia Di Firenze Sede Associazione Nazionale Alpini Poliambulatorio Misericordia del Galluzzo Sede Misericordia di Badia a Ripoli Circolo Millefiori
 - **p. 27** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *ricovero*
   > uindi, effettuata una valutazione dell’esposizione idraulica delle aree individuate come aree di emergenza. Tra queste rientrano le aree di ammassamento soccorritori e risorse (i), le aree di assistenza (aree di ricovero scoperte) (ii), le aree di attesa (iii), i centri di accoglienza temporanea (iv) e i centri di assistenza (aree di ricovero coperte) (v). In figura 7, è possibile osservare la distribuzione spazia
 - **p. 28** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *accoglienza*
   > a base della classe di pericolosità idraulica dell’area in cui sono situate Si nota che la maggior parte delle aree di emergenza ricadono in aree a pericolosità idraulica bassa o media; vi è un unico centro di accoglienza temporanea, situato in prossimità del Torrente Ema, che si trova in un’area ad alta pericolosità idraulica. Nei grafici 12 e 13, invece, è possibile leggere, per entrambi gli scenari di pericolos
 - **p. 29** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *accoglienza*
   > 29 N° totale N° esposti 0<H≤0,3 (m) 0,3<H≤1 (m) 1<H≤2 (m) 2<H≤3 (m) H>3 (m) Transito Tr30 Aree emergenza 74 1 1 Centri accoglienza Temporanea 8 1 Centri assistenza 25 Aree assistenza 15 Aree ammassamento 5 aree attesa 21 Tabella 3: Esposizione alle alluvioni delle aree di emergenza del Comune di Firenze, evento con tempo di ritorno pari a 30 anni N° totale N° esposti 0<H≤0,3 (m) 0,3<H≤1 (m) 1<H≤2 (m) 2<H≤3 (m) H>3
-- **p. 27** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *accoglienza*
-  > elle aree individuate come aree di emergenza. Tra queste rientrano le aree di ammassamento soccorritori e risorse (i), le aree di assistenza (aree di ricovero scoperte) (ii), le aree di attesa (iii), i centri di accoglienza temporanea (iv) e i centri di assistenza (aree di ricovero coperte) (v). In figura 7, è possibile osservare la distribuzione spaziale sul territorio comunale delle aree di emergenza e la class
-- **p. 117** (`Firenze_2024_41_PcPianocomunaleDef.pdf`) - *ricovero*
-  > a ciascun ES; 3. Individuazione degli eventuali Aggregati Strutturali di appartenenza degli edifici strategici individuati al punto precedente; 4. Individuazione delle aree di emergenza AE di ammassamento e di ricovero per la popolazione desunte dal presente piano; 5. Individuazione della viabilità di connessione AC fra edifici strategici e aree di emergenza; 6. Individuazione delle infrastrutture stradali che ga
 
 ### `ob_continuita_terapeutica`
 
@@ -348,9 +348,9 @@ nessuno dei 10 termini datati compare.
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **185 su 257** (72%).
+Pagine intercettate da almeno un termine: **188 su 262** (72%).
 
-⚠️ Il complemento - **72 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **74 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

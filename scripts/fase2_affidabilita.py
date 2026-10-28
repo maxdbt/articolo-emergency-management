@@ -105,11 +105,20 @@ def main():
     ap.add_argument('--secondo', default=SECONDO,
                     help='cartella del secondo codificatore (cieco)')
     ap.add_argument('--fuori', default=FUORI)
+    ap.add_argument('--escludi', default='',
+                    help='comuni da togliere dal confronto, separati da '
+                         'virgola. Serve all analisi di sensibilita quando un '
+                         'comune e noto per avere un corpus difettoso: se '
+                         'l accordo non cambia togliendolo, non e lui la '
+                         'causa.')
     arg = ap.parse_args()
     secondo, fuori_md = arg.secondo, arg.fuori
 
     a, b = carica(PRIMO), carica(secondo)
     comuni = sorted(set(a) & set(b))
+    fuori_campione = [x.strip() for x in arg.escludi.split(',') if x.strip()]
+    if fuori_campione:
+        comuni = [c for c in comuni if c not in fuori_campione]
     if not comuni:
         print('nessun comune in comune fra %s e %s' % (PRIMO, secondo))
         print('primo: %s' % sorted(a))
@@ -129,6 +138,10 @@ def main():
         w(AVVISO_VIZIATA)
         w('')
     w('Comuni confrontati: **%d** (%s).' % (len(comuni), ', '.join(comuni)))
+    if fuori_campione:
+        w('')
+        w('⚠️ **Esclusi su richiesta** (analisi di sensibilita): %s.'
+          % ', '.join(fuori_campione))
     solo_a = sorted(set(a) - set(b))
     solo_b = sorted(set(b) - set(a))
     if solo_a or solo_b:
@@ -317,10 +330,10 @@ def main():
 
     if not os.path.isdir('log'):
         os.makedirs('log')
-    io.open(FUORI, 'w', encoding='utf-8', newline='\n').write(
+    io.open(fuori_md, 'w', encoding='utf-8', newline='\n').write(
         '\n'.join(r) + '\n')
     sys.stdout.buffer.write(('Scritto: %s\ncomuni: %d, disaccordi: %d\n'
-                             % (FUORI, len(comuni), len(disaccordi))
+                             % (fuori_md, len(comuni), len(disaccordi))
                              ).encode('utf-8', 'replace'))
     return 0
 

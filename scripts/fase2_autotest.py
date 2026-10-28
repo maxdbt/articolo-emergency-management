@@ -43,6 +43,20 @@ def carica():
     return mod
 
 
+def carica_dossier():
+    """`oscura()` vive in `fase2_dossier.py`, perche' sta sul PERCORSO DI
+    LETTURA condiviso: dossier, `fase2_cerca.py` e `fase2_classifica.py`
+    passano tutti da `pagine_di()`, e oscurare la' copre i tre con una
+    chiamata. Oscurarlo invece in ogni punto in cui un passo viene stampato
+    e' cio' che la prima correzione ha fatto, e la credenziale e' ricomparsa
+    al primo punto di uscita che avevo dimenticato."""
+    s = importlib.util.spec_from_file_location(
+        'fase2dossier', os.path.join(QUI, 'fase2_dossier.py'))
+    mod = importlib.util.module_from_spec(s)
+    s.loader.exec_module(mod)
+    return mod
+
+
 # Una frase per pattern: deve essere trovata da QUEL pattern. Sono scritte
 # come comparirebbero in un piano, non come esempi di laboratorio.
 POSITIVI = {
@@ -169,7 +183,42 @@ SILLABATI = [
 
 def main():
     m = carica()
+    d = carica_dossier()
     err = []
+
+    # H — le credenziali trovate nei piani non devono uscire dagli strumenti.
+    #
+    # Caso d'origine, 27 ottobre 2026: un piano comunale conteneva in chiaro
+    # l'ID e la password di una casella PEC della protezione civile, e il
+    # dossier l'ha ricopiata in un file versionato (difetto 46). La prima
+    # correzione NON FUNZIONAVA e il controllo non c'era: nel passare le regex
+    # attraverso uno script di patch, `\b` e' diventato un byte di BACKSPACE
+    # vero, 0x08, e i tre pattern chiedevano un carattere di controllo che in
+    # un PDF non esiste. Compilavano, non sollevavano nulla, e non mordevano
+    # mai. Senza questo controllo l'unica prova era rigenerare un dossier e
+    # cercare la password a mano, che e' precisamente il modo di lavorare che
+    # questo file esiste per sostituire.
+    for frase, resti in [
+        ('ZEROGIS con ID: tizio.caio@postecert.it e PW: Segreta1), su',
+         ['postecert', 'Segreta1']),
+        ('accesso al portale con utenza: comune2024 e PASSWORD: abc.123',
+         ['comune2024', 'abc.123']),
+        ('username = operatore01 per il software', ['operatore01']),
+    ]:
+        uscita = d.oscura(frase)
+        for r in resti:
+            if r in uscita:
+                err.append('H: `%s` sopravvive a oscura(): %r' % (r, uscita))
+        if 'CREDENZIALE OSCURATA' not in uscita:
+            err.append('H: oscura() non ha oscurato nulla in %r' % frase)
+    # ⚠️ E il verso opposto: non deve mangiare prosa che non e' una credenziale.
+    for innocua in [
+        "la password di accesso va richiesta all ufficio",
+        "il responsabile e identificato dal codice funzione 2",
+        'ID della scheda: vedi allegato',
+    ]:
+        if 'CREDENZIALE OSCURATA' in d.oscura(innocua):
+            err.append('H: falso positivo di oscura() su %r' % innocua)
 
     # E, F, G, D — gli invarianti strutturali
     noti = set()

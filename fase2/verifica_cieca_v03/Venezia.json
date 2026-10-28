@@ -1,0 +1,171 @@
+{
+  "comune": "Venezia",
+  "codificatore": "Sonnet, secondo codificatore cieco, strumento v0.3, lotto B",
+  "data_codifica": "2026-10-27",
+  "codebook_versione": "0.3 (copia redatta)",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Gradino 1/2. Il §5.2 impone di codificare sul minore dei due oggetti. Il sito istituzionale di protezione civile 'deve essere facilmente accessibile e semplice interpretabile': enunciato di principio sul canale, senza soggetto responsabile, senza formato accessibile del piano ne' testo alternativo; il piano riconosce inoltre come fattori di rischio la non conoscenza della lingua locale e la difficolta' di esprimere i propri bisogni (analisi, non misura). Informazioni alla popolazione: canali multipli (sito, social, pannelli, IT-Alert, messaggi vocali) senza nessuna previsione per persone con deficit sensoriali o cognitivi. Criterio 1 applicato; il criterio 2 non e' soddisfatto. Non e' 0 perche' 'accessibile' e' nominato come requisito del sito; dubbio 0/1 perche' il termine ha qui il senso di usabilita' generale. Corpus parziale: potrebbe essere piu' alto in file non posseduti (cartografia), non in testi.",
+      "citazioni": [
+        {
+          "pagina": 43,
+          "file": "Piano 2025 (via OCR)",
+          "testo": "Tale comunicazione viene fornita in primis attraverso il sito internet istituzionale della Protezione Civile, che deve essere facilmente accessibile e semplice interpretabile."
+        }
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Gradino 1/2. Criterio 2 applicato, con dubbio: il piano ha una sezione dedicata alle 'persone con fragilita'' e assegna a un soggetto (il responsabile della funzione Sanita', Direttore Area Coesione Sociale con referente ULSS 3) il compito di tenere aggiornati e mettere a disposizione delle funzioni gli elenchi di persone anziane non autonome, anziane fragili e disabili adulte in carico ai servizi, per attivare 'le piu' mirate e idonee attivita' di assistenza e soccorso'; la funzione 13 'Assistenza sociale alla popolazione' collabora all'assistenza alle persone maggiormente fragili nelle aree di attesa e ricovero. Non e' 1 perche' soggetto e compito sono scritti. Non e' 3: nessun termine, risorsa dedicata (mezzi accessibili) o indicatore; le modalita' di accesso ai dati 'saranno definite' dai Dirigenti (futuro, F1). Manca la misura di evacuazione/trasporto vera e propria: per R9 ci sarebbe da scendere a 1 se l'accesso ai dati non fosse una procedura. Attribuzione dei ruoli alla funzione Sanita' desunta dall'ordine delle righe della tabella (OCR).",
+      "citazioni": [
+        {
+          "pagina": 40,
+          "file": "Piano 2025 (via OCR)",
+          "testo": "Tiene aggiornati mettendoli a disposizione delle funzioni preposte per le necessarie attività di informazione, assistenza e soccorso, gli elenchi delle persone anziane in grave perdita di autonomia, delle persone anziane fragili, e delle persone disabili adulte"
+        },
+        {
+          "pagina": 41,
+          "file": "Piano 2025 (via OCR)",
+          "testo": "Collabora nella gestione delle aree di attesa e ricovero della popolazione per l'assistenza alle persone maggiormente fragili."
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Gradino 1/2. Criterio 1 applicato: aree e centri di assistenza sono per la popolazione indifferenziata (Allegato 7); il Servizio Pronto Intervento Sociale 'puo' ricercare specifiche soluzioni per l'ospitalita' di singoli o nuclei familiari' con convenzioni per una ventina di posti letto, senza dire che siano per persone con specifiche necessita'; le schede dei centri riportano solo in poche note l'accessibilita' per disabili (su 3 pagine di Allegato 7, in modo non sistematico: 'il codice si assegna sul dato, non sul modulo'). Il criterio 2 (soggetto e procedura di sistemazione adeguata) non e' soddisfatto. Non e' 0 perche' esistono dati e un servizio sociale nominato. Corpus parziale: la cartografia delle aree (Tavola 6) non e' posseduta e potrebbe contenere attributi di accessibilita'; il codice e' un minimo.",
+      "citazioni": [
+        {
+          "pagina": 88,
+          "file": "Piano 2025 (via OCR)",
+          "testo": "Ulteriore risorsa di cui si avvale il Servizio protezione civile, è la collaborazione con il Servizio Pronto Intervento Sociale del Comune di Venezia che può ricercare specifiche soluzioni per l'ospitalità di singoli o nuclei familiari."
+        },
+        {
+          "pagina": 32,
+          "file": "Allegato 7",
+          "testo": "6 servizi igienici (2 disabili) Referente - omissis - Note struttura su 2 paini con accesso per disabili"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 0,
+      "motivo": "Nessun riscontro nel piano letto (via OCR) ne' negli allegati: ne' elettromedicali, ne' farmaci, ne' dialisi. Il blackout prolungato (§7.22.1) nomina 'le fasce piu' deboli' e prevede informazione e centri di assistenza ma non dispositivi vitali; la funzione Sanita' 'mantiene i contatti con le strutture sanitarie' per coordinare assistenza e soccorso, formula troppo generica. Non e' 1 perche' il tema non e' nominato. MINIMO DICHIARATO: corpus parziale (mancano le 51 tavole cartografiche e i piani richiamati ma non posseduti, es. il Piano di risposta alle ondate di calore).",
+      "citazioni": []
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Gradino 1/2. Criterio 1 applicato: il COC ha le funzioni Augustus; la funzione Sanita' e' affidata al Direttore Area Coesione Sociale con un referente ULSS 3 Serenissima, e c'e' una funzione 'Assistenza sociale alla popolazione'; l'Ufficio PC coordina il volontariato. Il piano non descrive un coordinamento locale costituito dal Sindaco per le persone con specifiche necessita', ne' la sua composizione, ne' le associazioni di rappresentanza delle persone con disabilita' (non nominate). Il criterio 2 chiederebbe un soggetto e una procedura di coordinamento per queste persone: ci sono compiti sparsi nelle funzioni (stessa lettura di Enna e Rieti nel mio lotto). Dubbio 1/2 in da_riaprire; si scende per R9. Minimo dichiarato (corpus parziale), ma la composizione di un coordinamento non e' materia di cartografia.",
+      "citazioni": [
+        {
+          "pagina": 40,
+          "file": "Piano 2025 (via OCR)",
+          "testo": "Funzione Tecnica e Pianificazione Sanità Assistenza veterinaria Mass media e informazione alla cittadinanza Volontariato ... Responsabile di Funzione Direttore Area Polizia Locale e Sicurezza del Territorio, o suo delegato Direttore Area Coesione Sociale o suo delegato Referente ULSS 3 Serenissima"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": "nr",
+      "motivo": "Non posso dire 0: per la tutela delle persone fragili dalle ondate di calore (assistenza domiciliare, telesoccorso, accompagnamento, trasporto, con ULSS e servizi sociali) il piano rinvia al 'Piano di risposta alle ondate di calore, che viene aggiornato annualmente e pubblicato sul sito' (nota 24), documento non posseduto e dove una rete di supporto potrebbe stare; e per il piano neve rinvia all'Allegato 5, letto e privo del tema. Nel piano letto compaiono solo la 'altra persona di riferimento' come campo dei dati delle persone in carico (p. 30), che e' un dato e non una rete di quartiere/ambito, e 'prossimita'' in senso geografico. Quindi nr e non 0 (§7.5, R4).",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 2,
+      "motivo": "Gradino 1/2. Criterio 2 applicato: soggetto (responsabile della funzione Sanita'/Area Coesione Sociale) e procedura (tenere aggiornati e mettere a disposizione degli altri responsabili gli elenchi delle persone in carico ai Servizi Anziani e Disabili, con indirizzo, recapiti e persona di riferimento, per eventi programmati e improvvisi). Non e' 1 perche' soggetto e procedura sono scritti. Non e' 3: nessuna periodicita', protocollo o allegato; 'le modalita' di accesso saranno definite a cura dei Dirigenti competenti' e' futuro. REPERTO da annotare (§5.3): sono dati personali nominativi gia' trattati in pianificazione, non aggregati; non e' prevista auto-segnalazione. Non ho aperto ne' cercato alcun elenco: il piano non lo contiene, solo la descrizione dei campi. I dati aggregati (quadro demografico, Allegato 2) sono il resto del requisito.",
+      "citazioni": [
+        {
+          "pagina": 30,
+          "file": "Piano 2025 (via OCR)",
+          "testo": "Dette informazioni (indirizzo di residenza e recapiti telefonici sia della persona fragile, sia di altra persona di riferimento per la stessa) saranno rese accessibili alle funzioni preposte alle attività di informazione, assistenza e soccorso"
+        },
+        {
+          "pagina": 30,
+          "file": "Piano 2025 (via OCR)",
+          "testo": "Le modalità di accesso saranno definite a cura dei Dirigenti competenti nel rispetto della vigente normativa in materia di protezione dei dati personali."
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Gradino 1/2. Criterio 1 applicato: l'Allegato 7 censisce aree e centri di assistenza con servizi, posti letto e, in poche note libere, l'accessibilita' per disabili (ascensore o servoscala assenti, servizi igienici per disabili, 'no bagni disabili'): e' un dato su alloggi senza barriere ma non sistematico, senza capacita' per persone con alta intensita' di sostegno e senza mezzi di trasporto accessibili. Il criterio 2 (soggetto e ricognizione sistematica delle tre categorie) non e' soddisfatto. Non e' 0 perche' c'e' qualche dato. LIMITE: il censimento delle strutture sensibili e delle risorse vive probabilmente anche nelle Tavole 10 e 11 (non possedute), e l'Allegato 6 mezzi e' una pagina quasi vuota nel testo: il codice e' un minimo e confidenza bassa.",
+      "citazioni": [
+        {
+          "pagina": 31,
+          "file": "Allegato 7",
+          "testo": "non presente ascensore o servoscala per accesso disabili primo piano Illuminazione, riscaldamento, 6 servizi igienici, 2 docce, cucina autonoma con bombola (250 pasti ora)"
+        },
+        {
+          "pagina": 49,
+          "file": "Allegato 7",
+          "testo": "Note no bagni disabili – no prese industriali"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 2,
+      "motivo": "Gradino 1/2. Criterio 2 applicato: il §10 'Modalita' di diffusione dei contenuti del piano' prescrive la pubblicazione di piano e allegati sul sito, e assegna al servizio comunale di protezione civile di organizzare regolarmente momenti di diffusione (esercitazioni, incontri nelle scuole, punti informativi), che sono tre delle forme che il §2.4 elenca; il §6.2 descrive l'attivita' in atto con i volontari (opuscoli, manifesti, campagne di piazza, scuole). Non e' 1 perche' soggetto e forme sono scritti. Non e' 3: nessun tempo preciso ('regolarmente'), nessun prodotto, e nessuna previsione di accessibilita' della pubblicazione (testo alternativo, formati accessibili). Il verbo 'dovranno essere pubblicati' e' prescrittivo ma senza agente.",
+      "citazioni": [
+        {
+          "pagina": 90,
+          "file": "Piano 2025 (via OCR)",
+          "testo": "Sarà cura del servizio comunale di protezione civile, organizzare regolarmente dei momenti di diffusione dei suoi contenuti, attraverso l'organizzazione di esercitazioni, di incontri nelle scuole e punti informativi."
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 2,
+      "motivo": "Gradino 1/2. Criterio 2 applicato: il §6 articola comunicazione propedeutica, preventiva e in emergenza, con soggetti (Servizio Comunicazione Istituzionale in reperibilita', Ufficio stampa, Servizio PC), canali (sito, social, pannelli a messaggio variabile, sistema acustico, messaggi vocali alla telefonia, IT-Alert) e la piattaforma PIE, descritta come 'in fase di sperimentazione' (non conta). Non e' 1 perche' soggetto e procedura sono scritti. Non e' 3: non e' un documento specifico separato (e' un capitolo), nessun indicatore, e nessun canale accessibile ne' multilingue pur avendo il piano rilevato il 17% di stranieri residenti. Il codice misura la comunicazione, non la sua inclusivita'.",
+      "citazioni": [
+        {
+          "pagina": 44,
+          "file": "Piano 2025 (via OCR)",
+          "testo": "I principali canali di comunicazione utilizzati sono il sito web istituzionale ed i canali social attivati dal Comune di Venezia che, grazie alla facilità di accesso ad Internet, anche per mezzo degli ormai diffusissimi dispositivi mobili del tipo smartphone, permettono una rapida diffusione"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "Le esercitazioni sono citate come strumento di verifica del piano (§9) e di diffusione (§10), senza persone con disabilita', associazioni di rappresentanza o temi del decreto; 'formazione' non ricorre con questo senso. Non e' 1 perche' il requisito specifico non e' nominato. MINIMO DICHIARATO: corpus parziale; non escludo che esistano documenti esercitativi non posseduti, ma non sono tra le tavole cartografiche mancanti.",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "Nessun presidio sociosanitario per la valutazione delle priorita' nelle aree di emergenza ne' SVEI. 'presidio' (14) nel dossier e' nell'Allegato 4, che e' il PEE Seveso di Porto Marghera (fuori perimetro, §3) e non e' stato usato; nel piano la funzione Sanita' 'verifica la presenza delle condizioni igienico-sanitarie' e la funzione 13 collabora all'assistenza alle persone fragili nelle aree, che sono assistenza generica. Non e' 1 perche' la valutazione sistematica delle necessita' non e' nominata. MINIMO DICHIARATO per corpus parziale.",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 3,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": 1,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 0
+  },
+  "confidenza": "bassa",
+  "da_riaprire": [
+    "ob_accessibilita_informazioni",
+    "ob_applicabilita_misure",
+    "ob_sistemazione_alloggiativa",
+    "ob_continuita_terapeutica",
+    "req_coordinamento",
+    "req_reti_supporto",
+    "req_dati",
+    "req_censimento_risorse",
+    "req_formazione_esercitazioni",
+    "req_valutazione_necessita"
+  ],
+  "ostacoli_tecnici": "(1) CORPUS PARZIALE: il piano e' composto da piano + 9 allegati testuali (posseduti) e 18 tavole cartografiche in oltre 50 fogli (non posseduti, Tavole 5, 6, 7, 9, 10, 11 le piu' rilevanti: aree, strutture sensibili, risorse); inoltre rinvii a documenti non posseduti (Piano di risposta alle ondate di calore, annuale). (2) IL TESTO DEL PIANO PRINCIPALE (Venezia_2026_01_362026Piano2025.pdf, 94 pagine) E' MOJIBAKE nella cache: l'estrazione restituisce caratteri di controllo, e la colonna quota_illeggibile vale 0.0 (falso negativo della metrica). Il dossier e le sonde non hanno quindi mai visto il piano principale: tutti i passi che citano gli allegati (in particolare l'Allegato 4, che e' il PEE Seveso di Porto Marghera, fuori perimetro) NON sono il piano. Ho letto il piano rieseguendo scripts/ocr.ps1 sul PDF copiato nella directory di lavoro temporanea (OCR di Windows, nessun file del progetto toccato); le citazioni di 'Piano 2025 (via OCR)' vengono da quell'OCR, con il numero di pagina stampato nel piano ('pag. N di 94'), e vanno verificate a vista prima di essere citate nel paper (l'OCR sbaglia cifre e nomi propri). Se la riga di scripts/fase2_eleggibilita.py non segnala Venezia, il controllo non intercetta questo caso.",
+  "note": "Perimetro: Allegati 3, 4 e 8 sono PEE Seveso/rifiuti (fuori perimetro §3) e non sono stati usati per nessun codice. I codici poggiano sul piano principale (via OCR) e sugli Allegati 5 (procedure, generiche: nessuna previsione per persone con necessita'), 7 (aree e centri di assistenza) e 9 (marea: nessun contenuto sulle persone). Ogni zero e' un MINIMO DICHIARATO; il comune non deve entrare in nessun conteggio di assenza. req_reti_supporto=nr per il rinvio al Piano ondate di calore. Sezione 4.1.3 'Persone con fragilita'': il piano ha un'attenzione esplicita e precoce alle persone fragili e disabili in carico ai servizi (circa 1.300 persone assistite nel 2024), ma la tratta come un patrimonio di dati da rendere disponibile, non come misure operative. Il piano dichiara l'alta quota di stranieri (17%) e di persone senza fissa dimora (circa 200) come fattori per l'informazione, ma non prevede formati in altre lingue. Orientamento complessivo: assistenziale. componenti_decreto_nominate=3 (ULSS 3, Area Coesione Sociale, volontariato); associazioni di rappresentanza e medici di medicina generale non nominati. Lessico: 'persone con fragilita'', 'disabili adulte'; nessun termine datato."
+}
