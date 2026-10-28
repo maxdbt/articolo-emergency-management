@@ -2,7 +2,7 @@
 
 Generato da `scripts/fase2_accessibilita.py`. **Non modificare a mano.**
 
-697 file esaminati: **621 documenti leggibili**, 28 PDF illeggibili, 48 senza contenuto utilizzabile.
+697 file esaminati: **609 documenti leggibili**, 40 PDF illeggibili, 48 senza contenuto utilizzabile.
 
 
 
@@ -12,15 +12,15 @@ Generato da `scripts/fase2_accessibilita.py`. **Non modificare a mano.**
 
 | Misura | n | % dei leggibili |
 |---|---|---|
-| PDF taggato (`/StructTreeRoot`) | 312 | 50% |
-| lingua dichiarata (`/Lang`) | 326 | 52% |
-| titolo nei metadati | 247 | 40% |
-| testo estraibile | 535 | 86% |
+| PDF taggato (`/StructTreeRoot`) | 312 | 51% |
+| lingua dichiarata (`/Lang`) | 326 | 54% |
+| titolo nei metadati | 240 | 39% |
+| testo estraibile | 524 | 86% |
 | scansione senza testo | 63 | 10% |
 
 Peso: mediana **1.4 MB**, massimo **110.0 MB**.
 
-Pagine: totale **34165**, mediana **17**, massimo **1383**.
+Pagine: totale **33987**, mediana **17**, massimo **1383**.
 
 
 ## Sonda di fattibilita della codifica di contenuto

@@ -423,6 +423,49 @@ def quota_illeggibile(testo):
     return n / float(len(testo))
 
 
+def applica_illeggibilita(m, pagine):
+    """Ricalcola `quota_illeggibile` dalle pagine e ne tira le conseguenze.
+
+    ⚠️ Esiste come funzione per una ragione precisa, e non estetica. Il calcolo
+    era in linea dentro la passata, e la passata legge le metriche DALLA CACHE
+    quando il documento non e' cambiato: la cache si invalida sul tag
+    dell'estrattore, quindi correggere la MISURA non la invalidava. La
+    correzione del difetto 48 e' stata scritta, collaudata, eseguita su 697
+    file, e `accessibilita.csv` e' rimasto identico -- il piano da 94 pagine
+    continuava a dichiararsi leggibile. La cache serviva la risposta vecchia a
+    una domanda nuova.
+
+    La divisione giusta non e' «cache o non cache», e' **estrazione o
+    giudizio**: estrarre il testo di un PDF costa minuti e si mette in cache;
+    decidere se quel testo sia leggibile costa nulla e **si rifa' sempre**, su
+    ogni passata, dalle pagine in cache. Cosi' una misura corretta arriva in
+    tabella senza riestrarre niente."""
+    tutto = ''.join(pagine or [])
+    m['quota_illeggibile'] = round(quota_illeggibile(tutto), 3) if tutto else 0
+    if m.get('quota_illeggibile', 0) > 0.25:
+        m['testo_estraibile'] = 'no_mojibake'
+        m['errore'] = ('testo_illeggibile (%.0f%% di caratteri che non sono '
+                       'testo): font privi di mappa ToUnicode, o con una '
+                       'codifica propria che mappa i glifi sui codici di '
+                       'controllo. Il documento NON e\' stato letto: serve '
+                       'OCR, e i caratteri contati non sono testo'
+                       % (m['quota_illeggibile'] * 100))
+        m['caratteri'] = 0
+        m['caratteri_per_pagina'] = 0
+    elif m.get('pagine'):
+        m['caratteri_per_pagina'] = int(m.get('caratteri', 0)
+                                        / float(m['pagine']))
+    # ⚠️ Qui NON si decide fra `si`, `parziale` e `no_scansione`. Quella
+    # soglia -- sotto 100 caratteri a pagina un documento testuale e' quasi
+    # certamente una scansione -- vale per i PDF e sta nel ramo dei PDF, dove
+    # era. Averla spostata qui per un attimo ha riclassificato due pagine HTML
+    # da `no_scansione` a `si`: un effetto collaterale corretto per caso -- un
+    # HTML non e' una scansione -- ma prodotto da una funzione che stava
+    # correggendo un'altra cosa. Due valori cambiati di straforo in una
+    # passata che doveva cambiarne dodici sono il modo in cui una correzione
+    # diventa una ricodifica non dichiarata.
+
+
 def analizza_non_pdf(path):
     """Un file che non comincia con %PDF puo' essere due cose OPPOSTE, e
     confonderle falsa i risultati in entrambe le direzioni:
@@ -591,19 +634,10 @@ def analizza(path, avvisi=None):
             # QUELLA funzione: un collaudo che ricopia la formula verifica
             # l'idea di chi lo scrive, non il codice che gira, ed e' il modo
             # in cui tre controlli sono passati oggi senza guardare nulla.
-            m['quota_illeggibile'] = round(quota_illeggibile(tutto), 3)
-        if m.get('quota_illeggibile', 0) > 0.25:
-            m['testo_estraibile'] = 'no_mojibake'
-            m['errore'] = ('testo_illeggibile (%.0f%% di caratteri di '
-                           'sostituzione): i font non hanno una mappa '
-                           'ToUnicode. Il documento NON e\' stato letto: '
-                           'serve OCR, e i caratteri contati non sono testo'
-                           % (m['quota_illeggibile'] * 100))
-            m['caratteri'] = 0
-            m['caratteri_per_pagina'] = 0
-        elif m['pagine']:
+            pass
+        applica_illeggibilita(m, pagine)
+        if m.get('testo_estraibile') != 'no_mojibake' and m.get('pagine'):
             cpp = m['caratteri'] / float(m['pagine'])
-            m['caratteri_per_pagina'] = int(cpp)
             # Soglie grossolane ma dichiarate: sotto 100 caratteri a pagina un
             # documento testuale e' quasi certamente una scansione.
             m['testo_estraibile'] = ('no_scansione' if cpp < 100 else
@@ -759,7 +793,13 @@ def leggi_cache(path):
                 return None
         elif marcato != atteso:
             return None
-        return dict(d['metriche']), d['pagine']
+        # ⚠️ Il GIUDIZIO di leggibilita' si rifa' sempre, anche sulle voci
+        # servite dalla cache: vedi `applica_illeggibilita()`. La cache vale
+        # per l'estrazione, che costa minuti; non per una misura che costa
+        # nulla e che correggiamo.
+        met = dict(d['metriche'])
+        applica_illeggibilita(met, d['pagine'])
+        return met, d['pagine']
     except Exception:
         return None          # una cache illeggibile e' una cache assente
 
