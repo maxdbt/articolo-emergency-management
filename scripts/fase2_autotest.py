@@ -232,6 +232,8 @@ def main():
     if d.ripulisci('testo normale') != 'testo normale':
         err.append('J: ripulisci() altera un testo normale')
 
+    CONTROLLI_LECITI = '\n\r\t'
+
     # H — le credenziali trovate nei piani non devono uscire dagli strumenti.
     #
     # Caso d'origine, 27 ottobre 2026: un piano comunale conteneva in chiaro
@@ -247,7 +249,7 @@ def main():
     for frase, resti in [
         ('ZEROGIS con ID: tizio.caio@postecert.it e PW: Segreta1), su',
          ['postecert', 'Segreta1']),
-        ('accesso al portale con utenza: comune2024 e PASSWORD: abc.123',
+        ('accesso al portale con username: comune2024 e PASSWORD: abc.123',
          ['comune2024', 'abc.123']),
         ('username = operatore01 per il software', ['operatore01']),
     ]:
@@ -255,12 +257,25 @@ def main():
         for r in resti:
             if r in uscita:
                 err.append('H: `%s` sopravvive a oscura(): %r' % (r, uscita))
+        # ⚠️ E nessun carattere di CONTROLLO nell'uscita. Tre volte in due
+        # giorni un backslash di questi pattern e' diventato il byte che
+        # denotava: quello di confine di parola in 0x08 dentro il pattern, e
+        # quello del primo gruppo in 0x01 dentro la sostituzione. In entrambi
+        # i casi le regex compilavano senza una parola -- la prima volta non
+        # mordevano mai, la seconda inserivano spazzatura nel dossier al posto
+        # dell'etichetta. Un carattere di controllo in un'uscita di testo e'
+        # sempre un errore di questa famiglia, e costa una riga vederlo.
+        if any(ord(c) < 32 and c not in CONTROLLI_LECITI for c in uscita):
+            err.append('H: oscura() emette caratteri di controllo: %r'
+                       % uscita)
         if 'CREDENZIALE OSCURATA' not in uscita:
             err.append('H: oscura() non ha oscurato nulla in %r' % frase)
     # ⚠️ E il verso opposto: non deve mangiare prosa che non e' una credenziale.
     for innocua in [
         "la password di accesso va richiesta all ufficio",
         "il responsabile e identificato dal codice funzione 2",
+        "Popolazione Bacino di Utenza: 1240 abitanti",
+        "utenze sensibili: scuole, RSA, impianti",
         'ID della scheda: vedi allegato',
     ]:
         if 'CREDENZIALE OSCURATA' in d.oscura(innocua):

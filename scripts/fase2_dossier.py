@@ -222,11 +222,19 @@ CREDENZIALI = [
     # documento pubblico resta un segreto, e ricopiarlo in un file piu'
     # indicizzabile dell'originale e' un danno che aggiungiamo noi.
     (re.compile(r'(\b(?:PW|PWD|PASSWORD|PASS|P\.?W\.?)\s*[:=]\s*)\S+',
-                re.I), r'[CREDENZIALE OSCURATA]'),
+                re.I), r'\1[CREDENZIALE OSCURATA]'),
     (re.compile(r'(\bID\s*[:=]\s*)[\w.+-]+@[\w.-]+', re.I),
-     r'[CREDENZIALE OSCURATA]'),
-    (re.compile(r'(\b(?:utenza|username|user|codice di accesso)\s*[:=]\s*)'
-                r'\S+', re.I), r'[CREDENZIALE OSCURATA]'),
+     r'\1[CREDENZIALE OSCURATA]'),
+    # ⚠️ `utenza` NON sta in questa lista, e la prima versione ce la metteva.
+    # In un piano di protezione civile «utenza» non vuol dire «account»: vuol
+    # dire bacino di utenza, utenze idriche, utenze sensibili. Su un comune ha
+    # cancellato una cifra di POPOLAZIONE -- «Popolazione Bacino di Utenza:
+    # [n]» diventato «Popolazione Bacino di [CREDENZIALE OSCURATA]» -- e
+    # cancellare un dato credendo di proteggerlo e' il modo in cui una misura
+    # di riservatezza diventa una perdita di dati. Il collaudo H copre ora
+    # anche questo verso.
+    (re.compile(r'(\b(?:username|user|login|codice di accesso)\s*[:=]\s*)'
+                r'\S+', re.I), r'\1[CREDENZIALE OSCURATA]'),
 ]
 
 
@@ -308,12 +316,26 @@ def file_ammessi():
     dossier leggeva 760 pagine invece di 271 e ogni passo compariva quattro
     volte, cioe' una prova sola travestita da quattro.
     E' lo stesso difetto di `--pubblica` di scarica.py, che pubblicava 595 file
-    perche' si fidava del disco invece del manifest."""
+    perche' si fidava del disco invece del manifest.
+
+    ⚠️ **E si escludono i file ILLEGGIBILI**, cioe' quelli che la passata
+    marca `no_mojibake`. Senza questa esclusione il dossier presentava come
+    contenuto pagine che non sono testo: su un comune il piano principale, 94
+    pagine su 94, con il 70% di caratteri che non sono caratteri. La sonda non
+    vi trovava termini -- e `pagine_di()` scarta le pagine vuote, non quelle
+    di spazzatura -- quindi quelle 94 pagine entravano nel conteggio delle
+    pagine lette e in nessun passo: il dossier dichiarava una copertura che
+    non aveva, e i codici di quel comune poggiavano sugli allegati, uno dei
+    quali e' un PEE fuori perimetro. Un documento che non abbiamo letto deve
+    essere ASSENTE dal dossier, non silenzioso dentro di esso, perche' e' la
+    differenza fra `nr` e 0 (R11)."""
     amm = collections.defaultdict(set)
     p = os.path.join('fase2', 'accessibilita.csv')
     if not os.path.isfile(p):
         return None
     for r in csv.DictReader(io.open(p, encoding='utf-8-sig'), delimiter=';'):
+        if (r.get('testo_estraibile') or '') == 'no_mojibake':
+            continue
         amm[r['comune']].add(r['file'])
     return amm
 

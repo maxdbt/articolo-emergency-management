@@ -2146,3 +2146,77 @@ tutto è preferibile a una lacuna silenziosa: è la stessa ragione per cui `tagl
 Controllo **J** in `fase2_autotest.py`: verifica che il surrogato non sopravviva, **che il
 risultato sia effettivamente codificabile in utf-8** — la codifica si prova, perché è lì che
 l'errore si manifestava — e che un testo normale non venga alterato. Collaudato al negativo.
+
+### 50. ⚠️ Un dato cancellato credendo di proteggerlo, e un backslash diventato byte per la seconda volta
+
+*28 ottobre 2026, rigenerando i 92 dossier con `oscura()` attivo.*
+
+Due difetti nella funzione scritta mezz'ora prima per il difetto 46, e sono di segno opposto.
+
+#### `utenza` non vuol dire «account»
+
+Uno dei tre pattern era
+
+```
+(utenza|username|user|codice di accesso)\s*[:=]\s*\S+
+```
+
+e in un piano di protezione civile **«utenza» non significa mai «account»**: significa *bacino
+di utenza*, *utenze idriche*, *utenze sensibili*. Su un comune ha trasformato
+
+> «Popolazione Bacino di **Utenza: 1240**»
+
+in
+
+> «Popolazione Bacino di **[CREDENZIALE OSCURATA]**»
+
+⚠️ **Ha cancellato una cifra di popolazione.** Una misura di riservatezza che distrugge un dato
+non è una misura di riservatezza: è una perdita di dati che si giustifica da sé. Il collaudo H
+aveva un verso negativo — tre frasi innocue che non devono essere toccate — e nessuna delle tre
+conteneva «utenza», perché le avevo scelte io pensando alle credenziali e non ai piani.
+`utenza` è uscito dal pattern, e le due frasi del caso reale sono entrate nel collaudo.
+
+#### E il backslash diventato byte, la seconda volta in due giorni
+
+La sostituzione doveva essere `\1[CREDENZIALE OSCURATA]`, per **tenere l'etichetta e cancellare
+il valore**. Nel file era
+
+```
+'\x01[CREDENZIALE OSCURATA]'
+```
+
+cioè il byte `0x01`. Il dossier scriveva `ZEROGIS con \x01[CREDENZIALE OSCURATA]`: spazzatura al
+posto dell'etichetta, in un file versionato.
+
+⚠️ **È lo stesso meccanismo del difetto 47**, dove `\b` era diventato `0x08` nel *pattern*. Due
+volte nella stessa funzione, in due punti diversi — pattern e sostituzione — e in entrambi i
+casi `re.compile` e `re.sub` hanno funzionato senza una parola di protesta.
+
+**La correzione strutturale**, che è quella che conta: il collaudo H verifica ora che l'uscita
+di `oscura()` **non contenga alcun carattere di controllo**. Non è un controllo sui due casi
+noti, è un controllo sulla famiglia: *un carattere di controllo in un'uscita di testo è sempre
+un errore di questo tipo, e costa una riga vederlo.* Collaudato al negativo su entrambi i byte.
+
+---
+
+### 51. Il dossier mostrava come contenuto i documenti che non abbiamo letto
+
+*Scoperto nella stessa passata: Venezia dichiarava ancora 549 pagine e Siena 105.*
+
+`file_ammessi()` filtra la cache contro `accessibilita.csv` per escludere i file **superati**
+(difetto 37). Non escludeva i file **illeggibili**, perché quando è stato scritto la categoria
+non esisteva.
+
+Conseguenza: i 12 file marcati `no_mojibake` restavano nel dossier. La sonda non vi trovava
+termini, e `pagine_di()` scarta le pagine **vuote**, non quelle di spazzatura — quindi quelle
+pagine entravano nel **conteggio delle pagine lette** e in **nessun passo**. Il dossier
+dichiarava una copertura che non aveva: su un comune 94 pagine su 94 del piano principale.
+
+⚠️ **E questo chiude il cerchio sul perché i codici di quel comune poggiano sugli allegati**,
+uno dei quali è un PEE Seveso fuori perimetro: il codificatore vedeva un dossier che gli
+diceva «549 pagine, 38% intercettate» e non aveva modo di sapere che il piano non c'era.
+
+**Correzione:** `file_ammessi()` salta le righe `no_mojibake`. *Un documento che non abbiamo
+letto deve essere **assente** dal dossier, non silenzioso dentro di esso* — perché è
+esattamente la differenza fra `nr` e `0`, cioè fra un limite nostro e un deficit del comune
+(R11).
