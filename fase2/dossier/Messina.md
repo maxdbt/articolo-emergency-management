@@ -298,7 +298,7 @@ riscontri: **8** su 8 pagine distinte - termini: stranieri (7), inglese (1)
 riscontri: **1** su 1 pagine distinte - termini: simboli (1)
 
 - **p. 12** (`Messina_2024_14_15PIANOPCME2023SEZ15EMERGENZAEDISABI`) - *simboli*
-  > one Civile – Città di Messina 10 Ecco qualche utile suggerimento:  le istruzioni e le informazioni devono essere suddivise in semplici fasi successive: siate molto pazienti;  bisogna usare segnali semplici o simboli immediatamente c omprensibili, ad esempio segnali grafici universali;  spesso nel disabile cognitivo la capacità a comprendere il linguaggio parlato è abbastanza sviluppa
+  > one Civile – Città di Messina 10 Ecco qualche utile suggerimento: � le istruzioni e le informazioni devono essere suddivise in semplici fasi successive: siate molto pazienti; � bisogna usare segnali semplici o simboli immediatamente c omprensibili, ad esempio segnali grafici universali; � spesso nel disabile cognitivo la capacità a comprendere il linguaggio parlato è abbastanza sviluppa
 
 ### `fmt_segnale_sonoro`
 
@@ -371,7 +371,7 @@ riscontri: **6** su 6 pagine distinte - termini: cognitiv* (6)
 - **p. 7** (`Messina_2024_14_15PIANOPCME2023SEZ15EMERGENZAEDISABI`) - *cognitiv**
   > passo da compiere è quello di i ndividuare, sia attraverso la conoscenza dell’ambiente di lavoro che durante l’effettuazione delle prove di evacuazione p eriodiche, le d ifficoltà di carattere motorio, sensoriale o cognitivo che l’ambiente può determinare. Gli elementi che possono determinare le criticità in questa fase dipendono fondamentalmente: dagli ostacoli di tipo edilizio presenti nel
 - **p. 12** (`Messina_2024_14_15PIANOPCME2023SEZ15EMERGENZAEDISABI`) - *cognitiv**
-  > ioni devono essere suddivise in semplici fasi successive: siate molto pazienti;  bisogna usare segnali semplici o simboli immediatamente c omprensibili, ad esempio segnali grafici universali;  spesso nel disabile cognitivo la capacità a comprendere il linguaggio parlato è abbastanza sviluppata ed articolata, anche se sono presenti difficoltà di espressione. Si raccomanda pertanto di spi
+  > ioni devono essere suddivise in semplici fasi successive: siate molto pazienti; � bisogna usare segnali semplici o simboli immediatamente c omprensibili, ad esempio segnali grafici universali; � spesso nel disabile cognitivo la capacità a comprendere il linguaggio parlato è abbastanza sviluppata ed articolata, anche se sono presenti difficoltà di espressione. Si raccomanda pertanto di spi
 - **p. 8** (`Messina_2024_14_15PIANOPCME2023SEZ15EMERGENZAEDISABI`) - *cognitiv**
   > e deciso. Scelta delle misure da adottare La scelta delle misure da adottare è diversa a secondo della disabilità: 1) Disabili motori: scegliere un percorso di evacuazione accessibile (privo di ostacoli, g radini, ecc.) e fornire assistenza nel percorrerlo. 2) 3) Disabili cognitivi: assicurarsi della percezione del pericolo, fornire istruzioni semplici. Si ricorda che i docenti che st
 

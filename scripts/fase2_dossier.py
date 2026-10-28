@@ -256,11 +256,22 @@ def ripulisci(testo):
 
     Non e' censura di contenuto: un surrogato spaiato non e' un carattere, e
     `fase2_accessibilita.quota_illeggibile()` lo conta fra i caratteri che non
-    sono testo."""
+    sono testo.
+
+    Dalla stessa passata si neutralizzano anche i **caratteri di controllo C0**
+    sparsi dentro un testo per il resto leggibile: su nove dossier erano fra 1
+    e 78 caratteri, al massimo lo 0,49%, quindi **non falsano nessun
+    conteggio** e la correzione e' cosmetica. Si fa perche' un carattere di
+    controllo non e' mai contenuto, e perche' una citazione che ne contiene uno
+    e' illeggibile nel punto in cui si vorrebbe citarla. Il giudizio sul
+    documento resta a `quota_illeggibile()`, che lavora sull'intero file: qui
+    si ripulisce una citazione, non si assolve un documento."""
     if not testo:
         return testo
-    return ''.join('�' if 0xD800 <= ord(c) <= 0xDFFF else c
-                   for c in testo)
+    return ''.join(
+        '�' if (0xD800 <= ord(c) <= 0xDFFF
+                     or (ord(c) < 32 and c not in '\n\r\t')) else c
+        for c in testo)
 
 
 def oscura(testo):

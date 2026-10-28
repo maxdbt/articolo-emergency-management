@@ -229,6 +229,14 @@ def main():
         pulito.encode('utf-8')
     except UnicodeEncodeError:
         err.append('J: il testo ripulito non e scrivibile in utf-8')
+    # E i controlli C0 sparsi: non sono mai contenuto, e una citazione che ne
+    # contiene uno e' illeggibile nel punto in cui si vorrebbe citarla.
+    if any(ord(c) < 32 and c not in CONTROLLI_LECITI
+           for c in d.ripulisci('Funzione ' + chr(7) + ' sanita')):
+        err.append('J: ripulisci() lascia caratteri di controllo')
+    leciti = 'riga uno\nriga due\tcella'
+    if d.ripulisci(leciti) != leciti:
+        err.append('J: ripulisci() tocca a capo o tabulazioni, che sono leciti')
     if d.ripulisci('testo normale') != 'testo normale':
         err.append('J: ripulisci() altera un testo normale')
 

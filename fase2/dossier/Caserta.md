@@ -1,7 +1,7 @@
 # Dossier di evidenze - Fase 2
 ## Caserta
 
-Pagine con testo in cache: **343**, su 9 file.
+Pagine con testo in cache: **340**, su 6 file.
 
 > ⚠️ **Come si legge.** Ogni passo e' citato ALLA LETTERA con il suo
 > numero di pagina: la citazione del codebook si copia da qui, non si
@@ -356,9 +356,9 @@ riscontri: **7** su 6 pagine distinte - termini: ridotta mobilita (6), allettat*
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **267 su 343** (78%).
+Pagine intercettate da almeno un termine: **267 su 340** (79%).
 
-⚠️ Il complemento - **76 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **73 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

@@ -1,7 +1,7 @@
 # Dossier di evidenze - Fase 2
 ## Siena
 
-Pagine con testo in cache: **105**, su 8 file.
+Pagine con testo in cache: **28**, su 2 file.
 
 > ⚠️ **Come si legge.** Ogni passo e' citato ALLA LETTERA con il suo
 > numero di pagina: la citazione del codebook si copia da qui, non si
@@ -242,9 +242,9 @@ nessuno dei 10 termini datati compare.
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **21 su 105** (20%).
+Pagine intercettate da almeno un termine: **21 su 28** (75%).
 
-⚠️ Il complemento - **84 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **7 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

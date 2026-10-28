@@ -187,7 +187,7 @@ riscontri: **58** su 54 pagine distinte - termini: presidio (46), aree di accogl
 riscontri: **3** su 3 pagine distinte - termini: comportamenti corretti (2), accessibilita (1)
 
 - **p. 36** (`Sassari_2020_03_ProcedureOperativeRischioIdraulicoEI`) - *comportamenti corretti*
-  > e da raggiungere, u na fotocopia dei documenti, una cassetta di pronto soccorso, bottiglie d'acqua potabile, cibo conserva bile, cambio biancheria, una torcia elettrica, una radio a pile, stivali di gomma e assicurat COMPORTAMENTI CORRETTI DA In questa sezione si riportano i comportamenti corr etti da adottare prima, durante e dopo fenomeni met eo e idraulici. Durante l’emissione di un’allerta per  È util
+  > e da raggiungere, u na fotocopia dei documenti, una cassetta di pronto soccorso, bottiglie d'acqua potabile, cibo conserva bile, cambio biancheria, una torcia elettrica, una radio a pile, stivali di gomma e assicurat COMPORTAMENTI CORRETTI DA In questa sezione si riportano i comportamenti corr etti da adottare prima, durante e dopo fenomeni met eo e idraulici. Durante l’emissione di un’allerta per � È util
 - **p. 27** (`Sassari_2020_02_ProcedureOperativeRischioIncendiB1.p`) - *comportamenti corretti*
   > e di Sassari Tecnico incaricato: Dott. Agronomo Manuela Sedda Collaboratori: Dott. Agronomo Giovanni Pizzadili – Dott Geologo Gianluca Corrado 27 NORME COMPORTAMENTALI GENERALI In questa sezione si riportano i comportamenti corretti da adottare per prevenire un incendio o evitarne uno in atto Per evitare un incendio è sempre importante : • Non utilizzare a sproposito qualunque tipo di fuoco d’artific
 - **p. 4** (`Sassari_2020_05_MisureOperativeEmergenzeConcomitanti`) - *accessibilita*

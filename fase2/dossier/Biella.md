@@ -52,7 +52,7 @@ riscontri: **37** su 33 pagine distinte - termini: coc (19), c.o.c (8), assisten
 - **p. 4** (`Biella_2020_ProtezioneCivilePianoIntercomunale.pdf`) - *funzione di supporto*
   > uest’ultimo metodo si basa, non più sul censimento dei beni e servizi di protezione civile ma sul concetto della disponibilità delle risorse, ott enibile attraverso l’introduzione delle funzioni di supporto con a capo dei responsabili. Ogni funzione di supporto assomma beni e/o servizi omogenei, quali risorse necessarie in emergenza. Con l’introduzione delle funzioni di supporto si raggiungono due obiettivi
 - **p. 87** (`Biella_2020_ProtezioneCivilePianoIntercomunale.pdf`) - *c.o.c*
-  > zione il personale del Servizio Protezione Civile:  vigila ed eventualmente effettua monitoraggi del territori o, ed in caso di aggravamento passa alla ALLERTA ARANCIONE - CRITICITA’ MODERATA  comunica la fase di attenzione ai C.O.C., al Comitato inter comunale di Protezione Civile, ai Coordinatori dei Volontari dei Gruppi Co munali, ed alle altre Organizzazioni di Volontariato di Protezione Civile prese
+  > zione il personale del Servizio Protezione Civile: � vigila ed eventualmente effettua monitoraggi del territori o, ed in caso di aggravamento passa alla ALLERTA ARANCIONE - CRITICITA’ MODERATA � comunica la fase di attenzione ai C.O.C., al Comitato inter comunale di Protezione Civile, ai Coordinatori dei Volontari dei Gruppi Co munali, ed alle altre Organizzazioni di Volontariato di Protezione Civile prese
 - **p. 115** (`Biella_2020_ProtezioneCivilePianoIntercomunale.pdf`) - *coc*
   > erta meteo con previsione criticit à moderata/elevata per rischio idrogeologico ed idraulico zone di allerta B o I FUNZIONI DEI COMPONENTI UNITA’ DI CRISI ATTIVITA’ SINDACO - Valuta la necessità di attivare la Sala Operativa del COC/COI in funzione delle condizioni meteo- climatiche locali e/o di vasta scala, anche sovraregionale, e/o della tendenza di intensificazione dei fenomeni. - Si coordina con Prefe
 
@@ -339,7 +339,7 @@ riscontri: **5** su 3 pagine distinte - termini: elettromedical* (2), salvavita 
 - **p. 133** - *inabil**
   > riguardo ai disabili. - Fornisce supporto alle squadre di volontari in collaborazione con le Forze dell’Ordine e OdV sanitarie per l’assistenza e la messa in sicurezza delle persone disabili o con ridotta capacità motoria. - Verifica l’effettiva ed immediata disponibilità ai mezzi di soccorso al CCS. - Verifica la presenza di inabili tra la popolazione colpita e provvede al loro aiuto - Nel caso di coinvolgime
 - **p. 175** - *inabil**
-  > VILE COMUNI IN CONVENZIONE Aggiornamento Ottobre 2020 174 Al cessato allarme  Aprire tutte le finestre e le porte per aerare i locali interni  Portarsi all’aperto assistendo in tale operazione eventuali persone inabilitate  Porre particolare attenzione nel riaccedere ai loca li, particolarmente quelli interrati o seminterrati, dove vi possa essere ristagno di vapori IN CASO D’INCENDIO O ESP
+  > VILE COMUNI IN CONVENZIONE Aggiornamento Ottobre 2020 174 Al cessato allarme � Aprire tutte le finestre e le porte per aerare i locali interni � Portarsi all’aperto assistendo in tale operazione eventuali persone inabilitate � Porre particolare attenzione nel riaccedere ai loca li, particolarmente quelli interrati o seminterrati, dove vi possa essere ristagno di vapori IN CASO D’INCENDIO O ESP
 
 ---
 

@@ -1,7 +1,7 @@
 # Dossier di evidenze - Fase 2
 ## Venezia
 
-Pagine con testo in cache: **549**, su 10 file.
+Pagine con testo in cache: **455**, su 9 file.
 
 > ⚠️ **Come si legge.** Ogni passo e' citato ALLA LETTERA con il suo
 > numero di pagina: la citazione del codebook si copia da qui, non si
@@ -313,9 +313,9 @@ nessuno dei 10 termini datati compare.
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **211 su 549** (38%).
+Pagine intercettate da almeno un termine: **211 su 455** (46%).
 
-⚠️ Il complemento - **338 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **244 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima
