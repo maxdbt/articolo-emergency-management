@@ -204,6 +204,7 @@ def main():
         ('sostituzione U+FFFD', '����������������������������������������piano', True),
         ('area di uso privato', '\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000\ue000piano', True),
         ('controlli C0', '\x01\x07\x0b\x15' * 10 + 'p', True),
+        ('surrogato UTF-16 spaiato', '\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83d\ud83dpiano', True),
         ('testo italiano con a capo e tabulazioni',
          'Funzione 2\tSanita e assistenza sociale\nIl Sindaco provvede alla costituzione del COC.\r\nProcedure\tallegato 3\x0c', False),
     ]:
@@ -214,6 +215,22 @@ def main():
         if not atteso_alto and q > 0.25:
             err.append('I: falso positivo di illeggibilita su %s (quota %.2f)'
                        % (nome, q))
+
+    # J — un surrogato spaiato non deve sopravvivere a `ripulisci()`, e il
+    # risultato deve essere SCRIVIBILE in utf-8. Il collaudo prova proprio
+    # la codifica, perche' e' li' che l'errore si manifestava: in memoria
+    # Python tiene il surrogato senza protestare, e la passata cadeva
+    # all'ultima riga, dopo aver fatto tutto il lavoro.
+    sporco = 'Funzione 2\ud83d sanita'
+    pulito = d.ripulisci(sporco)
+    if any(0xD800 <= ord(c) <= 0xDFFF for c in pulito):
+        err.append('J: ripulisci() lascia un surrogato spaiato')
+    try:
+        pulito.encode('utf-8')
+    except UnicodeEncodeError:
+        err.append('J: il testo ripulito non e scrivibile in utf-8')
+    if d.ripulisci('testo normale') != 'testo normale':
+        err.append('J: ripulisci() altera un testo normale')
 
     # H — le credenziali trovate nei piani non devono uscire dagli strumenti.
     #

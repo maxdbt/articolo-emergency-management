@@ -403,7 +403,11 @@ def quota_illeggibile(testo):
       - il carattere di sostituzione U+FFFD (difetto 41);
       - l'area di uso privato U+E000-U+F8FF (difetto 41);
       - i codici di CONTROLLO C0 (difetto 48), quando un font ha una
-        codifica propria e mappa i glifi su 0x01-0x1F.
+        codifica propria e mappa i glifi su 0x01-0x1F;
+      - i surrogati UTF-16 SPAIATI U+D800-U+DFFF, che non sono caratteri e
+        che `io.open(..., encoding='utf-8')` rifiuta di scrivere. Su questo
+        corpus e' un carattere in un comune, e ha fatto cadere una passata
+        di dossier su 94: vedi `fase2_dossier.ripulisci()`.
 
     Le prime due si vedono quando il PDF dichiara un font privo di mappa
     `ToUnicode`. La terza no: il documento estrae caratteri che non sono
@@ -419,6 +423,7 @@ def quota_illeggibile(testo):
         return 0.0
     n = sum(1 for c in testo
             if c == '�' or 0xE000 <= ord(c) <= 0xF8FF
+            or 0xD800 <= ord(c) <= 0xDFFF
             or (ord(c) < 32 and c not in ILLEGGIBILI_LECITI))
     return n / float(len(testo))
 

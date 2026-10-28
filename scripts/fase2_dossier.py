@@ -230,6 +230,31 @@ CREDENZIALI = [
 ]
 
 
+def ripulisci(testo):
+    """Toglie i surrogati UTF-16 SPAIATI, che non si possono scrivere.
+
+    Un PDF puo' consegnare un surrogato alto senza il suo basso: Python lo
+    tiene in memoria senza protestare, e poi `io.open(..., encoding='utf-8')`
+    solleva «surrogates not allowed» **al momento di scrivere il dossier**,
+    cioe' dopo aver fatto tutto il lavoro.
+
+    ⚠️ Su questo corpus e' **un carattere solo**, in un comune, e ha fatto
+    cadere l'intera passata su 94: i dossier dei comuni successivi in ordine
+    alfabetico non sono stati rigenerati, fra cui uno dei tre il cui corpus
+    era appena cambiato. Un singolo byte di spazzatura che annulla una passata
+    e' il motivo per cui si ripulisce alla sorgente e non si cattura
+    l'eccezione a valle: catturarla avrebbe prodotto un dossier mancante al
+    posto di un errore, che e' peggio.
+
+    Non e' censura di contenuto: un surrogato spaiato non e' un carattere, e
+    `fase2_accessibilita.quota_illeggibile()` lo conta fra i caratteri che non
+    sono testo."""
+    if not testo:
+        return testo
+    return ''.join('�' if 0xD800 <= ord(c) <= 0xDFFF else c
+                   for c in testo)
+
+
 def oscura(testo):
     """Toglie dai passi le credenziali operative trovate nei piani.
 
@@ -329,7 +354,7 @@ def pagine_di(comune_cartella, comune):
                 # i punti di uscita sono piu' di due, e ne nascono altri.
                 # Qui passa TUTTO cio' che gli strumenti leggono -- dossier,
                 # fase2_cerca, fase2_classifica -- e una sola chiamata li copre.
-                fuori.append((nome, i, oscura(t)))
+                fuori.append((nome, i, oscura(ripulisci(t))))
     if scartati:
         print('  [superati, esclusi dal dossier] %s: %d file -> %s'
               % (comune, len(scartati),

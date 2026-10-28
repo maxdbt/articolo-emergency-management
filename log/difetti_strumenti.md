@@ -2117,3 +2117,32 @@ testo italiano con tabulazioni e a capo.
 > Collaudato al negativo: aggiunti i quattro codici di controllo del campione ai caratteri
 > leciti, il controllo I fallisce con «il mojibake per controlli C0 non e rilevato (quota 0.00)»;
 > ripristinati, passa.
+
+### 49. Un carattere che non è un carattere ha fatto cadere una passata su 94
+
+*28 ottobre 2026. Emerso **dalla correzione del difetto 45**: entrando nelle sottocartelle
+della cache, il dossier ha incontrato pagine che prima non leggeva.*
+
+Un PDF può consegnare un **surrogato UTF-16 alto senza il suo basso**. Python lo tiene in
+memoria senza protestare, e `io.open(..., encoding='utf-8')` solleva «*surrogates not
+allowed*» **al momento di scrivere il file** — cioè dopo aver fatto tutto il lavoro.
+
+Su questo corpus è **un carattere, in un comune**. Ha fatto cadere la rigenerazione dei 94
+dossier a due terzi: i comuni successivi in ordine alfabetico non sono stati rigenerati, fra
+cui **uno dei tre il cui corpus era appena cambiato** per il difetto 45. Il guasto non era nel
+dato: era nel fatto che un singolo byte di spazzatura potesse annullare una passata.
+
+**Correzione:** `ripulisci()` in `fase2_dossier.py`, chiamata alla sorgente dentro
+`pagine_di()` accanto a `oscura()`, sostituisce i surrogati spaiati con `U+FFFD`. E
+`quota_illeggibile()` li conta fra i caratteri che non sono testo: è la quarta forma di
+mojibake dopo `U+FFFD`, l'area di uso privato e i controlli C0.
+
+⚠️ **Perché si ripulisce alla sorgente e non si cattura l'eccezione a valle.** Catturarla
+avrebbe prodotto un dossier **mancante** al posto di un errore, e un dossier mancante non si
+distingue, in nessuna tabella, da un comune che non ha un piano. Un errore rumoroso che ferma
+tutto è preferibile a una lacuna silenziosa: è la stessa ragione per cui `taglia()` in
+`fase2_redigi_strumento.py` fallisce invece di tagliare a vuoto.
+
+Controllo **J** in `fase2_autotest.py`: verifica che il surrogato non sopravviva, **che il
+risultato sia effettivamente codificabile in utf-8** — la codifica si prova, perché è lì che
+l'errore si manifestava — e che un testo normale non venga alterato. Collaudato al negativo.
