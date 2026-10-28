@@ -1,5 +1,74 @@
 # Runbook — che cosa resta da fare, e perché va fatto in locale
 
+## ⚠️ STATO AL 28 OTTOBRE 2026 — LA FASE B È FERMA AL CANCELLO
+
+**Questa sezione supera tutto ciò che segue.** Le sezioni più sotto sono il diario del 24-26
+ottobre e restano per il verbale: la priorità su Trento è **chiusa** (Trento è codificato, somma
+18, la più alta del corpus), e il pilota a cui si riferiscono è stato rifatto.
+
+### Che cosa è accaduto
+
+La **Fase A** — la doppia codifica cieca sullo strumento v0.3, dodici comuni, tre codificatori
+Sonnet indipendenti — è stata eseguita e **non ha superato il proprio cancello**:
+
+| | |
+|---|---|
+| accordo esatto sul confine 1/2 | **0,306** (soglia dichiarata: 0,60) |
+| escludendo i due comuni con corpus difettoso | **0,282** — peggiora, quindi non è la contaminazione |
+| `req_formazione_esercitazioni`, accordo esatto su 12 comuni | ⚠️ **0,000**, e l'AC1 pesato lo chiama «discreto» |
+| tutti i requisiti: AC1 pesato contro accordo esatto | **0,863** contro **0,337** |
+
+⚠️ **La Fase B non parte.** Codificare 65 comuni con una scala il cui gradino centrale non si
+riproduce produrrebbe 65 record che misurano chi li ha codificati. Verbale completo in
+`log/arbitraggio.md`, rapporto in `log/fase2_affidabilita_v03.md`.
+
+### La decisione che blocca tutto, e che è dell'utente
+
+Il §6 va riscritto con **regole di decisione esplicite** al posto di «soggetto e procedura», e i
+tre codificatori hanno consegnato l'ordine del giorno: **34 segnalazioni convergenti su nove
+domande**, ciascuna con la frase esatta che non li ha decisi (elencate nel verbale). Due sono
+contraddizioni interne del codebook.
+
+Resta da decidere **su quale lettura ancorare la riscrittura**: la mia, o quella — più bassa e
+convergente — dei tre codificatori. Il disaccordo è sistematico, non casuale: dico 2 dove loro
+dicono 1 in 38 casi contro 7, e **nessuno dei tre ha usato il codice 3**, che io ho usato
+quattordici volte. È un cambio di regola, quindi impone la ricodifica dei 29 record esistenti e
+una nuova Fase A.
+
+### Che cosa è stato fatto nel frattempo, e non va rifatto
+
+- **Fase C chiusa.** Degli undici atti recuperati a mano, nove erano già letti. Firenze e
+  Barletta passano a zero documentato: gli zeri documentati da un atto vanno da 39 a **41 su
+  102**.
+- **Sette difetti degli strumenti**, voci **44-51** di `log/difetti_strumenti.md`. I tre più
+  gravi: la redazione cieca cancellava gli enunciati di regola (quindi **lo 0,438 del pilota non
+  misurava la scala**); il dossier non entrava nelle sottocartelle della cache (**810 pagine
+  invisibili**, e su Caserta il piano vero); una **credenziale PEC** ricopiata in un file
+  versionato.
+- **Due controlli nuovi nel cancello:** `scripts/cifre_prosa.py`, che verifica le cifre scritte
+  a mano nelle analisi contro i record (**otto erano alla deriva**), e `controlla_atto_muto()` in
+  `coerenza.py`.
+- **I corpora corretti**, e sono il quadro onesto: Caserta 133 → **343** pagine, Pesaro 169 →
+  **307**, Alessandria 331 → **370**; Siena 105 → **28** e Venezia 549 → **455**, perché i file
+  illeggibili sono ora esclusi invece di essere silenziosi dentro il dossier.
+
+### ⚠️ Da riaprire quando il §6 è deciso
+
+Oltre ai 29 che la ricodifica tocca comunque: **Caserta, Pesaro e Alessandria** (codificati su
+un corpus incompleto), **Venezia** (il piano principale non era mai stato letto da nessuno
+strumento) e **Ascoli Piceno** (mancano la Relazione Generale e tre allegati, e
+`fase2_eleggibilita.py` non lo segnala né può segnalarlo).
+
+### Una decisione di riservatezza, non di metodo
+
+Il piano di Genova contiene in chiaro l'ID e la password di una casella PEC della protezione
+civile comunale. Il dossier l'ha ricopiata e **la credenziale è in tre commit** di questo
+repository, che è **privato**. Lo strumento ora la oscura e i dossier sono puliti, ma restano
+due scelte che sono dell'utente: **riscrivere la storia di git**, e **avvisare il comune** —
+perché il segreto è nel loro PDF pubblico e noi non possiamo togliercelo da lì.
+
+---
+
 ## ⚠️ PRIORITA' AGGIUNTA IL 26/10/2026: Trento
 
 Trento e' **l'unico dei 109 comuni che ha prodotto materiali in LIS**: otto video sul piano di
