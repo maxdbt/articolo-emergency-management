@@ -1434,3 +1434,134 @@ alla v1.22; su Barletta avevo ragionato contro una regola della v1.23; e qui sta
 una terza che esisteva già. In tutti e tre i casi avevo letto il referto degli strumenti e non il
 codebook. ⚠️ **Un codebook di mille righe con un registro di ventisette versioni non si ricorda:
 si consulta**, e il momento per consultarlo è *prima* di chiamare qualcosa una decisione aperta.
+
+---
+
+# Fase A — la verifica cieca con lo strumento v0.3: il cancello non tiene
+
+*27-28 ottobre 2026. Dodici comuni, tre codificatori Sonnet indipendenti, strumento redatto da
+`scripts/fase2_redigi_strumento.py`. Campione stratificato per somma dei requisiti, seme
+dichiarato 20261027, in `fase2/verifica_cieca_v03/_campione.json`.*
+
+## L'esito, in una riga
+
+**L'accordo esatto sul confine 1/2 è 0,306.** La soglia dichiarata nel piano di lavoro era 0,60.
+Il pilota del 24 ottobre dava 0,438 — ma quel numero era stato misurato con uno strumento
+mutilato (difetto 44), quindi il confronto utile non è *0,438 → 0,306*: è che **con lo strumento
+integro il gradino non si riproduce.**
+
+## Non è la contaminazione dei corpora
+
+Due comuni del campione hanno un corpus difettoso per ragioni accertate lo stesso giorno: su
+**Caserta** il difetto 45 teneva 210 pagine su 343 fuori dal dossier — e il codificatore cieco le
+ha lette, io no, quindi su quel comune i due hanno letto documenti diversi; su **Venezia** il
+piano principale di 94 pagine è mojibake nella cache con `quota_illeggibile = 0.0`, e il
+codificatore cieco lo ha letto rifacendo l'OCR.
+
+Togliendo entrambi, l'accordo esatto sul confine 1/2 scende a **0,282**.
+
+⚠️ **I corpora difettosi non spiegano il disaccordo: togliendoli peggiora.** La causa è la scala.
+
+## Il reperto che vale più del numero
+
+| Variabile | n | accordo pesato | **accordo esatto** | Gwet AC1 | lettura dell'AC1 |
+|---|---|---|---|---|---|
+| ⚠️ `req_formazione_esercitazioni` | 12 | 0,750 | **0,000** | 0,679 | «discreto» |
+| ⚠️ `req_coordinamento` | 12 | 0,880 | **0,167** | 0,845 | «molto buono» |
+| `req_valutazione_necessita` | 12 | 0,889 | 0,250 | 0,857 | «molto buono» |
+| `req_dati` | 12 | 0,898 | 0,333 | 0,868 | «molto buono» |
+| `req_piano_comunicazione` | 12 | 0,926 | 0,333 | 0,910 | «molto buono» |
+| `req_censimento_risorse` | 12 | 0,907 | 0,417 | 0,886 | «molto buono» |
+| `req_informazione_sul_piano` | 12 | 0,935 | 0,417 | 0,921 | «molto buono» |
+| `req_reti_supporto` | 11 | 0,980 | 0,818 | 0,975 | «molto buono» |
+| **tutti i requisiti** | **95** | **0,895** | **0,337** | **0,863** | **«molto buono»** |
+
+⚠️⚠️ **Su `req_formazione_esercitazioni` due codificatori competenti, con lo stesso strumento e
+lo stesso dossier, non hanno concordato NEMMENO UNA VOLTA su dodici comuni — e il coefficiente
+pesato lo chiama «discreto».** Il complesso dei requisiti ha un AC1 di 0,863, «molto buono», con
+un accordo esatto di 0,337.
+
+Questa è la dimostrazione, su dati, dell'avvertenza che `scripts/fase2_affidabilita.py` porta
+scritta da due giorni: con quattro categorie il peso di un disaccordo di un passo è 0,889, e il
+passo di un solo gradino è **proprio quello che il §6 dichiara il discriminante del paper**. I
+pesi quadratici attenuano l'unico errore che qui conta. **Nel paper il numero di testa deve
+essere l'accordo esatto**, e il coefficiente pesato va riportato accanto, non al posto suo.
+
+## La direzione del disaccordo, che è sistematica
+
+| io ↓ / cieco → | 0 | 1 | 2 | 3 |
+|---|---|---|---|---|
+| **0** | — | 8 | 2 | 0 |
+| **1** | 29 | 30 | 7 | 0 |
+| **2** | 11 | **38** | 18 | 0 |
+| **3** | 0 | 3 | **11** | 0 |
+
+Dico 2 dove il cieco dice 1 in **38** casi, e il contrario in 7. Dico 1 dove dice 0 in 29 casi,
+e il contrario in 8. Delle quattordici volte in cui ho assegnato 3, il cieco non ha mai
+assegnato 3: **la colonna del 3 è vuota.** Tre codificatori su tre non hanno usato il codice 3
+nemmeno una volta (uno lo ha usato una sola volta, su `req_dati` di un comune).
+
+⚠️ **Non è rumore: è una soglia diversa, applicata in modo coerente.** Io leggo come «misura con
+soggetto e procedura» ciò che loro leggono come «requisito nominato». E la mia lettura è quella
+di chi ha scritto il codebook: è il modo in cui un autore legge il proprio strumento, non il modo
+in cui lo strumento funziona in mano a chi lo applica. **Il secondo è quello che conta**, perché
+è ciò che farebbe un revisore.
+
+## Che cosa i tre codificatori hanno chiesto, indipendentemente
+
+Il brief imponeva a ciascuno di elencare i punti dello strumento che non lo avevano deciso,
+citando la frase esatta. ⚠️ **Hanno prodotto 34 segnalazioni, e convergono su nove domande.**
+Tre lettori indipendenti che si fermano negli stessi punti non sono tre lettori distratti.
+
+| # | la domanda a cui il §6 non risponde | la frase che non decide | chi |
+|---|---|---|---|
+| 1 | **Quanto deve essere specifica la «procedura»?** E vale 2 un soggetto senza procedura, o una procedura senza soggetto? | §6: «misura con **soggetto responsabile** e **procedura**: chi fa che cosa» | A, B, C |
+| 2 | **Come si traducono in 0-3 le cinque componenti del coordinamento?** E la funzione sanitaria del COC, da sola, vale 0, 1 o 2? | §5.3: «Il requisito si gradua su quante delle cinque il piano nomina» | A, B, C |
+| 3 | **`ob_accessibilita_informazioni`: se una delle due metà ha contenuto e l'altra no, è 0 o 1?** Il «minore dei due» dà 0; il §6 dice che 0 vuol dire che il piano non contiene nulla. **Le due regole si contraddicono.** | §5.2 «si codifica l'obiettivo sul minore dei due» contro §6 «0 = il piano è stato letto e non contiene nulla» | A, B, C |
+| 4 | **I `tipo_*` misurano il nominare il gruppo o la misura attaccata al gruppo?** Il §5.4-bis chiede *due* codifiche e c'è *un* campo per tipo | §5.4-bis: «con i valori del §6» + «Nominare il gruppo e dargli il canale sono due domande distinte» | A, B, C |
+| 5 | **Il reperto sui dati nominativi abbassa il codice?** | §5.3: «Un piano che tratta dati nominativi in pianificazione non è conforme: è un reperto, e si annota» | B, C |
+| 6 | **§6.1: una periodicità è un «termine»? E «in corso» senza data?** | §6.1: «contenuto, soggetto e **termine** sono scritti» | A, B, C |
+| 7 | **`fmt_*`: prescrivere un *riguardo* («tenendo conto dell'eventuale presenza di persone di lingua straniera») vale `prescritto`?** | §5.4, nessuna frase lo decide | A, C |
+| 8 | **Un modulo che esiste e non è compilato pesa 0 o 1?** | §7.3-bis: «Il campo che esiste non è il dato che c'è» | A |
+| 9 | **Che cos'è un «allegato attuativo» del codice 3?** Una scheda operativa allegata lo è? | §6, criterio del 3 | A |
+
+Due osservazioni aggiuntive degli stessi rapporti:
+
+- ⚠️ **Il §6 e il §7.5 si contraddicono sul corpus parziale.** Il §6 dice «se la lettura è
+  parziale si usa `nr`, non 0»; il §7.5 dice che su un corpus parziale «ogni zero è un minimo
+  dichiarato», cioè ammette lo 0. *(A, ambiguità 2.)*
+- **Il mio brief ha ristretto per errore l'enum dei formati** a `assente` / `prescritto` /
+  `prescritto_attuato`, mentre il §5.4 ammette anche `previsto_futuro` e `nr`. Un codificatore ha
+  usato `previsto_futuro` dichiarandolo, un altro ha messo `assente` dove avrebbe usato
+  `previsto_futuro`. **È un difetto del brief, non dello strumento**, e sei dei disaccordi su
+  `fmt_lingua_straniera` possono dipenderne.
+
+## La decisione
+
+**La Fase B non parte.** Non si codificano 65 comuni con una scala il cui gradino centrale non si
+riproduce: si produrrebbero 65 record che misurano chi li ha codificati.
+
+Il §6 va riscritto con **regole di decisione esplicite** — una lista di condizioni verificabili
+al posto di «soggetto e procedura» — e le nove domande qui sopra sono l'ordine del giorno. È un
+**cambio di regola**, quindi impone la ricodifica dei 29 record esistenti, e la Fase A va
+rifatta sullo strumento nuovo.
+
+⚠️ **E va detto che questo è il risultato migliore che la giornata poteva dare.** La verifica è
+servita a esattamente ciò per cui era stata messa prima della Fase B: ha fermato 65 codifiche
+inaffidabili al costo di 12, e ha consegnato la lista dei punti da riscrivere, scritta da chi ha
+provato ad applicarli. Un accordo di 0,306 trovato dopo i 94 comuni sarebbe stato un paper da
+rifare.
+
+## I tre codificatori hanno anche trovato tre difetti degli strumenti
+
+Nessuno dei tre era visibile dai numeri: li ha trovati chi leggeva i piani.
+
+- **810 pagine invisibili** al dossier (difetto 45): su un comune il piano vero, 211 pagine in
+  quattro volumi, era in una sottocartella della cache che il glob non apriva.
+- **Il mojibake di Venezia** passa con `quota_illeggibile = 0.0`: il controllo del difetto 41 ha
+  un falso negativo, e il piano principale non è mai stato visto da nessuno strumento.
+- ⚠️ **Una credenziale PEC in chiaro**, ricopiata dal dossier in un file versionato (difetti 46
+  e 47).
+
+E `fase2_eleggibilita.py` non ha segnalato né Caserta né Venezia né Ascoli Piceno, che sono i
+tre casi in cui il corpus non era quello che il dossier faceva credere.
