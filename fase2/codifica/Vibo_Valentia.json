@@ -1,55 +1,92 @@
 {
- "id_comune": "102047",
  "comune": "Vibo Valentia",
- "regione": "Calabria",
- "piano_anno": "2023",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
-
- "fase2_eleggibile": "no_parziale",
- "fonte_contenuto": "estratto",
- "pagine_totali": 3,
- "n_file": 1,
- "pagine_intercettate_sonda": 2,
- "acquisizione": "recupero_manuale",
- "codificatore": "Opus 5 (primo codificatore)",
- "data_codifica": "2026-10-25",
- "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
-
- "reperto_principale": {
-  "titolo": "Tre pagine non sono un piano",
-  "descrizione": "Degli 8 file recuperati a mano per Vibo Valentia, due sono delibere (genere atto), alcuni cartografie escluse e duplicati; quello che resta come documento di piano conta TRE pagine di testo.",
-  "conseguenza": "Non e' codificabile sul contenuto. ⚠️ Codificare tre pagine produrrebbe zeri su otto requisiti e li attribuirebbe al piano di Vibo Valentia, che e' l'errore che R11 vieta: l'assenza e' nostra, non del comune. `fase2_eleggibile = no_parziale`, tutti i campi `nr`.",
-  "che_fare": "Il piano esiste -- le due delibere lo approvano -- e va recuperato. Va in RECUPERO_MANUALE.md fra i comuni da riprendere con il documento, non con gli atti."
- },
-
+ "codificatore": "Sonnet, ricodifica v0.4, lotto 1",
+ "data_codifica": "2026-10-30",
+ "codebook_versione": "0.4",
  "obiettivi": {
-  "ob_accessibilita_informazioni": {"codice": "nr", "motivo": "Documento di piano non acquisito: §6, se la lettura e' parziale si usa nr, non 0.", "citazioni": []},
-  "ob_applicabilita_misure": {"codice": "nr", "motivo": "Come sopra.", "citazioni": []},
-  "ob_sistemazione_alloggiativa": {"codice": "nr", "motivo": "Come sopra. I due riscontri di 'ricovero' sulle tre pagine non bastano a nulla.", "citazioni": []},
-  "ob_continuita_terapeutica": {"codice": "nr", "motivo": "Come sopra.", "citazioni": []}
+  "ob_accessibilita_informazioni": {
+   "codice": "nr",
+   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": "nr",
+   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
+   "citazioni": []
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": "nr",
+   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": "nr",
+   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
+   "citazioni": []
+  }
  },
-
  "requisiti": {
-  "req_coordinamento": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_reti_supporto": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_dati": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_censimento_risorse": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_informazione_sul_piano": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_piano_comunicazione": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_formazione_esercitazioni": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []},
-  "req_valutazione_necessita": {"codice": "nr", "motivo": "Piano non acquisito.", "citazioni": []}
+  "req_coordinamento": {
+   "codice": "nr",
+   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": "nr",
+   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": "nr",
+   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": "nr",
+   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": "nr",
+   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": "nr",
+   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": "nr",
+   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": "nr",
+   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
+   "citazioni": []
+  }
  },
-
- "formati": {"fmt_lis": "nr", "fmt_sottotitoli": "nr", "fmt_caa": "nr", "fmt_easy_to_read": "nr", "fmt_braille": "nr", "fmt_lingua_straniera": "nr", "fmt_pittogrammi": "nr", "fmt_segnale_sonoro": "nr"},
- "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr", "tipi_ulteriori": []},
- "lessico_datato": {"presente": "nr", "termini": []},
-
- "orientamento_misure": "nr",
- "testo_da_template": "nr",
- "misure_rinviate": {"si_no": "nr", "citazione": ""},
-
+ "componenti_decreto_nominate": 0,
+ "formati": {
+  "fmt_lis": "nr",
+  "fmt_sottotitoli": "nr",
+  "fmt_caa": "nr",
+  "fmt_easy_to_read": "nr",
+  "fmt_braille": "nr",
+  "fmt_lingua_straniera": "nr",
+  "fmt_pittogrammi": "nr",
+  "fmt_segnale_sonoro": "nr"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
  "confidenza": "alta",
- "ostacoli_tecnici": "nessuno",
- "note": "⚠️ Vibo Valentia NON entra in nessun conteggio sul contenuto, compreso quello dei comuni che non nominano mai la disabilita'. Il suo unico riscontro -- 'vulnerabil*' una volta su tre pagine -- non e' un dato sul piano. Sono invece utili le sue DUE DELIBERE, in atti/: la Delibera di Consiglio 88 del 06/11/2017 e una del 2023 sul piano di emergenza, da leggere per `delibera_stato` e per il processo."
+ "da_riaprire": [],
+ "ostacoli_tecnici": "piano_non_acquisito: solo elenco tavole (3 pp.)",
+ "note": "Unico file di piano: Vibo-Valentia_2023_01_ELENCOTAVOLE.pdf (3 pagine, indice delle tavole cartografiche). L'elenco nomina '21 RELAZIONE GENERALE' con gli allegati 21.A aree di attesa, 21.B aree di ricovero, 21.C strutture di ricovero, 21.D aree di ammassamento soccorritori (p. 3), che non abbiamo. Nessuna misura per persone con specifiche necessita' e' verificabile: tutto nr (R11). Non letti gli atti in atti/ (delibera 2023): non sono il piano. componenti_decreto_nominate=0 per assenza di testo, non come dato. Da cercare altrove o recuperare manualmente la Relazione Generale."
 }

@@ -1,125 +1,95 @@
 {
- "id_comune": "069022",
- "comune": "Chieti",
- "regione": "Abruzzo",
- "piano_anno": "s.d.",
- "piano_pre_post_2025": "",
- "coinvolgimento_disabili_fase1": 0,
- "fase2_eleggibile": "no_parziale",
- "fonte_contenuto": "piano_sovracomunale",
- "livello_documento": "provinciale",
- "copertura_sovracomunale": "si",
- "pagine_totali": 192,
- "n_file": 1,
- "pagine_intercettate_sonda": 116,
- "acquisizione": "recupero_manuale",
- "codificatore": "Opus 5 (primo codificatore)",
- "data_codifica": "2026-10-25",
- "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
- "reperto_principale": {
-  "titolo": "Il documento e' il PIANO PROVINCIALE, non quello comunale",
-  "descrizione": "Il file acquisito e' `ALLAPianoProtezioneCivileProvinciaCHIETI.pdf`: 192 pagine del piano della PROVINCIA di Chieti. Un piano comunale di Chieti non e' fra i documenti acquisiti.",
-  "conseguenza": "Non codificabile come piano comunale. ⚠️ CORREZIONE DI UN CONTEGGIO CHE AVEVO DATO: avevo riportato Chieti fra i comuni che «non nominano mai la disabilita', con 192 pagine di piano». Quelle 192 pagine non sono il suo piano. Chieti esce dal conteggio.",
-  "sussidiarieta": "⚠️ E' il caso che rende operativa la questione sollevata dall'utente: se il comune non pianifica, interviene la provincia. Per la domanda «che cosa ha pianificato il comune» Chieti e' un non-dato; per la domanda «quella popolazione e' coperta da una pianificazione» il piano provinciale esiste ed e' un dato. Sono due misure diverse e vanno tenute separate: percio' `copertura_sovracomunale = si` e i requisiti restano `nr`."
- },
- "osservazioni_sul_piano_provinciale": {
-  "nota": "Registrate come osservazione, non come codifica di Chieti.",
-  "nomina_la_popolazione": "46 riscontri su 39 pagine, e NESSUNO e' `disabil*`: vulnerabil* 19, minor* 15, fragil* 8, anzian* 4. Il piano provinciale nomina la popolazione solo come vulnerabile e fragile, mai come persone con disabilita'.",
-  "falsi_positivi_smontati": "`caa` e' «CAA (Centri di Coordinamento d'Ambito) che sostituiranno i COM», non Comunicazione Aumentativa Alternativa: FALSO POSITIVO NUOVO e insidioso, perche' l'acronimo e' identico. `forma aggregata` sono le funzioni di supporto del CCS «attivate in forma aggregata», non il dato aggregato del §2.2: stesso falso positivo gia' visto su un altro comune."
- },
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": "nr",
-   "motivo": "Documento comunale non acquisito.",
-   "citazioni": []
+  "comune": "Chieti",
+  "codificatore": "Sonnet, ricodifica v0.4, lotto 2",
+  "data_codifica": "2026-10-30",
+  "codebook_versione": "0.4",
+  "fase2_eleggibile": "no_parziale",
+  "fonte_contenuto": "piano_parziale",
+  "copertura_sovracomunale": "si",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": "nr",
+      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "citazioni": []
+    },
+    "ob_applicabilita_misure": {
+      "codice": "nr",
+      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "citazioni": []
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": "nr",
+      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "citazioni": []
+    },
+    "ob_continuita_terapeutica": {
+      "codice": "nr",
+      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "citazioni": []
+    }
   },
-  "ob_applicabilita_misure": {
-   "codice": "nr",
-   "motivo": "Documento comunale non acquisito.",
-   "citazioni": []
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": "nr",
+      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "citazioni": []
+    },
+    "req_reti_supporto": {
+      "codice": "nr",
+      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": "nr",
+      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "citazioni": []
+    },
+    "req_censimento_risorse": {
+      "codice": "nr",
+      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "citazioni": []
+    },
+    "req_informazione_sul_piano": {
+      "codice": "nr",
+      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": "nr",
+      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "citazioni": []
+    },
+    "req_formazione_esercitazioni": {
+      "codice": "nr",
+      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": "nr",
+      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "citazioni": []
+    }
   },
-  "ob_sistemazione_alloggiativa": {
-   "codice": "nr",
-   "motivo": "Documento comunale non acquisito.",
-   "citazioni": []
+  "componenti_decreto_nominate": 0,
+  "formati": {
+    "fmt_lis": "nr",
+    "fmt_sottotitoli": "nr",
+    "fmt_caa": "nr",
+    "fmt_easy_to_read": "nr",
+    "fmt_braille": "nr",
+    "fmt_lingua_straniera": "nr",
+    "fmt_pittogrammi": "nr",
+    "fmt_segnale_sonoro": "nr"
   },
-  "ob_continuita_terapeutica": {
-   "codice": "nr",
-   "motivo": "Documento comunale non acquisito.",
-   "citazioni": []
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": "nr",
-   "motivo": "Documento comunale non acquisito: quello che abbiamo e' il piano PROVINCIALE.",
-   "citazioni": []
+  "tipi_disabilita": {
+    "tipo_motoria": "nr",
+    "tipo_uditiva": "nr",
+    "tipo_visiva": "nr",
+    "tipo_intellettiva": "nr",
+    "tipo_sanitaria": "nr"
   },
-  "req_reti_supporto": {
-   "codice": "nr",
-   "motivo": "Documento comunale non acquisito: quello che abbiamo e' il piano PROVINCIALE.",
-   "citazioni": []
-  },
-  "req_dati": {
-   "codice": "nr",
-   "motivo": "Documento comunale non acquisito: quello che abbiamo e' il piano PROVINCIALE.",
-   "citazioni": []
-  },
-  "req_censimento_risorse": {
-   "codice": "nr",
-   "motivo": "Documento comunale non acquisito: quello che abbiamo e' il piano PROVINCIALE.",
-   "citazioni": []
-  },
-  "req_informazione_sul_piano": {
-   "codice": "nr",
-   "motivo": "Documento comunale non acquisito: quello che abbiamo e' il piano PROVINCIALE.",
-   "citazioni": []
-  },
-  "req_piano_comunicazione": {
-   "codice": "nr",
-   "motivo": "Documento comunale non acquisito: quello che abbiamo e' il piano PROVINCIALE.",
-   "citazioni": []
-  },
-  "req_formazione_esercitazioni": {
-   "codice": "nr",
-   "motivo": "Documento comunale non acquisito: quello che abbiamo e' il piano PROVINCIALE.",
-   "citazioni": []
-  },
-  "req_valutazione_necessita": {
-   "codice": "nr",
-   "motivo": "Documento comunale non acquisito: quello che abbiamo e' il piano PROVINCIALE.",
-   "citazioni": []
-  }
- },
- "formati": {
-  "fmt_lis": "nr",
-  "fmt_sottotitoli": "nr",
-  "fmt_caa": "nr",
-  "fmt_easy_to_read": "nr",
-  "fmt_braille": "nr",
-  "fmt_lingua_straniera": "nr",
-  "fmt_pittogrammi": "nr",
-  "fmt_segnale_sonoro": "nr"
- },
- "tipi_disabilita": {
-  "tipo_motoria": "nr",
-  "tipo_uditiva": "nr",
-  "tipo_visiva": "nr",
-  "tipo_intellettiva": "nr",
-  "tipo_sanitaria": "nr",
-  "tipi_ulteriori": []
- },
- "lessico_datato": {
-  "presente": "nr",
-  "termini": []
- },
- "orientamento_misure": "nr",
- "testo_da_template": "nr",
- "misure_rinviate": {
-  "si_no": "nr",
-  "citazione": ""
- },
- "confidenza": "alta",
- "ostacoli_tecnici": "nessuno",
- "note": "⚠️ Stesso trattamento necessario per BIELLA, che ha 179 pagine di solo piano provinciale ed e' nel corpus dalla prima passata, non dal recupero manuale: il problema non nasce dai documenti recuperati a mano, era gia' dentro. Verifica sistematica fatta su tutti i 94 comuni: SOLO provinciale sono Biella e Chieti; otto comuni hanno sia il provinciale sia il comunale (Campobasso, Ferrara, Firenze, Forli, Lecce, Macerata, Massa, Prato) e per quelli ogni citazione va presa dal documento COMUNALE."
+  "confidenza": "bassa",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno (il file e' leggibile; e' il documento sbagliato per il livello)",
+  "note": "Esiste solo il piano provinciale (file Chieti_sd_01_ALLAPianoProtezioneCivileProvinciaCHIETI, 192 p.). Non e' stato cercato altro nel dossier per codificare contenuti: il piano provinciale non e' l'unita' di analisi (§3, esclusioni di perimetro; §7.5). Tutti i campi nr; formati e tipi nr. Il piano comunale di Chieti non e' nel corpus."
 }

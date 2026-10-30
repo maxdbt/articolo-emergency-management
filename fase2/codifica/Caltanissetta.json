@@ -1,63 +1,92 @@
 {
- "id_comune": "085004",
  "comune": "Caltanissetta",
- "regione": "Sicilia",
- "piano_anno": "2022",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
-
- "fase2_eleggibile": "no_parziale",
- "fonte_contenuto": "estratto",
- "pagine_totali": 24,
- "n_file": 1,
- "pagine_intercettate_sonda": 13,
- "acquisizione": "recupero_manuale",
- "codificatore": "Opus 5 (primo codificatore)",
- "data_codifica": "2026-10-25",
- "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
-
- "reperto_principale": {
-  "titolo": "Il piano comunale non e' pubblicato, e quello che abbiamo e' un piano di emergenza ESTERNO",
-  "descrizione": "Il record di Fase 1 dava Caltanissetta come `attestato_non_pubblicato`: l'atto attesta che il piano comunale esiste e il documento non e' pubblico. Il recupero manuale ha trovato cio' che il comune pubblica davvero -- procedure operative di un piano di emergenza esterno per un impianto di trattamento rifiuti, 24 pagine -- e lo conferma: non esiste un piano comunale accessibile.",
-  "conseguenza": "⚠️ Il contenuto NON e' codificabile come piano comunale: `fase2_eleggibile = no_parziale`, requisiti e obiettivi a `nr`. Attribuire a Caltanissetta gli zeri di un PEE industriale sarebbe misurare il documento sbagliato.",
-  "nota_sulla_fase_1": "Caltanissetta e' citata nel §4 del codebook di Fase 1 come «il coinvolgimento associativo piu' profondo dei 109, codice 0», per le ODV di protezione civile co-redattrici. Quel dato viene dall'ATTO, che e' stato letto, e non cambia."
- },
-
- "osservazioni_sul_pee": {
-  "nota": "Il documento acquisito e' comunque interessante e vale registrarlo, come osservazione e non come codifica.",
-  "fragilita_prevista": {"pagina": 19, "testo": "Sono altresi' messi a disposizione della Funzione FS 8 «Assistenza alla Popolazione» al fine di programmare eventuali speciali forme di assistenza ai soggetti portatori di fragilita', in caso di evacuazione"},
-  "trattamento_dei_dati_CONFORME": {"pagina": 20, "testo": "e' stato eseguito un censimento delle persone residenti e delle attivita' economiche ivi esistenti, riportate nell'allegato al presente provvedimento che ne costituisce atto integrante, riservato per ragioni di tutela dei dati personali e pertanto non soggetto a pubblicazione"},
-  "perche_conta": "⚠️ Confronto istruttivo con Agrigento. Caltanissetta fa il censimento delle persone, lo tiene in un allegato RISERVATO e NON PUBBLICATO, e lo dichiara: e' la forma corretta. Agrigento tiene e aggiorna un elenco nominativo in fase di pianificazione. I due casi, letti insieme, mostrano che la differenza fra conformita' e non conformita' al §2.2 del decreto non e' una sottigliezza giuridica: e' una pratica che qualche comune aveva gia' giusta prima del 2025.",
-  "nota_etica": "Nessun allegato nominativo e' stato cercato o aperto: il documento stesso dichiara che non e' pubblicato. Si cita la dichiarazione, non i dati."
- },
-
+ "codificatore": "Sonnet, ricodifica v0.4, lotto 1",
+ "data_codifica": "2026-10-30",
+ "codebook_versione": "0.4",
  "obiettivi": {
-  "ob_accessibilita_informazioni": {"codice": "nr", "motivo": "Piano comunale non pubblicato: il documento acquisito e' un PEE industriale.", "citazioni": []},
-  "ob_applicabilita_misure": {"codice": "nr", "motivo": "Come sopra. I 27 riscontri appartengono alle procedure del PEE, non al piano comunale.", "citazioni": []},
-  "ob_sistemazione_alloggiativa": {"codice": "nr", "motivo": "Come sopra.", "citazioni": []},
-  "ob_continuita_terapeutica": {"codice": "nr", "motivo": "Come sopra.", "citazioni": []}
+  "ob_accessibilita_informazioni": {
+   "codice": "nr",
+   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": "nr",
+   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
+   "citazioni": []
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": "nr",
+   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": "nr",
+   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
+   "citazioni": []
+  }
  },
-
  "requisiti": {
-  "req_coordinamento": {"codice": "nr", "motivo": "Il COC compare nelle procedure del PEE, non nel piano comunale che non abbiamo.", "citazioni": []},
-  "req_reti_supporto": {"codice": "nr", "motivo": "Piano comunale non acquisito.", "citazioni": []},
-  "req_dati": {"codice": "nr", "motivo": "Piano comunale non acquisito. Vedi osservazioni_sul_pee per il trattamento dei dati nel PEE, che e' conforme e va raccontato a parte.", "citazioni": []},
-  "req_censimento_risorse": {"codice": "nr", "motivo": "Piano comunale non acquisito.", "citazioni": []},
-  "req_informazione_sul_piano": {"codice": "nr", "motivo": "Piano comunale non acquisito.", "citazioni": []},
-  "req_piano_comunicazione": {"codice": "nr", "motivo": "Piano comunale non acquisito.", "citazioni": []},
-  "req_formazione_esercitazioni": {"codice": "nr", "motivo": "Piano comunale non acquisito.", "citazioni": []},
-  "req_valutazione_necessita": {"codice": "nr", "motivo": "Piano comunale non acquisito.", "citazioni": []}
+  "req_coordinamento": {
+   "codice": "nr",
+   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": "nr",
+   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": "nr",
+   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": "nr",
+   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": "nr",
+   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": "nr",
+   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": "nr",
+   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": "nr",
+   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
+   "citazioni": []
+  }
  },
-
- "formati": {"fmt_lis": "nr", "fmt_sottotitoli": "nr", "fmt_caa": "nr", "fmt_easy_to_read": "nr", "fmt_braille": "nr", "fmt_lingua_straniera": "nr", "fmt_pittogrammi": "nr", "fmt_segnale_sonoro": "nr"},
- "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr", "tipi_ulteriori": []},
- "lessico_datato": {"presente": "nr", "termini": []},
-
- "orientamento_misure": "nr",
- "testo_da_template": "nr",
- "misure_rinviate": {"si_no": "nr", "citazione": ""},
-
+ "componenti_decreto_nominate": 0,
+ "formati": {
+  "fmt_lis": "nr",
+  "fmt_sottotitoli": "nr",
+  "fmt_caa": "nr",
+  "fmt_easy_to_read": "nr",
+  "fmt_braille": "nr",
+  "fmt_lingua_straniera": "nr",
+  "fmt_pittogrammi": "nr",
+  "fmt_segnale_sonoro": "nr"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
  "confidenza": "alta",
- "ostacoli_tecnici": "nessuno",
- "note": "⚠️ CORREZIONE DI UN CONTEGGIO CHE AVEVO DATO. Caltanissetta compariva fra i «sei comuni che non nominano mai la disabilita'». Non ci sta: il documento su cui quel conteggio si basava non e' il suo piano comunale ma un PEE industriale, e il piano comunale non e' pubblicato. Il conteggio corretto e' CINQUE, e Caltanissetta va fra i non valutabili. Lo stesso vale per Vibo Valentia, che compariva nello stesso elenco con tre pagine: il conteggio scende a QUATTRO. Resta vero per Caserta (133 pagine OCRizzate), Chieti (192), Napoli (473) e Trieste (59), che sono piani interi e letti."
+ "da_riaprire": [],
+ "ostacoli_tecnici": "piano_non_acquisito: solo appendice PEE rifiuti (24 pp.)",
+ "note": "Il file letto e' un'appendice di procedure per un impianto (Eco Recuperi) con moduli di ordinanza e un modulo di autocertificazione evacuati in bianco (p. 23: 'di cui ... non autosufficienti (bambini, anziani, allettati, diversamente abili etc.)': modulo vuoto, lessico datato 'diversamente abili', non e' misura). Fragilita' nominata in 3 passi PEE (pp. 15,16,19) come eccezione di evacuazione: riferimento puntuale a un solo scenario, non valutato perche' il documento non e' il piano. Il piano generale e' in fase 1 'attestato_non_pubblicato' (raccolta 085004). componenti_decreto_nominate=0 per assenza di testo, non come dato. Gli zeri di questo dossier sarebbero nostri, non del comune."
 }

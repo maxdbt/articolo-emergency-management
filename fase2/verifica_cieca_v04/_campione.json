@@ -1,0 +1,37 @@
+{
+  "seme": 20261027,
+  "strati": [
+    [
+      "povero",
+      0,
+      10
+    ],
+    [
+      "medio",
+      11,
+      14
+    ],
+    [
+      "ricco",
+      15,
+      99
+    ]
+  ],
+  "comuni": [
+    "Caserta",
+    "Enna",
+    "Trieste",
+    "Venezia",
+    "Alessandria",
+    "Avellino",
+    "Fermo",
+    "Rieti",
+    "Ascoli Piceno",
+    "Genova",
+    "Pescara",
+    "Trento"
+  ],
+  "criterio": "somma degli otto requisiti ordinali; esclusi i record con un requisito nr",
+  "nota": "Lo STESSO campione della tornata v0.3, con lo stesso seme. Volutamente: se cambiasse anche il campione, la differenza fra i due accordi non sarebbe attribuibile alla riscrittura del paragrafo 6. Qui l unica cosa che cambia e lo strumento.",
+  "strumento": "0.4"
+}
