@@ -1,69 +1,172 @@
 {
- "id_comune": "001272",
- "comune": "Torino",
- "regione": "Piemonte",
- "piano_anno": "2021",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
-
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "livello_documento": "comunale",
- "pagine_totali": 572,
- "n_file": 6,
- "pagine_intercettate_sonda": 316,
- "acquisizione": "recupero_manuale",
- "nota_acquisizione": "⚠️ Torino era uno dei tre comuni con file enumerati, nulla acquisito e `ostacoli_tecnici = nessuno`. La causa, verificata il 25/10: `protezionecivile.comune.torino.it` ha «User-agent: ClaudeBot / Disallow: /», un'esclusione NOMINALE su tutto l'host. Il recupero manuale ha portato 6 file di piano e 2 atti. E' il comune piu' popoloso fra i 18 nuovi.",
- "codificatore": "Opus 5 (primo codificatore)",
- "data_codifica": "2026-10-25",
- "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
-
- "nota_sulla_delibera": "⚠️ La DEL 102/2021 di Torino, recuperata a mano e letta, dice che il piano e' stato elaborato «in accordo con il disability manager della citta', specifiche strategie per la disabilita' in modo da promuovere e favorire la cultura dell'inclusivita'». Questo riguarda la FASE 1 -- `delibera_stato` e `coinvolgimento_evidenza_forza` -- e NON e' stato applicato: sposta uno zero da osservato a documentato e richiede un arbitraggio. Qui lo si registra e non si usa.",
-
- "obiettivi": {
-  "ob_accessibilita_informazioni": {"codice": 1, "motivo": "Dieci riscontri, e la composizione e' insolita: TRE 'comprensibile', che su questo corpus e' raro e indica attenzione al linguaggio, piu' tre 'accessibilita' non verificati e quattro «norme di comportamento». ⚠️ Resta 1 e non 2 perche' zero formati accessibili su otto: l'attenzione al linguaggio non diventa un canale.", "citazioni": []},
-  "ob_applicabilita_misure": {"codice": 2, "motivo": "212 riscontri su 129 pagine, con le persone non autosufficienti nominate 10 volte e SEI 'allettat*', il valore piu' alto del corpus. Non 3: nessun tempo, risorsa o indicatore dedicato.", "citazioni": []},
-  "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "79 riscontri con ricovero (38) e accoglienza (30). Non 3: nessun attributo di accessibilita' su nessuna struttura, e le case di riposo censite sono solo quattro su 572 pagine.", "citazioni": []},
-  "ob_continuita_terapeutica": {"codice": 2, "motivo": "14 riscontri con apparecchiature (6) e terapi* (5), piu' CINQUE elettromedical* fra i tipi: la dipendenza da apparecchi elettromedicali e' una condizione di pianificazione riconosciuta, non un accenno. Non 3: nessuna procedura con responsabile o tempi, nessun protocollo terapeutico.", "citazioni": []}
- },
-
- "requisiti": {
-  "req_coordinamento": {
-   "codice": 2,
-   "componenti_decreto_nominate": ["servizio_sanitario_territoriale", "servizi_sociali"],
-   "motivo": "113 riscontri con il C.O.C. (62) e le funzioni di supporto (7), assistenza sociale (13) e servizi sociali (7). Due componenti su cinque: nessuna associazione di rappresentanza nel piano, nessun MMG o pediatra, nessun coordinamento locale nel senso del §2.1.2. ⚠️ Il disability manager, che la DELIBERA nomina, non risulta nel piano: e' un elemento del processo e non della pianificazione, e la differenza e' precisamente cio' che la Fase 1 e la Fase 2 misurano separatamente.",
-   "citazioni": []
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Due oggetti (§6.6a). Il piano nomina i cittadini con disabilita' come destinatari dell'informazione ma al deontico ('devono essere adeguatamente informati', 'si dovra' riservare ... specifiche modalita' comunicative'), senza formato, canale, soggetto ne' termine: Test B, C, D non passano su entrambi gli oggetti. Nulla sull'accessibilita' del piano stesso. Gruppo nominato senza misura = 1.",
+      "citazioni": [
+        {
+          "pagina": 42,
+          "testo": "i cittadini con disabilità devono essere adeguatamente informati sui rischi a cui sono esposti, sui comportamenti da adottare e su ll’organizzazione dei soccorsi",
+          "file": "01_"
+        },
+        {
+          "pagina": 263,
+          "testo": "Pertanto, si dovrà riservare anche particolare attenzione alla componente più fragile, definendo specifiche modalità comunicative a tutela dei loro bisogni speciali e idonee strategie di informazione.",
+          "file": "01_"
+        }
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Nel Manuale operativo (Allegato 6) la Funzione F2 individua, con la F10, le persone fragili (allettate, disabili, anziane, non autosufficienti) da evacuare e ne predispone trasporto e assistenza con la F3 Volontariato; la stessa funzione richiede i volontari per il trasporto e l'assistenza a chi e' in abitazione con apparecchiature elettromedicali o disabile. Soggetti individuati (funzioni di supporto), passi collegati, indicativo presente, gruppo nello stesso passo: passa i quattro test. Non 3.",
+      "citazioni": [
+        {
+          "pagina": 45,
+          "testo": "Individua, in collaborazione con la Funzione F10 (A ssistenza alla popolazione), le persone fragili (persone allettate, disabili, anziani, etc..) o com unque non autosufficienti da evacuare",
+          "file": "04_"
+        },
+        {
+          "pagina": 24,
+          "testo": "Contatta le strutture sanitarie individuate in fase di pianificazione, ne verifica la disponibilità e mantiene una comunicazione costante",
+          "file": "04_"
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Test C: l'unico aggancio e' la verifica dell'idoneita' delle zone ospitanti 'in collaborazione con il Disability Manager', una riga di tabella di funzione (Allegato 3), senza procedura, e il contatto con strutture sanitarie della F2 senza destinazione specifica per le persone con specifiche necessita'. Gruppo nominato, misura non operativa.",
+      "citazioni": [
+        {
+          "pagina": 15,
+          "testo": "anche in collaborazione con il Disability Manager della Città",
+          "file": "03_"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Le persone in terapia domiciliare con apparecchiature elettromedicali sono nominate (F2, e nel black-out come 'abitazioni di persone deboli allettate o in terapia domiciliare') e hanno trasporto/assistenza di volontari, ma nessun protocollo di continuita' o ripristino terapeutico, nessun soggetto sanitario con procedura (Test C).",
+      "citazioni": [
+        {
+          "pagina": 24,
+          "testo": "nelle abitazioni in cui vi sono malati gravi (in particolare quei pazienti in terapia domiciliare che necessitano di apparecchiature elettromedicali) o disabili",
+          "file": "04_"
+        }
+      ]
+    }
   },
-  "req_reti_supporto": {"codice": 1, "motivo": "38 riscontri, 37 dei quali 'prossimita' in senso geografico. Resta UN 'vicinato', che e' l'ambito di prossimita' del §2.1.3 nominato una volta sola su 572 pagine: enunciato al minimo, non misura.", "citazioni": []},
-  "req_dati": {"codice": 2, "motivo": "18 riscontri, e come su Taranto conta la composizione: sette 'registro', sette 'censimento della popolazione', una 'schedatura', un 'dati personali', una 'privacy', una 'banca dati'. La presenza del tema della protezione dei dati accanto a quello del censimento indica un trattamento consapevole. ⚠️ Non 3: non ho verificato nel contesto se il censimento riguardi le persone con specifiche necessita' ne' se distingua pianificazione da emergenza.", "citazioni": []},
-  "req_censimento_risorse": {"codice": 1, "motivo": "Sei riscontri su 572 pagine: quattro case di riposo, una RSA, un 'campeggi'. E' il valore piu' basso del lotto in rapporto alla mole. Nessuna delle tre categorie del §2.3 censita nella forma richiesta, nessun attributo di assenza di barriere, nessun mezzo accessibile.", "citazioni": []},
-  "req_informazione_sul_piano": {"codice": 1, "motivo": "27 riscontri, 23 dei quali 'scuole' non verificati come diffusione del piano piuttosto che come elenco di edifici sensibili. Restano due app, un sito web, una segnaletica. ⚠️ Su un piano di 572 pagine e' quasi nulla, e nessun riferimento all'accessibilita' della pubblicazione ne' alle Linee guida del §2.4. Il piano prevede inoltre, nella delibera, che «dovranno essere programmati, a cura dell'ufficio competente, specifici eventi di informazione e periodiche esercitazioni»: e' un rinvio.", "citazioni": []},
-  "req_piano_comunicazione": {"codice": 2, "motivo": "97 riscontri con allertamento (47), informazione alla popolazione (20), sms (14), numero verde (7), comunicazione in emergenza (4). Non 3: nessun documento specifico, e nessun canale per chi non riceve un sms.", "citazioni": []},
-  "req_formazione_esercitazioni": {"codice": 1, "motivo": "17 riscontri su 572 pagine -- il rapporto piu' basso del lotto -- con formazione (12) non verificata come riferita alla protezione civile e tre esercitazioni. La delibera rinvia gli eventi formativi a un atto successivo. Nessun collegamento alle persone con disabilita'.", "citazioni": []},
-  "req_valutazione_necessita": {"codice": 1, "motivo": "34 riscontri: 26 'presidio' (sul corpus territoriale od ospedaliero), un 'presidio sanitario', una 'valutazione delle esigenze' e una 'valutazione delle necessita'' non verificate nel contesto. Nessuna SVEI benche' il piano sia del 2021 e il DPCM del 2019, nessun infermiere o assistente sociale collocato nelle aree. R9: 1.", "citazioni": []}
- },
-
- "formati": {
-  "fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente", "fmt_braille": "assente",
-  "fmt_lingua_straniera": "prescritto", "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "⚠️ Sette su otto assenti, e su Torino questo e' il reperto che conta piu' di tutti. E' il comune piu' popoloso dei 18 nuovi, nomina la popolazione 160 volte -- il secondo valore del corpus -- nomina la DISABILITA' VISIVA per nome, ha tre 'comprensibile' e un 'uditiva', e la sua DELIBERA dichiara che il piano e' stato elaborato in accordo con il disability manager della citta'. E non prevede ne' LIS, ne' sottotitoli, ne' braille, ne' CAA, ne' easy to read, ne' segnale sonoro. Il piano nomina le persone che non vedono e non sente il bisogno di un formato che possano usare."
- },
-
- "tipi_disabilita": {
-  "tipo_motoria": 2, "tipo_uditiva": 1, "tipo_visiva": 1,
-  "tipo_intellettiva": 1, "tipo_sanitaria": 2, "tipi_ulteriori": [],
-  "note": "⚠️ TUTTI E CINQUE nominati, terzo caso del corpus dopo La Spezia e Pescara. tipo_motoria e' 2 su otto riscontri, fra cui sei 'allettat*' dentro procedure di assistenza; tipo_sanitaria 2 su cinque elettromedical*. Gli altri tre sono nominati una volta. Nessuno ha un canale: e' l'incrocio «cinque gruppi nominati, zero canali» che Pescara ha nella stessa forma."
- },
-
- "lessico_datato": {"presente": "no", "termini": []},
-
- "orientamento_misure": "assistenziale",
- "testo_da_template": "no",
- "misure_rinviate": {"si_no": "si", "citazione": "dovranno essere programmati, a cura dell'ufficio competente, specifici eventi di informazione e periodiche esercitazioni (dalla DEL 102/2021)"},
-
- "confidenza": "media",
- "ostacoli_tecnici": "nessuno",
- "note": "⚠️ Il caso con il divario piu' alto fra ATTENZIONE DICHIARATA e STRUMENTI PREVISTI di tutto il corpus. La delibera nomina il disability manager della citta'; il piano nomina la popolazione 160 volte, distingue tutti e cinque i tipi di disabilita', usa 'comprensibile' tre volte, ha sei 'allettat*' dentro procedure operative; e ha zero formati accessibili su otto, req_censimento_risorse a 1 su 572 pagine, req_formazione a 1, req_valutazione a 1. Un piano che SA e non STRUMENTA. ⚠️ Questo e' il reperto che piu' sostiene la tesi delle due dimensioni indipendenti, perche' qui la prima e' alta per via del processo (il disability manager) e la seconda e' a zero. CONFIDENZA MEDIA: copertura 55% su 572 pagine, e tre codici (req_dati, req_informazione, ob_accessibilita) poggiano su conteggi di cui ho letto una parte dei passi."
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Test B passa (il Disability Manager e' un ruolo individuato) ma Test C e D no: 'potra' svolgere un'azione di supporto e coordinamento', nessuna composizione, nessuna delle cinque componenti del §2.1.2 come membro, nessun coordinamento locale costituito (§6.6d: massimo 1).",
+      "citazioni": [
+        {
+          "pagina": 42,
+          "testo": "un ruolo strategico all’interno del piano spetta al Disability Manager, che potrà svolgere un'azione di supporto e coordinamento con tutti i soggetti a vario titolo coinvolti",
+          "file": "01_"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "Piano letto: nessuna rete di supporto per persone con specifiche necessita' (le 38 occorrenze di 'prossimita'' sono geografiche; 'ambito vicinale' a p.36 descrive la solitudine degli anziani, non una rete). L'unico aggancio e' il possibile 'coinvolgimento delle principali Associazioni di persone con disabilita'' (p.42), senza soggetto ne' procedura: non e' una rete.",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "§6.6c: l'unico meccanismo e' una mappatura volontaria dei cittadini con disabilita' (elenco nominativo, da custodire presso la F2), al futuro/deontico ('occorrerà iniziare', 'sarà custodito') e senza termine; la scheda 1.6 e' solo il modulo predisposto (§6.3, modulo che esiste e non e' compilato). Nessun conteggio aggregato.",
+      "citazioni": [
+        {
+          "pagina": 42,
+          "testo": "occorrerà iniziare un’attività di mappatura su base volontaria a tal riguardo, dei cittadini che hanno una specifica disabilità",
+          "file": "01_"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Le strutture socio-sanitarie e di soggiorno per anziani e disabili 'censite nel presente Piano' (schede 4.3, 4.5) sono un inventario di servizi esistenti, non la ricognizione delle tre categorie del §2.3 (squalificante §6.3); il contatto e' al 'potra'' (Test D). Nessun censimento di alloggi privi di barriere o mezzi accessibili.",
+      "citazioni": [
+        {
+          "pagina": 43,
+          "testo": "potrà attivare i contatti con le strutture socio-sanitarie, di degenza e soggiorno per anziani e disabili presenti sul territorio, che sono state censite nel presente Piano",
+          "file": "01_"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Test D: il Piano 'dovra' riservare particolare attenzione' alle persone con disabilita' includendo 'idonee strategie di informazione': registro deontico di indirizzo (§7.1), nessun formato, soggetto o procedura. Gruppo nominato senza misura.",
+      "citazioni": [
+        {
+          "pagina": 42,
+          "testo": "Il Piano Comunale di Protezione Civile, essendo rivolto a tutta la popolazione, dovrà pertanto riservare particolare attenzione anche verso le persone con disabilità presenti nel territorio comunale",
+          "file": "01_"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "Test B, C, D: la comunicazione per la 'componente piu' fragile' e' al deontico ('si dovra' riservare'), e le 'indicazioni per fornire assistenza a persone con disabilita'' (p.267) sono regole di comportamento che il cittadino deve attivare (§7.4: onere sul cittadino). Nessun documento dedicato.",
+      "citazioni": [
+        {
+          "pagina": 263,
+          "testo": "Pertanto, si dovrà riservare anche particolare attenzione alla componente più fragile, definendo specifiche modalità comunicative a tutela dei loro bisogni speciali e idonee strategie di informazione.",
+          "file": "01_"
+        },
+        {
+          "pagina": 267,
+          "testo": "rientrano anche le indicazioni per fornire assistenza a persone con disabilità, mediante accorgimenti specifici per le diverse forme di disabilità (motoria, sensoriale, cognitiva)",
+          "file": "01_"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 1,
+      "motivo": "Gruppo nominato come tema di formazione degli operatori, ma al deontico e senza soggetto, ore, termine o procedura (Test B, C, D); nessuna esercitazione con le persone con disabilita'.",
+      "citazioni": [
+        {
+          "pagina": 42,
+          "testo": "Contestualmente gli operatori preposti al soccorso e all’assistenza devono essere adeguatamente informati e formati in ordine alle diverse necessi tà dei cittadini da proteggere.",
+          "file": "01_"
+        }
+      ]
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "Piano letto: nessun presidio sociosanitario nelle aree di emergenza ne' SVEI per la valutazione delle priorita' (le occorrenze di 'presidio' sono territoriali o ospedaliere; 'valutazione delle esigenze' compare solo per il COM, p.194). La F2 'verifica la presenza di feriti e inabili nelle aree a rischio' e' un compito diverso (soccorso).",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 0,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": 1,
+    "tipo_uditiva": 1,
+    "tipo_visiva": 1,
+    "tipo_intellettiva": 1,
+    "tipo_sanitaria": 2
+  },
+  "confidenza": "media",
+  "da_riaprire": [
+    "ob_applicabilita_misure",
+    "req_valutazione_necessita",
+    "req_censimento_risorse",
+    "tipo_sanitaria"
+  ],
+  "ostacoli_tecnici": "Corpus parziale: 6 file (572 pagine): Relazione 2020 (270 p.), Allegati 1, 3, 6 e due file minori. Gli allegati 2 (Generalita' sui rischi), 4 e 5 (nominativi dei componenti del Comitato e dell'Unita' di Crisi) e 7 (Risorse del volontariato) sono nominati dalla Relazione e non acquisiti: i loro titoli non coprono i requisiti codificati, quindi non si e' prodotto nr, ma gli zeri sono minimi dichiarati.",
+  "note": "Piano aggiornamento 2020, precedente al decreto del 2025: il §3.6 'Strategie per la disabilita'' (p.40-43) e' un capitolo di indirizzo (dovra', occorrera', potra': §7.1) con definizioni delle categorie di disabilita' riprese dalla Convenzione ONU, e in questo caso non e' recepimento del decreto. Il Disability Manager e' una figura prevista, non descritta. Reperto: previsto un elenco nominativo dei cittadini con disabilita' (p.42), non presente nel corpus; la scheda 1.6 non e' nel corpus. Lessico datato: 'inabili' (Manuale operativo), 'diversamente abili' (p.29 Allegato 1, elenco di servizi). misure_rinviate = no. Le prescrizioni sull'informazione sono tutte della Relazione; non risultano materiali accessibili (nessun LIS, braille, CAA, easy to read).",
+  "comune": "Torino",
+  "codificatore": "Sonnet, ricodifica v0.4, lotto 3",
+  "data_codifica": "2026-10-30",
+  "codebook_versione": "0.4"
 }

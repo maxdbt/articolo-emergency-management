@@ -1,68 +1,172 @@
 {
- "id_comune": "057059",
- "comune": "Rieti",
- "regione": "Lazio",
- "piano_anno": "2022",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
-
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "livello_documento": "comunale",
- "pagine_totali": 330,
- "n_file": 6,
- "pagine_intercettate_sonda": 136,
- "acquisizione": "recupero_manuale",
- "nota_acquisizione": "Rieti era `robots_blocco` con 4 file enumerati e nulla acquisito. Il recupero manuale ne ha portati 6.",
- "codificatore": "Opus 5 (primo codificatore)",
- "data_codifica": "2026-10-25",
- "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
-
- "obiettivi": {
-  "ob_accessibilita_informazioni": {"codice": 1, "motivo": "22 riscontri, 13 di 'accessibilita' non verificati come riferiti all'informazione (§7.2) e nove il titolo «norme di comportamento». Zero formati accessibili su otto.", "citazioni": []},
-  "ob_applicabilita_misure": {"codice": 2, "motivo": "121 riscontri su 60 pagine, con le persone non autosufficienti nominate TREDICI volte dentro procedure: in rapporto alle pagine e' fra i valori piu' alti del corpus. Non 3: nessun tempo, risorsa o indicatore dedicato.", "citazioni": []},
-  "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "107 riscontri su 43 pagine -- la densita' piu' alta del corpus -- con accoglienza (39), aree di accoglienza (31), tendopoli (14). Le case famiglia sono censite due volte. Non 3: nessun attributo di accessibilita' su nessuna struttura.", "citazioni": []},
-  "ob_continuita_terapeutica": {"codice": 0, "motivo": "Zero riscontri su 10 termini, su 330 pagine interamente battute dalla sonda. Zero documentato, e sorprende su un piano che nomina 13 volte le persone non autosufficienti: il piano le assiste e non si occupa delle loro terapie.", "citazioni": []}
- },
-
- "requisiti": {
-  "req_coordinamento": {
-   "codice": 2,
-   "componenti_decreto_nominate": ["servizio_sanitario_territoriale", "servizi_sociali"],
-   "motivo": "93 riscontri su 54 pagine con 'assistenza sociale' 23 volte e 'servizi sociali' 11: in rapporto alle pagine e' il COC piu' denso del corpus sul versante sociosanitario. Due componenti su cinque; nessuna associazione di rappresentanza, nessun MMG o pediatra, nessun coordinamento locale nel senso del §2.1.2.",
-   "citazioni": []
+  "comune": "Rieti",
+  "codificatore": "Sonnet, ricodifica v0.4, lotto 2",
+  "data_codifica": "2026-10-30",
+  "codebook_versione": "0.4",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Due oggetti (§6.6a). Piano: nessun formato accessibile del piano (0). Informazioni alla popolazione: il sito web «segue le Linee guida ... accessibilita' dei siti web» (circolare 2001, non quelle 2020 citate dal decreto), ma il passo non nomina persone con specifiche necessita' (Test A) e il Cap. 7 non nomina mai disabilita'. Un oggetto >=1 e l'altro 0: 1.",
+      "citazioni": [
+        {
+          "pagina": 254,
+          "testo": "La progettazione, realizzazione e gestione del sito web segue le “Linee guida per l’organizzazione, l’usabilità e l’accessibilità dei siti web delle pubbliche amministrazioni” (Circ. 13 marzo 2001, n. 3)"
+        }
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Allegato I, procedure per evento (testo del piano): A) «persone non autosufficienti», «pazienti gravi», «popolazione con ridotta autonomia (anziani, disabili, bambini)» sono destinatari nello stesso passo; B) Responsabile della funzione Sanita', Assistenza Sociale e Veterinaria e Gruppo Comunale Volontari PC; C) passi collegati: individua le abitazioni tramite indicazioni dei servizi sociali/AUSL, verifica la disponibilita' delle strutture di trasferimento, attiva i volontari per il trasporto, coordina le squadre presso le abitazioni; D) indicativo. Dubbio: i passi stanno in celle di tabella di funzione (§6.3 C: «un compito in una riga»), ma qui sono piu' righe concatenate con attori diversi; R9 imporrebbe 1, e' in da_riaprire.",
+      "citazioni": [
+        {
+          "pagina": 16,
+          "testo": "Individua nelle aree a rischio la presenza di pazienti gravi o comunque di persone non autosufficienti. Verifica la disponibilità delle strutture deputate ad accogliere i pazienti in trasferimento. Individua, tramite indicazioni dei servizi sociali o dell’AUSL, le abitazioni a rischio in cui sono pr",
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+        },
+        {
+          "pagina": 12,
+          "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti",
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Test C: l'unico riferimento e' la verifica della disponibilita' delle strutture che accolgono «i pazienti in trasferimento» (strutture sanitarie): una riga della tabella di funzione, senza individuare strutture ne' bisogni. Gli alberghi/strutture ricettive compaiono come aree di ricovero generiche (p.190), senza accessibilita' ne' persone con specifiche necessita'.",
+      "citazioni": [
+        {
+          "pagina": 16,
+          "testo": "Verifica la disponibilità delle strutture deputate ad accogliere i pazienti in trasferimento",
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Test A/C: «pazienti gravi» sono nominati come destinatari del trasferimento verso strutture ospedaliere, ma nessun passo riguarda farmaci, ossigeno, dialisi o prosecuzione di terapie; la funzione ha «assistenza farmacologica» solo come compito generico di funzione (p.27 Allegato I). Incerto fra 0 e 1.",
+      "citazioni": [
+        {
+          "pagina": 9,
+          "testo": "Individua le strutture sanitarie a rischio in cui sono presenti pazienti gravi Verifica la disponibilità delle strutture deputate ad accogliere i pazienti in trasferimento",
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+        }
+      ]
+    }
   },
-  "req_reti_supporto": {"codice": 0, "motivo": "Tutti e cinque i riscontri di 'prossimita' sono geografici. Zero documentato su 330 pagine.", "citazioni": []},
-  "req_dati": {"codice": 1, "motivo": "16 riscontri, 15 dei quali 'censimento della popolazione' e uno 'banca dati'. ⚠️ Nei passi letti il censimento riguarda la popolazione evacuata, che e' il falso positivo del §7.2 ricorrente su tutto il corpus. Nessun riferimento alla protezione dei dati, nessuna auto segnalazione, nessuna distinzione aggregato/personale. Su 15 riscontri questo codice andrebbe riaperto: se una parte riguardasse le persone con specifiche necessita' salirebbe a 2.", "citazioni": []},
-  "req_censimento_risorse": {"codice": 2, "motivo": "14 riscontri su 8 pagine con alberghi (4), RSA (3), case di riposo (3) e DUE case famiglia: le strutture sociosanitarie e gli alloggi sono censiti, due delle tre categorie del §2.3. Mancano l'attributo di assenza di barriere, i mezzi accessibili e la capacita' per alta intensita' di sostegno.", "citazioni": []},
-  "req_informazione_sul_piano": {"codice": 2, "motivo": "18 riscontri con segnaletica (5), sito web (5), scuole (4), sito istituzionale (2), app (2): la diffusione ha piu' canali. Non 3: nessun riferimento all'accessibilita' della pubblicazione.", "citazioni": []},
-  "req_piano_comunicazione": {"codice": 2, "motivo": "30 riscontri con allertamento (18), informazione alla popolazione (5), informazione preventiva (3), numero verde (2). Non 3: nessun documento specifico.", "citazioni": []},
-  "req_formazione_esercitazioni": {"codice": 1, "motivo": "14 riscontri su 330 pagine con formazione (7) non verificata, tre esercitazioni, due addestramenti, due sensibilizzazione. Nessun collegamento alle persone con disabilita': F3 non soddisfatto.", "citazioni": []},
-  "req_valutazione_necessita": {"codice": 1, "motivo": "38 riscontri ma 31 sono 'aree di accoglienza' e cinque 'presidio' non qualificato: nessun presidio sociosanitario collocato, nessuna SVEI, nessun infermiere, nessun assistente sociale, nessun triage. Le aree ci sono, chi valuta le necessita' dentro di esse no.", "citazioni": []}
- },
-
- "formati": {
-  "fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente", "fmt_braille": "assente",
-  "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "⚠️ Zero su otto, e qui l'incrocio e' particolarmente netto: Rieti nomina le persone SORDE (due riscontri di `sord*`) e non prevede ne' LIS, ne' sottotitoli, ne' segnale sonoro luminoso. I due riscontri di 'sirena' non sono verificati come formato mirato e non sono codificati."
- },
-
- "tipi_disabilita": {
-  "tipo_motoria": 0, "tipo_uditiva": 1, "tipo_visiva": 0,
-  "tipo_intellettiva": 0, "tipo_sanitaria": 1,
-  "tipi_ulteriori": ["popolazione con ridotta autonomia (3 riscontri)"],
-  "note": "Due tipi su cinque nominati, nessuno con un canale. ⚠️ tipo_sanitaria e' 1 su due riscontri di «supporto tecnologico», che e' la formula esatta della premessa del decreto («condizioni che richiedono specifico supporto di tipo assistenziale, sanitario, tecnologico»): su un piano del 2022 e' un recepimento lessicale anticipato, oppure una coincidenza con la stessa fonte dottrinale. Da verificare nel contesto prima di usarlo."
- },
-
- "lessico_datato": {"presente": "no", "termini": []},
-
- "orientamento_misure": "assistenziale",
- "testo_da_template": "no",
- "misure_rinviate": {"si_no": "no", "citazione": ""},
-
- "confidenza": "media",
- "ostacoli_tecnici": "nessuno",
- "note": "Profilo: fortissimo sull'assistenza alla popolazione in senso logistico -- la densita' piu' alta del corpus su aree di accoglienza e sulle persone non autosufficienti dentro le procedure -- e a zero su continuita' terapeutica, reti di supporto, formati accessibili e presidio di valutazione. E' un piano che sa dove mettere le persone e non chi se ne prende cura ne' come parlare con loro. CONFIDENZA MEDIA: copertura 41% su 330 pagine, e req_dati va riaperto perche' 15 riscontri di censimento non sono stati tutti letti nel contesto."
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Nessun coordinamento locale ex §2.1.2: solo la funzione Sanita', assistenza sociale e veterinaria del COC (§6.6d) con compito pertinente («coordina l'attivita' delle squadre di volontari presso le abitazioni delle persone non autosufficienti»); la funzione Assistenza alla popolazione ha referente il Dirigente Settore Servizi Sociali (p.148). componenti_decreto_nominate=0 (servizi sociali e AUSL compaiono come fonti di indicazioni, non come membri di un organismo).",
+      "citazioni": [
+        {
+          "pagina": 148,
+          "testo": "Funzione di supporto Assistenza alla popolazione Ref. Assistenza Referente SILVIA RIDOLFI Qualifica DIRIGENTE SETTORE SERVIZI SOCIALI"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 1,
+      "motivo": "Le squadre di volontari presso le abitazioni delle persone non autosufficienti (fornitura di acqua a domicilio) sono vicine alla funzione di verifica del §2.1.3, ma non sono una rete di supporto per quartiere/municipio/ambito ne' si dice che verifichino condizioni e prime necessita' assistenziali; sono una squadra di intervento nell'evento. Dubbio fra 1 e 2 (R9: si scende).",
+      "citazioni": [
+        {
+          "pagina": 19,
+          "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti (fornitura a domicilio di acqua potabile)",
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+        }
+      ]
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "Nessuna informazione aggregata in pianificazione ne' autosegnalazione (§2.2). L'unico meccanismo e' l'individuazione in fase di preallarme/emergenza della «dislocazione della popolazione con ridotta autonomia» e delle abitazioni con persone non autosufficienti «tramite indicazioni dei servizi sociali o dell'AUSL»: gruppo nominato, fonte indicata, ma solo a evento in corso e senza dire come i servizi detengano il dato. Nessun elenco nominativo nel piano.",
+      "citazioni": [
+        {
+          "pagina": 6,
+          "testo": "Individua la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini)",
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+        },
+        {
+          "pagina": 16,
+          "testo": "Individua, tramite indicazioni dei servizi sociali o dell’AUSL, le abitazioni a rischio in cui sono presenti persone non autosufficienti",
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Squalificante dell'inventario (§6.3): il Cap. 1 (Risorse) elenca case di cura, case di riposo, hospice, ambulatori e, sotto «SA1 Assistenza disabili», la sezione provinciale dell'ENS, con indirizzo e telefono; non e' la ricognizione di capacita' per elevata intensita' di sostegno ne' di alloggi privi di barriere ne' di mezzi accessibili.",
+      "citazioni": [
+        {
+          "pagina": 57,
+          "testo": "ID_tipologia SA1, Tipologia Assistenza disabili NOME INDIRIZZO COMUNE CAP TELEFONO Ente Nazionale per la Protezione e l’assistenza dei Sordi Onlus Sezione Provinciale di Rieti Via A. Comotti, 53 Rieti"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Test A: il piano e' consultabile online sul sito del Comune e il Cap. 7 prevede manifesti e vademecum nei luoghi pubblici, ma nessun passo nomina persone con specifiche necessita' ne' prevede la pubblicazione in formato accessibile (alt-text, sottotitoli); il richiamo all'accessibilita' del sito e' alla circolare del 2001.",
+      "citazioni": [
+        {
+          "pagina": 254,
+          "testo": "sarà possibile consultare liberamente il P.E.C. all’indirizzo internet https://www.comune.rieti.it/piano-comunale-protezionecivile."
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "§6.6f e Test A: il Cap. 7.2 descrive la comunicazione in emergenza (allarmi con altoparlanti, porta a porta con volontariato e Polizia Locale, comunicato stampa, avviso alla popolazione, sito) senza nulla per persone con specifiche necessita' (nessun SMS/avviso testuale, nessun canale per sordi o ciechi). Nessun documento di comunicazione dedicato nel corpus.",
+      "citazioni": [
+        {
+          "pagina": 255,
+          "testo": "vengono utilizzati dispositivi di allarme (altoparlanti montati sulle autovetture o altri sistemi acustici) e/o comunicazioni porta a porta, utilizzando il Volontariato e la Polizia Locale"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 1,
+      "motivo": "Test A e D: il §7.1.3 prevede esercitazioni «indirizzate in particolar modo alle Strutture Operative», all'indicativo-deontico («dovra' pianificare e promuovere periodicamente»), senza nominare la disabilita' ne' prevedere la partecipazione di persone con specifiche necessita'. Misura generica: al massimo 1 (§6.1).",
+      "citazioni": [
+        {
+          "pagina": 254,
+          "testo": "L’Ufficio di Protezione Civile (comando VV.UU.) dovrà pianificare e promuovere periodicamente esercitazioni e simulazioni di stati d’emergenza in spazi pubblici, luoghi di lavoro, edifici scolastici."
+        }
+      ]
+    },
+    "req_valutazione_necessita": {
+      "codice": 1,
+      "motivo": "Test A: la funzione Sanita' «coordina l'assistenza sanitaria presso le aree di attesa e di accoglienza» e «assicura l'assistenza sanitaria e psicologica agli evacuati»: e' un presidio sanitario nelle aree, ma per gli evacuati in generale e non per valutare priorita' di sostegno di persone con specifiche necessita' (nessun assistente sociale/infermiere ASL domiciliare). Misura generica: al massimo 1.",
+      "citazioni": [
+        {
+          "pagina": 12,
+          "testo": "Coordina l’assistenza sanitaria presso le aree di attesa e di accoglienza",
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+        }
+      ]
+    }
+  },
+  "componenti_decreto_nominate": 0,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": 1,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 1
+  },
+  "confidenza": "media",
+  "da_riaprire": [
+    "ob_applicabilita_misure",
+    "req_reti_supporto",
+    "ob_continuita_terapeutica"
+  ],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano di emergenza comunale Rev. 21/12/2023 (pre-decreto), con Allegato I (procedure) e Allegato II (schemi di ordinanza): ogni documento esiste in versione .docx e .pdf, quindi i riscontri del dossier si duplicano; le citazioni sono prese dalla versione .pdf (pagine dell'Allegato I = 'Allegato I - Pag. N'). Le due versioni dell'Allegato I si ripetono per scenario (idraulico, sismico, inquinamento...): il dispositivo per le persone non autosufficienti e' ripetuto, non esteso. tipo_motoria 1 (popolazione con ridotta autonomia: anziani, disabili, bambini), tipo_sanitaria 1 (pazienti gravi, trasferimento): entrambi con il dubbio del §6.6b fra 1 e 2. uditiva/visiva/intellettiva 0: l'ENS compare solo come voce di elenco risorse (SA1). Lessico: «ridotta autonomia», «disabili», «non autosufficienti». Formati: nessuno; gli altoparlanti sulle auto sono allarme generico (§7.2). Nessun elenco nominativo."
 }

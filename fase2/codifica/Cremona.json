@@ -1,81 +1,200 @@
 {
- "id_comune": "019036",
  "comune": "Cremona",
- "regione": "Lombardia",
- "piano_anno": "2024",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
-
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "livello_documento": "comunale",
- "pagine_totali": 239,
- "n_file": 6,
- "pagine_intercettate_sonda": 124,
- "acquisizione": "recupero_manuale",
- "nota_acquisizione": "⚠️ Cremona era `piano_presente = nr` e `piano_n_file = 0` in Fase 1, perche' i suoi host escludono NOMINALMENTE gli agenti Claude e il nostro protocollo si e' fermato. Il recupero manuale ha trovato un portale dedicato con molti materiali. Questo comune e' la dimostrazione che quell'`nr` significava «non lo sappiamo» e non «il comune non pubblica»: Cremona pubblica, e molto.",
- "codificatore": "Opus 5 (primo codificatore)",
- "data_codifica": "2026-10-25",
- "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
-
- "reperto_principale": {
-  "titolo": "Un piano che dichiara i propri buchi",
-  "citazione": {"pagina": 54, "file": "Cremona_2024_04_05ScenariDiRischio", "testo": "PRESIDIO MEDICO AVANZATO (PMA) Nell'attuale piano vigente non definito. Nella pianificazione predisposta nel 2008 in fase di approvazione il PCA (Posto di comando avanzato) ed il PMA (Posto medico avanzato), vengono collocati nello slargo antistante Via Grassi"},
-  "perche_conta": "⚠️ Il piano scrive, di se stesso, «Nell'attuale piano vigente non definito», e lo ripete per i percorsi preferenziali dei Vigili del Fuoco e del 118. E' un'autodichiarazione di lacuna, e vale piu' di un silenzio: distingue il comune che non ha previsto una cosa e lo sa dal comune che non l'ha prevista e non se ne accorge. Per la codifica NON alza il codice -- una lacuna dichiarata resta una lacuna -- ma e' un dato sulla qualita' del documento, ed e' il primo caso del corpus."
- },
-
+ "codificatore": "Sonnet, ricodifica v0.4, lotto 1",
+ "data_codifica": "2026-10-30",
+ "codebook_versione": "0.4",
  "obiettivi": {
-  "ob_accessibilita_informazioni": {"codice": 1, "motivo": "Cinque riscontri: quattro di 'accessibilita' non verificati come riferiti all'informazione -- sul corpus questa parola e' quasi sempre raggiungibilita' viaria (§7.2) -- e uno di 'norme di comportamento'. Zero formati accessibili su otto.", "citazioni": []},
-  "ob_applicabilita_misure": {"codice": 2, "motivo": "73 riscontri con soccorso (26) ed evacuazione (26) dentro procedure. Non 3: nulla di dedicato alle persone con specifiche necessita' in termini di tempi o risorse.", "citazioni": []},
-  "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "16 riscontri con ricovero, accoglienza, una struttura ricettiva e posti letto. Non 3: nessun attributo di accessibilita'.", "citazioni": []},
-  "ob_continuita_terapeutica": {"codice": 2, "motivo": "Sei riscontri, e qui la sostanza c'e': farmaci (3), apparecchiature (2), e fra i tipi di disabilita' compaiono elettromedical*, salvavita e ossigen*. La condizione sanitaria e' una categoria di pianificazione, non un accenno. Non 3: nessuna procedura con responsabile o tempi.", "citazioni": []}
- },
-
- "requisiti": {
-  "req_coordinamento": {
-   "codice": 2,
-   "componenti_decreto_nominate": ["servizi_sociali", "enti_terzo_settore"],
-   "motivo": "COC con 23 riscontri, servizi sociali nominati tre volte e terzo settore una. Due componenti su cinque; non risulta il coordinamento locale del §2.1.2, ne' le associazioni di rappresentanza, ne' MMG o pediatri.",
-   "citazioni": []
-  },
-  "req_reti_supporto": {
+  "ob_accessibilita_informazioni": {
    "codice": 1,
-   "motivo": "⚠️ FALSO POSITIVO SMONTATO, e nuovo. L'unico riscontro di 'reti di prossimita' non e' una rete comunale: e' il testo della riforma dell'assistenza sanitaria territoriale -- ospedali e case della comunita', telemedicina -- cioe' politica sanitaria regionale e PNRR citata dentro il piano. Resta 1 e non 0 perche' il piano la riporta come indirizzo a cui si raccorda, che e' un enunciato; non 2, perche' non e' una misura del comune.",
-   "citazioni": [{"pagina": 121, "file": "Cremona_2024_04_05ScenariDiRischio", "testo": "sviluppa le reti di prossimita', strutture intermedie e telemedicina per l'assistenza sanitaria territoriale, al fine di rafforzare l'assistenza domiciliare, lo sviluppo della telemedicina e una piu' efficace integrazione con tutti i servizi socio-sanitari"}]
+   "motivo": "Due oggetti (6.6a). Accessibilita' dei contenuti del piano: nessun riscontro (0). Informazioni alla popolazione: il par. 6.7 nomina 'persone con disabilita'' fra i tipi di pubblico, ma come formula generale ('Ogni Comune ... identifica') ripresa dagli indirizzi e non come misura del Comune di Cremona: Test B, C, D non passati. Minore dei due = 1.",
+   "citazioni": [
+    {
+     "pagina": 20,
+     "testo": "Ogni Comune, per elaborare le strategie di informazione nel periodo ordinario, identifica i propri obiettivi e procede all’individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana,",
+     "file": "06 Metodi di preannuncio"
+    },
+    {
+     "pagina": 21,
+     "testo": "persone con disabilità, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate, anche in considerazione delle risorse effettivamente disponibili.",
+     "file": "06 Metodi di preannuncio"
+    }
+   ]
   },
-  "req_dati": {"codice": 1, "motivo": "Tre riscontri: due 'banca dati' e un 'forma aggregata', che e' il solito falso positivo delle funzioni attivate in forma aggregata. Nessuna acquisizione di informazioni sulle persone con specifiche necessita', nessuna auto segnalazione.", "citazioni": []},
-  "req_censimento_risorse": {"codice": 2, "motivo": "Dieci riscontri, con le RSA censite cinque volte piu' tre case di riposo, un albergo e strutture alberghiere: la prima categoria del §2.3 c'e'. Mancano gli alloggi privi di barriere, i mezzi accessibili e la capacita' di accoglienza per alta intensita' di sostegno.", "citazioni": []},
-  "req_informazione_sul_piano": {"codice": 2, "motivo": "14 riscontri con scuole (7), segnaletica (5) e app (2). Non 3: nessun riferimento all'accessibilita' della pubblicazione ne' alle Linee guida che il §2.4 richiama. ⚠️ Questo codice e' probabilmente SOTTOSTIMATO rispetto a cio' che il comune fa: il suo portale dedicato contiene molti materiali che non sono in questi sei file. Ma il codice misura il PIANO, e i materiali vanno nella misura dei materiali.", "citazioni": []},
-  "req_piano_comunicazione": {"codice": 2, "motivo": "34 riscontri, i piu' articolati del lotto: allertamento (21), 'piano della comunicazione' nominato due volte, portavoce, numero verde, informazione preventiva. Non 3: due riscontri del termine non bastano a stabilire che il documento specifico del §3.1 esista come documento.", "citazioni": []},
-  "req_formazione_esercitazioni": {"codice": 1, "motivo": "14 riscontri, con 'formazione' (11) non verificata come riferita alla protezione civile piuttosto che alla formazione di suoli o di ghiaccio (§7.2), due esercitazioni, un addestramento. Nessun collegamento alle persone con disabilita'.", "citazioni": []},
-  "req_valutazione_necessita": {
-   "codice": 2,
-   "motivo": "Presidio medico avanzato nominato quattro volte con una collocazione fisica indicata, piu' un triage e l'assistenza domiciliare: e' la sostanza del §4. ⚠️ Non 3, e il motivo lo dichiara il piano stesso: per due dei tre scenari il PMA risulta «non definito nell'attuale piano vigente». Una misura prevista in un caso e dichiarata assente negli altri due non e' operativa e verificabile.",
-   "citazioni": [{"pagina": 63, "file": "Cremona_2024_04_05ScenariDiRischio", "testo": "PRESIDIO MEDICO AVANZATO (PMA) e POSTO di COMANDO AVANZATO (PCA) L'attivazione di queste strutture e' programmata in Via Milano presso la palestra di Cavatigozzi e l'adiacente campo sportivo"}]
+  "ob_applicabilita_misure": {
+   "codice": 1,
+   "motivo": "Le uniche misure che nominano persone con specifiche necessita' sono sparse (elenchi dei dati sulle persone con disabilita', elettromedicali nel rischio black-out, 'fragili' nella pandemia) e nessuna e' una procedura di tutela dalla popolazione con specifiche necessita' nello scenario degli eventi: in un'altra sezione il solo comportamento prescritto e' 'usare l'automobile esclusivamente per trasporto di bambini, anziani, persone inabili o malate' (onere sul cittadino, 7.4). Test C e D non passati.",
+   "citazioni": [
+    {
+     "pagina": 121,
+     "testo": "il sociale con l'assistenza alla popolazione e particolare attenzione ai fragili.",
+     "file": "05 Scenari di rischio"
+    },
+    {
+     "pagina": 75,
+     "testo": "usare l’automobile esclusivamente per trasporto di bambini, anziani, persone inabili o malate",
+     "file": "05 Scenari di rischio"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Misura generica di alloggio presso strutture alberghiere per le persone sgomberate (scenario Po), che non nomina le persone con specifiche necessita' ne' le caratteristiche di accessibilita': Test A non passato -> max 1.",
+   "citazioni": [
+    {
+     "pagina": 35,
+     "testo": "La sala operativa provvede a individuare gli alloggi presso strutture alberghiere, qualora le persone fatte sgomberare non abbiano la possibilità di essere ospitate presso parenti e/o amici.",
+     "file": "05 Scenari di rischio"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Caso piu' vicino al 2: rischio black-out, persone con 'elettromedicali salvavita' nominate, ROC (ruolo) 'si rapporta con ASST' per i pazienti a domicilio, elenchi aggiornati dal Comune. Non passa pero' il Test D nella parte che fonda la misura ('sara' necessario individuare', 'dovra' essere avviato' sono deontici/futuri senza termine) e il Test C: l'unico passo operativo e' una riga della tabella di fase, e come l'ASST agisce e con quale strumento non e' detto. R9 -> 1, in da_riaprire. Vale solo per il black-out, non per gli altri scenari.",
+   "citazioni": [
+    {
+     "pagina": 122,
+     "testo": "Qualora la sospensione della fornitura di energia elettrica si sviluppi su tempi lunghi, sarà necessario individuare le eventuali situazioni di emergenza che possono riguardare strutture sensibili quali ospedali, case di riposo, persone che necessitano per motivi di salute di elettromedicali salvavi",
+     "file": "05 Scenari di rischio"
+    },
+    {
+     "pagina": 122,
+     "testo": "Si rapporta con ASST Cremona per l’intervento su pazienti assistiti a domicilio con apparecchiature elettromedicali",
+     "file": "05 Scenari di rischio"
+    },
+    {
+     "pagina": 122,
+     "testo": "Il Comune di Cremona mantiene aggiornati gli elenchi delle persone seguite dagli enti competenti con assistenza domiciliare che richiedono l’uso di apparecchi elettromedicali.",
+     "file": "05 Scenari di rischio"
+    }
+   ]
   }
  },
-
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "Nessun coordinamento locale del 2.1.2. Il COC (decreto allegato CR1, non acquisito) ha una Funzione 2 'assistenza sociale' composta dal Direttore del Settore Politiche Sociali e dall'Assessore alle Politiche Sociali e della Fragilita'; compiti pertinenti: 'particolare attenzione ai fragili' (6.6d -> 1). Manca la funzione Sanita' (nessuna componente sanitaria nominata fra i membri) e nessuna delle cinque componenti e' nominata come membro di un coordinamento: Test C massimo 1.",
+   "citazioni": [
+    {
+     "pagina": 11,
+     "testo": "FUNZIONE 2: assistenza sociale COMPOSIZIONE (MEMBRI): Direttore Settore Politiche Sociali o suo delegato Assessore alle Politiche Sociali e della Fragilità o suo delegato",
+     "file": "06 Metodi di preannuncio"
+    },
+    {
+     "pagina": 121,
+     "testo": "il sociale con l'assistenza alla popolazione e particolare attenzione ai fragili.",
+     "file": "05 Scenari di rischio"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Nessuna rete di supporto per la verifica delle condizioni e delle prime necessita': 'reti di prossimita'' e' la riforma dell'assistenza sanitaria territoriale citata nel contesto pandemico (p. 121, par. 7.2) e 'prossimita'' ha senso geografico altrove. Sonda esaustiva sul termine.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Nessun dato aggregato ne' auto segnalazione. Il Comune 'si attiva periodicamente per richiedere agli enti competenti i dati aggiornati' sulle persone con disabilita' (non riportati) e 'mantiene aggiornati gli elenchi delle persone seguite ... con assistenza domiciliare che richiedono l'uso di apparecchi elettromedicali': elenchi nominativi gia' in pianificazione, non conformi al 2.2, che non concorrono (6.6c) -> 1. REPERTO: elenco nominativo in fase ordinaria.",
+   "citazioni": [
+    {
+     "pagina": 5,
+     "testo": "Particolare attenzione va dedicata alle persone residenti con disabilità: il Comune di Cremona si attiva periodicamente per richiedere agli enti competenti i dati aggiornati.",
+     "file": "02 Analisi del territorio"
+    },
+    {
+     "pagina": 122,
+     "testo": "Il Comune di Cremona mantiene aggiornati gli elenchi delle persone seguite dagli enti competenti con assistenza domiciliare che richiedono l’uso di apparecchi elettromedicali.",
+     "file": "05 Scenari di rischio"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Inventari che non sono la ricognizione prescritta (squalificante 6.3): strutture sanitarie e case di riposo elencate fra le 'opere e infrastrutture strategiche' (4.1.5), alberghi e strutture ricettive fra gli 'edifici vulnerabili' (4.2.6), 'Punti di accessibilita'' che sono accessi per i soccorritori (4.1.4). Nulla su strutture a elevata intensita' di sostegno, alloggi privi di barriere o mezzi accessibili.",
+   "citazioni": [
+    {
+     "pagina": 3,
+     "testo": "4.1.4 Punti di accessibilità ID EDIFICIO INDIRIZZO TELEFONO Stazione ferroviaria RFI",
+     "file": "02 Analisi del territorio"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 1,
+   "motivo": "Il par. 6.7 dice che il piano 'risulta efficace solo se e' conosciuto dalla popolazione' e deve essere abbinato a un'attivita' di informazione, e fra i pubblici cita le persone con disabilita' (Test A solo nella formula generale). Registro generale/deontico ('deve essere abbinata'), nessun soggetto ne' procedura ne' accessibilita' della pubblicazione (Test B, C, D).",
+   "citazioni": [
+    {
+     "pagina": 20,
+     "testo": "La pianificazione di protezione civile comunale risulta efficace solo se è conosciuta dalla popolazione, e pertanto deve essere abbinata a una specifica attività di informazione alla popolazione",
+     "file": "06 Metodi di preannuncio"
+    },
+    {
+     "pagina": 20,
+     "testo": "Ogni Comune, per elaborare le strategie di informazione nel periodo ordinario, identifica i propri obiettivi e procede all’individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana,",
+     "file": "06 Metodi di preannuncio"
+    },
+    {
+     "pagina": 21,
+     "testo": "persone con disabilità, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate, anche in considerazione delle risorse effettivamente disponibili.",
+     "file": "06 Metodi di preannuncio"
+    }
+   ]
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "Il par. 6.7 e' intitolato 'Piano della comunicazione' ma e' un paragrafo che riprende gli indirizzi (informazioni da comunicare in ordinario, 'Ogni Comune ... identifica ... i tipi di pubblico'), non un documento dedicato ne' una misura di Cremona; nomina le persone con disabilita' solo come tipo di pubblico. Test B, C, D non passati (6.6f).",
+   "citazioni": [
+    {
+     "pagina": 20,
+     "testo": "Ogni Comune, per elaborare le strategie di informazione nel periodo ordinario, identifica i propri obiettivi e procede all’individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana,",
+     "file": "06 Metodi di preannuncio"
+    },
+    {
+     "pagina": 21,
+     "testo": "persone con disabilità, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate, anche in considerazione delle risorse effettivamente disponibili.",
+     "file": "06 Metodi di preannuncio"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 1,
+   "motivo": "Il par. 6.6 prevede esercitazioni di vari livelli con 'documento di progetto esercitativo' ma senza nominare le persone con specifiche necessita' ne' formazione sui temi del decreto: Test A non passato; registro generale ('L'opportunita' di testare ... puo' concretizzarsi').",
+   "citazioni": [
+    {
+     "pagina": 20,
+     "testo": "L’opportunità di testare i modelli d’intervento previsti dalla pianificazione può concretizzarsi attraverso la realizzazione di esercitazioni che coinvolgano anche la popolazione.",
+     "file": "06 Metodi di preannuncio"
+    }
+   ]
+  },
+  "req_valutazione_necessita": {
+   "codice": 0,
+   "motivo": "Nessun presidio sociosanitario nelle aree di emergenza per la valutazione delle priorita': 'presidio' e' presidio medico avanzato del 118 per incidente industriale o presidio del territorio, 'triage' compare in una cronologia delle direttive (p. 118), SVEI assente. Sonda esaustiva.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 0,
  "formati": {
-  "fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente", "fmt_braille": "assente",
-  "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "Zero su otto. I sei riscontri di 'sirena' non sono stati verificati come formato di allerta mirato alle persone con disabilita' sensoriale e non sono codificati: sul corpus 'sirena' e' stata un toponimo su un comune e un allarme generico su altri due. L'unico 'stranieri' e' un censimento statistico."
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
  },
-
  "tipi_disabilita": {
-  "tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 1,
-  "tipo_intellettiva": 0, "tipo_sanitaria": 2, "tipi_ulteriori": [],
-  "note": "tipo_sanitaria e' 2 ed e' il valore piu' alto del lotto: elettromedicali, ossigeno e farmaci salvavita compaiono come condizioni di pianificazione. Gli altri quattro tipi sono a zero o a uno. ⚠️ Cremona vede la condizione CLINICA e non la disabilita' sensoriale, motoria o cognitiva: e' un profilo ricorrente e vale la pena contarlo sui 94."
+  "tipo_motoria": 0,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 1
  },
-
- "lessico_datato": {"presente": "no", "termini": []},
-
- "orientamento_misure": "assistenziale",
- "testo_da_template": "no",
- "misure_rinviate": {"si_no": "no", "citazione": ""},
-
  "confidenza": "media",
+ "da_riaprire": [
+  "ob_continuita_terapeutica",
+  "req_coordinamento"
+ ],
  "ostacoli_tecnici": "nessuno",
- "note": "Comune che in Fase 1 era `nr` per esclusione nominale di agenti Claude e che il recupero manuale ha reso leggibile: la prova che quell'`nr` era onesto. Profilo: operativo su risorse, comunicazione e presidio, con la condizione sanitaria come unica dimensione della disabilita' riconosciuta, e zero canali accessibili. Due falsi positivi nuovi documentati: le «reti di prossimita'» della riforma sanitaria PNRR e il «presidio medico avanzato» dichiarato non definito. CONFIDENZA MEDIA: copertura della sonda 52% su 239 pagine."
+ "note": "Piano aggiornato al 2023 (consulente Risorse e Ambiente), pre-decreto. Corpus: 6 file (239 pagine) con i capitoli 1, 2, 4, 5, 6 e l'indice; il capitolo 3 'Analisi della pericolosita'' e gli allegati (CR1 decreto COC 2023, CR2-CR4, RES1-RES2 residenti, REG, RS, RF, dati scenari) e le tavole sono nominati nell'indice e non sono fra i file. Applicato il par. 6.2: nessun allegato mancante e' nominato come portatore di un requisito sulle specifiche necessita' (il decreto COC e' l'unico che tocca il coordinamento), percio' gli zeri sono zeri con confidenza media e non nr; ogni 0 ha pero' il limite dichiarato di un corpus senza allegati. Il gruppo e' nominato di rado e in forma generica ('persone residenti con disabilita'', 'fragili', 'inabili' nel lessico datato, p. 75). componenti_decreto_nominate=0: non c'e' un coordinamento locale; la Funzione 2 del COC e' 'assistenza sociale' con soli membri comunali (nessuna componente sanitaria, nessuna associazione). Nessun formato accessibile (fmt_lingua_straniera: 'stranieri' compare solo nelle statistiche turistiche; le sirene sono allarme generico). tipo_sanitaria=1 (elettromedicali salvavita, solo black-out), gli altri tipi 0. Non sono state aperte le aree di emergenza con indirizzi."
 }

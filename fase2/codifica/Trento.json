@@ -1,212 +1,172 @@
 {
- "id_comune": "022205",
- "comune": "Trento",
- "regione": "Trentino-Alto Adige/Südtirol",
- "piano_anno": "2025",
- "piano_pre_post_2025": "2025_indeterminato",
- "coinvolgimento_disabili_fase1": 2,
- "coinvolgimento_forza_fase1": "piano_capitolo_redazione",
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "livello_documento": "comunale",
- "pagine_totali": 197,
- "n_file": 2,
- "pagine_intercettate_sonda": 149,
- "acquisizione": "scarico_automatico",
- "codificatore": "Opus 5 (primo codificatore)",
- "data_codifica": "2026-10-26",
- "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
- "pop_disabilita": {
-  "riscontri": 45,
-  "pagine": 32,
-  "termini": "vulnerabil* (15), minor* (7), fragil* (6), non autosufficien* (5), disabil* (5), anzian* (4), soggetti vulnerabili (2), specifiche necessita (1)"
- },
- "reperto_principale": {
-  "titolo": "L'UNICA CATENA CHIUSA DEI 109: il piano prescrive i video in LIS, e il comune li ha pubblicati",
-  "nel_piano": {
-   "pagina": 151,
-   "file": "Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento",
-   "testo": "VIDEO INFORMATIVI IN LINGUA LIS. Progettazione e realizzazione con ENS di brevi filmati sul piano di protezione civile per la pubblicazione sul sito. In corso."
-  },
-  "nei_materiali": "Il record di Fase 1 registra OTTO video in Lingua dei segni italiana sul piano di protezione civile, pubblicati il 19/11/2025 su una pagina dedicata del sito comunale, realizzati con l'ENS e il Tavolo Graziella Anesi, con gli otto URL. `materiali_tipo = opuscolo|video|lis|lingua_straniera`, `materiali_livello = opuscolo_dedicato`, `materiali_n = 8`.",
-  "perche_conta": "⚠️ Su 25 comuni codificati in Fase 2 e 109 rilevati in Fase 1, questa e' la SOLA volta in cui la catena si chiude su un formato accessibile diverso dalla lingua straniera: il piano lo prescrive con il partner e la destinazione, e il prodotto esiste e si puo' aprire. L'incrocio fra le due fasi (log/fase2_incrocio_materiali.md) mostra che altrove la catena si interrompe sempre -- Ancona, La Spezia, Lecce, Roma e Taranto prescrivono formati che fra i materiali non si trovano -- e che l'unica altra catena chiusa e' quella di Roma sulla lingua straniera.",
-  "e_la_cella_vuota_del_disegno": "⚠️ Con `coinvolgimento_disabili = 2` documentato dal capitolo di redazione del piano, Trento occupa la cella «processo presente + contenuto ricco» della tabella del §1 della bozza -- la sola che nessun caso aveva finora occupato. E il processo non e' generico: i video sono fatti CON l'ENS, e la mappatura delle persone CON le associazioni e cooperative del Tavolo Graziella Anesi, istituito con delibera di Giunta 13 del 22/01/2024."
- },
- "secondo_reperto": {
-  "titolo": "La mappatura per AUTOSEGNALAZIONE, fatta con le associazioni e con il link riservato",
-  "citazione": {
-   "pagina": 34,
-   "file": "Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento",
-   "testo": "Mappatura Persone con necessita' specifiche - link riservato. La mappatura delle persone con necessita' specifiche e' il prodotto di un'attivita' congiunta con il Servizio Welfare e coesione sociale e le associazioni e cooperative aderenti al Tavolo Graziella Anesi. Ottenuta tramite autosegnalazione delle persone interessate. Per i dettagli si rimanda alla sezione 2 scheda Org 9. (Il lavoro e' in corso di esecuzione)"
-  },
-  "perche_conta": "⚠️ E' il §2.2 del decreto attuato in tutte le sue parti, e l'unico caso del corpus: l'**auto segnalazione** come via di individuazione, la collaborazione con le associazioni, l'allegato attuativo (scheda ORG 9) e -- decisivo -- il **link riservato**, cioe' il dato non pubblicato. Confronto con Agrigento, che tiene e aggiorna un elenco nominativo in fase di pianificazione e non dichiara dove: la differenza fra conformita' e non conformita' al §2.2 e' qui visibile su due casi reali.",
-  "nota_etica": "⚠️ Il link e' dichiarato riservato nel piano e NON e' stato cercato ne' aperto. Si cita la procedura, mai i dati. Nessun elenco nominativo e' stato acquisito."
- },
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": 3,
-   "motivo": "I video in LIS sul piano esistono e sono pubblicati sul sito comunale: non e' una prescrizione, e' un prodotto, verificato da due fonti indipendenti (il piano che lo programma e la pagina comunale del 19/11/2025 con otto URL). Piu' volantino e pieghevole sul piano. Codice 3. ⚠️ Il piano stesso e' piu' prudente di questo codice: a p. 48 pone «l'accessibilita' dei contenuti del Piano» fra gli obiettivi FUTURI, cioe' distingue l'accessibilita' dell'INFORMAZIONE SUL piano -- che ha realizzato -- da quella del piano stesso, che non ha. La distinzione e' corretta e va riportata.",
-   "citazioni": [
-    {
-     "pagina": 151,
-     "file": "Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento",
-     "testo": "VIDEO INFORMATIVI IN LINGUA LIS. Progettazione e realizzazione con ENS di brevi filmati sul piano di protezione civile per la pubblicazione sul sito"
-    }
-   ]
-  },
-  "ob_applicabilita_misure": {
-   "codice": 3,
-   "motivo": "Le misure non nominano soltanto le persone con specifiche necessita': le mettono in PRIORITA' e rinviano a un allegato attuativo. «Soccorrere prioritariamente il paziente non deambulante», «PROVVEDE ALL'EVACUAZIONE DIRETTA VERSO LE AREE PROTETTE OVVERO VERSO STRUTTURE IDONEE ED OPERATIVE EXTRACOMUNALI DEI SOGGETTI VULNERABILI ED ALLE PERSONE NON DEAMBULANTI, DEGENTI etc; QUESTO SECONDO LE PROCEDURE, MEZZI E FORZE INDICATE NELLA CITATA Scheda ORG 11». Soggetto, procedura, allegato e criterio di priorita': codice 3, il solo del corpus.",
-   "citazioni": [
-    {
-     "pagina": 70,
-     "file": "Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento",
-     "testo": "Dotarsi di stradari con i civici delle persone da soccorrere. Verificare esistenza di un presidio permanente presso i luoghi di ricovero protetti ovvero di un referente di struttura; Soccorrere prioritariamente il paziente non deambulante; solo se necessario far seguire, al massimo, un parente/badante"
+  "comune": "Trento",
+  "codificatore": "Sonnet, ricodifica v0.4, lotto 2",
+  "data_codifica": "2026-10-30",
+  "codebook_versione": "0.4",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Due oggetti (§6.6a). Contenuti del piano: il piano nomina l'obiettivo e lo rinvia («saranno oggetto delle continue attivita' di miglioramento»), nessun formato accessibile del piano: rinvio di contenuto (F1), 1. Informazioni alla popolazione: video in LIS con l'ENS «In corso» senza data (§6.5: 1) e «massima cura» nel rendere comprensibile il preallarme a persone con deficit visivi e uditivi, che e' un riguardo e non un canale (Test C). Minore dei due = 1; nessuno dei due e' 0.",
+      "citazioni": [
+        {
+          "pagina": 48,
+          "testo": "Il lavoro non esaurisce la complessità legata alla vulnerabilità in emergenza e porta con sé la definizione di altri obiettivi legati, ad esempio, all’accessibilità dei contenuti del Piano e all’adeguata sistemazione alloggiativa per le persone con specifiche necessità."
+        },
+        {
+          "pagina": 151,
+          "testo": "VIDEO INFORMATIVI IN LINGUA LIS Progettazione e realizzazione con ENS di brevi filmati sul piano di protezione civile per la pubblicazione sul sito. In corso."
+        }
+      ]
     },
-    {
-     "pagina": 66,
-     "file": "Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento",
-     "testo": "PROVVEDE ALL'EVACUAZIONE DIRETTA VERSO LE AREE PROTETTE OVVERO VERSO STRUTTURE IDONEE ED OPERATIVE EXTRACOMUNALI DEI SOGGETTI VULNERABILI ED ALLE PERSONE NON DEAMBULANTI, DEGENTI etc; QUESTO SECONDO LE PROCEDURE, MEZZI E FORZE INDICATE NELLA CITATA Scheda ORG 11"
-    }
-   ]
-  },
-  "ob_sistemazione_alloggiativa": {
-   "codice": 2,
-   "motivo": "L'evacuazione verso «strutture idonee e operative extracomunali» per i soggetti vulnerabili e' operativa, e compare la formula esatta del decreto «sistemazione alloggiativa». ⚠️ Non 3 perche' il piano stesso dichiara che «l'adeguata sistemazione alloggiativa per le persone con specifiche necessita'» e' fra gli obiettivi che «saranno oggetto delle continue attivita' di miglioramento»: e' un rinvio dichiarato dal comune, e per F1 non si codifica come misura.",
-   "citazioni": [
-    {
-     "pagina": 48,
-     "file": "Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento",
-     "testo": "porta con se' la definizione di altri obiettivi legati, ad esempio, all'accessibilita' dei contenuti del Piano e all'adeguata sistemazione alloggiativa per le persone con specifiche necessita'. Questi temi saranno di conseguenza oggetto delle continue attivita' di miglioramento del Piano"
-    }
-   ]
-  },
-  "ob_continuita_terapeutica": {
-   "codice": 2,
-   "motivo": "La mappatura registra la dipendenza da apparecchiature: il passo immediatamente precedente alla voce sulla mappatura nomina il «ventilatore non invasivo», e fra i tipi compaiono elettromedical* (3), ossigen* (2) e malati cronici. La condizione clinica e' un attributo della mappatura, non un accenno. Non 3: nessuna procedura di continuita' con tempi o responsabile, nessun protocollo terapeutico.",
-   "citazioni": []
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": 3,
-   "componenti_decreto_nominate": [
-    "servizio_sanitario_territoriale",
-    "servizi_sociali",
-    "enti_terzo_settore",
-    "associazioni_rappresentanza_disabilita"
-   ],
-   "motivo": "Quattro componenti su cinque, e a differenza di Pescara -- che le elenca in una rete da costituire entro un anno -- qui l'organismo ESISTE e ha un nome, un atto istitutivo e dei prodotti: il Tavolo Citta' di Trento «Graziella Anesi» per l'inclusione delle persone con disabilita', composto da cooperative sociali e associazioni di volontariato per la disabilita', istituito con delibera di Giunta 13 del 22/01/2024, piu' il Servizio Welfare e coesione sociale, l'APSS-DSM e l'ENS. Il piano lo nomina come controparte di due attivita' in corso. Mancano soltanto MMG e pediatri. Codice 3, il solo del corpus con un organismo attivo e verificabile.",
-   "citazioni": [
-    {
-     "pagina": 48,
-     "file": "Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento",
-     "testo": "sempre in collaborazione con Servizio Welfare e coesione sociale, Tavolo Graziella Anesi e APSS-DSM, e' in corso di aggiornamento anche la mappatura"
-    }
-   ]
-  },
-  "req_reti_supporto": {
-   "codice": 1,
-   "motivo": "Tutti e cinque i riscontri di 'prossimita' sono geografici, e il Tavolo Graziella Anesi -- che e' l'organismo multi-attore di Trento -- e' il coordinamento del §2.1.2, non la rete di prossimita' del §2.1.3: non ha ambiti territoriali (quartiere, municipio) ne' la funzione di verifica delle condizioni in loco. ⚠️ Resta 1 e non 0 perche' il piano prevede che la popolazione avvisi il Comune della presenza di ospiti non deambulanti, che e' un embrione di rete informale con una procedura.",
-   "citazioni": [
-    {
-     "pagina": 19,
-     "file": "Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento",
-     "testo": "informare la popolazione sulla necessita' di avvisare il Comune stesso, dopo la diramazione del preallarme, nel caso siano presenti nelle proprie abitazioni ospiti esterni che non possano autonomamente ritornare alle proprie residenze abituali, specialmente se detti ospiti risultano non deambulanti/affetti da patologie debilitanti"
-    }
-   ]
-  },
-  "req_dati": {
-   "codice": 3,
-   "motivo": "Vedi secondo_reperto. Auto segnalazione, attivita' congiunta con le associazioni, allegato attuativo (scheda ORG 9), link riservato, piu' uno strumento cartografico di ricerca che permette al personale autorizzato di risalire al numero di persone da soccorrere in un'area. E' il §2.2 del decreto attuato ED e' conforme alla sua prescrizione sulla fase: il dato individuale non e' pubblicato. Codice 3.",
-   "citazioni": [
-    {
-     "pagina": 34,
-     "file": "Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento",
-     "testo": "La mappatura delle persone con necessita' specifiche e' il prodotto di un'attivita' congiunta con il Servizio Welfare e coesione sociale e le associazioni e cooperative aderenti al Tavolo Graziella Anesi. Ottenuta tramite autosegnalazione delle persone interessate"
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Passa i quattro test: A) nomina «soggetti vulnerabili», «persone non deambulanti», «soggetti protetti o con necessita' specifiche» come destinatari nello stesso passo; B) il Sindaco e la FUSU specifica (Assistenza alla popolazione, Dirigente Welfare e coesione sociale) sono ruoli individuati; C) procedura: elenchi e stradari, squadre minime di due (autista + addetto), priorita' al non deambulante, rinvio a Scheda ORG 11; D) indicativo presente («provvede all'evacuazione diretta»). Non 3: nessun termine, indicatore o risorsa quantificata riferiti a questa misura.",
+      "citazioni": [
+        {
+          "pagina": 66,
+          "testo": "PROVVEDE ALL’EVACUAZIONE DIRETTA VERSO LE AREE PROTETTE OVVERO VERSO STRUTTURE IDONEE ED OPERATIVE EXTRACOMUNALI DEI SOGGETTI VULNERABILI ED ALLE PERSONE NON DEAMBULANTI, DEGENTI etc"
+        },
+        {
+          "pagina": 70,
+          "testo": "Evacuazione diretta dei soggetti protetti o con necessità specifiche ... Dotarsi di elenchi dettagliati delle persone da soccorrere. Dotarsi di stradari con i civici delle persone da soccorrere. ... Soccorrere prioritariamente il paziente non deambulante"
+        }
+      ]
     },
-    {
-     "pagina": 19,
-     "file": "Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento",
-     "testo": "Nella cartografia del Piano e' attivato uno strumento di ricerca mediante il quale, in caso di evento avverso, e' possibile risalire per via informatica al numero di persone residenti da soccorrere in una specifica area"
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Test D e rinvio F1: il piano nomina l'obiettivo del decreto per le persone con specifiche necessita' ma lo rinvia («saranno ... oggetto delle continue attivita' di miglioramento»), senza termine. L'evacuazione dei soggetti vulnerabili verso «strutture idonee ed operative extracomunali» (p.66) non indica chi, quali strutture ne' come: Test C. Gli alloggi censiti (Allegato 2a) hanno solo accessibilita' aperto/chiuso: squalificante dell'inventario.",
+      "citazioni": [
+        {
+          "pagina": 48,
+          "testo": "all’adeguata sistemazione alloggiativa per le persone con specifiche necessità. Questi temi saranno di conseguenza oggetto delle continue attività di miglioramento del Piano."
+        },
+        {
+          "pagina": 66,
+          "testo": "VERSO STRUTTURE IDONEE ED OPERATIVE EXTRACOMUNALI DEI SOGGETTI VULNERABILI ED ALLE PERSONE NON DEAMBULANTI, DEGENTI etc"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Test C: gli «utenti di apparecchiature elettromedicali» sono nominati come terzo livello di priorita' nel ripristino elettrico (futuro «si andranno ad affrontare», nessun soggetto che attivi) e come elenco di persone allettate/dipendenti da dispositivi (dato, non misura di continuita' terapeutica). Nessuna procedura per farmaci o terapie.",
+      "citazioni": [
+        {
+          "pagina": 135,
+          "testo": "si andranno ad affrontare le situazioni di emergenza fissando la seguente priorità ... 2. case di riposo; case per anziani; 3. utenti di apparecchiature elettromedicali;"
+        }
+      ]
     }
-   ],
-   "conformita_art_2_2": "CONFORME: auto segnalazione come via di individuazione, dato individuale su link riservato e non pubblicato, formule generiche («non deambulanti») nei documenti pubblici. E' il contrario del caso di Agrigento."
   },
-  "req_censimento_risorse": {
-   "codice": 2,
-   "motivo": "15 riscontri con case di riposo (5), RSA (4+1), residenza sanitaria (1), casa famiglia (1) e alberghi (2): le strutture sociosanitarie sono censite, prima categoria del §2.3, e il piano prevede il contatto immediato con la struttura per l'evacuazione di «ospedale, casa di cura/di riposo, struttura per disabili». Non 3: mancano l'attributo di assenza di barriere, i mezzi accessibili e la capacita' per alta intensita' di sostegno.",
-   "citazioni": []
-  },
-  "req_informazione_sul_piano": {
-   "codice": 3,
-   "motivo": "Il §2.4 chiede che il piano sia diffuso «nelle forme piu' efficaci» ed elenca le forme: qui ci sono volantino sul piano, pieghevole sul pericolo alluvionale, pubblicazione su periodici, aggiornamento di documenti e cartografie sul sito, incontri con la popolazione, canali digitali istituzionali -- E i video in LIS, cioe' una forma che il decreto prescrive e che nessun altro comune ha realizzato. Codice 3.",
-   "citazioni": [
-    {
-     "pagina": 151,
-     "file": "Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento",
-     "testo": "Rimangono comunque largamente utilizzati i canali comunicativi tradizionali, come i canali digitali istituzionali, la pubblicazione su periodici, l'aggiornamento dei documenti e cartografie sul sito istituzionale nonche' gli incontri con la popolazione in occasioni pubbliche di vario tipo. MATERIALE INFORMATIVO DISPONIBILE SUL SITO COMUNALE Volantino sul Piano di protezione civile comunale. Pieghevole con indicazioni sul pericolo alluvionale e sulle norme di autoprotezione"
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Nessun coordinamento locale ex §2.1.2: esiste solo la funzione di supporto Sanita', assistenza sociale e veterinaria del COC, che per §6.6d vale 1 con compito pertinente («censendo la popolazione fragile»). Il Tavolo Graziella Anesi collabora alla mappatura, ma non e' presentato come coordinamento costituito dal Sindaco ne' ne e' detta la composizione (Test C). componenti_decreto_nominate=0.",
+      "citazioni": [
+        {
+          "pagina": 39,
+          "testo": "Funzione Sanità, assistenza sociale e veterinaria (2). Referente interno: Dirigente Servizio Gestione Strade e Fabbricati o suo delegato. Coordina le attività afferenti il settore sanitario, anche censendo la popolazione fragile, nonché provvedendo alla loro logistica"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "Letto: nessuna rete di supporto/figure di prossimita' per persone con specifiche necessita'. «Prossimita'» e' sempre geografica (§7.2). Il solo accenno a un accompagnatore («parente/badante», p.70) e' un riguardo nella procedura di evacuazione, non una rete.",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 2,
+      "motivo": "Si codifica sulla parte conforme (§6.6c): la mappatura delle necessita' specifiche per autosegnalazione (§2.2). A) nomina persone con specifiche necessita'; B) Servizio Welfare e coesione sociale, Tavolo Graziella Anesi, Segreteria generale, Servizio innovazione digitale; C) modulo online compilato volontariamente, georeferenziato, pubblicato in parte riservata, usato per selezioni geografiche; D) indicativo. Reperto non conforme annotato in note: elenchi nominativi di allettati/elettromedicali e >85 anni in fase di pianificazione (non concorrono). Non 3: nessun termine/indicatore; la copertura e' parziale.",
+      "citazioni": [
+        {
+          "pagina": 48,
+          "testo": "la mappatura è stata proposta alle persone rappresentate dalle organizzazioni partecipanti al Tavolo, che hanno collaborato e volontariamente compilato un modulo online, trasmettendo all’Amministrazione alcuni dati relativi alle proprie necessità specifiche ; i dati vengono georeferenziati"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Squalificante dell'inventario (§6.3): gli Allegati 2a elencano centri di accoglienza con colonna ACCESSIBILITA' = aperto/chiuso, che non e' accessibilita' per persone con disabilita' ne' un censimento di alloggi privi di barriere. Le residenze socio assistenziali sono «in corso di aggiornamento» senza data (§6.5: 1).",
+      "citazioni": [
+        {
+          "pagina": 48,
+          "testo": "è in corso di aggiornamento anche la mappatura delle residenze socio assistenziali."
+        },
+        {
+          "pagina": 9,
+          "testo": "CENTRI DI ACCOGLIENZA CODICE NOME ACCESSIBILITA’ UBICAZIONE 03.EA3A.02 Caserma VVFV Vigolo Baselga chiuso strada d i Vigolo Baselga 10",
+          "file": "Trento_2025_02_Allegato2aRisorseDisponibiliEdificiAreeU.pdf"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Test A/D: il piano elenca le forme di diffusione (sito, incontri, scuole, volantino) ma per le persone con specifiche necessita' ha solo «accessibile, con particolare attenzione nei confronti delle persone piu' fragili» (riguardo, non una forma) e i video LIS «In corso» senza data. Nessun cenno alla pubblicazione accessibile del piano (alt-text, formato accessibile).",
+      "citazioni": [
+        {
+          "pagina": 149,
+          "testo": "Il Comune di Trento si impegna a mantenere una comunicazione costante, trasparente e accessibile , con particolare attenzione nei confronti delle persone più fragili."
+        },
+        {
+          "pagina": 151,
+          "testo": "VIDEO INFORMATIVI IN LINGUA LIS ... In corso."
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "Test A: la Scheda INFO 2 descrive canali e fasi (preallarme/allarme, mezzi locali, sirena, social) senza destinatari con specifiche necessita' come oggetto di una misura: solo «massima cura» nel rendere il messaggio comprensibile a persone con deficit visivi e uditivi e straniere, un riguardo. Nessun documento specifico di comunicazione nel corpus.",
+      "citazioni": [
+        {
+          "pagina": 153,
+          "testo": "Comprensibilità del Messaggio → Viene posta massima cura nel rendere il messaggio di preallarme comprensibile a tutti, comprese persone con deficit visivi e uditivi, persone straniere."
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 1,
+      "motivo": "Test A: la sez. 6 prevede esercitazioni «degli operatori di Protezione Civile, in cui puo' essere coinvolta anche la popolazione», con cadenza massima biennale e resoconto 2018-, ma nessuna esercitazione o formazione nomina le persone con disabilita' ne' contenuti sulla disabilita'. Misura generica ben costruita: al massimo 1 (§6.1). «Formazione» in altri passi = formazione di inquinanti/geologica.",
+      "citazioni": [
+        {
+          "pagina": 161,
+          "testo": "Il PPCC prevede lo svolgimento di esercitazioni degli operatori di Protezione Civile, in cui può essere coinvolta anche la popolazione. ... La cadenza delle esercitazioni è stata posta al massimo ogni due anni."
+        }
+      ]
+    },
+    "req_valutazione_necessita": {
+      "codice": 1,
+      "motivo": "Test A: l'assistenza sanitaria nelle aree di emergenza e' prevista tramite Posti Medici Avanzati in accordo con l'APSS, ma il presidio e' per «la popolazione» evacuata (trattamento di vittime), non per la valutazione delle priorita' di sostegno di persone con specifiche necessita', e non nomina assistenti sociali/infermieri domiciliari. Misura generica: al massimo 1. Incerto fra 0 e 1 perche' un PMA non e' il presidio sociosanitario del §4.",
+      "citazioni": [
+        {
+          "pagina": 67,
+          "testo": "in accordo con i referenti dell’A.P.S.S. assicura l’assistenza sanitaria tramite uno o più Posti Medici Avanzati (PMA) o l’evacuazione alla popolazione ed a tutto il personale coinvolto verso strutture ospedaliere idonee ed operative;"
+        }
+      ]
     }
-   ]
   },
-  "req_piano_comunicazione": {
-   "codice": 2,
-   "motivo": "36 riscontri con allertamento (19), social (7), ufficio stampa (3), numero verde (2), sportello, informazione preventiva, comunicazione in emergenza: la struttura c'e'. Non 3: non risulta il documento specifico che il §3.1 chiede.",
-   "citazioni": []
+  "componenti_decreto_nominate": 0,
+  "formati": {
+    "fmt_lis": "previsto_futuro",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "prescritto",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
   },
-  "req_formazione_esercitazioni": {
-   "codice": 2,
-   "motivo": "28 riscontri con formazione (11), esercitazioni (7+5), addestramento (2), «Io non rischio» (2), sensibilizzazione. ⚠️ Nessun passo letto collega formazione o esercitazioni alle persone con disabilita', e questo e' il punto debole di Trento: il Tavolo Graziella Anesi ha co-progettato i video e la mappatura, non risulta nei percorsi formativi. F3 non soddisfatto.",
-   "citazioni": []
+  "tipi_disabilita": {
+    "tipo_motoria": 2,
+    "tipo_uditiva": 1,
+    "tipo_visiva": 1,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 2
   },
-  "req_valutazione_necessita": {
-   "codice": 2,
-   "motivo": "«Verificare esistenza di un presidio permanente presso i luoghi di ricovero protetti ovvero di un referente di struttura» e' il presidio del §4 con una procedura di verifica, piu' un triage e i Posti Medici Avanzati fra le aree strategiche (EA 3b). Non 3: nessuno strumento di valutazione, nessuna SVEI, e dei 22 riscontri di 'presidio' la maggioranza non e' qualificata.",
-   "citazioni": [
-    {
-     "pagina": 70,
-     "file": "Trento_2025_01_PianoDiProtezioneCivileDelComuneDiTrento",
-     "testo": "Verificare esistenza di un presidio permanente presso i luoghi di ricovero protetti ovvero di un referente di struttura"
-    }
-   ]
-  }
- },
- "formati": {
-  "fmt_lis": "prescritto_attuato",
-  "fmt_sottotitoli": "assente",
-  "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente",
-  "fmt_braille": "assente",
-  "fmt_lingua_straniera": "prescritto",
-  "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "⚠️ `fmt_lis = prescritto_attuato` e' il PRIMO E UNICO del corpus su un formato diverso dalla lingua straniera, e qui il valore e' verificato da due fonti indipendenti: il piano che lo programma con l'ENS e la pagina comunale del 19/11/2025 con otto video. ⚠️ FALSO POSITIVO SMONTATO su `fmt_braille`: l'unico riscontro e' «LUNGADIGE BRAILLE», un nome di strada nell'elenco dei cancelli viari. E' la classe dei toponimi del §7.3, e sarebbe stato il secondo formato accessibile del comune piu' accessibile del corpus. I due riscontri di `fmt_segnale_sonoro` -- un 'allarme acustico' e una 'sirena' -- non sono verificati come formato mirato e non sono codificati."
- },
- "tipi_disabilita": {
-  "tipo_motoria": 3,
-  "tipo_uditiva": 2,
-  "tipo_visiva": 1,
-  "tipo_intellettiva": 0,
-  "tipo_sanitaria": 2,
-  "tipi_ulteriori": [
-   "persone non deambulanti",
-   "degenti",
-   "malati cronici",
-   "persone dipendenti da ventilatore non invasivo"
+  "confidenza": "media",
+  "da_riaprire": [
+    "req_dati",
+    "req_valutazione_necessita",
+    "tipo_sanitaria"
   ],
-  "note": "⚠️ TRENTO E' IL ROVESCIO DI TUTTO IL CORPUS, e questo e' il reperto piu' interessante della Fase 2. `tipo_uditiva` e' 2 **senza che le persone sorde siano nominate**: `sord*`, `ipoacus*`, `non udenti` hanno ZERO riscontri in 197 pagine, e il canale -- otto video in LIS fatti con l'ENS -- esiste. In tutti gli altri 25 comuni l'incrocio e' rotto nel senso opposto: il gruppo e' nominato e il canale manca. Qui il canale c'e' e il nome no.\n`tipo_motoria` e' 3, il solo del corpus: le persone non deambulanti sono nominate quattro volte, hanno una PRIORITA' di soccorso dichiarata e un allegato attuativo (scheda ORG 11). `tipo_sanitaria` e' 2 sulla mappatura delle apparecchiature. `tipo_intellettiva` e' 0: nessuna occorrenza su otto termini, ed e' la lacuna di Trento -- il Tavolo nasce per l'inclusione delle persone con disabilita' e il piano non distingue la disabilita' cognitiva."
- },
- "lessico_datato": {
-  "presente": "no",
-  "termini": []
- },
- "orientamento_misure": "partecipativo",
- "testo_da_template": "no",
- "misure_rinviate": {
-  "si_no": "si",
-  "citazione": "l'accessibilita' dei contenuti del Piano e l'adeguata sistemazione alloggiativa per le persone con specifiche necessita' [...] saranno di conseguenza oggetto delle continue attivita' di miglioramento del Piano"
- },
- "confidenza": "alta",
- "ostacoli_tecnici": "nessuno",
- "note": "⚠️ IL CASO PIU' FORTE DEL CORPUS, e l'unico che occupa la cella «processo presente + contenuto ricco» del disegno. Somma dei requisiti 18 su 24, la piu' alta; `coinvolgimento_disabili = 2` documentato dal capitolo di redazione; quattro componenti del §2.1.2 in un organismo che ESISTE (Tavolo Graziella Anesi, delibera di Giunta 13/2024); l'unica catena chiusa del corpus su un formato accessibile; il solo `req_dati` conforme al §2.2 in tutte le sue parti; e il solo `tipo_motoria` a 3.\nE tre lacune che vanno dette con la stessa precisione: `tipo_intellettiva` a ZERO su un piano nato da un Tavolo per l'inclusione; `req_formazione` a 2 perche' il Tavolo non risulta nei percorsi formativi; e il piano stesso che dichiara non ancora fatti due dei quattro obiettivi del §1, l'accessibilita' dei contenuti del piano e l'adeguata sistemazione alloggiativa.\n⚠️ Nota sul lessico: a p. 48 il piano scrive che «il lavoro non esaurisce la complessita' legata alla vulnerabilita' in emergenza», che e' quasi alla lettera la premessa del decreto («La casistica riportata non intende esaurire la complessita' legata alla vulnerabilita' in emergenza»). Il piano e' del 2025 e il decreto del 10 marzo 2025: `piano_pre_post_2025 = 2025_indeterminato` resta indeterminato, ma questa coincidenza lessicale e' un indizio di recepimento che vale verificare sulla data esatta di approvazione."
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano 2025 (post-decreto) + Allegato 2a. Fmt: LIS «In corso» senza data = previsto_futuro; lingua_straniera: «diramare in più lingue gli avvisi» (p.63) nomina la traduzione come prodotto = prescritto; fmt_braille e' LUNGADIGE BRAILLE (§7.3), sirena comunale non e' segnale per ciechi. tipo_motoria 2 (non deambulanti: p.66/70); tipo_sanitaria 2 (elenchi APSS allettati/ossigeno-ventilatori con protocollo, ma la parte nominativa e' non conforme: potrebbe scendere a 1); uditiva/visiva 1 (riguardo + LIS in corso); intellettiva 0 (Anffas compare solo come luogo sensibile in mappa). Il piano riproduce la premessa del decreto («Il lavoro non esaurisce la complessita' legata alla vulnerabilita' in emergenza», p.48): recepimento testuale, §7.1. REPERTO: elenchi nominativi di persone allettate/elettromedicali e >85 anni georeferenziati in fase di pianificazione, e funzione anagrafe nome-indirizzo (p.19): non conformi al §2.2, non conservati. Il Tavolo Graziella Anesi e' citato ma non sono dette le associazioni: componenti_decreto_nominate=0. Presentazione sintetica del PPCC esclusa dal dossier come superata."
 }

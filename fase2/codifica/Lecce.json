@@ -1,159 +1,181 @@
 {
- "id_comune": "075035",
- "comune": "Lecce",
- "regione": "Puglia",
- "piano_anno": "2023",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "livello_documento": "comunale",
- "pagine_totali": 1415,
- "pagine_comunali": 1369,
- "pagine_provinciali": 46,
- "n_file": 3,
- "pagine_intercettate_sonda": 850,
- "acquisizione": "recupero_manuale",
- "nota_acquisizione": "Lecce era `tls_invalido` con 2 file enumerati e nulla acquisito. Il recupero manuale ne ha portati 3, per 1.415 pagine.",
- "codificatore": "Opus 5 (primo codificatore)",
- "data_codifica": "2026-10-25",
- "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
- "reperto_principale": {
-  "titolo": "Il piano che nomina la disabilita' piu' di ogni altro: 155 occorrenze",
-  "misura": "`disabil*` compare 155 volte su 1.415 pagine, cioe' tre volte piu' del secondo classificato (La Spezia, 43) e quindici volte piu' della mediana. In tutto il piano nomina la popolazione 325 volte, il massimo del corpus.",
-  "perche_conta": "⚠️ E insieme: `tipo_uditiva` e' a ZERO -- nessuna occorrenza su cinque termini, nessuna persona sorda nominata in 1.415 pagine -- e zero formati accessibili verificati su otto. Lecce e' il caso estremo del reperto centrale della Fase 2: si puo' scrivere «disabilita'» centocinquantacinque volte senza prevedere un solo canale per raggiungere chi non sente o non vede.",
-  "cosa_resta_da_verificare": "⚠️ Su 1.415 pagine con 155 occorrenze del termine centrale, questa codifica NON e' una lettura esaustiva: e' una codifica di primo passaggio. I 130 riscontri di 'accessibilita' e i 24 di 'presidio sanitario' sono i due luoghi dove una lettura completa potrebbe alzare piu' di un codice, e vanno riaperti prima di portare Lecce nel paper."
- },
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": 1,
-   "motivo": "150 riscontri, 130 dei quali 'accessibilita'. ⚠️ NON codifico su quel conteggio: su un piano di 1.415 pagine quel termine e' quasi certamente raggiungibilita' viaria delle aree e delle strade (§7.2), e non ho verificato le 130 occorrenze. Zero formati accessibili verificati su otto, quindi l'accessibilita' dell'informazione non risulta comunque. ⚠️ CODICE DA RIAPRIRE: e' il campo su cui una lettura esaustiva potrebbe cambiare piu' facilmente il verdetto.",
-   "citazioni": []
-  },
-  "ob_applicabilita_misure": {
-   "codice": 2,
-   "motivo": "440 riscontri su 317 pagine, con le persone non autosufficienti nominate 15 volte dentro procedure. Non 3: nessun tempo, risorsa o indicatore dedicato.",
-   "citazioni": []
-  },
-  "ob_sistemazione_alloggiativa": {
-   "codice": 2,
-   "motivo": "151 riscontri con ricovero (71) e accoglienza (55), piu' le case di riposo censite sei volte e due 'barriere architettoniche' non verificati come attributo. Non 3: l'attributo di accessibilita' non risulta rilevato su nessuna struttura.",
-   "citazioni": []
-  },
-  "ob_continuita_terapeutica": {
-   "codice": 2,
-   "motivo": "30 riscontri con apparecchiature (22) e farmaci (5): la dipendenza da apparecchi e' una categoria di pianificazione, e 22 riscontri sono il valore piu' alto del corpus. Non 3: nessuna procedura con responsabile o tempi, nessun protocollo terapeutico.",
-   "citazioni": []
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": 2,
-   "componenti_decreto_nominate": [
-    "servizio_sanitario_territoriale",
-    "servizi_sociali",
-    "enti_terzo_settore"
-   ],
-   "motivo": "276 riscontri, con la formula esatta «sanita' e assistenza sociale» 40 volte come nome di funzione -- il valore piu' alto del corpus -- piu' assistenza sociale (46), servizi sociali (3), terzo settore (1). Tre componenti su cinque. Non 3: non risulta il coordinamento locale del §2.1.2 come organismo, ne' le associazioni di rappresentanza, ne' MMG o pediatri.",
-   "citazioni": []
-  },
-  "req_reti_supporto": {
-   "codice": 0,
-   "motivo": "45 dei 46 riscontri sono 'prossimita' geografica, uno e' 'vicinato'. Nessuna rete di supporto, nessun caregiver, nessuna figura di prossimita' su 1.415 pagine. Zero documentato.",
-   "citazioni": []
-  },
-  "req_dati": {
-   "codice": 3,
-   "motivo": "⚠️ ALZATO a 3 nella riapertura del 26/10. Oltre alla composizione gia' notata -- nove 'censimento della popolazione', quattro 'privacy', due 'non deambulant*' che e' la formula del §2.2, una 'schedatura' -- la rilettura ha trovato la procedura che mancava: una funzione nominata consulta elenchi predisposti in tempo di pace, con un esempio concreto della condizione e una conseguenza operativa. Soggetto, procedura e uso: codice 3.",
-   "citazioni": [
-    {
-     "pagina": 595,
-     "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023",
-     "testo": "Sanita' e assistenza sociale - Verifica la presenza sul territorio, consultando gli appositi elenchi predisposti in tempo di pace, di situazioni di particolare necessita' (ad es. dializzati/disabili che necessitano di trasporto giornaliero per assistenza sanitaria, abitazioni che, a causa della neve, dovessero trovarsi isolate) e predispone tutte le operazioni di soccorso mantenendo uno stretto contatto con le strutture sanitarie. Attiva il contatto con le case di riposo e di cura"
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Due oggetti (§6.6a). Contenuti del piano: nulla sull'accessibilita' del piano stesso (fase2_classifica: 137 occorrenze di 'accessibilita'', 61% viarie, 2 su 137 riguardano persone) = 0. Informazioni alla popolazione: le persone non autosufficienti sono destinatarie di un messaggio con pattuglie munite di apparecchiatura (p.534), ma e' una consegna mirata, non un formato accessibile. Un oggetto a 0 e uno >= 1 -> 1.",
+      "citazioni": [
+        {
+          "pagina": 534,
+          "testo": "invia pattuglie automontate provviste di idonea apparecchiatura, per comunicare alla popolazione residente, con particolare riguardo alle persone non autosufficienti o che potrebbero necessitare di aiuto",
+          "file": "03_"
+        }
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Rischio idrogeologico (e analoghi): la funzione Sanita' e assistenza sociale verifica la presenza di disabili che necessitano di trasporto o hanno difficolta' di evacuazione, la funzione Volontariato 'su richiesta' invia volontari presso le famiglie per i preparativi, la funzione e' riportata nella tabella con Responsabile (Welfare, casa e pubblica istruzione). Passi collegati, soggetti individuati, indicativo presente, gruppo nello stesso passo. Non 3.",
+      "citazioni": [
+        {
+          "pagina": 533,
+          "testo": "procede alla verifica della presenza di disabili tra la popolazione che necessitino di trasporto giornaliero per motivi sanitari, oppure che semplicemente riportino disabilità tali da rendere loro difficile l’evacuazione delle abitazioni.",
+          "file": "03_"
+        },
+        {
+          "pagina": 533,
+          "testo": "Su richiesta della funzione Sanità e assistenza sociale invia volontari presso le famiglie dei disabili da trasferire fuori dalle aree a rischio per gli eventuali preparativi in caso di evacuazione.",
+          "file": "03_"
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "I disabili sono 'da trasferire fuori dalle aree a rischio' e il piano prevede per i dializzati l'individuazione di 'luoghi e modalita'' di trasporto verso presidi sanitari, ma al deontico/infinito e senza alcuna ricognizione di alloggi accessibili o strutture adatte (Test C e D). Gruppo nominato senza misura per l'alloggio.",
+      "citazioni": [
+        {
+          "pagina": 533,
+          "testo": "Su richiesta della funzione Sanità e assistenza sociale invia volontari presso le famiglie dei disabili da trasferire fuori dalle aree a rischio per gli eventuali preparativi in caso di evacuazione.",
+          "file": "03_"
+        },
+        {
+          "pagina": 155,
+          "testo": "Procedere all’individuazione dei soggetti dializzati, concordando con i familiari luoghi e modalità di possibili interventi o trasporto presso presidi sanitari attrezzati.",
+          "file": "03_"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "I dializzati e le persone con dispositivi salva-vita sono nominati con una misura (individuazione, accordi con i familiari, trasporto a presidi attrezzati; continuita' di energia e riscaldamento nelle comunita' di ricovero), ma il registro del §7.1.3.4 (p.155) e' l'infinito ('Procedere', 'Assicurarsi') riferito al 'Servizio di protezione civile comunale dovra'' (nome collettivo senza responsabile: Test B, D). L'aggiornamento dei dati su disabili, dializzati, infermi con dispositivi salva-vita e' attivita' ordinaria della F2 (p.448) ma non e' un protocollo terapeutico. Dubbio con 2.",
+      "citazioni": [
+        {
+          "pagina": 155,
+          "testo": "Procedere all’individuazione dei soggetti dializzati, concordando con i familiari luoghi e modalità di possibili interventi o trasporto presso presidi sanitari attrezzati.",
+          "file": "03_"
+        },
+        {
+          "pagina": 155,
+          "testo": "Assicurarsi che le comunità di ricovero di anziani, minori, portatori di handicap, abbiano disposto quanto necessario per garantire continuità di rifornimento di energia elettrica e riscaldamento.",
+          "file": "03_"
+        }
+      ]
     }
-   ],
-   "conformita_art_2_2": "NON ACCERTATA, e la differenza con Agrigento va detta. Agrigento scrive «l'elenco delle PERSONE con handicap» e lo aggiorna annualmente: e' nominativo e in pianificazione. Lecce scrive «appositi elenchi predisposti in tempo di pace» di «situazioni di particolare necessita'»: la formula e' generica, come il §2.2 ammette, e il piano non dice se gli elenchi siano anagrafici. Non si puo' codificare ne' conforme ne' non conforme."
   },
-  "req_censimento_risorse": {
-   "codice": 2,
-   "motivo": "32 riscontri con case di riposo (6), RSA (1), villaggi turistici (1), DUE 'barriere architettoniche' e una 'pedana'. ⚠️ FALSO POSITIVO SMONTATO, e importante: i due 'automezzi attrezzati' NON sono mezzi per il trasporto di persone con disabilita' motoria -- sono mezzi con ALTOPARLANTI che diffondono un messaggio preregistrato su nastro per l'allarme industriale. Il termine era nel mio lessico come trasporto accessibile ed e' da correggere. I 19 'campeggi' sono quasi certamente consigli al cittadino. Resta la 'pedana', che va verificata. ⚠️ RIAPERTO IL 26/10 e CONFERMATO 2, con un reperto che va a verbale: le schede tecniche dell'Allegato A (DGR Puglia 1414/2019) contengono, per ogni struttura, il campo `n.disabili` accanto a `n.persone eta'>70 anni`, `n.persone eta'<10 anni`, `Piani interrati/seminterrati` e `Via di accesso`. E' il censimento di struttura piu' ricco del corpus su questo attributo, e NESSUN altro comune ha un campo che conti le persone con disabilita' presenti. ⚠️ Se quel campo sia COMPILATO non e' determinabile: le schede sono tabelle dense e l'estrazione del testo perde la struttura delle celle, quindi un conteggio automatico delle caselle valorizzate confonde le cifre del campo con coordinate e numeri di telefono. Ho tentato quella misura, ha dato 581 campi «valorizzati» su 121 pagine, e l'ho SCARTATA perche' non e' affidabile. Resta 2 e non 3 perche' mancano comunque l'attributo di assenza di barriere, i mezzi accessibili e la capacita' per alta intensita' di sostegno.",
-   "citazioni": [
-    {
-     "pagina": 685,
-     "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023",
-     "testo": "Le comunicazioni diramate con automezzi attrezzati, che dovrebbero raggiungere la cittadinanza [...] dovranno diffondere un messaggio preregistrato su nastro"
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Test C (§6.6d): esiste la Funzione 'Sanita' e assistenza sociale' con Responsabile (Welfare, casa e pubblica istruzione) e compiti pertinenti (coordina le squadre di volontari presso le abitazioni degli infermi e/o disabili), ma nessun coordinamento locale ex §2.1.2 e nessuna delle cinque componenti nominata come membro. Massimo 1.",
+      "citazioni": [
+        {
+          "pagina": 448,
+          "testo": "Coordina, di concerto con la Funzione Volontariato, le squadre di volontari da inviare presso le abitazioni degli infermi e/o disabili.",
+          "file": "03_"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "Piano letto: nessuna rete di supporto per persone con specifiche necessita' ('prossimita'' ha solo senso geografico nelle 37 occorrenze; 'ambito' non e' usato nel senso del §2.1.3). Il volontariato e' impiegato per le visite alle famiglie (p.533) ma non come rete costituita.",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "§6.6c: i soli meccanismi sono elenchi nominativi (archivio dei dializzati 'in busta chiusa' presso l'Ufficio di protezione civile, aggiornato almeno ogni anno dal Responsabile della Funzione Sanita'; censimento della popolazione a rischio con dati di contatto per nucleo familiare e georeferenziazione dei dializzati): reperto di non conformita' al §2.2, non concorre. Il campo 'DIVERSAMENTE ABILI' della scheda popolazione dell'Allegato A e' vuoto ('-') e cosi' i campi 'n.disabili' delle schede di edificio (596 occorrenze, tutte non compilate): il campo che esiste non e' il dato che c'e' (§7.3-bis). Nessun conteggio aggregato ne' auto segnalazione.",
+      "citazioni": [
+        {
+          "pagina": 3,
+          "testo": "NUCLEI FAMILIARI 44435 DIVERSAMENTE ABILI - PRESENZE ALBERGHIERE",
+          "file": "01_"
+        },
+        {
+          "pagina": 154,
+          "testo": "il presente Piano prevede la creazione e gestione di un archivio con l’elenco delle persone non autosufficienti (dializzati) residenti sul territorio comunale",
+          "file": "03_"
+        },
+        {
+          "pagina": 847,
+          "testo": "Un’importante attività, soprattutto per la mitigazione del rischio neve, dovrà riguardare la georeferenziazione dei soggetti dializzati o che comunque necessitano di un supporto medico costante",
+          "file": "03_"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Test A e squalificante inventario: la Funzione Assistenza alla popolazione 'recepisce i dati della disponibilita' di strutture da adibire a ricovero' (campali, caserme, strutture ricettive) per la popolazione in generale; nessuna delle tre categorie del §2.3 e' nominata con le persone con specifiche necessita'.",
+      "citazioni": [
+        {
+          "pagina": 459,
+          "testo": "recepisce i dati della disponibilità di strutture da adibire a ricovero della popolazione colpita (strutture campali, caserme, strutture ricettive turistico-alberghiere, etc.)",
+          "file": "03_"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Test A: la comunicazione preventiva ed in emergenza e' ben costruita (sito, app, social, numero verde) ma non nomina le persone con specifiche necessita' come destinatarie ne' formati accessibili (§6.1: massimo 1). Le istruzioni per il soccorso alle persone disabili (§16.11) sono consigli al cittadino (§7.4), non diffusione del piano.",
+      "citazioni": [
+        {
+          "pagina": 482,
+          "testo": "Informare i cittadini sui comportamenti da adottare in caso di emergenza.",
+          "file": "03_"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 2,
+      "motivo": "Passo operativo per la funzione Strutture operative/Polizia locale: 'su richiesta della funzione Sanita' e assistenza sociale' invia pattuglie munite di apparecchiatura per comunicare alla popolazione, con particolare riguardo alle persone non autosufficienti (soggetto, passo collegato, mezzo, indicativo presente). Non e' un documento dedicato (no 3); dubbio con 1: e' un canale sonoro generico e non un formato accessibile, e vale per un solo scenario.",
+      "citazioni": [
+        {
+          "pagina": 534,
+          "testo": "Su richiesta della funzione Sanità e assistenza sociale/Assistenza alla popolazione , invia pattuglie automontate provviste di idonea apparecchiatura, per comunicare alla popolazione residente, con particolare riguardo alle persone non autosufficienti",
+          "file": "03_"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 1,
+      "motivo": "Test A: formazione degli operatori ed esercitazioni sono trattate al cap. 'Formazione' senza nominare le persone con specifiche necessita' o la disabilita' come tema, ne' associazioni come formatori o partecipanti (§6.1: massimo 1).",
+      "citazioni": [
+        {
+          "pagina": 834,
+          "testo": "la struttura comunale di protezione civile deve essere adeguatamente formata prima di operare in situazioni di emergenza",
+          "file": "03_"
+        }
+      ]
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "Piano letto: la SVEI compare solo nell'elenco delle norme di riferimento (p.35, §7.1 e lista nera) e il 'triage' e' quello sanitario delle catastrofi; la F2 'pianifica l'assistenza sanitaria nelle aree di attesa e nei centri di assistenza' (p.448) ma senza presidi di valutazione delle priorita' ne' persone con specifiche necessita'.",
+      "citazioni": []
     }
-   ]
   },
-  "req_informazione_sul_piano": {
-   "codice": 2,
-   "motivo": "121 riscontri con app (24), segnaletica (22), sito web (17), sito istituzionale (12), 'pubblicato sul sito' (3) e assemblee pubbliche: la diffusione ha quasi tutti i canali che il §2.4 elenca. Non 3: nessun riferimento alle Linee guida sull'accessibilita' ne' alla legge 4/2004.",
-   "citazioni": []
+  "componenti_decreto_nominate": 0,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
   },
-  "req_piano_comunicazione": {
-   "codice": 2,
-   "motivo": "172 riscontri con allertamento (75), informazione alla popolazione (64), social (10), ufficio stampa (9), numero verde (7). Non 3: il termine 'piano di comunicazione' non compare, e non risulta il documento specifico che il §3.1 chiede.",
-   "citazioni": []
+  "tipi_disabilita": {
+    "tipo_motoria": 1,
+    "tipo_uditiva": 1,
+    "tipo_visiva": 1,
+    "tipo_intellettiva": 1,
+    "tipo_sanitaria": 1
   },
-  "req_formazione_esercitazioni": {
-   "codice": 2,
-   "motivo": "76 riscontri con formazione (39), esercitazioni (19+8), addestramento (6), corsi e percorsi formativi. ⚠️ Nessun passo letto la collega alle persone con disabilita', che su un piano con 155 occorrenze di `disabil*` e' il contrasto piu' stridente del corpus: F3 non soddisfatto. ⚠️ CODICE DA RIAPRIRE.",
-   "citazioni": []
-  },
-  "req_valutazione_necessita": {
-   "codice": 2,
-   "motivo": "VENTIQUATTRO 'presidio sanitario' -- il valore piu' alto del corpus -- piu' sei 'triage' e un 'assistente sociale': gli elementi del §4 ci sono in abbondanza. ⚠️ Non 3 per due ragioni: il riscontro di SVEI e' una CITAZIONE nell'elenco delle norme di riferimento a p. 35, identica a quella di Taranto, non la scheda adottata (§7.1: citare l'atto non e' recepirlo); e non ho verificato nel contesto che i 24 presidi sanitari siano collocati nelle aree di emergenza con personale sociosanitario, che e' cio' che il §4 richiede. ⚠️ CODICE DA RIAPRIRE: e' il piu' probabile 3 non riconosciuto del corpus.",
-   "citazioni": [
-    {
-     "pagina": 35,
-     "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023",
-     "testo": "Direttiva del Presidente del Consiglio dei Ministri del 7 gennaio 2019 Concorso dei medici delle Aziende Sanitarie Locali nei Centri Operativi Comunali ed Intercomunali, l'impiego degli infermieri ASL per l'assistenza alla popolazione e la Scheda SVEI per la valutazione delle esigenze immediate della popolazione assistita"
-    }
-   ]
-  }
- },
- "formati": {
-  "fmt_lis": "assente",
-  "fmt_sottotitoli": "assente",
-  "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente",
-  "fmt_braille": "assente",
-  "fmt_lingua_straniera": "prescritto",
-  "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "⚠️ RIAPERTO IL 26/10: `fmt_pittogrammi` declassato ad `assente`. Tutte e sei le occorrenze sono i pittogrammi di pericolo ADR del trasporto di merci pericolose. Resta solo `fmt_lingua_straniera` su venti 'stranieri' che sono quasi certamente statistica demografica, quindi anch'esso debole. ⚠️ Il reperto si rafforza: su 1.415 pagine e 155 occorrenze di disabil-asterisco, NESSUN formato accessibile, verificato termine per termine."
- },
- "tipi_disabilita": {
-  "tipo_motoria": 1,
-  "tipo_uditiva": 0,
-  "tipo_visiva": 1,
-  "tipo_intellettiva": 1,
-  "tipo_sanitaria": 1,
-  "tipi_ulteriori": [
-   "persone non deambulanti",
-   "persone con Alzheimer"
+  "confidenza": "media",
+  "da_riaprire": [
+    "ob_continuita_terapeutica",
+    "req_piano_comunicazione",
+    "tipo_sanitaria"
   ],
-  "note": "⚠️ Il profilo piu' paradossale del corpus. Lecce nomina `disabil*` 155 volte e distingue quattro tipi su cinque -- motoria (carrozzina, sedia a rotelle, deambulazione), visiva (ciechi, non vedenti), intellettiva (Alzheimer, cognitiva), sanitaria -- e le persone SORDE non compaiono mai: zero su cinque termini. Il gruppo che dipende interamente dal canale informativo e' l'unico assente, su un piano che parla di disabilita' piu' di ogni altro. Nessuno dei quattro tipi nominati ha un canale."
- },
- "lessico_datato": {
-  "presente": "no",
-  "termini": []
- },
- "orientamento_misure": "assistenziale",
- "testo_da_template": "no",
- "misure_rinviate": {
-  "si_no": "no",
-  "citazione": ""
- },
- "confidenza": "media",
- "ostacoli_tecnici": "nessuno",
- "note": "⚠️ CONFIDENZA da BASSA a MEDIA dopo la riapertura del 26/10: i quattro codici dichiarati aperti sono stati verificati termine per termine con fase2_classifica.py, uno e' salito (req_dati a 3), uno e' scceso (fmt_pittogrammi ad assente) e due sono confermati. Resta media e non alta perche' su 1.415 pagine la copertura della sonda e' 60% e il campo `n.disabili` delle schede non e' verificabile. Lecce e' il piano che nomina la disabilita' piu' di ogni altro -- 155 occorrenze -- e questa e' una codifica di PRIMO PASSAGGIO su 1.415 pagine con copertura della sonda al 60%: quattro codici sono esplicitamente da riaprire (ob_accessibilita_informazioni sui 130 riscontri, req_valutazione_necessita sui 24 presidi sanitari, req_formazione, fmt_pittogrammi). E' il comune su cui una lettura esaustiva ha piu' probabilita' di cambiare il verdetto, e portarlo nel paper con questi codici sarebbe scorretto. Due falsi positivi comunque accertati e utili: gli «automezzi attrezzati» sono mezzi con altoparlanti, e la SVEI e' una citazione in bibliografia.",
- "riapertura_26_10": {
-  "fatta_con": "scripts/fase2_classifica.py, che classifica TUTTE le occorrenze di un termine per senso invece di leggerne tre",
-  "ob_accessibilita_informazioni": "CONFERMATO 1, e ora misurato invece di asserito. Delle 137 occorrenze di `accessibilita`: 84 (61%) in contesto viario o logistico, 22 ambigue, 13 informative, 9 non classificate, 4 informatiche, 3 edilizie e DUE (1,5%) riferite a persone con disabilita'. ⚠️ E la causa dell'abbondanza e' ora nota: Lecce ha nel COC una FUNZIONE chiamata «Accessibilita' e mobilita'», quindi il termine e' un nome di funzione. Falso positivo nuovo e di una classe nuova: la parola come denominazione di una funzione di supporto.",
-  "req_valutazione_necessita": "CONFERMATO 2. Le 64 occorrenze di «presidio sanitario» non sono il presidio del §4: sono VOCI DELLE SCHEDE TECNICHE dell'Allegato A, dove «Presidio sanitario - Ambulatorio» e' una tipologia di struttura censita, con indirizzo, telefono e referente. Il classificatore le attribuiva a `persone_con_disabilita` perche' quelle schede contengono il campo `n.disabili`: una correlazione, non un senso.",
-  "req_formazione_esercitazioni": "CONFERMATO 2. I corsi sono per i volontari e la cultura di protezione civile nelle scuole: nessun collegamento alle persone con disabilita' in nessuno dei passi riletti. F3 resta non soddisfatto.",
-  "fmt_pittogrammi": "⚠️ DECLASSATO da `prescritto` ad `assente`. Tutte e sei le occorrenze di `pittogramm*` sono i PITTOGRAMMI DI PERICOLO ADR per il trasporto di merci pericolose: «Tabella 75. Rischio incidenti con presenza di sostanze pericolose. Pittogrammi di pericolo ADR». Nessun rapporto con la comunicazione accessibile.",
-  "req_dati": "⚠️ ALZATO da 2 a 3, e questa e' l'unica modifica in alto della riapertura. Il passo trovato: «Sanita' e assistenza sociale - Verifica la presenza sul territorio, consultando gli appositi elenchi predisposti in tempo di pace, di situazioni di particolare necessita' (ad es. dializzati/disabili che necessitano di trasporto giornaliero per assistenza sanitaria...) e predispone tutte le operazioni di soccorso mantenendo uno stretto contatto con le strutture sanitarie. Attiva il contatto con le case di riposo e di cura». Soggetto nominato, elenchi predisposti IN ORDINARIO, esempio concreto della condizione, e una conseguenza operativa. E' il §2.2 con una procedura d'uso."
- }
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: 3 file: Allegato A (schede tecniche DGR Puglia 1414/2019, 458 p.), Allegato C (Piano neve della Prefettura di Lecce, 46 p., piano sovracomunale: fuori perimetro e non usato per nessun codice) e Relazione generale 2023 (911 p.). Piano precedente al decreto del 2025, che non cita. I tipi di disabilita' (motoria, sensoriale udito/vista, cognitiva) compaiono solo nelle istruzioni per soccorrere un disabile (cap. 16.11, p.894-896): consigli al cittadino e ai soccorritori generici, non misure del Comune (§7.4), perche' tipo_* = 1 (gruppo nominato senza misura). Anche i formati: il cap. 16.11 invita a 'installare segnali di allarme acustici, ottici, meccanici, tattili' e a 'usare segnali semplici o simboli' (p.894-896) ma e' a carico delle famiglie, quindi fmt_segnale_sonoro e fmt_pittogrammi restano assenti. Reperto: archivio nominativo dei dializzati e censimento della popolazione con dati di contatto (p.154, 847), non conforme al §2.2; nessun elenco nominativo presente nel corpus. Lessico datato: 'diversamente abili' (p.60, 74, 847), 'portatori di handicap' (p.155, 582). 'Pittogrammi' sono quelli ADR (7.2). misure_rinviate = no. TEMPLATE: le tabelle delle funzioni (Sanita' e assistenza sociale, Volontariato, Stampa) e il cap. 'Dare assistenza alle persone disabili' sono testualmente identici a quelli del piano di Taranto (stesso redattore): testo_da_template = si per quei passi, e i codici che ne dipendono (ob_applicabilita_misure, req_piano_comunicazione, tipi) vanno letti come scelta del redattore e non del Comune (F2).",
+  "comune": "Lecce",
+  "codificatore": "Sonnet, ricodifica v0.4, lotto 3",
+  "data_codifica": "2026-10-30",
+  "codebook_versione": "0.4"
 }

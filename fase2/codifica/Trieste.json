@@ -1,121 +1,111 @@
 {
- "id_comune": "032006",
  "comune": "Trieste",
- "regione": "Friuli-Venezia Giulia",
- "piano_anno": "2024",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "pagine_totali": 59,
- "pagine_italiane": 29,
- "pagine_inglesi": 30,
- "n_file": 1,
- "pagine_intercettate_sonda": 10,
- "codificatore": "Opus 5 (primo codificatore), pilota",
- "data_codifica": "2026-10-24",
- "codebook_versione": "FASE2 bozza 0.2 (post-verifica del decreto del 23/10)",
- "reperto_metodologico": {
-  "titolo": "I piani del portale regionale FVG sono BILINGUI, e il denominatore delle pagine va dimezzato",
-  "misura": "Trieste 29 pagine italiane e 30 inglesi; Gorizia 20 e 27; Pordenone 20 e 22; Udine 25 e 20. Classificazione per pagina su parole funzione comparabili.",
-  "conseguenza": "Il contenuto distinto di Trieste e' circa la META' delle 59 pagine. Ogni percentuale di copertura della sonda e ogni conteggio di pagine per questi quattro comuni va letto su quel denominatore, altrimenti i quattro capoluoghi friulani appaiono grandi il doppio di quello che sono.",
-  "non_e_un_difetto_nostro": "Verificato: il portale pianiemergenza.protezionecivile.fvg.it serve lo stesso PDF con e senza Accept-Language it-IT, byte per byte. Il bilinguismo e' una scelta editoriale della Regione, non un artefatto della nostra acquisizione, e in una regione di confine e' sensata."
- },
+ "codificatore": "Sonnet, ricodifica v0.4, lotto 1",
+ "data_codifica": "2026-10-30",
+ "codebook_versione": "0.4",
  "obiettivi": {
   "ob_accessibilita_informazioni": {
-   "codice": 0,
-   "motivo": "Nessun riscontro su 7 termini italiani, e la riprova sul lato inglese (accessib*) da' quattro occorrenze che riguardano tutte l'accessibilita' VIARIA o informatica: aree raggiungibili dai mezzi grandi, dati accessible online. E' l'avvertenza del §7.6 della Fase 1 confermata anche in inglese.",
-   "citazioni": []
-  },
-  "ob_applicabilita_misure": {
    "codice": 1,
-   "motivo": "L'unico passo sostanziale di tutto il piano, ed e' la formula del Metodo Augustus tradotta: nomina il soggetto (il Sindaco) ma non c'e' procedura ne' risorsa.",
+   "motivo": "Due oggetti (par. 6.6a): accessibilita' dei contenuti del piano = 0 (nessun riscontro); informazione alla popolazione = misura generica (p. 35-36) che non nomina le persone con specifiche necessita'. Test A non passato -> max 1; poiche' un oggetto e' 0 e l'altro >= 1 l'obiettivo vale 1. Manca la meta' 'accessibilita' del piano'.",
    "citazioni": [
     {
      "pagina": 35,
-     "file": "Trieste_2024_PianoComunaleDiEmergenza",
-     "testo": "The measures for safeguarding the population against foreseeable events are aimed at moving them away from the danger areas, with particular regard to people with reduced autonomy (the elderly, the disabled, minors). For this purpose, the Mayor will give instructions to his/her Municipal Division of the Civil Protection Department with regard to assistance to be given to the population in the waiting areas"
+     "testo": "It is essential that the individual citizen in the areas either directly or indirectly affected by possible natural disasters is aware of the following information in advance:"
+    },
+    {
+     "pagina": 36,
+     "testo": "To this end, the Mayor establishes preventive information for the population, to be planned with the involvement of the elements of the municipal structure alongside volunteers, giving priority to the school population."
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato come destinatario della tutela ('particular regard to people with reduced autonomy (the elderly, the disabled, minors)') ma la frase e' di indirizzo: Test B non passato (soggetto 'the Mayor' che dara' istruzioni alla 'Municipal Division', nome collettivo), Test C non passato (nessun passo ne' mezzo per il gruppo), Test D non passato ('will give instructions', 'are aimed at').",
+   "citazioni": [
+    {
+     "pagina": 35,
+     "testo": "The measures for safeguarding the population against foreseeable events are aimed at moving them away from the danger areas, with particular regard to people with reduced autonomy (the elderly, the disabled, minors)."
     }
    ]
   },
   "ob_sistemazione_alloggiativa": {
-   "codice": 2,
-   "motivo": "Aree di attesa e di ricovero individuate con denominazione, indirizzo e coordinate: operativo per la popolazione generale. Nessun attributo di accessibilita' su nessuna area, quindi non 3 e nulla di specifico per le persone con specifiche necessita'.",
+   "codice": 1,
+   "motivo": "Aree di attesa e di ricovero generiche (p. 17, 40); il gruppo e' nominato solo nella frase generale di p. 35 che rinvia alle 'hospitalisation areas'. Nessuna sistemazione alloggiativa per persone con specifiche necessita': Test A non passato.",
    "citazioni": [
     {
-     "pagina": 17,
-     "file": "Trieste_2024_PianoComunaleDiEmergenza",
-     "testo": "Area di attesa Sono destinate alla prima accoglienza della popolazione, dove ricevera' le prime informazioni sull'evento ed i primi generi di conforto in attesa dell'attivazione delle aree di ricovero"
+     "pagina": 35,
+     "testo": "The measures for safeguarding the population against foreseeable events are aimed at moving them away from the danger areas, with particular regard to people with reduced autonomy (the elderly, the disabled, minors)."
     }
    ]
   },
   "ob_continuita_terapeutica": {
    "codice": 0,
-   "motivo": "Zero riscontri su 10 termini italiani e nessun equivalente inglese: nessuna occorrenza di dialysis, medication o life-support.",
+   "motivo": "Nessun riscontro su protocolli terapeutici, farmaci, elettromedicali. L'unico 'temporary hospital admissions' (p. 45) e' una voce di procedura alluvionale, non continuita' terapeutica.",
    "citazioni": []
   }
  },
  "requisiti": {
   "req_coordinamento": {
-   "codice": 1,
-   "componenti_decreto_nominate": [],
-   "motivo": "Il COC esiste come SEDE -- l'indirizzo della sala operativa -- e nessuna delle cinque componenti del §2.1.2 e' nominata. Non c'e' funzione di supporto sanita' e assistenza sociale.",
-   "citazioni": [
-    {
-     "pagina": 5,
-     "file": "Trieste_2024_PianoComunaleDiEmergenza",
-     "testo": "Sede del centro operativo comunale Sala Operativa Emergenze e Centro Radio Polizia Locale Comune TS"
-    }
-   ]
+   "codice": 0,
+   "motivo": "Nessun coordinamento locale; il COC e' solo una sede (p. 5); nessuna funzione Sanita'/assistenza sociale (par. 6.6d: 0 se non ha compito pertinente).",
+   "citazioni": []
   },
   "req_reti_supporto": {
    "codice": 0,
-   "motivo": "L'unico riscontro di prossimita' e' geografico: navi a propulsione nucleare che sostano in prossimita' del porto di Trieste. Falso positivo.",
+   "motivo": "Nessun riscontro: 'prossimita'' (p. 12) e' geografia (navi a propulsione nucleare in prossimita' del porto), par. 7.2.",
    "citazioni": []
   },
   "req_dati": {
    "codice": 0,
-   "motivo": "I due riscontri sono il censimento ISTAT 2011 usato come fonte demografica e una banca dati non riferita alle persone. Nessuna acquisizione di informazioni sulle persone con specifiche necessita', nessuna auto segnalazione.",
+   "motivo": "Nessuna informazione aggregata ne' auto segnalazione sulla popolazione con specifiche necessita'; 'censimento della popolazione' (p. 5) e' ISTAT 2011, 'banca dati' (p. 32) e' ARPA.",
    "citazioni": []
   },
   "req_censimento_risorse": {
    "codice": 0,
-   "motivo": "Zero riscontri su 24 termini. Nessuna struttura sociosanitaria, nessun alloggio senza barriere, nessun mezzo accessibile.",
+   "motivo": "Nessuna ricognizione delle tre categorie del par. 2.3 (strutture a elevata intensita', alloggi senza barriere, mezzi accessibili); le sole liste sono le aree di attesa/ricovero. Il punto se un elenco di aree generiche valga 1 non e' deciso dal par. 6: scelto 0.",
    "citazioni": []
   },
   "req_informazione_sul_piano": {
    "codice": 1,
-   "motivo": "Il piano rinvia all'app regionale MoPiC e all'allertamento via sms del sistema regionale: esiste un canale, ma e' della Regione, e il piano non dispone nulla sulla diffusione del proprio contenuto ne' sulla sua accessibilita'.",
+   "motivo": "Il piano prevede di far conoscere il proprio contenuto ai cittadini (p. 35) ma senza nominare le persone con specifiche necessita' (Test A) ne' l'accessibilita' della pubblicazione; in piu' registro deontico ('is essential... aware').",
    "citazioni": [
     {
-     "pagina": 44,
-     "file": "Trieste_2024_PianoComunaleDiEmergenza",
-     "testo": "The Regional Alert is posted on the protezionecivile.fvg.it website and can be consulted via both smartphone and tablet using the MoPiC app available for Android and iOS systems. This Alert is also sent via text message"
+     "pagina": 35,
+     "testo": "It is essential that the individual citizen in the areas either directly or indirectly affected by possible natural disasters is aware of the following information in advance:"
+    },
+    {
+     "pagina": 35,
+     "testo": "Contents of the Emergency Plan relating to the area in which He/she resides;"
     }
    ]
   },
   "req_piano_comunicazione": {
    "codice": 1,
-   "motivo": "Previsti volantini informativi ed esercitazioni con volontari e popolazione, al deontico e senza soggetto responsabile ne' procedura. Nessun documento specifico.",
+   "motivo": "Paragrafo di comunicazione generica (informazione preventiva, p. 36) senza nulla per le persone con specifiche necessita' (6.6f -> 1 per il Test A). Nessun documento dedicato.",
    "citazioni": [
     {
-     "pagina": 40,
-     "file": "Trieste_2024_PianoComunaleDiEmergenza",
-     "testo": "Residents must be made aware of the existence of waiting areas in advance by means of the distribution of information leaflets as well as drills involving volunteers and the population"
+     "pagina": 36,
+     "testo": "To this end, the Mayor establishes preventive information for the population, to be planned with the involvement of the elements of the municipal structure alongside volunteers, giving priority to the school population."
     }
    ]
   },
   "req_formazione_esercitazioni": {
    "codice": 1,
-   "motivo": "Le esercitazioni sono nominate nello stesso passo del requisito precedente, senza alcuna menzione delle persone con disabilita'. L'unico riscontro di formazione e' il nome proprio di un Centro di Formazione Professionale in un elenco di strutture sensibili: falso positivo.",
-   "citazioni": []
+   "motivo": "Esercitazioni congiunte con la popolazione previste in termini generali (registro deontico 'will be crucial') senza alcun riferimento alle persone con disabilita' ne' a formazione sui temi del decreto: Test A, D non passati.",
+   "citazioni": [
+    {
+     "pagina": 37,
+     "testo": "Drills to be carried out jointly between the operational facilities and the population affected by the expected event (the population must be familiar with and try out all the actions to be taken in the event of a disaster by performing such exercises);"
+    }
+   ]
   },
   "req_valutazione_necessita": {
    "codice": 0,
-   "motivo": "L'unico riscontro di presidio e' il presidio degli incroci per instradare gli automobilisti. Nessun presidio sociosanitario, nessuna SVEI, nessun infermiere o assistente sociale.",
+   "motivo": "Nessun presidio sociosanitario nelle aree di emergenza; 'presidio' (p. 15) e' presidio degli incroci viari.",
    "citazioni": []
   }
  },
+ "componenti_decreto_nominate": 0,
  "formati": {
   "fmt_lis": "assente",
   "fmt_sottotitoli": "assente",
@@ -124,41 +114,20 @@
   "fmt_braille": "assente",
   "fmt_lingua_straniera": "assente",
   "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "Nessun formato accessibile, in nessuna delle due lingue. ⚠️ Si noti il paradosso, che vale la pena raccontare: il piano esiste in italiano E in inglese, cioe' il comune ha investito in una traduzione integrale, e non prevede un solo formato accessibile alle persone con disabilita' sensoriali o cognitive. La versione bilingue serve il turista e il cittadino straniero, non il cittadino sordo o cieco."
+  "fmt_segnale_sonoro": "assente"
  },
  "tipi_disabilita": {
   "tipo_motoria": 0,
   "tipo_uditiva": 0,
   "tipo_visiva": 0,
   "tipo_intellettiva": 0,
-  "tipo_sanitaria": 0,
-  "tipi_ulteriori": [],
-  "note": "Nessun tipo nominato in italiano. In inglese the disabled compare una volta sola, nella formula del Metodo Augustus a p. 35, come categoria indistinta accanto ad anziani e minori: nessun tipo e' distinto."
+  "tipo_sanitaria": 0
  },
- "lessico_datato": {
-  "presente": "no",
-  "termini": [],
-  "avvertenza": "In inglese il piano usa the disabled, sostantivazione che in italiano corrisponderebbe a «i disabili». Il campo lessico_datato non la coglie perche' cerca termini italiani. Da decidere se estenderlo alle sostantivazioni inglesi per i quattro comuni FVG: per ora dichiarato e non codificato."
- },
- "orientamento_misure": "assistenziale",
- "testo_da_template": "si",
- "template_comuni_condivisi": [
-  "Gorizia",
-  "Pordenone",
-  "Udine"
+ "confidenza": "media",
+ "da_riaprire": [
+  "ob_accessibilita_informazioni",
+  "req_censimento_risorse"
  ],
- "misure_rinviate": {
-  "si_no": "no",
-  "citazione": ""
- },
- "confidenza": "alta",
  "ostacoli_tecnici": "nessuno",
- "note": "⚠️ ERRORE MIO, CORRETTO IN CORSO E MESSO A VERBALE. Avevo concluso che i quattro piani FVG fossero IN INGLESE e che la causa fosse nostra -- richieste senza Accept-Language -- e quindi che per R11 non si potessero codificare. Era sbagliato due volte. Primo: i piani sono BILINGUI, circa meta' pagine per lingua, e lo si vede classificando pagina per pagina invece di contare marcatori su tutto il documento. Il mio errore veniva dall'aver confrontato parole funzione inglesi (the, of, and), che sono fra le piu' frequenti di quella lingua, con marcatori italiani piu' rari: il lato inglese dominava il conteggio pur essendo meta' del documento. Secondo: il portale serve lo stesso PDF byte per byte con e senza Accept-Language it-IT, quindi non c'e' nessuna negoziazione di lingua e nessun difetto nostro. La poverta' di contenuto di Trieste RESTA, e ora poggia su basi migliori, perche' e' stata verificata in entrambe le lingue. Caso del pilota scelto come 'zero pagine pertinenti', e il ruolo lo ha svolto: e' il polo opposto di Ascoli Piceno e di Ancona.",
- "pop_disabilita": {
-  "riscontri": 3,
-  "pagine": 3,
-  "termini": "minor* (3)"
- },
- "ricontrollo_25_10": "⚠️ Record riletto il 25/10/2026 sul dossier RIGENERATO dopo i difetti 40 (la sonda non cercava `disabil*`, `specifiche necessita`, `fragil*`, `inclusiv*`, `anzian*`, `vulnerabil*`) e 41 (il mojibake contato come testo). ESITO: nessun codice cambia. Le evidenze nuove sono reali -- questo record riporta ora il conteggio in `pop_disabilita` -- ma nei passi riletti riguardano il NOMINARE la popolazione, non misure che i codici non avessero gia' colto. E' lo stesso esito della verifica di robustezza della Fase 1, dove su una sessione intera una sola cella era cambiata: lo strumento era difettoso e i codici reggevano, perche' poggiavano su passi letti nel contesto e non su conteggi."
+ "note": "Il documento acquisito (59 pagine, 'Piano delle emergenze di PROTEZIONE CIVILE Trieste, stampato il 19/10/2026') e' la stampa dalla piattaforma regionale FVG, in inglese con parti in italiano (bilingue: sonda riaperta con 'disabled', 'elderly', 'reduced autonomy', 'vulnerable', 'wheelchair', 'special needs', 'deaf', 'blind', 'sign language', 'accessib' oltre al lessico italiano; l'unico riscontro e' p. 35). Testo da template regionale (F2): probabile testo_da_template=si, da verificare con la mappa FVG. Il gruppo e' nominato una sola volta, in forma generica ('the disabled'), quindi nessun tipo_* e' attribuibile. fmt_lingua_straniera=assente: il documento e' in inglese ma non prescrive alcun formato. Non e' stata aperta alcuna area di evacuazione con indirizzi. Ambiguita' dichiarata: il par. 6 non dice se una misura generica non pertinente valga 0 o 1; applicato 1 dove 6.6f lo dice espressamente (comunicazione) e per analogia a informazione sul piano e esercitazioni; 0 dove non c'e' una misura sul requisito."
 }

@@ -1,140 +1,183 @@
 {
- "id_comune": "064008",
- "comune": "Avellino",
- "regione": "Campania",
- "piano_anno": "2024",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "pagine_totali": 418,
- "n_file": 13,
- "pagine_intercettate_sonda": 233,
- "codificatore": "Opus 5 (primo codificatore), pilota",
- "data_codifica": "2026-10-24",
- "codebook_versione": "FASE2 bozza 0.2 (post-verifica del decreto del 23/10)",
- "nota_acquisizione": "Caso del pilota scelto come DOMINATO DALL'OCR: 387.151 caratteri da estrazione diretta e 774.768 da OCR delle scansioni, cioe' due terzi del testo viene dall'OCR fatto il 20/10. Senza quell'OCR questo comune avrebbe avuto un terzo del suo contenuto, e i codici sarebbero stati piu' bassi. E' la prova che l'OCR non era un lusso.",
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": 1,
-   "motivo": "14 riscontri, di cui 7 il titolo 'norme di comportamento' e 4 'accessibilita' non verificati come riferiti all'informazione. Nessun formato accessibile. Enunciato.",
-   "citazioni": []
+  "comune": "Avellino",
+  "codificatore": "Sonnet, ricodifica v0.4, lotto 2",
+  "data_codifica": "2026-10-30",
+  "codebook_versione": "0.4",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Due oggetti (§6.6a). Piano: nessun formato accessibile del piano (0). Informazioni alla popolazione: l'Elaborato B prevede che la Funzione F2 «provvedera'» a una campagna di informazione dedicata alle persone con disabilita' e fragilita' (futuro senza termine: rinvio di contenuto, §6.5) e che il Comune identifichi i tipi di pubblico, incluse persone con disabilita'; nessun canale o formato indicato. Un oggetto 0 e l'altro >=1: 1.",
+      "citazioni": [
+        {
+          "pagina": 26,
+          "testo": "La Funzione r-2 Sanità, Assistenza Sociale e Veterinaria provvederà a una specifica campagna di informazione dedicata alle persone con disabilità e fragilità, per garantire la massima efficienza in caso di emergenza,",
+          "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificazione.pdf"
+        }
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 1,
+      "motivo": "Test C e D: l'evacuazione dispone «priorita' per le persone con ridotta autonomia, ovvero disabili, anziani, bambini» e la Funzione F2 «verifica la presenza di inabili/fragili tra la popolazione colpita e provvede al loro aiuto e/o ricovero»: gruppo e funzione ci sono, ma e' un compito di una riga in tabella di funzione, senza chi attiva chi ne' mezzi; l'elenco dei cittadini che necessitano supporto e' prescritto al deontico («dovra' essere predisposto in tempo di pace»). Testo in larga parte di linee guida regionali (DGR 146/2013).",
+      "citazioni": [
+        {
+          "pagina": 15,
+          "testo": "le misure di salvaguardia consistono nell'allontanamento della popolazione dalla zona di pericolo, con priorità per le persone con ridotta autonomia, ovvero disabili* anziani, bambini.",
+          "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificazione.pdf"
+        },
+        {
+          "pagina": 25,
+          "testo": "Verifica la presenza di inabili/fragili tra la popolazione colpita e provvede al loro aiuto e/o ricovero in caso di necessità;",
+          "file": "Avellino_2024_03_1COCCentroOperativoComunale.pdf"
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Test C e D: il piano dichiara che servono strutture per «le fasce di popolazione piu' vulnerabile (con fragilita' disabilita', anziani, minori)» che «andranno integrate immediatamente nel piano» (rinvio senza termine), e la Funzione F2 «verifica il ricovero della popolazione da evacuare ... con particolare riguardo per i disabili/fragili»: nessun alloggio accessibile individuato, nessuna procedura.",
+      "citazioni": [
+        {
+          "pagina": 64,
+          "testo": "Queste strutture risultano necessarie per quelle fasce di popolazione più vulnerabile {con fragilità disabilità, anziani, minori, ecc.} e andranno integrate immediatamente nel piano",
+          "file": "Avellino_2024_01_ElaboratoAParteGenerale.pdf"
+        },
+        {
+          "pagina": 25,
+          "testo": "Verifica il ricovero della popolazione da evacuare, comunicando eventuali necessità alla Prefettura, con particolare riguardo per i disabili/fragili;",
+          "file": "Avellino_2024_03_1COCCentroOperativoComunale.pdf"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Test D: tra le operazioni prioritarie del Sindaco con i responsabili delle funzioni del COC c'e' «l'immediata verifica delle condizioni dei soggetti non autosufficienti o che necessitano di cure salvavita, per provvedere alla fornitura di medicinali e cure e i relativi supporti»: gruppo e misura nominati, ma l'elenco e' preceduto da «il Sindaco dovra' attivarsi» (deontico) e privo di chi/come. La Funzione F2 «predispone un servizio farmaceutico» e «protocolli procedurali per urgenze mediche» in modo generico.",
+      "citazioni": [
+        {
+          "pagina": 12,
+          "testo": "provvedere all'immediata verifica delle condizioni dei soggetti non autosufficienti o che necessitano di cure salvavita, per provvedere alla fornitura di medicinali e cure e i relativi supporti necessari",
+          "file": "Avellino_2024_04_2RSRischioSismico.pdf"
+        }
+      ]
+    }
   },
-  "ob_applicabilita_misure": {
-   "codice": 2,
-   "motivo": "189 riscontri su 112 pagine, con le persone non autosufficienti nominate 5 volte dentro procedure di funzione. Non 3: nessun tempo, risorsa o indicatore dedicato.",
-   "citazioni": []
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Nessun coordinamento locale ex §2.1.2 costituito dal Sindaco. L'Elaborato B (p.16) dice che l'assistenza a persone con fragilita' e disabilita' «va attuata in maniera coordinata dalle funzioni F2, F3 e F9 con il supporto dei servizi sociali del comune, interagendo con i servizi sanitari territoriali e le associazioni di categoria delle persone con disabilita'»: nomina 4 delle 5 componenti (servizio sanitario territoriale, servizi sociali, volontariato, associazioni di rappresentanza), ma al deontico («va attuata») e come interazione, senza dire chi convoca ne' quando (Test C/D). Il registro e' quello dell'indirizzo regionale (§7.1). componenti_decreto_nominate=4; codice 1 (§6.6d: il conteggio non determina il codice).",
+      "citazioni": [
+        {
+          "pagina": 16,
+          "testo": "questa va attuata in maniera coordinata dalle funzioni F2, F3 e F9 con il supporto dei servizi sociali del comune di Avellino. interagendo con i servizi sanitari territoriali e le associazioni di categoria de le persone con disabilità",
+          "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificazione.pdf"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 1,
+      "motivo": "Le squadre di volontari presso le abitazioni delle persone non autosufficienti (Funzione Sanita' nei modelli di intervento) sono un compito di funzione nell'evento, non una rete di prossimita' stabile (§2.1.3). Nessun riferimento a figure di prossimita' per quartiere/ambito.",
+      "citazioni": [
+        {
+          "pagina": 17,
+          "testo": "coordina le squadre di volontari sanitari presso le abitazioni delle persone non autosufficienti;",
+          "file": "Avellino_2024_06_4RIBRischioIncendiBoschiviEDiInterfaccia.pdf"
+        }
+      ]
+    },
+    "req_dati": {
+      "codice": 2,
+      "motivo": "Si codifica sulla parte conforme (§6.6c): categorie di popolazione vulnerabile e specifiche necessita' assistenziali, non elenchi. A) popolazione vulnerabile; B) Funzione F2 con il suo responsabile e supporto ASL; C) il Comune «e' in possesso dei dati», in mancanza F2 li richiede al Servizio Sanitario Regionale e alla Prefettura e li aggiorna periodicamente, e F2 «effettua e mantiene aggiornato il censimento delle categorie ... e delle specifiche necessita' assistenziali»; D) indicativo. Dubbi: il possesso e' dichiarato senza prova e nelle schede di funzione il registro e' di template; R9 imporrebbe 1: in da_riaprire. Reperto non conforme che non concorre: elenco nominativo dei cittadini che necessitano supporto con livello di autonomia, prescritto «in tempo di pace» (p.9) e censimento dei residenti con Anagrafe e tributi per inabili/fragili (COC p.32).",
+      "citazioni": [
+        {
+          "pagina": 16,
+          "testo": "il Comune è in possesso dei dati sulla popolazione vulnerabile, in mancanza la funzione F2 {che aggiorna i dati periodicamente) richiede tali dati al Servizio Sanitario Regionale e alla Prefettura",
+          "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificazione.pdf"
+        },
+        {
+          "pagina": 25,
+          "testo": "Effettua e mantiene aggiornato il censimento delle categorie di popolazione vulnerabile presenti sul territorio comunale e delle specifiche necessità assistenziali in caso di emergenza",
+          "file": "Avellino_2024_03_1COCCentroOperativoComunale.pdf"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Il piano assegna alla F2 il compito «Identifica le risorse disponibili sul territorio (alloggi, mezzi di trasporto speciali, personale specializzato) per le necessita' della popolazione vulnerabile» — quasi le categorie del §2.3 — ma nel corpus non c'e' la ricognizione: la stessa Elaborato A dice che le strutture per le fasce vulnerabili «andranno integrate immediatamente nel piano». Il compito esiste, il dato no (§7.3-bis).",
+      "citazioni": [
+        {
+          "pagina": 25,
+          "testo": "Identifica le risorse disponibili sul territorio di competenza (alloggi, mezzi di trasporto specialit personale specializzato) per le necessità della popolazione vulnerabile;",
+          "file": "Avellino_2024_03_1COCCentroOperativoComunale.pdf"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Test A/D: le forme di diffusione sono elencate (incontri periodici, sito, App, scuole, cartellonistica, materiali) quasi tutte al deontico («deve organizzare», «dovranno»), e la campagna dedicata a persone con disabilita' e' al futuro senza termine. Non e' prevista la pubblicazione del piano in formato accessibile.",
+      "citazioni": [
+        {
+          "pagina": 26,
+          "testo": "resta fondamentale l'identificazione attraverso adeguata cartellonistica delle Aree di Emergenza del PEC, il loro corretto utilizzo in emergenza, e la realizzazione e distribuzione di materiale informativo alla popolazione",
+          "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificazione.pdf"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "Test B e D: il capitolo sulla comunicazione identifica i «tipi di pubblico (cittadini giovani, popolazione anziana, persone con disabilita', stakeholder, giornalisti)» per definire azioni adeguate, ma il soggetto e' «il Comune» (nome collettivo) e la campagna dedicata e' al futuro (§6.3). Nessun documento di comunicazione dedicato nel corpus. Registro in gran parte di linee guida regionali.",
+      "citazioni": [
+        {
+          "pagina": 25,
+          "testo": "II Comune inoltre identifica i propri obiettivi e procede all'individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana, persone con disabilita, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate.",
+          "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificazione.pdf"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 1,
+      "motivo": "Test A e D: il Comune «deve organizzare» momenti di qualificazione rivolti al personale, ai volontari e alla popolazione, con incontri periodici: deontico e senza nominare la disabilita'. Misura generica: al massimo 1.",
+      "citazioni": [
+        {
+          "pagina": 25,
+          "testo": "il Comune deve organizzare, anche attraverso punti informativi con incontri periodici, specifici momenti di qualificazione ed aggiornamento in materia di protezione civile",
+          "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificazione.pdf"
+        }
+      ]
+    },
+    "req_valutazione_necessita": {
+      "codice": 1,
+      "motivo": "Test C: la F2 «verifica la presenza di inabili/fragili tra la popolazione colpita» e «invia nelle aree di attesa un medico», «definisce l'istituzione di un Posto Medico Avanzato»: presidio sanitario nelle aree con compito di verifica dei fragili, ma una riga di funzione, senza assistenti sociali/infermieri ASL ne' scheda di valutazione (nessuna SVEI).",
+      "citazioni": [
+        {
+          "pagina": 25,
+          "testo": "Invia nelle aree di attesa un medico che nelEa prirna fase pub rilasciare prescrizioni mediche alla popolazione;",
+          "file": "Avellino_2024_03_1COCCentroOperativoComunale.pdf"
+        }
+      ]
+    }
   },
-  "ob_sistemazione_alloggiativa": {
-   "codice": 2,
-   "motivo": "87 riscontri: aree di accoglienza individuate (16), ricovero (33), tendopoli, posti letto. Pianificazione operativa per la popolazione generale, nessun attributo di accessibilita'.",
-   "citazioni": []
+  "componenti_decreto_nominate": 4,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
   },
-  "ob_continuita_terapeutica": {
-   "codice": 0,
-   "motivo": "Sei riscontri complessivi (apparecchiature 2, farmaci 2, terapi* 2), nessuno verificato come continuita' terapeutica, e un solo riscontro di 'salvavita' nei tipi. Nessun protocollo, nessuna procedura per apparecchiature elettromedicali a domicilio.",
-   "citazioni": []
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": 2,
-   "componenti_decreto_nominate": [
-    "servizi_sociali",
-    "servizio_sanitario_territoriale"
-   ],
-   "motivo": "COC strutturato con 20 riscontri di 'funzione di supporto' e la formula esatta 'sanita' e assistenza sociale' una volta, piu' 16 di 'assistenza sociale'. Due componenti su cinque; terzo settore nominato una volta sola e non in questa funzione. Nessuna associazione di rappresentanza, nessun MMG o pediatra, nessun coordinamento locale nel senso del §2.1.2.",
-   "citazioni": []
+  "tipi_disabilita": {
+    "tipo_motoria": 1,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 1
   },
-  "req_reti_supporto": {
-   "codice": 0,
-   "motivo": "Tutti e 25 i riscontri sono il termine 'prossimita' in senso geografico, zero su rete di supporto, rete di prossimita', vicinato, caregiver, capacita' sociale e figure di prossimita'. E' il profilo che il pilota ha visto piu' spesso: 'prossimita' e' una parola della geologia, non della pianificazione sociale.",
-   "citazioni": []
-  },
-  "req_dati": {
-   "codice": 1,
-   "motivo": "14 riscontri: 9 di censimento della popolazione (nei passi letti, popolazione evacuata), 4 di banca dati, 1 di privacy. Nessuna acquisizione di informazioni sulle persone con specifiche necessita', nessuna auto segnalazione.",
-   "citazioni": []
-  },
-  "req_censimento_risorse": {
-   "codice": 1,
-   "motivo": "⚠️ 13 dei 16 riscontri sono 'campeggi' e appartengono alla classe di falsi positivi dei consigli di comportamento al cittadino ('se vivi in una casa mobile, roulotte, prefabbricato, campeggio, cerca riparo'). Restano una casa di riposo e un albergo. Nessuna delle tre categorie del §2.3 e' censita nella forma richiesta.",
-   "citazioni": []
-  },
-  "req_informazione_sul_piano": {
-   "codice": 2,
-   "motivo": "39 riscontri con sito web, pubblicato sul sito, segnaletica (4) e assemblee pubbliche: la diffusione e' prevista con piu' di un canale. ⚠️ I 17 riscontri di 'scuole' e i 10 di 'app' non sono stati verificati uno per uno. Non 3: nessun riferimento all'accessibilita' della pubblicazione.",
-   "citazioni": []
-  },
-  "req_piano_comunicazione": {
-   "codice": 2,
-   "motivo": "91 riscontri con allertamento (36), informazione alla popolazione (30), addetto stampa (10), portavoce, sportello e numero verde: la funzione comunicazione e' operativa e articolata. Non 3: nessun documento specifico.",
-   "citazioni": []
-  },
-  "req_formazione_esercitazioni": {
-   "codice": 2,
-   "motivo": "74 riscontri con formazione (32), esercitazioni (22+9), corsi di formazione (2), addestramento (5) e sensibilizzazione (4): e' il profilo di un comune che pianifica davvero la formazione. ⚠️ Nulla di cio' che ho letto la collega alle persone con disabilita': F3 non soddisfatto, e il codice 2 vale per la pianificazione formativa, non per la formazione inclusiva.",
-   "citazioni": []
-  },
-  "req_valutazione_necessita": {
-   "codice": 1,
-   "motivo": "⚠️ 63 degli 82 riscontri sono 'presidio', che nei passi letti e' il presidio territoriale di monitoraggio, non il presidio sociosanitario. Restano 2 infermieri e 1 triage, non verificati come collocati nelle aree di emergenza. Nessuna SVEI, su un piano del 2024 e quindi successivo di cinque anni al DPCM che la introduce.",
-   "citazioni": []
-  }
- },
- "formati": {
-  "fmt_lis": "assente",
-  "fmt_sottotitoli": "assente",
-  "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente",
-  "fmt_braille": "assente",
-  "fmt_lingua_straniera": "prescritto",
-  "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "Zero formati accessibili su otto. I 4 riscontri di 'sirena' non sono stati verificati come formato di allerta e non sono codificati: su Napoli la stessa parola era un toponimo."
- },
- "tipi_disabilita": {
-  "tipo_motoria": 0,
-  "tipo_uditiva": 0,
-  "tipo_visiva": 0,
-  "tipo_intellettiva": 0,
-  "tipo_sanitaria": 0,
-  "tipi_ulteriori": [
-   "persone con ridotta autonomia (disabili, anziani, bambini)"
+  "confidenza": "media",
+  "da_riaprire": [
+    "req_dati",
+    "req_coordinamento",
+    "ob_applicabilita_misure"
   ],
-  "note": "Nessun tipo nominato. L'unico riscontro di 'deambulazione' e uno di 'salvavita' non sono stati verificati come riferiti a persone. L'unica categoria usata e' 'non autosufficienti'. ⚠️ RICONTROLLO 25/10: il piano usa la categoria aggregata «persone con ridotta autonomia, ovvero disabili, anziani, bambini» e le da' PRIORITA' nell'allontanamento. Resta vero che nessuno dei cinque tipi e' distinto -- la categoria accorpa tre condizioni diversissime -- ma il piano non e' muto sulla popolazione come la sonda vecchia faceva sembrare."
- },
- "lessico_datato": {
-  "presente": "no",
-  "termini": []
- },
- "orientamento_misure": "assistenziale",
- "testo_da_template": "no",
- "misure_rinviate": {
-  "si_no": "no",
-  "citazione": ""
- },
- "confidenza": "media",
- "ostacoli_tecnici": "nessuno",
- "note": "Il caso MODALE del pilota, e per questo utile: un piano del 2024, grande (418 pagine), tecnicamente competente e operativo su tutto cio' che non riguarda le persone con specifiche necessita' -- comunicazione 2, formazione 2, alloggi 2, misure 2 -- e a zero o a uno su tutto cio' che le riguarda: nessun tipo di disabilita' nominato, nessun formato accessibile, nessuna rete di supporto, nessun dato, nessun presidio di valutazione. Non e' un piano scritto male: e' un piano scritto per una popolazione indifferenziata. Se i 76 somigliano ad Avellino, il risultato della Fase 2 e' questo profilo, e i casi come La Spezia e Ascoli Piceno sono l'eccezione da spiegare. CONFIDENZA media: copertura della sonda 56%, e i due terzi del testo vengono dall'OCR, con i margini di errore che l'OCR porta.",
- "pop_disabilita": {
-  "riscontri": 122,
-  "pagine": 85,
-  "termini": "vulnerabil* (45), minor* (26), anzian* (14), fragil* (12), disabil* (8), non autosufficien* (5), persone con ridotta autonomia (2), ridotta autonomia (2)"
- },
- "ricontrollo_25_10": "⚠️ Record riletto il 25/10/2026 sul dossier RIGENERATO dopo i difetti 40 (la sonda non cercava `disabil*`, `specifiche necessita`, `fragil*`, `inclusiv*`, `anzian*`, `vulnerabil*`) e 41 (il mojibake contato come testo). ESITO: nessun codice cambia. Le evidenze nuove sono reali -- questo record riporta ora il conteggio in `pop_disabilita` -- ma nei passi riletti riguardano il NOMINARE la popolazione, non misure che i codici non avessero gia' colto. E' lo stesso esito della verifica di robustezza della Fase 1, dove su una sessione intera una sola cella era cambiata: lo strumento era difettoso e i codici reggevano, perche' poggiavano su passi letti nel contesto e non su conteggi.",
- "reperto_aggiunto_dal_ricontrollo": {
-  "titolo": "Il piano dichiara che la propria capacita' di ricovero coperta e' INSUFFICIENTE",
-  "citazione": {
-   "pagina": 64,
-   "file": "Avellino_2024_01_ElaboratoAParteGenerale",
-   "testo": "Queste strutture risultano necessarie per quelle fasce di popolazione piu' vulnerabile {con fragilita', disabilita', anziani, minori, ecc.} e andranno integrate immediatamente nel piano al fine di potenziare la risposta e far fronte all'esigenza in caso di evento calamitoso. Cosi' facendo si potra' adeguare la capacita' di ricovero coperta che al momento risulta insufficiente"
-  },
-  "perche_conta": "⚠️ Trovato solo il 25/10 col lessico corretto: la sonda vecchia non cercava `disabil*` e questo passo era invisibile. E' il secondo caso del corpus, dopo Cremona, di piano che DICHIARA una propria lacuna -- e qui la lacuna riguarda proprio le strutture per le fasce vulnerabili, dichiarate «necessarie» e la capacita' coperta «insufficiente». Non alza `ob_sistemazione_alloggiativa`, perche' «andranno integrate» e' un rinvio (F1), ma e' un reperto forte: il comune sa che non basta e lo scrive.",
-  "secondo_passo": {
-   "pagina": 15,
-   "file": "Avellino_2024_02_ElaboratoBLineamentiDellaPianificazione",
-   "testo": "le misure di salvaguardia consistono nell'allontanamento della popolazione dalla zona di pericolo, con priorita' per le persone con ridotta autonomia, ovvero disabili, anziani, bambini"
-  }
- }
+  "ostacoli_tecnici": "OCR rumoroso: il corpus e' costituito da scansioni con testo OCR (caratteri sostituiti, parole spezzate); le citazioni sono copiate come estratte, con gli errori dell'OCR. Elaborati A-B, 6 volumi di rischio, appendice e allegati.",
+  "note": "Piano di aggiornamento 2024 della Regione Campania (D.G.R. 146/2013, L.R. 12/2017): l'Elaborato B ricalca le linee guida regionali. Lessico: «portatori di handicap», «inabili/fragili», «categorie deboli», «ridotta autonomia», «disabili» (datato: «portatori di handicap», Elaborato B p.9 e Rischio sismico p.11). Formati: nessuno; App e sirene sono canali generici (il piano parla di una App «da realizzare»). tipo_motoria 1 (ridotta autonomia: priorita' di allontanamento), tipo_sanitaria 1 (cure salvavita); uditiva/visiva/intellettiva 0. REPERTI: il piano prevede in pianificazione un elenco nominativo dei cittadini che necessitano supporto con livello di autonomia (non conforme al §2.2) e un censimento della popolazione con Anagrafe e tributi: non conservati. La composizione del coordinamento (4 componenti su 5) e' nominata al deontico: e' il caso in cui il conteggio alto non fa il codice."
 }

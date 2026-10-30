@@ -1,73 +1,222 @@
 {
- "id_comune": "043023",
  "comune": "Macerata",
- "regione": "Marche",
- "piano_anno": "2021",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
-
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "livello_documento": "comunale",
- "pagine_totali": 453,
- "pagine_comunali": 451,
- "pagine_provinciali": 2,
- "n_file": 11,
- "pagine_intercettate_sonda": 170,
- "acquisizione": "recupero_manuale",
- "nota_acquisizione": "⚠️ Macerata era `robots_blocco` con 13 file enumerati e nulla acquisito. Il recupero manuale ne ha portati 11. ⚠️ E' il QUINTO capoluogo marchigiano, e completa il quasi-esperimento regionale: con Fermo (2022) e Pesaro (2023) forma il gruppo PRE le linee guida regionali sulla disabilita' di giugno 2024, contro Ancona e Ascoli Piceno (entrambi 2025) che le seguono.",
- "codificatore": "Opus 5 (primo codificatore)",
- "data_codifica": "2026-10-25",
- "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
-
- "reperto_principale": {
-  "titolo": "«Individua la dislocazione della popolazione con ridotta autonomia», con due uffici responsabili",
-  "citazione": {"pagina": 161, "file": "Macerata_2021_01_0RelazioneGeneralePianoDiProtezioneCivile", "testo": "Verifica, se necessario, il censimento della popolazione presente nelle aree a rischio eventualmente con strumenti informatici. Individua la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini). Responsabile della funzione Sanita', Assistenza sociale e Veterinaria. Ufficio Anagrafe. Responsabile della funzione Assistenza alla popolazione e comunicazione ai cittadini"},
-  "perche_conta": "E' una misura con DUE soggetti nominati -- la funzione sociosanitaria e l'Ufficio Anagrafe -- e un oggetto preciso: non «censire le persone» ma «individuarne la DISLOCAZIONE», che e' cio' che serve al soccorso e che il §2.2 del decreto nomina fra le finalita' («conoscere la localizzazione della persona con disabilita' motoria»). Compare due volte, in due procedure di fase diverse.",
-  "cautela": "⚠️ Non e' accertato se la dislocazione sia individuata in ordinario o al momento dell'evento: la frase sta in un elenco di compiti operativi di fase. Se fosse ordinaria si porrebbe lo stesso problema di conformita' al §2.2 che ha Agrigento. Si dichiara e non si decide."
- },
-
+ "codificatore": "Sonnet, ricodifica v0.4, lotto 1",
+ "data_codifica": "2026-10-30",
+ "codebook_versione": "0.4",
  "obiettivi": {
-  "ob_accessibilita_informazioni": {"codice": 1, "motivo": "Nove riscontri, cinque dei quali il titolo «norme di comportamento» e quattro 'accessibilita' non verificati come riferiti all'informazione. Zero formati accessibili su otto.", "citazioni": []},
-  "ob_applicabilita_misure": {"codice": 2, "motivo": "110 riscontri su 77 pagine, il valore piu' alto dei 18 nuovi, con le persone non autosufficienti nominate NOVE volte dentro procedure. Non 3: nessun tempo, risorsa o indicatore dedicato.", "citazioni": []},
-  "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "64 riscontri con ricovero (25), accoglienza (18), aree di accoglienza (8), tendopoli (7). Non 3: nessun attributo di accessibilita' su nessuna struttura.", "citazioni": []},
-  "ob_continuita_terapeutica": {"codice": 2, "motivo": "Nove riscontri con apparecchiature (5) e ossigenoterapia: la dipendenza da apparecchi e' una condizione di pianificazione, non un accenno. Non 3: nessuna procedura con responsabile o tempi.", "citazioni": []}
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Due oggetti (6.6a): accessibilita' dei contenuti del piano = 0 (nessun riscontro); informazione alla popolazione = misura estesa e in indicativo presente (sito, social, Alert System con chiamata vocale, SMS, megafoni: p. 200-201) che pero' non nomina le persone con specifiche necessita' (Test A) e non prevede alcun formato accessibile. Minimo dei due = 1.",
+   "citazioni": [
+    {
+     "pagina": 200,
+     "testo": "Il Comune di Macerata dirama notizie, informazioni ed avvisi mediante l’apposita sezione del proprio sito internet istituzionale.",
+     "file": "Relazione generale (file 01)"
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Passano i quattro test (6.3): A) 'persone non autosufficienti', 'pazienti gravi', 'popolazione con ridotta autonomia' sono nominate nella stessa cella di procedura; B) il soggetto e' il Responsabile della Funzione Sanita', Assistenza sociale e Veterinaria (ruolo individuato, con Ufficio Anagrafe e Funzione 9 in preallarme); C) la procedura per fase ha due passi collegati e il mezzo (individuazione tramite indicazioni ASL delle abitazioni -> attivazione dei volontari per il trasporto -> verifica delle strutture ricettive per i trasferimenti); D) verbi all'indicativo presente. Non e' 3: nessun termine, risorsa dedicata, indicatore ne' allegato attuativo compilato. Dubbio fra 1 e 2 perche' i passi stanno in una tabella di procedura per fase (6.3: 'un compito enunciato in una riga dentro una tabella di funzione' non basta): R9 imporrebbe 1, qui scelto 2 perche' i passi si concatenano fra soggetti diversi; in da_riaprire.",
+   "citazioni": [
+    {
+     "pagina": 165,
+     "testo": "Individua, tramite indicazioni delle A.S.L., le abitazioni a rischio in cui sono presenti persone non autosufficienti",
+     "file": "Relazione generale (file 01)"
+    },
+    {
+     "pagina": 165,
+     "testo": "Attiva i volontari necessari per il trasporto di persone non autosufficienti",
+     "file": "Relazione generale (file 01)"
+    },
+    {
+     "pagina": 165,
+     "testo": "Verifica la disponibilità delle strutture deputate ad accogliere i pazienti in trasferimento",
+     "file": "Relazione generale (file 01)"
+    },
+    {
+     "pagina": 161,
+     "testo": "Individua la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini)",
+     "file": "Relazione generale (file 01)"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato in un compito concatenato ('situazioni particolarmente disagiate ... diversamente abili, anziani' -> 'trasferimento in idonee strutture di accoglienza', scenario neve; 'strutture deputate ad accogliere i pazienti in trasferimento', scenario idrogeologico) ma 'idonee strutture' non e' definito: nessuna caratteristica di accessibilita', nessun alloggio privo di barriere (Test C non passato); registro 'in caso di necessita''.",
+   "citazioni": [
+    {
+     "pagina": 178,
+     "testo": "Provvede a tenere sotto controllo le situazioni particolarmente disagiate che in caso di neve possono aggravarsi quali, diversamente abili, anziani, persone residenti in strutture di emergenza o abitazioni isolate e persone senza fissa dimora",
+     "file": "Relazione generale (file 01)"
+    },
+    {
+     "pagina": 178,
+     "testo": "Provvede in caso di necessità al loro trasferimento in idonee strutture di accoglienza",
+     "file": "Relazione generale (file 01)"
+    },
+    {
+     "pagina": 165,
+     "testo": "Verifica la disponibilità delle strutture deputate ad accogliere i pazienti in trasferimento",
+     "file": "Relazione generale (file 01)"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Il gruppo con terapie e' nominato (pazienti con patologie particolari 'es. dializzati' negli elenchi della Funzione 2; 'apparecchiature mediche (es. ossigenoterapia)' fra le criticita' del black-out; 'predisporre se necessario un servizio farmaceutico per l'emergenza') ma nessuna misura di continuita' o ripristino di protocolli terapeutici: Test A/C non passati.",
+   "citazioni": [
+    {
+     "pagina": 31,
+     "testo": "predispone e aggiorna gli elenchi della popolazione con particolari problematiche ed esigenze: le persone disabili e/o non autosufficienti, pazienti con patologie particolari (es. dializzati);",
+     "file": "Relazione generale (file 01)"
+    },
+    {
+     "pagina": 128,
+     "testo": "interruzione del funzionamento di apparecchiature mediche (es. ossigenoterapia);",
+     "file": "Relazione generale (file 01)"
+    }
+   ]
+  }
  },
-
  "requisiti": {
-  "req_coordinamento": {"codice": 2, "componenti_decreto_nominate": ["servizio_sanitario_territoriale", "servizi_sociali"], "motivo": "COC con 65 riscontri e la funzione «Sanita', Assistenza sociale e Veterinaria» nominata per nome con compiti propri, piu' l'Ufficio Anagrafe come soggetto operativo. Due componenti su cinque: nessuna associazione di rappresentanza, nessun MMG o pediatra, nessun coordinamento locale nel senso del §2.1.2.", "citazioni": []},
-  "req_reti_supporto": {"codice": 0, "motivo": "Tutti e dieci i riscontri di 'prossimita' sono geografici. Zero documentato su 453 pagine.", "citazioni": []},
-  "req_dati": {"codice": 2, "motivo": "Vedi reperto_principale: individuazione della dislocazione della popolazione con ridotta autonomia, con due uffici responsabili, piu' il censimento della popolazione nelle aree a rischio con strumenti informatici. Soggetto e procedura. ⚠️ Non 3: nessuna cadenza di aggiornamento, nessuna distinzione aggregato/personale, e il 'forma aggregata' che la sonda segnala e' il solito falso positivo delle funzioni attivate in forma aggregata.", "citazioni": [{"pagina": 161, "file": "Macerata_2021_01_0RelazioneGeneralePianoDiProtezioneCivile", "testo": "Individua la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini)"}]},
-  "req_censimento_risorse": {"codice": 1, "motivo": "Quattro riscontri su 24 termini: due case di riposo, un alloggio provvisorio, un 'campeggi' probabilmente consiglio al cittadino. Su 453 pagine e' quasi nulla, e nessuna delle tre categorie del §2.3 e' censita nella forma richiesta.", "citazioni": []},
-  "req_informazione_sul_piano": {"codice": 2, "motivo": "23 riscontri con scuole (10), segnaletica (6), sito istituzionale (3), app e sito web. Non 3: nessun riferimento all'accessibilita' della pubblicazione ne' alle Linee guida che il §2.4 richiama.", "citazioni": []},
-  "req_piano_comunicazione": {"codice": 2, "motivo": "49 riscontri, i piu' articolati del lotto: allertamento (25), informazione alla popolazione (10), social, informazione preventiva, sms, ufficio e addetto stampa, e un CONTACT CENTER, che il §3.2 del decreto nomina fra i servizi per l'ascolto dei cittadini. Non 3: nessun documento specifico.", "citazioni": []},
-  "req_formazione_esercitazioni": {"codice": 2, "motivo": "33 riscontri, il valore piu' alto dei 18 nuovi: formazione (17), esercitazioni (7+3), addestramento (4), corsi di formazione, sensibilizzazione. ⚠️ Nessun passo la collega alle persone con disabilita': F3 non soddisfatto, e il 2 vale per la pianificazione formativa.", "citazioni": []},
-  "req_valutazione_necessita": {"codice": 1, "motivo": "18 riscontri e nessuno qualificato: nove 'presidio' (sul corpus territoriale od ospedaliero), otto 'aree di accoglienza', un infermiere. Nessuna SVEI benche' il piano sia del 2021 e il DPCM del 2019, nessun presidio sociosanitario collocato, nessun assistente sociale.", "citazioni": []}
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "Nessun coordinamento locale del 2.1.2. La Funzione 2 'Sanita', Assistenza sociale e Veterinaria' (referente 'preferibilmente' del Servizio Sanitario Locale) ha compiti pertinenti (elenchi di disabili/non autosufficienti, assistenza alle persone non autosufficienti): 6.6d -> 1. Nessuna componente nominata come membro di un coordinamento (Test C massimo 1); ASUR Area Vasta 3, Croce Rossa e Croce Verde sono enti allertati, non membri.",
+   "citazioni": [
+    {
+     "pagina": 31,
+     "testo": "predispone e aggiorna gli elenchi della popolazione con particolari problematiche ed esigenze: le persone disabili e/o non autosufficienti, pazienti con patologie particolari (es. dializzati);",
+     "file": "Relazione generale (file 01)"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 1,
+   "motivo": "Nessuna rete di supporto per quartiere/ambito del 2.1.3. Misura affine: la Funzione 2 'individua, tramite indicazioni delle ASL, le abitazioni a rischio in cui sono presenti persone non autosufficienti' e 'attiva i volontari' per il trasporto; ma e' una procedura di allarme per scenario, non una rete costituita con composizione, e la costituzione della rete e' assente (Test C: la composizione e' la procedura). Il gruppo e' nominato.",
+   "citazioni": [
+    {
+     "pagina": 165,
+     "testo": "Individua, tramite indicazioni delle A.S.L., le abitazioni a rischio in cui sono presenti persone non autosufficienti",
+     "file": "Relazione generale (file 01)"
+    },
+    {
+     "pagina": 165,
+     "testo": "Attiva i volontari necessari per il trasporto di persone non autosufficienti",
+     "file": "Relazione generale (file 01)"
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "I meccanismi sono elenchi e censimenti nominativi in fase ordinaria ('elenchi della popolazione con particolari problematiche ed esigenze: le persone disabili e/o non autosufficienti, pazienti ... dializzati'; censimento 'con particolare attenzione ai disabili' con l'Anagrafe): trattamento nominativo in pianificazione, non conforme al 2.2, che non concorre (6.6c) -> 1. Nessun conteggio aggregato per tipologia e nessuna auto segnalazione. REPERTO: elenchi nominativi in pianificazione.",
+   "citazioni": [
+    {
+     "pagina": 31,
+     "testo": "predispone e aggiorna gli elenchi della popolazione con particolari problematiche ed esigenze: le persone disabili e/o non autosufficienti, pazienti con patologie particolari (es. dializzati);",
+     "file": "Relazione generale (file 01)"
+    },
+    {
+     "pagina": 38,
+     "testo": "aggiornamento periodico del censimento della popolazione presente nei vari settori in cui è diviso il territorio comunale in collaborazione con gli Uffici competenti del Comune (Anagrafe) e con particolare attenzione al censimento delle persone anziane, ai disabili, alle persone non autosufficienti ",
+     "file": "Relazione generale (file 01)"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Inventari che non sono la ricognizione prescritta (squalificante 6.3): 'censimento e gestione di posti letto e ricoveri in strutture sanitarie', elenco delle strutture rilevanti con 'ospiti non autosufficienti', censimento delle strutture ricettive per disponibilita' di alloggio, '7 pulmini disabili' nell'elenco delle associazioni di volontariato (senza capacita' ne' personale). Nessun dato su strutture a elevata intensita' di sostegno ne' su alloggi privi di barriere.",
+   "citazioni": [
+    {
+     "pagina": 31,
+     "testo": "censimento e gestione di posti letto e ricoveri in strutture sanitarie;",
+     "file": "Relazione generale (file 01)"
+    },
+    {
+     "pagina": 38,
+     "testo": "raccolta e aggiornamento dei dati relativi alle strutture ricettive ed ai servizi di ristorazione",
+     "file": "Relazione generale (file 01)"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 1,
+   "motivo": "Il piano prevede una pagina dedicata sul sito con il Piano di Emergenza e l'opuscolo informativo ('saranno attivati', futuro senza termine) e descrive la sezione web esistente, ma senza nominare le persone con specifiche necessita' (Test A) ne' l'accessibilita' della pubblicazione (formato, alternativa testuale).",
+   "citazioni": [
+    {
+     "pagina": 39,
+     "testo": "opuscolo informativo sulla Protezione civile con indicazione delle aree di attesa, dei comportamenti da tenere nei diversi scenari di rischio;",
+     "file": "Relazione generale (file 01)"
+    },
+    {
+     "pagina": 39,
+     "testo": "istituzione di una pagina dedicata alla Protezione Civil e all’ interno del sito istituzionale del Comune di Macerata, all’ interno della pagina saranno disponibili il Piano di Emergenza ed altri materiali utili alla formazione del cittadino",
+     "file": "Relazione generale (file 01)"
+    }
+   ]
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "Il par. 7.3 'Metodi informativi' e la Funzione 9 descrivono la comunicazione in dettaglio (sito, social, SMS, app, Alert System con chiamata vocale, megafoni, stampa) con soggetto e indicativo presente, ma e' un paragrafo e non un documento dedicato, e non contiene nulla per le persone con specifiche necessita' (6.6f: 1 per il Test A).",
+   "citazioni": [
+    {
+     "pagina": 201,
+     "testo": "Malgrado la grande pluralita’ di strumenti di informazione a disposizione del Comune di Macerata, per quanto riguarda le comunicazioni urgenti in fase di gestione emergenziale resta valido il sistema di divulgazione tramite megafoni.",
+     "file": "Relazione generale (file 01)"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 1,
+   "motivo": "L'unico riferimento e' la competenza del Servizio di 'periodiche esercitazione per gli operatori di Protezione Civile e per la popolazione' (p. 24) e la 'formazione da sviluppare in periodo ordinario' (Funzione 9): generico, senza persone con specifiche necessita' ne' formazione sui temi del decreto (Test A).",
+   "citazioni": [
+    {
+     "pagina": 24,
+     "testo": "l’organizzazione di periodiche esercitazione per gli operatori di Protezione Civile e per la popolazione;",
+     "file": "Relazione generale (file 01)"
+    }
+   ]
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "La Funzione 2 invia personale sanitario nelle Aree di Ricovero per l'allestimento dei Posti Medici Avanzati e 'assicura l'assistenza sanitaria e psicologica agli evacuati' (p. 31, 195): presidio sanitario nelle aree di emergenza ma non valutazione sistematica delle priorita' di sostegno con infermieri/assistenti sociali, ne' SVEI; il gruppo non e' nominato (Test A).",
+   "citazioni": [
+    {
+     "pagina": 31,
+     "testo": "invia personale sanitario, in coordinamento con le Funzioni Volontariato e Materiali e mezzi nelle Aree di Ricovero e nelle eventuali strutture di ricovero per l’allestimento dei Posti Medici Avanzati PMA;",
+     "file": "Relazione generale (file 01)"
+    },
+    {
+     "pagina": 195,
+     "testo": "Assicura l’assistenza sanitaria e psicologica agli evacuati Coordina l’assistenza sanitaria presso le aree di attesa e di accoglienza",
+     "file": "Relazione generale (file 01)"
+    }
+   ]
+  }
  },
-
+ "componenti_decreto_nominate": 0,
  "formati": {
-  "fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente", "fmt_braille": "assente",
-  "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "Zero su otto, su 453 pagine. ⚠️ Macerata e' il comune con il piu' alto numero di riscontri su `pop_disabilita` dei 18 nuovi -- 69 -- e zero canali: il divario fra nominare la popolazione e darle un mezzo per ricevere l'informazione e' qui al massimo del corpus."
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
  },
-
  "tipi_disabilita": {
-  "tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0,
-  "tipo_intellettiva": 0, "tipo_sanitaria": 1,
-  "tipi_ulteriori": ["popolazione con ridotta autonomia (anziani, disabili, bambini)"],
-  "note": "⚠️ Quattro tipi su cinque a zero e il quinto a 1, su un piano che nomina la popolazione 69 volte. La categoria operativa e' una sola e la definisce il piano stesso: «popolazione con ridotta autonomia (anziani, disabili, bambini)», che accorpa tre condizioni diversissime sotto l'unico attributo dell'autonomia ridotta. E' coerente col Metodo Augustus e incompatibile con la tassonomia del decreto, e vale come reperto sul MODO di vedere la popolazione, non come assenza di attenzione."
+  "tipo_motoria": 0,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 1
  },
-
- "lessico_datato": {"presente": "no", "termini": []},
-
- "orientamento_misure": "assistenziale",
- "testo_da_template": "parziale",
- "template_comuni_condivisi": [],
- "misure_rinviate": {"si_no": "no", "citazione": ""},
-
  "confidenza": "media",
+ "da_riaprire": [
+  "ob_applicabilita_misure",
+  "req_reti_supporto"
+ ],
  "ostacoli_tecnici": "nessuno",
- "note": "⚠️ QUINTO MARCHIGIANO, e il quasi-esperimento regionale e' ora completo su cinque casi. Gruppo PRE le linee guida di giugno 2024: Macerata (2021), Fermo (2022), Pesaro (2023) -- tutti e tre con ZERO formati accessibili e nessuna formazione sui tipi di disabilita'. Gruppo POST: Ancona e Ascoli Piceno (2025) -- che hanno i formati nominati e, Ascoli, un piano di formazione articolato per tipo. Il contrasto regge su cinque casi, e dice che le linee guida regionali hanno aggiunto lo strato COMUNICATIVO e FORMATIVO, non quello operativo: Macerata e' operativa quanto i due post-2025 su coordinamento, dati, comunicazione e formazione. CONFIDENZA MEDIA: copertura della sonda 38% su 453 pagine, la piu' bassa del lotto."
+ "note": "Corpus di 11 file (453 pagine): Relazione generale (219 pp.) con la tabella delle procedure per scenario e per fase, e allegati (popolazione, dighe, strutture rilevanti, aree, modulistica, contatti, schede tecniche delle aree, associazioni). Documento firmato con Giunta 2021/92 del 31-03-2021: pre-decreto e pre-DGR Marche 942/2024; il nome del file riporta '2026'. Il caso e' il solo del lotto in cui un obiettivo (applicabilita' delle misure) supera il test C, grazie alle procedure per fase che concatenano piu' soggetti attorno a 'persone non autosufficienti'. Lessico datato presente ('inabili' p. 31, 'diversamente abili' p. 178 e 203). componenti_decreto_nominate=0: non esiste un coordinamento locale. tipo_sanitaria=1 (dializzati, ossigenoterapia), gli altri tipi 0 (il gruppo e' nominato in modo generico: disabili, non autosufficienti, ridotta autonomia). fmt_*: nessun formato accessibile; l'Alert System usa chiamate vocali per tutta la rete fissa, non un canale per persone cieche o sorde. Allegati non letti per intero (schede tecniche delle aree con indirizzi: non aperte). REPERTO: elenchi nominativi di persone disabili/non autosufficienti/dializzati mantenuti dalla Funzione 2 (non aperti)."
 }

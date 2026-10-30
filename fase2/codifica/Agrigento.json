@@ -1,85 +1,175 @@
 {
- "id_comune": "084001",
  "comune": "Agrigento",
- "regione": "Sicilia",
- "piano_anno": "2022",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
-
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "pagine_totali": 95,
- "n_file": 1,
- "pagine_intercettate_sonda": 71,
- "acquisizione": "recupero_manuale",
- "codificatore": "Opus 5 (primo codificatore)",
- "data_codifica": "2026-10-25",
- "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
-
- "reperto_principale": {
-  "titolo": "Il req_dati piu' operativo del corpus, e il piu' chiaramente NON conforme al decreto",
-  "descrizione": "Il piano attribuisce a una funzione il compito di «Predispone, ed aggiorna annualmente l'elenco delle persone con handicap, gravi patologie e anziani privi di nucleo familiare e predispone i protocolli di assistenza», e in emergenza di «Gestisce ed aggiorna in tempo reale» quello stesso elenco. Esiste inoltre una «banca dati riservata» consultabile dal funzionario preposto.",
-  "perche_conta": "⚠️ Sul piano operativo e' il massimo che il corpus offra: soggetto responsabile, procedura, cadenza di aggiornamento ordinaria E in emergenza, e protocolli di assistenza collegati. Sul piano della conformita' al decreto e' il contrario: il §2.2 prescrive che in fase di PIANIFICAZIONE si usino «dati meramente numerici e non anagrafici e formule generiche», e che i dati personali possano essere integrati «in una eventuale fase emergenziale». Qui l'elenco nominativo e' tenuto e aggiornato IN ORDINARIO, con cadenza annuale.",
-  "non_e_la_trappola_del_7": "Il §7 elenca fra i falsi positivi l'«elenco nominativo allegato SENZA procedura d'uso, aggiornamento e protezione». Qui e' il caso opposto: la procedura c'e', l'aggiornamento c'e' e la riservatezza e' dichiarata. Non e' un adempimento formale, e' una misura effettiva che contraddice il decreto. ⚠️ Il piano e' del 2022 e precede il decreto di tre anni: non e' un'inadempienza, e' una PRATICA che il decreto del 2025 viene a disciplinare. E' esattamente il materiale che la domanda di ricerca cerca -- quanto di cio' che l'atto ha reso esplicito era gia' presente, e in quale forma.",
-  "nota_etica": "⚠️ Nessun elenco e' stato aperto, cercato o riprodotto, e il documento non ne contiene uno: cita una «banca dati riservata» che sta altrove. Si cita la PROCEDURA, mai le persone."
- },
-
+ "codificatore": "Sonnet, ricodifica v0.4, lotto 1",
+ "data_codifica": "2026-10-30",
+ "codebook_versione": "0.4",
  "obiettivi": {
-  "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Un solo riscontro su 7 termini, 'comportamenti corretti'. Nessun formato accessibile, nessun riferimento all'accessibilita' dell'informazione o della pubblicazione. Zero documentato: la sonda ha battuto tutte le 95 pagine.", "citazioni": []},
-  "ob_applicabilita_misure": {"codice": 2, "motivo": "71 riscontri, con le persone non autosufficienti nominate due volte dentro procedure di funzione, e i protocolli di assistenza collegati all'elenco. Non 3: nessun tempo, indicatore o risorsa dedicata alle misure di tutela.", "citazioni": [{"pagina": 32, "file": "Agrigento_2022_01_GC2562022", "testo": "Predispone, ed aggiorna annualmente l'elenco delle persone con handicap, gravi patologie e anziani privi di nucleo familiare e predispone i protocolli di assistenza"}]},
-  "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "37 riscontri: aree di ricovero attivate con assistenza dichiarata (alloggio, alimentazione, servizi), tendopoli, posti letto, case di riposo e strutture alberghiere censite. Non 3: nessun attributo di accessibilita' su nessuna struttura.", "citazioni": [{"pagina": 32, "file": "Agrigento_2022_01_GC2562022", "testo": "Attiva le aree di ricovero, garantendo l'assistenza alla popolazione rimasta senza tetto o soggetta ad altre difficolta': alloggio, alimentazione, servizi"}]},
-  "ob_continuita_terapeutica": {"codice": 1, "motivo": "Due riscontri di 'farmaci' e la menzione delle 'gravi patologie' nell'elenco. I protocolli di assistenza sono nominati ma non descritti: nessuna procedura di continuita' terapeutica, nessuna apparecchiatura elettromedicale.", "citazioni": []}
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Due oggetti (6.6a): accessibilita' del piano = 0; informazione alla popolazione = misura generica (Funzione 12 con referente 'Portavoce del Sindaco', protocolli di informazione preventiva) che non nomina le persone con specifiche necessita' (Test A). Un oggetto 0 e uno >= 1 -> 1.",
+   "citazioni": [
+    {
+     "pagina": 33,
+     "testo": "Elabora i protocolli per l’informazione preventiva alla popolazione soggetta a rischio, con particolare cura all’impatto psicologico."
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato come destinatario (p. 28, 41, 43) con soggetto di funzione, ma Test C non passato: il compito e' 'enunciato in una riga dentro una tabella di funzione' ('predisponendo le relative procedure per l'assistenza e l'evacuazione') e la procedura non e' nel piano; il solo passo operativo a fasi (p. 74) parla di 'soggetti a rischio' senza nominare le specifiche necessita' (Test A, scarto annotato). In dubbio fra 1 e 2: R9.",
+   "citazioni": [
+    {
+     "pagina": 28,
+     "testo": "Acquisisce ed aggiorna con cadenza annuale, gli elenchi delle persone affette da handicap, gravi patologie, anziani privi di nucleo familiare predisponendo le relative procedure per l’assistenza e l’evacuazione."
+    },
+    {
+     "pagina": 41,
+     "testo": "verifica la presenza degli inabili nell’area a rischio e si assicura che vengano messi in sicurezza."
+    },
+    {
+     "pagina": 41,
+     "testo": "provvede al ricovero e all’assistenza degli invalidi e degli anziani."
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Aree di ricovero e centri di accoglienza generici (p. 21, 32); 'ricovero e assistenza degli invalidi e degli anziani' e' un compito di una riga nella tabella di funzione (Test C), senza caratteristiche di accessibilita' ne' alloggi privi di barriere.",
+   "citazioni": [
+    {
+     "pagina": 41,
+     "testo": "provvede al ricovero e all’assistenza degli invalidi e degli anziani."
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Unica traccia: l'E.P.E. (psico-sociale) 'dovranno avere accesso ad appropriati servizi di sostegno psicosociale ... per permettere loro una continuazione terapeutica' per chi sviluppa disturbi psichici: registro deontico (Test D), nessuna procedura (Test C); nulla su farmaci salvavita o elettromedicali per persone con specifiche necessita'.",
+   "citazioni": [
+    {
+     "pagina": 16,
+     "testo": "Gli individui che sviluppano disordini psicologici e psichiatrici (inclusi i disturbi da stress post traumatico), dovranno avere accesso ad appropriati servizi di sostegno psicosociale presenti sul territorio per permettere loro una continuazione terapeutica."
+    }
+   ]
+  }
  },
-
  "requisiti": {
   "req_coordinamento": {
-   "codice": 2,
-   "componenti_decreto_nominate": ["servizio_sanitario_territoriale", "servizi_sociali"],
-   "motivo": "COC articolato per funzioni, con la Funzione 2 'Sanita', assistenza sociale e veterinaria' nominata per nome e con compiti di coordinamento espliciti verso le altre funzioni. 18 riscontri di 'assistenza sociale'. Due componenti su cinque: nessuna associazione di rappresentanza, nessun MMG o pediatra, nessun coordinamento locale nel senso del §2.1.2.",
-   "citazioni": [{"pagina": 32, "file": "Agrigento_2022_01_GC2562022", "testo": "Si coordina con le seguenti Funzioni: - 2 - Sanita', assistenza sociale e veterinaria; - 3 - Volontariato; - 4 - Materiali e mezzi - 7 - Strutture operative locali e viabilita'"}]
+   "codice": 1,
+   "motivo": "Nessun coordinamento locale costituito ai sensi del 2.1.2; la Funzione 2 'Sanita' - Assistenza sociale - Veterinaria' del metodo Augustus ha un compito pertinente (elenchi e procedure per persone con handicap): 6.6d -> 1. Composizione del coordinamento assente, quindi Test C non passato.",
+   "citazioni": [
+    {
+     "pagina": 28,
+     "testo": "Acquisisce ed aggiorna con cadenza annuale, gli elenchi delle persone affette da handicap, gravi patologie, anziani privi di nucleo familiare predisponendo le relative procedure per l’assistenza e l’evacuazione."
+    }
+   ]
   },
   "req_reti_supporto": {
    "codice": 1,
-   "motivo": "Un solo riscontro sostanziale, e notevole: un'equipe psicosociale che deve promuovere «il ripristino delle reti di supporto sociale preesistenti o la creazione di reti alternative». E' la nozione del §2.1.3 -- l'infrastruttura sociale -- ma collocata nel POST-evento come obiettivo di un'equipe, non istituita in pianificazione. Gli altri 11 riscontri di 'prossimita' sono geografici.",
-   "citazioni": [{"pagina": 17, "file": "Agrigento_2022_01_GC2562022", "testo": "l'equipe svolge quindi non solo attivita' rivolte al sostegno della popolazione ma anche funzioni volte a promuovere il ripristino delle reti di supporto sociale preesistenti o la creazioni di reti alternative per il rafforzamento delle risorse locali e le strategie di solidarieta' presenti all'interno delle comunita'"}]
+   "motivo": "Nessuna rete di supporto del 2.1.3. Unica misura affine: nella scheda caldo, Funzione 2 con ASP e Volontariato 'monitoraggio/sorveglianza e assistenza' dei 'soggetti a rischio' (p. 74), ma il gruppo e' definito altrove (p. 71, anziani e non autosufficienti) e non e' una rete organizzata per quartiere/ambito: Test A (scarto annotato) e C non passati.",
+   "citazioni": [
+    {
+     "pagina": 74,
+     "testo": "In collaborazione con l’A.S.P . intensifica l’attività di sorveglianza e assistenza presso i soggetti a rischio ed allerta i centri di accoglienza."
+    },
+    {
+     "pagina": 74,
+     "testo": "Dispone al bisogno, l’invio delle persone a rischio nei centri di accoglienza."
+    }
+   ]
   },
   "req_dati": {
-   "codice": 3,
-   "motivo": "Vedi reperto_principale. Soggetto responsabile, procedura, cadenza di aggiornamento annuale in ordinario e in tempo reale in emergenza, banca dati riservata, protocolli di assistenza collegati: tutti gli elementi che il §6 chiede per il codice 3. ⚠️ E CONTEMPORANEAMENTE in contrasto col §2.2 del decreto, che vuole dati aggregati in pianificazione. Il codice misura la forza della misura, non la sua conformita': la non conformita' va nel campo `conformita_art_2_2` e nei risultati, non in un codice abbassato, altrimenti si confonderebbero due cose diverse.",
+   "codice": 1,
+   "motivo": "L'unico meccanismo e' un elenco nominativo delle persone con handicap/gravi patologie/anziani, aggiornato annualmente e usato gia' in pianificazione ('banca dati riservata'): trattamento non conforme al 2.2, che non concorre (6.6c) -> 1. Nessun dato aggregato ne' auto segnalazione. REPERTO: elenco nominativo in fase di pianificazione.",
    "citazioni": [
-    {"pagina": 32, "file": "Agrigento_2022_01_GC2562022", "testo": "Predispone, ed aggiorna annualmente l'elenco delle persone con handicap, gravi patologie e anziani privi di nucleo familiare e predispone i protocolli di assistenza"},
-    {"pagina": 43, "file": "Agrigento_2022_01_GC2562022", "testo": "Accede alla banca dati riservata contenente l'elenco delle persone residenti nell'area interessata dal fenomeno ed affette da handicap, gravi patologie e anziani privi di nucleo familiari"},
-    {"pagina": 44, "file": "Agrigento_2022_01_GC2562022", "testo": "Gestisce ed aggiorna in tempo reale l'elenco delle persone affette da handicap, gravi patologie e anziani privi di nucleo familiare, attuando i protocolli di assistenza"}
-   ],
-   "conformita_art_2_2": "NON CONFORME: elenco nominativo tenuto e aggiornato in fase di pianificazione (cadenza annuale), dove il §2.2 prescrive dati numerici non anagrafici. La riservatezza della banca dati e' dichiarata, quindi la tutela c'e'; e' la FASE che non torna. ⚠️ Piano del 2022, anteriore al decreto di tre anni."
+    {
+     "pagina": 28,
+     "testo": "Acquisisce ed aggiorna con cadenza annuale, gli elenchi delle persone affette da handicap, gravi patologie, anziani privi di nucleo familiare predisponendo le relative procedure per l’assistenza e l’evacuazione."
+    },
+    {
+     "pagina": 43,
+     "testo": "Accede alla banca dati riservata contenente l’elenco delle persone residenti nell'area interessata dal fenomeno ed affette da handicap, gravi patologie e anziani privi di nucleo familiari"
+    }
+   ]
   },
-  "req_censimento_risorse": {"codice": 1, "motivo": "Tre riscontri: due case di riposo e una menzione di strutture alberghiere. Nessuna delle tre categorie del §2.3 e' censita nella forma richiesta, e nessun attributo di assenza di barriere. Esiste pero' il censimento semestrale delle risorse per l'assistenza (aziende alimentari e di prima necessita'), che e' ricognizione ma di risorse generali.", "citazioni": [{"pagina": 32, "file": "Agrigento_2022_01_GC2562022", "testo": "na con cadenza semestrale le risorse necessarie per l'assistenza alla popolazione, con particolare riferimento alle aziende produttrici e distributrici di generi alimentari e di prima necessita'"}]},
-  "req_informazione_sul_piano": {"codice": 1, "motivo": "12 riscontri: scuole (7, non verificati come diffusione), segnaletica (4), sito web (1). Nessuna procedura di diffusione del piano, nessun riferimento all'accessibilita' della pubblicazione.", "citazioni": []},
-  "req_piano_comunicazione": {"codice": 2, "motivo": "23 riscontri con informazione alla popolazione (10), allertamento (8), portavoce (2), ufficio stampa e informazione preventiva: la funzione comunicazione esiste e ha compiti. Non 3: nessun documento specifico.", "citazioni": []},
-  "req_formazione_esercitazioni": {"codice": 1, "motivo": "Cinque riscontri in tutto su 95 pagine, e nessuno collega formazione o esercitazioni alle persone con disabilita'. F3 non soddisfatto.", "citazioni": []},
-  "req_valutazione_necessita": {"codice": 2, "motivo": "L'equipe psicosociale e' un presidio di valutazione con obiettivi dichiarati per fase, piu' un infermiere nominato e le aree di accoglienza. E' la sostanza del §4 nella forma del sostegno psicosociale, non della valutazione sociosanitaria: non c'e' SVEI (piano del 2022, il DPCM e' del 2019) ne' assistenti sociali collocati nelle aree. R9: 2 e non 3.", "citazioni": [{"pagina": 17, "file": "Agrigento_2022_01_GC2562022", "testo": "L'equipe, in rapporto alle varie fasi dell'intervento ed agli specifici bisogni emergenti, deve poter: consentire la realizzazione delle manovre prioritarie per la sopravvivenza fisica dei destinatari dell'intervento e provvedere alla tutela della salu[te]"}]}
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Inventario che non e' la ricognizione prescritta (squalificante 6.3): 'ricettivita' delle strutture alberghiere' senza riferimento a barriere architettoniche e elenco di case di cura/di riposo fra gli 'edifici sensibili'; nulla su strutture a elevata intensita' di sostegno ne' mezzi accessibili.",
+   "citazioni": [
+    {
+     "pagina": 32,
+     "testo": "Aggiorna annualmente i dati relativi alla ricettività delle strutture alberghiere."
+    },
+    {
+     "pagina": 86,
+     "testo": "EDIFICI SENSIBILI CASE DI CURA"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 1,
+   "motivo": "Obiettivo 4: la popolazione deve conoscere il piano, ma in registro deontico ('E’ fondamentale che la popolazione conosca preventivamente...') e senza nominare le persone con specifiche necessita' ne' accessibilita' della pubblicazione (Test A, D).",
+   "citazioni": [
+    {
+     "pagina": 24,
+     "testo": "E’ fondamentale che la popolazione conosca preventivamente: le caratteristiche del rischio che insiste sul proprio territorio; il piano comunale di emergenza; i comportamenti da assumere, prima, durante e dopo l’evento"
+    }
+   ]
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "Paragrafo di comunicazione generica (Funzione 12, comunicati stampa per fase, p. 74) senza nulla per le persone con specifiche necessita' (6.6f -> 1 per il Test A); nessun documento dedicato.",
+   "citazioni": [
+    {
+     "pagina": 74,
+     "testo": "Predispone e dirama comunicati stampa con i quali informare la popolazione sui possibili rischi e sulle misure precauzionali da adottare."
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 1,
+   "motivo": "Programma scuole con incontri e prove di evacuazione (p. 56) ed esercitazioni con la Soprintendenza (p. 32): misure generiche, nessuna formazione sui temi della disabilita' ne' esercitazione con persone con disabilita' (Test A); 'predisporra'' e' futuro senza termine (Test D).",
+   "citazioni": [
+    {
+     "pagina": 56,
+     "testo": "Il Responsabile della Protezione Civile Comunale , predisporrà un programma didattico, da illustrare nelle scuole del territorio comunale"
+    }
+   ]
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "Presidio fisso di pronto soccorso e assistenza nei centri di ricovero (p. 41) e 'individua le esigenze della popolazione': presidio sanitario ma non valutazione sistematica delle priorita' di sostegno con infermieri/assistenti sociali; il gruppo ('invalidi e anziani') e' nominato nella stessa pagina ma in altra voce (Test A/C non passati).",
+   "citazioni": [
+    {
+     "pagina": 41,
+     "testo": "Garantisce un presidio fisso di pronto soccorso ed assistenza all’interno dei centri di ricovero."
+    }
+   ]
+  }
  },
-
- "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente", "note": "Zero su otto, su 95 pagine interamente battute dalla sonda. E' uno zero documentato."},
-
+ "componenti_decreto_nominate": 0,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
  "tipi_disabilita": {
-  "tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0, "tipo_intellettiva": 1, "tipo_sanitaria": 1,
-  "tipi_ulteriori": ["persone con gravi patologie", "anziani privi di nucleo familiare"],
-  "note": "⚠️ Il profilo e' istruttivo: il piano ha la misura piu' forte del corpus sui DATI e non distingue un solo tipo di disabilita'. La categoria che usa e' una sola e amministrativa -- «persone con handicap, gravi patologie e anziani privi di nucleo familiare» -- cioe' chi ha diritto all'assistenza, non chi ha quali esigenze. tipo_intellettiva e' 1 su due riscontri di 'psichica'; tipo_sanitaria 1 sulle gravi patologie. «anziani privi di nucleo familiare» e' una categoria ulteriore notevole: individua l'ISOLAMENTO come fattore, che il decreto non nomina e che la premessa invita a cercare in loco."
+  "tipo_motoria": 0,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 1,
+  "tipo_sanitaria": 1
  },
-
- "lessico_datato": {
-  "presente": "si",
-  "termini": ["handicap (persone con handicap, affette da handicap)"],
-  "citazione": "l'elenco delle persone con handicap, gravi patologie e anziani privi di nucleo familiare",
-  "avvertenza": "Non e' un nome proprio di ente ne' un istituto giuridico: e' il lessico con cui il piano del 2022 nomina le persone, ricorrente in quattro passi. Il §7.3 non si applica."
- },
-
- "orientamento_misure": "assistenziale",
- "testo_da_template": "no",
- "misure_rinviate": {"si_no": "no", "citazione": ""},
-
- "confidenza": "alta",
+ "confidenza": "media",
+ "da_riaprire": [
+  "ob_applicabilita_misure",
+  "req_reti_supporto"
+ ],
  "ostacoli_tecnici": "nessuno",
- "note": "Primo dei 18 comuni acquisiti col recupero manuale. ⚠️ E' il caso che mostra perche' la Fase 2 non si puo' ridurre a un indice unico: Agrigento ha il req_dati piu' forte del corpus (3) e zero formati accessibili, zero tipi di disabilita' distinti, zero accessibilita' dell'informazione. Un piano che sa ESATTAMENTE chi sono le persone e non ha un solo modo di parlare con loro. Sommato in un indice unico finirebbe a meta' classifica insieme a piani che non fanno ne' l'una ne' l'altra cosa, e il reperto si perderebbe."
+ "note": "Piano 2022 (GC 256/2022) in impianto Augustus classico, 95 pagine, un solo file. Il gruppo e' nominato in forma generica e datata ('handicap', 'inabili', 'invalidi', 'portatori di handicap', 'persone con ridotta autonomia (anziani, disabili, bambini)', p. 24, 41, 46, 51): lessico datato presente. componenti_decreto_nominate=0 perche' non esiste un coordinamento locale del 2.1.2; la Funzione 2 cita 'Funzionario ASP' e 'Assistenza Sociale' ma come funzione ordinaria (quesito aperto: come contare le componenti quando manca l'organismo). tipo_sanitaria=1: 'gravi patologie' nominate con elenchi e protocolli di assistenza senza misura specifica; tipo_intellettiva=1: 'disturbi mentali/psichici' nominati nell'E.P.E. con precedenza deontica (p. 16); motoria/uditiva/visiva=0 (solo 'handicap' indifferenziato). REPERTO: elenchi nominativi di persone con handicap e gravi patologie, aggiornati annualmente da Funzione 2 e Funzione 9 e consultabili in banca dati 'riservata': non aperti, non copiati. Fase 1 registra per questo comune 'attestato_non_pubblicato' ma il file e' presente nel corpus."
 }

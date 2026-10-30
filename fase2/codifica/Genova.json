@@ -1,212 +1,173 @@
 {
- "id_comune": "010025",
- "comune": "Genova",
- "regione": "Liguria",
- "piano_anno": "2026",
- "piano_pre_post_2025": "post",
- "coinvolgimento_disabili_fase1": 2,
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "pagine_totali": 639,
- "n_file": 8,
- "pagine_intercettate_sonda": 424,
- "codificatore": "Opus 5 (primo codificatore), pilota",
- "data_codifica": "2026-10-24",
- "codebook_versione": "FASE2 bozza 0.2 (post-verifica del decreto del 23/10)",
- "reperto_principale": {
-  "titolo": "Recepimento ORGANIZZATIVO del decreto senza NESSUN formato accessibile",
-  "descrizione": "Genova e' il caso di recepimento piu' netto del pilota. Il piano cita il DCD n. 387 del 10 marzo 2025 fra le fonti, ne riassume il contenuto in una scheda dedicata, e ne traduce il §2.1.2 in un compito numerato di una funzione di supporto. Raccoglie le schede SVEI col servizio sanitario. E non prevede LIS, CAA, easy to read, braille, sottotitoli ne' segnale sonoro: zero riscontri su tutti e sei, benche' il §2.2 del decreto nomini espressamente LIS, CAA ed easy to read.",
-  "perche_conta": "E' il profilo OPPOSTO a quello di Ascoli Piceno, che e' ricco di accessibilita' comunicativa e formativa e medio sull'organizzazione. Se il disegno regge su piu' casi, la Fase 2 non misura un unico asse di 'inclusivita'' ma almeno due dimensioni indipendenti: recepimento organizzativo e accessibilita' comunicativa. Da verificare sui 76, ed e' una decisione da prendere prima dell'analisi."
- },
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": 1,
-   "motivo": "I riscontri di accessibilita' riguardano le AREE (criteri di accessibilita', sicurezza e funzionalita' logistica per le aree di ammassamento), cioe' raggiungibilita' viaria: l'avvertenza del §7.6 della Fase 1. L'unico elemento comunicativo e' il Manuale di identita' visiva per la segnaletica, che e' avviato e non concluso.",
-   "citazioni": [
-    {
-     "pagina": 32,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "Il Comune di Genova ha avviato un percorso per la predisposizione di un Manuale di identita' visiva per la segnaletica delle aree di emergenza nel quale definire"
-    }
-   ]
-  },
-  "ob_applicabilita_misure": {
-   "codice": 2,
-   "motivo": "Le funzioni di supporto hanno compiti numerati che nominano esplicitamente la popolazione con specifiche necessita' e il relativo scenario di rischio.",
-   "citazioni": [
-    {
-     "pagina": 49,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "10 - Organizza l'assistenza alla popolazione con specifiche necessita' in relazione allo specifico scenario di rischio previsto o in atto"
-    }
-   ]
-  },
-  "ob_sistemazione_alloggiativa": {
-   "codice": 2,
-   "motivo": "Strutture alberghiere CONVENZIONATE con l'amministrazione per l'accoglienza, piu' aree di attesa e ricovero con scheda dedicata. La convenzione e' un elemento operativo forte. Non 3: nessun requisito di assenza di barriere architettoniche su quelle strutture, che e' cio' che il §2.3 richiede.",
-   "citazioni": [
-    {
-     "pagina": 80,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "le attivita' preparatorie e l'eventuale allontanamento delle persone dalle zone di pericolo e la loro accoglienza al sicuro presso strutture alberghiere convenzionate con la Civica Amministrazione"
-    }
-   ]
-  },
-  "ob_continuita_terapeutica": {
-   "codice": 1,
-   "motivo": "Previsto l'accesso al servizio farmaceutico d'urgenza, congiuntamente col servizio sanitario locale: e' un presidio farmaceutico, non la continuita' di protocolli terapeutici ne' il funzionamento di apparecchiature elettromedicali. I due riscontri su farmaci e apparecchiature sono consigli di comportamento al cittadino in caso di neve.",
-   "citazioni": [
-    {
-     "pagina": 48,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "Predispone, congiuntamente con il servizio sanitario locale, le procedure necessarie ad affrontare le varie tipologie di rischio con effetti sulla salute, gli interventi sanitari e l'accesso al servizio farmaceutico d'urgenza"
-    }
-   ]
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": 2,
-   "componenti_decreto_nominate": [
-    "servizio_sanitario_territoriale",
-    "servizi_sociali",
-    "enti_terzo_settore"
-   ],
-   "motivo": "Il passo decisivo e' la traduzione del §2.1.2 in un compito numerato e attribuito: non un principio ma una consegna. Il Responsabile ASL e' nominato per nome di funzione, con il richiamo al DPCM 7 gennaio 2019. ⚠️ Non 3 perche' il piano ASSICURA LA COSTITUZIONE del coordinamento: al momento del piano il coordinamento non risulta ancora costituito, e non ci sono tempi ne' composizione nominativa. E le associazioni di rappresentanza delle persone con disabilita' non sono nominate fra le componenti.",
-   "citazioni": [
-    {
-     "pagina": 49,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "6 - Assicura la costituzione di un coordinamento locale per la pianificazione e la risposta all'emergenza in relazione all'assistenza alla popolazione con specifiche necessita'"
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Due oggetti (§6.6a). Contenuti del piano: nessun riferimento all'accessibilita' del piano (la Relazione parla di Geoportale e AgID per i dati, p.27-28) = 0. Informazioni alla popolazione: solo il canale mirato 'Gruppo 3' (chiamata vocale per le abitazioni con un abitante con disabilita'), che e' una consegna mirata ma non un formato accessibile (nessuna LIS, sottotitoli, braille, easy to read) = al piu' 1. Un oggetto a 0 e uno >= 1 -> 1.",
+      "citazioni": [
+        {
+          "pagina": 38,
+          "testo": "Gruppo 3 a rischio allagamento con locali interrati, seminterrati e piano strada in cui almeno n.1 abitante con disabilità",
+          "file": "02_"
+        }
+      ]
     },
-    {
-     "pagina": 67,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "il Responsabile della ASL come indicato nel D.P.C.M. 7 gennaio 2019 Impiego dei medici delle Aziende Sanitarie Locali nei Centri Operativi Comunali ed intercomunali, degli infermieri ASL per l'assistenza alla popolazione e la scheda SVEI"
-    }
-   ]
-  },
-  "req_reti_supporto": {
-   "codice": 1,
-   "motivo": "I 15 riscontri sono in gran parte geografici (eventi sismici 'in prossimita' del territorio comunale'). Resta un passo sostanziale: i contatti attivi con portatori di interesse territoriali, fra cui gli amministratori condominiali, che e' l'ambito di prossimita' del §2.1.3 in embrione. Nessuna rete formalizzata, nessuna procedura.",
-   "citazioni": [
-    {
-     "pagina": 71,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "sono attivi contatti con diverse categorie di portatori di interesse territoriali (ad esempio commercianti, amministratori condominiali, responsabili della sicurezza, cittadini stranieri), che a vario titolo possono partecip[are]"
-    }
-   ]
-  },
-  "req_dati": {
-   "codice": 3,
-   "motivo": "Il requisito piu' forte di Genova e, sul governo del dato, il piu' forte del pilota. C'e' una sezione dedicata con i principi del Codice dell'Amministrazione Digitale e le Linee guida AgID, il principio once-only, unicita' del dato, aggiornamento continuo, interoperabilita', backup e disaster recovery, e l'aggiornamento e' ATTRIBUITO alle Funzioni di Supporto del COC. Soggetto, procedura e procedura di aggiornamento: codice 3.",
-   "citazioni": [
-    {
-     "pagina": 27,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "L'aggiornamento delle banche dati a scopo di protezione civile e' effettuato dalle Funzioni di Supporto del COC, ciascuna per gli ambiti di propria competenza"
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Rischio idrogeologico/allagamento: il Gruppo 3 (abitazioni con un abitante con disabilita') riceve una chiamata vocale con istruzione di non pernottare in casa (Direzione Protezione Civile), e l'elenco dei non risposti passa ad Anpas e Volontari Gruppo Genova: due passi collegati con soggetti individuati, imperativo/infinito operativo di flow chart. Vale solo per questo rischio; negli altri schemi (nivologico, incendi, sismico) non c'e' nulla. Dubbio con 1: il registro e' l'infinito delle flow chart, non l'indicativo (vedi nota); l'identificazione degli abitanti con disabilita' non e' descritta.",
+      "citazioni": [
+        {
+          "pagina": 38,
+          "testo": "Gruppo 3 a rischio allagamento con locali interrati, seminterrati e piano strada in cui almeno n.1 abitante con disabilità",
+          "file": "02_"
+        },
+        {
+          "pagina": 102,
+          "testo": "Attivare la procedura chiamate vocali Alert System per tutti e tre i Gruppi e fornire ad Anpas e ai Volontari Gruppo Genova rispettivamente l’elenco dei NON RISPOSTI Gruppo 3 e Gruppo 2",
+          "file": "02_"
+        },
+        {
+          "pagina": 49,
+          "testo": "Organizza l’assistenza alla popolazione con specifiche necessità in relazione allo specifico scenario di rischio previsto o in atto.",
+          "file": "01_"
+        }
+      ]
     },
-    {
-     "pagina": 126,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "non devono essere create copie autonome della medesima informazione quando questa e' gia' disponibile presso l'ufficio competente e puo' essere condivisa attraverso strumenti digitali di interoperabilita' (principio AgID once-only)"
+    "ob_sistemazione_alloggiativa": {
+      "codice": "nr",
+      "motivo": "§6.2 prima riga: il piano nomina un documento non acquisito il cui titolo copre il requisito: 'Le schede delle aree di attesa e ricovero ... sono riportate in allegato ai POI dei singoli Municipi'. Nel testo letto la Funzione 6 e 7 prevedono strutture ricettive alternative per la popolazione in generale, senza riferimento alle persone con specifiche necessita'.",
+      "citazioni": [
+        {
+          "pagina": 31,
+          "testo": "Le schede delle aree di attesa e ricovero così individuate sono riportate in allegato ai POI dei singoli Municipi",
+          "file": "01_"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 0,
+      "motivo": "Piano letto (Relazione e Piano operativo): nessun riferimento a continuita' o ripristino di protocolli terapeutici o riabilitativi, farmaci salvavita, apparecchiature elettromedicali; 'farmacie' compare solo come categoria di elementi esposti E4 (p.21). Confidenza ridotta: i POI dei Municipi non sono acquisiti ma il loro titolo non copre questo requisito.",
+      "citazioni": []
     }
-   ],
-   "avvertenza": "⚠️ Il governo del dato e' di livello alto ma NON risulta la distinzione che il §2.2 del decreto prescrive, cioe' dato aggregato in pianificazione e dato personale solo in emergenza. Il piano parla di unicita', interoperabilita' e sicurezza, che e' un'altra cosa. La distinzione resta NON ACCERTATA, non negativa."
   },
-  "req_censimento_risorse": {
-   "codice": 2,
-   "motivo": "Delle tre categorie del §2.3 due hanno un riscontro operativo: strutture alberghiere convenzionate e mezzi idonei al trasporto. Manca l'attributo di accessibilita' su entrambe e manca la capacita' di accoglienza per alta intensita' di sostegno nelle strutture sociosanitarie (un solo riscontro, 'case di riposo'). R9: 2 e non 3.",
-   "citazioni": [
-    {
-     "pagina": 80,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "strutture alberghiere convenzionate con la Civica Amministrazione"
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Test C (§6.6d): la Funzione 7 'Assicura la costituzione di un coordinamento locale ... con specifiche necessita'' riprende il testo del §2.1.2 del decreto in una riga di tabella di funzione, senza composizione (nessuna delle cinque componenti nominata come membro), convocazione o fase: nominato, non operativo.",
+      "citazioni": [
+        {
+          "pagina": 49,
+          "testo": "Assicura la costituzione di un coordinamento locale per la pianificazione e la risposta all’emergenza in relazione all’assistenza alla popolazione con specifiche necessità.",
+          "file": "01_"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "Piano letto: nessuna rete di supporto per persone con specifiche necessita' ne' reti di prossimita' in senso proprio ('prossimita'' e 'vicinato' hanno solo senso geografico e commerciale).",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "Esiste un meccanismo implicito (il Gruppo 3 delle chiamate vocali, su utenze con consenso alle comunicazioni di pubblica utilita') ma il piano non dice come si individuano gli abitanti con disabilita', ne' distingue dati aggregati e personali ne' prevede auto segnalazione: gruppo nominato, procedura assente (Test C).",
+      "citazioni": [
+        {
+          "pagina": 37,
+          "testo": "ABITANTI IN ZONA ESONDABILE A” (ROSSA) CON CONSENSO ALLE COMUNICAZIONI DI PUBBLICA UTILITA’",
+          "file": "02_"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Test A: la Funzione 7 prevede l'individuazione di strutture ricettive alternative alle aree di ricovero e la verifica delle disponibilita', ma per la popolazione in generale; nessuna categoria del §2.3 (strutture a elevata intensita' di sostegno, alloggi privi di barriere, mezzi accessibili) e' nominata con le persone con specifiche necessita'. Inventario, non la ricognizione prescritta (§6.3).",
+      "citazioni": [
+        {
+          "pagina": 49,
+          "testo": "Garantisce l’individuazione di strutture ricettive per l’accoglienza della popolazione, alternative alle aree di ricovero di protezione civile.",
+          "file": "01_"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Test A: campagne informative periodiche e Geoportale pubblico, senza alcun riferimento alle persone con specifiche necessita' ne' a formati accessibili (§6.1: massimo 1).",
+      "citazioni": [
+        {
+          "pagina": 71,
+          "testo": "La Protezione Civile del Comune di Genova provvede infatti, da diversi anni, alla realizzazione di periodiche campagne informative sui rischi presenti nel territorio comunale dirette alla popolazione",
+          "file": "01_"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 2,
+      "motivo": "Paragrafo operativo per il solo rischio idrogeologico: il Gruppo 3 riceve una chiamata vocale mirata (Direzione Protezione Civile) e i non risposti vengono girati ai volontari. Passa i quattro test con la riserva del registro (infinito di flow chart). Non e' un documento dedicato (no 3) e non copre la comunicazione in ordinario ne' altri rischi: dubbio con 1.",
+      "citazioni": [
+        {
+          "pagina": 38,
+          "testo": "Gruppo 3 a rischio allagamento con locali interrati, seminterrati e piano strada in cui almeno n.1 abitante con disabilità",
+          "file": "02_"
+        },
+        {
+          "pagina": 102,
+          "testo": "Attivare la procedura chiamate vocali Alert System per tutti e tre i Gruppi e fornire ad Anpas e ai Volontari Gruppo Genova rispettivamente l’elenco dei NON RISPOSTI Gruppo 3 e Gruppo 2",
+          "file": "02_"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 1,
+      "motivo": "Test A: formazione ed esercitazioni sono trattate al §6.3 della Relazione per personale, volontari e popolazione, senza alcun riferimento alla disabilita' o a persone con specifiche necessita' come tema, formatori o partecipanti (§6.1: massimo 1).",
+      "citazioni": [
+        {
+          "pagina": 72,
+          "testo": "Le attività di formazione sono rivolte a:",
+          "file": "01_"
+        }
+      ]
+    },
+    "req_valutazione_necessita": {
+      "codice": 1,
+      "motivo": "Test C: la raccolta delle schede SVEI e' un compito di una riga nella tabella della Funzione 7, con rinvio al D.P.C.M. 7 gennaio 2019 (documento non nel piano): nominato, non operativo. Nessun presidio di infermieri/assistenti sociali nelle aree di emergenza. Dubbio con 2 per via del mezzo nominato (la scheda), vedi nota sul conflitto fra 'compito in una riga' e 'passo piu' mezzo' del §6.3.",
+      "citazioni": [
+        {
+          "pagina": 48,
+          "testo": "Collabora con il servizio sanitario locale alla raccolta delle schede SVEI per la valutazione delle esigenze immediate della popolazione con disabilità o specifiche necessità24.",
+          "file": "01_"
+        }
+      ]
     }
-   ]
   },
-  "req_informazione_sul_piano": {
-   "codice": 2,
-   "motivo": "Sito istituzionale, procedure dedicate per le scuole (comprese le Scuole Vespertine), segnaletica e un Manuale di identita' visiva in corso. ⚠️ I tre riscontri di AgID NON valgono per questo requisito: riguardano il governo del dato (CAD, once-only, cloud qualificato), non l'accessibilita' della pubblicazione, che e' cio' che il §2.4 del decreto richiama con le Linee guida del 10/1/2020 e la legge 4/2004. Falso positivo da mettere in lista nera.",
-   "citazioni": [
-    {
-     "pagina": 32,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "cartellonistica, da definirsi, ove non gia' realizzata, anche sulla base di indicazioni operative del Dipartimento della protezione civile. Il Comune di Genova ha avviato un percorso per la predisposizione di un Manuale di identita' visiva per la segnaletica delle aree di emergenza"
-    }
-   ]
+  "componenti_decreto_nominate": 0,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
   },
-  "req_piano_comunicazione": {
-   "codice": 3,
-   "motivo": "232 riscontri su 148 pagine, e qui i numeri corrispondono al contenuto: allertamento, sms, numero verde, Ufficio Comunicazione con postazioni dedicate in sala COC, richiamo alla direttiva IT-Alert, e procedure numerate passo per passo con gruppi di destinatari e conferme di lettura. Procedura, soggetto e risorsa: codice 3.",
-   "citazioni": [
-    {
-     "pagina": 134,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "4. Informare mediante invio e-mail i seguenti gruppi mail: dell'avvenuta emanazione dello stato di allertamento (allegare Messaggio di Allerta REGIONALE) dell'avvenuta convocazione del COC (indicare luogo, data e ora) 4.1 Direttori Municipi (cocmunicipi): con conferma di lettura"
-    }
-   ]
+  "tipi_disabilita": {
+    "tipo_motoria": 0,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 0
   },
-  "req_formazione_esercitazioni": {
-   "codice": 2,
-   "motivo": "Esiste un paragrafo 6.3 Formazione nell'indice e 88 riscontri, con addestramento ed esercitazioni. ⚠️ Nessuno dei passi letti collega la formazione o le esercitazioni alle persone con disabilita', ne' come partecipanti ne' come formatrici: F3 non e' soddisfatto. Codice 2 come pianificazione formativa, non come formazione inclusiva.",
-   "citazioni": [
-    {
-     "pagina": 11,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "6.2. Pianificazione di protezione civile [...] 6.3. Formazione"
-    }
-   ]
-  },
-  "req_valutazione_necessita": {
-   "codice": 2,
-   "motivo": "La raccolta delle schede SVEI e' un compito numerato e attribuito, congiunto col servizio sanitario locale, e il piano include una scheda che riassume il DPCM 2019. Non 3: non risulta il PRESIDIO sociosanitario NELLE AREE DI EMERGENZA che il §4 del decreto chiede, con infermieri ASL e assistenti sociali collocati. Gli 85 riscontri di 'presidio' sono il Presidio Territoriale, che e' una funzione di monitoraggio del territorio e non un presidio sanitario: falso positivo da mettere in lista nera.",
-   "citazioni": [
-    {
-     "pagina": 48,
-     "file": "Genova_2026_01_Relazione",
-     "testo": "4 - Collabora con il servizio sanitario locale alla raccolta delle schede SVEI per la valutazione delle esigenze immediate della popolazione con disabilita' o specifiche necessita'"
-    }
-   ]
-  }
- },
- "formati": {
-  "fmt_lis": "assente",
-  "fmt_sottotitoli": "assente",
-  "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente",
-  "fmt_braille": "assente",
-  "fmt_lingua_straniera": "prescritto",
-  "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "⚠️ Il reperto centrale su Genova. Un piano del 2026, posteriore al decreto, che il decreto cita e recepisce sul piano organizzativo, e che non prevede NESSUN formato accessibile: zero riscontri su LIS, CAA, easy to read, braille, sottotitoli e segnale sonoro. Il §2.2 del decreto li nomina espressamente. fmt_lingua_straniera e' 'prescritto' sul solo riscontro dei 'cittadini stranieri' fra i portatori di interesse, che e' debole. fmt_pittogrammi scende ad 'assente': i tre riscontri di 'simboli' sono i simboli neri dei bollettini meteo."
- },
- "tipi_disabilita": {
-  "tipo_motoria": 0,
-  "tipo_uditiva": 0,
-  "tipo_visiva": 0,
-  "tipo_intellettiva": 1,
-  "tipo_sanitaria": 0,
-  "tipi_ulteriori": [],
-  "note": "⚠️ Tre falsi positivi smontati: 'deambulazione' e' la difficolta' di deambulazione delle AUTOVETTURE nell'acqua di ruscellamento; 'visiva' e' il Manuale di identita' VISIVA della segnaletica; 'ossigeno' non riferito a persone. Genova usa la formula del decreto -- 'popolazione con specifiche necessita'' -- e non distingue alcun tipo di disabilita'. E' coerente col profilo: recepisce la cornice organizzativa e non scende alle esigenze specifiche."
- },
- "lessico_datato": {
-  "presente": "no",
-  "termini": []
- },
- "orientamento_misure": "assistenziale",
- "testo_da_template": "no",
- "misure_rinviate": {
-  "si_no": "si",
-  "citazione": "cartellonistica, da definirsi, ove non gia' realizzata"
- },
- "confidenza": "alta",
- "ostacoli_tecnici": "nessuno",
- "note": "Caso del pilota scelto per avere il coinvolgimento piu' alto della Fase 1 (2) e un piano POST-decreto: serviva a vedere la cella 'processo presente' della tabella del §1. Esito: il processo partecipativo si accompagna a un recepimento organizzativo reale e verificabile -- coordinamento locale, SVEI, governo del dato -- e NON a un'accessibilita' comunicativa, che e' a zero su sei formati. Quattro falsi positivi nuovi documentati su questo solo comune: AgID per il governo del dato invece dell'accessibilita', Presidio Territoriale per il presidio sanitario, identita' VISIVA per la disabilita' visiva, e la deambulazione delle autovetture.",
- "pop_disabilita": {
-  "riscontri": 128,
-  "pagine": 113,
-  "termini": "vulnerabil* (60), minor* (30), anzian* (14), specifiche necessita (6), fragil* (6), inclusiv* (5), disabil* (4), portatori di interesse (2)"
- },
- "ricontrollo_25_10": "⚠️ Record riletto il 25/10/2026 sul dossier RIGENERATO dopo i difetti 40 (la sonda non cercava `disabil*`, `specifiche necessita`, `fragil*`, `inclusiv*`, `anzian*`, `vulnerabil*`) e 41 (il mojibake contato come testo). ESITO: nessun codice cambia. Le evidenze nuove sono reali -- questo record riporta ora il conteggio in `pop_disabilita` -- ma nei passi riletti riguardano il NOMINARE la popolazione, non misure che i codici non avessero gia' colto. E' lo stesso esito della verifica di robustezza della Fase 1, dove su una sessione intera una sola cella era cambiata: lo strumento era difettoso e i codici reggevano, perche' poggiavano su passi letti nel contesto e non su conteggi."
+  "confidenza": "media",
+  "da_riaprire": [
+    "ob_applicabilita_misure",
+    "req_piano_comunicazione",
+    "req_valutazione_necessita",
+    "ob_sistemazione_alloggiativa",
+    "ob_continuita_terapeutica"
+  ],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: 8 file, 639 pagine (Relazione generale 179 p., Piano operativo 168 p., sei Schemi operativi per rischio). Il piano 2026 cita il decreto del 10 marzo 2025 fra le fonti (p.4, 40, 87) e ne ricopia due compiti nella Funzione 7 (p.48-49): citare l'atto non basta (§7.1). L'unica misura con un gruppo di persone con disabilita' come destinatario e' il Gruppo 3 delle chiamate vocali del solo rischio idrogeologico (Piano operativo p.38, 102, 110, 114, 116): il registro e' l'infinito operativo delle flow chart ('Attivare', 'fornire'), che il §6.3 Test D non contempla. 'Disabilita'' non e' tipizzata (nessun tipo_*), per questo tipi tutti 0; 'persone con disabilita'' compare nei consigli di comportamento (Schema meteo-idro p.47, 'aiutare anziani e persone con disabilita'': onere sul cittadino, §7.4, non misura del Comune). Lessico: nessun lessico datato rilevato. Non trovati elenchi nominativi. misure_rinviate = no. Gli allegati POI dei Municipi (schede aree) e i dati E4 sono citati e non acquisiti.",
+  "comune": "Genova",
+  "codificatore": "Sonnet, ricodifica v0.4, lotto 3",
+  "data_codifica": "2026-10-30",
+  "codebook_versione": "0.4"
 }

@@ -1,73 +1,172 @@
 {
- "id_comune": "061022",
- "comune": "Caserta",
- "regione": "Campania",
- "piano_anno": "2015",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
-
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "livello_documento": "comunale",
- "pagine_totali": 133,
- "n_file": 1,
- "pagine_intercettate_sonda": 102,
- "acquisizione": "recupero_manuale",
- "nota_acquisizione": "⚠️ Il piano era inaccessibile al nostro protocollo (WAF 403) e il recupero manuale lo ha portato. Le sue 133 pagine erano inoltre una SCANSIONE a zero caratteri: sono leggibili grazie all'OCR del 25/10, che ne ha prodotti 142.771. Senza recupero manuale E senza OCR questo comune sarebbe stato un non-dato.",
- "codificatore": "Opus 5 (primo codificatore)",
- "data_codifica": "2026-10-25",
- "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
-
- "reperto_principale": {
-  "titolo": "Il campo di accessibilita' c'e' nelle schede, e non e' compilato in nessuna",
-  "misura": "24 schede di struttura o area riconosciute (dal campo «Capacita' ricettiva»). 9 hanno il campo «Accessibilita' port[atori] Invalidi», 22 hanno «Servizi igienici». Schede in cui il campo accessibilita' risulta VALORIZZATO: 0 su 9.",
-  "citazione": {"pagina": 111, "file": "Caserta_2015_03_PianoComunalePerLaGestioneDelleEmergenze", "testo": "Caratteristiche dell'area: Altitudine (s.l.m.) Tipologia dell'area Tipologia del Suolo Destinazione d'uso Superficie Coperta SI NO Accessibilita' port. Invalidi Capacita' ricettiva NO evacuati NO posti tenda att. NO posti container att. Strutture a servizio dell'area Tipo struttura Servizi igienici Mensa o Ristorante"},
-  "perche_conta": "⚠️ Da leggere ACCANTO al reperto di Ancona, e insieme dicono piu' di ciascuno da solo. Ancona (2025) PRESCRIVE di mappare le aree con i requisiti di accessibilita' e non ha il campo in nessuna delle 58 schede. Caserta (2015) HA il campo in 9 schede su 24 e non lo compila in nessuna. Due strade opposte -- la prescrizione senza lo strumento, lo strumento senza la rilevazione -- e lo stesso esito: zero aree di cui si sappia se una persona con disabilita' possa usarle. Il problema non e' ignorare il requisito, e' non fare la ricognizione.",
-  "limite_di_questa_misura": "⚠️ Il testo viene da OCR e le caselle di spunta non si OCRizzano bene: «non compilato» potrebbe in parte essere «non riconosciuto». L'OCR cattura le X in altri campi della stessa scheda (si legge «x SI L NO» per la superficie coperta), quindi la lettura e' plausibile, ma la confidenza su questo singolo conteggio e' MEDIA e va dichiarata nel paper."
- },
-
- "obiettivi": {
-  "ob_accessibilita_informazioni": {"codice": 1, "motivo": "Dieci riscontri di 'accessibilita' e nessuno riguarda l'informazione: sono tutti requisiti delle AREE (sicurezza, funzionalita', accessibilita', ampiezza) oppure il campo delle schede. E' l'avvertenza del §7.2 confermata. Zero formati accessibili su otto.", "citazioni": [{"pagina": 95, "file": "Caserta_2015_03_PianoComunalePerLaGestioneDelleEmergenze", "testo": "Ai requisiti di sicurezza, funzionalita' e accessibilita' tali aree dovranno aggiungere anche l'ampiezza"}]},
-  "ob_applicabilita_misure": {"codice": 2, "motivo": "81 riscontri, 73 dei quali 'assistenza alla popolazione': il piano e' costruito attorno a quella funzione. Non 3: nessuna misura differenziata per le persone con specifiche necessita', nessun tempo o indicatore.", "citazioni": []},
-  "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "52 riscontri con ricovero (27) e posti letto (24), e le strutture ricettive censite «in situazione ordinaria». ⚠️ Non 3 proprio per il reperto principale: le strutture sono censite e il loro attributo di accessibilita' non e' rilevato, quindi l'ADEGUATEZZA che il §1 chiede non e' documentata per nessuna.", "citazioni": [{"pagina": 95, "file": "Caserta_2015_03_PianoComunalePerLaGestioneDelleEmergenze", "testo": "esigenze di alloggiamento temporaneo della popolazione sono alberghi, edifici pubblici, strutture potenzialmente ricettive, censite in situazione ordinarie"}]},
-  "ob_continuita_terapeutica": {"codice": 0, "motivo": "Due riscontri non verificati (apparecchiature, terapi*), nessun protocollo, nessun farmaco salvavita, nessuna apparecchiatura elettromedicale riferita a persone. Zero documentato su 133 pagine battute.", "citazioni": []}
- },
-
- "requisiti": {
-  "req_coordinamento": {"codice": 1, "componenti_decreto_nominate": ["servizi_sociali"], "motivo": "Tre riscontri in tutto: due 'C.O.C.' e un 'servizi sociali'. Su un piano di 133 pagine e' un COC nominato, non descritto: nessuna funzione di supporto articolata, nessuna delle altre quattro componenti del §2.1.2.", "citazioni": []},
-  "req_reti_supporto": {"codice": 0, "motivo": "Zero riscontri su 11 termini, su 133 pagine interamente battute. Zero documentato.", "citazioni": []},
-  "req_dati": {"codice": 0, "motivo": "Zero riscontri su 21 termini. Nessun censimento delle persone, nessuna auto segnalazione, nessun riferimento alla protezione dei dati. Zero documentato ed e' notevole su un piano che censisce minuziosamente le strutture.", "citazioni": []},
-  "req_censimento_risorse": {"codice": 1, "motivo": "⚠️ Zero riscontri sui 24 termini del §2.3, e insieme 24 schede di struttura compilate: il censimento delle risorse ESISTE come pratica ma non usa nessuna delle categorie che il decreto richiede. Nessuna struttura sociosanitaria, nessuna capacita' per alta intensita' di sostegno, nessun mezzo accessibile, e l'unico attributo pertinente -- il campo accessibilita' -- non e' compilato. Codice 1: la ricognizione c'e', quella che il §2.3 chiede no.", "citazioni": []},
-  "req_informazione_sul_piano": {"codice": 1, "motivo": "Tre riscontri: due 'scuole' e una 'pubblicazione del piano'. Nessuna procedura di diffusione, nessun riferimento all'accessibilita' della pubblicazione.", "citazioni": []},
-  "req_piano_comunicazione": {"codice": 2, "motivo": "62 riscontri, 59 dei quali 'allertamento': il sistema di allertamento e' il cuore di questo piano e ha procedure. Piu' un numero verde. Non 3: nessun documento specifico, e nessuna attenzione a chi non puo' ricevere un allertamento convenzionale -- zero formati accessibili.", "citazioni": []},
-  "req_formazione_esercitazioni": {"codice": 1, "motivo": "Cinque riscontri su 133 pagine e nessun collegamento alle persone con disabilita'. F3 non soddisfatto.", "citazioni": []},
-  "req_valutazione_necessita": {"codice": 1, "motivo": "Un solo riscontro, 'infermieri'. Nessun presidio sociosanitario nelle aree di emergenza, nessuna SVEI (piano del 2015, anteriore al DPCM 2019), nessun assistente sociale collocato. Enunciato al massimo.", "citazioni": []}
- },
-
- "formati": {
-  "fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente", "fmt_braille": "assente",
-  "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "Zero su otto, su 133 pagine OCRizzate e battute dalla sonda. ⚠️ Pesa particolarmente qui: il piano e' costruito sull'allertamento (59 riscontri) e non prevede un solo canale per chi non sente un allarme sonoro o non legge un messaggio."
- },
-
- "tipi_disabilita": {
-  "tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0,
-  "tipo_intellettiva": 0, "tipo_sanitaria": 0, "tipi_ulteriori": [],
-  "note": "⚠️ Zero su tutti e cinque, e due soli riscontri in tutto il piano su `pop_disabilita`: un 'fragil*' e un 'vulnerabil*'. Caserta e' uno dei tre comuni del corpus che, su un piano INTERO E LETTO, non nomina mai `disabil*`. L'unico luogo in cui la disabilita' compare e' il campo «Accessibilita' port. Invalidi» delle schede -- cioe' in un modulo prestampato, e vuoto."
- },
-
- "lessico_datato": {
-  "presente": "si", "termini": ["Invalidi (nel campo «Accessibilita' port. Invalidi» delle schede)"],
-  "avvertenza": "⚠️ Caso da arbitrare, come il «contrassegno parcheggio invalidi» di Fermo: e' l'intestazione di un campo di un MODULO prestampato, probabilmente di derivazione regionale o del Metodo Augustus, non una scelta lessicale del redattore. Dichiarato con la citazione e segnalato: se il codebook esclude i nomi di istituti e moduli, questo scende a 'no'."
- },
-
- "orientamento_misure": "assistenziale",
- "testo_da_template": "parziale",
- "misure_rinviate": {"si_no": "no", "citazione": ""},
-
- "confidenza": "media",
- "ostacoli_tecnici": "nessuno",
- "note": "Piano del 2015, il piu' vecchio dei 18 nuovi insieme a Enna (2016). Profilo: forte sull'allertamento, minuzioso sul censimento delle STRUTTURE, muto sulle PERSONE -- req_dati a zero documentato, zero tipi di disabilita', zero formati. CONFIDENZA MEDIA per due ragioni dichiarate: il testo viene interamente da OCR, e il conteggio del campo accessibilita' non compilato dipende dal riconoscimento delle caselle di spunta, che l'OCR fa in modo incerto."
+  "comune": "Caserta",
+  "codificatore": "Sonnet, ricodifica v0.4, lotto 2",
+  "data_codifica": "2026-10-30",
+  "codebook_versione": "0.4",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 0,
+      "motivo": "Letto: l'Allegato III (Informazione alla popolazione) prevede assemblee, volantini, cartografia e avvisi con megafoni; non nomina persone con disabilita' ne' formati accessibili, e il piano non e' reso accessibile. Il solo riguardo e' «tenendo in considerazione l'eventuale presenza di persone di lingua straniera» (§6.6e: non e' un formato e non e' disabilita'). Entrambi gli oggetti a 0.",
+      "citazioni": []
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Test A-D: A) «famiglie dei disabili», «persone non autosufficienti», «persone a ridotta mobilita'» sono destinatarie nello stesso passo; B) Funzione di supporto Sanita', assistenza sociale e veterinaria con il suo referente; C) passi collegati: avvisa telefonicamente le famiglie dei disabili da trasferire mettendo a disposizione volontari per i preparativi (preallarme) -> coordina l'evacuazione dei disabili con i volontari (allarme) -> provvede al ritorno a casa; verifica la presenza di persone a ridotta mobilita' e invia personale tecnico qualificato; D) indicativo presente. Limiti: il responsabile della funzione non e' nominato («puo' essere individuato in un funzionario comunale», p.26); nessun mezzo di trasporto accessibile ne' elenco; testo di sezioni in larga parte di template regionale (F2) — il dossier non ha confronto di similarita' tra piani: in da_riaprire. Non 3.",
+      "citazioni": [
+        {
+          "pagina": 67,
+          "testo": "Avvisa telefonicamente le famiglie dei disabili da trasferire fuori dalle aree a rischio, mettendo loro a disposizione dei volontari per gli eventuali preparativi.",
+          "file": "Caserta-relazione-2015-vol-01.pdf"
+        },
+        {
+          "pagina": 11,
+          "testo": "Attiva il piano disastri della A.S.L. Coordina le operazioni di evacuazione dei disabili con i volontari.",
+          "file": "Caserta-relazione-2015-vol-04.pdf"
+        },
+        {
+          "pagina": 35,
+          "testo": "Verifica la presenza di persone a ridotta mobilità o non autosufficienti e, nel caso, i nvia personale tecnico qualificato.",
+          "file": "Caserta-relazione-2015-vol-04.pdf"
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Test C: il piano prevede di individuare in cartografia le «strutture di accoglienza per categorie di popolazione speciali (case di riposo per anziani, centri di riabilitazione, ecc.)» e il Volume 3 elenca tra le attivita' di assistenza l'«alloggiamento dei cittadini le cui abitazioni non sono agibili»: sono voci generiche. Le schede delle aree di ricovero hanno il campo «Accessibilita' port. Invalidi» presente e non compilato (§7.3-bis: il campo che esiste non e' il dato che c'e'). Nessuna misura di sistemazione adeguata per persone con specifiche necessita'.",
+      "citazioni": [
+        {
+          "pagina": 16,
+          "testo": "Individuazione cartografica, riferimenti telefonici di strutture di accoglienza per categorie di popolazione speciali (case di riposo per anziani, centri di riabilitazione, ecc.).",
+          "file": "Caserta-relazione-2015-vol-01.pdf"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Test C/D: il Volume 3 prevede, tra le attivita' da attivare «alcune o tutte», l'«assistenza ai cittadini con esigenze specifiche e/o particolari per motivi di salute, terapie in corso, ridotta mobilita'»: gruppo e tema nominati, ma come voce di un elenco senza soggetto, mezzo o procedura. Il Volume 4 aggiunge solo «Attiva il piano disastri della A.S.L.».",
+      "citazioni": [
+        {
+          "pagina": 14,
+          "testo": "assistenza ai cittadini con esigenze specifiche e/o particolari per motivi di salute, terapie in corso, ridotta mobilità ecc.;",
+          "file": "Caserta-relazione-2015-vol-03.pdf"
+        }
+      ]
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Nessun coordinamento locale ex §2.1.2. La Funzione di supporto Sanita', assistenza sociale e veterinaria ha compiti pertinenti (evacuazione dei disabili, verifica della presenza di persone non autosufficienti): per §6.6d vale 1. componenti_decreto_nominate=0 (ASL e U.S.L. compaiono come enti da contattare, non come membri di un coordinamento).",
+      "citazioni": [
+        {
+          "pagina": 39,
+          "testo": "Coordina l assistenza all evacuazione per le persone non autosufficienti.",
+          "file": "Caserta-relazione-2015-vol-04.pdf"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 1,
+      "motivo": "Le squadre di volontari sanitari presso le abitazioni delle persone non autosufficienti e i volontari messi a disposizione delle famiglie dei disabili sono interventi nell'evento, non una rete di supporto per quartiere/ambito che verifichi condizioni e prime necessita' (§2.1.3). Stesso dubbio di altri piani fra 1 e 2: R9 sceglie 1.",
+      "citazioni": [
+        {
+          "pagina": 58,
+          "testo": "Coordina le squadre di volontari sanitari presso le abitazioni delle persone non autosufficienti.",
+          "file": "Caserta-relazione-2015-vol-04.pdf"
+        }
+      ]
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "Manca la rilevazione aggregata in pianificazione e l'autosegnalazione (§2.2). Il piano prevede un «censimento del numero di persone potenzialmente coinvolte» a evento in corso, «considerando la presenza ... di eventuali allettati, disabili gravi», e la verifica della presenza di persone a ridotta mobilita'; l'avviso telefonico alle «famiglie dei disabili» presuppone un elenco di cui non si dice chi lo detenga ne' come si formi. Gruppo nominato, meccanismo non descritto. Nessun elenco nominativo nel corpus.",
+      "citazioni": [
+        {
+          "pagina": 35,
+          "testo": "effettua un censimento del numero di persone potenzialmente coinvolte, anche al fine di una stima del numero di soccorritori eventualmente necessario, considerando la presenza sul territorio di eventuali allettati, disabili gravi.",
+          "file": "Caserta-relazione-2015-vol-04.pdf"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Squalificante dell'inventario e del modulo vuoto (§6.3): cartografia di strutture di accoglienza per «categorie speciali» e schede di area di ricovero con campo «Accessibilita' port. Invalidi» non compilato; nessuna ricognizione di capacita' per elevata intensita' di sostegno, alloggi privi di barriere o mezzi accessibili.",
+      "citazioni": [
+        {
+          "pagina": 112,
+          "testo": "Accessibilità port,. Invalidi : Capacità ricettiva : LI-I- NO evacuati NO posti tenda att.",
+          "file": "Caserta_2015_03_PianoComunalePerLaGestioneDelleEmergenze1.pdf"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Test A: l'Allegato III prevede assemblee popolari, volantini e cartografia affissa, ma nessuna forma di diffusione rivolta a persone con specifiche necessita' e nessuna pubblicazione accessibile. Il testo e' all'indicativo («vengono esposti», «distribuiscono») e quindi sarebbe misura se il gruppo fosse nominato.",
+      "citazioni": [
+        {
+          "pagina": 87,
+          "testo": "i volontari del Gruppo Comunale distribuiscono alla popolazione periodicamente e durante le assemblee dei volantini divulgativi, nei quali viene spiegato il piano di evacuazione ed i suoi aggiornamenti;",
+          "file": "Caserta-relazione-2015-vol-01.pdf"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "§6.6f e Test A: la fase di preallarme prevede avvisi a mezzo di megafoni e volantini da parte dei responsabili locali del monitoraggio e delle Strutture Operative, senza nulla per persone con specifiche necessita' (nessun canale testuale/SMS per sordi, nessun segnale per ciechi); «lingua straniera» e' un riguardo. Nessun documento di comunicazione dedicato nel corpus.",
+      "citazioni": [
+        {
+          "pagina": 89,
+          "testo": "Per questa fase è sempre previsto il coinvolgimento della popolazione tramite la diramazione di avvisi a mezzo di megafoni e volantini, da parte dei responsabili locali del monitoraggio e delle Strutture Operative.",
+          "file": "Caserta-relazione-2015-vol-01.pdf"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 1,
+      "motivo": "Test A e D: l'Allegato III dichiara che «vengono svolte con cadenza costante delle esercitazioni sul piano di evacuazione, nelle quali e' coinvolta anche la popolazione» e il §5 le impone con deontico («dovranno essere messe in atto»); non nominano persone con disabilita' ne' formazione sul tema. Misura generica: al massimo 1.",
+      "citazioni": [
+        {
+          "pagina": 87,
+          "testo": "vengono svolte con cadenza costante delle esercitazioni sul piano di evacuazione, nelle quali è coinvolta anche la popolazione.",
+          "file": "Caserta-relazione-2015-vol-01.pdf"
+        }
+      ]
+    },
+    "req_valutazione_necessita": {
+      "codice": 1,
+      "motivo": "Test A: il referente della funzione Sanita' dispone un Posto Medico Avanzato nelle aree di attesa e verifica le risorse sanitarie per le aree di ricovero: presidio sanitario generico, non di valutazione delle priorita' di sostegno ne' con assistenti sociali/infermieri ASL. Misura generica: al massimo 1.",
+      "citazioni": [
+        {
+          "pagina": 35,
+          "testo": "In caso di attivazione di area di attesa, dispone l allestimento di un posto medico avanzato – PMA nelle aree di attesa.",
+          "file": "Caserta-relazione-2015-vol-04.pdf"
+        }
+      ]
+    }
+  },
+  "componenti_decreto_nominate": 0,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": 1,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 1
+  },
+  "confidenza": "bassa",
+  "da_riaprire": [
+    "ob_applicabilita_misure",
+    "req_reti_supporto",
+    "req_valutazione_necessita"
+  ],
+  "ostacoli_tecnici": "Tre tavole in mojibake escluse dal dossier (T06, T07, T12 dell'archivio Allegato Zip 8952.99 Kb); la presentazione Terremotocaserta.ppsx non e' stata letta (formato non estratto). Le tavole sono carte tematiche: non sono nominate dall'indice come portatrici dei requisiti, quindi gli zeri valgono come minimi dichiarati (§6.2), non come nr.",
+  "note": "Corpus ora 340 pagine (quattro volumi della Relazione 2015 + scansione OCR delle schede aree). Piano di ottobre 2015, redatto da una societa' esterna sul modello regionale: ampie parti procedurali (F4) hanno la forma di template regionale e il dossier non misura la similarita': confidenza bassa. Lessico datato: «portatori di handicap» (p.21), «disabili», «invalidi» (campo scheda), «non autosufficienti». Formati: nessuno; «lingua straniera» (p.58) e' un riguardo, quindi assente (§6.6e); megafoni/sirena sono allarme generico. tipo_motoria 1 (ridotta mobilita'), tipo_sanitaria 1 (esigenze di salute, terapie in corso, allettati); uditiva/visiva/intellettiva 0. Il Volume 3 e' un testo di scenario sismico in cui le attivita' sono elencate in forma deontica («si rende necessario l'attivazione di alcune o tutte»). REPERTO: i passi sui disabili sono ripetuti in 3 scenari (preallarme, allarme, rientro) quasi identici nei Volumi 1 e 4: non sono tre misure."
 }

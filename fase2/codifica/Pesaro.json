@@ -1,149 +1,168 @@
 {
- "id_comune": "041044",
- "comune": "Pesaro",
- "regione": "Marche",
- "piano_anno": "2023",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "pagine_totali": 169,
- "n_file": 50,
- "pagine_intercettate_sonda": 104,
- "codificatore": "Opus 5 (primo codificatore), pilota",
- "data_codifica": "2026-10-24",
- "codebook_versione": "FASE2 bozza 0.2 (post-verifica del decreto del 23/10)",
- "reperto_principale": {
-  "titolo": "I Posti Medici Avanzati nelle aree di accoglienza sono il presidio del §4, e ci sono prima del decreto",
-  "descrizione": "La Funzione Sanita', Assistenza Sociale e Veterinaria «Predispone ed invia squadre miste (medici, infermieri e volontari) nei Posti Medici Avanzati previsti (aree di accoglienza) per assicurare l'assistenza sanitaria» e «Predispone ed invia i volontari, tramite le indicazioni dell'ASUR, presso le abitazioni di persone non autosufficienti e/o bisognose di assistenza».",
-  "perche_conta": "E' la sostanza del §4 del decreto -- presidi sociosanitari nelle aree di emergenza per la valutazione e il sostegno -- in un piano del 2023 che precede il decreto di due anni. Conferma che il requisito del §4 non e' un'innovazione del 2025 ma la codificazione di una pratica, e questo e' precisamente cio' che la domanda di ricerca chiede: quanto di cio' che l'atto ha reso esplicito era gia' presente."
- },
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": 1,
-   "motivo": "Nove riscontri, sette dei quali sono il titolo 'norme di comportamento'. Due riscontri di accessibilita' non verificati come riferiti all'informazione. Nessun formato accessibile.",
-   "citazioni": []
-  },
-  "ob_applicabilita_misure": {
-   "codice": 2,
-   "motivo": "Misure operative per funzione, con le persone non autosufficienti nominate tre volte e raggiunte a domicilio.",
-   "citazioni": [
-    {
-     "pagina": 83,
-     "file": "Pesaro_2023_01_RelazioneGenerale",
-     "testo": "Predispone ed invia i volontari, tramite le indicazioni dell'ASUR, presso le abitazioni di persone non autosufficienti e/o bisognose di assistenza"
+  "comune": "Pesaro",
+  "codificatore": "Sonnet, ricodifica v0.4, lotto 2",
+  "data_codifica": "2026-10-30",
+  "codebook_versione": "0.4",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 0,
+      "motivo": "Letto: il §9.3 e il §6.4 descrivono l'informazione preventiva (Albo Pretorio, opuscoli alle famiglie, sito web) e in emergenza (Ufficio Stampa del Sindaco) senza nominare persone con specifiche necessita' ne' formati accessibili, e il piano non e' reso accessibile. Entrambi gli oggetti a 0. Limite: gli allegati generali P1-P3 sono solo .p7m e non sono stati letti.",
+      "citazioni": []
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Test A-D con riserva: nei modelli di intervento la funzione Sanita', Assistenza Sociale e Veterinaria «individua, tramite indicazioni delle A.S.L., le abitazioni a rischio in cui sono presenti persone non autosufficienti» e «attiva i volontari necessari per il trasporto di persone non autosufficienti» (A: gruppo; B: Responsabile della Funzione; C: due passi collegati con la fonte ASL; D: indicativo), e coordina le squadre di volontari presso le loro abitazioni; la Relazione aggiunge che la F2 organizza assistenza durante l'allontanamento «con particolare riguardo alle persone con ridotta autonomia (anziani, disabili e bambini)» (riguardo, non procedura). Testo identico a quello di altri piani della stessa regione (stesso template; la similarita' non e' misurata nel dossier). OCR dei modelli rumoroso e 26 file .p7m non apribili: confidenza bassa, in da_riaprire.",
+      "citazioni": [
+        {
+          "pagina": 1,
+          "testo": "Individua, tramite indicazioni delle A.S. L. , le abitazioni a rischio in cui sono presenti persone non autosufficienti - Attiva i volontari necessari per II trasporto di persone non autosufficienti",
+          "file": "N3-Modello-Intervento-pdf.pdf"
+        },
+        {
+          "pagina": 46,
+          "testo": "Il responsabile mantiene i rapporti e coordina le componenti sanitarie locali al fine di organizzare adeguata assistenza durante l’allontanamento preventivo della popolazione, con particolare riguardo alle persone con ridotta autonomia (anziani,disabili e bambini)",
+          "file": "Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf"
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Test C: la funzione Assistenza alla popolazione «distingue tra coloro che necessitano di alloggio presso i centri di accoglienza ... Individua, inoltre, i cittadini in eta' scolastica, i disabili e gli anziani che hanno la residenza nelle zone a rischio»: gruppo nominato come residenti da individuare, senza collegarlo a un alloggio adeguato ne' a strutture accessibili. Le schede delle aree di attesa/accoglienza (P1) sono in .p7m non letto.",
+      "citazioni": [
+        {
+          "pagina": 47,
+          "testo": "Individua, inoltre, i cittadini in età scolastica, i disabili e gli anziani che hanno la residenza nelle zone a rischio.",
+          "file": "Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Test C: nei modelli di intervento la funzione Sanita' individua «le strutture sanitarie a rischio in cui sono presenti pazienti gravi» e «verifica la disponibilita' delle strutture deputate ad accogliere i pazienti in trasferimento»: il gruppo e' nominato e c'e' un trasferimento, ma nessun passo su farmaci, ossigeno o prosecuzione di terapie a domicilio. Incerto fra 0 e 1.",
+      "citazioni": [
+        {
+          "pagina": 1,
+          "testo": "presenti pazienti gravi - Verifica la disponibilità delle strutture deputate ad accogliere i pazienti in trasferimento",
+          "file": "N3-Modello-Intervento-pdf.pdf"
+        }
+      ]
     }
-   ]
   },
-  "ob_sistemazione_alloggiativa": {
-   "codice": 2,
-   "motivo": "Accoglienza con 34 riscontri, ricovero con 10, aree individuate e un alloggio provvisorio. Nessun attributo di accessibilita'.",
-   "citazioni": []
-  },
-  "ob_continuita_terapeutica": {
-   "codice": 1,
-   "motivo": "⚠️ Tutti e cinque i riscontri di ossigen* sono FALSI POSITIVI chimici: l'ossigeno come comburente negli scenari di incendio boschivo e l'ossigeno gas liquefatto nell'inventario Seveso di uno stabilimento. Restano tre riscontri di 'apparecchiature' e uno di terapi*, non verificati come continuita' terapeutica. L'assistenza sanitaria nei Posti Medici Avanzati garantisce un presidio, non la continuita' di protocolli.",
-   "citazioni": []
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": 2,
-   "componenti_decreto_nominate": [
-    "servizio_sanitario_territoriale",
-    "servizi_sociali"
-   ],
-   "motivo": "Funzione Sanita', Assistenza Sociale e Veterinaria con compiti propri e dettagliati, in raccordo con l'ASUR. Due componenti su cinque: nessuna associazione di rappresentanza, nessun MMG o pediatra, nessun terzo settore nominato in questa funzione.",
-   "citazioni": [
-    {
-     "pagina": 83,
-     "file": "Pesaro_2023_01_RelazioneGenerale",
-     "testo": "2. Funzione Sanita', Assistenza Sociale e Veterinaria Predispone ed invia squadre miste (medici, infermieri e volontari) nei Posti Medici Avanzati previsti (aree di accoglienza) per assicurare l'assistenza sanitaria"
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Nessun coordinamento locale ex §2.1.2. Solo la Funzione Sanita', Assistenza Sociale e Veterinaria (§6.6d), con compito pertinente («organizzare adeguata assistenza ... persone con ridotta autonomia») e responsabile; l'allegato P3 «Funzioni Riferimento» e' solo .p7m e non e' stato letto: potrebbe portare composizione e responsabili. componenti_decreto_nominate=0 (ASL come fonte di indicazioni, non come membro).",
+      "citazioni": [
+        {
+          "pagina": 46,
+          "testo": "7.2.2. Funzione Sanità, Assistenza Sociale e Veterinaria Il responsabile mantiene i rapporti e coordina le componenti sanitarie locali al fine di organizzare adeguata assistenza durante l’allontanamento preventivo della popolazione",
+          "file": "Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 1,
+      "motivo": "Le squadre di volontari presso le abitazioni delle persone non autosufficienti sono un compito di funzione nell'evento (Relazione §3.4.5 e modelli), non una rete di prossimita' stabile per quartiere/ambito (§2.1.3).",
+      "citazioni": [
+        {
+          "pagina": 124,
+          "testo": "3.4.5 Assistenza sanitaria e sociale Raccorda le attività delle diverse componenti sanitarie locali. Coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti.",
+          "file": "Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf"
+        }
+      ]
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "Test C: la funzione Assistenza alla popolazione «aggiorna la stima della popolazione residente nelle zone a rischio» (dato aggregato) e «individua ... i disabili e gli anziani che hanno la residenza nelle zone a rischio»: gruppo nominato e verbo all'indicativo, ma non si dice con quale fonte o procedura (non c'e' autosegnalazione ne' fonte ASL/servizi sociali in pianificazione). Nessun elenco nominativo nel corpus.",
+      "citazioni": [
+        {
+          "pagina": 47,
+          "testo": "Il responsabile aggiorna la stima della popolazione residente nelle zone a rischio ... Individua, inoltre, i cittadini in età scolastica, i disabili e gli anziani che hanno la residenza nelle zone a rischio.",
+          "file": "Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Squalificante dell'inventario (§6.3): la funzione Materiali e mezzi «censisce i materiali, attrezzature e mezzi» per garantire il trasporto della popolazione, senza distinguere mezzi accessibili, alloggi senza barriere o strutture sociosanitarie. Le schede AA/AE/ES (aree) e P2/P3 sono solo .p7m non letti.",
+      "citazioni": [
+        {
+          "pagina": 46,
+          "testo": "7.2.4. Funzione Materiali e mezzi Il responsabile censisce i materiali, attrezzature e mezzi, appartenenti ad Enti pubblici, Aziende di servizio, Volontariato e privati presenti sul territorio",
+          "file": "Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Test A: la divulgazione del piano avviene con pubblicazione all'Albo Pretorio, opuscoli inviati alle famiglie e inserimento nel sito web, ma non e' prevista alcuna forma per persone con specifiche necessita' ne' la pubblicazione in formato accessibile.",
+      "citazioni": [
+        {
+          "pagina": 69,
+          "testo": "La stessa redazione del presente Piano e la sua divulgazione presso la popolazione attraverso i mezzi ritenuti più idonei, come la pubblicazione all’Albo Pretorio, la creazione di opuscoli inviati alle famiglie, l’inserimento nel sito web del Comune",
+          "file": "Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "§6.6f e Test A: il §9.3.2 prevede che il Sindaco, con l'Ufficio Stampa, renda edotta la popolazione dell'evento e dei comportamenti («renderà»: futuro, soggetto Sindaco/Ufficio Stampa), senza nulla per persone con specifiche necessita'. Nessun documento di comunicazione dedicato.",
+      "citazioni": [
+        {
+          "pagina": 69,
+          "testo": "In caso di accadimento, il Sindaco renderà edotta la popolazione di quanto avvenuto, delle contromisure assunte e dei comportamenti da adottare",
+          "file": "Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 1,
+      "motivo": "Test A: la §6.8 attribuisce un ruolo fondamentale alle «esercitazioni periodiche congiunte» e le procedure prevedono di organizzare esercitazioni e campagne informative, senza nominare persone con disabilita' ne' prevederne la partecipazione. Misura generica: al massimo 1.",
+      "citazioni": [
+        {
+          "pagina": 44,
+          "testo": "Un ruolo fondamentale rivestono le esercitazioni periodiche congiunte di protezione civile al fine di verificare sia la conoscenza del Piano di Emergenza da parte delle strutture operative e della popolazione",
+          "file": "Pesaro_2023_01_RELAZIONEGENERALERevDIC2022.pdf"
+        }
+      ]
+    },
+    "req_valutazione_necessita": {
+      "codice": 1,
+      "motivo": "Test A: la funzione Sanita' «coordina l'assistenza sanitaria presso le aree di attesa e di accoglienza» (modelli Area Fox e altri): presidio sanitario nelle aree, per gli evacuati in generale, senza valutazione delle priorita' di sostegno per persone con specifiche necessita' ne' assistenti sociali/infermieri ASL. Misura generica: al massimo 1.",
+      "citazioni": [
+        {
+          "pagina": 1,
+          "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti -Gruppo comunale di volontariato di Protezione Civile, tramite la SOUP - Coordina l’assistenza sanitaria presso le aree di attesa e di accoglienza",
+          "file": "F2-Modello-Intervento.pdf"
+        }
+      ]
     }
-   ]
   },
-  "req_reti_supporto": {
-   "codice": 0,
-   "motivo": "Tutti e nove i riscontri di 'prossimita' sono geografici. Nessuna rete di supporto, nessun ambito di prossimita', nessun caregiver, nessun vicinato.",
-   "citazioni": []
+  "componenti_decreto_nominate": 0,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
   },
-  "req_dati": {
-   "codice": 1,
-   "motivo": "Tre riscontri soltanto: due di censimento della popolazione e uno di banca dati, nessuno riferito alle persone con specifiche necessita'. ⚠️ Contrasto notevole con Fermo, che nella stessa regione e un anno prima ha un paragrafo 'Popolazione vulnerabile' con dati aggregati.",
-   "citazioni": []
+  "tipi_disabilita": {
+    "tipo_motoria": 1,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 1
   },
-  "req_censimento_risorse": {
-   "codice": 1,
-   "motivo": "Un solo riscontro su 24 termini, 'alloggio provvisorio'. Nessuna delle tre categorie del §2.3 e' censita. ⚠️ Avvertenza sul denominatore: Pesaro ha 26 file .p7m e 10 archivi ZIP esclusi dal dossier, e il censimento delle risorse potrebbe stare in quegli allegati. La confidenza su questo codice e' BASSA.",
-   "citazioni": []
-  },
-  "req_informazione_sul_piano": {
-   "codice": 1,
-   "motivo": "Sito web e sito istituzionale nominati una volta ciascuno, segnaletica una volta, 'conoscenza del piano' una volta. Otto riscontri di 'scuole' non verificati come diffusione. Nessuna procedura di diffusione.",
-   "citazioni": []
-  },
-  "req_piano_comunicazione": {
-   "codice": 2,
-   "motivo": "Allertamento con 21 riscontri, informazione preventiva, ufficio stampa, numero verde e sms: struttura operativa presente. Nessun documento specifico.",
-   "citazioni": []
-  },
-  "req_formazione_esercitazioni": {
-   "codice": 1,
-   "motivo": "Formazione (11) ed esercitazioni (6), nulla riferito alle persone con disabilita'. F3 non soddisfatto.",
-   "citazioni": []
-  },
-  "req_valutazione_necessita": {
-   "codice": 2,
-   "motivo": "Vedi reperto_principale: Posti Medici Avanzati nelle aree di accoglienza con squadre miste di medici, infermieri e volontari, piu' le visite domiciliari alle persone non autosufficienti tramite ASUR. Soggetto, luogo e procedura. Non 3: nessuno strumento di valutazione, nessuna SVEI, benche' il piano sia del 2023 e il DPCM che la introduce sia del 2019.",
-   "citazioni": [
-    {
-     "pagina": 83,
-     "file": "Pesaro_2023_01_RelazioneGenerale",
-     "testo": "Predispone ed invia squadre miste (medici, infermieri e volontari) nei Posti Medici Avanzati previsti (aree di accoglienza) per assicurare l'assistenza sanitaria"
-    }
-   ]
-  }
- },
- "formati": {
-  "fmt_lis": "assente",
-  "fmt_sottotitoli": "assente",
-  "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente",
-  "fmt_braille": "assente",
-  "fmt_lingua_straniera": "prescritto",
-  "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "Zero formati accessibili. I tre riscontri di 'sirena' non sono stati verificati come formato di allerta e non sono codificati."
- },
- "tipi_disabilita": {
-  "tipo_motoria": 0,
-  "tipo_uditiva": 0,
-  "tipo_visiva": 0,
-  "tipo_intellettiva": 0,
-  "tipo_sanitaria": 0,
-  "tipi_ulteriori": [
-   "persone con ridotta autonomia (anziani, disabili, bambini)"
+  "confidenza": "bassa",
+  "da_riaprire": [
+    "ob_applicabilita_misure",
+    "req_coordinamento",
+    "req_censimento_risorse",
+    "ob_sistemazione_alloggiativa"
   ],
-  "note": "Nessun tipo nominato. L'unica categoria usata e' 'persone non autosufficienti e/o bisognose di assistenza'. ⚠️ L'unico riscontro di ciech* e i cinque di ossigen* sono falsi positivi non riferiti a persone (vedi ob_continuita_terapeutica). ⚠️ RICONTROLLO 25/10: col lessico corretto emergono due passi che la sonda vecchia non vedeva -- «Particolare riguardo sara' dato alle persone con ridotta autonomia (anziani, disabili e bambini)» e, attribuito a una funzione, «organizzare adeguata assistenza durante l'allontanamento preventivo della popolazione, con particolare riguardo alle persone con ridotta autonomia». Confermano ob_applicabilita_misure = 2 e non lo alzano: nessun tipo e' distinto, la categoria e' una sola e aggregata."
- },
- "lessico_datato": {
-  "presente": "no",
-  "termini": []
- },
- "orientamento_misure": "assistenziale",
- "testo_da_template": "parziale",
- "template_comuni_condivisi": [],
- "misure_rinviate": {
-  "si_no": "no",
-  "citazione": ""
- },
- "confidenza": "media",
- "ostacoli_tecnici": "p7m_firmato|archivio_non_estratto",
- "note": "Caso del pilota scelto per il NUMERO DI FILE (50) e la presenza di OCR. ⚠️ CONFIDENZA MEDIA e non alta per una ragione dichiarata: 10 file di Pesaro sono esclusi dal dossier come superati, e il comune ha 26 .p7m non apribili e archivi ZIP il cui contenuto non e' interamente in cache. Il censimento delle risorse (codice 1) potrebbe stare la' dentro. Questo codice va riaperto quando i .p7m saranno trattati, ed e' annotato nel RUNBOOK fra i casi aperti. Insieme a Fermo (2022), Pesaro (2023) forma il gruppo marchigiano PRE-linee guida regionali del giugno 2024, contro Ancona e Ascoli Piceno (2025) che le seguono: il profilo dei due gruppi e' nettamente diverso e il confronto e' il reperto principale del pilota.",
- "pop_disabilita": {
-  "riscontri": 48,
-  "pagine": 34,
-  "termini": "minor* (16), vulnerabil* (10), anzian* (7), disabil* (4), persone con ridotta autonomia (3), ridotta autonomia (3), non autosufficien* (3), fragil* (1)"
- },
- "ricontrollo_25_10": "⚠️ Record riletto il 25/10/2026 sul dossier RIGENERATO dopo i difetti 40 (la sonda non cercava `disabil*`, `specifiche necessita`, `fragil*`, `inclusiv*`, `anzian*`, `vulnerabil*`) e 41 (il mojibake contato come testo). ESITO: nessun codice cambia. Le evidenze nuove sono reali -- questo record riporta ora il conteggio in `pop_disabilita` -- ma nei passi riletti riguardano il NOMINARE la popolazione, non misure che i codici non avessero gia' colto. E' lo stesso esito della verifica di robustezza della Fase 1, dove su una sessione intera una sola cella era cambiata: lo strumento era difettoso e i codici reggevano, perche' poggiavano su passi letti nel contesto e non su conteggi."
+  "ostacoli_tecnici": "26 file .p7m non apribili (firma digitale CAdES): per P1 Schede AA/AE/ES, P2 Numeri Utili e P3 Funzioni Riferimento non esiste copia .pdf in chiaro. Il loro titolo copre aree di accoglienza (ob_sistemazione), funzioni (req_coordinamento) e risorse (req_censimento_risorse): quei codici restano a confidenza bassa e vanno riaperti (§7.5), non chiusi. Inoltre alcuni modelli di intervento (M2, F2) sono testo con font senza mappa ToUnicode (mojibake parziale) o scansioni con OCR rumoroso.",
+  "note": "Corpus ora 307 pagine (prima 169): la Relazione generale rev. dic. 2022 e gli allegati per rischio (Fox Petroli, incendi, costa, maremoto, neve, sisma, idraulico). Piano 2022, della Regione Marche, prima della D.G.R. 2024 e del decreto 2025. La struttura funzionale e il testo delle funzioni (Sanita': «squadre di volontari presso le abitazioni delle persone non autosufficienti») coincidono con quelli di altri piani (Rieti, Caserta, Napoli, Avellino): la similarita' non e' misurata dal dossier, ma il fatto va tenuto presente nel confronto per regione (F2). Lessico: «ridotta autonomia», «disabili», «non autosufficienti», «pazienti gravi». Formati: nessuno. tipo_motoria 1 e tipo_sanitaria 1 (nominati, senza misura propria); le altre 0. Nessun elenco nominativo. Gli zeri valgono sul corpus leggibile e sono minimi dichiarati a causa dei .p7m."
 }

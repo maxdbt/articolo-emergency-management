@@ -1,187 +1,154 @@
 {
- "id_comune": "109002",
- "comune": "Fermo",
- "regione": "Marche",
- "piano_anno": "2022",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "pagine_totali": 268,
- "n_file": 5,
- "pagine_intercettate_sonda": 133,
- "codificatore": "Opus 5 (primo codificatore), pilota",
- "data_codifica": "2026-10-24",
- "codebook_versione": "FASE2 bozza 0.2 (post-verifica del decreto del 23/10)",
- "reperto_principale": {
-  "titolo": "La rete di supporto c'e', e il piano la chiede alla persona con disabilita'",
-  "descrizione": "L'unica occorrenza di 'rete di supporto' in tutto il piano di Fermo sta in una pagina del manuale di norme comportamentali, ripresa dalla campagna nazionale «Io non rischio», ed e' rivolta al cittadino in seconda persona: «Se sei una persona con disabilita': Crea una rete di supporto che possa aiutarti in caso di emergenza». Seguono «Organizza un kit» e «Chiedi al Comune o a un'associazione locale».",
-  "perche_conta": "Il §2.1.3 del decreto attribuisce al Comune il compito di favorire lo sviluppo delle reti di supporto; qui il compito e' trasferito alla persona che la rete dovrebbe proteggere. Non e' una misura del comune ed e' orientamento AUTOPROTETTIVO, non partecipativo. ⚠️ E' il rovescio del falso positivo che il §7 gia' elenca -- «Aiuta i disabili e gli anziani del tuo edificio», misura rivolta a terzi -- e va aggiunto come voce propria: l'onere messo in capo alla persona con disabilita' non e' pianificazione inclusiva."
- },
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": 1,
-   "motivo": "Esiste un manuale di norme comportamentali dedicato, con una sezione per le persone con disabilita' e il rinvio al sito nazionale abiliaproteggere.net. E' informazione, non accessibilita' dell'informazione: nessun formato accessibile, e il testo e' rivolto a chi legge e comprende l'italiano scritto.",
-   "citazioni": [
-    {
-     "pagina": 35,
-     "file": "Fermo_2022_05_ManualeNormeComportamentali",
-     "testo": "Se sei una persona con disabilita' Crea una rete di supporto che possa aiutarti in caso di emergenza: familiari, vicini di casa, amici, colleghi, medico di base, organizzazioni di volontariato, associazioni di rappresentanza"
+  "comune": "Fermo",
+  "codificatore": "Sonnet, ricodifica v0.4, lotto 2",
+  "data_codifica": "2026-10-30",
+  "codebook_versione": "0.4",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Due oggetti (§6.6a). Contenuti del piano: nessun formato o accessibilita' del piano (0). Informazioni alla popolazione: il Manuale per la popolazione ha una sezione «Emergenza e disabilita'» che nomina il gruppo come destinatario, ma e' un testo di comportamento rivolto alla persona (onere rovesciato, §7.4) e non un canale accessibile; la comunicazione di emergenza (§1.4) e' generica. Un oggetto 0 e l'altro >=1: l'obiettivo vale 1 (Test A: la misura di comunicazione non nomina il gruppo; il manuale lo nomina senza canale).",
+      "citazioni": [
+        {
+          "pagina": 34,
+          "testo": "EMERGENZA E DISABILITÀ Indicazioni sui comportamenti da adottare in ordinario ed in emergenza. Sei una persona con disabilità? Ti trovi a soccorrere una persona con disabilità?"
+        }
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 1,
+      "motivo": "Test C: la funzione 2.1 Sanita' e assistenza sociale «coordina gli interventi a favore delle categorie vulnerabili» e' un compito in una riga dentro una tabella di funzione, senza passi collegati ne' mezzo. Il soggetto c'e' (Dirigente Servizi Socio Sanitari) e il gruppo e' nominato, ma manca la procedura. Nessuna procedura di evacuazione/assistenza per persone con disabilita' nelle sezioni dei rischi.",
+      "citazioni": [
+        {
+          "pagina": 30,
+          "testo": "2.1 Sanità e assistenza sociale Facilita il raccordo tra il Comune e le varie componenti territoriali del Servizio Sanitario Nazionale. Raccoglie le informazioni e coordina gli interventi a favore delle categorie vulnerabili della popolazione."
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Test C: il piano individua un'«Area allestimento struttura persone diversamente abili» presso la Comunita' di Capodarco (coordinate, superficie 2.400 mq) ma non dice chi la allestisce, con quale procedura ne' per quali bisogni: e' un'area in elenco, non una misura di sistemazione alloggiativa.",
+      "citazioni": [
+        {
+          "pagina": 145,
+          "testo": "4.6 AREE SPECIALI PER ESIGENZE SOCIO-SANITARIE AREE PERSONE DIVERSAMENTE ABILI DENOMINAZIONE AREA COORDINATE INDIRIZZO SUP. mq 01.Comunità di Capodarco 43°11’43N 13°45’98E Contrada Valloscura 2.400"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Test D e C: nel piano neve il trasporto di personale medico e infermieristico a domicilio di «persone con patologie segnalate dai competenti Servizi della ASUR» nomina il gruppo e la fonte della segnalazione, ma l'elenco e' di esigenze per cui le unita' mobili «saranno impiegate» (futuro), senza chi attivi chi ne' procedura; non riguarda farmaci/ossigeno/protocolli terapeutici in generale.",
+      "citazioni": [
+        {
+          "pagina": 111,
+          "testo": "Trasporto personale medico e infermieristico presso abitazioni di persone con patologie segnalate dai competenti Servizi della ASUR;"
+        }
+      ]
     }
-   ]
   },
-  "ob_applicabilita_misure": {
-   "codice": 2,
-   "motivo": "Procedure operative per funzione, con il raccordo col Servizio Sanitario Nazionale attribuito a un'area funzionale.",
-   "citazioni": [
-    {
-     "pagina": 30,
-     "file": "Fermo_2022_01_Relazione",
-     "testo": "2.1 Sanita' e assistenza sociale Facilita il raccordo tra il Comune e le varie componenti territoriali del Servizio Sanitario Nazionale. Raccoglie le informazioni e coordina"
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Nessun coordinamento locale ex §2.1.2. Solo l'area funzionale 2.1 Sanita' e assistenza sociale del COC (§6.6d): compito pertinente («coordina gli interventi a favore delle categorie vulnerabili») e responsabile individuato, quindi 1. componenti_decreto_nominate=0.",
+      "citazioni": [
+        {
+          "pagina": 30,
+          "testo": "2.1 Sanità e assistenza sociale ... Raccoglie le informazioni e coordina gli interventi a favore delle categorie vulnerabili della popolazione."
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 1,
+      "motivo": "§7.4, onere rovesciato: l'unica «rete di supporto» e' nel Manuale, rivolta alla persona: «Crea una rete di supporto che possa aiutarti in caso di emergenza». Non e' una misura del Comune (il §2.1.3 la mette in capo al Comune): orientamento autoprotettivo, mai 2.",
+      "citazioni": [
+        {
+          "pagina": 35,
+          "testo": "Se sei una persona con disabilità Crea una rete di supporto che possa aiutarti in caso di emergenza: familiari, vicini di casa, amici, colleghi, medico di base, organizzazioni di volontariato, associazioni di rappresentanza, ecc."
+        }
+      ]
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "Il §2.4.2 riporta dati aggregati sulla popolazione vulnerabile con fonte e data (46 persone in assistenza domiciliare al 31-12-2015; 8 persone in case famiglia; ~700 contrassegni) e un invito rivolto alla persona a farsi conoscere («Comunica al Comune quali sono le tue esigenze»). Test C non passato: nessuna procedura di acquisizione, aggiornamento o uso dei dati ne' ricevente dell'autosegnalazione. Dati del 2015, in un piano del 2022. Nessun elenco nominativo rilevato.",
+      "citazioni": [
+        {
+          "pagina": 57,
+          "testo": "Il Settore Servizi Socio-Sanitari del Comune di Fermo stima la presenza di n. 46 persone che fruiscono del Servizio di Assistenza Domiciliare alla data del 31-12-2015 in quanto in condizione di totale o parziale non autosufficienza."
+        },
+        {
+          "pagina": 34,
+          "testo": "Comunica al Comune quali sono le tue esigenze. Fornisci i tuoi contatti cosi da ricevere assistenza adeguata in caso di evento."
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Squalificante dell'inventario (§6.3): le «strutture di assistenza e/o riabilitazione di competenza comunale» e le comunita' private sono elencate con ospiti e orari, ma non e' la ricognizione di capacita' di accoglienza per elevata intensita' di sostegno ne' di alloggi privi di barriere ne' di mezzi accessibili. Gli alberghi compaiono solo come possibili luoghi di ricovero generici.",
+      "citazioni": [
+        {
+          "pagina": 57,
+          "testo": "Sono censite anche le seguenti strutture di assistenza e/o riabilitazione di competenza comunale:"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Gli elaborati di informazione alla popolazione (Manuale informativo, segnaletica delle aree di attesa) esistono e il Manuale ha una sezione per le persone con disabilita', ma il piano non descrive forme di diffusione del piano ne' pubblicazione accessibile (nessun alt-text/formato accessibile, nessun sottotitolo). Test A/C: gruppo nominato nel Manuale, senza la forma di diffusione.",
+      "citazioni": [
+        {
+          "pagina": 9,
+          "testo": "ELABORATI INFORMAZIONE ALLA POPOLAZIONE - Segnale aree di attesa - Planimetria aree di attesa - Manuale informativo per la popolazione"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "§6.6f e Test A: il §1.4 descrive la comunicazione di emergenza (ufficio Comunicazione, sito, comunicati, stampa) senza nulla per le persone con specifiche necessita'. Nessun documento specifico nel corpus.",
+      "citazioni": [
+        {
+          "pagina": 37,
+          "testo": "La comunicazione e l’informazione alla popolazione, in caso di emergenza, viene gestita dall’ufficio Comunicazione che, in base alle direttive del Sindaco ... provvede a: – Aggiornare il sito web istituzionale; – Emettere periodici comunicati; – Mantenere i contatti con gli organi di stampa."
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 1,
+      "motivo": "Test A: il Servizio Protezione Civile ha il compito di programmare «prove pratiche di soccorso» e iniziative per la diffusione della cultura di protezione civile, ma nessuna formazione/esercitazione nomina la disabilita' ne' coinvolge persone con specifiche necessita'. Misura generica: al massimo 1 (§6.1). Formazione = anche Formazione di Fermo (geologia).",
+      "citazioni": [
+        {
+          "pagina": 35,
+          "testo": "Programmazione di periodiche iniziative per la diffusione della cultura di protezione civile;"
+        }
+      ]
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "Letto: nessun presidio sociosanitario o sanitario nelle aree di emergenza ne' valutazione delle necessita' assistenziali. Le «aree speciali per esigenze socio-sanitarie» e l'area per l'ospedale da campo sono aree in elenco senza presidio.",
+      "citazioni": []
     }
-   ]
   },
-  "ob_sistemazione_alloggiativa": {
-   "codice": 1,
-   "motivo": "Ricovero e accoglienza nominati 18 volte senza attributi di accessibilita' e senza nulla riferito alle persone con specifiche necessita'.",
-   "citazioni": []
+  "componenti_decreto_nominate": 0,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
   },
-  "ob_continuita_terapeutica": {
-   "codice": 2,
-   "motivo": "Il piano identifica l'interruzione del funzionamento delle apparecchiature elettromedicali fra le criticita' dello scenario blackout, e la collega al malfunzionamento dei generatori di emergenza nei presidi ospedalieri: e' uno scenario di rischio, con una criticita' individuata. Non 3: nessuna procedura per le apparecchiature A DOMICILIO, che e' il caso che il §1 del decreto ha in mente.",
-   "citazioni": [
-    {
-     "pagina": 138,
-     "file": "Fermo_2022_01_Relazione",
-     "testo": "Le principali criticita' a cui si deve far fronte in caso di blackout o crisi idrica sono connesse a: [...] interruzione del funzionamento di apparecchiature elettromedicali; malfunzionamento dei generatori di emergenza presso i presidi ospedalieri"
-    }
-   ]
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": 2,
-   "componenti_decreto_nominate": [
-    "servizio_sanitario_territoriale",
-    "servizi_sociali"
-   ],
-   "motivo": "Area funzionale 2.1 Sanita' e assistenza sociale con compiti propri: raccordo col SSN, raccolta informazioni, coordinamento. Due componenti su cinque; nessuna associazione di rappresentanza, nessun MMG o pediatra, nessun coordinamento locale nel senso del §2.1.2.",
-   "citazioni": [
-    {
-     "pagina": 30,
-     "file": "Fermo_2022_01_Relazione",
-     "testo": "2.1 Sanita' e assistenza sociale Facilita il raccordo tra il Comune e le varie componenti territoriali del Servizio Sanitario Nazionale"
-    }
-   ]
+  "tipi_disabilita": {
+    "tipo_motoria": 1,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 1,
+    "tipo_sanitaria": 1
   },
-  "req_reti_supporto": {
-   "codice": 1,
-   "motivo": "Vedi reperto_principale: la rete di supporto e' nominata una volta sola e il compito di crearla e' messo in capo alla persona con disabilita'. Il comune non la istituisce, non la censisce e non la formalizza.",
-   "citazioni": [
-    {
-     "pagina": 35,
-     "file": "Fermo_2022_05_ManualeNormeComportamentali",
-     "testo": "Crea una rete di supporto che possa aiutarti in caso di emergenza"
-    }
-   ]
-  },
-  "req_dati": {
-   "codice": 2,
-   "motivo": "Il requisito piu' forte di Fermo, e il piu' sorprendente del pilota su un piano del 2022: esiste un paragrafo 2.4.2 Popolazione vulnerabile con dati NUMERICI E AGGREGATI, con la fonte (Settore Servizi Socio-Sanitari del Comune) e la data. E' esattamente la forma che il §2.2 del decreto prescrive per la fase di pianificazione: dati numerici, non anagrafici, in formule generiche. ⚠️ Non 3 per una ragione di qualita': i dati sono al 31-12-2015 in un piano del 2022, quindi sette anni vecchi, e non c'e' procedura di aggiornamento.",
-   "citazioni": [
-    {
-     "pagina": 57,
-     "file": "Fermo_2022_01_Relazione",
-     "testo": "2.4.2 Popolazione vulnerabile Il Settore Servizi Socio-Sanitari del Comune di Fermo stima la presenza di n. 46 persone che fruiscono del Servizio di Assistenza Domiciliare alla data del 31-12-2015 in quanto in condizione di totale o parziale non autosufficienza"
-    }
-   ],
-   "nota_etica": "I dati del piano sono AGGREGATI e non nominativi, come il decreto richiede, e come tali sono citabili. Nessun elenco di persone e' stato cercato, aperto o riprodotto."
-  },
-  "req_censimento_risorse": {
-   "codice": 2,
-   "motivo": "Lo stesso paragrafo censisce le strutture di assistenza e riabilitazione di competenza comunale con denominazione, localizzazione e numero di ospiti, e nomina le case famiglia. E' la prima delle tre categorie del §2.3, con la capacita' ricettiva. Mancano gli alloggi privi di barriere e i mezzi accessibili, e manca la capacita' per alta intensita' di sostegno.",
-   "citazioni": [
-    {
-     "pagina": 57,
-     "file": "Fermo_2022_01_Relazione",
-     "testo": "Sono censite anche le seguenti strutture di assistenza e/o riabilitazione di competenza comunale: Denominazione Localizzazione Ospiti N"
-    }
-   ]
-  },
-  "req_informazione_sul_piano": {
-   "codice": 2,
-   "motivo": "Il piano risulta pubblicato sul sito, prevede segnaletica (5 riscontri) e ha un manuale divulgativo dedicato con i contatti utili. Non 3: nessun riferimento all'accessibilita' della pubblicazione ne' alle Linee guida che il §2.4 richiama.",
-   "citazioni": []
-  },
-  "req_piano_comunicazione": {
-   "codice": 2,
-   "motivo": "Informazione alla popolazione con 17 riscontri, allertamento con 16, numero verde e sms, e una pagina di contatti utili con orari e numeri. Nessun documento specifico di comunicazione.",
-   "citazioni": [
-    {
-     "pagina": 40,
-     "file": "Fermo_2022_05_ManualeNormeComportamentali",
-     "testo": "CONTATTI UTILI Comando Polizia Locale Fermo [...] Protezione Civile - Sala Operativa Fermo Ordinario lun-ven [...] Su attivazione COC 24h"
-    }
-   ]
-  },
-  "req_formazione_esercitazioni": {
-   "codice": 1,
-   "motivo": "Formazione ed esercitazioni nominate, nulla riferito alle persone con disabilita' ne' come partecipanti ne' come formatrici. F3 non soddisfatto.",
-   "citazioni": []
-  },
-  "req_valutazione_necessita": {
-   "codice": 1,
-   "motivo": "Compaiono presidio sanitario (3) e assistenza domiciliare (1), ma la grande maggioranza degli 8 riscontri di 'presidio' sono i presidi OSPEDALIERI, cioe' strutture, non il presidio di valutazione nelle aree di emergenza. Nessuna SVEI, benche' il piano sia del 2022 e il DPCM che la introduce sia del 2019.",
-   "citazioni": []
-  }
- },
- "formati": {
-  "fmt_lis": "assente",
-  "fmt_sottotitoli": "assente",
-  "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente",
-  "fmt_braille": "assente",
-  "fmt_lingua_straniera": "prescritto",
-  "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "⚠️ Tre riscontri di 'sirena' NON verificati come formato di allerta e non codificati: su un piano di protezione civile 'sirena' puo' essere il mezzo di soccorso. fmt_pittogrammi assente: un solo riscontro di 'simboli', non verificato. Zero formati accessibili su un piano che ha una pagina dedicata alle persone con disabilita': il contenuto c'e', il canale no."
- },
- "tipi_disabilita": {
-  "tipo_motoria": 1,
-  "tipo_uditiva": 0,
-  "tipo_visiva": 0,
-  "tipo_intellettiva": 1,
-  "tipo_sanitaria": 2,
-  "tipi_ulteriori": [
-   "persone con problemi di tipo psichiatrico (ospiti di casa famiglia)",
-   "titolari di contrassegno parcheggio invalidi"
+  "confidenza": "media",
+  "da_riaprire": [
+    "req_dati",
+    "ob_continuita_terapeutica"
   ],
-  "note": "tipo_sanitaria e' 2 perche' le apparecchiature elettromedicali hanno una criticita' individuata in uno scenario. tipo_intellettiva e' 1 sul censimento delle persone con problemi psichiatrici in casa famiglia. ⚠️ I 'tipi ulteriori' qui sono categorie AMMINISTRATIVE -- fruitori dell'assistenza domiciliare, titolari del contrassegno invalidi -- e non tipi di disabilita': sono il modo in cui il comune VEDE la popolazione con specifiche necessita', cioe' attraverso i propri servizi. E' un reperto interpretativo interessante e va distinto dai tipi ulteriori 'in positivo' del §5.3-bis."
- },
- "lessico_datato": {
-  "presente": "si",
-  "termini": [
-   "invalidi (in 'contrassegno parcheggio invalidi')"
-  ],
-  "avvertenza": "⚠️ Codificato 'si' con riserva: 'contrassegno parcheggio invalidi' e' la denominazione UFFICIALE dell'istituto giuridico (oggi contrassegno europeo di parcheggio per disabili). E' lessico datato della norma, non del comune. Da decidere nel codebook se i nomi di istituti giuridici seguano la regola dei nomi propri di enti (esclusi) oppure no. Per ora: dichiarato, con la citazione, e segnalato come caso da arbitrare."
- },
- "orientamento_misure": "autoprotettivo",
- "testo_da_template": "parziale",
- "template_comuni_condivisi": [
-  "Ancona",
-  "Ascoli Piceno"
- ],
- "misure_rinviate": {
-  "si_no": "no",
-  "citazione": ""
- },
- "confidenza": "media-alta",
- "ostacoli_tecnici": "nessuno",
- "note": "⚠️ Caso che smonta un'aspettativa del disegno. Fermo e' marchigiano, e dalle linee guida regionali sulla disabilita' del giugno 2024 ci si aspetterebbe un piano ricco: il piano e' del 2022 e le PRECEDE di due anni. Insieme a Pesaro (2023) forma il gruppo marchigiano PRE-linee guida, contro Ancona e Ascoli Piceno (entrambi 2025) che le seguono. Il confronto fra i due gruppi e' un esperimento naturale dentro la stessa regione, ed e' piu' informativo del confronto Marche/resto d'Italia che il disegno prevedeva. ⚠️ Nota sulla cache: tre file di Fermo in cache sono copie dello stesso documento da 164 pagine sotto altro nome, esclusi dal dossier dopo il difetto 37. Senza quell'esclusione questo record avrebbe citato ogni passo quattro volte.",
- "pop_disabilita": {
-  "riscontri": 42,
-  "pagine": 27,
-  "termini": "vulnerabil* (12), minor* (6), disabil* (6), anzian* (6), popolazione vulnerabile (4), fragil* (3), categorie vulnerabili (2), specifiche necessita (2)"
- },
- "ricontrollo_25_10": "⚠️ Record riletto il 25/10/2026 sul dossier RIGENERATO dopo i difetti 40 (la sonda non cercava `disabil*`, `specifiche necessita`, `fragil*`, `inclusiv*`, `anzian*`, `vulnerabil*`) e 41 (il mojibake contato come testo). ESITO: nessun codice cambia. Le evidenze nuove sono reali -- questo record riporta ora il conteggio in `pop_disabilita` -- ma nei passi riletti riguardano il NOMINARE la popolazione, non misure che i codici non avessero gia' colto. E' lo stesso esito della verifica di robustezza della Fase 1, dove su una sessione intera una sola cella era cambiata: lo strumento era difettoso e i codici reggevano, perche' poggiavano su passi letti nel contesto e non su conteggi."
+  "ostacoli_tecnici": "Il Manuale di 46 pp. e' scansione con testo OCR rumoroso (es. «10N0N RISCHIO»): le sezioni sulla disabilita' (pp.34-35) sono leggibili, il resto potrebbe contenere perdite. I 3 file esclusi dal dossier sono duplicati della Relazione 2022 secondo il manifest (nessuna perdita)",
+  "note": "Piano 2022 (Marche, prima della D.G.R. 2024 e del decreto). Lessico datato: «persone diversamente abili» (p.145), «parcheggio invalidi» (p.57), «handicap psico-fisico e/o sensoriale grave» (p.58, scheda di comunita' privata). tipo_*: motoria 1 (area persone diversamente abili in elenco, disabilita' fisica nella scheda di Capodarco); intellettiva 1 (Centro Santa Elisabetta: spettro autistico, Down: gruppo nominato come ospiti di una struttura, senza misura); sanitaria 1 (patologie segnalate ASUR, p.111). Formati: nessuno (nessun LIS/braille/easy-to-read/sottotitoli/pittogrammi; la sirena e' l'allarme generico, §7.2). Il Manuale e' la versione locale della campagna nazionale «Io non rischio»: le istruzioni alla persona con disabilita' sono autoprotettive (§7.4). Dati personali: nessun elenco nominativo. Gli zeri valgono sulla Relazione 2022 completa e sul Manuale, la cui OCR e' rumorosa."
 }

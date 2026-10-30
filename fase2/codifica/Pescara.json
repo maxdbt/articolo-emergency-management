@@ -1,154 +1,216 @@
 {
- "id_comune": "068028",
- "comune": "Pescara",
- "regione": "Abruzzo",
- "piano_anno": "2026",
- "piano_pre_post_2025": "post",
- "coinvolgimento_disabili_fase1": 0,
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "livello_documento": "comunale",
- "pagine_totali": 510,
- "n_file": 4,
- "pagine_intercettate_sonda": 267,
- "acquisizione": "recupero_manuale",
- "codificatore": "Opus 5 (primo codificatore)",
- "data_codifica": "2026-10-25",
- "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
- "reperto_principale": {
-  "titolo": "L'unica rete di supporto del corpus con una SCADENZA e un regolamento",
-  "citazione": {
-   "pagina": 93,
-   "file": "Pescara_2026_02_PianoProtezioneCivileComunalePescara2026",
-   "testo": "Reti di supporto. L'ufficio di Protezione civile, in supporto al Sindaco, deve avviare la costituzione, nell'arco di un anno dall'approvazione del presente PPC in CC, della rete di supporto per la gestione di persone con specifiche necessita' assistenziali. La rete di supporto dovra' essere formata dagli attori del settore pubblico, privato, comunitario, Terzo Settore e le associazioni di rappresentanza che, a vario titolo, sono coinvolte nella tematica dell'assistenza a persone con specifiche necessita'. Una volta convocati gli attori potenzialmente interessati, si costituiranno i diversi gruppi e successivamente l'ufficio di P.C. Comunale dovra' provvedere a creare formalmente il regolamento di funzionamento"
-  },
-  "perche_conta": "⚠️ E' il §2.1.3 del decreto attuato, e l'unico caso del corpus su 22 comuni codificati. Ha tutto cio' che il §6 chiede per il codice 3: soggetto responsabile (l'ufficio di Protezione civile in supporto al Sindaco), composizione (e nomina LE ASSOCIAZIONI DI RAPPRESENTANZA, cosa che nessun altro piano del corpus fa), procedura di formalizzazione (il regolamento di funzionamento), e soprattutto un TEMPO: «nell'arco di un anno dall'approvazione».",
-  "tensione_da_arbitrare": "⚠️ La rete NON esiste ancora: il piano ne dispone la costituzione futura. Il §7.1 del codebook mette i rinvii fra i falsi positivi -- «Misure da definire in coordinamento con le associazioni = rinvio, non misura: F1» -- e questo passo e' letteralmente un rinvio. Ho codificato 3 e non 1 perche' la differenza fra un rinvio e una misura programmata e' proprio cio' che qui c'e': un termine di un anno, un soggetto e una procedura. ⚠️ MA LA DECISIONE NON E' MIA DA CHIUDERE: e' il caso limite fra F1 e il codice 3, va arbitrata e messa a verbale, e se l'arbitraggio decide per F1 questo codice scende a 1 e Pescara perde il suo reperto principale."
- },
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": 1,
-   "motivo": "12 riscontri, sette di 'accessibilita' non verificati come riferiti all'informazione (§7.2) e cinque il titolo «norme di comportamento». Zero formati accessibili su otto. Enunciato.",
-   "citazioni": []
-  },
-  "ob_applicabilita_misure": {
-   "codice": 2,
-   "motivo": "237 riscontri su 150 pagine, con le persone non autosufficienti nominate 14 volte dentro procedure. Non 3: nessun tempo o indicatore sulle misure di tutela.",
-   "citazioni": []
-  },
-  "ob_sistemazione_alloggiativa": {
-   "codice": 2,
-   "motivo": "112 riscontri con accoglienza (63) e aree di accoglienza (27), e un riscontro di 'barriere architettoniche' da verificare come attributo delle strutture. Non 3: l'attributo di accessibilita' non risulta rilevato su nessuna struttura.",
-   "citazioni": []
-  },
-  "ob_continuita_terapeutica": {
-   "codice": 1,
-   "motivo": "Quattro riscontri su 510 pagine (apparecchiature 2, terapi*, farmaci), piu' terapia intensiva ed elettromedical* fra i tipi. Il tema e' sfiorato: nessuna procedura, nessun responsabile.",
-   "citazioni": []
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": 3,
-   "componenti_decreto_nominate": [
-    "servizio_sanitario_territoriale",
-    "servizi_sociali",
-    "enti_terzo_settore",
-    "associazioni_rappresentanza_disabilita"
-   ],
-   "motivo": "QUATTRO componenti su cinque, il massimo del corpus fra i piani che le nominano nella parte operativa e non in un capitolo di indirizzo: settore pubblico, privato, comunitario, Terzo Settore e associazioni di rappresentanza, piu' assistenza sociale (13) e servizi sociali. Mancano solo MMG e pediatri. E c'e' il soggetto, la procedura e il termine di un anno. Codice 3.",
-   "citazioni": [
-    {
-     "pagina": 93,
-     "file": "Pescara_2026_02_PianoProtezioneCivileComunalePescara2026",
-     "testo": "La rete di supporto dovra' essere formata dagli attori del settore pubblico, privato, comunitario, Terzo Settore e le associazioni di rappresentanza che, a vario titolo, sono coinvolte nella tematica dell'assistenza a persone con specifiche necessita'"
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Due oggetti (§6.6a). Informazione alla popolazione in emergenza: il Sindaco, tramite F9 che coordina F2, F3, F7, informa 'porta a porta' le persone con disabilita' non autosufficienti (passa i quattro test, ma solo per lo scenario maremoto) = 2. Contenuti del piano: nessuna versione accessibile, la pubblicazione online (p.90) non dice nulla di accessibilita' = 0. Un oggetto a 0 e uno >= 1 -> 1.",
+      "citazioni": [
+        {
+          "pagina": 346,
+          "testo": "effettua informazione di dettaglio alla popolazione presente nelle aree soggette al rischio e porta a porta alle persone diversamente abili non autosufficienti e/o non raggiungibili dai mezzi di comunicazione “standard”",
+          "file": "02_PianoProtezione"
+        }
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Catena di passi collegati con soggetti individuati (F2, F1, F9, F4, F7, F3; Responsabili di funzione) e persone non autosufficienti/fragili nello stesso passo, all'indicativo presente: F2 individua, F1 e F9 predispongono il piano di evacuazione assistita, F2 assicura l'assistenza nel trasporto, F9 prepara le aree. Passa i quattro test. Non 3: nessun termine/indicatore riferito a questa misura.",
+      "citazioni": [
+        {
+          "pagina": 289,
+          "testo": "La F2 individua le persone non autosufficienti e fragili per l’evacuazione e predispone ogni azioni utile all’evacuazione",
+          "file": "02_PianoProtezione"
+        },
+        {
+          "pagina": 289,
+          "testo": "F1 e F9 predispongono il piano di evacuazione assistita con mezzi di trasporto di massa in particolare riferimento alla popolazione non autosufficiente e più fragile",
+          "file": "02_PianoProtezione"
+        },
+        {
+          "pagina": 290,
+          "testo": "la F9 si assicura che le aree di P.C. siano attive e pronte per ricevere la popolazione evacuata non autosufficiente e fragile",
+          "file": "02_PianoProtezione"
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 2,
+      "motivo": "F2 (responsabile di funzione) contatta le strutture sanitarie per il trasferimento delle persone fragili evacuate, sulla base del censimento (scheda CB4), e F9 predispone le aree per la popolazione non autosufficiente: due passi collegati, indicativo presente, persone fragili nominate. Dubbio con 1: la scheda CB4 non e' fra i file acquisiti, e il trasferimento e' verso strutture sanitarie, non alloggi privi di barriere.",
+      "citazioni": [
+        {
+          "pagina": 135,
+          "testo": "Se esistono strutture sanitarie nelle vicinanze, le contatta per provvedere al successivo trasferimento delle persone fragili evacuate a seguito dell’evento (sulla base del censimento effettuato vedi scheda CB4)",
+          "file": "02_PianoProtezione"
+        },
+        {
+          "pagina": 92,
+          "testo": "soprattutto in riferimento a quelle che non hanno barriere architettoniche e hanno spazi idonei per persone con specifiche esigenze",
+          "file": "02_PianoProtezione"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 2,
+      "motivo": "Scenario blackout: intervento prioritario sulle persone non autosufficienti che necessitano di energia per la sopravvivenza; F2 informa le strutture ospedaliere, si coordina con F9 per il piano di assistenza/evacuazione e dispone il trasferimento cautelativo (passi collegati, soggetto individuato, indicativo). Dubbio con 1: la misura garantisce energia e trasferimento, non un protocollo terapeutico o riabilitativo in senso stretto.",
+      "citazioni": [
+        {
+          "pagina": 3,
+          "testo": "L’intervento è prioritario sia sulle persone non autosufficienti che necessitano di energia elettrica e /o acqua per la sopravvivenza",
+          "file": "04_"
+        },
+        {
+          "pagina": 6,
+          "testo": "Si coordina con la F9 COC per elaborare il piano di assistenza e \\o evacuazione delle persone non autosufficienti",
+          "file": "04_"
+        }
+      ]
     }
-   ]
   },
-  "req_reti_supporto": {
-   "codice": 2,
-   "motivo": "⚠️ DECLASSATO da 3 a 2 con l'arbitraggio del 26/10 (vedi `arbitraggio_26_10`). Resta il passo piu' forte del corpus su questo requisito -- soggetto, composizione con le associazioni di rappresentanza, regolamento di funzionamento e un termine di un anno -- ma la rete non esiste ancora, e una misura la cui esecuzione e' interamente futura e' PROGRAMMATA, non operante. Non 1, perche' il contenuto non e' lasciato da definire e il rinvio ha una scadenza: non e' il rinvio generico che il §7.1 declassa.",
-   "citazioni": [
-    {
-     "pagina": 93,
-     "file": "Pescara_2026_02_PianoProtezioneCivileComunalePescara2026",
-     "testo": "deve avviare la costituzione, nell'arco di un anno dall'approvazione del presente PPC in CC, della rete di supporto per la gestione di persone con specifiche necessita' assistenziali"
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Test C (§6.6d): il 'Gruppo di coordinamento' compare solo come voce dei 'soggetti da coinvolgere' nella scheda della F2, senza composizione ne' convocazione; la composizione descritta e' quella della rete di supporto del §2.1.3 (p.93), che il codebook tiene separata. La F2 ha compito pertinente. Dubbio con 2: il GSG 'supporta il Sindaco, la F2 e la F9' e potrebbe essere letto come il coordinamento locale.",
+      "citazioni": [
+        {
+          "pagina": 135,
+          "testo": "Costituzioni e invio ove ritenuto necessario di presidi per la valutazione delle condizioni e delle necessità individuali in tempo reale delle persone con specifiche necessità , allo scopo di identificare le risposte più adeguate",
+          "file": "02_PianoProtezione"
+        },
+        {
+          "pagina": 93,
+          "testo": "supportare il Sindaco, la F2 C.O.C. e la F9 C.O.C. in emergenza",
+          "file": "02_PianoProtezione"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 2,
+      "motivo": "Misura programmata (§6.5): soggetto (ufficio di protezione civile, in supporto al Sindaco), procedura (gruppi GLC/GCM/GSG con composizione e regolamento di funzionamento), termine datato ('nell'arco di un anno dall'approvazione'), esecuzione futura ma contenuto scritto. Il Test D e' sostituito dall'eccezione del §6.5. Non 3 (mai per misura programmata).",
+      "citazioni": [
+        {
+          "pagina": 93,
+          "testo": "L’ufficio di Protezione civile, in supporto al Sindaco, deve avviare la costituzione, nell’arco di un anno dall’approvazione del presente PPC in CC, della rete di supporto per la gestione di persone con specifiche necessità assistenziali",
+          "file": "02_PianoProtezione"
+        },
+        {
+          "pagina": 93,
+          "testo": "La rete di supporto dovrà essere formata dagli attori del settore pubblico, privato, comunitario, Terzo Settore e le associazioni di rappresentanza",
+          "file": "02_PianoProtezione"
+        }
+      ]
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "§6.6c: il piano prevede la richiesta ad ASL e INPS dell'elenco delle persone disabili/non autosufficienti (elenco nominativo in pianificazione: reperto di non conformita' §2.2, non concorre) e un database del GSG; il campo 'N° Disabili' nelle schede frana e' descritto ma i dati stanno nell'allegato CR2, non acquisito (il campo che esiste non e' il dato che c'e', §7.3-bis). L'auto-segnalazione e' solo implicita nei moduli dei seminari tsunami, al deontico ('dovrà comprendere'). Nessun conteggio aggregato verificabile.",
+      "citazioni": [
+        {
+          "pagina": 91,
+          "testo": "All’invio della richiesta di consegna ad ASL e INPS, territorialmente competenti, con scadenza trimestrale o semestrale, dell’elenco delle persone disabili e /o non autosufficienti",
+          "file": "02_PianoProtezione"
+        },
+        {
+          "pagina": 121,
+          "testo": "N° Persone; • N° Famiglie; • N° Disabili",
+          "file": "02_PianoProtezione"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 2,
+      "motivo": "Misura programmata/periodica: l'ufficio di protezione civile 'deve provvedere, ogni 6 mesi massimo a partire dalla data di approvazione' alla ricognizione delle risorse umane e materiali per l'assistenza alle persone con specifiche necessita' (soggetto, supporto di patrimonio e servizi sociali, termine di partenza); in piu' elenco aggiornato delle strutture ricettive senza barriere architettoniche (p.92). Dubbio con 1: copre solo in parte le tre categorie del §2.3 (mancano i mezzi accessibili) e le liste stesse non sono nel corpus.",
+      "citazioni": [
+        {
+          "pagina": 93,
+          "testo": "L’ufficio di Protezione civile deve provvedere, ogni 6 mesi massimo a partire dalla data di approvazione del PPC in CC, alla ricognizione delle risorse umane e materiali per l’assistenza alle persone con specifiche necessità in caso di emergenza",
+          "file": "02_PianoProtezione"
+        },
+        {
+          "pagina": 92,
+          "testo": "deve provvedere a mantenere aggiornato l’elenco delle strutture ricettive, ed in generali di ricovero e/o potenzialmente di ricovero",
+          "file": "02_PianoProtezione"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Test A: la diffusione del piano e' ben costruita (seminari, depliant, pubblicazione sul sito entro 30 giorni, segnaletica) ma non nomina mai le persone con specifiche necessita' ne' formati accessibili come destinatari (§6.1: massimo 1).",
+      "citazioni": [
+        {
+          "pagina": 90,
+          "testo": "deve, entro 30 giorni dall’approvazione del P.P.C., provvedere ad inserire nella home page del sito ufficiale una voce specifica",
+          "file": "02_PianoProtezione"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 2,
+      "motivo": "Un paragrafo (scheda 'Effettuare l'informazione alla popolazione') che passa i quattro test: soggetto Sindaco/F9 che coordina F2 F3 F7, passi collegati con squadre, indicativo presente, persone diversamente abili non autosufficienti come destinatarie di informazione porta a porta. Non e' un documento dedicato (no 3) e vale per un solo scenario (maremoto/dighe); p.94 'si consiglia' e' deontico. Dubbio con 1.",
+      "citazioni": [
+        {
+          "pagina": 346,
+          "testo": "Il Sindaco per il tramite della F9, che coordina la F2 F3 e F7, effettua informazione di dettaglio alla popolazione presente nelle aree soggette al rischio e porta a porta alle persone diversamente abili non autosufficienti",
+          "file": "02_PianoProtezione"
+        },
+        {
+          "pagina": 94,
+          "testo": "per le persone diversamente abili e comunque per tutte le persone non autosufficienti fisicamente e psicologicamente, il Comune deve provvedere all’invio di Presidi territoriali",
+          "file": "02_PianoProtezione"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 1,
+      "motivo": "Test A: formazione dei referenti di funzione (almeno 2 sessioni l'anno di 6 ore, entro 6 mesi) ed esercitazioni (entro 6 mesi) sono ben costruite e con termine, ma non nominano le persone con specifiche necessita' ne' la disabilita' come tema (§6.1: massimo 1).",
+      "citazioni": [
+        {
+          "pagina": 91,
+          "testo": "Tale azione formativa deve essere attivata entro 6 mesi dall’approvazione del presente Piano di Protezione Civile",
+          "file": "02_PianoProtezione"
+        }
+      ]
+    },
+    "req_valutazione_necessita": {
+      "codice": 1,
+      "motivo": "Il passo riproduce quasi alla lettera il §4 del decreto ('presidi ... per la valutazione sistematica delle priorita''), ma e' una riga di scheda di funzione, subordinata a 'ove ritenuto necessario' e senza procedura propria del Comune (nessuna SVEI, nessun infermiere/assistente sociale, nessuna composizione): nominato, non operativo (§6.3, testo del decreto ricopiato). Dubbio con 2.",
+      "citazioni": [
+        {
+          "pagina": 350,
+          "testo": "La F9 Coordina i presidi dei servizi sociosanitari competenti per territorio nelle aree di P.C., e/o altro luogo ritenuto necessario, per la valutazione sistematica delle priorità e delle modalità di sostegno alle persone con specifiche necessità",
+          "file": "02_PianoProtezione"
+        }
+      ]
     }
-   ]
   },
-  "req_dati": {
-   "codice": 1,
-   "motivo": "14 riscontri: 11 'censimento della popolazione' nei passi letti riferiti alla popolazione evacuata, due 'registro', un 'elenco delle persone' non aperto oltre il contesto minimo. Nessuna auto segnalazione, nessuna distinzione aggregato/personale.",
-   "citazioni": []
+  "componenti_decreto_nominate": 2,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
   },
-  "req_censimento_risorse": {
-   "codice": 1,
-   "motivo": "Otto riscontri: cinque case di riposo, due 'campeggi' probabilmente consigli al cittadino, un 'barriere architettoniche' non verificato come attributo di una struttura censita. Nessuna delle tre categorie del §2.3 nella forma richiesta.",
-   "citazioni": []
+  "tipi_disabilita": {
+    "tipo_motoria": 1,
+    "tipo_uditiva": 1,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 1,
+    "tipo_sanitaria": 2
   },
-  "req_informazione_sul_piano": {
-   "codice": 2,
-   "motivo": "36 riscontri con segnaletica (15), scuole (13), app (5) e 'pubblicato sul sito'. Non 3: nessun riferimento alle Linee guida sull'accessibilita' ne' alla legge 4/2004 che il §2.4 richiama.",
-   "citazioni": []
-  },
-  "req_piano_comunicazione": {
-   "codice": 3,
-   "motivo": "90 riscontri, e fra questi NOVE occorrenze di «piano di comunicazione»: su un documento di 510 pagine nove menzioni indicano un documento o una sezione dedicata, che e' cio' che il §3.1 del decreto chiede («descritta in un documento specifico che ne chiarisca fasi e azioni»). Piu' allertamento (42), informazione alla popolazione (27), informazione preventiva, comunicazione in emergenza.",
-   "citazioni": []
-  },
-  "req_formazione_esercitazioni": {
-   "codice": 2,
-   "motivo": "25 riscontri con esercitazioni (7+5), formazione (8), addestramento (4). ⚠️ Nessun passo collega formazione o esercitazioni alle persone con disabilita': F3 non soddisfatto.",
-   "citazioni": []
-  },
-  "req_valutazione_necessita": {
-   "codice": 1,
-   "motivo": "55 riscontri e nessuno qualificato: 28 'presidio' (sul corpus territoriale od ospedaliero) e 27 'aree di accoglienza'. Nessuna SVEI, nessun presidio sociosanitario collocato, nessun infermiere o assistente sociale, nessun triage. ⚠️ E' il contrasto interno di Pescara: istituisce la rete di supporto con una scadenza e non prevede chi valuti le necessita' nelle aree di emergenza.",
-   "citazioni": []
-  }
- },
- "formati": {
-  "fmt_lis": "assente",
-  "fmt_sottotitoli": "assente",
-  "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente",
-  "fmt_braille": "assente",
-  "fmt_lingua_straniera": "prescritto",
-  "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "⚠️ Sette su otto assenti, e su Pescara e' il reperto piu' significativo del corpus insieme a quello di Firenze. Pescara nomina la popolazione 100 volte, usa la formula del decreto «specifiche necessita'» 14 volte -- il massimo del corpus -- istituisce la rete di supporto con le associazioni di rappresentanza e una scadenza, e NON PREVEDE UN SOLO FORMATO ACCESSIBILE. Costruisce l'infrastruttura di relazione e non il canale."
- },
- "tipi_disabilita": {
-  "tipo_motoria": 1,
-  "tipo_uditiva": 1,
-  "tipo_visiva": 1,
-  "tipo_intellettiva": 1,
-  "tipo_sanitaria": 1,
-  "tipi_ulteriori": [
-   "persone con Alzheimer"
+  "confidenza": "media",
+  "da_riaprire": [
+    "req_coordinamento",
+    "req_censimento_risorse",
+    "req_valutazione_necessita",
+    "ob_sistemazione_alloggiativa",
+    "ob_continuita_terapeutica",
+    "req_piano_comunicazione"
   ],
-  "note": "⚠️ TUTTI E CINQUE i tipi nominati, e tutti e cinque a 1: Pescara e' l'unico comune del corpus insieme a La Spezia a nominarli tutti, e il solo a nominarli tutti SENZA dare a nessuno un canale o una misura. Sord* e non udenti (3 riscontri) senza LIS ne' sottotitoli; cognitiv* e Alzheimer senza CAA ne' easy to read; ridotta mobilita' senza mezzi accessibili. E' l'incrocio «gruppo nominato, canale assente» del §5.4-bis nella sua forma piu' completa: cinque gruppi su cinque."
- },
- "lessico_datato": {
-  "presente": "no",
-  "termini": []
- },
- "orientamento_misure": "partecipativo",
- "testo_da_template": "no",
- "misure_rinviate": {
-  "si_no": "si",
-  "citazione": "deve avviare la costituzione, nell'arco di un anno dall'approvazione del presente PPC in CC, della rete di supporto"
- },
- "confidenza": "media-alta",
- "ostacoli_tecnici": "nessuno",
- "note": "⚠️ Piano del 2026, POSTERIORE al decreto, e il recepimento piu' fedele del corpus sul piano ORGANIZZATIVO: riproduce il §2.1.3 quasi alla lettera, nomina le associazioni di rappresentanza (unico caso), usa la formula «specifiche necessita'» 14 volte, e si da' una scadenza di un anno. ⚠️ Con coinvolgimento_disabili = 0 in Fase 1: le associazioni di rappresentanza sono nella COMPOSIZIONE FUTURA della rete, non fra chi ha redatto il piano. E' il «recepimento tecnocratico» in una forma nuova e piu' interessante: il piano programma la partecipazione che non ha avuto. CONFIDENZA media-alta: copertura 52% su 510 pagine, L'arbitraggio su req_reti_supporto e' stato fatto il 26/10 e il codice e' scceso da 3 a 2, con una regola nuova proposta al codebook: `misura_programmata`.",
- "arbitraggio_26_10": {
-  "questione": "La rete di supporto di Pescara ha soggetto, composizione, procedura di formalizzazione e un termine di un anno, ma NON esiste ancora. Vale il codice 3 (misura operativa e verificabile) o il falso positivo F1 del §7.1 (rinvio)?",
-  "argomenti_per_il_3": "Il §6 dice che il codice 3 e' «come 2, piu' almeno uno fra: tempi, risorse dedicate, indicatore, procedura di aggiornamento, allegato attuativo». Qui i TEMPI ci sono ed sono espliciti: «nell'arco di un anno dall'approvazione del presente PPC in CC». Inoltre il contenuto della misura NON e' rinviato: la composizione e' specificata, comprese le associazioni di rappresentanza, e la procedura di formalizzazione e' indicata (il regolamento di funzionamento).",
-  "argomenti_per_l_1": "Il §7.1 elenca fra i falsi positivi «Misure da definire in coordinamento con le associazioni = rinvio, non misura: F1». E il verbo del piano e' «deve avviare la costituzione»: un dovere di cominciare, non un fatto.",
-  "decisione": "CODICE 2. Il codice 3 di §6 e' «come 2, piu'...», e il codice 2 richiede una misura che dica «chi fa che cosa»: una misura la cui ESECUZIONE e' interamente futura dice «chi dovra' fare che cosa», che e' piu' di un enunciato e meno di una misura operante. Il termine di un anno la rende una misura PROGRAMMATA, non un rinvio -- quindi non 1 -- e non una misura operante -- quindi non 3.",
-  "perche_non_il_3_malgrado_i_tempi": "⚠️ La ragione che pesa piu' della lettera del §6: su questo corpus la quasi totalita' dei piani promette. Se la scala assegnasse il massimo a una promessa con una scadenza, premierebbe la qualita' della REDAZIONE invece di quella della PIANIFICAZIONE, e la variabile dipendente misurerebbe quanto bene un comune scrive i propri impegni. R9 esiste per questo.",
-  "regola_nuova_da_portare_nel_codebook": "⚠️ `misura_programmata`: una misura con soggetto responsabile, procedura E termine, la cui esecuzione e' futura, vale **2** -- mai 3, perche' non e' operante; mai 1, perche' il rinvio e' delimitato e il contenuto non e' lasciato da definire. Il discriminante con F1 e' se sia rinviato il CONTENUTO (F1, codice 1) o soltanto l'ESECUZIONE (misura programmata, codice 2). Caso d'origine: la rete di supporto di Pescara.",
-  "conseguenza_sui_codici": "req_reti_supporto da 3 a 2. req_coordinamento resta 3: le quattro componenti non sono promesse, sono nominate, e il codice poggia anche su 13 riscontri di 'assistenza sociale' e sui servizi sociali nella parte operativa. Somma dei requisiti da 16 a 15."
- }
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: 4 file (510 pagine con testo); i numeri di pagina sono quelli del file 02 (piano) salvo dove la citazione indica altro. componenti_decreto_nominate=2 (Terzo Settore e associazioni di rappresentanza, come membri della rete di supporto p.93, non di un coordinamento locale ex §2.1.2): non determina il codice. Il piano e' del 2026 e ha una struttura per scenari con funzioni F1-F10; il blocco centrale per le specifiche necessita' e' p.90-93 (periodo ordinario), le azioni in emergenza sono nelle schede per rischio (p.289-290, 344-350). Reperto: elenchi nominativi richiesti ad ASL/INPS in pianificazione (p.91) e lista aggiornata degli individui fragili per il blackout (p.196): non conforme al §2.2; nessun elenco nominativo presente nel corpus. Allegati citati ma non acquisiti: CR2 (schede rischio, con campo N° Disabili), CB4 (censimento), CM1 (accoglienza): nessuno ha titolo che copra un requisito specifico, quindi niente nr ma i campi relativi sono a confidenza ridotta. Lessico datato: 'diversamente abili' (p.94, 346, blackout p.6), 'portatori di handicap' (p.292). Le strutture Anffas/Down/centri diurni delle p.14-17 sono schede di strutture censite, non misure.",
+  "comune": "Pescara",
+  "codificatore": "Sonnet, ricodifica v0.4, lotto 3",
+  "data_codifica": "2026-10-30",
+  "codebook_versione": "0.4"
 }
