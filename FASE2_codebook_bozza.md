@@ -1,7 +1,7 @@
 # Codebook della Fase 2 — BOZZA
 ### Valutazione del contenuto dei piani rispetto alle Indicazioni operative 2025
 
-**Versione 0.3 — BOZZA, non congelata** · 12 ottobre 2026; decreto verificato il 23 ottobre, **pilota su 10 piani il 24 ottobre, 29 comuni codificati e riapertura degli undici codici aperti il 26 ottobre**
+**Versione 0.4 — BOZZA, non congelata** · 12 ottobre 2026; decreto verificato il 23 ottobre; pilota su 10 piani il 24 ottobre, 29 comuni codificati e riapertura degli undici codici aperti il 26 ottobre; **§6 riscritto a condizioni verificabili il 30 ottobre, dopo che la doppia codifica cieca sullo strumento v0.3 non ha superato il proprio cancello**
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
 > **Stato e avvertenza.** Scritta in una sessione **senza accesso di rete** (verbale in `log/blocco_rete_sessione_cloud.md`), quindi **nessun piano è stato aperto e il testo del decreto non è stato riletto**. L'impalcatura dei requisiti è ricavata dal §A.1 di `FASE1_piano_di_lavoro.md`, che li elenca, e dalle D.G.R. marchigiane documentate nel §7.5 del codebook di Fase 1. **Quel passo e’ stato fatto il 23 ottobre 2026** e le marcature **[DA VERIFICARE SUL DECRETO]** sono sciolte: il PDF ufficiale e’ stato scaricato da `protezionecivile.gov.it` e i §5.2, §5.3 e §5.3-bis sono rinumerati sull’articolato reale, con le citazioni verificate. ⚠️ **Resta vero tutto il resto dell’avvertenza: nessun piano e’ ancora stato letto**, e i §5.4-§5.7 non hanno visto un caso reale.
@@ -265,40 +265,177 @@ Un campo per tipo — `tipo_motoria` · `tipo_uditiva` · `tipo_visiva` · `tipo
 
 ---
 
-## 6. Scala dei requisiti
+## 6. Scala dei requisiti — **riscritta a condizioni verificabili, 30 ottobre 2026**
 
 Unica scala 0-3 per tutti i requisiti e gli obiettivi, per rendere i punteggi sommabili e confrontabili.
 
-| Codice | Etichetta | Criterio |
+> ⚠️ **Perché questa sezione è stata riscritta, e su quale lettura.** La v0.3 definiva il codice 2
+> come «misura con **soggetto responsabile** e **procedura**: chi fa che cosa». Messa alla prova
+> — dodici comuni, tre codificatori indipendenti e ciechi — **quella frase non si è riprodotta**:
+> accordo esatto sul confine 1/2 **0,306** contro una soglia dichiarata di 0,60, e su
+> `req_formazione_esercitazioni` accordo esatto **0,000** su dodici comuni. Il disaccordo non era
+> casuale: l'autore del codebook codificava 2 dove i tre codificatori codificavano 1 in **38 casi
+> contro 7**, e dove l'autore ha assegnato 3 quattordici volte **nessuno dei tre ha mai
+> assegnato 3**.
+>
+> La scala è stata riscritta **ancorandola alla loro lettura, non a quella dell'autore**, e la
+> ragione è metodologica e non diplomatica: tre applicazioni indipendenti dello stesso testo
+> sono la prova di come quel testo funziona, mentre la lettura di chi l'ha scritto è il modo in
+> cui *intendeva* che funzionasse. In una misura che deve resistere a un revisore conta la prima.
+> Le condizioni che seguono sono ricavate dai campi `motivo` di quei dodici record: non sono una
+> nuova teoria della scala, sono la trascrizione in regole di ciò che tre lettori hanno fatto.
+>
+> *Verbale in `log/arbitraggio.md`, sezione «Fase A»; rapporto in `log/fase2_affidabilita_v03.md`.*
+
+### 6.1 ⚠️ La domanda che precede la scala: pertinenza
+
+**Prima di graduare, si verifica che ci sia qualcosa da graduare.** È il cambiamento che pesa
+più di tutti gli altri insieme, e spiega da solo la direzione del disaccordo.
+
+> **Un requisito si misura sulla dimensione delle *specifiche necessità*, non sulla capacità
+> generica del comune.** Una misura ben costruita, con ufficio nominato, fasi e canali, che non
+> nomina mai le persone con specifiche necessità né alcuno dei gruppi del §5.4-bis **come
+> destinatarie di quella misura**, vale **al massimo 1**.
+
+*Perché.* Il decreto del 10 marzo 2025 è un atto su quella popolazione. Un piano di comunicazione
+esemplare che non la nomina non recepisce il decreto: ha una buona comunicazione. Graduarlo a 2
+misurerebbe la qualità generale della pianificazione comunale — che è una cosa reale e
+interessante, e **non è la variabile di questa ricerca**.
+
+*Come si applica.* La citazione che giustifica un codice ≥ 2 deve contenere, **nello stesso passo
+o nella stessa tabella di funzione**, sia la misura sia il riferimento alle persone con specifiche
+necessità. Un riferimento che sta in un capitolo diverso non salda la misura al gruppo: in quel
+caso il piano nomina il gruppo *e* ha la misura, e sono due fatti separati — codice 1, e lo scarto
+si annota, perché è un reperto.
+
+⚠️ **E il verso opposto, da non dimenticare:** nominare il gruppo senza misura è **1**, non 0. Il
+codice 0 è riservato al piano che non contiene nulla, né gruppo né misura (§6.2).
+
+### 6.2 Il codice 0, e quando invece vale `nr`
+
+Il codice **0** dice che il piano **è stato letto** e non contiene nulla sul requisito: né la
+misura, né il gruppo come destinatario di quel requisito.
+
+**Lo 0 richiede che la sonda sia esaustiva sul termine, non che il dossier copra tutte le
+pagine.** La sonda cerca ogni termine su ogni pagina: una copertura del dossier al 40% significa
+che il 60% delle pagine non contiene *nessuno* dei termini, non che non sia stato cercato.
+
+⚠️ **La contraddizione fra questa sezione e il §7.5, risolta.** Il §6 diceva «se la lettura è
+parziale si usa `nr`, non 0»; il §7.5 dice che su un corpus parziale «ogni zero è un minimo
+dichiarato», e ammette dunque lo 0. Le due frasi riguardano cose diverse, e il discriminante è
+**verificabile**:
+
+| situazione | codice |
+|---|---|
+| L'indice del piano, o un altro suo documento, **nomina** un documento che non abbiamo e il cui titolo copre quel requisito | **`nr`** |
+| Il corpus è incompleto, ma nessun documento mancante è nominato come portatore di quel requisito | **0**, con `confidenza = bassa` e il minimo dichiarato in `note` |
+| Il documento che c'è non è leggibile — assente, mojibake, scansione senza OCR | **`nr`** |
+
+*Caso d'origine del primo caso:* un comune il cui Allegato 0 rinvia alla Relazione Generale
+«per la descrizione delle disabilità», e la Relazione Generale non è fra i file acquisiti. Lì lo 0
+sarebbe un nostro limite travestito da dato sul comune (R11).
+
+### 6.3 ⚠️ Il gradino 1/2: quattro condizioni, tutte necessarie
+
+**È il discriminante del paper**, e la v0.3 lo affidava a cinque parole. Qui è una congiunzione di
+quattro test, ognuno con i propri squalificanti espliciti. **Il codice 2 richiede che passino
+tutti e quattro.** Se almeno uno non passa, il codice è **1** (o 0, per il §6.2).
+
+#### Test A — pertinenza
+
+Passa se la misura nomina le persone con specifiche necessità, o un gruppo del §5.4-bis, **come
+destinatarie di quella misura**, nello stesso passo. Vedi §6.1.
+
+#### Test B — soggetto
+
+Passa se è nominato **un ufficio, una funzione di supporto con il suo responsabile, o un ruolo
+individuato**.
+
+> **Non sono soggetti** — e questa lista è chiusa e letterale — i nomi collettivi: «il Comune»,
+> «l'Amministrazione», «le Autorità di protezione civile», «la struttura comunale di protezione
+> civile», «gli uffici competenti», «il Servizio di protezione civile» quando il piano non ne
+> individua il responsabile. Sono il soggetto implicito di qualunque frase di un piano comunale,
+> e ammetterli rende il test sempre superato.
+
+#### Test C — procedura
+
+Passa se il piano dice **come**, e non solo *che*. Serve almeno uno fra:
+
+- **due passi collegati** — chi attiva chi, con quale atto, in quale fase;
+- **un passo più il mezzo** — con quale strumento, su quale canale, con quale modulo compilato.
+
+> **Non sono procedure:** un compito enunciato in una riga dentro una tabella di funzione; un
+> elenco di canali senza chi li attiva e quando; un rinvio a un documento che non è nel piano.
+>
+> ⚠️ **E per gli organismi, la procedura è la composizione.** Un coordinamento, una rete, un
+> tavolo di cui il piano non dica **chi lo compone, chi lo convoca e in quale fase** non ha
+> procedura, per quanto bene sia nominato. *Caso d'origine:* un piano che «*assicura la
+> costituzione di un coordinamento locale per l'assistenza alla popolazione con specifiche
+> necessità*» con un soggetto chiaro e nessuna delle cinque componenti del §2.1.2 nominata come
+> membro — codice 1.
+
+#### Test D — registro verbale
+
+Passa se il testo è all'**indicativo presente** e descrive ciò che si fa.
+
+> **Non passano** il deontico e il futuro senza termine datato: «deve organizzare», «dovranno
+> essere», «provvederà», «sarà necessario», «consentirà», «è opportuno», «si consiglia», «si
+> ritiene doveroso», «è di importanza fondamentale». È il registro del capitolo di indirizzo del
+> §7.1, e un piano che lo usa sta dichiarando un impegno, non descrivendo una misura.
+>
+> **Eccezione, e una sola:** la `misura_programmata` del §6.5, che è futura **con un termine
+> datato**.
+
+#### Due squalificanti che valgono da soli
+
+Indipendentemente dai quattro test, il codice resta **1**:
+
+- ⚠️ **l'inventario che non è la ricognizione prescritta.** Un elenco di strutture esistenti non
+  è un censimento della capacità di accoglienza per persone a elevata intensità di sostegno; una
+  colonna «accessibilità» che vale *aperto/chiuso* non è accessibilità; un elenco di alberghi
+  convenzionati non è un censimento di alloggi privi di barriere. Il requisito del §2.3 chiede
+  **quelle tre categorie**, non risorse in generale;
+- ⚠️ **il modulo che esiste e non è compilato.** Una scheda, un campo o un allegato predisposto e
+  in bianco vale come *nominato*: il §7.3-bis dice che «il campo che esiste non è il dato che
+  c'è», e il codice si assegna sul dato.
+
+#### E il testo del decreto ricopiato
+
+La citazione del decreto **non squalifica** (§7.1), ma non basta: il testo del §2.1.2 numerato
+dentro una tabella di funzione è *nominato*, non *operativo*, se non porta con sé una procedura
+propria del comune.
+
+### 6.4 Il codice 3, e perché nessuno lo ha usato
+
+**Codice 3 = codice 2 + almeno uno** degli elementi qui sotto, **nella forma specifica indicata**.
+La v0.3 li elencava per nome e non li definiva, e il risultato è che l'autore li ha riconosciuti
+quattordici volte e tre codificatori mai.
+
+| elemento | che cosa conta | che cosa non conta |
 |---|---|---|
-| **0** | assente | il piano è stato letto e non contiene nulla sul requisito |
-| **1** | enunciato | il requisito è nominato come principio o obiettivo, senza misura operativa: nessun soggetto responsabile, nessuna procedura, nessuna risorsa |
-| **2** | operativo | misura con **soggetto responsabile** e **procedura**: chi fa che cosa |
-| **3** | operativo e verificabile | come 2, più almeno uno fra: tempi, risorse dedicate, indicatore, procedura di aggiornamento, allegato attuativo |
+| **termine** | una data o una scadenza **riferita a quella misura**: «entro il 31/12», «entro un anno dall'approvazione» | «a breve termine», «periodicamente», il futuro senza data |
+| **periodicità** | una cadenza **della misura**, quando la misura è in essere: «ogni anno a ottobre dal 2018», «aggiornamento bimestrale» | la cadenza di revisione **del piano**, che riguarda il piano e non la misura |
+| **risorsa dedicata** | una quantità attribuita a quella misura: ore, moduli, posti, importo, personale individuato | «il volontariato», «le risorse comunali», una dotazione generica dell'ente |
+| **indicatore** | una grandezza misurabile con cui **il piano dice di verificarsi** | un conteggio che sta in una tabella e che nessuno dichiara di usare |
+| **procedura di aggiornamento** | chi aggiorna, con quale cadenza, su quale fonte | «il piano è aggiornato periodicamente» |
+| **allegato attuativo** | un allegato del piano che contiene la misura in forma eseguibile **e compilato** | un modulo in bianco, una scheda-tipo, un fac-simile |
 
-**Il gradino fra 1 e 2 è il discriminante del paper**: separa l'adempimento formale dalla pianificazione. Va documentato con la citazione, e nel dubbio si applica R9 e si scende.
+⚠️ **Che la colonna del 3 sia quasi vuota è un risultato, non una lacuna dello strumento.** La
+Fase 1 è chiusa **senza alcun codice 3** sulla propria scala, e lo dichiara come reperto. Se anche
+la Fase 2 chiudesse con pochissimi 3, la lettura è la stessa: i piani prescrivono e non si danno
+i mezzi di verificare di aver prescritto.
 
-**Il codice 0 richiede che il piano sia stato letto per intero** sulle sezioni pertinenti. Se la lettura è parziale si usa `nr`, non 0. È la trasposizione della distinzione fra assenza documentata e assenza osservata del §3 della Fase 1.
+### 6.5 `misura_programmata`: soggetto, procedura e termine, con esecuzione futura
 
-⚠️ **E il codice 0 richiede che la sonda sia esaustiva sul termine, non che il dossier copra
-tutte le pagine.** La sonda cerca ogni termine su ogni pagina: una copertura del dossier al 40%
-significa che il 60% delle pagine non contiene *nessuno* dei termini, non che non sia stato
-cercato. Lo 0 su un requisito i cui termini sono stati cercati su tutte le pagine è
-**documentato**; il `nr` resta per il documento che non c'è o non è leggibile.
+*Regola introdotta il 26 ottobre 2026 come §6.1; qui rinumerata e precisata sui due casi che i
+codificatori ciechi hanno segnalato come indecisi. Caso d'origine nel registro del §10.*
 
-### 6.1 ⚠️ `misura_programmata`: soggetto, procedura e termine, con esecuzione futura
+Un piano può disporre una misura che **non esiste ancora** e darsi i mezzi per farla: nominare il
+soggetto responsabile, descrivere la procedura, fissare un **termine**.
 
-*Regola nuova, 26 ottobre 2026. Caso d'origine nel registro del §10.*
-
-Un piano può disporre una misura che **non esiste ancora** e darsi i mezzi per farla: nominare
-il soggetto responsabile, descrivere la procedura, fissare un **termine**. Il §6 letteralmente
-la porterebbe a **3**, perché i «tempi» sono fra gli elementi che il codice 3 richiede. Il §7.1
-la porterebbe a **1**, perché è un rinvio.
-
-> **Vale 2.** Mai 3, perché il codice 3 è «come 2, più…» e il codice 2 chiede una misura che
-> dica *chi fa che cosa*: una misura la cui esecuzione è interamente futura dice *chi dovrà
-> fare che cosa*. Mai 1, perché il rinvio è delimitato e il contenuto non è lasciato da
-> definire.
+> **Vale 2.** Mai 3, perché il codice 3 è «come 2, più…» e il codice 2 chiede una misura che dica
+> *chi fa che cosa*: una misura la cui esecuzione è interamente futura dice *chi dovrà fare che
+> cosa*. Mai 1, perché il rinvio è delimitato e il contenuto non è lasciato da definire.
 
 **Il discriminante con F1 è che cosa viene rinviato:**
 
@@ -307,11 +444,100 @@ la porterebbe a **1**, perché è un rinvio.
 | **F1, rinvio** | il **contenuto** — «le misure saranno definite in coordinamento con le associazioni» | **1** |
 | **misura programmata** | soltanto l'**esecuzione** — contenuto, soggetto e termine sono scritti | **2** |
 
-⚠️ **E la ragione che pesa più della lettera del §6, da dichiarare nel paper.** Su questo corpus
-la quasi totalità dei piani promette. Se la scala assegnasse il massimo a una promessa con una
-scadenza, premierebbe la qualità della **redazione** invece di quella della **pianificazione**,
-e la variabile dipendente finirebbe per misurare quanto bene un comune scrive i propri impegni.
-R9 esiste per questo.
+⚠️ **I due casi che la v0.3 non decideva**, segnalati da tutti e tre i codificatori:
+
+- **una periodicità non è un termine, per questa regola.** «Corsi di aggiornamento annuali» non
+  dice *quando comincia*: è un impegno ricorrente, e senza una prima scadenza la misura non ha un
+  momento in cui si possa constatare che non è stata eseguita. Vale **1**. (La periodicità vale
+  invece per il codice 3, quando la misura è **in essere**: §6.4.)
+- **«in corso» senza data vale 1.** «La mappatura è in corso di aggiornamento», «i video sono in
+  corso di realizzazione»: manca il termine, e l'esecuzione futura senza termine è un rinvio.
+
+⚠️ **E la ragione che pesa più della lettera del §6.** Su questo corpus la quasi totalità dei
+piani promette. Se la scala assegnasse il massimo a una promessa con una scadenza, premierebbe la
+qualità della **redazione** invece di quella della **pianificazione**, e la variabile dipendente
+finirebbe per misurare quanto bene un comune scrive i propri impegni. R9 esiste per questo.
+
+### 6.6 Le altre domande che i codificatori hanno posto, decise
+
+Tutte e nove le domande del verbale di Fase A trovano risposta nei §6.1-6.5 o qui. Dove la
+decisione **rovescia** ciò che la maggioranza dei codificatori aveva fatto, è detto.
+
+**(a) L'obiettivo con due oggetti, e la contraddizione del «minore dei due».** Il §5.2 dice di
+codificare `ob_accessibilita_informazioni` «sul minore dei due» oggetti — contenuti del piano e
+informazioni alla popolazione. Il §6.2 dice che 0 vuol dire *nulla sul requisito*. Se una metà ha
+contenuto e l'altra no, le due regole si contraddicono.
+
+> **Decisione.** Si codificano i due oggetti separatamente, poi: il codice dell'obiettivo è il
+> **minore dei due**, **tranne che lo 0 è riservato al caso in cui entrambi siano 0**. Se un
+> oggetto è 0 e l'altro è ≥ 1, l'obiettivo vale **1**. Quale metà manchi va in `note`.
+>
+> *Motivo:* lo 0 di questa scala è un'affermazione forte — il piano non contiene nulla — e non
+> si deve poter raggiungere per via aritmetica su un piano che contiene qualcosa.
+
+**(b) I campi `tipo_*`: il gruppo o la misura?** Il §5.4-bis li definisce «con i valori del §6» e
+altrove dice che «nominare il gruppo e dargli il canale sono due cose diverse», chiedendo due
+codifiche dove esiste un campo solo.
+
+> **Decisione, ed è quella che due codificatori su tre avevano già applicato:** il campo misura la
+> **misura attaccata al gruppo**, con **1 = gruppo nominato senza misura**. Il nominare il gruppo
+> non va perduto, perché l'1 lo registra, e l'incrocio fra «quanti nominano» e «quanti danno il
+> canale» si ricostruisce dalla distribuzione: i comuni a 1 sono quelli che nominano e non
+> provvedono. Nessun campo nuovo.
+
+**(c) Il reperto sui dati nominativi abbassa `req_dati`?** Il §5.3 dice che un piano che tratta
+dati nominativi in pianificazione «non è conforme: è un reperto, e si annota», e non dice se
+questo tocchi il codice.
+
+> **Decisione.** Il codice si assegna **sulla sola parte conforme**. Il trattamento non conforme
+> non abbassa il codice per sé, ma non concorre a soddisfarlo: un piano il cui unico meccanismo di
+> individuazione sia un elenco nominativo in fase di pianificazione non ha il meccanismo che il
+> §2.2 prescrive, quindi vale **1**, mentre un piano che ha conteggi aggregati o auto segnalazione
+> **e** un elenco nominativo vale sulla prima parte, con il reperto in `note`.
+>
+> *Motivo:* è la lettura che i codificatori hanno applicato nei due casi in cui la questione è
+> sorta, e con esiti opposti **coerenti** — uno sceso a 1 perché non c'era altro, uno rimasto a 2
+> perché c'era la parte conforme.
+
+**(d) Le cinque componenti del coordinamento in 0-3.** Il §5.3 dice che `req_coordinamento` «si
+gradua su quante delle cinque il piano nomina», e non dice come.
+
+> **Decisione.** Il conteggio **non determina il codice**: va in `componenti_decreto_nominate`, da
+> 0 a 5, che è la variabile informativa su questo requisito. Il codice si gradua con i quattro
+> test del §6.3 come ogni altro requisito — e, per il Test C, **un coordinamento di cui non sia
+> nominata nemmeno una delle cinque componenti come membro non ha composizione, quindi non ha
+> procedura: massimo 1.**
+>
+> La funzione «Sanità, assistenza sociale e veterinaria» del COC, da sola, **non è** il
+> coordinamento locale del §2.1.2: è la funzione ordinaria del metodo Augustus, nel cui ambito il
+> decreto chiede che il coordinamento sia costituito. Vale 1 se ha un compito pertinente, 0 se non
+> ne ha.
+
+**(e) `fmt_*`: prescrivere un «riguardo» vale `prescritto`?** Un piano che scrive «tenendo in
+considerazione l'eventuale presenza di persone di lingua straniera» nomina un'attenzione, non un
+formato.
+
+> **Decisione, e rovescia la maggioranza della tornata cieca** (due codificatori su tre avevano
+> messo `prescritto`): vale **`assente`**, e il passo si annota. `prescritto` richiede che il
+> piano nomini **il formato o il canale** come qualcosa da produrre o da usare — una traduzione,
+> un video in LIS, un testo in easy-to-read.
+>
+> *Motivo:* la variabile misura i formati accessibili, e un riguardo non è un formato. Ammetterlo
+> renderebbe `fmt_lingua_straniera` il più diffuso dei formati accessibili del corpus per via di
+> una formula di cortesia, e la cifra che ne risulterebbe non significherebbe nulla. La decisione
+> è presa contro la maggioranza dei codificatori perché su questo punto **non avevano
+> convergenza** — due contro uno — e la questione non è il gradino 1/2 ma la definizione della
+> variabile.
+
+**(f) Il «documento specifico» di `req_piano_comunicazione`.** Il §5.3 dice che il requisito «è
+soddisfatto in pieno solo da un documento dedicato, non da un paragrafo che ne dichiara
+l'intenzione», e non dice che codice valga un paragrafo operativo.
+
+> **Decisione.** «In pieno» è il codice 3, e richiede il documento dedicato **nel corpus**: un
+> piano che dichiara di averlo predisposto senza che sia fra i documenti acquisiti vale al massimo
+> 2, con il divario in `note`. Un paragrafo che passa i quattro test del §6.3 vale **2**. Un
+> paragrafo che descrive la comunicazione generica senza nulla per le persone con specifiche
+> necessità vale **1** per il Test A.
 
 ---
 
@@ -495,3 +721,23 @@ sulla trasparenza, non sull'accessibilità.
 2. **Il punteggio aggregato**: somma semplice dei requisiti, media, o indice pesato? Un indice pesato richiede di giustificare i pesi, e la letteratura non ne offre di consolidati. *Proposta:* pubblicare la **somma non pesata** come misura principale, con i profili per requisito a fianco, e il punteggio al netto dei template (F2) come misura di robustezza.
 3. **Il campione.** Leggere 100+ piani interi è un lavoro diverso dalla Fase 1. *Proposta:* pilota su 8-10 piani scelti per massima varianza — i 5 capoluoghi marchigiani (quasi-esperimento), i piani post-decreto, e 2-3 pre-decreto come controllo — poi decidere se scalare a tutti gli eleggibili o a un campione stratificato.
 4. **Accesso civico**, già aperto nella Fase 1 (`valutazione_critica.md`): per i comuni `attestato_non_pubblicato` è l'unica via al contenuto, e trasformerebbe un'esclusione in un dato. Decisione da prendere con l'utente.
+
+---
+
+## 10. Registro delle versioni
+
+*Il §6.1 della v0.3 rinviava a «il registro del §10» e il §10 non esisteva: il codebook di Fase 2
+non ne ha mai avuto uno, mentre quello di Fase 1 lo tiene al §8 e lo dichiara materiale
+supplementare del paper. Creato il 30 ottobre 2026, con le versioni precedenti ricostruite dai
+commit e dai verbali.*
+
+⚠️ **È questo registro, non la tabella finale, che rende la misura contestabile da un revisore.**
+Ogni riga dice **perché** la regola è cambiata e **su quale caso**, e distingue un **cambio di
+regola** — che impone la ricodifica — da un **chiarimento additivo**, che non la impone.
+
+| Versione | Data | Modifica | Ricodifica |
+|---|---|---|---|
+| **0.1** | 2026-10-12 | Prima stesura, in una sessione **senza accesso di rete**: nessun piano aperto, il testo del decreto non riletto. L'impalcatura dei requisiti è ricavata dal §A.1 di `FASE1_piano_di_lavoro.md` e dalle D.G.R. regionali documentate nel §7.5 del codebook di Fase 1, con otto marcature `[DA VERIFICARE SUL DECRETO]`. | — |
+| **0.2** | 2026-10-23 | **Decreto verificato sulla fonte** (PDF ufficiale da `protezionecivile.gov.it`, archiviato in `bibliografia/fonti/`). Le marcature sono sciolte e i §5.2, §5.3 e §5.3-bis rinumerati sull'articolato reale: i quattro obiettivi confermati alla lettera; dei requisiti, **sei rinominati o precisati**, **uno sdoppiato** (§2.4 diffusione del piano ≠ §3 piano di comunicazione), **uno eliminato perché non esiste nel decreto** (`req_evacuazioni_preventive`: la radice «evacuaz» compare una volta sola, e non come requisito). Corretta la qualifica «chiusa» della tassonomia dei tipi di disabilità: il decreto la dichiara non esaustiva (§5.3-bis). | — |
+| **0.3** | 2026-10-26 | **Dopo il pilota su 10 piani e la riapertura degli undici codici dichiarati aperti.** §6.1 nuovo: `misura_programmata` — soggetto, procedura e termine con esecuzione futura vale **2**, mai 3 perché non è operante, mai 1 perché il rinvio è delimitato; il discriminante con F1 è se sia rinviato il **contenuto** o soltanto l'**esecuzione**. *Caso d'origine:* la rete di supporto di Pescara, scesa da 3 a 2 in arbitrato. §7 riscritto su 29 comuni con i conteggi misurati invece che asseriti; §7.3-bis nuovo (**la parola come nome di una funzione o di un campo**: «accessibilità» come denominazione di una funzione del COC, 137 occorrenze); §7.7 nuovo (**il controllo che attraversa le due fasi**, dopo l'errore di aver confrontato la Fase 2 con se stessa). | 3 codici (Lecce, Taranto, Pescara) |
+| ⚠️ **0.4** | **2026-10-30** | **CAMBIO DI REGOLA. Il §6 è riscritto a condizioni verificabili, ancorandolo alla lettura dei codificatori ciechi e non a quella dell'autore.** *Caso d'origine:* la doppia codifica cieca sullo strumento v0.3 — 12 comuni, 3 codificatori indipendenti — **non ha superato il proprio cancello**: accordo esatto sul confine 1/2 **0,306** contro una soglia dichiarata di 0,60, **0,282** escludendo i due comuni con corpus difettoso, e su `req_formazione_esercitazioni` accordo esatto **0,000** su 12 comuni mentre l'AC1 pesato diceva 0,679 «discreto». Il disaccordo era **sistematico**: l'autore 2 dove i ciechi 1 in **38 casi contro 7**, e dei 14 codici 3 dell'autore **nessuno dei tre ne ha mai assegnato uno**. Le condizioni nuove sono trascritte dai loro campi `motivo`. In sintesi: **§6.1 pertinenza** — un requisito si misura sulla dimensione delle specifiche necessità, non sulla capacità generica, e una misura generica ben costruita vale al massimo 1; **§6.2** risolve la contraddizione §6-contro-§7.5 su `nr` e lo zero su corpus parziale con un discriminante verificabile (un documento mancante *nominato* come portatore del requisito → `nr`); **§6.3** sostituisce «soggetto e procedura» con **quattro test congiunti** — pertinenza, soggetto (con lista chiusa dei nomi collettivi che non valgono), procedura (per gli organismi la procedura è la composizione), registro verbale (deontico e futuro senza termine non passano) — più due squalificanti autonomi, l'inventario che non è la ricognizione prescritta e il modulo vuoto; **§6.4** definisce i sei elementi del codice 3 che la v0.3 elencava per nome senza definirli; **§6.5** decide i due casi indecisi della `misura_programmata` (una periodicità non è un termine; «in corso» senza data vale 1); **§6.6** decide le altre sei domande, fra cui i `tipo_*` che misurano la misura attaccata al gruppo con 1 = nominato senza misura, e `fmt_*` dove prescrivere un «riguardo» vale `assente` — **e quest'ultima rovescia la maggioranza della tornata cieca**, perché su quel punto non c'era convergenza e la questione è la definizione della variabile, non il gradino. Creato questo §10. | ⚠️ **tutti i 29 record** |
