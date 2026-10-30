@@ -137,8 +137,32 @@ def carica_manifest():
     return righe, hash_noti
 
 
+# ⚠️ Cartelle di `recupero_manuale/` che NON si integrano come piano comunale,
+# con la ragione accanto. Il §2.2 del codebook esclude i documenti di altri
+# enti, e il classificatore per nome di file non puo' vederlo: i 17 PDF di
+# Milano si chiamano `Volume1-Capitolo1.pdf` e hanno in testa a ogni pagina
+# «Citta' metropolitana di Milano».
+#
+# Il caso ricorda perche' serve una lista dichiarata e non un controllo
+# automatico: due documenti di altri enti sono gia' ENTRATI nel manifest come
+# piani comunali il 24/10 -- il Piano Provinciale della Provincia di Chieti e
+# il documento speditivo della Prefettura di Campobasso -- e nessuno strumento
+# se ne e' accorto. Qui la ragione si scrive, cosi' il prossimo che integra
+# sa che e' una decisione e non una dimenticanza.
+ALTRI_ENTI = {
+    'Milano': 'piano della CITTA\' METROPOLITANA di Milano (v2.00, nov. 2025), '
+              'non del Comune: §2.2. Il piano comunale resta da trovare.',
+}
+
+
 def main(argv):
     esegui = '--esegui' in argv
+    escludi = dict(ALTRI_ENTI)
+    for a in argv:
+        if a.startswith('--escludi='):
+            for n in a.split('=', 1)[1].split(','):
+                if n.strip():
+                    escludi.setdefault(n.strip(), 'escluso da riga di comando')
     if not os.path.isdir(SORGENTE):
         print('cartella %s assente' % SORGENTE)
         return 2
@@ -150,6 +174,11 @@ def main(argv):
     for comune_dir in sorted(os.listdir(SORGENTE)):
         d = os.path.join(SORGENTE, comune_dir)
         if not os.path.isdir(d):
+            continue
+        if comune_dir in escludi:
+            salti.append((comune_dir, '-',
+                          'ESCLUSO: %s' % escludi[comune_dir]))
+            contatori['altro_ente'] += 1
             continue
         rec = record.get(chiave(comune_dir))
         if rec is None:

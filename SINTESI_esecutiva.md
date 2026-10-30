@@ -137,7 +137,7 @@ misura.
 - **Il censimento misura ciò che è pubblicamente documentato**, non ciò che è avvenuto. Per
   il coinvolgimento la distinzione fra assenza documentata e osservata la rende trattabile;
   per coordinamento, censimento e impegno no, e lì il dato è sullo strumento.
-- **La delibera di approvazione è stata letta in 51 comuni su 109** (47%): nei restanti il
+- **La delibera di approvazione è stata letta in 52 comuni su 109** (48%): nei restanti il
   processo è ricostruito da fonti di rango inferiore o non è ricostruibile.
 - **25 comuni a confidenza bassa** restano da riprendere con verifica mirata.
 - **Quattro comuni** hanno un `robots.txt` che esclude i nostri agenti: su quelli la

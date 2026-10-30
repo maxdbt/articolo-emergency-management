@@ -45,12 +45,12 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| letta | 51 | 47% |
+| letta | 52 | 48% |
 | non_reperibile | 46 | 42% |
 | bloccata_da_robots | 6 | 6% |
 | attestata_non_raggiungibile | 2 | 2% |
-| bloccata_da_waf | 2 | 2% |
 | non_cercata | 2 | 2% |
+| bloccata_da_waf | 1 | 1% |
 
 ---
 
@@ -169,16 +169,16 @@ Su 109 comuni codificati.
 
 ### Formato tecnico dei documenti acquisiti
 
-Rilevato sui 1000 documenti conservati in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader. Per 822 di essi il formato viene dalla misura di `fase2_accessibilita.py`, che apre il documento; per i restanti dall'euristica del manifest, che legge i primi 3 MB e sui file grandi sbaglia (difetto 31).
+Rilevato sui 1021 documenti conservati in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader. Per 805 di essi il formato viene dalla misura di `fase2_accessibilita.py`, che apre il documento; per i restanti dall'euristica del manifest, che legge i primi 3 MB e sui file grandi sbaglia (difetto 31).
 
 | Valore | n | % |
 |---|---|---|
-| pdf_testo | 665 | 66% |
+| pdf_testo | 687 | 67% |
 | pdf_scansione | 83 | 8% |
-| documento | 75 | 8% |
+| documento | 75 | 7% |
 | pagina_html | 59 | 6% |
 | p7m_firmato | 52 | 5% |
-| pdf_incerto | 33 | 3% |
+| pdf_incerto | 32 | 3% |
 | archivio | 25 | 2% |
 | immagine | 7 | 1% |
 | ooxml | 1 | 0% |
@@ -249,10 +249,10 @@ Un ostacolo tecnico riduce la probabilità di trovare prove *di qualunque cosa*:
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 59 | 54% |
+| nessuno | 60 | 55% |
 | robots_blocco | 21 | 19% |
 | spa_javascript | 8 | 7% |
-| waf_403 | 8 | 7% |
+| waf_403 | 7 | 6% |
 | sito_in_migrazione | 6 | 6% |
 | http_5xx | 4 | 4% |
 | pdf_non_estraibile | 3 | 3% |

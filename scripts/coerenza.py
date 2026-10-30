@@ -451,6 +451,38 @@ def controlla_acquisizione():
                           'altrimenti un limite nostro si traveste da dato '
                           'sul comune (R11).'
                           % (d.get('comune'), n, ost or 'vuoto')))
+
+    # ⚠️ E IL VERSO OPPOSTO, che mancava: file acquisiti e `piano_n_file = 0`.
+    #
+    # Caso d'origine, 30 ottobre 2026. Il recupero manuale porta i file, il
+    # manifest li registra, e il campo che dice quanti file il comune ENUMERA
+    # resta a zero perche' nessuno lo aggiorna. Dieci comuni erano in questo
+    # stato -- sette trovati misurando l'eleggibilita', tre fra i comuni con
+    # `piano_presente = nr` -- e le conseguenze non erano cosmetiche:
+    #
+    #   - il §2 del codebook di Fase 2 continuava a dire che il piano di
+    #     Pescara non e' scaricabile, mentre ne abbiamo quattro file;
+    #   - tre comuni avevano un dossier di Fase 2 **senza essere eleggibili**,
+    #     perche' l'eleggibilita' si calcola su `piano_presente` e il dossier
+    #     sui file che esistono;
+    #   - la cifra «97 piani su 109» era in parte un campo vecchio.
+    #
+    # Il controllo e' asimmetrico rispetto a quello sopra, e deve esserlo: il
+    # primo verso e' un ERRORE perche' attribuisce al comune un'assenza che e'
+    # nostra; questo e' un AVVISO, perche' un file in piu' di quanti il comune
+    # ne enumeri e' possibile e legittimo -- un allegato scaricato da un'altra
+    # pagina, un atto. Diventa un problema quando `piano_n_file` e' ZERO e i
+    # file ci sono: allora il campo non e' impreciso, e' non aggiornato.
+    for d in record:
+        n = intero(d.get('piano_n_file'))
+        a = acq.get(chiave(d.get('comune')), 0)
+        if a > 0 and not n:
+            esiti.append(('AVV', 'acquisiti_senza_enumerati',
+                          '%s: %d file di piano nel manifest ma '
+                          'piano_n_file = %r. Il campo non e\' stato '
+                          'aggiornato dopo l\'acquisizione: l\'eleggibilita\' '
+                          'di Fase 2 e le cifre sul corpus lo leggono.'
+                          % (d.get('comune'), a, d.get('piano_n_file'))))
     return esiti
 
 
