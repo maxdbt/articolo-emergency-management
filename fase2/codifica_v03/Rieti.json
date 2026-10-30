@@ -1,0 +1,68 @@
+{
+ "id_comune": "057059",
+ "comune": "Rieti",
+ "regione": "Lazio",
+ "piano_anno": "2022",
+ "piano_pre_post_2025": "pre",
+ "coinvolgimento_disabili_fase1": 0,
+
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "livello_documento": "comunale",
+ "pagine_totali": 330,
+ "n_file": 6,
+ "pagine_intercettate_sonda": 136,
+ "acquisizione": "recupero_manuale",
+ "nota_acquisizione": "Rieti era `robots_blocco` con 4 file enumerati e nulla acquisito. Il recupero manuale ne ha portati 6.",
+ "codificatore": "Opus 5 (primo codificatore)",
+ "data_codifica": "2026-10-25",
+ "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
+
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {"codice": 1, "motivo": "22 riscontri, 13 di 'accessibilita' non verificati come riferiti all'informazione (§7.2) e nove il titolo «norme di comportamento». Zero formati accessibili su otto.", "citazioni": []},
+  "ob_applicabilita_misure": {"codice": 2, "motivo": "121 riscontri su 60 pagine, con le persone non autosufficienti nominate TREDICI volte dentro procedure: in rapporto alle pagine e' fra i valori piu' alti del corpus. Non 3: nessun tempo, risorsa o indicatore dedicato.", "citazioni": []},
+  "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "107 riscontri su 43 pagine -- la densita' piu' alta del corpus -- con accoglienza (39), aree di accoglienza (31), tendopoli (14). Le case famiglia sono censite due volte. Non 3: nessun attributo di accessibilita' su nessuna struttura.", "citazioni": []},
+  "ob_continuita_terapeutica": {"codice": 0, "motivo": "Zero riscontri su 10 termini, su 330 pagine interamente battute dalla sonda. Zero documentato, e sorprende su un piano che nomina 13 volte le persone non autosufficienti: il piano le assiste e non si occupa delle loro terapie.", "citazioni": []}
+ },
+
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "componenti_decreto_nominate": ["servizio_sanitario_territoriale", "servizi_sociali"],
+   "motivo": "93 riscontri su 54 pagine con 'assistenza sociale' 23 volte e 'servizi sociali' 11: in rapporto alle pagine e' il COC piu' denso del corpus sul versante sociosanitario. Due componenti su cinque; nessuna associazione di rappresentanza, nessun MMG o pediatra, nessun coordinamento locale nel senso del §2.1.2.",
+   "citazioni": []
+  },
+  "req_reti_supporto": {"codice": 0, "motivo": "Tutti e cinque i riscontri di 'prossimita' sono geografici. Zero documentato su 330 pagine.", "citazioni": []},
+  "req_dati": {"codice": 1, "motivo": "16 riscontri, 15 dei quali 'censimento della popolazione' e uno 'banca dati'. ⚠️ Nei passi letti il censimento riguarda la popolazione evacuata, che e' il falso positivo del §7.2 ricorrente su tutto il corpus. Nessun riferimento alla protezione dei dati, nessuna auto segnalazione, nessuna distinzione aggregato/personale. Su 15 riscontri questo codice andrebbe riaperto: se una parte riguardasse le persone con specifiche necessita' salirebbe a 2.", "citazioni": []},
+  "req_censimento_risorse": {"codice": 2, "motivo": "14 riscontri su 8 pagine con alberghi (4), RSA (3), case di riposo (3) e DUE case famiglia: le strutture sociosanitarie e gli alloggi sono censiti, due delle tre categorie del §2.3. Mancano l'attributo di assenza di barriere, i mezzi accessibili e la capacita' per alta intensita' di sostegno.", "citazioni": []},
+  "req_informazione_sul_piano": {"codice": 2, "motivo": "18 riscontri con segnaletica (5), sito web (5), scuole (4), sito istituzionale (2), app (2): la diffusione ha piu' canali. Non 3: nessun riferimento all'accessibilita' della pubblicazione.", "citazioni": []},
+  "req_piano_comunicazione": {"codice": 2, "motivo": "30 riscontri con allertamento (18), informazione alla popolazione (5), informazione preventiva (3), numero verde (2). Non 3: nessun documento specifico.", "citazioni": []},
+  "req_formazione_esercitazioni": {"codice": 1, "motivo": "14 riscontri su 330 pagine con formazione (7) non verificata, tre esercitazioni, due addestramenti, due sensibilizzazione. Nessun collegamento alle persone con disabilita': F3 non soddisfatto.", "citazioni": []},
+  "req_valutazione_necessita": {"codice": 1, "motivo": "38 riscontri ma 31 sono 'aree di accoglienza' e cinque 'presidio' non qualificato: nessun presidio sociosanitario collocato, nessuna SVEI, nessun infermiere, nessun assistente sociale, nessun triage. Le aree ci sono, chi valuta le necessita' dentro di esse no.", "citazioni": []}
+ },
+
+ "formati": {
+  "fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente", "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente",
+  "note": "⚠️ Zero su otto, e qui l'incrocio e' particolarmente netto: Rieti nomina le persone SORDE (due riscontri di `sord*`) e non prevede ne' LIS, ne' sottotitoli, ne' segnale sonoro luminoso. I due riscontri di 'sirena' non sono verificati come formato mirato e non sono codificati."
+ },
+
+ "tipi_disabilita": {
+  "tipo_motoria": 0, "tipo_uditiva": 1, "tipo_visiva": 0,
+  "tipo_intellettiva": 0, "tipo_sanitaria": 1,
+  "tipi_ulteriori": ["popolazione con ridotta autonomia (3 riscontri)"],
+  "note": "Due tipi su cinque nominati, nessuno con un canale. ⚠️ tipo_sanitaria e' 1 su due riscontri di «supporto tecnologico», che e' la formula esatta della premessa del decreto («condizioni che richiedono specifico supporto di tipo assistenziale, sanitario, tecnologico»): su un piano del 2022 e' un recepimento lessicale anticipato, oppure una coincidenza con la stessa fonte dottrinale. Da verificare nel contesto prima di usarlo."
+ },
+
+ "lessico_datato": {"presente": "no", "termini": []},
+
+ "orientamento_misure": "assistenziale",
+ "testo_da_template": "no",
+ "misure_rinviate": {"si_no": "no", "citazione": ""},
+
+ "confidenza": "media",
+ "ostacoli_tecnici": "nessuno",
+ "note": "Profilo: fortissimo sull'assistenza alla popolazione in senso logistico -- la densita' piu' alta del corpus su aree di accoglienza e sulle persone non autosufficienti dentro le procedure -- e a zero su continuita' terapeutica, reti di supporto, formati accessibili e presidio di valutazione. E' un piano che sa dove mettere le persone e non chi se ne prende cura ne' come parlare con loro. CONFIDENZA MEDIA: copertura 41% su 330 pagine, e req_dati va riaperto perche' 15 riscontri di censimento non sono stati tutti letti nel contesto."
+}

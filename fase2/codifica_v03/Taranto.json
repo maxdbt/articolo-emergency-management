@@ -1,0 +1,154 @@
+{
+ "id_comune": "073027",
+ "comune": "Taranto",
+ "regione": "Puglia",
+ "piano_anno": "2023",
+ "piano_pre_post_2025": "pre",
+ "coinvolgimento_disabili_fase1": 0,
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "livello_documento": "comunale",
+ "pagine_totali": 918,
+ "n_file": 1,
+ "pagine_intercettate_sonda": 558,
+ "acquisizione": "recupero_manuale",
+ "nota_acquisizione": "⚠️ Taranto era uno dei tre comuni con `ostacoli_tecnici = nessuno` e nulla acquisito: l'ostacolo stava nella nota («drive.google.com/robots.txt vieta il download») e non nel campo. Corretto il 25/10 in `robots_blocco`. Il recupero manuale ha portato la Relazione generale, 918 pagine, il secondo documento piu' grande del corpus dopo quello di La Spezia.",
+ "codificatore": "Opus 5 (primo codificatore)",
+ "data_codifica": "2026-10-25",
+ "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "74 riscontri, il valore piu' alto del corpus, e 55 sono 'accessibilita'. ⚠️ Su un piano di 918 pagine quel termine e' quasi certamente raggiungibilita' viaria delle aree e delle strade (§7.2): non ho verificato tutte e 55 le occorrenze e non codifico su un conteggio. Restano 15 «norme di comportamento» e un 'comprensibile'. Zero formati accessibili su otto, quindi l'accessibilita' dell'informazione non c'e' comunque.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "341 riscontri su 252 pagine, il valore piu' alto del corpus, con le persone non autosufficienti nominate 10 volte dentro procedure di funzione. Non 3: nessun tempo, risorsa o indicatore dedicato.",
+   "citazioni": []
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "116 riscontri con ricovero (51) e accoglienza (47), e la Funzione Assistenza alla Popolazione che gestisce «il patrimonio abitativo comunale, gli alberghi, gli ostelli, le aree di attesa e di ricovero». Non 3: nessun attributo di accessibilita' su nessuna struttura.",
+   "citazioni": [
+    {
+     "pagina": 620,
+     "file": "Taranto_2023_01_TarantoPPCCRelazioneGeneraleFebbraio2023",
+     "testo": "Assistenza alla Popolazione. Agisce di concerto con la Funzione Sanita' e assistenza sociale e con la Funzione Volontariato, gestendo il patrimonio abitativo comunale, gli alberghi, gli ostelli, le aree di attesa e di ricovero della popolazione"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "16 riscontri con apparecchiature (10) e farmaci (4), piu' ossigen* (4) fra i tipi: il tema c'e' piu' che in gran parte del corpus. ⚠️ Nessun passo letto lo trasforma in procedura con responsabile: resta enunciato, e la verifica su 918 pagine non e' esaustiva.",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "componenti_decreto_nominate": [
+    "servizio_sanitario_territoriale",
+    "servizi_sociali",
+    "enti_terzo_settore"
+   ],
+   "motivo": "214 riscontri, il COC piu' citato del corpus, con la formula esatta «sanita' e assistenza sociale» 25 volte come nome di funzione, piu' assistenza sociale (29), servizi sociali (4), terzo settore (1). Tre componenti su cinque. ⚠️ Il riscontro di «coordinamento locale» NON vale: a p. 802 e' «la struttura di coordinamento locale fa capo al Prefetto» per eventi CBRN, cioe' un'altra cosa dal coordinamento del §2.1.2. FALSO POSITIVO, e nuovo.",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Tutti e 37 i riscontri sono 'prossimita' in senso geografico, su un piano di 918 pagine. Nessuna rete di supporto, nessun caregiver, nessun vicinato, nessuna figura di prossimita'. Zero documentato, ed e' notevole la sua ampiezza.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "⚠️ DECLASSATO da 2 a 1 nella riapertura del 26/10. 18 riscontri, e nessuno riguarda l'acquisizione di informazioni sulle persone con specifiche necessita': la 'privacy' e' una dichiarazione generale sul trattamento dei dati inseriti nel piano (RGPD 2016/679, p. 29), i 'dati personali' sono quelli dei DISPERSI nelle procedure di ricerca persone, e la 'schedatura' e' l'inventariazione dei beni culturali mobili. Restano sei 'censimento della popolazione' e un 'elenco delle persone' non verificati. Nessuna auto segnalazione, nessuna distinzione aggregato/personale.",
+   "citazioni": [
+    {
+     "pagina": 29,
+     "file": "Taranto_2023_01_TarantoPPCCRelazioneGeneraleFebbraio2023",
+     "testo": "Tutti i dati, forniti dagli uffici comunali ed inseriti nel presente Piano, sono gestiti nel pieno rispetto del Regolamento Generale Protezione Dati (RGPD) n. 2016/679 e della normativa nazionale in materia di protezione dei dati personali"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 2,
+   "motivo": "16 riscontri con case di riposo (4), casa famiglia (1), alberghi (2), villaggi turistici (1) e DUE 'barriere architettoniche': le strutture sono censite e l'attributo delle barriere compare, che su questo corpus e' raro. ⚠️ Non 3: i due riscontri di barriere non sono stati verificati come attributo di una struttura censita piuttosto che come consiglio al cittadino, che e' il falso positivo del §7.2. Sei 'campeggi' sono probabilmente consigli.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 2,
+   "motivo": "81 riscontri con scuole (25), app (19), sito web (13), segnaletica (12), sito istituzionale (8), 'pubblicato sul sito' (3) e assemblee pubbliche: la diffusione ha tutti i canali che il §2.4 elenca, tranne le pubblicazioni dedicate. Non 3: nessun riferimento alle Linee guida sull'accessibilita' ne' alla legge 4/2004.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 2,
+   "motivo": "185 riscontri con informazione alla popolazione (71), allertamento (69), numero verde (25), ufficio stampa (7). La struttura comunicativa e' fra le piu' ampie del corpus. Non 3: non risulta il documento specifico che il §3.1 chiede, e nessun canale per chi non riceve un allertamento convenzionale.",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 2,
+   "motivo": "81 riscontri con formazione (42), esercitazioni (19+9), addestramento (7), corsi e percorsi formativi: e' il secondo valore del corpus. ⚠️ Nessun passo letto la collega alle persone con disabilita': F3 non soddisfatto, e il 2 vale per la pianificazione formativa.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 2,
+   "motivo": "Sei 'triage' e due 'presidio sanitario' piu' un infermiere: gli elementi del §4 ci sono. ⚠️ Non 3, e la ragione e' un falso positivo smontato: l'unico riscontro di SVEI e' a p. 37, dentro l'ELENCO DELLE NORME DI RIFERIMENTO del piano -- «Direttiva del Presidente del Consiglio dei Ministri del 7 gennaio 2019 [...] e la Scheda SVEI per la valutazione delle esigenze immediate». E' l'atto CITATO in bibliografia, non la scheda adottata, ed e' esattamente la trappola del §7.1: citare l'atto non e' recepirlo. Dei 72 'presidio' nessuno e' qualificato.",
+   "citazioni": [
+    {
+     "pagina": 37,
+     "file": "Taranto_2023_01_TarantoPPCCRelazioneGeneraleFebbraio2023",
+     "testo": "Direttiva del Presidente del Consiglio dei Ministri del 7 gennaio 2019 Concorso dei medici delle Aziende Sanitarie Locali nei Centri Operativi Comunali ed Intercomunali, l'impiego degli infermieri ASL per l'assistenza alla popolazione e la Scheda SVEI per la valutazione delle esigenze immediate della popolazione assistita"
+    }
+   ]
+  }
+ },
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente",
+  "note": "⚠️ RIAPERTO IL 26/10: `fmt_pittogrammi` declassato ad `assente`, perche' i pittogrammi sono quelli di pericolo ADR. Sette su otto assenti, e l'unico `prescritto` resta `fmt_lingua_straniera` su sei 'stranieri' non verificati. ⚠️ Vedi `reperto_aggiunto_dal_ricontrollo` per il caso dei sottopassi, che funziona come doppio canale e non e' codificato come tale."
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 1,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 1,
+  "tipo_intellettiva": 1,
+  "tipo_sanitaria": 1,
+  "tipi_ulteriori": [],
+  "note": "⚠️ Quattro tipi su cinque nominati una volta sola ciascuno, e le persone SORDE non compaiono affatto: zero riscontri su cinque termini, su 918 pagine. Su un piano che nomina la popolazione 144 volte -- disabil* 21, vulnerabil* 54 -- il gruppo che piu' dipende dal canale informativo e' l'unico che non e' nominato. E' il reperto piu' netto del corpus sull'incrocio gruppo/canale."
+ },
+ "lessico_datato": {
+  "presente": "no",
+  "termini": []
+ },
+ "orientamento_misure": "assistenziale",
+ "testo_da_template": "no",
+ "misure_rinviate": {
+  "si_no": "no",
+  "citazione": ""
+ },
+ "confidenza": "media-alta",
+ "ostacoli_tecnici": "nessuno",
+ "note": "⚠️ Il secondo documento piu' grande del corpus, 918 pagine, e per questo il piu' difficile da codificare con onesta'. ⚠️ RIAPERTO IL 26/10: i tre codici dichiarati aperti sono stati verificati, due declassati (req_dati da 2 a 1, fmt_pittogrammi ad assente) e uno confermato con una distribuzione (ob_accessibilita). La confidenza sale a MEDIA-ALTA perche' i codici che poggiavano su conteggi non letti ora poggiano su letture. Restano i limiti: la copertura della sonda e' 61% ma 360 pagine non sono intercettate; su tre campi -- ob_accessibilita_informazioni (55 riscontri), req_dati e fmt_pittogrammi -- ho letto una frazione dei passi e i codici vanno riaperti; e i conteggi altissimi (341 su ob_applicabilita, 214 su req_coordinamento) riflettono la mole del documento piu' che l'intensita' della misura, quindi su questo comune i conteggi NON sono confrontabili con quelli dei piani piccoli senza normalizzare per pagina. Profilo: operativo e ampio su tutto, con quattro tipi nominati una volta ciascuno, le persone sorde mai, e zero canali accessibili verificati.",
+ "riapertura_26_10": {
+  "fatta_con": "scripts/fase2_classifica.py piu' letture puntuali",
+  "ob_accessibilita_informazioni": "CONFERMATO 1, e ora misurato. Delle 63 occorrenze di `accessibilita`: 28 (44%) viarie o logistiche, 11 informative, 10 non classificate, 8 ambigue, 3 edilizie e DUE (3%) riferite a persone con disabilita'. Il codice 1 poggiava su un sospetto e ora poggia su una distribuzione.",
+  "fmt_pittogrammi": "⚠️ DECLASSATO da `prescritto` ad `assente`. Delle sette occorrenze, quattro sono i PITTOGRAMMI DI PERICOLO ADR del trasporto di merci pericolose (indice, Tabella 50, §8.10.6.1.1) e una e' la codifica internazionale delle sostanze pericolose. Nessuna riguarda la comunicazione accessibile. E' lo stesso falso positivo di Lecce: su due piani grandi, i «pittogrammi» sono l'ADR.",
+  "req_dati": "⚠️ DECLASSATO da 2 a 1, ed e' la correzione piu' importante della riapertura. Avevo codificato 2 scrivendo che «la presenza congiunta del tema del censimento E della protezione dei dati indica un trattamento consapevole». Verificato: i quattro riscontri di 'privacy' e 'dati personali' sono (a) una dichiarazione GENERALE a p. 29 sul trattamento dei dati inseriti nel piano stesso, (b) i dati personali dei DISPERSI nelle procedure di ricerca persone, e la 'schedatura' e' l'inventariazione dei BENI CULTURALI MOBILI. Nessuno riguarda l'acquisizione di informazioni sulle persone con specifiche necessita'. Il codice 2 poggiava su una composizione di conteggi, non su un passo: era esattamente l'errore che il difetto 38 doveva insegnarmi a non fare."
+ },
+ "reperto_aggiunto_dal_ricontrollo": {
+  "titolo": "Un allarme a doppio canale sui sottopassi, che il piano non chiama accessibilita'",
+  "citazione": {
+   "pagina": 178,
+   "file": "Taranto_2023_01_TarantoPPCCRelazioneGeneraleFebbraio2023",
+   "testo": "pannelli verticali 90x120 sormontati da un pannellino a messaggio variabile che, in caso di superamento delle soglie di allarme, visualizza la scritta SOTTOPASSO ALLAGATO con un pittogramma tondo in rosso, a simulare un semaforo rosso, a presidio dei sottopassi di Via Dante (2), Via Ancona (2) e Viale Magna Grecia (3). Completano il sistema un centro di controllo [...] con una sirena che si attiva"
+  },
+  "perche_conta": "⚠️ Un pannello a messaggio variabile con un pittogramma rosso PIU' una sirena e' di fatto un allarme che raggiunge sia chi non sente (il pannello) sia chi non vede (la sirena). E' l'unico dispositivo del corpus che lo fa. ⚠️ MA il piano non lo presenta come misura di accessibilita' e non nomina nessun gruppo: e' un'installazione di sicurezza viaria sui sottopassi. Per questo NON alza `fmt_pittogrammi` ne' `fmt_segnale_sonoro`, che restano `assente`: il codice misura cio' che il piano prevede PER le persone con specifiche necessita', non cio' che per caso funziona anche per loro. La distinzione va dichiarata, perche' nei risultati un lettore potrebbe legittimamente contarlo."
+ }
+}

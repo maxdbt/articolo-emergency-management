@@ -1,0 +1,71 @@
+{
+ "id_comune": "048017",
+ "comune": "Firenze",
+ "regione": "Toscana",
+ "piano_anno": "2024",
+ "piano_pre_post_2025": "pre",
+ "coinvolgimento_disabili_fase1": 0,
+
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "livello_documento": "comunale",
+ "pagine_totali": 257,
+ "pagine_comunali": 267,
+ "pagine_provinciali": 2,
+ "n_file": 41,
+ "pagine_intercettate_sonda": 185,
+ "acquisizione": "recupero_manuale",
+ "nota_acquisizione": "⚠️ Firenze era `robots_blocco` con 54 file ENUMERATI e nessuno acquisito: il nostro protocollo si era fermato e il record lo diceva. Il recupero manuale ne ha portati 43, di cui uno e' la delibera consiliare e uno una determinazione dirigenziale (genere `atto`), sei carte escluse come cartografia. E' il comune con il recupero piu' ampio.",
+ "codificatore": "Opus 5 (primo codificatore)",
+ "data_codifica": "2026-10-25",
+ "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
+
+ "reperto_principale": {
+  "titolo": "La SVEI usata per DECIDERE L'ALLOGGIO: il terzo obiettivo del decreto attuato",
+  "citazione": {"pagina": 129, "file": "Firenze_2024_41_PcPianocomunaleDef", "testo": "e' necessario garantire la fruibilita' di tutti i servizi erogati e la continuita' assistenziale (attraverso personale ASL) ai soggetti in condizione di fragilita'. Per questa modalita' vengono utilizzate delle schede (schede SVEI) per la valutazione delle esigenze immediate della popolazione assistita che consentono di selezionare quei cittadini che per fragilita' necessitano di strutture di accoglienza diverse. La protezione civile, al fine di garantire la soluzione alloggiativa piu' consona alle esigenze specifiche dei cittadini assistiti, individua la soluzione piu' adeguata sulla base delle indicazioni fornite dalla ASL."},
+  "perche_conta": "⚠️ E' il passo piu' completo del corpus sul TERZO obiettivo del §1 del decreto -- «l'adeguata sistemazione alloggiativa per le persone con specifiche necessita'» -- e l'unico in cui la catena e' chiusa: strumento di valutazione (SVEI), soggetto che lo compila (personale ASL), criterio di selezione (chi necessita di strutture diverse), e soggetto che decide l'alloggio (la protezione civile, sulle indicazioni della ASL). Altrove le aree sono censite e l'adeguatezza non e' mai collegata a una valutazione individuale. Qui si': la scheda determina la struttura.",
+  "e_pre_decreto": "Il piano e' del 2024 e precede il decreto. La SVEI viene dal DPCM 7 gennaio 2019: e' un'altra conferma che il §4 del 2025 codifica una pratica esistente, e che i comuni che l'avevano l'avevano dal 2019, non dal 2025."
+ },
+
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {"codice": 1, "motivo": "13 riscontri, 12 dei quali 'accessibilita' non verificati come riferiti all'informazione: sul corpus quella parola e' quasi sempre raggiungibilita' viaria (§7.2). Zero formati accessibili su otto, e un solo 'simboli' non verificato. Enunciato.", "citazioni": []},
+  "ob_applicabilita_misure": {"codice": 2, "motivo": "69 riscontri con soccorso (23) ed evacuazione (21) dentro procedure, e le persone non autosufficienti nominate. Non 3: nessun tempo, indicatore o risorsa dedicata alle persone con specifiche necessita'.", "citazioni": []},
+  "ob_sistemazione_alloggiativa": {"codice": 3, "motivo": "Vedi reperto_principale. E' il solo caso del corpus in cui la sistemazione alloggiativa e' DECISA sulla base di una valutazione delle esigenze individuali, con lo strumento, il soggetto e il criterio dichiarati. Codice 3.", "citazioni": [{"pagina": 129, "file": "Firenze_2024_41_PcPianocomunaleDef", "testo": "La protezione civile, al fine di garantire la soluzione alloggiativa piu' consona alle esigenze specifiche dei cittadini assistiti, individua la soluzione piu' adeguata sulla base delle indicazioni fornite dalla ASL"}]},
+  "ob_continuita_terapeutica": {"codice": 2, "motivo": "«la continuita' assistenziale (attraverso personale ASL) ai soggetti in condizione di fragilita'» e' una previsione con soggetto. Piu' riabilitativ* (4) ed elettromedical* (4). Non 3: manca la procedura -- come la continuita' si garantisce, con quali tempi o scorte -- e il decreto parla di «protocolli terapeutici», che non compaiono.", "citazioni": [{"pagina": 129, "file": "Firenze_2024_41_PcPianocomunaleDef", "testo": "e' necessario garantire la fruibilita' di tutti i servizi erogati e la continuita' assistenziale (attraverso personale ASL) ai soggetti in condizione di fragilita'"}]}
+ },
+
+ "requisiti": {
+  "req_coordinamento": {"codice": 2, "componenti_decreto_nominate": ["servizio_sanitario_territoriale", "servizi_sociali"], "motivo": "Il COC piu' citato dei 18 nuovi (90 riscontri su 67 pagine) con i servizi sociali nominati 21 volte e la ASL come soggetto operativo della valutazione. Due componenti su cinque; non risulta il coordinamento locale del §2.1.2, ne' le associazioni di rappresentanza, ne' MMG o pediatri.", "citazioni": []},
+  "req_reti_supporto": {"codice": 0, "motivo": "Tutti e sette i riscontri di 'prossimita' sono geografici. Nessuna rete di supporto, nessun caregiver, nessun ambito di prossimita'. Zero documentato.", "citazioni": []},
+  "req_dati": {"codice": 1, "motivo": "Otto riscontri: sei 'banca dati' non riferiti alle persone con specifiche necessita', un censimento della popolazione, e un 'forma aggregata' che e' il solito falso positivo delle funzioni attivate in forma aggregata. ⚠️ Notevole il contrasto interno: Firenze usa la SVEI in emergenza -- dato individuale -- e non risulta acquisire nulla in pianificazione, che e' esattamente l'ordine che il §2.2 prescrive, ma per omissione della prima parte, non per scelta dichiarata.", "citazioni": []},
+  "req_censimento_risorse": {"codice": 2, "motivo": "15 riscontri con RSA (9) e residenza sanitaria (1): le strutture sociosanitarie sono censite, prima categoria del §2.3. I tre 'campeggi' e i due 'villaggi turistici' vanno verificati come censimento o come statistica ricettiva. Mancano gli attributi di assenza di barriere, i mezzi accessibili e la capacita' per alta intensita' di sostegno.", "citazioni": []},
+  "req_informazione_sul_piano": {"codice": 2, "motivo": "20 riscontri con 'conoscenza del piano', scuole (13) e app (6). ⚠️ L'utente segnala che Firenze ha anche una presentazione interattiva, che e' materiale e non piano. Non 3: nessun riferimento alle Linee guida sull'accessibilita' ne' alla legge 4/2004 che il §2.4 richiama.", "citazioni": []},
+  "req_piano_comunicazione": {"codice": 2, "motivo": "68 riscontri con informazione alla popolazione (32), sms (20), ufficio stampa (10), portavoce, sportello: la struttura comunicativa e' fra le piu' articolate del corpus. Non 3: nessun documento specifico, e nessun canale per chi non riceve un sms.", "citazioni": []},
+  "req_formazione_esercitazioni": {"codice": 1, "motivo": "Sette riscontri su 257 pagine -- il valore piu' basso fra i comuni grandi -- e nessun collegamento alle persone con disabilita'. F3 non soddisfatto.", "citazioni": []},
+  "req_valutazione_necessita": {"codice": 3, "motivo": "La SVEI c'e', con lo strumento, il personale che lo compila (ASL) e l'uso a cui serve (selezionare chi necessita di strutture diverse). E' il §4 soddisfatto nella sostanza e con una conseguenza operativa dichiarata, cosa che negli altri comuni con SVEI non c'e'. ⚠️ Dei 72 riscontri di 'presidio' nessuno e' stato usato: sul corpus 'presidio' e' territoriale o ospedaliero (§7.2).", "citazioni": [{"pagina": 129, "file": "Firenze_2024_41_PcPianocomunaleDef", "testo": "vengono utilizzate delle schede (schede SVEI) per la valutazione delle esigenze immediate della popolazione assistita che consentono di selezionare quei cittadini che per fragilita' necessitano di strutture di accoglienza diverse"}]}
+ },
+
+ "formati": {
+  "fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente", "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto", "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente",
+  "note": "⚠️ Sette su otto assenti, e questo e' il contrasto piu' forte del corpus: Firenze ha il miglior passo sulla valutazione delle esigenze e sulla sistemazione alloggiativa, e non prevede un solo formato accessibile per parlare con le persone di cui valuta le esigenze. fmt_lingua_straniera e' 'prescritto' su tre riscontri debolissimi (stranieri 2, inglese 1), non verificati come formato."
+ },
+
+ "tipi_disabilita": {
+  "tipo_motoria": 1, "tipo_uditiva": 0, "tipo_visiva": 0,
+  "tipo_intellettiva": 0, "tipo_sanitaria": 2, "tipi_ulteriori": ["soggetti in condizione di fragilita'"],
+  "note": "Due tipi su cinque, e nessuno con un canale. tipo_sanitaria e' 2 su quattro riscontri di elettromedical*; tipo_motoria 1 su due 'carrozzina'. ⚠️ La categoria operativa di Firenze e' una sola -- «soggetti in condizione di fragilita'» -- ed e' quella su cui la SVEI lavora: il piano valuta le esigenze individuali senza classificarle per tipo, che e' una scelta difendibile e diversa da quella del decreto."
+ },
+
+ "lessico_datato": {"presente": "no", "termini": []},
+
+ "orientamento_misure": "assistenziale",
+ "testo_da_template": "no",
+ "misure_rinviate": {"si_no": "no", "citazione": ""},
+
+ "confidenza": "media-alta",
+ "ostacoli_tecnici": "nessuno",
+ "note": "⚠️ IL CASO MIGLIORE DEI 18 NUOVI, e un nuovo esemplare del reperto 2 del pilota. Firenze e' forte dove nessuno lo e' -- la valutazione delle esigenze collegata alla decisione alloggiativa, codice 3 su due campi -- e a zero su sette formati accessibili su otto, con due soli tipi di disabilita' nominati. Il profilo e' lo specchio di Ascoli Piceno, che forma sui tipi e non da' i canali: qui si valutano le esigenze individuali e non si da' il canale. Insieme a Genova, La Spezia e Campobasso fa quattro casi che sostengono la tesi delle DUE DIMENSIONI INDIPENDENTI. CONFIDENZA media-alta: copertura 72% su 257 pagine, ma 41 file e due livelli di documento (2 pagine provinciali) richiedono, per ogni codice da portare nel paper, la verifica del file di provenienza."
+}

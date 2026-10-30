@@ -1,0 +1,123 @@
+{
+ "id_comune": "070006",
+ "comune": "Campobasso",
+ "regione": "Molise",
+ "piano_anno": "2026",
+ "piano_pre_post_2025": "post",
+ "coinvolgimento_disabili_fase1": 0,
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "livello_documento": "comunale",
+ "pagine_totali": 237,
+ "pagine_comunali": 211,
+ "pagine_provinciali": 27,
+ "n_file": 2,
+ "pagine_intercettate_sonda": 132,
+ "acquisizione": "recupero_manuale",
+ "codificatore": "Opus 5 (primo codificatore)",
+ "data_codifica": "2026-10-25",
+ "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
+ "avvertenza_sulle_fonti": "⚠️ Campobasso ha DUE documenti: il piano comunale (211 pagine) e un piano provinciale speditivo (27). I riscontri di «specifiche esigenze» e «valutazione delle esigenze» che la sonda segnala vengono dal documento PROVINCIALE e NON sono misure di Campobasso: li ho esclusi dalla codifica. E' il motivo per cui su un comune con documenti di due livelli ogni citazione va verificata nel file da cui viene.",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Quattro riscontri, tre dei quali il titolo «norme di comportamento». Zero formati accessibili su otto. Enunciato.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "75 riscontri su 54 pagine, con allettat* due volte e non autosufficient* una, dentro procedure di funzione. Non 3: nessun tempo o indicatore.",
+   "citazioni": []
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "41 riscontri, e notevole la presenza del termine esatto del decreto, «sistemazione alloggiativa». Ricovero (18), accoglienza (10), tendopoli (5), posti letto (5). Non 3: nessun attributo di accessibilita' sulle strutture, che e' cio' che «adeguata» significa nel §1.",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Sei riscontri: terapi* (3), riabilitativ* (2), farmaci (1). Il tema e' sfiorato, nessuna procedura di continuita' ne' soggetto responsabile.",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "componenti_decreto_nominate": [
+    "servizio_sanitario_territoriale",
+    "servizi_sociali",
+    "enti_terzo_settore"
+   ],
+   "motivo": "Il COC piu' articolato dei 18 nuovi: 73 riscontri su 51 pagine, con 'funzione di supporto' 13 volte, 'assistenza sociale' 11, servizi sociali e terzo settore nominati. Tre componenti su cinque. Non 3: non risulta il coordinamento locale del §2.1.2 come organismo istituito, e le associazioni di rappresentanza non sono fra le componenti.",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Due riscontri in tutto su 11 termini, entrambi 'prossimita' in senso geografico. Zero documentato su 237 pagine.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Tre riscontri: due 'registro' e un 'forma aggregata'. ⚠️ Quest'ultimo e' lo stesso falso positivo visto su altri due comuni -- le funzioni attivate «in forma aggregata», non il dato aggregato del §2.2. Resta quindi nulla: nessuna acquisizione di informazioni sulle persone, nessuna auto segnalazione.",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": 2,
+   "motivo": "Dieci riscontri con case di riposo (5), una RSA e un albergo: le strutture sociosanitarie sono censite, che e' la prima delle tre categorie del §2.3. Mancano gli alloggi senza barriere, i mezzi accessibili e la capacita' per alta intensita' di sostegno. I tre 'campeggi' sono probabilmente consigli al cittadino.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 2,
+   "motivo": "17 riscontri con scuole (10) e segnaletica (6): la diffusione ha piu' canali. Non 3: nessun riferimento all'accessibilita' della pubblicazione.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 2,
+   "motivo": "14 riscontri, allertamento (7) e informazione alla popolazione (7). La funzione esiste; nessun documento specifico, quindi non 3.",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 2,
+   "motivo": "21 riscontri con esercitazioni (9+1), formazione (6), addestramento (4) e corsi di formazione: e' il profilo di un comune che pianifica davvero la formazione, piu' di quanto facciano la maggioranza dei 28. ⚠️ Nessun passo la collega alle persone con disabilita': F3 non soddisfatto, e il 2 vale per la pianificazione formativa, non per la formazione inclusiva.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 2,
+   "motivo": "Il requisito ha qui gli elementi giusti: presidio sanitario, assistenti sociali, infermieri, assistenza domiciliare e aree di accoglienza, cioe' il presidio del §4 con il suo personale. ⚠️ Non 3: il riscontro di 'valutazione delle esigenze' viene dal documento PROVINCIALE e non conta, e nel comunale non risulta uno strumento di valutazione ne' la SVEI, benche' il piano sia del 2026.",
+   "citazioni": []
+  }
+ },
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente",
+  "note": "⚠️ Zero su otto, e qui pesa: Campobasso e' un piano del 2026, POSTERIORE al decreto, che nomina la popolazione 52 volte -- il secondo valore piu' alto dei 18 nuovi -- e non prevede un solo formato accessibile. L'unico riscontro di 'sirena' non e' verificato come formato di allerta mirato. E' lo stesso profilo di Genova."
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 1,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 1,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 0,
+  "tipi_ulteriori": [],
+  "note": "Due tipi nominati e nessuno con un canale. tipo_motoria su allettat* (2), tipo_visiva su ipovedent* e visiva."
+ },
+ "lessico_datato": {
+  "presente": "no",
+  "termini": []
+ },
+ "orientamento_misure": "assistenziale",
+ "testo_da_template": "no",
+ "misure_rinviate": {
+  "si_no": "no",
+  "citazione": ""
+ },
+ "confidenza": "media",
+ "ostacoli_tecnici": "nessuno",
+ "note": "⚠️ Caso POST-decreto che replica il profilo di Genova: recepimento organizzativo discreto -- coordinamento 2, presidio 2, formazione 2, risorse 2 -- e accessibilita' comunicativa a ZERO su otto formati, con due soli tipi di disabilita' nominati e nessun canale. Secondo caso che sostiene il reperto 2 del pilota: le due dimensioni sono indipendenti. CONFIDENZA MEDIA: copertura 56%, e i codici poggiano su conteggi di cui ho letto una parte dei passi; inoltre la presenza di due livelli di documento richiede, per ogni codice che si vuole portare nel paper, la verifica del file di provenienza."
+}

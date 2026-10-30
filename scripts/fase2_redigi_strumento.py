@@ -113,6 +113,18 @@ def redigi(t, comuni):
     # 1. le sezioni che riportano esiti
     #    ⚠️ 7.6 E 7.7 insieme: il 7.7 dichiara che su 200 celle una sola
     #    registra un formato accessibile. Non c'e' prior piu' forte.
+    # ⚠️ Il preambolo del §6 e' la fuga piu' grave che questo script possa
+    # lasciare passare, e la v0.4 l'ha introdotta. Spiega perche' la scala e'
+    # stata riscritta, e per spiegarlo cita l'accordo misurato (0,306) e la
+    # DIREZIONE dell'errore dell'autore: «2 dove i ciechi 1 in 38 casi contro
+    # 7», «dei 14 codici 3 nessuno dei tre ne ha assegnato uno». Darlo al
+    # codificatore della tornata successiva equivale a dirgli «codifica piu'
+    # basso dell'autore e non usare il 3»: non e' un prior sul caso, e' un
+    # prior sulla scala intera. Le regole che seguono restano tutte.
+    t = taglia(t, '> ⚠️ **Perché questa sezione è stata riscritta',
+               '### 6.1',
+               '*(Preambolo omesso in questa copia: riporta gli esiti della '
+               'tornata precedente.)*\n\n')
     t = taglia(t, '### 7.6', '## 8. Protocollo di lettura', OMESSA)
     t = taglia(t, '## 9. Che cosa serve decidere', None,
                '*(Sezione omessa in questa copia.)*\n')
@@ -194,6 +206,22 @@ def collaudo(t):
     ]:
         if frase in t:
             guai.append('%s (%s)' % (frase, perche))
+    # ⚠️ Gli esiti della tornata di affidabilita' precedente: un coefficiente
+    # o una direzione dell'errore dell'autore sono un prior sulla scala
+    # intera, non su un caso, e sono quindi peggiori di un verdetto.
+    for frase, perche in [
+        ('0,306', 'l\'accordo misurato sul confine 1/2'),
+        ('0,282', 'l\'accordo dell\'analisi di sensibilita'),
+        ('0,000', 'l\'accordo su un singolo requisito'),
+        ('casi contro 7', 'la direzione dell\'errore dell\'autore'),
+        ('nessuno dei tre ha mai assegnato 3',
+         'che i codificatori non usano il 3'),
+        ('nessuno dei tre ne ha mai assegnato',
+         'che i codificatori non usano il 3'),
+    ]:
+        if frase in t:
+            guai.append('%s (%s)' % (frase, perche))
+
     residui = re.findall(r'\b(?:0:|1:|2:|3:)\s*\d+', t)
     if residui:
         guai.append('distribuzioni in forma «1:11 · 2:9»: %s'
@@ -203,9 +231,30 @@ def collaudo(t):
     # La redazione e' una serie di sostituzioni, e una regex che morde troppo
     # non si vede: lo strumento esce comunque, solo mutilato nel punto che la
     # doppia codifica deve mettere alla prova.
+    # ⚠️ Il registro va aggiornato quando il §6 cambia, e la v0.4 lo ha
+    # dimostrato: riscritto il §6, questo collaudo ha fallito su «Il codice 0
+    # richiede che il piano sia stato letto per intero», che non esiste piu'.
+    # E' il comportamento voluto -- il controllo ha segnalato che non sapeva
+    # piu' che cosa stava proteggendo, invece di lasciar passare uno strumento
+    # mutilato -- ma va rifatto a ogni versione, e per questo le frasi sono
+    # scelte fra quelle che PORTANO la regola e non fra quelle che la
+    # commentano.
+    # ⚠️ Ogni frase sta su UNA riga del sorgente: il markdown e' a capo
+    # fisso a 100 colonne, e due dei primi frammenti che avevo scelto
+    # cadevano a cavallo di un ritorno a capo. Il collaudo li dava per
+    # cancellati, cioe' segnalava un guasto della redazione dove il guasto
+    # era nel collaudo.
     for frase in [
+        # §6.5, la misura programmata
         'il codice 3 è «come 2, più…» e il codice 2 chiede una misura',
-        '**Il codice 0 richiede che il piano sia stato letto per intero**',
+        'una periodicità non è un termine, per questa regola',
+        # §6.1, la pertinenza: il cuore della v0.4
+        'destinatarie di quella misura**, vale **al massimo 1**.',
+        # §6.3, i quattro test
+        '**Il codice 2 richiede che passino',
+        '**Non sono soggetti**',
+        'per gli organismi, la procedura è la composizione',
+        # §7, falsi positivi
         'è orientamento `autoprotettivo`, e vale **codice 1**, mai 2',
         'Nessun soggetto, nessuna procedura',
     ]:

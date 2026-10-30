@@ -1,0 +1,119 @@
+{
+ "id_comune": "086009",
+ "comune": "Enna",
+ "regione": "Sicilia",
+ "piano_anno": "2016",
+ "piano_pre_post_2025": "pre",
+ "coinvolgimento_disabili_fase1": 0,
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "livello_documento": "comunale",
+ "pagine_totali": 141,
+ "n_file": 1,
+ "pagine_intercettate_sonda": 74,
+ "acquisizione": "recupero_manuale",
+ "codificatore": "Opus 5 (primo codificatore)",
+ "data_codifica": "2026-10-25",
+ "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Tre riscontri, tutti il titolo «norme di comportamento» o «comportamenti corretti». Nessun formato accessibile su otto, nessun riferimento all'accessibilita' della pubblicazione. Enunciato.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "36 riscontri con le persone non autosufficienti nominate due volte dentro procedure di funzione. Non 3: nessun tempo, risorsa o indicatore.",
+   "citazioni": []
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "Ricovero, accoglienza, tendopoli e posti letto: pianificazione operativa per la popolazione generale. Nessun attributo di accessibilita'.",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 0,
+   "motivo": "Zero riscontri su 10 termini, su 141 pagine interamente battute dalla sonda. Zero documentato.",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "componenti_decreto_nominate": [
+    "servizio_sanitario_territoriale",
+    "servizi_sociali"
+   ],
+   "motivo": "COC articolato per funzioni di supporto (5 riscontri della formula) con 'assistenza sociale' nominata tre volte. Due componenti su cinque: nessuna associazione di rappresentanza, nessun MMG o pediatra, nessun coordinamento locale nel senso del §2.1.2.",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Tutti e cinque i riscontri di 'prossimita' sono geografici. Nessuna rete di supporto, nessun caregiver, nessun vicinato, nessuna figura di prossimita'. Zero documentato.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Tre riscontri: due di 'censimento della popolazione' e uno di 'elenco delle persone', non verificati come riferiti alle persone con specifiche necessita'. Nessuna auto segnalazione, nessuna distinzione aggregato/personale. ⚠️ Nota etica: l'unico riscontro di 'elenco delle persone' non e' stato aperto oltre il contesto procedurale minimo.",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Tre riscontri: un albergo, una casa di riposo, un 'campeggi' da verificare come possibile consiglio al cittadino. Nessuna delle tre categorie del §2.3 censita nella forma richiesta, nessun attributo di assenza di barriere.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 2,
+   "motivo": "12 riscontri con 'pubblicato sul sito' e 'incontri con la popolazione', piu' segnaletica (3) e app (3): la diffusione e' prevista con piu' canali. Non 3: nessun riferimento all'accessibilita' della pubblicazione ne' alle Linee guida che il §2.4 richiama.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 2,
+   "motivo": "18 riscontri con allertamento (12), un 'piano di comunicazione' nominato, social e sms. Non 3: un solo riscontro del termine non basta a stabilire che il documento specifico del §3.1 esista.",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 1,
+   "motivo": "15 riscontri con formazione (11) e due di «Io non rischio», che e' la campagna nazionale: nessun passo collega formazione o esercitazioni alle persone con disabilita'. F3 non soddisfatto.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "Tutti e 14 i riscontri sono il termine 'presidio', senza nessuna delle qualificazioni che il §4 richiede: nessun presidio sociosanitario nelle aree di emergenza, nessun infermiere, nessun assistente sociale, nessuna SVEI. Il piano e' del 2016 e precede il DPCM che la introduce.",
+   "citazioni": []
+  }
+ },
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente",
+  "note": "Zero su otto su 141 pagine battute: zero documentato."
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 0,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 1,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 0,
+  "tipi_ulteriori": [],
+  "note": "tipo_visiva e' 1 su due riscontri -- ciech* e ipovedent* sulla stessa pagina -- che nominano il gruppo senza dargli un canale: LIS, braille e segnale sonoro sono tutti assenti. E' l'incrocio «gruppo nominato, canale assente» del §5.4-bis, qui su un solo tipo."
+ },
+ "lessico_datato": {
+  "presente": "no",
+  "termini": []
+ },
+ "orientamento_misure": "assistenziale",
+ "testo_da_template": "no",
+ "misure_rinviate": {
+  "si_no": "no",
+  "citazione": ""
+ },
+ "confidenza": "media",
+ "ostacoli_tecnici": "nessuno",
+ "note": "Piano del 2016, il piu' vecchio dei 18 nuovi. Nomina la popolazione 34 volte (minor* 11, vulnerabil* 8, disabil* 5, anzian* 4, fragil* 4, non autosufficien* 2) e non le da' un solo canale ne' un solo presidio qualificato: e' il profilo di Avellino, cioe' quello che il pilota indica come modale. CONFIDENZA MEDIA: copertura della sonda 52%, e i codici 1 di req_dati e req_censimento_risorse poggiano su riscontri non aperti nel contesto."
+}

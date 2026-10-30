@@ -1,0 +1,223 @@
+{
+ "id_comune": "042002",
+ "comune": "Ancona",
+ "regione": "Marche",
+ "piano_anno": "2025",
+ "piano_pre_post_2025": "post",
+ "coinvolgimento_disabili_fase1": 0,
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "pagine_totali": 407,
+ "n_file": 1,
+ "pagine_intercettate_sonda": 265,
+ "codificatore": "Opus 5 (primo codificatore), pilota",
+ "data_codifica": "2026-10-24",
+ "codebook_versione": "FASE2 bozza 0.2 (post-verifica del decreto del 23/10)",
+ "reperto_principale": {
+  "titolo": "Il piano prescrive l'accessibilita' delle aree di emergenza e non la attua in nessuna delle 58 schede",
+  "misura": "58 schede d'area standard (riconosciute da 'COORDINATE GEOGRAFICHE'), 0 con un campo di accessibilita', barriere, disabilita' o servizi igienici accessibili.",
+  "prescrizione_disattesa": {
+   "pagina": 243,
+   "testo": "presenza servizi igienici accessibili alle persone con disabilita' (rapporto numero servizi per popolazione); - prossimita' alle strutture sanitarie. [...] Tali spazi devono essere mappati e ne vanno dettagliati i requisiti"
+  },
+  "che_cosa_contengono_invece": "Le schede rilevano coordinate, superficie, stima capacita' ricettiva, pavimentazione e percorribilita', infrastrutture di servizio, morfologia, microzonazione sismica e altri rischi. Nessun attributo di accessibilita'.",
+  "perche_conta": "E' la differenza fra prescrivere e pianificare, misurata invece che asserita: la stessa distinzione che il §6 colloca fra il codice 1 e il 2, qui quantificata su un denominatore."
+ },
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Le pagine 238-244 contengono il capitolo piu' ricco sull'accessibilita' di tutto il corpus finora letto, e NON sono misure: sono testo di indirizzo. Il tempo verbale lo dichiara -- 'si dovranno utilizzare', 'Dovranno essere creati', 'e' fortemente consigliato', 'devono essere previsti', 'Devono essere promosse iniziative' -- il capitolo cita un autore (E. Galanti, 2010) e non nomina alcun soggetto responsabile ne' alcuna procedura. E' il falso positivo che il §7 del codebook di Fase 2 registra come 'Capitolo sulla partecipazione che e' testo normativo di indirizzo', con Ancona come caso d'origine: ora e' confermato leggendo il piano.",
+   "citazioni": [
+    {
+     "pagina": 175,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "Per la comunicazione in tempo ordinario verso una utenza ampliata si dovranno utilizzare tra gli altri, scrittura Braille, audio video con traduzioni in LIS e sottotitolazione, testi in Comunicazione Alternativa Aumentativa (CAA). Dovranno essere creati documenti in formati facilmente leggibili e comprensibili"
+    },
+    {
+     "pagina": 244,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "Il Piano di emergenza deve essere consultabile dalla popolazione [...] e per quanto attiene alle persone con disabilita' deve esistere in versioni accessibili, quali lingua dei segni, in braille o in formato di file sonoro"
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "La parte operativa -- i modelli di intervento, pp. 384-400 -- ha funzioni con procedura e nomina le persone non autosufficienti e allettate. E' lo stesso testo della parte operativa di Ascoli Piceno: template regionale marchigiano.",
+   "citazioni": [
+    {
+     "pagina": 386,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "aggiorna in tempo reale il censimento della popolazione presente nelle aree a rischio, con particolare riferimento ai soggetti vulnerabili"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Le aree sono mappate con capacita' ricettiva e requisiti tecnici, quindi per la popolazione generale la pianificazione e' operativa. Ma l'obiettivo del §1 e' l'ADEGUATA sistemazione 'per le persone con specifiche necessita'', e su quel piano il requisito e' prescritto e non attuato: 0 schede su 58. Si applica R9 e si scende a 1.",
+   "citazioni": [
+    {
+     "pagina": 243,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "aree di emergenza o strutture per il ricovero della popolazione accessibili alle persone con disabilita'. Tali spazi devono essere mappati e ne vanno dettagliati i requisiti"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Il contenuto c'e' ed e' preciso -- i tempi di autonomia delle apparecchiature elettromedicali a domicilio -- ma e' nel capitolo di indirizzo e al futuro deontico ('il censimento dovra' considerare'). Nessun soggetto, nessuna procedura.",
+   "citazioni": [
+    {
+     "pagina": 240,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "Il censimento dovra' considerare anche i soggetti dipendenti da apparecchiature elettromedicali a domicilio e va sottolineato che la loro autonomia in termini temporali e' fortemente legata alla tipologia di apparecchiatura utilizzata: in linea di massima i tempi di intervento possono variare dalle 1-2 ore fino alle 24 ore"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "componenti_decreto_nominate": [
+    "servizio_sanitario_territoriale",
+    "servizi_sociali",
+    "enti_terzo_settore",
+    "associazioni_rappresentanza_disabilita",
+    "medici_medicina_generale_pediatri"
+   ],
+   "motivo": "Tutte e cinque le componenti del §2.1.2 sono nominate, cosa che nessun altro comune del pilota fa -- ma sono nominate nel CAPITOLO DI INDIRIZZO (p. 239-240), dove l'elenco delle associazioni e' la composizione della Consulta REGIONALE per la Disabilita' istituita dalla L.R. Marche 18/1996, non del coordinamento di Ancona. Il codice 2 poggia quindi sulla parte operativa, cioe' sul COC con la funzione di supporto sanita' e assistenza sociale, non sull'elenco. ⚠️ E il capitolo di indirizzo fa esattamente cio' che il §7 declassa: SUGGERISCE di rinominare la funzione, e la rinomina da sola e' codice 1.",
+   "citazioni": [
+    {
+     "pagina": 239,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "al fine di dare risalto alla tematica dell'inclusione della disabilita', si suggerisce di utilizzare una differente definizione per tale funzione, modificandola in funzi[one]"
+    },
+    {
+     "pagina": 239,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "Tale funzione di supporto potra' essere quella individuata in seno al Centro Operativo Comunale (C.O.C.) anche per la gestione dei dati delle persone con disabilita' presenti sul territorio"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 1,
+   "motivo": "Il piano nomina la rete di supporto due volte e in entrambe NON la istituisce: a p. 238 la sua ASSENZA e' elencata fra le criticita', a p. 243 la collaborazione con essa e' cio' attraverso cui 'vanno pianificati' gli interventi, cioe' un rinvio (F1). Un piano che dichiara di non avere una rete di supporto e' un reperto, non un requisito soddisfatto.",
+   "citazioni": [
+    {
+     "pagina": 238,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "Gli elementi che possono determinare le criticita' dell'emergenza in presenza di persone con disabilita' dipendono da: [...] 2. l'assenza di una rete di supporto territoriale alle strutture comunali, individuata durante la fase di pianificazione"
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Come sopra: il piano elenca fra le criticita' 'la mancanza di un censimento territoriale delle persone con disabilita'', e tratta il tema al futuro deontico. La protezione dei dati e' nominata. Nessuna procedura, nessun soggetto: enunciato.",
+   "citazioni": [
+    {
+     "pagina": 238,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "1. la mancanza di un censimento territoriale delle persone con disabilita' e l'aggiornamento dei relativi dati personali che faciliti la loro inclusione nelle attivita' di pianificazione"
+    }
+   ],
+   "nota_etica": "Nessun elenco nominativo e' stato aperto, cercato o citato. Il piano dichiara che il censimento non esiste."
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Esiste una ricognizione della capacita' ricettiva per codice ATECO -- alberghi, campeggi, villaggi, B&B -- ma al fine della stima dei POSTI LETTO, senza l'attributo che il §2.3 richiede, cioe' l'assenza di barriere architettoniche. Delle tre categorie necessarie del §2.3 nessuna e' censita nella forma richiesta, e l'attributo di accessibilita' e' prescritto a p. 243 e attuato in 0 schede su 58. R9: si scende a 1.",
+   "citazioni": [
+    {
+     "pagina": 14,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "esercizi extra-alberghieri (ATECO 55.2) quali campeggi, villaggi turistici, alloggi in affitto gestiti in forma imprenditoriale, agriturismi, ostelli per la gioventu' [...] Tale identificazione risulta utile per una stima sui posti letto possibilmente disponibili ai fini della gestione dell'emergenza"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 1,
+   "motivo": "Il §2.4 e' il paragrafo che il piano tratta piu' diffusamente, con un elenco di nove canali, e tutto al deontico: 'Devono essere promosse iniziative'. Nessun soggetto responsabile, nessun richiamo alle Linee guida AgID o alla legge 4/2004 che il decreto cita.",
+   "citazioni": [
+    {
+     "pagina": 244,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "Devono essere promosse iniziative per informare la popolazione sui rischi del territorio e sul Piano di emergenza comunale, attraverso: - incontri, eventi, convegni, mostre; - campagne di sensibilizzazione tramite radio, tv e cartellonistica; - brochure/depliant informativi; - locandine affisse nei luoghi di lavoro; - numero verde; - aggiornamenti sul web; - informazioni sui social media"
+    }
+   ]
+  },
+  "req_piano_comunicazione": {
+   "codice": 2,
+   "motivo": "Qui la parte operativa c'e': allertamento con 31 riscontri, numero verde, sms, e una Funzione Stampa con l'addetto stampa che redige bollettini a cadenza quotidiana. Non 3: manca il documento specifico che il §3.1 chiede.",
+   "citazioni": [
+    {
+     "pagina": 400,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "l'addetto stampa redige quotidianamente bollettini riassuntivi dei dati raccolti, da consegnare ai referenti dei mass-media"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 1,
+   "motivo": "I 39 riscontri su formazione ed esercitazioni sono in gran parte estranei: 'formazione delle squadre di volontari', 'formazione di ghiaccio sulle strade', e consigli al cittadino ('assicurati che la tua scuola abbia un piano di evacuazione'). L'unico passo pertinente e' nel capitolo di indirizzo, dove l'inclusione nelle esercitazioni e negli incontri formativi e' cio' che la funzione rinominata 'potra'' fare. Enunciato.",
+   "citazioni": [
+    {
+     "pagina": 239,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "sia per quanto concerne l'inclusione di esse nelle attivita' di pianificazione (esercitazioni, incontri formativi e informativi in merito al piano di emergenza comunale)"
+    }
+   ]
+  },
+  "req_valutazione_necessita": {
+   "codice": 3,
+   "motivo": "La SVEI c'e', con il presidio e i soggetti, nello stesso passo operativo di Ascoli Piceno. ⚠️ ATTENZIONE: e' testo di TEMPLATE REGIONALE, identico nei due comuni. Il codice 3 e' corretto -- il piano contiene la misura -- ma non e' un atto autonomo del comune, e nell'analisi va trattato come effetto del template (F2), non come variazione fra comuni.",
+   "citazioni": [
+    {
+     "pagina": 388,
+     "file": "Ancona_2025_PianoemergenzaAncona",
+     "testo": "favorisce, nelle strutture preposte all'accoglienza (aree e centri assistenza), la valutazione socio-sanitaria per le persone assistite attraverso l'utilizzo della scheda per la Valutazione delle esigenze immediate (SVEI)"
+    }
+   ]
+  }
+ },
+ "formati": {
+  "fmt_lis": "prescritto",
+  "fmt_sottotitoli": "prescritto",
+  "fmt_caa": "prescritto",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "prescritto",
+  "fmt_lingua_straniera": "prescritto",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente",
+  "note": "⚠️ Tutti 'prescritto' e nessuno 'prescritto_attuato', ed e' la distinzione che conta su questo comune: LIS, sottotitoli, CAA e braille compaiono SOLO nel capitolo di indirizzo, al futuro deontico, e nessuna parte operativa del piano li prevede. Ancona e' percio' il comune del pilota con piu' formati nominati e nessuno attuato. fmt_pittogrammi scende ad 'assente': il solo riscontro, 'Usa segnali semplici o simboli facilmente comprensibili', e' un'istruzione al soccorritore, non un formato del materiale informativo."
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 1,
+  "tipo_uditiva": 1,
+  "tipo_visiva": 1,
+  "tipo_intellettiva": 1,
+  "tipo_sanitaria": 1,
+  "tipi_ulteriori": [],
+  "note": "Il piano riporta la tassonomia in quattro voci -- motoria, sensoriale uditiva e visiva, intellettiva, psichica -- e per ciascuna descrive la criticita' specifica, con esempi notevoli ('una persona su una sedia a rotelle non puo' rifugiarsi sotto un banco', 'le persone che dipendono da macchine per la dialisi'). Tutti e cinque i tipi sono quindi NOMINATI e nessuno ha una misura: codice 1 su tutta la riga. E' il profilo opposto a quello di Ascoli Piceno, che forma su quattro tipi e ne attua le misure per due."
+ },
+ "lessico_datato": {
+  "presente": "no",
+  "termini": [],
+  "avvertenza": "La sonda segnalava 'invalidi (2)'. Entrambe le occorrenze sono dentro NOMI PROPRI di associazioni -- ANMIC (Associazione Nazionale Mutilati e Invalidi Civili), ANICI, ANMIL, ANMIG -- e una in 'invalidi da infortuni sul lavoro', che e' una categoria giuridica. Un termine dentro la denominazione di un ente non e' lessico del piano: codificato 'no'. Va in lista nera dei falsi positivi."
+ },
+ "orientamento_misure": "misto",
+ "testo_da_template": "si",
+ "template_comuni_condivisi": [
+  "Ascoli Piceno"
+ ],
+ "misure_rinviate": {
+  "si_no": "si",
+  "citazione": "Attraverso la collaborazione delle strutture afferenti alla rete di supporto territoriale al Comune (es. associazioni di volontariato), vanno pianificati sia l'utilizzo di mezzi adeguati per il tr[asporto]"
+ },
+ "confidenza": "alta",
+ "ostacoli_tecnici": "nessuno",
+ "note": "⚠️ IL CASO CHE CALIBRA LO STRUMENTO. Il dossier lessicale fa sembrare Ancona il comune piu' inclusivo del corpus: ha LIS, braille, CAA, sottotitoli, la tassonomia completa dei tipi di disabilita', tutte e cinque le componenti del coordinamento e 29 riscontri su accessibilita'. Leggendo i passi, quasi tutto sta in un capitolo di indirizzo di sette pagine (238-244) scritto al futuro deontico, che descrive che cosa un piano DOVREBBE contenere e che elenca fra le criticita' proprio le cose che mancano -- il censimento, la rete di supporto. La prova decisiva e' quantitativa: la p. 243 prescrive di mappare le aree di emergenza con i requisiti di accessibilita', e 0 delle 58 schede d'area ne ha uno. CONTRASTO CON ASCOLI PICENO, che e' il reperto piu' utile del pilota: i due comuni condividono lo STESSO template operativo marchigiano, e la differenza e' tutta in cio' che ciascuno vi ha aggiunto -- Ascoli tre allegati attuativi (formazione per tipo di disabilita', safety card, schede di accessibilita' delle aree), Ancona un capitolo dottrinale. Con coinvolgimento_disabili=0 in Fase 1 e un piano POST-decreto, Ancona e' il candidato tipico alla cella 'contenuto povero, processo assente' della tabella del §1, nonostante l'apparenza lessicale opposta.",
+ "pop_disabilita": {
+  "riscontri": 126,
+  "pagine": 68,
+  "termini": "disabil* (27), vulnerabil* (25), minor* (20), fragil* (16), anzian* (9), specifiche necessita (9), non autosufficien* (9), soggetti vulnerabili (3)"
+ },
+ "ricontrollo_25_10": "⚠️ Record riletto il 25/10/2026 sul dossier RIGENERATO dopo i difetti 40 (la sonda non cercava `disabil*`, `specifiche necessita`, `fragil*`, `inclusiv*`, `anzian*`, `vulnerabil*`) e 41 (il mojibake contato come testo). ESITO: nessun codice cambia. Le evidenze nuove sono reali -- questo record riporta ora il conteggio in `pop_disabilita` -- ma nei passi riletti riguardano il NOMINARE la popolazione, non misure che i codici non avessero gia' colto. E' lo stesso esito della verifica di robustezza della Fase 1, dove su una sessione intera una sola cella era cambiata: lo strumento era difettoso e i codici reggevano, perche' poggiavano su passi letti nel contesto e non su conteggi."
+}
