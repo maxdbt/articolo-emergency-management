@@ -629,8 +629,8 @@ l'intenzione», e non dice che codice valga un paragrafo operativo.
 > piano che dichiara di averlo predisposto senza che sia fra i documenti acquisiti vale al massimo
 > 2, con il divario in `note`. Un paragrafo che passa i quattro test del §6.3 vale **2**. Un
 > paragrafo che descrive la comunicazione generica senza nulla per le persone con specifiche
-> necessità vale **0** per il Test A — *corretto nella v0.5: la v0.4 diceva 1, ed è la frase che
-> ha fatto collassare la scala (§6.1).*
+> necessità vale **0** per il Test A, come ogni altro requisito (§6.1) — *la v0.4 diceva 1, e la
+> ragione della correzione è nel registro del §10.*
 
 ---
 

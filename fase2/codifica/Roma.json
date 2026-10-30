@@ -1,149 +1,185 @@
 {
- "id_comune": "058091",
- "comune": "Roma",
- "regione": "Lazio",
- "piano_anno": "2024",
- "piano_pre_post_2025": "pre",
- "coinvolgimento_disabili_fase1": 0,
- "fase2_eleggibile": "si",
- "fonte_contenuto": "piano_completo",
- "livello_documento": "comunale",
- "pagine_totali": 2128,
- "n_file": 10,
- "pagine_intercettate_sonda": 1135,
- "acquisizione": "recupero_manuale",
- "nota_acquisizione": "Roma era `http_5xx` con 10 file enumerati e nulla acquisito. Il recupero manuale li ha portati tutti e dieci: 2.128 pagine, il documento piu' grande del corpus dopo quello di La Spezia.",
- "codificatore": "Opus 5 (primo codificatore)",
- "data_codifica": "2026-10-25",
- "codebook_versione": "FASE2 bozza 0.2, sonda corretta (difetti 40 e 41)",
- "reperto_principale": {
-  "titolo": "I video in LIS fra i canali informativi dichiarati attivi, e la Fase 1 dice che non ci sono",
-  "citazione": {
-   "pagina": 268,
-   "file": "Roma_2024_03_PPC20242RischioIdraulico",
-   "testo": "i principali comportamenti di prevenzione e di autoprotezione, nonche' sulla possibile evoluzione degli eventi attesi, utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)"
-  },
-  "perche_conta": "⚠️ RISCRITTO IL 26/10. Il valore di questo passo non e' che Roma attui la LIS -- non lo sappiamo e la Fase 1 suggerisce il contrario -- ma che il piano AFFERMI un canale che la rilevazione dei materiali non trova. E' una discrepanza fra cio' che un piano dichiara di avere e cio' che e' verificabile dall'esterno, e come tale e' un reperto sulla trasparenza, non sull'accessibilita'. ⚠️ Va trattata con cautela nei due sensi: i materiali di Roma erano in 503 al momento della rilevazione, quindi l'assenza riscontrata in Fase 1 e' a sua volta non conclusiva (R11). La formulazione corretta e': il piano dichiara i video LIS fra i canali attivi; noi non li abbiamo trovati; nessuna delle due cose chiude la questione.",
-  "limite": "⚠️ Non abbiamo l'artefatto: i video non sono fra i documenti acquisiti, e la v1.27 del codebook di Fase 1 prescrive che quando l'unica evidenza e' il resoconto di un prodotto i campi di accessibilita' del materiale restino NON ACCERTATI. Qui l'evidenza e' piu' forte di un resoconto -- e' il piano stesso che dichiara il canale attivo -- ma resta una dichiarazione del comune su se stesso, e come tale va riportata."
- },
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": 2,
-   "motivo": "I video in LIS fra i canali attivati, piu' tre 'comprensibile' e quattro 'comportamenti corretti'. E' un canale individuato e nominato dentro una procedura di fase: soggetto (il DPC di Roma Capitale) e mezzo. ⚠️ Non 3: un solo formato su otto, nessun riferimento alle Linee guida sull'accessibilita' ne' alla legge 4/2004, e i 10 riscontri di 'accessibilita' su 2.128 pagine non sono stati verificati.",
-   "citazioni": [
-    {
-     "pagina": 268,
-     "file": "Roma_2024_03_PPC20242RischioIdraulico",
-     "testo": "utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)"
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Due oggetti (§6.6a). Contenuti del piano: nessun riferimento all'accessibilita' del piano (le 14 occorrenze di 'accessibilita'' riguardano luoghi, aree e viabilita', nessuna le persone) = 0. Informazioni alla popolazione: il 'video LIS' e' elencato fra i canali attivati dal DPC (Test A: le persone sorde non sono nominate nel passo; Test C: elenco di canali senza chi li attiva e quando) = 1. Un oggetto a 0 e uno >= 1 -> 1.",
+      "citazioni": [
+        {
+          "pagina": 268,
+          "testo": "utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)",
+          "file": "20242RischioIdraulico.pdf"
+        }
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "La Scheda Funzione 2 (Responsabile: Direttore del Dipartimento Politiche Sociali e Salute; ufficio di raccordo DPC) e la Scheda Funzione 12 danno una catena di passi con soggetti individuati: F2 definisce con i Municipi (UCL) e le ASL le necessita' della popolazione fragile, ne effettua il censimento nell'area dell'evento e individua le strutture per la presa in carico; F12 coordina con F2 l'assegnazione presso strutture attrezzate; le UCL 'gestiscono e coordinano gli interventi sui soggetti fragili gia' in carico'. Indicativo presente. 'popolazione fragile' / 'persone fragili' e' la formula del piano; la missione della F2 dice 'popolazione fragile e con esigenze speciali', che assimilo alle persone con specifiche necessita' (vedi nota sulla pertinenza). Dubbio con 1 per la pertinenza ('fragili', non 'specifiche necessita'') e perche' le UCL coprono solo chi e' gia' in carico ai servizi.",
+      "citazioni": [
+        {
+          "pagina": 99,
+          "testo": "Si coordina con le U.O. Socioeducative dei Municipi per la definizione delle necessità in emergenza della popolazione fragile già in carico, specificando ubicazione e esigenze specifiche",
+          "file": "InformazioneGenerale.pdf"
+        },
+        {
+          "pagina": 99,
+          "testo": "effettua il censimento della popolazione fragile coinvolta direttamente dall’evento, identificando le strutture più opportune per la loro presa in carico",
+          "file": "InformazioneGenerale.pdf"
+        },
+        {
+          "pagina": 98,
+          "testo": "Gestisce e coordina gli interventi sui soggetti fragili già in carico al Municipio e segnala al C.O.C. eventuali necessità ulteriori di assistenza sanitaria o sociale",
+          "file": "InformazioneGenerale.pdf"
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 2,
+      "motivo": "F12 (Responsabile: E.Q. del Servizio gestione emergenze) pianifica con la F2 la disponibilita' di strutture ricettive 'attrezzate per i bisogni delle persone fragili' (fase SA-0) e in emergenza ne coordina l'assegnazione (SA-3): due passi collegati in fasi diverse, soggetto individuato, indicativo. Dubbio con 1: 'attrezzate' non dice 'prive di barriere architettoniche', e l'elenco delle strutture non e' nel corpus.",
+      "citazioni": [
+        {
+          "pagina": 119,
+          "testo": "Si coordina con F2 per pianificare la disponibilità di strutture ricettive attrezzate per i bisogni delle persone fragili",
+          "file": "InformazioneGenerale.pdf"
+        },
+        {
+          "pagina": 120,
+          "testo": "Coordina con F2 l’assegnazione di persone presso le strutture ricettive attrezzate per i bisogni delle persone fragili eventualmente disponibili",
+          "file": "InformazioneGenerale.pdf"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Test C: l'unico passo e' 'si coordina con ASL ed ACEA per le necessita' particolari delle persone molto fragili (attrezzature elettromedicali, etc.) trattate a domicilio', una riga della scheda di funzione, senza procedura (chi attiva chi, con quale mezzo) ne' protocolli; 'definizione delle specifiche di trattamento' e' rinviata alle ASL.",
+      "citazioni": [
+        {
+          "pagina": 99,
+          "testo": "Si coordina con ASL ed ACEA per le necessità particolari delle persone molto fragili (attrezzature elettromedicali, etc.) trattate a domicilio",
+          "file": "InformazioneGenerale.pdf"
+        }
+      ]
     }
-   ]
   },
-  "ob_applicabilita_misure": {
-   "codice": 2,
-   "motivo": "600 riscontri su 467 pagine, il valore assoluto piu' alto del corpus, con 211 'assistenza alla popolazione'. ⚠️ Solo CINQUE 'non autosufficient*' su 2.128 pagine: in rapporto alla mole, le persone con specifiche necessita' quasi non compaiono nelle procedure. Non 3.",
-   "citazioni": []
-  },
-  "ob_sistemazione_alloggiativa": {
-   "codice": 2,
-   "motivo": "278 riscontri con accoglienza (171), ricovero (30), alloggio (30). Non 3: nessun attributo di accessibilita' sulle strutture, e due soli 'sollevatore' su 2.128 pagine.",
-   "citazioni": []
-  },
-  "ob_continuita_terapeutica": {
-   "codice": 2,
-   "motivo": "26 riscontri con farmaci (21), piu' elettromedical* (3), salvavita (3) e supporto tecnologico (2) fra i tipi: il tema e' presente come categoria di pianificazione. Non 3: nessuna procedura con responsabile o tempi, nessun protocollo terapeutico.",
-   "citazioni": []
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": 2,
-   "componenti_decreto_nominate": [
-    "servizio_sanitario_territoriale",
-    "servizi_sociali",
-    "enti_terzo_settore"
-   ],
-   "motivo": "647 riscontri, il massimo assoluto del corpus, con il terzo settore nominato 47 volte -- il valore piu' alto -- piu' assistenza sociale (50) e servizi sociali (20). Tre componenti su cinque. Non 3: non risulta il coordinamento locale del §2.1.2 come organismo, ne' le associazioni di rappresentanza, ne' MMG o pediatri. ⚠️ I conteggi vanno letti sulla mole: 647 riscontri su 2.128 pagine sono 0,30 per pagina, meno della densita' di comuni molto piu' piccoli.",
-   "citazioni": []
-  },
-  "req_reti_supporto": {
-   "codice": 0,
-   "motivo": "⚠️ FALSO POSITIVO SMONTATO, e vale per tutti e tre i riscontri di «reti di supporto»: non sono reti sociali ma «una banca dati geografici sulle reti di supporto alla gestione dell'emergenza», cioe' le reti dei SERVIZI ESSENZIALI -- acqua, luce, gas -- censite tramite le aziende erogatrici. Il passo e' ripetuto identico in tre volumi di rischio, che e' il motivo dei tre riscontri. Restano 67 'prossimita' geografici e un 'vicinato'. Zero documentato.",
-   "citazioni": [
-    {
-     "pagina": 111,
-     "file": "Roma_2024_01_PPC20241InformazioneGenerale",
-     "testo": "Acquisisce informazioni sulle caratteristiche e criticita' delle forniture di servizi essenziali tramite le aziende erogatrici e predispone una banca dati geografici sulle reti di supporto alla gestione dell'emergenza"
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Test C (§6.6d): la Scheda Funzione 2 elenca i soggetti 'in coordinamento con' (Direzione Accoglienza e Inclusione, Direzione Benessere e Salute, Direzioni Socioeducative dei Municipi, ASL, Ares 118, CRI, Terzo Settore) e ha un Responsabile, ma e' la funzione ordinaria del metodo Augustus, non un coordinamento locale ex §2.1.2 costituito dal Sindaco; non sono nominate le associazioni di rappresentanza delle persone con disabilita' ne' i MMG/PLS. Vale 1 perche' ha compito pertinente. Dubbio con 2 sulle tre componenti nominate come partner.",
+      "citazioni": [
+        {
+          "pagina": 98,
+          "testo": "Missione Assistere la popolazione fragile e con esigenze speciali colpita dagli eventi emergenziali, in coordinamento con le Strutture Sanitarie competenti e di Assistenza Sociale locale ordinaria",
+          "file": "InformazioneGenerale.pdf"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 1,
+      "motivo": "Le uniche strutture di prossimita' sono le Unita' di Coordinamento Locale dei Municipi, che 'gestiscono e coordinano gli interventi sui soggetti fragili gia' in carico': e' la rete dei servizi sociali ordinari, non una rete di supporto del §2.1.3 (verifica delle condizioni e prime necessita' di chi non e' in carico); nessuna composizione o convocazione. Le 'reti di supporto' di p.111 sono quelle dei servizi essenziali (§7.2).",
+      "citazioni": [
+        {
+          "pagina": 98,
+          "testo": "Gestisce e coordina gli interventi sui soggetti fragili già in carico al Municipio e segnala al C.O.C. eventuali necessità ulteriori di assistenza sanitaria o sociale",
+          "file": "InformazioneGenerale.pdf"
+        }
+      ]
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "La F2 definisce con ASL e Municipi le necessita' della popolazione fragile 'quantificando e localizzando le necessita' nei limiti delle esigenze di privacy' (cenno alla riservatezza, nessuna distinzione aggregato/personale, nessuna auto segnalazione) e il censimento della popolazione fragile avviene a evento in corso. Procedura assente (Test C): gruppo nominato.",
+      "citazioni": [
+        {
+          "pagina": 99,
+          "testo": "anche quantificando e localizzando le necessità nei limiti delle esigenze di privacy (es: Piano Caldo)",
+          "file": "InformazioneGenerale.pdf"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Solo la categoria 2 del §2.3 in forma di pianificazione ('strutture ricettive attrezzate per i bisogni delle persone fragili'), senza elenco, ne' alloggi privi di barriere, ne' strutture a elevata intensita' di sostegno, ne' mezzi accessibili; le strutture ricettive del corpus sono inventari generali.",
+      "citazioni": [
+        {
+          "pagina": 119,
+          "testo": "Si coordina con F2 per pianificare la disponibilità di strutture ricettive attrezzate per i bisogni delle persone fragili",
+          "file": "InformazioneGenerale.pdf"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Test A: le campagne informative e le brochure (tradotte in inglese dall'anno corrente) non nominano le persone con specifiche necessita' ne' formati accessibili (§6.1: massimo 1). Il video LIS e' solo nell'elenco dei canali dell'allerta (Fascicolo 2).",
+      "citazioni": [
+        {
+          "pagina": 163,
+          "testo": "quest’anno anche tradotte in lingua inglese visto il grande afflusso di turisti nella nostra città e dal prossimo anno si prevede la traduzione anche in altre lingue straniere",
+          "file": "InformazioneGenerale.pdf"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "Test A e C: il 'video LIS' e' un canale in un elenco ('Sito Ufficiale, media ..., video LIS, campagne informative, brochure') senza che siano nominate le persone sorde o chi lo attiva e quando (§6.3: un elenco di canali non e' procedura). Le U.C.L. e la F2 non hanno compiti di comunicazione dedicati alle persone fragili.",
+      "citazioni": [
+        {
+          "pagina": 268,
+          "testo": "utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)",
+          "file": "20242RischioIdraulico.pdf"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 1,
+      "motivo": "Test A: il capitolo 6 'Informazione, cultura e formazione di protezione civile' prevede la formazione degli operatori e dei volontari, senza alcun riferimento alla disabilita' o alle persone con specifiche necessita' come tema, formatori o partecipanti (§6.1: massimo 1).",
+      "citazioni": [
+        {
+          "pagina": 154,
+          "testo": "infine, la vera e propria formazione, riservata senz’altro in via prioritaria agli operatori del sistema, ai volontari, ai referenti delle strutture di supporto",
+          "file": "InformazioneGenerale.pdf"
+        }
+      ]
+    },
+    "req_valutazione_necessita": {
+      "codice": 1,
+      "motivo": "Gruppo nominato e una misura affine ma non il presidio del §4: la F2 'identifica le strutture piu' opportune per la presa in carico' e demanda le necessita' sanitarie alle strutture mediche sul campo o al 118; nessuna SVEI, nessun infermiere/assistente sociale nelle aree di emergenza per la valutazione sistematica delle priorita'. Dubbio con 0.",
+      "citazioni": [
+        {
+          "pagina": 99,
+          "testo": "Tutte le necessità di carattere sanitario sono immediatamente demandate alle strutture mediche presenti sul campo, o viene richiesto intervento del 118",
+          "file": "InformazioneGenerale.pdf"
+        }
+      ]
     }
-   ]
   },
-  "req_dati": {
-   "codice": 1,
-   "motivo": "57 riscontri, ma 30 sono 'banca dati' che nei passi letti riguardano i servizi essenziali e la cartografia, 17 'censimento della popolazione' nei passi letti riferito agli evacuati, quattro 'privacy'. ⚠️ Nessun passo letto collega l'acquisizione di dati alle persone con specifiche necessita'. Il codice va riaperto: su 57 riscontri una verifica esaustiva potrebbe trovare altro.",
-   "citazioni": []
+  "componenti_decreto_nominate": 3,
+  "formati": {
+    "fmt_lis": "prescritto",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "prescritto",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
   },
-  "req_censimento_risorse": {
-   "codice": 1,
-   "motivo": "16 riscontri su 2.128 pagine: strutture alberghiere (10), RSA (3), case di riposo (1) e DUE 'sollevatore'. ⚠️ E' la densita' piu' bassa del corpus, e nessuna delle tre categorie del §2.3 e' censita nella forma richiesta: nessun attributo di assenza di barriere, nessun mezzo accessibile, nessuna capacita' per alta intensita' di sostegno. I due 'sollevatore' non sono verificati come risorsa censita.",
-   "citazioni": []
+  "tipi_disabilita": {
+    "tipo_motoria": 0,
+    "tipo_uditiva": 1,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 1
   },
-  "req_informazione_sul_piano": {
-   "codice": 2,
-   "motivo": "128 riscontri con 'diffusione del piano', 'conoscenza del piano', 'pubblicato sul sito' (5), sito istituzionale (14), segnaletica (16). Gli 84 'scuole' non sono verificati come diffusione. Non 3: nessun riferimento alle Linee guida sull'accessibilita' ne' alla legge 4/2004 che il §2.4 richiama.",
-   "citazioni": []
-  },
-  "req_piano_comunicazione": {
-   "codice": 2,
-   "motivo": "315 riscontri con allertamento (114), informazione alla popolazione (94), ufficio stampa (45), social (38). ⚠️ Non 3: nessun documento specifico risulta, e il termine 'piano di comunicazione' non compare mai su 2.128 pagine, cosa notevole per una struttura comunicativa di questa ampiezza.",
-   "citazioni": []
-  },
-  "req_formazione_esercitazioni": {
-   "codice": 2,
-   "motivo": "143 riscontri con formazione (104) ed esercitazioni (25+9). ⚠️ Nessun passo letto collega formazione o esercitazioni alle persone con disabilita': F3 non soddisfatto, e su 104 riscontri di 'formazione' la verifica non e' esaustiva.",
-   "citazioni": []
-  },
-  "req_valutazione_necessita": {
-   "codice": 2,
-   "motivo": "Nove 'triage' su 2.128 pagine piu' 150 'presidio' non qualificato. Il triage e' l'elemento del §4 presente; mancano la SVEI (piano del 2024, DPCM del 2019), il presidio sociosanitario collocato nelle aree, gli infermieri e gli assistenti sociali. R9: 2 e non 3.",
-   "citazioni": []
-  }
- },
- "formati": {
-  "fmt_lis": "prescritto",
-  "fmt_sottotitoli": "assente",
-  "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente",
-  "fmt_braille": "assente",
-  "fmt_lingua_straniera": "prescritto",
-  "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente",
-  "note": "⚠️ CORREZIONE DEL 26/10/2026, su segnalazione dell'utente. Avevo codificato `fmt_lis = prescritto_attuato` e scritto che Roma era «il primo formato accessibile attuato del corpus» e «l'unico comune in cui un gruppo ha nome e canale». Sbagliato due volte.\n(1) Il codice scende a `prescritto`. Il piano elenca i «video LIS» fra i canali «attivati dal DPC di Roma Capitale», ma la rilevazione dei MATERIALI della Fase 1 su Roma dice l'opposto: «Non risultano versioni LIS, easy-to-read, CAA o braille», e aggiunge che la verifica non era esercitabile perche' i due PDF dei materiali rispondevano 503. Quindi non abbiamo l'artefatto, e la sola fonte e' l'autodichiarazione del piano. `prescritto_attuato` affermava piu' di quanto fosse verificato.\n(2) Roma NON e' l'unico comune con la LIS, e non e' nemmeno il piu' forte: TRENTO ha OTTO VIDEO IN LIS del piano di protezione civile, pubblicati il 19/11/2025 su una pagina dedicata, realizzati con l'ENS e il Tavolo Graziella Anesi, e il record di Fase 1 li registra come `materiali_tipo = opuscolo|video|lis|lingua_straniera` con `materiali_livello = opuscolo_dedicato` e otto URL. Quel record dice anche, alla lettera, che e' l'«unico lis dei 109». Trento non e' ancora codificato in Fase 2.\nGli altri sette formati restano assenti."
- },
- "tipi_disabilita": {
-  "tipo_motoria": 1,
-  "tipo_uditiva": 1,
-  "tipo_visiva": 1,
-  "tipo_intellettiva": 1,
-  "tipo_sanitaria": 2,
-  "tipi_ulteriori": [],
-  "note": "Tutti e cinque i tipi nominati. ⚠️ CORRETTO IL 26/10: avevo scritto che tipo_uditiva era 2 perche' Roma era «l'unico gruppo del corpus intero con nome e canale insieme». Non e' vero -- Trento ha otto video in LIS del piano, verificati in Fase 1 con otto URL -- e su Roma il canale e' dichiarato dal piano e non riscontrato. tipo_uditiva scende a 1: sette riscontri di `sord*` sono il NOME del gruppo, e il canale resta non accertato."
- },
- "lessico_datato": {
-  "presente": "no",
-  "termini": []
- },
- "orientamento_misure": "misto",
- "testo_da_template": "no",
- "misure_rinviate": {
-  "si_no": "no",
-  "citazione": ""
- },
- "confidenza": "media",
- "ostacoli_tecnici": "nessuno",
- "note": "⚠️ CORRETTO IL 26/10 su segnalazione dell'utente: avevo presentato Roma come l'unico comune con un formato accessibile ATTIVO e l'unico con un gruppo che ha nome e canale. Entrambe le affermazioni erano sbagliate, e l'errore di metodo e' che avevo confrontato Roma soltanto dentro i 24 record di Fase 2, ignorando che la Fase 1 ha una rilevazione dei MATERIALI che registra i formati accessibili -- e che su Trento registra otto video in LIS. Quello che resta di Roma e' una discrepanza fra piano e materiali, che e' un reperto diverso e piu' debole. Tutto il resto e' il profilo modale su scala gigantesca: conteggi altissimi in valore assoluto e densita' per pagina fra le piu' basse, cinque soli 'non autosufficient*' su 2.128 pagine, il censimento delle risorse accessibili a 1. CONFIDENZA MEDIA e tre codici da riaprire (req_dati su 57 riscontri, req_formazione su 104, ob_accessibilita su 10 'accessibilita'): su un documento di 2.128 pagine con copertura della sonda al 53% ho letto una frazione dei passi, e i conteggi NON sono confrontabili con quelli dei piani piccoli senza normalizzare per pagina.",
- "riapertura_26_10": {
-  "fatta_con": "scripts/fase2_classifica.py su tutte le occorrenze",
-  "req_dati": "CONFERMATO 1. Delle 41 occorrenze di «banca dati»: 28 (68%) in contesto informatico -- e' il database GIS del piano, organizzato in CSV e shapefile secondo le categorie delle linee guida -- 8 ambigue, 3 viarie, 2 informative, e ZERO riferite a persone con disabilita'. Il codice 1 e' ora misurato.",
-  "req_formazione_esercitazioni": "CONFERMATO 2, e F3 resta non soddisfatto in modo ora verificabile. Delle 127 occorrenze di «formazione» UNA SOLA (0,8%) e' in contesto di disabilita', e letta nel contesto e' un falso positivo: e' «la formazione e l'addestramento del PERSONALE» di uno stabilimento ai sensi dell'art. 20 del decreto Seveso. Su 2.128 pagine, nessun passo collega la formazione di protezione civile alle persone con disabilita'.",
-  "ob_accessibilita_informazioni": "CONFERMATO 2. Delle 14 occorrenze di `accessibilita`: 5 edilizie, 4 ambigue, 3 viarie («maggiore accessibilita' viabilistica» delle aree di ammassamento), 1 riferita a persone, 1 non classificata. ⚠️ Il codice 2 NON poggiava su quel conteggio ma sul passo dei video LIS fra i canali informativi, e quel passo resta: un canale individuato dentro una procedura di fase, con un soggetto. Resta 2 anche dopo il declassamento di `fmt_lis` a `prescritto`, perche' il codice misura la misura prevista, non l'artefatto."
- }
+  "confidenza": "media",
+  "da_riaprire": [
+    "ob_applicabilita_misure",
+    "ob_sistemazione_alloggiativa",
+    "req_coordinamento",
+    "req_valutazione_necessita",
+    "fmt_lis"
+  ],
+  "ostacoli_tecnici": "Corpus molto esteso e solo in parte letto per intero: 10 file, 2.128 pagine (Fascicoli per rischio, 'Informazione generale' con Schede Funzione, Allegati di elenchi di edifici). Letti per intero le Schede Funzione 2 e 12 e il capitolo di informazione e formazione; il resto e' stato interrogato con la sonda; fase2_classifica non e' stato necessario perche' nessun termine su cui poggia un codice supera 30 riscontri. Gli zeri sono minimi dichiarati.",
+  "note": "Piano 2024 (precedente al decreto del 2025, che non cita). Linguaggio: 'popolazione fragile', 'persone fragili', 'esigenze speciali', mai 'specifiche necessita'' (le 8 occorrenze di 'esigenze specifiche' sono tutte nelle schede di attivita' F2); le occorrenze di 'disabil*' sono nomi di categorie di open data ('SA1 Assistenza Disabili') e di istituti ('Per Sordomuti'), non lessico del piano (§7.3). fmt_lis = prescritto perche' il video LIS e' dichiarato fra i canali 'attivati' dal DPC (Fascicolo 2, p.268) ma non e' un artefatto riscontrato fuori dal piano: da incrociare con i materiali della Fase 1. fmt_lingua_straniera = prescritto: brochure tradotte in inglese 'quest'anno', altre lingue 'dal prossimo anno' (p.163, Fascicolo 1). tipo_uditiva = 1 per il solo video LIS; tipo_sanitaria = 1 per le attrezzature elettromedicali a domicilio. Template: le Schede Attivita' F2 e F12 sono ripetute nei Fascicoli per rischio (es. Fascicolo 2, p.168-169, 189-190), quindi un solo testo. Lessico datato: nessuno rilevato nel testo del piano. Nessun elenco nominativo nel corpus. La pagina 'piani/' include materiale non di piano per 1 dei 10 file (bandiera parzialmente_materiale): non e' stato usato come fonte.",
+  "comune": "Roma",
+  "codificatore": "Sonnet, ricodifica v0.4, lotto 3",
+  "data_codifica": "2026-10-30",
+  "codebook_versione": "0.4"
 }

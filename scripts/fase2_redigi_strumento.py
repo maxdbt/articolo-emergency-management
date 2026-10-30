@@ -125,6 +125,15 @@ def redigi(t, comuni):
                '### 6.1',
                '*(Preambolo omesso in questa copia: riporta gli esiti della '
                'tornata precedente.)*\n\n')
+    # ⚠️ E il motivo della v0.5 dentro il §6.1, che e' la stessa fuga in forma
+    # peggiore: dice che leggere la regola in un modo «gonfia tutte le somme di
+    # circa 3-4 punti» e che un solo valore ha preso quattro casi su cinque.
+    # E' un prior sulla DISTRIBUZIONE, cioe' sul risultato. La REGOLA resta --
+    # «non concorre al codice: vale 0», la scala monotona nel recepimento, il
+    # campo nuovo -- e sparisce soltanto il racconto di come ci siamo arrivati.
+    t = taglia(t, '⚠️ **E «vale 0» è una correzione alla v0.4',
+               '> **La scala è monotona nel *recepimento*',
+               '')
     t = taglia(t, '### 7.6', '## 8. Protocollo di lettura', OMESSA)
     t = taglia(t, '## 9. Che cosa serve decidere', None,
                '*(Sezione omessa in questa copia.)*\n')
@@ -139,6 +148,15 @@ def redigi(t, comuni):
                'il **contenuto**: che cosa il piano prevede per le persone '
                'con specifiche necessita\'. Le due domande sono '
                'indipendenti.\n\n' + OMESSA)
+
+    # ⚠️ La riga della VERSIONE racconta la storia dello strumento, e la
+    # storia di questo strumento include che una sua versione e' collassata:
+    # «la v0.4 applicata ai 29 comuni ha fatto collassare la scala a una
+    # costante». Al codificatore cieco serve sapere QUALE versione sta
+    # applicando, non come ci si e' arrivati.
+    t = re.sub(r'(?m)^\*\*Versione ([0-9.]+) — BOZZA.*$',
+               r'**Versione \1 — BOZZA, non congelata** '
+               r'*(cronologia omessa in questa copia)*', t, count=1)
 
     # 2. le colonne «caso d'origine» delle tabelle del §7
     righe = []
@@ -214,6 +232,10 @@ def collaudo(t):
         ('0,282', 'l\'accordo dell\'analisi di sensibilita'),
         ('0,000', 'l\'accordo su un singolo requisito'),
         ('casi contro 7', 'la direzione dell\'errore dell\'autore'),
+        ('gonfia tutte le somme', 'di quanto una lettura sposti i punteggi'),
+        ('quattro casi su cinque', 'la distribuzione osservata'),
+        ('collassare la scala', 'che una versione precedente e collassata'),
+        ('82%', 'la quota del codice modale'),
         ('nessuno dei tre ha mai assegnato 3',
          'che i codificatori non usano il 3'),
         ('nessuno dei tre ne ha mai assegnato',
@@ -249,7 +271,8 @@ def collaudo(t):
         'il codice 3 è «come 2, più…» e il codice 2 chiede una misura',
         'una periodicità non è un termine, per questa regola',
         # §6.1, la pertinenza: il cuore della v0.4
-        'destinatarie di quella misura**, vale **al massimo 1**.',
+        '**non concorre al codice: vale 0.**',
+        'La scala è monotona nel *recepimento*',
         # §6.3, i quattro test
         '**Il codice 2 richiede che passino',
         '**Non sono soggetti**',
