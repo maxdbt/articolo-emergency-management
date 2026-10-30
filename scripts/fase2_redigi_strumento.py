@@ -123,8 +123,7 @@ def redigi(t, comuni):
     # prior sulla scala intera. Le regole che seguono restano tutte.
     t = taglia(t, '> ⚠️ **Perché questa sezione è stata riscritta',
                '### 6.1',
-               '*(Preambolo omesso in questa copia: riporta gli esiti della '
-               'tornata precedente.)*\n\n')
+               '*(Preambolo omesso in questa copia.)*' + chr(10)*2)
     # ⚠️ E il motivo della v0.5 dentro il §6.1, che e' la stessa fuga in forma
     # peggiore: dice che leggere la regola in un modo «gonfia tutte le somme di
     # circa 3-4 punti» e che un solo valore ha preso quattro casi su cinque.
@@ -236,6 +235,10 @@ def collaudo(t):
         ('quattro casi su cinque', 'la distribuzione osservata'),
         ('collassare la scala', 'che una versione precedente e collassata'),
         ('82%', 'la quota del codice modale'),
+        ('PARTE V', 'un caso identificabile del corpus'),
+        ('il caso piu' + chr(39) + ' ricco del corpus',
+         'quale caso e il piu ricco, cioe dove cercare'),
+        ('tornata precedente', 'il comportamento di un altro codificatore'),
         ('nessuno dei tre ha mai assegnato 3',
          'che i codificatori non usano il 3'),
         ('nessuno dei tre ne ha mai assegnato',

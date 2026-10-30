@@ -161,12 +161,12 @@ Dei 102 zeri, la qualità dell'evidenza si distribuisce così:
 
 | Forza dell'evidenza sul processo | n | significato |
 |---|---|---|
-| **`atto`** | **41** | la delibera è stata letta ed **elenca** i soggetti dell'istruttoria, senza associazioni di rappresentanza. *L'assenza è constatata* |
+| **`atto`** | **42** | la delibera è stata letta ed **elenca** i soggetti dell'istruttoria, senza associazioni di rappresentanza. *L'assenza è constatata* |
 | `piano_capitolo_redazione` | 22 | il piano dichiara chi lo ha **scritto**, non chi è stato sentito |
 | `comunicato_comunale` / `stampa` | 5 | fonte comunale o giornalistica |
 | **`nessuna`** | **34** | nessuna fonte sul processo è stata letta. *L'assenza è solo osservata* |
 
-**Il 40% degli zeri è documentato da un atto; il 33% non ha alcuna fonte sul processo.**
+**Il 41% degli zeri è documentato da un atto; il 33% non ha alcuna fonte sul processo.**
 *(Cifre al 27/10/2026, verificate contro i record da `scripts/cifre_prosa.py`, che fallisce se
 questo testo e `raccolta/` divergono. Fino a quella data erano state corrette a mano, e non
 tutte: la riga dei materiali qui sotto era vecchia di un arbitraggio.)* La
@@ -277,7 +277,7 @@ domanda.
 A **Pescara** il parere viene dalla Commissione consiliare «Politiche Sociali e della
 Salute», e non ne risulta alcuna osservazione sul tema.
 
-### E in 43 atti letti, nessuno motiva l'esclusione
+### E in 44 atti letti, nessuno motiva l'esclusione
 
 Nessuno dei 42 atti che documentano il processo attesta di avere *deliberatamente escluso* la
 rappresentanza, e nessuno spiega perché non l'abbia coinvolta. L'assenza è constatabile ma

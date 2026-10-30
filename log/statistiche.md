@@ -25,16 +25,16 @@ Popolazione coperta: **17.507.731 abitanti**, pari al 100% dei capoluoghi e al *
 | | n | % degli zeri |
 |---|---|---|
 | Zeri totali | 102 | 100% |
-| di cui con una qualche evidenza | 76 | 75% |
-| di cui **documentati da un atto** | 41 | 40% |
-| per **assenza di tracce** | 26 | 25% |
+| di cui con una qualche evidenza | 77 | 75% |
+| di cui **documentati da un atto** | 42 | 41% |
+| per **assenza di tracce** | 25 | 25% |
 
 ### Forza dell'evidenza
 
 | Valore | n | % |
 |---|---|---|
-| atto | 43 | 39% |
-| nessuna | 34 | 31% |
+| atto | 44 | 40% |
+| nessuna | 33 | 30% |
 | piano_capitolo_redazione | 25 | 23% |
 | comunicato_comunale | 5 | 5% |
 | stampa | 2 | 2% |
@@ -45,8 +45,8 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| letta | 52 | 48% |
-| non_reperibile | 46 | 42% |
+| letta | 53 | 49% |
+| non_reperibile | 45 | 41% |
 | bloccata_da_robots | 6 | 6% |
 | attestata_non_raggiungibile | 2 | 2% |
 | non_cercata | 2 | 2% |
@@ -67,9 +67,9 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| pagina_viva | 82 | 75% |
+| pagina_viva | 81 | 74% |
 | nessuno | 9 | 8% |
-| attestato_non_pubblicato | 6 | 6% |
+| attestato_non_pubblicato | 7 | 6% |
 | portale_regionale | 4 | 4% |
 | documenti_vivi_pagina_morta | 2 | 2% |
 | documenti_vivi_pagina_non_reperita | 2 | 2% |
@@ -109,7 +109,7 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 | Rieti | 2025-07-07 | **0** | parziale (comunicato_comunale) | nr |
 | Ancona | 2025-07-10 | **0** | parziale (piano_capitolo_redazione) | si |
 | Bergamo | 2025-07-14 | **0** | parziale (piano_capitolo_redazione) | nr |
-| Novara | 2025-07-24 | **0** | osservato | nr |
+| Novara | 2025-07-24 | **0** | documentato (atto) | nr |
 | Forlì | 2025-07-30 | **0** | documentato (atto) | si |
 | Belluno | 2025-11-28 | **0** | parziale (piano_capitolo_redazione) | si |
 | Campobasso | 2026-01-26 | **0** | osservato | nr |
@@ -170,11 +170,11 @@ Su 109 comuni codificati.
 
 ### Formato tecnico dei documenti acquisiti
 
-Rilevato sui 1021 documenti conservati in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader. Per 826 di essi il formato viene dalla misura di `fase2_accessibilita.py`, che apre il documento; per i restanti dall'euristica del manifest, che legge i primi 3 MB e sui file grandi sbaglia (difetto 31).
+Rilevato sui 1020 documenti conservati in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader. Per 825 di essi il formato viene dalla misura di `fase2_accessibilita.py`, che apre il documento; per i restanti dall'euristica del manifest, che legge i primi 3 MB e sui file grandi sbaglia (difetto 31).
 
 | Valore | n | % |
 |---|---|---|
-| pdf_testo | 686 | 67% |
+| pdf_testo | 685 | 67% |
 | pdf_scansione | 84 | 8% |
 | documento | 75 | 7% |
 | pagina_html | 59 | 6% |
