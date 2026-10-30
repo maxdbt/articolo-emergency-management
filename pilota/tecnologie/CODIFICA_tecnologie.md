@@ -114,6 +114,31 @@ la soglia non scatta, ma la supera di un caso su un campione di otto, e questo n
 **Lettura onesta:** le tecnologie assistive in senso proprio sono quasi assenti dai piani del pilota;
 quello che c'è è allerta mirata per telefono e individuazione dei dipendenti da dispositivi.
 
+## 4-bis. Roma — caso aggiunto, fuori dal campione del protocollo
+
+Aggiunto il 30/10 su indicazione dell'utente, **dopo** la codifica degli otto: non entra nella
+regola di decisione del §4 né in alcun conteggio del pilota. Fonte: la cache, 2.459 pagine distinte
+dopo aver escluso **1.827 pagine doppie** — il piano 2024 è in cache due volte, con nomi
+`Fascicolo…` e `PPC2024…`, cioè lo scarico automatico e il recupero manuale. ⚠️ Da segnalare per la
+Fase 2: senza deduplica ogni occorrenza di Roma conta doppio.
+
+| T1 | T2 | T3 | T4 | T5 | allerta mirata | multicanale generica | IT-alert |
+|---|---|---|---|---|---|---|---|
+| 0 | 0 | **2** | 0 | 0 | 0 ⁽limite inferiore⁾ | non verificato | si |
+
+- **T3 = 2** — Fascicolo 1, p. 99, Tab. 39 «Scheda Attività F2», stato SA-0: «*Si coordina con ASL ed
+  ACEA per le necessità particolari delle persone molto fragili (attrezzature elettromedicali, etc.)
+  trattate a domicilio*». Soggetto (Funzione 2) e azione con il distributore di energia nominato. Il
+  passo è ripetuto nei fascicoli 2 e 3. Fascicolo 6, p. 106: le schede di incidente rilevante
+  verificano zona per zona la presenza di «*pazienti disabili o legati ad apparecchiature salvavita*».
+- **T4 = 0** — i «sollevatori» sono transpallet da magazzino della colonna mobile.
+- ⚠️ **Una pista per i materiali, non per le tecnologie.** Fascicolo 2, p. 268, fra i canali
+  informativi del Dipartimento di Protezione Civile di Roma Capitale: «*Sito Ufficiale, media locali
+  e nazionali, **video LIS**, campagne informative, brochure*». La Fase 1 dà a Roma materiali senza
+  alcun formato accessibile. Se i video esistono e sono rivolti ai cittadini, il risultato «un solo
+  comune in LIS» va riscritto. **Non verificabile da qui:** il robots.txt di `comune.roma.it` risponde
+  500 e YouTube è bloccato dal proxy. Serve una verifica umana.
+
 ## 5. Limiti
 
 - **Un solo lettore.** Va doppia-codificato.
