@@ -54,3 +54,10 @@ fase2/_cache/
 # L'indice di che cosa e' stato recuperato vive nel manifest, che e' versionato.
 recupero_manuale/*
 !recupero_manuale/LEGGIMI.txt
+
+# Pilota materiali/tecnologie (branch analisi-metodologia): come snapshot/,
+# le copie non si versionano, gli indici si'.
+pilota/_ritmo/
+pilota/_testi/
+pilota/archivio/*/*
+!pilota/archivio/*/_index.csv
