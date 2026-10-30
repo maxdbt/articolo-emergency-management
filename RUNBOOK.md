@@ -649,3 +649,43 @@ due tentativi poi si passa oltre, `HEAD` invece del download completo.
 | ~~**Isernia**~~ | ✅ **chiuso il 19/10**: l'OCR delle *Procedure* (Determinazione 367 del 09/11/2012) cita «Delibera di C.C. n. 51 del 21 luglio 2005 (Approvazione del Piano Generale di Protezione Civile)», verificato a vista. Piano del **2005**, quindi `pre`; la Determinazione 2012 va in `piano_anno_ultimo_stralcio`. `delibera_stato` resta `non_reperibile`: gli estremi sono attestati da un altro atto |
 | ~~**Lucca**~~ | ✅ **chiuso il 19/10**: l'Allegato A è **constatativo**, non prescrittivo — «I Partner tecnici del progetto *sono stati*», «Il ruolo della CRL *è consistito* nel supportare il Comune nella revisione». Codice **0** confermato, e rafforzato: Lucca ha svolto un processo partecipato vero (workshop, focus group, consulta permanente, due partner di ricerca) e **le persone con disabilità non vi compaiono mai**. Non è assenza di partecipazione: è una partecipazione da cui questo gruppo è fuori |
 | ~~**Pistoia e Palermo**~~ | ✅ **risolti il 19/10, e la sensibilità era sbagliata in entrambe le direzioni.** Non sono sul confine: l'atto di Palermo nomina l'Ufficio di PC *con dirigente e funzionario estensore*, Pistoia nomina la **Regione Toscana**, cioè un soggetto esterno. ⚠️ **La sensibilità vera è di tredici casi, non due**: rileggendo a mano tutti e 40 i `soggetti_consultati`, quelli che poggiano solo su strutture interne sono Como, Udine, Trieste, Parma, Reggio nell'Emilia, Bologna, Roma, Napoli, Palermo, Agrigento, Siracusa, Prato, Crotone. Con la lettura restrittiva gli zeri documentati passano da **40 a 27** (39% → 26%). Dichiarata in `RISULTATI_fase1.md` con i nomi; è la classificazione di **un solo lettore** e andrebbe doppia-codificata |
+
+---
+
+## ⚠️ AGGIORNAMENTO 30 OTTOBRE 2026 — il §6 è alla v0.5, i 29 record vanno ricodificati
+
+**Supera la sezione precedente su un punto:** la decisione su quale lettura ancorare il §6 **è
+stata presa** (la lettura dei codificatori ciechi, scelta dall'utente), il §6 è riscritto, e il
+codebook è alla **v0.5**.
+
+### Due versioni in un giorno, e perché
+
+| | |
+|---|---|
+| **v0.4** | §6 riscritto a condizioni verificabili: §6.1 pertinenza, §6.3 quattro test congiunti, §6.4 i sei elementi del codice 3 definiti, §6.6 sei domande decise. Creato il §10, il registro delle versioni, che il §6.1 citava e che non esisteva. |
+| **v0.5** | ⚠️ Applicata la v0.4 ai 29 comuni, **137 codici requisito su 168 sono finiti a 1, l'82%**: la scala era diventata una costante. Due codificatori indipendenti hanno nominato la causa come primo punto delle rispettive liste — il §6.1 diceva «al massimo 1» dove il §6.2 diceva 0. Corretto: **una misura generica non concorre al codice e vale 0**, e la capacità generica si dichiara nel campo nuovo `misure_generiche_su_requisiti`. Più sei altri punti, tutti segnalati da due codificatori su due. |
+
+### ⚠️ Che cosa resta da fare, nell'ordine
+
+1. **Ricodificare i 29 con la v0.5.** I record attualmente in `fase2/codifica/` sono **v0.4 e non
+   valgono**: sono quelli collassati. Brief pronto in
+   `…/3b22c9c8-e443-4ab1-909e-3a32240296db/scratchpad/BRIEF_ricodifica_v05.md`, strumento cieco in
+   `STRUMENTO_v05.md`. La tornata v0.3 è archiviata in `fase2/codifica_v03/`.
+2. **Il terzo lotto della tornata v0.4 potrebbe avere scritto record dopo l'ultimo commit**
+   (Ancona, Pescara, Venezia, Genova, Torino, Taranto, La Spezia, Lecce, Roma): sono v0.4, quindi
+   da ricodificare come gli altri. Si riconoscono da `codebook_versione`.
+3. **Rifare la Fase A** sugli stessi 12 comuni, stesso seme (`fase2/verifica_cieca_v04/_campione.json`
+   — il campione resta fisso di proposito, così l'unica variabile è lo strumento), e misurare con
+   `python -I scripts/fase2_affidabilita.py --secondo fase2/verifica_cieca_v05 --fuori log/fase2_affidabilita_v05.md`.
+   **Cancello: accordo esatto sul confine 1/2 ≥ 0,60.**
+4. **Misurare la deriva fra versioni**, che è un dato sul metodo per il materiale supplementare:
+   `python -I scripts/fase2_affidabilita.py --secondo fase2/codifica_v03 --fuori log/_deriva_v03_v05.md`.
+
+### ⚠️ E una soglia da rispettare, scritta prima di sapere l'esito
+
+Tre passate su 29 comuni sono già molte. **Se la tornata v0.5 rivela un sesto problema
+strutturale** — un'altra contraddizione interna, o un'altra concentrazione dei codici su un solo
+valore — **non si applica una quarta correzione**: va dichiarato che la scala 0-3 su otto requisiti
+non è lo strumento giusto per questo corpus, e va riprogettata (per esempio come presenza/assenza
+per requisito, che è più povera e si riproduce). Continuare a correggere uno strumento che non
+tiene è il modo di arrivare a un numero che non significa niente.
