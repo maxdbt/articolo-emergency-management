@@ -234,7 +234,10 @@ def main():
         return 1
 
     sha = hashlib.sha256(dati).hexdigest()
-    ext = estensione(ctype, finale)
+    # il formato lo decide il contenuto, non l'intestazione: con un Content-Type
+    # 'force-download' un PDF veniva stampato come byte grezzi (segnalato dal
+    # lotto Genova-Parma-Pisa del pilota)
+    ext = '.pdf' if dati[:5] == b'%PDF-' else estensione(ctype, finale)
     nome = sha[:12] + '_' + re.sub(r'[^A-Za-z0-9._-]+', '-', urllib.parse.urlsplit(finale).path)[-60:].strip('-')
     if not nome.endswith(ext):
         nome += ext

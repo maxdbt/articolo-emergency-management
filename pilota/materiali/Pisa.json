@@ -1,0 +1,137 @@
+{
+ "comune": "Pisa",
+ "protocollo": "v0.1",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-10-30",
+ "canali": {
+  "C1_sito": {
+   "stato": "parziale",
+   "prelievi": 28,
+   "note": "Sito OpenCity. sitemap.xml (284 URL, solo di primo livello) -> argomento Protezione civile, i cui elenchi si caricano via API: /api/opendata e /content/search sono esclusi da robots.txt (BLOCCATO robots_blocco, limite nostro). Esplorati invece per navigazione HTML: l'Ufficio Protezione Civile (Amministrazione/Uffici, trovato scorrendo l'elenco paginato), i suoi servizi (AlertPisa, Piano comunale, Allerta meteo Regione Toscana) e i suoi allegati in Documenti tecnici di supporto (Cosa fare in caso di emergenza, Kit di emergenza, Allerta meteo - i codici colore, manuale AlertPisa, scheda del Piano), argomento Risposta alle emergenze (vuoto in HTML), notizie pagine 1-6 (solo i titoli). Non si puo escludere che contenuti indicizzati soltanto dalla ricerca interna o dall'API siano sfuggiti."
+  },
+  "C2_video": {
+   "stato": "non_esplorabile_ambiente",
+   "note": "Canale YouTube del comune (UCFtfAzJfyOg2g4z-qQlp0QQ) non apribile: youtube.com non raggiungibile dall'ambiente (vedi Genova). Nelle pagine PC esplorate non c'e alcun video incorporato; c'e solo un link al video Io non rischio 'Kit di emergenza' del Dipartimento."
+  },
+  "C3_social": {
+   "stato": "non_esplorabile_ambiente",
+   "note": "WebSearch non funziona (VPCSC)."
+  },
+  "C4_allertamento": {
+   "stato": "esplorato",
+   "note": "AlertPisa (piattaforma Everbridge): SMS, email, telefonata su fisso e cellulare, app (anche senza registrazione, per geolocalizzazione). La registrazione si puo fare in piu lingue. Nessuna attenzione dichiarata alla disabilita."
+  },
+  "C5_regionale": {
+   "stato": "esplorato",
+   "note": "Il comune rimanda al bollettino della Regione Toscana (regione.toscana.it/allertameteo, cfr.toscana.it): servizio di allerta generico, nessun materiale regionale specifico per Pisa individuato. Portale regionale non esplorato a parte."
+  },
+  "C6_associazioni": {
+   "stato": "parziale",
+   "note": "Nessuna pagina associativa aperta (senza motore di ricerca). Tra i titoli delle notizie comunali nessuna iniziativa di protezione civile con associazioni di persone con disabilita."
+  },
+  "C7_motore": {
+   "stato": "non_esplorabile_ambiente",
+   "note": "WebSearch non funziona in questa installazione (errore VPCSC); query non eseguite."
+  }
+ },
+ "query": [],
+ "artefatti": [
+  {
+   "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Protezione-Civile-Kit-di-emergenza",
+   "pagina_di_provenienza": "https://www.comune.pisa.it/Amministrazione/Uffici/Protezione-Civile",
+   "canale": "C1",
+   "titolo": "Protezione Civile - Kit di emergenza",
+   "data": "",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "pagina propria con consigli di autoprotezione per la persona e la famiglia, allegata alla pagina dell'Ufficio Protezione Civile (vedi dubbi sul contesto)",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "disabilita_nominata": "no",
+   "orientamento": "nessuno",
+   "evidenza": "'Ecco cosa mettere in un kit di emergenza: acqua potabile ... medicinali generalmente usati ... copie di documenti (... cartelle cliniche ...)'; nessuna menzione di disabilita, ausili o farmaci salvavita",
+   "file_archiviato": "pilota/archivio/Pisa/ae34c653e4b8_menti-tecnici-di-supporto-Protezione-Civile-Kit-di-emergenza.html"
+  },
+  {
+   "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Allerta-meteo-i-codici-colore",
+   "pagina_di_provenienza": "https://www.comune.pisa.it/Amministrazione/Uffici/Protezione-Civile",
+   "canale": "C1",
+   "titolo": "Allerta meteo - i codici colore (pagina con infografica)",
+   "data": "",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "pagina divulgativa per i cittadini sul significato dei codici di allerta e sui rischi del territorio (vedi dubbi: informa sull'allerta, non da norme di comportamento)",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "disabilita_nominata": "no",
+   "orientamento": "nessuno",
+   "evidenza": "'per il territorio del Comune di Pisa il rischio idraulico e legato all'esondazione del Fiume Arno'; infografica PNG dei simboli; nessuna menzione di disabilita",
+   "file_archiviato": "pilota/archivio/Pisa/6b93625ec982_Documenti-tecnici-di-supporto-Allerta-meteo-i-codici-colore.html"
+  },
+  {
+   "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
+   "pagina_di_provenienza": "https://www.comune.pisa.it/Servizi/Piano-comunale-di-Protezione-Civile",
+   "canale": "C1",
+   "titolo": "Piano di Protezione Civile (scheda documento con volumi A-M) e scheda servizio 'Piano comunale di Protezione Civile'",
+   "data": "2026-06-18",
+   "tipo": "altro",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "pagina di atterraggio del piano",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "disabilita_nominata": "no",
+   "orientamento": "nessuno",
+   "evidenza": "'Il Piano di Protezione Civile e stato approvato dal Consiglio Comunale con Deliberazione n. 27 del 15/7/2024'; volumi PDF non scaricati (piano tecnico)",
+   "file_archiviato": "pilota/archivio/Pisa/4787a9b46365_ati-Documenti-tecnici-di-supporto-Piano-di-Protezione-Civile.html; pilota/archivio/Pisa/e19631424c05_Servizi-Piano-comunale-di-Protezione-Civile.html"
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "AlertPisa (Everbridge)",
+   "url": "https://www.comune.pisa.it/Servizi/AlertPisa",
+   "canali": [
+    "sms",
+    "email",
+    "voce",
+    "app"
+   ],
+   "attenzione_disabilita": "no",
+   "evidenza": "'e possibile ricevere avvisi relativi ad emergenze ed allerte meteo attraverso SMS, E-MAIL, TELEFONATA (linea fissa e cellulare) e APP'; l'app raggiunge per geolocalizzazione anche i non registrati; il manuale di registrazione per i cittadini indica la scelta della lingua del portale. Nessuna menzione di persone sorde, cieche o con disabilita"
+  }
+ ],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.comune.pisa.it/Argomenti/Diritto/Protezione-civile e ricerca interna del sito",
+   "motivo": "gli elenchi dell'argomento si caricano dall'API /api/opendata, esclusa da robots.txt, e anche /content/search e escluso: verificare a vista se l'argomento contiene materiali informativi non raggiunti"
+  },
+  {
+   "dove": "https://www.youtube.com/channel/UCFtfAzJfyOg2g4z-qQlp0QQ",
+   "motivo": "canale video del comune non raggiungibile dall'ambiente"
+  },
+  {
+   "dove": "VOL. M Allegati del Piano (ocmultibinary/download/13551/...)",
+   "motivo": "non scaricato per protocollo (PDF tecnico del piano): verificare se contiene un allegato di informazione alla popolazione"
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "motivazione_esito": "Due pagine del comune sopra soglia (Kit di emergenza; Allerta meteo - i codici colore), entrambe con dubbi sul contesto e sulla funzione: vedi resoconto. C1 solo parziale perche robots.txt esclude l'API e la ricerca interna (limite nostro); C7 e C3 non esplorati per un limite dell'ambiente (WebSearch non funzionante); C2 non esplorato (YouTube non raggiungibile).",
+ "note": "Materiali di altri enti linkati dal comune, che non sono artefatti: 'Cosa fare in caso di emergenza' e una scheda comunale di una riga che rimanda alle indicazioni del Dipartimento (rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato/); video Io non rischio 'Kit di emergenza'; bollettino della Regione Toscana. Altri allegati dell'ufficio non pertinenti o per professionisti: manuale di registrazione per addetti ai lavori, Come diventare volontario, mappe degli accessi al mare e al bosco, mappa degli idranti, UMVT. Il manuale di registrazione AlertPisa per i cittadini (PDF di 12 pagine) e documentazione del sistema di allerta, non un materiale informativo."
+}

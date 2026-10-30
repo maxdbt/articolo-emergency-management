@@ -1,0 +1,39 @@
+{
+  "comune": "Milano",
+  "protocollo": "v0.1",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-10-30",
+  "canali": {
+    "C1_sito": {"stato": "bloccato", "prelievi": 2, "note": "https://www.comune.milano.it/ -> ERRORE: 403 in due tentativi successivi (WAF). Come da brief non ho cercato altre vie verso l'host (nessun altro percorso, sottodominio, cache o archivio). Sito comunale non esplorato."},
+    "C2_video": {"stato": "bloccato", "note": "YouTube non raggiungibile dall'ambiente (robots.txt di youtube.com: URLError, verificato per gli altri comuni del lotto nella stessa sessione). Nessun video incorporato esaminabile perche C1 bloccato."},
+    "C3_social": {"stato": "nessun_risultato", "note": "Non eseguito: motore di ricerca non disponibile (vedi C7). Da leggere come 'non eseguito', non come assenza."},
+    "C4_allertamento": {"stato": "parziale", "note": "Sistemi del comune non verificabili (C1 bloccato, motore assente). Visto solo il portale regionale allertaLOM (Regione Lombardia), che rimanda all'app allertaLOM per le notifiche e al sito del Dipartimento per le norme di comportamento: sistema regionale, non del comune, quindi non registrato tra i sistemi_allerta del comune."},
+    "C5_regionale": {"stato": "parziale", "note": "Regione Lombardia, sezione 'Sicurezza e protezione civile': nessun materiale specifico per Milano (solo campagne AIB regionali). allertaLOM: nessun materiale per Milano. Vista anche la Citta metropolitana di Milano (area Protezione Civile): notizie su esercitazioni comunali, progetto scuole 2026/27, nessun materiale del Comune di Milano."},
+    "C6_associazioni": {"stato": "parziale", "note": "Aperte le home di SP ENS Milano (milano.ens.it), CR ENS Lombardia (lombardia.ens.it), LEDHA (ledha.it): nessun link su protezione civile o emergenze; sitemap assenti (404). uicimi.it: errore di rete URLError. Esplorazione molto limitata senza motore di ricerca."},
+    "C7_motore": {"stato": "non_esplorabile", "note": "WebSearch restituisce a ogni tentativo 'API Error: 400 The requested model does not serve requests restricted by VPCSC' (limite del nostro ambiente). Nessuna delle 12 query eseguita. Motori alternativi non utilizzabili (DuckDuckGo CAPTCHA non risolto; Bing e Marginalia esclusi da robots.txt), come verificato per Prato."}
+  },
+  "query": [
+    {"n": 1, "query": "Milano protezione civile opuscolo", "pertinenti": [], "nota": "non eseguita: WebSearch errore 400 VPCSC"},
+    {"n": 2, "query": "Milano protezione civile cosa fare in caso di emergenza", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 3, "query": "Milano protezione civile video", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 4, "query": "Milano protezione civile LIS lingua dei segni", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 5, "query": "Milano protezione civile sottotitoli", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 6, "query": "Milano protezione civile facile da leggere OR \"easy to read\"", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 7, "query": "Milano protezione civile CAA comunicazione aumentativa", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 8, "query": "Milano protezione civile braille OR audio OR \"non vedenti\" OR ciechi", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 9, "query": "Milano protezione civile sordi OR \"persone sorde\"", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 10, "query": "Milano protezione civile disabilità emergenza guida", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 11, "query": "Milano piano di emergenza comunale cittadini informazione", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 12, "query": "Milano sistema di allertamento SMS iscrizione protezione civile", "pertinenti": [], "nota": "non eseguita"}
+  ],
+  "artefatti": [],
+  "sistemi_allerta": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.milano.it/ (sezione protezione civile)", "motivo": "Host comunale risponde 403 (WAF) al nostro strumento: esplorazione C1 da fare a mano."},
+    {"dove": "Motore di ricerca (12 query C7) e social del Comune di Milano", "motivo": "WebSearch non disponibile nell'ambiente."},
+    {"dove": "YouTube, canale del Comune di Milano", "motivo": "youtube.com non raggiungibile dall'ambiente: sottotitoli e LIS non verificati."}
+  ],
+  "esito": "E4_non_verificabile",
+  "motivazione_esito": "C1 non esplorabile (403 WAF sull'host comunale) e C7 non esplorabile (WebSearch indisponibile); nessun artefatto trovato nei canali residui (C5, C6 parziali). Limiti nostri, non del comune (R11).",
+  "note": "Materiali non del comune annotati: app e portale allertaLOM (Regione Lombardia), rinvio alle norme del Dipartimento; progetto scuole della Citta metropolitana. Nella cartella pilota/_testi esistevano gia file 'Milano_*' prima della mia sessione (non aperti): probabilmente prelievi di una sessione precedente; da verificare che non si sovrappongano a questo resoconto."
+}

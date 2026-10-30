@@ -1,0 +1,63 @@
+{
+  "comune": "Caserta",
+  "protocollo": "v0.1",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-10-30",
+  "canali": {
+    "C1_sito": {"stato": "parziale", "prelievi": 45, "note": "Sito www.comune.caserta.it (ISWEB ePortal) accessibile. Non esiste una sezione di protezione civile: l'argomento 'Protezione civile' (area_areaTematica/10767) elenca solo notizie (allerte meteo regionali). Sitemap (4648 url, quasi tutte notizie senza slug): nessun url con protez/emergen/rischi/allert/piano. Usata la ricerca interna del sito con: protezione civile (282 risultati, quasi tutti avvisi di allerta meteo), piano di protezione civile, piano di emergenza, opuscolo, norme di comportamento, cosa fare, IT-alert, rischio sismico. Esplorate le 'Sezioni importate' (vecchio sito: Informazioni, Utilita, Vivere Caserta, Il Comune, Caserta informa, Polizia Municipale, video sulla citta, Disability Manager): nessun materiale di protezione civile; le pagine 'Elenco siti tematici', 'Link utili', 'Come fare per' sono vuote. Amministrazione trasparente: vista la home, non aperta la scheda del piano (sarebbe comunque sotto soglia). Stato 'parziale' perche C1 e stato esplorato senza il complemento del motore di ricerca per individuare pagine non raggiunte dalla ricerca interna."},
+    "C2_video": {"stato": "bloccato", "note": "YouTube: BLOCCATO robots_non_verificabile (robots.txt di youtube.com non raggiungibile, URLError), limite dell'ambiente. La pagina 'I video sulla citta di Caserta' del sito contiene solo 4 video turistico-culturali, nessuno di protezione civile."},
+    "C3_social": {"stato": "nessun_risultato", "note": "Non eseguito: motore di ricerca non disponibile (vedi C7). Da leggere come 'non eseguito', non come assenza."},
+    "C4_allertamento": {"stato": "esplorato", "note": "Trovato 'Sindaci in contatto 2.0' (pagina del comune e notizia IT-alert del settembre 2023). Il portale di adesione caserta.sindacincontatto.it e BLOCCATO robots_non_verificabile (502 sul robots.txt): modulo di iscrizione non esaminato. Il comune rilancia anche IT-alert (sistema nazionale, non del comune)."},
+    "C5_regionale": {"stato": "parziale", "note": "Regione Campania, area tematica Protezione Civile (regione.campania.it/aree-tematiche/protezione-civile): nessun materiale specifico per Caserta (in evidenza Campi Flegrei). protezionecivile.regione.campania.it BLOCCATO robots_non_verificabile (502 sul robots.txt)."},
+    "C6_associazioni": {"stato": "parziale", "note": "Aperte le home di UICI Caserta (uicicaserta.it), SP ENS Caserta (caserta.ens.it), CR ENS Campania (campania.ens.it): nessuna menzione di protezione civile o di iniziative con il comune. uiccaserta.it BLOCCATO robots_non_verificabile."},
+    "C7_motore": {"stato": "non_esplorabile", "note": "WebSearch restituisce a ogni tentativo 'API Error: 400 The requested model does not serve requests restricted by VPCSC' (limite del nostro ambiente). Nessuna delle 12 query eseguita. Motori alternativi non utilizzabili (DuckDuckGo CAPTCHA non risolto; Bing e Marginalia esclusi da robots.txt), come verificato per Prato."}
+  },
+  "query": [
+    {"n": 1, "query": "Caserta protezione civile opuscolo", "pertinenti": [], "nota": "non eseguita: WebSearch errore 400 VPCSC"},
+    {"n": 2, "query": "Caserta protezione civile cosa fare in caso di emergenza", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 3, "query": "Caserta protezione civile video", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 4, "query": "Caserta protezione civile LIS lingua dei segni", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 5, "query": "Caserta protezione civile sottotitoli", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 6, "query": "Caserta protezione civile facile da leggere OR \"easy to read\"", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 7, "query": "Caserta protezione civile CAA comunicazione aumentativa", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 8, "query": "Caserta protezione civile braille OR audio OR \"non vedenti\" OR ciechi", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 9, "query": "Caserta protezione civile sordi OR \"persone sorde\"", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 10, "query": "Caserta protezione civile disabilità emergenza guida", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 11, "query": "Caserta piano di emergenza comunale cittadini informazione", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 12, "query": "Caserta sistema di allertamento SMS iscrizione protezione civile", "pertinenti": [], "nota": "non eseguita"}
+  ],
+  "artefatti": [{
+    "url": "https://www.comune.caserta.it/area_letturaNotizia/600491/pagsistema.html",
+    "pagina_di_provenienza": "https://www.comune.caserta.it/index.php?pagsistema=ricerca&strcerca=piano+di+protezione+civile",
+    "canale": "C1",
+    "titolo": "PROTEZIONE CIVILE: LA GIUNTA HA APPROVATO IL NUOVO PIANO DI EMERGENZA",
+    "data": "2024-06-06",
+    "tipo": "pagina_web",
+    "autore": "comune",
+    "destinatario": "cittadinanza",
+    "sopra_soglia": "no",
+    "motivo_soglia": "Comunicato stampa sull'approvazione del piano: descrive i rischi coperti e le aree di emergenza, ma non contiene norme di comportamento ne consigli di autoprotezione; equiparato alla pagina di atterraggio del piano. Annuncia una futura 'massiccia campagna informativa' (gazebo, scuole) di cui sul sito non ho trovato traccia.",
+    "fmt_lis": "no", "fmt_sottotitoli": "no", "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no",
+    "fmt_lingua_straniera": [],
+    "disabilita_nominata": "no",
+    "orientamento": "nessuno",
+    "evidenza": "\"organizzeremo una massiccia campagna informativa, che sia in grado di comunicare ai cittadini tutte le notizie utili contenute all'interno del documento\"",
+    "file_archiviato": "pilota/archivio/Caserta/5c1559a103e6_area_letturaNotizia-600491-pagsistema.html"
+  }],
+  "sistemi_allerta": [{
+    "nome": "Sindaci in contatto 2.0",
+    "url": "https://www.comune.caserta.it/pagina161440_sindaci-in-contatto-20.html",
+    "canali": ["voce"],
+    "attenzione_disabilita": "non_accertato",
+    "evidenza": "\"i cittadini riceveranno una telefonata sul proprio cellulare o sul telefono fisso con con un messaggio vocale registrato direttamente dal sindaco o letto da un sistema di sintesi vocale\". Iscrizione per telefono o con modulo online su caserta.sindacincontatto.it (non raggiungibile: robots.txt in errore 502). La pagina del comune non menziona canali alternativi per persone sorde."
+  }],
+  "da_verificare_umano": [
+    {"dove": "Motore di ricerca (12 query C7) e social del Comune di Caserta", "motivo": "WebSearch non disponibile: verificare se la campagna informativa annunciata nel 2024 abbia prodotto opuscoli, video o post (anche Facebook) non pubblicati sul sito."},
+    {"dove": "https://caserta.sindacincontatto.it/", "motivo": "Modulo di adesione non esaminabile (robots.txt in errore 502): verificare se offre SMS o opzioni per persone sorde."},
+    {"dove": "YouTube, canale del Comune di Caserta", "motivo": "youtube.com non raggiungibile dall'ambiente."},
+    {"dove": "https://trasparenza.comune.caserta.it/ (scheda del piano di protezione civile 2024)", "motivo": "Non aperta: verificare se tra gli allegati del piano esista un elaborato di informazione alla popolazione (sarebbe comunque sotto soglia)."}
+  ],
+  "esito": "E2_solo_sotto_soglia",
+  "motivazione_esito": "Un solo artefatto, sotto soglia (comunicato sull'approvazione del piano). Nessun materiale sopra soglia su C1, esplorato con ricerca interna, sitemap e sezioni. Attenzione: C7 non esplorabile per limite nostro; se il comunicato non fosse considerato un artefatto l'esito sarebbe E4_non_verificabile, non E3.",
+  "note": "Materiali non del comune: campagna nazionale Io Non Rischio (notizie 2017 e 2023 sulle piazze con i volontari comunali), IT-alert (sistema nazionale), avvisi di allerta meteo che riprendono i comunicati della Protezione civile regionale senza norme di comportamento. Il comune ha un Disability Manager (pagina in 'Sezioni importate'), senza riferimenti alla protezione civile."
+}

@@ -1,0 +1,36 @@
+{
+  "comune": "Teramo",
+  "protocollo": "v0.1",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-10-30",
+  "canali": {
+    "C1_sito": {"stato": "esplorato", "prelievi": 23, "note": "Sito comune.teramo.it (Municipium). Argomenti 'Protezione civile' e 'Risposta alle emergenze': solo avvisi di ricognizione danni, una notizia sociale, rimandi agli uffici (Lavori pubblici e Protezione civile, Ufficio Protezione civile: la pagina dell'ufficio non contiene contenuti per i cittadini) e una FAQ che rinvia all'app ComunicaTeramo. Sitemap (1840 URL) filtrata con termini di protezione civile/rischio/allerta/campagna/opuscolo: nessuna pagina di norme di comportamento, opuscolo o piano. Elenco 'Documenti tecnici di supporto' (30 voci): nessun documento di protezione civile; il piano è dichiarato 'in discussione' sul sito di ComunicaTeramo. La ricerca interna richiede POST (non usata). Il link al vecchio sito (old.comune.teramo.it/index.php?id=143) è BLOCCATO da robots.txt (regola '/'): non cercato altrove. Esplorato anche www.comunicateramo.it (home, pagine di rischio, elenco comunicazioni, un avviso)."},
+    "C2_video": {"stato": "non_esplorabile_ambiente", "note": "Il sito linka il canale YouTube UCn6Ppo_rhyNf3pXl3Y3laIg: non aperto perché YouTube è rediretto dal proxy aziendale (addendum, limite nostro). Nessun video incorporato nelle pagine di protezione civile visitate."},
+    "C3_social": {"stato": "non_esplorabile_ambiente", "note": "WebSearch non funzionante nell'installazione (errore VPCSC); social raggiungibili solo via motore: non esplorati."},
+    "C4_allertamento": {"stato": "esplorato", "note": "App 'Comunica Teramo' (Android/iOS) del Comune, con sito web www.comunicateramo.it che pubblica le comunicazioni per rischio (sanitario, meteo-idro, sismico, neve, incendio) e avvisi di servizio. Gli avvisi meteo contengono una sezione 'Come comportarsi' con misure di autoprotezione. Nessuna menzione di accessibilità o di attenzione a persone sorde, cieche o con disabilità nelle pagine web; app non aperta (store)."},
+    "C5_regionale": {"stato": "esplorato", "note": "protezionecivile.regione.abruzzo.it: home e pagina della campagna 'Io non rischio' (con progetti scuola): materiali e campagne regionali generici, nessun materiale specifico per Teramo né rilanciato dal Comune individuato (nessuna occorrenza di 'Teramo' nella pagina campagne)."},
+    "C6_associazioni": {"stato": "parziale", "note": "UICI Teramo (uicteramo.it e uiciteramo.it, URL ipotizzati): BLOCCATO robots_non_verificabile, HTTP 502 sul robots.txt (probabile proxy aziendale, limite nostro). ENS/ANFFAS/FISH/ANMIC/AIAS non cercate: senza motore di ricerca non individuabili gli URL delle sezioni locali."},
+    "C7_motore": {"stato": "non_esplorabile_ambiente", "note": "WebSearch non funzionante nell'installazione (API Error 400 'VPCSC'); per l'addendum del 30/10/2026 non si riprova. Nessuna query eseguita."}
+  },
+  "query": [],
+  "artefatti": [],
+  "sistemi_allerta": [
+    {
+      "nome": "Comunica Teramo (app + sito www.comunicateramo.it)",
+      "url": "https://www.comunicateramo.it/",
+      "canali": ["app", "notifica_visiva"],
+      "attenzione_disabilita": "non_accertato",
+      "evidenza": "\"Comunica Teramo è l'app del Comune di Teramo per informare sulla prevenzione e la gestione delle emergenze. Il servizio fornisce indicazioni, per ogni tipologia di rischio, circa le misure di auto protezione da adottare\"; gli avvisi meteo pubblicati sul sito includono 'Come comportarsi - Misure di autoprotezione in caso di venti forti e mareggiate'. Nessuna menzione di disabilità; app non aperta. 'notifica_visiva' riferita alle notifiche push dell'app, da confermare."
+    }
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://www.comunicateramo.it/comunicazioni/avviso-avverse-condizioni-meteo/4-1100.html (e gli altri avvisi meteo)", "motivo": "Decisivo per l'esito (E4 vs E1): gli avvisi del sistema di allerta comunale contengono una sezione 'Come comportarsi' con norme di autoprotezione, su un sito comunale rivolto ai cittadini. Codificati come contenuto del sistema di allertamento (non materiale) per la regola del brief; se valgono come materiale sarebbero sopra soglia."},
+    {"dove": "App Comunica Teramo (Google Play / App Store)", "motivo": "La descrizione dichiara indicazioni di autoprotezione 'per ogni tipologia di rischio': possibili schede permanenti visibili solo nell'app; verificarne esistenza e formati accessibili."},
+    {"dove": "Canale YouTube https://www.youtube.com/channel/UCn6Ppo_rhyNf3pXl3Y3laIg", "motivo": "Non raggiungibile (proxy): verificare video di protezione civile, sottotitoli, LIS."},
+    {"dove": "http://old.comune.teramo.it/index.php?id=143", "motivo": "Pagina del vecchio sito linkata dalla pagina argomento 'Protezione civile', esclusa da robots.txt: non acquisita (robots_blocco)."},
+    {"dove": "Motore di ricerca (12 query C7) e social", "motivo": "Non eseguiti per limite dell'ambiente: da ripetere."}
+  ],
+  "esito": "E4_non_verificabile",
+  "motivazione_esito": "Nessun artefatto trovato su C1, C4, C5. C7 (motore di ricerca) NON esplorato per limite dell'ambiente (WebSearch non funzionante), quindi E3 non è assegnabile (addendum): E4. Caso limite: le norme 'Come comportarsi' negli avvisi di ComunicaTeramo, se considerate materiale, porterebbero l'esito a E1.",
+  "note": "Il sito non contiene il piano di protezione civile (dichiarato 'in discussione' su comunicateramo.it). Materiali generici di altre istituzioni: la campagna 'Io non rischio' e le altre campagne sono sul portale regionale, non rilanciate dal Comune nelle pagine visitate. Le norme negli avvisi di ComunicaTeramo appaiono testi standard di autoprotezione (es. venti forti e mareggiate), non specifici del territorio."
+}

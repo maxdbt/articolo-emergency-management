@@ -1,0 +1,59 @@
+{
+  "comune": "Cagliari",
+  "protocollo": "v0.1",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-10-30",
+  "canali": {
+    "C1_sito": {"stato": "parziale", "prelievi": 108, "note": "Portale comune.cagliari.it (Entando + AngularJS): gli elenchi delle pagine sono caricati via JavaScript e non compaiono nell'HTML; nessuna sitemap.xml (404) né robots.txt (404). Non esiste una sezione 'Protezione civile' navigabile: la mappa del sito porta solo a 'Piano di protezione civile' (Documenti tecnici e di supporto) e all'argomento 'Sicurezza pubblica' (categoria 4045). Ricostruito il contenuto tramite l'API pubblica che il portale stesso usa (legacyapi/rs/it/jacms contentsExtended + content.json): per la categoria 4045 letti titolo e allegati di tutti i 17 servizi (SRV), 6 pagine (TGN), 14 video (VID) e 47 documenti (DOC; i 9 documenti del piano solo come elenco, 1 titolo letto). Le notizie (NVT) della categoria non sono state scorse: l'API non filtra per categoria/testo in modo utile (centinaia-migliaia di risultati) e il tetto di ~120 prelievi lo impediva. Nessuna pagina di norme di comportamento, opuscolo o campagna individuata tra i contenuti letti."},
+    "C2_video": {"stato": "parziale", "note": "Letti i metadati dei 14 video comunali con categoria Sicurezza pubblica: solo 'Alluvione' (riprese di un nubifragio) e 'Esercitazione Colonna Mobile' attengono alla protezione civile, nessuno con funzione informativa (norme di comportamento). Canale YouTube del Comune non aperto: YouTube rediretto dal proxy aziendale (addendum, limite nostro)."},
+    "C3_social": {"stato": "non_esplorabile_ambiente", "note": "WebSearch non funzionante nell'installazione (errore VPCSC); social raggiungibili solo via motore: non esplorati."},
+    "C4_allertamento": {"stato": "esplorato", "note": "Servizio comunale 'SMS allerta meteo' con pagine di registrazione e cancellazione (iscrizione col numero di cellulare e codice di attivazione via SMS). Nessuna menzione di canali alternativi (voce, email, app) né di attenzione a persone sorde, cieche o con disabilità nei testi letti tramite API. Pagina di iscrizione vera e propria non aperta (URL non ricavabile dall'HTML dinamico)."},
+    "C5_regionale": {"stato": "non_esplorabile_ambiente", "note": "sardegnaprotezionecivile.it: ERRORE URLError (rete/proxy, limite nostro). regione.sardegna.it: home raggiungibile ma contenuti caricati dinamicamente, nessun link di protezione civile nell'HTML. Nessun materiale regionale per Cagliari individuato."},
+    "C6_associazioni": {"stato": "parziale", "note": "uicicagliari.it (URL ipotizzato): BLOCCATO robots_non_verificabile, HTTP 502 sul robots.txt (probabile proxy, limite nostro). uiciechi.it/sezioni/cagliari reindirizza alla home nazionale. ENS/ANFFAS/FISH/ANMIC/AIAS non cercate: senza motore di ricerca non individuabili gli URL delle sezioni locali."},
+    "C7_motore": {"stato": "non_esplorabile_ambiente", "note": "WebSearch non funzionante nell'installazione (API Error 400 'VPCSC'); per l'addendum del 30/10/2026 non si riprova. Nessuna query eseguita."}
+  },
+  "query": [],
+  "artefatti": [
+    {
+      "url": "https://www.comune.cagliari.it/portale/page/it/piani_protezione_civile",
+      "pagina_di_provenienza": "https://www.comune.cagliari.it/portale/it/mappa_sito.page",
+      "canale": "C1",
+      "titolo": "Piano di protezione civile comunale",
+      "data": "non indicata",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Pagina di atterraggio del piano (Documenti tecnici e di supporto) con l'elenco dei 9 documenti del piano (es. '03 - Rischio dighe e rischio idraulico a valle delle dighe'): registro tecnico.",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "disabilita_nominata": "no",
+      "orientamento": "nessuno",
+      "evidenza": "\"Il Piano di protezione civile comunale è uno strumento operativo che contiene le procedure per fronteggiare una qualsiasi calamità attesa o imprevista sul territorio.\"",
+      "file_archiviato": "pilota/archivio/Cagliari/e4985a0b34e0_portale-page-it-piani_protezione_civile.html"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "SMS allerta meteo",
+      "url": "https://www.comune.cagliari.it/portale/legacyapi/rs/it/jacms/content.json?id=TGN17144",
+      "canali": ["sms"],
+      "attenzione_disabilita": "non_accertato",
+      "evidenza": "\"Richiesta iscrizione e attivazione del servizio di notifica SMS. Dopo l'inserimento del proprio numero di cellulare il sistema invia un SMS col codice di attivazione\"; nessuna menzione di disabilità nei testi letti."
+    }
+  ],
+  "da_verificare_umano": [
+    {"dove": "Sezione Notizie del portale (categoria Sicurezza pubblica, centinaia di notizie)", "motivo": "Non scorsa per i limiti dell'API e del tetto di prelievi: possibili campagne informative o opuscoli annunciati in notizie."},
+    {"dove": "Canale YouTube del Comune di Cagliari", "motivo": "YouTube rediretto dal proxy: verificare video di protezione civile, sottotitoli caricati, LIS."},
+    {"dove": "I 9 documenti del Piano (DOC257935...DOC257979)", "motivo": "Letto un solo titolo: verificare se uno è un allegato di informazione alla popolazione (sarebbe comunque sotto soglia se solo nell'elenco del piano)."},
+    {"dove": "Pagina di iscrizione 'SMS allerta meteo'", "motivo": "Verificare se l'iscrizione prevede opzioni per persone sorde/cieche o canali alternativi."},
+    {"dove": "Motore di ricerca (12 query C7) e social", "motivo": "Non eseguiti per limite dell'ambiente: da ripetere."}
+  ],
+  "esito": "E2_solo_sotto_soglia",
+  "motivazione_esito": "Un solo artefatto, sotto soglia (pagina di atterraggio del piano). C7 (motore di ricerca) NON esplorato per limite dell'ambiente; C1 solo parziale (notizie non scorse) e C2/C5 non esplorabili per rete/proxy: l'esito è provvisorio.",
+  "note": "Contenuti di protezione civile non comunicativi trovati via API: 'Carta servizi - protezione civile' (documento amministrativo), 'Regolamento protezione civile' (2020), bando volontari 2020, regolamento comodato beni Ufficio Protezione civile. Il portale non ha una pagina tematica di protezione civile rivolta ai cittadini: la protezione civile compare solo dentro l'argomento 'Sicurezza pubblica'. Prelievi 108 su ~120: buona parte assorbita dall'API necessaria a leggere un sito interamente dinamico."
+}
