@@ -143,7 +143,7 @@ Fase 1.
 
 Sul canale YouTube ufficiale **«Comune di Cagliari»**:
 - **«LIS Tutorial. Come registrarsi al servizio SMS Allerta Meteo»** (`5MnMYVnlbyE`, 21/12/2018,
-  3'29"), senza sottotitoli caricati;
+  3'29"), senza traccia di sottotitoli (quelli impressi nel video non sono rilevabili dall'API, §7.2);
 - **otto tutorial del Servizio Protezione Civile** (22-26/06/2015): «Aiutaci ad aiutarti», «Come
   chiedere aiuto», «La Protezione Civile e le sue funzioni», rischio frane, idrogeologico, incendi,
   ondate di calore, venti. «*Primo di otto video tutorial in tema di prevenzione dei rischi meteo
@@ -165,8 +165,8 @@ Fase 1: Cagliari `materiali = nr`. Due questioni di codifica, che **non decido i
 
 | comune | C2 — video del comune | C7 — che cosa aggiunge |
 |---|---|---|
-| Trento | 8 video LIS + 7 «La città e il fiume», **tutti senza sottotitoli caricati** | — |
-| Genova | 3 video sul canale del Comune + 7 da ricerca, nessuno LIS, nessuno sottotitolato | **formazione** (sotto) |
+| Trento | 8 video LIS + 7 «La città e il fiume»: nessuna traccia di sottotitoli, ma **i video LIS hanno sottotitoli impressi all'origine** (verificato a vista dall'utente, 31/10) | — |
+| Genova | 3 video sul canale del Comune + 7 da ricerca, nessuno LIS, nessuna traccia di sottotitoli | **formazione** (sotto) |
 | Pisa | 6 video del Comune (esercitazioni, Io non rischio): nessuno informativo in formato accessibile | — |
 | Prato | video TV del Comune; il video LIS «Io non rischio» è di un'ODV di Varazze | **tecnologia** (sotto) |
 | Caserta | «Sindaci in contatto 2.0», senza sottotitoli | — |
@@ -174,9 +174,14 @@ Fase 1: Cagliari `materiali = nr`. Due questioni di codifica, che **non decido i
 | Parma, Bari, Teramo | nessun video del comune pertinente | — |
 | *Roma, fuori campione* | «Piano di Protezione Civile di Roma Capitale» (2021), senza sottotitoli; **«Punti LIS»** 2016 | (sotto) |
 
-**Il dato trasversale: su 30 video comunali di protezione civile verificati, zero hanno
-sottotitoli caricati** — compresi i 9 in LIS (Trento e Cagliari). Una persona sorda che non usa la
-LIS, che è la maggioranza, non accede a nessuno di essi.
+⚠️ **Che cosa l'API misura, e che cosa no — rettifica del 31/10.** Sui **45 video** dei canali
+comunali verificati, `contentDetails.caption` vale `false` in tutti e 45. Ma quel campo dice solo se
+esiste una **traccia** di sottotitoli caricata a parte; **i sottotitoli impressi nel video
+all'origine non li vede**. L'utente ha guardato i video LIS di Trento: **hanno sottotitoli impressi**.
+Avevo scritto «zero video sottotitolati»: era sbagliato, perché attribuivo all'API una misura che non
+fa. Per i video `fmt_sottotitoli` resta quindi `non_accertato` finché qualcuno non li guarda; la
+traccia separata si registra a parte (`sottotitoli_traccia`), perché ha un significato suo: si può
+ingrandire, tradurre e leggere con una barra braille, quella impressa no.
 
 ### 7.3 Piste per le domande che il pilota non doveva misurare
 
