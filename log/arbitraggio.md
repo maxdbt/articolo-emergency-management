@@ -1565,3 +1565,89 @@ Nessuno dei tre era visibile dai numeri: li ha trovati chi leggeva i piani.
 
 E `fase2_eleggibilita.py` non ha segnalato né Caserta né Venezia né Ascoli Piceno, che sono i
 tre casi in cui il corpus non era quello che il dossier faceva credere.
+
+---
+
+# I tre anni aperti, chiusi leggendo i documenti — 31 ottobre 2026
+
+*Tre comuni entrati con il recupero manuale avevano un anno di piano che il record affermava e
+il documento non confermava. Chiusi tutti e tre, e due esiti su tre non erano quelli attesi.*
+
+## Il principio: l'anno non si legge dal nome del file né dall'URL
+
+Su Imperia l'avevo imparato a mie spese il 30 ottobre — il record diceva 2018 e i file si
+chiamano `PARTE I_2026-signed` — e la lezione vale al rovescio: **anche il nome del file può
+mentire**, perché `integra_manuale.py` lo costruisce dal record. L'unica fonte è il documento.
+
+## Viterbo: il 2020 dell'URL è escluso dal documento
+
+Cercate le formule di approvazione in tutte le **181 pagine**: il piano non contiene una data
+di approvazione né un riferimento a una delibera propria. Ma il dato interno più recente è
+«*aggiornamenti risalenti al 01/01/2022*» sulla popolazione residente, e nessun anno successivo
+al 2022 è citato.
+
+⚠️ Un piano del 2020 non può contenere dati al 1 gennaio 2022: lo slug
+`aggiornamento-piano-emergenza-anno-2020` è il nome vecchio di una pagina riusata. Il **2023**
+resta, con `piano_anno_incerto = si` perché il documento non lo dice. In ogni caso Viterbo è
+**pre-decreto**, quindi la variabile indipendente non è in discussione.
+
+## Novara: il file recuperato è la delibera, e lo zero diventa documentato
+
+`dlc_00043_24-07-2025.pdf` non è un allegato: è «**Deliberazione N° 43 del 24/07/2025 —
+APPROVAZIONE DELL'AGGIORNAMENTO DEL PIANO COMUNALE DI PROTEZIONE CIVILE E DEL REGOLAMENTO —
+ANNO 2025**», 12 pagine, e cita il D.Lgs 1/2018.
+
+- L'anno **2025** e la data **24/07/2025** sono confermati dal documento: `piano_anno_incerto`
+  passa da `si` a `no`. Il 24 luglio è **posteriore al 10 marzo 2025**, quindi Novara resta fra
+  i piani post-decreto.
+- L'atto ricostruisce l'**intera istruttoria**: la proposta del Settore Lavori Pubblici,
+  l'incarico professionale esterno per il Piano, il **Comitato comunale di Protezione civile**
+  che «*ha preso atto dell'aggiornamento […] come da verbale del 5 dicembre 2024*», i pareri
+  preventivi chiesti a Prefettura e Provincia che «*non hanno inviato pareri*», e l'esame in
+  Commissione Consiliare del 18/07/2025.
+- **Nessuna associazione di rappresentanza, nessuna persona con disabilità.** Per il
+  discriminante organo-o-ufficio del §3 (v1.23) — una struttura amministrativa nominata come
+  redattrice vale `atto` — **lo zero di Novara è documentato**.
+
+Gli zeri documentati da un atto passano da 41 a **42 su 102**; le delibere lette da 52 a **53**.
+
+⚠️ **E un reperto per la Fase 2.** Fra gli elaborati approvati compare «**3.A_Piano di
+Comunicazione**» come documento allegato a sé. I codificatori ciechi hanno scritto, su comune
+dopo comune, che `req_piano_comunicazione` non arriva a 2 perché «*non esiste il documento
+specifico*»: qui esiste, ed è il primo del corpus. Va cercato.
+
+## ⚠️ Campobasso: il documento non è il piano, ed è di vent'anni prima
+
+Il record attesta un piano approvato il **26/01/2026** da dichiarazione in pagina. Il documento
+recuperato è di **210 pagine** e porta 2006 nel testo. Il discriminante non è una data sul
+frontespizio, ma **la norma citata**:
+
+| spia | riscontri |
+|---|---|
+| D.Lgs 1/2018, «Codice della protezione civile» | **0** |
+| L. 225/1992 | 13 |
+| art. 108 D.Lgs 112/1998 | 4 |
+| metodo Augustus | 6 |
+| qualunque anno dal 2018 in poi, 2026 compreso | **0** |
+
+**Ogni piano scritto dopo il 2018 cita il Codice**, che ha sostituito quell'impianto. Questo non
+lo nomina mai e si fonda sulla legge abrogata: è un piano dell'era 225/1992, coerente con il
+2006.
+
+**Decisione.** `piano_anno` resta **2026**, perché la pagina comunale attesta quel piano come
+vigente e R6 dice che vale il vigente. Ma il documento che abbiamo è un piano **superato**, e
+per R6(a) non è quello da codificare: spostato in `piani/_superati/`, `piano_n_file` torna a 0 e
+`piano_reperimento` diventa `attestato_non_pubblicato` — che è ciò che Campobasso è davvero.
+**Non va codificato in Fase 2**: i suoi zeri starebbero su un documento di vent'anni prima del
+decreto che la ricerca misura.
+
+⚠️ **È lo stesso errore di Chieti con un'altra faccia**: là il documento era di un altro **ente**,
+qui di un'altra **epoca**. E in entrambi i casi era entrato nel corpus senza che nessuno
+strumento se ne accorgesse, perché `fase2_eleggibilita.py` sa contare pagine e caratteri e non
+sa leggere quale legge il piano citi.
+
+## Che cosa resta aperto
+
+Il piano vigente di Campobasso, approvato il 26/01/2026, **non lo abbiamo**: la pagina lo
+attesta e non lo pubblica. Si aggiunge ai comuni `attestato_non_pubblicato`, per cui l'accesso
+civico resta l'unica via (§9.4).
