@@ -486,6 +486,65 @@ def controlla_acquisizione():
     return esiti
 
 
+def controlla_chiavi_ignote():
+    """Un nome di campo sbagliato in un record non deve passare in silenzio.
+
+    ⚠️ Caso d'origine, 30 ottobre 2026, e l'ho fatto io. Correggendo l'anno del
+    piano di un comune ho scritto la data in `piano_data`, un campo **che non
+    esiste**: quello vero e' `piano_data_approvazione`. Il record e' passato da
+    `coerenza.py` a **0 errori** con la chiave inventata dentro, e
+    `statistiche.py` ha continuato a leggere la data vecchia: il comune restava
+    contato fra i piani PRE decreto mentre la nota accanto diceva che e' post.
+
+    E' il modo piu' pulito di produrre un dato sbagliato: la frase accanto al
+    numero afferma la correzione, il numero non la riceve, e nulla protesta.
+    Corretto il nome, i piani post-decreto sono passati da 19 a 20 -- cioe' la
+    variabile indipendente centrale della ricerca.
+
+    L'autorita' sui nomi e' `consolida.py`, che li usa per le colonne del CSV:
+    si leggono da la', cosi' il controllo non ha una lista propria da tenere
+    aggiornata."""
+    import glob
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import consolida
+    except Exception as e:
+        return [('ERR', 'chiavi_ignote_non_eseguito',
+                 'consolida.py non importabile, quindi i nomi dei campi non '
+                 'sono stati verificati: %r' % e)]
+    # Campi che vivono nei JSON per disegno e NON sono colonne del CSV:
+    # sono elenchi e tracce, che in una tabella non starebbero. Si dichiarano
+    # qui perche' il controllo resti severo su tutto il resto: un allowlist di
+    # tre nomi scritti a mano e' meglio di un controllo che accetta qualunque
+    # cosa. Ci sono su tutti e 109 i record.
+    FUORI_CSV = {'materiali_elenco', 'piano_file_elenco', 'query_log'}
+    noti = set(FUORI_CSV)
+    for nome in ('CAMPI_FRAME', 'CAMPI_CODIFICA', 'CAMPI_DERIVATI',
+                 'CAMPI_V1'):
+        noti |= set(getattr(consolida, nome, []) or [])
+    if len(noti) < 20:
+        return [('ERR', 'chiavi_ignote_senza_schema',
+                 'lette solo %d colonne da consolida.py: il controllo sui '
+                 'nomi dei campi non e\' esercitabile' % len(noti))]
+    esiti = []
+    for p in sorted(glob.glob(os.path.join('raccolta', '*.json'))):
+        try:
+            with io.open(p, encoding='utf-8') as fh:
+                d = json.load(fh)
+        except Exception:
+            continue
+        ignote = sorted(k for k in d if k not in noti)
+        if ignote:
+            esiti.append(('ERR', 'chiavi_ignote',
+                          '%s: campi che non esistono nello schema di '
+                          'consolida.py: %s. Un nome sbagliato non viene '
+                          'letto da nessuno script e il dato resta quello '
+                          'vecchio.'
+                          % (d.get('comune') or os.path.basename(p),
+                             ', '.join('`%s`' % k for k in ignote))))
+    return esiti
+
+
 def controlla_atto_muto():
     """Un atto LETTO con `forza = nessuna` deve dichiarare R12.
 
@@ -654,6 +713,18 @@ def main():
                 else:
                     tot_avv += 1
                 dettaglio.append('- **[%s]** `%s` - %s' % (sev, regola, msg))
+            dettaglio.append('')
+        esiti_chiavi = controlla_chiavi_ignote()
+        if esiti_chiavi:
+            dettaglio.append('### Nomi di campo che non esistono nello schema')
+            dettaglio.append('')
+            for sev, regola, msg in esiti_chiavi:
+                if sev == 'ERR':
+                    tot_err += 1
+                else:
+                    tot_avv += 1
+                dettaglio.append('- **[%s]** `%s` - %s'
+                                 % (sev, regola, msg))
             dettaglio.append('')
         esiti_muto = controlla_atto_muto()
         if esiti_muto:

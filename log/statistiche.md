@@ -60,15 +60,15 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| si | 97 | 89% |
-| nr | 12 | 11% |
+| si | 100 | 92% |
+| nr | 9 | 8% |
 
 ### Reperibilità del piano
 
 | Valore | n | % |
 |---|---|---|
-| pagina_viva | 79 | 72% |
-| nessuno | 12 | 11% |
+| pagina_viva | 82 | 75% |
+| nessuno | 9 | 8% |
 | attestato_non_pubblicato | 6 | 6% |
 | portale_regionale | 4 | 4% |
 | documenti_vivi_pagina_morta | 2 | 2% |
@@ -93,8 +93,8 @@ La lettura dell'atto è ciò che converte l'assenza osservata in assenza documen
 
 | Valore | n | % |
 |---|---|---|
-| pre | 79 | 72% |
-| post | 19 | 17% |
+| pre | 78 | 72% |
+| post | 20 | 18% |
 | non determinato | 10 | 9% |
 | 2025 indeterminato | 1 | 1% |
 
@@ -114,6 +114,7 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 | Belluno | 2025-11-28 | **0** | parziale (piano_capitolo_redazione) | si |
 | Campobasso | 2026-01-26 | **0** | osservato | nr |
 | Venezia | 2026-03-26 | **0** | parziale (piano_capitolo_redazione) | no |
+| Imperia | 2026-04-13 | **0** | osservato | nr |
 | Cagliari | 2026-04-15 | **0** | documentato (atto) | nr |
 | Lucca | 2026-05-19 | **0** | documentato (atto) | no |
 | Udine | 2026-05-25 | **0** | documentato (atto) | no |
@@ -169,12 +170,12 @@ Su 109 comuni codificati.
 
 ### Formato tecnico dei documenti acquisiti
 
-Rilevato sui 1021 documenti conservati in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader. Per 805 di essi il formato viene dalla misura di `fase2_accessibilita.py`, che apre il documento; per i restanti dall'euristica del manifest, che legge i primi 3 MB e sui file grandi sbaglia (difetto 31).
+Rilevato sui 1021 documenti conservati in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader. Per 826 di essi il formato viene dalla misura di `fase2_accessibilita.py`, che apre il documento; per i restanti dall'euristica del manifest, che legge i primi 3 MB e sui file grandi sbaglia (difetto 31).
 
 | Valore | n | % |
 |---|---|---|
-| pdf_testo | 687 | 67% |
-| pdf_scansione | 83 | 8% |
+| pdf_testo | 686 | 67% |
+| pdf_scansione | 84 | 8% |
 | documento | 75 | 7% |
 | pagina_html | 59 | 6% |
 | p7m_firmato | 52 | 5% |
@@ -239,8 +240,8 @@ Rilevato sui 1021 documenti conservati in `piani/` e `materiali/`. Una scansione
 
 | Valore | n | % |
 |---|---|---|
-| media | 70 | 64% |
-| bassa | 25 | 23% |
+| media | 72 | 66% |
+| bassa | 23 | 21% |
 | alta | 14 | 13% |
 
 ### Ostacoli tecnici incontrati
@@ -249,13 +250,13 @@ Un ostacolo tecnico riduce la probabilità di trovare prove *di qualunque cosa*:
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 60 | 55% |
-| robots_blocco | 21 | 19% |
+| nessuno | 62 | 57% |
+| robots_blocco | 20 | 18% |
 | spa_javascript | 8 | 7% |
 | waf_403 | 7 | 6% |
 | sito_in_migrazione | 6 | 6% |
 | http_5xx | 4 | 4% |
-| pdf_non_estraibile | 3 | 3% |
+| pdf_non_estraibile | 2 | 2% |
 | spa_javascript_risolto | 2 | 2% |
 | busta_firma_digitale | 1 | 1% |
 | contenuto_rimosso | 1 | 1% |

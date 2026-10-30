@@ -344,11 +344,6 @@
 070006;Campobasso;Campobasso_2026_01_PIANOCOMUNALEDIPROTEZIONECIVILECOMUNEDICAMPOBA.pdf;tipo_uditiva;sord\w*;2;1;110
 070006;Campobasso;Campobasso_2026_01_PIANOCOMUNALEDIPROTEZIONECIVILECOMUNEDICAMPOBA.pdf;tipo_visiva;ipovedent\w*;1;1;70
 070006;Campobasso;Campobasso_2026_01_PIANOCOMUNALEDIPROTEZIONECIVILECOMUNEDICAMPOBA.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;4;2;128 129
-070006;Campobasso;Campobasso_2026_02_PianoProvProtezioneCivileTipoSpeditivo2021.pdf;disabilita;disabil\w*;1;1;6
-070006;Campobasso;Campobasso_2026_02_PianoProvProtezioneCivileTipoSpeditivo2021.pdf;fragilita;fragil\w*;1;1;6
-070006;Campobasso;Campobasso_2026_02_PianoProvProtezioneCivileTipoSpeditivo2021.pdf;fragilita;non autosufficien\w*;1;1;27
-070006;Campobasso;Campobasso_2026_02_PianoProvProtezioneCivileTipoSpeditivo2021.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;22
-070006;Campobasso;Campobasso_2026_02_PianoProvProtezioneCivileTipoSpeditivo2021.pdf;altri_gruppi;anzian\w*;1;1;27
 111009;Carbonia;Carbonia_2020_01_PianoDiProtezioneCivileCarbonia.pdf;ambigui_da_disambiguare;vulnerabil\w*;4;1;3
 111009;Carbonia;Carbonia_2020_02_Allegato3CensimentoRisorseEContatti.pdf;disabilita;disabil\w*;1;1;32
 111009;Carbonia;Carbonia_2020_02_Allegato3CensimentoRisorseEContatti.pdf;misure_per_tipo;trasport\w*\s+(?:special\w*|dedicat\w*|attrezzat\w*);1;1;28
@@ -485,15 +480,6 @@
 079023;Catanzaro;Catanzaro_2014_PianoComunaleSpeditivoDiEmergenza.pdf;fragilita;fragil\w*;3;3;80 82 85
 079023;Catanzaro;Catanzaro_2014_PianoComunaleSpeditivoDiEmergenza.pdf;fragilita;non autosufficien\w*;1;1;68
 079023;Catanzaro;Catanzaro_2014_PianoComunaleSpeditivoDiEmergenza.pdf;ambigui_da_disambiguare;vulnerabil\w*;2;2;100 102
-069022;Chieti;Chieti_sd_01_ALLAPianoProtezioneCivileProvinciaCHIETI.pdf;fragilita;fragil\w*;8;8;35 50 89 92 93 117 137 144
-069022;Chieti;Chieti_sd_01_ALLAPianoProtezioneCivileProvinciaCHIETI.pdf;ambigui_da_disambiguare;vulnerabil\w*;33;19;3 4 6 7 38 50 55 56 105 110 112 113 114 115 116 117 122 161 189
-069022;Chieti;Chieti_sd_01_ALLAPianoProtezioneCivileProvinciaCHIETI.pdf;ambigui_da_disambiguare;accessibil\w*;11;7;3 30 31 32 112 123 175
-069022;Chieti;Chieti_sd_01_ALLAPianoProtezioneCivileProvinciaCHIETI.pdf;formati_accessibili;\bCAA\b;1;1;172
-069022;Chieti;Chieti_sd_01_ALLAPianoProtezioneCivileProvinciaCHIETI.pdf;altri_gruppi;anzian\w*;9;5;21 22 23 86 110
-069022;Chieti;Chieti_sd_01_ALLAPianoProtezioneCivileProvinciaCHIETI.pdf;altri_gruppi;stranier\w*;5;2;20 144
-069022;Chieti;Chieti_sd_01_ALLAPianoProtezioneCivileProvinciaCHIETI.pdf;procedure;evacuazion\w* preventiv\w*;1;1;121
-069022;Chieti;Chieti_sd_01_ALLAPianoProtezioneCivileProvinciaCHIETI.pdf;tipo_sanitaria;dialis\w*;1;1;159
-069022;Chieti;Chieti_sd_01_ALLAPianoProtezioneCivileProvinciaCHIETI.pdf;misure_per_tipo;\bsms\b;3;3;91 124 173
 013075;Como;Como_2024_01_1RelazioneTecnicaPrincipale.pdf;disabilita;disabil\w*;33;28;18 26 34 41 55 63 70 77 84 92 100 108 116 124 132 140 147 155 163 171 186 250 275 277 278
 013075;Como;Como_2024_01_1RelazioneTecnicaPrincipale.pdf;disabilita;portator\w+\s+di\s+handicap;21;21;18 26 34 41 55 63 70 77 84 92 100 108 116 124 132 140 147 155 163 171 187
 013075;Como;Como_2024_01_1RelazioneTecnicaPrincipale.pdf;fragilita;fragil\w*;4;2;90 106
@@ -791,6 +777,32 @@
 053011;Grosseto;Grosseto_2021_09_Allegato7Popolazione2019.pdf;ambigui_da_disambiguare;vulnerabil\w*;5;4;2 4 5 7
 053011;Grosseto;Grosseto_2021_09_Allegato7Popolazione2019.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;5
 053011;Grosseto;Grosseto_2021_09_Allegato7Popolazione2019.pdf;tipo_motoria;deambulazion\w*;1;1;5
+008031;Imperia;Imperia_2026_01_PARTEII2026Signed.pdf;disabilita;disabil\w*;3;2;44 45
+008031;Imperia;Imperia_2026_01_PARTEII2026Signed.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;8
+008031;Imperia;Imperia_2026_01_PARTEII2026Signed.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);1;1;8
+008031;Imperia;Imperia_2026_01_PARTEII2026Signed.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;41
+008031;Imperia;Imperia_2026_01_PARTEII2026Signed.pdf;altri_gruppi;anzian\w*;3;3;44 45 47
+008031;Imperia;Imperia_2026_01_PARTEII2026Signed.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:luminos|visiv)\w*;1;1;45
+008031;Imperia;Imperia_2026_02_PARTEI2026Signed.pdf;disabilita;disabil\w*;6;6;41 44 75 79 103 105
+008031;Imperia;Imperia_2026_02_PARTEI2026Signed.pdf;fragilita;fragil\w*;1;1;105
+008031;Imperia;Imperia_2026_02_PARTEI2026Signed.pdf;fragilita;non autosufficien\w*;3;2;2 42
+008031;Imperia;Imperia_2026_02_PARTEI2026Signed.pdf;ambigui_da_disambiguare;vulnerabil\w*;25;13;3 4 9 11 15 35 37 52 53 74 75 82 88
+008031;Imperia;Imperia_2026_02_PARTEI2026Signed.pdf;ambigui_da_disambiguare;accessibil\w*;2;1;86
+008031;Imperia;Imperia_2026_02_PARTEI2026Signed.pdf;altri_gruppi;anzian\w*;3;3;41 44 79
+008031;Imperia;Imperia_2026_02_PARTEI2026Signed.pdf;tipo_motoria;(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+motor\w*;1;1;79
+008031;Imperia;Imperia_2026_02_PARTEI2026Signed.pdf;misure_per_tipo;\bsms\b;4;2;58 67
+008031;Imperia;Imperia_2026_03_ParteIIAllegato1RischioIdrogelogicoProcedureOp.pdf;fragilita;non autosufficien\w*;3;1;20
+008031;Imperia;Imperia_2026_03_ParteIIAllegato1RischioIdrogelogicoProcedureOp.pdf;ambigui_da_disambiguare;vulnerabil\w*;2;2;14 27
+008031;Imperia;Imperia_2026_04_ParteIIAllegato2RischioSismicoProcedureOperati.pdf;fragilita;non autosufficien\w*;1;1;15
+008031;Imperia;Imperia_2026_04_ParteIIAllegato2RischioSismicoProcedureOperati.pdf;ambigui_da_disambiguare;vulnerabil\w*;8;4;2 5 6 22
+008031;Imperia;Imperia_2026_04_ParteIIAllegato2RischioSismicoProcedureOperati.pdf;altri_gruppi;stranier\w*;1;1;28
+008031;Imperia;Imperia_2026_05_ParteIIAllegato3RischioMaremotoProcedureOperat.pdf;fragilita;fragil\w*;1;1;20
+008031;Imperia;Imperia_2026_05_ParteIIAllegato3RischioMaremotoProcedureOperat.pdf;fragilita;non autosufficien\w*;4;4;16 19 26 28
+008031;Imperia;Imperia_2026_05_ParteIIAllegato3RischioMaremotoProcedureOperat.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;24
+008031;Imperia;Imperia_2026_05_ParteIIAllegato3RischioMaremotoProcedureOperat.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;18
+008031;Imperia;Imperia_2026_05_ParteIIAllegato3RischioMaremotoProcedureOperat.pdf;altri_gruppi;stranier\w*;1;1;22
+008031;Imperia;Imperia_2026_05_ParteIIAllegato3RischioMaremotoProcedureOperat.pdf;misure_per_tipo;\bsms\b;1;1;13
+008031;Imperia;Imperia_2026_06_ParteIIAllegato4RischioIncendioDiInterfacciaPr.pdf;fragilita;non autosufficien\w*;4;2;13 14
 094023;Isernia;Isernia_s.d._01_PianoDiProtezioneCivileParteGenerale.pdf;ambigui_da_disambiguare;vulnerabil\w*;4;3;12 18 23
 094023;Isernia;Isernia_s.d._01_PianoDiProtezioneCivileParteGenerale.pdf;ambigui_da_disambiguare;accessibil\w*;3;2;2 32
 094023;Isernia;Isernia_s.d._01_PianoDiProtezioneCivileParteGenerale.pdf;altri_gruppi;anzian\w*;1;1;29
@@ -1197,6 +1209,13 @@
 063049;Napoli;Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioIdro.pdf;ambigui_da_disambiguare;vulnerabil\w*;5;5;6 9 10 56 198
 063049;Napoli;Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioIdro.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;122
 063049;Napoli;Napoli_2012_02_PianoComunaleDiEmergenzaPerIlRischioIdro.pdf;misure_per_tipo;\bsms\b;3;3;49 50 51
+003106;Novara;Novara_2025_04_02Lineeguidarischi2024.pdf;fragilita;fragil\w*;4;4;7 8 32 53
+003106;Novara;Novara_2025_04_02Lineeguidarischi2024.pdf;ambigui_da_disambiguare;vulnerabil\w*;16;5;4 5 7 32 33
+003106;Novara;Novara_2025_05_03LineeguidaPC2024.pdf;ambigui_da_disambiguare;vulnerabil\w*;2;2;11 21
+003106;Novara;Novara_2025_05_03LineeguidaPC2024.pdf;ambigui_da_disambiguare;accessibil\w*;3;2;27 28
+003106;Novara;Novara_2025_07_1B1COC.pdf;ambigui_da_disambiguare;accessibil\w*;3;3;3 13 14
+003106;Novara;Novara_2025_09_Dlc0004324072025.pdf;ambigui_da_disambiguare;vulnerabil\w*;2;2;6 10
+003106;Novara;Novara_2025_09_Dlc0004324072025.pdf;altri_gruppi;stranier\w*;10;3;3 4 8
 091051;Nuoro;Nuoro_2024_02_NUOROGHIACCIOENEVE2020V1r2.pdf;disabilita;disabil\w*;1;1;8
 091051;Nuoro;Nuoro_2024_02_NUOROGHIACCIOENEVE2020V1r2.pdf;ambigui_da_disambiguare;vulnerabil\w*;3;3;46 47 48
 091051;Nuoro;Nuoro_2024_02_NUOROGHIACCIOENEVE2020V1r2.pdf;altri_gruppi;anzian\w*;1;1;8
@@ -1922,3 +1941,17 @@
 024116;Vicenza;Vicenza_2026_02_PCPCPARTE3PROCEDURAOPERATIVAPERLAGESTION.pdf;ambigui_da_disambiguare;vulnerabil\w*;4;2;4 11
 024116;Vicenza;Vicenza_2026_02_PCPCPARTE3PROCEDURAOPERATIVAPERLAGESTION.pdf;ambigui_da_disambiguare;accessibil\w*;4;1;17
 024116;Vicenza;Vicenza_2026_02_PCPCPARTE3PROCEDURAOPERATIVAPERLAGESTION.pdf;misure_per_tipo;\bsms\b;17;10;3 22 24 28 39 41 42 52 53 57
+056059;Viterbo;Viterbo_2023_01_Sez1DatiDiBase.pdf;altri_gruppi;anzian\w*;1;1;12
+056059;Viterbo;Viterbo_2023_02_Sez2OrganizzazioneRisorse.pdf;tipo_uditiva;sord\w*;1;1;5
+056059;Viterbo;Viterbo_2023_03_Sez5Minori.pdf;altri_gruppi;stranier\w*;1;1;4
+056059;Viterbo;Viterbo_2023_04_Sez3Scenari.pdf;disabilita;disabil\w*;1;1;50
+056059;Viterbo;Viterbo_2023_04_Sez3Scenari.pdf;disabilita;diversamente abil\w*;2;2;66 70
+056059;Viterbo;Viterbo_2023_04_Sez3Scenari.pdf;fragilita;fragil\w*;2;2;5 16
+056059;Viterbo;Viterbo_2023_04_Sez3Scenari.pdf;fragilita;non autosufficien\w*;5;3;20 54 59
+056059;Viterbo;Viterbo_2023_04_Sez3Scenari.pdf;ambigui_da_disambiguare;vulnerabil\w*;28;13;3 5 9 10 35 36 37 39 41 42 43 44 45
+056059;Viterbo;Viterbo_2023_04_Sez3Scenari.pdf;altri_gruppi;anzian\w*;3;3;50 66 70
+056059;Viterbo;Viterbo_2023_05_Sez4Formazione.pdf;disabilita;portator\w+\s+di\s+handicap;1;1;32
+056059;Viterbo;Viterbo_2023_05_Sez4Formazione.pdf;ambigui_da_disambiguare;vulnerabil\w*;3;2;11 32
+056059;Viterbo;Viterbo_2023_05_Sez4Formazione.pdf;altri_gruppi;anzian\w*;1;1;32
+056059;Viterbo;Viterbo_2023_05_Sez4Formazione.pdf;tipo_uditiva;sord\w*;1;1;24
+056059;Viterbo;Viterbo_2023_05_Sez4Formazione.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;4;2;33 34

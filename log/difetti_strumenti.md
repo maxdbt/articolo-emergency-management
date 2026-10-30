@@ -2220,3 +2220,65 @@ diceva «549 pagine, 38% intercettate» e non aveva modo di sapere che il piano 
 letto deve essere **assente** dal dossier, non silenzioso dentro di esso* — perché è
 esattamente la differenza fra `nr` e `0`, cioè fra un limite nostro e un deficit del comune
 (R11).
+
+### 52. ⚠️ Un nome di campo sbagliato passava il cancello in silenzio
+
+*30 ottobre 2026, e l'ho fatto io mentre correggevo un dato.*
+
+Correggendo l'anno del piano di Imperia — da 2018 a 2026, perché il recupero manuale consegna
+`PARTE I_2026-signed.pdf` e la D.C.C. 21 del 13/04/2026 — ho scritto la data in **`piano_data`**,
+un campo che non esiste. Quello vero è `piano_data_approvazione`.
+
+Il record è passato da `coerenza.py` a **0 errori** con la chiave inventata dentro, e
+`statistiche.py` ha continuato a leggere la data vecchia `2018-12-20`: **Imperia restava contata
+fra i piani PRE decreto mentre la nota accanto diceva che è post.**
+
+⚠️ **È il modo più pulito di produrre un dato sbagliato:** la frase accanto al numero afferma la
+correzione, il numero non la riceve, e nulla protesta. Corretto il nome, i piani post-decreto
+sono passati da **19 a 20** — cioè la variabile indipendente centrale della ricerca.
+
+#### Due altri campi inventati nella stessa modifica
+
+Il controllo scritto subito dopo ne ha trovati altri due, miei, della stessa sessione:
+
+| campo | che cos'era |
+|---|---|
+| `piano_rango` | non esiste: l'informazione sta in `piano_anno_fonte` |
+| `copertura_sovracomunale` | esiste, ma è un campo della **Fase 2** (§7.5), non di `raccolta/` |
+
+Il secondo è il più insidioso: il nome è giusto e il campo è reale, solo nella fase sbagliata.
+*Mettere un campo di una fase nell'altra è il modo di avere un dato che nessuno dei due
+strumenti legge.*
+
+#### Il controllo
+
+`controlla_chiavi_ignote()` confronta le chiavi di ogni record con lo schema di `consolida.py`,
+che è l'autorità sui nomi perché li usa per le colonne del CSV: così il controllo non ha una
+lista propria da tenere aggiornata. Tre campi vivono nei JSON per disegno e non sono colonne —
+`materiali_elenco`, `piano_file_elenco`, `query_log` — e sono dichiarati in un allowlist di tre
+nomi, perché *un allowlist scritto a mano è meglio di un controllo che accetta qualunque cosa*.
+
+Collaudato al negativo: aggiunto un campo inventato a un record, gli errori passano da 2 a 3;
+rimosso, tornano a 2.
+
+---
+
+### 53. Il verso che mancava a `controlla_acquisizione()`
+
+*Stesso giorno.* Il controllo esistente prende i comuni con file **enumerati e nulla acquisito**,
+ed è un errore perché attribuisce al comune un'assenza che è nostra (R11). Mancava l'opposto:
+**file acquisiti con `piano_n_file = 0`.**
+
+Otto comuni erano in quello stato, come residuo dei recuperi manuali: i file entrano, il manifest
+li registra, e il campo che dice quanti file il comune enumera resta a zero perché nessuno lo
+aggiorna. Le conseguenze non erano cosmetiche:
+
+- il §2 del codebook di Fase 2 continuava a dire che **il piano di Pescara non è scaricabile**,
+  mentre ne abbiamo quattro file;
+- **tre comuni avevano un dossier di Fase 2 senza essere eleggibili**, perché l'eleggibilità si
+  calcola su `piano_presente` e il dossier sui file che esistono;
+- la cifra «**97 piani su 109**» era in parte un campo non aggiornato: sono **100**.
+
+Il controllo è un **avviso** e non un errore, e l'asimmetria è voluta: un file in più di quanti
+il comune ne enumeri è legittimo — un allegato preso da un'altra pagina, un atto. Diventa un
+problema quando il campo è **zero** e i file ci sono: allora non è impreciso, è non aggiornato.
