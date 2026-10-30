@@ -1,5 +1,9 @@
 # Esito del pilota v0.1 — materiali comunicativi
 
+> ⚠️ **Aggiornamento del 31/10/2026: il §7 in fondo supera le conclusioni dei §§ 2-3.** I canali che
+> mancavano (motore di ricerca e video) sono stati eseguiti attraverso le API ufficiali, e hanno
+> trovato ciò che la Fase 1 non aveva trovato. Le sezioni sotto restano per il verbale.
+
 30/10/2026. Record in `pilota/materiali/<Comune>.json`, copie e indici in `pilota/archivio/`.
 Codificatori: tre agenti Claude Opus 5.5 ciechi rispetto alla Fase 1 (Sonnet, prescritto dal
 `CLAUDE.md`, non è disponibile su questa installazione). Le tecnologie sono in
@@ -118,3 +122,92 @@ Ogni voce nasce da un caso, e i casi sono nei JSON.
 - Oppure lanciare `pilota_preleva.py` e una ricerca da una rete senza proxy e da un'installazione
   dove WebSearch funziona.
 - **Doppia codifica** di almeno 3 comuni, perché ogni record ha oggi un solo codificatore.
+
+---
+
+## 7. Integrazione del 31/10/2026 — C7 e C2 attraverso le API ufficiali
+
+**Come.** C7: le 12 query del protocollo, invariate, attraverso la **Brave Search API**
+(`scripts/pilota_cerca.py`; 120 query, 0 errori; risposte grezze in `pilota/ricerca/`). C2: la
+**YouTube Data API v3** (`scripts/pilota_youtube.py`, più due ricerche per comune — «<Comune>
+protezione civile» e «<Comune> protezione civile LIS lingua dei segni» — in `pilota/youtube/`).
+Le API sono il canale che i fornitori offrono ai programmi: nessun sito comunale interrogato, nessun
+robots.txt scavalcato. Le pagine trovate sono state aperte solo con `pilota_preleva.py`. Le chiavi
+non sono scritte in alcun file. ⚠️ L'uso dell'API di YouTube aggira il blocco del proxy aziendale:
+l'utente ne è stato informato e ha fornito la chiave.
+Ricerca e triage (filtro: comune + protezione civile/emergenza + formato accessibile o disabilità)
+fatti dal coordinatore, **non** dagli agenti ciechi: questi risultati non sono ciechi rispetto alla
+Fase 1.
+
+### 7.1 Il reperto che cambia il risultato: Cagliari
+
+Sul canale YouTube ufficiale **«Comune di Cagliari»**:
+- **«LIS Tutorial. Come registrarsi al servizio SMS Allerta Meteo»** (`5MnMYVnlbyE`, 21/12/2018,
+  3'29"), senza sottotitoli caricati;
+- **otto tutorial del Servizio Protezione Civile** (22-26/06/2015): «Aiutaci ad aiutarti», «Come
+  chiedere aiuto», «La Protezione Civile e le sue funzioni», rischio frane, idrogeologico, incendi,
+  ondate di calore, venti. «*Primo di otto video tutorial in tema di prevenzione dei rischi meteo
+  idrogeologici, realizzati dal Servizio di Protezione Civile del Comune di Cagliari*».
+
+Fase 1: Cagliari `materiali = nr`. Due questioni di codifica, che **non decido io**:
+1. **Il tutorial LIS riguarda l'iscrizione al sistema di allerta**, e il codebook (§2.5) esclude «*i
+   sistemi e le app di allertamento (iscrizione, notifiche, SMS…)*» dai materiali. Per
+   `materiali_comunicativi` può quindi non contare; **per i formati accessibili conta**: è un
+   prodotto comunale in LIS per cittadini sordi. Il risultato «un solo comune su 109 in LIS» va
+   riscritto in ogni caso, con questa distinzione dichiarata.
+2. **Gli otto tutorial del 2015** sono materiali per i cittadini sopra la prima condizione del
+   discriminante; la seconda — raggiungibili da un contesto rivolto ai cittadini — dipende dal
+   considerare tale il canale YouTube ufficiale, o dal trovarli linkati dal sito (C1 non li ha
+   trovati: il portale costruisce gli elenchi in JavaScript). Altrimenti sono «orfani» (§2.5, v1.7).
+⚠️ **La LIS va confermata a vista**: è dichiarata nel titolo, ma nessuno di noi ha guardato il video.
+
+### 7.2 Le altre verifiche
+
+| comune | C2 — video del comune | C7 — che cosa aggiunge |
+|---|---|---|
+| Trento | 8 video LIS + 7 «La città e il fiume», **tutti senza sottotitoli caricati** | — |
+| Genova | 3 video sul canale del Comune + 7 da ricerca, nessuno LIS, nessuno sottotitolato | **formazione** (sotto) |
+| Pisa | 6 video del Comune (esercitazioni, Io non rischio): nessuno informativo in formato accessibile | — |
+| Prato | video TV del Comune; il video LIS «Io non rischio» è di un'ODV di Varazze | **tecnologia** (sotto) |
+| Caserta | «Sindaci in contatto 2.0», senza sottotitoli | — |
+| Milano | solo Città metropolitana | **esercitazioni** (sotto) |
+| Parma, Bari, Teramo | nessun video del comune pertinente | — |
+| *Roma, fuori campione* | «Piano di Protezione Civile di Roma Capitale» (2021), senza sottotitoli; **«Punti LIS»** 2016 | (sotto) |
+
+**Il dato trasversale: su 30 video comunali di protezione civile verificati, zero hanno
+sottotitoli caricati** — compresi i 9 in LIS (Trento e Cagliari). Una persona sorda che non usa la
+LIS, che è la maggioranza, non accede a nessuno di essi.
+
+### 7.3 Piste per le domande che il pilota non doveva misurare
+
+Non sono materiali; vanno all'utente perché rispondono alla sua domanda 4 (formazione dei
+soccorritori) e al parametro delle tecnologie. Pagine archiviate in `pilota/archivio/`.
+- **Genova — formazione dei volontari.** Il Gruppo comunale di protezione civile ha organizzato con
+  l'ENS un **corso di sensibilizzazione LIS per i volontari**: 10 lezioni, 20 ore, 29/3-21/6/2025,
+  «*per interagire con le persone sorde in situazioni di emergenza*» (abiliaproteggere.net). E
+  promuove la partecipazione di **volontari sordi** alla formazione regionale (Comune di Genova,
+  10/02/2025).
+- **Milano — esercitazioni.** Il responsabile della Protezione Civile del Comune ha descritto
+  «*l'avvio di esercitazioni capaci di coinvolgere le persone con disabilità del territorio*»
+  (Superando, 12/10/2026). Fonte di stampa, da confermare con un atto.
+- **Prato — tecnologia.** Pedius ha «*abilitato la sala operativa della polizia locale alla
+  ricezione di chiamate da parte delle persone sorde*» a **Trieste, Prato e Andria**, e collabora
+  con la **Protezione Civile di Roma Capitale**. Fonte del fornitore, non del comune: da confermare.
+- **Roma — assistenza alla comunicazione.** Nel 2016 la Protezione Civile di Roma Capitale ha
+  allestito **postazioni con interpreti LIS** nei grandi eventi in Vaticano. È T2 (comunicazione
+  assistita), non un materiale; sono plausibilmente i «video LIS» citati dal piano.
+
+### 7.4 Le regole di decisione del §6, riapplicate
+
+| regola | esito al 30/10 | **esito al 31/10** |
+|---|---|---|
+| Trento: LIS ritrovati | sì | sì |
+| ≥ 2 dei 6 `nr` cambiano verso E1/E2 | 1 (Bari) | **2 — Bari e Cagliari → scatta** |
+| ≥ 1 formato accessibile nuovo in un comune dove la Fase 1 non l'aveva | 0 | **1 — Cagliari, LIS → scatta** |
+| ≥ 2 dei 3 con ostacolo in E4 | 3 su 3 | 3 su 3 (C7 non ha trovato nulla per Prato, Caserta, Milano) |
+
+**Conseguenza, come scritta prima di vedere l'esito: la raccolta dei materiali si rifà sui 109
+con il protocollo completo, e il risultato «un comune su 109» va riscritto.** Su dieci comuni, i
+canali che la Fase 1 non aveva usato hanno trovato un secondo comune con un prodotto in LIS. Non si
+può stimare quanti altri ce ne siano fra i 99 restanti, ma il pilota mostra che il numero della Fase
+1 era un limite inferiore della nostra ricerca, non dei comuni.
