@@ -159,7 +159,7 @@ Fase 1: Cagliari `materiali = nr`. Due questioni di codifica, che **non decido i
    discriminante; la seconda — raggiungibili da un contesto rivolto ai cittadini — dipende dal
    considerare tale il canale YouTube ufficiale, o dal trovarli linkati dal sito (C1 non li ha
    trovati: il portale costruisce gli elenchi in JavaScript). Altrimenti sono «orfani» (§2.5, v1.7).
-⚠️ **La LIS va confermata a vista**: è dichiarata nel titolo, ma nessuno di noi ha guardato il video.
+✅ **La LIS è confermata a vista** (`VERIFICA_UMANA.md`, 31/10): c'è l'interprete. I sottotitoli sono quelli automatici di YouTube, che non contano come scelta del comune. Nel tutorial «Come chiedere aiuto», visto anch'esso, i numeri di pubblica utilità compaiono **solo come immagini**.
 
 ### 7.2 Le altre verifiche
 
