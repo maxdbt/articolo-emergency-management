@@ -65,6 +65,10 @@ HOST = {
     'Monza': 'www.comune.monza.it', 'Taranto': 'www.comune.taranto.it',
     'Teramo': 'www.comune.teramo.it', 'Trieste': 'www.comune.trieste.it',
     'Varese': 'www.comune.varese.it',
+    # qui il piu' frequente nei record e' un sottosito (atti, consiglio, SIT)
+    'Prato': 'www.comune.prato.it', 'Cremona': 'www.comune.cremona.it',
+    'Massa': 'www.comune.massa.ms.it', 'Benevento': 'www.comune.benevento.it',
+    'Torino': 'www.comune.torino.it', 'Firenze': 'www.comune.fi.it',
 }
 
 PERTINENTE = re.compile(
@@ -105,8 +109,9 @@ def host_da_raccolta(comune):
         buoni = [(n, h) for h, n in conta.items()
                  if 'comune' in h and not re.search(r'trasparen|albo|servizicrm|portale', h)]
         if buoni:
-            # a parita' vince www.
-            buoni.sort(key=lambda x: (-x[0], not x[1].startswith('www.')))
+            # il portale www.comune.* prima di qualunque frequenza: a Prato il piu'
+            # citato era pubblicazioneatti, a Parma il sottodominio della protezione civile
+            buoni.sort(key=lambda x: (not x[1].startswith('www.comune.'), -x[0]))
             return buoni[0][1]
     return ''
 
@@ -188,7 +193,10 @@ class Sessione:
 
 def stesso_sito(url, host):
     h = urllib.parse.urlsplit(url).netloc.lower()
-    radice = host[4:] if host.startswith('www.') else host
+    # il sito e' l'intero dominio comune.<x>.it: a Parma l'host dei record e'
+    # il sottodominio della protezione civile, e www restava fuori
+    i = host.find('comune.')
+    radice = host[i:] if i >= 0 else (host[4:] if host.startswith('www.') else host)
     return h == host or h.endswith('.' + radice) or h == radice
 
 
@@ -268,16 +276,24 @@ def c7(comune, chiave):
         f = os.path.join(cart, 'q%02d.json' % n)
         if os.path.exists(f):
             reg = json.load(io.open(f, encoding='utf-8'))
-        elif not chiave:
-            errori.append('q%02d: BRAVE_API_KEY non impostata' % n)
+        elif not chiave or QUOTA['brave']:
+            errori.append('q%02d: %s' % (n, 'quota Brave esaurita in questa esecuzione' if chiave
+                                         else 'BRAVE_API_KEY non impostata'))
             continue
         else:
             q = modello.format(c=comune)
             dati, errore = pc.cerca(chiave, q)
             reg = {'query': q, 'n': n, 'data': datetime.datetime.now().isoformat(timespec='seconds'),
                    'errore': errore, 'risposta': dati}
-            with io.open(f, 'w', encoding='utf-8') as fh:
-                json.dump(reg, fh, ensure_ascii=False, indent=1)
+            # una risposta in errore non si salva: la prossima esecuzione la rifa'
+            if not errore:
+                with io.open(f, 'w', encoding='utf-8') as fh:
+                    json.dump(reg, fh, ensure_ascii=False, indent=1)
+            elif errore in ('HTTP 401', 'HTTP 402', 'HTTP 403', 'HTTP 429'):
+                # chiave o credito esauriti: non si brucia il resto delle query
+                errori.append('q%02d: %s — Brave fermato' % (n, errore))
+                QUOTA['brave'] = True
+                break
             time.sleep(pc.PAUSA)
         if reg.get('errore'):
             errori.append('q%02d: %s' % (n, reg['errore']))
@@ -295,7 +311,12 @@ ID_YT = re.compile(r'(?:youtube(?:-nocookie)?\.com/(?:watch\?v=|embed/|shorts/|l
                    r'([A-Za-z0-9_-]{11})')
 
 
+QUOTA = {'brave': False, 'youtube': False}
+
+
 def yt(percorso, parametri, chiave):
+    if QUOTA['youtube']:
+        return None, 'quota YouTube esaurita in questa esecuzione'
     u = 'https://www.googleapis.com/youtube/v3/%s?%s' % (
         percorso, urllib.parse.urlencode(dict(parametri, key=chiave)))
     for tentativo in range(2):
@@ -305,6 +326,11 @@ def yt(percorso, parametri, chiave):
                 return json.loads(r.read().decode('utf-8')), ''
         except urllib.error.HTTPError as e:
             errore = 'HTTP %d' % e.code
+            if e.code == 403:
+                corpo = e.read().decode('utf-8', 'replace')
+                if 'quota' in corpo.lower():
+                    QUOTA['youtube'] = True
+                    errore = 'HTTP 403 quota esaurita'
             if e.code < 500:
                 break
         except Exception as e:
@@ -317,16 +343,35 @@ def c2(comune, ids_pagine, chiave):
     if not chiave:
         return [], ['YOUTUBE_API_KEY non impostata']
     errori, ids, da = [], list(ids_pagine), {i: 'pagina' for i in ids_pagine}
-    for q in ('%s protezione civile' % comune, '%s protezione civile LIS lingua dei segni' % comune):
-        d, e = yt('search', {'part': 'snippet', 'q': q, 'type': 'video', 'maxResults': 25,
-                             'regionCode': 'IT', 'relevanceLanguage': 'it'}, chiave)
-        if e:
-            errori.append('search «%s»: %s' % (q, e))
-        for it in (d or {}).get('items', []):
-            i = (it.get('id') or {}).get('videoId')
-            if i and i not in ids:
-                ids.append(i)
-                da[i] = 'ricerca'
+    # una ricerca costa 100 unita' di quota contro 1 di videos.list: le
+    # risposte si conservano e non si ripetono (pilota/youtube/cerca/);
+    # per i comuni del pilota vale la ricerca gia' fatta il 31/10
+    slug = re.sub(r'[^A-Za-z0-9_-]', '_', comune)
+    cart = os.path.join(PILOTA, 'youtube', 'cerca')
+    os.makedirs(cart, exist_ok=True)
+    vecchia = os.path.join(PILOTA, 'youtube', 'ricerca_%s.json' % slug)
+    trovati = []
+    if os.path.exists(vecchia):
+        trovati = list(json.load(io.open(vecchia, encoding='utf-8')).get('ricerca', {}))
+    else:
+        for n, q in enumerate(('%s protezione civile' % comune,
+                               '%s protezione civile LIS lingua dei segni' % comune), 1):
+            f = os.path.join(cart, '%s_s%d.json' % (slug, n))
+            if os.path.exists(f):
+                d = json.load(io.open(f, encoding='utf-8'))
+            else:
+                d, e = yt('search', {'part': 'snippet', 'q': q, 'type': 'video', 'maxResults': 25,
+                                     'regionCode': 'IT', 'relevanceLanguage': 'it'}, chiave)
+                if e:
+                    errori.append('search «%s»: %s' % (q, e))
+                    continue
+                with io.open(f, 'w', encoding='utf-8') as fh:
+                    json.dump(dict(d, query=q), fh, ensure_ascii=False, indent=1)
+            trovati += [(it.get('id') or {}).get('videoId') for it in d.get('items', [])]
+    for i in trovati:
+        if i and i not in ids:
+            ids.append(i)
+            da[i] = 'ricerca'
     video = []
     for k in range(0, len(ids), 50):
         d, e = yt('videos', {'id': ','.join(ids[k:k + 50]), 'part': 'snippet,contentDetails'}, chiave)
@@ -534,9 +579,18 @@ def main():
     youtube = os.environ.get('YOUTUBE_API_KEY', '').strip()
     os.makedirs(USCITA, exist_ok=True)
     for comune in sys.argv[1:]:
+        slug = re.sub(r'[^A-Za-z0-9_-]', '_', comune)
+        if os.path.exists(os.path.join(USCITA, slug + '.md')):
+            print('==', comune, 'dossier gia\' presente, saltato (cancellarlo per rifarlo)')
+            continue
         print('==', comune, flush=True)
         d = raccogli(comune, brave, youtube)
-        slug = re.sub(r'[^A-Za-z0-9_-]', '_', comune)
+        if QUOTA['brave'] or QUOTA['youtube']:
+            # un dossier senza C7 o C2 per quota esaurita farebbe un E4 che e'
+            # solo nostro: non si scrive, si riprende con la quota rinnovata
+            print('   QUOTA ESAURITA (%s): dossier non scritto, esecuzione fermata' %
+                  ', '.join(k for k, v in QUOTA.items() if v))
+            return 3
         with io.open(os.path.join(USCITA, slug + '.json'), 'w', encoding='utf-8') as fh:
             json.dump(d, fh, ensure_ascii=False, indent=1)
         md = markdown(d)

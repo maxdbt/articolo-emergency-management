@@ -13,3 +13,24 @@ che cosa ha visto: è la prova che sostituisce `non_accertato`.
 **Limiti.** Un tutorial su otto, a Cagliari, è stato guardato: gli altri sette vanno visti prima di
 estendere l'esito. «Sottotitoli di YouTube» è stato interpretato come sottotitoli automatici perché
 l'API non registra alcuna traccia caricata; se fossero una traccia caricata, l'API la vedrebbe.
+
+## Elenco di riferimento degli 8 video LIS di Trento (fornito dall'utente, 31/10/2026)
+
+Canale `comunediTrentoTn`, serie «Il Piano di protezione civile comunale in lingua LIS» (con ENS):
+
+| # | titolo | id |
+|---|---|---|
+| 1 | Cos'è il Piano di protezione civile comunale? | `EGKoBEU98RQ` |
+| 2 | Qual è l'organizzazione della protezione civile? | `j8zI_vkHYwk` |
+| 3 | Cos'è un'emergenza? | `o_cI1jZ_Fjs` |
+| 4 | Quali sono i compiti dei cittadini? | `UgLnYqCISWk` |
+| 5 | Quali sono i rischi nel Comune di Trento? | `TPNHtb996Ws` |
+| 6 | Cos'è un'alluvione? | `BUZds6WtctM` |
+| 7 | Quali sono le possibilità di inondazione del fiume Adige? | `0VoJpPOe6Vk` |
+| 8 | Come comportarsi in caso di esondazione del fiume Adige? | `kCXB0ADamU0` |
+
+Controllo: tutti e otto sono nel dossier v0.2 di Trento e in `youtube/Trento.json`. I 7 video «La
+città e il fiume» (es. `igo2kVEXBRc`) sono **un'altra serie**, sotto soglia: la verifica a vista
+chiesta su di essi (riga 4 sopra) era un controllo di soglia, non dei video LIS. Il record degli
+agenti (`materiali/Trento.json`) cita per ID solo 3 degli 8 video LIS: va bene per l'esito, ma il
+dossier è l'elenco completo.
