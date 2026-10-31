@@ -2314,3 +2314,40 @@ dicendo chi l'ha vista.** Avevo scritto «la LIS è un falso positivo, l'utente 
 come se fosse accertata, quando era una catena di tre passaggi di cui nessuno aveva aperto un
 video. Il costo di scrivere «questo l'ha detto X, non è verificato da nessuno di noi» è una
 riga; il costo di correggere una fonte inventata in un dataset è non misurabile.
+
+### 55. ⚠️ `git add -A` in una cartella condivisa: un commit ha inglobato il lavoro di un'altra sessione
+
+*31 ottobre 2026, segnalato dalla sessione del §6.*
+
+Due sessioni lavoravano **nella stessa cartella sullo stesso branch**. Il commit **`5a4c51f`**,
+il cui messaggio parla esclusivamente della verifica degli otto video in LIS di Trento, contiene
+nel diff:
+
+```
+FASE2_codebook_bozza.md | 54 ++++++++++++++++++++++++++
+censimento_fase1.csv    |  2 +-
+raccolta/022205.json    |  2 +-
+```
+
+Quelle 54 righe sono il lavoro dell'altra sessione: il requisito nuovo **`req_caregiver`**, il
+§5.3-ter e l'alzamento del codebook di Fase 2 alla **v0.6**. Non sono menzionate nel messaggio.
+La causa è `git add -A`, che prende anche ciò che l'altra sessione ha scritto e non ha ancora
+committato.
+
+⚠️ **Perché non è un fastidio ma un difetto.** `CLAUDE.md` dice che «*questi commit sono il
+diario metodologico della ricerca*» e che il messaggio deve dire **perché**. Un commit il cui
+messaggio descrive la verifica di otto video e il cui diff aggiunge un requisito allo strumento
+di misura non è un diario: è un diario che mente per omissione. In un paper che pubblica il
+registro delle versioni come materiale supplementare, la tracciabilità fra decisione e commit è
+parte del dato.
+
+**Non si riscrive la storia**: la cartella è condivisa e l'altra sessione sta lavorando, quindi
+un rebase le toglierebbe il terreno sotto i piedi. Il contenuto è salvo e il *perché* del
+`req_caregiver` è nel registro del §10 del codebook di Fase 2, che è il posto giusto. Questa
+voce serve a rendere ricostruibile l'attribuzione: **`5a4c51f` contiene il `req_caregiver`, e
+l'autore è la sessione del §6, non questa.**
+
+**La regola operativa**, da qui in avanti e per chiunque condivida una cartella: `git add` con i
+percorsi espliciti del proprio lavoro, mai `-A`. Due sessioni nella stessa cartella non hanno
+nulla che le fermi dal sovrascriversi, e `git` non se ne accorge perché non c'è nessun merge in
+mezzo.
