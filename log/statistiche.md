@@ -115,7 +115,7 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 | Campobasso | 2026-01-26 | **0** | osservato | nr |
 | Venezia | 2026-03-26 | **0** | parziale (piano_capitolo_redazione) | no |
 | Imperia | 2026-04-13 | **0** | osservato | nr |
-| Cagliari | 2026-04-15 | **0** | documentato (atto) | nr |
+| Cagliari | 2026-04-15 | **0** | documentato (atto) | si |
 | Lucca | 2026-05-19 | **0** | documentato (atto) | no |
 | Udine | 2026-05-25 | **0** | documentato (atto) | no |
 | Frosinone | 2026-05-27 | **0** | parziale (piano_capitolo_redazione) | nr |
@@ -133,16 +133,16 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 
 | Valore | n | % |
 |---|---|---|
-| nr | 52 | 48% |
-| si | 31 | 28% |
+| nr | 51 | 47% |
+| si | 32 | 29% |
 | no | 26 | 24% |
 
 ### Livello del materiale
 
 | Valore | n | % |
 |---|---|---|
-| nessuno | 52 | 48% |
-| opuscolo_dedicato | 34 | 31% |
+| nessuno | 51 | 47% |
+| opuscolo_dedicato | 35 | 32% |
 | pagina_web_divulgativa | 18 | 17% |
 | pieghevole_template_sovracomunale | 4 | 4% |
 | modulistica_autoprotezione | 1 | 1% |
@@ -151,20 +151,20 @@ Il sottoinsieme più informativo: questi comuni avevano le Indicazioni operative
 
 | Valore | n | % |
 |---|---|---|
-| non_applicabile | 53 | 49% |
+| non_applicabile | 52 | 48% |
 | per_rischio | 30 | 28% |
-| piano_generale | 24 | 22% |
+| piano_generale | 25 | 23% |
 | per_evento | 2 | 2% |
 
 ### Formati accessibili
 
 | Formato | comuni |
 |---|---|
-| lis | **1** |
+| lis | **2** |
 | caa | **0** |
 | easy-to-read | **0** |
 | braille | **0** |
-| sottotitoli | **0** |
+| sottotitoli | **1** |
 
 Su 109 comuni codificati.
 

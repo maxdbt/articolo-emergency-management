@@ -1,7 +1,7 @@
 # Codebook — Fase 1
 ### Censimento dell'inclusività dei piani di emergenza dei comuni capoluogo
 
-**Versione 1.27 — CONGELATA** · 23 ottobre 2026
+**Versione 1.28 — CONGELATA** · 31 ottobre 2026
 Universo: 109 comuni capoluogo (`frame.csv`)
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
@@ -220,6 +220,28 @@ L'attesa della v1.0 — «molti comuni avranno l'impegno senza avere il coinvolg
 **Invariante, controllato da `scripts/coerenza.py`:** `materiali_livello = nessuno` **se e solo se** `materiali_comunicativi = nr`. Un livello valorizzato significa che un prodotto comunale è stato trovato, e un prodotto trovato che non supera la soglia vale `no`, non `nr`.
 
 Unica eccezione ammessa: `no` con `opuscolo_dedicato` per i **materiali orfani** (regola v1.7, caso Vicenza), dove il prodotto esiste ma per il cittadino non è raggiungibile.
+
+**Il tutorial su come usare un servizio di emergenza è un materiale** *(regola v1.28)*. Un
+video o una guida che spiega al cittadino **come iscriversi o come usare** un servizio di
+protezione civile — l'allerta via SMS, un'app di allertamento, un canale di avviso — è un
+prodotto comunicativo progettato per la cittadinanza e distinto dal piano: supera la soglia e
+vale `si`.
+
+*Caso d'origine:* **Cagliari**, video tutorial in LIS con sottotitoli su come iscriversi al
+servizio di allerta via SMS del Comune, nel canale LIS comunale. ⚠️ **È l'unico video di quel
+canale che riguardi l'emergenza**: il canale è comunicazione istituzionale in LIS su temi
+generali, quindi si conta **un** materiale e non il canale.
+
+⚠️ **Perché il caso non era coperto, e perché la regola non è ovvia.** Il §2.5 esclude dalla
+soglia ciò che non dice nulla di quel territorio e ciò che è adempimento formale interno al
+piano. Un tutorial non è nessuna delle due cose, ma non è nemmeno «informazione sui rischi»: è
+**istruzione all'uso di uno strumento**. Senza questa riga un codificatore poteva leggerlo come
+assistenza tecnica e lasciarlo fuori — ed è esattamente ciò che la rilevazione aveva fatto su
+Cagliari, registrata `nr` su tutto.
+
+**E un reperto che la regola rende dicibile:** un comune può non avere alcun opuscolo sui rischi
+e avere il canale di allerta spiegato in LIS. Sono due strati comunicativi diversi, e il secondo
+è quello che decide se una persona sorda riceva l'allerta.
 
 *Casi d'origine.* **Venezia** era `si` con `pagina_web_divulgativa`, l'unica combinazione di quel tipo su 34 comuni, mentre tutti gli altri dodici `si` hanno `opuscolo_dedicato`: ri-codificata `no`. **Padova** era `nr` con un livello valorizzato: ri-codificata `no`.
 
@@ -923,6 +945,7 @@ Le due sole parole che sembrano pertinenti significano altro: `vulnerabilità` �
 | Versione | Data | Modifica |
 |---|---|---|
 | **1.27** | **2026-10-23** | **Correzione della v1.26 dopo averla provata sul corpus.** Il test del colophon, che la v1.26 aveva fatto primario, **esiste su 6 file su 142**: scende a criterio dirimente dove c'e, e il test primario diventa la specificita territoriale, che il §2.5 enunciava gia e che decide 37 record su 57. ⚠️ **E il colophon non e dirimente quando contraddice il contenuto**: i pieghevoli di quattro capoluoghi FVG portano il copyright della Regione e nominano il proprio comune in tutti i file — sono template compilati con i dati di quel comune, che la v1.3 riconosce come prodotti validi, e il valore giusto e `pieghevole_template_sovracomunale`. Estesa l'eccezione «`no` con `opuscolo_dedicato`» al materiale **generico** prodotto dal comune; aggiunta la regola per quando l'evidenza e un resoconto di stampa invece dell'artefatto; dichiarato non valutabile il caso in cui i materiali non siano acquisiti. **Ri-codifica: 1 comune cambia codice, 4 cambiano livello.** Triage e prove in `scripts/materiali_triage.py`, verbale alla voce 35. |
+| **1.28** | **2026-10-31** | **CAMBIO DI REGOLA.** Il §4: **il tutorial su come usare un servizio di emergenza è un materiale** — un video o una guida che spiega come iscriversi o come usare l'allerta SMS, un'app di allertamento o un canale di avviso supera la soglia e vale `si`. *Caso d'origine:* **Cagliari**, tutorial in LIS con sottotitoli sull'iscrizione al servizio di allerta via SMS, unico video sull'emergenza in un canale LIS comunale di comunicazione generale: si conta un materiale, non il canale. ⚠️ Il caso non era coperto perché un tutorial non è «informazione sui rischi» ma **istruzione all'uso di uno strumento**, e la rilevazione lo aveva lasciato fuori (Cagliari era `nr` su tutto). **Il reperto che la regola rende dicibile:** un comune può non avere alcun opuscolo sui rischi e avere il canale di allerta spiegato in LIS, e il secondo è lo strato che decide se una persona sorda riceva l'allerta. Decisione dell'utente, 31/10/2026. | **1 ri-codifica: Cagliari.** ⚠️ Verifica aperta: nessun altro comune risulta avere un tutorial escluso per questa ragione, ma la rilevazione non lo cercava — va ripassata nella nuova raccolta dei materiali |
 | **1.26** | **2026-10-20** | **Dopo la doppia codifica cieca: `materiali_comunicativi` ha fallito la verifica per la seconda volta** (concordanza 0,667, AC1 0,533), con i quattro disaccordi in tutte e quattro le direzioni. La mappatura deterministica della v1.12 funzionava ma agiva un gradino sopra il punto di disaccordo: non *quale soglia applicare a un prodotto*, ma **che cosa sia un prodotto del comune**. Tre decisioni nuove al §2.5 — il colophon come test di responsabilita editoriale, l'estensione dell'eccezione dei materiali orfani al prodotto presente solo nell'elenco allegati, e `nr` quando l'autore non e accertabile — piu la regola di conteggio di `materiali_n`. ⚠️ **Impone la RI-CODIFICA di `materiali_comunicativi`, `materiali_livello`, `materiali_tipo` e `materiali_n` su tutti e 109 i comuni.** Arbitrate nella stessa sessione anche le **altre 21 ambiguita** segnalate dai tre codificatori: il codice 1 non si appoggia a un capitolo prescrittivo del piano; una formula generica non nomina una struttura; l invariante fra `coinvolgimento_evidenza_forza` e `coinvolgimento_fonte_tipo`, ora controllato; il discriminante del §2.6 — conta il *per che cosa*, non il *chi*; un consigliere che verbalizza un assenza non attesta ai sensi di R4; `fonte = delibera` richiede numero *e* data; un aggiornamento visibile ma non attestato non sposta `piano_anno`; le tre regole di conteggio di `piano_n_file`; il `robots.txt` che esclude per **tipo di file**; il reperimento si codifica sull **indice** quando l host dei file ci esclude; il confine fra R11 e gli ostacoli del comune; e per il §2.4 il testo della norma ricopiato vale `nr`, piu una soglia di evidenza che prima mancava. Verbale e disaccordi in `log/arbitraggio.md`, coefficienti in `affidabilita_cieca.md`. |
 | **1.25** | **2026-10-19** | **Correzione di una citazione troncata nel §1.** La lettura integrale della delibera di Trieste (OCR + riscontro visivo) ha mostrato che l'esempio portato come «il caso più forte del dataset» citava mezza frase: l'atto dice che la consultazione non era obbligatoria **e che il piano è stato trasmesso lo stesso ai Consigli Circoscrizionali**. ⚠️ **Nessuna regola cambia e nessuna ri-codifica è imposta** — Trieste resta `coinvolgimento_disabili = 0`, `forza = atto` — ma cambia l'esempio che illustra il discriminante, e con esso ciò che il paper potrà affermare su quel comune. Aggiornati anche i record di **Napoli** e **Palermo** letti per intero: nessuna ri-codifica, due uffici e un funzionario in più fra i soggetti. Caso d'origine e verbale in `log/arbitraggio.md`. |
 | 0.1 | 2026-10-07 | prima stesura, pre-pilota |

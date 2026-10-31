@@ -319,7 +319,7 @@ sull'anno cancellerebbe la distinzione proprio nel 2025: Ascoli approva il 18/02
 | **struttura di coordinamento** istituita dal Sindaco con terzo settore e associazioni | **0 `si`**, 2 `parziale` (Bologna, Bari), 107 `nr` |
 | **censimento** delle persone con specifiche necessità, operativo | 4 `si`, 105 `nr` |
 | **impegno formale** alla pianificazione inclusiva | 5 `si`, 104 `nr` |
-| **materiali comunicativi** rivolti alla popolazione | 31 `si`, 26 `no` (sotto soglia), 52 `nr` |
+| **materiali comunicativi** rivolti alla popolazione | 32 `si`, 26 `no` (sotto soglia), 51 `nr` |
 
 **Nessun comune su 109 ha la struttura di coordinamento completa.** I due `parziale` sono
 legami bilaterali col sistema sanitario — la convenzione di Bologna con l'Azienda USL e
