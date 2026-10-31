@@ -1,144 +1,152 @@
 {
+  "comune": "Genova",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto C",
+  "codebook_versione": "0.6",
   "obiettivi": {
     "ob_accessibilita_informazioni": {
       "codice": 1,
-      "motivo": "Due oggetti (§6.6a). Contenuti del piano: nessun riferimento all'accessibilita' del piano (la Relazione parla di Geoportale e AgID per i dati, p.27-28) = 0. Informazioni alla popolazione: solo il canale mirato 'Gruppo 3' (chiamata vocale per le abitazioni con un abitante con disabilita'), che e' una consegna mirata ma non un formato accessibile (nessuna LIS, sottotitoli, braille, easy to read) = al piu' 1. Un oggetto a 0 e uno >= 1 -> 1.",
+      "motivo": "Due oggetti (§6.6a). Informazioni alla popolazione in emergenza: il Piano Operativo prevede una chiamata vocale dedicata alle utenze in zona esondabile dove abita almeno una persona con disabilita' (Gruppo 3): passa i quattro test (2), ma e' un canale solo vocale, senza alternativa testuale. Contenuti del piano: nessuna misura di accessibilita' del documento ne' formati (0). Un oggetto 0 e l'altro >=1 vale 1.",
       "citazioni": [
         {
+          "pagina": 37,
+          "testo": "CHIAMATE TELEFONICHE VOCALI AD UTENZE DI TELEFONIA PRIVATA ABITANTI IN ZONA ESONDABILE A” (ROSSA) CON CONSENSO ALLE COMUNICAZIONI DI PUBBLICA UTILITA’",
+          "file": "Genova_2026_02_PianoDiProtezioneCivileComunalePianoOper"
+        },
+        {
           "pagina": 38,
-          "testo": "Gruppo 3 a rischio allagamento con locali interrati, seminterrati e piano strada in cui almeno n.1 abitante con disabilità",
-          "file": "02_"
+          "testo": "Gruppo 3 a rischio allagamento con locali interrati, seminterrati e piano strada in cui almeno n.1 abitante con disabilità Si invia chiamata con seguente testo:",
+          "file": "Genova_2026_02_PianoDiProtezioneCivileComunalePianoOper"
         }
       ]
     },
     "ob_applicabilita_misure": {
-      "codice": 2,
-      "motivo": "Rischio idrogeologico/allagamento: il Gruppo 3 (abitazioni con un abitante con disabilita') riceve una chiamata vocale con istruzione di non pernottare in casa (Direzione Protezione Civile), e l'elenco dei non risposti passa ad Anpas e Volontari Gruppo Genova: due passi collegati con soggetti individuati, imperativo/infinito operativo di flow chart. Vale solo per questo rischio; negli altri schemi (nivologico, incendi, sismico) non c'e' nulla. Dubbio con 1: il registro e' l'infinito delle flow chart, non l'indicativo (vedi nota); l'identificazione degli abitanti con disabilita' non e' descritta.",
+      "codice": 1,
+      "motivo": "Test C non passato: il piano ricopia dal decreto un compito di una riga nella tabella della Funzione 7, senza dire come, per chi e con quali mezzi. Le misure di tutela del piano (evacuazione, aree di emergenza) non nominano le persone con specifiche necessita'; i consigli 'aiutare anziani e persone con disabilita' che si trovano nell'edificio' sono rivolti al cittadino (onere sul vicino, non misura del Comune). Il percorso anziani del Programma Estate Anziani (sopralluogo della Polizia Municipale) e' al futuro e senza misure definite: in da_riaprire.",
       "citazioni": [
-        {
-          "pagina": 38,
-          "testo": "Gruppo 3 a rischio allagamento con locali interrati, seminterrati e piano strada in cui almeno n.1 abitante con disabilità",
-          "file": "02_"
-        },
-        {
-          "pagina": 102,
-          "testo": "Attivare la procedura chiamate vocali Alert System per tutti e tre i Gruppi e fornire ad Anpas e ai Volontari Gruppo Genova rispettivamente l’elenco dei NON RISPOSTI Gruppo 3 e Gruppo 2",
-          "file": "02_"
-        },
         {
           "pagina": 49,
           "testo": "Organizza l’assistenza alla popolazione con specifiche necessità in relazione allo specifico scenario di rischio previsto o in atto.",
-          "file": "01_"
+          "file": "Genova_2026_01_PianoDiProtezioneCivileComunaleRelazione"
+        },
+        {
+          "pagina": 13,
+          "testo": "garantendo l’effettività delle funzioni da svolgere con particolare riguardo alle persone in condizioni di fragilità sociale e con disabilità;",
+          "file": "Genova_2026_01_PianoDiProtezioneCivileComunaleRelazione"
         }
       ]
     },
     "ob_sistemazione_alloggiativa": {
-      "codice": "nr",
-      "motivo": "§6.2 prima riga: il piano nomina un documento non acquisito il cui titolo copre il requisito: 'Le schede delle aree di attesa e ricovero ... sono riportate in allegato ai POI dei singoli Municipi'. Nel testo letto la Funzione 6 e 7 prevedono strutture ricettive alternative per la popolazione in generale, senza riferimento alle persone con specifiche necessita'.",
+      "codice": 1,
+      "motivo": "L'unico riferimento a una sistemazione per un gruppo e' la scheda 10 dell'Allegato B, 'Alloggi protetti per anziani e alloggi di inclusione sociale', che e' un modulo vuoto (nome, indirizzo, telefono, referente non compilati): squalificante autonomo, vale come nominato. L'ospitalita' presso strutture alberghiere convenzionate e' generica e non nomina le persone con specifiche necessita'.",
       "citazioni": [
         {
-          "pagina": 31,
-          "testo": "Le schede delle aree di attesa e ricovero così individuate sono riportate in allegato ai POI dei singoli Municipi",
-          "file": "01_"
+          "pagina": 174,
+          "testo": "Scheda 10: Alloggi protetti per anziani e alloggi di inclusione sociale Scheda 10 - Alloggi protetti per anziani e alloggi di inclusione sociale Aggiornamento xx/xx/xxxx Nome Indirizzo Telefono Referente Recapito referente",
+          "file": "Genova_2026_01_PianoDiProtezioneCivileComunaleRelazione"
         }
       ]
     },
     "ob_continuita_terapeutica": {
       "codice": 0,
-      "motivo": "Piano letto (Relazione e Piano operativo): nessun riferimento a continuita' o ripristino di protocolli terapeutici o riabilitativi, farmaci salvavita, apparecchiature elettromedicali; 'farmacie' compare solo come categoria di elementi esposti E4 (p.21). Confidenza ridotta: i POI dei Municipi non sono acquisiti ma il loro titolo non copre questo requisito.",
+      "motivo": "Nessuna misura per la continuita' di protocolli terapeutici o riabilitativi di persone con specifiche necessita': non compaiono farmaci salvavita, apparecchiature elettromedicali, dialisi, ossigenoterapia in rapporto al gruppo (le occorrenze di 'ossigeno' riguardano il triangolo del fuoco). L'accesso al servizio farmaceutico d'urgenza della Funzione 7 e' generico per tutta la popolazione e conta in misure_generiche_su_requisiti.",
       "citazioni": []
     }
   },
   "requisiti": {
     "req_coordinamento": {
       "codice": 1,
-      "motivo": "Test C (§6.6d): la Funzione 7 'Assicura la costituzione di un coordinamento locale ... con specifiche necessita'' riprende il testo del §2.1.2 del decreto in una riga di tabella di funzione, senza composizione (nessuna delle cinque componenti nominata come membro), convocazione o fase: nominato, non operativo.",
+      "motivo": "Il caso d'origine del §6.3 Test C: la Funzione 7 'assicura la costituzione di un coordinamento locale' per la popolazione con specifiche necessita' (soggetto individuato: la Funzione di supporto, Gruppo Direttivo), ma il piano non nomina come membri nessuna delle cinque componenti del §2.1.2 ne' dice chi lo convoca e in quale fase: non ha composizione, quindi non ha procedura (§6.6d, massimo 1). Test D: 'assicura' e' indicativo ma enuncia un esito, non un'azione.",
       "citazioni": [
         {
           "pagina": 49,
           "testo": "Assicura la costituzione di un coordinamento locale per la pianificazione e la risposta all’emergenza in relazione all’assistenza alla popolazione con specifiche necessità.",
-          "file": "01_"
+          "file": "Genova_2026_01_PianoDiProtezioneCivileComunaleRelazione"
         }
       ]
     },
     "req_reti_supporto": {
-      "codice": 0,
-      "motivo": "Piano letto: nessuna rete di supporto per persone con specifiche necessita' ne' reti di prossimita' in senso proprio ('prossimita'' e 'vicinato' hanno solo senso geografico e commerciale).",
-      "citazioni": []
+      "codice": 1,
+      "motivo": "Nessuna rete di supporto del §2.1.3. L'unico elemento e' nello schema ondate di calore, un testo del 2005 ('Programma Estate Anziani') rivolto agli anziani: segnalazioni raccolte, sopralluogo della Polizia Municipale e flusso fra operatori del territorio e Distretti Sociali. Il gruppo (anziani) e' nominato e c'e' un flusso, ma manca la composizione di una rete, il passaggio chiave e' al futuro ('attivera' le misure') e il Programma richiamato non e' nel corpus. In da_riaprire fra 0, 1 e 2.",
+      "citazioni": [
+        {
+          "pagina": 7,
+          "testo": "Nel caso in cui vengano raccolte segnalazioni o richieste di aiuto relative a persone anziane, debilitate, vulnerabili e/o a disagio a causa delle ondate di calore, a seguito di un tempestivo sopralluogo da parte della Polizia Municipale",
+          "file": "Genova_2026_08_SchemaOperativoPerOndateDiCalore"
+        },
+        {
+          "pagina": 10,
+          "testo": "In orario d’ufficio, gli operatori del territorio danno comunicazione delle situazioni a rischio direttamente al Distretto Sociale di competenza così come gli Agenti di Polizia Municipale tramite il C.O.A.",
+          "file": "Genova_2026_08_SchemaOperativoPerOndateDiCalore"
+        }
+      ]
     },
     "req_dati": {
       "codice": 1,
-      "motivo": "Esiste un meccanismo implicito (il Gruppo 3 delle chiamate vocali, su utenze con consenso alle comunicazioni di pubblica utilita') ma il piano non dice come si individuano gli abitanti con disabilita', ne' distingue dati aggregati e personali ne' prevede auto segnalazione: gruppo nominato, procedura assente (Test C).",
+      "motivo": "Il piano identifica nel Piano Operativo le utenze con 'almeno n.1 abitante con disabilita'' per la chiamata dedicata, ma non dice con quale meccanismo (conteggi aggregati, auto segnalazione, elenco) si individuino ne' chi li detiene (Test C non passato). Nessun trattamento nominativo dichiarato. L'Allegato A sui dati e' governo del dato generico (CAD, once-only, §7.2).",
       "citazioni": [
         {
-          "pagina": 37,
-          "testo": "ABITANTI IN ZONA ESONDABILE A” (ROSSA) CON CONSENSO ALLE COMUNICAZIONI DI PUBBLICA UTILITA’",
-          "file": "02_"
+          "pagina": 38,
+          "testo": "Gruppo 3 a rischio allagamento con locali interrati, seminterrati e piano strada in cui almeno n.1 abitante con disabilità Si invia chiamata con seguente testo:",
+          "file": "Genova_2026_02_PianoDiProtezioneCivileComunalePianoOper"
         }
       ]
     },
     "req_censimento_risorse": {
       "codice": 1,
-      "motivo": "Test A: la Funzione 7 prevede l'individuazione di strutture ricettive alternative alle aree di ricovero e la verifica delle disponibilita', ma per la popolazione in generale; nessuna categoria del §2.3 (strutture a elevata intensita' di sostegno, alloggi privi di barriere, mezzi accessibili) e' nominata con le persone con specifiche necessita'. Inventario, non la ricognizione prescritta (§6.3).",
+      "motivo": "Squalificante autonomo: la scheda 10 'Alloggi protetti per anziani e alloggi di inclusione sociale' e' un modulo non compilato, e comunque un elenco di strutture esistenti non e' la ricognizione delle tre categorie del §2.3. Le strutture alberghiere convenzionate sono generiche (nessuna nota sull'assenza di barriere), e nessun censimento di mezzi di trasporto accessibili: 'la garanzia della disponibilita' di mezzi idonei al trasporto delle persone che devono essere eventualmente movimentate' non nomina il gruppo.",
       "citazioni": [
         {
-          "pagina": 49,
-          "testo": "Garantisce l’individuazione di strutture ricettive per l’accoglienza della popolazione, alternative alle aree di ricovero di protezione civile.",
-          "file": "01_"
+          "pagina": 174,
+          "testo": "Scheda 10 - Alloggi protetti per anziani e alloggi di inclusione sociale Aggiornamento xx/xx/xxxx Nome Indirizzo Telefono Referente Recapito referente",
+          "file": "Genova_2026_01_PianoDiProtezioneCivileComunaleRelazione"
         }
       ]
     },
     "req_informazione_sul_piano": {
-      "codice": 1,
-      "motivo": "Test A: campagne informative periodiche e Geoportale pubblico, senza alcun riferimento alle persone con specifiche necessita' ne' a formati accessibili (§6.1: massimo 1).",
-      "citazioni": [
-        {
-          "pagina": 71,
-          "testo": "La Protezione Civile del Comune di Genova provvede infatti, da diversi anni, alla realizzazione di periodiche campagne informative sui rischi presenti nel territorio comunale dirette alla popolazione",
-          "file": "01_"
-        }
-      ]
+      "codice": 0,
+      "motivo": "Le campagne di informazione, il sito istituzionale e la consultazione pubblica dei dati territoriali sono misure generiche che non nominano le persone con specifiche necessita' (Test A). Nessun riferimento a pubblicazione accessibile del piano, alle Linee guida AgID sull'accessibilita' (l'AgID e' citata solo per il governo del dato) ne' ai formati. Contata in misure_generiche_su_requisiti.",
+      "citazioni": []
     },
     "req_piano_comunicazione": {
       "codice": 2,
-      "motivo": "Paragrafo operativo per il solo rischio idrogeologico: il Gruppo 3 riceve una chiamata vocale mirata (Direzione Protezione Civile) e i non risposti vengono girati ai volontari. Passa i quattro test con la riserva del registro (infinito di flow chart). Non e' un documento dedicato (no 3) e non copre la comunicazione in ordinario ne' altri rischi: dubbio con 1.",
+      "motivo": "La chiamata vocale dedicata alle utenze con un residente con disabilita' passa i quattro test: gruppo nominato nello stesso passo (A), soggetto (Direzione Protezione Civile, B), canale e testo prestabilito con tempistica 'entro l'inizio della decorrenza dell'allerta' (C), indicativo 'si invia' (D). Limiti: il testo e' identico a quello del Gruppo 2, il canale e' solo vocale (non raggiunge le persone sorde) e vale per il solo rischio idrogeologico; il documento specifico di comunicazione e' il Piano Operativo stesso. Non 3: nessun indicatore o risorsa dedicata.",
       "citazioni": [
         {
-          "pagina": 38,
-          "testo": "Gruppo 3 a rischio allagamento con locali interrati, seminterrati e piano strada in cui almeno n.1 abitante con disabilità",
-          "file": "02_"
+          "pagina": 37,
+          "testo": "CHIAMATE TELEFONICHE VOCALI AD UTENZE DI TELEFONIA PRIVATA ABITANTI IN ZONA ESONDABILE A” (ROSSA) CON CONSENSO ALLE COMUNICAZIONI DI PUBBLICA UTILITA’",
+          "file": "Genova_2026_02_PianoDiProtezioneCivileComunalePianoOper"
         },
         {
-          "pagina": 102,
-          "testo": "Attivare la procedura chiamate vocali Alert System per tutti e tre i Gruppi e fornire ad Anpas e ai Volontari Gruppo Genova rispettivamente l’elenco dei NON RISPOSTI Gruppo 3 e Gruppo 2",
-          "file": "02_"
+          "pagina": 38,
+          "testo": "Gruppo 3 a rischio allagamento con locali interrati, seminterrati e piano strada in cui almeno n.1 abitante con disabilità Si invia chiamata con seguente testo:",
+          "file": "Genova_2026_02_PianoDiProtezioneCivileComunalePianoOper"
         }
       ]
     },
     "req_formazione_esercitazioni": {
-      "codice": 1,
-      "motivo": "Test A: formazione ed esercitazioni sono trattate al §6.3 della Relazione per personale, volontari e popolazione, senza alcun riferimento alla disabilita' o a persone con specifiche necessita' come tema, formatori o partecipanti (§6.1: massimo 1).",
-      "citazioni": [
-        {
-          "pagina": 72,
-          "testo": "Le attività di formazione sono rivolte a:",
-          "file": "01_"
-        }
-      ]
+      "codice": 0,
+      "motivo": "I capitoli sulla formazione (Municipi, volontariato, videocorsi in Intranet) e sulle esercitazioni non nominano disabilita' ne' specifiche necessita'; nessun coinvolgimento di associazioni di rappresentanza come formatori ne' esercitazioni con persone con disabilita' (§2.5). Misura generica contata a parte.",
+      "citazioni": []
     },
     "req_valutazione_necessita": {
       "codice": 1,
-      "motivo": "Test C: la raccolta delle schede SVEI e' un compito di una riga nella tabella della Funzione 7, con rinvio al D.P.C.M. 7 gennaio 2019 (documento non nel piano): nominato, non operativo. Nessun presidio di infermieri/assistenti sociali nelle aree di emergenza. Dubbio con 2 per via del mezzo nominato (la scheda), vedi nota sul conflitto fra 'compito in una riga' e 'passo piu' mezzo' del §6.3.",
+      "motivo": "La Funzione 7 'collabora con il servizio sanitario locale alla raccolta delle schede SVEI' per la popolazione con disabilita' o specifiche necessita': gruppo, soggetto e registro indicativo passano, ma e' un compito di una riga (Test C) che rinvia al DPCM 7 gennaio 2019 in nota; non dice dove (presidi nelle aree di emergenza, §4 del decreto), con quali operatori ne' quando. Il testo del decreto ricopiato e' nominato, non operativo.",
       "citazioni": [
         {
           "pagina": 48,
           "testo": "Collabora con il servizio sanitario locale alla raccolta delle schede SVEI per la valutazione delle esigenze immediate della popolazione con disabilità o specifiche necessità24.",
-          "file": "01_"
+          "file": "Genova_2026_01_PianoDiProtezioneCivileComunaleRelazione"
         }
       ]
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "Nessuna misura per chi assiste: la parola non compare. Il solo passo che tocca chi aiuta e' un consiglio di comportamento al cittadino ('aiutare anziani e persone con disabilita' che si trovano nell'edificio'), che mette l'onere sul vicino e non e' formazione, dotazione, istruzione o canale per i caregiver (orientamento autoprotettivo). Il Programma Estate Anziani non e' nel corpus.",
+      "citazioni": []
     }
   },
-  "componenti_decreto_nominate": 0,
+  "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 6,
   "formati": {
     "fmt_lis": "assente",
     "fmt_sottotitoli": "assente",
@@ -154,20 +162,17 @@
     "tipo_uditiva": 0,
     "tipo_visiva": 0,
     "tipo_intellettiva": 0,
-    "tipo_sanitaria": 0
+    "tipo_sanitaria": 1
   },
   "confidenza": "media",
   "da_riaprire": [
-    "ob_applicabilita_misure",
-    "req_piano_comunicazione",
-    "req_valutazione_necessita",
-    "ob_sistemazione_alloggiativa",
-    "ob_continuita_terapeutica"
+    "req_reti_supporto (0/1/2: schema ondate di calore del 2005 per gli anziani, Programma Estate Anziani non nel corpus)",
+    "ob_applicabilita_misure (1 vs 2: percorso anziani nello schema ondate di calore)",
+    "req_piano_comunicazione (2 vs 1: chiamata dedicata con testo identico a quello del Gruppo 2, canale solo vocale)",
+    "req_dati (1 vs 0: la fonte dei 'residenti con disabilita'' del Gruppo 3 non e' dichiarata)",
+    "tipo_sanitaria (1: 'malattie croniche' compare solo nella descrizione del bollettino ministeriale del calore)"
   ],
-  "ostacoli_tecnici": "nessuno",
-  "note": "Corpus: 8 file, 639 pagine (Relazione generale 179 p., Piano operativo 168 p., sei Schemi operativi per rischio). Il piano 2026 cita il decreto del 10 marzo 2025 fra le fonti (p.4, 40, 87) e ne ricopia due compiti nella Funzione 7 (p.48-49): citare l'atto non basta (§7.1). L'unica misura con un gruppo di persone con disabilita' come destinatario e' il Gruppo 3 delle chiamate vocali del solo rischio idrogeologico (Piano operativo p.38, 102, 110, 114, 116): il registro e' l'infinito operativo delle flow chart ('Attivare', 'fornire'), che il §6.3 Test D non contempla. 'Disabilita'' non e' tipizzata (nessun tipo_*), per questo tipi tutti 0; 'persone con disabilita'' compare nei consigli di comportamento (Schema meteo-idro p.47, 'aiutare anziani e persone con disabilita'': onere sul cittadino, §7.4, non misura del Comune). Lessico: nessun lessico datato rilevato. Non trovati elenchi nominativi. misure_rinviate = no. Gli allegati POI dei Municipi (schede aree) e i dati E4 sono citati e non acquisiti.",
-  "comune": "Genova",
-  "codificatore": "Sonnet, ricodifica v0.4, lotto 3",
-  "data_codifica": "2026-10-30",
-  "codebook_versione": "0.4"
+  "ostacoli_tecnici": "nessuno sul testo. Nel dossier una credenziale PEC e' oscurata dagli strumenti ([CREDENZIALE OSCURATA]): non cercata ne' riportata.",
+  "note": "Piano 2026 (otto file, 639 p.) che cita il decreto 387/2025 fra le fonti (pp.4, 40, 87) e ne ricopia nella Funzione 7 tre compiti di una riga (SVEI, coordinamento locale, assistenza alla popolazione con specifiche necessita'): recepimento nominale, senza procedura. L'unica misura operativa che nomina il gruppo e' la chiamata del Piano Operativo (disabilita'). misure_generiche_su_requisiti=6: coordinamento (COC, Gruppo Direttivo e Operativo), dati (Allegato A, banche dati), censimento_risorse (aree di emergenza, alberghi convenzionati), informazione_sul_piano (campagne, sito), piano_comunicazione (allertamento, SMS, numero verde, social), formazione_esercitazioni. Lo schema ondate di calore (pp.3-11) e' un testo del 2005 centrato sugli anziani, con pannelli a messaggio variabile e numero verde; 'minori' compare solo come aggettivo (danni minori, rii minori), non come gruppo. Orientamento prevalente: assistenziale/autoprotettivo (consigli ai cittadini); nessun tratto partecipativo. Lessico non datato. Componenti_decreto_nominate=2 (servizio sanitario locale; servizi/assistenza sociale) nella Funzione 7. Allegato B: schede in bianco. Non usati: PEE Seveso, aree di evacuazione.",
+  "data_codifica": "2026-10-31"
 }

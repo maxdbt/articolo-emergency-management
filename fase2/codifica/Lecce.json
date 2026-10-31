@@ -1,61 +1,74 @@
 {
+  "comune": "Lecce",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto C",
+  "codebook_versione": "0.6",
   "obiettivi": {
     "ob_accessibilita_informazioni": {
       "codice": 1,
-      "motivo": "Due oggetti (§6.6a). Contenuti del piano: nulla sull'accessibilita' del piano stesso (fase2_classifica: 137 occorrenze di 'accessibilita'', 61% viarie, 2 su 137 riguardano persone) = 0. Informazioni alla popolazione: le persone non autosufficienti sono destinatarie di un messaggio con pattuglie munite di apparecchiatura (p.534), ma e' una consegna mirata, non un formato accessibile. Un oggetto a 0 e uno >= 1 -> 1.",
+      "motivo": "Due oggetti (§6.6a). Informazioni alla popolazione: nel rischio idraulico la Funzione Accessibilita' e mobilita' invia, su richiesta della Funzione Sanita', pattuglie con apparecchiatura per comunicare con particolare riguardo alle persone non autosufficienti (passa i quattro test, 2); in piu' il cap. 16.11 'Dare assistenza alle persone disabili' e' informazione generale. Contenuti del piano: nessuna misura di accessibilita' del documento ne' formati accessibili (0). Un oggetto 0 e l'altro >=1 vale 1. 'Accessibilita'' compare 137 volte ma in 84 casi e' viaria e in molti e' il nome della funzione del COC (§7.3-bis): solo 2 occorrenze riguardano persone.",
       "citazioni": [
         {
           "pagina": 534,
-          "testo": "invia pattuglie automontate provviste di idonea apparecchiatura, per comunicare alla popolazione residente, con particolare riguardo alle persone non autosufficienti o che potrebbero necessitare di aiuto",
-          "file": "03_"
+          "testo": "Su richiesta della funzione Sanità e assistenz a sociale/Assistenza alla popolazione , invia pattuglie automontate provviste di idonea apparecchiatura, per comunicare alla popolazione residente, con particolare riguardo alle persone non autosufficienti o che potrebbero necessitare di aiuto.",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
+        },
+        {
+          "pagina": 894,
+          "testo": "Prestare assist enza ai disabili in situazioni di emergenza richiede alcuni accorgimenti particolari.",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
         }
       ]
     },
     "ob_applicabilita_misure": {
       "codice": 2,
-      "motivo": "Rischio idrogeologico (e analoghi): la funzione Sanita' e assistenza sociale verifica la presenza di disabili che necessitano di trasporto o hanno difficolta' di evacuazione, la funzione Volontariato 'su richiesta' invia volontari presso le famiglie per i preparativi, la funzione e' riportata nella tabella con Responsabile (Welfare, casa e pubblica istruzione). Passi collegati, soggetti individuati, indicativo presente, gruppo nello stesso passo. Non 3.",
+      "motivo": "Passa i quattro test: gruppo nominato (disabili, persone non autosufficienti), soggetto (Funzione Sanita' e assistenza sociale, Responsabile Welfare, casa e pubblica istruzione; Funzione Volontariato), catena di passi fra funzioni (verifica della presenza -> avviso al Distretto sanitario per il Piano sanitario di trasporto -> volontari presso le famiglie per i preparativi -> messa in sicurezza), indicativo presente. Non 3: nessun termine, risorsa dedicata ne' indicatore riferiti alla misura. Misura ripetuta per rischio (idraulico, neve, incendio, sismico).",
       "citazioni": [
         {
           "pagina": 533,
           "testo": "procede alla verifica della presenza di disabili tra la popolazione che necessitino di trasporto giornaliero per motivi sanitari, oppure che semplicemente riportino disabilità tali da rendere loro difficile l’evacuazione delle abitazioni.",
-          "file": "03_"
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
         },
         {
           "pagina": 533,
           "testo": "Su richiesta della funzione Sanità e assistenza sociale invia volontari presso le famiglie dei disabili da trasferire fuori dalle aree a rischio per gli eventuali preparativi in caso di evacuazione.",
-          "file": "03_"
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
+        },
+        {
+          "pagina": 620,
+          "testo": "Attua la messa in sicurezza delle persone disabili e/o non autosufficienti avvalendosi della Funzione Volontariato.",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
         }
       ]
     },
     "ob_sistemazione_alloggiativa": {
       "codice": 1,
-      "motivo": "I disabili sono 'da trasferire fuori dalle aree a rischio' e il piano prevede per i dializzati l'individuazione di 'luoghi e modalita'' di trasporto verso presidi sanitari, ma al deontico/infinito e senza alcuna ricognizione di alloggi accessibili o strutture adatte (Test C e D). Gruppo nominato senza misura per l'alloggio.",
+      "motivo": "Il gruppo e' nominato in rapporto al trasferimento (disabili da trasferire fuori dalle aree a rischio, ritorno dei disabili alle abitazioni, contatto con le case di riposo e di cura), ma nessun passo dice dove e come le persone con specifiche necessita' vengono alloggiate ne' con quali requisiti di accessibilita': Test C non passato. Le aree e i centri di accoglienza sono generici.",
       "citazioni": [
         {
-          "pagina": 533,
-          "testo": "Su richiesta della funzione Sanità e assistenza sociale invia volontari presso le famiglie dei disabili da trasferire fuori dalle aree a rischio per gli eventuali preparativi in caso di evacuazione.",
-          "file": "03_"
+          "pagina": 546,
+          "testo": "Provvede al ritorno dei disabili presso le rispettive abitazioni.",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
         },
         {
-          "pagina": 155,
-          "testo": "Procedere all’individuazione dei soggetti dializzati, concordando con i familiari luoghi e modalità di possibili interventi o trasporto presso presidi sanitari attrezzati.",
-          "file": "03_"
+          "pagina": 595,
+          "testo": "Attiva il contatto con le case di riposo e di cura informandole della situazione e chi edendo il sussistere di eventuali criticità",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
         }
       ]
     },
     "ob_continuita_terapeutica": {
-      "codice": 1,
-      "motivo": "I dializzati e le persone con dispositivi salva-vita sono nominati con una misura (individuazione, accordi con i familiari, trasporto a presidi attrezzati; continuita' di energia e riscaldamento nelle comunita' di ricovero), ma il registro del §7.1.3.4 (p.155) e' l'infinito ('Procedere', 'Assicurarsi') riferito al 'Servizio di protezione civile comunale dovra'' (nome collettivo senza responsabile: Test B, D). L'aggiornamento dei dati su disabili, dializzati, infermi con dispositivi salva-vita e' attivita' ordinaria della F2 (p.448) ma non e' un protocollo terapeutico. Dubbio con 2.",
+      "codice": 2,
+      "motivo": "Nel rischio neve la Funzione Sanita' e assistenza sociale consulta gli elenchi predisposti in tempo di pace, verifica dializzati e disabili che necessitano di trasporto giornaliero per assistenza sanitaria e predispone le operazioni di soccorso con le strutture sanitarie; nel rischio idraulico avverte il Distretto sanitario per attivare il Piano sanitario di trasporto in emergenza. Gruppo, soggetto con responsabile, catena di passi, indicativo: passa. Non 3. Il Piano 'dovra'' inoltre garantire la continuita' di energia nelle comunita' di ricovero (deontico, soggetto collettivo: non concorre).",
       "citazioni": [
         {
-          "pagina": 155,
-          "testo": "Procedere all’individuazione dei soggetti dializzati, concordando con i familiari luoghi e modalità di possibili interventi o trasporto presso presidi sanitari attrezzati.",
-          "file": "03_"
+          "pagina": 595,
+          "testo": "Verifica la presenza sul territorio, consultando gl i appositi elenchi predisposti in tempo di pace, di situazioni di particolare necessità (ad es. dializzati/disabili che necessitano di trasporto giornaliero per assistenza sanitaria,",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
         },
         {
-          "pagina": 155,
-          "testo": "Assicurarsi che le comunità di ricovero di anziani, minori, portatori di handicap, abbiano disposto quanto necessario per garantire continuità di rifornimento di energia elettrica e riscaldamento.",
-          "file": "03_"
+          "pagina": 533,
+          "testo": "Avverte il Responsabile del Settore Emergenza Urgenza del Distretto Sanitario competente per l'eventuale attivazione del Piano Sanitario di trasporto in emergenza nel caso la situazione emergenziale dovesse richiederlo.",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
         }
       ]
     }
@@ -63,99 +76,114 @@
   "requisiti": {
     "req_coordinamento": {
       "codice": 1,
-      "motivo": "Test C (§6.6d): esiste la Funzione 'Sanita' e assistenza sociale' con Responsabile (Welfare, casa e pubblica istruzione) e compiti pertinenti (coordina le squadre di volontari presso le abitazioni degli infermi e/o disabili), ma nessun coordinamento locale ex §2.1.2 e nessuna delle cinque componenti nominata come membro. Massimo 1.",
+      "motivo": "Nessun coordinamento locale del §2.1.2. La Funzione Sanita' e assistenza sociale (Responsabile Welfare, casa e pubblica istruzione) ha un compito pertinente (aggiorna i dati su disabili, dializzati, infermi con dispositivi salva-vita interfacciandosi con la ASL) e nomina tre delle cinque componenti (servizio sanitario/ASL, servizi sociali, volontariato sanitario), ma e' una tabella di compiti senza dire chi convoca, in quale fase, con quale procedura (Test C, compito di una riga).",
       "citazioni": [
         {
           "pagina": 448,
-          "testo": "Coordina, di concerto con la Funzione Volontariato, le squadre di volontari da inviare presso le abitazioni degli infermi e/o disabili.",
-          "file": "03_"
+          "testo": "Aggiorna periodicamente i dati riguardanti disabili, dializzati, infermi legati a dispositivi salva -vita interfacciandosi con la ASL.",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
+        },
+        {
+          "pagina": 448,
+          "testo": "Le attività riportate di seguito sono svolte direttamente dalla ASL o in stretto raccordo con la ASL.",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
         }
       ]
     },
     "req_reti_supporto": {
       "codice": 0,
-      "motivo": "Piano letto: nessuna rete di supporto per persone con specifiche necessita' ('prossimita'' ha solo senso geografico nelle 37 occorrenze; 'ambito' non e' usato nel senso del §2.1.3). Il volontariato e' impiegato per le visite alle famiglie (p.533) ma non come rete costituita.",
+      "motivo": "Nessuna rete di supporto del §2.1.3: 'rete' compare solo per reti tecnologiche e di comunicazione, 'prossimita'' (45 casi) e' geografica. I volontari inviati presso le abitazioni di disabili e non autosufficienti sono un'attivazione in emergenza, non una rete costituita nei quartieri; i consigli di calore agli anziani che vivono soli sono comportamenti per il cittadino.",
       "citazioni": []
     },
     "req_dati": {
       "codice": 1,
-      "motivo": "§6.6c: i soli meccanismi sono elenchi nominativi (archivio dei dializzati 'in busta chiusa' presso l'Ufficio di protezione civile, aggiornato almeno ogni anno dal Responsabile della Funzione Sanita'; censimento della popolazione a rischio con dati di contatto per nucleo familiare e georeferenziazione dei dializzati): reperto di non conformita' al §2.2, non concorre. Il campo 'DIVERSAMENTE ABILI' della scheda popolazione dell'Allegato A e' vuoto ('-') e cosi' i campi 'n.disabili' delle schede di edificio (596 occorrenze, tutte non compilate): il campo che esiste non e' il dato che c'e' (§7.3-bis). Nessun conteggio aggregato ne' auto segnalazione.",
+      "motivo": "Il solo meccanismo con procedura e' un archivio nominativo (dializzati/non autosufficienti, custodito in busta chiusa, aggiornato ogni anno dal Responsabile della Funzione Sanita'), non conforme al §2.2 (§6.6c: vale 1) e al deontico ('dovra''). Il censimento della popolazione a rischio con classi di eta' e' un compito di una riga. Le schede degli edifici sensibili (Allegato A) hanno i campi n.persone, n.disabili, n.persone eta'>70, n.persone eta'<10: un campo che esiste, il cui riempimento non e' determinabile (§7.3-bis, estrazione di tabelle dense): non misurato e non concorre. Reperto: archivio nominativo in pianificazione (non aperto ne' riportato).",
       "citazioni": [
         {
-          "pagina": 3,
-          "testo": "NUCLEI FAMILIARI 44435 DIVERSAMENTE ABILI - PRESENZE ALBERGHIERE",
-          "file": "01_"
-        },
-        {
           "pagina": 154,
-          "testo": "il presente Piano prevede la creazione e gestione di un archivio con l’elenco delle persone non autosufficienti (dializzati) residenti sul territorio comunale",
-          "file": "03_"
+          "testo": "il presente Piano prevede la creazione e gestione di un archivio con l’elenco delle persone non autosufficienti (dializzati) residenti sul territorio comunale; tale archivio, per ragioni di privacy, dovrà essere custodito in b usta chiusa presso l’Ufficio Comunale di Protezione Civile",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
         },
         {
           "pagina": 847,
-          "testo": "Un’importante attività, soprattutto per la mitigazione del rischio neve, dovrà riguardare la georeferenziazione dei soggetti dializzati o che comunque necessitano di un supporto medico costante",
-          "file": "03_"
+          "testo": "Le attività di censimento della popolazione a rischio sono affidate al Responsabile della funzione Assistenza alla Popolazione che potrà richiedere il supporto e la collaborazione della Struttura Comunale di Protezione Civile",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
+        },
+        {
+          "pagina": 6,
+          "testo": "Fax Ruolo n.disabili Piani fuoriterra",
+          "file": "Lecce_2023_01_AllegatoASchedeTecnicheDGRPugliaN14142019"
         }
       ]
     },
     "req_censimento_risorse": {
       "codice": 1,
-      "motivo": "Test A e squalificante inventario: la Funzione Assistenza alla popolazione 'recepisce i dati della disponibilita' di strutture da adibire a ricovero' (campali, caserme, strutture ricettive) per la popolazione in generale; nessuna delle tre categorie del §2.3 e' nominata con le persone con specifiche necessita'.",
+      "motivo": "Squalificante autonomo: la classificazione degli edifici sensibili (assistenza disabili, ospizi, igiene mentale) e le schede di Allegato A sono un inventario di strutture esistenti, non la ricognizione prescritta dal §2.3; nessun censimento di strutture a elevata intensita' di sostegno, di alloggi senza barriere ne' di mezzi di trasporto accessibili (il censimento di ditte e associazioni 'specializzate nel trasporto di persone' e' per l'evacuazione generale, e' al futuro e non nomina il gruppo).",
       "citazioni": [
         {
-          "pagina": 459,
-          "testo": "recepisce i dati della disponibilità di strutture da adibire a ricovero della popolazione colpita (strutture campali, caserme, strutture ricettive turistico-alberghiere, etc.)",
-          "file": "03_"
+          "pagina": 74,
+          "testo": "edifici che ospitano servizi sanitari e assistenziali: ospedali, case e cliniche di cura, ambulatori, postazioni ordinarie ambulanze, postazioni 118, assistenza disabili, assistenza tossicodipendenti, igiene mentale, ospizi;",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
         }
       ]
     },
     "req_informazione_sul_piano": {
-      "codice": 1,
-      "motivo": "Test A: la comunicazione preventiva ed in emergenza e' ben costruita (sito, app, social, numero verde) ma non nomina le persone con specifiche necessita' come destinatarie ne' formati accessibili (§6.1: massimo 1). Le istruzioni per il soccorso alle persone disabili (§16.11) sono consigli al cittadino (§7.4), non diffusione del piano.",
-      "citazioni": [
-        {
-          "pagina": 482,
-          "testo": "Informare i cittadini sui comportamenti da adottare in caso di emergenza.",
-          "file": "03_"
-        }
-      ]
+      "codice": 0,
+      "motivo": "Le misure di diffusione (avvisi sul sito, social, volantini, porta a porta, partecipazione dei cittadini) sono generiche e non nominano le persone con specifiche necessita' (Test A); la trasparenza del piano e' definita come accessibilita' alle informazioni in senso generale, senza rinvio alle Linee guida AgID sull'accessibilita' ne' a formati. Contata in misure_generiche_su_requisiti.",
+      "citazioni": []
     },
     "req_piano_comunicazione": {
       "codice": 2,
-      "motivo": "Passo operativo per la funzione Strutture operative/Polizia locale: 'su richiesta della funzione Sanita' e assistenza sociale' invia pattuglie munite di apparecchiatura per comunicare alla popolazione, con particolare riguardo alle persone non autosufficienti (soggetto, passo collegato, mezzo, indicativo presente). Non e' un documento dedicato (no 3); dubbio con 1: e' un canale sonoro generico e non un formato accessibile, e vale per un solo scenario.",
+      "motivo": "Canale dedicato nel rischio idraulico: pattuglie con apparecchiatura per comunicare con particolare riguardo alle persone non autosufficienti, su richiesta della Funzione Sanita'/Assistenza alla popolazione. Gruppo nominato nello stesso passo (A), soggetto (Funzione Accessibilita' e mobilita'/Polizia locale, B), catena e mezzo (C), indicativo (D). Limiti: un solo scenario, nessun canale per sordi o non vedenti, nessun documento specifico di comunicazione; non 3. Il 'dovra' prevedere comunicazioni multilingua' non e' per il gruppo.",
       "citazioni": [
         {
           "pagina": 534,
-          "testo": "Su richiesta della funzione Sanità e assistenza sociale/Assistenza alla popolazione , invia pattuglie automontate provviste di idonea apparecchiatura, per comunicare alla popolazione residente, con particolare riguardo alle persone non autosufficienti",
-          "file": "03_"
+          "testo": "Su richiesta della funzione Sanità e assistenz a sociale/Assistenza alla popolazione , invia pattuglie automontate provviste di idonea apparecchiatura, per comunicare alla popolazione residente, con particolare riguardo alle persone non autosufficienti o che potrebbero necessitare di aiuto.",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
         }
       ]
     },
     "req_formazione_esercitazioni": {
-      "codice": 1,
-      "motivo": "Test A: formazione degli operatori ed esercitazioni sono trattate al cap. 'Formazione' senza nominare le persone con specifiche necessita' o la disabilita' come tema, ne' associazioni come formatori o partecipanti (§6.1: massimo 1).",
-      "citazioni": [
-        {
-          "pagina": 834,
-          "testo": "la struttura comunale di protezione civile deve essere adeguatamente formata prima di operare in situazioni di emergenza",
-          "file": "03_"
-        }
-      ]
+      "codice": 0,
+      "motivo": "Il capitolo sulle esercitazioni (tipologie, FSX, prove di soccorso) e i percorsi formativi non nominano disabilita' ne' specifiche necessita'; nessuna formazione su temi di disabilita', nessun formatore dall'associazionismo, nessuna esercitazione con persone con disabilita'. Misura generica contata a parte.",
+      "citazioni": []
     },
     "req_valutazione_necessita": {
       "codice": 0,
-      "motivo": "Piano letto: la SVEI compare solo nell'elenco delle norme di riferimento (p.35, §7.1 e lista nera) e il 'triage' e' quello sanitario delle catastrofi; la F2 'pianifica l'assistenza sanitaria nelle aree di attesa e nei centri di assistenza' (p.448) ma senza presidi di valutazione delle priorita' ne' persone con specifiche necessita'.",
+      "motivo": "Nessun presidio sociosanitario di valutazione delle necessita' nelle aree di emergenza. La scheda SVEI compare solo nell'elenco delle norme di riferimento (§7.1: DPCM 7 gennaio 2019). La Funzione Sanita' 'pianifica l'assistenza sanitaria nelle aree di attesa e nei centri di assistenza' in modo generico (contata a parte).",
       "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": 1,
+      "motivo": "Il cap. 16.11 'Dare assistenza alle persone disabili' contiene istruzioni operative per chi assiste (familiari, amici, vicini): come soccorrere una persona con disabilita' motoria, sensoriale, cognitiva, cosa fare 'se le persone disabili vivono in famiglia'. Test A passa (chi assiste e' destinatario) e C/D passano (tecniche e infiniti di lista), ma Test B no: non e' nominato alcun soggetto che le eroghi o le insegni (nessun corso, kit o canale del Comune); e' informazione generale dello stesso tipo del materiale della protezione civile nazionale. Non e' l'onere rovesciato del §7.4 (non si chiede di costituire reti), ma ne condivide l'orientamento autoprotettivo: le istruzioni chiedono alla famiglia di installare segnali di allarme e individuare vie di fuga. In da_riaprire fra 0, 1 e 2.",
+      "citazioni": [
+        {
+          "pagina": 895,
+          "testo": "I suggerimenti possono e debbono interessare tutti, anche se nel nostro nucleo familiare non vivono persone con disabilità: in emergenza può capitare di soccorrere non s olo i propri familiari, ma anche amici,",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
+        },
+        {
+          "pagina": 895,
+          "testo": "Se le persone disabili vivono in famiglia:",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
+        },
+        {
+          "pagina": 895,
+          "testo": "Provvedere ad installare segnali di allarme – acustici, ottici, meccanici, tattili ecc. – che possano essere compresi dalla persona disabile",
+          "file": "Lecce_2023_03_LeccePPCCRelazioneGeneraleMarzo2023.pdf"
+        }
+      ]
     }
   },
-  "componenti_decreto_nominate": 0,
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 6,
   "formati": {
     "fmt_lis": "assente",
     "fmt_sottotitoli": "assente",
     "fmt_caa": "assente",
     "fmt_easy_to_read": "assente",
     "fmt_braille": "assente",
-    "fmt_lingua_straniera": "assente",
+    "fmt_lingua_straniera": "previsto_futuro",
     "fmt_pittogrammi": "assente",
     "fmt_segnale_sonoro": "assente"
   },
@@ -164,18 +192,18 @@
     "tipo_uditiva": 1,
     "tipo_visiva": 1,
     "tipo_intellettiva": 1,
-    "tipo_sanitaria": 1
+    "tipo_sanitaria": 2
   },
   "confidenza": "media",
   "da_riaprire": [
-    "ob_continuita_terapeutica",
-    "req_piano_comunicazione",
-    "tipo_sanitaria"
+    "req_caregiver (0/1/2: cap. 16.11, istruzioni a chi assiste senza soggetto)",
+    "fmt_lingua_straniera (previsto_futuro vs assente: 'dovra' essere considerata l'eventuale presenza di stranieri o turisti, per prevedere anche comunicazioni multilingua' e' un riguardo condizionale che nomina il formato)",
+    "req_dati (1: i campi n.disabili/n.persone eta'>70/<10 delle schede dell'Allegato A non sono misurabili; se fossero compilati la parte aggregata potrebbe portare a 2)",
+    "req_piano_comunicazione (2 vs 1: un solo scenario)",
+    "tipo_motoria, tipo_uditiva, tipo_visiva, tipo_intellettiva (1: istruzioni del cap. 16.11 per chi soccorre, senza soggetto)",
+    "ob_continuita_terapeutica (2 vs 1: trasporto sanitario giornaliero, non farmaci o elettromedicali)"
   ],
-  "ostacoli_tecnici": "nessuno",
-  "note": "Corpus: 3 file: Allegato A (schede tecniche DGR Puglia 1414/2019, 458 p.), Allegato C (Piano neve della Prefettura di Lecce, 46 p., piano sovracomunale: fuori perimetro e non usato per nessun codice) e Relazione generale 2023 (911 p.). Piano precedente al decreto del 2025, che non cita. I tipi di disabilita' (motoria, sensoriale udito/vista, cognitiva) compaiono solo nelle istruzioni per soccorrere un disabile (cap. 16.11, p.894-896): consigli al cittadino e ai soccorritori generici, non misure del Comune (§7.4), perche' tipo_* = 1 (gruppo nominato senza misura). Anche i formati: il cap. 16.11 invita a 'installare segnali di allarme acustici, ottici, meccanici, tattili' e a 'usare segnali semplici o simboli' (p.894-896) ma e' a carico delle famiglie, quindi fmt_segnale_sonoro e fmt_pittogrammi restano assenti. Reperto: archivio nominativo dei dializzati e censimento della popolazione con dati di contatto (p.154, 847), non conforme al §2.2; nessun elenco nominativo presente nel corpus. Lessico datato: 'diversamente abili' (p.60, 74, 847), 'portatori di handicap' (p.155, 582). 'Pittogrammi' sono quelli ADR (7.2). misure_rinviate = no. TEMPLATE: le tabelle delle funzioni (Sanita' e assistenza sociale, Volontariato, Stampa) e il cap. 'Dare assistenza alle persone disabili' sono testualmente identici a quelli del piano di Taranto (stesso redattore): testo_da_template = si per quei passi, e i codici che ne dipendono (ob_applicabilita_misure, req_piano_comunicazione, tipi) vanno letti come scelta del redattore e non del Comune (F2).",
-  "comune": "Lecce",
-  "codificatore": "Sonnet, ricodifica v0.4, lotto 3",
-  "data_codifica": "2026-10-30",
-  "codebook_versione": "0.4"
+  "ostacoli_tecnici": "Allegato A (458 p., schede tecniche DGR Puglia 1414/2019) in tabelle dense: estrazione senza struttura delle celle, i campi n.disabili non sono misurabili (coordinate e telefoni confondono il conteggio). L'Allegato C (Piano neve della Prefettura) e' un atto sovracomunale e non e' stato usato. Il PEE dell'impianto Team Italia riportato nella Relazione e' fuori perimetro e non e' stato usato.",
+  "note": "Piano di marzo 2023, anteriore di due anni al decreto, con un capitolo 16.11 'Dare assistenza alle persone disabili' in coda (pp.894-897). Le misure operative a registro indicativo stanno nelle tabelle di funzione per rischio (idraulico p.533, neve p.595, incendio p.645, sismico p.726); i capitoli di indirizzo ('dovra'') sono la parte sui dati e sulla comunicazione multilingua (p.847). misure_generiche_su_requisiti=6: coordinamento (COC e funzioni), censimento_risorse (aree, mezzi, ditte), informazione_sul_piano, piano_comunicazione, formazione_esercitazioni, valutazione_necessita (assistenza sanitaria nelle aree di attesa). Orientamento prevalente: assistenziale (persone da 'mettere in sicurezza', volontari presso le abitazioni) con tratto autoprotettivo nel cap. 16.11; nessuna componente partecipativa (nessuna associazione di rappresentanza). Lessico: 'diversamente abili' (p.60), 'portatori di handicap' (pp.154-155), 'infermi', 'invalide'. Avvertenze applicate: 'accessibilita'' = nome della funzione del COC e viabilita' (§7.3-bis), 'pittogrammi' = ADR (§7.2), n.disabili = campo di scheda non misurabile. Non usati: aree di evacuazione, PEE Seveso.",
+  "data_codifica": "2026-10-31"
 }

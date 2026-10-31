@@ -1,160 +1,102 @@
 {
  "comune": "Campobasso",
- "codificatore": "Sonnet, ricodifica v0.4, lotto 1",
- "data_codifica": "2026-10-30",
- "codebook_versione": "0.4",
+ "codificatore": "Sonnet, ricodifica v0.6, lotto A",
+ "data_codifica": "2026-10-31",
+ "codebook_versione": "0.6",
+ "fase2_eleggibile": "no_parziale",
+ "fonte_contenuto": null,
  "obiettivi": {
   "ob_accessibilita_informazioni": {
-   "codice": 1,
-   "motivo": "Due oggetti (6.6a): accessibilita' dei contenuti del piano = 0 (nessun riscontro; il PDF non e' taggato, senza lingua dichiarata, e il testo non prevede alcun formato accessibile); informazione alla popolazione = misura generica (allertamento via radio/TV, norme di comportamento) che non nomina le persone con specifiche necessita' (Test A). Un oggetto 0 e l'altro >= 1 -> 1.",
-   "citazioni": [
-    {
-     "pagina": 129,
-     "testo": "Se il Servizio Comunale di Protezione Civile deciderà di attivare le operazioni di allertamento mediante comunicati radio e TV, dovrà seguire protocolli ben precisi."
-    }
-   ]
+   "codice": "nr",
+   "motivo": "nr: nessun piano vigente nel corpus. Il solo documento acquisito era un piano dell'era L. 225/1992 (zero citazioni del D.Lgs 1/2018, 13 della 225/1992, nessun anno dal 2018 in poi), spostato in piani/_superati/ perche' non e' il piano vigente; il piano attestato dal Comune e' del 26/01/2026 e non lo abbiamo. Non codificato sul contenuto del piano superato (R11: un limite del nostro corpus non e' un deficit del comune).",
+   "citazioni": []
   },
   "ob_applicabilita_misure": {
-   "codice": 1,
-   "motivo": "Il gruppo e' nominato come destinatario con un ufficio (Settore Politiche Sociali, Ufficio Assistenza) e c'e' un embrione di catena (schede degli infermi/anziani -> elenchi al 118 -> ricovero), ma Test D non e' chiaramente passato: l'elenco dei compiti e' all'infinito ('Aggiornare', 'Comunicare', 'Stimare'), ne' indicativo presente ne' futuro datato, e la sezione B.2 e' deontica ('deve essere dato', 'Dovranno essere attuati piani particolareggiati', rinvio di contenuto: F1). Test C: righe di tabella di funzione. R9 -> 1.",
-   "citazioni": [
-    {
-     "pagina": 172,
-     "testo": "Le misure di salvaguardia alla popolazione per gli eventi prevedibili sono finalizzate all’allontanamento della popolazione dalla zona di pericolo; particolare riguardo deve essere dato alle persone con ridotta autonomia (anziani, disabili, bambini). Dovranno essere attuati piani particolareggiati p"
-    },
-    {
-     "pagina": 185,
-     "testo": "Aggiornare a scadenza programmata le schede degli infermi e anziani da evacuare . Comunicare al servizio 118 elenchi e schede delle persone allettate o in difficoltà da ricoverare presso gli ospedali o i centri protetti. Stimare e comunicare agli organi preposti il numero delle persone da accogliere"
-    }
-   ]
+   "codice": "nr",
+   "motivo": "nr: nessun piano vigente nel corpus. Il solo documento acquisito era un piano dell'era L. 225/1992 (zero citazioni del D.Lgs 1/2018, 13 della 225/1992, nessun anno dal 2018 in poi), spostato in piani/_superati/ perche' non e' il piano vigente; il piano attestato dal Comune e' del 26/01/2026 e non lo abbiamo. Non codificato sul contenuto del piano superato (R11: un limite del nostro corpus non e' un deficit del comune).",
+   "citazioni": []
   },
   "ob_sistemazione_alloggiativa": {
-   "codice": 1,
-   "motivo": "Il piano prevede la stima delle persone da accogliere e il ricovero di persone allettate/in difficolta' 'presso gli ospedali o i centri protetti' (Funzione 2) ma come righe in infinito di una tabella di funzione (Test C, D), senza alloggi privi di barriere ne' caratteristiche di accessibilita'; la Funzione 9 e' generica (patrimonio abitativo, alberghi, campeggi).",
-   "citazioni": [
-    {
-     "pagina": 185,
-     "testo": "Aggiornare a scadenza programmata le schede degli infermi e anziani da evacuare . Comunicare al servizio 118 elenchi e schede delle persone allettate o in difficoltà da ricoverare presso gli ospedali o i centri protetti. Stimare e comunicare agli organi preposti il numero delle persone da accogliere"
-    },
-    {
-     "pagina": 198,
-     "testo": "Il funzionario dovrà fornire un quadro delle disponibilità di alloggiamento e di alogare con le autorità preposte alla emanazione degli atti necessari per la messa a disposizione degli immobili e delle aree."
-    }
-   ]
+   "codice": "nr",
+   "motivo": "nr: nessun piano vigente nel corpus. Il solo documento acquisito era un piano dell'era L. 225/1992 (zero citazioni del D.Lgs 1/2018, 13 della 225/1992, nessun anno dal 2018 in poi), spostato in piani/_superati/ perche' non e' il piano vigente; il piano attestato dal Comune e' del 26/01/2026 e non lo abbiamo. Non codificato sul contenuto del piano superato (R11: un limite del nostro corpus non e' un deficit del comune).",
+   "citazioni": []
   },
   "ob_continuita_terapeutica": {
-   "codice": 1,
-   "motivo": "Il piano nomina gruppi con terapie continuative ('psichiatrici, asmatici, diabetici e cardiopatici') ma il contenuto e' rinviato: 'occorre individuare una procedura di emergenza' e 'il Piano di Protezione Civile della Azienda regolamenta a parte' (F1, Test C: nessuna procedura; Test D: deontico). Soggetto: farmacie precettate, non un ufficio.",
-   "citazioni": [
-    {
-     "pagina": 96,
-     "testo": "Particolarmente per psichiatrici, asmatici, diabetici e cardiopatici, occorre individuare una procedura di emergenza per la consegna rapida da parte delle farmacie precettate dei farmaci richiesti senza la consueta procedura."
-    }
-   ]
+   "codice": "nr",
+   "motivo": "nr: nessun piano vigente nel corpus. Il solo documento acquisito era un piano dell'era L. 225/1992 (zero citazioni del D.Lgs 1/2018, 13 della 225/1992, nessun anno dal 2018 in poi), spostato in piani/_superati/ perche' non e' il piano vigente; il piano attestato dal Comune e' del 26/01/2026 e non lo abbiamo. Non codificato sul contenuto del piano superato (R11: un limite del nostro corpus non e' un deficit del comune).",
+   "citazioni": []
   }
  },
  "requisiti": {
   "req_coordinamento": {
-   "codice": 1,
-   "motivo": "Nessun coordinamento locale del 2.1.2. La Funzione 2 'Sanita', assistenza sociale e veterinaria' del COC (metodo Augustus, referente del Settore Servizi alla persona) ha un compito pertinente sulle persone allettate/in difficolta': 6.6d -> 1. Nessuna componente nominata come membro di un coordinamento (Test C: massimo 1). 'Enti e soggetti coinvolti' della Funzione 2: Ufficio assistenza sociale, Gruppo comunale volontari, medici di base, 118, ASL, CRI, volontariato socio-sanitario (4 delle 5 componenti, ma come soggetti coinvolti nella funzione e non come membri del coordinamento).",
-   "citazioni": [
-    {
-     "pagina": 185,
-     "testo": "SETTORE POLITICHE SOCIALI (Ufficio di riferimento UFFICIO ASSISTENZA) ATTIVITA' ORDINARIE E D'EMERGENZA - Mantenere e coordinare tutti i rapporti fra le varie componenti che operano nel settore sanitario . Aggiornare le liste delle persone allettate o in difficoltà con le informazioni fornite dai me"
-    }
-   ]
+   "codice": "nr",
+   "motivo": "nr: nessun piano vigente nel corpus. Il solo documento acquisito era un piano dell'era L. 225/1992 (zero citazioni del D.Lgs 1/2018, 13 della 225/1992, nessun anno dal 2018 in poi), spostato in piani/_superati/ perche' non e' il piano vigente; il piano attestato dal Comune e' del 26/01/2026 e non lo abbiamo. Non codificato sul contenuto del piano superato (R11: un limite del nostro corpus non e' un deficit del comune).",
+   "citazioni": []
   },
   "req_reti_supporto": {
-   "codice": 0,
-   "motivo": "Nessuna rete di supporto per la verifica delle condizioni e delle prime necessita'; 'prossimita'' ha solo senso geografico/viario (p. 169-170, par. 7.2). Il piano elenca le associazioni di volontariato dei disabili (p. 70) come allegato, che e' un elenco di enti e non una rete costituita. Sonda esaustiva sul termine (reti di supporto, prossimita', quartiere, vicinato).",
+   "codice": "nr",
+   "motivo": "nr: nessun piano vigente nel corpus. Il solo documento acquisito era un piano dell'era L. 225/1992 (zero citazioni del D.Lgs 1/2018, 13 della 225/1992, nessun anno dal 2018 in poi), spostato in piani/_superati/ perche' non e' il piano vigente; il piano attestato dal Comune e' del 26/01/2026 e non lo abbiamo. Non codificato sul contenuto del piano superato (R11: un limite del nostro corpus non e' un deficit del comune).",
    "citazioni": []
   },
   "req_dati": {
-   "codice": 1,
-   "motivo": "L'unico meccanismo e' un insieme di elenchi/schede nominativi gia' in fase ordinaria ('liste delle persone allettate o in difficolta'', 'schede degli infermi e anziani da evacuare'): trattamento nominativo in pianificazione, non conforme al 2.2, che non concorre (6.6c) -> 1. Nessun dato aggregato sulla disabilita' ne' auto segnalazione (la tabella per eta' di p. 69 riguarda gli ultrasettantenni, non le specifiche necessita'). REPERTO: elenchi nominativi in pianificazione.",
-   "citazioni": [
-    {
-     "pagina": 185,
-     "testo": "SETTORE POLITICHE SOCIALI (Ufficio di riferimento UFFICIO ASSISTENZA) ATTIVITA' ORDINARIE E D'EMERGENZA - Mantenere e coordinare tutti i rapporti fra le varie componenti che operano nel settore sanitario . Aggiornare le liste delle persone allettate o in difficoltà con le informazioni fornite dai me"
-    },
-    {
-     "pagina": 185,
-     "testo": "Predisporre la procedura per la richiesta ai medici di base dell' elenco degli ammalati acuti in caso di evacuazione."
-    }
-   ]
+   "codice": "nr",
+   "motivo": "nr: nessun piano vigente nel corpus. Il solo documento acquisito era un piano dell'era L. 225/1992 (zero citazioni del D.Lgs 1/2018, 13 della 225/1992, nessun anno dal 2018 in poi), spostato in piani/_superati/ perche' non e' il piano vigente; il piano attestato dal Comune e' del 26/01/2026 e non lo abbiamo. Non codificato sul contenuto del piano superato (R11: un limite del nostro corpus non e' un deficit del comune).",
+   "citazioni": []
   },
   "req_censimento_risorse": {
-   "codice": 1,
-   "motivo": "Inventari che non sono la ricognizione prescritta (squalificante 6.3): tabella degli automezzi comunali con due autobus 'x disabili' e due mezzi 'SERV. DISABILI' (senza capacita' ne' personale addetto), elenco di case di riposo e strutture sanitarie fra gli edifici, ricettivita' alberghiera e campeggi da 'conoscere' (Funzione 9). Nulla sulle strutture sociosanitarie a elevata intensita' ne' su alloggi privi di barriere.",
-   "citazioni": [
-    {
-     "pagina": 98,
-     "testo": "BREDAMENARINIBUS M230/1 MU MEDIO x disabili BE 169 MF"
-    },
-    {
-     "pagina": 117,
-     "testo": "57 AUTOBUS IVECO 59E12 CACC. THESI BN915LS 62 Q.li 2800,00 G SERV. DISABILI"
-    },
-    {
-     "pagina": 198,
-     "testo": "Il funzionario dovrà fornire un quadro delle disponibilità di alloggiamento"
-    }
-   ]
+   "codice": "nr",
+   "motivo": "nr: nessun piano vigente nel corpus. Il solo documento acquisito era un piano dell'era L. 225/1992 (zero citazioni del D.Lgs 1/2018, 13 della 225/1992, nessun anno dal 2018 in poi), spostato in piani/_superati/ perche' non e' il piano vigente; il piano attestato dal Comune e' del 26/01/2026 e non lo abbiamo. Non codificato sul contenuto del piano superato (R11: un limite del nostro corpus non e' un deficit del comune).",
+   "citazioni": []
   },
   "req_informazione_sul_piano": {
-   "codice": 0,
-   "motivo": "Nessuna previsione di diffusione del piano alla popolazione ne' di accessibilita' della sua pubblicazione. Le uniche tracce sono consigli al cittadino ('Conoscere il piano di evacuazione comunale', norme di comportamento) e la definizione di 'attivita' addestrativa' nel glossario (p. 7), che non sono misure del comune. Sonda esaustiva sui termini (sito web, divulgazione, opuscolo, campagna informativa, pubblicazione).",
+   "codice": "nr",
+   "motivo": "nr: nessun piano vigente nel corpus. Il solo documento acquisito era un piano dell'era L. 225/1992 (zero citazioni del D.Lgs 1/2018, 13 della 225/1992, nessun anno dal 2018 in poi), spostato in piani/_superati/ perche' non e' il piano vigente; il piano attestato dal Comune e' del 26/01/2026 e non lo abbiamo. Non codificato sul contenuto del piano superato (R11: un limite del nostro corpus non e' un deficit del comune).",
    "citazioni": []
   },
   "req_piano_comunicazione": {
-   "codice": 1,
-   "motivo": "Paragrafo di comunicazione generica (allertamento con sirene e protocolli radio-TV, p. 128-129) senza nulla per le persone con specifiche necessita' (6.6f -> 1 per il Test A); 'dovra' seguire protocolli' e' deontico (Test D); nessun documento dedicato.",
-   "citazioni": [
-    {
-     "pagina": 129,
-     "testo": "Se il Servizio Comunale di Protezione Civile deciderà di attivare le operazioni di allertamento mediante comunicati radio e TV, dovrà seguire protocolli ben precisi."
-    }
-   ]
+   "codice": "nr",
+   "motivo": "nr: nessun piano vigente nel corpus. Il solo documento acquisito era un piano dell'era L. 225/1992 (zero citazioni del D.Lgs 1/2018, 13 della 225/1992, nessun anno dal 2018 in poi), spostato in piani/_superati/ perche' non e' il piano vigente; il piano attestato dal Comune e' del 26/01/2026 e non lo abbiamo. Non codificato sul contenuto del piano superato (R11: un limite del nostro corpus non e' un deficit del comune).",
+   "citazioni": []
   },
   "req_formazione_esercitazioni": {
-   "codice": 1,
-   "motivo": "Esercitazioni previste in generale (anche con la popolazione) ma nessuna formazione sui temi della disabilita' ne' esercitazione con persone con disabilita' (Test A); registro deontico/futuro senza termine ('sara' fondamentale organizzare le esercitazioni', 'devono essere svolte periodicamente') (Test D).",
-   "citazioni": [
-    {
-     "pagina": 174,
-     "testo": "esercitazioni congiunte tra le strutture operative e la popolazione interessata all’evento atteso (la popolazione deve conoscere e provare attraverso le esercitazioni tutte le azioni da compiere in caso di calamità)"
-    }
-   ]
+   "codice": "nr",
+   "motivo": "nr: nessun piano vigente nel corpus. Il solo documento acquisito era un piano dell'era L. 225/1992 (zero citazioni del D.Lgs 1/2018, 13 della 225/1992, nessun anno dal 2018 in poi), spostato in piani/_superati/ perche' non e' il piano vigente; il piano attestato dal Comune e' del 26/01/2026 e non lo abbiamo. Non codificato sul contenuto del piano superato (R11: un limite del nostro corpus non e' un deficit del comune).",
+   "citazioni": []
   },
   "req_valutazione_necessita": {
-   "codice": 0,
-   "motivo": "Nessun presidio sociosanitario nelle aree di emergenza per la valutazione delle priorita': i Posti Medici Avanzati compaiono solo nel file del piano provinciale (non usato), 'presidio' e' presidio territoriale/di viabilita' e 'assistenti sociali' compare solo nel nome di un ordine professionale; SVEI assente. Sonda esaustiva.",
+   "codice": "nr",
+   "motivo": "nr: nessun piano vigente nel corpus. Il solo documento acquisito era un piano dell'era L. 225/1992 (zero citazioni del D.Lgs 1/2018, 13 della 225/1992, nessun anno dal 2018 in poi), spostato in piani/_superati/ perche' non e' il piano vigente; il piano attestato dal Comune e' del 26/01/2026 e non lo abbiamo. Non codificato sul contenuto del piano superato (R11: un limite del nostro corpus non e' un deficit del comune).",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": "nr",
+   "motivo": "nr: nessun piano vigente nel corpus. Il solo documento acquisito era un piano dell'era L. 225/1992 (zero citazioni del D.Lgs 1/2018, 13 della 225/1992, nessun anno dal 2018 in poi), spostato in piani/_superati/ perche' non e' il piano vigente; il piano attestato dal Comune e' del 26/01/2026 e non lo abbiamo. Non codificato sul contenuto del piano superato (R11: un limite del nostro corpus non e' un deficit del comune).",
    "citazioni": []
   }
  },
- "componenti_decreto_nominate": 0,
+ "componenti_decreto_nominate": "nr",
+ "misure_generiche_su_requisiti": "nr",
  "formati": {
-  "fmt_lis": "assente",
-  "fmt_sottotitoli": "assente",
-  "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente",
-  "fmt_braille": "assente",
-  "fmt_lingua_straniera": "assente",
-  "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente"
+  "fmt_lis": "nr",
+  "fmt_sottotitoli": "nr",
+  "fmt_caa": "nr",
+  "fmt_easy_to_read": "nr",
+  "fmt_braille": "nr",
+  "fmt_lingua_straniera": "nr",
+  "fmt_pittogrammi": "nr",
+  "fmt_segnale_sonoro": "nr"
  },
  "tipi_disabilita": {
-  "tipo_motoria": 1,
-  "tipo_uditiva": 0,
-  "tipo_visiva": 0,
-  "tipo_intellettiva": 1,
-  "tipo_sanitaria": 1
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
  },
- "confidenza": "media",
+ "confidenza": "alta",
  "da_riaprire": [
-  "ob_applicabilita_misure",
-  "req_censimento_risorse"
+  "tutti i campi: da codificare quando si acquisisce il piano del 26/01/2026"
  ],
- "ostacoli_tecnici": "nessuno",
- "note": "Il corpus ha due file: il piano comunale (210 pagine, impianto Augustus con funzioni nominate con disposizione del Direttore Generale del 6.12.2005) e un piano PROVINCIALE 'tipo speditivo 2021' (27 pagine) usato solo come controllo: tutte le citazioni vengono dal file comunale. Il piano comunale e' un PDF con testo estratto di qualita' mediocre (spazi spuri), nessuna misura recepisce il decreto del 2025. Il gruppo e' nominato in forma generica ('persone con ridotta autonomia (anziani, disabili, bambini)', 'allettati', 'infermi e anziani'); 'infermi' non e' nella lista dei termini datati ma lo e' di fatto. componenti_decreto_nominate=0: non esiste un coordinamento locale; i soggetti elencati per la Funzione 2 (vedi motivo di req_coordinamento) non sono membri di un coordinamento (quesito aperto sul modo di contare le componenti in assenza dell'organismo). tipo_visiva=0 e tipo_uditiva=0: l'unica occorrenza e' la denominazione di un'associazione (A.N.P.V.I.) in un elenco di enti (7.3). tipo_motoria=1 (persone allettate + due autobus attrezzati), tipo_sanitaria=1 (diabetici, cardiopatici, asmatici, ammalati acuti con procedura da individuare), tipo_intellettiva=1 ('psichiatrici', stesso passo). Nessun formato accessibile: le sirene (p. 128) sono allarme generico e non un segnale sonoro per le persone cieche. Non e' stata aperta alcuna area di evacuazione con indirizzi. REPERTO: elenchi nominativi di persone allettate/infermi/anziani da evacuare aggiornati dall'Ufficio assistenza: non aperti, non citati."
+ "ostacoli_tecnici": "Piano vigente (26/01/2026) non acquisito; piani/Campobasso vuota, nessun dossier. Il documento in piani/_superati/ (era L. 225/1992) non e' stato aperto ne' usato per la codifica.",
+ "note": "Record di non codificabilita', non di assenza di contenuto. Campobasso deve restare fuori da ogni conteggio di zeri e dalla somma dei requisiti finche' il piano del 2026 non e' acquisito. La confidenza 'alta' si riferisce alla decisione di non codificare, non al contenuto del piano. Nei valori nr di componenti_decreto_nominate, misure_generiche_su_requisiti, formati e tipi_disabilita la stringa 'nr' sostituisce l'intero/enum: se il validatore richiede interi, il campo va trattato come mancante."
 }

@@ -1,142 +1,137 @@
 {
-  "comune": "Alessandria",
-  "codificatore": "Sonnet, ricodifica v0.4, lotto 2",
-  "data_codifica": "2026-10-30",
-  "codebook_versione": "0.4",
-  "obiettivi": {
-    "ob_accessibilita_informazioni": {
-      "codice": 0,
-      "motivo": "Letto: nessun formato accessibile del piano e nessuna informazione alla popolazione pensata per persone con specifiche necessita'. La Relazione (§6) prevede portale, Facebook, opuscoli e scuole per la popolazione in generale; le uniche citazioni di disabilita' nella Relazione sono il testo di legge ricopiato (§7.1 della blacklist), non misure del piano. Entrambi gli oggetti a 0.",
-      "citazioni": []
+ "comune": "Alessandria",
+ "codificatore": "Sonnet, ricodifica v0.6, lotto A",
+ "data_codifica": "2026-10-31",
+ "codebook_versione": "0.6",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 0,
+   "motivo": "Due oggetti (6.6a), entrambi a 0. Contenuti del piano: nessuna misura di accessibilita' del documento. Informazioni alla popolazione: la Relazione generale, par. 6 (p.106-108), prevede portale, pagina Facebook, opuscoli, numero di emergenza, telefonate automatiche, ma non nomina mai persone con disabilita' o altre persone con specifiche necessita' come destinatarie; nessun riscontro di LIS, sottotitoli, CAA, easy to read, braille. Entrambi gli oggetti a 0: l'obiettivo vale 0. Misura generica, non riferita a persone con specifiche necessita': vale 0 (6.1).",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato in una misura di allontanamento: nel Piano idraulico, p.42, alla fase arancione il Servizio Protezione Civile (se il Dirigente lo ritiene necessario) 'valuta la possibilita' di procedere all'evacuazione di zone a rischio e in via prioritaria e preventiva all'allontanamento di disabili eventualmente residenti'. Test C non passa: e' una valutazione di possibilita' in una riga, senza censimento, mezzi, soggetto che trasporta; 'eventualmente residenti' dichiara che il piano non sa se ce ne siano. In piu' il par. dell'art. 18 del Codice e' citato nella Relazione (p.17, 'persone in condizioni di fragilita' sociale e con disabilita''): citare la norma non e' recepirla (7.1). Il resto delle misure di tutela e' generico (0).",
+   "citazioni": [
+    {
+     "pagina": 42,
+     "testo": "valuta la possibilità di procedere all’ evacuazione di zone a rischio e in via prioritaria e preventiva all’allontanamento di disabili eventualmente residenti"
     },
-    "ob_applicabilita_misure": {
-      "codice": 1,
-      "motivo": "Test C e D: nella fase di preallarme del piano idraulico il Servizio Protezione civile «valuta la possibilita' di procedere all'evacuazione di zone a rischio e in via prioritaria e preventiva all'allontanamento di disabili eventualmente residenti»: il gruppo e' nominato come destinatario, ma il verbo e' una valutazione condizionata («se il Dirigente ne ravvisa la necessita'»), senza chi, con quali mezzi o in base a quale elenco (l'elenco esiste ma e' consultabile solo in emergenza). Il piano Tanaro prevede «avviso soggetti vulnerabili» (una riga in tabella).",
-      "citazioni": [
-        {
-          "pagina": 42,
-          "testo": "valuta la possibilità di procedere all’ evacuazione di zone a rischio e in via prioritaria e preventiva all’allontanamento di disabili eventualmente residenti;",
-          "file": "Alessandria_2022_02_DefinitivoPianoDiEmergenzaRischioIdraulicoIdro.pdf"
-        },
-        {
-          "pagina": 16,
-          "testo": "Sopralluogo fisico zone interessate con definizione dei provvedimenti necessari e avviso soggetti vulnerabili;",
-          "file": "Alessandria_2022_06_DefinitivoScheda03IdrografiaMinore.pdf"
-        }
-      ]
-    },
-    "ob_sistemazione_alloggiativa": {
-      "codice": 0,
-      "motivo": "Letto: la Funzione 2 prevede genericamente «attivazione di centri di accoglienza per gli scampati» e la Relazione censisce strutture ricettive (Scheda D); nessun passo nomina persone con specifiche necessita' come destinatarie di una sistemazione alloggiativa ne' alloggi privi di barriere.",
-      "citazioni": []
-    },
-    "ob_continuita_terapeutica": {
-      "codice": 0,
-      "motivo": "Letto: la Funzione 2 elenca «assistenza farmacologica» e «ricerca dei posti letto disponibili presso gli ospedali» come compiti generici di funzione; nessun passo riguarda persone dipendenti da farmaci, ossigeno, dialisi o apparecchiature elettromedicali.",
-      "citazioni": []
+    {
+     "pagina": 17,
+     "testo": "garantendo l’effettività delle funzioni da svolgere con particolare riguardo alle persone in condizioni di fragilità sociale e con disabilità"
     }
+   ]
   },
-  "requisiti": {
-    "req_coordinamento": {
-      "codice": 1,
-      "motivo": "Nessun coordinamento locale ex §2.1.2. Esiste la Funzione 2 Sanita', assistenza sociale e veterinaria (§6.6d) con compiti pertinenti («assistenza sociale domiciliare», «assistenza geriatrica») ma senza nominare persone con specifiche necessita' ne' composizione. Il «Coordinamento Comunale» citato e' del volontariato. Dubbio fra 0 e 1: i compiti sono pertinenti solo in senso lato. componenti_decreto_nominate=0.",
-      "citazioni": [
-        {
-          "pagina": 70,
-          "testo": "FUNZIONE 2 SANITÀ, ASSISTENZA SOCIALE E VETERINARIA Obiettivo: Coordinamento delle azioni di soccorso sanitario, socio-assistenziale, igienico-ambientale, veterinario, medico legale e farmacologico finalizzate alla salvaguardia della salute della collettività.",
-          "file": "Alessandria_2022_07_PianoComunale2022RelazioneTecnicaGenerale.pdf"
-        }
-      ]
+  "ob_sistemazione_alloggiativa": {
+   "codice": 0,
+   "motivo": "I centri di assistenza della popolazione (strutture alberghiere, scuole, case di riposo, 'tutte le altre infrastrutture che possono essere dotate di posti letto, servizi igienici e mensa', Relazione p.92; Piano idraulico p.23) sono elencati senza alcun riferimento a persone con specifiche necessita' ne' ad accessibilita' degli alloggi. Misura generica, non riferita a persone con specifiche necessita': vale 0 (6.1).",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 0,
+   "motivo": "La Funzione 2 elenca assistenza sociale domiciliare, geriatrica e pediatrica e la distribuzione di farmaci e presidi 'per le popolazioni colpite' (Relazione p.71): voci generiche, nessuna riferita a persone con patologie, apparecchiature elettromedicali, terapie o protocolli riabilitativi. Zero riscontri di elettromedicali, dialisi, ossigeno, continuita' assistenziale. Misura generica, non riferita a persone con specifiche necessita': vale 0 (6.1).",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "Esiste la Funzione 2 'Sanita', assistenza sociale e veterinaria' nell'Unita' di Crisi (Relazione p.66-70) con compiti che includono 'Assistenza sociale domiciliare', 'Assistenza geriatria', 'Assistenza pediatrica' (p.71): compito pertinente per anziani e minori (6.1-bis), quindi 1 e non 0 (6.6d). Non e' il coordinamento del 2.1.2: nessuna delle cinque componenti e' nominata come membro (l'ASL AL e' solo elencata fra le risorse, p.41), la Funzione 3 volontariato e' una funzione separata, e il piano non dice chi compone, chi convoca ne' in quale fase. Test C non passa. Componenti nominate: 1 (servizi sociali, tramite 'assistenza sociale').",
+   "citazioni": [
+    {
+     "pagina": 71,
+     "testo": "Assistenza sociale domiciliare - Assistenza geriatria - Assistenza pediatrica"
     },
-    "req_reti_supporto": {
-      "codice": 0,
-      "motivo": "Letto: nessuna rete di supporto ne' figure di prossimita' per persone con specifiche necessita'. «Rete» e' sempre rete tecnologica o idrica (§7.2).",
-      "citazioni": []
-    },
-    "req_dati": {
-      "codice": 1,
-      "motivo": "Il piano dichiara che esiste un elenco delle persone disabili residenti, consultato dalle Autorita' competenti solo in emergenza (reperto: elenco nominativo, esistenza registrata e contenuto non conservato). Manca l'informazione aggregata in pianificazione e l'autosegnalazione (§2.2); nessuno dice chi detiene, aggiorna o come usa l'elenco: gruppo nominato e dato che esiste, senza procedura (Test C).",
-      "citazioni": [
-        {
-          "pagina": 85,
-          "testo": "L’elenco delle persone disabili residenti nel territorio comunale viene consultato delle Autorità Competenti solo in condizioni di EMERGENZA.",
-          "file": "Alessandria_2022_07_PianoComunale2022RelazioneTecnicaGenerale.pdf"
-        }
-      ]
-    },
-    "req_censimento_risorse": {
-      "codice": 1,
-      "motivo": "Squalificante dell'inventario e del modulo (§6.3): la Relazione propone schede di censimento (B strutture sanitarie, D strutture ricettive, F case di riposo) di cui «e' bene disporre dati aggiornati»; sono schede-tipo della Provincia, in forma deontica, non una ricognizione di capacita' per elevata intensita' di sostegno ne' di alloggi accessibili.",
-      "citazioni": [
-        {
-          "pagina": 85,
-          "testo": "Le categorie di cui è bene disporre dati aggiornati sono: Scheda A Dati generali Scheda B Strutture sanitarie Scheda C Edifici pubblici Scheda D Strutture ricettive",
-          "file": "Alessandria_2022_07_PianoComunale2022RelazioneTecnicaGenerale.pdf"
-        }
-      ]
-    },
-    "req_informazione_sul_piano": {
-      "codice": 1,
-      "motivo": "Test A: §6.1-6.2 prevedono la «capillare divulgazione del Piano» tramite portale, Facebook, opuscoli, scuole e associazioni, ma senza nominare persone con specifiche necessita' ne' formati accessibili della pubblicazione.",
-      "citazioni": [
-        {
-          "pagina": 107,
-          "testo": "La struttura comunale di protezione civile ha previsto che l’informazione venga erogata attraverso: • portale istituzionale del comune • Pagina istituzionale Facebook del Comune di Alessandria;",
-          "file": "Alessandria_2022_07_PianoComunale2022RelazioneTecnicaGenerale.pdf"
-        }
-      ]
-    },
-    "req_piano_comunicazione": {
-      "codice": 1,
-      "motivo": "§6.6f e Test A: il §6.2.3 descrive la comunicazione in stato di crisi (a cura del servizio competente) senza nulla per persone con specifiche necessita'. Nessun documento di comunicazione dedicato nel corpus.",
-      "citazioni": [
-        {
-          "pagina": 108,
-          "testo": "6.2.3 La comunicazione in stato di crisi L'informazione alla popolazione su: • l’evoluzione della situazione in corso",
-          "file": "Alessandria_2022_07_PianoComunale2022RelazioneTecnicaGenerale.pdf"
-        }
-      ]
-    },
-    "req_formazione_esercitazioni": {
-      "codice": 1,
-      "motivo": "Test A e D: il §7 (Formazione ed esercitazioni) e' un capitolo generico («costituisce un elemento essenziale») che non nomina la disabilita' ne' prevede esercitazioni con persone con specifiche necessita'. Misura generica: al massimo 1.",
-      "citazioni": [
-        {
-          "pagina": 109,
-          "testo": "La formazione del personale facente parte del sistema di comando e controllo e della popolazione costituisce un elemento essenziale affinché l’azione di protezione civile risulti efficace.",
-          "file": "Alessandria_2022_07_PianoComunale2022RelazioneTecnicaGenerale.pdf"
-        }
-      ]
-    },
-    "req_valutazione_necessita": {
-      "codice": 0,
-      "motivo": "Letto: la Funzione 2 prevede PMA, trasporto protetto e «assistenza sanitaria di base» in modo generico, senza collocarli nelle aree di emergenza ne' prevedere assistenti sociali o infermieri ASL per la valutazione delle priorita'. Nessun presidio sociosanitario.",
-      "citazioni": []
+    {
+     "pagina": 70,
+     "testo": "FUNZIONE 2 SANITÀ, ASSISTENZA SOCIALE E VETERINARIA Obiettivo: Coordinamento delle azioni di soccorso sanitario, socio-assistenziale, igienico-ambientale, veterinario, medico legale e farmacologico"
     }
+   ]
   },
-  "componenti_decreto_nominate": 0,
-  "formati": {
-    "fmt_lis": "assente",
-    "fmt_sottotitoli": "assente",
-    "fmt_caa": "assente",
-    "fmt_easy_to_read": "assente",
-    "fmt_braille": "assente",
-    "fmt_lingua_straniera": "assente",
-    "fmt_pittogrammi": "assente",
-    "fmt_segnale_sonoro": "assente"
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Nessuna rete di supporto per persone con specifiche necessita': 'prossimita'' compare solo in senso geografico (5 su 5 pagine), la Funzione 3 volontariato coordina il volontariato in generale (Relazione p.72) senza riferirsi a persone con specifiche necessita' ne' ad ambiti di prossimita'. Nessun riscontro di 'rete di supporto' o 'reti di prossimita'.",
+   "citazioni": []
   },
-  "tipi_disabilita": {
-    "tipo_motoria": 0,
-    "tipo_uditiva": 0,
-    "tipo_visiva": 0,
-    "tipo_intellettiva": 0,
-    "tipo_sanitaria": 0
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Nota 10 della Relazione, p.85: 'L'elenco delle persone disabili residenti nel territorio comunale viene consultato dalle Autorita' Competenti solo in condizioni di EMERGENZA'. Gruppo nominato e dato esistente (la lista non e' nel corpus e non e' stata cercata), ma Test B non passa ('Autorita' Competenti' e' un nome collettivo) e Test C non passa (nessun passo ne' mezzo, nessuna distinzione aggregato/personale, nessuna auto segnalazione). Reperto: l'elenco e' nominativo e tenuto in pianificazione, anche se consultato solo in emergenza: l'unico meccanismo e' quindi quello non conforme al 2.2 (6.6c). La scheda dei dati demografici per classi di eta' (<10, 10-70, >70) e' un dato aggregato su minori e anziani ma e' una scheda demografica, non uno strumento di individuazione.",
+   "citazioni": [
+    {
+     "pagina": 85,
+     "testo": "L’elenco delle persone disabili residenti nel territorio comunale viene consultato delle Autorità Competenti solo in condizioni di EMERGENZA."
+    }
+   ]
   },
-  "confidenza": "media",
-  "da_riaprire": [
-    "req_coordinamento",
-    "ob_applicabilita_misure"
-  ],
-  "ostacoli_tecnici": "La Relazione tecnica generale e' del 2022; le 17 tavole cartografiche e le schede di corso d'acqua sono testo di mappa. Tre archivi (.zip) di allegati sono esclusi dal dossier come superati.",
-  "note": "Corpus ora 370 pagine (prima 331: tre archivi estratti erano invisibili), 24 file. Letti i tre piani di rischio (sismico, idraulico, industriale), le tre schede dei corsi d'acqua e la Relazione tecnica generale. Le tavole (F8-F24) sono legende cartografiche e non contengono procedure. Gli unici riferimenti a disabili sono 2 passi di procedura e una nota sull'elenco (registrato come esistente, non conservato); la Relazione ricopia l'art. 18 del Codice (garantire l'effettivita' delle funzioni per persone con fragilita' sociale e disabilita'), che non e' recepimento (§7.1). tipo_*: tutti 0 perche' «disabili» e «soggetti vulnerabili» non sono un tipo del §5.4-bis; il gruppo e' registrato in ob_applicabilita_misure e req_dati. Lessico: «disabili», «soggetti vulnerabili», «persone con limitata capacita' di mobilita'» (Seveso, metodo DPCM), «malati, anziani». Formati: nessuno."
+  "req_censimento_risorse": {
+   "codice": "nr",
+   "motivo": "La Relazione (p.41-42, p.85) rinvia le informazioni sulle strutture sanitarie, sulle strutture ricettive e sulle case di riposo/cura alle 'schede di censimento B, D, F', cioe' proprio a due delle tre categorie del 2.3 (strutture sociosanitarie, alloggi ricettivi): le schede sono 'informatizzate' e conservate 'in apposita area della rete comunale' (p.86) e non sono fra i file acquisiti (gli allegati scaricati sono tavole cartografiche, schede climatiche e demografiche). Per il 6.2 un documento nominato e non posseduto, il cui titolo copre il requisito, vale nr: codificare 0 attribuirebbe al comune un limite del nostro corpus (R11). L'elenco dei centri di assistenza (scuole, p.93) e' generico.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "La Relazione prevede la 'capillare divulgazione del Piano' attraverso scuola, associazioni, VVF, mass media, opuscoli, portale e pagina Facebook (p.106-107), ma non nomina persone con specifiche necessita' ne' accessibilita' della pubblicazione (nessun riscontro di accessibile/LIS/sottotitoli). Misura generica, non riferita a persone con specifiche necessita': vale 0 (6.1).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 0,
+   "motivo": "La comunicazione in stato di crisi (Relazione p.108: Servizio Stampa, portale, Facebook, numero dedicato, telefonate automatiche, mezzi con altoparlante) e' ben costruita ma non nomina mai persone con specifiche necessita': nessun SMS, LIS, easy to read. Non c'e' un documento di comunicazione dedicato nel corpus. Misura generica, non riferita a persone con specifiche necessita': vale 0 (6.1).",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 1,
+   "motivo": "La Relazione (p.109) tratta formazione ed esercitazioni in generale (0). Il gruppo e' nominato solo nel Piano rischio industriale, p.22, in registro di indirizzo: 'Eventuali luoghi di elevata concentrazione di persone vulnerabili dovrebbero essere presi in particolare considerazione per provvedimenti specifici, quali ... formazione e addestramento del personale responsabile' (persone vulnerabili: neonati, bambini, malati, anziani); lo stesso a p.21 ('sarebbe auspicabile'). Deontico, nessun soggetto ne' procedura; destinatari della formazione sono gli addetti, non il gruppo: 1 per nominazione (7.1).",
+   "citazioni": [
+    {
+     "pagina": 22,
+     "testo": "Eventuali luoghi di elevata concentrazione di persone vulnerabili dovrebbero essere presi in particolare considerazione per provvedimenti specifici, quali ad esempio le costruzioni di locali chiusi idonei al rifugio, formazione e addestramento del per sonale responsabile"
+    },
+    {
+     "pagina": 21,
+     "testo": "Per i punti particolarmente vul nerabili, sarebbe auspicabile prevedere azioni specifiche di formazione e di addestramento del personale responsabile."
+    }
+   ]
+  },
+  "req_valutazione_necessita": {
+   "codice": 0,
+   "motivo": "Nessun presidio sociosanitario nelle aree di emergenza per la valutazione delle priorita' (4 del decreto): la Funzione 2 prevede PMA, trasporto protetto, assistenza sanitaria di base (Relazione p.70), generici. Zero riscontri di SVEI; 'valutazione delle esigenze' compare solo come intestazione delle funzioni 3 e 4 (risorse). Misura generica, non riferita a persone con specifiche necessita': vale 0 (6.1).",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Zero riscontri per caregiver, badante, familiari, assistente personale. Nessuna previsione per chi assiste.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 1,
+ "misure_generiche_su_requisiti": 4,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 0,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 0
+ },
+ "confidenza": "media",
+ "da_riaprire": [
+  "req_censimento_risorse",
+  "ob_applicabilita_misure",
+  "req_coordinamento",
+  "req_dati"
+ ],
+ "ostacoli_tecnici": "Le 'schede di censimento' A-V del piano (sanitarie, ricettive, case di riposo, ecc.) sono nominate ma non fanno parte del corpus acquisito; 3 file sono zip estratti, esclusi dal dossier in quanto archivi.",
+ "note": "Corpus di 24 file e 370 pagine dal dossier rigenerato (difetto 45): Relazione tecnica generale (110 p.), tre piani di rischio (sismico 51, idraulico 44, industriale 46), tre schede idrauliche, e gli allegati estratti dagli zip (tavole cartografiche, schede dati climatici e demografici, due allegati industriali). Sonda: 166 pagine su 370; le altre sono per lo piu' cartografia. Ricerca mirata su disabil*, fragil*, non autosufficien*, handicap*, invalid*, specifiche necess*, soggetti/persone/popolazione vulnerabil*, assistit*, caregiver*, badant*, familiari, anzian*, minor*: il gruppo compare solo a p.17 (norma), p.42 (Piano idraulico), p.85 (nota 10), p.21-22 (Piano industriale) e in alcune legende cartografiche ('casa anziani'). Il piano e' del 2022 e non cita le Indicazioni 2025. ATTENZIONE R11: le 'schede di censimento' A-V (sanitarie, ricettive, case di riposo, scuole, volontariato, mezzi, aree...) sono nominate e rinviate come banca dati (Relazione p.85-86) e non sono nel corpus; req_censimento_risorse e' nr per questo. Anche gli zeri degli altri requisiti hanno questo limite dichiarato: nessun documento mancante e' nominato come portatore di quei requisiti (6.2, seconda riga), quindi sono zeri validi con confidenza media. Verificare l'accesso civico alle schede B, D, F. Falsi positivi scartati: 'casa anziani' e 'ospedale' nelle legende delle tavole; 'prossimita'' geografica; 'forma aggregata' (comuni in forma associata); 'banca dati' (GIS, risorse); 'vulnerabilita'' degli elementi urbani e delle fasce di danno; 'inglese' p.9 (termine tecnico); 'avviso soggetti vulnerabili' nella Scheda 03 p.16 (non e' chiaro se persone o strutture: non conta). misure_generiche_su_requisiti=4: coordinamento (Unita' di Crisi e 12 funzioni, p.66-68), informazione_sul_piano (par. 6, p.106-107), piano_comunicazione (p.108), formazione_esercitazioni (p.109). Non conto censimento_risorse, nr. Reperti: elenco nominativo delle persone disabili residenti esistente in pianificazione (nota 10, p.85), non letto. Lessico: 'disabili' (nessun lessico datato). Orientamento misure: nessuna_misura sul gruppo."
 }

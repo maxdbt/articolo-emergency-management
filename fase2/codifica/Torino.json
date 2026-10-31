@@ -1,56 +1,64 @@
 {
+  "comune": "Torino",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto C",
+  "codebook_versione": "0.6",
   "obiettivi": {
     "ob_accessibilita_informazioni": {
       "codice": 1,
-      "motivo": "Due oggetti (§6.6a). Il piano nomina i cittadini con disabilita' come destinatari dell'informazione ma al deontico ('devono essere adeguatamente informati', 'si dovra' riservare ... specifiche modalita' comunicative'), senza formato, canale, soggetto ne' termine: Test B, C, D non passano su entrambi gli oggetti. Nulla sull'accessibilita' del piano stesso. Gruppo nominato senza misura = 1.",
+      "motivo": "Due oggetti (§6.6a). Informazioni alla popolazione: il piano dichiara che le persone con disabilita' devono essere informate e che si dovranno definire modalita' comunicative specifiche, ma al deontico, senza soggetto ne' procedura (Test B e D non passati): 1. Contenuti del piano: nessuna misura sull'accessibilita' del documento (0). Un oggetto 0 e l'altro 1 vale 1. L'Allegato 8 'Misure di autoprotezione per la cittadinanza', che il piano dice contenere indicazioni per assistere le diverse forme di disabilita', non e' nel corpus.",
       "citazioni": [
         {
           "pagina": 42,
-          "testo": "i cittadini con disabilità devono essere adeguatamente informati sui rischi a cui sono esposti, sui comportamenti da adottare e su ll’organizzazione dei soccorsi",
-          "file": "01_"
+          "testo": "Pertanto i cittadini con disabilità devono essere adeguatamente informati sui rischi a cui sono esposti, sui comportamenti da adottare e su ll’organizzazione dei soccorsi.",
+          "file": "Torino_2021_01_02TORINOPCPC2020Relazione"
         },
         {
           "pagina": 263,
-          "testo": "Pertanto, si dovrà riservare anche particolare attenzione alla componente più fragile, definendo specifiche modalità comunicative a tutela dei loro bisogni speciali e idonee strategie di informazione.",
-          "file": "01_"
+          "testo": "si dovrà riservare anche particolare attenzione alla componente più fragile, definendo specifiche modalità comunicative a tutela dei loro bisogni speciali e idonee strategie di informazione.",
+          "file": "Torino_2021_01_02TORINOPCPC2020Relazione"
         }
       ]
     },
     "ob_applicabilita_misure": {
       "codice": 2,
-      "motivo": "Nel Manuale operativo (Allegato 6) la Funzione F2 individua, con la F10, le persone fragili (allettate, disabili, anziane, non autosufficienti) da evacuare e ne predispone trasporto e assistenza con la F3 Volontariato; la stessa funzione richiede i volontari per il trasporto e l'assistenza a chi e' in abitazione con apparecchiature elettromedicali o disabile. Soggetti individuati (funzioni di supporto), passi collegati, indicativo presente, gruppo nello stesso passo: passa i quattro test. Non 3.",
+      "motivo": "Il Manuale operativo (Allegato 6) attribuisce alla funzione Sanita'/Assistenza sociale, con la F10 e il Volontariato, l'individuazione delle persone fragili (allettate, disabili, anziani) o non autosufficienti da evacuare e la predisposizione del loro trasporto e assistenza: gruppo nominato, soggetto (funzioni con responsabile), catena di passi (individua -> trasporto -> assistenza con F3), indicativo presente. Non 3: nessun termine, risorsa dedicata o indicatore.",
       "citazioni": [
         {
           "pagina": 45,
-          "testo": "Individua, in collaborazione con la Funzione F10 (A ssistenza alla popolazione), le persone fragili (persone allettate, disabili, anziani, etc..) o com unque non autosufficienti da evacuare",
-          "file": "04_"
-        },
-        {
-          "pagina": 24,
-          "testo": "Contatta le strutture sanitarie individuate in fase di pianificazione, ne verifica la disponibilità e mantiene una comunicazione costante",
-          "file": "04_"
+          "testo": "Individua, in collaborazione con la Funzione F10 (A ssistenza alla popolazione), le persone fragili (persone allettate, disabili, anziani, etc..) o com unque non autosufficienti da evacuare, predisponend one e coordinandon e il trasporto e l’assistenza",
+          "file": "Torino_2021_04_TORINOPCPC2020Allegato06"
         }
       ]
     },
     "ob_sistemazione_alloggiativa": {
-      "codice": 1,
-      "motivo": "Test C: l'unico aggancio e' la verifica dell'idoneita' delle zone ospitanti 'in collaborazione con il Disability Manager', una riga di tabella di funzione (Allegato 3), senza procedura, e il contatto con strutture sanitarie della F2 senza destinazione specifica per le persone con specifiche necessita'. Gruppo nominato, misura non operativa.",
+      "codice": 2,
+      "motivo": "Catena di righe fra funzioni (§6.3, Test C): la F2 individua le persone fragili da evacuare e ne predispone trasporto e assistenza, la F10 predispone i centri di accoglienza per le persone non autosufficienti. Gruppo nominato, soggetti con responsabile, indicativo. Non e' pero' un censimento di alloggi senza barriere (vedi req_censimento_risorse) e la riga della F10 e' di una riga sola: in da_riaprire fra 1 e 2.",
       "citazioni": [
         {
-          "pagina": 15,
-          "testo": "anche in collaborazione con il Disability Manager della Città",
-          "file": "03_"
+          "pagina": 62,
+          "testo": "F10 ● Individua e provvede all’assistenza di eventuali persone in difficoltà; ● Predispone i centri di accoglienza per situazioni di disagio (persone non autosufficienti).",
+          "file": "Torino_2021_04_TORINOPCPC2020Allegato06"
+        },
+        {
+          "pagina": 93,
+          "testo": "Predispone e coordina il trasporto e l’assistenza, anche con la collaborazione della Funzione F3 (Volontariato), alle persone fragili (persone allet tate, disabil i, anziani, etc..) o comunque non autosufficienti evacuate e/o da evacuare;",
+          "file": "Torino_2021_04_TORINOPCPC2020Allegato06"
         }
       ]
     },
     "ob_continuita_terapeutica": {
       "codice": 1,
-      "motivo": "Le persone in terapia domiciliare con apparecchiature elettromedicali sono nominate (F2, e nel black-out come 'abitazioni di persone deboli allettate o in terapia domiciliare') e hanno trasporto/assistenza di volontari, ma nessun protocollo di continuita' o ripristino terapeutico, nessun soggetto sanitario con procedura (Test C).",
+      "motivo": "Il gruppo e' nominato in modo specifico (pazienti in terapia domiciliare con apparecchiature elettromedicali; abitazioni di persone allettate collegate ad apparecchiature) e la F2 richiede volontari per trasporto e assistenza, ma non c'e' una misura di continuita' della terapia o della fornitura: nel rischio idropotabile/interruzione il testo e' al futuro deontico ('occorrera' individuare... stabilendo un livello di priorita''), Test D non passato.",
       "citazioni": [
         {
           "pagina": 24,
-          "testo": "nelle abitazioni in cui vi sono malati gravi (in particolare quei pazienti in terapia domiciliare che necessitano di apparecchiature elettromedicali) o disabili",
-          "file": "04_"
+          "testo": "Richiede l’impiego delle associazioni di volontariato per il trasporto ed as sistenza alla popolazione presenti nelle strutture sanitarie e nelle abitazioni in cui vi sono malati gravi (in particolare quei pazienti in terapia domiciliare che necessitano di apparecchiature elettromedicali) o disabili",
+          "file": "Torino_2021_04_TORINOPCPC2020Allegato06"
+        },
+        {
+          "pagina": 59,
+          "testo": "occorrerà pertanto i ndividuare gli edifici che hanno una maggiore necessità di ripristino della fornitura, stabilendo un livello di priorità di intervento",
+          "file": "Torino_2021_04_TORINOPCPC2020Allegato06"
         }
       ]
     }
@@ -58,87 +66,109 @@
   "requisiti": {
     "req_coordinamento": {
       "codice": 1,
-      "motivo": "Test B passa (il Disability Manager e' un ruolo individuato) ma Test C e D no: 'potra' svolgere un'azione di supporto e coordinamento', nessuna composizione, nessuna delle cinque componenti del §2.1.2 come membro, nessun coordinamento locale costituito (§6.6d: massimo 1).",
+      "motivo": "Test C non passato: il Disability Manager e' un ruolo individuato, ma 'potra' svolgere' un'azione di supporto e coordinamento (Test B e D), e il piano non dice chi compone un coordinamento, chi lo convoca, in quale fase. La F2 'Sanita' umana, veterinaria e assistenza sociale' e' la funzione ordinaria, con un compito pertinente (censimento delle persone con disabilita'). Le associazioni di persone con disabilita' sono nominate come coinvolgimento 'particolarmente utile', non come membri.",
       "citazioni": [
         {
           "pagina": 42,
-          "testo": "un ruolo strategico all’interno del piano spetta al Disability Manager, che potrà svolgere un'azione di supporto e coordinamento con tutti i soggetti a vario titolo coinvolti",
-          "file": "01_"
+          "testo": "un ruolo strategico all’interno del piano spetta al Disability Manager, che potrà svolgere un'azione di supporto e coordinamento con tutti i soggetti a vario titolo coinvolti ed enti presenti sul territorio cittadino",
+          "file": "Torino_2021_01_02TORINOPCPC2020Relazione"
+        },
+        {
+          "pagina": 5,
+          "testo": "Censimento delle persone con disabilità reside nti nel territorio comunale",
+          "file": "Torino_2021_03_TORINOPCPC2020Allegato03"
         }
       ]
     },
     "req_reti_supporto": {
-      "codice": 0,
-      "motivo": "Piano letto: nessuna rete di supporto per persone con specifiche necessita' (le 38 occorrenze di 'prossimita'' sono geografiche; 'ambito vicinale' a p.36 descrive la solitudine degli anziani, non una rete). L'unico aggancio e' il possibile 'coinvolgimento delle principali Associazioni di persone con disabilita'' (p.42), senza soggetto ne' procedura: non e' una rete.",
-      "citazioni": []
+      "codice": 1,
+      "motivo": "Nessuna rete di supporto nel senso del §2.1.3. L'unico elemento e' la dichiarazione di un servizio esistente, la 'sentinella' del Servizio Aiuto Anziani con call-center per anziani privi di rete familiare e di vicinato, che il piano afferma 'prosegue' senza che ne esista prova nel corpus (§6.5: dichiarazione che qualcosa esiste gia' = 1). Il gruppo e' nominato (anziani), la misura non e' una rete di quartiere.",
+      "citazioni": [
+        {
+          "pagina": 251,
+          "testo": "prosegue come nel resto dell’anno, l’attività di “sentinell a” del Servizio Aiuto Anziani, attraverso attivazione del call -center rivolto a persone residenti anziane prive di rete familiare e di vicinato",
+          "file": "Torino_2021_01_02TORINOPCPC2020Relazione"
+        }
+      ]
     },
     "req_dati": {
       "codice": 1,
-      "motivo": "§6.6c: l'unico meccanismo e' una mappatura volontaria dei cittadini con disabilita' (elenco nominativo, da custodire presso la F2), al futuro/deontico ('occorrerà iniziare', 'sarà custodito') e senza termine; la scheda 1.6 e' solo il modulo predisposto (§6.3, modulo che esiste e non e' compilato). Nessun conteggio aggregato.",
+      "motivo": "La mappatura 'su base volontaria' dei cittadini con disabilita' e' di fatto un elenco nominativo, da custodire presso la F2: non e' il meccanismo aggregato del §2.2 (§6.6c: vale 1), ed e' al futuro deontico senza termine. Dichiarata come esistente ma non nel corpus anche l'integrazione dei dati dei pazienti fragili da parte dei medici di base sul Portale della Salute (ondate di calore). La scheda 1.6 'Persone con disabilita'' e' un modulo del Repertorio, non nel corpus. Reperto: elenco nominativo in pianificazione (non aperto ne' riportato).",
       "citazioni": [
         {
           "pagina": 42,
-          "testo": "occorrerà iniziare un’attività di mappatura su base volontaria a tal riguardo, dei cittadini che hanno una specifica disabilità",
-          "file": "01_"
+          "testo": "occorrerà iniziare un’attività di mappatura su base volontaria a tal riguardo, dei cittadini che hanno una specifica disabilità e che necessitano, in caso di emergenza, di un soccorso mirato ed un’assistenza efficace ed adeguata.",
+          "file": "Torino_2021_01_02TORINOPCPC2020Relazione"
+        },
+        {
+          "pagina": 42,
+          "testo": "l’elenco dei cittadini con disabilità residenti, una volta costi tuito, sarà custodito dalla Funzione di Supporto F2 - “Sanità’ Umana, Veterinaria ed Assistenza Sociale”",
+          "file": "Torino_2021_01_02TORINOPCPC2020Relazione"
+        },
+        {
+          "pagina": 251,
+          "testo": "i medici di base gestiscono e integrano i dati dei propri pazienti fragili direttamente sul Portale della Salute",
+          "file": "Torino_2021_01_02TORINOPCPC2020Relazione"
         }
       ]
     },
     "req_censimento_risorse": {
       "codice": 1,
-      "motivo": "Le strutture socio-sanitarie e di soggiorno per anziani e disabili 'censite nel presente Piano' (schede 4.3, 4.5) sono un inventario di servizi esistenti, non la ricognizione delle tre categorie del §2.3 (squalificante §6.3); il contatto e' al 'potra'' (Test D). Nessun censimento di alloggi privi di barriere o mezzi accessibili.",
+      "motivo": "Squalificante autonomo (§6.3): le schede 4.3 e 4.5 sono un inventario di strutture esistenti (ospedali, case di riposo, strutture per disabili), non la ricognizione delle tre categorie del §2.3 (strutture con elevata intensita' di sostegno, alloggi senza barriere, mezzi accessibili). Il passo e' inoltre condizionale ('potra' attivare i contatti'). Gruppo nominato (anziani e disabili), nessuna ricognizione di alloggi privi di barriere ne' di mezzi di trasporto accessibili.",
       "citazioni": [
         {
           "pagina": 43,
-          "testo": "potrà attivare i contatti con le strutture socio-sanitarie, di degenza e soggiorno per anziani e disabili presenti sul territorio, che sono state censite nel presente Piano",
-          "file": "01_"
+          "testo": "l’Unità di Crisi, qualora necessario , potrà attivare i contatti con le strutture socio-sanitarie, di degenza e soggiorno per anziani e disabili presenti sul territorio, che sono state censite nel presente Piano",
+          "file": "Torino_2021_01_02TORINOPCPC2020Relazione"
         }
       ]
     },
     "req_informazione_sul_piano": {
       "codice": 1,
-      "motivo": "Test D: il Piano 'dovra' riservare particolare attenzione' alle persone con disabilita' includendo 'idonee strategie di informazione': registro deontico di indirizzo (§7.1), nessun formato, soggetto o procedura. Gruppo nominato senza misura.",
+      "motivo": "Il gruppo e' nominato come destinatario dell'informazione sull'organizzazione dei soccorsi, ma al deontico ('devono essere adeguatamente informati'), senza soggetto ne' procedura; nessuna misura sulla pubblicazione accessibile del piano ne' sui formati. Gli incontri pubblici e l'opuscolo della Parte V sono generici e non nominano il gruppo (contati in misure_generiche_su_requisiti).",
       "citazioni": [
         {
           "pagina": 42,
-          "testo": "Il Piano Comunale di Protezione Civile, essendo rivolto a tutta la popolazione, dovrà pertanto riservare particolare attenzione anche verso le persone con disabilità presenti nel territorio comunale",
-          "file": "01_"
+          "testo": "Pertanto i cittadini con disabilità devono essere adeguatamente informati sui rischi a cui sono esposti, sui comportamenti da adottare e su ll’organizzazione dei soccorsi.",
+          "file": "Torino_2021_01_02TORINOPCPC2020Relazione"
         }
       ]
     },
     "req_piano_comunicazione": {
       "codice": 1,
-      "motivo": "Test B, C, D: la comunicazione per la 'componente piu' fragile' e' al deontico ('si dovra' riservare'), e le 'indicazioni per fornire assistenza a persone con disabilita'' (p.267) sono regole di comportamento che il cittadino deve attivare (§7.4: onere sul cittadino). Nessun documento dedicato.",
+      "motivo": "Gruppo nominato (componente piu' fragile, bisogni speciali) ma Test B e D non passati: 'si dovra' riservare... definendo specifiche modalita' comunicative' e' un impegno al futuro senza soggetto ne' canale. Nessun documento specifico di comunicazione nel corpus. Test C: nessuna procedura, nessun canale dedicato (SMS, porta a porta, ecc.).",
       "citazioni": [
         {
           "pagina": 263,
-          "testo": "Pertanto, si dovrà riservare anche particolare attenzione alla componente più fragile, definendo specifiche modalità comunicative a tutela dei loro bisogni speciali e idonee strategie di informazione.",
-          "file": "01_"
-        },
-        {
-          "pagina": 267,
-          "testo": "rientrano anche le indicazioni per fornire assistenza a persone con disabilità, mediante accorgimenti specifici per le diverse forme di disabilità (motoria, sensoriale, cognitiva)",
-          "file": "01_"
+          "testo": "si dovrà riservare anche particolare attenzione alla componente più fragile, definendo specifiche modalità comunicative a tutela dei loro bisogni speciali e idonee strategie di informazione.",
+          "file": "Torino_2021_01_02TORINOPCPC2020Relazione"
         }
       ]
     },
     "req_formazione_esercitazioni": {
       "codice": 1,
-      "motivo": "Gruppo nominato come tema di formazione degli operatori, ma al deontico e senza soggetto, ore, termine o procedura (Test B, C, D); nessuna esercitazione con le persone con disabilita'.",
+      "motivo": "Il piano afferma che gli operatori del soccorso devono essere formati sulle diverse necessita' dei cittadini e che le associazioni di persone con disabilita' sarebbe utile coinvolgere, ma al deontico, senza soggetto, programma, termine ne' esercitazione con la partecipazione delle persone con disabilita' (Test B, C, D non passati). Le esercitazioni periodiche della Parte V non nominano il gruppo (generiche).",
       "citazioni": [
         {
           "pagina": 42,
-          "testo": "Contestualmente gli operatori preposti al soccorso e all’assistenza devono essere adeguatamente informati e formati in ordine alle diverse necessi tà dei cittadini da proteggere.",
-          "file": "01_"
+          "testo": "Contestualmente gli operatori preposti al soccorso e all’assistenza devono essere adegu atamente informati e formati in ordine alle diverse necessi tà dei cittadini da proteggere.",
+          "file": "Torino_2021_01_02TORINOPCPC2020Relazione"
         }
       ]
     },
     "req_valutazione_necessita": {
       "codice": 0,
-      "motivo": "Piano letto: nessun presidio sociosanitario nelle aree di emergenza ne' SVEI per la valutazione delle priorita' (le occorrenze di 'presidio' sono territoriali o ospedaliere; 'valutazione delle esigenze' compare solo per il COM, p.194). La F2 'verifica la presenza di feriti e inabili nelle aree a rischio' e' un compito diverso (soccorso).",
+      "motivo": "Nessun presidio di valutazione sociosanitaria nelle aree di emergenza ne' menzione della scheda SVEI; il piano nomina il COM per 'la rilevazione e valutazione delle esigenze da soddisfare' in senso generale, che non riguarda le persone con specifiche necessita'. Nessun documento mancante e' nominato come portatore del requisito: zero con il minimo dichiarato (corpus parziale).",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": "nr",
+      "motivo": "Il piano rinvia all'Allegato 8 'Misure di autoprotezione per la cittadinanza nelle emergenze di protezione civile' per 'le indicazioni per fornire assistenza a persone con disabilita', mediante accorgimenti specifici per le diverse forme di disabilita'': istruzioni a chi assiste, che e' proprio la materia del requisito. L'allegato non e' nel corpus: dare 0 sarebbe un limite nostro travestito da dato (§6.2, R11). Nel corpus letto non c'e' alcuna misura per chi assiste, ne' onere rovesciato sulla persona.",
       "citazioni": []
     }
   },
-  "componenti_decreto_nominate": 0,
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 5,
   "formati": {
     "fmt_lis": "assente",
     "fmt_sottotitoli": "assente",
@@ -158,15 +188,14 @@
   },
   "confidenza": "media",
   "da_riaprire": [
-    "ob_applicabilita_misure",
-    "req_valutazione_necessita",
-    "req_censimento_risorse",
-    "tipo_sanitaria"
+    "req_caregiver (nr: Allegato 8 non nel corpus; riaprire se l'allegato viene acquisito)",
+    "ob_sistemazione_alloggiativa (1 vs 2: catena di righe fra F2 e F10)",
+    "req_reti_supporto (1 vs 0: unico elemento e' la 'sentinella' Servizio Aiuto Anziani, dichiarata)",
+    "ob_accessibilita_informazioni e req_piano_comunicazione (Allegato 8 e Repertorio non nel corpus: potrebbero alzare il codice)",
+    "req_valutazione_necessita (0 con corpus parziale: zero minimo)",
+    "componenti_decreto_nominate (3; 4 se le associazioni di persone con disabilita' 'utile coinvolgimento' contano come componente)"
   ],
-  "ostacoli_tecnici": "Corpus parziale: 6 file (572 pagine): Relazione 2020 (270 p.), Allegati 1, 3, 6 e due file minori. Gli allegati 2 (Generalita' sui rischi), 4 e 5 (nominativi dei componenti del Comitato e dell'Unita' di Crisi) e 7 (Risorse del volontariato) sono nominati dalla Relazione e non acquisiti: i loro titoli non coprono i requisiti codificati, quindi non si e' prodotto nr, ma gli zeri sono minimi dichiarati.",
-  "note": "Piano aggiornamento 2020, precedente al decreto del 2025: il §3.6 'Strategie per la disabilita'' (p.40-43) e' un capitolo di indirizzo (dovra', occorrera', potra': §7.1) con definizioni delle categorie di disabilita' riprese dalla Convenzione ONU, e in questo caso non e' recepimento del decreto. Il Disability Manager e' una figura prevista, non descritta. Reperto: previsto un elenco nominativo dei cittadini con disabilita' (p.42), non presente nel corpus; la scheda 1.6 non e' nel corpus. Lessico datato: 'inabili' (Manuale operativo), 'diversamente abili' (p.29 Allegato 1, elenco di servizi). misure_rinviate = no. Le prescrizioni sull'informazione sono tutte della Relazione; non risultano materiali accessibili (nessun LIS, braille, CAA, easy to read).",
-  "comune": "Torino",
-  "codificatore": "Sonnet, ricodifica v0.4, lotto 3",
-  "data_codifica": "2026-10-30",
-  "codebook_versione": "0.4"
+  "ostacoli_tecnici": "Corpus parziale: mancano il Repertorio dei dati territoriali (scheda 1.6 Persone con disabilita', 4.3, 4.5), gli Allegati 2, 4, 5, 7 e 8 e le cartografie; sono presenti Relazione (270 p.), Allegati 1, 3, 6, l'elenco degli elaborati e il piano Murazzi Po. Piano 'Aggiornamento 2020', antecedente di cinque anni al decreto.",
+  "note": "Piano 2020 (pre-decreto) con un capitolo dedicato, 3.6 'Strategie per la disabilita'' (pp.40-43): ICF, Convenzione ONU, Carta di Verona, tassonomia motoria/sensoriale/cognitiva (ripresa da norme, non misura: tipo_*=1), Disability Manager, mappatura volontaria; il capitolo e' quasi interamente di indirizzo (deontico/futuro). Le misure operative a registro indicativo stanno nel Manuale operativo (Allegato 6). misure_generiche_su_requisiti=5: coordinamento (Unita' di Crisi e funzioni), censimento_risorse (schede delle risorse e aree), informazione_sul_piano (incontri pubblici, opuscolo), piano_comunicazione (Parte V, allertamento), formazione_esercitazioni (esercitazioni periodiche). Orientamento prevalente: assistenziale (persone fragili 'da evacuare'), con tratto partecipativo solo dichiarato (Disability Manager, associazioni). Lessico: 'persone con disabilita'' (non datato), 'inabili' (Allegato 6), 'diversamente abili' (Allegato 1, p.29). Minori e anziani: nominati nelle categorie a rischio (caldo) e nel servizio Aiuto Anziani; 'vulnerabili' come proprieta' di strutture non conta. Nessun formato accessibile. Il PEE Seveso (MS12) e il piano Murazzi non sono stati usati. L'elenco nominativo di cui al p.42 non esiste nel corpus.",
+  "data_codifica": "2026-10-31"
 }

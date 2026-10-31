@@ -1,70 +1,55 @@
 {
  "comune": "Cremona",
- "codificatore": "Sonnet, ricodifica v0.4, lotto 1",
- "data_codifica": "2026-10-30",
- "codebook_versione": "0.4",
+ "codificatore": "Sonnet, ricodifica v0.6, lotto A",
+ "data_codifica": "2026-10-31",
+ "codebook_versione": "0.6",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
  "obiettivi": {
   "ob_accessibilita_informazioni": {
    "codice": 1,
-   "motivo": "Due oggetti (6.6a). Accessibilita' dei contenuti del piano: nessun riscontro (0). Informazioni alla popolazione: il par. 6.7 nomina 'persone con disabilita'' fra i tipi di pubblico, ma come formula generale ('Ogni Comune ... identifica') ripresa dagli indirizzi e non come misura del Comune di Cremona: Test B, C, D non passati. Minore dei due = 1.",
+   "motivo": "Due oggetti (6.6a). Contenuti del piano: nessuna misura di accessibilita' del documento ne' per persone con specifiche necessita' (0). Informazioni alla popolazione: il par. 6.7 nomina le persone con disabilita' e la popolazione anziana come tipi di pubblico per cui definire le azioni di comunicazione, ma senza alcuna azione. Test B non passa (soggetto 'Ogni Comune'), Test C non passa (nessun passo ne' mezzo). Un oggetto a 0 e l'altro a 1: l'obiettivo vale 1.",
    "citazioni": [
     {
      "pagina": 20,
-     "testo": "Ogni Comune, per elaborare le strategie di informazione nel periodo ordinario, identifica i propri obiettivi e procede all’individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana,",
-     "file": "06 Metodi di preannuncio"
+     "testo": "Ogni Comune, per elaborare le strategie di informazione nel periodo ordinario, identifica i propri obiettivi e procede all'individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana,"
     },
     {
      "pagina": 21,
-     "testo": "persone con disabilità, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate, anche in considerazione delle risorse effettivamente disponibili.",
-     "file": "06 Metodi di preannuncio"
+     "testo": "persone con disabilità, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate"
     }
    ]
   },
   "ob_applicabilita_misure": {
    "codice": 1,
-   "motivo": "Le uniche misure che nominano persone con specifiche necessita' sono sparse (elenchi dei dati sulle persone con disabilita', elettromedicali nel rischio black-out, 'fragili' nella pandemia) e nessuna e' una procedura di tutela dalla popolazione con specifiche necessita' nello scenario degli eventi: in un'altra sezione il solo comportamento prescritto e' 'usare l'automobile esclusivamente per trasporto di bambini, anziani, persone inabili o malate' (onere sul cittadino, 7.4). Test C e D non passati.",
+   "motivo": "Il piano nomina gruppi (fragili, anziani, bambini, persone inabili o malate) in passi di evacuazione e assistenza, ma le misure di tutela non sono agganciate al gruppo con soggetto e procedura: p.75 e' un consiglio alla popolazione (Test B: nessun soggetto), p.121 e' 'particolare attenzione ai fragili' dentro la procedura Covid (Test C: nessuna procedura). L'unica misura che passa i quattro test e' quella del black out (p.122), contata su ob_continuita_terapeutica; qui non basta, perche' e' limitata a un solo scenario. Dubbio fra 1 e 2: R9.",
    "citazioni": [
     {
-     "pagina": 121,
-     "testo": "il sociale con l'assistenza alla popolazione e particolare attenzione ai fragili.",
-     "file": "05 Scenari di rischio"
+     "pagina": 75,
+     "testo": "usare l'automobile esclusivamente per trasporto di bambini, anziani, persone inabili o malate"
     },
     {
-     "pagina": 75,
-     "testo": "usare l’automobile esclusivamente per trasporto di bambini, anziani, persone inabili o malate",
-     "file": "05 Scenari di rischio"
+     "pagina": 121,
+     "testo": "il sociale con l'assistenza alla popolazione e particolare attenzione ai fragili"
     }
    ]
   },
   "ob_sistemazione_alloggiativa": {
-   "codice": 1,
-   "motivo": "Misura generica di alloggio presso strutture alberghiere per le persone sgomberate (scenario Po), che non nomina le persone con specifiche necessita' ne' le caratteristiche di accessibilita': Test A non passato -> max 1.",
-   "citazioni": [
-    {
-     "pagina": 35,
-     "testo": "La sala operativa provvede a individuare gli alloggi presso strutture alberghiere, qualora le persone fatte sgomberare non abbiano la possibilità di essere ospitate presso parenti e/o amici.",
-     "file": "05 Scenari di rischio"
-    }
-   ]
+   "codice": 0,
+   "motivo": "Il piano individua strutture alberghiere/ricettive e aree di ricovero per gli sgomberati (p.35, p.37) ma non nomina mai persone con specifiche necessita' come destinatarie della sistemazione ne' l'accessibilita' degli alloggi. Misura generica: vale 0 (6.1).",
+   "citazioni": []
   },
   "ob_continuita_terapeutica": {
-   "codice": 1,
-   "motivo": "Caso piu' vicino al 2: rischio black-out, persone con 'elettromedicali salvavita' nominate, ROC (ruolo) 'si rapporta con ASST' per i pazienti a domicilio, elenchi aggiornati dal Comune. Non passa pero' il Test D nella parte che fonda la misura ('sara' necessario individuare', 'dovra' essere avviato' sono deontici/futuri senza termine) e il Test C: l'unico passo operativo e' una riga della tabella di fase, e come l'ASST agisce e con quale strumento non e' detto. R9 -> 1, in da_riaprire. Vale solo per il black-out, non per gli altri scenari.",
+   "codice": 2,
+   "motivo": "Scenario black out: il ROC attiva l'Unita' di Crisi Locale e si rapporta con l'ASST per i pazienti assistiti a domicilio con apparecchiature elettromedicali; il Comune mantiene aggiornato l'elenco di chi le usa. Test A: condizione sanitaria nominata. Test B: ROC (ruolo) e ASST (ente esterno nominato). Test C: catena Polizia Locale, Sindaco, ROC, UCL, ASST. Test D: indicativo presente. Limiti: un solo scenario; il testo non dice come l'ASST interviene; nessun elemento del 3. Esiste un elenco di persone (non letto ne' citato).",
    "citazioni": [
     {
      "pagina": 122,
-     "testo": "Qualora la sospensione della fornitura di energia elettrica si sviluppi su tempi lunghi, sarà necessario individuare le eventuali situazioni di emergenza che possono riguardare strutture sensibili quali ospedali, case di riposo, persone che necessitano per motivi di salute di elettromedicali salvavi",
-     "file": "05 Scenari di rischio"
+     "testo": "Si rapporta con ASST Cremona per l'intervento su pazienti assistiti a domicilio con apparecchiature elettromedicali"
     },
     {
      "pagina": 122,
-     "testo": "Si rapporta con ASST Cremona per l’intervento su pazienti assistiti a domicilio con apparecchiature elettromedicali",
-     "file": "05 Scenari di rischio"
-    },
-    {
-     "pagina": 122,
-     "testo": "Il Comune di Cremona mantiene aggiornati gli elenchi delle persone seguite dagli enti competenti con assistenza domiciliare che richiedono l’uso di apparecchi elettromedicali.",
-     "file": "05 Scenari di rischio"
+     "testo": "Il Comune di Cremona mantiene aggiornati gli elenchi delle persone seguite dagli enti competenti con assistenza domiciliare che richiedono l'uso di apparecchi elettromedicali."
     }
    ]
   }
@@ -72,107 +57,93 @@
  "requisiti": {
   "req_coordinamento": {
    "codice": 1,
-   "motivo": "Nessun coordinamento locale del 2.1.2. Il COC (decreto allegato CR1, non acquisito) ha una Funzione 2 'assistenza sociale' composta dal Direttore del Settore Politiche Sociali e dall'Assessore alle Politiche Sociali e della Fragilita'; compiti pertinenti: 'particolare attenzione ai fragili' (6.6d -> 1). Manca la funzione Sanita' (nessuna componente sanitaria nominata fra i membri) e nessuna delle cinque componenti e' nominata come membro di un coordinamento: Test C massimo 1.",
+   "motivo": "Funzione 2 'assistenza sociale' del COC, composta dal Direttore del Settore Politiche Sociali e dall'Assessore alle Politiche Sociali e della Fragilita': compito sociale generico, nessun compito per persone con specifiche necessita'. Nella procedura Covid il COC attiva 'il sociale con ... particolare attenzione ai fragili' (gruppo nominato). Test C non passa: la composizione include i servizi sociali ma non ASL, terzo settore socioassistenziale, associazioni di rappresentanza ne' MMG/PLS, e non c'e' procedura (6.6d). Componenti nominate: 1.",
    "citazioni": [
     {
-     "pagina": 11,
-     "testo": "FUNZIONE 2: assistenza sociale COMPOSIZIONE (MEMBRI): Direttore Settore Politiche Sociali o suo delegato Assessore alle Politiche Sociali e della Fragilità o suo delegato",
-     "file": "06 Metodi di preannuncio"
+     "pagina": 121,
+     "testo": "il sociale con l'assistenza alla popolazione e particolare attenzione ai fragili"
     },
     {
-     "pagina": 121,
-     "testo": "il sociale con l'assistenza alla popolazione e particolare attenzione ai fragili.",
-     "file": "05 Scenari di rischio"
+     "pagina": 11,
+     "testo": "FUNZIONE 2: assistenza sociale COMPOSIZIONE (MEMBRI): Direttore Settore Politiche Sociali o suo delegato Assessore alle Politiche Sociali e della Fragilità o suo delegato"
     }
    ]
   },
   "req_reti_supporto": {
-   "codice": 0,
-   "motivo": "Nessuna rete di supporto per la verifica delle condizioni e delle prime necessita': 'reti di prossimita'' e' la riforma dell'assistenza sanitaria territoriale citata nel contesto pandemico (p. 121, par. 7.2) e 'prossimita'' ha senso geografico altrove. Sonda esaustiva sul termine.",
-   "citazioni": []
+   "codice": 1,
+   "motivo": "Nella procedura Covid 'il Sindaco attiva la rete del Volontariato civile e delle Associazioni di Volontariato ... in convenzione presso i Servizi Sociali'. Test A non passa: l'attivazione del volontariato e' un punto distinto da 'attenzione ai fragili', non agganciato a un gruppo come destinatario, e non e' una rete di quartiere con compito di verifica delle condizioni (2.1.3). Il passo e' al passato ('sono state utilizzate') e presentato come modello replicabile. Dubbio fra 1 e 2: R9.",
+   "citazioni": [
+    {
+     "pagina": 121,
+     "testo": "Il Sindaco attiva la rete del Volontariato civile e delle Associazioni di Volontariato già costituite e in convenzione presso i Servizi Sociali"
+    }
+   ]
   },
   "req_dati": {
    "codice": 1,
-   "motivo": "Nessun dato aggregato ne' auto segnalazione. Il Comune 'si attiva periodicamente per richiedere agli enti competenti i dati aggiornati' sulle persone con disabilita' (non riportati) e 'mantiene aggiornati gli elenchi delle persone seguite ... con assistenza domiciliare che richiedono l'uso di apparecchi elettromedicali': elenchi nominativi gia' in pianificazione, non conformi al 2.2, che non concorrono (6.6c) -> 1. REPERTO: elenco nominativo in fase ordinaria.",
+   "motivo": "p.5: 'Particolare attenzione va dedicata alle persone residenti con disabilita': il Comune si attiva periodicamente per richiedere agli enti competenti i dati aggiornati'. Gruppo nominato, ma Test B non passa (soggetti 'il Comune' ed 'enti competenti', nomi collettivi) e Test C non passa (un solo passo, nessun mezzo, nessuna distinzione aggregato/personale, nessuna auto segnalazione). In piu' p.122: il Comune tiene un elenco delle persone con elettromedicali, cioe' un elenco nominativo gia' in pianificazione: reperto sul 2.2, non conforme, non concorre (6.6c).",
    "citazioni": [
     {
      "pagina": 5,
-     "testo": "Particolare attenzione va dedicata alle persone residenti con disabilità: il Comune di Cremona si attiva periodicamente per richiedere agli enti competenti i dati aggiornati.",
-     "file": "02 Analisi del territorio"
+     "testo": "Particolare attenzione va dedicata alle persone residenti con disabilità: il Comune di Cremona si attiva periodicamente per richiedere agli enti competenti i dati aggiornati."
     },
     {
      "pagina": 122,
-     "testo": "Il Comune di Cremona mantiene aggiornati gli elenchi delle persone seguite dagli enti competenti con assistenza domiciliare che richiedono l’uso di apparecchi elettromedicali.",
-     "file": "05 Scenari di rischio"
+     "testo": "Il Comune di Cremona mantiene aggiornati gli elenchi delle persone seguite dagli enti competenti con assistenza domiciliare che richiedono l'uso di apparecchi elettromedicali."
     }
    ]
   },
   "req_censimento_risorse": {
-   "codice": 1,
-   "motivo": "Inventari che non sono la ricognizione prescritta (squalificante 6.3): strutture sanitarie e case di riposo elencate fra le 'opere e infrastrutture strategiche' (4.1.5), alberghi e strutture ricettive fra gli 'edifici vulnerabili' (4.2.6), 'Punti di accessibilita'' che sono accessi per i soccorritori (4.1.4). Nulla su strutture a elevata intensita' di sostegno, alloggi privi di barriere o mezzi accessibili.",
-   "citazioni": [
-    {
-     "pagina": 3,
-     "testo": "4.1.4 Punti di accessibilità ID EDIFICIO INDIRIZZO TELEFONO Stazione ferroviaria RFI",
-     "file": "02 Analisi del territorio"
-    }
-   ]
+   "codice": 0,
+   "motivo": "Il piano ha elenchi di strutture sanitarie e case di riposo (4.1.5), scuole usate come strutture ricettive e aree di ricovero: sono inventari di edifici, non nominano persone con specifiche necessita' come destinatarie ne' le tre categorie del 2.3 (alta intensita' di sostegno, alloggi senza barriere, mezzi accessibili; zero riscontri di 'barriere architettoniche'). Una casa di riposo e' una struttura, non un'etichetta del gruppo (6.1-bis). Se la si contasse come gruppo varrebbe comunque 1 per il squalificante dell'inventario. Incerto fra 0 e 1.",
+   "citazioni": []
   },
   "req_informazione_sul_piano": {
    "codice": 1,
-   "motivo": "Il par. 6.7 dice che il piano 'risulta efficace solo se e' conosciuto dalla popolazione' e deve essere abbinato a un'attivita' di informazione, e fra i pubblici cita le persone con disabilita' (Test A solo nella formula generale). Registro generale/deontico ('deve essere abbinata'), nessun soggetto ne' procedura ne' accessibilita' della pubblicazione (Test B, C, D).",
+   "motivo": "Stesso par. 6.7: la pianificazione 'risulta efficace solo se e' conosciuta dalla popolazione' e va abbinata a informazione, con tipi di pubblico che includono persone con disabilita' e popolazione anziana. Gruppo nominato come pubblico, nessuna forma di diffusione del piano ne' accessibilita' della pubblicazione (2.4). Test B e C non passano. Lo stesso passo conta anche per req_piano_comunicazione: un testo, due requisiti.",
    "citazioni": [
     {
      "pagina": 20,
-     "testo": "La pianificazione di protezione civile comunale risulta efficace solo se è conosciuta dalla popolazione, e pertanto deve essere abbinata a una specifica attività di informazione alla popolazione",
-     "file": "06 Metodi di preannuncio"
-    },
-    {
-     "pagina": 20,
-     "testo": "Ogni Comune, per elaborare le strategie di informazione nel periodo ordinario, identifica i propri obiettivi e procede all’individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana,",
-     "file": "06 Metodi di preannuncio"
+     "testo": "La pianificazione di protezione civile comunale risulta efficace solo se è conosciuta dalla popolazione, e pertanto deve essere abbinata a una specifica attività di informazione alla popolazione"
     },
     {
      "pagina": 21,
-     "testo": "persone con disabilità, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate, anche in considerazione delle risorse effettivamente disponibili.",
-     "file": "06 Metodi di preannuncio"
+     "testo": "persone con disabilità, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate"
     }
    ]
   },
   "req_piano_comunicazione": {
    "codice": 1,
-   "motivo": "Il par. 6.7 e' intitolato 'Piano della comunicazione' ma e' un paragrafo che riprende gli indirizzi (informazioni da comunicare in ordinario, 'Ogni Comune ... identifica ... i tipi di pubblico'), non un documento dedicato ne' una misura di Cremona; nomina le persone con disabilita' solo come tipo di pubblico. Test B, C, D non passati (6.6f).",
+   "motivo": "Il par. 6.7 'Piano della comunicazione' elenca contenuti e tipi di pubblico (anziani, persone con disabilita') ma e' il testo-tipo delle linee guida: Test B non passa (soggetto 'Ogni Comune'), Test C non passa (nessun canale, nessuna azione). Nessun documento di comunicazione dedicato nel corpus.",
    "citazioni": [
     {
      "pagina": 20,
-     "testo": "Ogni Comune, per elaborare le strategie di informazione nel periodo ordinario, identifica i propri obiettivi e procede all’individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana,",
-     "file": "06 Metodi di preannuncio"
+     "testo": "Nel periodo ordinario le informazioni principali da comunicare alla cittadinanza riguardano:"
     },
     {
      "pagina": 21,
-     "testo": "persone con disabilità, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate, anche in considerazione delle risorse effettivamente disponibili.",
-     "file": "06 Metodi di preannuncio"
+     "testo": "persone con disabilità, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate"
     }
    ]
   },
   "req_formazione_esercitazioni": {
-   "codice": 1,
-   "motivo": "Il par. 6.6 prevede esercitazioni di vari livelli con 'documento di progetto esercitativo' ma senza nominare le persone con specifiche necessita' ne' formazione sui temi del decreto: Test A non passato; registro generale ('L'opportunita' di testare ... puo' concretizzarsi').",
-   "citazioni": [
-    {
-     "pagina": 20,
-     "testo": "L’opportunità di testare i modelli d’intervento previsti dalla pianificazione può concretizzarsi attraverso la realizzazione di esercitazioni che coinvolgano anche la popolazione.",
-     "file": "06 Metodi di preannuncio"
-    }
-   ]
+   "codice": 0,
+   "motivo": "Il par. 6.6 prevede esercitazioni che 'coinvolgano anche la popolazione' (CPX, FX, FSX, TTX, DBX), senza nominare persone con disabilita' o altre con specifiche necessita' come partecipanti o oggetto. Nessuna formazione sul tema. Misura generica: 0 (6.1).",
+   "citazioni": []
   },
   "req_valutazione_necessita": {
    "codice": 0,
-   "motivo": "Nessun presidio sociosanitario nelle aree di emergenza per la valutazione delle priorita': 'presidio' e' presidio medico avanzato del 118 per incidente industriale o presidio del territorio, 'triage' compare in una cronologia delle direttive (p. 118), SVEI assente. Sonda esaustiva.",
+   "motivo": "Il piano prevede PCA/PMA e 118 per i soccorsi sanitari (p.79) ma nessun presidio dei servizi sociosanitari nelle aree di emergenza per valutare le priorita' di persone con specifiche necessita' (par. 4 del decreto); nessun riscontro di SVEI. Misura generica: 0.",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Zero riscontri per caregiver, badante, familiari, accompagnatore. Nessuna previsione per chi assiste, e nessun testo che rovesci l'onere sulla persona assistita.",
    "citazioni": []
   }
  },
- "componenti_decreto_nominate": 0,
+ "componenti_decreto_nominate": 1,
+ "misure_generiche_su_requisiti": 5,
  "formati": {
   "fmt_lis": "assente",
   "fmt_sottotitoli": "assente",
@@ -188,13 +159,17 @@
   "tipo_uditiva": 0,
   "tipo_visiva": 0,
   "tipo_intellettiva": 0,
-  "tipo_sanitaria": 1
+  "tipo_sanitaria": 2
  },
  "confidenza": "media",
  "da_riaprire": [
+  "ob_applicabilita_misure",
   "ob_continuita_terapeutica",
-  "req_coordinamento"
+  "req_reti_supporto",
+  "req_censimento_risorse",
+  "req_informazione_sul_piano",
+  "misure_generiche_su_requisiti"
  ],
  "ostacoli_tecnici": "nessuno",
- "note": "Piano aggiornato al 2023 (consulente Risorse e Ambiente), pre-decreto. Corpus: 6 file (239 pagine) con i capitoli 1, 2, 4, 5, 6 e l'indice; il capitolo 3 'Analisi della pericolosita'' e gli allegati (CR1 decreto COC 2023, CR2-CR4, RES1-RES2 residenti, REG, RS, RF, dati scenari) e le tavole sono nominati nell'indice e non sono fra i file. Applicato il par. 6.2: nessun allegato mancante e' nominato come portatore di un requisito sulle specifiche necessita' (il decreto COC e' l'unico che tocca il coordinamento), percio' gli zeri sono zeri con confidenza media e non nr; ogni 0 ha pero' il limite dichiarato di un corpus senza allegati. Il gruppo e' nominato di rado e in forma generica ('persone residenti con disabilita'', 'fragili', 'inabili' nel lessico datato, p. 75). componenti_decreto_nominate=0: non c'e' un coordinamento locale; la Funzione 2 del COC e' 'assistenza sociale' con soli membri comunali (nessuna componente sanitaria, nessuna associazione). Nessun formato accessibile (fmt_lingua_straniera: 'stranieri' compare solo nelle statistiche turistiche; le sirene sono allarme generico). tipo_sanitaria=1 (elettromedicali salvavita, solo black-out), gli altri tipi 0. Non sono state aperte le aree di emergenza con indirizzi."
+ "note": "Piano 'RISORSE E AMBIENTE S.r.l.' aggiornamento 2023, 6 file, 239 pagine, impianto lombardo con scenari di rischio. Sonda: 124 pagine su 239 intercettate; ricerca mirata su disabil*, autosufficien*, specifiche necess*, handicap*, invalid*, assistit*, caregiver*, badant*, familiari, fragil*, anzian*, minori, ciech*, sordi: il gruppo e' nominato solo a p.5, 20-21, 75, 97, 118, 121-123 e, come categorie di occupanti di edifici vulnerabili, nel par. 4.2. misure_generiche_su_requisiti=5: coordinamento (COC e funzioni con composizione, Preannuncio p.11-13), censimento_risorse (aree e strutture ricettive), piano_comunicazione (allertamento, par. 6.7), formazione_esercitazioni (par. 6.6), valutazione_necessita (PMA/118). Contate anche dove il requisito vale 1 per un'altra citazione: il 6.1 non dice se vadano contate. Reperti: (1) elenco nominativo di persone con elettromedicali tenuto dal Comune in fase di pianificazione (p.122), non letto; (2) lessico datato 'persone inabili' (p.75); (3) il piano cita il progetto DPC 'Abili a proteggere' (p.118) nella sintesi normativa senza trarne misure: non e' recepimento (7.1); (4) p.97, scenario sisma+pandemia: l'ASST 'fornira' il dato delle persone malate: futuro, Test D non passa, e non corrisponde ad alcun requisito. Orientamento misure: autoprotettivo (consigli comportamentali p.75, vademecum caldo via Servizi Sociali p.123). Falsi positivi scartati: 'visiva' p.103 (osservazione visiva idrometrica), 'sirena' (allarme industriale), 'stranieri' p.5 (statistica turistica), 'accessibilita' (viaria), 'reti di prossimita' p.121 (riforma sanitaria lombarda), 'forma aggregata' p.3."
 }

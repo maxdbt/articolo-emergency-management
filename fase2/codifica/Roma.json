@@ -1,185 +1,200 @@
 {
-  "obiettivi": {
-    "ob_accessibilita_informazioni": {
-      "codice": 1,
-      "motivo": "Due oggetti (§6.6a). Contenuti del piano: nessun riferimento all'accessibilita' del piano (le 14 occorrenze di 'accessibilita'' riguardano luoghi, aree e viabilita', nessuna le persone) = 0. Informazioni alla popolazione: il 'video LIS' e' elencato fra i canali attivati dal DPC (Test A: le persone sorde non sono nominate nel passo; Test C: elenco di canali senza chi li attiva e quando) = 1. Un oggetto a 0 e uno >= 1 -> 1.",
-      "citazioni": [
-        {
-          "pagina": 268,
-          "testo": "utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)",
-          "file": "20242RischioIdraulico.pdf"
-        }
-      ]
-    },
-    "ob_applicabilita_misure": {
-      "codice": 2,
-      "motivo": "La Scheda Funzione 2 (Responsabile: Direttore del Dipartimento Politiche Sociali e Salute; ufficio di raccordo DPC) e la Scheda Funzione 12 danno una catena di passi con soggetti individuati: F2 definisce con i Municipi (UCL) e le ASL le necessita' della popolazione fragile, ne effettua il censimento nell'area dell'evento e individua le strutture per la presa in carico; F12 coordina con F2 l'assegnazione presso strutture attrezzate; le UCL 'gestiscono e coordinano gli interventi sui soggetti fragili gia' in carico'. Indicativo presente. 'popolazione fragile' / 'persone fragili' e' la formula del piano; la missione della F2 dice 'popolazione fragile e con esigenze speciali', che assimilo alle persone con specifiche necessita' (vedi nota sulla pertinenza). Dubbio con 1 per la pertinenza ('fragili', non 'specifiche necessita'') e perche' le UCL coprono solo chi e' gia' in carico ai servizi.",
-      "citazioni": [
-        {
-          "pagina": 99,
-          "testo": "Si coordina con le U.O. Socioeducative dei Municipi per la definizione delle necessità in emergenza della popolazione fragile già in carico, specificando ubicazione e esigenze specifiche",
-          "file": "InformazioneGenerale.pdf"
-        },
-        {
-          "pagina": 99,
-          "testo": "effettua il censimento della popolazione fragile coinvolta direttamente dall’evento, identificando le strutture più opportune per la loro presa in carico",
-          "file": "InformazioneGenerale.pdf"
-        },
-        {
-          "pagina": 98,
-          "testo": "Gestisce e coordina gli interventi sui soggetti fragili già in carico al Municipio e segnala al C.O.C. eventuali necessità ulteriori di assistenza sanitaria o sociale",
-          "file": "InformazioneGenerale.pdf"
-        }
-      ]
-    },
-    "ob_sistemazione_alloggiativa": {
-      "codice": 2,
-      "motivo": "F12 (Responsabile: E.Q. del Servizio gestione emergenze) pianifica con la F2 la disponibilita' di strutture ricettive 'attrezzate per i bisogni delle persone fragili' (fase SA-0) e in emergenza ne coordina l'assegnazione (SA-3): due passi collegati in fasi diverse, soggetto individuato, indicativo. Dubbio con 1: 'attrezzate' non dice 'prive di barriere architettoniche', e l'elenco delle strutture non e' nel corpus.",
-      "citazioni": [
-        {
-          "pagina": 119,
-          "testo": "Si coordina con F2 per pianificare la disponibilità di strutture ricettive attrezzate per i bisogni delle persone fragili",
-          "file": "InformazioneGenerale.pdf"
-        },
-        {
-          "pagina": 120,
-          "testo": "Coordina con F2 l’assegnazione di persone presso le strutture ricettive attrezzate per i bisogni delle persone fragili eventualmente disponibili",
-          "file": "InformazioneGenerale.pdf"
-        }
-      ]
-    },
-    "ob_continuita_terapeutica": {
-      "codice": 1,
-      "motivo": "Test C: l'unico passo e' 'si coordina con ASL ed ACEA per le necessita' particolari delle persone molto fragili (attrezzature elettromedicali, etc.) trattate a domicilio', una riga della scheda di funzione, senza procedura (chi attiva chi, con quale mezzo) ne' protocolli; 'definizione delle specifiche di trattamento' e' rinviata alle ASL.",
-      "citazioni": [
-        {
-          "pagina": 99,
-          "testo": "Si coordina con ASL ed ACEA per le necessità particolari delle persone molto fragili (attrezzature elettromedicali, etc.) trattate a domicilio",
-          "file": "InformazioneGenerale.pdf"
-        }
-      ]
+ "comune": "Roma",
+ "codificatore": "Sonnet, ricodifica v0.6, lotto A",
+ "data_codifica": "2026-10-31",
+ "codebook_versione": "0.6",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Due oggetti (6.6a). Contenuti del piano: nessuna misura di accessibilita' del documento (il Piano e' 'pubblicato' sul portale, senza altro); 0. Informazioni alla popolazione: il solo riferimento e' una voce 'video LIS' in un elenco di canali 'attivati' (Fascicolo 2, p.268), dichiarazione di esistenza senza prova nel corpus (6.5) e senza soggetto ne' procedura (Test B e C non passano); le brochure sono generiche e una e' tradotta in inglese (non e' un gruppo del 5.4-bis). Un oggetto a 0 e l'altro a 1: l'obiettivo vale 1. Confine 0/1 dichiarato in da_riaprire.",
+   "citazioni": [
+    {
+     "pagina": 268,
+     "testo": "utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)."
     }
+   ]
   },
-  "requisiti": {
-    "req_coordinamento": {
-      "codice": 1,
-      "motivo": "Test C (§6.6d): la Scheda Funzione 2 elenca i soggetti 'in coordinamento con' (Direzione Accoglienza e Inclusione, Direzione Benessere e Salute, Direzioni Socioeducative dei Municipi, ASL, Ares 118, CRI, Terzo Settore) e ha un Responsabile, ma e' la funzione ordinaria del metodo Augustus, non un coordinamento locale ex §2.1.2 costituito dal Sindaco; non sono nominate le associazioni di rappresentanza delle persone con disabilita' ne' i MMG/PLS. Vale 1 perche' ha compito pertinente. Dubbio con 2 sulle tre componenti nominate come partner.",
-      "citazioni": [
-        {
-          "pagina": 98,
-          "testo": "Missione Assistere la popolazione fragile e con esigenze speciali colpita dagli eventi emergenziali, in coordinamento con le Strutture Sanitarie competenti e di Assistenza Sociale locale ordinaria",
-          "file": "InformazioneGenerale.pdf"
-        }
-      ]
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Test A: 'popolazione fragile e con esigenze speciali', 'persone non autosufficienti', 'soggetti piu' fragili, gli anziani' nominati come destinatari. Test B: Funzione F2 con Responsabile 'Direttore del Dipartimento Politiche Sociali e Salute' e Unita' di Crisi Locale dei Municipi. Test C: catena per stato di attivazione: SA-0/SA-1 la F2 definisce le necessita' con le U.O. Socioeducative e le ASL e verifica con i municipi la preparazione per le persone fragili; SA-2/3 coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti, e la UCL gestisce i soggetti fragili in carico e segnala al COC; Piano Caldo del Dipartimento Politiche Sociali per il rischio calore. Test D: indicativo presente. Nessun elemento del 3 (termine, indicatore, risorsa quantificata, procedura di aggiornamento).",
+   "citazioni": [
+    {
+     "pagina": 98,
+     "testo": "Assistere la popolazione fragile e con esigenze speciali colpita dagli eventi emergenziali, in coordinamento con le Strutture Sanitarie competenti e di Assistenza Sociale locale ordinaria."
     },
-    "req_reti_supporto": {
-      "codice": 1,
-      "motivo": "Le uniche strutture di prossimita' sono le Unita' di Coordinamento Locale dei Municipi, che 'gestiscono e coordinano gli interventi sui soggetti fragili gia' in carico': e' la rete dei servizi sociali ordinari, non una rete di supporto del §2.1.3 (verifica delle condizioni e prime necessita' di chi non e' in carico); nessuna composizione o convocazione. Le 'reti di supporto' di p.111 sono quelle dei servizi essenziali (§7.2).",
-      "citazioni": [
-        {
-          "pagina": 98,
-          "testo": "Gestisce e coordina gli interventi sui soggetti fragili già in carico al Municipio e segnala al C.O.C. eventuali necessità ulteriori di assistenza sanitaria o sociale",
-          "file": "InformazioneGenerale.pdf"
-        }
-      ]
+    {
+     "pagina": 120,
+     "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti;"
     },
-    "req_dati": {
-      "codice": 1,
-      "motivo": "La F2 definisce con ASL e Municipi le necessita' della popolazione fragile 'quantificando e localizzando le necessita' nei limiti delle esigenze di privacy' (cenno alla riservatezza, nessuna distinzione aggregato/personale, nessuna auto segnalazione) e il censimento della popolazione fragile avviene a evento in corso. Procedura assente (Test C): gruppo nominato.",
-      "citazioni": [
-        {
-          "pagina": 99,
-          "testo": "anche quantificando e localizzando le necessità nei limiti delle esigenze di privacy (es: Piano Caldo)",
-          "file": "InformazioneGenerale.pdf"
-        }
-      ]
-    },
-    "req_censimento_risorse": {
-      "codice": 1,
-      "motivo": "Solo la categoria 2 del §2.3 in forma di pianificazione ('strutture ricettive attrezzate per i bisogni delle persone fragili'), senza elenco, ne' alloggi privi di barriere, ne' strutture a elevata intensita' di sostegno, ne' mezzi accessibili; le strutture ricettive del corpus sono inventari generali.",
-      "citazioni": [
-        {
-          "pagina": 119,
-          "testo": "Si coordina con F2 per pianificare la disponibilità di strutture ricettive attrezzate per i bisogni delle persone fragili",
-          "file": "InformazioneGenerale.pdf"
-        }
-      ]
-    },
-    "req_informazione_sul_piano": {
-      "codice": 1,
-      "motivo": "Test A: le campagne informative e le brochure (tradotte in inglese dall'anno corrente) non nominano le persone con specifiche necessita' ne' formati accessibili (§6.1: massimo 1). Il video LIS e' solo nell'elenco dei canali dell'allerta (Fascicolo 2).",
-      "citazioni": [
-        {
-          "pagina": 163,
-          "testo": "quest’anno anche tradotte in lingua inglese visto il grande afflusso di turisti nella nostra città e dal prossimo anno si prevede la traduzione anche in altre lingue straniere",
-          "file": "InformazioneGenerale.pdf"
-        }
-      ]
-    },
-    "req_piano_comunicazione": {
-      "codice": 1,
-      "motivo": "Test A e C: il 'video LIS' e' un canale in un elenco ('Sito Ufficiale, media ..., video LIS, campagne informative, brochure') senza che siano nominate le persone sorde o chi lo attiva e quando (§6.3: un elenco di canali non e' procedura). Le U.C.L. e la F2 non hanno compiti di comunicazione dedicati alle persone fragili.",
-      "citazioni": [
-        {
-          "pagina": 268,
-          "testo": "utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)",
-          "file": "20242RischioIdraulico.pdf"
-        }
-      ]
-    },
-    "req_formazione_esercitazioni": {
-      "codice": 1,
-      "motivo": "Test A: il capitolo 6 'Informazione, cultura e formazione di protezione civile' prevede la formazione degli operatori e dei volontari, senza alcun riferimento alla disabilita' o alle persone con specifiche necessita' come tema, formatori o partecipanti (§6.1: massimo 1).",
-      "citazioni": [
-        {
-          "pagina": 154,
-          "testo": "infine, la vera e propria formazione, riservata senz’altro in via prioritaria agli operatori del sistema, ai volontari, ai referenti delle strutture di supporto",
-          "file": "InformazioneGenerale.pdf"
-        }
-      ]
-    },
-    "req_valutazione_necessita": {
-      "codice": 1,
-      "motivo": "Gruppo nominato e una misura affine ma non il presidio del §4: la F2 'identifica le strutture piu' opportune per la presa in carico' e demanda le necessita' sanitarie alle strutture mediche sul campo o al 118; nessuna SVEI, nessun infermiere/assistente sociale nelle aree di emergenza per la valutazione sistematica delle priorita'. Dubbio con 0.",
-      "citazioni": [
-        {
-          "pagina": 99,
-          "testo": "Tutte le necessità di carattere sanitario sono immediatamente demandate alle strutture mediche presenti sul campo, o viene richiesto intervento del 118",
-          "file": "InformazioneGenerale.pdf"
-        }
-      ]
+    {
+     "pagina": 196,
+     "testo": "Il Dipartimento di Politiche Sociali di Roma Capitale, pone in es sere in Estate il cosiddetto Piano Caldo, che comprende un insieme di iniziative nel campo del benessere fisico, cognitivo e sociale dirette ai soggetti più fragili, gli anziani, realizzate in tutti i municipi."
     }
+   ]
   },
-  "componenti_decreto_nominate": 3,
-  "formati": {
-    "fmt_lis": "prescritto",
-    "fmt_sottotitoli": "assente",
-    "fmt_caa": "assente",
-    "fmt_easy_to_read": "assente",
-    "fmt_braille": "assente",
-    "fmt_lingua_straniera": "prescritto",
-    "fmt_pittogrammi": "assente",
-    "fmt_segnale_sonoro": "assente"
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "La Funzione 12 (Assistenza alla popolazione) 'si coordina con F2 per pianificare la disponibilita' di strutture ricettive attrezzate per i bisogni delle persone fragili' (SA-0) e in emergenza 'coordina con F2 l'assegnazione di persone presso le strutture ricettive attrezzate per i bisogni delle persone fragili eventualmente disponibili' (SA-3), con trasporti supplementari 'per le esigenze mediche della popolazione fragile'. Test A: persone fragili; B: F12 e F2 con responsabili di dipartimento; C: pianificazione in SA-0 poi assegnazione in SA-3, con F2; D: indicativo. Limiti: 'eventualmente disponibili' = nessun censimento di alloggi ne' requisito di accessibilita' (nessun riscontro di 'privi di barriere'); non e' dichiarato che cosa significhi 'attrezzate'. Nessun elemento del 3. Dubbio fra 1 e 2: R9 lo scende, ma la misura e' scritta e non e' un rinvio: lo lascio a 2 e lo dichiaro.",
+   "citazioni": [
+    {
+     "pagina": 119,
+     "testo": "Si coordina con F2 per pianificare la disponibilità di strutture ricettive attrezzate per i bisogni delle persone fragili"
+    },
+    {
+     "pagina": 120,
+     "testo": "Coordina con F2 l’assegnazione di persone presso le strutture ricettive attrezzate per i bisogni delle persone fragili eventualmente disponibili;"
+    }
+   ]
   },
-  "tipi_disabilita": {
-    "tipo_motoria": 0,
-    "tipo_uditiva": 1,
-    "tipo_visiva": 0,
-    "tipo_intellettiva": 0,
-    "tipo_sanitaria": 1
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato con la sua condizione sanitaria (persone molto fragili con attrezzature elettromedicali trattate a domicilio) e la F2 'si coordina con ASL ed ACEA' per le loro necessita' (Fasc.1 SA-0, p.99): Test C non passa, e' un compito in una riga senza dire che cosa fa ciascuno (priorita' di ripristino, generatori, ricovero), senza elenco ne' mezzo; la 'definizione delle specifiche di trattamento per la popolazione fragile' con le ASL (item 2) e' un rinvio. Il Fasc.6 riporta per i siti Seveso la presenza di pazienti disabili o 'legati ad apparecchiature salvavita' rilevata dall'ASL (p.106). Dubbio fra 1 e 2: R9.",
+   "citazioni": [
+    {
+     "pagina": 99,
+     "testo": "Si coordina con ASL ed ACEA per le necessità particolari delle persone molto fragili (attrezzature elettromedicali, etc.) trattate a domicilio;"
+    },
+    {
+     "pagina": 99,
+     "testo": "Si coordina con le ASL di competenza per la definizione delle specifiche di trattamento per la popolazione fragile in emergenza, anche quantificando e localizzando le necessità nei limiti delle esigenze di privacy"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "motivo": "La F2 'Assistenza sociale e sanitaria' del COC (Fasc.1, p.98-99) ha missione, responsabile e composizione dichiarati: Responsabile 'Direttore del Dipartimento Politiche Sociali e Salute'; in coordinamento con la Direzione Accoglienza e Inclusione (Sala Operativa Sociale), le Direzioni Socioeducative dei Municipi (UCL), le Aziende Sanitarie Locali, Ares 118, la Croce Rossa e 'altre strutture del terzo settore'; attivita' per stato di attivazione SA-0..SA-3. E' la funzione nel cui ambito il decreto chiede il coordinamento (6.6d) e passa i quattro test: A (popolazione fragile e con esigenze speciali), B (ruolo), C (composizione e fasi), D (indicativo). Componenti del 2.1.2 nominate: 3 (servizio sanitario territoriale, servizi sociali, Terzo Settore/volontariato); mancano le associazioni di rappresentanza delle persone con disabilita' e i MMG/PLS (zero riscontri in 2128 pagine). Non e' costituito come 'coordinamento locale' ne' ha elementi del 3.",
+   "citazioni": [
+    {
+     "pagina": 98,
+     "testo": "Assistere la popolazione fragile e con esigenze speciali colpita dagli eventi emergenziali, in coordinamento con le Strutture Sanitarie competenti e di Assistenza Sociale locale ordinaria."
+    },
+    {
+     "pagina": 98,
+     "testo": "Aziende Sanitarie locali Ares 118 Croce Rossa Italiana Altre strutture del terzo settore"
+    }
+   ]
   },
-  "confidenza": "media",
-  "da_riaprire": [
-    "ob_applicabilita_misure",
-    "ob_sistemazione_alloggiativa",
-    "req_coordinamento",
-    "req_valutazione_necessita",
-    "fmt_lis"
-  ],
-  "ostacoli_tecnici": "Corpus molto esteso e solo in parte letto per intero: 10 file, 2.128 pagine (Fascicoli per rischio, 'Informazione generale' con Schede Funzione, Allegati di elenchi di edifici). Letti per intero le Schede Funzione 2 e 12 e il capitolo di informazione e formazione; il resto e' stato interrogato con la sonda; fase2_classifica non e' stato necessario perche' nessun termine su cui poggia un codice supera 30 riscontri. Gli zeri sono minimi dichiarati.",
-  "note": "Piano 2024 (precedente al decreto del 2025, che non cita). Linguaggio: 'popolazione fragile', 'persone fragili', 'esigenze speciali', mai 'specifiche necessita'' (le 8 occorrenze di 'esigenze specifiche' sono tutte nelle schede di attivita' F2); le occorrenze di 'disabil*' sono nomi di categorie di open data ('SA1 Assistenza Disabili') e di istituti ('Per Sordomuti'), non lessico del piano (§7.3). fmt_lis = prescritto perche' il video LIS e' dichiarato fra i canali 'attivati' dal DPC (Fascicolo 2, p.268) ma non e' un artefatto riscontrato fuori dal piano: da incrociare con i materiali della Fase 1. fmt_lingua_straniera = prescritto: brochure tradotte in inglese 'quest'anno', altre lingue 'dal prossimo anno' (p.163, Fascicolo 1). tipo_uditiva = 1 per il solo video LIS; tipo_sanitaria = 1 per le attrezzature elettromedicali a domicilio. Template: le Schede Attivita' F2 e F12 sono ripetute nei Fascicoli per rischio (es. Fascicolo 2, p.168-169, 189-190), quindi un solo testo. Lessico datato: nessuno rilevato nel testo del piano. Nessun elenco nominativo nel corpus. La pagina 'piani/' include materiale non di piano per 1 dei 10 file (bandiera parzialmente_materiale): non e' stato usato come fonte.",
-  "comune": "Roma",
-  "codificatore": "Sonnet, ricodifica v0.4, lotto 3",
-  "data_codifica": "2026-10-30",
-  "codebook_versione": "0.4"
+  "req_reti_supporto": {
+   "codice": 2,
+   "motivo": "Rete a livello di municipio: la UCL di ogni Municipio 'gestisce e coordina gli interventi sui soggetti fragili gia' in carico al Municipio e segnala al COC eventuali necessita' ulteriori'; la F2 si coordina con le U.O. Socioeducative per le necessita' della popolazione fragile in carico e 'verifica quando possibile con i municipi la preparazione per eventuali interventi sulle persone fragili presenti nell'area' (SA-1); in allarme coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti. Test A, B (UCL e F2), C (Municipio -> COC -> F2 -> volontari), D passano. Dubbio: la UCL e le U.O. Socioeducative sono servizi comunali, non una rete di supporto nel senso del 2.1.3 (quartiere, ambito, soggetti del territorio che verificano le condizioni); inoltre 'quando possibile' attenua l'impegno. Nessun elemento del 3.",
+   "citazioni": [
+    {
+     "pagina": 98,
+     "testo": "Gestisce e coordina gli interventi sui soggetti fragili già in carico al Municipio e segnala al C.O.C. eventuali necessità ulteriori di assistenza sanitaria o sociale;"
+    },
+    {
+     "pagina": 99,
+     "testo": "Verifica quando possibile con i municipi la preparazione per eventuali interventi sulle persone fragili presenti nell’area del possibile impatto;"
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 2,
+   "motivo": "SA-0 della F2: definire con le U.O. Socioeducative dei Municipi le necessita' in emergenza della popolazione fragile in carico 'specificando ubicazione e esigenze specifiche' e con le ASL 'quantificando e localizzando le necessita' nei limiti delle esigenze di privacy' (p.99). Test A, B (F2, Direttore di Dipartimento), C (due passi con servizi municipali e ASL, mezzo: quantificazione e localizzazione), D passano; il vincolo di privacy e la quantificazione indicano il trattamento aggregato del 2.2. Nei piani di rischio industriale, la presenza di pazienti disabili entro 1 km e' rilevata dall'ASL zona per zona ('nessun paziente disabile ... secondo quanto riferito dalla Asl Roma 3', Fasc.6 p.73), con dato individuale omesso ('omissis'). Limiti: nessuna auto segnalazione (zero riscontri), 'ubicazione' lascia il dubbio su un dato nominativo di chi e' gia' in carico; il dato ASL e' del 2018. Conformita' al 2.2 non accertabile: da_riaprire.",
+   "citazioni": [
+    {
+     "pagina": 99,
+     "testo": "Si coordina con le U.O. Socioeducative dei Municipi per la definizione delle necessità in emergenza della popolazione fragile già in carico, specificando ubicazione e esigenze specifiche;"
+    },
+    {
+     "pagina": 99,
+     "testo": "Si coordina con le ASL di competenza per la definizione delle specifiche di trattamento per la popolazione fragile in emergenza, anche quantificando e localizzando le necessità nei limiti delle esigenze di privacy"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato in relazione alle risorse alloggiative ('strutture ricettive attrezzate per i bisogni delle persone fragili', F12, p.119) e ai trasporti ('ATAC - Navette trasporto prioritario (diversamente abili, soggetti fragili, etc.)', Fasc.2 Allegati p.250, solo per il Piano speditivo Idroscalo), ma non c'e' la ricognizione del 2.3: nessun elenco di strutture con capacita' per alta intensita' di sostegno, di alloggi privi di barriere o di mezzi accessibili con ente, capacita' e personale. Gli elenchi di ospedali, RSA e case di cura (Fasc.1 Allegati, Tab. 13) sono inventari di strutture senza accessibilita' (squalificante).",
+   "citazioni": [
+    {
+     "pagina": 119,
+     "testo": "Si coordina con F2 per pianificare la disponibilità di strutture ricettive attrezzate per i bisogni delle persone fragili"
+    },
+    {
+     "pagina": 250,
+     "testo": "ATAC - Navette trasporto prioritario (diversamente abili, soggetti fragili, etc.)"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "La diffusione del Piano e' trattata in generale: pubblicazione sul portale istituzionale con le brochure in formato digitale (Fasc.1 p.158), 'La Protezione Civile nella Didattica' nelle scuole, eventi pubblici (p.155-165). Non si nomina mai un gruppo del 5.4-bis come destinatario ne' si parla di accessibilita' della pubblicazione (nessun riscontro di 'accessibile', 'alternativa testuale', sottotitoli). Misura generica: 0 (6.1).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "Fasc.2, p.268: la fase operativa e' comunicata 'utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)'. Il canale LIS e' l'unico riferimento a un gruppo (persone sorde, identificabile dal formato) in tutto il corpus di comunicazione: dichiarato 'attivato' senza prova nel corpus (6.5) e senza soggetto ne' procedura (Test B e C). Il resto (Presidio Operativo h24, numero verde, portale, social, WhatsApp, sperimentazione CRM-MCE con avvisi mail e sms, Fasc.1 p.154-161) e' generico: 0. Nessun documento di comunicazione dedicato nel corpus.",
+   "citazioni": [
+    {
+     "pagina": 268,
+     "testo": "utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)."
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 1,
+   "motivo": "Formazione ed esercitazioni sono ampie e generiche (PreRes23, Giornate della Protezione Civile, formazione degli operatori e dei volontari, Fasc.1 cap. 6): 0 sul testo. Il gruppo minori e' nominato nel programma del convegno delle Giornate 2023: 'La protezione dei diritti dei minori in emergenza' (p.175) e nell'attivita' didattica di Save the Children sui minori ospitati in un campo (p.174): evento passato, descritto, non una formazione prescritta; nessuna formazione sulla disabilita' ne' esercitazione con persone con disabilita'. Nominazione senza misura prescritta: 1. Confine 0/1 (i minori come oggetto di una sessione di convegno) in da_riaprire.",
+   "citazioni": [
+    {
+     "pagina": 175,
+     "testo": "La protezione dei diritti dei minori in emergenza;"
+    },
+    {
+     "pagina": 174,
+     "testo": "Tende Save the Children . Si tratta d i due tende gestite da Save the Children che hanno svolto una attività didattica dimostrativa del loro lavoro dedicato ai minori ospitati in un campo d’accoglienza reale."
+    }
+   ]
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "Nessun presidio sociosanitario nelle aree di emergenza per la valutazione sistematica delle priorita' (4 del decreto): zero riscontri di SVEI, infermieri ASL, assistenti sociali. Il gruppo e' nominato in relazione alla valutazione: la F2, in allarme, 'effettua il censimento della popolazione fragile coinvolta direttamente dall'evento, identificando le strutture piu' opportune per la loro presa in carico' (p.99) e coordina 'l'assistenza sanitaria presso le aree di attesa e di accoglienza' (Fasc.2 Allegati, Fasc.8). E' una valutazione per fragili, ma senza presidio ne' strumento (Test C non passa); 'Tutte le necessita' di carattere sanitario sono immediatamente demandate alle strutture mediche presenti sul campo'.",
+   "citazioni": [
+    {
+     "pagina": 99,
+     "testo": "In coordinamento con F12 e con le autorità sanitarie effettua il censimento della popolazione fragile coinvolta direttamente dall’evento, identificando le strutture più opportune per la loro presa in carico."
+    }
+   ]
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Nessuna previsione per chi assiste. Zero riscontri di caregiver, badante, assistente personale. L'unico passo vicino e' un consiglio alle famiglie nelle norme di comportamento (Fasc.1 p.139: 'realizzare periodicamente un esercizio familiare di evacuazione, con particolare attenzione a membri della famiglia con esigenze speciali, come i bambini, gli anziani, gli animali d'affezione'): e' un'indicazione alla popolazione, non una misura per chi assiste, e mette in capo al nucleo familiare un adempimento. Orientamento autoprotettivo. Confine 0/1 in da_riaprire.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 3,
+ "misure_generiche_su_requisiti": 5,
+ "formati": {
+  "fmt_lis": "prescritto",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto_attuato",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 1,
+  "tipo_uditiva": 1,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 1,
+  "tipo_sanitaria": 1
+ },
+ "confidenza": "media",
+ "da_riaprire": [
+  "ob_accessibilita_informazioni",
+  "ob_continuita_terapeutica",
+  "ob_sistemazione_alloggiativa",
+  "req_reti_supporto",
+  "req_dati",
+  "req_formazione_esercitazioni",
+  "req_caregiver",
+  "fmt_lingua_straniera"
+ ],
+ "ostacoli_tecnici": "nessuno",
+ "note": "Corpus di 10 file / 2.143 pagine (dossier 2.128): Piano Generale di Protezione Civile 2024, Fascicoli 1-8 e allegati. Le funzioni F1-F14 del COC si ripetono quasi identiche in ogni fascicolo di rischio; le citazioni vengono dal Fascicolo 1 (informazioni generali) dove possibile, dal Fasc. 2 Allegati (idraulico), Fasc. 6 e Fasc. 8 per i testi non presenti nel primo. Pagine = numero di pagina della cache del file indicato nel motivo. Il flag 'parzialmente_materiale(1/10)' di fase2_eleggibilita.py e' una coincidenza di URL: tutti e dieci i file sono il Piano; l'opuscolo (materiale) e' altro file. Il portale era down al momento della rilevazione di Fase 1 (snapshot Wayback): la brochure inglese e il video-pillola non sono stati aperti da questa codifica. Sonda: 1.135 pagine su 2.128 intercettate; ricerca mirata su disabil*, non autosufficien*, fragil*, esigenze speciali/specifiche, bisogni speciali, ridotta mobilita', caregiver*, badant*, familiari, MMG, pediatri, associazioni di rappresentanza, SVEI, infermieri, assistenti sociali. Il lessico del piano e' 'popolazione fragile', 'persone fragili', 'esigenze speciali': 'disabil*' compare quasi solo in contesti industriali (pazienti disabili entro 1 km dai siti Seveso) e in 'navette ... (diversamente abili, soggetti fragili)'. Lessico datato: 'diversamente abile' (Fasc.2 Allegati p.250; Fasc.6 p.134, p.139); 'sordomuti' solo in denominazioni di scuole e istituti (7.3: non conta). misure_generiche_su_requisiti=5: coordinamento (14 funzioni del COC con responsabili), informazione_sul_piano (portale, social, WhatsApp, scuole), piano_comunicazione (Presidio Operativo h24, numero verde, CRM-MCE), censimento_risorse (aree di attesa e accoglienza, strutture, mezzi), formazione_esercitazioni (PreRes23, didattica). Contate anche dove il requisito vale >0 per un'altra citazione. Formati: fmt_lis 'prescritto' (voce 'video LIS' fra i canali 'attivati', Fasc.2 p.268; Fase 1 non rileva LIS fra i materiali: discrepanza, reperto sulla trasparenza, 7.7); fmt_lingua_straniera 'prescritto_attuato' (il piano dichiara la brochure in inglese, p.163, e la rilevazione di Fase 1 registra 'Download the brochure (BrochureTheCivilProtectionPlan.pdf)' sul sito: artefatto riscontrato fuori dal piano, ma da snapshot e URL non aperto in HTTP: da_riaprire); gli altri assenti. tipo_*: uditiva 1 (video LIS), motoria 1 ('persone con ridotta mobilita'' nell'elenco dei sottogruppi suscettibili al caldo, Fasc.8 p.196), intellettiva 1 ('persone con disturbi psichici gravi', stesso elenco), sanitaria 1 (persone molto fragili con elettromedicali, p.99), visiva 0 ('Ciechi' compare solo in un toponimo di struttura). Reperti: il Fasc.6 contiene per ogni sito Seveso la presenza/assenza di pazienti disabili entro 1 km, fornita dall'ASL (marzo 2018), con il dato individuale omesso ('omissis'): non letto ne' riportato. Orientamento misure: assistenziale nelle funzioni, autoprotettivo nelle norme di comportamento. Il piano cita la DGR Lazio 795/2018 sulla protezione dei minori (p.22): citare la norma non e' recepirla (7.1)."
 }

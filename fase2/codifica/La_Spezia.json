@@ -1,175 +1,115 @@
 {
+  "comune": "La Spezia",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto B",
+  "data_codifica": "2026-10-31",
+  "codebook_versione": "0.6",
   "obiettivi": {
     "ob_accessibilita_informazioni": {
       "codice": 1,
-      "motivo": "Due oggetti (§6.6a). Il capitolo 6 'Piano di comunicazione' (nel piano, non documento separato) prescrive formati per disabilita' sensoriali e cognitive (sottotitoli, LIS, testo facile da leggere, messaggi audio), ma al deontico/infinito e per 'tutte le azioni di comunicazione del COC, dei servizi sociali, delle strutture sanitarie e delle funzioni di supporto', nomi collettivi (Test B, D). Nulla sull'accessibilita' del piano stesso. Gruppo nominato e formati nominati senza misura attribuita = 1.",
+      "motivo": "Due oggetti (§6.6a). Contenuti del piano: 0, il piano non dice nulla sulla propria versione accessibile (nessun riferimento ad AgID, L. 4/2004, formato accessibile del PPC). Informazioni alla popolazione: >= 2, il §6.1 'Comunicazione con le Popolazioni Vulnerabili' passa i quattro test: A) disabilita sensoriali, anziani soli, non italofoni, pazienti e caregiver; B) le funzioni 'Assistenza alla popolazione' e 'Sanita, assistenza sociale e veterinaria' del COC (con responsabili al p. 14) sono 'responsabili della predisposizione dei messaggi accessibili e della loro diffusione'; C) formato per gruppo + funzione che lo predispone e lo diffonde; D) infinito di lista di compiti. Limite: la sezione si applica a 'emergenze a rischio invisibile o prolungato' (CBRN). Uno 0 e un valore >= 1 = obiettivo 1 (§6.6a).",
       "citazioni": [
-        {
-          "pagina": 605,
-          "testo": "Persone con disabilità sensoriali Diffondere messaggi audio per non vedenti, testi a alta leggibilità per ipovedenti, sottotitoli e video in lingua dei segni per non udenti.",
-          "file": "01_"
-        },
-        {
-          "pagina": 43,
-          "testo": "utilizzare formati accessibili (sottotitoli, testo facile da leggere) per coinvolgere le persone con disabilità sensoriali o cognitive",
-          "file": "01_"
-        }
+        {"pagina": 605, "testo": "Persone con disabilità sensoriali Diffondere messaggi audio per non vedenti, testi a alta leggibilità per ipovedenti, sottotitoli e video in lingua dei segni per non udenti."},
+        {"pagina": 606, "testo": "Le funzioni di supporto \" Assistenza alla popolazione \" e \" Sanità, assistenza sociale e veterinaria\" del COC sono responsabili della predisposizione dei messaggi accessibili e della loro diffusione coordinata."}
       ]
     },
     "ob_applicabilita_misure": {
-      "codice": 1,
-      "motivo": "Test B e C: la procedura di evacuazione specifica per cittadini con disabilita' motorie e' 'integrata al PPC' in forma passiva, e i compiti concreti sono righe di tabella di funzione ('individua ... le abitazioni a rischio in cui sono presenti persone non autosufficienti'; 'coordina l'attivita' delle squadre di volontari presso le abitazioni delle persone non autosufficienti') senza catena di passi collegati nello stesso rischio. Dubbio con 2: i due compiti insieme coprono 'individua' e 'invia squadre'.",
+      "codice": 2,
+      "motivo": "I quattro test passano su piu rischi e piu passi: p. 398 (incendio di interfaccia), Funzione Sanita e Assistenza sociale: individua le strutture sanitarie a rischio con pazienti gravi -> verifica la disponibilita delle strutture di accoglienza -> individua, tramite le ATS, le abitazioni a rischio con persone non autosufficienti, con il supporto delle Associazioni di volontariato; p. 395 il Sindaco/RPC individua, monitora, ordina l'evacuazione delle persone in condizione di fragilita informando parenti, contatti stretti e amministratori di sostegno; p. 559 'con precedenza assoluta' evacuazione di allettati e fragili; p. 25 e 31 procedure per fase della Funzione 2 e della Funzione 8 con responsabili nominati (p. 14). Non e 3: nessun termine, indicatore o risorsa dedicata attribuiti a questa misura. Testo in parte identico ai piani di Napoli, Avellino e Macerata (bullet della Funzione Sanita, modello sovracomunale, F2).",
       "citazioni": [
-        {
-          "pagina": 46,
-          "testo": "In relazione ai dati raccolti viene integrato al PPC la procedura di evacuazione specifica per cittadini con disabilità motorie",
-          "file": "01_"
-        },
-        {
-          "pagina": 398,
-          "testo": "individua tramite indicazioni le A.T.S., le abitazioni a rischio in cui sono presenti persone non autosufficienti, anche col supporto delle Associazioni di Volontariato",
-          "file": "01_"
-        },
-        {
-          "pagina": 379,
-          "testo": "coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti",
-          "file": "01_"
-        }
+        {"pagina": 398, "testo": "individua tramite indicazioni le A.T.S., le abitazioni a rischio in cui sono presenti persone non autosufficienti, anche col supporto delle Associazioni di Volontariato"},
+        {"pagina": 395, "testo": "individua, monitora, ordina l’evacuazione se necessario delle persone in condizione di fragilità, persone anziane sole, informando parenti, contatti stretti, amministratori di sostegno e assicurando una sorveglianza adeguata a ogni persona"},
+        {"pagina": 559, "testo": "Con precedenza assoluta, vengono avviate le procedure per l’evacuazione degli allettati e delle persone in difficoltà o in stato di fragilità."}
       ]
     },
     "ob_sistemazione_alloggiativa": {
       "codice": 1,
-      "motivo": "Test B: il soggetto e' 'il Piano', 'il Comune' o una forma passiva senza agente, non un ufficio, una funzione con responsabile o un ruolo individuato. 'Sono individuate e predisposte aree di emergenza e ricoveri temporanei privi di barriere architettoniche' e 'si possono convenzionare strutture ricettive senza barriere': dichiarazione senza elenco ne' soggetto, condizionale ('si possono'); nel corpus le schede delle aree (Allegato 2.VI, verificato) riportano capienza e referente, non l'accessibilita'.",
+      "motivo": "Autodichiarazione smentita dal corpus (§6.5, e discrepanza dichiarata): il §0.2.4.11 afferma che 'sono individuate e predisposte aree di emergenza e ricoveri temporanei privi di barriere architettoniche' e che 'nel Piano sono mappate le strutture d'accoglienza accessibili', ma (a) le schede delle aree riportano solo 'Accesso Aperto/Chiuso' e la capacita, nessun attributo di accessibilita; (b) il §6.2.3 dice 'Attualmente non sono attive convenzioni con strutture alberghiere' e che il Comune dispone di un appartamento con 8 posti letto; (c) 'si possono convenzionare strutture ricettive senza barriere' e un condizionale. Nelle procedure c'e una distinzione 'ricovero in ambiente protetto' vs 'ricovero generico' (p. 559), ma senza strutture di destinazione per le persone con specifiche necessita. Test A passa, Test D e il resto no.",
       "citazioni": [
-        {
-          "pagina": 47,
-          "testo": "Sono individuate e predisposte aree di emergenza e ricoveri temporanei privi di barriere architettoniche, adatti a ospitare persone con mobilità ridotta o altre disabilità.",
-          "file": "01_"
-        }
+        {"pagina": 613, "testo": "con n.8 posti letto dedicato ad eventuali emergenze, Attualmente non sono attive convenzioni con strutture alberghiere"},
+        {"pagina": 47, "testo": "Sono individuate e predisposte aree di emergenza e ricoveri temporanei privi di barriere architettoniche, adatti a ospitare persone con mobilità ridotta o altre disabilità."}
       ]
     },
     "ob_continuita_terapeutica": {
       "codice": 1,
-      "motivo": "Test B: il soggetto e' 'il Piano', 'il Comune' o una forma passiva senza agente, non un ufficio, una funzione con responsabile o un ruolo individuato. Il passo per le terapie salvavita e' articolato (individuazione, trasporto protetto, generatori, scorte di farmaci, unita' di crisi socio-sanitaria, accordo con ASL) e all'indicativo, quindi Test A, C, D passano; lo squalifica il soggetto ('il Piano', 'il Comune') e il rinvio 'vanno pianificate in accordo con le autorita' sanitarie e inserite nel modello di intervento'. Dubbio con 2.",
+      "motivo": "La misura e descritta solo nel capitolo introduttivo, con formule di autodichiarazione ('Il Piano individua i cittadini che utilizzano dispositivi elettromedicali [...] e prevede soluzione d'emergenza') e di esempio ('ad esempio trasporto protetto, generatori, batterie, scorte di farmaci'), e subito dopo con il deontico che ammette l'assenza: 'Tali procedure vanno pianificate in accordo con le autorita sanitarie (ASL) e inserite nel modello di intervento' (Test D non passa). Nei capitoli operativi (black out elettrico 5.1, black out idrico 5.2, funzioni 2 e 8 per fase) non c'e' nessuna misura per persone con apparecchiature elettromedicali: le ricerche mirate (elettromed*, ossigenoterap*, salvavita, dializz*, ventilator*) trovano solo il p. 45, 47 e 216. 'Supporto a esigenze individuali (farmaci, assistenza specifica)' (p. 25) non nomina il gruppo. Gruppo nominato, misura dichiarata e non in essere.",
       "citazioni": [
-        {
-          "pagina": 47,
-          "testo": "Il Piano individua i cittadini che utilizzano dispositivi elettromedicali a supporto di funzioni vitali",
-          "file": "01_"
-        },
-        {
-          "pagina": 47,
-          "testo": "In caso di evacuazione o di blackout, il Comune attiva tempestivamente unità di crisi socio-sanitaria per assicurare che a queste persone non manchino l’assistenza e le forniture indispensabili.",
-          "file": "01_"
-        }
+        {"pagina": 47, "testo": "Il Piano individua i cittadini che utilizzano dispositivi elettromedicali a supporto di funzioni vitali (es. dializzati, persone in ossigenoterapia, pazienti con ventilatori, insulinodipendenti) e prevede soluzione d’emergenza per loro"},
+        {"pagina": 47, "testo": "Tali procedure vanno pianificate in accordo con le autorità sanitarie (ASL) e inserite nel modello di intervento, così da poter essere attuate immediatamente durante l’evento critico."}
       ]
     }
   },
   "requisiti": {
     "req_coordinamento": {
       "codice": 1,
-      "motivo": "Test B: il soggetto e' 'il Piano', 'il Comune' o una forma passiva senza agente, non un ufficio, una funzione con responsabile o un ruolo individuato. Il testo nomina un coordinamento con quattro delle cinque componenti come membri (servizi sanitari locali, servizi sociali, Terzo Settore, associazioni di rappresentanza delle persone con disabilita'; piu' i medici di base) ma 'viene istituito' senza dire chi lo convoca, quando, con quale atto: la composizione c'e', manca il soggetto (Test B) e la convocazione. Dubbio con 2.",
+      "motivo": "Test B non passa: 'Viene istituito un coordinamento attivo' e' una passiva senza soggetto e il coordinamento non e' agganciato a una funzione o a un ruolo individuato (la Funzione 8 compare nelle tabelle di fase ma non e' detto che sia lei a istituirlo o convocarlo); non e' detto chi convoca ne con quale atto. Test C: la composizione e' dichiarata, anzi completa (servizi sanitari, servizi sociali, enti del Terzo Settore, associazioni rappresentative delle persone con disabilita, medici di base e strutture sociosanitarie: le cinque componenti del §2.1.2), ma senza convocatore ne fase di attivazione. Resta anche il sospetto di autodichiarazione di esistenza senza prova nel corpus (§6.5): nessun atto di istituzione. E' il caso con la composizione piu completa del lotto: componenti_decreto_nominate = 5, codice 1.",
       "citazioni": [
-        {
-          "pagina": 46,
-          "testo": "Viene istituito un coordinamento attivo con tutte le parti rilevanti: servizi sanitari locali, servizi sociali, enti del Terzo Settore (organizzazioni di volontariato, cooperative sociali) e associazioni rappresentative delle persone con disabilità.",
-          "file": "01_"
-        }
+        {"pagina": 46, "testo": "Viene istituito un coordinamento attivo con tutte le parti rilevanti: servizi sanitari locali, servizi sociali, enti del Terzo Settore (organizzazioni di volontariato, cooperative sociali) e associazioni rappresentative delle persone con disabilità."},
+        {"pagina": 46, "testo": "Tali soggetti (inclusi i medici di base e le strutture sociosanitarie) condividono le informazioni pertinenti di cui già dispongono sulla popolazione vulnerabile"}
       ]
     },
     "req_reti_supporto": {
       "codice": 1,
-      "motivo": "Gruppo nominato e rete nominata ('la creazione di reti di supporto dedicate', 'reti di facilitatori') senza ambito, composizione, soggetto o termine: Test B, C. Le 'reti di prossimita'' del p.605 sono per gli anziani soli, tramite servizi sociali.",
+      "motivo": "Il piano nomina 'reti di supporto dedicate' (dichiarazione, p. 45), 'reti di facilitatori (volontari, associazioni)' (p. 43) e la 'rete di prossimita comunale' per gli anziani soli (p. 605: telefonate automatiche o contatti domiciliari tramite i servizi sociali, per verificare la ricezione delle istruzioni e lo stato di salute). La misura sugli anziani soli passa A, B, D e ha un passo piu il mezzo, ma la rete e' un organismo e il piano non dice chi la compone (Test C, §6.3: per gli organismi la procedura e' la composizione) ne dove sono i suoi ambiti di quartiere. Scenario limitato a emergenze a rischio invisibile o prolungato. Dubbio verso 2.",
       "citazioni": [
-        {
-          "pagina": 45,
-          "testo": "attraverso la pianificazione anticipata dei loro bisogni, la creazione di reti di supporto dedicate e l’adeguamento delle procedure operative",
-          "file": "01_"
-        },
-        {
-          "pagina": 43,
-          "testo": "attivare reti di facilitatori (volontari, associazioni)",
-          "file": "01_"
-        }
+        {"pagina": 605, "testo": "Anziani soli Attivare telefonate automatiche o contatti domiciliari tramite i servizi sociali e la rete di prossimità comunale, per garantire ricezione delle istruzioni e verifica dello stato di salute."}
       ]
     },
     "req_dati": {
       "codice": 1,
-      "motivo": "Il piano dichiara di contenere 'una stima aggiornata del numero di persone con disabilita' o fragilita'', ma nel corpus (1.894 pagine) non c'e' nessuna stima: il campo dichiarato non e' il dato (§7.3-bis). I registri comunali di auto segnalazione sono un esempio ('possono'), non una misura istituita. Nessuna procedura (Test B, C).",
+      "motivo": "Autodichiarazione senza prova (§6.5): il §0.2.4.11 afferma che 'il piano contiene una stima aggiornata del numero di persone con disabilita o fragilita sociali', ma nel corpus non esiste nessuna cifra ne tabella (ricerca mirata: 0 riscontri); i 'registri comunali in cui i cittadini con disabilita possono segnalare volontariamente' sono un condizionale ('ad esempio', 'possono') e 'il Comune puo tenere i recapiti'. La parte operativa e' nominativa in fase di pianificazione (non conforme al §2.2): 'Aggiornamento anagrafiche soggetti da tutelare' (Funzione 8, ordinario), 'Aggiornamento elenchi soggetti fragili' (Funzione 2, attenzione), 'elenchi [...] custoditi nel rispetto della privacy [...] utilizzati per inviare avvisi', e non concorre al codice (§6.6c). Parte conforme in emergenza: conteggi per categoria di bisogno (persone non indipendenti, ricovero ospedaliero/protetto/generico) al p. 559. Dubbio verso 2 sul passo p. 559; R9 scende. Reperto: elenchi nominativi in pianificazione, non aperti ne conservati.",
       "citazioni": [
-        {
-          "pagina": 44,
-          "testo": "il piano contiene una stima aggiornata del numero di persone con disabilità o fragilità sociali, basata sui dati forniti dal Servizio Sanitario e dai servizi sociali regionali",
-          "file": "01_"
-        },
-        {
-          "pagina": 44,
-          "testo": "registri comunali in cui i cittadini con disabilità possono segnalare volontariamente i propri recapiti ed esigenze, da utilizzare in caso di allerta",
-          "file": "01_"
-        }
+        {"pagina": 44, "testo": "il piano contiene una stima aggiornata del numero di persone con disabilità o fragilità sociali, basata sui dati forniti dal Servizio Sanitario e dai servizi sociali regionali"},
+        {"pagina": 559, "testo": "definire il numero di persone da evacuare che necessitano di mezzi di trasporto perché non indipendenti; - definire quante di queste persone necessitano di: - ricovero ospedaliero perché malati cronici"}
       ]
     },
     "req_censimento_risorse": {
       "codice": 1,
-      "motivo": "Le tre categorie del §2.3 sono nominate (strutture ricettive senza barriere, mezzi con elevatore, terapie salvavita) ma come esempi al condizionale ('si possono convenzionare'), senza soggetto ne' elenco; le schede di strutture dell Allegato 2.VI sono inventari generali, non la ricognizione prescritta (§6.3).",
+      "motivo": "Squalificante autonomo (§6.3): inventario che non e' la ricognizione prescritta. Gli allegati elencano strutture del territorio (case di riposo, RSA, 'Residenza sanitaria per disabili', scuole) con nome e indirizzo, e le aree con 'Accesso Aperto/Chiuso' (che non e' accessibilita), senza capacita di accoglienza per persone a elevata intensita di sostegno, senza alloggi privi di barriere (il §6.2.3 ammette che non ci sono convenzioni alberghiere) e senza mezzi accessibili (l'elenco automezzi non ne contiene; 'veicoli con elevatore' e' un esempio condizionale a p. 47). Il gruppo e' nominato in relazione alle risorse (p. 45, 47), ma come dichiarazione.",
       "citazioni": [
-        {
-          "pagina": 47,
-          "testo": "ad esempio, si possono convenzionare strutture ricettive senza barriere (hotel, campeggi) come alloggi di emergenza e predisporre mezzi di trasporto idonei (veicoli con elevatore)",
-          "file": "01_"
-        }
+        {"pagina": 47, "testo": "ad esempio, si possono convenzionare strutture ricettive senza barriere (hotel, campeggi) come alloggi di emergenza e predisporre mezzi di trasporto idonei (veicoli con elevatore) per trasferire in sicurezza le persone con disabilità motoria"}
       ]
     },
     "req_informazione_sul_piano": {
       "codice": 1,
-      "motivo": "Test B: il soggetto e' 'il Piano', 'il Comune' o una forma passiva senza agente, non un ufficio, una funzione con responsabile o un ruolo individuato. 'Il Comune ... organizza incontri formativi su misura' (simulazioni per persone in carrozzina, sessioni in linguaggio facile): misura descritta con mezzi e indicativo, ma soggetto collettivo e nessun termine.",
+      "motivo": "Test B non passa: il soggetto delle iniziative e 'il Comune' (nome collettivo), con formule attenuate ('spesso', 'puo organizzare'). Gruppo nominato e misure descritte: incontri formativi su misura (simulazioni per persone in carrozzina, sessioni in linguaggio facile), incontri con centri diurni, RSA e associazioni, guide con 'linee guida specifiche per persone con disabilita motorie o sensoriali' (p. 43). Test C: nessuna procedura (chi, quando, quale canale). Nessun riscontro sulla pubblicazione accessibile del piano stesso.",
       "citazioni": [
-        {
-          "pagina": 45,
-          "testo": "il Comune, spesso con il supporto delle associazioni, organizza incontri formativi su misura",
-          "file": "01_"
-        }
+        {"pagina": 45, "testo": "il Comune, spesso con il supporto delle associazioni, organizza incontri formativi su misura (ad esempio simulazioni di evacuazione per persone in carrozzina, sessioni informative in linguaggio facile per persone con disabilità cognitive, ecc.)"}
       ]
     },
     "req_piano_comunicazione": {
-      "codice": 1,
-      "motivo": "Il capitolo 6 e' un capitolo del piano (non documento dedicato) in gran parte di indirizzo; la sezione 'Comunicazione con le Popolazioni Vulnerabili' e' all'infinito ('Diffondere', 'Garantire') e applicabile a 'tutte le azioni di comunicazione del COC, dei servizi sociali ... e delle funzioni di supporto': Test B e D non passano. Esiste un 'Responsabile della Comunicazione' (p.462) ma non e' collegato alla sezione per le persone vulnerabili.",
+      "codice": 2,
+      "motivo": "Il capitolo 6 'Piano di comunicazione' e un capitolo dedicato dello stesso PPC (parte integrante, non un documento separato: §6.6f), e il §6.1 'Comunicazione con le Popolazioni Vulnerabili' passa i quattro test: A) nomina disabilita sensoriali, anziani soli, non italofoni, pazienti e caregiver come destinatari; B) funzioni 'Assistenza alla popolazione' e 'Sanita, assistenza sociale e veterinaria' responsabili della predisposizione e diffusione; C) formato per gruppo (audio, testi ad alta leggibilita, sottotitoli, video in LIS, canali dedicati con RSA e centri diurni) con la funzione responsabile; D) infinito di lista di compiti. Non e 3: nessun termine, indicatore, risorsa dedicata. DUBBI: (1) la sezione si applica 'a emergenze a rischio invisibile o prolungato'; (2) 'Viene raccomandata la predisposizione preventiva di template multilingue e formati accessibili' e' una raccomandazione (non passa D); (3) il Test C e' sottile: non c'e' chi attiva chi. R9 imporrebbe 1.",
       "citazioni": [
-        {
-          "pagina": 605,
-          "testo": "Persone con disabilità sensoriali Diffondere messaggi audio per non vedenti, testi a alta leggibilità per ipovedenti, sottotitoli e video in lingua dei segni per non udenti.",
-          "file": "01_"
-        },
-        {
-          "pagina": 599,
-          "testo": "rendendo accessibili a tutti - anche alle persone fragili - i contenuti essenziali per l’autoprotezione",
-          "file": "01_"
-        }
+        {"pagina": 605, "testo": "Persone con disabilità sensoriali Diffondere messaggi audio per non vedenti, testi a alta leggibilità per ipovedenti, sottotitoli e video in lingua dei segni per non udenti."},
+        {"pagina": 606, "testo": "Le funzioni di supporto \" Assistenza alla popolazione \" e \" Sanità, assistenza sociale e veterinaria\" del COC sono responsabili della predisposizione dei messaggi accessibili e della loro diffusione coordinata."}
       ]
     },
     "req_formazione_esercitazioni": {
       "codice": 1,
-      "motivo": "Test B: il soggetto e' 'il Piano', 'il Comune' o una forma passiva senza agente, non un ufficio, una funzione con responsabile o un ruolo individuato. 'Il Piano prevede una sessione di formazione periodica ... includendo moduli sul soccorso inclusivo' e prove di evacuazione di soggetti fragili 'periodicamente': periodicita' senza prima scadenza (§6.5), nessun formatore dell'associazionismo, nessuna ora o modulo quantificato.",
+      "motivo": "Il gruppo e nominato e la misura e descritta (moduli sul 'soccorso inclusivo', prova periodica di evacuazione di soggetti fragili, percorsi con associazioni di persone disabili), ma Test B non passa (soggetto 'il Piano', 'il Comune') e Test C non passa (nessuna scadenza: una periodicita non e' un termine, §6.5; nessun formatore individuato: le associazioni di rappresentanza compaiono come collaboratrici 'spesso', non come formatori del §2.5.1). La formazione di p. 31 (Funzione 8, 'Formazione su procedure emergenza') e' generica.",
       "citazioni": [
-        {
-          "pagina": 48,
-          "testo": "Il Piano prevedere una sessione di formazione periodica per gli operatori di Protezione Civile comunali, il personale sanitario d’emergenza e i volontari, includendo moduli sul soccorso inclusivo",
-          "file": "01_"
-        },
-        {
-          "pagina": 47,
-          "testo": "Tra le esercitazioni, periodicamente, è dedicata la prova di evacuazione di soggetti fragili",
-          "file": "01_"
-        }
+        {"pagina": 48, "testo": "Il Piano prevedere una sessione di formazione periodica per gli operatori di Protezione Civile comunali, il personale sanitario d’emergenza e i volontari, includendo moduli sul soccorso inclusivo"},
+        {"pagina": 47, "testo": "Tra le esercitazioni, periodicamente, è dedicata la prova di evacuazione di soggetti fragili (prove pratiche pensate per persone in carrozzina"}
       ]
     },
     "req_valutazione_necessita": {
-      "codice": 0,
-      "motivo": "Piano letto: nessuna SVEI, nessun presidio sociosanitario di infermieri e assistenti sociali nelle aree di emergenza per la valutazione delle priorita'; le 'APS' (aree di prima assistenza, p.567) hanno personale sanitario e servizi sociali per le vittime in generale, non una valutazione delle necessita' delle persone con specifiche necessita'.",
-      "citazioni": []
+      "codice": 1,
+      "motivo": "La procedura di evacuazione classifica le persone da evacuare per bisogno (non indipendenti, ricovero ospedaliero per malati cronici, ricovero in ambiente protetto, ricovero generico) e le Funzioni 2 e 8 prevedono nella fase di allarme assistenza continua nei centri di accoglienza e supporto a esigenze individuali. Gruppo nominato in relazione alla valutazione, ma: nessun presidio di infermieri o assistenti sociali nelle aree di emergenza per la valutazione sistematica delle priorita (§4 del decreto), nessuna SVEI (ricerca mirata: 0 riscontri), soggetto 'le Funzioni di Supporto' collettivo. R9: 1.",
+      "citazioni": [
+        {"pagina": 559, "testo": "ricovero in ambiente protetto perché si tratta di persone anziane o di persone con qualche patologia che, pur non necessitando di ospedalizzazione, deve poter disporre di un letto, di un luogo riscaldato, pasti caldi e regolari, assistenza medico-infermieristica"}
+      ]
+    },
+    "req_caregiver": {
+      "codice": 1,
+      "motivo": "Il piano nomina i caregiver come destinatari di una comunicazione dedicata, ma l'ambito e' ambiguo e il resto manca. (a) 'Pazienti e caregiver: attivare canali dedicati di comunicazione con ospedali, RSA e centri diurni, assicurando che le indicazioni operative siano comunicate ai caregiver e ai responsabili sanitari': e' un canale dedicato (§5.3-ter), ma in un contesto di strutture sanitarie dove 'caregiver' puo indicare il personale professionale, che il §5.3-ter esclude; (b) informazione ai 'caregiver' nell'ondata di calore (p. 316) e ai 'familiari' nell'evacuazione (p. 216) e 'parenti, contatti stretti, amministratori di sostegno' (p. 395). Nessuna formazione, dotazione o inserimento dei caregiver familiari nelle procedure. Scenario (a) limitato a rischio invisibile o prolungato. DUBBIO verso 2 sul canale dedicato; R9 scende. La sezione 6.5 sull'assistenza in famiglia ('Collabora con la persona disabile') e' un testo di autoprotezione rivolto a chi assiste, parzialmente rovesciato sull'onere ('Installa segnali di allarme personalizzati').",
+      "citazioni": [
+        {"pagina": 606, "testo": "Pazienti e caregiver Attivare canali dedicati di comunicazione con ospedali, RSA e centri diurni, assicurando che le indicazioni operative (evacuazione, confinamento, decontaminazione) siano comunicate ai caregiver e ai responsabili sanitari in modo tempestivo e coordinato."},
+        {"pagina": 316, "testo": "informazione alla popolazione (anziani, caregiver, associazioni)"}
+      ]
     }
   },
   "componenti_decreto_nominate": 5,
+  "misure_generiche_su_requisiti": 0,
   "formati": {
     "fmt_lis": "prescritto",
     "fmt_sottotitoli": "prescritto",
@@ -182,22 +122,13 @@
   },
   "tipi_disabilita": {
     "tipo_motoria": 1,
-    "tipo_uditiva": 1,
-    "tipo_visiva": 1,
+    "tipo_uditiva": 2,
+    "tipo_visiva": 2,
     "tipo_intellettiva": 1,
     "tipo_sanitaria": 1
   },
   "confidenza": "media",
-  "da_riaprire": [
-    "ob_applicabilita_misure",
-    "ob_continuita_terapeutica",
-    "req_coordinamento",
-    "req_piano_comunicazione"
-  ],
+  "da_riaprire": ["req_piano_comunicazione", "req_dati", "req_caregiver", "req_coordinamento", "ob_continuita_terapeutica"],
   "ostacoli_tecnici": "nessuno",
-  "note": "Corpus: 17 file, 1.894 pagine (Piano 735 p. + allegati di elenchi e schede). Il piano e' di maggio 2026. La sezione 0.2.4.11 (p.44-48) e' un testo descrittivo che attribuisce tutto a 'il Piano' e 'il Comune' o a forme passive ('viene istituito', 'sono individuate'): ricorre il lessico del decreto ma non il soggetto ne' i dati; due dichiarazioni non hanno riscontro nel corpus (la stima del numero di persone con disabilita', p.44; le strutture accessibili 'mappate nel Piano', p.47). p.639 riprende alla lettera l'elenco in cinque voci della premessa del decreto (§7.1). componenti_decreto_nominate=5 conta anche i 'medici di base' come MMG (i pediatri non sono nominati): non determina il codice. Formati: tutti dal solo piano e tutti al deontico/infinito ('devono essere disponibili in versioni multilingue, corredati da pittogrammi e formati accessibili', p.221 e 557; p.605); nessuno attuato. Tipi di disabilita': tutti 1 perche' la misura e' sempre attaccata al gruppo con soggetto collettivo. Lessico datato: nessuno rilevato. Nessun elenco nominativo nel corpus. misure_rinviate = parziale (vanno pianificate in accordo con ASL, p.47).",
-  "comune": "La Spezia",
-  "codificatore": "Sonnet, ricodifica v0.4, lotto 3",
-  "data_codifica": "2026-10-30",
-  "codebook_versione": "0.4"
+  "note": "Piano 2026 (Allegati di maggio 2026), cioe successivo al decreto del 10/03/2025, che il piano cita (p. 639 e 725) e di cui riproduce la premessa e l'elenco in cinque voci (§7.1: recepimento testuale, non misura). 17 file, 1894 pagine: il PPC e il file 01 (735 pagine); gli allegati sono elenchi di risorse (personale, mezzi, strutture) con indirizzi e referenti, non aperti ne citati. FORMATI (tutti `prescritto`, mai `prescritto_attuato` perche non c'e' riscontro fuori dal piano; sono da verificare con l'incrocio con i materiali di Fase 1): LIS e sottotitoli p. 605 ('video in lingua dei segni per non udenti', 'sottotitoli'); lingua straniera p. 221, 617-618, 636 (comunicazione multilingua, IT-alert in italiano e inglese, segnaletica tsunami in inglese); easy to read p. 43 e 45 ('testo facile da leggere', 'linguaggio facile'); pittogrammi p. 221 e 557 ('corredati da pittogrammi e formati accessibili'); segnale sonoro: 'allarmi visivi/acustici' p. 46 e 'messaggi audio per non vedenti' p. 605 (la voce fmt_segnale_sonoro non e definita nel §5.4: ho usato il campo per l'audio/allarme accessibile, punto da decidere). CAA assente ('usa segnali visivi o simboli' p. 641 e un consiglio a chi soccorre), braille assente. DISCREPANZA TRA LA NARRAZIONE E IL CORPUS: il §0.2.4.11 e un capitolo introduttivo in forma di autodescrizione ('il Piano contiene', 'sono mappate', 'vengono stabilite le misure') che non ha riscontro nei capitoli operativi e negli allegati (nessuna stima numerica, nessuna scheda con attributo di accessibilita, nessuna procedura per persone con apparecchiature elettromedicali, nessuna convenzione alberghiera attiva): le misure contate sono quelle dei capitoli operativi; la narrazione, dove isolata, vale 1 (§6.5). Template (F2): il bullet della Funzione Sanita (p. 379, 398, 506) e identico a Napoli, Avellino e Macerata; il §6.5 'Condizioni di fragilita' riprende la premessa del decreto (verbatim) e istruzioni di autoprotezione affini al §17.11 di Taranto; i capitoli 6.1 sulle popolazioni vulnerabili, 0.2.4.11 e 5.7 non hanno corrispondenze nelle altre cache. Reperti: elenchi nominativi dei soggetti fragili in pianificazione e in emergenza (non aperti); il piano ammette 'Attualmente non sono attive convenzioni con strutture alberghiere'. Orientamento: misto (assistenziale nelle procedure, quota partecipativa solo dichiarata in 0.2.4.11 e non operativa). Lessico: 'portatori di handicap' non rilevato; 'amministratori di sostegno' e 'caregiver' presenti. Nessun codice 3."
 }

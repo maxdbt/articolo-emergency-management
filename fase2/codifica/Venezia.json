@@ -1,105 +1,159 @@
 {
+  "comune": "Venezia",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto C",
+  "codebook_versione": "0.6",
   "obiettivi": {
     "ob_accessibilita_informazioni": {
-      "codice": "nr",
-      "motivo": "nr: il documento che puo' portare questo requisito e' il Piano comunale di protezione civile (revisione 2025, 94 pagine), presente fra i file acquisiti ma illeggibile (mojibake: font senza mappa ToUnicode, nessuna pagina estraibile) ed escluso dal dossier. §6.2 terza riga e §7.5: documento non leggibile = nr, mai 0 (R11). Nei documenti leggibili (Allegati 1, 2, 5, 6, 7, 9; l'Allegato 4 e' un PEE Seveso fuori perimetro e non e' stato usato) non compaiono ne' il gruppo delle persone con specifiche necessita' ne' una misura per esse in questo ambito.",
+      "codice": 0,
+      "motivo": "Ne' i contenuti del piano ne' le informazioni alla popolazione: il capitolo 6 (comunicazione propedeutica, preventiva e in emergenza: sito, social, comunicati, Piattaforma Informativa Emergenze, IT-Alert, pannelli a messaggio variabile) non nomina le persone con specifiche necessita' ne' prevede formati accessibili. La sola frase sull'accessibilita' riguarda il sito 'facilmente accessibile e semplice interpretabile', generica. Entrambi gli oggetti a 0: vale 0 (§6.6a), minimo dichiarato: piano principale letto solo via OCR.",
       "citazioni": []
     },
     "ob_applicabilita_misure": {
-      "codice": "nr",
-      "motivo": "nr: il documento che puo' portare questo requisito e' il Piano comunale di protezione civile (revisione 2025, 94 pagine), presente fra i file acquisiti ma illeggibile (mojibake: font senza mappa ToUnicode, nessuna pagina estraibile) ed escluso dal dossier. §6.2 terza riga e §7.5: documento non leggibile = nr, mai 0 (R11). Nei documenti leggibili (Allegati 1, 2, 5, 6, 7, 9; l'Allegato 4 e' un PEE Seveso fuori perimetro e non e' stato usato) non compaiono ne' il gruppo delle persone con specifiche necessita' ne' una misura per esse in questo ambito. Le procedure per rischio dell'Allegato 5 (p.3-37) assegnano compiti a PO, UOPC, COC e Volontariato ma non nominano mai persone con disabilita' o fragili.",
-      "citazioni": []
+      "codice": 1,
+      "motivo": "Gruppo nominato ('persone maggiormente fragili') con soggetto (Funzione 13, Direttore Area Coesione Sociale) e indicativo presente, ma Test C non passato: e' un compito di una riga in una tabella di funzione, senza dire come ne' con quali mezzi. Le misure di tutela (evacuazione, aree di attesa) sono generiche. Nell'OCR la tabella perde le colonne: l'attribuzione alla F13 e' per posizione.",
+      "citazioni": [
+        {
+          "pagina": 41,
+          "testo": "Collabora nella gestione delle aree di attesa e ricovero della popolazione per l'assistenza alle persone maggiormente fragili. Raccordandosi con la funzione \"Sanità\" garantisce gli interventi di competenza alle persone presenti nelle aree di attesa e ricovero.",
+          "file": "Venezia_2026_01_362026Piano2025.pdf (OCR ad hoc, n. di pagina del PDF)"
+        }
+      ]
     },
     "ob_sistemazione_alloggiativa": {
-      "codice": "nr",
-      "motivo": "nr: il documento che puo' portare questo requisito e' il Piano comunale di protezione civile (revisione 2025, 94 pagine), presente fra i file acquisiti ma illeggibile (mojibake: font senza mappa ToUnicode, nessuna pagina estraibile) ed escluso dal dossier. §6.2 terza riga e §7.5: documento non leggibile = nr, mai 0 (R11). Nei documenti leggibili (Allegati 1, 2, 5, 6, 7, 9; l'Allegato 4 e' un PEE Seveso fuori perimetro e non e' stato usato) non compaiono ne' il gruppo delle persone con specifiche necessita' ne' una misura per esse in questo ambito. L'Allegato 7 (aree e centri di assistenza) riporta in tre schede note sull'accesso per disabili (p.31, 32, 49: 'non presente ascensore o servoscala', '6 servizi igienici (2 disabili)', 'no bagni disabili'): e' un campo di scheda, non una misura, e le schede sono 57 pagine su un elenco piu' ampio.",
-      "citazioni": []
+      "codice": 1,
+      "motivo": "Il gruppo e' nominato in rapporto alle aree di ricovero (F13) e l'Allegato 7 annota in 3 schede l'accessibilita' per disabili di alcuni centri di assistenza, ma non c'e' alcuna misura di sistemazione alloggiativa per le persone con specifiche necessita' ne' un criterio di accessibilita' applicato alla scelta dei centri: i campi sono notazioni libere in poche schede. Test C non passato.",
+      "citazioni": [
+        {
+          "pagina": 41,
+          "testo": "Collabora nella gestione delle aree di attesa e ricovero della popolazione per l'assistenza alle persone maggiormente fragili. Raccordandosi con la funzione \"Sanità\" garantisce gli interventi di competenza alle persone presenti nelle aree di attesa e ricovero.",
+          "file": "Venezia_2026_01_362026Piano2025.pdf (OCR ad hoc, n. di pagina del PDF)"
+        },
+        {
+          "pagina": 31,
+          "testo": "Note non presente ascensore o servoscala per accesso disabili primo piano",
+          "file": "Venezia_2026_08_Allegato7AreeECentriDiAsistenza"
+        }
+      ]
     },
     "ob_continuita_terapeutica": {
-      "codice": "nr",
-      "motivo": "nr: il documento che puo' portare questo requisito e' il Piano comunale di protezione civile (revisione 2025, 94 pagine), presente fra i file acquisiti ma illeggibile (mojibake: font senza mappa ToUnicode, nessuna pagina estraibile) ed escluso dal dossier. §6.2 terza riga e §7.5: documento non leggibile = nr, mai 0 (R11). Nei documenti leggibili (Allegati 1, 2, 5, 6, 7, 9; l'Allegato 4 e' un PEE Seveso fuori perimetro e non e' stato usato) non compaiono ne' il gruppo delle persone con specifiche necessita' ne' una misura per esse in questo ambito.",
+      "codice": 0,
+      "motivo": "Nessuna menzione di continuita' di protocolli terapeutici, farmaci, apparecchiature elettromedicali o ossigenoterapia in rapporto alle persone con specifiche necessita': i termini cercati non compaiono ne' nell'OCR del piano ne' negli Allegati 1, 2, 5, 6, 7, 9 (le occorrenze di 'ossigeno' stanno nel PEE Porto Marghera, fuori perimetro). Il Piano di risposta alle ondate di calore e' un documento a parte, richiamato e non acquisito.",
       "citazioni": []
     }
   },
   "requisiti": {
     "req_coordinamento": {
-      "codice": "nr",
-      "motivo": "nr: il documento che puo' portare questo requisito e' il Piano comunale di protezione civile (revisione 2025, 94 pagine), presente fra i file acquisiti ma illeggibile (mojibake: font senza mappa ToUnicode, nessuna pagina estraibile) ed escluso dal dossier. §6.2 terza riga e §7.5: documento non leggibile = nr, mai 0 (R11). Nei documenti leggibili (Allegati 1, 2, 5, 6, 7, 9; l'Allegato 4 e' un PEE Seveso fuori perimetro e non e' stato usato) non compaiono ne' il gruppo delle persone con specifiche necessita' ne' una misura per esse in questo ambito.",
-      "citazioni": []
+      "codice": 1,
+      "motivo": "La funzione Sanita' del COC (Direttore Area Coesione Sociale, Referente ULSS 3 Serenissima) ha un compito pertinente (tiene aggiornati gli elenchi di anziani fragili e disabili); la sua composizione nomina due delle cinque componenti (servizio sanitario, servizi sociali). Non c'e' un coordinamento locale ne' una procedura: i compiti sono righe di una tabella (Test C) e il passo non dice chi convoca, in quale fase. R9: si scende a 1.",
+      "citazioni": [
+        {
+          "pagina": 40,
+          "testo": "Tiene aggiornati mettendoli a disposizione delle funzioni preposte per le necessarie attività di informazione, assistenza e soccorso, gli elenchi delle persone anziane in grave perdita di autonomia, delle persone anziane fragili, e delle persone disabili adulte",
+          "file": "Venezia_2026_01_362026Piano2025.pdf (OCR ad hoc, n. di pagina del PDF)"
+        }
+      ]
     },
     "req_reti_supporto": {
-      "codice": "nr",
-      "motivo": "nr: il documento che puo' portare questo requisito e' il Piano comunale di protezione civile (revisione 2025, 94 pagine), presente fra i file acquisiti ma illeggibile (mojibake: font senza mappa ToUnicode, nessuna pagina estraibile) ed escluso dal dossier. §6.2 terza riga e §7.5: documento non leggibile = nr, mai 0 (R11). Nei documenti leggibili (Allegati 1, 2, 5, 6, 7, 9; l'Allegato 4 e' un PEE Seveso fuori perimetro e non e' stato usato) non compaiono ne' il gruppo delle persone con specifiche necessita' ne' una misura per esse in questo ambito.",
+      "codice": 0,
+      "motivo": "Nessuna rete di supporto. Il paragrafo sulle ondate di calore riporta l'Ordinanza ministeriale 2004 (servizi di telesoccorso, assistenza domiciliare) come quadro normativo e rinvia al 'Piano di risposta alle ondate di calore', aggiornato ogni anno e non nel corpus; il suo titolo non copre le reti di supporto del §2.1.3, quindi 0 (minimo dichiarato) e non nr.",
       "citazioni": []
     },
     "req_dati": {
-      "codice": "nr",
-      "motivo": "nr: il documento che puo' portare questo requisito e' il Piano comunale di protezione civile (revisione 2025, 94 pagine), presente fra i file acquisiti ma illeggibile (mojibake: font senza mappa ToUnicode, nessuna pagina estraibile) ed escluso dal dossier. §6.2 terza riga e §7.5: documento non leggibile = nr, mai 0 (R11). Nei documenti leggibili (Allegati 1, 2, 5, 6, 7, 9; l'Allegato 4 e' un PEE Seveso fuori perimetro e non e' stato usato) non compaiono ne' il gruppo delle persone con specifiche necessita' ne' una misura per esse in questo ambito. Allegato 2 (quadro demografico): solo indici di vecchiaia e dipendenza, nessun dato su disabilita'.",
-      "citazioni": []
+      "codice": 1,
+      "motivo": "Il piano sa 'quali situazioni di fragilita' ci sono e dove' tramite elenchi nominativi di persone in carico ai Servizi Anziani e Disabili, resi accessibili alle funzioni (meccanismo non conforme al §2.2, §6.6c: vale 1); c'e' un solo dato aggregato (circa 1.300 persone assistite nel 2024, OCR 'I. 300') senza scomposizione per tipo, e le modalita' di accesso 'saranno definite' (futuro, Test D). Nessuna auto segnalazione. Reperto: elenco nominativo in pianificazione (non aperto ne' riportato).",
+      "citazioni": [
+        {
+          "pagina": 30,
+          "testo": "riferimento alle persone anziane in grave perdita di autonomia, persone anziane fragili, persone disabili adulte, \"in carico\" al Servizio Anziani o al Servizio Disabili dell'Area Coesione Sociale del Comune di Venezia",
+          "file": "Venezia_2026_01_362026Piano2025.pdf (OCR ad hoc, n. di pagina del PDF)"
+        },
+        {
+          "pagina": 30,
+          "testo": "Le modalità di accesso saranno definite a cura dei Dirigenti competenti nel rispetto della vigente normativa in materia di protezione dei dati personali.",
+          "file": "Venezia_2026_01_362026Piano2025.pdf (OCR ad hoc, n. di pagina del PDF)"
+        },
+        {
+          "pagina": 30,
+          "testo": "l'Area Coesione Sociale del Comune di Venezia ha assistito complessivamente I. 300 persone circa.",
+          "file": "Venezia_2026_01_362026Piano2025.pdf (OCR ad hoc, n. di pagina del PDF)"
+        }
+      ]
     },
     "req_censimento_risorse": {
-      "codice": "nr",
-      "motivo": "nr: il documento che puo' portare questo requisito e' il Piano comunale di protezione civile (revisione 2025, 94 pagine), presente fra i file acquisiti ma illeggibile (mojibake: font senza mappa ToUnicode, nessuna pagina estraibile) ed escluso dal dossier. §6.2 terza riga e §7.5: documento non leggibile = nr, mai 0 (R11). Nei documenti leggibili (Allegati 1, 2, 5, 6, 7, 9; l'Allegato 4 e' un PEE Seveso fuori perimetro e non e' stato usato) non compaiono ne' il gruppo delle persone con specifiche necessita' ne' una misura per esse in questo ambito. Allegato 7 e Allegato 6 (mezzi e attrezzature) sono leggibili ma sono inventari generali, non la ricognizione delle tre categorie del §2.3 (§6.3, squalificante); non abbastanza per un 1 senza il piano principale.",
-      "citazioni": []
+      "codice": 1,
+      "motivo": "Squalificante autonomo (§6.3): l'Allegato 7 e' un elenco di aree e centri di assistenza (palestre, centri sportivi, campi) con una nota libera sull'accessibilita' per disabili in alcune schede (3 note individuate), non la ricognizione delle tre categorie del §2.3: nessun censimento di strutture a elevata intensita' di sostegno, di alloggi privi di barriere ne' di mezzi di trasporto accessibili (l'Allegato 6 'Mezzi e attrezzature' e' una pagina).",
+      "citazioni": [
+        {
+          "pagina": 31,
+          "testo": "Note non presente ascensore o servoscala per accesso disabili primo piano",
+          "file": "Venezia_2026_08_Allegato7AreeECentriDiAsistenza"
+        },
+        {
+          "pagina": 32,
+          "testo": "6 servizi igienici (2 disabili)",
+          "file": "Venezia_2026_08_Allegato7AreeECentriDiAsistenza"
+        },
+        {
+          "pagina": 49,
+          "testo": "Note no bagni disabili – no prese industriali",
+          "file": "Venezia_2026_08_Allegato7AreeECentriDiAsistenza"
+        }
+      ]
     },
     "req_informazione_sul_piano": {
-      "codice": "nr",
-      "motivo": "nr: il documento che puo' portare questo requisito e' il Piano comunale di protezione civile (revisione 2025, 94 pagine), presente fra i file acquisiti ma illeggibile (mojibake: font senza mappa ToUnicode, nessuna pagina estraibile) ed escluso dal dossier. §6.2 terza riga e §7.5: documento non leggibile = nr, mai 0 (R11). Nei documenti leggibili (Allegati 1, 2, 5, 6, 7, 9; l'Allegato 4 e' un PEE Seveso fuori perimetro e non e' stato usato) non compaiono ne' il gruppo delle persone con specifiche necessita' ne' una misura per esse in questo ambito.",
+      "codice": 0,
+      "motivo": "La comunicazione propedeutica (sito, social, sportello DIME, contact center, volontari nelle scuole) e' generica e non nomina le persone con specifiche necessita' (Test A). Nessuna misura sulla pubblicazione accessibile del piano ne' formati. Contata in misure_generiche_su_requisiti.",
       "citazioni": []
     },
     "req_piano_comunicazione": {
-      "codice": "nr",
-      "motivo": "nr: il documento che puo' portare questo requisito e' il Piano comunale di protezione civile (revisione 2025, 94 pagine), presente fra i file acquisiti ma illeggibile (mojibake: font senza mappa ToUnicode, nessuna pagina estraibile) ed escluso dal dossier. §6.2 terza riga e §7.5: documento non leggibile = nr, mai 0 (R11). Nei documenti leggibili (Allegati 1, 2, 5, 6, 7, 9; l'Allegato 4 e' un PEE Seveso fuori perimetro e non e' stato usato) non compaiono ne' il gruppo delle persone con specifiche necessita' ne' una misura per esse in questo ambito.",
+      "codice": 0,
+      "motivo": "Il piano di comunicazione (cap. 6: sito, social, comunicati, PIE, IT-Alert, pannelli, risponditori automatici) e' generico: non nomina in nessun passo le persone con specifiche necessita' ne' prevede un canale per loro (Test A, §6.1). Si cita il carattere 'fragile' solo come destinatario di elenchi dati, non di comunicazioni. Misura generica contata a parte.",
       "citazioni": []
     },
     "req_formazione_esercitazioni": {
-      "codice": "nr",
-      "motivo": "nr: il documento che puo' portare questo requisito e' il Piano comunale di protezione civile (revisione 2025, 94 pagine), presente fra i file acquisiti ma illeggibile (mojibake: font senza mappa ToUnicode, nessuna pagina estraibile) ed escluso dal dossier. §6.2 terza riga e §7.5: documento non leggibile = nr, mai 0 (R11). Nei documenti leggibili (Allegati 1, 2, 5, 6, 7, 9; l'Allegato 4 e' un PEE Seveso fuori perimetro e non e' stato usato) non compaiono ne' il gruppo delle persone con specifiche necessita' ne' una misura per esse in questo ambito.",
+      "codice": 0,
+      "motivo": "Esercitazioni, prove semestrali dell'impianto acustico e corsi per i volontari sono generici; nessuna formazione sui temi della disabilita', nessun formatore dall'associazionismo, nessuna esercitazione con persone con disabilita' (§2.5).",
       "citazioni": []
     },
     "req_valutazione_necessita": {
-      "codice": "nr",
-      "motivo": "nr: il documento che puo' portare questo requisito e' il Piano comunale di protezione civile (revisione 2025, 94 pagine), presente fra i file acquisiti ma illeggibile (mojibake: font senza mappa ToUnicode, nessuna pagina estraibile) ed escluso dal dossier. §6.2 terza riga e §7.5: documento non leggibile = nr, mai 0 (R11). Nei documenti leggibili (Allegati 1, 2, 5, 6, 7, 9; l'Allegato 4 e' un PEE Seveso fuori perimetro e non e' stato usato) non compaiono ne' il gruppo delle persone con specifiche necessita' ne' una misura per esse in questo ambito.",
+      "codice": 0,
+      "motivo": "Nessun presidio sociosanitario di valutazione nelle aree di emergenza ne' menzione della scheda SVEI (il termine non compare). La funzione Sanita' si limita a contatti con le strutture sanitarie e assistenza psicologica. Zero con minimo dichiarato.",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "Nessuna misura per chi assiste: caregiver, familiari che assistono o assistenti personali non compaiono; gli elenchi riportano 'un'altra persona di riferimento' solo come recapito telefonico. Nessun onere rovesciato sulla persona.",
       "citazioni": []
     }
   },
-  "componenti_decreto_nominate": 0,
+  "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 5,
   "formati": {
-    "fmt_lis": "nr",
-    "fmt_sottotitoli": "nr",
-    "fmt_caa": "nr",
-    "fmt_easy_to_read": "nr",
-    "fmt_braille": "nr",
-    "fmt_lingua_straniera": "nr",
-    "fmt_pittogrammi": "nr",
-    "fmt_segnale_sonoro": "nr"
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
   },
   "tipi_disabilita": {
-    "tipo_motoria": "nr",
-    "tipo_uditiva": "nr",
-    "tipo_visiva": "nr",
-    "tipo_intellettiva": "nr",
-    "tipo_sanitaria": "nr"
+    "tipo_motoria": 1,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 0
   },
   "confidenza": "bassa",
   "da_riaprire": [
-    "ob_accessibilita_informazioni",
-    "ob_applicabilita_misure",
-    "ob_sistemazione_alloggiativa",
-    "ob_continuita_terapeutica",
-    "req_coordinamento",
-    "req_reti_supporto",
-    "req_dati",
-    "req_censimento_risorse",
-    "req_informazione_sul_piano",
-    "req_piano_comunicazione",
-    "req_formazione_esercitazioni",
-    "req_valutazione_necessita"
+    "Piano principale (94 p.) letto solo via OCR ad hoc, non presente nel dossier: riverificare citazioni e numeri di pagina se l'OCR viene integrato nella cache",
+    "ob_applicabilita_misure e ob_sistemazione_alloggiativa (attribuzione alla F13 per posizione nella tabella OCR)",
+    "req_coordinamento (1 vs 2: composizione della funzione Sanita' dichiarata, procedura assente)",
+    "tutti gli zeri sono minimi dichiarati: 52 tavole cartografiche e il 'Piano di risposta alle ondate di calore' richiamato non sono nel corpus",
+    "req_dati (1 vs 0 se l'elenco nominativo non conta come meccanismo)"
   ],
-  "ostacoli_tecnici": "Piano principale (Venezia_2026_01, 94 pagine) mojibake: non leggibile; escluso dal dossier. Corpus: 9 file leggibili (455 pagine) su 59 enumerati dalla pagina indice del comune, in gran parte tavole cartografiche (T01-T18, fra cui T10 'strutture tattiche e sensibili', T11 'risorse attive', T18 'vulnerabilita'', tutte non acquisite). Allegato 4 (PEE Porto Marghera, 122 pagine) fuori perimetro e non usato per nessun codice. Remedio: OCR del piano principale (scripts/ocr.ps1, solo in locale) o recupero manuale.",
-  "note": "Tutti i codici sono nr, non zero: l'unico documento che puo' contenere i requisiti e' illeggibile. Il record va rifatto dopo l'OCR del piano principale; fino ad allora Venezia non entra in nessun conteggio di assenza. componenti_decreto_nominate=0 e' un valore imposto dallo schema (campo intero 0-5), da leggere come non valutabile. Le tavole T10 e T18 hanno titoli che potrebbero riguardare strutture sensibili e vulnerabilita', ma sono cartografie non acquisite e non e' detto che trattino le persone con specifiche necessita': non sono servite per decidere nr. Prova di lettura dei file leggibili: nessuna occorrenza di 'specifiche necessita'', 'disabil*', 'fragil*', 'vulnerabil*', 'non autosufficien*', 'sord*', 'ciech*' negli Allegati 1, 2, 5, 6, 9, salvo le tre note sugli accessi dell'Allegato 7 sopra citate e il lessico demografico dell'Allegato 2 (anziani, p.25-28).",
-  "comune": "Venezia",
-  "codificatore": "Sonnet, ricodifica v0.4, lotto 3",
-  "data_codifica": "2026-10-30",
-  "codebook_versione": "0.4"
+  "ostacoli_tecnici": "Il piano principale (Venezia_2026_01_362026Piano2025.pdf, 94 p.) e' mojibake nella cache e escluso dal dossier; e' stato letto tramite un OCR gia' prodotto nella cartella di lavoro della sessione (scratchpad/ven_ocr/piano_ocr.txt, 27/10), con rumore tipico dell'OCR sulle tabelle (colonne fuse). Allegati 3, 4, 8 (PEE Seveso/Porto Marghera/rifiuti) fuori perimetro e non usati. Dei 59 file della pagina del piano, 7 sono testuali (Relazione e Allegati 1, 2, 5, 6, 7, 9) e 52 sono tavole cartografiche, non acquisite.",
+  "note": "Corpus parziale dichiarato: confidenza bassa e ogni zero e' un minimo; il comune non va in nessun conteggio di assenza. Nessun documento mancante e' nominato come portatore di un requisito, quindi 0 e non nr (§6.2). L'Allegato 2 (quadro demografico) riporta indici di vecchiaia e quote di over 65 per municipalita' come statistica, non come misura. 'Minori' compare solo nelle soglie di marea e nelle isole minori (non e' gruppo). misure_generiche_su_requisiti=5: coordinamento (COC e funzioni), censimento_risorse (aree e centri di assistenza), informazione_sul_piano, piano_comunicazione, formazione_esercitazioni. Orientamento: assistenziale/neutro (le persone fragili sono oggetto di elenchi e di assistenza). Lessico non datato ('persone disabili adulte', 'persone anziane fragili'). Allegato 9 (acqua alta, 179 p.) senza alcun riferimento al gruppo.",
+  "data_codifica": "2026-10-31"
 }
