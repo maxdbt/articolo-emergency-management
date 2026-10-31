@@ -1,0 +1,179 @@
+{
+ "comune": "Pisa",
+ "protocollo": "v0.2",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-10-31",
+ "prelievi_aggiuntivi": 3,
+ "canali": {
+  "C1_sito": "esplorato",
+  "C2_video": "esplorato",
+  "C4_allertamento": "esplorato",
+  "C7_motore": "esplorato",
+  "note": "C1: www.comune.pisa.it esplorato (50 pagine; robots esclude solo /backend/; /doc/numeri-utili.htm risponde 410: pagina dismessa). Pagine di protezione civile collocate in 'Documenti tecnici di supporto' e linkate dalla pagina dell'Ufficio Protezione Civile. Aperto anche turismo.pisa.it/servizio/protezione-civile-di-pisa: solo recapiti. C2: 50 video; quelli del canale 'Comune di Pisa' sono notizie su eventi (Io non rischio in piazza, esercitazioni, Giornata della PC, Unita' mobile) e non artefatti; una playlist 'Campagne di comunicazione sociale' (C7 q3) di canale non identificato non e' stata verificabile (youtube non raggiungibile). Non artefatti, registrati qui: Piano 2024 (Vol. A-M, PDF tecnici), Piano operativo comunale, condizioni dei servizi, pagine volontariato e associazioni, mappe accessi/idranti, UMVT, comunicati su 'Io non rischio' (campagna nazionale), comunicato 2022 sul potenziamento dell'allertamento, articolo di Abili a proteggere sulle misure per persone fragili nel Piano (scheda SVEI, ruolo ASL nel COC: contenuto di piano, non comunicazione). Link a materiali di altri enti: DPC 'sei preparato?', video 'Io non rischio - Kit di emergenza'."
+ },
+ "artefatti": [
+  {
+   "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Protezione-Civile-Kit-di-emergenza",
+   "provenienza": "dossier C1 (linkata dalla pagina dell'Ufficio Protezione Civile), copia archiviata",
+   "canale": "C1",
+   "titolo": "Protezione Civile - Kit di emergenza",
+   "data": "2024-07-08",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Consigli di autoprotezione (cosa mettere nel kit) su pagina propria del sito comunale, linkata dalla pagina dell'Ufficio Protezione Civile.",
+   "noto_da_resoconto": false,
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "\"Ecco cosa mettere in un kit di emergenza: acqua potabile ... alimenti speciali per neonati ... medicinali generalmente usati\"; nessun riferimento a disabilita' o ausili"
+  },
+  {
+   "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Allerta-meteo-i-codici-colore",
+   "provenienza": "dossier C1, copia archiviata",
+   "canale": "C1",
+   "titolo": "Allerta meteo - i codici colore",
+   "data": "2024-07-08",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Pagina del Comune che spiega ai cittadini livelli e simboli dell'allerta meteo per il territorio di Pisa (zona A6).",
+   "noto_da_resoconto": false,
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "\"Sono 4 i codici colore associati all'allerta meteo ... il Comune di Pisa ricade nella zona denominata A6\"; tabella simboli in immagine ma descritta nel testo"
+  },
+  {
+   "url": "https://www.comune.pisa.it/content/download/13459/368530/file/manuale_registrazione_CITTADINI.pdf",
+   "provenienza": "pagina 'AlertPisa-Manuale cittadini registrazione' linkata dalla scheda servizio AlertPisa (prelievi aggiuntivi)",
+   "canale": "C1",
+   "titolo": "AlertPisa - Manuale per la registrazione dei cittadini",
+   "data": "2021-09-03 (v. 2.6), pubblicato 2024-03-15",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Tutorial per i cittadini su come iscriversi al sistema di allertamento (sopra soglia per esplicita previsione del brief).",
+   "noto_da_resoconto": false,
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "\"Manuale per il cittadino ... Protezione Civile Comune di Pisa\"; 12 pp. con schermate; la piattaforma consente di scegliere la \"lingua preferita\"; nessun riferimento a disabilita'"
+  },
+  {
+   "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Cosa-fare-in-caso-di-emergenza",
+   "provenienza": "dossier C1, copia archiviata",
+   "canale": "C1",
+   "titolo": "Cosa fare in caso di emergenza",
+   "data": "2024-07-08",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "La pagina contiene solo un rinvio alle indicazioni del Dipartimento della Protezione Civile ('sei preparato?'): contenuto di altra istituzione. Vedi dubbi.",
+   "noto_da_resoconto": false,
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "\"Indicazioni del Dipartimento della Protezione Civile sui comportamenti corretti ...\" con link a rischi.protezionecivile.gov.it"
+  },
+  {
+   "url": "https://www.comune.pisa.it/content/download/13460/368572/file/manuale_registrazione_ADDETTI_AI_LAVORI.pdf",
+   "provenienza": "dossier C1",
+   "canale": "C1",
+   "titolo": "Sistema di allertamento - Manuale di registrazione per gli addetti ai lavori",
+   "data": "non indicata",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "destinatario": "altro",
+   "sopra_soglia": "no",
+   "motivo_soglia": "Rivolto a enti, associazioni e societa' di servizi ('addetti ai lavori'), non ai cittadini.",
+   "noto_da_resoconto": false,
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "titolo \"Manuale registrazione ADDETTI AI LAVORI\"; PDF 9 pp. con testo"
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "AlertPisa (piattaforma Everbridge)",
+   "url": "https://www.comune.pisa.it/Servizi/AlertPisa",
+   "canali": [
+    "sms",
+    "email",
+    "voce",
+    "app"
+   ],
+   "attenzione_mobilita": "no",
+   "attenzione_sensoriale": "no",
+   "evidenza": "\"ricevere avvisi relativi ad emergenze ed allerte meteo attraverso SMS, E-MAIL, TELEFONATA (linea fissa e cellulare) e APP\"; l'app geolocalizzata raggiunge anche i non registrati; nessuna dichiarazione per persone sorde/cieche ne' elenchi di persone con disabilita'."
+  }
+ ],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.youtube.com/playlist?list=PL12QI6AApD3p-H5ya4ct0ByYJBru-GYQq",
+   "motivo": "Playlist 'Campagne di comunicazione sociale' trovata con la ricerca 'video protezione civile Pisa': verificare se e' del Comune e se contiene spot di protezione civile."
+  },
+  {
+   "dove": "Registrazione AlertPisa (member.everbridge.net)",
+   "motivo": "Verificare se il modulo di registrazione chiede condizioni di disabilita' o offre canali dedicati (attenzione_mobilita/sensoriale)."
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "motivazione_esito": "Tre artefatti comunali sopra soglia, tutti essenziali: pagina 'Kit di emergenza', pagina sui codici colore dell'allerta, manuale di registrazione ad AlertPisa per i cittadini. Nessun opuscolo, guida per rischio o video informativo del Comune trovato.",
+ "dubbi": [
+  {
+   "caso": "Pagina comunale 'Cosa fare in caso di emergenza' che contiene solo il link alle indicazioni del DPC: l'ho messa sotto soglia.",
+   "frase_del_brief_insufficiente": "\"materiali generici di altre istituzioni ospitati o linkati dal comune\" - non dice se la pagina comunale che li linka sia un artefatto (sotto soglia) o non lo sia affatto."
+  },
+  {
+   "caso": "La pagina sui codici colore spiega i livelli di allerta senza norme di comportamento: l'ho messa sopra soglia come informazione sul sistema di allerta.",
+   "frase_del_brief_insufficiente": "\"Rientra anche un prodotto che spiega ai cittadini come usare un sistema di allerta\" - spiegare il significato dei livelli di allerta regionale non e' esattamente 'usare un sistema'."
+  }
+ ]
+}

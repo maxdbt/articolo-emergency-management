@@ -1,0 +1,48 @@
+{
+  "comune": "Milano",
+  "protocollo": "v0.2",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-10-31",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "www.comune.milano.it, www2.comune.milano.it, servizicrm.comune.milano.it e partecipazione.comune.milano.it rispondono HTTP 403 a ogni richiesta (28 nel dossier, compresi homepage e sitemap): limite nostro, nessuna altra via tentata. Gli URL bloccati, noti solo dalle ricerche, indicano pagine comunali su: sistema di allerta (come funziona, registrazione, app, chiamate automatiche), Info situazioni critiche, Piano di protezione civile comunale, PEE Bisi Logistica, servizi per persone con disabilita' uditiva, 'Milano da leggere'; nessun loro contenuto e' noto. Raggiungibili: allertaprotezionecivile.comune.milano.it (modulo di iscrizione), volontariato.comune.milano.it (volontariato), sslcommil.comune.milano.it 'Piano per Emergenze.pdf' (piano di emergenza per i luoghi di lavoro del Comune ex art. 43 D.Lgs. 81/08: documento per il personale, non comunicazione di protezione civile ai cittadini; non registrato come artefatto). Un risultato di ricerca su milanoabitare.org intitolato 'Protezione civile - Comune di Milano' sembra una copia di pagine del sito comunale su un altro dominio: non aperto (regola 'niente alias, niente copie'). amat-mi.it (agenzia del comune, pagina 'Piano di Protezione Civile Comunale') e' escluso da robots.txt. C2: nessun video del canale del Comune di Milano tra i 50 trovati; quelli presenti sono di Citta' metropolitana, Regione, emittenti, associazioni. C7: Superando e Pio Istituto dei Sordi (ottobre 2026) riferiscono che il responsabile della Protezione civile comunale ha avviato esercitazioni che coinvolgono persone con disabilita': attivita', non materiale. Il messaggio di allerta del 19/09/2023 (MilanoToday) e' il test nazionale IT-alert, non un sistema comunale."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [
+    {
+      "nome": "Sistema di Allerta della Protezione Civile di Milano",
+      "url": "https://allertaprotezionecivile.comune.milano.it/",
+      "canali": ["voce", "email", "app"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "«Iscriviti al sistema per essere informato in caso di allerta di Protezione Civile o rischio di esondazione dei fiumi Lambro e Seveso» — campi: telefono fisso/cellulare (con chiamata di verifica), e-mail, fino a cinque indirizzi di interesse. 'App' e 'chiamate automatiche' desunti solo dai titoli degli URL comunali bloccati (403). Il captcha audio del modulo riguarda l'accessibilita' dell'iscrizione, non un canale dichiarato per persone sorde o cieche; nulla indica un canale testuale (SMS) per persone sorde."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.milano.it/aree-tematiche/polizia-locale-e-sicurezza/ (protezione civile, sistema di allerta) e servizicrm.comune.milano.it/centro-supporto/KA-00790, KA-00826, KA-04086",
+      "motivo": "Sito comunale interamente in 403 per il nostro strumento: le pagine informative e le eventuali norme di comportamento non sono state viste. Verificare a mano se esistono materiali e in quali formati, e se il sistema di allerta preveda un canale per persone sorde."
+    },
+    {
+      "dove": "https://www.comune.milano.it/servizi/welfare/servizi-per-persone-con-disabilita-uditiva",
+      "motivo": "Possibile riferimento a servizi accessibili per persone sorde che potrebbero toccare l'emergenza; contenuto non visto (403)."
+    }
+  ],
+  "esito": "E4_non_verificabile",
+  "motivazione_esito": "Il sito del comune (www e servizicrm) e' irraggiungibile per HTTP 403, limite nostro; sugli host comunali raggiungibili, nelle ricerche e nei video non e' emerso alcun artefatto comunicativo del comune. Gli unici elementi accertati sono il modulo di iscrizione al sistema di allerta e un piano di emergenza per i luoghi di lavoro, nessuno dei due e' un materiale. L'assenza non e' attribuibile al comune.",
+  "dubbi": [
+    {
+      "caso": "Pagine di un dominio terzo (milanoabitare.org) che sembrano copiare il sito comunale bloccato: non le ho aperte. Non so se siano un 'alias' vietato o una fonte autonoma ammessa.",
+      "frase_del_brief_insufficiente": "«Se lo strumento risponde BLOCCATO, o con un errore 403, non cercare altre vie verso quell'host: niente alias, niente copie in cache, niente archivi web.»"
+    },
+    {
+      "caso": "Piano di emergenza per i luoghi di lavoro del Comune (sslcommil): l'ho escluso dagli artefatti perche' non e' comunicazione di protezione civile; registrarlo come sotto soglia ('materiali per professionisti') cambierebbe l'esito in E2.",
+      "frase_del_brief_insufficiente": "«materiali per soccorritori o professionisti invece che per i cittadini» (sotto soglia) — non dice se vi rientrino documenti di sicurezza sul lavoro estranei alla protezione civile."
+    }
+  ]
+}

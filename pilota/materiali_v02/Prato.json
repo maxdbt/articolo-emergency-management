@@ -1,0 +1,146 @@
+{
+  "comune": "Prato",
+  "protocollo": "v0.2",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-10-31",
+  "prelievi_aggiuntivi": 8,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Il robots.txt esclude con 'Disallow: /' sia www.comune.prato.it sia l'intero minisito protezionecivile.comune.prato.it (33 blocchi nel dossier): le pagine dei rischi, 'essere informati', 'ondata di calore', 'alluvione', 'IT-alert' e le schede comportamentali sono quindi fuori dalla nostra portata. Limite nostro, non del comune. Raggiungibili solo il mirror emergenze.comune.prato.it / gestione-emergenze (archivio allerte e ordinanze), mappeprotezionecivile.comune.prato.it (webGIS 'I rischi di casa tua') e servizi.comune.prato.it. Sul canale YouTube 'Comune di Prato' il dossier trova solo tre video di cronaca/promozione (Io non rischio 2021 testimonial, 16 s; puntata #APratoSiFa su Io non rischio; 'Cosa succede in citta' puntata 20, 2015, sulla app ProCiv Pas): sono notizie su eventi o rubriche, non artefatti. Due articoli de La Nazione restituiti per Prato (q7, q11) riguardano in realta' Montemurlo e Poggio a Caiano: falsi positivi della ricerca. L'articolo sul PEE Toscochimica (dic. 2025) attesta un incontro pubblico promosso dal Comune ma nessun opuscolo. Pedius (2020) riferisce che la sala operativa della Polizia locale di Prato riceve chiamate dalle persone sorde tramite app: canale di chiamata in entrata, non materiale ne' sistema di allerta."
+  },
+  "artefatti": [
+    {
+      "url": "https://protezionecivile.comune.prato.it/it/rischi-sul-territorio/pagina3575.html",
+      "provenienza": "link 'Schede descrittive dei rischi e comportamenti in caso di ...' dalla pagina comunale https://mappeprotezionecivile.comune.prato.it/mappeprocivbinj/ ; URL bloccato da robots.txt",
+      "canale": "C1",
+      "titolo": "Schede descrittive dei rischi e comportamenti in caso di ... (titolo troncato nel link)",
+      "data": "non accertata",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Funzione dichiarata dalla pagina comunale che vi rimanda ('Sul sito della protezione civile puoi trovare le schede informative sui rischi ed i comportamenti da tenere'); raggiungibile da una pagina rivolta ai cittadini. Contenuto non visto: robots.txt esclude l'host.",
+      "noto_da_resoconto": false,
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Sul sito della protezione civile puoi trovare le schede informative sui rischi ed i comportamenti da tenere.» (pagina 'I rischi di casa tua')"
+    },
+    {
+      "url": "https://mappeprotezionecivile.comune.prato.it/mappeprocivbinj/",
+      "provenienza": "dossier C1 (pagina aperta senza segnali) e servizi.comune.prato.it/tema/122",
+      "canale": "C1",
+      "titolo": "I rischi di casa tua - Protezione Civile del Comune di Prato",
+      "data": "non indicata",
+      "tipo": "altro",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Strumento di consultazione cartografica (ricerca rischi per indirizzo e mappa delle aree): non contiene norme di comportamento, rimanda per quelle alle schede del minisito. Registrato per completezza; la sua natura di 'materiale' e' dubbia.",
+      "noto_da_resoconto": false,
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Indicando via e numero civico puoi conoscere quali rischi ci sono a casa tua o in un altro punto del territorio comunale.»"
+    },
+    {
+      "url": "https://cittadinoinformato.it/prato/",
+      "provenienza": "dossier C7 (q3); prelievo aggiuntivo",
+      "canale": "C7",
+      "titolo": "Cittadino Informato - Comune di Prato",
+      "data": "consultata 2026-10-31",
+      "tipo": "pagina_web",
+      "autore": "altro",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Pagina generata da una piattaforma-template (Cittadino Informato, cofinanziata, comune a molti comuni toscani) con stato delle allerte e 'Come comportarsi' legato all'allerta, schede di rischio generiche non specifiche per Prato. Non e' stato possibile verificare se il comune la promuova da una sua pagina (minisito bloccato da robots.txt). La parte comportamentale e' contenuto del sistema di allerta.",
+      "noto_da_resoconto": false,
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": ["francese (interfaccia)"],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Informazioni di protezione civile e allerte per il tuo territorio ... Fenomeni Attesi / Come Comportarsi / Approfondisci»"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Archivio e avvisi 'Emergenze Protezione civile' sul sito comunale (allerte meteo, ordinanze)",
+      "url": "https://emergenze.comune.prato.it/mirror_emergenze/index.html",
+      "canali": [],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Pagine di avviso per ogni allerta CFR con ordinanze PDF (testo estraibile). Un'ordinanza di settembre 2026 dispone la chiusura dei centri diurni per disabili durante l'allerta arancione: misura amministrativa, non canale di comunicazione."
+    },
+    {
+      "nome": "App/piattaforma Cittadino Informato (gia' ProCiv Pas, 2015) con notifiche push delle allerte",
+      "url": "https://cittadinoinformato.it/prato/",
+      "canali": ["app"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Agipress 2015: «chi scarica l'App riceve un messaggio push ... nel momento in cui scatta un'allerta meteo»; continuita' con Cittadino Informato desunta, non verificata."
+    },
+    {
+      "nome": "Allerta telefonica (noto solo dal titolo di un servizio TV 2017)",
+      "url": "https://www.youtube.com/watch?v=2k13uSU9vq8",
+      "canali": ["voce"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Titolo ToscanaTV: «PRATO - PROTEZIONE CIVILE, ALLARME ARRIVA CON UNA TELEFONATA». La pagina comunale 'IT-allert' (pagina3856) e' bloccata da robots.txt."
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://www.youtube.com/watch?v=vROj918xwxo",
+      "ente": "ANPAS nazionale (Io non rischio)",
+      "formato": "LIS dichiarata nel titolo; non riferito a Prato"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://protezionecivile.comune.prato.it/it/rischi-sul-territorio/pagina3575.html e pagine figlie (alluvione pagina3590, ondata di calore pagina3623, essere informati pagina3689, IT-allert pagina3856)",
+      "motivo": "Minisito di protezione civile interamente escluso da robots.txt: le schede comportamentali, che una pagina comunale dichiara esistenti, non sono state viste. Formati accessibili e menzione della disabilita' tutti non accertati."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Una pagina comunale rivolta ai cittadini ('I rischi di casa tua') rimanda esplicitamente alle 'schede informative sui rischi ed i comportamenti da tenere' sul minisito di protezione civile: funzione e contesto pubblico sono attestati dal comune stesso. Il contenuto e' pero' irraggiungibile per robots.txt, quindi tutti i formati restano non accertati. Esito fragile: si regge su un'etichetta di link, non sull'artefatto visto.",
+  "dubbi": [
+    {
+      "caso": "Artefatto la cui esistenza e funzione sono attestate da un link comunale, ma il cui contenuto e' bloccato da robots.txt. Non e' 'noto da resoconto' (non c'e' un comunicato) ne' visto. Ho scelto E1 con formati non_accertato; l'alternativa sarebbe E4.",
+      "frase_del_brief_insufficiente": "«E4_non_verificabile: sito o ricerca non eseguibili per un limite nostro (robots.txt, 403, errore di rete), e nessun artefatto» — non dice se un artefatto attestato ma non visto conti come 'artefatto'."
+    },
+    {
+      "caso": "Cittadino Informato: piattaforma-template con schede di rischio e 'Come comportarsi'. E' insieme sistema di allerta (app con push) e raccolta di norme generiche; non so se il comune la promuova, perche' le sue pagine sono bloccate.",
+      "frase_del_brief_insufficiente": "«materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina» — quando la verifica della promozione e' impedita da robots.txt il brief non dice come registrarlo."
+    },
+    {
+      "caso": "Webgis 'I rischi di casa tua': informa i cittadini dei rischi al proprio indirizzo ma senza norme di comportamento. Non so se sia un materiale comunicativo.",
+      "frase_del_brief_insufficiente": "«La funzione dichiarata e' informare la popolazione: norme di comportamento, consigli di autoprotezione, schede 'cosa fare se', guide, video informativi.»"
+    }
+  ]
+}
