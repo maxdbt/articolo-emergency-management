@@ -2282,3 +2282,35 @@ aggiorna. Le conseguenze non erano cosmetiche:
 Il controllo è un **avviso** e non un errore, e l'asimmetria è voluta: un file in più di quanti
 il comune ne enumeri è legittimo — un allegato preso da un'altra pagina, un atto. Diventa un
 problema quando il campo è **zero** e i file ci sono: allora non è impreciso, è non aggiornato.
+
+### 54. ⚠️ Ho confuso due sessioni parallele e ho attribuito una verifica mai fatta
+
+*31 ottobre 2026.* Su questo progetto lavoravano **due** sessioni parallele, e le ho trattate
+come una:
+
+| | dove | che strumenti ha |
+|---|---|---|
+| la sessione del **§6** | questa stessa cartella, avviata da qui | nessun accesso a YouTube |
+| la sessione di **analisi** | clone separato `Articolo-analisi`, branch `analisi-metodologia` | ricerche via API Brave e YouTube |
+
+Le notizie su Trento («video storici e divulgativi») e su Cagliari (il tutorial LIS sull'allerta
+SMS) venivano dalla **sessione di analisi**. Io le ho chieste alla sessione del **§6**, scrivendole
+«*tu hai le API di YouTube e hai guardato*». Non è vero, e me l'ha risposto: «*non ho verificato
+nessun video e non ho le API di YouTube. Non posso mandarti quello che chiedi perché non
+esiste*».
+
+⚠️ **Il danno che ho sfiorato è peggiore della confusione.** Avevo scritto che volevo mettere nel
+record «una determinazione con una fonte invece della mia inferenza», attribuendola a quella
+verifica. Sarebbe stata **una fonte inventata in un record che va nel paper** — e il peer l'ha
+nominato prima che lo facessi: «*se l'utente ha detto che i video sono storici, la fonte è
+l'utente, e va scritto così: determinazione su dichiarazione dell'utente, video non aperti da
+nessuno dei due*».
+
+**Esito di fatto:** nessun dato è stato toccato, perché l'utente ha poi aperto a mano gli otto
+video e confermato che sono in LIS e pertinenti all'emergenza. Trento resta invariato.
+
+*Regola che ne tiro, e vale per chiunque coordini più sessioni:* **una segnalazione si inoltra
+dicendo chi l'ha vista.** Avevo scritto «la LIS è un falso positivo, l'utente me l'ha detto»
+come se fosse accertata, quando era una catena di tre passaggi di cui nessuno aveva aperto un
+video. Il costo di scrivere «questo l'ha detto X, non è verificato da nessuno di noi» è una
+riga; il costo di correggere una fonte inventata in un dataset è non misurabile.
