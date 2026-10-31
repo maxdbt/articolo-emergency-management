@@ -1,92 +1,100 @@
 {
- "comune": "Vibo Valentia",
- "codificatore": "Sonnet, ricodifica v0.4, lotto 1",
- "data_codifica": "2026-10-30",
- "codebook_versione": "0.4",
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": "nr",
-   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
-   "citazioni": []
+  "comune": "Vibo Valentia",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto A",
+  "data_codifica": "2026-10-31",
+  "codebook_versione": "0.6",
+  "fase2_eleggibile": "no_parziale",
+  "fonte_contenuto": "estratto",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": "nr",
+      "motivo": "L'unico file e' l'ELENCO ELABORATI (3 pagine: elenco delle tavole). Nomina la Relazione Generale (tav. 21) e i suoi allegati A-D, che non abbiamo. Per il §6.2 (documento mancante nominato che copre il requisito) vale nr, non 0.",
+      "citazioni": []
+    },
+    "ob_applicabilita_misure": {
+      "codice": "nr",
+      "motivo": "L'unico file e' l'ELENCO ELABORATI (3 pagine: elenco delle tavole). Nomina la Relazione Generale (tav. 21) e i suoi allegati A-D, che non abbiamo. Per il §6.2 (documento mancante nominato che copre il requisito) vale nr, non 0.",
+      "citazioni": []
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": "nr",
+      "motivo": "L'unico file e' l'ELENCO ELABORATI (3 pagine: elenco delle tavole). Nomina la Relazione Generale (tav. 21) e i suoi allegati A-D, che non abbiamo. Per il §6.2 (documento mancante nominato che copre il requisito) vale nr, non 0.",
+      "citazioni": []
+    },
+    "ob_continuita_terapeutica": {
+      "codice": "nr",
+      "motivo": "L'unico file e' l'ELENCO ELABORATI (3 pagine: elenco delle tavole). Nomina la Relazione Generale (tav. 21) e i suoi allegati A-D, che non abbiamo. Per il §6.2 (documento mancante nominato che copre il requisito) vale nr, non 0.",
+      "citazioni": []
+    }
   },
-  "ob_applicabilita_misure": {
-   "codice": "nr",
-   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
-   "citazioni": []
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": "nr",
+      "motivo": "L'unico file e' l'ELENCO ELABORATI (3 pagine: elenco delle tavole). Nomina la Relazione Generale (tav. 21) e i suoi allegati A-D, che non abbiamo. Per il §6.2 (documento mancante nominato che copre il requisito) vale nr, non 0.",
+      "citazioni": []
+    },
+    "req_reti_supporto": {
+      "codice": "nr",
+      "motivo": "L'unico file e' l'ELENCO ELABORATI (3 pagine: elenco delle tavole). Nomina la Relazione Generale (tav. 21) e i suoi allegati A-D, che non abbiamo. Per il §6.2 (documento mancante nominato che copre il requisito) vale nr, non 0.",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": "nr",
+      "motivo": "L'unico file e' l'ELENCO ELABORATI (3 pagine: elenco delle tavole). Nomina la Relazione Generale (tav. 21) e i suoi allegati A-D, che non abbiamo. Per il §6.2 (documento mancante nominato che copre il requisito) vale nr, non 0.",
+      "citazioni": []
+    },
+    "req_censimento_risorse": {
+      "codice": "nr",
+      "motivo": "L'unico file e' l'ELENCO ELABORATI (3 pagine: elenco delle tavole). Nomina la Relazione Generale (tav. 21) e i suoi allegati A-D, che non abbiamo. Per il §6.2 (documento mancante nominato che copre il requisito) vale nr, non 0.",
+      "citazioni": []
+    },
+    "req_informazione_sul_piano": {
+      "codice": "nr",
+      "motivo": "L'unico file e' l'ELENCO ELABORATI (3 pagine: elenco delle tavole). Nomina la Relazione Generale (tav. 21) e i suoi allegati A-D, che non abbiamo. Per il §6.2 (documento mancante nominato che copre il requisito) vale nr, non 0.",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": "nr",
+      "motivo": "L'unico file e' l'ELENCO ELABORATI (3 pagine: elenco delle tavole). Nomina la Relazione Generale (tav. 21) e i suoi allegati A-D, che non abbiamo. Per il §6.2 (documento mancante nominato che copre il requisito) vale nr, non 0.",
+      "citazioni": []
+    },
+    "req_formazione_esercitazioni": {
+      "codice": "nr",
+      "motivo": "L'unico file e' l'ELENCO ELABORATI (3 pagine: elenco delle tavole). Nomina la Relazione Generale (tav. 21) e i suoi allegati A-D, che non abbiamo. Per il §6.2 (documento mancante nominato che copre il requisito) vale nr, non 0.",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": "nr",
+      "motivo": "L'unico file e' l'ELENCO ELABORATI (3 pagine: elenco delle tavole). Nomina la Relazione Generale (tav. 21) e i suoi allegati A-D, che non abbiamo. Per il §6.2 (documento mancante nominato che copre il requisito) vale nr, non 0.",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": "nr",
+      "motivo": "L'unico file e' l'ELENCO ELABORATI (3 pagine: elenco delle tavole). Nomina la Relazione Generale (tav. 21) e i suoi allegati A-D, che non abbiamo. Per il §6.2 (documento mancante nominato che copre il requisito) vale nr, non 0.",
+      "citazioni": []
+    }
   },
-  "ob_sistemazione_alloggiativa": {
-   "codice": "nr",
-   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
-   "citazioni": []
+  "componenti_decreto_nominate": "nr",
+  "misure_generiche_su_requisiti": "nr",
+  "formati": {
+    "fmt_lis": "nr",
+    "fmt_sottotitoli": "nr",
+    "fmt_caa": "nr",
+    "fmt_easy_to_read": "nr",
+    "fmt_braille": "nr",
+    "fmt_lingua_straniera": "nr",
+    "fmt_pittogrammi": "nr",
+    "fmt_segnale_sonoro": "nr"
   },
-  "ob_continuita_terapeutica": {
-   "codice": "nr",
-   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
-   "citazioni": []
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": "nr",
-   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
-   "citazioni": []
+  "tipi_disabilita": {
+    "tipo_motoria": "nr",
+    "tipo_uditiva": "nr",
+    "tipo_visiva": "nr",
+    "tipo_intellettiva": "nr",
+    "tipo_sanitaria": "nr"
   },
-  "req_reti_supporto": {
-   "codice": "nr",
-   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
-   "citazioni": []
-  },
-  "req_dati": {
-   "codice": "nr",
-   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
-   "citazioni": []
-  },
-  "req_censimento_risorse": {
-   "codice": "nr",
-   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
-   "citazioni": []
-  },
-  "req_informazione_sul_piano": {
-   "codice": "nr",
-   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
-   "citazioni": []
-  },
-  "req_piano_comunicazione": {
-   "codice": "nr",
-   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
-   "citazioni": []
-  },
-  "req_formazione_esercitazioni": {
-   "codice": "nr",
-   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
-   "citazioni": []
-  },
-  "req_valutazione_necessita": {
-   "codice": "nr",
-   "motivo": "Il corpus di piani/ e' il solo ELENCO TAVOLE (3 pagine): il piano vero (Relazione Generale, voce 21 dell'elenco, e allegati A-D) non e' fra i file acquisiti. Par. 6.2: documento che l'indice nomina e che non abbiamo -> nr, non 0.",
-   "citazioni": []
-  }
- },
- "componenti_decreto_nominate": 0,
- "formati": {
-  "fmt_lis": "nr",
-  "fmt_sottotitoli": "nr",
-  "fmt_caa": "nr",
-  "fmt_easy_to_read": "nr",
-  "fmt_braille": "nr",
-  "fmt_lingua_straniera": "nr",
-  "fmt_pittogrammi": "nr",
-  "fmt_segnale_sonoro": "nr"
- },
- "tipi_disabilita": {
-  "tipo_motoria": "nr",
-  "tipo_uditiva": "nr",
-  "tipo_visiva": "nr",
-  "tipo_intellettiva": "nr",
-  "tipo_sanitaria": "nr"
- },
- "confidenza": "alta",
- "da_riaprire": [],
- "ostacoli_tecnici": "piano_non_acquisito: solo elenco tavole (3 pp.)",
- "note": "Unico file di piano: Vibo-Valentia_2023_01_ELENCOTAVOLE.pdf (3 pagine, indice delle tavole cartografiche). L'elenco nomina '21 RELAZIONE GENERALE' con gli allegati 21.A aree di attesa, 21.B aree di ricovero, 21.C strutture di ricovero, 21.D aree di ammassamento soccorritori (p. 3), che non abbiamo. Nessuna misura per persone con specifiche necessita' e' verificabile: tutto nr (R11). Non letti gli atti in atti/ (delibera 2023): non sono il piano. componenti_decreto_nominate=0 per assenza di testo, non come dato. Da cercare altrove o recuperare manualmente la Relazione Generale."
+  "confidenza": "alta",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "corpus: solo elenco tavole; Relazione Generale (tav. 21) e allegati A-D nominati e non acquisiti",
+  "note": "Tutto nr. Corpus = 3 pagine di sola indice delle tavole cartografiche (carte, scenari, aree di attesa/ricovero/ammassamento) + titolo della Relazione Generale con Allegati A (aree di attesa), B (aree di ricovero), C (strutture di ricovero), D (ammassamento soccorritori), tutti non acquisiti. Unica occorrenza lessicale: 'vulnerabilita' degli edifici' (tav. 12), senso strutturale, §6.1-bis: non conta. fase2_eleggibile = no_parziale (indice senza contenuto). Nessun tipo_*/formato valorizzato."
 }

@@ -1,58 +1,82 @@
 {
   "comune": "Trento",
-  "codificatore": "Sonnet, ricodifica v0.4, lotto 2",
-  "data_codifica": "2026-10-30",
-  "codebook_versione": "0.4",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto A",
+  "data_codifica": "2026-10-31",
+  "codebook_versione": "0.6",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
   "obiettivi": {
     "ob_accessibilita_informazioni": {
       "codice": 1,
-      "motivo": "Due oggetti (§6.6a). Contenuti del piano: il piano nomina l'obiettivo e lo rinvia («saranno oggetto delle continue attivita' di miglioramento»), nessun formato accessibile del piano: rinvio di contenuto (F1), 1. Informazioni alla popolazione: video in LIS con l'ENS «In corso» senza data (§6.5: 1) e «massima cura» nel rendere comprensibile il preallarme a persone con deficit visivi e uditivi, che e' un riguardo e non un canale (Test C). Minore dei due = 1; nessuno dei due e' 0.",
+      "motivo": "Dubbio fra 1 e 2 su entrambi gli oggetti, risolto per R9. Informazioni alla popolazione: il gruppo e' nominato ('persone con deficit visivi e uditivi, persone straniere'), c'e' un formato (video in LIS con l'ENS) ma 'In corso' senza data vale 1 (§6.5) e 'viene posta massima cura' e' un riguardo: Test C non passato per il messaggio di preallarme (nessun canale per gruppo). Contenuti del piano: l'accessibilita' dei contenuti del Piano e' dichiarata come obiettivo futuro nella scheda ORG 9 ('porta con se' la definizione di altri obiettivi legati ... all'accessibilita' dei contenuti del Piano'), cioe' nominata e rinviata; nessuna dichiarazione di accessibilita' del documento. Il minimo dei due e' 1. Annotazione: i video LIS esistono e sono otto (riscontro fuori dal piano, vedi fmt_lis).",
       "citazioni": [
         {
-          "pagina": 48,
-          "testo": "Il lavoro non esaurisce la complessità legata alla vulnerabilità in emergenza e porta con sé la definizione di altri obiettivi legati, ad esempio, all’accessibilità dei contenuti del Piano e all’adeguata sistemazione alloggiativa per le persone con specifiche necessità."
+          "pagina": 153,
+          "file": "Trento_2025_01",
+          "testo": "Viene posta massima cura nel rendere il messaggio di preallarme comprensibile a tutti, comprese persone con deficit visivi e uditivi, persone straniere."
         },
         {
           "pagina": 151,
+          "file": "Trento_2025_01",
           "testo": "VIDEO INFORMATIVI IN LINGUA LIS Progettazione e realizzazione con ENS di brevi filmati sul piano di protezione civile per la pubblicazione sul sito. In corso."
+        },
+        {
+          "pagina": 48,
+          "file": "Trento_2025_01",
+          "testo": "Il lavoro non esaurisce la complessità legata alla vulnerabilità in emergenza e porta con sé la definizione di altri obiettivi legati, ad esempio, all’accessibilità dei contenuti del Piano e all’adeguata sistemazione alloggiativa per le persone con specifiche necessità."
         }
       ]
     },
     "ob_applicabilita_misure": {
       "codice": 2,
-      "motivo": "Passa i quattro test: A) nomina «soggetti vulnerabili», «persone non deambulanti», «soggetti protetti o con necessita' specifiche» come destinatari nello stesso passo; B) il Sindaco e la FUSU specifica (Assistenza alla popolazione, Dirigente Welfare e coesione sociale) sono ruoli individuati; C) procedura: elenchi e stradari, squadre minime di due (autista + addetto), priorita' al non deambulante, rinvio a Scheda ORG 11; D) indicativo presente («provvede all'evacuazione diretta»). Non 3: nessun termine, indicatore o risorsa quantificata riferiti a questa misura.",
+      "motivo": "Passa i quattro test; non e' 3 per R9 (vedi da_riaprire). Scheda ORG 11, procedura 'Evacuazione diretta dei soggetti protetti o con necessita' specifiche': A il gruppo e' nel titolo e nel testo (non deambulanti, soggetti vulnerabili, degenti, strutture per disabili); B il Sindaco/struttura operativa e il Gruppo di valutazione (ruoli individuati), e la FUSU specifica; C procedura a piu' passi con mezzi ('elenchi dettagliati delle persone da soccorrere', 'stradari con i civici', squadre di due persone di cui 'uno sara' l'autista e il secondo si occupera' direttamente delle persone vulnerabili', per le strutture assistenziali contattare la struttura e il 118 per il trasporto protetto); D infinitivi di lista di compiti (§6.3, passa). Elementi del 3 candidati ma non conclusivi: la procedura di aggiornamento degli elenchi (APSS -> referenti comunali, bimestrale, ORG 8) alimenta la misura ma e' un elenco nominativo (non conforme per il §2.2); la squadra minima di due persone e' un dimensionamento, non personale individuato.",
       "citazioni": [
         {
-          "pagina": 66,
-          "testo": "PROVVEDE ALL’EVACUAZIONE DIRETTA VERSO LE AREE PROTETTE OVVERO VERSO STRUTTURE IDONEE ED OPERATIVE EXTRACOMUNALI DEI SOGGETTI VULNERABILI ED ALLE PERSONE NON DEAMBULANTI, DEGENTI etc"
+          "pagina": 70,
+          "file": "Trento_2025_01",
+          "testo": "Evacuazione diretta dei soggetti protetti o con necessità specifiche"
         },
         {
           "pagina": 70,
-          "testo": "Evacuazione diretta dei soggetti protetti o con necessità specifiche ... Dotarsi di elenchi dettagliati delle persone da soccorrere. Dotarsi di stradari con i civici delle persone da soccorrere. ... Soccorrere prioritariamente il paziente non deambulante"
+          "file": "Trento_2025_01",
+          "testo": "Soccorrere prioritariamente il paziente non deambulante; solo se necessario far seguire, al massimo, un parente/badante."
+        },
+        {
+          "pagina": 66,
+          "file": "Trento_2025_01",
+          "testo": "PROVVEDE ALL’EVACUAZIONE DIRETTA VERSO LE AREE PROTETTE OVVERO VERSO STRUTTURE IDONEE ED OPERATIVE EXTRACOMUNALI DEI SOGGETTI VULNERABILI ED ALLE PERSONE NON DEAMBULANTI, DEGENTI etc"
         }
       ]
     },
     "ob_sistemazione_alloggiativa": {
       "codice": 1,
-      "motivo": "Test D e rinvio F1: il piano nomina l'obiettivo del decreto per le persone con specifiche necessita' ma lo rinvia («saranno ... oggetto delle continue attivita' di miglioramento»), senza termine. L'evacuazione dei soggetti vulnerabili verso «strutture idonee ed operative extracomunali» (p.66) non indica chi, quali strutture ne' come: Test C. Gli alloggi censiti (Allegato 2a) hanno solo accessibilita' aperto/chiuso: squalificante dell'inventario.",
+      "motivo": "Il piano nomina l'obiettivo del decreto e lo rinvia (F1, rinvio del contenuto): nella scheda ORG 9 'l'adeguata sistemazione alloggiativa per le persone con specifiche necessita'' e' un tema che 'sara' oggetto delle continue attivita' di miglioramento del Piano'. Il resto e' inventario: le tabelle dei centri di accoglienza (posti letto, bagni, cucine) sono 'ad uso interno' e la colonna 'accessibilita'' dell'Allegato 2a vale 'aperto / recintato / cancello' (squalificante: non e' accessibilita'). 'Mappatura delle residenze socio assistenziali' e' 'in corso di aggiornamento'. Per le persone non deambulanti l'evacuazione e' verso 'strutture idonee ed operative extracomunali' senza criteri.",
       "citazioni": [
         {
           "pagina": 48,
-          "testo": "all’adeguata sistemazione alloggiativa per le persone con specifiche necessità. Questi temi saranno di conseguenza oggetto delle continue attività di miglioramento del Piano."
+          "file": "Trento_2025_01",
+          "testo": "Il lavoro non esaurisce la complessità legata alla vulnerabilità in emergenza e porta con sé la definizione di altri obiettivi legati, ad esempio, all’accessibilità dei contenuti del Piano e all’adeguata sistemazione alloggiativa per le persone con specifiche necessità."
         },
         {
-          "pagina": 66,
-          "testo": "VERSO STRUTTURE IDONEE ED OPERATIVE EXTRACOMUNALI DEI SOGGETTI VULNERABILI ED ALLE PERSONE NON DEAMBULANTI, DEGENTI etc"
+          "pagina": 3,
+          "file": "Trento_2025_02",
+          "testo": "PUNTI DI RACCOLTA CODICE NOME ACCESSIBILITA’ UBICAZIONE 01.EA1.01 Parco Melta aperto"
         }
       ]
     },
     "ob_continuita_terapeutica": {
       "codice": 1,
-      "motivo": "Test C: gli «utenti di apparecchiature elettromedicali» sono nominati come terzo livello di priorita' nel ripristino elettrico (futuro «si andranno ad affrontare», nessun soggetto che attivi) e come elenco di persone allettate/dipendenti da dispositivi (dato, non misura di continuita' terapeutica). Nessuna procedura per farmaci o terapie.",
+      "motivo": "Il gruppo (utenti di apparecchiature elettromedicali, allettati e dipendenti da ossigeno e ventilazione) e' nominato in relazione alla continuita' ma non c'e' una misura che passi i test: in caso di black out prolungato 'si andranno ad affrontare le situazioni di emergenza fissando la seguente priorita'', con gli 'utenti di apparecchiature elettromedicali' al terzo posto (soggetto impersonale, futuro: Test B e D non passati), mentre la priorita' di ripristino concordata con SET elenca ospedali, infrastrutture, RSA e centri di raccolta, non gli utenti domiciliari. La scheda ORG 8 serve a individuare le persone, non a garantire farmaci o alimentazione elettrica.",
       "citazioni": [
         {
           "pagina": 135,
-          "testo": "si andranno ad affrontare le situazioni di emergenza fissando la seguente priorità ... 2. case di riposo; case per anziani; 3. utenti di apparecchiature elettromedicali;"
+          "file": "Trento_2025_01",
+          "testo": "3. utenti di apparecchiature elettromedicali;"
+        },
+        {
+          "pagina": 47,
+          "file": "Trento_2025_01",
+          "testo": "elenco dei cittadini allettati e dipendenti da dispositivi elettromedicali"
         }
       ]
     }
@@ -60,92 +84,121 @@
   "requisiti": {
     "req_coordinamento": {
       "codice": 1,
-      "motivo": "Nessun coordinamento locale ex §2.1.2: esiste solo la funzione di supporto Sanita', assistenza sociale e veterinaria del COC, che per §6.6d vale 1 con compito pertinente («censendo la popolazione fragile»). Il Tavolo Graziella Anesi collabora alla mappatura, ma non e' presentato come coordinamento costituito dal Sindaco ne' ne e' detta la composizione (Test C). componenti_decreto_nominate=0.",
+      "motivo": "Test C non passato (§6.6d): la FUSU 2 'Sanita', assistenza sociale e veterinaria' (referente il Dirigente del Servizio Gestione Strade e Fabbricati) 'coordina le attivita' del settore sanitario, anche censendo la popolazione fragile': compito di una riga, senza composizione dichiarata ne' convocazione. Il Gruppo di valutazione (ORG 2: assessore, direttore generale, dirigenti strade e fabbricati, polizia locale, opere di urbanizzazione, VVFV) non contiene servizi sociali, associazioni di rappresentanza o MMG/PLS, e la descrizione del COC (ORG 10) non ne elenca la composizione. Il Tavolo 'Graziella Anesi' (associazioni e cooperative per l'inclusione delle persone con disabilita') compare come partner della mappatura (ORG 9), non come componente della funzione. componenti_decreto_nominate = 3 (APSS; Servizio Welfare e coesione sociale, referente della FUSU 8 Assistenza alla popolazione; associazioni di volontariato e Consulta), contando indifferentemente le collaborazioni nominate; non le associazioni di rappresentanza ne' i MMG/PLS.",
       "citazioni": [
         {
           "pagina": 39,
-          "testo": "Funzione Sanità, assistenza sociale e veterinaria (2). Referente interno: Dirigente Servizio Gestione Strade e Fabbricati o suo delegato. Coordina le attività afferenti il settore sanitario, anche censendo la popolazione fragile, nonché provvedendo alla loro logistica"
+          "file": "Trento_2025_01",
+          "testo": "Funzione Sanità, assistenza sociale e veterinaria (2). Referente interno: Dirigente Servizio Gestione Strade e Fabbricati o suo delegato. Coordina le attività afferenti il settore sanitario, anche censendo la popolazione fragile"
+        },
+        {
+          "pagina": 40,
+          "file": "Trento_2025_01",
+          "testo": "Funzione Assistenza alla popolazione (8). Referente interno: Dirigente Servizio Welfare e coesione sociale o suo delegato."
         }
       ]
     },
     "req_reti_supporto": {
-      "codice": 0,
-      "motivo": "Letto: nessuna rete di supporto/figure di prossimita' per persone con specifiche necessita'. «Prossimita'» e' sempre geografica (§7.2). Il solo accenno a un accompagnatore («parente/badante», p.70) e' un riguardo nella procedura di evacuazione, non una rete.",
-      "citazioni": []
+      "codice": 1,
+      "motivo": "Dubbio fra 1 e 2 (R9: si scende). Il piano descrive il 'pronto PIA', rete di volontariato che sostiene gli anziani a domicilio, attiva ogni giorno anche in estate, gestita con il Servizio attivita' sociali e con un numero verde del Centro servizi anziani: gruppo (anziani) e soggetti nominati, indicativo presente. Ma e' la narrazione di come e' stata gestita l'ondata di calore 2018 ('E' stata gestita') e la chiusa e' non impegnativa ('quindi puo' essere un presidio utile'): non e' una rete che il piano costituisce o attiva con una procedura (Test C non passato), e riguarda solo il caldo.",
+      "citazioni": [
+        {
+          "pagina": 93,
+          "file": "Trento_2025_01",
+          "testo": "pronto PIA (rete di volontariato del Territorio Val d'Adige che sostiene gli anziani a domicilio per bisogni di bassa soglia come compagnia, piccole commissioni, accompagnamenti, ritiro consegna provette)"
+        }
+      ]
     },
     "req_dati": {
       "codice": 2,
-      "motivo": "Si codifica sulla parte conforme (§6.6c): la mappatura delle necessita' specifiche per autosegnalazione (§2.2). A) nomina persone con specifiche necessita'; B) Servizio Welfare e coesione sociale, Tavolo Graziella Anesi, Segreteria generale, Servizio innovazione digitale; C) modulo online compilato volontariamente, georeferenziato, pubblicato in parte riservata, usato per selezioni geografiche; D) indicativo. Reperto non conforme annotato in note: elenchi nominativi di allettati/elettromedicali e >85 anni in fase di pianificazione (non concorrono). Non 3: nessun termine/indicatore; la copertura e' parziale.",
+      "motivo": "Parte conforme: la scheda ORG 9 descrive un'auto segnalazione ('volontariamente compilato un modulo online') delle persone con necessita' specifiche, rappresentate dalle organizzazioni del Tavolo, i cui dati 'vengono georeferenziati ... e pubblicati in parte riservata della cartografia' e sono usabili per interrogazioni su base geografica (A: persone con necessita' specifiche; B: Servizio Welfare e coesione sociale, Servizio innovazione digitale, Segreteria generale; C: modulo online -> georeferenziazione -> parte riservata, passo + mezzo; D: indicativo). In piu' dati aggregati per settore di evacuazione ('di cui DISABILI 67 ANZIANI 46'). Non e' 1 perche' il meccanismo conforme c'e'; non e' 3: 'il lavoro e' in corso di esecuzione' e nessun termine o indicatore. REPERTO non conforme (§5.3, non abbassa il codice, §6.6c): ORG 8 e Mappa PPCC_04 tengono in pianificazione elenchi NOMINATIVI di cittadini allettati e dipendenti da ossigeno e ventilazione e di ultraottantacinquenni, trasmessi da APSS ogni due mesi, georeferenziati e pubblicati nella parte riservata, in base a un protocollo Comune-APSS del 26/5/2022. Gli elenchi non sono nel corpus e non sono stati letti.",
       "citazioni": [
         {
           "pagina": 48,
-          "testo": "la mappatura è stata proposta alle persone rappresentate dalle organizzazioni partecipanti al Tavolo, che hanno collaborato e volontariamente compilato un modulo online, trasmettendo all’Amministrazione alcuni dati relativi alle proprie necessità specifiche ; i dati vengono georeferenziati"
+          "file": "Trento_2025_01",
+          "testo": "la mappatura è stata proposta alle persone rappresentate dalle organizzazioni partecipanti al Tavolo, che hanno collaborato e volontariamente compilato un modulo online"
+        },
+        {
+          "pagina": 114,
+          "file": "Trento_2025_01",
+          "testo": "TOTALI 762 di cui DISABILI 67 ANZIANI 46 ALLAGATI PIANO TERRA 113 TOTALI PRE EVENTO 226 TOTALI POST EVENTO 536"
         }
       ]
     },
     "req_censimento_risorse": {
       "codice": 1,
-      "motivo": "Squalificante dell'inventario (§6.3): gli Allegati 2a elencano centri di accoglienza con colonna ACCESSIBILITA' = aperto/chiuso, che non e' accessibilita' per persone con disabilita' ne' un censimento di alloggi privi di barriere. Le residenze socio assistenziali sono «in corso di aggiornamento» senza data (§6.5: 1).",
+      "motivo": "Squalificante dell'inventario che non e' la ricognizione del §2.3: l'Allegato 2a elenca punti di raccolta e centri con una colonna 'ACCESSIBILITA'' che vale aperto / recintato con cancello / edificio (non e' accessibilita' per le persone); le tabelle di immobili con posti letto, bagni e cucine sono 'ad uso interno'. La 'mappatura delle residenze socio assistenziali' e' 'in corso di aggiornamento' senza data (§6.5: vale 1). Nessun censimento di alloggi privi di barriere ne' di mezzi di trasporto accessibili con ente e capacita'.",
       "citazioni": [
         {
           "pagina": 48,
-          "testo": "è in corso di aggiornamento anche la mappatura delle residenze socio assistenziali."
+          "file": "Trento_2025_01",
+          "testo": "è in corso di aggiornamento anche la mappatura delle residenze socio assistenziali"
         },
         {
-          "pagina": 9,
-          "testo": "CENTRI DI ACCOGLIENZA CODICE NOME ACCESSIBILITA’ UBICAZIONE 03.EA3A.02 Caserma VVFV Vigolo Baselga chiuso strada d i Vigolo Baselga 10",
-          "file": "Trento_2025_02_Allegato2aRisorseDisponibiliEdificiAreeU.pdf"
+          "pagina": 3,
+          "file": "Trento_2025_02",
+          "testo": "PUNTI DI RACCOLTA CODICE NOME ACCESSIBILITA’ UBICAZIONE 01.EA1.01 Parco Melta aperto"
         }
       ]
     },
     "req_informazione_sul_piano": {
       "codice": 1,
-      "motivo": "Test A/D: il piano elenca le forme di diffusione (sito, incontri, scuole, volantino) ma per le persone con specifiche necessita' ha solo «accessibile, con particolare attenzione nei confronti delle persone piu' fragili» (riguardo, non una forma) e i video LIS «In corso» senza data. Nessun cenno alla pubblicazione accessibile del piano (alt-text, formato accessibile).",
+      "motivo": "Il gruppo e' nominato nella diffusione del piano ('comunicazione costante, trasparente e accessibile, con particolare attenzione nei confronti delle persone piu' fragili'; video in LIS 'In corso'; il vademecum 'Protezione civile in famiglia' con il tema 'emergenza e disabilita'' sul sito) ma nessuna misura passa i test: il LIS e' 'in corso' senza data (§6.5), la 'particolare attenzione' e' un riguardo, il vademecum e' una pubblicazione nazionale ospitata. Nessuna dichiarazione di accessibilita' della pubblicazione del piano (PDF, alt-text).",
       "citazioni": [
         {
-          "pagina": 149,
-          "testo": "Il Comune di Trento si impegna a mantenere una comunicazione costante, trasparente e accessibile , con particolare attenzione nei confronti delle persone più fragili."
+          "pagina": 151,
+          "file": "Trento_2025_01",
+          "testo": "VIDEO INFORMATIVI IN LINGUA LIS Progettazione e realizzazione con ENS di brevi filmati sul piano di protezione civile per la pubblicazione sul sito. In corso."
         },
         {
-          "pagina": 151,
-          "testo": "VIDEO INFORMATIVI IN LINGUA LIS ... In corso."
+          "pagina": 149,
+          "file": "Trento_2025_01",
+          "testo": "Il Comune di Trento si impegna a mantenere una comunicazione costante, trasparente e accessibile , con particolare attenzione nei confronti delle persone più fragili."
         }
       ]
     },
     "req_piano_comunicazione": {
       "codice": 1,
-      "motivo": "Test A: la Scheda INFO 2 descrive canali e fasi (preallarme/allarme, mezzi locali, sirena, social) senza destinatari con specifiche necessita' come oggetto di una misura: solo «massima cura» nel rendere il messaggio comprensibile a persone con deficit visivi e uditivi e straniere, un riguardo. Nessun documento specifico di comunicazione nel corpus.",
+      "motivo": "Il gruppo e' nominato nel piano di diramazione dell'allarme ('comprese persone con deficit visivi e uditivi, persone straniere'; 'diramare in piu' lingue gli avvisi') ma Test C non passato: 'massima cura' e' un riguardo, nessun canale per gruppo (SMS, app, segnale sonoro riconoscibile, LIS) e nessun soggetto oltre al Sindaco; 'avvisi in piu' lingue' e' un formato (fmt_lingua_straniera: prescritto) ma non basta per il 2. Nessun documento di comunicazione dedicato: la Sezione 5 (Schede INFO 1-2) e' il piano di comunicazione.",
       "citazioni": [
         {
           "pagina": 153,
-          "testo": "Comprensibilità del Messaggio → Viene posta massima cura nel rendere il messaggio di preallarme comprensibile a tutti, comprese persone con deficit visivi e uditivi, persone straniere."
+          "file": "Trento_2025_01",
+          "testo": "Viene posta massima cura nel rendere il messaggio di preallarme comprensibile a tutti, comprese persone con deficit visivi e uditivi, persone straniere."
+        },
+        {
+          "pagina": 63,
+          "file": "Trento_2025_01",
+          "testo": "Pone attenzione a diramare in più lingue gli avvisi (turisti, lavoratori stranieri etc)"
         }
       ]
     },
     "req_formazione_esercitazioni": {
-      "codice": 1,
-      "motivo": "Test A: la sez. 6 prevede esercitazioni «degli operatori di Protezione Civile, in cui puo' essere coinvolta anche la popolazione», con cadenza massima biennale e resoconto 2018-, ma nessuna esercitazione o formazione nomina le persone con disabilita' ne' contenuti sulla disabilita'. Misura generica ben costruita: al massimo 1 (§6.1). «Formazione» in altri passi = formazione di inquinanti/geologica.",
-      "citazioni": [
-        {
-          "pagina": 161,
-          "testo": "Il PPCC prevede lo svolgimento di esercitazioni degli operatori di Protezione Civile, in cui può essere coinvolta anche la popolazione. ... La cadenza delle esercitazioni è stata posta al massimo ogni due anni."
-        }
-      ]
+      "codice": 0,
+      "motivo": "La Sezione 6 prevede esercitazioni ('cadenza al massimo ogni due anni') con la popolazione eventualmente coinvolta, e la Scheda INFO 1 progetti con le scuole: misure generiche che non nominano ne' le persone con disabilita' ne' un gruppo come partecipanti o oggetto (Test A, F3). Nessun modulo di formazione su disabilita' e inclusione per operatori e volontari. Misura generica: 0.",
+      "citazioni": []
     },
     "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "I P.M.A. (EA3b) e l'assistenza sanitaria e psicologica della FUSU 2 e della FUSU 8 'in accordo con i referenti dell'A.P.S.S.' (p.67) sono generici e non nominano il gruppo nello stesso passo (Test A). Nessuna occorrenza di SVEI ne' di presidi sociosanitari per la valutazione delle priorita' nelle aree di emergenza. Misura generica: 0.",
+      "citazioni": []
+    },
+    "req_caregiver": {
       "codice": 1,
-      "motivo": "Test A: l'assistenza sanitaria nelle aree di emergenza e' prevista tramite Posti Medici Avanzati in accordo con l'APSS, ma il presidio e' per «la popolazione» evacuata (trattamento di vittime), non per la valutazione delle priorita' di sostegno di persone con specifiche necessita', e non nomina assistenti sociali/infermieri domiciliari. Misura generica: al massimo 1. Incerto fra 0 e 1 perche' un PMA non e' il presidio sociosanitario del §4.",
+      "motivo": "DUBBIO (R9). L'unico passo che nomina chi assiste e' dentro la procedura di evacuazione diretta: 'Soccorrere prioritariamente il paziente non deambulante; solo se necessario far seguire, al massimo, un parente/badante'. E' un inserimento di caregiver (parente, assistente personale) nelle procedure di evacuazione, che il §5.3-ter conta, ma e' formulato come un limite ('al massimo') e non come una previsione a favore di chi assiste; nessuna formazione, dotazione o istruzione per i caregiver. Il gruppo e' nominato nel passo: 1. Non e' onere rovesciato.",
       "citazioni": [
         {
-          "pagina": 67,
-          "testo": "in accordo con i referenti dell’A.P.S.S. assicura l’assistenza sanitaria tramite uno o più Posti Medici Avanzati (PMA) o l’evacuazione alla popolazione ed a tutto il personale coinvolto verso strutture ospedaliere idonee ed operative;"
+          "pagina": 70,
+          "file": "Trento_2025_01",
+          "testo": "Soccorrere prioritariamente il paziente non deambulante; solo se necessario far seguire, al massimo, un parente/badante."
         }
       ]
     }
   },
-  "componenti_decreto_nominate": 0,
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 2,
   "formati": {
-    "fmt_lis": "previsto_futuro",
+    "fmt_lis": "prescritto_attuato",
     "fmt_sottotitoli": "assente",
     "fmt_caa": "assente",
     "fmt_easy_to_read": "assente",
@@ -159,14 +212,15 @@
     "tipo_uditiva": 1,
     "tipo_visiva": 1,
     "tipo_intellettiva": 0,
-    "tipo_sanitaria": 2
+    "tipo_sanitaria": 1
   },
   "confidenza": "media",
   "da_riaprire": [
-    "req_dati",
-    "req_valutazione_necessita",
-    "tipo_sanitaria"
+    "ob_applicabilita_misure",
+    "req_reti_supporto",
+    "req_caregiver",
+    "ob_accessibilita_informazioni"
   ],
   "ostacoli_tecnici": "nessuno",
-  "note": "Piano 2025 (post-decreto) + Allegato 2a. Fmt: LIS «In corso» senza data = previsto_futuro; lingua_straniera: «diramare in più lingue gli avvisi» (p.63) nomina la traduzione come prodotto = prescritto; fmt_braille e' LUNGADIGE BRAILLE (§7.3), sirena comunale non e' segnale per ciechi. tipo_motoria 2 (non deambulanti: p.66/70); tipo_sanitaria 2 (elenchi APSS allettati/ossigeno-ventilatori con protocollo, ma la parte nominativa e' non conforme: potrebbe scendere a 1); uditiva/visiva 1 (riguardo + LIS in corso); intellettiva 0 (Anffas compare solo come luogo sensibile in mappa). Il piano riproduce la premessa del decreto («Il lavoro non esaurisce la complessita' legata alla vulnerabilita' in emergenza», p.48): recepimento testuale, §7.1. REPERTO: elenchi nominativi di persone allettate/elettromedicali e >85 anni georeferenziati in fase di pianificazione, e funzione anagrafe nome-indirizzo (p.19): non conformi al §2.2, non conservati. Il Tavolo Graziella Anesi e' citato ma non sono dette le associazioni: componenti_decreto_nominate=0. Presentazione sintetica del PPCC esclusa dal dossier come superata."
+  "note": "Piano di Protezione Civile del Comune di Trento (edizione 2025, 164 pagine, aggiornato ogni anno dal 2015) + Allegato 2a (33 pagine). Provincia autonoma (L.P. 9/2011): al posto delle funzioni Augustus ci sono le FUSU e il Gruppo di valutazione; esiste comunque il COC (ORG 10). Non acquisiti e nominati: Allegati 1, 2b, 3, 4, 5 (carta dissesti, mappe risorse, inventari mezzi, fac simili): non portano requisiti dei §5.3, quindi 0 e non nr. Le mappe riservate (Luoghi e persone) e il manuale operativo non sono nel corpus. Il piano cita, nella scheda ORG 9 (p.48), quasi alla lettera la premessa del decreto 2025 ('Il lavoro non esaurisce la complessita' legata alla vulnerabilita' in emergenza ... accessibilita' dei contenuti del Piano e ... adeguata sistemazione alloggiativa per le persone con specifiche necessita''): recepimento testuale e indizio di data (§7.1), ma rinvia come obiettivi futuri. Lettura: per intero le schede ORG 3, 8, 9, il Gruppo di valutazione (ORG 2), le p.62-64 e 69-70 della procedura ORG 11, la Sezione 5 (p.149-155), la Sezione 6 (p.159-160), black out (p.135-136) e eventi meteo estremi (p.93-95); le altre pagine (scenari di rischio, p.55-61 e 65-68 di ORG 11, p.162-164) solo attraverso la sonda sul testo completo, esaustiva sul termine, per disab*, non autosufficien*, specifiche necessita', anzian*, allettat*, badant*, braille, LIS. Formati: fmt_lis = prescritto_attuato: il piano prescrive e dichiara in corso i video in LIS con l'ENS (p.151) e l'artefatto e' riscontrato FUORI dal piano (pagina del Comune con otto video in LIS, 19/11/2025, record di Fase 1 raccolta/022205.json, aperti uno per uno dall'utente il 31/10/2026: commit 5a4c51f; ne' io ne' alcun'altra sessione li ha aperti). fmt_lingua_straniera = prescritto: 'diramare in piu' lingue gli avvisi' (p.63) nomina il prodotto; la Fase 1 elenca 'lingua_straniera' fra i materiali ma non ho verificato quale artefatto sia, quindi non attuato. fmt_segnale_sonoro = assente (sirena e campane sono l'allarme generico). fmt_braille = assente: 'Lungadige Braille' (p.105) e' una strada nell'elenco dei cancelli (§7.3). Tipi: tipo_motoria = 2 (persone non deambulanti: elenchi con civici, squadre, autista, evacuazione diretta: passa A-D, p.63-70); tipo_uditiva = 1 e tipo_visiva = 1 (deficit uditivi e visivi nominati con 'massima cura' e 'megafoni e/o segnali luminosi ... ipovedenti', senza canale); tipo_sanitaria = 1 (utenti di elettromedicali nominati, priorita' in black out non operativa); tipo_intellettiva = 0. misure_generiche_su_requisiti = 2: req_formazione_esercitazioni (esercitazioni ogni due anni, scuole) e req_valutazione_necessita (P.M.A. e assistenza sanitaria e psicologica con APSS). Lessico: 'diversamente abili' (p.18, convivenze), 'soggetti vulnerabili' e 'persone vulnerabili' riferiti a persone (p.63, 66, 70: contano). Indirizzi dei punti di raccolta e dei centri di accoglienza non riportati. Il record d'archivio di Fase 1 (raccolta/022205.json) e' stato letto solo per fmt_lis e fmt_lingua_straniera; i codici di Fase 2 vecchi non sono stati aperti."
 }

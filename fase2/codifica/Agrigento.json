@@ -1,175 +1,146 @@
 {
- "comune": "Agrigento",
- "codificatore": "Sonnet, ricodifica v0.4, lotto 1",
- "data_codifica": "2026-10-30",
- "codebook_versione": "0.4",
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": 1,
-   "motivo": "Due oggetti (6.6a): accessibilita' del piano = 0; informazione alla popolazione = misura generica (Funzione 12 con referente 'Portavoce del Sindaco', protocolli di informazione preventiva) che non nomina le persone con specifiche necessita' (Test A). Un oggetto 0 e uno >= 1 -> 1.",
-   "citazioni": [
-    {
-     "pagina": 33,
-     "testo": "Elabora i protocolli per l’informazione preventiva alla popolazione soggetta a rischio, con particolare cura all’impatto psicologico."
-    }
-   ]
-  },
-  "ob_applicabilita_misure": {
-   "codice": 1,
-   "motivo": "Il gruppo e' nominato come destinatario (p. 28, 41, 43) con soggetto di funzione, ma Test C non passato: il compito e' 'enunciato in una riga dentro una tabella di funzione' ('predisponendo le relative procedure per l'assistenza e l'evacuazione') e la procedura non e' nel piano; il solo passo operativo a fasi (p. 74) parla di 'soggetti a rischio' senza nominare le specifiche necessita' (Test A, scarto annotato). In dubbio fra 1 e 2: R9.",
-   "citazioni": [
-    {
-     "pagina": 28,
-     "testo": "Acquisisce ed aggiorna con cadenza annuale, gli elenchi delle persone affette da handicap, gravi patologie, anziani privi di nucleo familiare predisponendo le relative procedure per l’assistenza e l’evacuazione."
+  "comune": "Agrigento",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto A",
+  "data_codifica": "2026-10-31",
+  "codebook_versione": "0.6",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 0,
+      "motivo": "Entrambi gli oggetti a 0. L'informazione alla popolazione (a.2.2, Obiettivo 4, Funzione 12 'Mass media e informazione': comunicati stampa, 'protocolli per l'informazione preventiva ... con particolare cura all'impatto psicologico') non nomina le persone con specifiche necessita' come destinatarie (Test A); il piano non dichiara alcuna accessibilita' dei propri contenuti. Misura generica.",
+      "citazioni": []
     },
-    {
-     "pagina": 41,
-     "testo": "verifica la presenza degli inabili nell’area a rischio e si assicura che vengano messi in sicurezza."
+    "ob_applicabilita_misure": {
+      "codice": 1,
+      "motivo": "Il gruppo e' nominato in relazione alle misure di tutela, e il codice 2 non regge. (a) 'Particolare riguardo deve essere dato alle persone con ridotta autonomia (anziani, disabili, bambini)' (p.24) e' un riguardo deontico, Test D non passato. (b) La Funzione 2 'verifica la presenza degli inabili nell'area a rischio e si assicura che vengano messi in sicurezza' (p.41), e 'provvede al ricovero e all'assistenza degli invalidi e degli anziani', sono compiti di una riga dentro una tabella di funzione (Test C non passato); le funzioni 2 e 9 'predispongono i protocolli di assistenza' (p.28, 32, 43-44) ma i protocolli non sono nel piano: rinvio del contenuto (F1). (c) Il capitolo caldo (C.10) ha una catena completa fra Funzione 2/ASP, Volontariato e Funzione 9 per 'le persone a rischio' (p.74), ma la definizione del gruppo ('persone anziane, persone non autosufficienti, neonati e bambini piccoli', p.71) sta in un altro paragrafo dello stesso capitolo e la scheda dice solo 'soggetti a rischio': per il §6.1 il gruppo non e' nominato 'nello stesso passo o nella stessa tabella di funzione' (Test A dubbio, R9: si scende). Per cio' va in da_riaprire.",
+      "citazioni": [
+        {
+          "pagina": 24,
+          "testo": "Particolare riguardo deve essere dato alle persone con ridotta autonomia (anziani, disabili, bambini)."
+        },
+        {
+          "pagina": 41,
+          "testo": "verifica la presenza degli inabili nell’area a rischio e si assicura che vengano messi in sicurezza."
+        },
+        {
+          "pagina": 74,
+          "testo": "In collaborazione con l’A.S.P . intensifica l’attività di sorveglianza e assistenza presso i soggetti a rischio ed allerta i centri di accoglienza."
+        }
+      ]
     },
-    {
-     "pagina": 41,
-     "testo": "provvede al ricovero e all’assistenza degli invalidi e degli anziani."
-    }
-   ]
-  },
-  "ob_sistemazione_alloggiativa": {
-   "codice": 1,
-   "motivo": "Aree di ricovero e centri di accoglienza generici (p. 21, 32); 'ricovero e assistenza degli invalidi e degli anziani' e' un compito di una riga nella tabella di funzione (Test C), senza caratteristiche di accessibilita' ne' alloggi privi di barriere.",
-   "citazioni": [
-    {
-     "pagina": 41,
-     "testo": "provvede al ricovero e all’assistenza degli invalidi e degli anziani."
-    }
-   ]
-  },
-  "ob_continuita_terapeutica": {
-   "codice": 1,
-   "motivo": "Unica traccia: l'E.P.E. (psico-sociale) 'dovranno avere accesso ad appropriati servizi di sostegno psicosociale ... per permettere loro una continuazione terapeutica' per chi sviluppa disturbi psichici: registro deontico (Test D), nessuna procedura (Test C); nulla su farmaci salvavita o elettromedicali per persone con specifiche necessita'.",
-   "citazioni": [
-    {
-     "pagina": 16,
-     "testo": "Gli individui che sviluppano disordini psicologici e psichiatrici (inclusi i disturbi da stress post traumatico), dovranno avere accesso ad appropriati servizi di sostegno psicosociale presenti sul territorio per permettere loro una continuazione terapeutica."
-    }
-   ]
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": 1,
-   "motivo": "Nessun coordinamento locale costituito ai sensi del 2.1.2; la Funzione 2 'Sanita' - Assistenza sociale - Veterinaria' del metodo Augustus ha un compito pertinente (elenchi e procedure per persone con handicap): 6.6d -> 1. Composizione del coordinamento assente, quindi Test C non passato.",
-   "citazioni": [
-    {
-     "pagina": 28,
-     "testo": "Acquisisce ed aggiorna con cadenza annuale, gli elenchi delle persone affette da handicap, gravi patologie, anziani privi di nucleo familiare predisponendo le relative procedure per l’assistenza e l’evacuazione."
-    }
-   ]
-  },
-  "req_reti_supporto": {
-   "codice": 1,
-   "motivo": "Nessuna rete di supporto del 2.1.3. Unica misura affine: nella scheda caldo, Funzione 2 con ASP e Volontariato 'monitoraggio/sorveglianza e assistenza' dei 'soggetti a rischio' (p. 74), ma il gruppo e' definito altrove (p. 71, anziani e non autosufficienti) e non e' una rete organizzata per quartiere/ambito: Test A (scarto annotato) e C non passati.",
-   "citazioni": [
-    {
-     "pagina": 74,
-     "testo": "In collaborazione con l’A.S.P . intensifica l’attività di sorveglianza e assistenza presso i soggetti a rischio ed allerta i centri di accoglienza."
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Test C non passato: l'unico passo che nomina il gruppo e' un compito di una riga ('provvede al ricovero e all'assistenza degli invalidi e degli anziani', ripetuto nelle schede frane, tsunami e incendi), senza dire dove, con quali criteri o con quale struttura. La Funzione 9 aggiorna 'i dati relativi alla ricettivita' delle strutture alberghiere' senza accessibilita' ne' riferimento al gruppo (Test A, inventario che non e' la ricognizione del §2.3). Il trasferimento dei 'soggetti a rischio' nei centri di accoglienza (p.74) rientra nel dubbio di Test A del capitolo caldo.",
+      "citazioni": [
+        {
+          "pagina": 41,
+          "testo": "provvede al ricovero e all’assistenza degli invalidi e degli anziani."
+        }
+      ]
     },
-    {
-     "pagina": 74,
-     "testo": "Dispone al bisogno, l’invio delle persone a rischio nei centri di accoglienza."
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Il gruppo e' nominato in relazione alla continuita' terapeutica ma il testo e' deontico e viene dalla Direttiva PCM 13/6/2006 riportata nella scheda dell'Equipe Psico Sociale per le Emergenze: 'dovranno avere accesso ad appropriati servizi di sostegno psicosociale ... per permettere loro una continuazione terapeutica' (Test D non passato). Il passo precedente da' priorita' a 'bambini ed anziani, persone con disabilita', soggetti gia' sofferenti di disturbi mentali'. L'ente (ASP, coordinatore EPE con nome) e' un soggetto, ma non c'e' procedura per i protocolli terapeutici in corso (farmaci, elettromedicali, dialisi): nulla.",
+      "citazioni": [
+        {
+          "pagina": 16,
+          "testo": "Gli individui che sviluppano disordini psicologici e psichiatrici (inclusi i disturbi da stress post traumatico), dovranno avere accesso ad appropriati servizi di sostegno psicosociale presenti sul territorio per permettere loro una continuazione terapeutica."
+        }
+      ]
     }
-   ]
   },
-  "req_dati": {
-   "codice": 1,
-   "motivo": "L'unico meccanismo e' un elenco nominativo delle persone con handicap/gravi patologie/anziani, aggiornato annualmente e usato gia' in pianificazione ('banca dati riservata'): trattamento non conforme al 2.2, che non concorre (6.6c) -> 1. Nessun dato aggregato ne' auto segnalazione. REPERTO: elenco nominativo in fase di pianificazione.",
-   "citazioni": [
-    {
-     "pagina": 28,
-     "testo": "Acquisisce ed aggiorna con cadenza annuale, gli elenchi delle persone affette da handicap, gravi patologie, anziani privi di nucleo familiare predisponendo le relative procedure per l’assistenza e l’evacuazione."
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Test C non passato (§6.6d): la Funzione 2 'Sanita' - Assistenza sociale - Veterinaria' ha due referenti nominati, due enti di riferimento (ASP; coordinatore e referente EPE) e compiti sul gruppo (elenchi di persone con handicap, gravi patologie, anziani soli), ma i compiti di coordinamento sono 'elabora le procedure per il coordinamento delle varie componenti, istituzionali o appartenenti al volontariato' (procedure da elaborare: rinvio) e 'gestisce il soccorso ... coordinando i rapporti tra le varie componenti' (una riga). Non e' detto chi convoca ne' in quale fase. componenti_decreto_nominate = 3 (servizio sanitario: ASP; servizi sociali: Settore Solidarieta' sociale; volontariato), non le associazioni di rappresentanza delle persone con disabilita' ne' i MMG/PLS.",
+      "citazioni": [
+        {
+          "pagina": 28,
+          "testo": "Elabora le procedure per il coordinamento delle varie componenti, istituzionali o appartenenti al volontariato, impegnate nel soccorso alla popolazione in emergenza."
+        },
+        {
+          "pagina": 28,
+          "testo": "Acquisisce ed aggiorna con cadenza annuale, gli elenchi delle persone affette da handicap, gravi patologie, anziani privi di nucleo familiare predisponendo le relative procedure per l’assistenza e l’evacuazione."
+        }
+      ]
     },
-    {
-     "pagina": 43,
-     "testo": "Accede alla banca dati riservata contenente l’elenco delle persone residenti nell'area interessata dal fenomeno ed affette da handicap, gravi patologie e anziani privi di nucleo familiari"
-    }
-   ]
-  },
-  "req_censimento_risorse": {
-   "codice": 1,
-   "motivo": "Inventario che non e' la ricognizione prescritta (squalificante 6.3): 'ricettivita' delle strutture alberghiere' senza riferimento a barriere architettoniche e elenco di case di cura/di riposo fra gli 'edifici sensibili'; nulla su strutture a elevata intensita' di sostegno ne' mezzi accessibili.",
-   "citazioni": [
-    {
-     "pagina": 32,
-     "testo": "Aggiorna annualmente i dati relativi alla ricettività delle strutture alberghiere."
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "Nessuna rete di supporto per le persone con specifiche necessita': l'EPE 'promuove il ripristino delle reti di supporto sociale preesistenti o la creazione di reti alternative' (p.17) ma e' sostegno psicosociale post-evento rivolto a 'la popolazione' (Test A: gruppo non nominato, misura generica). 'Anziani privi di nucleo familiare' compaiono come categoria degli elenchi, non come destinatari di una rete.",
+      "citazioni": []
     },
-    {
-     "pagina": 86,
-     "testo": "EDIFICI SENSIBILI CASE DI CURA"
+    "req_dati": {
+      "codice": 1,
+      "motivo": "Unico meccanismo di individuazione e' un elenco NOMINATIVO tenuto in pianificazione: la Funzione 2 e la Funzione 9 'acquisiscono ed aggiornano con cadenza annuale gli elenchi delle persone affette da handicap, gravi patologie, anziani privi di nucleo familiare' e la Funzione 9 accede a una 'banca dati riservata' (p.43). Per il §5.3 e il §6.6c e' un reperto di non conformita' (dati nominativi in fase di pianificazione) che non concorre al codice, e senza conteggi aggregati ne' auto segnalazione vale 1. L'elenco non e' stato letto ne' citato.",
+      "citazioni": [
+        {
+          "pagina": 32,
+          "testo": "Predispone, ed aggiorna annualmente l’elenco delle persone con handicap, gravi patologie e anziani privi di nucleo familiare e predispone i protocolli di assistenza."
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 0,
+      "motivo": "La Funzione 9 'aggiorna annualmente i dati relativi alla ricettivita' delle strutture alberghiere' e la Funzione 3 'censisce le risorse umane e materiali del volontariato' (p.28, 32): ricognizioni generiche che non nominano il gruppo ne' l'accessibilita' (nessuna occorrenza di 'barriere', 'accessibil*', 'posti letto' accessibili nel piano). Misura generica: 0 (§6.1). Allegato 2 'Elenco Strutture ricettive' e' interno al file e non contiene colonna sull'accessibilita'.",
+      "citazioni": []
+    },
+    "req_informazione_sul_piano": {
+      "codice": 0,
+      "motivo": "Obiettivo 4 e Funzione 12 ('Elabora i protocolli per l'informazione preventiva alla popolazione soggetta a rischio') sono generici: il gruppo non e' nominato come destinatario della diffusione del piano e non c'e' alcun riferimento all'accessibilita' della pubblicazione (Test A).",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": 0,
+      "motivo": "Comunicati stampa e radiotelevisivi della Funzione 12 in ogni fase (p.33, 44, 74), generici: il gruppo non e' nominato come destinatario (Test A). Nessun documento di comunicazione dedicato.",
+      "citazioni": []
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "Le esercitazioni coordinate dalla Funzione 5 (p.29), dalla Funzione 10 (p.32) e il programma scuole (C.6.4, p.56) sono generici: nessuna formazione sulla disabilita' ne' esercitazione che coinvolga persone con specifiche necessita' (Test A).",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 1,
+      "motivo": "Il gruppo e' nominato in relazione alla valutazione delle priorita' nelle aree di accoglienza, senza misura che passi i test: l'EPE opera 'presso i luoghi di raccolta, smistamento e accoglienza della popolazione' e deve 'garantire ... processi di identificazione attiva dei bisogni'; 'priorita' verra' data' a 'bambini ed anziani, persone con disabilita', soggetti gia' sofferenti di disturbi mentali' (Test D non passato: futuro senza termine). E' sostegno psicosociale (Direttiva 2006), non il presidio sociosanitario con infermieri e assistenti sociali del §4; la SVEI non compare.",
+      "citazioni": [
+        {
+          "pagina": 16,
+          "testo": "Nei casi in cui venga rilevata la necessita' di stabilire delle precedenze per l'attivazione di azioni supporto, priorità verrà data alle fasce della popolazione più deboli e dunque a bambini ed anziani, persone con disabilità, soggetti già sofferenti di disturbi mentali ecc."
+        }
+      ]
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "Nessun riferimento a chi assiste le persone con specifiche necessita' (caregiver, familiari conviventi, assistenti personali). I 'familiari delle vittime' (p.16) sono destinatari del sostegno psicologico dopo l'evento, non persone che assistono. Nessun onere rovesciato.",
+      "citazioni": []
     }
-   ]
   },
-  "req_informazione_sul_piano": {
-   "codice": 1,
-   "motivo": "Obiettivo 4: la popolazione deve conoscere il piano, ma in registro deontico ('E’ fondamentale che la popolazione conosca preventivamente...') e senza nominare le persone con specifiche necessita' ne' accessibilita' della pubblicazione (Test A, D).",
-   "citazioni": [
-    {
-     "pagina": 24,
-     "testo": "E’ fondamentale che la popolazione conosca preventivamente: le caratteristiche del rischio che insiste sul proprio territorio; il piano comunale di emergenza; i comportamenti da assumere, prima, durante e dopo l’evento"
-    }
-   ]
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 5,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
   },
-  "req_piano_comunicazione": {
-   "codice": 1,
-   "motivo": "Paragrafo di comunicazione generica (Funzione 12, comunicati stampa per fase, p. 74) senza nulla per le persone con specifiche necessita' (6.6f -> 1 per il Test A); nessun documento dedicato.",
-   "citazioni": [
-    {
-     "pagina": 74,
-     "testo": "Predispone e dirama comunicati stampa con i quali informare la popolazione sui possibili rischi e sulle misure precauzionali da adottare."
-    }
-   ]
+  "tipi_disabilita": {
+    "tipo_motoria": 0,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 1,
+    "tipo_sanitaria": 1
   },
-  "req_formazione_esercitazioni": {
-   "codice": 1,
-   "motivo": "Programma scuole con incontri e prove di evacuazione (p. 56) ed esercitazioni con la Soprintendenza (p. 32): misure generiche, nessuna formazione sui temi della disabilita' ne' esercitazione con persone con disabilita' (Test A); 'predisporra'' e' futuro senza termine (Test D).",
-   "citazioni": [
-    {
-     "pagina": 56,
-     "testo": "Il Responsabile della Protezione Civile Comunale , predisporrà un programma didattico, da illustrare nelle scuole del territorio comunale"
-    }
-   ]
-  },
-  "req_valutazione_necessita": {
-   "codice": 1,
-   "motivo": "Presidio fisso di pronto soccorso e assistenza nei centri di ricovero (p. 41) e 'individua le esigenze della popolazione': presidio sanitario ma non valutazione sistematica delle priorita' di sostegno con infermieri/assistenti sociali; il gruppo ('invalidi e anziani') e' nominato nella stessa pagina ma in altra voce (Test A/C non passati).",
-   "citazioni": [
-    {
-     "pagina": 41,
-     "testo": "Garantisce un presidio fisso di pronto soccorso ed assistenza all’interno dei centri di ricovero."
-    }
-   ]
-  }
- },
- "componenti_decreto_nominate": 0,
- "formati": {
-  "fmt_lis": "assente",
-  "fmt_sottotitoli": "assente",
-  "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente",
-  "fmt_braille": "assente",
-  "fmt_lingua_straniera": "assente",
-  "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente"
- },
- "tipi_disabilita": {
-  "tipo_motoria": 0,
-  "tipo_uditiva": 0,
-  "tipo_visiva": 0,
-  "tipo_intellettiva": 1,
-  "tipo_sanitaria": 1
- },
- "confidenza": "media",
- "da_riaprire": [
-  "ob_applicabilita_misure",
-  "req_reti_supporto"
- ],
- "ostacoli_tecnici": "nessuno",
- "note": "Piano 2022 (GC 256/2022) in impianto Augustus classico, 95 pagine, un solo file. Il gruppo e' nominato in forma generica e datata ('handicap', 'inabili', 'invalidi', 'portatori di handicap', 'persone con ridotta autonomia (anziani, disabili, bambini)', p. 24, 41, 46, 51): lessico datato presente. componenti_decreto_nominate=0 perche' non esiste un coordinamento locale del 2.1.2; la Funzione 2 cita 'Funzionario ASP' e 'Assistenza Sociale' ma come funzione ordinaria (quesito aperto: come contare le componenti quando manca l'organismo). tipo_sanitaria=1: 'gravi patologie' nominate con elenchi e protocolli di assistenza senza misura specifica; tipo_intellettiva=1: 'disturbi mentali/psichici' nominati nell'E.P.E. con precedenza deontica (p. 16); motoria/uditiva/visiva=0 (solo 'handicap' indifferenziato). REPERTO: elenchi nominativi di persone con handicap e gravi patologie, aggiornati annualmente da Funzione 2 e Funzione 9 e consultabili in banca dati 'riservata': non aperti, non copiati. Fase 1 registra per questo comune 'attestato_non_pubblicato' ma il file e' presente nel corpus."
+  "confidenza": "media",
+  "da_riaprire": [
+    "ob_applicabilita_misure",
+    "ob_sistemazione_alloggiativa",
+    "req_coordinamento"
+  ],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano di Protezione Civile Aggiornamento 2022 (Delibera GC 256/2022), un solo file di 109 pagine che comprende gli allegati (elenchi ditte, strutture ricettive); anteriore al decreto 2025, che non cita. Corpus completo per quanto nominato: l'indice (p.8-10) elenca solo parti interne al file e cartografia su dvd, nessun documento nominato come portatore di un requisito risulta mancante. Lessico datato: 'handicap', 'portatori di handicap', 'invalidi', 'inabili' (p.24, 28, 32, 41, 43, 51). 'Vulnerabilita'' (p.18) e' la triade strutturale/risposta/comportamento: non conta. Reperto non conforme: elenchi nominativi di persone con handicap, gravi patologie e anziani soli tenuti in pianificazione dalle Funzioni 2 e 9 (annuale, 'banca dati riservata'); non letti ne' riportati. Tipi: tipo_intellettiva = 1 per 'soggetti gia' sofferenti di disturbi mentali' nella priorita' EPE (p.16, psichica; nessuna misura propria); tipo_sanitaria = 1 per 'gravi patologie' negli elenchi delle funzioni 2 e 9 (procedure non scritte); tipo_motoria/uditiva/visiva = 0: 'handicap', 'invalidi', 'inabili', 'non autosufficienti' sono etichette larghe e non popolano i tipi (§6.1-bis). misure_generiche_su_requisiti = 5: req_reti_supporto (EPE, reti di supporto sociale post-evento), req_censimento_risorse (ricettivita' alberghiere, risorse del volontariato), req_informazione_sul_piano (Obiettivo 4, Funzione 12), req_piano_comunicazione (comunicati e allertamento), req_formazione_esercitazioni (esercitazioni e programma scuole). Capitolo caldo C.10: la miglior procedura del piano per le persone fragili (ASP, Funzioni 2, 3, 9 con fasi e responsabili) non e' saldata al gruppo per il §6.1: vedi ob_applicabilita_misure. Persone a rischio caldo definite a p.71: anziani, non autosufficienti, neonati e bambini piccoli. Nessun formato accessibile, nessun riferimento a LIS, braille, CAA, easy-to-read, pittogrammi, segnale sonoro, lingua straniera. Sonda esaustiva sul termine (lettura diretta dell'intero testo estratto), quindi 0 e non nr."
 }

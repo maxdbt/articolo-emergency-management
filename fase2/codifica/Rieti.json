@@ -1,149 +1,131 @@
 {
   "comune": "Rieti",
-  "codificatore": "Sonnet, ricodifica v0.4, lotto 2",
-  "data_codifica": "2026-10-30",
-  "codebook_versione": "0.4",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto B",
+  "data_codifica": "2026-10-31",
+  "codebook_versione": "0.6",
   "obiettivi": {
     "ob_accessibilita_informazioni": {
-      "codice": 1,
-      "motivo": "Due oggetti (§6.6a). Piano: nessun formato accessibile del piano (0). Informazioni alla popolazione: il sito web «segue le Linee guida ... accessibilita' dei siti web» (circolare 2001, non quelle 2020 citate dal decreto), ma il passo non nomina persone con specifiche necessita' (Test A) e il Cap. 7 non nomina mai disabilita'. Un oggetto >=1 e l'altro 0: 1.",
-      "citazioni": [
-        {
-          "pagina": 254,
-          "testo": "La progettazione, realizzazione e gestione del sito web segue le “Linee guida per l’organizzazione, l’usabilità e l’accessibilità dei siti web delle pubbliche amministrazioni” (Circ. 13 marzo 2001, n. 3)"
-        }
-      ]
+      "codice": 0,
+      "motivo": "Entrambi gli oggetti sono 0. Contenuti del piano: nessun formato accessibile e nessuna previsione per il documento (0 riscontri per LIS, braille, easy to read, CAA, sottotitoli). Informazioni alla popolazione: manifesti, opuscoli, comunicati, avvisi porta a porta, altoparlanti e dispositivi acustici sono generici. Il sito 'segue le Linee guida per l'organizzazione, l'usabilità e l'accessibilità dei siti web delle pubbliche amministrazioni (Circ. 13 marzo 2001, n. 3)': dichiarazione generica di conformità a una circolare del 2001, senza nominare le persone con disabilità né le Linee guida AgID 2020 richiamate dal decreto; per il Test A non concorre (punto non deciso, vedi note). Gli altri 'accessibilità' del dossier sono la funzione 'Accessibilità e mobilità' (viabilità).",
+      "citazioni": []
     },
     "ob_applicabilita_misure": {
       "codice": 2,
-      "motivo": "Allegato I, procedure per evento (testo del piano): A) «persone non autosufficienti», «pazienti gravi», «popolazione con ridotta autonomia (anziani, disabili, bambini)» sono destinatari nello stesso passo; B) Responsabile della funzione Sanita', Assistenza Sociale e Veterinaria e Gruppo Comunale Volontari PC; C) passi collegati: individua le abitazioni tramite indicazioni dei servizi sociali/AUSL, verifica la disponibilita' delle strutture di trasferimento, attiva i volontari per il trasporto, coordina le squadre presso le abitazioni; D) indicativo. Dubbio: i passi stanno in celle di tabella di funzione (§6.3 C: «un compito in una riga»), ma qui sono piu' righe concatenate con attori diversi; R9 imporrebbe 1, e' in da_riaprire.",
+      "motivo": "Passano A-D. A: persone non autosufficienti, pazienti gravi, persone con ridotta autonomia (anziani, disabili, bambini) nello stesso passo della misura. B: Responsabile della funzione Sanità, Assistenza sociale e veterinaria con i servizi sociali, l'AUSL e le associazioni di volontariato nominate (Gruppo comunale volontari PC, Comitato locale CRI). C: catena esplicita fra attori: AUSL o servizi sociali indicano le abitazioni -> la funzione le individua -> attiva i volontari per il trasporto; in allarme coordina le squadre presso le abitazioni. D: indicativo e infiniti di lista. Non è 3: nessun termine, indicatore, risorsa quantificata. La procedura è ripetuta in tutti gli scenari (idro, sismico, valanga, incendio, epidemia, inquinamento rete idrica).",
       "citazioni": [
         {
           "pagina": 16,
-          "testo": "Individua nelle aree a rischio la presenza di pazienti gravi o comunque di persone non autosufficienti. Verifica la disponibilità delle strutture deputate ad accogliere i pazienti in trasferimento. Individua, tramite indicazioni dei servizi sociali o dell’AUSL, le abitazioni a rischio in cui sono pr",
-          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf",
+          "testo": "Individua, tramite indicazioni dei servizi sociali o dell’AUSL, le abitazioni a rischio in cui sono presenti persone non autosufficienti Attiva i volontari necessari per il trasporto di persone non autosufficienti"
         },
         {
-          "pagina": 12,
-          "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti",
-          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+          "pagina": 33,
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf",
+          "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti Associazioni di volontariato"
         }
       ]
     },
     "ob_sistemazione_alloggiativa": {
-      "codice": 1,
-      "motivo": "Test C: l'unico riferimento e' la verifica della disponibilita' delle strutture che accolgono «i pazienti in trasferimento» (strutture sanitarie): una riga della tabella di funzione, senza individuare strutture ne' bisogni. Gli alberghi/strutture ricettive compaiono come aree di ricovero generiche (p.190), senza accessibilita' ne' persone con specifiche necessita'.",
+      "codice": 2,
+      "motivo": "Passano A-D nello scenario neve. A: diversamente abili e anziani sono destinatari del trasferimento. B: Responsabile della funzione Sanità, Assistenza sociale e veterinaria. C: due passi collegati (tiene sotto controllo le situazioni che possono aggravarsi -> in caso di necessità ne dispone il trasferimento in strutture di accoglienza). D: indicativo. Non è 3. Reperti: le strutture sono 'idonee strutture di accoglienza' senza criteri di idoneità; le schede delle strutture di accoglienza e ricovero (alberghi, capannoni, palestre) hanno 'Servizi igienici Sì/No' e nessun campo su barriere o disabilità; la misura vale per la sola neve. Dubbio con l'1 sulla portata (un solo scenario): da riaprire.",
       "citazioni": [
         {
-          "pagina": 16,
-          "testo": "Verifica la disponibilità delle strutture deputate ad accogliere i pazienti in trasferimento",
-          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+          "pagina": 49,
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf",
+          "testo": "Provvede a tenere sotto controllo le situazioni particolarmente disagiate che in caso di neve possono aggravarsi quali diversamente abili, anziani, persone residenti in strutture di emergenza o abitazioni isolate"
+        },
+        {
+          "pagina": 49,
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf",
+          "testo": "persone senza fissa dimora Provvede in caso di necessità al loro trasferimento in idonee strutture di accoglienza"
         }
       ]
     },
     "ob_continuita_terapeutica": {
       "codice": 1,
-      "motivo": "Test A/C: «pazienti gravi» sono nominati come destinatari del trasferimento verso strutture ospedaliere, ma nessun passo riguarda farmaci, ossigeno, dialisi o prosecuzione di terapie; la funzione ha «assistenza farmacologica» solo come compito generico di funzione (p.27 Allegato I). Incerto fra 0 e 1.",
+      "motivo": "Test A: il gruppo (pazienti gravi in strutture sanitarie a rischio) è nominato in relazione al trasferimento dei pazienti, non alla continuità o al ripristino di protocolli terapeutici o riabilitativi: 0 riscontri per elettromedicali, dialisi, farmaci salvavita, ossigeno, terapie (i 'terapi*' e 'supporto tecnologico' del dossier sono altro). Il trasferimento è affine ma non dice che le terapie proseguono: 1 per R9.",
       "citazioni": [
         {
           "pagina": 9,
-          "testo": "Individua le strutture sanitarie a rischio in cui sono presenti pazienti gravi Verifica la disponibilità delle strutture deputate ad accogliere i pazienti in trasferimento",
-          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf",
+          "testo": "Individua le strutture sanitarie a rischio in cui sono presenti pazienti gravi Verifica la disponibilità delle strutture deputate ad accogliere i pazienti in trasferimento"
         }
       ]
     }
   },
   "requisiti": {
     "req_coordinamento": {
-      "codice": 1,
-      "motivo": "Nessun coordinamento locale ex §2.1.2: solo la funzione Sanita', assistenza sociale e veterinaria del COC (§6.6d) con compito pertinente («coordina l'attivita' delle squadre di volontari presso le abitazioni delle persone non autosufficienti»); la funzione Assistenza alla popolazione ha referente il Dirigente Settore Servizi Sociali (p.148). componenti_decreto_nominate=0 (servizi sociali e AUSL compaiono come fonti di indicazioni, non come membri di un organismo).",
+      "codice": 2,
+      "motivo": "Caso del 6.6d: la funzione Sanità, Assistenza sociale e veterinaria ha un responsabile, una composizione dichiarata nello stesso passo ('componenti sanitarie locali (medici di base, personale 118)'), le associazioni di volontariato come attuatori, i servizi sociali e l'AUSL come fonti, e una procedura per fase: passa il Test C anche senza l'etichetta 'coordinamento locale'. A: nello stesso elenco di azioni le squadre presso le abitazioni delle persone non autosufficienti. B: Responsabile della funzione. D: indicativo. Non è 3. Mancano le associazioni di rappresentanza delle persone con disabilità e i pediatri; componenti_decreto_nominate=4.",
       "citazioni": [
         {
-          "pagina": 148,
-          "testo": "Funzione di supporto Assistenza alla popolazione Ref. Assistenza Referente SILVIA RIDOLFI Qualifica DIRIGENTE SETTORE SERVIZI SOCIALI"
+          "pagina": 33,
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf",
+          "testo": "Coordina l’attività delle diverse componenti sanitarie locali (medici di base, personale 118) Assicura l’assistenza sanitaria e psicologica agli evacuati Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti"
         }
       ]
     },
     "req_reti_supporto": {
       "codice": 1,
-      "motivo": "Le squadre di volontari presso le abitazioni delle persone non autosufficienti (fornitura di acqua a domicilio) sono vicine alla funzione di verifica del §2.1.3, ma non sono una rete di supporto per quartiere/municipio/ambito ne' si dice che verifichino condizioni e prime necessita' assistenziali; sono una squadra di intervento nell'evento. Dubbio fra 1 e 2 (R9: si scende).",
+      "motivo": "Dubbio fra 1 e 2, R9 scende (stessa lettura di Imperia e Pesaro). Le squadre di volontari presso le abitazioni delle persone non autosufficienti, con le abitazioni indicate dai servizi sociali o dall'AUSL, svolgono la funzione di verifica e prime necessità del 2.1.3, anche con fornitura a domicilio di acqua potabile; ma non è una rete di supporto né un ambito di prossimità (quartiere, municipio), è il volontariato di protezione civile. Misura già contata in ob_applicabilita_misure. Il 'prossimità' del dossier è geografico (5 su 5).",
       "citazioni": [
         {
           "pagina": 19,
-          "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti (fornitura a domicilio di acqua potabile)",
-          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf",
+          "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti (fornitura a domicilio di acqua potabile) Associazioni di volontariato"
         }
       ]
     },
     "req_dati": {
       "codice": 1,
-      "motivo": "Nessuna informazione aggregata in pianificazione ne' autosegnalazione (§2.2). L'unico meccanismo e' l'individuazione in fase di preallarme/emergenza della «dislocazione della popolazione con ridotta autonomia» e delle abitazioni con persone non autosufficienti «tramite indicazioni dei servizi sociali o dell'AUSL»: gruppo nominato, fonte indicata, ma solo a evento in corso e senza dire come i servizi detengano il dato. Nessun elenco nominativo nel piano.",
+      "motivo": "Test C: il piano prevede di individuare 'la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini)' nel censimento delle aree a rischio, ma non dice come (fonte, livello di aggregazione, autosegnalazione, chi). Le abitazioni con persone non autosufficienti sono indicate a evento in corso dai servizi sociali o dall'AUSL (fase in cui il 2.2 ammette dati personali). Nessun elenco nominativo presente.",
       "citazioni": [
         {
-          "pagina": 6,
-          "testo": "Individua la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini)",
-          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
-        },
-        {
-          "pagina": 16,
-          "testo": "Individua, tramite indicazioni dei servizi sociali o dell’AUSL, le abitazioni a rischio in cui sono presenti persone non autosufficienti",
-          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
+          "pagina": 36,
+          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf",
+          "testo": "Aggiorna il censimento della popolazione presente nelle aree a rischio Individua la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini)"
         }
       ]
     },
     "req_censimento_risorse": {
       "codice": 1,
-      "motivo": "Squalificante dell'inventario (§6.3): il Cap. 1 (Risorse) elenca case di cura, case di riposo, hospice, ambulatori e, sotto «SA1 Assistenza disabili», la sezione provinciale dell'ENS, con indirizzo e telefono; non e' la ricognizione di capacita' per elevata intensita' di sostegno ne' di alloggi privi di barriere ne' di mezzi accessibili.",
+      "motivo": "Squalificante dell'inventario. Il piano censisce i servizi sanitari e assistenziali con una tipologia 'Assistenza disabili', 'Centri anziani', RSA e case di riposo (nomi, indirizzi, telefoni) e le strutture di accoglienza e ricovero con posti letto e servizi igienici: sono servizi esistenti e strutture generiche, non la ricognizione della capacità di accoglienza per elevata intensità di sostegno, né alloggi privi di barriere, né mezzi di trasporto accessibili. Il gruppo è nominato solo nella tipologia del servizio. Il nome di un'associazione (ENS) nell'elenco non conta come lessico (7.3).",
       "citazioni": [
         {
-          "pagina": 57,
-          "testo": "ID_tipologia SA1, Tipologia Assistenza disabili NOME INDIRIZZO COMUNE CAP TELEFONO Ente Nazionale per la Protezione e l’assistenza dei Sordi Onlus Sezione Provinciale di Rieti Via A. Comotti, 53 Rieti"
+          "pagina": 59,
+          "file": "Rieti_2025_06_PECRIETIRev20231221.pdf",
+          "testo": "SA1 Assistenza disabili SA2 Assistenza tossicodipendenti SA3 Igiene mentale SA4 Assistenza extracomunitari SA5 Associazioni malati SA6 Centri anziani"
         }
       ]
     },
     "req_informazione_sul_piano": {
-      "codice": 1,
-      "motivo": "Test A: il piano e' consultabile online sul sito del Comune e il Cap. 7 prevede manifesti e vademecum nei luoghi pubblici, ma nessun passo nomina persone con specifiche necessita' ne' prevede la pubblicazione in formato accessibile (alt-text, sottotitoli); il richiamo all'accessibilita' del sito e' alla circolare del 2001.",
-      "citazioni": [
-        {
-          "pagina": 254,
-          "testo": "sarà possibile consultare liberamente il P.E.C. all’indirizzo internet https://www.comune.rieti.it/piano-comunale-protezionecivile."
-        }
-      ]
+      "codice": 0,
+      "motivo": "Test A: la diffusione (informazione preventiva, manifesti, opuscoli, sito, esercitazioni) non nomina persone con specifiche necessità. Il sito 'segue le Linee guida [...] per l'accessibilità dei siti web delle pubbliche amministrazioni (Circ. 13 marzo 2001, n. 3)' è una dichiarazione di conformità senza gruppo e a un testo superato dalle Linee guida AgID del 2020: per il 6.1 non concorre, per il 6.5 sarebbe comunque un'autodichiarazione (1). Punto non deciso: se l'accessibilità del sito, di per sé, designi il gruppo. Misura generica registrata a parte.",
+      "citazioni": []
     },
     "req_piano_comunicazione": {
-      "codice": 1,
-      "motivo": "§6.6f e Test A: il Cap. 7.2 descrive la comunicazione in emergenza (allarmi con altoparlanti, porta a porta con volontariato e Polizia Locale, comunicato stampa, avviso alla popolazione, sito) senza nulla per persone con specifiche necessita' (nessun SMS/avviso testuale, nessun canale per sordi o ciechi). Nessun documento di comunicazione dedicato nel corpus.",
-      "citazioni": [
-        {
-          "pagina": 255,
-          "testo": "vengono utilizzati dispositivi di allarme (altoparlanti montati sulle autovetture o altri sistemi acustici) e/o comunicazioni porta a porta, utilizzando il Volontariato e la Polizia Locale"
-        }
-      ]
+      "codice": 0,
+      "motivo": "Test A: la sezione sulla comunicazione (canali preventivi, dispositivi di allarme acustici e porta a porta, comunicato stampa, sito, social, YouTube) è generica; nessun canale o contenuto per persone con specifiche necessità. Misura generica registrata a parte.",
+      "citazioni": []
     },
     "req_formazione_esercitazioni": {
-      "codice": 1,
-      "motivo": "Test A e D: il §7.1.3 prevede esercitazioni «indirizzate in particolar modo alle Strutture Operative», all'indicativo-deontico («dovra' pianificare e promuovere periodicamente»), senza nominare la disabilita' ne' prevedere la partecipazione di persone con specifiche necessita'. Misura generica: al massimo 1 (§6.1).",
-      "citazioni": [
-        {
-          "pagina": 254,
-          "testo": "L’Ufficio di Protezione Civile (comando VV.UU.) dovrà pianificare e promuovere periodicamente esercitazioni e simulazioni di stati d’emergenza in spazi pubblici, luoghi di lavoro, edifici scolastici."
-        }
-      ]
+      "codice": 0,
+      "motivo": "Test A: esercitazioni e simulazioni 'in spazi pubblici, luoghi di lavoro, edifici scolastici' rivolte alle strutture operative sono generiche; nessun passo nomina disabilità, inclusione o associazioni di rappresentanza. I 7 'formazione' del dossier non riguardano il gruppo. Misura generica registrata a parte.",
+      "citazioni": []
     },
     "req_valutazione_necessita": {
-      "codice": 1,
-      "motivo": "Test A: la funzione Sanita' «coordina l'assistenza sanitaria presso le aree di attesa e di accoglienza» e «assicura l'assistenza sanitaria e psicologica agli evacuati»: e' un presidio sanitario nelle aree, ma per gli evacuati in generale e non per valutare priorita' di sostegno di persone con specifiche necessita' (nessun assistente sociale/infermiere ASL domiciliare). Misura generica: al massimo 1.",
-      "citazioni": [
-        {
-          "pagina": 12,
-          "testo": "Coordina l’assistenza sanitaria presso le aree di attesa e di accoglienza",
-          "file": "Rieti_2025_04_PECRIETIAllegatoIProcedureRev20231221.pdf"
-        }
-      ]
+      "codice": 0,
+      "motivo": "Test A: 'Coordina l'assistenza sanitaria presso le aree di attesa e di accoglienza' e 'assicura l'assistenza sanitaria e psicologica agli evacuati' sono presidi generici che non nominano le persone con specifiche necessità né una valutazione di priorità; nessuna scheda SVEI. L'individuazione delle persone non autosufficienti nelle aree a rischio è identificazione prima dell'evento, non presidio di valutazione nelle aree di emergenza. Misura generica registrata a parte.",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "Nessuna previsione per chi assiste: 0 riscontri per 'caregiver', 'badante', 'assistenti', 'familiari'. I volontari che raggiungono le abitazioni sono il volontariato di protezione civile, non caregiver familiari o assistenti personali. Nessun onere rovesciato sulla persona.",
+      "citazioni": []
     }
   },
-  "componenti_decreto_nominate": 0,
+  "componenti_decreto_nominate": 4,
+  "misure_generiche_su_requisiti": 6,
   "formati": {
     "fmt_lis": "assente",
     "fmt_sottotitoli": "assente",
@@ -155,7 +137,7 @@
     "fmt_segnale_sonoro": "assente"
   },
   "tipi_disabilita": {
-    "tipo_motoria": 1,
+    "tipo_motoria": 0,
     "tipo_uditiva": 0,
     "tipo_visiva": 0,
     "tipo_intellettiva": 0,
@@ -163,10 +145,9 @@
   },
   "confidenza": "media",
   "da_riaprire": [
-    "ob_applicabilita_misure",
     "req_reti_supporto",
-    "ob_continuita_terapeutica"
+    "ob_sistemazione_alloggiativa"
   ],
-  "ostacoli_tecnici": "nessuno",
-  "note": "Piano di emergenza comunale Rev. 21/12/2023 (pre-decreto), con Allegato I (procedure) e Allegato II (schemi di ordinanza): ogni documento esiste in versione .docx e .pdf, quindi i riscontri del dossier si duplicano; le citazioni sono prese dalla versione .pdf (pagine dell'Allegato I = 'Allegato I - Pag. N'). Le due versioni dell'Allegato I si ripetono per scenario (idraulico, sismico, inquinamento...): il dispositivo per le persone non autosufficienti e' ripetuto, non esteso. tipo_motoria 1 (popolazione con ridotta autonomia: anziani, disabili, bambini), tipo_sanitaria 1 (pazienti gravi, trasferimento): entrambi con il dubbio del §6.6b fra 1 e 2. uditiva/visiva/intellettiva 0: l'ENS compare solo come voce di elenco risorse (SA1). Lessico: «ridotta autonomia», «disabili», «non autosufficienti». Formati: nessuno; gli altoparlanti sulle auto sono allarme generico (§7.2). Nessun elenco nominativo."
+  "ostacoli_tecnici": "Il piano esiste in doppia veste (PDF e DOCX) per PEC e Allegato I: i DOCX sono indicizzati come una pagina sola e non servono per citare; le citazioni sono prese dai PDF. Quattro file sono esclusi dal dossier come duplicati.",
+  "note": "Piano di emergenza comunale rev. 21/12/2023 (330 pagine con testo): precede il decreto del 2025 e non lo cita. Lessico del gruppo: 'persone non autosufficienti', 'pazienti gravi', 'persone con ridotta autonomia (anziani, disabili, bambini)', 'diversamente abili' (lessico datato, 2 occorrenze); le 'sordi' del dossier sono la denominazione di un'associazione (7.3) e non danno tipo_uditiva. componenti_decreto_nominate=4: servizio sanitario territoriale (AUSL, 118), medici di medicina generale ('medici di base'), servizi sociali (fonte delle indicazioni) e volontariato (Gruppo comunale volontari PC, CRI); mancano le associazioni di rappresentanza delle persone con disabilità. Il testo delle procedure di Rieti coincide in larga parte con quello del Modello di intervento di Pesaro (stesso template regionale): è un fatto sul testo da template (F2) e non sullo sforzo del comune. misure_generiche_su_requisiti=6: coordinamento (COC e funzioni), censimento_risorse (schede aree e strutture di accoglienza, elenco materiali), informazione_sul_piano (manifesti, opuscoli, sito), piano_comunicazione (sezione 7), formazione_esercitazioni (7.1.3), valutazione_necessita (assistenza sanitaria nelle aree). Nessun elenco nominativo presente; gli indirizzi di strutture di accoglienza non sono riportati."
 }

@@ -1,192 +1,164 @@
 {
   "comune": "Firenze",
-  "codificatore": "Sonnet, ricodifica v0.4, lotto 2",
-  "data_codifica": "2026-10-30",
-  "codebook_versione": "0.4",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto B",
+  "data_codifica": "2026-10-31",
+  "codebook_versione": "0.6",
   "obiettivi": {
     "ob_accessibilita_informazioni": {
-      "codice": 1,
-      "motivo": "Due oggetti (§6.6a). Piano: nessuna accessibilita' del documento (0). Informazioni alla popolazione: pieghevoli in 9 lingue (non e' accessibilita' per disabilita'), semplificazione del linguaggio delle allerte dopo il questionario ai cittadini (non riferita a persone con specifiche necessita': Test A), e nella procedura caldo la P.O. Anziani e Disabili riceve l'avviso (relay interno, senza dire cosa faccia). Un oggetto 0 e l'altro >=1: 1.",
-      "citazioni": [
-        {
-          "pagina": 144,
-          "testo": "Alcuni contributi si sono rivelati utili, in particolar modo sulla semplificazione del linguaggio della comunicazione delle allerte. Per questo motivo i messaggi elaborati sui pannelli a messaggio variabile e nei comunicati social sono stati semplificati",
-          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf"
-        },
-        {
-          "pagina": 3,
-          "testo": "Contattare telefonicamente la P.O. Anziani e Disabili per avvisare del LIVELLO 1 - CODICE GIALLO",
-          "file": "Firenze_2024_16_P08AllertaCaldo.pdf"
-        }
-      ]
+      "codice": 0,
+      "motivo": "Entrambi gli oggetti sono 0. Contenuti del piano: nessuna previsione di accessibilità del documento né di formato accessibile; i 12 riscontri di 'accessibilità' sono viari o CLE (infrastrutture di connessione). Informazioni alla popolazione: pieghevoli e canali (SMS, Alert System, INFOSOC) sono generici, la popolazione destinataria non è mai articolata per disabilità. Le traduzioni in 9 lingue sono accessibilità linguistica, non una condizione di specifica necessità del 6.1-bis.",
+      "citazioni": []
     },
     "ob_applicabilita_misure": {
       "codice": 2,
-      "motivo": "Test A-D passati: A) «persone non autosufficienti e deboli», «persone fragili» e «categorie svantaggiate» sono destinatari nello stesso passo; B) Funzioni F1-F2-F4 del COC e Servizio Protezione civile con Responsabili individuati (Dirigente, P.O., Coordinatore SOC); C) squadre inviate con il volontariato, coordinate presso le abitazioni delle persone fragili, censimento con la Funzione 2, rinvio alla procedura P13 in ogni procedura di evento («Assicurare protezione persone appartenenti a categorie svantaggiate – cfr all. P13»); D) indicativo/impersonale di procedura. Non 3: nessun termine, indicatore o risorsa quantificata per questa misura.",
+      "motivo": "Passano A-D. A: la procedura P13 'Soccorso a categorie svantaggiate (dipendenti da elettromedicali)' è dedicata a una condizione sanitaria della persona ed è richiamata da altre procedure ('Assicurare protezione persone appartenenti a categorie svantaggiate'). B: Responsabili (Dirigente Servizio PC, Responsabile P.O.) più ASL e 118 come enti esterni nominati. C: catena 118/ASL -> PC -> verifica area e numero soggetti -> nucleo di valutazione -> gruppi elettrogeni. D: infinito delle liste di compiti e presente. Non è 3: nessun termine, indicatore, risorsa quantificata. Copre in modo specifico il solo sottoinsieme degli elettromedicali; per le altre categorie ('non autosufficienti e deboli', 'fragili') ci sono solo righe di compito (vedi req_reti_supporto).",
       "citazioni": [
         {
-          "pagina": 4,
-          "testo": "F1-F2-F4 Organizzazione e invio squadre per supporto a persone non autosufficienti e deboli in collaborazione con il volontariato",
-          "file": "Firenze_2024_20_P12EventoSismico.pdf"
+          "pagina": 1,
+          "file": "Firenze_2024_21_P13SoccorsoACategorieSvantaggiate.pdf",
+          "testo": "Scambiare informazione con servizio elettromedicali Azienda U SL anche per verifica eventuale necessità di intervento integrativo (verifica area interessata e numero soggetti presenti)"
         },
         {
-          "pagina": 5,
-          "testo": "Coordina le squadre con la Funzione 4 presso le abitazioni di persone “fragili”",
-          "file": "Firenze_2024_20_P12EventoSismico.pdf"
-        },
-        {
-          "pagina": 129,
-          "testo": "Per le varie casistiche sono state elaborate procedure in risposta alle necessità di persone con fragilità sociale e disabilità",
-          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf"
+          "pagina": 3,
+          "file": "Firenze_2024_22_P14RischioSanitario.pdf",
+          "testo": "Assicurare protezione persone appartenenti a categorie svantaggiate – cfr. all. P13 Responsabili Valutare"
         }
       ]
     },
     "ob_sistemazione_alloggiativa": {
       "codice": 2,
-      "motivo": "Il §6 «Rischio sanitario, sociale e veterinario» descrive una procedura per i soggetti fragili nelle aree di emergenza: schede SVEI per selezionare i cittadini che per fragilita' necessitano di strutture di accoglienza diverse, e individuazione della soluzione alloggiativa sulla base delle indicazioni della ASL. A) soggetti in condizione di fragilita'; B) servizio Protezione civile e personale ASL; C) scheda SVEI -> selezione -> soluzione alloggiativa su indicazione ASL; D) indicativo, salvo il primo periodo («e' necessario garantire la fruibilita'»). Non 3 (nessun termine/risorsa). Limiti: le strutture di ricovero elencate in P19 sono sedi di associazioni con 'no disabili' per alcune, e non c'e' un elenco di alloggi accessibili: in da_riaprire il dubbio fra 1 e 2 (R9).",
+      "motivo": "Passano A-D, con un dubbio sul Test B. A: 'soggetti in condizione di fragilità' e 'persone con fragilità sociale e disabilità' nello stesso passo. B: 'individua la soluzione' ha per soggetto 'La protezione civile' (nome collettivo), ma la valutazione è di 'personale ASL' e le 'indicazioni' sono 'fornite dalla ASL': ente esterno nominato, che il 6.3 ammette. C: catena schede SVEI -> selezione dei cittadini che necessitano di strutture diverse -> PC individua la soluzione su indicazione ASL. D: 'vengono utilizzate' regge la misura (caso gemello del 6.3). Non 3: nessun elemento del 6.4. Reperto: P19 marca due centri 'no disabili' (Piazza Duomo, ANA): il piano sa che alcune strutture di accoglienza non sono accessibili e non lo tratta come problema da risolvere.",
       "citazioni": [
         {
           "pagina": 129,
-          "testo": "La protezione civile, al fine di garantire la soluzione alloggiativa più consona alle esigenze specifiche dei cittadini assistiti, individua la soluzione più adeguata sulla base delle indicazioni fornite dalla ASL.",
-          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf"
+          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf",
+          "testo": "Per questa modalità vengono utilizzate delle schede (schede SVEI) per la valutazione delle esigenze immediate della popolazione assistita che consentono di selezionare quei cittadini che per fragilità necessitano di strutture di accoglienza diverse."
         },
         {
           "pagina": 129,
-          "testo": "(schede SVEI) per la valutazione delle esigenze immediate della popolazione assistita che consentono di selezionare quei cittadini che per fragilità necessitano di strutture di accoglienza diverse.",
-          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf"
+          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf",
+          "testo": "La protezione civile, al fine di garantire la soluzione alloggiativa più consona alle esigenze specifiche dei cittadini assistiti, individua la soluzione più adeguata sulla base delle indicazioni fornite dalla ASL."
         }
       ]
     },
     "ob_continuita_terapeutica": {
       "codice": 2,
-      "motivo": "Procedura P13 (Soccorso a categorie svantaggiate, dipendenti da elettromedicali): A) pazienti con apparecchiature elettromedicali al domicilio; B) Responsabili (Dirigente Servizio PC, P.O. Protezione civile, Coordinatore SOC) e servizio elettromedicali dell'Azienda USL; C) scambio informazioni con la ASL su area e numero soggetti, identificazione risorse (gruppi elettrogeni), invio nucleo di valutazione con il 118, apertura strutture di ricovero, attivazione volontariato; D) indicativo/infinito di procedura. Piu' la continuita' assistenziale con personale ASL nelle aree di emergenza. Non 3: nessun termine/indicatore.",
+      "motivo": "Passano A-D. A: pazienti che usano apparecchiature elettromedicali (condizione sanitaria, 6.1-bis) e 'soggetti in condizione di fragilità' nelle aree di assistenza. B: ASL (manutenzione e interventi), servizio PC (gruppi elettrogeni), Responsabili di P13. C: richiesta specifica ASL -> PC si attiva con gruppi elettrogeni; in P13 il flusso 118/ASL -> verifica attrezzature -> nucleo di valutazione. D: indicativo presente. Non 3: nessun termine/indicatore/risorsa quantificata (il numero dei gruppi elettrogeni non è dichiarato). Nessun riscontro su protocolli riabilitativi: i 4 'riabilitativ*' sono strati GIS di rischio (centri riabilitativi privati come edifici esposti).",
       "citazioni": [
         {
-          "pagina": 1,
-          "testo": "Scambiare informazione con servizio elettromedicali Azienda USL anche per verifica eventuale necessità di intervento integrativo (verifica area interessata e numero soggetti presenti)",
-          "file": "Firenze_2024_21_P13SoccorsoACategorieSvantaggiate.pdf"
+          "pagina": 129,
+          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf",
+          "testo": "In caso di calamità o per blackout diffusi, su richiesta specifica ASL, il servizio PC si attiva anche con gruppi elettrogeni per fornire il supporto logistico necessario."
         },
         {
           "pagina": 129,
-          "testo": "In caso di calamità o per blackout diffusi, su richiesta specifica ASL, il servizio PC si attiva anche con gruppi elettrogeni per fornire il supporto logistico necessario.",
-          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf"
+          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf",
+          "testo": "è necessario garantire la fruibilità di tutti i servizi erogati e la continuità assistenziale (attraverso personale ASL) ai soggetti in condizione di fragilità."
         }
       ]
     }
   },
   "requisiti": {
     "req_coordinamento": {
-      "codice": 1,
-      "motivo": "Nessun «coordinamento locale» ex §2.1.2 costituito dal Sindaco per le specifiche necessita': esiste la Funzione 2 del COC alla quale siedono i rappresentanti ASL (118, continuita' assistenziale e servizi infermieristici domiciliari) e gli ospedali Careggi e Meyer; i Servizi Sociali sono nell'Unita' di Crisi. Per §6.6d la funzione sola vale 1 e la composizione (2 delle 5 componenti: servizio sanitario territoriale, servizi sociali) va in componenti_decreto_nominate. Mancano associazioni di rappresentanza delle persone con disabilita' e MMG/PLS. Dubbio fra 1 e 2 (la funzione ha composizione e procedure proprie): R9 e' sceso a 1.",
+      "codice": 2,
+      "motivo": "Caso del 6.6d: la funzione 2 del COC ha una composizione dichiarata ('i rappresentanti [...] siedono all'interno dell'unità di crisi e all'interno della funzione 2 del COC': 118, continuità assistenziale e servizi infermieristici domiciliari, veterinaria, ospedali) e una procedura (P13 e le procedure per fase), quindi passa il Test C anche senza l'etichetta 'coordinamento locale'. A: nello stesso passo sono elaborate 'procedure in risposta alle necessità di persone con fragilità sociale e disabilità'. B: funzione 2 del COC e Unità di crisi. D: indicativo ('siedono'). Dubbio sul Test A (le persone con fragilità e disabilità sono una delle tre casistiche con maxiemergenze e animali) e su D per il 'sono state elaborate' (passato): per R9 il campo è in da_riaprire. Non è 3. Nessuna associazione di rappresentanza delle persone con disabilità (zero riscontri), nessun medico di medicina generale.",
       "citazioni": [
         {
           "pagina": 129,
-          "testo": "I rappresentanti di tutte queste strutture siedono all’interno dell’unità di crisi e all’interno della funzione 2 del COC.",
-          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf"
+          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf",
+          "testo": "I rappresentanti di tutte queste strutture siedono all’interno dell’unità di crisi e all’interno della funzione 2 del COC. Per le varie casistiche sono state elaborate procedure in risposta alle necessità di persone con fragilità sociale e disabilità"
         }
       ]
     },
     "req_reti_supporto": {
-      "codice": 2,
-      "motivo": "Test A-D: A) persone «fragili» e non autosufficienti; B) Funzione 2 con Funzione 4 (volontariato) e Funzione 10 (Assistenza alla popolazione), che «si struttura in funzioni decentrate presso i Quartieri»; C) squadre coordinate presso le abitazioni delle persone fragili, censimento delle persone fragili con la Funzione 2; D) indicativo. Non e' la rete di prossimita' del §2.1.3 in senso pieno (le squadre intervengono nell'evento, non c'e' una rete di quartiere stabile che verifichi condizioni e prime necessita' assistenziali in ordinario): l'incertezza fra 1 e 2 e' in da_riaprire.",
+      "codice": 1,
+      "motivo": "Test C: le uniche previsioni sono righe di compito nella procedura sismica P12 ('Coordina le squadre con la Funzione 4 presso le abitazioni di persone fragili'; invio squadre a 'persone non autosufficienti e deboli in collaborazione con il volontariato'), senza dire chi le attiva, su quale base informativa, con quale strumento. Gruppo nominato e compito enunciato, ma non rete né ambito di prossimità (quartiere, municipio): il 'prossimità' del dossier è sempre geografico (7 su 7).",
       "citazioni": [
         {
           "pagina": 5,
-          "testo": "Coordina le squadre con la Funzione 4 presso le abitazioni di persone “fragili”",
-          "file": "Firenze_2024_20_P12EventoSismico.pdf"
+          "file": "Firenze_2024_20_P12EventoSismico.pdf",
+          "testo": "Coordina le squadre con la Funzione 4 presso le abitazioni di persone “fragili”"
         },
         {
-          "pagina": 7,
-          "testo": "Si struttura in funzioni decentrate presso i Quartieri • Definisce le esigenze e le disponibilità • Censisce con la Funzione 2 le persone “fragili”",
-          "file": "Firenze_2024_20_P12EventoSismico.pdf"
+          "pagina": 4,
+          "file": "Firenze_2024_20_P12EventoSismico.pdf",
+          "testo": "Organizzazione e invio squadre per supporto a persone non autosufficienti e deboli in collaborazione con il volontariato"
         }
       ]
     },
     "req_dati": {
       "codice": 1,
-      "motivo": "Nessuna informazione aggregata in pianificazione ne' autosegnalazione (§2.2). I dati per le persone dipendenti da elettromedicali sono «registrati dalla ASL» e usati in calamita'; il censimento delle persone fragili e' una azione di emergenza (Funzione 10 con Funzione 2), e P13 prevede di acquisire «nominativi ed indirizzi» a evento in corso. Meccanismo di individuazione solo in fase emergenziale: gruppo e fonte nominati, ma la parte di pianificazione manca (§6.6c: concorre solo la parte conforme). Nessun elenco nominativo nel piano.",
+      "motivo": "Test C: il piano dichiara che il Servizio PC opera 'sulla base dei dati registrati dalla ASL' per i pazienti elettromedicali, senza dire come i dati arrivano, a quale livello di aggregazione, né con quale autosegnalazione; nessun conteggio aggregato in pianificazione. Nel flusso P13 i 'nominativi ed indirizzi' si acquisiscono a evento in corso, fase in cui il 2.2 ammette dati personali. 6.5: dichiarazione che il dato esiste senza prova nel corpus. I 6 'banca dati' del dossier sono GIS/geomorfologia, 0 riferiti a persone.",
       "citazioni": [
         {
           "pagina": 129,
-          "testo": "Dipendenti da apparecchiature elettromedicali: sulla base dei dati registrati dalla ASL il servizio Protezione civile collabora in caso di calamità per l’assistenza dei pazienti che utilizzano apparecchiature elettromedicali al proprio domicilio.",
-          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf"
+          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf",
+          "testo": "sulla base dei dati registrati dalla ASL il servizio Protezione civile collabora in caso di calamità per l’assistenza dei pazienti che utilizzano apparecchiature elettromedicali al proprio domicilio."
         },
         {
-          "pagina": 7,
-          "testo": "Censisce con la Funzione 2 le persone “fragili”",
-          "file": "Firenze_2024_20_P12EventoSismico.pdf"
+          "pagina": 2,
+          "file": "Firenze_2024_21_P13SoccorsoACategorieSvantaggiate.pdf",
+          "testo": "numero soggetti coinvolti e risorse necessarie • nominativi ed indirizzi"
         }
       ]
     },
     "req_censimento_risorse": {
       "codice": 1,
-      "motivo": "Squalificante dell'inventario (§6.3), con una parte genuina: P19 elenca i centri di assistenza temporanea (sedi di associazioni) con posti e brande, segnando «no disabili» dove non sono accessibili, e due pulmini del volontariato con posto per disabile in carrozzina (con ente di provenienza e capacita': e' la terza categoria del §2.3). Mancano pero' le strutture sociosanitarie a elevata intensita' di sostegno e gli alloggi privi di barriere; il flag 'no disabili' non e' un censimento di accessibilita'. Dubbio fra 1 e 2 (R9: 1).",
+      "motivo": "Squalificante dell'inventario e copertura di una sola categoria su tre. Delle tre categorie del 2.3 il piano ha solo i mezzi accessibili (ente di provenienza, capacità 9 posti, un posto per carrozzina, volontariato come personale): una riga di procedura P18/P19. Le 46 RSA e le strutture ricettive (alberghi, campeggi, villaggi turistici, p.73) sono censite come EDIFICI ESPOSTI a rischio sismico/idraulico, senza capacità di accoglienza per alta intensità di sostegno né assenza di barriere. Le sole annotazioni di accessibilità sono due 'no disabili' in P19.",
       "citazioni": [
         {
           "pagina": 1,
-          "testo": "Misericordia di Firenze Piazza Duomo 19-20 Via di Caciolle 3/b (Piazza Duomo max 20 unità – no disabili - disponibili 20 brande complete di corredo",
-          "file": "Firenze_2024_27_P19CentriDiAssistenzaTemporanei.pdf"
-        },
-        {
-          "pagina": 2,
-          "testo": "Misericordia Settignano - 1 Pulmino 9 posti (di cui 1 per disabile in carrozzina) ... CISOM - 1 Pulmino 9 posti (di cui 1 per disabile in carrozzina) con gancio di traino",
-          "file": "Firenze_2024_27_P19CentriDiAssistenzaTemporanei.pdf"
+          "file": "Firenze_2024_26_P18AperturaAreeOCentriDiAssistenza.pdf",
+          "testo": "CISOM - 1 Pulmino 9 posti (di cui 1 per disabile in carrozzina) con gancio di traino"
         }
       ]
     },
     "req_informazione_sul_piano": {
-      "codice": 1,
-      "motivo": "Test A: il §3 prevede incontri almeno annuali, sessioni informative nei quartieri e pieghevoli in 9 lingue su 4 rischi, ma nessuna forma di diffusione e' pensata per persone con specifiche necessita' ne' si prescrive la pubblicazione del piano in formato accessibile. La traduzione in lingue straniere non e' accessibilita' per disabilita'.",
-      "citazioni": [
-        {
-          "pagina": 142,
-          "testo": "Il Servizio Protezione Civile predispone incontri, a cadenza almeno annuale, con i soggetti e le strutture coinvolte; organizza sessioni informative e formative alla popolazione attraverso le strutture decentrate (quartieri, municipalità…).",
-          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf"
-        }
-      ]
+      "codice": 0,
+      "motivo": "Test A: la diffusione del piano (pieghevoli in 9 lingue, sessioni informative nei quartieri, due momenti di confronto con volontariato e cittadini prima dell'approvazione) non nomina mai persone con specifiche necessità né alcun gruppo del 5.4-bis come destinatario. Nessun riscontro su accessibilità della pubblicazione (0 'sito web'). Misura generica registrata in misure_generiche_su_requisiti.",
+      "citazioni": []
     },
     "req_piano_comunicazione": {
-      "codice": 1,
-      "motivo": "Test A/C: la comunicazione e' per canali generali (media, pannelli a messaggio variabile, social, SMS alle liste GEPC); nella procedura caldo le P.O. Anziani e Disabili / Servizi Sociali sono avvisate ai livelli giallo e rosso, ma il piano non dice cosa faccia l'ufficio ne' quali canali raggiungano le persone. Gruppo nominato, misura non descritta. Nessun documento di comunicazione dedicato nel corpus.",
-      "citazioni": [
-        {
-          "pagina": 4,
-          "testo": "Contattare telefonicamente la Direzione Servizi Sociali per avvisare del LIVELLO 3 -CODICE ROSSO P.O. Anziani e Disabili Sempre",
-          "file": "Firenze_2024_16_P08AllertaCaldo.pdf"
-        }
-      ]
+      "codice": 0,
+      "motivo": "Test A: SMS, Alert System, INFOSOC, comunicati, pannelli a messaggio variabile sono generici. Le uniche occorrenze del gruppo sono denominazioni di ufficio ('P.O. Anziani e Disabili', 'Centrale Operativa Teleassistenza Montedomini') come destinatari della comunicazione di allerta caldo: per il 7.3 una denominazione di ente non è lessico del piano, e comunque il destinatario è l'ufficio, non le persone. Se il 6.1-bis la ammettesse, il valore sarebbe 1 (gruppo nominato senza misura per loro). Nessun documento di comunicazione dedicato nel corpus.",
+      "citazioni": []
     },
     "req_formazione_esercitazioni": {
-      "codice": 1,
-      "motivo": "Test A: sono previste esercitazioni «con il coinvolgimento dei cittadini attraverso la simulazione degli scenari» e sessioni informative e formative nei quartieri, ma senza nominare persone con disabilita' ne' formazione sul tema. Misura generica: al massimo 1.",
-      "citazioni": [
-        {
-          "pagina": 142,
-          "testo": "vengono organizzate esercitazioni in collaborazione con le sedi decentrate (quartieri) e tutti i soggetti del sistema protezione civile: • per funzioni di comando (interne) ... • con il coinvolgimento dei cittadini attraverso la simulazione degli scenari di rischio possibili.",
-          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf"
-        }
-      ]
+      "codice": 0,
+      "motivo": "Test A: esercitazioni almeno annuali con le sedi decentrate e sessioni formative alla popolazione sono generiche; nessuna menzione di disabilità, inclusione o associazioni di rappresentanza come formatori o partecipanti. I 3 'formazione' del dossier sono formazione di ghiaccio (7.2) e formazione dei soggetti coinvolti.",
+      "citazioni": []
     },
     "req_valutazione_necessita": {
       "codice": 2,
-      "motivo": "Presidio di valutazione nelle aree di emergenza: A) «soggetti in condizione di fragilita'» nei centri/aree di assistenza; B) personale ASL e Servizio PC; C) schede SVEI per valutare le esigenze immediate e selezionare chi necessita di strutture diverse, con continuita' assistenziale garantita da personale ASL; D) indicativo («vengono utilizzate»). Il testo e' operativo e non una citazione di norma (la SVEI non e' nell'elenco bibliografico, §7.1). Non 3. Il periodo iniziale («e' necessario garantire») e' deontico: dubbio 1/2 in da_riaprire.",
+      "motivo": "Passano A-D. A: 'soggetti in condizione di fragilità' / 'cittadini che per fragilità necessitano di strutture di accoglienza diverse' nello stesso passo. B: 'personale ASL' (ente esterno nominato). C: aree/centri di assistenza -> schede SVEI -> selezione -> PC individua la soluzione su indicazione ASL. D: 'vengono utilizzate' regge la misura (caso del 6.3: 'è necessario garantire [...]. Per questa modalità vengono utilizzate le schede SVEI'). Il presidio è la presenza di personale ASL nelle aree, come chiede il paragrafo 4. Non 3: nessun elemento del 6.4. Gli altri 71 'presidio' del dossier sono presidio territoriale/sala operativa.",
       "citazioni": [
         {
           "pagina": 129,
-          "testo": "qualora per eventi emergenziali vengano attivati ed allestiti dei centri e/o aree di assistenza è necessario garantire la fruibilità di tutti i servizi erogati e la continuità assistenziale (attraverso personale ASL) ai soggetti in condizione di fragilità. Per questa modalità vengono utilizzate dell",
-          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf"
+          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf",
+          "testo": "qualora per eventi emergenziali vengano attivati ed allestiti dei centri e/o aree di assistenza è necessario garantire la fruibilità di tutti i servizi erogati e la continuità assistenziale (attraverso personale ASL) ai soggetti in condizione di fragilità."
+        },
+        {
+          "pagina": 129,
+          "file": "Firenze_2024_41_PcPianocomunaleDef.pdf",
+          "testo": "Per questa modalità vengono utilizzate delle schede (schede SVEI) per la valutazione delle esigenze immediate della popolazione assistita"
         }
       ]
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "Nessuna previsione per chi assiste: 0 riscontri per 'caregiver' e 'assistent*'; i 'familiar*' sono il censimento dei nuclei familiari e la verifica della situazione familiare in CONSULTA per l'accoglienza. Nessun onere rovesciato sulla persona.",
+      "citazioni": []
     }
   },
   "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 5,
   "formati": {
     "fmt_lis": "assente",
     "fmt_sottotitoli": "assente",
     "fmt_caa": "assente",
     "fmt_easy_to_read": "assente",
     "fmt_braille": "assente",
-    "fmt_lingua_straniera": "prescritto",
+    "fmt_lingua_straniera": "prescritto_attuato",
     "fmt_pittogrammi": "assente",
     "fmt_segnale_sonoro": "assente"
   },
@@ -199,12 +171,12 @@
   },
   "confidenza": "media",
   "da_riaprire": [
-    "ob_sistemazione_alloggiativa",
     "req_coordinamento",
-    "req_reti_supporto",
+    "req_dati",
     "req_censimento_risorse",
-    "req_valutazione_necessita"
+    "req_piano_comunicazione",
+    "ob_sistemazione_alloggiativa"
   ],
   "ostacoli_tecnici": "nessuno",
-  "note": "Piano comunale (Rev. giugno 2023-2024) con 38 procedure P01-P35 e 7 carte. Il piano e' post-linee guida regionali ma pre-decreto: usa «fragili», «categorie svantaggiate», «non autosufficienti e deboli»; il termine «SVEI» e' operativo, non bibliografico. fmt_lingua_straniera = prescritto: 4 pieghevoli «tradotti in 9 lingue» e' un'autodichiarazione del piano, quindi non prescritto_attuato senza riscontro nei materiali (§7.7). Nessun formato per sordi, ciechi o persone con disabilita' intellettiva (LIS, sottotitoli, braille, easy-to-read, pittogrammi, segnale sonoro): assente. tipo_motoria 2: P19 prevede l'attivazione del volontariato con mezzi idonei, di cui due con posto per carrozzina, e segna 'no disabili' dove non accessibile (il flag e' una finestra sul problema, non una soluzione); tipo_sanitaria 2: P13. tipo_uditiva/visiva/intellettiva 0: nessuna misura attaccata al gruppo. Pagine 4-5 di P12 richiamano 'persone non autosufficienti e deboli'. REPERTO: P13 prevede di acquisire 'nominativi ed indirizzi' a evento in corso (conforme al §2.2: dati personali solo in fase emergenziale); i dati dei pazienti elettromedicali sono della ASL, non riprodotti nel piano. Il censimento delle persone fragili e' azione di emergenza."
+  "note": "Piano 2024 (40 file, 262 pagine con testo su 269), precedente al decreto del 10 marzo 2025 e che non lo conosce. Il lessico del gruppo è 'categorie svantaggiate', 'fragilità', 'persone fragili', 'non autosufficienti e deboli', 'disabile in carrozzina'; nessun lessico datato. La misura specifica è concentrata in due punti: p.129 della Parte III (rischio sanitario) e la procedura P13 (elettromedicali). componenti_decreto_nominate=2: servizio sanitario territoriale (ASL, che 'siede' nella funzione 2) e servizi sociali (la Direzione Servizi sociali 'collabora' con l'ASL nello stesso passo, ma non è detto che sieda nella funzione: contata per coerenza con la regola applicata a tutti i comuni del lotto, punto dubbio). misure_generiche_su_requisiti=5: req_coordinamento (COC/Unità di crisi con funzioni), req_censimento_risorse (aree, RSA, strutture ricettive come edifici esposti), req_informazione_sul_piano (pieghevoli, sessioni, confronto pre-approvazione), req_piano_comunicazione (SMS, Alert System, INFOSOC, ufficio stampa), req_formazione_esercitazioni (esercitazioni annuali con i quartieri). fmt_lingua_straniera=prescritto_attuato: p.142 dichiara pieghevoli in 9 lingue e la rilevazione dei materiali di Fase 1 (materiali_tipo lingua_straniera) trova la versione inglese del rischio sismico fuori dal piano; è riscontrata solo l'inglese. tipo_motoria=2 poggia su una sola riga di procedura (pulmini con posto per carrozzina, enti nominati, P18/P19); P19 annota anche due centri 'no disabili'. La sonda ha intercettato 188 pagine su 262; le 74 restanti sono in gran parte cartografia e tabelle, ma il lessico del gruppo è stato cercato su tutte le pagine, quindi gli zeri sono sul termine. Nessun elenco nominativo, nessun indirizzo riportato."
 }

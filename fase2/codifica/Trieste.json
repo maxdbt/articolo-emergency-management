@@ -1,133 +1,105 @@
 {
- "comune": "Trieste",
- "codificatore": "Sonnet, ricodifica v0.4, lotto 1",
- "data_codifica": "2026-10-30",
- "codebook_versione": "0.4",
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": 1,
-   "motivo": "Due oggetti (par. 6.6a): accessibilita' dei contenuti del piano = 0 (nessun riscontro); informazione alla popolazione = misura generica (p. 35-36) che non nomina le persone con specifiche necessita'. Test A non passato -> max 1; poiche' un oggetto e' 0 e l'altro >= 1 l'obiettivo vale 1. Manca la meta' 'accessibilita' del piano'.",
-   "citazioni": [
-    {
-     "pagina": 35,
-     "testo": "It is essential that the individual citizen in the areas either directly or indirectly affected by possible natural disasters is aware of the following information in advance:"
+  "comune": "Trieste",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto A",
+  "data_codifica": "2026-10-31",
+  "codebook_versione": "0.6",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 0,
+      "motivo": "Entrambi gli oggetti a 0: ne' i contenuti del piano ne' le informazioni alla popolazione (p.35-36, p.40, p.44: informazione preventiva, volantini, Allerta regionale via app/SMS/social) nominano le persone con specifiche necessita' come destinatarie (Test A). Misura generica, vale 0 (§6.1). Nessun formato accessibile.",
+      "citazioni": []
     },
-    {
-     "pagina": 36,
-     "testo": "To this end, the Mayor establishes preventive information for the population, to be planned with the involvement of the elements of the municipal structure alongside volunteers, giving priority to the school population."
-    }
-   ]
-  },
-  "ob_applicabilita_misure": {
-   "codice": 1,
-   "motivo": "Il gruppo e' nominato come destinatario della tutela ('particular regard to people with reduced autonomy (the elderly, the disabled, minors)') ma la frase e' di indirizzo: Test B non passato (soggetto 'the Mayor' che dara' istruzioni alla 'Municipal Division', nome collettivo), Test C non passato (nessun passo ne' mezzo per il gruppo), Test D non passato ('will give instructions', 'are aimed at').",
-   "citazioni": [
-    {
-     "pagina": 35,
-     "testo": "The measures for safeguarding the population against foreseeable events are aimed at moving them away from the danger areas, with particular regard to people with reduced autonomy (the elderly, the disabled, minors)."
-    }
-   ]
-  },
-  "ob_sistemazione_alloggiativa": {
-   "codice": 1,
-   "motivo": "Aree di attesa e di ricovero generiche (p. 17, 40); il gruppo e' nominato solo nella frase generale di p. 35 che rinvia alle 'hospitalisation areas'. Nessuna sistemazione alloggiativa per persone con specifiche necessita': Test A non passato.",
-   "citazioni": [
-    {
-     "pagina": 35,
-     "testo": "The measures for safeguarding the population against foreseeable events are aimed at moving them away from the danger areas, with particular regard to people with reduced autonomy (the elderly, the disabled, minors)."
-    }
-   ]
-  },
-  "ob_continuita_terapeutica": {
-   "codice": 0,
-   "motivo": "Nessun riscontro su protocolli terapeutici, farmaci, elettromedicali. L'unico 'temporary hospital admissions' (p. 45) e' una voce di procedura alluvionale, non continuita' terapeutica.",
-   "citazioni": []
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": 0,
-   "motivo": "Nessun coordinamento locale; il COC e' solo una sede (p. 5); nessuna funzione Sanita'/assistenza sociale (par. 6.6d: 0 se non ha compito pertinente).",
-   "citazioni": []
-  },
-  "req_reti_supporto": {
-   "codice": 0,
-   "motivo": "Nessun riscontro: 'prossimita'' (p. 12) e' geografia (navi a propulsione nucleare in prossimita' del porto), par. 7.2.",
-   "citazioni": []
-  },
-  "req_dati": {
-   "codice": 0,
-   "motivo": "Nessuna informazione aggregata ne' auto segnalazione sulla popolazione con specifiche necessita'; 'censimento della popolazione' (p. 5) e' ISTAT 2011, 'banca dati' (p. 32) e' ARPA.",
-   "citazioni": []
-  },
-  "req_censimento_risorse": {
-   "codice": 0,
-   "motivo": "Nessuna ricognizione delle tre categorie del par. 2.3 (strutture a elevata intensita', alloggi senza barriere, mezzi accessibili); le sole liste sono le aree di attesa/ricovero. Il punto se un elenco di aree generiche valga 1 non e' deciso dal par. 6: scelto 0.",
-   "citazioni": []
-  },
-  "req_informazione_sul_piano": {
-   "codice": 1,
-   "motivo": "Il piano prevede di far conoscere il proprio contenuto ai cittadini (p. 35) ma senza nominare le persone con specifiche necessita' (Test A) ne' l'accessibilita' della pubblicazione; in piu' registro deontico ('is essential... aware').",
-   "citazioni": [
-    {
-     "pagina": 35,
-     "testo": "It is essential that the individual citizen in the areas either directly or indirectly affected by possible natural disasters is aware of the following information in advance:"
+    "ob_applicabilita_misure": {
+      "codice": 1,
+      "motivo": "Il piano nomina il gruppo ('people with reduced autonomy (the elderly, the disabled, minors)') in relazione alla misura di allontanamento dalle aree di pericolo, ma non provvede: Test D non passato ('particular regard' e' un riguardo; 'the Mayor will give instructions' e' futuro senza termine) e Test C non passato (la catena Sindaco -> Divisione comunale -> ROR riguarda 'the population', non il gruppo). Il gruppo e' nominato e non c'e' una misura rivolta a loro.",
+      "citazioni": [
+        {
+          "pagina": 35,
+          "testo": "The measures for safeguarding the population against foreseeable events are aimed at moving them away from the danger areas, with particular regard to people with reduced autonomy (the elderly, the disabled, minors)."
+        }
+      ]
     },
-    {
-     "pagina": 35,
-     "testo": "Contents of the Emergency Plan relating to the area in which He/she resides;"
+    "ob_sistemazione_alloggiativa": {
+      "codice": 0,
+      "motivo": "Aree di attesa, 'hospitalisation areas' e 'temporary hospital admissions' (p.17, 35, 45) sono generiche per 'la popolazione': il gruppo non e' nominato in relazione alla sistemazione (Test A). Vale 0, misura generica.",
+      "citazioni": []
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 0,
+      "motivo": "Nessun riscontro, ne' in italiano ne' in inglese (therap*, medic*, health: solo 'health conditions of the people around them' nel comportamento sismico, p.43, e il SORES). Nessuna continuita' terapeutica.",
+      "citazioni": []
     }
-   ]
   },
-  "req_piano_comunicazione": {
-   "codice": 1,
-   "motivo": "Paragrafo di comunicazione generica (informazione preventiva, p. 36) senza nulla per le persone con specifiche necessita' (6.6f -> 1 per il Test A). Nessun documento dedicato.",
-   "citazioni": [
-    {
-     "pagina": 36,
-     "testo": "To this end, the Mayor establishes preventive information for the population, to be planned with the involvement of the elements of the municipal structure alongside volunteers, giving priority to the school population."
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 0,
+      "motivo": "Il COC (Municipal Operations Centre, p.42) e le funzioni di supporto (p.36-37) compaiono come struttura generica; nessuna delle cinque componenti del §2.1.2 e' nominata come membro e il gruppo non e' nominato. Vale 0; componenti_decreto_nominate = 0.",
+      "citazioni": []
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "Nessuna rete di supporto/prossimita' per persone con specifiche necessita'; 'prossimita'' compare solo in senso geografico (nave nucleare in prossimita' del porto, p.12), voce del §7.2.",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 0,
+      "motivo": "Nessuna informazione aggregata ne' auto segnalazione sulle persone con specifiche necessita'; il solo dato di popolazione e' il censimento ISTAT 2011 (p.5), generico.",
+      "citazioni": []
+    },
+    "req_censimento_risorse": {
+      "codice": 0,
+      "motivo": "Le aree di attesa/ricovero (p.17) e le schede degli edifici ('attached forms', p.40) sono inventario generico di aree: non sono la ricognizione delle tre categorie del §2.3 e il gruppo non e' nominato.",
+      "citazioni": []
+    },
+    "req_informazione_sul_piano": {
+      "codice": 0,
+      "motivo": "L'informazione preventiva alla popolazione 'giving priority to the school population' (p.36) e i volantini sulle aree di attesa (p.40) sono misure generiche; 'popolazione scolastica' non e' una delle espressioni del §6.1-bis. Nessun riferimento ad accessibilita' della pubblicazione.",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": 0,
+      "motivo": "La comunicazione dell'Allerta regionale (e-mail certificata, app MoPiC, SMS ai cellulari di servizio, social, p.44) e' generica e rivolta alle strutture, non alle persone con specifiche necessita' (Test A).",
+      "citazioni": []
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "La tipologia di esercitazioni (p.37: senza preavviso, con la popolazione, sul sistema di comando) e la formazione del personale (p.1) non nominano la disabilita' ne' il gruppo. Misura generica: 0.",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "Nessun presidio sociosanitario di valutazione nelle aree di emergenza; 'presidio' compare solo come presidio degli incroci viari (p.15).",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "Nessun riferimento a chi assiste le persone (caregiver, familiari, assistenti personali), ne' in italiano ne' in inglese.",
+      "citazioni": []
     }
-   ]
   },
-  "req_formazione_esercitazioni": {
-   "codice": 1,
-   "motivo": "Esercitazioni congiunte con la popolazione previste in termini generali (registro deontico 'will be crucial') senza alcun riferimento alle persone con disabilita' ne' a formazione sui temi del decreto: Test A, D non passati.",
-   "citazioni": [
-    {
-     "pagina": 37,
-     "testo": "Drills to be carried out jointly between the operational facilities and the population affected by the expected event (the population must be familiar with and try out all the actions to be taken in the event of a disaster by performing such exercises);"
-    }
-   ]
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
   },
-  "req_valutazione_necessita": {
-   "codice": 0,
-   "motivo": "Nessun presidio sociosanitario nelle aree di emergenza; 'presidio' (p. 15) e' presidio degli incroci viari.",
-   "citazioni": []
-  }
- },
- "componenti_decreto_nominate": 0,
- "formati": {
-  "fmt_lis": "assente",
-  "fmt_sottotitoli": "assente",
-  "fmt_caa": "assente",
-  "fmt_easy_to_read": "assente",
-  "fmt_braille": "assente",
-  "fmt_lingua_straniera": "assente",
-  "fmt_pittogrammi": "assente",
-  "fmt_segnale_sonoro": "assente"
- },
- "tipi_disabilita": {
-  "tipo_motoria": 0,
-  "tipo_uditiva": 0,
-  "tipo_visiva": 0,
-  "tipo_intellettiva": 0,
-  "tipo_sanitaria": 0
- },
- "confidenza": "media",
- "da_riaprire": [
-  "ob_accessibilita_informazioni",
-  "req_censimento_risorse"
- ],
- "ostacoli_tecnici": "nessuno",
- "note": "Il documento acquisito (59 pagine, 'Piano delle emergenze di PROTEZIONE CIVILE Trieste, stampato il 19/10/2026') e' la stampa dalla piattaforma regionale FVG, in inglese con parti in italiano (bilingue: sonda riaperta con 'disabled', 'elderly', 'reduced autonomy', 'vulnerable', 'wheelchair', 'special needs', 'deaf', 'blind', 'sign language', 'accessib' oltre al lessico italiano; l'unico riscontro e' p. 35). Testo da template regionale (F2): probabile testo_da_template=si, da verificare con la mappa FVG. Il gruppo e' nominato una sola volta, in forma generica ('the disabled'), quindi nessun tipo_* e' attribuibile. fmt_lingua_straniera=assente: il documento e' in inglese ma non prescrive alcun formato. Non e' stata aperta alcuna area di evacuazione con indirizzi. Ambiguita' dichiarata: il par. 6 non dice se una misura generica non pertinente valga 0 o 1; applicato 1 dove 6.6f lo dice espressamente (comunicazione) e per analogia a informazione sul piano e esercitazioni; 0 dove non c'e' una misura sul requisito."
+  "tipi_disabilita": {
+    "tipo_motoria": 0,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 0
+  },
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Documento bilingue (62 pagine; sezioni in inglese e frammenti in italiano), versione 'unica' stampata il 19/10/2026, derivata dal modello del Piano regionale FVG. Sonda riaperta sul lessico inglese sull'intero testo (disab*, handicap, special/specific needs, reduced autonomy, impair*, wheelchair, sign language, braille, deaf, blind, vulnerable, bedridden, accessib*, caregiver, interpreter, translat*, foreign, training, drill, therap*, medic*, hospital): l'unica menzione del gruppo e' p.35, codificata 1 su ob_applicabilita_misure. 'The disabled' e' etichetta larga: non popola alcun tipo_*. 'Minors' p.35 e' il gruppo (§6.1-bis); gli altri 'minor' (p.41, p.47) sono 'minor earthquakes' e 'minor streams'. misure_generiche_su_requisiti = 3: req_formazione_esercitazioni (p.37), req_informazione_sul_piano (p.36 e 40), req_piano_comunicazione (p.44). Formati tutti assenti: il documento e' esso stesso in inglese, ma e' l'artefatto e non una prescrizione di traduzione (§6.6e). Corpus: un solo file, il piano intero; nessun documento mancante nominato come portatore dei requisiti, quindi 0 e non nr (§6.2). Dossier: 13 pagine su 59 intercettate dalla sonda italiana."
 }

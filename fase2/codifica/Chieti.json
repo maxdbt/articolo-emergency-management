@@ -1,76 +1,82 @@
 {
   "comune": "Chieti",
-  "codificatore": "Sonnet, ricodifica v0.4, lotto 2",
-  "data_codifica": "2026-10-30",
-  "codebook_versione": "0.4",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto A",
+  "data_codifica": "2026-10-31",
+  "codebook_versione": "0.6",
   "fase2_eleggibile": "no_parziale",
-  "fonte_contenuto": "piano_parziale",
+  "fonte_contenuto": null,
   "copertura_sovracomunale": "si",
   "obiettivi": {
     "ob_accessibilita_informazioni": {
       "codice": "nr",
-      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "motivo": "Non abbiamo alcun documento comunale di Chieti: la cache e il corpus di piani/ non contengono nessun file del Comune (l'unico documento acquisito, il Piano Provinciale, e' stato spostato in piani/_superati/ perche' non e' un atto del Comune). Nulla da leggere, quindi nessuno 0: il limite e' nostro (R11).",
       "citazioni": []
     },
     "ob_applicabilita_misure": {
       "codice": "nr",
-      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "motivo": "Non abbiamo alcun documento comunale di Chieti: la cache e il corpus di piani/ non contengono nessun file del Comune (l'unico documento acquisito, il Piano Provinciale, e' stato spostato in piani/_superati/ perche' non e' un atto del Comune). Nulla da leggere, quindi nessuno 0: il limite e' nostro (R11).",
       "citazioni": []
     },
     "ob_sistemazione_alloggiativa": {
       "codice": "nr",
-      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "motivo": "Non abbiamo alcun documento comunale di Chieti: la cache e il corpus di piani/ non contengono nessun file del Comune (l'unico documento acquisito, il Piano Provinciale, e' stato spostato in piani/_superati/ perche' non e' un atto del Comune). Nulla da leggere, quindi nessuno 0: il limite e' nostro (R11).",
       "citazioni": []
     },
     "ob_continuita_terapeutica": {
       "codice": "nr",
-      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "motivo": "Non abbiamo alcun documento comunale di Chieti: la cache e il corpus di piani/ non contengono nessun file del Comune (l'unico documento acquisito, il Piano Provinciale, e' stato spostato in piani/_superati/ perche' non e' un atto del Comune). Nulla da leggere, quindi nessuno 0: il limite e' nostro (R11).",
       "citazioni": []
     }
   },
   "requisiti": {
     "req_coordinamento": {
       "codice": "nr",
-      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "motivo": "Non abbiamo alcun documento comunale di Chieti: la cache e il corpus di piani/ non contengono nessun file del Comune (l'unico documento acquisito, il Piano Provinciale, e' stato spostato in piani/_superati/ perche' non e' un atto del Comune). Nulla da leggere, quindi nessuno 0: il limite e' nostro (R11).",
       "citazioni": []
     },
     "req_reti_supporto": {
       "codice": "nr",
-      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "motivo": "Non abbiamo alcun documento comunale di Chieti: la cache e il corpus di piani/ non contengono nessun file del Comune (l'unico documento acquisito, il Piano Provinciale, e' stato spostato in piani/_superati/ perche' non e' un atto del Comune). Nulla da leggere, quindi nessuno 0: il limite e' nostro (R11).",
       "citazioni": []
     },
     "req_dati": {
       "codice": "nr",
-      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "motivo": "Non abbiamo alcun documento comunale di Chieti: la cache e il corpus di piani/ non contengono nessun file del Comune (l'unico documento acquisito, il Piano Provinciale, e' stato spostato in piani/_superati/ perche' non e' un atto del Comune). Nulla da leggere, quindi nessuno 0: il limite e' nostro (R11).",
       "citazioni": []
     },
     "req_censimento_risorse": {
       "codice": "nr",
-      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "motivo": "Non abbiamo alcun documento comunale di Chieti: la cache e il corpus di piani/ non contengono nessun file del Comune (l'unico documento acquisito, il Piano Provinciale, e' stato spostato in piani/_superati/ perche' non e' un atto del Comune). Nulla da leggere, quindi nessuno 0: il limite e' nostro (R11).",
       "citazioni": []
     },
     "req_informazione_sul_piano": {
       "codice": "nr",
-      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "motivo": "Non abbiamo alcun documento comunale di Chieti: la cache e il corpus di piani/ non contengono nessun file del Comune (l'unico documento acquisito, il Piano Provinciale, e' stato spostato in piani/_superati/ perche' non e' un atto del Comune). Nulla da leggere, quindi nessuno 0: il limite e' nostro (R11).",
       "citazioni": []
     },
     "req_piano_comunicazione": {
       "codice": "nr",
-      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "motivo": "Non abbiamo alcun documento comunale di Chieti: la cache e il corpus di piani/ non contengono nessun file del Comune (l'unico documento acquisito, il Piano Provinciale, e' stato spostato in piani/_superati/ perche' non e' un atto del Comune). Nulla da leggere, quindi nessuno 0: il limite e' nostro (R11).",
       "citazioni": []
     },
     "req_formazione_esercitazioni": {
       "codice": "nr",
-      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "motivo": "Non abbiamo alcun documento comunale di Chieti: la cache e il corpus di piani/ non contengono nessun file del Comune (l'unico documento acquisito, il Piano Provinciale, e' stato spostato in piani/_superati/ perche' non e' un atto del Comune). Nulla da leggere, quindi nessuno 0: il limite e' nostro (R11).",
       "citazioni": []
     },
     "req_valutazione_necessita": {
       "codice": "nr",
-      "motivo": "Il solo documento acquisito e' il Piano di protezione civile della PROVINCIA di Chieti (ALL_A, 192 pagine), non il piano comunale: §7.5, fase2_eleggibile=no_parziale, requisito nr, copertura_sovracomunale=si. Un 0 sarebbe un nostro limite travestito da dato sul comune (R11).",
+      "motivo": "Non abbiamo alcun documento comunale di Chieti: la cache e il corpus di piani/ non contengono nessun file del Comune (l'unico documento acquisito, il Piano Provinciale, e' stato spostato in piani/_superati/ perche' non e' un atto del Comune). Nulla da leggere, quindi nessuno 0: il limite e' nostro (R11).",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": "nr",
+      "motivo": "Non abbiamo alcun documento comunale di Chieti: la cache e il corpus di piani/ non contengono nessun file del Comune (l'unico documento acquisito, il Piano Provinciale, e' stato spostato in piani/_superati/ perche' non e' un atto del Comune). Nulla da leggere, quindi nessuno 0: il limite e' nostro (R11).",
       "citazioni": []
     }
   },
-  "componenti_decreto_nominate": 0,
+  "componenti_decreto_nominate": "nr",
+  "misure_generiche_su_requisiti": "nr",
   "formati": {
     "fmt_lis": "nr",
     "fmt_sottotitoli": "nr",
@@ -88,8 +94,8 @@
     "tipo_intellettiva": "nr",
     "tipo_sanitaria": "nr"
   },
-  "confidenza": "bassa",
+  "confidenza": "alta",
   "da_riaprire": [],
-  "ostacoli_tecnici": "nessuno (il file e' leggibile; e' il documento sbagliato per il livello)",
-  "note": "Esiste solo il piano provinciale (file Chieti_sd_01_ALLAPianoProtezioneCivileProvinciaCHIETI, 192 p.). Non e' stato cercato altro nel dossier per codificare contenuti: il piano provinciale non e' l'unita' di analisi (§3, esclusioni di perimetro; §7.5). Tutti i campi nr; formati e tipi nr. Il piano comunale di Chieti non e' nel corpus."
+  "ostacoli_tecnici": "robots_blocco (Fase 1): robots.txt di comune.chieti.it esclude i PDF; nessun documento comunale acquisito",
+  "note": "Tutto nr. Nessun documento comunale nel corpus. fase2_eleggibile = no_parziale; copertura_sovracomunale = si (esiste il Piano Provinciale di Chieti, in piani/_superati/, che per il §7.5 NON e' il piano comunale e non si codifica al suo posto). Il dossier fase2/dossier/Chieti.md e' un residuo del vecchio corpus (192 pagine del provinciale) e NON e' stato usato. In Fase 1 il piano comunale risulta non reperito; i PDF del sito sono esclusi dal robots.txt del comune (Disallow sui file .pdf) e non sono stati scaricati: ostacolo di accesso, non dato sul contenuto. Nessun tipo_*, nessun formato, nessun conteggio e' valorizzato."
 }

@@ -1,92 +1,100 @@
 {
- "comune": "Lecco",
- "codificatore": "Sonnet, ricodifica v0.4, lotto 1",
- "data_codifica": "2026-10-30",
- "codebook_versione": "0.4",
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": "nr",
-   "motivo": "I sei file di piani/ (11 pagine) sono i volantini 'Norme di comportamento del cittadino' (stessi URL di materiali/, ossia comunicazione al pubblico per rischio) e non il piano: l'eleggibilita' segnala piano_e_materiale + troppo_corto + corpus_molto_parziale (6/48) + solo_norme. Il testo operativo del piano (Relazione generale, 44 elaborati) non e' fra i file acquisiti. Par. 7.5: 'piani/ non contiene il piano' -> nr su tutto, non 0.",
-   "citazioni": []
+  "comune": "Lecco",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto A",
+  "data_codifica": "2026-10-31",
+  "codebook_versione": "0.6",
+  "fase2_eleggibile": "no_parziale",
+  "fonte_contenuto": "estratto",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": "nr",
+      "motivo": "I sei file di piani/ sono volantini 'Norme di comportamento' (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe), 19 mila caratteri: non sono il piano comunale. Il piano esiste (i volantini lo richiamano, 'Consulta il Piano di Protezione Civile') e non lo abbiamo: nr, non 0 (§7.5, R11).",
+      "citazioni": []
+    },
+    "ob_applicabilita_misure": {
+      "codice": "nr",
+      "motivo": "I sei file di piani/ sono volantini 'Norme di comportamento' (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe), 19 mila caratteri: non sono il piano comunale. Il piano esiste (i volantini lo richiamano, 'Consulta il Piano di Protezione Civile') e non lo abbiamo: nr, non 0 (§7.5, R11).",
+      "citazioni": []
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": "nr",
+      "motivo": "I sei file di piani/ sono volantini 'Norme di comportamento' (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe), 19 mila caratteri: non sono il piano comunale. Il piano esiste (i volantini lo richiamano, 'Consulta il Piano di Protezione Civile') e non lo abbiamo: nr, non 0 (§7.5, R11).",
+      "citazioni": []
+    },
+    "ob_continuita_terapeutica": {
+      "codice": "nr",
+      "motivo": "I sei file di piani/ sono volantini 'Norme di comportamento' (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe), 19 mila caratteri: non sono il piano comunale. Il piano esiste (i volantini lo richiamano, 'Consulta il Piano di Protezione Civile') e non lo abbiamo: nr, non 0 (§7.5, R11).",
+      "citazioni": []
+    }
   },
-  "ob_applicabilita_misure": {
-   "codice": "nr",
-   "motivo": "I sei file di piani/ (11 pagine) sono i volantini 'Norme di comportamento del cittadino' (stessi URL di materiali/, ossia comunicazione al pubblico per rischio) e non il piano: l'eleggibilita' segnala piano_e_materiale + troppo_corto + corpus_molto_parziale (6/48) + solo_norme. Il testo operativo del piano (Relazione generale, 44 elaborati) non e' fra i file acquisiti. Par. 7.5: 'piani/ non contiene il piano' -> nr su tutto, non 0.",
-   "citazioni": []
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": "nr",
+      "motivo": "I sei file di piani/ sono volantini 'Norme di comportamento' (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe), 19 mila caratteri: non sono il piano comunale. Il piano esiste (i volantini lo richiamano, 'Consulta il Piano di Protezione Civile') e non lo abbiamo: nr, non 0 (§7.5, R11).",
+      "citazioni": []
+    },
+    "req_reti_supporto": {
+      "codice": "nr",
+      "motivo": "I sei file di piani/ sono volantini 'Norme di comportamento' (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe), 19 mila caratteri: non sono il piano comunale. Il piano esiste (i volantini lo richiamano, 'Consulta il Piano di Protezione Civile') e non lo abbiamo: nr, non 0 (§7.5, R11).",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": "nr",
+      "motivo": "I sei file di piani/ sono volantini 'Norme di comportamento' (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe), 19 mila caratteri: non sono il piano comunale. Il piano esiste (i volantini lo richiamano, 'Consulta il Piano di Protezione Civile') e non lo abbiamo: nr, non 0 (§7.5, R11).",
+      "citazioni": []
+    },
+    "req_censimento_risorse": {
+      "codice": "nr",
+      "motivo": "I sei file di piani/ sono volantini 'Norme di comportamento' (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe), 19 mila caratteri: non sono il piano comunale. Il piano esiste (i volantini lo richiamano, 'Consulta il Piano di Protezione Civile') e non lo abbiamo: nr, non 0 (§7.5, R11).",
+      "citazioni": []
+    },
+    "req_informazione_sul_piano": {
+      "codice": "nr",
+      "motivo": "I sei file di piani/ sono volantini 'Norme di comportamento' (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe), 19 mila caratteri: non sono il piano comunale. Il piano esiste (i volantini lo richiamano, 'Consulta il Piano di Protezione Civile') e non lo abbiamo: nr, non 0 (§7.5, R11).",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": "nr",
+      "motivo": "I sei file di piani/ sono volantini 'Norme di comportamento' (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe), 19 mila caratteri: non sono il piano comunale. Il piano esiste (i volantini lo richiamano, 'Consulta il Piano di Protezione Civile') e non lo abbiamo: nr, non 0 (§7.5, R11).",
+      "citazioni": []
+    },
+    "req_formazione_esercitazioni": {
+      "codice": "nr",
+      "motivo": "I sei file di piani/ sono volantini 'Norme di comportamento' (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe), 19 mila caratteri: non sono il piano comunale. Il piano esiste (i volantini lo richiamano, 'Consulta il Piano di Protezione Civile') e non lo abbiamo: nr, non 0 (§7.5, R11).",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": "nr",
+      "motivo": "I sei file di piani/ sono volantini 'Norme di comportamento' (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe), 19 mila caratteri: non sono il piano comunale. Il piano esiste (i volantini lo richiamano, 'Consulta il Piano di Protezione Civile') e non lo abbiamo: nr, non 0 (§7.5, R11).",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": "nr",
+      "motivo": "I sei file di piani/ sono volantini 'Norme di comportamento' (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe), 19 mila caratteri: non sono il piano comunale. Il piano esiste (i volantini lo richiamano, 'Consulta il Piano di Protezione Civile') e non lo abbiamo: nr, non 0 (§7.5, R11).",
+      "citazioni": []
+    }
   },
-  "ob_sistemazione_alloggiativa": {
-   "codice": "nr",
-   "motivo": "I sei file di piani/ (11 pagine) sono i volantini 'Norme di comportamento del cittadino' (stessi URL di materiali/, ossia comunicazione al pubblico per rischio) e non il piano: l'eleggibilita' segnala piano_e_materiale + troppo_corto + corpus_molto_parziale (6/48) + solo_norme. Il testo operativo del piano (Relazione generale, 44 elaborati) non e' fra i file acquisiti. Par. 7.5: 'piani/ non contiene il piano' -> nr su tutto, non 0.",
-   "citazioni": []
+  "componenti_decreto_nominate": "nr",
+  "misure_generiche_su_requisiti": "nr",
+  "formati": {
+    "fmt_lis": "nr",
+    "fmt_sottotitoli": "nr",
+    "fmt_caa": "nr",
+    "fmt_easy_to_read": "nr",
+    "fmt_braille": "nr",
+    "fmt_lingua_straniera": "nr",
+    "fmt_pittogrammi": "nr",
+    "fmt_segnale_sonoro": "nr"
   },
-  "ob_continuita_terapeutica": {
-   "codice": "nr",
-   "motivo": "I sei file di piani/ (11 pagine) sono i volantini 'Norme di comportamento del cittadino' (stessi URL di materiali/, ossia comunicazione al pubblico per rischio) e non il piano: l'eleggibilita' segnala piano_e_materiale + troppo_corto + corpus_molto_parziale (6/48) + solo_norme. Il testo operativo del piano (Relazione generale, 44 elaborati) non e' fra i file acquisiti. Par. 7.5: 'piani/ non contiene il piano' -> nr su tutto, non 0.",
-   "citazioni": []
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": "nr",
-   "motivo": "I sei file di piani/ (11 pagine) sono i volantini 'Norme di comportamento del cittadino' (stessi URL di materiali/, ossia comunicazione al pubblico per rischio) e non il piano: l'eleggibilita' segnala piano_e_materiale + troppo_corto + corpus_molto_parziale (6/48) + solo_norme. Il testo operativo del piano (Relazione generale, 44 elaborati) non e' fra i file acquisiti. Par. 7.5: 'piani/ non contiene il piano' -> nr su tutto, non 0.",
-   "citazioni": []
+  "tipi_disabilita": {
+    "tipo_motoria": "nr",
+    "tipo_uditiva": "nr",
+    "tipo_visiva": "nr",
+    "tipo_intellettiva": "nr",
+    "tipo_sanitaria": "nr"
   },
-  "req_reti_supporto": {
-   "codice": "nr",
-   "motivo": "I sei file di piani/ (11 pagine) sono i volantini 'Norme di comportamento del cittadino' (stessi URL di materiali/, ossia comunicazione al pubblico per rischio) e non il piano: l'eleggibilita' segnala piano_e_materiale + troppo_corto + corpus_molto_parziale (6/48) + solo_norme. Il testo operativo del piano (Relazione generale, 44 elaborati) non e' fra i file acquisiti. Par. 7.5: 'piani/ non contiene il piano' -> nr su tutto, non 0.",
-   "citazioni": []
-  },
-  "req_dati": {
-   "codice": "nr",
-   "motivo": "I sei file di piani/ (11 pagine) sono i volantini 'Norme di comportamento del cittadino' (stessi URL di materiali/, ossia comunicazione al pubblico per rischio) e non il piano: l'eleggibilita' segnala piano_e_materiale + troppo_corto + corpus_molto_parziale (6/48) + solo_norme. Il testo operativo del piano (Relazione generale, 44 elaborati) non e' fra i file acquisiti. Par. 7.5: 'piani/ non contiene il piano' -> nr su tutto, non 0.",
-   "citazioni": []
-  },
-  "req_censimento_risorse": {
-   "codice": "nr",
-   "motivo": "I sei file di piani/ (11 pagine) sono i volantini 'Norme di comportamento del cittadino' (stessi URL di materiali/, ossia comunicazione al pubblico per rischio) e non il piano: l'eleggibilita' segnala piano_e_materiale + troppo_corto + corpus_molto_parziale (6/48) + solo_norme. Il testo operativo del piano (Relazione generale, 44 elaborati) non e' fra i file acquisiti. Par. 7.5: 'piani/ non contiene il piano' -> nr su tutto, non 0.",
-   "citazioni": []
-  },
-  "req_informazione_sul_piano": {
-   "codice": "nr",
-   "motivo": "I sei file di piani/ (11 pagine) sono i volantini 'Norme di comportamento del cittadino' (stessi URL di materiali/, ossia comunicazione al pubblico per rischio) e non il piano: l'eleggibilita' segnala piano_e_materiale + troppo_corto + corpus_molto_parziale (6/48) + solo_norme. Il testo operativo del piano (Relazione generale, 44 elaborati) non e' fra i file acquisiti. Par. 7.5: 'piani/ non contiene il piano' -> nr su tutto, non 0.",
-   "citazioni": []
-  },
-  "req_piano_comunicazione": {
-   "codice": "nr",
-   "motivo": "I sei file di piani/ (11 pagine) sono i volantini 'Norme di comportamento del cittadino' (stessi URL di materiali/, ossia comunicazione al pubblico per rischio) e non il piano: l'eleggibilita' segnala piano_e_materiale + troppo_corto + corpus_molto_parziale (6/48) + solo_norme. Il testo operativo del piano (Relazione generale, 44 elaborati) non e' fra i file acquisiti. Par. 7.5: 'piani/ non contiene il piano' -> nr su tutto, non 0.",
-   "citazioni": []
-  },
-  "req_formazione_esercitazioni": {
-   "codice": "nr",
-   "motivo": "I sei file di piani/ (11 pagine) sono i volantini 'Norme di comportamento del cittadino' (stessi URL di materiali/, ossia comunicazione al pubblico per rischio) e non il piano: l'eleggibilita' segnala piano_e_materiale + troppo_corto + corpus_molto_parziale (6/48) + solo_norme. Il testo operativo del piano (Relazione generale, 44 elaborati) non e' fra i file acquisiti. Par. 7.5: 'piani/ non contiene il piano' -> nr su tutto, non 0.",
-   "citazioni": []
-  },
-  "req_valutazione_necessita": {
-   "codice": "nr",
-   "motivo": "I sei file di piani/ (11 pagine) sono i volantini 'Norme di comportamento del cittadino' (stessi URL di materiali/, ossia comunicazione al pubblico per rischio) e non il piano: l'eleggibilita' segnala piano_e_materiale + troppo_corto + corpus_molto_parziale (6/48) + solo_norme. Il testo operativo del piano (Relazione generale, 44 elaborati) non e' fra i file acquisiti. Par. 7.5: 'piani/ non contiene il piano' -> nr su tutto, non 0.",
-   "citazioni": []
-  }
- },
- "componenti_decreto_nominate": 0,
- "formati": {
-  "fmt_lis": "nr",
-  "fmt_sottotitoli": "nr",
-  "fmt_caa": "nr",
-  "fmt_easy_to_read": "nr",
-  "fmt_braille": "nr",
-  "fmt_lingua_straniera": "nr",
-  "fmt_pittogrammi": "nr",
-  "fmt_segnale_sonoro": "nr"
- },
- "tipi_disabilita": {
-  "tipo_motoria": "nr",
-  "tipo_uditiva": "nr",
-  "tipo_visiva": "nr",
-  "tipo_intellettiva": "nr",
-  "tipo_sanitaria": "nr"
- },
- "confidenza": "alta",
- "da_riaprire": [],
- "ostacoli_tecnici": "piano_non_acquisito: solo 6 volantini 'Norme di comportamento' (11 pp.)",
- "note": "Le sei schede (idrogeologico, idraulico, incendio boschivo, sismico, industriale/stradale, valanghe) contengono consigli al cittadino. Un solo passo nomina le persone con disabilita' ('Verifica se vi sono persone che necessitano assistenza, in particolar modo bambini, anziani e persone disabili', scheda frane, p. 2): e' onere rovesciato sul cittadino (7.4), orientamento autoprotettivo/assistenziale, non una misura del comune e non il piano; non e' stato codificato. Fase 1 (raccolta 097042): piano approvato con DCC n. 42 del 26/11/2024, pubblicato solo come 'estratto' di 48 PDF (tavole e schede-scenario) dove la Relazione generale non compare: la non pubblicazione e' un reperto di trasparenza di Fase 1, ma qui e' indistinguibile da un limite del nostro corpus (R11) e non si trasforma in 0. componenti_decreto_nominate=0 per assenza di testo. Da cercare: le 42 tavole/schede-scenario fra i 48 PDF dell'estratto, se contengono testo di procedure."
+  "confidenza": "alta",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "piani/ contiene volantini e non il piano comunale (6 file su 48 enumerati)",
+  "note": "Tutto nr. Corpus = 6 volantini di comportamento di tipo nazionale/regionale, stessi URL di materiali/. Contengono formule da volantino ('Aiuta gli anziani e le persone con disabilita' che si trovano nell'edificio', 'Se nella tua famiglia ci sono persone che hanno bisogno di particolare assistenza verifica che nel Piano ... siano previste misure specifiche') che sono onere sul cittadino e NON misurano il piano: non usate per alcun codice. fase2_eleggibile = no_parziale; fase2_eleggibilita.py: piano_e_materiale + troppo_corto + corpus_molto_parziale(6/48) + solo_norme."
 }

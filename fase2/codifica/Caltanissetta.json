@@ -1,92 +1,100 @@
 {
- "comune": "Caltanissetta",
- "codificatore": "Sonnet, ricodifica v0.4, lotto 1",
- "data_codifica": "2026-10-30",
- "codebook_versione": "0.4",
- "obiettivi": {
-  "ob_accessibilita_informazioni": {
-   "codice": "nr",
-   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
-   "citazioni": []
+  "comune": "Caltanissetta",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto A",
+  "data_codifica": "2026-10-31",
+  "codebook_versione": "0.6",
+  "fase2_eleggibile": "no_parziale",
+  "fonte_contenuto": "estratto",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": "nr",
+      "motivo": "L'unico file e' la Parte D/5-2 del Piano (procedure operative associate al PEE dell'impianto rifiuti Ecorecuperi): un'appendice di rischio industriale di un singolo stabilimento, fuori perimetro. Il piano comunale di cui e' una parte non e' nel corpus: nr, non 0 (§6.2, R11).",
+      "citazioni": []
+    },
+    "ob_applicabilita_misure": {
+      "codice": "nr",
+      "motivo": "L'unico file e' la Parte D/5-2 del Piano (procedure operative associate al PEE dell'impianto rifiuti Ecorecuperi): un'appendice di rischio industriale di un singolo stabilimento, fuori perimetro. Il piano comunale di cui e' una parte non e' nel corpus: nr, non 0 (§6.2, R11).",
+      "citazioni": []
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": "nr",
+      "motivo": "L'unico file e' la Parte D/5-2 del Piano (procedure operative associate al PEE dell'impianto rifiuti Ecorecuperi): un'appendice di rischio industriale di un singolo stabilimento, fuori perimetro. Il piano comunale di cui e' una parte non e' nel corpus: nr, non 0 (§6.2, R11).",
+      "citazioni": []
+    },
+    "ob_continuita_terapeutica": {
+      "codice": "nr",
+      "motivo": "L'unico file e' la Parte D/5-2 del Piano (procedure operative associate al PEE dell'impianto rifiuti Ecorecuperi): un'appendice di rischio industriale di un singolo stabilimento, fuori perimetro. Il piano comunale di cui e' una parte non e' nel corpus: nr, non 0 (§6.2, R11).",
+      "citazioni": []
+    }
   },
-  "ob_applicabilita_misure": {
-   "codice": "nr",
-   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
-   "citazioni": []
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": "nr",
+      "motivo": "L'unico file e' la Parte D/5-2 del Piano (procedure operative associate al PEE dell'impianto rifiuti Ecorecuperi): un'appendice di rischio industriale di un singolo stabilimento, fuori perimetro. Il piano comunale di cui e' una parte non e' nel corpus: nr, non 0 (§6.2, R11).",
+      "citazioni": []
+    },
+    "req_reti_supporto": {
+      "codice": "nr",
+      "motivo": "L'unico file e' la Parte D/5-2 del Piano (procedure operative associate al PEE dell'impianto rifiuti Ecorecuperi): un'appendice di rischio industriale di un singolo stabilimento, fuori perimetro. Il piano comunale di cui e' una parte non e' nel corpus: nr, non 0 (§6.2, R11).",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": "nr",
+      "motivo": "L'unico file e' la Parte D/5-2 del Piano (procedure operative associate al PEE dell'impianto rifiuti Ecorecuperi): un'appendice di rischio industriale di un singolo stabilimento, fuori perimetro. Il piano comunale di cui e' una parte non e' nel corpus: nr, non 0 (§6.2, R11).",
+      "citazioni": []
+    },
+    "req_censimento_risorse": {
+      "codice": "nr",
+      "motivo": "L'unico file e' la Parte D/5-2 del Piano (procedure operative associate al PEE dell'impianto rifiuti Ecorecuperi): un'appendice di rischio industriale di un singolo stabilimento, fuori perimetro. Il piano comunale di cui e' una parte non e' nel corpus: nr, non 0 (§6.2, R11).",
+      "citazioni": []
+    },
+    "req_informazione_sul_piano": {
+      "codice": "nr",
+      "motivo": "L'unico file e' la Parte D/5-2 del Piano (procedure operative associate al PEE dell'impianto rifiuti Ecorecuperi): un'appendice di rischio industriale di un singolo stabilimento, fuori perimetro. Il piano comunale di cui e' una parte non e' nel corpus: nr, non 0 (§6.2, R11).",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": "nr",
+      "motivo": "L'unico file e' la Parte D/5-2 del Piano (procedure operative associate al PEE dell'impianto rifiuti Ecorecuperi): un'appendice di rischio industriale di un singolo stabilimento, fuori perimetro. Il piano comunale di cui e' una parte non e' nel corpus: nr, non 0 (§6.2, R11).",
+      "citazioni": []
+    },
+    "req_formazione_esercitazioni": {
+      "codice": "nr",
+      "motivo": "L'unico file e' la Parte D/5-2 del Piano (procedure operative associate al PEE dell'impianto rifiuti Ecorecuperi): un'appendice di rischio industriale di un singolo stabilimento, fuori perimetro. Il piano comunale di cui e' una parte non e' nel corpus: nr, non 0 (§6.2, R11).",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": "nr",
+      "motivo": "L'unico file e' la Parte D/5-2 del Piano (procedure operative associate al PEE dell'impianto rifiuti Ecorecuperi): un'appendice di rischio industriale di un singolo stabilimento, fuori perimetro. Il piano comunale di cui e' una parte non e' nel corpus: nr, non 0 (§6.2, R11).",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": "nr",
+      "motivo": "L'unico file e' la Parte D/5-2 del Piano (procedure operative associate al PEE dell'impianto rifiuti Ecorecuperi): un'appendice di rischio industriale di un singolo stabilimento, fuori perimetro. Il piano comunale di cui e' una parte non e' nel corpus: nr, non 0 (§6.2, R11).",
+      "citazioni": []
+    }
   },
-  "ob_sistemazione_alloggiativa": {
-   "codice": "nr",
-   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
-   "citazioni": []
+  "componenti_decreto_nominate": "nr",
+  "misure_generiche_su_requisiti": "nr",
+  "formati": {
+    "fmt_lis": "nr",
+    "fmt_sottotitoli": "nr",
+    "fmt_caa": "nr",
+    "fmt_easy_to_read": "nr",
+    "fmt_braille": "nr",
+    "fmt_lingua_straniera": "nr",
+    "fmt_pittogrammi": "nr",
+    "fmt_segnale_sonoro": "nr"
   },
-  "ob_continuita_terapeutica": {
-   "codice": "nr",
-   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
-   "citazioni": []
-  }
- },
- "requisiti": {
-  "req_coordinamento": {
-   "codice": "nr",
-   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
-   "citazioni": []
+  "tipi_disabilita": {
+    "tipo_motoria": "nr",
+    "tipo_uditiva": "nr",
+    "tipo_visiva": "nr",
+    "tipo_intellettiva": "nr",
+    "tipo_sanitaria": "nr"
   },
-  "req_reti_supporto": {
-   "codice": "nr",
-   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
-   "citazioni": []
-  },
-  "req_dati": {
-   "codice": "nr",
-   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
-   "citazioni": []
-  },
-  "req_censimento_risorse": {
-   "codice": "nr",
-   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
-   "citazioni": []
-  },
-  "req_informazione_sul_piano": {
-   "codice": "nr",
-   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
-   "citazioni": []
-  },
-  "req_piano_comunicazione": {
-   "codice": "nr",
-   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
-   "citazioni": []
-  },
-  "req_formazione_esercitazioni": {
-   "codice": "nr",
-   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
-   "citazioni": []
-  },
-  "req_valutazione_necessita": {
-   "codice": "nr",
-   "motivo": "Il solo file acquisito e' 'D 5-2 Ecorecuperi - Procedure operative PEE rifiuti' (24 pp.): procedure comunali per il PEE di un impianto di rifiuti, esclusione di perimetro (Seveso/PEE, par. 3 e Fase 1 par. 2.2), non il piano comunale. Il piano vigente (CC 63/18-10-2022, 'A Zero Piano Generale PC 2026') non e' stato scaricato: nr, non 0 (R11).",
-   "citazioni": []
-  }
- },
- "componenti_decreto_nominate": 0,
- "formati": {
-  "fmt_lis": "nr",
-  "fmt_sottotitoli": "nr",
-  "fmt_caa": "nr",
-  "fmt_easy_to_read": "nr",
-  "fmt_braille": "nr",
-  "fmt_lingua_straniera": "nr",
-  "fmt_pittogrammi": "nr",
-  "fmt_segnale_sonoro": "nr"
- },
- "tipi_disabilita": {
-  "tipo_motoria": "nr",
-  "tipo_uditiva": "nr",
-  "tipo_visiva": "nr",
-  "tipo_intellettiva": "nr",
-  "tipo_sanitaria": "nr"
- },
- "confidenza": "alta",
- "da_riaprire": [],
- "ostacoli_tecnici": "piano_non_acquisito: solo appendice PEE rifiuti (24 pp.)",
- "note": "Il file letto e' un'appendice di procedure per un impianto (Eco Recuperi) con moduli di ordinanza e un modulo di autocertificazione evacuati in bianco (p. 23: 'di cui ... non autosufficienti (bambini, anziani, allettati, diversamente abili etc.)': modulo vuoto, lessico datato 'diversamente abili', non e' misura). Fragilita' nominata in 3 passi PEE (pp. 15,16,19) come eccezione di evacuazione: riferimento puntuale a un solo scenario, non valutato perche' il documento non e' il piano. Il piano generale e' in fase 1 'attestato_non_pubblicato' (raccolta 085004). componenti_decreto_nominate=0 per assenza di testo, non come dato. Gli zeri di questo dossier sarebbero nostri, non del comune."
+  "confidenza": "alta",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "corpus: sola appendice PEE Ecorecuperi (Parte D/5-2); le altre parti del piano non acquisite",
+  "note": "Tutto nr. 24 pagine; frontespizio 'Piano comunale di protezione civile - Aggiornamento anno 2026, Parte D/5-2'; atti di adozione/approvazione con numero e data in bianco. L'unica menzione di persone e' un modulo di censimento in bianco (appendice, 'non autosufficienti (bambini, anziani, allettati...)') per un'evacuazione per incidente industriale: modulo vuoto (§6.3), peraltro fuori dal perimetro dei requisiti generali, e comunque non basta a fondare uno 0 o un 1 sugli altri requisiti. fase2_eleggibile = no_parziale (troppo_corto)."
 }

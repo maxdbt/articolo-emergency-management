@@ -1,0 +1,217 @@
+{
+  "comune": "Viterbo",
+  "codificatore": "Sonnet, ricodifica v0.6, lotto A",
+  "data_codifica": "2026-10-31",
+  "codebook_versione": "0.6",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Il gruppo e' nominato in relazione alle informazioni alla popolazione ('portatori di handicap, anziani, minori'), ma Test D e Test B non passati: 'devono essere adeguate' e' deontico, il soggetto e' 'ciascun Comune', e non e' nominato alcun formato o canale accessibile. La Parte V ripete per i minori 'nel PEC devono essere previste le azioni di diffusione delle informazioni' (deontico). Per i contenuti del piano nessuna dichiarazione di accessibilita'. Il piu' basso dei due oggetti e' 1: il gruppo e' nominato su entrambi.",
+      "citazioni": [
+        {
+          "pagina": 32,
+          "file": "Sez4",
+          "testo": "la modalità da seguire nelle comunicazioni, che devono essere adeguate alle caratteristiche specifiche dei destinatari (portatori di handicap, anziani, minori, ecc.)"
+        },
+        {
+          "pagina": 6,
+          "file": "Sez5",
+          "testo": "Nel PEC devono essere previste le azioni di diffusione delle informazioni relative alle misure minime per la protezione dei minori in emergenza per le famiglie"
+        }
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Passa i quattro test. A: la tabella della funzione 'Sanita', Assistenza Sociale e Veterinaria' nomina 'persone non autosufficienti' e 'pazienti gravi'. B: il Responsabile della funzione e' nominato (Dott. Menghini). C: catena di passi collegati, 'Individua, tramite indicazioni delle A.S.L., le abitazioni a rischio in cui sono presenti persone non autosufficienti' -> 'Attiva i volontari necessari per il trasporto di persone non autosufficienti' -> 'Verifica la disponibilita' delle strutture deputate ad accogliere i pazienti in trasferimento'. D: indicativo presente. Non e' 3: nessun termine, indicatore, risorsa dedicata. Il testo e' un modello regionale (Lazio) con i nomi del Comune inseriti.",
+      "citazioni": [
+        {
+          "pagina": 20,
+          "file": "Sez3",
+          "testo": "Individua, tramite indicazioni delle A.S.L., le abitazioni a rischio in cui sono presenti persone non autosufficienti"
+        },
+        {
+          "pagina": 20,
+          "file": "Sez3",
+          "testo": "Attiva i volontari necessari per il trasporto di persone non autosufficienti"
+        },
+        {
+          "pagina": 59,
+          "file": "Sez3",
+          "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti"
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 2,
+      "motivo": "Passa i quattro test per il piano neve: A la funzione Sanita' 'tiene sotto controllo le situazioni particolarmente disagiate ... diversamente abili, anziani, persone residenti in strutture di emergenza o abitazioni isolate e persone senza fissa dimora'; B la funzione, il cui Responsabile e' nominato; C due passi collegati (controllo -> 'in caso di necessita' al loro trasferimento in idonee strutture di accoglienza'); D indicativo presente. E' una misura sottile ('idonee strutture' non e' specificato) e vale solo per il rischio neve: negli altri modelli la sistemazione del gruppo e' limitata a 'verifica la disponibilita' delle strutture deputate ad accogliere i pazienti in trasferimento'. Parte V: 'Spazi a Misura di Bambino' nelle aree di accoglienza sono deontici ('il Comune deve prevedere'). Da riaprire per il dubbio fra 1 e 2.",
+      "citazioni": [
+        {
+          "pagina": 70,
+          "file": "Sez3",
+          "testo": "Provvede a tenere sotto controllo le situazioni particolarmente disagiate che in caso di neve possono aggravarsi quali diversamente abili, anziani, persone residenti in strutture di emergenza o abitazioni isolate e persone senza fissa dimora"
+        },
+        {
+          "pagina": 70,
+          "file": "Sez3",
+          "testo": "Provvede in caso di necessità al loro trasferimento in idonee strutture di accoglienza"
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Il gruppo e' nominato in relazione alla continuita' dei servizi di cura ma Test D non passato: nella Parte V il Coordinatore per i minori 'deve agire per' mantenere la comunicazione con gli operatori psicosociali 'per garantire la continuita' dei servizi psico-sociali' (deontico; soggetto con ruolo e nome, ma una sola riga); nella tabella sanitaria si 'individuano le strutture sanitarie a rischio in cui sono presenti pazienti gravi', senza protocolli terapeutici (farmaci, elettromedicali, dialisi).",
+      "citazioni": [
+        {
+          "pagina": 5,
+          "file": "Sez5",
+          "testo": "Mantenere la comunicazione con gli operatori psicosociali dei servizi territoriali ai diversi livelli (locale, regionale e nazionale) per garantire la continuità dei servizi psico-sociali"
+        },
+        {
+          "pagina": 20,
+          "file": "Sez3",
+          "testo": "Individua le strutture sanitarie a rischio in cui sono presenti pazienti gravi"
+        }
+      ]
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Dubbio fra 1 e 2 (§6.6d), risolto per R9. La funzione 'Sanita', Assistenza Sociale e Veterinaria' ha il Responsabile nominato e una procedura (vedi ob_applicabilita_misure), ma la composizione dichiarata e' una colonna 'Associazioni' (CRI, Confraternite di Misericordia, gruppo comunale, unita' cinofile) e l'ASL come fonte di indicazioni: non e' detto che 'siedono' nella funzione ne' chi la convoca e in quale fase. Mancano i servizi sociali comunali, le associazioni di rappresentanza delle persone con disabilita' e i MMG/PLS. Il Coordinatore per i minori (Funzione 9) e' una figura di appoggio con compiti deontici ('deve agire per'). componenti_decreto_nominate = 2 (servizio sanitario territoriale: ASL; volontariato).",
+      "citazioni": [
+        {
+          "pagina": 20,
+          "file": "Sez3",
+          "testo": "Responsabile della funzione Sanità, Assistenza Sociale e Veterinaria Dott. ALESSANDRO MENGHINI"
+        },
+        {
+          "pagina": 5,
+          "file": "Sez5",
+          "testo": "Il Coordinatore sarà di appoggio alla Funzione Supporto “Assistenza alla popolazione”"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 1,
+      "motivo": "Il gruppo e' nominato in relazione a una squadra che fa cio' che il §2.1.3 attribuisce alla rete (andare presso le abitazioni delle persone non autosufficienti) ma Test C non passato rispetto al requisito: una riga di tabella, nessuna rete costituita in ambito di prossimita', nessuna procedura di verifica delle condizioni. Il termine 'rete di supporto' non compare.",
+      "citazioni": [
+        {
+          "pagina": 59,
+          "file": "Sez3",
+          "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti"
+        }
+      ]
+    },
+    "req_dati": {
+      "codice": 2,
+      "motivo": "Dubbio fra 1 e 2, risolto per 2 con riserva. Meccanismo aggregato + personale in emergenza: dato aggregato di pianificazione (popolazione anziana >65 anni, 15.847, al 1/1/2022, p.12 della Parte I) e, in emergenza, individuazione delle abitazioni con persone non autosufficienti 'tramite indicazioni delle A.S.L.' da parte della funzione Sanita' (Responsabile nominato), con volontari attivati per il trasporto: due passi collegati, indicativo presente (Test A-D passati). Nessun elenco nominativo in pianificazione. Non c'e' auto segnalazione ne' un conteggio per tipo di necessita': per questo non e' 3. In da_riaprire perche' il passo non dice in quale fase si attivi e il solo conteggio e' quello degli anziani.",
+      "citazioni": [
+        {
+          "pagina": 12,
+          "file": "Sez1",
+          "testo": "Popolazione anziana (>65 anni) 15.847 01/01/2022"
+        },
+        {
+          "pagina": 20,
+          "file": "Sez3",
+          "testo": "Individua, tramite indicazioni delle A.S.L., le abitazioni a rischio in cui sono presenti persone non autosufficienti"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Squalificante dell'inventario che non e' la ricognizione del §2.3: la Parte V prevede un 'Censimento e Mappatura' dei servizi per l'infanzia (biblioteche, case famiglia, CAG, centri sportivi, ludoteche, oratori, scuole, strutture per minori stranieri non accompagnati), ma e' deontico ('dovra'' predisporre') e non e' nessuna delle tre categorie del §2.3. Le schede 'Aree o strutture dedicate ai minori (DM)' hanno nominativo, qualifica e numero di alunni in bianco (modulo vuoto). Nessuna ricognizione di strutture sociosanitarie ad alta intensita' di sostegno, alloggi senza barriere o mezzi accessibili.",
+      "citazioni": [
+        {
+          "pagina": 4,
+          "file": "Sez5",
+          "testo": "il Comune dovrà predisporre un Censimento e la relativa Mappatura, anche informatica, della rete di servizi dedicati ai minori"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Il gruppo e' nominato come destinatario della diffusione ('misure minime per la protezione dei minori in emergenza per le famiglie') ma Test B e D non passati: soggetto 'il PEC', registro 'devono essere previste'; 'il Comune programmera' una serie di incontri' e' futuro senza termine. Nessun riferimento all'accessibilita' della pubblicazione.",
+      "citazioni": [
+        {
+          "pagina": 6,
+          "file": "Sez5",
+          "testo": "Nel PEC devono essere previste le azioni di diffusione delle informazioni relative alle misure minime per la protezione dei minori in emergenza per le famiglie"
+        }
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "Il gruppo e' nominato nella pianificazione della comunicazione ('modalita' ... adeguate alle caratteristiche specifiche dei destinatari (portatori di handicap, anziani, minori)') ma e' una raccomandazione ('devono essere'), senza canali per gruppo ne' soggetto: Test B e D non passati. Non c'e' un documento di comunicazione dedicato ai gruppi; il capitolo 2.2 e' generico per il resto.",
+      "citazioni": [
+        {
+          "pagina": 32,
+          "file": "Sez4",
+          "testo": "la modalità da seguire nelle comunicazioni, che devono essere adeguate alle caratteristiche specifiche dei destinatari (portatori di handicap, anziani, minori, ecc.)"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 1,
+      "motivo": "Il gruppo (minori) e' destinatario di formazione e prove di evacuazione, ma Test B e D non passati: la tabella assegna 'Prove di evacuazione e corsi di formazione' a 'Educatori e scuole di ogni ordine e grado' e a 'Comune e Protezione Civile' (nomi collettivi) e il testo e' 'il Comune programmera'' (futuro senza termine). La formazione dei volontari della Parte IV (AIB, radio, guida) non tratta di disabilita' ne' di inclusione. Nessuna esercitazione con persone con disabilita'.",
+      "citazioni": [
+        {
+          "pagina": 6,
+          "file": "Sez5",
+          "testo": "In fase preventiva, il Comune programmerà una serie di incontri tra esperti del Sistema e insegnanti, genitori e alunni"
+        },
+        {
+          "pagina": 4,
+          "file": "Sez5",
+          "testo": "Prove di evacuazione e corsi di formazione"
+        }
+      ]
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "La funzione Sanita' 'assicura l'assistenza sanitaria e psicologica agli evacuati' e 'coordina l'assistenza sanitaria presso le aree di attesa e di accoglienza' (p.59): presidio generico che non nomina il gruppo (Test A). Nessuna occorrenza di SVEI o di presidi sociosanitari per la valutazione delle priorita'. Misura generica: 0.",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": 1,
+      "motivo": "DUBBIO sul gruppo (§5.3-ter): la Parte V rivolge informazioni ai 'genitori' e 'alle famiglie' dei minori (raccomandazioni 'Come essere vicini ai propri figli in emergenza'), cioe' a chi assiste il minore. Se i genitori di minori contano come caregiver familiari il codice e' 1 (gruppo nominato come destinatario); se il §5.3-ter si limita a chi assiste persone con disabilita' vale 0. Test B e D non passati ('devono essere previste', 'il Comune programmera'). Nessuna previsione per i caregiver di persone con disabilita'. Non c'e' onere rovesciato.",
+      "citazioni": [
+        {
+          "pagina": 6,
+          "file": "Sez5",
+          "testo": "Nel PEC devono essere previste le azioni di diffusione delle informazioni relative alle misure minime per la protezione dei minori in emergenza per le famiglie"
+        }
+      ]
+    }
+  },
+  "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 1,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": 0,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 0
+  },
+  "confidenza": "media",
+  "da_riaprire": [
+    "ob_sistemazione_alloggiativa",
+    "req_coordinamento",
+    "req_dati",
+    "req_caregiver"
+  ],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Cinque file: Parti I (dati di base), II (organizzazione e risorse), III (scenari e modelli di intervento), IV (formazione e organizzazione), V (Indicazioni operative per la protezione dei minori, un'integrazione regionale Lazio al PEC); anno 2023. Testo da template regionale con i nomi del Comune inseriti: la Parte V e' per intero un adempimento alle indicazioni regionali. Le Parti I, II e IV hanno testo estratto con spazi mancanti ('Popolazioneanziana(>65anni)'): le citazioni sono corrette in spaziatura. Il gruppo 'minori' e 'anziani' conta per il §6.1-bis: la Parte V (34 pagine) sui minori e' la ragione per cui parecchi requisiti sono 1 e non 0 (informazione, comunicazione, formazione, censimento, caregiver). Se i minori non contassero, quei cinque codici scenderebbero a 0. Lessico datato: 'portatori di handicap' (Parte IV p.32), 'diversamente abili' (Parte III p.66, 70). 'Vulnerabilita'' nelle Parti I-III e' strutturale o riferita a luoghi ('luoghi ad elevata concentrazione di persone vulnerabili: ospedali, scuole': contesto di luoghi, non contata). tipo_*: tutti 0; 'non autosufficienti', 'pazienti gravi', 'diversamente abili' sono etichette larghe (§6.1-bis). Nessun formato accessibile prescritto. misure_generiche_su_requisiti = 1, contando solo i requisiti a 0: req_valutazione_necessita (assistenza sanitaria e psicologica agli evacuati). Altre misure generiche del piano (cap. 2.2 sull'informazione, formazione dei volontari) stanno su requisiti codificati 1 e non sono contate. Mancano le tavole (Tavola 8, mappatura servizi infanzia) e gli allegati cartografici: non portano requisiti. Nessun documento mancante nominato come portatore di un requisito: 0 e non nr."
+}
