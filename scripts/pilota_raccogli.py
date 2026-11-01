@@ -767,7 +767,8 @@ def main():
     brave = os.environ.get('BRAVE_API_KEY', '').strip()
     youtube = os.environ.get('YOUTUBE_API_KEY', '').strip()
     os.makedirs(USCITA, exist_ok=True)
-    for comune in sys.argv[1:]:
+    # strip: una lista con fine riga CRLF portava il ritorno a capo nel nome (01/11/2026)
+    for comune in [c.strip() for c in sys.argv[1:] if c.strip()]:
         slug = re.sub(r'[^A-Za-z0-9_-]', '_', comune)
         if os.path.exists(os.path.join(USCITA, slug + '.md')):
             print('==', comune, 'dossier gia\' presente, saltato (cancellarlo per rifarlo)')

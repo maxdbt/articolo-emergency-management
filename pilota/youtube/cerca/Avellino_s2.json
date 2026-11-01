@@ -1,0 +1,134 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "-Kr4gHNsrYMPLlA5wy6etCmorsc",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 3,
+  "resultsPerPage": 3
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "waCWO7luA_1vVoC_ImE6DdmA7kQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "z16w2yYm-8Y"
+   },
+   "snippet": {
+    "publishedAt": "2018-10-13T12:54:52Z",
+    "channelId": "UCdOg4quMoJDjQIkopcXkqCQ",
+    "title": "Io non rischio 2018 - La piazza di Pescara in LIS",
+    "description": "Uno sguardo ad una delle nostre piazze dell'edizione del 2018 di Io non rischio e ai nostri volontari, cuore della Campagna ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/z16w2yYm-8Y/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/z16w2yYm-8Y/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/z16w2yYm-8Y/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "Io non rischio",
+    "liveBroadcastContent": "none",
+    "publishTime": "2018-10-13T12:54:52Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "sXnatufN7Xp9_DYvKqdS4O72hHU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "QOR8SBMXVrc"
+   },
+   "snippet": {
+    "publishedAt": "2015-10-19T07:19:01Z",
+    "channelId": "UC-9sSSXD1J9QHFws3RUf5qg",
+    "title": "Io non rischio 2015, le piazze Anpas",
+    "description": "Dalla Valle d'Aosta a Enna, da Bolzano a Pula: le piazze Anpas di tutta Italia #iononrischio Musica: Si va.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Anpasnazionale",
+    "liveBroadcastContent": "none",
+    "publishTime": "2015-10-19T07:19:01Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ZC1YBCvf8wB7ALDUihjERBcXnQ8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "RDtU3yWU6lg"
+   },
+   "snippet": {
+    "publishedAt": "2020-04-24T14:57:48Z",
+    "channelId": "UCbytSon_OZ0glCqvAEwWybA",
+    "title": "Emergenza Coronavirus, spazio informativo per i sordi - 24 Aprile 2020",
+    "description": "Emergenza Coronavirus, spazio informativo per i sordi - 24 Aprile 2020.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/RDtU3yWU6lg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/RDtU3yWU6lg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/RDtU3yWU6lg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/RDtU3yWU6lg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/RDtU3yWU6lg/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Regione Basilicata",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-04-24T14:57:48Z"
+   }
+  }
+ ],
+ "query": "Avellino protezione civile LIS lingua dei segni"
+}
