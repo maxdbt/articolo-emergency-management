@@ -1,6 +1,6 @@
 # Dossier — Bari
 
-Raccolto il 2026-10-31T10:27:46 con `pilota_raccogli.py` (protocollo v0.2). Host: `www.comune.bari.it`. Tempo: 93 s.
+Raccolto il 2026-11-01T22:30:19 con `pilota_raccogli.py` (protocollo v0.3). Host: `www.comune.bari.it`. Tempo: 125 s.
 
 ## Canali
 
@@ -20,8 +20,19 @@ Raccolto il 2026-10-31T10:27:46 con `pilota_raccogli.py` (protocollo v0.2). Host
  },
  "C2": {
   "id_da_pagine": 0,
-  "video": 50,
-  "errori": []
+  "video": 51,
+  "errori": [],
+  "canali_ufficiali": [
+   {
+    "rif": "custom:comunedibari",
+    "origine": "sito",
+    "id": "UCPjY0lqk-symYN8FngNbaKg",
+    "titolo": "Comune Di Bari",
+    "video_caricati_letti": 40,
+    "errore": "",
+    "fuori_tema_scartati": 39
+   }
+  ]
  }
 }
 ```
@@ -30,19 +41,28 @@ Raccolto il 2026-10-31T10:27:46 con `pilota_raccogli.py` (protocollo v0.2). Host
 
 HTTP 404 × 11
 
-- `https://www.comune.bari.it/web/sicurezza/piano-protezione-civile` — HTTP 404
-- `https://www.comune.bari.it/web/sicurezza/servizio-di-protezione-civile` — HTTP 404
-- `https://www.comune.bari.it/organizzazione-uffici-e-recapiti?isUfficio=false&uoId=746` — HTTP 404
-- `https://www.comune.bari.it/web/sicurezza/prevenzione` — HTTP 404
-- `https://www.comune.bari.it/web/sicurezza` — HTTP 404
-- `https://www.comune.bari.it/-/stamattina-la-firma-dell-accordo-tra-protezione-civile-comunale-e-asl-bari-per-la-gestione-dell-emergenza-a-favore-delle-fasce-piu-fragili-della-popol` — HTTP 404
-- `https://www.comune.bari.it/-/emergenza-freddo-al-via-da-oggi-il-piano-operativo-coordinato-di-azioni-welfare-per-il-contrasto-delle-solitudini-e-a-tutela-degli-anziani-e-delle-per` — HTTP 404
-- `https://www.comune.bari.it/-/emergenza-freddo-al-via-il-piano-operativo-coordinato-di-azioni-welfare-a-tutela-degli-anziani-e-delle-persone-piu-vulnerabili-e-per-il-contrasto-alle` — HTTP 404
-- `https://www.comune.bari.it/bariallerta` — HTTP 404
-- `https://www.comune.bari.it/web/sicurezza/allerta-meteo` — HTTP 404
-- `https://www.comune.bari.it/web/sicurezza/aggiornamento-piano-comunale-di-protezione-civile` — HTTP 404
+- `https://www.comune.bari.it/web/sicurezza/piano-protezione-civile` — HTTP 404 — link: «Piano Protezione Civile - Comune di Bari»
+- `https://www.comune.bari.it/web/sicurezza/servizio-di-protezione-civile` — HTTP 404 — link: «Servizio di Protezione Civile - Comune di Bari»
+- `https://www.comune.bari.it/organizzazione-uffici-e-recapiti?isUfficio=false&uoId=746` — HTTP 404 — link: «Settore Protezione Civile e Sicurezza Urbana»
+- `https://www.comune.bari.it/web/sicurezza/prevenzione` — HTTP 404 — link: «Prevenzione - Comune di Bari»
+- `https://www.comune.bari.it/web/sicurezza` — HTTP 404 — link: «Home - Comune di Bari»
+- `https://www.comune.bari.it/-/stamattina-la-firma-dell-accordo-tra-protezione-civile-comunale-e-asl-bari-per-la-gestione-dell-emergenza-a-favore-delle-fasce-piu-fragili-della-popol` — HTTP 404 — link: «Stamattina la firma dell'accordo tra Protezione civile comunale e Asl Bari per la gestione»
+- `https://www.comune.bari.it/-/emergenza-freddo-al-via-da-oggi-il-piano-operativo-coordinato-di-azioni-welfare-per-il-contrasto-delle-solitudini-e-a-tutela-degli-anziani-e-delle-per` — HTTP 404 — link: «Emergenza freddo: al via da oggi il Piano operativo coordinato di azioni welfare per il co»
+- `https://www.comune.bari.it/-/emergenza-freddo-al-via-il-piano-operativo-coordinato-di-azioni-welfare-a-tutela-degli-anziani-e-delle-persone-piu-vulnerabili-e-per-il-contrasto-alle` — HTTP 404 — link: «Emergenza freddo: al via il Piano operativo coordinato di azioni Welfare a tutela degli an»
+- `https://www.comune.bari.it/bariallerta` — HTTP 404 — link: «Comune di Bari - Bariallerta»
+- `https://www.comune.bari.it/web/sicurezza/allerta-meteo` — HTTP 404 — link: «Comune di Bari - Allerta meteo»
+- `https://www.comune.bari.it/web/sicurezza/aggiornamento-piano-comunale-di-protezione-civile` — HTTP 404 — link: «modulo on line»
 
-## C1 — pagine e documenti aperti (14 con segnali o documenti, 26 senza)
+## Canali YouTube del comune (1)
+
+- Comune Di Bari (`UCPjY0lqk-symYN8FngNbaKg`, da sito): 40 video caricati letti, 39 fuori tema scartati
+
+## Siti collegati dalle pagine pertinenti (non aperti)
+
+- `https://telegram.me/bariallerta` «» — da `https://www.comune.bari.it/-/la-protezione-civile-spiega-ai-bambini-il-nuovo-piano-comunale-tour-nelle-scuole-con-opuscolo-e-colonna-mobile`
+- `https://api.whatsapp.com/send?text=Comune di Bari - La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile - https://www.comune.bari.it/-/la-protezione-civile-spiega-ai-bambini-il-nuovo-piano-comunale-tour-nelle-scuole-con-opuscolo-e-colonna-mobile` «Whatsapp» — da `https://www.comune.bari.it/-/la-protezione-civile-spiega-ai-bambini-il-nuovo-piano-comunale-tour-nelle-scuole-con-opuscolo-e-colonna-mobile`
+
+## C1 — pagine e documenti aperti (18 con segnali o documenti, 22 senza)
 
 ### SCUOLA ALTA FORMAZIONE – AIOS PROTEZIONE CIVILE
 
@@ -53,20 +73,21 @@ HTTP 404 × 11
 ### La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile - Comune di Bari
 
 `https://www.comune.bari.it/-/la-protezione-civile-spiega-ai-bambini-il-nuovo-piano-comunale-tour-nelle-scuole-con-opuscolo-e-colonna-mobile` · html · da: seme · prof. 0 · 6678 car.
+- materiali citati: «La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analit» ‖ «menti Ti trovi in: Home / Novità / Comunicati / La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile Indietro» ‖ «nelle scuole con opuscolo e Colonna mobile Indietro La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile Proseguono»
 - accessibilità/disabilità: «ale: tour nelle scuole con opuscolo e Colonna mobile Proseguono gli incontri promossi nelle scuole dalla Protezione civile di Bari per spiegare ai bambini, con linguaggio semplice e comprensibile, tutte le novità del Piano comunale di Protezione civile, approvato all’unanimità ad aprile scorso dal Consiglio comunale, rinnovato nei conten» ‖ «zione A cura di Ulteriori informazioni Descrizione Proseguono gli incontri promossi nelle scuole dalla Protezione civile di Bari per spiegare ai bambini, con linguaggio semplice e comprensibile, tutte le novità del Piano comunale di Protezione civile, approvato all’unanimità ad aprile scorso dal Consiglio comunale, rinnovato nei conten»
 - allerta: «unale, rinnovato nei contenuti e nelle modalità di consultazione. Data: 30 gen 2025 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Imprese Tutela ambientale Polizia locale Protezione civile Risposta alle eme» ‖ «0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz»
-
-### Risposta alle emergenze - Comune di Bari
-
-`https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/risposta-alle-emergenze` · html · da: https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze · prof. 2 · 6508 car.
-- accessibilità/disabilità: «alte temperature, il Comune di Bari ricorda che è attivo 24 ore su 24 il Pronto Intervento Sociale per rispondere alle situazioni di emergenza sociale e grave fragilità. Il servizio, inserito anche nell’ambito del Piano Caldo cittadino, assicura supporto tempestivo ad anziani soli, persone senza dimora e cittadini in condiz»
-- allerta: «0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz»
 
 ### Emergenza caldo: attivo H24 il Pronto Intervento Sociale - Comune di Bari
 
 `https://www.comune.bari.it/-/emergenza-caldo-attivo-h24-il-pronto-intervento-sociale` · html · da: https://www.comune.bari.it/ricerca?categoryIds=52524 · prof. 2 · 4377 car.
 - accessibilità/disabilità: «alte temperature, il Comune di Bari ricorda che è attivo 24 ore su 24 il Pronto Intervento Sociale per rispondere alle situazioni di emergenza sociale e grave fragilità. Il servizio, inserito anche nell’ambito del Piano Caldo cittadino, assicura supporto tempestivo ad anziani soli, persone senza dimora e cittadini in condiz»
 - allerta: «in condizioni di marginalità, isolamento o grave disagio sociale. Data: 27 giu 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Risposta alle emergenze Sicurezza ed emergenze Servizi sociali e welfare Anzi» ‖ «0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz»
+
+### Risposta alle emergenze - Comune di Bari
+
+`https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/risposta-alle-emergenze` · html · da: https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze · prof. 2 · 6508 car.
+- accessibilità/disabilità: «alte temperature, il Comune di Bari ricorda che è attivo 24 ore su 24 il Pronto Intervento Sociale per rispondere alle situazioni di emergenza sociale e grave fragilità. Il servizio, inserito anche nell’ambito del Piano Caldo cittadino, assicura supporto tempestivo ad anziani soli, persone senza dimora e cittadini in condiz»
+- allerta: «0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz»
 
 ### Avviso emergenza abitativa - Comune di Bari
 
@@ -82,8 +103,8 @@ HTTP 404 × 11
 
 ### Inclusività e Accessibilità: Progetto Tactile Go a Rutigliano | Biblioteche e Comunità III Edizione - Volontariamente in biblioteca
 
-`https://www.esperienzeconilsud.it/volontariamenteinbiblioteca/2025/01/20/inclusivita-accessibilita-progetto-tactile-go-a-rutigliano/` · html · da: C7 esterno q8 · prof. 0 · 3988 car.
-- accessibilità/disabilità: «azione CON IL SUD Centro per il Libro e la Lettura Comune di Rutigliano Biblioteca BiBaRà Centro di Consulenza Tiflodidattica di Rutigliano Unione Italiana dei Ciechi e degli Ipovedenti – Bari Attività principali: Mattinate per le scuole primarie: Circa 80 bambini hanno partecipato a laboratori che hanno esplorato la lettu» ‖ «ra tattile, il braille, le letture al buio e la creazione di albi tattili. Laboratori pomeridiani: Apertura alla cittadinanza con la partecipazione di bambini non vedenti della provincia di Bari. I laboratori hanno raggiunto il loro obiettivo inclusivo: i bambini vedenti hanno imparato il braille e scambiato messaggi con bambin» ‖ «mi dell’editoria tattile e dell’accessibilità. Grazie alla vasta collezione di 60 libri tattili, i partecipanti hanno esplorato tecniche di lettura e scrittura braille e il disegno in rilievo. Momento conclusivo: Sabato pomeriggio, le biblioteche e le associazioni della provincia si sono riunite per ricevere una copia del li» ‖ «coloro che hanno reso possibile questo evento, che ci ricorda l’importanza di una cultura accessibile e inclusiva per tutti! Regioni Puglia Argomenti Cultura Disabilità Sviluppo locale Ti potrebbe interessare Presentazione del libro su Peppino Impastato “𝐈𝐥 𝐫𝐚𝐠𝐚𝐳𝐳𝐨 𝐜𝐨𝐥 𝐩𝐚𝐥𝐥𝐨𝐧𝐜𝐢𝐧𝐨” di associazioneprotezionecivilerutiglianodv»
+`https://www.esperienzeconilsud.it/volontariamenteinbiblioteca/2025/01/20/inclusivita-accessibilita-progetto-tactile-go-a-rutigliano/` · html · da: C7 esterno q8 · prof. 0 · 3956 car.
+- accessibilità/disabilità: «azione CON IL SUD Centro per il Libro e la Lettura Comune di Rutigliano Biblioteca BiBaRà Centro di Consulenza Tiflodidattica di Rutigliano Unione Italiana dei Ciechi e degli Ipovedenti – Bari Attività principali: Mattinate per le scuole primarie: Circa 80 bambini hanno partecipato a laboratori che hanno esplorato la lettu» ‖ «ra tattile, il braille, le letture al buio e la creazione di albi tattili. Laboratori pomeridiani: Apertura alla cittadinanza con la partecipazione di bambini non vedenti della provincia di Bari. I laboratori hanno raggiunto il loro obiettivo inclusivo: i bambini vedenti hanno imparato il braille e scambiato messaggi con bambin» ‖ «mi dell’editoria tattile e dell’accessibilità. Grazie alla vasta collezione di 60 libri tattili, i partecipanti hanno esplorato tecniche di lettura e scrittura braille e il disegno in rilievo. Momento conclusivo: Sabato pomeriggio, le biblioteche e le associazioni della provincia si sono riunite per ricevere una copia del li» ‖ «coloro che hanno reso possibile questo evento, che ci ricorda l’importanza di una cultura accessibile e inclusiva per tutti! Regioni Puglia Argomenti Cultura Disabilità Sviluppo locale Ti potrebbe interessare ℙℝ𝔼𝕍𝔼ℕℤ𝕀𝕆ℕ𝔼 𝔼 𝕄𝔸ℕ𝕆𝕍ℝ𝔼 𝕊𝔸𝕃𝕍𝔸𝕍𝕀𝕋𝔸 di associazioneprotezionecivilerutiglianodv ℙℝ𝔼𝕍𝔼ℕℤ𝕀𝕆ℕ𝔼 𝔼 𝕄𝔸ℕ𝕆𝕍ℝ𝔼 𝕊𝔸𝕃𝕍𝔸𝕍𝕀𝕋𝔸 Continua»
 
 ### Ricerca - Comune di Bari
 
@@ -115,17 +136,42 @@ HTTP 404 × 11
 - accessibilità/disabilità: «zionali Cooperazione internazionale Gemellaggi Scuola e istruzione Istruzione Politiche giovanili Servizi sociali e welfare Anziani Assistenza sociale Disabilità Minori Povertà Sicurezza ed emergenze Polizia locale Protezione civile Risposta alle emergenze Tributi e pagamenti Imposte TARI Cerca Quanto sono c»
 - allerta: «0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz»
 
+### Emergenza abitativa, online il bando di concessione del contributo alloggiativo annualità 2025 - Comune di Bari
+
+`https://www.comune.bari.it/-/novita/comunicati-stampa/emergenza-abitativa-in-campo-prima-misura-da-3-5-milioni-di-euro` · html · da: https://www.comune.bari.it/ · prof. 1 · 6602 car.
+- materiali citati: «upporto dei CAF e delle organizzazioni sindacali accreditate. Il bando completo, con i requisiti di ammissione, le cause di esclusione e la guida per la compilazione delle domande, è disponibile a questo link. Per informazioni e assistenza è possibile scrivere all’indirizzo barifitti2026@»
+- allerta: «cazione rappresenta un peso significativo sul bilancio familiare. Data: 30 ott 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comunicazione istituzionale Patrimonio comunale Povertà Politiche abitative C» ‖ «0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz»
+
+### Emergenza abitativa, online il bando di concessione del contributo alloggiativo annualità 2025 - Comune di Bari
+
+`https://www.comune.bari.it/it/-/novita/comunicati-stampa/emergenza-abitativa-in-campo-prima-misura-da-3-5-milioni-di-euro` · html · da: https://www.comune.bari.it/it/homepage · prof. 1 · 6602 car.
+- materiali citati: «upporto dei CAF e delle organizzazioni sindacali accreditate. Il bando completo, con i requisiti di ammissione, le cause di esclusione e la guida per la compilazione delle domande, è disponibile a questo link. Per informazioni e assistenza è possibile scrivere all’indirizzo barifitti2026@»
+- allerta: «cazione rappresenta un peso significativo sul bilancio familiare. Data: 30 ott 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comunicazione istituzionale Patrimonio comunale Povertà Politiche abitative C» ‖ «0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz»
+
+### “Bari non rischia”: domani l’iniziativa promossa dalla Protezione civile comunale fa tappa sulla spiaggia del waterfront di San Girolamo - Comune di Bari
+
+`https://www.comune.bari.it/-/novita/comunicati-stampa/bari-non-rischia-domani-iniziativa-promossa-da-protezione-civile-al-waterfront-san-girolamo` · html · da: https://www.comune.bari.it/ricerca?categoryIds=52518 · prof. 2 · 5413 car.
+- materiali citati: «do indicazioni utili sui comportamenti corretti da adottare in caso di emergenza o in situazioni di rischio. Nel corso della mattinata sarà distribuito ai bagnanti un opuscolo informativo dedicato alle buone norme di protezione civile. Al suo interno sarà presente anche un QR code che conse»
+- allerta: «arà tappa sulla spiaggia pubblica del waterfront di San Girolamo. Data: 21 lug 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Associazioni Comunicazione istituzionale Protezione civile Categorie Comunica» ‖ «zione civile, strumento attraverso il quale è possibile ricevere messaggi di pubblica utilità, informazioni operative e allerte in tempo reale. All’appuntamento prenderanno parte gli operatori della protezione civile comunale, con mezzi e attrezza»
+
+### "Bari non rischia": lunedì a Pane e Pomodoro l'iniziativa della Protezione civile con Serbari e Salvamento cani - Comune di Bari
+
+`https://www.comune.bari.it/-/-bari-non-rischia-luned%C3%AC-a-pane-e-pomodoro-l-iniziativa-della-protezione-civile-con-serbari-e-salvamento-cani` · html · da: https://www.comune.bari.it/ricerca?categoryIds=52518 · prof. 2 · 4984 car.
+- materiali citati: «nendo indicazioni utili sui comportamenti corretti da adottare in caso di emergenze e situazioni di rischio. Nel corso della mattinata sarà distribuito ai bagnanti un opuscolo informativo dedicato alle buone norme di Protezione Civile. All’interno dell'opuscolo è, inoltre, presente un QR Co»
+- allerta: «ormazione e sensibilizzazione rivolta ai cittadini e ai bagnanti. Data: 19 giu 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comunicazione istituzionale Protezione civile Categorie Comunicato stampa Ind» ‖ «PP24 della Protezione Civile, strumento che permette di ricevere messaggi di pubblica utilità, informazioni operative e allerte in tempo reale. All’iniziativa prenderanno parte operatori della Protezione Civile Comunale con mezzi e attrezzature di»
+
 ### 1c75f365-8edc-bbdb-bbb0-1205dbd52158?t=1780928126611
 
 `https://www.comune.bari.it/documents/40500/5827073/05-06-2026+Ordinanza+sindacale+incendi+boschivi+2026.pdf/1c75f365-8edc-bbdb-bbb0-1205dbd52158?t=1780928126611` · pdf · da: https://www.comune.bari.it/-/novita/avvisi/prevenzione-incendi-boschivi-online-ordinanza-s · prof. 3 · 36943 car.
-PDF, 18 pagine, **testo estraibile: si**
+PDF, 18 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
 - allerta: «li incendi per tutte le aree boscate, cespugliate, arborate e a pascolo della Regione Puglia, con conseguente stato di allertamento delle strutture operative del Servizio Anti -incendio boschivo regionale (A.I.B.), fatta salva la possibilità di este» ‖ «é della vincolistica derivante dalle disposizioni di cui all’art. 10 della L. 353/2000. Articolo 9 Pubblicazione e notifica 1. Il presente Decreto è pubblicato sul Bollettino Ufficiale della Regione Puglia, ai sensi dell’articolo 3, comma»
 - inizio: «C O M UN E D I BARI Ordinanza 2026/02729 2026/220/00449 Ripartizione Corpo di Polizia Locale e Protezione Civile Data Adozione: 05/06/2026 Altri Settori: Estensore: Estensore Vigili Urbani Sottoscrizione Sindaco: Apposto OGGETTO: ORDINANZA SINDACALE »
 
 ### 5c4e2a86-983b-1995-6d11-c68e505f52b7?t=1778577506958
 
 `https://www.comune.bari.it/documents/40500/12722147/Prevenzione+incendi+Parco+Lama+Balice+2026+II+-+Avviso+e+allegati.pdf/5c4e2a86-983b-1995-6d11-c68e505f52b7?t=1778577506958` · pdf · da: https://www.comune.bari.it/-/novita/avvisi/20260512-selezione-associazione-protezione-civi · prof. 3 · 44020 car.
-PDF, 20 pagine, **testo estraibile: si**
+PDF, 20 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- materiali citati: «ioni di cui al D.Lgs. n.1 del 02.01.2018; - con la Delibera di Giunta Regionale n. 607 del 30 marzo 2015 sono state pubblicat e le “Linee guida per la formazione dei Volontari di Protezione civile impiegati nelle attività A.I.B.” - con Determinazione Dirigenziale della Sezione Protezi»
 - allerta: «ggruppamenti di Associazioni senza scopo di lucro che presentino, a pena di esclusione , i seguenti requisiti : a) Iscrizione all’Elenco Regionale di Protezione Civile, periodicamente aggiornato con Determinazione Dirigenziale del Dirigente del» ‖ «sentante, riportante, tra l’altro, i dati identificativi dell'associazione, l'indicazione della sede, gli estremi dell'iscrizione ad albi/registri/elenchi regionali, provinciali o comunali, redatta da ogni singola Ass ociazione anche in caso di ra»
 - inizio: «Pag. 1 a 6 ___________________________________________________________________________ Villa Frammarino Strada Balice trav. SP 156 - Aeroporto di Bari Palese Macchie - Bitonto - 70128 - Bari tel. 080 5412 971 - 5774 424 PEC - ambienterifiuti.provinci»
 
@@ -136,7 +182,6 @@ Pagine aperte senza segnali né documenti:
 - Segreteria Assessorato alla Vivibilità urbana e alla Protezione civile - Comune di Bari — `https://www.comune.bari.it/-/segreteria-assessorato-alla-vivibilit%C3%A0-urbana-e-alla-protezione-civile`
 - Ripartizione Corpo di Polizia Locale e Protezione Civile - Comune di Bari — `https://www.comune.bari.it/-/ripartizione-corpo-di-polizia-locale-e-protezione-civile-1`
 - Introduzione sezione Servizio Protezione Civile - Comune di Bari — `https://www.comune.bari.it/-/introduzione-sezione-servizio-protezione-civile`
-- Emergenza abitativa, online il bando di concessione del contributo alloggiativo annualità  — `https://www.comune.bari.it/-/novita/comunicati-stampa/emergenza-abitativa-in-campo-prima-misura-da-3-5-milioni-di-euro`
 - Sicurezza ed emergenze - Comune di Bari — `https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze`
 -  — `https://www.comune.bari.it/documents/40500/1246994/UI_40500_40506_MAPPA_SOLI_RISCHI_50713246_47603__caricare3579048120250910110504673RODQFFJN..jpg/61e6f4ac-1393-5d0d-eaec-a96a054ccfa6`
 -  — `https://www.comune.bari.it/documents/40500/1247062/UI_40500_40506_MAPPA_RISCHI_E_RETI_50713323_47603__caricare3579048120250910110506811AUYEDPCH..jpg/a198403b-a259-5c7f-c8e1-ec3ba1f6173c`
@@ -144,19 +189,16 @@ Pagine aperte senza segnali né documenti:
 - Ripartizione Corpo di Polizia Locale e Protezione Civile - Comune di Bari — `https://www.comune.bari.it/-/ripartizione-corpo-di-polizia-locale-e-protezione-civile`
 - Settore Protezione Civile e Sicurezza Urbana - Comune di Bari — `https://www.comune.bari.it/-/settore-protezione-civile-e-sicurezza-urbana-1`
 - Segreteria Assessorato alla Vivibilità urbana e alla Protezione civile - Comune di Bari — `https://www.comune.bari.it/-/segreteria-assessorato-alla-vivibilit%C3%A0-urbana-e-alla-protezione-civile-1`
-- Emergenza abitativa, online il bando di concessione del contributo alloggiativo annualità  — `https://www.comune.bari.it/it/-/novita/comunicati-stampa/emergenza-abitativa-in-campo-prima-misura-da-3-5-milioni-di-euro`
-- Polizia locale - Comune di Bari — `https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/polizia-locale`
-- Protezione civile - Comune di Bari — `https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/protezione-civile`
-- “Bari non rischia”: domani l’iniziativa promossa dalla Protezione civile comunale fa tappa — `https://www.comune.bari.it/-/novita/comunicati-stampa/bari-non-rischia-domani-iniziativa-promossa-da-protezione-civile-al-waterfront-san-girolamo`
 - Prevenzione e contrasto agli incendi e alle combustioni illecite nelle campagne tra Carbon — `https://www.comune.bari.it/-/prevenzione-e-contrasto-agli-incendi-e-alle-combustioni-illecite-nelle-campagne-tra-carbonara-ceglie-e-loseto-in-prefettura-la-riunione-del-cosp`
 - "Bari non rischia": stamattina a Pane e Pomodoro l'iniziativa della Protezione civile con  — `https://www.comune.bari.it/-/-bari-non-rischia-stamattina-a-pane-e-pomodoro-l-iniziativa-della-protezione-civile-con-serbari-e-salvamento-cani`
-- "Bari non rischia": lunedì a Pane e Pomodoro l'iniziativa della Protezione civile con Serb — `https://www.comune.bari.it/-/-bari-non-rischia-luned%C3%AC-a-pane-e-pomodoro-l-iniziativa-della-protezione-civile-con-serbari-e-salvamento-cani`
 - Prevenzione incendi boschivi: pubblicata l'ordinanza sindacale per l'estate 2026 - Comune  — `https://www.comune.bari.it/-/novita/avvisi/prevenzione-incendi-boschivi-online-ordinanza-sindacale-estate-2026`
 - Selezione di una Associazione di Volontariato di Protezione Civile AIB, riconosciuta, per  — `https://www.comune.bari.it/-/novita/avvisi/20260512-selezione-associazione-protezione-civile-prevenzione-incendi-parco-lama-balice-periodo-giugno-settembre-2026`
 - Emergenza carburanti, il sindaco Leccese: "Città a rischio collasso" - Comune di Bari — `https://www.comune.bari.it/-/emergenza-carburanti-il-sindaco-leccese-citt%C3%A0-a-rischio-collasso-`
 - Incendio di un cassonetto al quartiere San Paolo: il Comune di Bari riconosciuto persona o — `https://www.comune.bari.it/-/novita/comunicati-stampa/incendio-cassonetto-quartiere-san-paolo-comune-bari-riconosciuto-persona-offesa-nel-procedimento-penale`
 - Incendio nella parrocchia di San Girolamo, il sindaco incontra il parroco don Pasquale Zec — `https://www.comune.bari.it/-/novita/comunicati-stampa/incendio-parrocchia-san-girolamo-sindaco-incontra-parroco-don-pasquale-zecchini`
 - Teatro Piccinni, scatta l'allarme antincendio: danni al velario - Comune di Bari — `https://www.comune.bari.it/-/novita/comunicati-stampa/teatro-piccinni-scatta-allarme-antincendio-danni-velario`
+- Polizia locale - Comune di Bari — `https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/polizia-locale`
+- Protezione civile - Comune di Bari — `https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/protezione-civile`
 
 ## C7 — risultati fuori dal sito su comune ed emergenza (35, 2 con segnali di accessibilità)
 
@@ -207,12 +249,13 @@ Senza segnali di accessibilità:
 - [q11] Bari – Emergenza abitativa, in campo la prima misura per 3,5 di euro – PugliaLive – Quotidiano di in — `https://www.puglialive.net/bari-emergenza-abitativa-in-campo-la-prima-misura-per-35-di-euro/`
 - [q12] Notifiche e messaggi sullo smartphone in caso di emergenze e maltempo: nasce Bari Allerta — `https://www.baritoday.it/cronaca/bari-allerta-emergenze-app-comune-bari.html`
 
-## C2 — video (50)
+## C2 — video (51)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
 | id | da | canale | data | traccia | titolo |
 |---|---|---|---|---|---|
+| vWAwHpSzODw | canale | Comune Di Bari | 2019-11-30 | no | Il Teatro Piccinni - IT + Lingua dei segni italiana |
 | H7I_Isi-rB8 | ricerca | TelebariWeb | 2023-09-19 | no | Bari, il nuovo piano della Protezione Civile. Palumbo: "I cittadini porteranno il loro con |
 | prgsLrUZCHs | ricerca | TelebariWeb | 2026-03-13 | no | Bari, novità App24: allerte della Protezione civile in tempo reale. “Info emergenze e non  |
 | tASAUXTjVIc | ricerca | Agenzia di Stampa ITALPRESS | 2021-06-14 | no | Puglia, inaugurata a Bari la centrale operativa della Protezione Civile |
@@ -278,6 +321,7 @@ Video con segnali di accessibilità nel titolo o nella descrizione:
 - `rISfedO2JBM` Don Paolo ringrazia i sordi...  - Ens Treviso — «Dopo la celebrazione della festa "Madonna della Natività" che si è svolta a Santa Maria di Sala (VE) scorso 10 settembre 2011, Don Paolo vuole RINGRAZIARE DI CUORE tutti gli amici SORDI che hanno partecipato NUMEROSI una adesione inaspettata e molto molto gradita. www.enstreviso.it»
 - `D3SLHWmR8J4` Io non rischio Terremoto – Cosa fare durante e dopo — «In questo video vengono illustrati, in lingua dei segni e con audio descrizione, i contenuti della scheda Io non rischio - Terremoto che contiene informazioni utili sui comportamenti da adottare durante e subito dopo una scossa»
 - `51H9D37GEF0` Emergenza Coronavirus: in Lombardia e Toscana obbligo uso mascherine
+- `vWAwHpSzODw` Il Teatro Piccinni - IT + Lingua dei segni italiana — «Storia e dettagli del Teatro comunale Niccolò Piccinni di Bari»
 
 ## Altri risultati di C7 (solo titolo, 109)
 

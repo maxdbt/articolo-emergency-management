@@ -1,8 +1,8 @@
 {
  "comune": "Teramo",
  "host": "www.comune.teramo.it",
- "data": "2026-10-31T10:31:42",
- "protocollo": "v0.2",
+ "data": "2026-10-31T11:25:05",
+ "protocollo": "v0.3",
  "canali": {
   "C1": {
    "sitemap_lette": 2,
@@ -19,10 +19,75 @@
   "C2": {
    "id_da_pagine": 0,
    "video": 28,
-   "errori": []
+   "errori": [],
+   "canali_ufficiali": [
+    {
+     "rif": "id:UCn6Ppo_rhyNf3pXl3Y3laIg",
+     "origine": "sito",
+     "id": "UCn6Ppo_rhyNf3pXl3Y3laIg",
+     "titolo": "Comune di Teramo",
+     "video_caricati_letti": 80,
+     "errore": "",
+     "fuori_tema_scartati": 80
+    }
+   ]
   }
  },
+ "host_collegati": [
+  {
+   "url": "https://web.whatsapp.com/send?text=L'opuscolo sulla nuova ciclovia urbana - https://www.comune.teramo.it/it/news/l-opuscolo-sulla-nuova-ciclovia-urbana",
+   "testo": "WhatsApp",
+   "da": "https://www.comune.teramo.it/it/news/l-opuscolo-sulla-nuova-ciclovia-urbana"
+  },
+  {
+   "url": "https://telegram.me/share/url?url=https://www.comune.teramo.it/it/news/l-opuscolo-sulla-nuova-ciclovia-urbana&text=L'opuscolo sulla nuova ciclovia urbana",
+   "testo": "Telegram",
+   "da": "https://www.comune.teramo.it/it/news/l-opuscolo-sulla-nuova-ciclovia-urbana"
+  },
+  {
+   "url": "https://www.salute.gov.it/new/it/avvisi-sostanze-pericolose/giocattolo-con-amianto-confinato-ma-rischio-caso-di-rottura/",
+   "testo": "https://www.salute.gov.it/new/it/avvisi-sostanze-pericolose/giocattolo-con-amianto-confina",
+   "da": "https://www.comune.teramo.it/it/news/allerta-del-ministero-della-salute-su-un-giocattolo-contenente-sabbia-contaminata-da-amianto"
+  },
+  {
+   "url": "https://teramo-api.municipiumapp.it/s3/7195/allegati/ordinanza_n_128_prop_2026_1973_1-prevenzione-del-rischio-incendi.pdf",
+   "testo": "Ordinanza_n_128_Prop_2026_1973_1 prevenzione del rischio incendi",
+   "da": "https://www.comune.teramo.it/it/news/prevenzione-del-rischio-incendi-il-comune-richiama-privati-ed-enti-al-rispetto-delle-prescrizioni"
+  }
+ ],
  "pagine": [
+  {
+   "url": "https://www.comune.teramo.it/it/news/l-opuscolo-sulla-nuova-ciclovia-urbana",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "L'opuscolo sulla nuova ciclovia urbana - Comune di Teramo",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3759,
+   "file": "f2f235b35803_it-news-l-opuscolo-sulla-nuova-ciclovia-urbana.html",
+   "accessibilita": [],
+   "allerta": [
+    "Tutte le informazioni sul nuovo sistema di viabilità Data : 13 febbraio 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Ambiente Viabilità Argomenti: PNRR Mobilità sostenibile In"
+   ],
+   "materiali": [
+    "L'opuscolo sulla nuova ciclovia urbana - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo",
+    "inistrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Notizie > L'opuscolo sulla nuova ciclovia urbana L'opuscolo sulla nuova ciclovia urbana Tutte le informazioni sul nuovo sistema di viabilità Data : 13 febbraio"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "L'opuscolo sulla nuova ciclovia urbana - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Notizie > L'opuscolo sulla nuova ciclovia urbana ",
+   "documenti_linkati": [
+    {
+     "url": "https://teramo-api.municipiumapp.it/s3/7195/allegati/documenti-pubblici/la-nuova-ciclovia-della-citta_compressed-3.pdf",
+     "testo": "La nuova ciclovia della città_compressed (3)"
+    },
+    {
+     "url": "https://teramo-api.municipiumapp.it/s3/7195/allegati/documenti-pubblici/la-nuova-ciclovia-della-citta_compressed-3.pdf",
+     "testo": "PDF Scarica"
+    }
+   ],
+   "video_linkati": []
+  },
   {
    "url": "https://www.comune.teramo.it/it",
    "da": "seme",
@@ -32,7 +97,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9927,
-   "file": "f9309baae60a_it.html",
+   "file": "7f98ae4d3d48_it.html",
    "accessibilita": [
     "azione misure PNRR Riferimenti normativi: allegato n.1 alla circolare RGS n. 9 del 10 febbraio 2022. Documentazione relativa all’attuazione delle misure PNRR Disabilità Informazioni relative al Garante comunale dei diritti delle persone con disabilità del Comune di Teramo Quanto sono chiare le informazioni su questa pagina?"
    ],
@@ -40,6 +105,8 @@
     "il Comune Tutti gli argomenti Accedi all'area personale Seguici su Comune di Teramo Notizie Avvisi 30 ottobre 2026 Iscrizione nell'elenco degli elettori \"Fuori Sede\" MODALITA' PER LA RICHIESTA DEL VOTO FUORI SEDE E MODULISTICA Elezioni Leggi",
     "di di gara secondo i tempi previsti dalla normativa dei contratti ComunicaTeramo Mantieniti aggiornato sui livelli di allerta del tuo comune e su come gestire un'emergenza Consiglio Comunale online Rimani sempre aggiornato sugli argomenti disc"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Comune di Teramo Notizie Avvisi 30 ottobre 2026 Iscrizione nell'elenco degli elettori \"Fuori Sede\" MODALI",
    "documenti_linkati": [],
    "video_linkati": []
@@ -53,9 +120,11 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3955,
-   "file": "3803925633df_it-topics-protezione-civile.html",
+   "file": "ceb828507294_it-topics-protezione-civile.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Protezione civile - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Argomenti > Protezione civile Protezione civile Novità (6) Avvisi 22 luglio 20",
    "documenti_linkati": [],
    "video_linkati": []
@@ -69,11 +138,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4657,
-   "file": "3ab80e15a115_ogrammazione-e-controllo-lavori-pubblici-e-protezione-civile.html",
+   "file": "ee0b108dd17a_ogrammazione-e-controllo-lavori-pubblici-e-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "a gestione delle competenze attribuite al comune in tema di Protezione Civile. Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Argomenti: Protezione civile Sport Indice della pagina Competenze Un"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Lavori pubblici - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Amministrazione> Uffici> Lavori pubblici Lavori pubblici L'ufficio si occupa del",
    "documenti_linkati": [],
    "video_linkati": []
@@ -87,11 +158,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3071,
-   "file": "98a38f0b1ddf_it-faq.html",
+   "file": "34b5c550a871_it-faq.html",
    "accessibilita": [],
    "allerta": [
     "ca nel sito Invio Come posso rimanere aggiornato sulla prevenzione e la gestione delle emergenze? Comunica Teramo è l’app del Comune di Teramo per informare sulla prevenzione e la gestione delle emergenze. Il servizio fornisce indicazioni, p"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Faq - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > FAQ FAQ Cerca nel sito Invio Come posso rimanere aggiornato sulla prevenzione e la gestione ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -105,9 +178,11 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4692,
-   "file": "3d83be97e336_index.php-it-page-aree-amministrative.html",
+   "file": "268798f7d114_index.php-it-page-aree-amministrative.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Aree amministrative - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Amministrazione> Aree amministrative Aree amministrative La struttura organi",
    "documenti_linkati": [],
    "video_linkati": []
@@ -121,13 +196,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6816,
-   "file": "1fed9436bd4c_it-news.html",
+   "file": "95cc413b41d3_it-news.html",
    "accessibilita": [
     "ETTIFICA ED APPROVAZIONE ELENCO ANNO 2026. SOSTEGNI AI PROGETTI DI VITA INDIPENDENTE. RETTIFICA ED APPROVAZIONE ELENCO ANNO 2026. Assistenza alle persone con disabilità Assistenza sociale Leggi di più Avvisi 2 ottobre 2026 Venerdì 9 ottobre, intervento disinfestazione antilarvale sul territorio Il trattamento non è invas"
    ],
    "allerta": [
     "argomenti Accedi all'area personale Seguici su Home > Novità> Novità Novità Contenuto: Avvisi 30 ottobre 2026 Iscrizione nell'elenco degli elettori \"Fuori Sede\" MODALITA' PER LA RICHIESTA DEL VOTO FUORI SEDE E MODULISTICA Elezioni Leggi"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Novità - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Novità Novità Contenuto: Avvisi 30 ottobre 2026 Iscrizione nell'elenco degli elet",
    "documenti_linkati": [],
    "video_linkati": []
@@ -141,7 +218,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9927,
-   "file": "28add6046b7d_it.html",
+   "file": "43f938be2f81_it.html",
    "accessibilita": [
     "azione misure PNRR Riferimenti normativi: allegato n.1 alla circolare RGS n. 9 del 10 febbraio 2022. Documentazione relativa all’attuazione delle misure PNRR Disabilità Informazioni relative al Garante comunale dei diritti delle persone con disabilità del Comune di Teramo Quanto sono chiare le informazioni su questa pagina?"
    ],
@@ -149,6 +226,8 @@
     "il Comune Tutti gli argomenti Accedi all'area personale Seguici su Comune di Teramo Notizie Avvisi 30 ottobre 2026 Iscrizione nell'elenco degli elettori \"Fuori Sede\" MODALITA' PER LA RICHIESTA DEL VOTO FUORI SEDE E MODULISTICA Elezioni Leggi",
     "di di gara secondo i tempi previsti dalla normativa dei contratti ComunicaTeramo Mantieniti aggiornato sui livelli di allerta del tuo comune e su come gestire un'emergenza Consiglio Comunale online Rimani sempre aggiornato sugli argomenti disc"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Comune di Teramo Notizie Avvisi 30 ottobre 2026 Iscrizione nell'elenco degli elettori \"Fuori Sede\" MODALI",
    "documenti_linkati": [],
    "video_linkati": []
@@ -162,7 +241,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9927,
-   "file": "05782be67827_index.php-it.html",
+   "file": "6401350bcf92_index.php-it.html",
    "accessibilita": [
     "azione misure PNRR Riferimenti normativi: allegato n.1 alla circolare RGS n. 9 del 10 febbraio 2022. Documentazione relativa all’attuazione delle misure PNRR Disabilità Informazioni relative al Garante comunale dei diritti delle persone con disabilità del Comune di Teramo Quanto sono chiare le informazioni su questa pagina?"
    ],
@@ -170,6 +249,8 @@
     "il Comune Tutti gli argomenti Accedi all'area personale Seguici su Comune di Teramo Notizie Avvisi 30 ottobre 2026 Iscrizione nell'elenco degli elettori \"Fuori Sede\" MODALITA' PER LA RICHIESTA DEL VOTO FUORI SEDE E MODULISTICA Elezioni Leggi",
     "di di gara secondo i tempi previsti dalla normativa dei contratti ComunicaTeramo Mantieniti aggiornato sui livelli di allerta del tuo comune e su come gestire un'emergenza Consiglio Comunale online Rimani sempre aggiornato sugli argomenti disc"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Comune di Teramo Notizie Avvisi 30 ottobre 2026 Iscrizione nell'elenco degli elettori \"Fuori Sede\" MODALI",
    "documenti_linkati": [],
    "video_linkati": []
@@ -183,11 +264,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5805,
-   "file": "bc62e749c574_struttori-amministrativo-contabili-a-tempo-determinato-sisma.html",
+   "file": "ce34974800a9_struttori-amministrativo-contabili-a-tempo-determinato-sisma.html",
    "accessibilita": [],
    "allerta": [
     "ai sensi dell'art.50-bis del D.L. 189/2016 e ss.mm.ii. Data : 8 ottobre 2026 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Comune Giovani Argomenti: Comunicazione is"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Bando di concorso pubblico per l'assunzione di n.3 Istruttori Amministrativo Contabili a tempo determinato - SISMA - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale",
    "documenti_linkati": [],
    "video_linkati": []
@@ -201,11 +284,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 8295,
-   "file": "56cf4e274c2d_it-news-ricostruzione-i-dati-a-dieci-anni-dal-sisma.html",
+   "file": "cbd7b2d12d15_it-news-ricostruzione-i-dati-a-dieci-anni-dal-sisma.html",
    "accessibilita": [],
    "allerta": [
     "attività produttive. Accelera la ricostruzione pubblica Data : 25 agosto 2026 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Comune Argomenti: Comunicazione istituzionale Indice della"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Ricostruzione, i dati a dieci anni dal sisma - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Ricostruzione, i dati a dieci ",
    "documenti_linkati": [
     {
@@ -228,7 +313,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5784,
-   "file": "9dda1dae2eff_te-su-un-giocattolo-contenente-sabbia-contaminata-da-amianto.html",
+   "file": "5e33a4bc11b7_te-su-un-giocattolo-contenente-sabbia-contaminata-da-amianto.html",
    "accessibilita": [
     "embre 2023 Proroga Avviso Pubblico Soggiorno Termale Terza Eta’ 2025 Montecatini Terme GRADUATORIA DEFINITIVA - Assegno in favore di persone in condizione di disabilità gravissima Avviso Pubblico Soggiorno Termale Terza Eta’ 2025 Montecatini Terme Ultimo aggiornamento: 7 settembre 2026, 08:59 Quanto sono chiare le informazio"
    ],
@@ -236,6 +321,10 @@
     "Allerta del Ministero della Salute su un giocattolo contenente sabbia contaminata da amianto - Comune di Teramo Salta al conte",
     "ità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Avvisi > Allerta del Ministero della Salute su un giocattolo contenente sabbia contaminata da amianto Allerta del Ministero della Salute"
    ],
+   "materiali": [
+    "viso riguardante un giocattolo riempito con sabbia contenente tremolite, una forma di amianto. L’Italia rientra tra i Paesi in cui è stato distribuito il prodotto. Il Ministero, in particolare, ha segnalato alle Regioni e Province Autonome la notifica europea Safety Gate SR/01963/26, rel"
+   ],
+   "disabilita_nominata": true,
    "inizio": "Allerta del Ministero della Salute su un giocattolo contenente sabbia contaminata da amianto - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Nov",
    "documenti_linkati": [
     {
@@ -258,11 +347,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 7602,
-   "file": "a7a6e058d1c8_otezione-civile-ripartito-il-servizio-di-vedette-antincendio.html",
+   "file": "f962b6cdc169_otezione-civile-ripartito-il-servizio-di-vedette-antincendio.html",
    "accessibilita": [],
    "allerta": [
     "o di vedette antincendio Sarà attivo fino a fine agosto Data : 27 luglio 2026 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Ambiente Argomenti: Comunicazione istituzionale Indice del"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Protezione Civile, ripartito il servizio di vedette antincendio - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Protezione ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -276,11 +367,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5780,
-   "file": "9fb6dc26bd49_mune-richiama-privati-ed-enti-al-rispetto-delle-prescrizioni.html",
+   "file": "74ed5e4fa57c_mune-richiama-privati-ed-enti-al-rispetto-delle-prescrizioni.html",
    "accessibilita": [],
    "allerta": [
     "oni Prorogati i termini per adempiere alle prescrizioni Data : 26 giugno 2026 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Comune Argomenti: Comunicazione istituzionale Indice della"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Prevenzione del rischio incendi, il Comune richiama privati ed enti al rispetto delle prescrizioni - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home",
    "documenti_linkati": [
     {
@@ -311,11 +404,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6796,
-   "file": "7e2c104cdce0_fida-larap-e-fa-arrivare-autobotti-per-tamponare-l-emergenza.html",
+   "file": "f00978890dbe_fida-larap-e-fa-arrivare-autobotti-per-tamponare-l-emergenza.html",
    "accessibilita": [],
    "allerta": [
     "a d’acqua per il laghetto all'interno del polmone verde Data : 25 giugno 2026 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Ambiente Argomenti: Spazio Verde Indice della pagina Desc"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Villa Comunale senz’acqua, il Comune diffida l’ARAP e fa arrivare autobotti per tamponare l'emergenza - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su H",
    "documenti_linkati": [],
    "video_linkati": []
@@ -329,7 +424,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9607,
-   "file": "e05bc7bc3488_a-abitativa-approvato-il-bando-per-lerogazione-di-contributi.html",
+   "file": "376cb8ea9122_a-abitativa-approvato-il-bando-per-lerogazione-di-contributi.html",
    "accessibilita": [
     "rogazione di contributi per l’affitto a sostegno delle famiglie in difficoltà economica. La decisione nasce dalla volontà di supportare i nuclei familiari più fragili, che anche a fronte della significativa carenza di immobili disponibili in locazione sul libero mercato - legata al terremoto 2016-2017 e alla ricostruzione i",
     "endiconto stanzieremo ulteriori risorse, nella consapevolezza che bisogna fare sempre di più e meglio per non lasciare nessuno indietro. Con il sostegno ai più fragili andiamo a concretizzare quelli che sono diritti costituzionali e ci auguriamo che anche la Regione rifinanzi al più presto i capitoli di spesa destinati ai co",
@@ -338,6 +433,8 @@
    "allerta": [
     "itto, a sostegno delle famiglie in difficoltà economica Data : 20 aprile 2026 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Sociale Argomenti: Assistenza sociale Indice della pagina"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Emergenza abitativa, approvato il bando per l’erogazione di contributi - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Avvisi > Emergenz",
    "documenti_linkati": [],
    "video_linkati": []
@@ -351,12 +448,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4803,
-   "file": "4ba845d95649_ell-agibilita-dell-aggregato-comprendente-la-sede-municipale.html",
+   "file": "5824b9edcde3_ell-agibilita-dell-aggregato-comprendente-la-sede-municipale.html",
    "accessibilita": [],
    "allerta": [
     "viso di pubblicazione di procedura ad evidenza pubblica Data : 14 aprile 2026 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Comune Edilizia Argomenti: Comunicazione istituzionale Ind",
     "dura di gara in oggetto. Municipium A cura di Appalti e contratti Vai alla Pagina Municipium Contenuti correlati Iscrizione nell'elenco degli elettori \"Fuori Sede\" Firmata un'ordinanza di chiusura del nido Coccinella e della scuola dell'infan"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Procedura aperta ai sensi dell'art. 71 D.LGS. n. 36/2023 per l'affidamento dei lavori relativi all''INTERVENTO DI MIGLIORAMENTO SISMICO FINALIZZATO AL RIPRISTINO DELL'AGIBILITA' DELL'AGGREGATO COMPRENDENTE LA SEDE MUNICIPALE - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -370,12 +469,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4471,
-   "file": "d311e4d5f9b7_amento-del-piao-sottosezione-rischi-corruttivi-e-trasparenza.html",
+   "file": "a1e4cbc62349_amento-del-piao-sottosezione-rischi-corruttivi-e-trasparenza.html",
    "accessibilita": [],
    "allerta": [
     "conto, da presentare entro e non oltre il 10/03/2026 Data : 19 febbraio 2026 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Comune Argomenti: Comunicazione istituzionale Indice della",
     "ti Avviso aggiornamento 2026_signed-1 PDF Scarica Modello proposte(2) PDF Scarica Municipium Contenuti correlati Iscrizione nell'elenco degli elettori \"Fuori Sede\" Firmata un'ordinanza di chiusura del nido Coccinella e della scuola dell'infan"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso pubblico per l‘ aggiornamento del PIAO – sottosezione rischi corruttivi e trasparenza - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Nov",
    "documenti_linkati": [
     {
@@ -406,11 +507,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6348,
-   "file": "f1116532bf1b_rischio-maltempo-levento-natale-al-tempo-delle-mele-80-party.html",
+   "file": "da8f16a9525e_rischio-maltempo-levento-natale-al-tempo-delle-mele-80-party.html",
    "accessibilita": [],
    "allerta": [
     "e un format replicabile in contesti e momenti diversi Data : 23 dicembre 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Comune Argomenti: Tempo libero Indice della pagina Descri"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Rinviato per rischio maltempo l’evento “Natale al Tempo delle Mele – ’80 Party” - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunica",
    "documenti_linkati": [],
    "video_linkati": []
@@ -424,11 +527,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 11469,
-   "file": "4078e73284b2_osegue-il-piano-di-adeguamento-sismico-e-recupero-funzionale.html",
+   "file": "afe4d723d9a9_osegue-il-piano-di-adeguamento-sismico-e-recupero-funzionale.html",
    "accessibilita": [],
    "allerta": [
     "le strutture di Caprafico, Forcella, San Nicolò e Rupo Data : 2 novembre 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Comune Argomenti: Comunicazione politica Indice della pagi"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Cimiteri, prosegue il piano di adeguamento sismico e recupero funzionale - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Ci",
    "documenti_linkati": [],
    "video_linkati": []
@@ -442,12 +547,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4923,
-   "file": "7372ee3d5b2a_one-del-rischio-idrogeologico-in-localita-coste-santagostino.html",
+   "file": "81a6abeb6f58_one-del-rischio-idrogeologico-in-localita-coste-santagostino.html",
    "accessibilita": [],
    "allerta": [
     "RISCHIO IDROGEOLOGICO IN LOCALITA’ COSTE SANT’AGOSTINO Data : 12 agosto 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Comune Argomenti: Imprese Risposta alle emergenze Indice d",
     "dura di gara in oggetto. Municipium A cura di Appalti e contratti Vai alla Pagina Municipium Contenuti correlati Iscrizione nell'elenco degli elettori \"Fuori Sede\" Firmata un'ordinanza di chiusura del nido Coccinella e della scuola dell'infan"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Procedura aperta ai sensi dell'art. 71 D.LGS n. 36/2023 per l'affidamento dell'esecuzione dei LAVORI DI CONSOLIDAMENTO E MITIGAZIONE DEL RISCHIO IDROGEOLOGICO IN LOCALITA’ COSTE SANT’AGOSTINO - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -461,11 +568,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 7467,
-   "file": "510646c11552_coordinamento-sisma-2016-approva-laumento-del-finanziamento.html",
+   "file": "916ae86227ea_coordinamento-sisma-2016-approva-laumento-del-finanziamento.html",
    "accessibilita": [],
    "allerta": [
     "ento Adesso il Comune potrà procedere a bandire la gara Data : 6 agosto 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Comune Argomenti: Patrimonio culturale Indice della pagina"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Palazzo municipale di piazza Orsini, la cabina di coordinamento Sisma 2016 approva l’aumento del finanziamento - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seg",
    "documenti_linkati": [],
    "video_linkati": []
@@ -479,11 +588,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5166,
-   "file": "923af148858c_it-news-l-ordinanza-2025-per-la-prevenzione-degli-incendi.html",
+   "file": "b8d3c84eb704_it-news-l-ordinanza-2025-per-la-prevenzione-degli-incendi.html",
    "accessibilita": [],
    "allerta": [
     "eti e indicazioni in vigore fino al prossimo 15 ottobre Data : 30 giugno 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Ambiente Argomenti: Protezione civile Indice della pagina"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "L'Ordinanza 2025 per la prevenzione degli incendi - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > L'Ordinanza 2025 per la p",
    "documenti_linkati": [
     {
@@ -506,13 +617,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6318,
-   "file": "121e39a87efd_itura-di-sistemazioni-alloggiative-temporanee-e-di-emergenza.html",
+   "file": "bde19b6e536a_itura-di-sistemazioni-alloggiative-temporanee-e-di-emergenza.html",
    "accessibilita": [
     "ZIO NEUTRO” CUP D49G25000140003 - CUP D49G26000160003 Modulo richiesta servizio di assistenza educativa e didattica extra-scolastica per alunni e studenti con disabilità sensoriale AVVISO PUBBLICO per l’individuazione di associazioni di volontariato o promozione sociale ex art. 56 D.lgs. 117/17 per la co-progettazione delle a"
    ],
    "allerta": [
     "di sistemazioni alloggiative temporanee e di emergenza Data : 18 giugno 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Sociale Argomenti: Assistenza sociale Immigrazione Integraz"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Avviso pubblico non competitivo - Manifestazione di interesse finalizzata all’individuazione di strutture ricettive, interessate alla fornitura di sistemazioni alloggiative temporanee e di emergenza - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministr",
    "documenti_linkati": [
     {
@@ -551,13 +664,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 7799,
-   "file": "187e26db19ef_o-per-lassegnazione-di-alloggi-erp-per-l-emergenza-abitativa.html",
+   "file": "cbaef6ecaed7_o-per-lassegnazione-di-alloggi-erp-per-l-emergenza-abitativa.html",
    "accessibilita": [
     "ZIO NEUTRO” CUP D49G25000140003 - CUP D49G26000160003 Modulo richiesta servizio di assistenza educativa e didattica extra-scolastica per alunni e studenti con disabilità sensoriale AVVISO PUBBLICO per l’individuazione di associazioni di volontariato o promozione sociale ex art. 56 D.lgs. 117/17 per la co-progettazione delle a"
    ],
    "allerta": [
     "24 La domanda deve essere presentata entro il 17/01/2025 Data : 8 maggio 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Sociale Argomenti: Assistenza sociale Residenza Indice del"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Bando di concorso per l'assegnazione di alloggi di edilizia residenziale pubblica riservati alle situazioni di emergenza abitativa ai sensi dell'art. 15 della L.R. 96/1996 - Anno 2024 - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità S",
    "documenti_linkati": [
     {
@@ -628,11 +743,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4540,
-   "file": "b3abb1af3de6_vanni-valle-soprana-a-seguito-dell-emergenza-neve-sisma-2017.html",
+   "file": "290f6e0aecdc_vanni-valle-soprana-a-seguito-dell-emergenza-neve-sisma-2017.html",
    "accessibilita": [],
    "allerta": [
     "neve/sisma 2017 Avviso di avvio di procedura negoziata Data : 28 aprile 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Viabilità Argomenti: Comunicazione istituzionale Indice de"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di avvio di procedura negoziata relativa all'affidamento dei lavori per il ripristino del piano viabile e delle strutture di sostegno con eliminazione smottamenti S.C. VALLE S.GIOVANNI/VALLE SOPRANA a seguito dell'emergenza neve/sisma 2017 - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Te",
    "documenti_linkati": [
     {
@@ -655,11 +772,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5689,
-   "file": "2ea95381a657_mpiantistico-e-funzionale-della-scuola-primaria-risorgimento.html",
+   "file": "913f1db4f7c1_mpiantistico-e-funzionale-della-scuola-primaria-risorgimento.html",
    "accessibilita": [],
    "allerta": [
     "ICO E FUNZIONALE DELLA SCUOLA PRIMARIA “RISORGIMENTO\" Data : 28 febbraio 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Edilizia Giovani Argomenti: Istruzione Urbanizzazione Indi"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Risultanze di gara relative all'affidamento dei servizi progettazione per l'INTERVENTO DI ADEGUAMENTO SISMICO, ENERGETICO, IMPIANTISTICO E FUNZIONALE DELLA SCUOLA PRIMARIA “RISORGIMENTO\" - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novit",
    "documenti_linkati": [
     {
@@ -674,33 +793,6 @@
    "video_linkati": []
   },
   {
-   "url": "https://www.comune.teramo.it/it/news/l-opuscolo-sulla-nuova-ciclovia-urbana",
-   "da": "seme",
-   "profondita": 0,
-   "tipo": "html",
-   "titolo": "L'opuscolo sulla nuova ciclovia urbana - Comune di Teramo",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 3759,
-   "file": "dbdc1566c249_it-news-l-opuscolo-sulla-nuova-ciclovia-urbana.html",
-   "accessibilita": [],
-   "allerta": [
-    "Tutte le informazioni sul nuovo sistema di viabilità Data : 13 febbraio 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Ambiente Viabilità Argomenti: PNRR Mobilità sostenibile In"
-   ],
-   "inizio": "L'opuscolo sulla nuova ciclovia urbana - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Notizie > L'opuscolo sulla nuova ciclovia urbana ",
-   "documenti_linkati": [
-    {
-     "url": "https://teramo-api.municipiumapp.it/s3/7195/allegati/documenti-pubblici/la-nuova-ciclovia-della-citta_compressed-3.pdf",
-     "testo": "La nuova ciclovia della città_compressed (3)"
-    },
-    {
-     "url": "https://teramo-api.municipiumapp.it/s3/7195/allegati/documenti-pubblici/la-nuova-ciclovia-della-citta_compressed-3.pdf",
-     "testo": "PDF Scarica"
-    }
-   ],
-   "video_linkati": []
-  },
-  {
    "url": "https://www.comune.teramo.it/it/news/bando-di-concorso-per-lassegnazione-di-alloggi-erp-per-l-emergenza-abitativa-1842273",
    "da": "seme",
    "profondita": 0,
@@ -709,13 +801,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 7363,
-   "file": "27e2166e2fed_ssegnazione-di-alloggi-erp-per-l-emergenza-abitativa-1842273.html",
+   "file": "648f5842f4ff_ssegnazione-di-alloggi-erp-per-l-emergenza-abitativa-1842273.html",
    "accessibilita": [
     "ZIO NEUTRO” CUP D49G25000140003 - CUP D49G26000160003 Modulo richiesta servizio di assistenza educativa e didattica extra-scolastica per alunni e studenti con disabilità sensoriale AVVISO PUBBLICO per l’individuazione di associazioni di volontariato o promozione sociale ex art. 56 D.lgs. 117/17 per la co-progettazione delle a"
    ],
    "allerta": [
     "La domanda deve essere presentata entro il 17/01/2025 Data : 18 dicembre 2024 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Sociale Argomenti: Residenza Indice della pagina Descrizi"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Copia di Bando di concorso per l’assegnazione di alloggi ERP per l'emergenza abitativa - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> A",
    "documenti_linkati": [
     {
@@ -762,11 +856,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6651,
-   "file": "08f50192e418_aga-approvato-il-progetto-esecutivo-per-ladeguamento-sismico.html",
+   "file": "fee9a86b4871_aga-approvato-il-progetto-esecutivo-per-ladeguamento-sismico.html",
    "accessibilita": [],
    "allerta": [
     "esso di rigenerazione urbana dell’area di piazza Verdi Data : 7 novembre 2024 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Comune Argomenti: Patrimonio culturale Indice della pagina"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Istituto Braga, approvato il progetto esecutivo per l’adeguamento sismico - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > I",
    "documenti_linkati": [],
    "video_linkati": []
@@ -780,11 +876,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9707,
-   "file": "6e2ef3e184ae_ri-di-adeguamento-sismico-e-recupero-funzionale-dei-cimiteri.html",
+   "file": "afe2b83976d9_ri-di-adeguamento-sismico-e-recupero-funzionale-dei-cimiteri.html",
    "accessibilita": [],
    "allerta": [
     "re 5 milioni di euro; si parte da Valle San Giovanni Data : 31 ottobre 2024 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Comune Argomenti: Morte Indice della pagina Descrizione"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Ricostruzione, via al piano dei lavori di adeguamento sismico e recupero funzionale dei cimiteri - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home >",
    "documenti_linkati": [],
    "video_linkati": []
@@ -798,11 +896,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6247,
-   "file": "f00b50351864_della-strada-strada-valle-san-giovanni-valle-soprana-1762325.html",
+   "file": "a452a734e466_della-strada-strada-valle-san-giovanni-valle-soprana-1762325.html",
    "accessibilita": [],
    "allerta": [
     "lere sui fondi sisma/neve per un importo di 591.800 euro Data : 9 agosto 2024 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Danni sisma neve, approvato il progetto per i lavori della strada strada Valle San Giovanni-Valle Soprana - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -816,11 +916,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 8508,
-   "file": "35dbc1f103ee_it-news-ordinanza-per-la-prevenzione-degli-incendi-1762292.html",
+   "file": "9b0b531fe7a8_it-news-ordinanza-per-la-prevenzione-degli-incendi-1762292.html",
    "accessibilita": [],
    "allerta": [
     "incendi Disposizioni in vgore fino al mese di ottobre Data : 19 giugno 2024 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Ordinanza per la prevenzione degli incendi - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Ordinanza per la prevenzione deg",
    "documenti_linkati": [],
    "video_linkati": []
@@ -834,13 +936,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6492,
-   "file": "5615a468724f_ews-sisma-2016-il-comune-scrive-al-commissario-straordinario.html",
+   "file": "5129a99ef4d8_ews-sisma-2016-il-comune-scrive-al-commissario-straordinario.html",
    "accessibilita": [
     "e anche a loro, rischieremmo di trovarci di fronte ad un ulteriore problema di carattere sociale, con un danno enorme per famiglie che vivono già situazioni di fragilità”. Municipium A cura di Ufficio stampa e comunicazione Vai alla Pagina Municipium Contenuti correlati Aumento di circa 4 milioni di euro per l’interven"
    ],
    "allerta": [
     "’Ordinanza 165 e i suoi effetti sull’erogazione del Cas Data : 7 gennaio 2024 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Sisma 2016, il Comune scrive al Commissario straordinario - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Sisma 2016, il Co",
    "documenti_linkati": [],
    "video_linkati": []
@@ -854,11 +958,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 7266,
-   "file": "97da215e41a3_camera-dalberto-sindaci-piu-centrali-ma-con-risorse-e-norme.html",
+   "file": "2640f1c53f8e_camera-dalberto-sindaci-piu-centrali-ma-con-risorse-e-norme.html",
    "accessibilita": [],
    "allerta": [
     "muni vanno coinvolti nella gestione delle emergenze\" Data : 28 settembre 2023 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Protezione civile – Anci alla Camera, D’Alberto: “Sindaci più centrali ma con risorse e norme” - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > N",
    "documenti_linkati": [],
    "video_linkati": []
@@ -872,12 +978,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4997,
-   "file": "437ecb0da674_it-news-incendi-al-via-un-piano-di-prevenzione.html",
+   "file": "3039955ec4ab_it-news-incendi-al-via-un-piano-di-prevenzione.html",
    "accessibilita": [],
    "allerta": [
     "one I comportamenti per evitare che si sviluppino roghi Data : 24 luglio 2023 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In",
     "lati Municipium Descrizione A partire da Lunedì 24 luglio e per le successive 48 ore, è stato proclamato lo stato di allerta meteo per l’arrivo di forte caldo ( temperature previste di oltre 40 gradi) che dovrebbe interessare l’intera nostra Re"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Incendi: al via un piano di prevenzione - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Incendi: al via un piano di prevenz",
    "documenti_linkati": [],
    "video_linkati": []
@@ -891,11 +999,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4480,
-   "file": "d01f49164d0e_it-news-ordinanza-per-la-prevenzione-degli-incendi-1762076.html",
+   "file": "2034e15f309e_it-news-ordinanza-per-la-prevenzione-degli-incendi-1762076.html",
    "accessibilita": [],
    "allerta": [
     "e collaborazione. I numeri telefonici per le emergenze Data : 20 giugno 2023 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Ordinanza per la prevenzione degli incendi - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Ordinanza per la prevenzione deg",
    "documenti_linkati": [
     {
@@ -914,11 +1024,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5905,
-   "file": "fe9fc908006f_progetti-e-i-cantieri-del-fondo-complementare-sisma-del-pnrr.html",
+   "file": "a85eb8e886c3_progetti-e-i-cantieri-del-fondo-complementare-sisma-del-pnrr.html",
    "accessibilita": [],
    "allerta": [
     "ampio di interventi tra centro, quartieri e frazioni Data : 12 novembre 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Presentati i Progetti e i cantieri del Fondo complementare sisma del PNRR - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > P",
    "documenti_linkati": [
     {
@@ -937,13 +1049,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6721,
-   "file": "f8fe9f3e0bbf_ti-per-l-emergenza-abitativa-finanziati-con-i-fondi-del-pnrr.html",
+   "file": "c682eb40ec04_ti-per-l-emergenza-abitativa-finanziati-con-i-fondi-del-pnrr.html",
    "accessibilita": [
     "tano di una presa in carico continuativa. “Si tratta di un’iniziativa molto importante - rileva De Sanctis - che va a dare risposta a persone in condizioni di fragilità non solo mettendo a loro disposizione un alloggio temporaneo ma aiutandole a realizzare un percorso individuale verso l’autonomia. Accanto alla soluzione al"
    ],
    "allerta": [
     "questione è una priorità per l'amministrazione comunale Data : 5 luglio 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Due progetti per l'emergenza abitativa finanziati con i fondi del PNRR - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Due ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -957,11 +1071,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3882,
-   "file": "8800b7cd572e_it-news-ordinanza-per-la-prevenzione-degli-incendi.html",
+   "file": "93f1bc61143e_it-news-ordinanza-per-la-prevenzione-degli-incendi.html",
    "accessibilita": [],
    "allerta": [
     "di Disposizione in vigore fino al 30 settembre prossimo Data : 29 giugno 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Ordinanza per la prevenzione degli incendi - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Ordinanza per la prevenzione deg",
    "documenti_linkati": [
     {
@@ -980,11 +1096,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4661,
-   "file": "ab31b22deb4c_di-coordinamento-sisma-2016-prorogate-le-scadenze-cas-e-sae.html",
+   "file": "f36c08cd3a7a_di-coordinamento-sisma-2016-prorogate-le-scadenze-cas-e-sae.html",
    "accessibilita": [],
    "allerta": [
     "dei requisiti, viene differito al prossimo 15 settembre Data : 19 maggio 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Cabina di coordinamento sisma 2016: prorogate le scadenze CAS e SAE - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Cabina ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -998,11 +1116,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 7251,
-   "file": "9c5639e5bd94_it-news-incremento-del-contributo-sisma-2016.html",
+   "file": "54c2036cd605_it-news-incremento-del-contributo-sisma-2016.html",
    "accessibilita": [],
    "allerta": [
     "del cantiere normativo costruito tra il 2020 e il 2021” Data : 2 maggio 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Incremento del contributo sisma 2016 - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Incremento del contributo sisma 2016 I",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1016,11 +1136,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6768,
-   "file": "a4eac4f3a333_a-riapertura-di-altri-quattro-padiglioni-chiusi-per-il-sisma.html",
+   "file": "9e569381c49d_a-riapertura-di-altri-quattro-padiglioni-chiusi-per-il-sisma.html",
    "accessibilita": [],
    "allerta": [
     "sma Le strutture tornano ad essere completamente agibili Data : 7 aprile 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Cimitero monumentale, sabato 9 Aprile la riapertura di altri quattro padiglioni chiusi per il sisma - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Hom",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1034,11 +1156,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4742,
-   "file": "05ac0e02f709_uido-dalberto-per-la-commemorazione-del-terremoto-de-laquila.html",
+   "file": "694b82e61681_uido-dalberto-per-la-commemorazione-del-terremoto-de-laquila.html",
    "accessibilita": [],
    "allerta": [
     "momenti, uno nel capoluogo regionale e l'altro a Teramo Data : 6 aprile 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Le parole del Sindaco Gianguido D’Alberto per la commemorazione del terremoto de L’Aquila - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità",
    "documenti_linkati": [
     {
@@ -1057,11 +1181,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4550,
-   "file": "ee21f566ebb9_rgenza-ucraina-informazioni-per-l-accoglienza-e-l-assistenza.html",
+   "file": "02a2a8b35569_rgenza-ucraina-informazioni-per-l-accoglienza-e-l-assistenza.html",
    "accessibilita": [],
    "allerta": [
     "formazioni per l'accoglienza e l'assistenza Il vademecum Data : 28 marzo 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [
+    "ie > Emergenza Ucraina, informazioni per l'accoglienza e l'assistenza Emergenza Ucraina, informazioni per l'accoglienza e l'assistenza Il vademecum Data : 28 marzo 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Emergenza Ucraina, informazioni per l'accoglienza e l'assistenza - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Notizie > Emergenza Ucr",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1075,11 +1203,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5131,
-   "file": "63dd749aecd4_genza-ucraina-il-comune-attiva-il-coc-al-parco-della-scienza.html",
+   "file": "1dd49fb1c908_genza-ucraina-il-comune-attiva-il-coc-al-parco-della-scienza.html",
    "accessibilita": [],
    "allerta": [
     "o specificamente a fornire un supporto all’hub vaccinale Data : 24 marzo 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Emergenza Ucraina, il Comune attiva il Coc al Parco della Scienza - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Emergenza",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1093,13 +1223,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6618,
-   "file": "5dac0b1ead6c_it-news-emergenza-ucraina-si-intensificano-gli-arrivi.html",
+   "file": "0c928a92c56a_it-news-emergenza-ucraina-si-intensificano-gli-arrivi.html",
    "accessibilita": [
     "essera per le prestazioni sanitarie rilasciata agli stranieri temporaneamente presenti in Italia. Sempre nella giornata odierna sono arrivati anche due ucraini non udenti dei circa 20 attesi e che saranno accompagnati sul territorio nei prossimi giorni. Tutti saranno ospitati in una struttura ricettiva di Pineto. Ad accogliere"
    ],
    "allerta": [
     "tta la rete. I Comuni, come sempre, sono in prima linea” Data : 23 marzo 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Emergenza Ucraina, si intensificano gli arrivi - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Emergenza Ucraina, si intens",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1113,11 +1245,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6357,
-   "file": "f2205be3c35e_cantiere-per-ladeguamento-sismico-della-scuola-di-villa-ripa.html",
+   "file": "9c8d17b2a8ec_cantiere-per-ladeguamento-sismico-della-scuola-di-villa-ripa.html",
    "accessibilita": [],
    "allerta": [
     "ario traordinario per la ricostruzione, Giovanni Legnini Data : 13 marzo 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Inaugurato il cantiere per l’adeguamento sismico della scuola di Villa Ripa - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati >",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1131,11 +1265,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5601,
-   "file": "a9cd1dc52bce_i-9-marzo-il-centro-di-raccolta-ancora-alla-ex-villeroy-boch.html",
+   "file": "cc487a281005_i-9-marzo-il-centro-di-raccolta-ancora-alla-ex-villeroy-boch.html",
    "accessibilita": [],
    "allerta": [
     "ncora alla ex Villeroy&Boch Aperto dalle 15.30 alle 19.00 Data : 9 marzo 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Emergenza Ucraina: mercoledi 9 marzo, il centro di raccolta ancora alla ex Villeroy&Boch - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità>",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1149,11 +1285,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6954,
-   "file": "bc4208d997a4_ti-i-padiglioni-del-cimitero-monumentale-chiusi-per-il-sisma.html",
+   "file": "d4bf874ce467_ti-i-padiglioni-del-cimitero-monumentale-chiusi-per-il-sisma.html",
    "accessibilita": [],
    "allerta": [
     "per il sisma Obiettivo di mandato e impegno mantenuto Data : 2 febbraio 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Riaperti i padiglioni del cimitero monumentale chiusi per il sisma - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > Riaperti",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1167,11 +1305,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6450,
-   "file": "111fc5c60818_it-unita_organizzative-commissione-speciale-sisma.html",
+   "file": "60b5808ed624_it-unita_organizzative-commissione-speciale-sisma.html",
    "accessibilita": [],
    "allerta": [
     "gli edifici pubblici e privati, e al patrimonio storico-culturale del Comune. Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Indice della pagina Competenze Responsabile Tipo di organizzazione"
    ],
+   "materiali": [
+    "gico. pianificazione e Ricostruzione: La Commissione elabora piani per la ricostruzione delle aree danneggiate, stabilendo priorità e linee guida per la ricostruzione sicura e sostenibile, in conformità con le normative sismiche vigenti. verifica della Sicurezza degli Edifici: La Commissi"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Commissione speciale sisma - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Amministrazione> Organi di governo> Commissione speciale sisma Commis",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1185,11 +1327,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4988,
-   "file": "932b279b015f_it-unita_organizzative-protezione-civile.html",
+   "file": "830f5fa217f1_it-unita_organizzative-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "amministrative> Protezione Civile Protezione Civile Ufficio protezione civile Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Argomenti: Protezione civile Indice della pagina Competenze Unità or"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Protezione Civile - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Amministrazione> Aree amministrative> Protezione Civile Protezione Civile Uffi",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1203,11 +1347,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5641,
-   "file": "2f2f3bc2c713_unita_organizzative-sisma-ricostruzione-privata-danni-sisma.html",
+   "file": "f51fa532db83_unita_organizzative-sisma-ricostruzione-privata-danni-sisma.html",
    "accessibilita": [],
    "allerta": [
     "estisce le pratiche inerenti alla ricostruzione per danni subiti dal terremoto Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Argomenti: Urbanizzazione Associazioni Protezione civile Sport Indice"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Ufficio Sisma - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Amministrazione> Uffici> Ufficio Sisma Ufficio Sisma L'ufficio gestisce le pratich",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1221,9 +1367,11 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4068,
-   "file": "7a135569d9a1_it-topics-protezione-civile-2.html",
+   "file": "172435bc036d_it-topics-protezione-civile-2.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Tutte le notizie (6) - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Argomenti > Protezione civile > Tutte le notizie (6) Tutte le notizie (6) A",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1237,11 +1385,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4657,
-   "file": "f652720fa5b1_ogrammazione-e-controllo-lavori-pubblici-e-protezione-civile.html",
+   "file": "b9dd98cc6467_ogrammazione-e-controllo-lavori-pubblici-e-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "a gestione delle competenze attribuite al comune in tema di Protezione Civile. Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Argomenti: Protezione civile Sport Indice della pagina Competenze Un"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Lavori pubblici - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Amministrazione> Uffici> Lavori pubblici Lavori pubblici L'ufficio si occupa del",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1255,11 +1405,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4988,
-   "file": "ab58f8b47a7e_it-unita_organizzative-protezione-civile.html",
+   "file": "6d42f488195b_it-unita_organizzative-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "amministrative> Protezione Civile Protezione Civile Ufficio protezione civile Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Argomenti: Protezione civile Indice della pagina Competenze Unità or"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Protezione Civile - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Amministrazione> Aree amministrative> Protezione Civile Protezione Civile Uffi",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1273,11 +1425,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5641,
-   "file": "22d5166cdcf0_unita_organizzative-sisma-ricostruzione-privata-danni-sisma.html",
+   "file": "2ee1ef2d8797_unita_organizzative-sisma-ricostruzione-privata-danni-sisma.html",
    "accessibilita": [],
    "allerta": [
     "estisce le pratiche inerenti alla ricostruzione per danni subiti dal terremoto Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Argomenti: Urbanizzazione Associazioni Protezione civile Sport Indice"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Ufficio Sisma - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Amministrazione> Uffici> Ufficio Sisma Ufficio Sisma L'ufficio gestisce le pratich",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1291,9 +1445,11 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3056,
-   "file": "a4e8a20b4cbf_it-topics-protezione-civile-1.html",
+   "file": "d6eb888e4754_it-topics-protezione-civile-1.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Tutta l'amministrazione (3) - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Argomenti > Protezione civile > Tutta l'amministrazione (3) Tutta l'",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1307,9 +1463,11 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3955,
-   "file": "cfad8359f06c_it-topics-48.html",
+   "file": "d8e7e287a6e4_it-topics-48.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Protezione civile - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Argomenti > Protezione civile Protezione civile Novità (6) Avvisi 22 luglio 20",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1323,11 +1481,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4988,
-   "file": "b900ffd4e6d0_index.php-it-unita_organizzative-protezione-civile.html",
+   "file": "7b122159d448_index.php-it-unita_organizzative-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "amministrative> Protezione Civile Protezione Civile Ufficio protezione civile Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Argomenti: Protezione civile Indice della pagina Competenze Unità or"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Protezione Civile - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Amministrazione> Aree amministrative> Protezione Civile Protezione Civile Uffi",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1341,9 +1501,11 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3816,
-   "file": "26001d6ca4c0_it-news-category-145394.html",
+   "file": "cf7290e15a42_it-news-category-145394.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Novità - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Protezione Civile Avvisi: Protezione Civile Contenuto: Avvisi 22 luglio 2026 Rico",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1357,9 +1519,11 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4165,
-   "file": "37e77a15e874_it-topics-50.html",
+   "file": "49171cdb5d49_it-topics-50.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Risposta alle emergenze - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Argomenti > Risposta alle emergenze Risposta alle emergenze Novità (5) A",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1373,11 +1537,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5166,
-   "file": "3a90d4b371dd_it-news-l-ordinanza-2025-per-la-prevenzione-degli-incendi.html",
+   "file": "a3700e761dd7_it-news-l-ordinanza-2025-per-la-prevenzione-degli-incendi.html",
    "accessibilita": [],
    "allerta": [
     "eti e indicazioni in vigore fino al prossimo 15 ottobre Data : 30 giugno 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Ambiente Argomenti: Protezione civile Indice della pagina"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "L'Ordinanza 2025 per la prevenzione degli incendi - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Comunicati > L'Ordinanza 2025 per la p",
    "documenti_linkati": [
     {
@@ -1400,11 +1566,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4988,
-   "file": "3f8e5a02edaa_index.php-it-unita_organizzative-protezione-civile.html",
+   "file": "7801bec32ff7_index.php-it-unita_organizzative-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "amministrative> Protezione Civile Protezione Civile Ufficio protezione civile Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Argomenti: Protezione civile Indice della pagina Competenze Unità or"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Protezione Civile - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Amministrazione> Aree amministrative> Protezione Civile Protezione Civile Uffi",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1418,9 +1586,11 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3955,
-   "file": "90a75f8c13ec_index.php-it-topics-48.html",
+   "file": "57e8301da81d_index.php-it-topics-48.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Protezione civile - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Argomenti > Protezione civile Protezione civile Novità (6) Avvisi 22 luglio 20",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1434,12 +1604,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4923,
-   "file": "f16ca7e159c0_one-del-rischio-idrogeologico-in-localita-coste-santagostino.html",
+   "file": "9e83a9c4bd0b_one-del-rischio-idrogeologico-in-localita-coste-santagostino.html",
    "accessibilita": [],
    "allerta": [
     "RISCHIO IDROGEOLOGICO IN LOCALITA’ COSTE SANT’AGOSTINO Data : 12 agosto 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Comune Argomenti: Imprese Risposta alle emergenze Indice d",
     "dura di gara in oggetto. Municipium A cura di Appalti e contratti Vai alla Pagina Municipium Contenuti correlati Iscrizione nell'elenco degli elettori \"Fuori Sede\" Firmata un'ordinanza di chiusura del nido Coccinella e della scuola dell'infan"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Procedura aperta ai sensi dell'art. 71 D.LGS n. 36/2023 per l'affidamento dell'esecuzione dei LAVORI DI CONSOLIDAMENTO E MITIGAZIONE DEL RISCHIO IDROGEOLOGICO IN LOCALITA’ COSTE SANT’AGOSTINO - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1453,11 +1625,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4657,
-   "file": "878fcb2444a5_ogrammazione-e-controllo-lavori-pubblici-e-protezione-civile.html",
+   "file": "0d23b6d4f33e_ogrammazione-e-controllo-lavori-pubblici-e-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "a gestione delle competenze attribuite al comune in tema di Protezione Civile. Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Argomenti: Protezione civile Sport Indice della pagina Competenze Un"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Lavori pubblici - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Amministrazione> Uffici> Lavori pubblici Lavori pubblici L'ufficio si occupa del",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1471,11 +1645,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5641,
-   "file": "8d75e2f02a18_unita_organizzative-sisma-ricostruzione-privata-danni-sisma.html",
+   "file": "818188424441_unita_organizzative-sisma-ricostruzione-privata-danni-sisma.html",
    "accessibilita": [],
    "allerta": [
     "estisce le pratiche inerenti alla ricostruzione per danni subiti dal terremoto Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Argomenti: Urbanizzazione Associazioni Protezione civile Sport Indice"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Ufficio Sisma - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Amministrazione> Uffici> Ufficio Sisma Ufficio Sisma L'ufficio gestisce le pratich",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1489,11 +1665,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3071,
-   "file": "3ad828d7e2fe_index.php-it-faq.html",
+   "file": "02c322512b7f_index.php-it-faq.html",
    "accessibilita": [],
    "allerta": [
     "ca nel sito Invio Come posso rimanere aggiornato sulla prevenzione e la gestione delle emergenze? Comunica Teramo è l’app del Comune di Teramo per informare sulla prevenzione e la gestione delle emergenze. Il servizio fornisce indicazioni, p"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Faq - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo Seguici su Cerca Comune di Teramo Amministrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > FAQ FAQ Cerca nel sito Invio Come posso rimanere aggiornato sulla prevenzione e la gestione ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1507,7 +1685,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3099,
-   "file": "c5dec9f5eca2_53-seminario-app-112-where-are-u-a-teramo-il-18-gennaio-2025.html",
+   "file": "d6c70f7a43a5_53-seminario-app-112-where-are-u-a-teramo-il-18-gennaio-2025.html",
    "accessibilita": [
     "Seminario \"App 112 Where Are U\" a Teramo il 18 gennaio 2025 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra",
     ", Salute , Sociale Nel giorno sabato 18 gennaio 2025 dalle 15:30 alle 19:30 presso Parco della Scienza, Via A. De Benedictis nr. 1 a Teramo, l’Associazione Sordi Italiani - ASI, in collaborazione con Emergenza Sordi APS ed AREU Lombardia, presenta un importante seminario sull' App 112 \"Where Are U\" dell’AREU Lombardia.",
@@ -1518,6 +1696,10 @@
     "Seminario \"App 112 Where Are U\" a Teramo il 18 gennaio 2025 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emerg",
     "alità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Pari opportunità > Seminario \"App 112 Where Are U\" a Teramo il 18 gennaio 2025 Seminario \"App 112 Where Are U\" a Teramo il 18 gennaio 2025 Pubblicato i"
    ],
+   "materiali": [
+    "mergenza NUE 112. Iscrizione e/o informazione tramite mail a asiteramo.onlus@gmail.com oppure sms o whatsapp a 328 6793196. Vi aspettiamo! Locandina ufficiale Allegato 2.99 MB formato pdf PDF Scarica Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stam"
+   ],
+   "disabilita_nominata": true,
    "inizio": "Seminario \"App 112 Where Are U\" a Teramo il 18 gennaio 2025 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Pari opportunità",
    "documenti_linkati": [
     {
@@ -2996,13 +3178,15 @@
   {
    "url": "https://www.comune.teramo.it/glossario/protezione-civile/44-284.html",
    "esito": "HTTP 410",
-   "http": 410
+   "http": 410,
+   "etichetta": "» Protezione civile - Comune di Teramo"
   },
   {
    "url": "https://www.comune.teramo.it/it/topics/assistenza-agli-invalidi",
    "esito": "HTTP 500",
-   "http": 0
+   "http": 0,
+   "etichetta": "Assistenza agli invalidi - Comune di Teramo"
   }
  ],
- "secondi": 95
+ "secondi": 132
 }

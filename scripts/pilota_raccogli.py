@@ -50,7 +50,7 @@ BASE = pp.BASE
 PILOTA = pp.PILOTA
 USCITA = os.path.join(PILOTA, 'dossier')
 PROFONDITA = 3
-MAX_PAGINE = 80
+MAX_PAGINE = 100
 MAX_SITEMAP = 25
 
 # host dei siti comunali che i record di Fase 1 non permettono di ricavare,
@@ -85,6 +85,21 @@ ACCESSIBILE = re.compile(
     r'disabilit|non autosufficien|fragil|bisogni specifici|specifiche necessit', re.I)
 EMERGENZA = re.compile(r'protezion\w* civil|emergenz|allert|allarm|evacuaz|calamit|'
                        r'rischio (idro|sismic|incend|alluvion)|autoprotez|io non rischio', re.I)
+# a Genova 'consigli' e 'comportament' prendevano il consiglio comunale e il
+# codice di comportamento dei dipendenti: il tetto se ne andava li'
+CITTADINI = re.compile(r'cosa[-_ ]fare|norme[-_ ]di[-_ ]comportamento|come[-_ ]comportarsi|'
+                       r'comportamenti[-_ ](da|corretti)|buone[-_ ]pratiche|autoprotez|consigli[-_ ](utili|pratici|per)|'
+                       r'campagn\w*[-_ ](informativ|di[-_ ]comunicazione)|opuscol|vademecum|kit[-_ ]di[-_ ]emergenza|zaino|'
+                       r'rischi[-_ ]e[-_ ]norme|in[-_ ]caso[-_ ]di|/rischio[-_]', re.I)
+FUORI = re.compile(r'consiglio[-_ ]comunale|consiglier|seduta|codice[-_ ]di[-_ ]comportamento|'
+                   r'concors|bandi|gare[-_ ]e|albo[-_ ]pretorio|presenze|verbal', re.I)
+TECNICO = re.compile(r'relazion|allegat|tavol|cartograf|elaborat|scenari|carta[-_ ]d|'
+                     r'tav[-_.]?\d|delibera|determin|verbale', re.I)
+# i comunicati che annunciano un opuscolo distribuito non hanno parole di
+# accessibilita': senza questo segnale il dossier non li indicava (Bari, Cagliari)
+MATERIALE = re.compile(r'opuscol\w*|vademecum|pieghevol\w*|brochure|depliant|locandin\w*|'
+                       r'volantin\w*|distribuit\w*|manuale|guida (al|per|pratica)|'
+                       r'tutorial|video ?(informativ|tutorial)|campagna (informativa|di comunicazione)', re.I)
 ALLERTA = re.compile(r'allert\w*|\bSMS\b|telegram|whatsapp|\bapp\b|iscri(viti|zione|versi)|'
                      r'notific|chiamat\w* vocal|it-?alert', re.I)
 AREE = re.compile(r'aree? di (attesa|accoglienza|ammassamento|ricovero|raccolta)|'
@@ -136,19 +151,22 @@ class Sessione:
         self.richieste = 0
         self.ostacoli = []
 
-    def apri(self, url):
-        """dict con esito, testo, link, titolo, pdf. Passa da robots.txt."""
+    def apri(self, url, etichetta=''):
+        """dict con esito, testo, link, titolo, pdf. Passa da robots.txt.
+        L'etichetta del link si conserva negli ostacoli: a Prato era l'unica
+        prova dell'esistenza delle schede dietro robots.txt."""
         ora = datetime.datetime.now().isoformat(timespec='seconds')
         ok, motivo = pp.permesso(url)
         if not ok:
             pp.registra(self.slug, [ora, url, '', motivo, '', '', '', ''])
-            self.ostacoli.append({'url': url, 'esito': motivo})
+            self.ostacoli.append({'url': url, 'esito': motivo, 'etichetta': etichetta})
             return {'url': url, 'esito': motivo}
         self.richieste += 1
         http, ctype, dati, errore, finale = pp.preleva(url)
         if dati is None:
             pp.registra(self.slug, [ora, url, finale, errore or 'vuoto', http, '', '', ''])
-            self.ostacoli.append({'url': url, 'esito': errore or 'vuoto', 'http': http})
+            self.ostacoli.append({'url': url, 'esito': errore or 'vuoto', 'http': http,
+                                  'etichetta': etichetta})
             return {'url': url, 'esito': errore or 'vuoto', 'http': http}
         sha = hashlib.sha256(dati).hexdigest()
         ext = '.pdf' if dati[:5] == b'%PDF-' else pp.estensione(ctype, finale)
@@ -171,6 +189,11 @@ class Sessione:
             lette = min(n, 15) or 1
             media = len(re.sub(r'\s', '', t)) / lette
             out['testo_estraibile'] = 'no' if media < 40 else ('parziale' if media < 400 else 'si')
+            return out
+        if dati[:2] == b'PK':
+            out['tipo'] = 'office'
+            out['testo'] = pp.testo_office(dati)
+            out['testo_estraibile'] = 'si' if len(out['testo']) > 200 else 'no'
             return out
         s = dati.decode('utf-8', errors='replace')
         if ext == '.xml':
@@ -237,18 +260,33 @@ def sitemap(s, host):
     return trovati, n
 
 
+def priorita(url, etichetta):
+    """0 le pagine per i cittadini (cosa fare, rischi, norme), 1 le altre
+    pagine pertinenti, 2 i documenti, 3 i PDF tecnici del piano. A Genova la
+    visita in ampiezza aveva speso il tetto sui PDF del piano prima di aprire
+    le pagine «cosa fare», dove stavano le guide."""
+    t = urllib.parse.unquote(url) + ' ' + etichetta
+    if DOC.search(url):
+        return 3 if TECNICO.search(t) else 2
+    return 0 if CITTADINI.search(t) else 1
+
+
 def esplora(s, host, semi):
-    """Visita in ampiezza: semi a profondita' 0, poi i link pertinenti."""
-    coda = collections.deque((u, 0, 'seme') for u in semi)
+    """Visita a priorita' (priorita(), poi profondita'), solo link pertinenti."""
+    import heapq
+    coda, n = [], 0
+    for u, et in semi:
+        heapq.heappush(coda, (priorita(u, et), 0, n, u, 'seme', et))
+        n += 1
     visti, pagine = set(), []
     while coda and s.richieste < MAX_PAGINE:
-        url, prof, da = coda.popleft()
+        _, prof, _, url, da, et = heapq.heappop(coda)
         k = normalizza(url)
         if k in visti or NON_HTML.search(url):
             continue
         visti.add(k)
-        r = s.apri(url)
-        r['profondita'], r['da'] = prof, da
+        r = s.apri(url, et)
+        r['profondita'], r['da'], r['etichetta'] = prof, da, et
         pagine.append(r)
         if r.get('esito') != 'ok' or prof >= PROFONDITA:
             continue
@@ -261,8 +299,17 @@ def esplora(s, host, semi):
             # o se sta in una pagina pertinente; una pagina solo se pertinente
             testo_link = urllib.parse.unquote(lu) + ' ' + lt
             pagina_pertinente = PERTINENTE.search(r.get('titolo', '') + ' ' + url)
-            if PERTINENTE.search(testo_link) or (DOC.search(lu) and pagina_pertinente):
-                coda.append((lu, prof + 1, url))
+            if FUORI.search(testo_link):
+                continue
+            if PERTINENTE.search(testo_link) or CITTADINI.search(testo_link) or (
+                    DOC.search(lu) and pagina_pertinente):
+                pr = priorita(lu, lt)
+                # i documenti di una pagina per i cittadini sono le guide: a
+                # Genova le schede PDF delle pagine di rischio restavano fuori dal tetto
+                if pr == 2 and CITTADINI.search(r.get('titolo', '') + ' ' + url):
+                    pr = 0
+                heapq.heappush(coda, (pr, prof + 1, n, lu, url, lt))
+                n += 1
     return pagine
 
 
@@ -339,9 +386,9 @@ def yt(percorso, parametri, chiave):
     return None, errore
 
 
-def c2(comune, ids_pagine, chiave):
+def c2(comune, ids_pagine, chiave, canali_sito=None):
     if not chiave:
-        return [], ['YOUTUBE_API_KEY non impostata']
+        return [], ['YOUTUBE_API_KEY non impostata'], []
     errori, ids, da = [], list(ids_pagine), {i: 'pagina' for i in ids_pagine}
     # una ricerca costa 100 unita' di quota contro 1 di videos.list: le
     # risposte si conservano e non si ripetono (pilota/youtube/cerca/);
@@ -372,6 +419,31 @@ def c2(comune, ids_pagine, chiave):
         if i and i not in ids:
             ids.append(i)
             da[i] = 'ricerca'
+    # i canali ufficiali: linkati dal sito, o trovati dalla ricerca con il nome
+    # del comune nel titolo del canale. Nella prova v0.2 mancavano, e l'E3 di
+    # Teramo reggeva su quel vuoto
+    canali = dict(canali_sito or {})
+    nome = re.compile(r'(comune|citt[aà])\s+di\s+' + re.escape(comune), re.I)
+    if os.path.exists(vecchia):
+        for sn in json.load(io.open(vecchia, encoding='utf-8')).get('ricerca', {}).values():
+            if nome.search(sn.get('channelTitle', '')):
+                canali.setdefault('id:' + sn['channelId'], 'ricerca')
+    for n in (1, 2):
+        f = os.path.join(cart, '%s_s%d.json' % (slug, n))
+        if os.path.exists(f):
+            for it in json.load(io.open(f, encoding='utf-8')).get('items', []):
+                sn = it.get('snippet', {})
+                if nome.search(sn.get('channelTitle', '')):
+                    canali.setdefault('id:' + sn['channelId'], 'ricerca')
+    esaminati = []
+    for rif, origine in canali.items():
+        cid, titolo, caricati, e = caricamenti(rif, chiave)
+        esaminati.append({'rif': rif, 'origine': origine, 'id': cid, 'titolo': titolo,
+                          'video_caricati_letti': len(caricati), 'errore': e})
+        for i in caricati:
+            if i not in ids:
+                ids.append(i)
+                da[i] = 'canale'
     video = []
     for k in range(0, len(ids), 50):
         d, e = yt('videos', {'id': ','.join(ids[k:k + 50]), 'part': 'snippet,contentDetails'}, chiave)
@@ -384,7 +456,85 @@ def c2(comune, ids_pagine, chiave):
                           'descrizione': sn.get('description', '')[:600],
                           'durata': v['contentDetails'].get('duration', ''),
                           'sottotitoli_traccia': v['contentDetails'].get('caption') == 'true'})
-    return video, errori
+    # dei caricamenti di un canale restano solo i video sul tema: un capoluogo
+    # ne carica centinaia (consigli comunali, eventi)
+    tema = lambda v: not FUORI.search(v['titolo']) and (
+        PERTINENTE.search(v['titolo'] + ' ' + v['descrizione']) or
+        ACCESSIBILE.search(v['titolo'] + ' ' + v['descrizione']) or
+        CITTADINI.search(v['titolo']))
+    scartati = sum(1 for v in video if v['da'] == 'canale' and not tema(v))
+    video = [v for v in video if v['da'] != 'canale' or tema(v)]
+    for c in esaminati:
+        c['fuori_tema_scartati'] = scartati
+    return video, errori, esaminati
+
+
+# anche la forma storica youtube.com/<nome> (Bari: youtube.com/comunedibari)
+YT_CANALE = re.compile(r'youtube\.com/(?:channel/(UC[\w-]{22})|@([\w.%-]+)|user/([\w.-]+)|c/([\w.%-]+)|'
+                       r'(?!(?:watch|embed|shorts|live|playlist|results|feed|channel|user|c|t|v|redirect|'
+                       r'iframe_api|s|yts|premium|about)\b)([A-Za-z][\w.-]{2,})/?(?:[?#]|$))', re.I)
+
+
+def canali_dai_link(pagine, host):
+    """Riferimenti ai canali YouTube nelle pagine del sito comunale."""
+    out = {}
+    for p in pagine:
+        if not stesso_sito(p.get('finale', p.get('url', '')), host):
+            continue
+        for lu, _ in p.get('link', []):
+            m = YT_CANALE.search(lu)
+            if m:
+                cid, handle, user, custom, storico = m.groups()
+                custom = custom or storico
+                rif = ('id:' + cid if cid else 'handle:@' + urllib.parse.unquote(handle) if handle
+                       else 'user:' + user if user else 'custom:' + urllib.parse.unquote(custom))
+                out.setdefault(rif, 'sito')
+    return out
+
+
+def caricamenti(rif, chiave, pagine_max=20):
+    """(id canale, titolo, id dei video caricati, errore). Costa 1 unita' per
+    chiamata; le liste si conservano in pilota/youtube/canali/."""
+    tipo, valore = rif.split(':', 1)
+    if tipo == 'custom':
+        # gli URL /c/<nome> e /<nome> non hanno un parametro dell'API: si prova
+        # il nome come handle e poi come utente; se nessuno risponde, si dichiara
+        prove = [{'forHandle': '@' + valore}, {'forUsername': valore}]
+    else:
+        prove = [{'id': valore} if tipo == 'id' else ({'forHandle': valore} if tipo == 'handle'
+                                                      else {'forUsername': valore})]
+    items, e = [], ''
+    for par in prove:
+        d, e = yt('channels', dict(par, part='snippet,contentDetails'), chiave)
+        items = (d or {}).get('items') or []
+        if items:
+            break
+    if not items:
+        return '', '', [], e or 'canale non trovato'
+    cid = items[0]['id']
+    titolo = items[0]['snippet'].get('title', '')
+    cart = os.path.join(PILOTA, 'youtube', 'canali')
+    os.makedirs(cart, exist_ok=True)
+    f = os.path.join(cart, cid + '.json')
+    if os.path.exists(f):
+        return cid, titolo, json.load(io.open(f, encoding='utf-8'))['video'], ''
+    uploads = items[0]['contentDetails']['relatedPlaylists'].get('uploads')
+    ids, token = [], None
+    for _ in range(pagine_max):
+        par = {'playlistId': uploads, 'part': 'contentDetails', 'maxResults': 50}
+        if token:
+            par['pageToken'] = token
+        d, e = yt('playlistItems', par, chiave)
+        if e:
+            return cid, titolo, ids, e
+        ids += [it['contentDetails']['videoId'] for it in d.get('items', [])]
+        token = d.get('nextPageToken')
+        if not token:
+            break
+    with io.open(f, 'w', encoding='utf-8') as fh:
+        json.dump({'canale': cid, 'titolo': titolo, 'troncato': bool(token), 'video': ids,
+                   'data': datetime.datetime.now().isoformat(timespec='seconds')}, fh, ensure_ascii=False)
+    return cid, titolo, ids, ''
 
 
 # ---------------------------------------------------------------- dossier
@@ -412,16 +562,16 @@ def raccogli(comune, brave, youtube):
     risultati, err7 = c7(comune, brave)
     host = HOST.get(comune) or host_da_raccolta(comune) or host_da_ricerca(comune, risultati)
     d = {'comune': comune, 'host': host, 'data': datetime.datetime.now().isoformat(timespec='seconds'),
-         'protocollo': 'v0.2', 'canali': {}}
+         'protocollo': 'v0.3', 'canali': {}}
     if not host:
         d['canali']['C1'] = 'non_eseguito: host del sito comunale non determinato'
         pagine, n_sm, da_sitemap = [], 0, []
     else:
         da_sitemap, n_sm = sitemap(s, host)
-        semi = ['https://%s/' % host]
+        semi = [('https://%s/' % host, 'home')]
         # i risultati di C7 sul sito del comune entrano come semi
-        semi += [r['url'] for r in risultati if stesso_sito(r['url'], host)]
-        semi += da_sitemap
+        semi += [(r['url'], r['titolo']) for r in risultati if stesso_sito(r['url'], host)]
+        semi += [(u, '') for u in da_sitemap]
         pagine = esplora(s, host, semi)
         d['canali']['C1'] = {'sitemap_lette': n_sm, 'url_pertinenti_da_sitemap': len(da_sitemap),
                              'richieste': s.richieste, 'tetto_raggiunto': s.richieste >= MAX_PAGINE}
@@ -456,8 +606,24 @@ def raccogli(comune, brave, youtube):
             for m in ID_YT.finditer(lu):
                 if m.group(1) not in ids:
                     ids.append(m.group(1))
-    video, err2 = c2(comune, ids, youtube)
-    d['canali']['C2'] = {'id_da_pagine': len(ids), 'video': len(video), 'errori': err2}
+    video, err2, canali_yt = c2(comune, ids, youtube, canali_dai_link(pagine, host) if host else {})
+    d['canali']['C2'] = {'id_da_pagine': len(ids), 'video': len(video), 'errori': err2,
+                         'canali_ufficiali': canali_yt}
+    # host collegati (polizia locale, app di allerta): si elencano, non si aprono
+    collegati = collections.OrderedDict()
+    for p in pagine:
+        if p.get('esito') != 'ok' or not stesso_sito(p.get('finale', p['url']), host or '-'):
+            continue
+        if not (PERTINENTE.search(p.get('titolo', '') + ' ' + p['url']) or CITTADINI.search(p['url'])):
+            continue
+        for lu, lt in p.get('link', []):
+            h = urllib.parse.urlsplit(lu).netloc.lower()
+            if (not h or stesso_sito(lu, host) or SOCIAL.search(h.replace('www.', ''))
+                    or 'youtube' in h or 'youtu.be' in h or h in collegati):
+                continue
+            if PERTINENTE.search(lu + ' ' + lt) or ALLERTA.search(lt) or CITTADINI.search(lu + ' ' + lt):
+                collegati[h] = {'url': lu, 'testo': lt[:90], 'da': p.get('finale', p['url'])}
+    d['host_collegati'] = list(collegati.values())[:40]
 
     # sintesi per pagina: il testo intero resta nell'archivio, non nel dossier
     righe, hash_visti = [], set()
@@ -474,6 +640,8 @@ def raccogli(comune, brave, youtube):
             'testo_estraibile': p.get('testo_estraibile', ''), 'caratteri': len(t),
             'file': p.get('file'),
             'accessibilita': frammenti(t, ACCESSIBILE), 'allerta': frammenti(t, ALLERTA, 2, 120),
+            'materiali': frammenti(t, MATERIALE, 3, 140),
+            'disabilita_nominata': bool(re.search(r'disabil|non autosufficien|\bsord|\bciech|non vedent', t, re.I)),
             'inizio': ' '.join(t.split())[:350] if not AREE.search(t[:350]) else '[omesso: nomina aree di emergenza]',
             'documenti_linkati': [{'url': lu, 'testo': lt[:100]} for lu, lt in doc][:30],
             'video_linkati': [m.group(1) for lu, _ in p.get('link', []) for m in ID_YT.finditer(lu)],
@@ -504,26 +672,47 @@ def markdown(d):
         conta = collections.Counter(o['esito'].split(' (')[0] for o in d['ostacoli'])
         L += ['## Ostacoli (%d richieste non riuscite o non fatte)' % len(d['ostacoli']), '',
               ', '.join('%s × %d' % kv for kv in conta.most_common()), '']
-        for o in d['ostacoli'][:15]:
-            L.append('- `%s` — %s' % (o['url'], o['esito']))
+        # prima quelli con un'etichetta: dicono che cosa c'e' dietro il blocco
+        ost = sorted(d['ostacoli'], key=lambda o: not o.get('etichetta'))
+        for o in ost[:25]:
+            L.append('- `%s` — %s%s' % (o['url'], o['esito'],
+                                         (' — link: «%s»' % o['etichetta'][:90]) if o.get('etichetta') else ''))
+        L.append('')
+    yt_c = d['canali'].get('C2', {}).get('canali_ufficiali') or []
+    L += ['## Canali YouTube del comune (%d)' % len(yt_c), '']
+    L += ['- %s (`%s`, da %s): %d video caricati letti, %s fuori tema scartati%s' % (
+        c['titolo'] or c['rif'], c['id'] or c['rif'], c['origine'], c['video_caricati_letti'],
+        c.get('fuori_tema_scartati', '?'), (' — **%s**' % c['errore']) if c['errore'] else '') for c in yt_c]
+    if not yt_c:
+        L.append('Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.')
+    L.append('')
+    if d.get('host_collegati'):
+        L += ['## Siti collegati dalle pagine pertinenti (non aperti)', '']
+        L += ['- `%s` «%s» — da `%s`' % (h['url'], h['testo'], h['da']) for h in d['host_collegati']]
         L.append('')
     pag = sorted(d['pagine'], key=pertinenza)
     # le pagine senza segnali e senza documenti stanno in una riga ciascuna, in fondo:
-    # nella prova su Trento erano un terzo del dossier
-    mute = [r for r in pag if not r['accessibilita'] and not r['documenti_linkati'] and r['tipo'] != 'pdf']
+    # nella prova su Trento erano un terzo del dossier. Ma non quelle per i cittadini:
+    # a Caserta la pagina decisiva («comportamenti da adottare») era finita qui
+    mute = [r for r in pag if not r['accessibilita'] and not r['documenti_linkati'] and r['tipo'] != 'pdf'
+            and not r.get('materiali') and not CITTADINI.search((r['titolo'] or '') + ' ' + r['url'])]
     pag = [r for r in pag if r not in mute]
     L += ['## C1 — pagine e documenti aperti (%d con segnali o documenti, %d senza)' % (len(pag), len(mute)), '']
     for r in pag:
         testa = '### %s' % (r['titolo'] or r['url'].rsplit('/', 1)[-1] or r['url'])
         L += [testa, '', '`%s` · %s · da: %s · prof. %s · %d car.' % (
             r['url'], r['tipo'], (r['da'] or '')[:90], r['profondita'], r['caratteri'])]
-        if r['tipo'] == 'pdf':
-            L.append('PDF, %s pagine, **testo estraibile: %s**' % (r['pagine_pdf'], r['testo_estraibile']))
+        if r['tipo'] in ('pdf', 'office'):
+            L.append('%s, %s pagine, **testo estraibile: %s**, disabilità nominata nel testo letto: %s' % (
+                r['tipo'].upper(), r['pagine_pdf'] or '?', r['testo_estraibile'],
+                'sì' if r.get('disabilita_nominata') else 'no'))
+        if r.get('materiali'):
+            L.append('- materiali citati: ' + ' ‖ '.join('«%s»' % f for f in r['materiali']))
         if r['accessibilita']:
             L.append('- accessibilità/disabilità: ' + ' ‖ '.join('«%s»' % f for f in r['accessibilita']))
         if r['allerta']:
             L.append('- allerta: ' + ' ‖ '.join('«%s»' % f for f in r['allerta']))
-        if not r['accessibilita'] and r['tipo'] == 'pdf':
+        if not r['accessibilita'] and r['tipo'] in ('pdf', 'office'):
             L.append('- inizio: «%s»' % r['inizio'][:250])
         if r['documenti_linkati']:
             L.append('- documenti linkati: ' + ' · '.join(

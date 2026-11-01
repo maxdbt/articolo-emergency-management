@@ -1,6 +1,6 @@
 # Dossier — Teramo
 
-Raccolto il 2026-10-31T10:31:42 con `pilota_raccogli.py` (protocollo v0.2). Host: `www.comune.teramo.it`. Tempo: 95 s.
+Raccolto il 2026-10-31T11:25:05 con `pilota_raccogli.py` (protocollo v0.3). Host: `www.comune.teramo.it`. Tempo: 132 s.
 
 ## Canali
 
@@ -21,7 +21,18 @@ Raccolto il 2026-10-31T10:31:42 con `pilota_raccogli.py` (protocollo v0.2). Host
  "C2": {
   "id_da_pagine": 0,
   "video": 28,
-  "errori": []
+  "errori": [],
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCn6Ppo_rhyNf3pXl3Y3laIg",
+    "origine": "sito",
+    "id": "UCn6Ppo_rhyNf3pXl3Y3laIg",
+    "titolo": "Comune di Teramo",
+    "video_caricati_letti": 80,
+    "errore": "",
+    "fuori_tema_scartati": 80
+   }
+  ]
  }
 }
 ```
@@ -30,14 +41,26 @@ Raccolto il 2026-10-31T10:31:42 con `pilota_raccogli.py` (protocollo v0.2). Host
 
 HTTP 410 × 1, HTTP 500 × 1
 
-- `https://www.comune.teramo.it/glossario/protezione-civile/44-284.html` — HTTP 410
-- `https://www.comune.teramo.it/it/topics/assistenza-agli-invalidi` — HTTP 500
+- `https://www.comune.teramo.it/glossario/protezione-civile/44-284.html` — HTTP 410 — link: «» Protezione civile - Comune di Teramo»
+- `https://www.comune.teramo.it/it/topics/assistenza-agli-invalidi` — HTTP 500 — link: «Assistenza agli invalidi - Comune di Teramo»
 
-## C1 — pagine e documenti aperti (25 con segnali o documenti, 44 senza)
+## Canali YouTube del comune (1)
+
+- Comune di Teramo (`UCn6Ppo_rhyNf3pXl3Y3laIg`, da sito): 80 video caricati letti, 80 fuori tema scartati
+
+## Siti collegati dalle pagine pertinenti (non aperti)
+
+- `https://web.whatsapp.com/send?text=L'opuscolo sulla nuova ciclovia urbana - https://www.comune.teramo.it/it/news/l-opuscolo-sulla-nuova-ciclovia-urbana` «WhatsApp» — da `https://www.comune.teramo.it/it/news/l-opuscolo-sulla-nuova-ciclovia-urbana`
+- `https://telegram.me/share/url?url=https://www.comune.teramo.it/it/news/l-opuscolo-sulla-nuova-ciclovia-urbana&text=L'opuscolo sulla nuova ciclovia urbana` «Telegram» — da `https://www.comune.teramo.it/it/news/l-opuscolo-sulla-nuova-ciclovia-urbana`
+- `https://www.salute.gov.it/new/it/avvisi-sostanze-pericolose/giocattolo-con-amianto-confinato-ma-rischio-caso-di-rottura/` «https://www.salute.gov.it/new/it/avvisi-sostanze-pericolose/giocattolo-con-amianto-confina» — da `https://www.comune.teramo.it/it/news/allerta-del-ministero-della-salute-su-un-giocattolo-contenente-sabbia-contaminata-da-amianto`
+- `https://teramo-api.municipiumapp.it/s3/7195/allegati/ordinanza_n_128_prop_2026_1973_1-prevenzione-del-rischio-incendi.pdf` «Ordinanza_n_128_Prop_2026_1973_1 prevenzione del rischio incendi» — da `https://www.comune.teramo.it/it/news/prevenzione-del-rischio-incendi-il-comune-richiama-privati-ed-enti-al-rispetto-delle-prescrizioni`
+
+## C1 — pagine e documenti aperti (27 con segnali o documenti, 42 senza)
 
 ### Seminario "App 112 Where Are U" a Teramo il 18 gennaio 2025 - Emergenza Sordi APS
 
 `https://www.emergenzasordi.org/it/news/133653/seminario-app-112-where-are-u-a-teramo-il-18-gennaio-2025` · html · da: C7 esterno q9 · prof. 0 · 3099 car.
+- materiali citati: «mergenza NUE 112. Iscrizione e/o informazione tramite mail a asiteramo.onlus@gmail.com oppure sms o whatsapp a 328 6793196. Vi aspettiamo! Locandina ufficiale Allegato 2.99 MB formato pdf PDF Scarica Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stam»
 - accessibilità/disabilità: «Seminario "App 112 Where Are U" a Teramo il 18 gennaio 2025 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra» ‖ «, Salute , Sociale Nel giorno sabato 18 gennaio 2025 dalle 15:30 alle 19:30 presso Parco della Scienza, Via A. De Benedictis nr. 1 a Teramo, l’Associazione Sordi Italiani - ASI, in collaborazione con Emergenza Sordi APS ed AREU Lombardia, presenta un importante seminario sull' App 112 "Where Are U" dell’AREU Lombardia.» ‖ «cazione App "112 Where Are U" dell'AREU Lombardia, che copre la regione Abruzzo e altre 15 regioni, offrendo un servizio cruciale ed accessibile per le persone sorde per le chiamate d'emergenza NUE 112. Iscrizione e/o informazione tramite mail a asiteramo.onlus@gmail.com oppure sms o whatsapp a 328 6793196. Vi aspettiamo!» ‖ «Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio "SOS Emergenza Sordi" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna»
 - allerta: «Seminario "App 112 Where Are U" a Teramo il 18 gennaio 2025 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emerg» ‖ «alità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Pari opportunità > Seminario "App 112 Where Are U" a Teramo il 18 gennaio 2025 Seminario "App 112 Where Are U" a Teramo il 18 gennaio 2025 Pubblicato i»
 - documenti linkati: [Locandina ufficiale](https://emergenza-sordi-aps-api.municipiumapp.it/s3/20157/allegati/seminario-112-teramo-18-gennaio-2025.pdf) · [PDF Scarica](https://emergenza-sordi-aps-api.municipiumapp.it/s3/20157/allegati/seminario-112-teramo-18-gennaio-2025.pdf)
@@ -51,6 +74,7 @@ HTTP 410 × 1, HTTP 500 × 1
 ### Allerta del Ministero della Salute su un giocattolo contenente sabbia contaminata da amianto - Comune di Teramo
 
 `https://www.comune.teramo.it/it/news/allerta-del-ministero-della-salute-su-un-giocattolo-contenente-sabbia-contaminata-da-amianto` · html · da: seme · prof. 0 · 5784 car.
+- materiali citati: «viso riguardante un giocattolo riempito con sabbia contenente tremolite, una forma di amianto. L’Italia rientra tra i Paesi in cui è stato distribuito il prodotto. Il Ministero, in particolare, ha segnalato alle Regioni e Province Autonome la notifica europea Safety Gate SR/01963/26, rel»
 - accessibilità/disabilità: «embre 2023 Proroga Avviso Pubblico Soggiorno Termale Terza Eta’ 2025 Montecatini Terme GRADUATORIA DEFINITIVA - Assegno in favore di persone in condizione di disabilità gravissima Avviso Pubblico Soggiorno Termale Terza Eta’ 2025 Montecatini Terme Ultimo aggiornamento: 7 settembre 2026, 08:59 Quanto sono chiare le informazio»
 - allerta: «Allerta del Ministero della Salute su un giocattolo contenente sabbia contaminata da amianto - Comune di Teramo Salta al conte» ‖ «ità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Avvisi > Allerta del Ministero della Salute su un giocattolo contenente sabbia contaminata da amianto Allerta del Ministero della Salute»
 - documenti linkati: [Circolare Ministero giocattolo amianto](https://teramo-api.municipiumapp.it/s3/7195/allegati/circolare-ministero-giocattolo-amianto.pdf) · [PDF Scarica](https://teramo-api.municipiumapp.it/s3/7195/allegati/circolare-ministero-giocattolo-amianto.pdf)
@@ -118,6 +142,13 @@ HTTP 410 × 1, HTTP 500 × 1
 - accessibilità/disabilità: «e anche a loro, rischieremmo di trovarci di fronte ad un ulteriore problema di carattere sociale, con un danno enorme per famiglie che vivono già situazioni di fragilità”. Municipium A cura di Ufficio stampa e comunicazione Vai alla Pagina Municipium Contenuti correlati Aumento di circa 4 milioni di euro per l’interven»
 - allerta: «’Ordinanza 165 e i suoi effetti sull’erogazione del Cas Data : 7 gennaio 2024 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In»
 
+### L'opuscolo sulla nuova ciclovia urbana - Comune di Teramo
+
+`https://www.comune.teramo.it/it/news/l-opuscolo-sulla-nuova-ciclovia-urbana` · html · da: seme · prof. 0 · 3759 car.
+- materiali citati: «L'opuscolo sulla nuova ciclovia urbana - Comune di Teramo Salta al contenuto principale Regione Abruzzo Accedi all'area personale Comune di Teramo» ‖ «inistrazione Novità Servizi Vivere il Comune Tutti gli argomenti Accedi all'area personale Seguici su Home > Novità> Notizie > L'opuscolo sulla nuova ciclovia urbana L'opuscolo sulla nuova ciclovia urbana Tutte le informazioni sul nuovo sistema di viabilità Data : 13 febbraio»
+- allerta: «Tutte le informazioni sul nuovo sistema di viabilità Data : 13 febbraio 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Ambiente Viabilità Argomenti: PNRR Mobilità sostenibile In»
+- documenti linkati: [La nuova ciclovia della città_compressed (3)](https://teramo-api.municipiumapp.it/s3/7195/allegati/documenti-pubblici/la-nuova-ciclovia-della-citta_compressed-3.pdf) · [PDF Scarica](https://teramo-api.municipiumapp.it/s3/7195/allegati/documenti-pubblici/la-nuova-ciclovia-della-citta_compressed-3.pdf)
+
 ### Ricostruzione, i dati a dieci anni dal sisma - Comune di Teramo
 
 `https://www.comune.teramo.it/it/news/ricostruzione-i-dati-a-dieci-anni-dal-sisma` · html · da: seme · prof. 0 · 8295 car.
@@ -154,12 +185,6 @@ HTTP 410 × 1, HTTP 500 × 1
 - allerta: «ICO E FUNZIONALE DELLA SCUOLA PRIMARIA “RISORGIMENTO" Data : 28 febbraio 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Edilizia Giovani Argomenti: Istruzione Urbanizzazione Indi»
 - documenti linkati: [ESITO_Scuola_Risorgimento](https://teramo-api.municipiumapp.it/s3/7195/allegati/esito_scuola_risorgimento.pdf) · [PDF Scarica](https://teramo-api.municipiumapp.it/s3/7195/allegati/esito_scuola_risorgimento.pdf)
 
-### L'opuscolo sulla nuova ciclovia urbana - Comune di Teramo
-
-`https://www.comune.teramo.it/it/news/l-opuscolo-sulla-nuova-ciclovia-urbana` · html · da: seme · prof. 0 · 3759 car.
-- allerta: «Tutte le informazioni sul nuovo sistema di viabilità Data : 13 febbraio 2025 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Ambiente Viabilità Argomenti: PNRR Mobilità sostenibile In»
-- documenti linkati: [La nuova ciclovia della città_compressed (3)](https://teramo-api.municipiumapp.it/s3/7195/allegati/documenti-pubblici/la-nuova-ciclovia-della-citta_compressed-3.pdf) · [PDF Scarica](https://teramo-api.municipiumapp.it/s3/7195/allegati/documenti-pubblici/la-nuova-ciclovia-della-citta_compressed-3.pdf)
-
 ### Ordinanza per la prevenzione degli incendi - Comune di Teramo
 
 `https://www.comune.teramo.it/it/news/ordinanza-per-la-prevenzione-degli-incendi-1762076` · html · da: seme · prof. 0 · 4480 car.
@@ -183,6 +208,18 @@ HTTP 410 × 1, HTTP 500 × 1
 `https://www.comune.teramo.it/it/news/le-parole-del-sindaco-gianguido-dalberto-per-la-commemorazione-del-terremoto-de-laquila` · html · da: seme · prof. 0 · 4742 car.
 - allerta: «momenti, uno nel capoluogo regionale e l'altro a Teramo Data : 6 aprile 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In»
 - documenti linkati: [Cliccare qui](https://teramo-api.municipiumapp.it/s3/7195/allegati/media/news/commemorazione-sisma-laquila.pdf)
+
+### Emergenza Ucraina, informazioni per l'accoglienza e l'assistenza - Comune di Teramo
+
+`https://www.comune.teramo.it/it/news/emergenza-ucraina-informazioni-per-l-accoglienza-e-l-assistenza` · html · da: seme · prof. 0 · 4550 car.
+- materiali citati: «ie > Emergenza Ucraina, informazioni per l'accoglienza e l'assistenza Emergenza Ucraina, informazioni per l'accoglienza e l'assistenza Il vademecum Data : 28 marzo 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio»
+- allerta: «formazioni per l'accoglienza e l'assistenza Il vademecum Data : 28 marzo 2022 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Categorie: Archivio notizie Argomenti: Comunicazione istituzionale In»
+
+### Commissione speciale sisma - Comune di Teramo
+
+`https://www.comune.teramo.it/it/unita_organizzative/commissione-speciale-sisma` · html · da: seme · prof. 0 · 6450 car.
+- materiali citati: «gico. pianificazione e Ricostruzione: La Commissione elabora piani per la ricostruzione delle aree danneggiate, stabilendo priorità e linee guida per la ricostruzione sicura e sostenibile, in conformità con le normative sismiche vigenti. verifica della Sicurezza degli Edifici: La Commissi»
+- allerta: «gli edifici pubblici e privati, e al patrimonio storico-culturale del Comune. Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Invia Stampa Ascolta Indice della pagina Competenze Responsabile Tipo di organizzazione»
 
 ### L'Ordinanza 2025 per la prevenzione degli incendi - Comune di Teramo
 
@@ -213,12 +250,10 @@ Pagine aperte senza segnali né documenti:
 - Cabina di coordinamento sisma 2016: prorogate le scadenze CAS e SAE - Comune di Teramo — `https://www.comune.teramo.it/it/news/cabina-di-coordinamento-sisma-2016-prorogate-le-scadenze-cas-e-sae`
 - Incremento del contributo sisma 2016 - Comune di Teramo — `https://www.comune.teramo.it/it/news/incremento-del-contributo-sisma-2016`
 - Cimitero monumentale, sabato 9 Aprile la riapertura di altri quattro padiglioni chiusi per — `https://www.comune.teramo.it/it/news/cimitero-monumentale-sabato-9-aprile-la-riapertura-di-altri-quattro-padiglioni-chiusi-per-il-sisma`
-- Emergenza Ucraina, informazioni per l'accoglienza e l'assistenza - Comune di Teramo — `https://www.comune.teramo.it/it/news/emergenza-ucraina-informazioni-per-l-accoglienza-e-l-assistenza`
 - Emergenza Ucraina, il Comune attiva il Coc al Parco della Scienza - Comune di Teramo — `https://www.comune.teramo.it/it/news/emergenza-ucraina-il-comune-attiva-il-coc-al-parco-della-scienza`
 - Inaugurato il cantiere per l’adeguamento sismico della scuola di Villa Ripa - Comune di Te — `https://www.comune.teramo.it/it/news/inaugurato-il-cantiere-per-ladeguamento-sismico-della-scuola-di-villa-ripa`
 - Emergenza Ucraina: mercoledi 9 marzo, il centro di raccolta ancora alla ex Villeroy&Boch - — `https://www.comune.teramo.it/it/news/emergenza-ucraina-mercoledi-9-marzo-il-centro-di-raccolta-ancora-alla-ex-villeroy-boch`
 - Riaperti i padiglioni del cimitero monumentale chiusi per il sisma - Comune di Teramo — `https://www.comune.teramo.it/it/news/riaperti-i-padiglioni-del-cimitero-monumentale-chiusi-per-il-sisma`
-- Commissione speciale sisma - Comune di Teramo — `https://www.comune.teramo.it/it/unita_organizzative/commissione-speciale-sisma`
 - Protezione Civile - Comune di Teramo — `https://www.comune.teramo.it/it/unita_organizzative/protezione-civile`
 - Ufficio Sisma - Comune di Teramo — `https://www.comune.teramo.it/it/unita_organizzative/sisma-ricostruzione-privata-danni-sisma`
 - Tutte le notizie (6) - Comune di Teramo — `https://www.comune.teramo.it/it/topics/protezione-civile/2`

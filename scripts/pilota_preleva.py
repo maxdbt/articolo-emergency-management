@@ -24,6 +24,7 @@ import argparse
 import csv
 import datetime
 import hashlib
+import html
 import html.parser
 import io
 import os
@@ -52,8 +53,15 @@ MAX_BYTES = 40 * 1024 * 1024
 _cache_robots = {}
 
 
+def sicuro(url):
+    """Codifica spazi e caratteri non ASCII: a Caserta 34 link con spazi
+    finivano come InvalidURL, un difetto nostro registrato come ostacolo."""
+    return urllib.parse.quote(url.strip(), safe=":/?#[]@!$&'()*+,;=%~")
+
+
 def permesso(url):
     """(consentito, motivo). Senza robots.txt leggibile non si procede."""
+    url = sicuro(url)
     parti = urllib.parse.urlsplit(url)
     host = parti.netloc
     if host not in _cache_robots:
@@ -109,6 +117,7 @@ def attendi(host):
 def preleva(url):
     """(http, ctype, dati o None, errore, url_finale)."""
     errore = ''
+    url = sicuro(url)
     for tentativo in range(TENTATIVI):
         attendi(urllib.parse.urlsplit(url).netloc)
         req = urllib.request.Request(url, headers={
@@ -182,6 +191,24 @@ def testo_pdf(dati):
         return 0, '[pdf non leggibile: %s]' % type(e).__name__
 
 
+def testo_office(dati):
+    """Testo di .docx/.pptx/.ppsx/.odt/.odp: sono archivi zip di XML. Lo
+    strumento stampava il binario grezzo (segnalato dal lotto C della prova v0.2)."""
+    import zipfile
+    try:
+        z = zipfile.ZipFile(io.BytesIO(dati))
+    except Exception:
+        return ''
+    parti = []
+    nomi = sorted(n for n in z.namelist() if re.match(
+        r'(word/document|ppt/slides/slide\d+|content)\.xml$', n))
+    for n in sorted(nomi, key=lambda x: int(re.sub(r'\D', '', x) or 0)):
+        x = z.read(n).decode('utf-8', 'replace')
+        x = re.sub(r'</(a:p|w:p|text:p|text:h)>', '\n', x)
+        parti.append(re.sub(r'<[^>]+>', '', x))
+    return html.unescape('\n'.join(parti)).strip()
+
+
 def estensione(ctype, url):
     ct = (ctype or '').lower()
     for k, e in (('html', '.html'), ('pdf', '.pdf'), ('xml', '.xml'), ('json', '.json')):
@@ -253,6 +280,11 @@ def main():
     if ext == '.pdf':
         n, t = testo_pdf(dati)
         print('PDF, pagine:', n)
+        print(t[:a.max_testo])
+        return 0
+    if dati[:2] == b'PK':
+        t = testo_office(dati)
+        print('ARCHIVIO OFFICE/ODF, testo estratto (%d caratteri):' % len(t))
         print(t[:a.max_testo])
         return 0
     s = dati.decode('utf-8', errors='replace')

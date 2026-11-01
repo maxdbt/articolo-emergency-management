@@ -1,8 +1,8 @@
 {
  "comune": "Bari",
  "host": "www.comune.bari.it",
- "data": "2026-10-31T10:27:46",
- "protocollo": "v0.2",
+ "data": "2026-11-01T22:30:19",
+ "protocollo": "v0.3",
  "canali": {
   "C1": {
    "sitemap_lette": 25,
@@ -18,32 +18,34 @@
   },
   "C2": {
    "id_da_pagine": 0,
-   "video": 50,
-   "errori": []
+   "video": 51,
+   "errori": [],
+   "canali_ufficiali": [
+    {
+     "rif": "custom:comunedibari",
+     "origine": "sito",
+     "id": "UCPjY0lqk-symYN8FngNbaKg",
+     "titolo": "Comune Di Bari",
+     "video_caricati_letti": 40,
+     "errore": "",
+     "fuori_tema_scartati": 39
+    }
+   ]
   }
  },
- "pagine": [
+ "host_collegati": [
   {
-   "url": "https://www.comune.bari.it/",
-   "da": "seme",
-   "profondita": 0,
-   "tipo": "html",
-   "titolo": "Homepage - Comune di Bari",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 10423,
-   "file": "592ec01ddeea_.html",
-   "accessibilita": [
-    "ota un appuntamento Contrassegno Unico per Disabili Europeo (CUDE) Servizio per il primo rilascio, rinnovo, duplicato del contrasegno europeo per persone con disabilità. Richiedi il contrassegno Refezione scolastica Iscrizione al servizio di refezione scolastica e modalità di pagamento online. Accedi al servizio TARI: di"
-   ],
-   "allerta": [
-    "gnalazioni è stato definitivamente integrato sul portale istituzionale comunale, con la progressiva disattivazione dell'app BariUnica. Accesso all'informazione URP Innovazione e digitale Digitalizzazione Servizi più richiesti Cambio di re",
-    "rinnovo, duplicato del contrasegno europeo per persone con disabilità. Richiedi il contrassegno Refezione scolastica Iscrizione al servizio di refezione scolastica e modalità di pagamento online. Accedi al servizio TARI: dichiarazione e pagament"
-   ],
-   "inizio": "Homepage - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'. Puoi gestire l",
-   "documenti_linkati": [],
-   "video_linkati": []
+   "url": "https://telegram.me/bariallerta",
+   "testo": "",
+   "da": "https://www.comune.bari.it/-/la-protezione-civile-spiega-ai-bambini-il-nuovo-piano-comunale-tour-nelle-scuole-con-opuscolo-e-colonna-mobile"
   },
+  {
+   "url": "https://api.whatsapp.com/send?text=Comune di Bari - La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile - https://www.comune.bari.it/-/la-protezione-civile-spiega-ai-bambini-il-nuovo-piano-comunale-tour-nelle-scuole-con-opuscolo-e-colonna-mobile",
+   "testo": "Whatsapp",
+   "da": "https://www.comune.bari.it/-/la-protezione-civile-spiega-ai-bambini-il-nuovo-piano-comunale-tour-nelle-scuole-con-opuscolo-e-colonna-mobile"
+  }
+ ],
+ "pagine": [
   {
    "url": "https://www.comune.bari.it/-/la-protezione-civile-spiega-ai-bambini-il-nuovo-piano-comunale-tour-nelle-scuole-con-opuscolo-e-colonna-mobile",
    "da": "seme",
@@ -53,7 +55,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6678,
-   "file": "498da72fb36b_ano-comunale-tour-nelle-scuole-con-opuscolo-e-colonna-mobile.html",
+   "file": "9df7a10b5f70_ano-comunale-tour-nelle-scuole-con-opuscolo-e-colonna-mobile.html",
    "accessibilita": [
     "ale: tour nelle scuole con opuscolo e Colonna mobile Proseguono gli incontri promossi nelle scuole dalla Protezione civile di Bari per spiegare ai bambini, con linguaggio semplice e comprensibile, tutte le novità del Piano comunale di Protezione civile, approvato all’unanimità ad aprile scorso dal Consiglio comunale, rinnovato nei conten",
     "zione A cura di Ulteriori informazioni Descrizione Proseguono gli incontri promossi nelle scuole dalla Protezione civile di Bari per spiegare ai bambini, con linguaggio semplice e comprensibile, tutte le novità del Piano comunale di Protezione civile, approvato all’unanimità ad aprile scorso dal Consiglio comunale, rinnovato nei conten"
@@ -62,7 +64,36 @@
     "unale, rinnovato nei contenuti e nelle modalità di consultazione. Data: 30 gen 2025 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Imprese Tutela ambientale Polizia locale Protezione civile Risposta alle eme",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [
+    "La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analit",
+    "menti Ti trovi in: Home / Novità / Comunicati / La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile Indietro",
+    "nelle scuole con opuscolo e Colonna mobile Indietro La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile Proseguono"
+   ],
+   "disabilita_nominata": false,
    "inizio": "La Protezione civile spiega ai bambini il nuovo piano comunale: tour nelle scuole con opuscolo e Colonna mobile - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.bari.it/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Homepage - Comune di Bari",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 10423,
+   "file": "12c861e98bd7_.html",
+   "accessibilita": [
+    "ota un appuntamento Contrassegno Unico per Disabili Europeo (CUDE) Servizio per il primo rilascio, rinnovo, duplicato del contrasegno europeo per persone con disabilità. Richiedi il contrassegno Refezione scolastica Iscrizione al servizio di refezione scolastica e modalità di pagamento online. Accedi al servizio TARI: di"
+   ],
+   "allerta": [
+    "gnalazioni è stato definitivamente integrato sul portale istituzionale comunale, con la progressiva disattivazione dell'app BariUnica. Accesso all'informazione URP Innovazione e digitale Digitalizzazione Servizi più richiesti Cambio di re",
+    "rinnovo, duplicato del contrasegno europeo per persone con disabilità. Richiedi il contrassegno Refezione scolastica Iscrizione al servizio di refezione scolastica e modalità di pagamento online. Accedi al servizio TARI: dichiarazione e pagament"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "Homepage - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'. Puoi gestire l",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -75,12 +106,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9389,
-   "file": "542e80174537_tato-l-aggiornamento-del-piano-comunale-di-protezione-civile.html",
+   "file": "31000d646c49_tato-l-aggiornamento-del-piano-comunale-di-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "do una maggiore consapevolezza delle attività previste dal Piano. Data: 19 set 2023 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Imprese Tutela ambientale Polizia locale Protezione civile Risposta alle eme",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Presentato l'aggiornamento del Piano comunale di Protezione Civile - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o su",
    "documenti_linkati": [],
    "video_linkati": []
@@ -94,12 +127,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9938,
-   "file": "e80c836df087_settore-protezione-civile-e-sicurezza-urbana.html",
+   "file": "0b4b34f44974_settore-protezione-civile-e-sicurezza-urbana.html",
    "accessibilita": [],
    "allerta": [
     "re Protezione Civile e Sicurezza Urbana Settore Protezione Civile e Sicurezza Urbana Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comune Categorie Area Indice della pagina Chiudi Torna indietro Indice della",
     "amministrativo connesse con lo svolgimento ordinario del servizio quali: - ricezione delle comunicazioni di allerta, assicurando a tal fine pronta reperibilità, ed attivazione delle conseguenti procedure; - redazione di app"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Settore Protezione Civile e Sicurezza Urbana - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta so",
    "documenti_linkati": [],
    "video_linkati": []
@@ -113,12 +148,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3180,
-   "file": "0c3e65a60337_ssorato-alla-vivibilit-C3-A0-urbana-e-alla-protezione-civile.html",
+   "file": "49f8c902b968_ssorato-alla-vivibilit-C3-A0-urbana-e-alla-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "ezione civile Segreteria Assessorato alla Vivibilità urbana e alla Protezione civile Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comune Categorie Ufficio Indice della pagina Chiudi Torna indietro Indice de",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Segreteria Assessorato alla Vivibilità urbana e alla Protezione civile - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -132,12 +169,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3562,
-   "file": "265b06426819_ripartizione-corpo-di-polizia-locale-e-protezione-civile-1.html",
+   "file": "fb30fd83fd4e_ripartizione-corpo-di-polizia-locale-e-protezione-civile-1.html",
    "accessibilita": [],
    "allerta": [
     "Locale e Protezione Civile Ripartizione Corpo di Polizia Locale e Protezione Civile Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Indice della pagina Chiudi Torna indietro Indice della pagina Modalità di accesso Posi",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Ripartizione Corpo di Polizia Locale e Protezione Civile - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante",
    "documenti_linkati": [],
    "video_linkati": []
@@ -151,12 +190,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4905,
-   "file": "b28034689cbc_introduzione-sezione-servizio-protezione-civile.html",
+   "file": "d2cc7fe84fa8_introduzione-sezione-servizio-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "otezione Civile Introduzione sezione Servizio Protezione Civile - Data: 02 nov 2016 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Protezione civile Risposta alle emergenze Sicurezza ed emergenze Categorie No",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Introduzione sezione Servizio Protezione Civile - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta",
    "documenti_linkati": [],
    "video_linkati": []
@@ -170,7 +211,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5400,
-   "file": "1c3ff0e6c597_dei-segni-da-parte-del-consiglio-comunale-del-comune-di-bari.html",
+   "file": "ed1173c3b417_dei-segni-da-parte-del-consiglio-comunale-del-comune-di-bari.html",
    "accessibilita": [
     "Adesione alla LIS - Lingua Italiana dei Segni da parte del Consiglio comunale del Comune di Bari - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo si",
     "ci su Cerca Nascondi la navigazione Amministrazione Novità Servizi Vivere Bari URP Tutti gli argomenti Ti trovi in: Home / Archivio / Adesione alla LIS - Lingua Italiana dei Segni da parte del Consiglio comunale del Comune di Bari Adesione alla LIS - Lingua Italiana dei Segni da parte del Consiglio comunale de",
@@ -181,6 +222,8 @@
     "promozione e all’utilizzo della Lingua italiana dei segni - LIS. Data: 08 ott 2020 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Disabilità Assistenza sociale Associazioni Immigrazione Integrazione sociale",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Adesione alla LIS - Lingua Italiana dei Segni da parte del Consiglio comunale del Comune di Bari - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitic",
    "documenti_linkati": [],
    "video_linkati": []
@@ -194,7 +237,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 10423,
-   "file": "7a3378b10d5a_it-homepage.html",
+   "file": "54a5e5b982bd_it-homepage.html",
    "accessibilita": [
     "ota un appuntamento Contrassegno Unico per Disabili Europeo (CUDE) Servizio per il primo rilascio, rinnovo, duplicato del contrasegno europeo per persone con disabilità. Richiedi il contrassegno Refezione scolastica Iscrizione al servizio di refezione scolastica e modalità di pagamento online. Accedi al servizio TARI: di"
    ],
@@ -202,44 +245,9 @@
     "gnalazioni è stato definitivamente integrato sul portale istituzionale comunale, con la progressiva disattivazione dell'app BariUnica. Accesso all'informazione URP Innovazione e digitale Digitalizzazione Servizi più richiesti Cambio di re",
     "rinnovo, duplicato del contrasegno europeo per persone con disabilità. Richiedi il contrassegno Refezione scolastica Iscrizione al servizio di refezione scolastica e modalità di pagamento online. Accedi al servizio TARI: dichiarazione e pagament"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Homepage - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'. Puoi gestire l",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.bari.it/-/novita/comunicati-stampa/emergenza-abitativa-in-campo-prima-misura-da-3-5-milioni-di-euro",
-   "da": "https://www.comune.bari.it/",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "Emergenza abitativa, online il bando di concessione del contributo alloggiativo annualità 2025 - Comune di Bari",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 6602,
-   "file": "72bb6be39d17_genza-abitativa-in-campo-prima-misura-da-3-5-milioni-di-euro.html",
-   "accessibilita": [],
-   "allerta": [
-    "cazione rappresenta un peso significativo sul bilancio familiare. Data: 30 ott 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comunicazione istituzionale Patrimonio comunale Povertà Politiche abitative C",
-    "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
-   ],
-   "inizio": "Emergenza abitativa, online il bando di concessione del contributo alloggiativo annualità 2025 - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici ",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze",
-   "da": "https://www.comune.bari.it/",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "Sicurezza ed emergenze - Comune di Bari",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 2752,
-   "file": "d9f43f5dc776_argomenti-sicurezza-ed-emergenze.html",
-   "accessibilita": [],
-   "allerta": [
-    "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
-   ],
-   "inizio": "Sicurezza ed emergenze - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'. ",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -252,13 +260,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9516,
-   "file": "4555095bf908_ricerca.html",
+   "file": "c1626b8729d3_ricerca.html",
    "accessibilita": [
     "zionali Cooperazione internazionale Gemellaggi Scuola e istruzione Istruzione Politiche giovanili Servizi sociali e welfare Anziani Assistenza sociale Disabilità Minori Povertà Sicurezza ed emergenze Polizia locale Protezione civile Risposta alle emergenze Tributi e pagamenti Imposte TARI Cerca Quanto sono c"
    ],
    "allerta": [
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Ricerca - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'. Puoi gestire le",
    "documenti_linkati": [],
    "video_linkati": []
@@ -272,7 +282,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9120,
-   "file": "ec4b347708bd_ricerca.html",
+   "file": "ce42ce1edeb0_ricerca.html",
    "accessibilita": [
     "ldo 2026 con novità e servizi potenziati Presentato il programma di interventi per prevenire e contrastare gli effetti delle ondate di calore sulle persone più fragili attraverso una rete integrata di servizi, azioni di prossimità e collaborazione con istituzioni, Terzo Settore e partner del territorio. Anziani Assistenza",
     "alte temperature, il Comune di Bari ricorda che è attivo 24 ore su 24 il Pronto Intervento Sociale per rispondere alle situazioni di emergenza sociale e grave fragilità. Il servizio, inserito anche nell’ambito del Piano Caldo cittadino, assicura supporto tempestivo ad anziani soli, persone senza dimora e cittadini in condiz",
@@ -281,7 +291,52 @@
    "allerta": [
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Ricerca - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'. Puoi gestire le",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.bari.it/-/novita/comunicati-stampa/emergenza-abitativa-in-campo-prima-misura-da-3-5-milioni-di-euro",
+   "da": "https://www.comune.bari.it/",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Emergenza abitativa, online il bando di concessione del contributo alloggiativo annualità 2025 - Comune di Bari",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6602,
+   "file": "f33bdd271556_genza-abitativa-in-campo-prima-misura-da-3-5-milioni-di-euro.html",
+   "accessibilita": [],
+   "allerta": [
+    "cazione rappresenta un peso significativo sul bilancio familiare. Data: 30 ott 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comunicazione istituzionale Patrimonio comunale Povertà Politiche abitative C",
+    "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
+   ],
+   "materiali": [
+    "upporto dei CAF e delle organizzazioni sindacali accreditate. Il bando completo, con i requisiti di ammissione, le cause di esclusione e la guida per la compilazione delle domande, è disponibile a questo link. Per informazioni e assistenza è possibile scrivere all’indirizzo barifitti2026@"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "Emergenza abitativa, online il bando di concessione del contributo alloggiativo annualità 2025 - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze",
+   "da": "https://www.comune.bari.it/",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Sicurezza ed emergenze - Comune di Bari",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 2752,
+   "file": "4eaa11cae62e_argomenti-sicurezza-ed-emergenze.html",
+   "accessibilita": [],
+   "allerta": [
+    "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Sicurezza ed emergenze - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'. ",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -297,6 +352,8 @@
    "file": "1c0cb0615250_0110504673RODQFFJN..jpg-61e6f4ac-1393-5d0d-eaec-a96a054ccfa6.bin",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "",
    "documenti_linkati": [],
    "video_linkati": []
@@ -313,6 +370,8 @@
    "file": "3e22a4175370_0110506811AUYEDPCH..jpg-a198403b-a259-5c7f-c8e1-ec3ba1f6173c.bin",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "",
    "documenti_linkati": [],
    "video_linkati": []
@@ -329,6 +388,8 @@
    "file": "f56b8dca34b6_0110507967MVOJYPIV..jpg-afaa2306-2ec8-8bc6-3683-3837633e63ce.bin",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "",
    "documenti_linkati": [],
    "video_linkati": []
@@ -342,12 +403,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 39382,
-   "file": "b14e9d6eb923_ripartizione-corpo-di-polizia-locale-e-protezione-civile.html",
+   "file": "ddcf906a2103_ripartizione-corpo-di-polizia-locale-e-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "Locale e Protezione Civile Ripartizione Corpo di Polizia Locale e Protezione Civile Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comune Categorie Area Indice della pagina Chiudi Torna indietro Indice della",
     "destinate alla sosta di auto per disabili: richiesta Pagamento delle sanzioni per violazione al codice della strada e iscrizione a ruolo Sequestro e fermo amministrativo di veicoli Violazioni al codice della strada: verbali di accertamento Politi"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Ripartizione Corpo di Polizia Locale e Protezione Civile - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante",
    "documenti_linkati": [],
    "video_linkati": []
@@ -361,12 +424,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3524,
-   "file": "f00ae160f4d9_settore-protezione-civile-e-sicurezza-urbana-1.html",
+   "file": "6217b72e9118_settore-protezione-civile-e-sicurezza-urbana-1.html",
    "accessibilita": [],
    "allerta": [
     "re Protezione Civile e Sicurezza Urbana Settore Protezione Civile e Sicurezza Urbana Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Indice della pagina Chiudi Torna indietro Indice della pagina Modalità di accesso Posi",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Settore Protezione Civile e Sicurezza Urbana - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta so",
    "documenti_linkati": [],
    "video_linkati": []
@@ -380,12 +445,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3281,
-   "file": "aaa67ad8e17f_orato-alla-vivibilit-C3-A0-urbana-e-alla-protezione-civile-1.html",
+   "file": "4bb81257a136_orato-alla-vivibilit-C3-A0-urbana-e-alla-protezione-civile-1.html",
    "accessibilita": [],
    "allerta": [
     "ezione civile Segreteria Assessorato alla Vivibilità urbana e alla Protezione civile Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Indice della pagina Chiudi Torna indietro Indice della pagina Modalità di accesso Posi",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Segreteria Assessorato alla Vivibilità urbana e alla Protezione civile - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -399,13 +466,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9400,
-   "file": "bebd18ec1861_ricerca.html",
+   "file": "11c18ec87c69_ricerca.html",
    "accessibilita": [
     "zionali Cooperazione internazionale Gemellaggi Scuola e istruzione Istruzione Politiche giovanili Servizi sociali e welfare Anziani Assistenza sociale Disabilità Minori Povertà Sicurezza ed emergenze Polizia locale Protezione civile Risposta alle emergenze Tributi e pagamenti Imposte TARI Cerca Quanto sono c"
    ],
    "allerta": [
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Ricerca - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'. Puoi gestire le",
    "documenti_linkati": [],
    "video_linkati": []
@@ -419,70 +488,17 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6602,
-   "file": "2a8d26a87a34_genza-abitativa-in-campo-prima-misura-da-3-5-milioni-di-euro.html",
+   "file": "48608f571c32_genza-abitativa-in-campo-prima-misura-da-3-5-milioni-di-euro.html",
    "accessibilita": [],
    "allerta": [
     "cazione rappresenta un peso significativo sul bilancio familiare. Data: 30 ott 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comunicazione istituzionale Patrimonio comunale Povertà Politiche abitative C",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [
+    "upporto dei CAF e delle organizzazioni sindacali accreditate. Il bando completo, con i requisiti di ammissione, le cause di esclusione e la guida per la compilazione delle domande, è disponibile a questo link. Per informazioni e assistenza è possibile scrivere all’indirizzo barifitti2026@"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Emergenza abitativa, online il bando di concessione del contributo alloggiativo annualità 2025 - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici ",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/polizia-locale",
-   "da": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze",
-   "profondita": 2,
-   "tipo": "html",
-   "titolo": "Polizia locale - Comune di Bari",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 7156,
-   "file": "fd240726d44d_argomenti-sicurezza-ed-emergenze-polizia-locale.html",
-   "accessibilita": [],
-   "allerta": [
-    "ta su suolo pubblico. Vai al servizio Scheda servizio Pagamento delle sanzioni per violazione al codice della strada e iscrizione a ruolo Gli Agenti di Polizia Municipale, accertata una violazione al Codice della Strada, possono contestarla direttam",
-    "tamente al trasgressore o notificare il verbale di accertamento entro 90 giorni, a mezzo raccomandata o tramite i messi notificatori. Vai al servizio Tutti i servizi Documenti Atto normativo Regolamentazione spazi destinati a contenitori per racc"
-   ],
-   "inizio": "Polizia locale - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'. Puoi ges",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/protezione-civile",
-   "da": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze",
-   "profondita": 2,
-   "tipo": "html",
-   "titolo": "Protezione civile - Comune di Bari",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 5864,
-   "file": "8a5ee42c0906_argomenti-sicurezza-ed-emergenze-protezione-civile.html",
-   "accessibilita": [],
-   "allerta": [
-    "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
-   ],
-   "inizio": "Protezione civile - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'. Puoi ",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/risposta-alle-emergenze",
-   "da": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze",
-   "profondita": 2,
-   "tipo": "html",
-   "titolo": "Risposta alle emergenze - Comune di Bari",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 6508,
-   "file": "3078ed28fd72_argomenti-sicurezza-ed-emergenze-risposta-alle-emergenze.html",
-   "accessibilita": [
-    "alte temperature, il Comune di Bari ricorda che è attivo 24 ore su 24 il Pronto Intervento Sociale per rispondere alle situazioni di emergenza sociale e grave fragilità. Il servizio, inserito anche nell’ambito del Piano Caldo cittadino, assicura supporto tempestivo ad anziani soli, persone senza dimora e cittadini in condiz"
-   ],
-   "allerta": [
-    "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
-   ],
-   "inizio": "Risposta alle emergenze - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'.",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -495,12 +511,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5413,
-   "file": "7c73d123160e_iva-promossa-da-protezione-civile-al-waterfront-san-girolamo.html",
+   "file": "2a3ad6fcc574_iva-promossa-da-protezione-civile-al-waterfront-san-girolamo.html",
    "accessibilita": [],
    "allerta": [
     "arà tappa sulla spiaggia pubblica del waterfront di San Girolamo. Data: 21 lug 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Associazioni Comunicazione istituzionale Protezione civile Categorie Comunica",
     "zione civile, strumento attraverso il quale è possibile ricevere messaggi di pubblica utilità, informazioni operative e allerte in tempo reale. All’appuntamento prenderanno parte gli operatori della protezione civile comunale, con mezzi e attrezza"
    ],
+   "materiali": [
+    "do indicazioni utili sui comportamenti corretti da adottare in caso di emergenza o in situazioni di rischio. Nel corso della mattinata sarà distribuito ai bagnanti un opuscolo informativo dedicato alle buone norme di protezione civile. Al suo interno sarà presente anche un QR code che conse"
+   ],
+   "disabilita_nominata": false,
    "inizio": "“Bari non rischia”: domani l’iniziativa promossa dalla Protezione civile comunale fa tappa sulla spiaggia del waterfront di San Girolamo - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navig",
    "documenti_linkati": [],
    "video_linkati": []
@@ -514,12 +534,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 7196,
-   "file": "2afc8e74f1a6_carbonara-ceglie-e-loseto-in-prefettura-la-riunione-del-cosp.html",
+   "file": "59fbf5b95e31_carbonara-ceglie-e-loseto-in-prefettura-la-riunione-del-cosp.html",
    "accessibilita": [],
    "allerta": [
     "ino, con particolare riferimento alle aree di Carbonara e Ceglie. Data: 07 lug 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comunicazione istituzionale Igiene pubblica Tutela ambientale Polizia locale",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Prevenzione e contrasto agli incendi e alle combustioni illecite nelle campagne tra Carbonara, Ceglie e Loseto: in Prefettura la riunione del COSP - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguir",
    "documenti_linkati": [],
    "video_linkati": []
@@ -533,12 +555,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6461,
-   "file": "15b84a9ba64f_iativa-della-protezione-civile-con-serbari-e-salvamento-cani.html",
+   "file": "15667ad5850d_iativa-della-protezione-civile-con-serbari-e-salvamento-cani.html",
    "accessibilita": [],
    "allerta": [
     "diffusione delle buone pratiche di prevenzione e autoprotezione. Data: 22 giu 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Associazioni Comunicazione istituzionale Polizia locale Protezione civile Cat",
     "trumenti illustrati anche la nuova APP24 della Protezione Civile, scaricabile tramite QR Code, che consente di ricevere allerte, informazioni operative e comunicazioni di pubblica utilità in tempo reale. All’iniziativa hanno preso parte i volontar"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "\"Bari non rischia\": stamattina a Pane e Pomodoro l'iniziativa della Protezione civile con Serbari e Salvamento cani - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitar",
    "documenti_linkati": [],
    "video_linkati": []
@@ -552,12 +576,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4984,
-   "file": "a9f4e908589b_iativa-della-protezione-civile-con-serbari-e-salvamento-cani.html",
+   "file": "e462c4fcd3a0_iativa-della-protezione-civile-con-serbari-e-salvamento-cani.html",
    "accessibilita": [],
    "allerta": [
     "ormazione e sensibilizzazione rivolta ai cittadini e ai bagnanti. Data: 19 giu 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comunicazione istituzionale Protezione civile Categorie Comunicato stampa Ind",
     "PP24 della Protezione Civile, strumento che permette di ricevere messaggi di pubblica utilità, informazioni operative e allerte in tempo reale. All’iniziativa prenderanno parte operatori della Protezione Civile Comunale con mezzi e attrezzature di"
    ],
+   "materiali": [
+    "nendo indicazioni utili sui comportamenti corretti da adottare in caso di emergenze e situazioni di rischio. Nel corso della mattinata sarà distribuito ai bagnanti un opuscolo informativo dedicato alle buone norme di Protezione Civile. All’interno dell'opuscolo è, inoltre, presente un QR Co"
+   ],
+   "disabilita_nominata": false,
    "inizio": "\"Bari non rischia\": lunedì a Pane e Pomodoro l'iniziativa della Protezione civile con Serbari e Salvamento cani - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -571,12 +599,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 7285,
-   "file": "1acd267c78af_ione-incendi-boschivi-online-ordinanza-sindacale-estate-2026.html",
+   "file": "176a7c51f39a_ione-incendi-boschivi-online-ordinanza-sindacale-estate-2026.html",
    "accessibilita": [],
    "allerta": [
     "sità per gli incendi boschivi dal 15 giugno al 15 settembre 2026. Data: 05 giu 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comunicazione istituzionale Tutela ambientale Protezione civile Spazio Verde",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Prevenzione incendi boschivi: pubblicata l'ordinanza sindacale per l'estate 2026 - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pul",
    "documenti_linkati": [],
    "video_linkati": []
@@ -590,12 +620,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6002,
-   "file": "60611f2b7f56_ione-incendi-parco-lama-balice-periodo-giugno-settembre-2026.html",
+   "file": "00d3c2611c5d_ione-incendi-parco-lama-balice-periodo-giugno-settembre-2026.html",
    "accessibilita": [],
    "allerta": [
     "- Periodo 15 giugno - 11 settembre 2026 Scadenza: 21 maggio 2026. Data: 12 mag 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Associazioni Tutela ambientale Protezione civile Risposta alle emergenze Spa",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Selezione di una Associazione di Volontariato di Protezione Civile AIB, riconosciuta, per lo svolgimento delle attività di difesa attiva contro gli incendi, di prevenzione, sorveglianza, nella fascia oraria 09,00-21,00 e primo intervento antincendio per la salvaguardia dell’intero territorio del Parco Naturale Regionale Lama Balice - Periodo 15 giu",
    "documenti_linkati": [],
    "video_linkati": []
@@ -609,12 +641,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5921,
-   "file": "4e023a024d49_carburanti-il-sindaco-leccese-citt-C3-A0-a-rischio-collasso.html",
+   "file": "911f7b6b2636_carburanti-il-sindaco-leccese-citt-C3-A0-a-rischio-collasso.html",
    "accessibilita": [],
    "allerta": [
     "vento immediato per scongiurare il blocco dei servizi essenziali. Data: 16 ott 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comunicazione istituzionale Risposta alle emergenze Categorie Comunicato stamp",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Emergenza carburanti, il sindaco Leccese: \"Città a rischio collasso\" - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -628,12 +662,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5289,
-   "file": "e75aa3bec664_une-bari-riconosciuto-persona-offesa-nel-procedimento-penale.html",
+   "file": "410b7777b4f7_une-bari-riconosciuto-persona-offesa-nel-procedimento-penale.html",
    "accessibilita": [],
    "allerta": [
     "rifiuti verificatosi il 26 dicembre 2022 al quartiere San Paolo. Data: 12 ott 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comunicazione istituzionale Risposta alle emergenze Municipio 3 Categorie Com",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Incendio di un cassonetto al quartiere San Paolo: il Comune di Bari riconosciuto persona offesa nel procedimento penale - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abil",
    "documenti_linkati": [],
    "video_linkati": []
@@ -647,12 +683,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5217,
-   "file": "a603f9998c8c_san-girolamo-sindaco-incontra-parroco-don-pasquale-zecchini.html",
+   "file": "4d3d7fa108a4_san-girolamo-sindaco-incontra-parroco-don-pasquale-zecchini.html",
    "accessibilita": [],
    "allerta": [
     "ncendio divampato sabato sera durante i festeggiamenti patronali. Data: 28 set 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comunicazione istituzionale Risposta alle emergenze Categorie Comunicato stamp",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Incendio nella parrocchia di San Girolamo, il sindaco incontra il parroco don Pasquale Zecchini - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici",
    "documenti_linkati": [],
    "video_linkati": []
@@ -666,12 +704,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5059,
-   "file": "29624a030b99_mpa-teatro-piccinni-scatta-allarme-antincendio-danni-velario.html",
+   "file": "3193235c17f5_mpa-teatro-piccinni-scatta-allarme-antincendio-danni-velario.html",
    "accessibilita": [],
    "allerta": [
     "o a seguito di un anomalo innalzamento delle temperature interne. Data: 21 lug 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Comunicazione istituzionale Patrimonio culturale Risposta alle emergenze Categ",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Teatro Piccinni, scatta l'allarme antincendio: danni al velario - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul p",
    "documenti_linkati": [],
    "video_linkati": []
@@ -685,7 +725,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4377,
-   "file": "ac10a1cc8304_emergenza-caldo-attivo-h24-il-pronto-intervento-sociale.html",
+   "file": "2b540f68e165_emergenza-caldo-attivo-h24-il-pronto-intervento-sociale.html",
    "accessibilita": [
     "alte temperature, il Comune di Bari ricorda che è attivo 24 ore su 24 il Pronto Intervento Sociale per rispondere alle situazioni di emergenza sociale e grave fragilità. Il servizio, inserito anche nell’ambito del Piano Caldo cittadino, assicura supporto tempestivo ad anziani soli, persone senza dimora e cittadini in condiz"
    ],
@@ -693,28 +733,72 @@
     "in condizioni di marginalità, isolamento o grave disagio sociale. Data: 27 giu 2026 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Risposta alle emergenze Sicurezza ed emergenze Servizi sociali e welfare Anzi",
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Emergenza caldo: attivo H24 il Pronto Intervento Sociale - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante",
    "documenti_linkati": [],
    "video_linkati": []
   },
   {
-   "url": "https://www.comune.bari.it/-/20250804-avviso-emergenza-abitativa",
-   "da": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/risposta-alle-emergenze",
-   "profondita": 3,
+   "url": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/polizia-locale",
+   "da": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze",
+   "profondita": 2,
    "tipo": "html",
-   "titolo": "Avviso emergenza abitativa - Comune di Bari",
+   "titolo": "Polizia locale - Comune di Bari",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 7369,
-   "file": "7d04bbc5b570_20250804-avviso-emergenza-abitativa.html",
-   "accessibilita": [
-    "Gli alloggi saranno assegnati dal Comitato Emergenza Abitativa secondo la graduatoria. In ragione delle condizioni di disagio socio-economico e abitativo e di fragilità sociale dei nuclei familiari in emergenza abitativa, gli alloggi per i quali è possibile disporre autorizzazioni all'utilizzo provvisorio sono: alloggi face"
-   ],
+   "caratteri": 7156,
+   "file": "ae1385a870e2_argomenti-sicurezza-ed-emergenze-polizia-locale.html",
+   "accessibilita": [],
    "allerta": [
-    "disagio socio-economico e privi di soluzioni abitative dignitose. Data: 04 ago 2025 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Assistenza sociale Risposta alle emergenze Trasparenza amministrativa Politic",
+    "ta su suolo pubblico. Vai al servizio Scheda servizio Pagamento delle sanzioni per violazione al codice della strada e iscrizione a ruolo Gli Agenti di Polizia Municipale, accertata una violazione al Codice della Strada, possono contestarla direttam",
+    "tamente al trasgressore o notificare il verbale di accertamento entro 90 giorni, a mezzo raccomandata o tramite i messi notificatori. Vai al servizio Tutti i servizi Documenti Atto normativo Regolamentazione spazi destinati a contenitori per racc"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "Polizia locale - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'. Puoi ges",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/protezione-civile",
+   "da": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Protezione civile - Comune di Bari",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5864,
+   "file": "71b603875eef_argomenti-sicurezza-ed-emergenze-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
     "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
    ],
-   "inizio": "Avviso emergenza abitativa - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnic",
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "Protezione civile - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'. Puoi ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/risposta-alle-emergenze",
+   "da": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Risposta alle emergenze - Comune di Bari",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6508,
+   "file": "14c808892b3a_argomenti-sicurezza-ed-emergenze-risposta-alle-emergenze.html",
+   "accessibilita": [
+    "alte temperature, il Comune di Bari ricorda che è attivo 24 ore su 24 il Pronto Intervento Sociale per rispondere alle situazioni di emergenza sociale e grave fragilità. Il servizio, inserito anche nell’ambito del Piano Caldo cittadino, assicura supporto tempestivo ad anziani soli, persone senza dimora e cittadini in condiz"
+   ],
+   "allerta": [
+    "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Risposta alle emergenze - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnici'.",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -733,6 +817,8 @@
     "li incendi per tutte le aree boscate, cespugliate, arborate e a pascolo della Regione Puglia, con conseguente stato di allertamento delle strutture operative del Servizio Anti -incendio boschivo regionale (A.I.B.), fatta salva la possibilità di este",
     "é della vincolistica derivante dalle disposizioni di cui all’art. 10 della L. 353/2000. Articolo 9 Pubblicazione e notifica 1. Il presente Decreto è pubblicato sul Bollettino Ufficiale della Regione Puglia, ai sensi dell’articolo 3, comma"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "C O M UN E D I BARI Ordinanza 2026/02729 2026/220/00449 Ripartizione Corpo di Polizia Locale e Protezione Civile Data Adozione: 05/06/2026 Altri Settori: Estensore: Estensore Vigili Urbani Sottoscrizione Sindaco: Apposto OGGETTO: ORDINANZA SINDACALE CONTRO LA PERICOLOSITA’ DEGLI INCENDI BOSCHIVI PER L’ANNO 2026 Responsabili procedimento Data Visto ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -752,7 +838,34 @@
     "ggruppamenti di Associazioni senza scopo di lucro che presentino, a pena di esclusione , i seguenti requisiti : a) Iscrizione all’Elenco Regionale di Protezione Civile, periodicamente aggiornato con Determinazione Dirigenziale del Dirigente del",
     "sentante, riportante, tra l’altro, i dati identificativi dell'associazione, l'indicazione della sede, gli estremi dell'iscrizione ad albi/registri/elenchi regionali, provinciali o comunali, redatta da ogni singola Ass ociazione anche in caso di ra"
    ],
+   "materiali": [
+    "ioni di cui al D.Lgs. n.1 del 02.01.2018; - con la Delibera di Giunta Regionale n. 607 del 30 marzo 2015 sono state pubblicat e le “Linee guida per la formazione dei Volontari di Protezione civile impiegati nelle attività A.I.B.” - con Determinazione Dirigenziale della Sezione Protezi"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Pag. 1 a 6 ___________________________________________________________________________ Villa Frammarino Strada Balice trav. SP 156 - Aeroporto di Bari Palese Macchie - Bitonto - 70128 - Bari tel. 080 5412 971 - 5774 424 PEC - ambienterifiuti.provincia.bari@pec.rupar.puglia.it OGGETTO: II - AVVISO PUBBLICO finalizzato alla selezione di una Associazi",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.bari.it/-/20250804-avviso-emergenza-abitativa",
+   "da": "https://www.comune.bari.it/argomenti/sicurezza-ed-emergenze/risposta-alle-emergenze",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Avviso emergenza abitativa - Comune di Bari",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7369,
+   "file": "cb27ce4db39f_20250804-avviso-emergenza-abitativa.html",
+   "accessibilita": [
+    "Gli alloggi saranno assegnati dal Comitato Emergenza Abitativa secondo la graduatoria. In ragione delle condizioni di disagio socio-economico e abitativo e di fragilità sociale dei nuclei familiari in emergenza abitativa, gli alloggi per i quali è possibile disporre autorizzazioni all'utilizzo provvisorio sono: alloggi face"
+   ],
+   "allerta": [
+    "disagio socio-economico e privi di soluzioni abitative dignitose. Data: 04 ago 2025 Condividi Facebook X Linkedin Whatsapp Vedi azioni Stampa Invia Argomenti Assistenza sociale Risposta alle emergenze Trasparenza amministrativa Politic",
+    "0268080728 Per l'elenco delle PEC: Indice delle Pubbliche Amministrazioni Seguici su Facebook X Youtube Instagram Telegram Link utili Informativa privacy Dichiarazione di accessibilità Note legali Domande frequenti Richiesta di assistenz"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso emergenza abitativa - Comune di Bari Navigazione Salta al contenuto Impostazioni cookie Questo sito utilizza cookie tecnici e cookie analitici. Per accettare tutti i cookie, clicca su 'Accetta tutti i cookie'. Per proseguire la navigazione senza abilitare i cookie analitici clicca sul pulsante 'X' o sul pulsante 'Accetta solo i cookie tecnic",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -774,6 +887,8 @@
    "allerta": [
     "ti un Like Febbraio 2026 L M M G V S D 1 2345678 9101112131415 16171819202122 232425262728 « Gen Seguici Iscriviti alla Newsletter VAI Email is required Email is not valid Accetto i termini di GDPR This field is required Thanks"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "SCUOLA ALTA FORMAZIONE – AIOS PROTEZIONE CIVILE Sito in caricamento ... attendere ! Salta al contenuto InfoTel 329 7207412 - Area Riservata ai Soci: Login HOME SOCI BLOG Covid19 Legalità OpenDay Riflessioni Presidente CONTATTI GDPR Cookie Policy (UE) Privacy Policy Termini e condizioni Attiva/disattiva la ricerca sul sito web Menu Chiudi HOME SOCI ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -786,15 +901,17 @@
    "titolo": "Inclusività e Accessibilità: Progetto Tactile Go a Rutigliano | Biblioteche e Comunità III Edizione - Volontariamente in biblioteca",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 3988,
-   "file": "c9ef7f3dd674_inclusivita-accessibilita-progetto-tactile-go-a-rutigliano.html",
+   "caratteri": 3956,
+   "file": "a00d37549189_inclusivita-accessibilita-progetto-tactile-go-a-rutigliano.html",
    "accessibilita": [
     "azione CON IL SUD Centro per il Libro e la Lettura Comune di Rutigliano Biblioteca BiBaRà Centro di Consulenza Tiflodidattica di Rutigliano Unione Italiana dei Ciechi e degli Ipovedenti – Bari Attività principali: Mattinate per le scuole primarie: Circa 80 bambini hanno partecipato a laboratori che hanno esplorato la lettu",
     "ra tattile, il braille, le letture al buio e la creazione di albi tattili. Laboratori pomeridiani: Apertura alla cittadinanza con la partecipazione di bambini non vedenti della provincia di Bari. I laboratori hanno raggiunto il loro obiettivo inclusivo: i bambini vedenti hanno imparato il braille e scambiato messaggi con bambin",
     "mi dell’editoria tattile e dell’accessibilità. Grazie alla vasta collezione di 60 libri tattili, i partecipanti hanno esplorato tecniche di lettura e scrittura braille e il disegno in rilievo. Momento conclusivo: Sabato pomeriggio, le biblioteche e le associazioni della provincia si sono riunite per ricevere una copia del li",
-    "coloro che hanno reso possibile questo evento, che ci ricorda l’importanza di una cultura accessibile e inclusiva per tutti! Regioni Puglia Argomenti Cultura Disabilità Sviluppo locale Ti potrebbe interessare Presentazione del libro su Peppino Impastato “𝐈𝐥 𝐫𝐚𝐠𝐚𝐳𝐳𝐨 𝐜𝐨𝐥 𝐩𝐚𝐥𝐥𝐨𝐧𝐜𝐢𝐧𝐨” di associazioneprotezionecivilerutiglianodv"
+    "coloro che hanno reso possibile questo evento, che ci ricorda l’importanza di una cultura accessibile e inclusiva per tutti! Regioni Puglia Argomenti Cultura Disabilità Sviluppo locale Ti potrebbe interessare ℙℝ𝔼𝕍𝔼ℕℤ𝕀𝕆ℕ𝔼 𝔼 𝕄𝔸ℕ𝕆𝕍ℝ𝔼 𝕊𝔸𝕃𝕍𝔸𝕍𝕀𝕋𝔸 di associazioneprotezionecivilerutiglianodv ℙℝ𝔼𝕍𝔼ℕℤ𝕀𝕆ℕ𝔼 𝔼 𝕄𝔸ℕ𝕆𝕍ℝ𝔼 𝕊𝔸𝕃𝕍𝔸𝕍𝕀𝕋𝔸 Continua"
    ],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Inclusività e Accessibilità: Progetto Tactile Go a Rutigliano | Biblioteche e Comunità III Edizione - Volontariamente in biblioteca Torna alla home Esperienze Con il Sud Torna a Esperienze Con il Sud Biblioteche e Comunità III Edizione - Volontariamente in biblioteca Blog Scheda del Progetto Blog Scheda del Progetto Inclusività e Accessibilità: Pro",
    "documenti_linkati": [],
    "video_linkati": []
@@ -2396,64 +2513,85 @@
    "descrizione": "Dive into the thrilling world of Louis Tracy's 'Number Seventeen'! 🌟 In this captivating mystery, every corner of London holds a secret waiting to be uncovered. Join us as we follow Francis Berrold Theydon, an artist whose life intertwines with a mysterious stranger, leading to an unexpected adventure filled with suspense and intrigue. 🔍✨\n\n### Key Features of the Story:\n- **Engaging Characters:** Meet a cast of intriguing personalities that will keep you guessing!\n- **Suspenseful Plot:** Experience twists and turns that challenge your perceptions.\n- **Vibrant Setting:** Immerse yourself in the",
    "durata": "PT6H48M16S",
    "sottotitoli_traccia": true
+  },
+  {
+   "id": "vWAwHpSzODw",
+   "da": "canale",
+   "canale": "Comune Di Bari",
+   "data": "2019-11-30",
+   "titolo": "Il Teatro Piccinni - IT + Lingua dei segni italiana",
+   "descrizione": "Storia e dettagli del Teatro comunale Niccolò Piccinni di Bari",
+   "durata": "PT14M49S",
+   "sottotitoli_traccia": false
   }
  ],
  "ostacoli": [
   {
    "url": "https://www.comune.bari.it/web/sicurezza/piano-protezione-civile",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Piano Protezione Civile - Comune di Bari"
   },
   {
    "url": "https://www.comune.bari.it/web/sicurezza/servizio-di-protezione-civile",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Servizio di Protezione Civile - Comune di Bari"
   },
   {
    "url": "https://www.comune.bari.it/organizzazione-uffici-e-recapiti?isUfficio=false&uoId=746",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Settore Protezione Civile e Sicurezza Urbana"
   },
   {
    "url": "https://www.comune.bari.it/web/sicurezza/prevenzione",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Prevenzione - Comune di Bari"
   },
   {
    "url": "https://www.comune.bari.it/web/sicurezza",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Home - Comune di Bari"
   },
   {
    "url": "https://www.comune.bari.it/-/stamattina-la-firma-dell-accordo-tra-protezione-civile-comunale-e-asl-bari-per-la-gestione-dell-emergenza-a-favore-delle-fasce-piu-fragili-della-popol",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Stamattina la firma dell'accordo tra Protezione civile comunale e Asl Bari per la gestione dell'emergenza a favore delle fasce più fragili della popolazione - Ufficio stampa e comunicati - Comune di Bari"
   },
   {
    "url": "https://www.comune.bari.it/-/emergenza-freddo-al-via-da-oggi-il-piano-operativo-coordinato-di-azioni-welfare-per-il-contrasto-delle-solitudini-e-a-tutela-degli-anziani-e-delle-per",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Emergenza freddo: al via da oggi il Piano operativo coordinato di azioni welfare per il contrasto delle solitudini e a tutela degli anziani e delle persone più vulnerabili - Ufficio stampa e comunicati - Comune di Bari"
   },
   {
    "url": "https://www.comune.bari.it/-/emergenza-freddo-al-via-il-piano-operativo-coordinato-di-azioni-welfare-a-tutela-degli-anziani-e-delle-persone-piu-vulnerabili-e-per-il-contrasto-alle",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Emergenza freddo: al via il Piano operativo coordinato di azioni Welfare a tutela degli anziani e delle persone più vulnerabili e per il contrasto alle solitudini - Ufficio stampa e comunicati - Comune di Bari"
   },
   {
    "url": "https://www.comune.bari.it/bariallerta",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Comune di Bari - Bariallerta"
   },
   {
    "url": "https://www.comune.bari.it/web/sicurezza/allerta-meteo",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Comune di Bari - Allerta meteo"
   },
   {
    "url": "https://www.comune.bari.it/web/sicurezza/aggiornamento-piano-comunale-di-protezione-civile",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "modulo on line"
   }
  ],
- "secondi": 93
+ "secondi": 125
 }
