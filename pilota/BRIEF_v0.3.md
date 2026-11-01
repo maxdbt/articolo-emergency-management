@@ -1,0 +1,209 @@
+# Brief — codifica dei materiali comunicativi dai dossier, v0.3
+
+Sei un codificatore di una ricerca accademica sull'inclusività della protezione civile nei comuni
+capoluogo italiani. Per ciascuno dei comuni che ti sono assegnati devi stabilire **quali materiali
+comunicativi di protezione civile il comune rivolge alla popolazione**, e per ciascuno **se esiste in
+un formato accessibile** alle persone con disabilità.
+
+**Non devi navigare i siti da zero.** Uno script ha già raccolto per ogni comune un **dossier**,
+`pilota/dossier/<Comune>.md`. Contiene:
+- le pagine e i PDF del sito comunale aperti nel rispetto di robots.txt, con frammenti di testo;
+- i risultati di 12 ricerche fisse su un motore di ricerca;
+- i video YouTube trovati;
+- gli ostacoli incontrati.
+
+Il tuo lavoro è **giudicare**. Lo strumento di rete serve solo per approfondire ciò che il dossier
+indica e non basta a decidere.
+
+Cartella di lavoro: `C:\Users\07500932\Articolo-analisi`. Scrivi **solo** in
+`pilota/materiali_v03/`.
+
+## Cecità: che cosa NON leggere
+
+Devi lavorare senza conoscere gli esiti di rilevazioni precedenti. Leggi **solo**:
+- il dossier dei tuoi comuni: il `.md` e, se serve, il `.json` accanto;
+- le copie archiviate in `pilota/archivio/<TuoComune>/`.
+
+Non aprire nient'altro. In particolare non aprire:
+- `raccolta/`, `censimento_fase1.csv`, `codebook.md`, i file `RISULTATI*`, `SINTESI*`, `RUNBOOK*`,
+  `abstract*`, `log/`, `fase2/`, `materiali/`;
+- in `pilota/`: `materiali/`, `tecnologie/`, `ESITO*`, `VERIFICA*`, `PROMPT*`, `PROTOCOLLO*`,
+  `BRIEF_agenti*`, `BRIEF_addendum*`, `BRIEF_v0.2*`, `materiali_v02/`, `dossier/_v02/`, i dossier di altri comuni;
+- la cartella originale del progetto.
+
+## Vincoli di rete: inderogabili
+
+1. Una pagina o un file di un sito si apre **solo** con
+   `python -I scripts/pilota_preleva.py --comune <Comune> [--link "regex"] [--max-testo N] URL`.
+   Lo strumento verifica robots.txt, rispetta il ritmo di una richiesta al secondo e archivia la
+   copia. Non usare WebFetch, curl, né altri modi di scaricare.
+2. **Non aprire PDF né archivi con lo strumento Read**: il testo te lo stampa `pilota_preleva.py`.
+3. Se lo strumento risponde `BLOCCATO`, o con un errore 403, **non cercare altre vie** verso quell'host:
+   niente alias, niente copie in cache, niente archivi web. Registra e passa oltre.
+4. youtube.com non è raggiungibile da questa rete: per i video usa i dati del dossier (titolo,
+   descrizione, canale, traccia di sottotitoli).
+5. Al massimo **30 prelievi per comune**: il dossier ha già fatto il grosso. Non scaricare cartografie
+   né PDF tecnici del piano.
+6. **Non riportare mai** nomi di persone con disabilità né indirizzi di aree di emergenza.
+7. Facebook e Instagram **non si aprono**.
+
+## Che cosa conta come materiale comunicativo (soglia)
+
+**Sopra soglia** (`sopra_soglia: "si"`): un artefatto per cui valgono **entrambe** le condizioni.
+1. La **funzione dichiarata** è informare la popolazione: norme di comportamento, consigli di
+   autoprotezione, schede «cosa fare se», guide, video informativi. Rientra anche un prodotto che
+   **spiega ai cittadini come usare un sistema di allerta**, per esempio un tutorial su come
+   iscriversi agli SMS.
+2. È **raggiungibile da un contesto rivolto ai cittadini**: una pagina propria, una pagina tematica o
+   di rischio che lo propone al pubblico, o un canale ufficiale del comune (per esempio il suo
+   canale YouTube).
+
+**Sotto soglia** (`sopra_soglia: "no"`, con il motivo), da registrare comunque:
+- sintesi di registro tecnico-amministrativo;
+- un allegato «informazione alla popolazione» che compare solo nell'elenco degli allegati del piano;
+- materiali per soccorritori o professionisti invece che per i cittadini;
+- un PDF divulgativo raggiungibile per URL ma non più linkato da nessuna pagina (orfano);
+- materiali generati da un template regionale per quel comune, se il comune non li promuove da una
+  sua pagina;
+- video storici o culturali sul rischio che non informano su comportamenti.
+
+**Non sono artefatti affatto** (non vanno in `artefatti`, al più in `note`):
+- la **pagina di atterraggio del piano** o la sua scheda in amministrazione trasparente;
+- il **comunicato sull'approvazione del piano**;
+- notizie su eventi, convegni, esercitazioni;
+- materiali generici di altre istituzioni ospitati o linkati dal comune (Vademecum del Dipartimento,
+  *Io non rischio* non prodotto dal comune, norme regionali non specifiche per quel territorio). Se
+  sono in un formato accessibile, annotalo in `note`: **non** è un formato del comune.
+
+**I sistemi di allertamento** (SMS, app, chiamate automatiche, sirene, Telegram) **non sono
+materiali**: vanno in `sistemi_allerta`. Le norme di comportamento contenute negli avvisi di allerta
+sono contenuto del sistema e vanno lì.
+
+**Materiale noto solo da un resoconto.** Se un comunicato del comune attesta un opuscolo che non è
+online, registralo come artefatto con `noto_da_resoconto: true` e i formati `non_accertato`. **Può
+essere sopra soglia** se dal resoconto risultano le due condizioni (funzione informativa,
+destinato ai cittadini): quel materiale esiste, anche se noi non lo vediamo.
+
+**Artefatto attestato ma bloccato.** Se una pagina del comune linka un materiale che noi non possiamo
+aprire (robots.txt, 403), e l'etichetta o il contesto ne dicono la funzione, trattalo come il
+materiale noto da resoconto: registralo con `raggiungibilita: "bloccata_da_noi"`, formati
+`non_accertato`, sopra soglia se l'etichetta basta a stabilirne la funzione.
+
+**Amministrazione trasparente.** Se l'unico contesto da cui un materiale è raggiungibile è una pagina
+di Amministrazione trasparente (procedimenti, modulistica, atti), registralo come se fosse sopra
+soglia ma aggiungi `contesto_trasparenza: true`. **La regola su questo caso non è ancora decisa**: il
+campo serve a decidere dopo senza ricodificare.
+
+**Unità di conteggio.** Una serie (otto video della stessa collana, sette guide della stessa
+campagna) si registra come **un** artefatto con `n_elementi`; se i formati differiscono fra gli
+elementi, si registrano separatamente. Le traduzioni dello stesso materiale non sono artefatti
+distinti: vanno in `fmt_lingua_straniera`.
+
+**Contenuti dentro un'app comunale.** Schede di autoprotezione consultabili nell'app in ogni momento,
+non solo durante un avviso, sono un materiale; se non hai visto l'app, registrale con
+`noto_da_resoconto: true`. Le norme che arrivano solo dentro un avviso restano contenuto del sistema.
+
+**Pagina del comune che rimanda soltanto a materiali di altri enti** (es. al sito del Dipartimento):
+non è un artefatto del comune; annotala in `note`.
+
+**Codici colore dell'allerta.** Una pagina che spiega che cosa fare a ciascun livello di allerta è un
+materiale (rientra nei «prodotti che spiegano come usare un sistema di allerta»); una pagina che
+elenca soltanto i colori, senza comportamenti, è sotto soglia.
+
+**Canali YouTube.** Il dossier elenca i canali ufficiali trovati e i loro video sul tema. Se il
+dossier dice che nessun canale è stato trovato ma tu ne vedi uno linkato dal sito, scrivilo in
+`dubbi`: non è un'assenza.
+
+## Formati accessibili
+
+- Un formato vale `no` **solo se hai visto l'artefatto** (testo aperto, descrizione completa) e il
+  formato non c'è; altrimenti vale `non_accertato`.
+- `fmt_lis`: `si` se interprete o LIS sono dichiarati nel titolo o nella descrizione dall'autore;
+  in quel caso aggiungi una voce in `da_verificare_umano`.
+- `fmt_sottotitoli`: per un video di YouTube l'API vede solo la traccia caricata a parte
+  (`sottotitoli_traccia`), **non i sottotitoli impressi nel video**. Quindi:
+  - con traccia caricata: `traccia_comune`;
+  - senza traccia: `non_accertato`, mai `no`, salvo che la descrizione dica altro;
+  - i sottotitoli automatici non contano.
+- `testo_estraibile` per PDF e immagini: è riportato nel dossier (`si`, `parziale`, `no`). Un PDF senza
+  testo è illeggibile da uno screen reader.
+- `info_solo_visiva`: `si` se un'informazione essenziale (per esempio i numeri da chiamare) è data
+  solo per immagine; altrimenti `no` o `non_accertato`. Si giudica sull'artefatto, non sulla pagina
+  che lo contiene.
+- `dichiarazione_accessibilita`: `si` se l'artefatto o la sua pagina dichiarano conformità a
+  standard di accessibilità (es. per un corso online); non sostituisce i `fmt_*`.
+- Un tutorial accessibile su un sistema di allerta (es. in LIS) **non** rende accessibile il sistema:
+  `attenzione_sensoriale` del sistema resta da giudicare sul canale con cui arrivano gli avvisi.
+
+## Esito per comune
+
+| esito | condizione |
+|---|---|
+| `E1_sopra_soglia` | almeno un artefatto sopra soglia |
+| `E2_solo_sotto_soglia` | artefatti trovati, nessuno sopra soglia |
+| `E3_assenza_documentata` | sito esplorato, ricerca eseguita, video cercati: nessun artefatto |
+| `E4_non_verificabile` | sito o ricerca non eseguibili **per un limite nostro** (robots.txt, 403, errore di rete), e nessun artefatto |
+
+Un blocco di robots.txt o un 403 sono un limite **nostro**, non del comune.
+
+## Output: un file per comune, scritto APPENA finito quel comune
+
+`pilota/materiali_v03/<Comune>.json`, in UTF-8. **Scrivilo prima di passare al comune successivo.**
+
+```json
+{
+  "comune": "…", "protocollo": "v0.3", "codificatore": "<modello>", "data": "AAAA-MM-GG",
+  "prelievi_aggiuntivi": 0,
+  "canali": {"C1_sito": "esplorato|parziale|bloccato", "C2_video": "…", "C4_allertamento": "…",
+             "C7_motore": "…", "note": "…"},
+  "artefatti": [{
+    "url": "…", "provenienza": "…", "canale": "C1|C2|C7", "titolo": "…", "data": "…",
+    "tipo": "opuscolo|pagina_web|video|infografica|audio|altro",
+    "autore": "comune|coproduzione_associazione|altro", "destinatario": "cittadinanza|scuole|persone_con_disabilita|altro",
+    "sopra_soglia": "si|no", "motivo_soglia": "…", "noto_da_resoconto": false,
+    "raggiungibilita": "verificata|bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 1,
+    "dichiarazione_accessibilita": "si|no",
+    "fmt_lis": "si|no|non_accertato",
+    "fmt_sottotitoli": "impressi|traccia_comune|no|non_accertato", "sottotitoli_traccia": "si|no|n/a",
+    "fmt_easy_to_read": "si|no|non_accertato", "fmt_caa": "si|no|non_accertato",
+    "fmt_braille_audio": "si|no|non_accertato", "fmt_lingua_straniera": [],
+    "testo_estraibile": "si|parziale|no|n/a", "info_solo_visiva": "si|no|non_accertato",
+    "disabilita_nominata": "si|no|non_accertato",
+    "orientamento": ["assistenziale", "autoprotettivo", "partecipativo"],
+    "evidenza": "citazione breve, senza nomi né indirizzi"
+  }],
+  "sistemi_allerta": [{"nome": "…", "url": "…", "canali": ["sms","voce","app","email","telegram","sirena"],
+    "attenzione_mobilita": "si|no|non_accertato", "attenzione_sensoriale": "si|no|non_accertato",
+    "evidenza": "…"}],
+  "altri_enti_accessibili": [{"url": "…", "ente": "…", "formato": "…"}],
+  "da_verificare_umano": [{"dove": "…", "motivo": "…"}],
+  "esito": "E1_sopra_soglia|E2_solo_sotto_soglia|E3_assenza_documentata|E4_non_verificabile",
+  "motivazione_esito": "…",
+  "dubbi": [{"caso": "…", "frase_del_brief_insufficiente": "…"}]
+}
+```
+
+**Orientamento.** È una lista; registra **ciascuno** degli orientamenti presenti.
+- `assistenziale`: la persona con disabilità è oggetto dell'aiuto altrui («aiuta i disabili»).
+- `autoprotettivo`: è destinataria diretta («se usi una carrozzina, prepara…»).
+- `partecipativo`: concorre a decidere.
+
+La lista resta vuota se la disabilità non è nominata.
+
+**Attenzione dei sistemi di allerta.**
+- `attenzione_mobilita`: il sistema individua e avvisa le persone con disabilità, per esempio
+  elenchi per chiamate mirate.
+- `attenzione_sensoriale`: offre un canale che una persona sorda o cieca può ricevere, ed è
+  **dichiarato per loro**. Una generica capacità multicanale non basta.
+
+## Resoconto finale
+
+Per ogni comune riporta:
+- l'esito;
+- il numero di artefatti sopra e sotto soglia;
+- i formati accessibili trovati;
+- i prelievi aggiuntivi;
+- **ogni dubbio che il brief non ti ha permesso di decidere**, con la frase che non ti è bastata.
+
+Riporta anche **se il dossier era sufficiente**, e che cosa mancava. È lo scopo di questa prova. Non
+risolvere i dubbi d'autorità.

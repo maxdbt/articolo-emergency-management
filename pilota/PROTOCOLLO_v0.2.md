@@ -107,3 +107,21 @@ Le chiavi API si leggono da variabili d'ambiente e non si scrivono su disco.
 | 5 | attenzione dei sistemi di allerta scomposta | chiarimento additivo | Genova |
 | 6 | cinque casi di confine decisi | chiarimento additivo | Bari, Genova, Trento, Teramo |
 | 7 | E3 di nuovo assegnabile | conseguenza del §1 | — |
+
+## 10. Revisione v0.3 (01/11/2026) — dopo la prova sui dieci comuni
+
+Motivata da `ESITO_prova_v0.2.md`. Raccolta: `pilota_raccogli.py` v0.3; codifica: `BRIEF_v0.3.md`.
+
+| modifica | tipo | caso d'origine |
+|---|---|---|
+| materiale noto da resoconto può essere sopra soglia (B1) | **decisione dell'utente**, coerente con il codebook Fase 1 §2.5 | Bari, Trento |
+| artefatto attestato da un link comunale ma bloccato = come B1, con `raggiungibilita: bloccata_da_noi` (B2) | **decisione dell'utente** | Prato |
+| allegato raggiungibile solo da Amministrazione trasparente: registrato con `contesto_trasparenza`, **regola non ancora decisa** (B3) | sospeso, senza ricodifica futura | Caserta |
+| serie = un artefatto con `n_elementi`; traduzioni in `fmt_lingua_straniera` (B4) | chiarimento additivo | Trento, Genova, Parma |
+| schede permanenti in un'app = materiale (B5) | chiarimento additivo | Teramo, Bari |
+| pagina che rimanda solo ad altri enti non è artefatto (B6) | chiarimento additivo | Pisa, Parma |
+| `dichiarazione_accessibilita` (B8); tutorial accessibile ≠ sistema accessibile (B9); codici colore con comportamenti = materiale (B10) | chiarimento additivo | Genova, Cagliari, Pisa |
+| raccolta: canali YouTube ufficiali letti per intero; coda a priorità (pagine per i cittadini e loro documenti prima dei PDF tecnici); segnale «materiali citati»; etichette dei link bloccati; siti collegati; formati Office; URL con spazi | metodo | Teramo, Bari, Genova, Caserta, Prato |
+
+Le decisioni B1-B10 sono state approvate dall'utente il 01/11/2026 sulle proposte del rapporto; per
+B3 non c'era una proposta e il caso resta aperto.
