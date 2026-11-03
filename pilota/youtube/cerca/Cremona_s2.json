@@ -1,0 +1,124 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "2d0C6641bv9gLYqrAkt022Zjj_E",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 3,
+  "resultsPerPage": 3
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "waCWO7luA_1vVoC_ImE6DdmA7kQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "z16w2yYm-8Y"
+   },
+   "snippet": {
+    "publishedAt": "2018-10-13T12:54:52Z",
+    "channelId": "UCdOg4quMoJDjQIkopcXkqCQ",
+    "title": "Io non rischio 2018 - La piazza di Pescara in LIS",
+    "description": "Uno sguardo ad una delle nostre piazze dell'edizione del 2018 di Io non rischio e ai nostri volontari, cuore della Campagna ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/z16w2yYm-8Y/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/z16w2yYm-8Y/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/z16w2yYm-8Y/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "Io non rischio",
+    "liveBroadcastContent": "none",
+    "publishTime": "2018-10-13T12:54:52Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "tCvhlczeoMg65g6uHC1lnFCgYeI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ThOHSaKL7AY"
+   },
+   "snippet": {
+    "publishedAt": "2020-10-09T09:57:58Z",
+    "channelId": "UCOOqFTIrMlt762-bK0khyUg",
+    "title": "IO NON RISCHIO 2020-Piazza di Ravenna-Alluvione-Ci vediamo 11 OTTOBRE 2020 SU FACEBOOK/R.C.MISTRAL",
+    "description": "Video realizzato dai Volontari Mistral, durante la giornata di domenica 11 ottobre su \"FACEBOOK/R.C.MISTRAL\" ogni 30 minuti ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ThOHSaKL7AY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ThOHSaKL7AY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ThOHSaKL7AY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ThOHSaKL7AY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Associazione Volontari Protezione Civile R.C.Mistral",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-10-09T09:57:58Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "frjwRlKlvqFi0KEszW2g72LtpUA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "BTj9Fb_kU8M"
+   },
+   "snippet": {
+    "publishedAt": "2014-01-31T23:23:29Z",
+    "channelId": "UC5nJMUvDwqIP8W0IvjfVKPA",
+    "title": "02 Servizio TRS: la nuova giunta del sindaco Franco Valenti insediata",
+    "description": "Lunedi 27-01-2014 . Si è appena insediata la nuova giunta del Sindaco Franco Valenti, ed assegnate le deleghe assessoriali.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/BTj9Fb_kU8M/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/BTj9Fb_kU8M/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/BTj9Fb_kU8M/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/BTj9Fb_kU8M/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "il Futuro Dipende da Te",
+    "liveBroadcastContent": "none",
+    "publishTime": "2014-01-31T23:23:29Z"
+   }
+  }
+ ],
+ "query": "Cremona protezione civile LIS lingua dei segni"
+}

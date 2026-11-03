@@ -1,0 +1,256 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "rYOWZNpJyL8H68w3x07nkAuN78c",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 6,
+  "resultsPerPage": 6
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "5u1l_nqyNuSSp3ncmaUFu1z1a20",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "4-E9vs-j3zI"
+   },
+   "snippet": {
+    "publishedAt": "2016-03-25T13:27:13Z",
+    "channelId": "UCCQygqTutREYU9AbTHfHhTw",
+    "title": "Punto Lis Protezione Civile del 27 marzo 2016",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4-E9vs-j3zI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4-E9vs-j3zI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4-E9vs-j3zI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4-E9vs-j3zI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/4-E9vs-j3zI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Roma Capitale",
+    "liveBroadcastContent": "none",
+    "publishTime": "2016-03-25T13:27:13Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "waCWO7luA_1vVoC_ImE6DdmA7kQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "z16w2yYm-8Y"
+   },
+   "snippet": {
+    "publishedAt": "2018-10-13T12:54:52Z",
+    "channelId": "UCdOg4quMoJDjQIkopcXkqCQ",
+    "title": "Io non rischio 2018 - La piazza di Pescara in LIS",
+    "description": "Uno sguardo ad una delle nostre piazze dell'edizione del 2018 di Io non rischio e ai nostri volontari, cuore della Campagna ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/z16w2yYm-8Y/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/z16w2yYm-8Y/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/z16w2yYm-8Y/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "Io non rischio",
+    "liveBroadcastContent": "none",
+    "publishTime": "2018-10-13T12:54:52Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Q1q2V01x7zeiijOdMPnpF19RH2U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Ye36HqNrGv0"
+   },
+   "snippet": {
+    "publishedAt": "2016-10-15T12:11:09Z",
+    "channelId": "UCTfP4qMy3S50DWJ69qERqXw",
+    "title": "“Io non rischio”: campagna nazionale per le buone pratiche di protezione civile",
+    "description": "Ariano Irpino, 15 ottobre 2016 // 15 e 16 ottobre i volontari della (Associazione Vita ANPAS) Ariano Irpino in Piazza a Plebliscito ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Ye36HqNrGv0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Ye36HqNrGv0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Ye36HqNrGv0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Ye36HqNrGv0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Ye36HqNrGv0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Città di Ariano",
+    "liveBroadcastContent": "none",
+    "publishTime": "2016-10-15T12:11:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "mgZ12wKvjA9SazTHSZWu0Bi-kYA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "SxtseajgCTU"
+   },
+   "snippet": {
+    "publishedAt": "2019-03-02T14:28:33Z",
+    "channelId": "UCEEFj0B4hPsQp0AKnddlNfg",
+    "title": "Gli studenti di Monte Urano cantano l&#39;inno di Mameli",
+    "description": "Gli studenti di Monte Urano cantano l'inno di Mameli Leggi l'articolo: ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/SxtseajgCTU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/SxtseajgCTU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/SxtseajgCTU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/SxtseajgCTU/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Cronache Fermane",
+    "liveBroadcastContent": "none",
+    "publishTime": "2019-03-02T14:28:33Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "zs6ojHqDn61Yagd1gq170iGsz9k",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "L1yNOYa7xNI"
+   },
+   "snippet": {
+    "publishedAt": "2015-06-24T12:12:10Z",
+    "channelId": "UC9vqDnTjwlWbR5xdp60sTOg",
+    "title": "Clarissa Bartolini per Perugia Pride Village 2015",
+    "description": "Clarissa Bartolini, Presidente ENS Provinciale Perugia e Responabile Gruppo Omphalos Sordi, segna in LIS l'invito a partecipare ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/L1yNOYa7xNI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/L1yNOYa7xNI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/L1yNOYa7xNI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/L1yNOYa7xNI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/L1yNOYa7xNI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Omphalos LGBTI",
+    "liveBroadcastContent": "none",
+    "publishTime": "2015-06-24T12:12:10Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "M2CbPWlHrs9qLIlCkCGZqwRPBZo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "mj7zBV8BgDg"
+   },
+   "snippet": {
+    "publishedAt": "2014-12-30T16:28:04Z",
+    "channelId": "UCzSE4pxSZsGBlEQGX3IX5Qg",
+    "title": "Roccasecca dei Volsci &quot;Approvazione Riconoscimento LIS&quot; 29.12.2014",
+    "description": "Descrizione.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/mj7zBV8BgDg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/mj7zBV8BgDg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/mj7zBV8BgDg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/mj7zBV8BgDg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "ENS latina",
+    "liveBroadcastContent": "none",
+    "publishTime": "2014-12-30T16:28:04Z"
+   }
+  }
+ ],
+ "query": "Frosinone protezione civile LIS lingua dei segni"
+}
