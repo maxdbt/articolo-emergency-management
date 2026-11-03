@@ -1,0 +1,940 @@
+{
+ "query": "Brindisi protezione civile sottotitoli",
+ "n": 5,
+ "data": "2026-11-03T19:54:11",
+ "errore": "",
+ "risposta": {
+  "type": "search",
+  "query": {
+   "original": "Brindisi protezione civile sottotitoli",
+   "show_strict_warning": false,
+   "is_navigational": false,
+   "is_geolocal": true,
+   "local_decision": "mix",
+   "local_locations_idx": 1,
+   "is_news_breaking": false,
+   "spellcheck_off": false,
+   "country": "it",
+   "bad_results": false,
+   "should_fallback": false,
+   "postal_code": "",
+   "city": "",
+   "header_country": "",
+   "more_results_available": true,
+   "state": "",
+   "related_queries": []
+  },
+  "locations": {
+   "type": "locations",
+   "results": [
+    {
+     "title": "Protezione Civile - Centro Polifunzionale - Comune di Brindisi",
+     "url": "https://comune.brindisi.it/amministrazione/unita_organizzativa/protezione-civile",
+     "is_source_local": false,
+     "is_source_both": false,
+     "family_friendly": true,
+     "type": "location_result",
+     "provider_url": "",
+     "coordinates": [
+      40.6524816,
+      17.916820299999998
+     ],
+     "zoom_level": 7,
+     "postal_address": {
+      "type": "PostalAddress",
+      "displayAddress": "Str. della Torretta, 44, 72100 Brindisi BR"
+     },
+     "contact": {
+      "telephone": "+390831229545"
+     },
+     "profiles": [],
+     "categories": [],
+     "timezone": "Europe/Rome",
+     "timezone_offset": 60,
+     "id": "loc46KPF5BEEKNCEAFGPGS6LJ2RRIBHBMALYAAAAAAA="
+    },
+    {
+     "title": "Protezione civile Brindisi",
+     "url": "https://protezionecivilebrindisi.it/",
+     "is_source_local": false,
+     "is_source_both": false,
+     "family_friendly": true,
+     "type": "location_result",
+     "provider_url": "",
+     "coordinates": [
+      40.6341385,
+      17.9319407
+     ],
+     "zoom_level": 7,
+     "postal_address": {
+      "type": "PostalAddress",
+      "displayAddress": "Via Arione, 72100 Brindisi BR, Italy"
+     },
+     "contact": {
+      "telephone": "+390831260916"
+     },
+     "profiles": [],
+     "categories": [],
+     "icon_category": "school",
+     "timezone": "Europe/Rome",
+     "timezone_offset": 60,
+     "id": "loc4G5IUW4ZLKFCEBNCPNSVJH3RRIDYK732DAAAAAAA="
+    },
+    {
+     "title": "Protezione Civile - Provincia Di Brindisi",
+     "url": "",
+     "is_source_local": false,
+     "is_source_both": false,
+     "family_friendly": true,
+     "type": "location_result",
+     "provider_url": "",
+     "coordinates": [
+      40.5879872,
+      17.849982999999998
+     ],
+     "zoom_level": 7,
+     "thumbnail": {
+      "src": "https://imgs.search.brave.com/gNokLzpNVHwi0oW2osNSEYVO3ER0fs1A62gFr4kBoOk/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly9wcmVz/cy5yZWdpb25lLnB1/Z2xpYS5pdC9jL2Rv/Y3VtZW50X2xpYnJh/cnkvZ2V0X2ZpbGU_/dXVpZD1hYWM4OGVk/ZS1mYzIxLWI1ZDAt/YmQzYi02ZjNjY2Ew/ZDM2MWQmZ3JvdXBJ/ZD02NTcyNQ.jpeg",
+      "original": "https://press.regione.puglia.it/c/document_library/get_file?uuid=aac88ede-fc21-b5d0-bd3b-6f3cca0d361d&groupId=65725"
+     },
+     "postal_address": {
+      "type": "PostalAddress",
+      "displayAddress": "S.S. 7 Brindisi - Mesagne Km 7.300, 72100 Brindisi BR, Italy"
+     },
+     "contact": {
+      "telephone": "+39800959594"
+     },
+     "profiles": [],
+     "pictures": {
+      "results": [
+       {
+        "src": "https://imgs.search.brave.com/gNokLzpNVHwi0oW2osNSEYVO3ER0fs1A62gFr4kBoOk/rs:fit:500:0:0:0/g:ce/aHR0cHM6Ly9wcmVz/cy5yZWdpb25lLnB1/Z2xpYS5pdC9jL2Rv/Y3VtZW50X2xpYnJh/cnkvZ2V0X2ZpbGU_/dXVpZD1hYWM4OGVk/ZS1mYzIxLWI1ZDAt/YmQzYi02ZjNjY2Ew/ZDM2MWQmZ3JvdXBJ/ZD02NTcyNQ.jpeg",
+        "original": "https://press.regione.puglia.it/c/document_library/get_file?uuid=aac88ede-fc21-b5d0-bd3b-6f3cca0d361d&groupId=65725"
+       }
+      ]
+     },
+     "categories": [],
+     "timezone": "Europe/Rome",
+     "timezone_offset": 60,
+     "id": "loc4XI5SCKSDJNCEB3JHMN6JRWJRIAR3CFM4AAAAAAA="
+    }
+   ]
+  },
+  "mixed": {
+   "type": "mixed",
+   "main": [
+    {
+     "type": "web",
+     "index": 0,
+     "all": false
+    },
+    {
+     "type": "locations",
+     "all": true
+    },
+    {
+     "type": "web",
+     "index": 1,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 2,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 3,
+     "all": false
+    },
+    {
+     "type": "videos",
+     "all": true
+    },
+    {
+     "type": "web",
+     "index": 4,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 5,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 6,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 7,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 8,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 9,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 10,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 11,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 12,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 13,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 14,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 15,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 16,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 17,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 18,
+     "all": false
+    },
+    {
+     "type": "web",
+     "index": 19,
+     "all": false
+    }
+   ],
+   "top": [],
+   "side": []
+  },
+  "videos": {
+   "type": "videos",
+   "results": [
+    {
+     "type": "video_result",
+     "url": "https://www.brindisireport.it/video/protezione-civile-comune-presenta-guida-pratica-affrontare-emergenze.html",
+     "title": "CVPC Brindisi",
+     "description": "Canale multimedia di Brindisi",
+     "fetched_content_timestamp": 1774252422,
+     "video": {},
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "brindisireport.it",
+      "hostname": "www.brindisireport.it",
+      "favicon": "https://imgs.search.brave.com/Lf4RTxwY1UWFk9a2378A2WyM1M8wXY3QE_v0aw86jc8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNWFmMzYwNmJk/ZjA3N2FmYTQ1NWFl/NmExZDMzNDg2MGY0/ZWQ0NDAzMDA3NWM5/Y2RjNTc5OTBmOWUy/NzUxNDY2NC93d3cu/YnJpbmRpc2lyZXBv/cnQuaXQv",
+      "path": "› video  › protezione-civile-comune-presenta-guida-pratica-affrontare-emergenze.html"
+     },
+     "thumbnail": {
+      "src": "https://imgs.search.brave.com/7MNhlhtQwSvQKVaYsGNi21oE1bhKuVP1AHg021UFmmg/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/YnJpbmRpc2lyZXBv/cnQuaXQvfnNoYXJl/ZC9pbWFnZXMvdjIw/MTUvYnJhbmRzL2Np/dHluZXdzLWJyaW5k/aXNpcmVwb3J0LnBu/Zw",
+      "original": "https://www.brindisireport.it/~shared/images/v2015/brands/citynews-brindisireport.png"
+     }
+    },
+    {
+     "type": "video_result",
+     "url": "https://www.facebook.com/video.php?v=748570701071745",
+     "title": "#cvpcbrindisi #AIB2025 | CVPC Brindisi",
+     "description": "See posts, photos and more on Facebook",
+     "fetched_content_timestamp": 1655336165,
+     "video": {},
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "facebook.com",
+      "hostname": "www.facebook.com",
+      "favicon": "https://imgs.search.brave.com/UPSLokJBKWPdNzHbqH5o3CgD13zMvR3pUTn8bk7hmPM/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOWM3NjZkMmE4/MTU1MTk4ZDU5YzU3/NjUxY2ExZTdjNWQx/NjJlNTY1Y2VlODM4/MmRmMDgzZDBiMmI3/YzU4NmU4ZS93d3cu/ZmFjZWJvb2suY29t/Lw",
+      "path": "› video.php"
+     }
+    }
+   ],
+   "mutated_by_goggles": false
+  },
+  "web": {
+   "type": "search",
+   "results": [
+    {
+     "title": "Protezione Civile – Comune di Brindisi",
+     "url": "https://www.comune.brindisi.it/amministrazione/unita_organizzativa/protezione-civile/",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "La “protezione civile” è l’insieme delle attività messe in campo per tutelare l’integrità della vita, i beni, gli insediamenti e l’ambiente dai danni o dal pericolo di danni che derivano dalle calamità: previsione e prevenzione dei rischi, soccorso delle popolazioni colpite, contrasto e superamento dell’emergenza e mitigazione del rischi.",
+     "profile": {
+      "name": "Comune",
+      "url": "https://www.comune.brindisi.it/amministrazione/unita_organizzativa/protezione-civile/",
+      "long_name": "comune.brindisi.it",
+      "img": "https://imgs.search.brave.com/upGYFzjbNbtFzBL2A86csJzy5i91--cI-SSQ591bTN8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGFhNTg0M2Fk/MWIyN2I0MDI5MTAw/NTdmMGI3NjIzZTEw/MTNhYTFhYTZjNDNi/ZmMyNGYyMWRlOTgw/ZmE2NWY2Mi93d3cu/Y29tdW5lLmJyaW5k/aXNpLml0Lw"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "comune.brindisi.it",
+      "hostname": "www.comune.brindisi.it",
+      "favicon": "https://imgs.search.brave.com/upGYFzjbNbtFzBL2A86csJzy5i91--cI-SSQ591bTN8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGFhNTg0M2Fk/MWIyN2I0MDI5MTAw/NTdmMGI3NjIzZTEw/MTNhYTFhYTZjNDNi/ZmMyNGYyMWRlOTgw/ZmE2NWY2Mi93d3cu/Y29tdW5lLmJyaW5k/aXNpLml0Lw",
+      "path": "  › home  › amministrazione  › uffici  › protezione civile"
+     },
+     "extra_snippets": [
+      "La “protezione civile” è l’insieme delle attività messe in campo per tutelare l’integrità della vita, i beni, gli insediamenti e l’ambiente dai danni o dal pericolo di danni che derivano dalle calamità: previsione e prevenzione dei rischi, soccorso delle popolazioni colpite, contrasto e superamento dell’emergenza e mitigazione del rischi.",
+      "La protezione civile non è un compito assegnato a una singola amministrazione, ma è una funzione attribuita a un sistema complesso: il Servizio Nazionale della Protezione Civile. Istituito con la legge n. 225 del 1992, il Servizio Nazionale ha come sue componenti le amministrazioni centrali dello Stato, le Regioni e le Province Autonome, le Province, i Comuni e le Comunità montane.",
+      "Il contesto territoriale del nostro Paese, soggetto ad una grande varietà di rischi, rende infatti necessario un sistema di protezione civile che assicuri in ogni area la presenza di risorse umane, mezzi e capacità operative in grado di intervenire rapidamente in caso di emergenza, ma anche di operare per prevenire e, per quanto possibile, prevedere eventuali disastri.",
+      "La prima risposta all’emergenza, qualunque sia la natura e l’estensione dell’evento, deve essere garantita a livello locale, a partire dalla struttura comunale, l’istituzione più vicina al cittadino. Il primo responsabile della protezione civile in ogni Comune è quindi il Sindaco."
+     ]
+    },
+    {
+     "title": "Ass.ne Ricetrasmissioni C.B.Brindisi",
+     "url": "http://www.protezionecivilebrindisi.it/",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "Le attività di Protezione Civile vengono definite come: “Tutelare l’integrità della vita, i beni, gli insediamenti e l’ambiente dai danni o dal pericolo di danni derivanti da catastrofi e da altri eventi calamitosi e diretta a superare l’emergenza”. Scarica lo statuto",
+     "profile": {
+      "name": "Protezionecivilebrindisi",
+      "url": "http://www.protezionecivilebrindisi.it/",
+      "long_name": "protezionecivilebrindisi.it",
+      "img": "https://imgs.search.brave.com/Rcjx5NMZYvuRtqdwT5ggxLBdY7oWM4uhW6eufwoCiVk/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzhjNjBkM2Fl/NzA5MDY5MmJmMjM1/YjdjOTQ4ZTM4NjYw/YWM0YzJkNjc3Y2Nk/YTgxMWZkMTU0OGVl/ZjdmNjRmNC93d3cu/cHJvdGV6aW9uZWNp/dmlsZWJyaW5kaXNp/Lml0Lw"
+     },
+     "language": "en",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "http",
+      "netloc": "protezionecivilebrindisi.it",
+      "hostname": "www.protezionecivilebrindisi.it",
+      "favicon": "https://imgs.search.brave.com/Rcjx5NMZYvuRtqdwT5ggxLBdY7oWM4uhW6eufwoCiVk/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzhjNjBkM2Fl/NzA5MDY5MmJmMjM1/YjdjOTQ4ZTM4NjYw/YWM0YzJkNjc3Y2Nk/YTgxMWZkMTU0OGVl/ZjdmNjRmNC93d3cu/cHJvdGV6aW9uZWNp/dmlsZWJyaW5kaXNp/Lml0Lw",
+      "path": ""
+     },
+     "extra_snippets": [
+      "Il servizio Nazionale di Protezione Civile Istituito con la legge 225/92."
+     ]
+    },
+    {
+     "title": "Protezione Civile | Prefettura - Ufficio Territoriale del Governo di Brindisi",
+     "url": "https://prefettura.interno.gov.it/it/prefetture/brindisi/protezione-civile",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "Il Ruolo del Prefetto nella Protezione Civile Il Prefetto opera in prima linea per tutelare l&#x27;integrità della vita, dei beni, degli insediamenti e dell&#x27;ambiente. Insieme alle componenti del Servizio Nazionale e in raccordo con il Dipartimento della Protezione Civile, coordina la risposta dello Stato ai danni derivanti da calamità naturali.",
+     "profile": {
+      "name": "Prefetture",
+      "url": "https://prefettura.interno.gov.it/it/prefetture/brindisi/protezione-civile",
+      "long_name": "prefettura.interno.gov.it",
+      "img": "https://imgs.search.brave.com/8P7ktCWW8SwC0TTpZ58UbtXXfxM74eYt4EzFgg7D8JM/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzQzMTAwYzAw/MWI4N2E1MDc3MmE2/MmMzZTBmZTYxZDhk/MzlkY2Q3NzNhMTg1/NTZmYTk5MjIxZGZm/YjU0YjY1ZC9wcmVm/ZXR0dXJhLmludGVy/bm8uZ292Lml0Lw"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "prefettura.interno.gov.it",
+      "hostname": "prefettura.interno.gov.it",
+      "favicon": "https://imgs.search.brave.com/8P7ktCWW8SwC0TTpZ58UbtXXfxM74eYt4EzFgg7D8JM/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzQzMTAwYzAw/MWI4N2E1MDc3MmE2/MmMzZTBmZTYxZDhk/MzlkY2Q3NzNhMTg1/NTZmYTk5MjIxZGZm/YjU0YjY1ZC9wcmVm/ZXR0dXJhLmludGVy/bm8uZ292Lml0Lw",
+      "path": "› it  › prefetture  › brindisi  › protezione-civile"
+     },
+     "extra_snippets": [
+      "Il Ruolo del Prefetto nella Protezione Civile Il Prefetto opera in prima linea per tutelare l'integrità della vita, dei beni, degli insediamenti e dell'ambiente. Insieme alle componenti del Servizio Nazionale e in raccordo con il Dipartimento della Protezione Civile, coordina la risposta dello Stato ai danni derivanti da calamità naturali.",
+      "Prefettura - Ufficio Territoriale del Governo di Brindisi · Il Prefetto opera in prima linea per tutelare l'integrità della vita, dei beni, degli insediamenti e dell'ambiente. Insieme alle componenti del Servizio Nazionale e in raccordo con il Dipartimento della Protezione Civile, coordina la risposta dello Stato ai danni derivanti da calamità naturali.",
+      "PEE Polo Petrolchimico e Deposito IPEM S.p.A. di Brindisi",
+      "Piano neve/ghiaccio - Brindisi ed."
+     ]
+    },
+    {
+     "title": "Comune di Brindisi",
+     "url": "https://comune.brindisi.it/protezionecivile",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "Servizi comunali, documenti, uffici, notizie ed eventi relativi a Protezione civile",
+     "profile": {
+      "name": "Comune",
+      "url": "https://comune.brindisi.it/protezionecivile",
+      "long_name": "comune.brindisi.it",
+      "img": "https://imgs.search.brave.com/G_qHiNMXDo32Bk7M7O4o5QZCATG2l1946TNcX0u9cvs/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYmJmOWM5ZWRm/ZmZkMmI2ZmZhOTk2/MjRkZjgxZjA0MTI4/MGQyMDU1NzRiOWQ0/NTZlZjU1YmY4ZGE4/NTQ1MDYyMy9jb211/bmUuYnJpbmRpc2ku/aXQv"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "comune.brindisi.it",
+      "hostname": "comune.brindisi.it",
+      "favicon": "https://imgs.search.brave.com/G_qHiNMXDo32Bk7M7O4o5QZCATG2l1946TNcX0u9cvs/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvYmJmOWM5ZWRm/ZmZkMmI2ZmZhOTk2/MjRkZjgxZjA0MTI4/MGQyMDU1NzRiOWQ0/NTZlZjU1YmY4ZGE4/NTQ1MDYyMy9jb211/bmUuYnJpbmRpc2ku/aXQv",
+      "path": "› protezionecivile"
+     }
+    },
+    {
+     "title": "Comune",
+     "url": "https://servizi.comune.brindisi.it/openweb/portal/getDoc.php?t=download&f=documenti%2F26286_OrdinanzaSindacale_Copia_43_2025.pdf",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "VISTO il Nuovo Piano Comunale di Protezione Civile approvato con Delibera di Consiglio Comunale del ... PRESO ATTO che si prevede l’arrivo di 67 migranti nel porto di Brindisi nella giornata di lunedì 28 luglio",
+     "profile": {
+      "name": "Comune",
+      "url": "https://servizi.comune.brindisi.it/openweb/portal/getDoc.php?t=download&f=documenti%2F26286_OrdinanzaSindacale_Copia_43_2025.pdf",
+      "long_name": "servizi.comune.brindisi.it",
+      "img": "https://imgs.search.brave.com/P8I360CYtkxP_vNPgXFmTG3qulG8jv5rlLi5G9LTdrA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZjE3ZTIzMGJk/ZTU4Zjc1NGNmMWM2/ODgyZWM2ZTQzODhj/YmQ4MGMxMDlmNTQ0/NThhYmRiNGVmN2Fi/YWJhN2Y4MS9zZXJ2/aXppLmNvbXVuZS5i/cmluZGlzaS5pdC8"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "servizi.comune.brindisi.it",
+      "hostname": "servizi.comune.brindisi.it",
+      "favicon": "https://imgs.search.brave.com/P8I360CYtkxP_vNPgXFmTG3qulG8jv5rlLi5G9LTdrA/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZjE3ZTIzMGJk/ZTU4Zjc1NGNmMWM2/ODgyZWM2ZTQzODhj/YmQ4MGMxMDlmNTQ0/NThhYmRiNGVmN2Fi/YWJhN2Y4MS9zZXJ2/aXppLmNvbXVuZS5i/cmluZGlzaS5pdC8",
+      "path": "› openweb  › portal  › getDoc.php"
+     },
+     "content_type": "pdf"
+    },
+    {
+     "title": "Comune di Brindisi",
+     "url": "https://www.comune.brindisi.it/brindisi/zf/index.php/servizi-aggiuntivi/index/index/idtesto/21",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "La Sala Operativa della Protezione Civile è attiva h24 tutti i giorni dell’anno per rispondere alle richieste dei cittadini e per assicurare l&#x27; intervento operativo in emergenza",
+     "profile": {
+      "name": "Comune",
+      "url": "https://www.comune.brindisi.it/brindisi/zf/index.php/servizi-aggiuntivi/index/index/idtesto/21",
+      "long_name": "comune.brindisi.it",
+      "img": "https://imgs.search.brave.com/upGYFzjbNbtFzBL2A86csJzy5i91--cI-SSQ591bTN8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGFhNTg0M2Fk/MWIyN2I0MDI5MTAw/NTdmMGI3NjIzZTEw/MTNhYTFhYTZjNDNi/ZmMyNGYyMWRlOTgw/ZmE2NWY2Mi93d3cu/Y29tdW5lLmJyaW5k/aXNpLml0Lw"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "comune.brindisi.it",
+      "hostname": "www.comune.brindisi.it",
+      "favicon": "https://imgs.search.brave.com/upGYFzjbNbtFzBL2A86csJzy5i91--cI-SSQ591bTN8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGFhNTg0M2Fk/MWIyN2I0MDI5MTAw/NTdmMGI3NjIzZTEw/MTNhYTFhYTZjNDNi/ZmMyNGYyMWRlOTgw/ZmE2NWY2Mi93d3cu/Y29tdW5lLmJyaW5k/aXNpLml0Lw",
+      "path": "› brindisi  › zf  › index.php  › servizi-aggiuntivi  › index  › index  › idtesto  › 21"
+     }
+    },
+    {
+     "title": "BrindisiSera.it - Comune di Brindisi: il nuovo piano di protezione civile comunale.",
+     "url": "https://www.brindisisera.it/dettaglio.asp?id_dett=50603&id_rub=265",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "&gt;consegnate a mano direttamente all’Ufficio Protocollo del Comune di Brindisi, Piazza Matteotti 1, nei giorni di apertura al pubblico (da lunedì a venerdì dalle ore 09:00 alle ore 12:00 – giovedì 15:45- 17:45). Le Osservazioni al Piano dovranno essere presentate entro e non oltre il 20 ottobre 2023. Il Nuovo Piano di Protezione Civile Comunale ed il modello per la presentazione delle osservazioni sono disponibili al seguente link:",
+     "profile": {
+      "name": "Brindisisera",
+      "url": "https://www.brindisisera.it/dettaglio.asp?id_dett=50603&id_rub=265",
+      "long_name": "brindisisera.it",
+      "img": "https://imgs.search.brave.com/MVtZldvSdmzU2MGRoiQEIFWAdOmzPYhPWLkVtBhe55E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZjA2NmY4MmZm/MWNkZjI5ODJhYmFh/MjkyMTlhNDNmN2Zh/MWJlOTZmZmM1MzRl/MTQ1ODBlZDk2ZmI0/YWYzOTc2NS93d3cu/YnJpbmRpc2lzZXJh/Lml0Lw"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "brindisisera.it",
+      "hostname": "www.brindisisera.it",
+      "favicon": "https://imgs.search.brave.com/MVtZldvSdmzU2MGRoiQEIFWAdOmzPYhPWLkVtBhe55E/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvZjA2NmY4MmZm/MWNkZjI5ODJhYmFh/MjkyMTlhNDNmN2Zh/MWJlOTZmZmM1MzRl/MTQ1ODBlZDk2ZmI0/YWYzOTc2NS93d3cu/YnJpbmRpc2lzZXJh/Lml0Lw",
+      "path": "› dettaglio.asp"
+     },
+     "thumbnail": {
+      "src": "https://imgs.search.brave.com/f1wsEm1tls-RoKyUsuUJpjnjx6Kzb64NYdkKo8at_lY/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/YnJpbmRpc2lzZXJh/Lml0L2FyY2hpdmlv/L2ltZ19hcmNoaXZp/bzE2MTAyMDIzMTIz/NjQzLmpwZw",
+      "original": "https://www.brindisisera.it/archivio/img_archivio16102023123643.jpg",
+      "logo": false
+     },
+     "extra_snippets": [
+      "BRINDISI - Il Piano Comunale di Protezione Civile delinea la struttura operativa dedicata a fronteggiare situazioni di emergenza relative ai rischi con la maggiore probabilità di manifestarsi sul territorio. Esso fornisce modelli d'intervento per gestire e superare l'emergenza, facilitando il ritorno a condizioni di vita normali.",
+      "Comune di Brindisi: il nuovo piano di protezione civile comunale.",
+      "> tramite PEC al seguente indirizzo: ufficioprotocollo@pec.comune.brindisi riportando nell’oggetto la seguente dicitura: “Servizio Protezione Civile – Osservazioni e suggerimenti alla proposta di aggiornamento del Piano di Protezione Civile”;",
+      ">consegnate a mano direttamente all’Ufficio Protocollo del Comune di Brindisi, Piazza Matteotti 1, nei giorni di apertura al pubblico (da lunedì a venerdì dalle ore 09:00 alle ore 12:00 – giovedì 15:45- 17:45). Le Osservazioni al Piano dovranno essere presentate entro e non oltre il 20 ottobre 2023. Il Nuovo Piano di Protezione Civile Comunale ed il modello per la presentazione delle osservazioni sono disponibili al seguente link:"
+     ]
+    },
+    {
+     "title": "Centro Polifunzionale di Protezione Civile – Comune di Brindisi",
+     "url": "https://www.comune.brindisi.it/punto_contatto/centro-polifunzionale-di-protezione-civile/",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "indirizzo: Via della Torretta n. 44, 72100 Brindisi telefono: 0831229563 telefono: 0831229545 email: protezionecivile@comune.brindisi.it pec: protezionecivile@pec.comune.brindisi.it",
+     "profile": {
+      "name": "Comune",
+      "url": "https://www.comune.brindisi.it/punto_contatto/centro-polifunzionale-di-protezione-civile/",
+      "long_name": "comune.brindisi.it",
+      "img": "https://imgs.search.brave.com/upGYFzjbNbtFzBL2A86csJzy5i91--cI-SSQ591bTN8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGFhNTg0M2Fk/MWIyN2I0MDI5MTAw/NTdmMGI3NjIzZTEw/MTNhYTFhYTZjNDNi/ZmMyNGYyMWRlOTgw/ZmE2NWY2Mi93d3cu/Y29tdW5lLmJyaW5k/aXNpLml0Lw"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "comune.brindisi.it",
+      "hostname": "www.comune.brindisi.it",
+      "favicon": "https://imgs.search.brave.com/upGYFzjbNbtFzBL2A86csJzy5i91--cI-SSQ591bTN8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGFhNTg0M2Fk/MWIyN2I0MDI5MTAw/NTdmMGI3NjIzZTEw/MTNhYTFhYTZjNDNi/ZmMyNGYyMWRlOTgw/ZmE2NWY2Mi93d3cu/Y29tdW5lLmJyaW5k/aXNpLml0Lw",
+      "path": "› punto_contatto  › centro-polifunzionale-di-protezione-civile"
+     },
+     "extra_snippets": [
+      "indirizzo: Via della Torretta n. 44, 72100 Brindisi telefono: 0831229563 telefono: 0831229545 email: protezionecivile@comune.brindisi.it pec: protezionecivile@pec.comune.brindisi.it"
+     ]
+    },
+    {
+     "title": "Protezione civile - Brindisi",
+     "url": "http://www.halleyweb.com/brindisi/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "Norme di comportamento Piano della Protezione Civile - Dicembre 2023",
+     "profile": {
+      "name": "Serramonacesca",
+      "url": "http://www.halleyweb.com/brindisi/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20",
+      "long_name": "halleyweb.com",
+      "img": "https://imgs.search.brave.com/HemjrHeNwuAPcYCJxLqGu3mr-PYsW-o_2ZKjvkaPRTg/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvY2VhOTczNWJl/NGRiYzVmODFiN2I0/NjUyNjEzNjFhMjc5/MjMxMzE1MzIyMGJh/NzIwOWZlYjc4ZWQw/NzNiYTRjNi93d3cu/aGFsbGV5d2ViLmNv/bS8"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "http",
+      "netloc": "halleyweb.com",
+      "hostname": "www.halleyweb.com",
+      "favicon": "https://imgs.search.brave.com/HemjrHeNwuAPcYCJxLqGu3mr-PYsW-o_2ZKjvkaPRTg/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvY2VhOTczNWJl/NGRiYzVmODFiN2I0/NjUyNjEzNjFhMjc5/MjMxMzE1MzIyMGJh/NzIwOWZlYjc4ZWQw/NzNiYTRjNi93d3cu/aGFsbGV5d2ViLmNv/bS8",
+      "path": "› brindisi  › zf  › index.php  › servizi-aggiuntivi  › index  › index  › idtesto  › 20"
+     },
+     "extra_snippets": [
+      "Norme di comportamento Piano della Protezione Civile - Dicembre 2023"
+     ]
+    },
+    {
+     "title": "Centro Polifunzionale di Protezione Civile - Comune di Brindisi",
+     "url": "https://www.comune.brindisi.it/vivere-il-comune/luoghi/centro-polifunzionale-di-protezione-civile/",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "La Protezione Civile è il sistema nazionale che coordina risorse e interventi per prevenire, gestire e superare emergenze come calamità naturali, garantendo sicurezza e assistenza alla popolazione. ... L&#x27;accesso è regolato da protocolli di sicurezza per evitare interferenze con le operazioni. Indirizzo: Via della Torretta n. 44, 72100 Brindisi CAP: 72100",
+     "page_age": "2025-01-09T11:23:57",
+     "profile": {
+      "name": "Comune di Brindisi",
+      "url": "https://www.comune.brindisi.it/vivere-il-comune/luoghi/centro-polifunzionale-di-protezione-civile/",
+      "long_name": "comune.brindisi.it",
+      "img": "https://imgs.search.brave.com/upGYFzjbNbtFzBL2A86csJzy5i91--cI-SSQ591bTN8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGFhNTg0M2Fk/MWIyN2I0MDI5MTAw/NTdmMGI3NjIzZTEw/MTNhYTFhYTZjNDNi/ZmMyNGYyMWRlOTgw/ZmE2NWY2Mi93d3cu/Y29tdW5lLmJyaW5k/aXNpLml0Lw"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "comune.brindisi.it",
+      "hostname": "www.comune.brindisi.it",
+      "favicon": "https://imgs.search.brave.com/upGYFzjbNbtFzBL2A86csJzy5i91--cI-SSQ591bTN8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGFhNTg0M2Fk/MWIyN2I0MDI5MTAw/NTdmMGI3NjIzZTEw/MTNhYTFhYTZjNDNi/ZmMyNGYyMWRlOTgw/ZmE2NWY2Mi93d3cu/Y29tdW5lLmJyaW5k/aXNpLml0Lw",
+      "path": "  › home  › vivere il comune  › luoghi  › centro polifunzionale di protezione civile"
+     },
+     "age": "January 9, 2025",
+     "extra_snippets": [
+      "La Protezione Civile è il sistema nazionale che coordina risorse e interventi per prevenire, gestire e superare emergenze come calamità naturali, garantendo sicurezza e assistenza alla popolazione. ... L'accesso è regolato da protocolli di sicurezza per evitare interferenze con le operazioni. Indirizzo: Via della Torretta n. 44, 72100 Brindisi CAP: 72100"
+     ]
+    },
+    {
+     "title": "Individuazione degli A.T.O. Ottimali di Protezione Civile | Prefettura - Ufficio Territoriale del Governo di Brindisi",
+     "url": "https://prefettura.interno.gov.it/it/prefetture/brindisi/comunicati-stampa/individuazione-ato-ottimali-protezione-civile",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "Il Prefetto ha espresso massimo apprezzamento per il lavoro avviato dalla Regione e per il prezioso supporto fornito dal Dipartimento Nazionale auspicando che la prossima realizzazione degli Ambiti possa consentire un&#x27;ottimizzazione della risposta della protezione civile per potenziare le attività di prevenzione dei rischi e di gestione dell&#x27;emergenza in modo coordinato tra tutte le amministrazioni coinvolte.",
+     "profile": {
+      "name": "Prefetture",
+      "url": "https://prefettura.interno.gov.it/it/prefetture/brindisi/comunicati-stampa/individuazione-ato-ottimali-protezione-civile",
+      "long_name": "prefettura.interno.gov.it",
+      "img": "https://imgs.search.brave.com/8P7ktCWW8SwC0TTpZ58UbtXXfxM74eYt4EzFgg7D8JM/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzQzMTAwYzAw/MWI4N2E1MDc3MmE2/MmMzZTBmZTYxZDhk/MzlkY2Q3NzNhMTg1/NTZmYTk5MjIxZGZm/YjU0YjY1ZC9wcmVm/ZXR0dXJhLmludGVy/bm8uZ292Lml0Lw"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "prefettura.interno.gov.it",
+      "hostname": "prefettura.interno.gov.it",
+      "favicon": "https://imgs.search.brave.com/8P7ktCWW8SwC0TTpZ58UbtXXfxM74eYt4EzFgg7D8JM/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzQzMTAwYzAw/MWI4N2E1MDc3MmE2/MmMzZTBmZTYxZDhk/MzlkY2Q3NzNhMTg1/NTZmYTk5MjIxZGZm/YjU0YjY1ZC9wcmVm/ZXR0dXJhLmludGVy/bm8uZ292Lml0Lw",
+      "path": "› it  › prefetture  › brindisi  › comunicati-stampa  › individuazione-ato-ottimali-protezione-civile"
+     },
+     "extra_snippets": [
+      "L'incontro, presieduto dal Prefetto Michela La Iacona, ha visto la partecipazione dei rappresentanti del Dipartimento Nazionale della Protezione Civile, Domenico Fiorito e Stefania Renzulli, del rappresentante del Dipartimento Regionale, Domenico Donvito, del Comandante Provinciale dei Vigili del Fuoco di Brindisi, Giulio Capuano, nonché dei referenti del Servizio Sanitario 118 regionale, Anna Maria Natola, e provinciale, Biagio Cardone.",
+      "Il Prefetto ha espresso massimo apprezzamento per il lavoro avviato dalla Regione e per il prezioso supporto fornito dal Dipartimento Nazionale auspicando che la prossima realizzazione degli Ambiti possa consentire un'ottimizzazione della risposta della protezione civile per potenziare le attività di prevenzione dei rischi e di gestione dell'emergenza in modo coordinato tra tutte le amministrazioni coinvolte."
+     ]
+    },
+    {
+     "title": "Emergenze Protezione Civile | Prefettura - Ufficio Territoriale del Governo di Brindisi",
+     "url": "https://prefettura.interno.gov.it/it/prefetture/brindisi/emergenze-protezione-civile",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "Prefettura - Ufficio Territoriale del Governo di Brindisi · Il Prefetto concorre, insieme alle diverse componenti del Servizio nazionale di protezione civile e in raccordo con il Dipartimento della protezione civile della Presidenza del Consiglio dei Ministri, ad assicurare la tutela della integrità della vita, dei beni, degli insediamenti e dell&#x27;ambiente dai danni o dal pericolo di danni derivanti da calamità naturali.",
+     "profile": {
+      "name": "Prefetture",
+      "url": "https://prefettura.interno.gov.it/it/prefetture/brindisi/emergenze-protezione-civile",
+      "long_name": "prefettura.interno.gov.it",
+      "img": "https://imgs.search.brave.com/8P7ktCWW8SwC0TTpZ58UbtXXfxM74eYt4EzFgg7D8JM/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzQzMTAwYzAw/MWI4N2E1MDc3MmE2/MmMzZTBmZTYxZDhk/MzlkY2Q3NzNhMTg1/NTZmYTk5MjIxZGZm/YjU0YjY1ZC9wcmVm/ZXR0dXJhLmludGVy/bm8uZ292Lml0Lw"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "prefettura.interno.gov.it",
+      "hostname": "prefettura.interno.gov.it",
+      "favicon": "https://imgs.search.brave.com/8P7ktCWW8SwC0TTpZ58UbtXXfxM74eYt4EzFgg7D8JM/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzQzMTAwYzAw/MWI4N2E1MDc3MmE2/MmMzZTBmZTYxZDhk/MzlkY2Q3NzNhMTg1/NTZmYTk5MjIxZGZm/YjU0YjY1ZC9wcmVm/ZXR0dXJhLmludGVy/bm8uZ292Lml0Lw",
+      "path": "› it  › prefetture  › brindisi  › emergenze-protezione-civile"
+     },
+     "extra_snippets": [
+      "Prefettura - Ufficio Territoriale del Governo di Brindisi · Il Prefetto concorre, insieme alle diverse componenti del Servizio nazionale di protezione civile e in raccordo con il Dipartimento della protezione civile della Presidenza del Consiglio dei Ministri, ad assicurare la tutela della integrità della vita, dei beni, degli insediamenti e dell'ambiente dai danni o dal pericolo di danni derivanti da calamità naturali.",
+      "Quando la situazione è più complessa e richiede interventi coordinati delle diverse componenti del sistema di protezione civile, a livello provinciale viene attivato, presso la Prefettura-U.T.G., un \"Centro di coordinamento dei soccorsi\" (CCS), quale struttura provvisoria per il tempo dell'emergenza, con funzioni di raccordo ed armonizzazione delle misure che fanno capo ad amministrazioni ed enti diversi.",
+      "Secondo il principio della leale collaborazione e considerato che gli interventi di protezione civile richiedono l'apporto di diverse componenti, di livello statale, regionale, provinciale, comunale ed anche dei privati, il Prefetto svolge un fondamentale \"ruolo di cerniera\", con funzioni di impulso e di garanzia della presenza dello Stato sul territorio.",
+      "L'Area V - Protezione Civile, Difesa Civile e Coordinamento del Soccorso Pubblico è di supporto al Prefetto nell'esercizio delle competenze in materia di protezione e difesa civile, gestione dei procedimenti e delle attività in materia di:"
+     ]
+    },
+    {
+     "title": "Brindisi Smart City Port, Protezione Civile sempre più digitale e integrata - Il Grande Salento",
+     "url": "https://www.ilgrandesalento.it/brindisi-smart-city-port-protezione-civile-sempre-piu-digitale-e-integrata/",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "Nel corso del 2025, il Comune di Brindisi si è dotato di due componenti della piattaforma TEGIS, strettamente connessi al Piano comunale di Protezione Civile nativo digitale: un innovativo sistema di gestione delle calamità, di cui sono dotati il Servizio comunale di P.C e il Centro operativo Comunale (C.O.C), e un nuovo sistema di allertamento della popolazione certificato dall’Autorità per la Cybersicurezza Nazionale.",
+     "page_age": "2025-12-22T11:13:06",
+     "profile": {
+      "name": "Il mio blog",
+      "url": "https://www.ilgrandesalento.it/brindisi-smart-city-port-protezione-civile-sempre-piu-digitale-e-integrata/",
+      "long_name": "ilgrandesalento.it",
+      "img": "https://imgs.search.brave.com/rKTgOk6DsJd6ELswc91N2XkU3nq2WZ5_f0v-oiokCD8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOWM1MGYyZTgw/N2U5ZDU5YmQxNjA4/YjllNTE0NzNmNGFk/NDA2NTE1NjM3OWNi/Nzk3ZjdlNDQ4ODcz/ZDc5ZTgyMC93d3cu/aWxncmFuZGVzYWxl/bnRvLml0Lw"
+     },
+     "language": "en",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "article",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "ilgrandesalento.it",
+      "hostname": "www.ilgrandesalento.it",
+      "favicon": "https://imgs.search.brave.com/rKTgOk6DsJd6ELswc91N2XkU3nq2WZ5_f0v-oiokCD8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOWM1MGYyZTgw/N2U5ZDU5YmQxNjA4/YjllNTE0NzNmNGFk/NDA2NTE1NjM3OWNi/Nzk3ZjdlNDQ4ODcz/ZDc5ZTgyMC93d3cu/aWxncmFuZGVzYWxl/bnRvLml0Lw",
+      "path": "  › home  › attualità  › brindisi  › brindisi smar..."
+     },
+     "thumbnail": {
+      "src": "https://imgs.search.brave.com/V93Wd6dbCpVp0sx2svvUYvX0uJkGoGw2upmKi6VAUCE/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/aWxncmFuZGVzYWxl/bnRvLml0L3dwLWNv/bnRlbnQvdXBsb2Fk/cy8yMDI1LzEyL1Vu/LW1vbWVudG8tZGVs/bGEtcHJlc2VudGF6/aW9uZS1kZWxsYS1w/aWF0dGFmb3JtYS1U/RUdJUy5qcGc",
+      "original": "https://www.ilgrandesalento.it/wp-content/uploads/2025/12/Un-momento-della-presentazione-della-piattaforma-TEGIS.jpg",
+      "logo": false
+     },
+     "age": "December 22, 2025",
+     "article": {
+      "author": [
+       {
+        "type": "person",
+        "name": "Redazione"
+       }
+      ],
+      "date": "Dec 22, 2025",
+      "publisher": {
+       "type": "organization",
+       "name": "Il Grande Salento",
+       "url": "https://www.ilgrandesalento.it",
+       "thumbnail": {
+        "src": "https://imgs.search.brave.com/6kYghGfxGblEyxvt2PgVO4Ub68vHAxXMHsjf6pud9fA/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/aWxncmFuZGVzYWxl/bnRvLml0L3dwLWNv/bnRlbnQvdXBsb2Fk/cy8yMDIxLzAzL2xv/Z28tMTA0MHgyMjAt/Mi5wbmc",
+        "original": "https://www.ilgrandesalento.it/wp-content/uploads/2021/03/logo-1040x220-2.png"
+       }
+      }
+     },
+     "extra_snippets": [
+      "Brindisi compie un passo decisivo verso una Protezione Civile sempre più digitale e integrata. Con l’adozione della piattaforma TEGIS, il Comune di Brindisi entra nella rete dei 25 Comuni pugliesi che hanno scelto il primo sistema certificato ACN per la gestione integrata delle emergenze.",
+      "La piattaforma, insieme al progetto “Brindisi Smart City Port” – avviato dal Comune di Brindisi in partnership con l’Università del Salento – è stata al centro della conferenza stampa ospitata stamane presso il Centro Polifunzionale della Protezione Civile di Brindisi.",
+      "Alla presentazione dell’iniziativa, venerdì 19 dicembre 2025, presso la sede della Protezione Civile di Brindisi, sono intervenuti: Daniela Maglie, assessore con deleghe a Personale, Contenzioso e Affari Generali del Comune di Brindisi, Antonio Claudio Orefice, dirigente del Settore di Polizia Locale, Sicurezza Urbana e Protezione Civile del Comune di Brindisi, Francesco Maria Ermani, disaster manager e CEO di TEGIS e, connessa da remoto, Antonella Longo, docente in database and big data management all’Università del Salento.",
+      "Nel corso del 2025, il Comune di Brindisi si è dotato di due componenti della piattaforma TEGIS, strettamente connessi al Piano comunale di Protezione Civile nativo digitale: un innovativo sistema di gestione delle calamità, di cui sono dotati il Servizio comunale di P.C e il Centro operativo Comunale (C.O.C), e un nuovo sistema di allertamento della popolazione certificato dall’Autorità per la Cybersicurezza Nazionale."
+     ]
+    },
+    {
+     "title": "Presentata la “Guida alla Sicurezza” del Comune di Brindisi | Brindisi – Brundisium.net",
+     "url": "https://www.brundisium.net/index.php/presentata-la-guida-alla-sicurezza-del-comune-di-brindisi/",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "In occasione della “Giornata Internazionale per la riduzione del rischio da disastri naturali”, annoverata nell’ambito della VIII Settimana Nazionale della Protezione civile, nella Sala Mario Marino Guadalupi a Palazzo di Città di Brindisi, è stata presentata nella mattinata di oggi, martedì 13 ottobre 2026, la “Guida alla Sicurezza”, che informa dei principali rischi del territorio di Brindisi, offrendo consigli essenziali per affrontare le emergenze.",
+     "profile": {
+      "name": "Brundisium",
+      "url": "https://www.brundisium.net/index.php/presentata-la-guida-alla-sicurezza-del-comune-di-brindisi/",
+      "long_name": "brundisium.net",
+      "img": "https://imgs.search.brave.com/zb69apN0QRUg4NpzuxMhqj2ebL2F-HIXRWMGxe0F3Kc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvODcwNDAzNGI2/MmVhOWQ2M2U2MmE5/NTMxMWU4N2UzMTg3/YzkyOTY4MjA4ZDlj/ZWRjZDUxZWZiZGMz/NWU2NDBjYi93d3cu/YnJ1bmRpc2l1bS5u/ZXQv"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "brundisium.net",
+      "hostname": "www.brundisium.net",
+      "favicon": "https://imgs.search.brave.com/zb69apN0QRUg4NpzuxMhqj2ebL2F-HIXRWMGxe0F3Kc/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvODcwNDAzNGI2/MmVhOWQ2M2U2MmE5/NTMxMWU4N2UzMTg3/YzkyOTY4MjA4ZDlj/ZWRjZDUxZWZiZGMz/NWU2NDBjYi93d3cu/YnJ1bmRpc2l1bS5u/ZXQv",
+      "path": "› index.php  › presentata-la-guida-alla-sicurezza-del-comune-di-brindisi"
+     },
+     "thumbnail": {
+      "src": "https://imgs.search.brave.com/uqJSHPwYcmgkAliXuvwlc6ftgjdfl5KG-33hz2dgB5c/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/YnJ1bmRpc2l1bS5u/ZXQvYnJ1bi93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNi8xMC9n/dWlkYS1hbGxhLXNp/Y3VyZXp6YS5qcGVn",
+      "original": "https://www.brundisium.net/brun/wp-content/uploads/2026/10/guida-alla-sicurezza.jpeg",
+      "logo": false
+     },
+     "extra_snippets": [
+      "In occasione della “Giornata Internazionale per la riduzione del rischio da disastri naturali”, annoverata nell’ambito della VIII Settimana Nazionale della Protezione civile, nella Sala Mario Marino Guadalupi a Palazzo di Città di Brindisi, è stata presentata nella mattinata di oggi, martedì 13 ottobre 2026, la “Guida alla Sicurezza”, che informa dei principali rischi del territorio di Brindisi, offrendo consigli essenziali per affrontare le emergenze.",
+      "Da qui la necessità della preparazione adeguata delle cittadinanze perché – ha concluso il Prefetto – “il cittadino è parte del sistema della protezione civile” · Riferendo i recenti dati riguardanti la Provincia di Brindisi, il Presidente del Coordinamento Provinciale di Protezione Civile, Giannicola D’Amico, ha confermato come i volontari siano sempre “in campo nel momento in cui un’emergenza insorge, ma si cerca di prevenirle – ha aggiunto -. E la Guida serve soprattutto a questo, presentata per giunta nel corso della Giornata mondiale per la riduzione dei disastri.",
+      "Quindi inizia dal cittadino, e bene ha fatto il Comune di Brindisi e il comandante Orefice a ideare questa Guida, perché la prevenzione non è mai sufficiente e l’informazione alla popolazione è un compito fondamentale dell’autorità locale di Protezione civile”.",
+      "È stato quindi Francesco Maria Ermani, Fondatore e Ceo di Tegis, che fornisce il servizio dell’APP24 a riferire non solo del recente riconoscimento nazionale di pubblica utilità e di allerta, ma anche della bontà dell’intero sistema, che non viola la privacy e che consente di avere certezza delle informazioni, considerata l’attendibilità delle fonti che sono il Comune e il sistema di Protezione civile."
+     ]
+    },
+    {
+     "title": "Area 5 - Protezione civile, difesa civile e coordinamento del soccorso pubblico | Prefettura - Ufficio Territoriale del Governo di Brindisi",
+     "url": "https://prefettura.interno.gov.it/it/prefetture/brindisi/uffici/aree-e-servizi/area-5-protezione-civile-difesa-civile-e-coordinamento-soccorso-pubblico",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "Prefettura - Ufficio Territoriale del Governo di Brindisi · Chiara · Protopapa · Viceprefetto Aggiunto · Nome ufficio · Protezione Civile, Difesa Civile e Coordinamento del Soccorso Pubblico · Addetti · Giuseppe Motolese, Laura Consales, Stefano Corbascio ·",
+     "profile": {
+      "name": "Prefetture",
+      "url": "https://prefettura.interno.gov.it/it/prefetture/brindisi/uffici/aree-e-servizi/area-5-protezione-civile-difesa-civile-e-coordinamento-soccorso-pubblico",
+      "long_name": "prefettura.interno.gov.it",
+      "img": "https://imgs.search.brave.com/8P7ktCWW8SwC0TTpZ58UbtXXfxM74eYt4EzFgg7D8JM/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzQzMTAwYzAw/MWI4N2E1MDc3MmE2/MmMzZTBmZTYxZDhk/MzlkY2Q3NzNhMTg1/NTZmYTk5MjIxZGZm/YjU0YjY1ZC9wcmVm/ZXR0dXJhLmludGVy/bm8uZ292Lml0Lw"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "prefettura.interno.gov.it",
+      "hostname": "prefettura.interno.gov.it",
+      "favicon": "https://imgs.search.brave.com/8P7ktCWW8SwC0TTpZ58UbtXXfxM74eYt4EzFgg7D8JM/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNzQzMTAwYzAw/MWI4N2E1MDc3MmE2/MmMzZTBmZTYxZDhk/MzlkY2Q3NzNhMTg1/NTZmYTk5MjIxZGZm/YjU0YjY1ZC9wcmVm/ZXR0dXJhLmludGVy/bm8uZ292Lml0Lw",
+      "path": "› it  › prefetture  › brindisi  › uffici  › aree-e-servizi  › area-5-protezione-civile-difesa-civile-e-coordinamento-soccorso-pubblico"
+     },
+     "extra_snippets": [
+      "Prefettura - Ufficio Territoriale del Governo di Brindisi · Chiara · Protopapa · Viceprefetto Aggiunto · Nome ufficio · Protezione Civile, Difesa Civile e Coordinamento del Soccorso Pubblico · Addetti · Giuseppe Motolese, Laura Consales, Stefano Corbascio ·",
+      "Area 4 - Diritti Civili, Cittadinanza, Condizione giuridica dello straniero, Immigrazione e Diritto d'Asilo · Area 5 - Protezione civile, difesa civile e coordinamento del soccorso pubblico"
+     ]
+    },
+    {
+     "title": "Settore 9: Polizia Locale e Sicurezza Urbana – Protezione Civile – Comune di Brindisi",
+     "url": "https://www.comune.brindisi.it/amministrazione/unita_organizzativa/polizia-municipale/",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "Tutela della sicurezza urbana, ordine pubblico, polizia giudiziaria, polizia stradale, polizia edilizia, ambientale e annonaria. Protezione Civile",
+     "profile": {
+      "name": "Comune",
+      "url": "https://www.comune.brindisi.it/amministrazione/unita_organizzativa/polizia-municipale/",
+      "long_name": "comune.brindisi.it",
+      "img": "https://imgs.search.brave.com/upGYFzjbNbtFzBL2A86csJzy5i91--cI-SSQ591bTN8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGFhNTg0M2Fk/MWIyN2I0MDI5MTAw/NTdmMGI3NjIzZTEw/MTNhYTFhYTZjNDNi/ZmMyNGYyMWRlOTgw/ZmE2NWY2Mi93d3cu/Y29tdW5lLmJyaW5k/aXNpLml0Lw"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "comune.brindisi.it",
+      "hostname": "www.comune.brindisi.it",
+      "favicon": "https://imgs.search.brave.com/upGYFzjbNbtFzBL2A86csJzy5i91--cI-SSQ591bTN8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvOGFhNTg0M2Fk/MWIyN2I0MDI5MTAw/NTdmMGI3NjIzZTEw/MTNhYTFhYTZjNDNi/ZmMyNGYyMWRlOTgw/ZmE2NWY2Mi93d3cu/Y29tdW5lLmJyaW5k/aXNpLml0Lw",
+      "path": "  › home  › amministrazione  › aree amministrative  › settore 9: polizia locale e sicurezza urbana – protezione civile"
+     },
+     "extra_snippets": [
+      "Comune di Brindisi · Seguici su: Facebook · Instagram · Linkedin · Tutela della sicurezza urbana, ordine pubblico, polizia giudiziaria, polizia stradale, polizia edilizia, ambientale e annonaria. Protezione Civile · Condividi · Facebook · Twitter · Linkedin ·",
+      "Dirigente Settore 9: Polizia Locale e Sicurezza Urbana – Protezione Civile · Via della Torretta s.n. Via San Domenico Savio, 7 · Via Adua, 4 · Telefono: +39 0831 229522 · Telefono: +39 0831 229523 · Telefono: 800 888014 · Email: poliziamunicipale@comune.brindisi.it ·",
+      "Il versamento potrà avvenire con bonifico bancario su IBAN IT68T0103015900000001975066 – Comune di Brindisi, indicando come causale: Diritti di Segreteria – Polizia Locale – relativi a ........(indicare l’atto di cui si richiede il rilascio), o tramite PagoPA direttamente sulla pagina web dei pagamenti spontanei PagoPA",
+      "Usare esclusivamente la mail infortunisticastradale@comune.brindisi.it per la trasmissione della documentazione inerente al sinistro stradale; ogni altra comunicazione/richiesta, non riceverà riscontro. Dopo aver inserito una richiesta è immediatamente accessibile lo scambio di generalità dei veicoli coinvolti (dal menù utente)."
+     ]
+    },
+    {
+     "title": "La Protezione Civile - Comune di Brindisi",
+     "url": "http://www.halleyweb.com/brindisi/zf/index.php/servizi-aggiuntivi/index/index/idtesto/39",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "La “protezione civile” è l’insieme delle attività messe in campo per tutelare l’integrità della vita, i beni, gli insediamenti e l’ambiente dai danni o dal pericolo di danni che derivano dalle calamità: previsione e prevenzione dei rischi, soccorso delle popolazioni colpite, contrasto e superamento dell’emergenza e mitigazione del rischi.",
+     "profile": {
+      "name": "Serramonacesca",
+      "url": "http://www.halleyweb.com/brindisi/zf/index.php/servizi-aggiuntivi/index/index/idtesto/39",
+      "long_name": "halleyweb.com",
+      "img": "https://imgs.search.brave.com/HemjrHeNwuAPcYCJxLqGu3mr-PYsW-o_2ZKjvkaPRTg/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvY2VhOTczNWJl/NGRiYzVmODFiN2I0/NjUyNjEzNjFhMjc5/MjMxMzE1MzIyMGJh/NzIwOWZlYjc4ZWQw/NzNiYTRjNi93d3cu/aGFsbGV5d2ViLmNv/bS8"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "http",
+      "netloc": "halleyweb.com",
+      "hostname": "www.halleyweb.com",
+      "favicon": "https://imgs.search.brave.com/HemjrHeNwuAPcYCJxLqGu3mr-PYsW-o_2ZKjvkaPRTg/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvY2VhOTczNWJl/NGRiYzVmODFiN2I0/NjUyNjEzNjFhMjc5/MjMxMzE1MzIyMGJh/NzIwOWZlYjc4ZWQw/NzNiYTRjNi93d3cu/aGFsbGV5d2ViLmNv/bS8",
+      "path": "› brindisi  › zf  › index.php  › servizi-aggiuntivi  › index  › index  › idtesto  › 39"
+     },
+     "extra_snippets": [
+      "La “protezione civile” è l’insieme delle attività messe in campo per tutelare l’integrità della vita, i beni, gli insediamenti e l’ambiente dai danni o dal pericolo di danni che derivano dalle calamità: previsione e prevenzione dei rischi, soccorso delle popolazioni colpite, contrasto e superamento dell’emergenza e mitigazione del rischi.",
+      "Il contesto territoriale del nostro Paese, soggetto ad una grande varietà di rischi, rende infatti necessario un sistema di protezione civile che assicuri in ogni area la presenza di risorse umane, mezzi e capacità operative in grado di intervenire rapidamente in caso di emergenza, ma anche di operare per prevenire e, per quanto possibile, prevedere eventuali disastri.",
+      "La prima risposta all’emergenza, qualunque sia la natura e l’estensione dell’evento, deve essere garantita a livello locale, a partire dalla struttura comunale, l’istituzione più vicina al cittadino. Il primo responsabile della protezione civile in ogni Comune è quindi il Sindaco.",
+      "Questo complesso sistema di competenze trova il suo punto di raccordo nelle funzioni di indirizzo e coordinamento affidate al Presidente del Consiglio dei Ministri, che si avvale del Dipartimento della Protezione Civile."
+     ]
+    },
+    {
+     "title": "Riduzione del rischio da disastri naturali: presentata la \"Guida alla Sicurezza\"",
+     "url": "https://www.brindisireport.it/attualita/brindisi-riduzione-rischio-disastri-naturali-presentata-guida-sicurezza.html",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "Da qui la necessità della preparazione adeguata delle cittadinanze perché - ha concluso il prefetto - “il cittadino è parte del sistema della protezione civile”. Riferendo i recenti dati riguardanti la Provincia di Brindisi, il presidente del Coordinamento Provinciale di Protezione Civile, Giannicola D&#x27;Amico, ha confermato come i volontari siano sempre “in campo nel momento in cui un&#x27;emergenza insorge, ma si cerca di prevenirle - ha aggiunto - E la Guida serve soprattutto a questo, presentata per giunta nel corso della Giornata mondiale per la riduzione dei disastri.",
+     "page_age": "2026-10-13T19:49:31",
+     "profile": {
+      "name": "BrindisiReport",
+      "url": "https://www.brindisireport.it/attualita/brindisi-riduzione-rischio-disastri-naturali-presentata-guida-sicurezza.html",
+      "long_name": "brindisireport.it",
+      "img": "https://imgs.search.brave.com/Lf4RTxwY1UWFk9a2378A2WyM1M8wXY3QE_v0aw86jc8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNWFmMzYwNmJk/ZjA3N2FmYTQ1NWFl/NmExZDMzNDg2MGY0/ZWQ0NDAzMDA3NWM5/Y2RjNTc5OTBmOWUy/NzUxNDY2NC93d3cu/YnJpbmRpc2lyZXBv/cnQuaXQv"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "article",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "brindisireport.it",
+      "hostname": "www.brindisireport.it",
+      "favicon": "https://imgs.search.brave.com/Lf4RTxwY1UWFk9a2378A2WyM1M8wXY3QE_v0aw86jc8/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNWFmMzYwNmJk/ZjA3N2FmYTQ1NWFl/NmExZDMzNDg2MGY0/ZWQ0NDAzMDA3NWM5/Y2RjNTc5OTBmOWUy/NzUxNDY2NC93d3cu/YnJpbmRpc2lyZXBv/cnQuaXQv",
+      "path": "  › attualità  › riduzione del rischio da disastri naturali: presentata la \"guida alla sicurezza\""
+     },
+     "thumbnail": {
+      "src": "https://imgs.search.brave.com/XF-3oIXU8q8c--RkBrmUBR5eq6Ni2xTARgT7rFW6tlI/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/YnJpbmRpc2lyZXBv/cnQuaXQvfm1lZGlh/L2hvcml6b250YWwt/aGkvMjE2MzgyOTAx/OTMyMTAvcHJlc2Vu/dGF6aW9uZS1kZWxs/YS1ndWlkYS1hbGxh/LXNpY3VyZXp6YS5q/cGVn",
+      "original": "https://www.brindisireport.it/~media/horizontal-hi/21638290193210/presentazione-della-guida-alla-sicurezza.jpeg",
+      "logo": false
+     },
+     "age": "3 weeks ago",
+     "article": {
+      "author": [
+       {
+        "type": "person",
+        "name": "Redazione"
+       }
+      ],
+      "date": "Oct 13, 2026",
+      "publisher": {
+       "type": "organization",
+       "name": "BrindisiReport",
+       "thumbnail": {
+        "src": "https://imgs.search.brave.com/g2V1z8PypHjgzLNfqzrEyAXxfaosfIITFfUQNwq_V1Y/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly93d3cu/YnJpbmRpc2lyZXBv/cnQuaXQvaW1hZ2Vz/L3YyMDE1L2JyYW5k/L2xvZ28ucG5n",
+        "original": "https://www.brindisireport.it/images/v2015/brand/logo.png"
+       }
+      }
+     },
+     "organization": {
+      "type": "organization",
+      "name": "Citynews",
+      "contact_points": []
+     },
+     "extra_snippets": [
+      "BRINDISI - In occasione della “Giornata internazionale per la riduzione del rischio da disastri naturali”, annoverata nell'ambito della VIII settimana nazionale della Protezione Civile, nella Sala Mario Marino Guadalupi a Palazzo di Città di Brindisi, è stata presentata nella mattinata di oggi, martedì 13 ottobre 2026, la “Guida alla Sicurezza”, che informa dei principali rischi del territorio di Brindisi, offrendo consigli essenziali per affrontare le emergenze.",
+      "Da qui la necessità della preparazione adeguata delle cittadinanze perché - ha concluso il prefetto - “il cittadino è parte del sistema della protezione civile”. Riferendo i recenti dati riguardanti la Provincia di Brindisi, il presidente del Coordinamento Provinciale di Protezione Civile, Giannicola D'Amico, ha confermato come i volontari siano sempre “in campo nel momento in cui un'emergenza insorge, ma si cerca di prevenirle - ha aggiunto - E la Guida serve soprattutto a questo, presentata per giunta nel corso della Giornata mondiale per la riduzione dei disastri.",
+      "Quindi inizia dal cittadino, e bene ha fatto il Comune di Brindisi e il comandante Orefice a ideare questa Guida, perché la prevenzione non è mai sufficiente e l'informazione alla popolazione è un compito fondamentale dell'autorità locale di Protezione civile”.",
+      "Di una diffusione capillare della guida ha parlato anche il dirigente Protezione Civile comunale, Antonio Orefice: “La Guida va proposta non solo nelle scuole, ma a tutta la cittadinanza, perché abbiamo voluto utilizzare, oltre al consueto metodo digitale, anche quello più semplicemente cartaceo per raggiungere ad esempio le persone anziane o comunque le categorie più fragili - ha detto - In ogni caso avremo degli incontri, per diversi mesi, oltre che con le scuole di ogni ordine e grado, anche con le associazioni, per far sì che si diffonda sempre di più nei cittadini questa informazione-formazione che diventa conoscenza."
+     ]
+    },
+    {
+     "title": "Carta dei Servizi settore protezione civile",
+     "url": "https://www.provincia.brindisi.it/dmdocuments/operazionetrasparenza/Carta_Servizi_protezione_civile2013.pdf",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "La Provincia di Brindisi è da tempo impegnata nell’opera di diffusione della cultura e nel · potenziamento delle attività di protezione civile attraverso una costante azione di sostegno agli Enti · Locali e alle Organizzazioni di volontariato di protezione civile.",
+     "profile": {
+      "name": "Provincia",
+      "url": "https://www.provincia.brindisi.it/dmdocuments/operazionetrasparenza/Carta_Servizi_protezione_civile2013.pdf",
+      "long_name": "provincia.brindisi.it",
+      "img": "https://imgs.search.brave.com/Au-ikpB0AVBxq4jB1zujhvyq4M8TSVOF9xFJxVtTCao/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMDgxYmZmYTJi/MTcwMGQ0YjQyNGEx/OTZhYWUzYTZkZjNj/MjA1ZTYyNDAwOGE2/MThjOTIxZWQyMjU3/YmY3YWU4My93d3cu/cHJvdmluY2lhLmJy/aW5kaXNpLml0Lw"
+     },
+     "language": "en",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "provincia.brindisi.it",
+      "hostname": "www.provincia.brindisi.it",
+      "favicon": "https://imgs.search.brave.com/Au-ikpB0AVBxq4jB1zujhvyq4M8TSVOF9xFJxVtTCao/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvMDgxYmZmYTJi/MTcwMGQ0YjQyNGEx/OTZhYWUzYTZkZjNj/MjA1ZTYyNDAwOGE2/MThjOTIxZWQyMjU3/YmY3YWU4My93d3cu/cHJvdmluY2lhLmJy/aW5kaXNpLml0Lw",
+      "path": "› dmdocuments  › operazionetrasparenza  › Carta_Servizi_protezione_civile2013.pdf"
+     },
+     "content_type": "pdf",
+     "extra_snippets": [
+      "PROVINCIA DI BRINDISI · SERVIZIO VIABILITÀ, MOBILITÀ, TRASPORTI, POLIZIA PROVINCIALE E · PROTEZIONE CIVILE · CARTA DEI SERVIZI SETTORE PROTEZIONE CIVILE · Dirigente: Dott. Ing. Vito Ingletti · Tel: 0831.565451 · Fax: 0831.565236 · e-mail: vito.ingletti@provincia.brindisi.it ·",
+      "La Provincia di Brindisi è da tempo impegnata nell’opera di diffusione della cultura e nel · potenziamento delle attività di protezione civile attraverso una costante azione di sostegno agli Enti · Locali e alle Organizzazioni di volontariato di protezione civile.",
+      "Organizzazioni di Volontariato di protezione civile per tutte le materie di competenza.",
+      "protezione civile, nonché, più in generale, i cittadini."
+     ]
+    },
+    {
+     "title": "Regolamento Comunale di Protezione Civile",
+     "url": "https://www.comune.latiano.br.it/dam/jcr:5a50d683-91a3-4c27-91dc-67e4c9d1f5f5/protezione_civile.pdf",
+     "is_source_local": false,
+     "is_source_both": false,
+     "description": "Art 2. Obiettivi del Servizio Comunale di Protezione civile.",
+     "profile": {
+      "name": "Latiano",
+      "url": "https://www.comune.latiano.br.it/dam/jcr:5a50d683-91a3-4c27-91dc-67e4c9d1f5f5/protezione_civile.pdf",
+      "long_name": "comune.latiano.br.it",
+      "img": "https://imgs.search.brave.com/PBoJdi6TRMfyU9jDu1zp7_5-E-5ELsXRf9ZL_ZwkeLQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDYwMzczMDRj/MmY4YjczYmZiMDg4/NzdjMDFiMTk2ZjY4/YTMxODk0YzQ3MGIx/OGZiNTNkN2VkZWYx/MzZlYzJjMS93d3cu/Y29tdW5lLmxhdGlh/bm8uYnIuaXQv"
+     },
+     "language": "it",
+     "family_friendly": true,
+     "type": "search_result",
+     "subtype": "generic",
+     "is_live": false,
+     "meta_url": {
+      "scheme": "https",
+      "netloc": "comune.latiano.br.it",
+      "hostname": "www.comune.latiano.br.it",
+      "favicon": "https://imgs.search.brave.com/PBoJdi6TRMfyU9jDu1zp7_5-E-5ELsXRf9ZL_ZwkeLQ/rs:fit:32:32:1:0/g:ce/aHR0cDovL2Zhdmlj/b25zLnNlYXJjaC5i/cmF2ZS5jb20vaWNv/bnMvNDYwMzczMDRj/MmY4YjczYmZiMDg4/NzdjMDFiMTk2ZjY4/YTMxODk0YzQ3MGIx/OGZiNTNkN2VkZWYx/MzZlYzJjMS93d3cu/Y29tdW5lLmxhdGlh/bm8uYnIuaXQv",
+      "path": "› dam  › jcr:5a50d683-91a3-4c27-91dc-67e4c9d1f5f5  › protezione_civile.pdf"
+     },
+     "content_type": "pdf",
+     "extra_snippets": [
+      "Art 2. Obiettivi del Servizio Comunale di Protezione civile.",
+      "Art 4. Servizio Comunale di Protezione Civile",
+      "Art 6. Organi Comunali di Protezione civile",
+      "Art 8. Il Comitato Comunale di Protezione Civile"
+     ]
+    }
+   ],
+   "family_friendly": true
+  }
+ }
+}

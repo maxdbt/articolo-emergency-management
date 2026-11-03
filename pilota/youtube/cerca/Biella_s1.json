@@ -1,0 +1,993 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "HUnar1IoxYNAi0gdY8nhlB2EpR4",
+ "nextPageToken": "CBkQAA",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 4873,
+  "resultsPerPage": 25
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "u-YPq93I8v2JmAEZ2Of0FpIRXA8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "zQjFMSJ0h-w"
+   },
+   "snippet": {
+    "publishedAt": "2026-09-12T14:55:01Z",
+    "channelId": "UCOP6eEaUGg72_-BtUxaeU2g",
+    "title": "Nuova sede della protezione civile",
+    "description": "Il reportage della cerimonia di inaugurazione della nuova sede della Protezione Civile di Biella, in occasione dei 25 anni, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/zQjFMSJ0h-w/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/zQjFMSJ0h-w/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/zQjFMSJ0h-w/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/zQjFMSJ0h-w/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "ReteBiella Tv",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-09-12T14:55:01Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "eFMi6ZycNIA_xqLoRDV-iDNQdKM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "72scCLgAJXI"
+   },
+   "snippet": {
+    "publishedAt": "2023-10-12T07:55:23Z",
+    "channelId": "UCOP6eEaUGg72_-BtUxaeU2g",
+    "title": "Una giornata di sensibilizzazione alla Protezione Civile, diretta TV dell&#39;incontro",
+    "description": "Voluta e coordinata dalla Prefettura di Biella, è stata organizzata una giornata di sensibilizzazione alla Protezione Civile. Previsto ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/72scCLgAJXI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/72scCLgAJXI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/72scCLgAJXI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/72scCLgAJXI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "ReteBiella Tv",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-10-12T07:55:23Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "v_H7QGAjdPgmq6j0hNSIko6meJc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "62oidOsQykM"
+   },
+   "snippet": {
+    "publishedAt": "2026-09-12T10:45:27Z",
+    "channelId": "UCur9cE2uBy8xyl22pEcmYNA",
+    "title": "25 anni del Coordinamento Protezione Civile Biella, Canova: “La vera forza sono le persone&quot;",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/62oidOsQykM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/62oidOsQykM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/62oidOsQykM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/62oidOsQykM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/62oidOsQykM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Newsbiella quotidiano",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-09-12T10:45:27Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-BEBZhQGu6cNHdimyhD8eNNnAHk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "bRjNX7qFqsg"
+   },
+   "snippet": {
+    "publishedAt": "2020-04-14T04:54:32Z",
+    "channelId": "UCur9cE2uBy8xyl22pEcmYNA",
+    "title": "Il drone della Protezione Civile sorvola sulla città di Biella",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/bRjNX7qFqsg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/bRjNX7qFqsg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/bRjNX7qFqsg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/bRjNX7qFqsg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Newsbiella quotidiano",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-04-14T04:54:32Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "QLfMAjdabBKt_tJjuWKc29T5pYY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "L2faFlF5o0c"
+   },
+   "snippet": {
+    "publishedAt": "2021-10-20T19:18:46Z",
+    "channelId": "UCOP6eEaUGg72_-BtUxaeU2g",
+    "title": "PREFETTURA BIELLA:INAUGURATA SALA  DI COORDINAMENTO DI PROTEZIONE E DI DIFESA CIVILE",
+    "description": "E' stata inaugurata questa mattina, in Prefettura a Biella, la sala DI COORDINAMENTO DI PROTEZIONE E DI DIFESA CIVILE, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/L2faFlF5o0c/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/L2faFlF5o0c/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/L2faFlF5o0c/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "ReteBiella Tv",
+    "liveBroadcastContent": "none",
+    "publishTime": "2021-10-20T19:18:46Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "OPaEua7_fZRNJzZOhPm1_9dNca4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "cUVe1lVg6wc"
+   },
+   "snippet": {
+    "publishedAt": "2016-05-30T09:51:28Z",
+    "channelId": "UCxaWM95r-95VhedZbDjkO5w",
+    "title": "I ragazzi delle medie al campo della Protezione Civile a Ponderano",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/cUVe1lVg6wc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/cUVe1lVg6wc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/cUVe1lVg6wc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/cUVe1lVg6wc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/cUVe1lVg6wc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Biella Cronaca",
+    "liveBroadcastContent": "none",
+    "publishTime": "2016-05-30T09:51:28Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "kwJjjNE3JWBEOFh1KbDo-Ho2YI4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "dyZDENe00LI"
+   },
+   "snippet": {
+    "publishedAt": "2011-11-05T17:13:26Z",
+    "channelId": "UCCo2X3HLFfouV8puS4gBZvQ",
+    "title": "Cri Biella protezione civile",
+    "description": "La gestione della Centrale Operativa dell'emergenza maltempo nel Biellese.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/dyZDENe00LI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/dyZDENe00LI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/dyZDENe00LI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/dyZDENe00LI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "cribiella",
+    "liveBroadcastContent": "none",
+    "publishTime": "2011-11-05T17:13:26Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "VZ-GbIexNKcJEw3l9SYKzANeqD0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "dcrGGnJt12E"
+   },
+   "snippet": {
+    "publishedAt": "2023-07-01T06:00:27Z",
+    "channelId": "UCkk_N--bJBIEKv3vx1qJYRw",
+    "title": "04 - La Protezione Civile in Piemonte - Pillole di Protezione Civile",
+    "description": "Il Settore Protezione Civile della Regione Piemonte dispone di 8 sedi sul territorio: La Sede Centrale è a Torino, in cui sono ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/dcrGGnJt12E/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/dcrGGnJt12E/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/dcrGGnJt12E/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/dcrGGnJt12E/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/dcrGGnJt12E/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Coordinamento Territoriale Protezione Civile VCO",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-07-01T06:00:27Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "IqxDBiOSP8PeoyPDfggWv7zFs2Q",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "fy1mHMQan1E"
+   },
+   "snippet": {
+    "publishedAt": "2023-03-26T19:15:01Z",
+    "channelId": "UCkW0CYd5Ff4TF8TI2eO3icg",
+    "title": "Corso guida sicura Protezione Civile A.N.A. Sezione di Biella",
+    "description": "Corso di guida sicura Protezione Civile della nostra Sezione, svoltosi domenica 19 marzo presso il centro \"Motor Oasi Piemonte\" ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/fy1mHMQan1E/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/fy1mHMQan1E/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/fy1mHMQan1E/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/fy1mHMQan1E/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/fy1mHMQan1E/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Sezione Alpini Biella",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-03-26T19:15:01Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ez97zw5widCjWGvHEqzItnYNCqo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "KKgyaPOUv5c"
+   },
+   "snippet": {
+    "publishedAt": "2009-12-05T14:53:12Z",
+    "channelId": "UCFxAiVJii9VYjWKKeJ1zwsg",
+    "title": "Giornata Regionale della Protezione Civile - Biella 12/11/2009",
+    "description": "Giovedi 12 novembre si è svolta a Biella, in piazza Q.Sella la giornata dedicata alla Protezione Civile del nostro terriorio. Durante ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/KKgyaPOUv5c/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/KKgyaPOUv5c/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/KKgyaPOUv5c/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "ProtCivProvBiella",
+    "liveBroadcastContent": "none",
+    "publishTime": "2009-12-05T14:53:12Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "28B9iiGhLhsQjwBmKBVT8U23Vrw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "499dN-pGfxI"
+   },
+   "snippet": {
+    "publishedAt": "2023-05-17T08:05:12Z",
+    "channelId": "UCur9cE2uBy8xyl22pEcmYNA",
+    "title": "il Coordinamento di protezione civile territoriale di Biella verso l&#39;Emilia Romagna",
+    "description": "Gli uomini e mezzi del Coordinamento di protezione civile territoriale di Biella partono verso le zone alluvionate dell'Emilia ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/499dN-pGfxI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/499dN-pGfxI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/499dN-pGfxI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "Newsbiella quotidiano",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-05-17T08:05:12Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "QImPLJscEh_aKDp5YHeYHmVytLM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "91ygM54jI7A"
+   },
+   "snippet": {
+    "publishedAt": "2018-05-22T13:07:22Z",
+    "channelId": "UCkbmsUFp1UdnhQWytjNI2mQ",
+    "title": "Protezione Civile Antelao: a scuola di sicurezza",
+    "description": "Video servizio di Telebelluno.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/91ygM54jI7A/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/91ygM54jI7A/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/91ygM54jI7A/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/91ygM54jI7A/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Telebelluno",
+    "liveBroadcastContent": "none",
+    "publishTime": "2018-05-22T13:07:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "iC_wSG4-HwQeWUT5j1DJOsEJMkc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "CiJiyqUJhXY"
+   },
+   "snippet": {
+    "publishedAt": "2020-04-03T06:57:13Z",
+    "channelId": "UCmTYIo96jXL-e8BgUrFpX_Q",
+    "title": "Covid-19 Protezione Civile Biella",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/CiJiyqUJhXY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/CiJiyqUJhXY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/CiJiyqUJhXY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/CiJiyqUJhXY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/CiJiyqUJhXY/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Fabio M.",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-04-03T06:57:13Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "nrd_aA3qKM1aaYpXuFADTXRBnRw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ByE30eNbOXs"
+   },
+   "snippet": {
+    "publishedAt": "2025-05-11T16:41:25Z",
+    "channelId": "UCZ-cBUAqFpYkmiXUEIXvQ2A",
+    "title": "Adunata Alpini: in sfilata anche la Protezione Civile",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ByE30eNbOXs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ByE30eNbOXs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ByE30eNbOXs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ByE30eNbOXs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "La Provincia di Biella",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-05-11T16:41:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "GY7uKFS5N7OTkCLcBUpzuDNSbMw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "zaFNlvtFXYg"
+   },
+   "snippet": {
+    "publishedAt": "2020-05-03T07:43:54Z",
+    "channelId": "UCJBzE_7GhMt-vucC2YbuGkg",
+    "title": "Controllo territorio Polizia Locale e Coordinamento Provinciale Protezione Civile Biella",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/zaFNlvtFXYg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/zaFNlvtFXYg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/zaFNlvtFXYg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "Comune di Gaglianico Official",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-05-03T07:43:54Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "JSSXJkltGJbKpU1JdhVzszSDqJo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "mJv9xdc6iB0"
+   },
+   "snippet": {
+    "publishedAt": "2009-10-24T17:20:41Z",
+    "channelId": "UCFxAiVJii9VYjWKKeJ1zwsg",
+    "title": "BIELLA sede del COORDINAMENTO di PROTEZIONE CIVILE della Provincia di Biella",
+    "description": "http://www.facebook.com/home.php?#/pages/Protezione-Civile-Provincia-Biella/81523607005.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/mJv9xdc6iB0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/mJv9xdc6iB0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/mJv9xdc6iB0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "ProtCivProvBiella",
+    "liveBroadcastContent": "none",
+    "publishTime": "2009-10-24T17:20:41Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ZfFEh-UzVkYxiQsMGRtkergvd_E",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "QCkJC3PMSmY"
+   },
+   "snippet": {
+    "publishedAt": "2008-12-18T18:24:36Z",
+    "channelId": "UCIAGMcgPLxxgMGnO4rDt2Qw",
+    "title": "Emergenza maltempo, la riunione della protezione civile a Biella",
+    "description": "Nella sede della Provincia il punto operativo.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/QCkJC3PMSmY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/QCkJC3PMSmY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/QCkJC3PMSmY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "Il Biellese",
+    "liveBroadcastContent": "none",
+    "publishTime": "2008-12-18T18:24:36Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "68KWqVWjp773nIb1D3u15PTBDNw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "nDOaeLyJSmA"
+   },
+   "snippet": {
+    "publishedAt": "2013-09-26T15:50:21Z",
+    "channelId": "UCOP6eEaUGg72_-BtUxaeU2g",
+    "title": "PROTEZIONE CIVILE DI BIELLA PORTE APERTE",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/nDOaeLyJSmA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/nDOaeLyJSmA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/nDOaeLyJSmA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "ReteBiella Tv",
+    "liveBroadcastContent": "none",
+    "publishTime": "2013-09-26T15:50:21Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "BcqeFjk7zvy72mqCBSpSi-RvPHQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "gV2Mm0WAHp4"
+   },
+   "snippet": {
+    "publishedAt": "2009-10-23T07:20:38Z",
+    "channelId": "UC__VXIort6lr2WQ_XI3grDw",
+    "title": "Gruppo comunale di Protezione Civile città di Biella",
+    "description": "Intervista a Simona Fraire dal video documentario su Castelvecchio Subequo.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/gV2Mm0WAHp4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/gV2Mm0WAHp4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/gV2Mm0WAHp4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "umbe moio",
+    "liveBroadcastContent": "none",
+    "publishTime": "2009-10-23T07:20:38Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "AYMC9IWsKpNLhv6oTfV-1TWJtjI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "-YIeC-_v5QE"
+   },
+   "snippet": {
+    "publishedAt": "2009-10-16T19:44:27Z",
+    "channelId": "UCCo2X3HLFfouV8puS4gBZvQ",
+    "title": "spot TV CRI Biella",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/-YIeC-_v5QE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/-YIeC-_v5QE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/-YIeC-_v5QE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/-YIeC-_v5QE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/-YIeC-_v5QE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "cribiella",
+    "liveBroadcastContent": "none",
+    "publishTime": "2009-10-16T19:44:27Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "xC8Uu7WA0hk5LEWNsDG2WuULjvE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "85lpYgUoqek"
+   },
+   "snippet": {
+    "publishedAt": "2020-04-21T12:08:22Z",
+    "channelId": "UCfSRM_neLxKluhhA0IguK5A",
+    "title": "Coronavirus, al mercato di Biella la Protezione civile controlla la temperatura agli ambulanti",
+    "description": "Al mercato di Biella, da qualche giorno, sia in piazza Falcone che in piazza Martiri della Libertà, gli uomini della Protezione civile ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/85lpYgUoqek/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/85lpYgUoqek/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/85lpYgUoqek/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/85lpYgUoqek/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/85lpYgUoqek/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "La Stampa",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-04-21T12:08:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "mbyNfk_mnFUX28USfy5oHkjyuTk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "wL-q20kX0Cw"
+   },
+   "snippet": {
+    "publishedAt": "2026-09-12T09:57:24Z",
+    "channelId": "UCur9cE2uBy8xyl22pEcmYNA",
+    "title": "Protezione Civile Biella, 25 anni di impegno: le parole dei protagonisti",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/wL-q20kX0Cw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/wL-q20kX0Cw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/wL-q20kX0Cw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/wL-q20kX0Cw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/wL-q20kX0Cw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Newsbiella quotidiano",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-09-12T09:57:24Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "WLs-EonEPDCWtTG5cmuJaxjp30I",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "9R8vw17pjlc"
+   },
+   "snippet": {
+    "publishedAt": "2018-03-15T16:49:47Z",
+    "channelId": "UCur9cE2uBy8xyl22pEcmYNA",
+    "title": "Newsbiella - Protezione Civile, esercitazione ad Alessandria",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/9R8vw17pjlc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/9R8vw17pjlc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/9R8vw17pjlc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/9R8vw17pjlc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Newsbiella quotidiano",
+    "liveBroadcastContent": "none",
+    "publishTime": "2018-03-15T16:49:47Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "nhHmJuUX0IxQUxwZ86XI--0Xt0M",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "VG2LLhf4XKw"
+   },
+   "snippet": {
+    "publishedAt": "2023-09-16T11:42:28Z",
+    "channelId": "UCT2FL2MOmroPZ66BPtyS2Wg",
+    "title": "Arrivo iveco daily 4×4 protezione civile #shorts",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/VG2LLhf4XKw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/VG2LLhf4XKw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/VG2LLhf4XKw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/VG2LLhf4XKw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/VG2LLhf4XKw/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Altomilanese_emergency",
+    "liveBroadcastContent": "none",
+    "publishTime": "2023-09-16T11:42:28Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "usKSh8NmnUXD1BZkp5fbAAs7SZ0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "lSQHBwF300M"
+   },
+   "snippet": {
+    "publishedAt": "2020-10-05T15:31:08Z",
+    "channelId": "UCX3MeVw7EhbQ9Eg2JGtLSJQ",
+    "title": "Protezione civile al lavoro in Valle Cervo",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/lSQHBwF300M/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/lSQHBwF300M/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/lSQHBwF300M/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/lSQHBwF300M/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "La Provincia di Biella “LaProvinciadiBiella” Web",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-10-05T15:31:08Z"
+   }
+  }
+ ],
+ "query": "Biella protezione civile"
+}

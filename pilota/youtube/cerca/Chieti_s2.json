@@ -1,0 +1,90 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "KZ69up21Rq7LFMfJy38TmbvN0Tc",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 2,
+  "resultsPerPage": 2
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "65i0ggtgZnEus21vF3Ikb1zgebE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "wIYspBhaE8E"
+   },
+   "snippet": {
+    "publishedAt": "2020-03-31T13:44:22Z",
+    "channelId": "UC2gCGiWbln-edc2WL69LJqg",
+    "title": "Omaggio all&#39;Ospedale di Carpi",
+    "description": "Omaggio agli infermieri, medici, Oss, ed a tutto il personale del nostro Ospedale. Con Polizia Locale, Carabinieri, Polizia di Stato, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/wIYspBhaE8E/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/wIYspBhaE8E/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/wIYspBhaE8E/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/wIYspBhaE8E/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Alberto Bellelli",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-03-31T13:44:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "_WkN9O9XOJXhV9yXqYBVT3yAtHs",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "wB0iD1q50zg"
+   },
+   "snippet": {
+    "publishedAt": "2020-05-14T16:59:21Z",
+    "channelId": "UCk532NeXL1DMlQH3z50N0jg",
+    "title": "Coronavirus, il ringraziamento di Renzo Corti, presidente ENS Lombardia, per la traduzione LIS",
+    "description": "Coronavirus, il ringraziamento di Renzo Corti, presidente Ente Nazionale Sordi Consiglio regionale Lombardia, per la traduzione ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/wB0iD1q50zg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/wB0iD1q50zg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/wB0iD1q50zg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/wB0iD1q50zg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Regione Lombardia",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-05-14T16:59:21Z"
+   }
+  }
+ ],
+ "query": "Chieti protezione civile LIS lingua dei segni"
+}
