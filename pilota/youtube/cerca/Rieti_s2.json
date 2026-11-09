@@ -1,0 +1,139 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "Ugq-kFosHc9WxUoZVDDDlwrhTJo",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 3,
+  "resultsPerPage": 3
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "FTCrLMoEah7salPPGU3lWt7MctU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "JA4rl94AE9E"
+   },
+   "snippet": {
+    "publishedAt": "2025-11-26T08:27:39Z",
+    "channelId": "UCjsiExhgS_2oL5dMwUsgd0Q",
+    "title": "Glossario in LIS: Dicomac",
+    "description": "Il Glossario di Protezione Civile in LIS-Lingua dei Segni è uno spazio pensato per esplorare e chiarire i concetti chiave e renderli ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/JA4rl94AE9E/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/JA4rl94AE9E/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/JA4rl94AE9E/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/JA4rl94AE9E/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/JA4rl94AE9E/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Abili A Proteggere",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-11-26T08:27:39Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "lQiuuMKY8XpdvyDbb089IjGCqNs",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "jVvWCr2tNtQ"
+   },
+   "snippet": {
+    "publishedAt": "2016-08-25T13:13:09Z",
+    "channelId": "UC-mI7sWrEbXfIDEBxiNXQXg",
+    "title": "Terremoto - atti di sciacallaggio",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/jVvWCr2tNtQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/jVvWCr2tNtQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/jVvWCr2tNtQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/jVvWCr2tNtQ/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/jVvWCr2tNtQ/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "SEGNI DI INTEGRAZIONE PIEMONTE",
+    "liveBroadcastContent": "none",
+    "publishTime": "2016-08-25T13:13:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "rfDOOvxESy9uNg-qNN3_cUwqSfg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "d4nCuEPkIMw"
+   },
+   "snippet": {
+    "publishedAt": "2016-10-18T18:41:25Z",
+    "channelId": "UC_bFWlnnADxGUXA3igouBiw",
+    "title": "Terremoto:addio alle tendopoli ad Amatrice. Ad Arquata del Tronto arrivano i fondi per ricostruire",
+    "description": "Con l'arrivo dei moduli prefabbricati è iniziato ad Amatrice l'abbandono delle tendopoli. Ad Arquata del Tronto invece arrivano e ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/d4nCuEPkIMw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/d4nCuEPkIMw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/d4nCuEPkIMw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/d4nCuEPkIMw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "TG2000",
+    "liveBroadcastContent": "none",
+    "publishTime": "2016-10-18T18:41:25Z"
+   }
+  }
+ ],
+ "query": "Rieti protezione civile LIS lingua dei segni"
+}

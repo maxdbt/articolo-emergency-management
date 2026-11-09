@@ -72,3 +72,21 @@
    host www.comune.reggio-calabria.it, 96 pagine, 37 esterni C7, 46 video, 5 ostacoli, 137 s, dossier 78759 caratteri
 == Reggio nell'Emilia
    host www.comune.reggioemilia.it, 37 pagine, 34 esterni C7, 71 video, 1 ostacoli, 78 s, dossier 60732 caratteri
+== Rieti
+   host comune.rieti.it, 69 pagine, 36 esterni C7, 38 video, 10 ostacoli, 212 s, dossier 69311 caratteri
+== Rimini
+== Rimini
+Traceback (most recent call last):
+  File "C:\Users\07500932\Articolo-analisi\scripts\pilota_raccogli.py", line 806, in <module>
+  File "C:\Users\07500932\Articolo-analisi\scripts\pilota_raccogli.py", line 787, in main
+    d = raccogli(comune, brave, youtube)
+  File "C:\Users\07500932\Articolo-analisi\scripts\pilota_raccogli.py", line 605, in raccogli
+    a = s.apri(r['url'])
+  File "C:\Users\07500932\Articolo-analisi\scripts\pilota_raccogli.py", line 184, in apri
+    pp.registra(self.slug, [ora, url, finale, 'ok', http, len(dati), sha, nome])
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\07500932\Articolo-analisi\scripts\pilota_preleva.py", line 230, in registra
+    w.writerow(riga)
+    ~~~~~~~~~~^^^^^^
+MemoryError
+== Rimini
