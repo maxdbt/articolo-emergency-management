@@ -1,0 +1,56 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "rHtnZXUY5Qmtnw45JJXIIxgu2wc",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 1,
+  "resultsPerPage": 1
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "BJOidrCgh3R-hOcw3TuC5vBLMPs",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "BNBJj4KWao8"
+   },
+   "snippet": {
+    "publishedAt": "2013-04-19T15:52:09Z",
+    "channelId": "UCm4zY6rLYTCGctAT-pekWWw",
+    "title": "Noviziato LC3 Challenge 2013",
+    "description": "no copyright infringement is intended I took all the contents from other videos on youtube CHALLENGE 2013 Noviziato del Vino ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/BNBJj4KWao8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/BNBJj4KWao8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/BNBJj4KWao8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/BNBJj4KWao8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/BNBJj4KWao8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "ilgiacomofrigerio",
+    "liveBroadcastContent": "none",
+    "publishTime": "2013-04-19T15:52:09Z"
+   }
+  }
+ ],
+ "query": "Lecco protezione civile LIS lingua dei segni"
+}

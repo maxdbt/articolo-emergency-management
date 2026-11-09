@@ -1,0 +1,983 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "COp8j9b9XNS8NYwy3KnJpG_7ZwA",
+ "nextPageToken": "CBkQAA",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 5993,
+  "resultsPerPage": 25
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "YOxWJYmG-Fxq76xyNv9tHVTERlA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "K8P6G7ZDHVE"
+   },
+   "snippet": {
+    "publishedAt": "2016-03-25T08:50:14Z",
+    "channelId": "UC-6DO2dDl-hLv890QYqpZcA",
+    "title": "SpeziaTV con la protezione civile La Spezia in Fiera San Giuseppe",
+    "description": "SpeziaTV con la protezione civile La Spezia in Fiera San Giuseppe.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/K8P6G7ZDHVE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/K8P6G7ZDHVE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/K8P6G7ZDHVE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/K8P6G7ZDHVE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/K8P6G7ZDHVE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "webtv speziatv",
+    "liveBroadcastContent": "none",
+    "publishTime": "2016-03-25T08:50:14Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "hU1bit5DDacASOt5iLsMmsjJSiI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "P5uiJhPc4hM"
+   },
+   "snippet": {
+    "publishedAt": "2012-01-11T21:44:25Z",
+    "channelId": "UChgmq3_wqAjEZsDwv-e1K1g",
+    "title": "MALTEMPO, CONSIGLI DELLA PROTEZIONE CIVILE LA SPEZIA -",
+    "description": "MALTEMPO, CONSIGLI DELLA PROTEZIONE CIVILE LA SPEZIA -",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/P5uiJhPc4hM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/P5uiJhPc4hM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/P5uiJhPc4hM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "speziatv",
+    "liveBroadcastContent": "none",
+    "publishTime": "2012-01-11T21:44:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CsEfDKoFjYFVxhKKZN-DFw1EpHA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Ah2E3sDyg48"
+   },
+   "snippet": {
+    "publishedAt": "2026-06-06T17:10:49Z",
+    "channelId": "UCy1Oc2wh-7qicyiM2f5DcKQ",
+    "title": "Giornata della Protezione civile alla Spezia 06-06-2026",
+    "description": "Un' iniziativa per informare i cittadini sui rischi, le pratiche di autoprotezione, l'importante funzione che svolge la Protezione civile ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Ah2E3sDyg48/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Ah2E3sDyg48/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Ah2E3sDyg48/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Ah2E3sDyg48/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Ah2E3sDyg48/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Tele Liguria Sud",
+    "liveBroadcastContent": "none",
+    "publishTime": "2026-06-06T17:10:49Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "-G2f1jkZrwEcB-ADXjQct8FV2Cc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "WZPCEL_6wZg"
+   },
+   "snippet": {
+    "publishedAt": "2020-08-12T18:23:00Z",
+    "channelId": "UCy1Oc2wh-7qicyiM2f5DcKQ",
+    "title": "Nuovi mezzi per la Protezione Civile della Spezia 12-08-2020",
+    "description": "Consegnati questo pomeriggio a Santo stefano i nuovi mezzi della colonna mobile regionale della Protezione Civile. Oltre ai ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/WZPCEL_6wZg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/WZPCEL_6wZg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/WZPCEL_6wZg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/WZPCEL_6wZg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Tele Liguria Sud",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-08-12T18:23:00Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "MU877BUIH0AiUdnkbcS2WHQJsko",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "wMnYSHmF-IU"
+   },
+   "snippet": {
+    "publishedAt": "2009-01-12T10:43:51Z",
+    "channelId": "UCKhyO_95Ba48LDJmFa4Obnw",
+    "title": "Protezione Civile La Spezia",
+    "description": "WWW.protezionecivilesp.it.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/wMnYSHmF-IU/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/wMnYSHmF-IU/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/wMnYSHmF-IU/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "SunTimesSp",
+    "liveBroadcastContent": "none",
+    "publishTime": "2009-01-12T10:43:51Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ERJWlkCKaDEgQoHMLAxrryV7C_w",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "U3JNG03yh1s"
+   },
+   "snippet": {
+    "publishedAt": "2010-08-18T07:14:07Z",
+    "channelId": "UC9DTWinrvxYyHmuOgT6Wa4g",
+    "title": "Protezione Civile &quot;Massimo Fusetti&quot; - Emergenza La Spezia 26/12/09",
+    "description": "AcquaSUB VC - Emergenza LaSpezia 26/12/09.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/U3JNG03yh1s/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/U3JNG03yh1s/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/U3JNG03yh1s/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/U3JNG03yh1s/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "AcquaSUB",
+    "liveBroadcastContent": "none",
+    "publishTime": "2010-08-18T07:14:07Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "QFE4dti-sf_Jf-rkUj7l7ySLkQE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "AJlvgx7utXI"
+   },
+   "snippet": {
+    "publishedAt": "2018-10-29T11:41:54Z",
+    "channelId": "UC3jg9KOjzNSEYx50b3I9mlg",
+    "title": "MALTEMPO, I DANNI MAGGIORI NEL PORTO DI LA SPEZIA",
+    "description": "L'ondata di maltempo che da ieri sta imperversando in Liguria, sta facendo registrare i danni maggiori a la Spezia, dove vento e ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/AJlvgx7utXI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/AJlvgx7utXI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/AJlvgx7utXI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/AJlvgx7utXI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/AJlvgx7utXI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "ImperiaTV",
+    "liveBroadcastContent": "none",
+    "publishTime": "2018-10-29T11:41:54Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "qY4PP4pc7MVXDBwFiYxKf6P20lQ",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "we4Fa2Abj4M"
+   },
+   "snippet": {
+    "publishedAt": "2010-11-01T13:51:56Z",
+    "channelId": "UCVYIPnNQQ8agXW34PzJIsNw",
+    "title": "Allagamenti La Spezia",
+    "description": "Video allagamenti La spezia. 1 Novembre 2010.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/we4Fa2Abj4M/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/we4Fa2Abj4M/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/we4Fa2Abj4M/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "cittadellaspezia",
+    "liveBroadcastContent": "none",
+    "publishTime": "2010-11-01T13:51:56Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "8Ymv64FnyO2ah-HvLRv-8hcsPLw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "g5FcXqrB_uE"
+   },
+   "snippet": {
+    "publishedAt": "2016-08-24T20:06:06Z",
+    "channelId": "UCMsvPFJWmUTNUqRd6shMP3A",
+    "title": "Violento terremoto al centro-sud: La Spezia pronta ad inviare aiuti",
+    "description": "La colonna mobile della Protezione Civile ligure è attualmente in “stand-by” al Polo di Protezione Civile regionale di Santo ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/g5FcXqrB_uE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/g5FcXqrB_uE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/g5FcXqrB_uE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/g5FcXqrB_uE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/g5FcXqrB_uE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "la spezia oggi",
+    "liveBroadcastContent": "none",
+    "publishTime": "2016-08-24T20:06:06Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ZNHZOmQQHvHIx8Go4kPhnd0hihM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "hU-2FaUZUR0"
+   },
+   "snippet": {
+    "publishedAt": "2015-10-14T13:02:14Z",
+    "channelId": "UCRrIKx1d9n2bH29GikgiZQA",
+    "title": "Parigi chiama La Spezia: salvare il clima, chiudere con il carbone.",
+    "description": "intervento dell'assessore all'ambiente della Regione Liguria Giacomo Giampedrone.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/hU-2FaUZUR0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/hU-2FaUZUR0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/hU-2FaUZUR0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/hU-2FaUZUR0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "WWF Italia",
+    "liveBroadcastContent": "none",
+    "publishTime": "2015-10-14T13:02:14Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "yOAYOQ8xrWE-lVRufIorT6U1WU0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Z-gFAj1SCxI"
+   },
+   "snippet": {
+    "publishedAt": "2011-06-27T10:29:25Z",
+    "channelId": "UCerNkfV9AN_tWrcTjm_Y-Vw",
+    "title": "Protezione civile La Spezia Emilio Ardovino",
+    "description": "Futuro incerto per i rifugiati libici in Italia - Europa - Al Jazeera in inglese.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Z-gFAj1SCxI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Z-gFAj1SCxI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Z-gFAj1SCxI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Z-gFAj1SCxI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Tassora jean pierre",
+    "liveBroadcastContent": "none",
+    "publishTime": "2011-06-27T10:29:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "tAjXbJwjVNBTPmUjxduWXm7zYHo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "m3ghpwfU8Xg"
+   },
+   "snippet": {
+    "publishedAt": "2015-02-16T16:39:58Z",
+    "channelId": "UC-7kRBPkOnjAxJdcQWJvxOw",
+    "title": "Il comune di La Spezia attiva il servizio di allerta Alert System",
+    "description": "Primo messaggio registrato dal Sindaco di La Spezia per la messa in funzione del sistema Alert System con il quale ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/m3ghpwfU8Xg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/m3ghpwfU8Xg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/m3ghpwfU8Xg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/m3ghpwfU8Xg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Alert System® ComunicaItalia",
+    "liveBroadcastContent": "none",
+    "publishTime": "2015-02-16T16:39:58Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "viXwnuqOJyl7sN5NdpM1aJ9NDss",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "pVtmP8ALevE"
+   },
+   "snippet": {
+    "publishedAt": "2008-10-17T17:33:59Z",
+    "channelId": "UC7xWQBB5L8olVhD_9UI9qwQ",
+    "title": "Esercitazione di Protezione Civile  La Spezia 2008.",
+    "description": "Esercitazione di Protezione Civile \"La Spezia 2008\" Maxiemergenza Alluvionale, Domenica 20 Giugno 2008, Loc: Ponte di ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/pVtmP8ALevE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/pVtmP8ALevE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/pVtmP8ALevE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "Alessandro Paba",
+    "liveBroadcastContent": "none",
+    "publishTime": "2008-10-17T17:33:59Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "xJs7EJodOSiU8PTp7KSWda7uLQw",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "4J4UbjdN4q4"
+   },
+   "snippet": {
+    "publishedAt": "2009-10-21T21:51:53Z",
+    "channelId": "UC7xWQBB5L8olVhD_9UI9qwQ",
+    "title": "ESERCITAZIONE DI PROTEZIONE CIVILE LA SPEZIA 2008",
+    "description": "TRASFERIMENTO CON AUTO PROTEZIONE CIVILE SUI LUOGHI DEGLI INTERVENTI URGENTI.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4J4UbjdN4q4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4J4UbjdN4q4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4J4UbjdN4q4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4J4UbjdN4q4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Alessandro Paba",
+    "liveBroadcastContent": "none",
+    "publishTime": "2009-10-21T21:51:53Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "VnJlI0Rpi_EWI5DcTUrrizga3P8",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "C6r-8gqrPeM"
+   },
+   "snippet": {
+    "publishedAt": "2008-10-17T16:20:52Z",
+    "channelId": "UC7xWQBB5L8olVhD_9UI9qwQ",
+    "title": "Esercitazione di Protezione Civile &quot;La Spezia 2008&quot;",
+    "description": "Esercitazione di Protezione Civile \"La Spezia 2008\" Maxiemergenza Alluvionale, Domenica 20 Giugno 2008, Loc: Ponte di ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/C6r-8gqrPeM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/C6r-8gqrPeM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/C6r-8gqrPeM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "Alessandro Paba",
+    "liveBroadcastContent": "none",
+    "publishTime": "2008-10-17T16:20:52Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "pjc6Kop24i4djPly7kEp3Rqsv7Q",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "gA5H_FuzG-c"
+   },
+   "snippet": {
+    "publishedAt": "2016-08-10T13:38:34Z",
+    "channelId": "UC4fru33Tzpu0UhCIHChiNFA",
+    "title": "JFWEDROP 2015: esercitazione europea sulle emergenze in mare",
+    "description": "Il racconto dei momenti principali dell'esercitazione europea organizzata nell'ambito del Progetto JFWEDROP-Joint Force Water ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/gA5H_FuzG-c/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/gA5H_FuzG-c/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/gA5H_FuzG-c/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/gA5H_FuzG-c/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/gA5H_FuzG-c/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Dipartimento della Protezione Civile",
+    "liveBroadcastContent": "none",
+    "publishTime": "2016-08-10T13:38:34Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Gs8xl1v7olPZp5WL4DEaAplEz24",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Dpodg-t5CEM"
+   },
+   "snippet": {
+    "publishedAt": "2017-10-16T18:44:48Z",
+    "channelId": "UCy1Oc2wh-7qicyiM2f5DcKQ",
+    "title": "Protezione civile della Spezia, incontri nei quartieri 15-10-2017",
+    "description": "All'Urban center si è svolto il primo di una serie di incontri formativi utili a migliorare la sicurezza dei cittadini, illustrando loro le ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Dpodg-t5CEM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Dpodg-t5CEM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Dpodg-t5CEM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "Tele Liguria Sud",
+    "liveBroadcastContent": "none",
+    "publishTime": "2017-10-16T18:44:48Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "FwQekQyXumgybQdUzq05Ne_Slts",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "EX5ktJXUIro"
+   },
+   "snippet": {
+    "publishedAt": "2019-03-30T19:42:32Z",
+    "channelId": "UCy1Oc2wh-7qicyiM2f5DcKQ",
+    "title": "inaugurata alla Spezia la nuova sede comunale del COC Protezione civile 300319",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/EX5ktJXUIro/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/EX5ktJXUIro/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/EX5ktJXUIro/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/EX5ktJXUIro/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Tele Liguria Sud",
+    "liveBroadcastContent": "none",
+    "publishTime": "2019-03-30T19:42:32Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "fmT6UhPr_x0YehmbOiWn2bxFT4c",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "tcV2vfbYr3g"
+   },
+   "snippet": {
+    "publishedAt": "2025-10-13T18:40:38Z",
+    "channelId": "UCy1Oc2wh-7qicyiM2f5DcKQ",
+    "title": "Settimana della Protezione civile, incontri alla Spezia con le scuole 13-10-2025",
+    "description": "Oggi 13 ottobre si celebra la giornata della Protezione Civile, nella più ampia cornice della Settimana Nazionale ad essa dedicata ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/tcV2vfbYr3g/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/tcV2vfbYr3g/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/tcV2vfbYr3g/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/tcV2vfbYr3g/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/tcV2vfbYr3g/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Tele Liguria Sud",
+    "liveBroadcastContent": "none",
+    "publishTime": "2025-10-13T18:40:38Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "TzFt_0_U_x4smXVc27XyYASV14U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "12lv6xX7TVg"
+   },
+   "snippet": {
+    "publishedAt": "2008-09-05T03:09:34Z",
+    "channelId": "UCgg9ui3xjcN3YAeH0KqeTJw",
+    "title": "A.N.C. La Spezia - Protezione Civile",
+    "description": "Visita del Papa a Genova.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/12lv6xX7TVg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/12lv6xX7TVg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/12lv6xX7TVg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "Roby Zerosei",
+    "liveBroadcastContent": "none",
+    "publishTime": "2008-09-05T03:09:34Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "R0vfjuQYJW5G8pM5vIY2xrD7oac",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "c6ceQK1f8fA"
+   },
+   "snippet": {
+    "publishedAt": "2018-10-29T19:31:16Z",
+    "channelId": "UCy1Oc2wh-7qicyiM2f5DcKQ",
+    "title": "Maltempo, l&#39;impegno della Protezione Civile 29102018",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/c6ceQK1f8fA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/c6ceQK1f8fA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/c6ceQK1f8fA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/c6ceQK1f8fA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Tele Liguria Sud",
+    "liveBroadcastContent": "none",
+    "publishTime": "2018-10-29T19:31:16Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "wekKcx0CbaUqcdMPSoPDCHvSw1Y",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "83sOBMwzmCQ"
+   },
+   "snippet": {
+    "publishedAt": "2014-09-30T13:26:19Z",
+    "channelId": "UCVYIPnNQQ8agXW34PzJIsNw",
+    "title": "Sistema allertamento Protezione civile, il messaggio del sindaco della Spezia Massimo Federici",
+    "description": "Il Comune della Spezia ha attivato il servizio di allertamento telefonico 'Alert System' in caso di maltempo e altri eventi che ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/83sOBMwzmCQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/83sOBMwzmCQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/83sOBMwzmCQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "cittadellaspezia",
+    "liveBroadcastContent": "none",
+    "publishTime": "2014-09-30T13:26:19Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "7ViNabKXnQmrwfgHUg30T1gHQ8Q",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "tJxUDzQAVvw"
+   },
+   "snippet": {
+    "publishedAt": "2024-04-17T10:08:36Z",
+    "channelId": "UCUgcuV3pHcUDv9RdRJPE-BQ",
+    "title": "Spettacolare Decollo dell&#39;Elicottero &#39;Toro Seduto&#39; dal Porto di La Spezia",
+    "description": "\"Toro Seduto\", il prestigioso elicottero della Protezione Civile dei Vigili del Fuoco, rientrato da una approfondita revisione ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/tJxUDzQAVvw/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/tJxUDzQAVvw/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/tJxUDzQAVvw/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/tJxUDzQAVvw/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Redazione Port Logistic Press",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-04-17T10:08:36Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "EyShc0OF6au5nxyT5aUclMeC6Jg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "sFqFyRzXetM"
+   },
+   "snippet": {
+    "publishedAt": "2015-02-06T17:42:21Z",
+    "channelId": "UCx-y2g0tUWzt1zrISiK7E1g",
+    "title": "LA SPEZIA MALTEMPO - IMMAGINI 6 Febbraio 2015",
+    "description": "(Agenzia Vista) - ROMA, 06 Febbraio 2015 – Mezza Italia travolta dalla neve. Oltre un metro a Cuneo, in Emilia Romagna allarme ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/sFqFyRzXetM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/sFqFyRzXetM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/sFqFyRzXetM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/sFqFyRzXetM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/sFqFyRzXetM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Vista Agenzia Televisiva Nazionale",
+    "liveBroadcastContent": "none",
+    "publishTime": "2015-02-06T17:42:21Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "9okCbLKAPcjg9R2ompKbf-pFH3I",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ynAeHAD33BE"
+   },
+   "snippet": {
+    "publishedAt": "2019-10-14T18:17:24Z",
+    "channelId": "UCy1Oc2wh-7qicyiM2f5DcKQ",
+    "title": "Allerta meteorologica alla Spezia 14-10-2019",
+    "description": "La Protezione Civile della Regione Liguria ha emanato l'Allerta Meteo Arancione per maltempo in vigore dalle 22 di oggi alle 15 ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ynAeHAD33BE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ynAeHAD33BE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ynAeHAD33BE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ynAeHAD33BE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Tele Liguria Sud",
+    "liveBroadcastContent": "none",
+    "publishTime": "2019-10-14T18:17:24Z"
+   }
+  }
+ ],
+ "query": "La Spezia protezione civile"
+}

@@ -52,6 +52,9 @@ USCITA = os.path.join(PILOTA, 'dossier')
 PROFONDITA = 3
 MAX_PAGINE = 100
 MAX_SITEMAP = 25
+# i PDF tecnici del piano arrivano a 40 MB e la raccolta e' stata fermata due
+# volte per memoria del sistema: qui bastano i documenti per i cittadini
+pp.MAX_BYTES = 15 * 1024 * 1024
 
 # host dei siti comunali che i record di Fase 1 non permettono di ricavare,
 # o dove il piu' frequente non e' il portale (Milano: servizicrm)
@@ -552,8 +555,15 @@ def frammenti(testo, regex, n=4, raggio=160):
     return out
 
 
+# il nome ufficiale non e' quello d'uso: con «Reggio di Calabria» i risultati
+# su «Reggio Calabria» cadevano tutti (4 esterni su 200)
+ALIAS = {'Reggio di Calabria': ['reggio calabria'], "Reggio nell'Emilia": ['reggio emilia'],
+         'Forlì': ['forli'], 'Pesaro': ['pesaro'], 'Monza': ['monza']}
+
+
 def nomina_comune(comune, testo):
-    return comune.lower() in (testo or '').lower()
+    t = (testo or '').lower()
+    return any(n in t for n in [comune.lower()] + ALIAS.get(comune, []))
 
 
 def raccogli(comune, brave, youtube):

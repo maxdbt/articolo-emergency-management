@@ -1,0 +1,80 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "giaQsjup9pGiN_SPVBGy74OCzIA",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 2,
+  "resultsPerPage": 2
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "02Y6ay98Ro2Pg2hEjRcmpmGs_iM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "xXKUcIpk5jM"
+   },
+   "snippet": {
+    "publishedAt": "2015-10-14T18:50:34Z",
+    "channelId": "UCpsmmrW6NHNH-laBFpvqLbA",
+    "title": "A Pordenone &quot;Io non rischio&quot;: in piazza per conoscere le buone pratiche di protezione civile",
+    "description": "Sabato 17 e domenica 18 ottobre 2015 in piazza XX Settembre a Pordenone \"Io non riscio - Buone pratiche di protezione civile\" ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/xXKUcIpk5jM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/xXKUcIpk5jM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/xXKUcIpk5jM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "Comune di Pordenone",
+    "liveBroadcastContent": "none",
+    "publishTime": "2015-10-14T18:50:34Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "wX-XILI5P3ox_7lgel7byPJXG-4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "OBm2adH-0HA"
+   },
+   "snippet": {
+    "publishedAt": "2017-11-07T16:27:00Z",
+    "channelId": "UCcLQB3iL_bjAY3YwHBh0S5A",
+    "title": "FLORA Turistico - Progetto LIS 2016-17 con il patrocinio della Fondazione FRIULI",
+    "description": "Progetto \"La LIS a scuola: un futuro sostenibile\". Indirizzo Commerciale dell'Istituto Flora di Pordenone. NB - il video non ha ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/OBm2adH-0HA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/OBm2adH-0HA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/OBm2adH-0HA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "Istituto Flora PN",
+    "liveBroadcastContent": "none",
+    "publishTime": "2017-11-07T16:27:00Z"
+   }
+  }
+ ],
+ "query": "Pordenone protezione civile LIS lingua dei segni"
+}

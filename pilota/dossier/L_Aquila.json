@@ -1,0 +1,3109 @@
+{
+ "comune": "L'Aquila",
+ "host": "www.comune.laquila.it",
+ "data": "2026-11-08T23:10:39",
+ "protocollo": "v0.3",
+ "canali": {
+  "C1": {
+   "sitemap_lette": 2,
+   "url_pertinenti_da_sitemap": 0,
+   "richieste": 65,
+   "tetto_raggiunto": false
+  },
+  "C7": {
+   "query": 12,
+   "risultati": 224,
+   "errori": [],
+   "esterni_pertinenti": 22
+  },
+  "C2": {
+   "id_da_pagine": 1,
+   "video": 124,
+   "errori": [],
+   "canali_ufficiali": [
+    {
+     "rif": "custom:webtvcomuneaq",
+     "origine": "sito",
+     "id": "UCzxEWnVpMEJXdSzoWXEo87w",
+     "titolo": "Web Tv del Comune dell'Aquila",
+     "video_caricati_letti": 969,
+     "errore": "",
+     "fuori_tema_scartati": 879
+    }
+   ]
+  }
+ },
+ "host_collegati": [
+  {
+   "url": "http://www.comune.laquila.gov.it/pagina1151_emergenza-piano-di-protezione-civile.html",
+   "testo": "Piano di emergenza di protezione civile",
+   "da": "https://trasparenza.comune.laquila.it/archivio16_procedimenti_0_36437_25_1.html"
+  }
+ ],
+ "pagine": [
+  {
+   "url": "https://www.comune.laquila.it/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune dell'Aquila",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 18,
+   "file": "321539fe0f2b_.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune dell'Aquila",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it/archivio13_strutture-organizzative_0_9474_0_1.html&&gtp=1",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune dell'Aquila - Ufficio Protezione Civile e Pubblica Incolumità",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 9143,
+   "file": "7580dbaf98aa_archivio13_strutture-organizzative_0_9474_0_1.html-gtp-1.html",
+   "accessibilita": [],
+   "allerta": [
+    "parente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ✖ Registrati ai servizi APP IO e ricevi tutti gli aggiornamenti dall'Ente Comune dell'Aquila appartiene a Regione Abruzzo Accesso utente Comune"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune dell'Aquila - Ufficio Protezione Civile e Pubblica Incolumità Portale Trasparenza Comune dell'Aquila - Ufficio Protezione Civile e Pubblica Incolumità Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it/archivio16_procedimenti_0_36437_25_1.html",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune dell'Aquila - Emergenza, Protezione civile ed eventi di rilevanza territoriale",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 11262,
+   "file": "8956ed7d5af2_archivio16_procedimenti_0_36437_25_1.html",
+   "accessibilita": [],
+   "allerta": [
+    "parente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ✖ Registrati ai servizi APP IO e ricevi tutti gli aggiornamenti dall'Ente Comune dell'Aquila appartiene a Regione Abruzzo Accesso utente Comune"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune dell'Aquila - Emergenza, Protezione civile ed eventi di rilevanza territoriale Portale Trasparenza Comune dell'Aquila - Emergenza, Protezione civile ed eventi di rilevanza territoriale Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home pa",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it/index.php?id_cat=0&id_doc=9474&id_oggetto=13&nome=strutture",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune dell'Aquila - Ufficio Protezione Civile e Pubblica Incolumità",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 9143,
+   "file": "e5410ef203b5_index.php.html",
+   "accessibilita": [],
+   "allerta": [
+    "parente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ✖ Registrati ai servizi APP IO e ricevi tutti gli aggiornamenti dall'Ente Comune dell'Aquila appartiene a Regione Abruzzo Accesso utente Comune"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune dell'Aquila - Ufficio Protezione Civile e Pubblica Incolumità Portale Trasparenza Comune dell'Aquila - Ufficio Protezione Civile e Pubblica Incolumità Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it/contenuto26226_lavori-di-sostituzione-edilizia-delledificio-adibito-a-sede-dellusr-abruzzo-e-dellusp-laquila-sito-in-via-strinella-danneggiato-dal-sisma-2009_742.html",
+   "da": "https://trasparenza.comune.laquila.it/archivio13_strutture-organizzative_0_9474_0_1.html&&gtp=1",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune dell'Aquila - Lavori di sostituzione edilizia dell�edificio adibito a sede dell�U.S.R. Abruzzo e dell�U.S.P. L�AQUILA, sito in Via Strinella, danneggiato dal Sisma 2009",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 10367,
+   "file": "90077c255f74_la-sito-in-via-strinella-danneggiato-dal-sisma-2009_742.html",
+   "accessibilita": [],
+   "allerta": [
+    "parente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ✖ Registrati ai servizi APP IO e ricevi tutti gli aggiornamenti dall'Ente Comune dell'Aquila appartiene a Regione Abruzzo Accesso utente Comune"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune dell'Aquila - Lavori di sostituzione edilizia dell�edificio adibito a sede dell�U.S.R. Abruzzo e dell�U.S.P. L�AQUILA, sito in Via Strinella, danneggiato dal Sisma 2009 Portale Trasparenza Comune dell'Aquila - Pianificazione e governo del territorio Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazion",
+   "documenti_linkati": [
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/DF%20DOCUMENTAZIONE%20FOTOGRAFICA_signed.pdf",
+     "testo": "DF DOCUMENTAZIONE FOTOGRAFICA"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/EE%20ELENCO%20ELABORATI%20USR%20USP_signed.pdf",
+     "testo": "EE ELENCO ELABORATI USR USP"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/QE%20QUADRO%20ECONOMICO%20LAVORI_signed.pdf",
+     "testo": "QE QUADRO ECONOMICO LAVORI"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/RELAZIONE%20PRELIMINARE%20AL%20PFTE%20-%20USR%20AQ_signed.pdf",
+     "testo": "RELAZIONE PRELIMINARE AL PFTE - USR AQ"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/RI%20RELAZIONE%20ILLUSTRATIVA_signed.pdf",
+     "testo": "RI RELAZIONE ILLUSTRATIVA"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SC%20STIMA%20DEI%20COSTI_signed.pdf",
+     "testo": "SC STIMA DEI COSTI"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA00%20Corografia_signed.pdf",
+     "testo": "SA00 Corografia"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA01%20Sovrapposizione%20Rilievo%20e%20Catastale_signed.pdf",
+     "testo": "SA01 Sovrapposizione Rilievo e Catastale"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA02%20Verifica%20Distanze_signed.pdf",
+     "testo": "SA02 Verifica Distanze"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA03%20Rilievo%201_200_signed.pdf",
+     "testo": "SA03 Rilievo 1_200"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA04%20Pianta%20Seminterrato_signed.pdf",
+     "testo": "SA04 Pianta Seminterrato"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA05%20Pianta%20Terra_signed.pdf",
+     "testo": "SA05 Pianta Terra"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA06%20Pianta%20Primo%20e%20Secondo_signed.pdf",
+     "testo": "SA06 Pianta Primo e Secondo"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA07%20Pianta%20Terzo%20e%20Quarto_signed.pdf",
+     "testo": "SA07 Pianta Terzo e Quarto"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA08%20Copertura_signed.pdf",
+     "testo": "SA08 Copertura"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA09%20Prospetti_signed.pdf",
+     "testo": "SA09 Prospetti"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA10%20Prospetti%20e%20Sezioni_signed.pdf",
+     "testo": "SA10 Prospetti e Sezioni"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF01%20Sovrapposizione%20Sagome_signed.pdf",
+     "testo": "SF01 Sovrapposizione Sagome"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF02%20Parametri%20Urbanistici%20nuova%20sagoma_signed.pdf",
+     "testo": "SF02 Parametri Urbanistici nuova sagoma"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF03%20Pianta%20Seminterrato_signed.pdf",
+     "testo": "SF03 Pianta Seminterrato"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF04%20Pianta%20Terra_signed.pdf",
+     "testo": "SF04 Pianta Terra"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF05%20Pianta%20Primo%20e%20Secondo_signed.pdf",
+     "testo": "SF05 Pianta Primo e Secondo"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF06%20Pianta%20Terzo%20e%20Quarto_signed.pdf",
+     "testo": "SF06 Pianta Terzo e Quarto"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF07%20Copertura_signed.pdf",
+     "testo": "SF07 Copertura"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF08%20Prospetti%201%20di%202_signed.pdf",
+     "testo": "SF08 Prospetti 1 di 2"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF09%20Prospetti%202%20di%202_signed.pdf",
+     "testo": "SF09 Prospetti 2 di 2"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF10%20Sezioni_signed.pdf",
+     "testo": "SF10 Sezioni"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF11%20Render_signed.pdf",
+     "testo": "SF11 Render"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF12%20Render%20Planivolumetrici%20e%20Spaccati%20Prospettici_signed.pdf",
+     "testo": "SF12 Render Planivolumetrici e Spaccati Prospettici"
+    },
+    {
+     "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF13%20Ipotesi%20Stessa%20Sagoma_signed.pdf",
+     "testo": "SF13 Ipotesi Stessa Sagoma"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it/pagina745_interventi-straordinari-e-di-emergenza.html",
+   "da": "https://trasparenza.comune.laquila.it/archivio13_strutture-organizzative_0_9474_0_1.html&&gtp=1",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune dell'Aquila - Interventi straordinari e di emergenza",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 8326,
+   "file": "2b7fc70158fd_pagina745_interventi-straordinari-e-di-emergenza.html",
+   "accessibilita": [],
+   "allerta": [
+    "parente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ✖ Registrati ai servizi APP IO e ricevi tutti gli aggiornamenti dall'Ente Comune dell'Aquila appartiene a Regione Abruzzo Accesso utente Comune"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune dell'Aquila - Interventi straordinari e di emergenza Portale Trasparenza Comune dell'Aquila - Interventi straordinari e di emergenza Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ✖ Registrati ai se",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it/index.php?id_oggetto=13&id_cat=0&id_doc=15515",
+   "da": "https://trasparenza.comune.laquila.it/archivio13_strutture-organizzative_0_9474_0_1.html&&gtp=1",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune dell'Aquila - Servizio Protezione Civile - Verde pubblico - Usi Civici � Gestione contratto ASM e rapporti Agir",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 9077,
+   "file": "e649a7c72be4_index.php.html",
+   "accessibilita": [],
+   "allerta": [
+    "parente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ✖ Registrati ai servizi APP IO e ricevi tutti gli aggiornamenti dall'Ente Comune dell'Aquila appartiene a Regione Abruzzo Accesso utente Comune"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune dell'Aquila - Servizio Protezione Civile - Verde pubblico - Usi Civici � Gestione contratto ASM e rapporti Agir Portale Trasparenza Comune dell'Aquila - Servizio Protezione Civile - Verde pubblico - Usi Civici � Gestione contratto ASM e rapporti Agir Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazio",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it/index.php?id_oggetto=13&id_cat=0&id_doc=9474",
+   "da": "https://trasparenza.comune.laquila.it/archivio16_procedimenti_0_36437_25_1.html",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune dell'Aquila - Ufficio Protezione Civile e Pubblica Incolumità",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 9143,
+   "file": "e08944507245_index.php.html",
+   "accessibilita": [],
+   "allerta": [
+    "parente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ✖ Registrati ai servizi APP IO e ricevi tutti gli aggiornamenti dall'Ente Comune dell'Aquila appartiene a Regione Abruzzo Accesso utente Comune"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune dell'Aquila - Ufficio Protezione Civile e Pubblica Incolumità Portale Trasparenza Comune dell'Aquila - Ufficio Protezione Civile e Pubblica Incolumità Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it/archivio13_strutture-organizzative_0_9474_22_1.html",
+   "da": "https://trasparenza.comune.laquila.it/archivio16_procedimenti_0_36437_25_1.html",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune dell'Aquila - Ufficio Protezione Civile e Pubblica Incolumità",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 9189,
+   "file": "546afaa817e8_archivio13_strutture-organizzative_0_9474_22_1.html",
+   "accessibilita": [],
+   "allerta": [
+    "parente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ✖ Registrati ai servizi APP IO e ricevi tutti gli aggiornamenti dall'Ente Comune dell'Aquila appartiene a Regione Abruzzo Accesso utente Comune"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune dell'Aquila - Ufficio Protezione Civile e Pubblica Incolumità Portale Trasparenza Comune dell'Aquila - Ufficio Protezione Civile e Pubblica Incolumità Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it/archivio5_modulistica_0_16270.html",
+   "da": "https://trasparenza.comune.laquila.it/archivio16_procedimenti_0_36437_25_1.html",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune dell'Aquila - Terremoto del 24 agosto 2016, richiesta per verificare eventuali danni negli edifici del territorio comunale dell'Aquila",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7520,
+   "file": "98d6cd6ef582_archivio5_modulistica_0_16270.html",
+   "accessibilita": [],
+   "allerta": [
+    "parente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ✖ Registrati ai servizi APP IO e ricevi tutti gli aggiornamenti dall'Ente Comune dell'Aquila appartiene a Regione Abruzzo Accesso utente Comune"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune dell'Aquila - Terremoto del 24 agosto 2016, richiesta per verificare eventuali danni negli edifici del territorio comunale dell'Aquila Portale Trasparenza Comune dell'Aquila - Terremoto del 24 agosto 2016, richiesta per verificare eventuali danni negli edifici del territorio comunale dell'Aquila Il portale della Trasparen",
+   "documenti_linkati": [
+    {
+     "url": "https://trasparenza.comune.laquila.it/moduli/downloadFile.php?file=oggetto_modulistica_regolamenti/162491137270O__O01_ISTANZA_DI_SOPRALLUOGO_IPP.pdf",
+     "testo": "01_ISTANZA_DI_SOPRALLUOGO_IPP.pdf"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it/index.php?id_oggetto=13&id_cat=0&id_doc=14649",
+   "da": "https://trasparenza.comune.laquila.it/index.php?id_oggetto=13&id_cat=0&id_doc=15515",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune dell'Aquila - Settore Transizione ecologica, PNRR e PNC e Protezione Civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 8451,
+   "file": "86222524c268_index.php.html",
+   "accessibilita": [],
+   "allerta": [
+    "parente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ✖ Registrati ai servizi APP IO e ricevi tutti gli aggiornamenti dall'Ente Comune dell'Aquila appartiene a Regione Abruzzo Accesso utente Comune"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune dell'Aquila - Settore Transizione ecologica, PNRR e PNC e Protezione Civile Portale Trasparenza Comune dell'Aquila - Settore Transizione ecologica, PNRR e PNC e Protezione Civile Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R]",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it/index.php?id_oggetto=16&id_cat=0&id_doc=36437",
+   "da": "https://trasparenza.comune.laquila.it/archivio5_modulistica_0_16270.html",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune dell'Aquila - Emergenza, Protezione civile ed eventi di rilevanza territoriale",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 11215,
+   "file": "3477fee0a26e_index.php.html",
+   "accessibilita": [],
+   "allerta": [
+    "parente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca ✖ Registrati ai servizi APP IO e ricevi tutti gli aggiornamenti dall'Ente Comune dell'Aquila appartiene a Regione Abruzzo Accesso utente Comune"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune dell'Aquila - Emergenza, Protezione civile ed eventi di rilevanza territoriale Portale Trasparenza Comune dell'Aquila - Emergenza, Protezione civile ed eventi di rilevanza territoriale Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home pa",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.abruzzoweb.it/disability-manager-comune-laquila-corre-a-ripari-dopo-denuncia-latitanza-nomina-di-giampietro/",
+   "da": "C7 esterno q10",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "DISABILITY MANAGER: COMUNE L'AQUILA CORRE A RIPARI, DOPO DENUNCIA \"LATITANZA\" NOMINA DI GIAMPIETRO | Notizie di cronaca - AbruzzoWeb",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7468,
+   "file": "36c7329c7693_corre-a-ripari-dopo-denuncia-latitanza-nomina-di-giampietro.html",
+   "accessibilita": [
+    "DISABILITY MANAGER: COMUNE L'AQUILA CORRE A RIPARI, DOPO DENUNCIA \"LATITANZA\" NOMINA DI GIAMPIETRO | Notizie di cronaca - AbruzzoWeb Ricerca avanzata Ricerca avanzata",
+    "ING, MASTERCLASS E PIATTI DELLA TRADIZIONE • 17:27 SUPPLETIVE: DOMANI COLANTONIO INCONTRA PROFESSIONE ITALIA E I GIOVANI DEL CDX • L'Aquila Politica DISABILITY MANAGER: COMUNE L’AQUILA CORRE A RIPARI, DOPO DENUNCIA “LATITANZA” NOMINA DI GIAMPIETRO 14 Agosto 2026 - 09:32 Stampa in PDF | Condividi L’AQUILA – Ha las",
+    "o Prosperococco, presidente del coordinamento delle associazioni disabili dell’Aquila, riferita da questo sito, sulla latitanza della pur importante figura del disability manger nel Comune dell’Aquila. Da fonti interne all’amministrazione sarebbe infatti imminente la nomina di Iole Di Giampietro, attuale responsabile del serviz",
+    "l’anno scorso aveva lasciato l’incarico. Prosperococco aveva denunciato che in vista della Perdonanza celestiniana, che inizierà il 23 agosto, “una persona con disabilità non sa come acquistare un biglietto, non sa chi abbia diritto ai posti riservati, non sa se questi siano destinati, come dovrebbe essere, alle persone con ric"
+   ],
+   "allerta": [
+    "026 Enfasi srl - Quotidiano digitale registrato presso il Tribunale dell'Aquila con decreto n°501 del 2 settembre 2003 Iscrizione al ROC n. 26362 - P.IVA 01812420667 Direttore responsabile Berardo Santilli La redazione può essere contattata al tel",
+    "La redazione può essere contattata al tel +39 3455870970 Informazioni Commerciali Cookie Policy Privacy Policy Sito e APP Contatta la Redazione Rettifiche"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "DISABILITY MANAGER: COMUNE L'AQUILA CORRE A RIPARI, DOPO DENUNCIA \"LATITANZA\" NOMINA DI GIAMPIETRO | Notizie di cronaca - AbruzzoWeb Ricerca avanzata Ricerca avanzata AW Cronaca Politica Economia Cultura Sanità Sport Video PRIME PAGINE Regione Chieti L’Aquila Pescara Teramo Tutte le notizie d'abruzzo a portata di click Ultimo aggiornamento 08 Novem",
+   "documenti_linkati": [],
+   "video_linkati": [
+    "apM5sATglMg"
+   ]
+  }
+ ],
+ "esterni_c7": [
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/laquila/area-v-piano-provinciale-protezione-civile",
+   "titolo": "Area V - Piano Provinciale di Protezione Civile | Prefettura - Ufficio Territoriale del Governo dell'Aquila",
+   "descrizione": "Salta al contenuto principale · Ricerca · Prefettura - Ufficio Territoriale del Governo dell&#x27;Aquila · Area V - Piano Provinciale di Protezione Civile · Allegati · Ultimo aggiornamento · Venerdì 13 Dicembre 2024, ore 11:29 · Corso Federico II, 9/11 · Provincia:",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/laquila/protezione-civile",
+   "titolo": "Protezione Civile | Prefettura - Ufficio Territoriale del Governo dell'Aquila",
+   "descrizione": "Salta al contenuto principale · Ricerca · Prefettura - Ufficio Territoriale del Governo dell&#x27;Aquila · Protezione Civile · Ultimo aggiornamento · Mercoledì 11 Ottobre 2023, ore 17:32 · Corso Federico II, 9/11 · Provincia: · L&#x27;Aquila",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.ansa.it/abruzzo/notizie/2025/03/15/laquila-inaugurato-centro-formazione-della-protezione-civile_34e7ede4-5a3d-418b-bb9b-96910770e85e.html",
+   "titolo": "L'Aquila, inaugurato centro formazione della Protezione civile - Notizie - Ansa.it",
+   "descrizione": "Un investimento strategico dal punto di vista sia logistico sia operativo. L&#x27;edificio, di proprietà del Comune dell&#x27;Aquila, è stato concesso in comodato d&#x27;uso all&#x27;Agenzia Regionale di Protezione Civile che ne farà il fulcro della preparazione ...",
+   "data": "2025-03-15T15:48:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.paginegialle.it/abruzzo/l_aquila/protezione_civile.html",
+   "titolo": "Protezione Civile a L'Aquila: trova numero - Abruzzo",
+   "descrizione": "Stai cercando il numero di telefono della Protezione Civile di L&#x27;Aquila? Con Pagine Gialle trovi facilmente contatti e indirizzo.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.facebook.com/protezionecivileregioneabruzzo/",
+   "titolo": "Protezione Civile Regione Abruzzo | L'Aquila | Facebook",
+   "descrizione": "Protezione Civile Regione Abruzzo, L&#x27;Aquila. 13,907 followers · 16 talking about this · 2 were here. LA PROTEZIONE CIVILE SEI ANCHE TU",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.facebook.com/p/Protezione-Civile-PIVEC-LAquila-100084078282206/",
+   "titolo": "Protezione Civile PIVEC L’Aquila | L'Aquila",
+   "descrizione": "Protezione Civile PIVEC L’Aquila, L&#x27;Aquila, Italy. 508 likes · 2 talking about this. P.I.V.E.C. •ᴘʀᴏɴᴛᴏ •ɪɴᴛᴇʀᴠᴇɴᴛᴏ •ᴠᴏʟᴏɴᴛᴀʀɪᴏ •ᴇᴍᴇʀɢᴇɴᴢᴇ •ᴄɪᴠɪʟɪ sede centrale Città Dell’Aquila",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://abruzzoweb.it/cosa-fare-in-caso-di-terremoto-durante-lemergenza-sanitaria-comune-laquila-primo-ad-elaborare-piano/",
+   "titolo": "COSA FARE IN CASO DI TERREMOTO DURANTE L'EMERGENZA SANITARIA, COMUNE L'AQUILA PRIMO AD ELABORARE PIANO | Ultime notizie di cronaca Abruzzo - AbruzzoWeb",
+   "descrizione": "Tutte le persone non contagiate, invece, dovranno avere cura di recarsi presso le aree di attesa di protezione civile distribuite sul territorio, ponendo particolare attenzione a mantenere la distanza di sicurezza e indossando le protezioni ...",
+   "data": "2020-09-16T13:00:12",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.rete8.it/cronaca/123protezione-civile-laquila-diamoci-una-mano/amp/",
+   "titolo": "Protezione civile L'Aquila: \"Diamoci una mano\"",
+   "descrizione": "“Diamoci una mano” è realizzata dall’Ufficio Protezione civile del Comune per diffondere sempre più il piano di emergenza e i corretti comportamenti da tenere in caso di calamità naturali che possono essere terremoti, alluvioni, frane.",
+   "data": "2022-12-22T13:34:40",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.reteabruzzo.com/2026/08/03/laquila-brucia-e-le-chiacchiere-si-sprecano-dove-la-protezione-civile-del-comune/",
+   "titolo": "L'AQUILA BRUCIA E LE CHIACCHIERE SI SPRECANO. DOV'E' LA PROTEZIONE CIVILE DEL COMUNE? - ReteAbruzzo.com",
+   "descrizione": "Come ha evidenziato la presidentessa dell’Associazione di protezione Civile di Bagno, Carmen Zonfa (nella foto in alto) , esistono regole e protocolli per poter operare in emergenza. Non si va come e dove si vuole liberamente. Non si segue l’istinto, ma il protocollo nazionale che vale anche per L’Aquila.",
+   "data": "2026-08-03T09:59:47",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://remenergies.it/provincia-dellaquila/laquila/protezione-civile-regione-abruzzo",
+   "titolo": "Protezione Civile Regione Abruzzo - L'Aquila, Provincia dell'Aquila",
+   "descrizione": "La Specialità di questa organizzazione ... Gestione delle Emergenze: coordinamento delle operazioni di soccorso e assistenza in caso di calamità naturali, come terremoti, alluvioni, frane e incendi....",
+   "data": "2025-08-01T02:50:03",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.interno.gov.it/it/notizie/firmato-allaquila-accordo-collaborazione-protezione-civile-regionale-e-forze-armate",
+   "titolo": "Firmato all'Aquila accordo di collaborazione tra protezione civile regionale e Forze armate | Ministero dell‘Interno",
+   "descrizione": "L&#x27;Esercito, sia in casi di emergenza che di normalità, potrà collaborare in ambito di protezione civile, dietro specifica richiesta da parte del prefetto al Comando multifunzione di competenza.",
+   "data": "2022-10-05T10:00:03",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/watch?v=uAGmCEERICc",
+   "titolo": "L'Aquila: oggi l'inaugurazione del nuovo polo della Protezione Civile a Preturo - YouTube",
+   "descrizione": "Inaugurato a Preturo frazione dell&#x27;Aquila, il nuovo polo della Protezione Civile. Il polo rappresenta un punto di riferimento fondamentale per la formazione ...",
+   "data": "2025-03-15T12:26:11",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.instagram.com/pivec.laquila_official/",
+   "titolo": "Protezione Civile PIVEC L'Aquila 🇮🇹 (@pivec.laquila_official) • Instagram photos and videos",
+   "descrizione": "623 Followers, 130 Following, 431 Posts - See Instagram photos and videos from Protezione Civile PIVEC L&#x27;Aquila 🇮🇹 (@pivec.laquila_official)",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://pclaquila2009.jimdofree.com/",
+   "titolo": "L'INNO DEI VOLONTARI DI PROTEZIONE CIVILE: le divise giallo blu - Protezione Civile L'Aquila 2009 Assergi",
+   "descrizione": "L&#x27;Associazione di Protezione Civile &quot;L&#x27;AQUILA 2009&quot;, nasce in seguito al terremoto del 6 aprile 2009 che ha colpito duramente la nostra città, grazie alla volontà di persone, già volontari di PC, che hanno subìto, visto, vissuto l&#x27;evento sismico in ogni sua parte, e che, nonostante tutto, hanno collaborato sin dalle prime ore di &quot;quella notte&quot; nella ricerca dei dispersi sotto le maceria con unità cinofile e nella gestione degli aiuti e dei campi di accoglienza.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.facebook.com/people/Protezione-Civile-PIVEC-LAquila/100084078282206/",
+   "titolo": "Protezione Civile PIVEC L’Aquila | L'Aquila | Facebook",
+   "descrizione": "Videos · Protezione Civile PIVEC L’Aquila · P.I.V.E.C. •ᴘʀᴏɴᴛᴏ •ɪɴᴛᴇʀᴠᴇɴᴛᴏ •ᴠᴏʟᴏɴᴛᴀʀɪᴏ •ᴇᴍᴇʀɢᴇɴᴢᴇ •ᴄɪᴠɪʟɪ sede centrale Città Dell’Aquila · Page · Emergency Rescue Service · Via Dei Loretucci,5 loc.",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/laquila",
+   "titolo": "Prefettura - Ufficio Territoriale del Governo dell'Aquila",
+   "descrizione": "Settimana Nazionale della Protezione civile 2026 · Il Prefetto Cusumano incontra i Colonnelli D&#x27;Angelo e Petrocco · Progetti per la realizzazione dei sistemi di videosorveglianza urbana · Progetti per la realizzazione dei sistemi di videosorveglianza urbana ·",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://www.paginebianche.it/abruzzo/l'aquila/protezione-civile.html",
+   "titolo": "Protezione Civile della zona di L'Aquila - Abruzzo",
+   "descrizione": "CERASOLI MA.FA, ad Avezzano, offre lavorazioni su misura e un’ampia gamma di soluzioni per lattonerie edili, civili e industriali. ... A Rieti l’Agenzia SAFI srl del Gruppo Groupama Assicurazioni spa offre soluzioni assicurative a famiglie e imprese. ... Comune di Canistro si trova in provincia di l&#x27;Aquila ,è un borgo dove natura, storia e benessere si incontrano.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 6,
+   "url": "https://www.ilcentro.it/l-aquila/l-aquila-pronto-il-piano-di-protezione-civile-1.1597088",
+   "titolo": "L'Aquila, pronto il Piano di Protezione civile | Il Centro",
+   "descrizione": "«L&#x27;Aquila ora ha un piano di Protezione civile rivoluzionario, all&#x27;avanguardia, facilmente consultabile, ma ora si tratterà di renderlo vivo, in costante aggiornamento, e soprattutto di comunicarlo alla popolazione e anche nelle scuole». ...",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 7,
+   "url": "https://news-town.it/2026/08/14/affari-pubblici/protezione-civile-laquila-annunciate-17-nuove-unita-e-ulteriori-fondi/",
+   "titolo": "Protezione Civile L'Aquila: annunciate 17 nuove unità e ulteriori fondi - News Town L'Aquila Abruzzo",
+   "descrizione": "Diciassette nuove unità si aggiungeranno all’organico della Protezione Civile dell’Aquila.",
+   "data": "2026-08-14T18:15:02",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 10,
+   "url": "https://www.abruzzoweb.it/disability-manager-comune-laquila-corre-a-ripari-dopo-denuncia-latitanza-nomina-di-giampietro/",
+   "titolo": "DISABILITY MANAGER: COMUNE L'AQUILA CORRE A RIPARI, DOPO DENUNCIA \"LATITANZA\" NOMINA DI GIAMPIETRO | Notizie di cronaca - AbruzzoWeb",
+   "descrizione": "19:43 EMERGENZA INCENDI: MARSILIO VISITA PROTEZIONE CIVILE, “PRESTO 17 NUOVE UNITÀ E ULTERIORI FONDI” • · 19:37 CONSIGLIO ABRUZZO: APPROVATO A MAGGIORANZA ASSESTAMENTO BILANCIO PREVISIONE 2026-2028 • ... L’AQUILA – Ha lasciato il segno la vibrante protesta di Massimo Prosperococco, presidente del coordinamento delle associazioni disabili dell’Aquila, riferita da questo sito, sulla latitanza della pur importante figura del disability manger nel Comune dell’Aquila.",
+   "data": "2026-08-14T17:45:29",
+   "social": false,
+   "accessibile": true,
+   "apertura": "ok",
+   "testo_estraibile": "",
+   "frammenti": [
+    "DISABILITY MANAGER: COMUNE L'AQUILA CORRE A RIPARI, DOPO DENUNCIA \"LATITANZA\" NOMINA DI GIAMPIETRO | Notizie di cronaca - AbruzzoWeb Ricerca avanzata Ricerca avanzata",
+    "ING, MASTERCLASS E PIATTI DELLA TRADIZIONE • 17:27 SUPPLETIVE: DOMANI COLANTONIO INCONTRA PROFESSIONE ITALIA E I GIOVANI DEL CDX • L'Aquila Politica DISABILITY MANAGER: COMUNE L’AQUILA CORRE A RIPARI, DOPO DENUNCIA “LATITANZA” NOMINA DI GIAMPIETRO 14 Agosto 2026 - 09:32 Stampa in PDF | Condividi L’AQUILA – Ha las",
+    "o Prosperococco, presidente del coordinamento delle associazioni disabili dell’Aquila, riferita da questo sito, sulla latitanza della pur importante figura del disability manger nel Comune dell’Aquila. Da fonti interne all’amministrazione sarebbe infatti imminente la nomina di Iole Di Giampietro, attuale responsabile del serviz"
+   ]
+  },
+  {
+   "q": 11,
+   "url": "https://www.abruzzoweb.it/laquila-piano-protezione-civile-ce-anche-lok-della-commissione/",
+   "titolo": "L'AQUILA: PIANO PROTEZIONE CIVILE, C'E' ANCHE L'OK DELLA COMMISSIONE | Notizie di cronaca - AbruzzoWeb",
+   "descrizione": "Nel piano di emergenza comunale viene, inoltre, individuato un coordinamento delle funzioni a cui si aggiungono dieci funzioni di supporto (tecnica scientifica e pianificazione; sanità, assistenza sociale e veterinaria; volontariato; materiali e mezzi; servizi essenziali; censimento danni a persone e cose; strutture operative locali-viabilità; comunicazione; assistenza alla popolazione e attività scolastica; amministrativa ), tutte composte da un referente e due supplenti.",
+   "data": "2015-03-31T08:05:09",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://www.ilcentro.it/l-aquila/sisma-e-coronavirus-il-comune-aggiorna-il-piano-di-emergenza-1.2410403",
+   "titolo": "Sisma e coronavirus, il Comune aggiorna  il piano di emergenza  - L'Aquila - Il Centro",
+   "descrizione": "Nei giorni scorsi la giunta comunale ha approvato una delibera con la quale viene integrato il Piano di emergenza comunale «in relazione al rischio sanitario». Allegato alla delibera c’è anche un “vademecum” – che sarà diffuso e ...",
+   "data": "2020-04-30T00:00:00",
+   "social": false,
+   "accessibile": false
+  }
+ ],
+ "altri_c7": [
+  {
+   "q": 1,
+   "url": "https://protezionecivile.regione.abruzzo.it/presentata-allaquila-la-campagna-di-sensibilizzazione-montagna-consapevole/",
+   "titolo": "[ Presentata all’Aquila la campagna di sensibilizzazione “Montagna Consapevole”",
+   "descrizione": "Il Vademecum è stato redatto in collaborazione con l’Agenzia Regionale Abruzzo di Protezione Civile, il Comune dell’Aquila, la Questura; il Gruppo Carabinieri Forestale, i Comandi provinciali della Guardia di Finanza e dei Vigili del Fuoco, ...",
+   "data": "2026-08-03T14:28:51"
+  },
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/sites/default/files/47/2024-12/piano-provinciale-di-protezione-civile-aq-def.pdf",
+   "titolo": "2023 Piano Provinciale di Protezione Civile L’Aquila D.G.R. N. 763/2019",
+   "descrizione": "Tabella 38 Azioni previste per ciascuna fase operativa - Risposta del sistema di protezione civile – · Principali azioni per la fase di allarme ............................................................................................. 206 · Tabella 39 Centri Operativi Misti – Provincia di L’Aquila .............................................................",
+   "data": ""
+  },
+  {
+   "q": 1,
+   "url": "https://www.ilcentro.it/l-aquila/protezione-civile-un-libro-sulla-tragedia-dell-aquila-1.2402812",
+   "titolo": "Protezione civile, un libro sulla tragedia dell’Aquila | Il Centro",
+   "descrizione": "Prima dello scoppio dell’emergenza ... ma possono essere scaricati gratuitamente dal sito) dal titolo “Fate Presto-le emergenze nelle prime pagine”. I tre libri ripercorrono le vicende, tragiche, che hanno segnato la vita ...",
+   "data": ""
+  },
+  {
+   "q": 1,
+   "url": "https://protezionecivile.regione.abruzzo.it/",
+   "titolo": "Agenzia di Protezione Civile Regione Abruzzo: sito ufficiale",
+   "descrizione": "L’Aquila, 24 giugno 2026 – Con Ordinanza del 22 giugno 2026, il Presidente della Regione, Marco Marsilio, ha dichiarato lo stato di grave pericolosità per gli… · Leggi : Campagna AIB 2026 – Dichiarato lo stato di massima pericolosità per gli incendi boschivi dal 22 giugno al 15 ottobre su tutto il territorio regionale · Tecniche della protezione civile e sicurezza del territorio – Università degli Studi dell’Aquila.",
+   "data": "2024-06-27T10:54:12"
+  },
+  {
+   "q": 1,
+   "url": "https://www.protezionecivilepivec.com/",
+   "titolo": "Protezione Civile P.I.V.E.C.",
+   "descrizione": "✅ONLINE IL BANDO 2024 SERVIZIO CIVILE UNIVERSALE❗ . 👉Pubblicato online il Bando 2024 per la selezione di 62.549 operatori volontari, giovani, da impiegare in progetti afferenti a programmi di intervento di Servizio civile universale da ...",
+   "data": ""
+  },
+  {
+   "q": 1,
+   "url": "https://www.csvabruzzo.it/abruzzo/per-i-cittadini/database-associazioni/citta-dellaquila-gruppo-volontari-emergenza-protezione-civile/",
+   "titolo": "Città dell’Aquila – Gruppo Volontari Emergenza Protezione Civile – CSV ABRUZZO",
+   "descrizione": "Tipologia: Associazione di Volontariato Settore: Ambientale e Protezione Civile Destinatari: Persone in genere Comune: L&#x27;Aquila Sede legale: Via Vascarella, 19 - Preturo - 67100 L&#x27;Aquila Sede operativa: Via Vascarella, 19 - Preturo - 67100 L&#x27;Aquila ...",
+   "data": ""
+  },
+  {
+   "q": 1,
+   "url": "https://www.csvabruzzo.it/abruzzo/per-i-cittadini/database-associazioni/le-aquile-dellaquila/",
+   "titolo": "Le aquile dell’Aquila – CSV ABRUZZO",
+   "descrizione": "Tipologia: Associazione di Volontariato Settore: Ambientale e Protezione Civile Destinatari: Persone in genere Comune: L&#x27;Aquila Sede legale: Via Scuola della Torretta, 89/B - 67100 L&#x27;Aquila Sede operativa: Via Scuola della Torretta, 89/B - 67100 ...",
+   "data": ""
+  },
+  {
+   "q": 1,
+   "url": "https://www.leaquile.it/protezione-civile/",
+   "titolo": "Protezione Civile – Le Aquile",
+   "descrizione": "&lt;p&gt;&lt;strong&gt;LE AQUILE Unità Cinofile ... ufficialmente il Gruppo “Le Aquile” Unità Cinofile da Soccorso Ravennate, con un proprio statuto autonomo che si andò ad inserire a pieno titolo nel protocollo dell’Agenzia Regionale della Protezione Civile dell’Emilia Romagna, con ...",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://prefettura.interno.gov.it/sites/default/files/47/2024-12/piano-provinciale-di-protezione-civile-aq-def.pdf",
+   "titolo": "2023 Piano Provinciale di Protezione Civile L’Aquila D.G.R. N. 763/2019",
+   "descrizione": "parti strutturali indicate nella DGR n. 763/19, andando a costituire l’elaborato base che detta oltre · l’analisi del territorio provinciale relativamente ai rischi di protezione civile, le linee d’intervento ed · organizzative ai diversi livelli territoriali per favorire il coordinamento in caso eventi calamitosi di tipo",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://domande-risposte.protezionecivile.it/it/approfondimento/emergenze/",
+   "titolo": "Emergenze | Dipartimento della Protezione Civile",
+   "descrizione": "Pertanto, sulla base delle allerte meteo o a seguito di incendi o terremoti, il Sindaco può disporre la chiusura delle scuole e attivare tutte le misure di salvaguardia della popolazione previste nel Piano di protezione civile.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://protezionecivile.regione.abruzzo.it/files/rischio%20sismico/cosa_fare_in_caso_di_terremoto.pdf",
+   "titolo": "COSA FARE IN CASO DI TERREMOTO 1. Cosa devi sapere e fare come cittadino?",
+   "descrizione": "COSA FARE IN CASO DI TERREMOTO · 1. Cosa devi sapere e fare come cittadino",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/in-caso-di-alluvione/",
+   "titolo": "In caso di alluvione | Dipartimento della Protezione Civile",
+   "descrizione": "Sapere se la zona in cui vivi, lavori o soggiorni è a rischio alluvione ti aiuta a prevenire e affrontare meglio le situazioni di emergenza.Ricorda: -",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://protezionecivile.regione.abruzzo.it/",
+   "titolo": "Agenzia di Protezione Civile Regione Abruzzo: sito ufficiale",
+   "descrizione": "Si invitano i Comuni delle zone di allerta in cui è prevista criticità a prestare particolare attenzione e a mettere in atto le azioni previste dal Piano di Emergenza Comunale, in special modo nelle zone in cui sono presenti movimenti franosi in atto e sulle aree percorse da incendi. (…)Continua a leggere Criticità per il giorno 1° Novembre 2026 (C) Allarmeteo powered by gairgoyle Disim University of L’Aquila 2015 All Rights Reserved for allarmeteo.regione.abruzzo.it.",
+   "data": "2024-06-27T10:54:12"
+  },
+  {
+   "q": 2,
+   "url": "https://emergenze.protezionecivile.gov.it/it/sismiche/terremoto-abruzzo-2009/prime-ore-emergenza/",
+   "titolo": "Prime ore Emergenza | Dipartimento della Protezione Civile",
+   "descrizione": "Alle 4.15 si riunisce l’Unità di Crisi del Dipartimento della Protezione Civile e la situazione appare subito molto grave. Un gruppo di tecnici del Dipartimento parte per effettuare i primi rilievi sismici della zona e due team si muovono in direzione dell’Aquila per supportare le autorità locali e preparare le condizioni necessarie a garantire il coordinamento nazionale sul posto.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.protezionecivilepivec.com/",
+   "titolo": "Protezione Civile P.I.V.E.C.",
+   "descrizione": "A L’Aquila, infatti, si rinnova da 731 anni un momento unico al mondo: l’unica indulgenza al di fuori dello Stato Vaticano, segno di una tradizione che continua a vivere e a unire generazioni.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.leaquile.it/protezione-civile/",
+   "titolo": "Protezione Civile – Le Aquile",
+   "descrizione": "Vengono utilizzate per le esercitazioni, ma sono a disposizione della popolazione in caso di emergenza per realizzare tendopoli, come già fatto in passato, nei tremendi terremoti che hanno colpito la nostra penisola.&lt;em&gt; Il direttivo&lt;/em&gt;&lt;em&gt; Le Aquile &lt;/em&gt;&lt;/p&gt;",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.ilcentro.it/l-aquila/celebrata-allaquila-la-festa-della-protezione-civile-video-v7zbjqjn",
+   "titolo": "Uniti e solidali: celebrata all’Aquila la Festa della Protezione Civile / VIDEO | Il Centro",
+   "descrizione": "Oltre al direttore dell&#x27;agenzia regionale di protezione civile, Maurizio Scelli, e alle massime autorità militari, hanno partecipato alla cerimonia il prefetto Giancarlo Di Vincenzo, il direttore regionale dei vigili del fuoco, Gennaro Tornatore, e, in rappresentanza del sindaco dell’Aquila, l’assessore Fabrizio Taranta.",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.rainews.it/tgr/abruzzo/video/2022/10/una-nuova-sede-per-la-protezione-civile-eb939d1d-d976-4bbf-acd6-8bbca5b367f1.html",
+   "titolo": "Una nuova sede per la Protezione Civile - Abruzzo",
+   "descrizione": "Le nostre telecamere all&#x27;Aquila nella sede dell&#x27;ex Parco scientifico e tecnologico, che sarà abbattuta per ospitare l&#x27;Agenzia regionale di protezione civile",
+   "data": "2022-10-04T14:44:43"
+  },
+  {
+   "q": 3,
+   "url": "https://protezionecivile.regione.abruzzo.it/",
+   "titolo": "Agenzia di Protezione Civile Regione Abruzzo: sito ufficiale",
+   "descrizione": "L’Aquila, 24 giugno 2026 – Con Ordinanza del 22 giugno 2026, il Presidente della Regione, Marco Marsilio, ha dichiarato lo stato di grave pericolosità per gli… · Leggi : Campagna AIB 2026 – Dichiarato lo stato di massima pericolosità per gli incendi boschivi dal 22 giugno al 15 ottobre su tutto il territorio regionale · Tecniche della protezione civile e sicurezza del territorio – Università degli Studi dell’Aquila.",
+   "data": "2024-06-27T10:54:12"
+  },
+  {
+   "q": 3,
+   "url": "https://www.protezionecivilepivec.com/",
+   "titolo": "Protezione Civile P.I.V.E.C.",
+   "descrizione": "💛 Un’occasione unica per imparare, condividere e guardare insieme al futuro della Protezione Civile. Non mancare! ... ✅ONLINE IL BANDO 2024 SERVIZIO CIVILE UNIVERSALE❗ . 👉Pubblicato online il Bando 2024 per la selezione di 62.549 operatori volontari, giovani, da impiegare in progetti afferenti a programmi di intervento di Servizio civile universale da realizzarsi in Italia e all’estero. . 👉NUOVE OPPORTUNITÀ P.I.V.E.C L’Aquila ha 5 posizioni aperte per il Bando #SCU2024",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.abruzzonews24.com/laquila-maltempo-persistente-lassessore-alla-protezione-civile-fabrizio-taranta-richiama-i-cittadini-a-comportamenti-prudenti/",
+   "titolo": "L’Aquila, Maltempo persistente: l’Assessore alla Protezione Civile Fabrizio Taranta richiama i cittadini a comportamenti prudenti - AbruzzoNews24",
+   "descrizione": "Ricordo inoltre che il Comune dell’Aquila ha pubblicato sulla propria pagina YouTube ufficiale un breve video informativo contenente consigli utili e buone pratiche da adottare in caso di maltempo persistente o di alluvioni – precisa la nota online. Il video ? consultabile al seguente link: https://youtu.be/jk4dvqCpJpA?si=2DCQNcs_YVk_ruyeLa Protezione Civile comunale continua a monitorare costantemente l’evolversi della situazione – recita la nota online sul portale web ufficiale.",
+   "data": "2026-01-05T12:33:24"
+  },
+  {
+   "q": 3,
+   "url": "https://www.laquilablog.it/maltempo-allaquila-lappello-del-comune-massima-prudenza-e-responsabilita/",
+   "titolo": "Maltempo all’Aquila, l’appello del Comune: “Massima prudenza e responsabilità”",
+   "descrizione": "La Protezione Civile comunale continua a monitorare costantemente l’evoluzione della situazione sul territorio. Il Comune ricorda inoltre che sulla pagina YouTube ufficiale è disponibile un breve video informativo con consigli utili e buone pratiche da adottare in caso di maltempo persistente o di alluvioni.",
+   "data": "2026-04-25T13:15:31"
+  },
+  {
+   "q": 3,
+   "url": "https://www.csvabruzzo.it/abruzzo/per-i-cittadini/database-associazioni/citta-dellaquila-gruppo-volontari-emergenza-protezione-civile/",
+   "titolo": "Città dell’Aquila – Gruppo Volontari Emergenza Protezione Civile – CSV ABRUZZO",
+   "descrizione": "Tipologia: Associazione di Volontariato Settore: Ambientale e Protezione Civile Destinatari: Persone in genere Comune: L&#x27;Aquila Sede legale: Via Vascarella, 19 - Preturo - 67100 L&#x27;Aquila Sede operativa: Via Vascarella, 19 - Preturo - 67100 L&#x27;Aquila Presidente: Franco Mastri Sito web: Email: francomastri@live.it Telefono: 3282222830",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/il-glossario-della-protezione-civile-lis-una-prevenzione-inclusiva/",
+   "titolo": "Il glossario della protezione civile in LIS per una prevenzione inclusiva | Dipartimento della Protezione Civile",
+   "descrizione": "La rubrica prevede la pubblicazione settimanale, sui canali social e sul canale YouTube di Abili a proteggere, di brevi video nei quali un termine del glossario della protezione civile viene tradotto in Lingua dei Segni Italiana (LIS).",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.ilcapoluogo.it/2014/07/23/laquila-un-corso-per-imparare-la-lingua-dei-segni",
+   "titolo": "L'Aquila, un corso per imparare la lingua dei segni - Il Capoluogo",
+   "descrizione": "Comunicare in modo diverso dal solito, utilizzando non il canale vocale ma quello visivo-gestuale, è l’obiettivo dei corsi LIS (Lingua Segni Italiana), organizzati dall’ENS (Ente Nazionale per la Protezione e l’Assistenza dei Sordi di L’Aquila).",
+   "data": "2015-09-29T23:05:51"
+  },
+  {
+   "q": 4,
+   "url": "https://tg24.sky.it/l-aquila/2022/09/23/laquila-aderisce-a-giornata-internazionale-lingua-dei-segni",
+   "titolo": "L'Aquila aderisce a Giornata internazionale Lingua dei Segni | Sky TG24",
+   "descrizione": "L&#x27;amministrazione comunale, facendo seguito all&#x27;invito dell&#x27;Ente nazionale per la protezione e l&#x27;assistenza dei sordi (Ens), ha scelto di illuminare uno dei monumenti più significativi della città per sensibilizzare l&#x27;opinione pubblica sulla necessità di riconoscere, promuovere e proteggere le oltre 200 differenti lingue dei segni nel mondo, tra cui la LIS (lingua italiana dei segni), riconosciuta ufficialmente il 19 maggio scorso.",
+   "data": "2022-09-23T18:40:02"
+  },
+  {
+   "q": 4,
+   "url": "https://prefettura.interno.gov.it/sites/default/files/47/2024-12/piano-provinciale-di-protezione-civile-aq-def.pdf",
+   "titolo": "2023 Piano Provinciale di Protezione Civile L’Aquila D.G.R. N. 763/2019",
+   "descrizione": "Una seconda zona con precipitazioni elevate è sull’allineamento dei · quattro massicci piceno- abruzzesi: i Sibillini, Laga, Gran Sasso, Majella. Anche in questo caso la · piovosità si mantiene costantemente superiore a 1000 mm (salvo l’interruzione in corrispondenza · della val Pescara) raggiungendo i 1500 mm nei settori più alti della montagna. Tale zona, attraverso il · PIANO PROVINCIALE DI PROTEZIONE CIVILE DELLA PROVINCIA DI L’AQUILA",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.abruzzonews.eu/laquila-corso-lis-ens-iscrizioni-2026-695257.html",
+   "titolo": "L’Aquila, ultimi giorni per iscriversi al corso LIS dell’ENS",
+   "descrizione": "L’AQUILA – Sono agli ultimi giorni le iscrizioni al corso di Lingua dei Segni Italiana (LIS) – 1° Livello A1, promosso dall’Ente Nazionale Sordi – Sezione Provinciale dell’Aquila.",
+   "data": "2026-09-06T10:14:55"
+  },
+  {
+   "q": 4,
+   "url": "https://www.laquilablog.it/laquila-ultimi-giorni-per-iscriversi-al-corso-di-lingua-dei-segni-italiana-lis/",
+   "titolo": "L’Aquila, ultimi giorni per iscriversi al corso di Lingua dei Segni Italiana (LIS)",
+   "descrizione": "L&#x27;Ente Nazionale Sordi (ENS) – Sezione Provinciale dell’Aquila è lieto di annunciare l&#x27;apertura delle iscrizioni ai nuovi corsi di Lingua dei Segni Italiana (LIS) – 1° e 2° Livello, un percorso formativo fondamentale per l&#x27;inclusione e la comunicazione.",
+   "data": "2026-09-05T10:06:39"
+  },
+  {
+   "q": 4,
+   "url": "https://www.redattoresociale.it/article/notiziario/emergenza_coronavirus_gli_aggiornamenti_della_protezione_civile_in_lis",
+   "titolo": "Emergenza Coronavirus: gli aggiornamenti della Protezione civile in Lis - Redattore Sociale",
+   "descrizione": "A partire dal 25 febbraio, le conferenze stampa giornaliere della Protezione Civile sono tradotte in Lingua dei Segni Italiana con sottotitoli attivabili grazie all&#x27;intervento dell&#x27;Ens e dell&#x27;Ufficio per le politiche in favore delle persone ...",
+   "data": "2020-02-26T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.ansa.it/abruzzo/notizie/2022/09/23/laquila-aderisce-a-giornata-internazionale-lingua-dei-segni_cb4285ab-c6c6-404f-91c6-6adf0bdb4bf3.html",
+   "titolo": "L'Aquila aderisce a Giornata internazionale Lingua dei Segni - Notizie - Ansa.it",
+   "descrizione": "L&#x27;amministrazione comunale, facendo seguito all&#x27;invito dell&#x27;Ente nazionale per la protezione e l&#x27;assistenza dei sordi (Ens), ha scelto di illuminare uno dei monumenti più significativi della città per sensibilizzare l&#x27;opinione pubblica sulla necessità di riconoscere, promuovere e proteggere le oltre 200 differenti lingue dei segni nel mondo, tra cui la LIS (lingua italiana dei segni), riconosciuta ufficialmente il 19 maggio scorso.",
+   "data": "2022-09-24T20:15:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.laquilablog.it/la-perdonanza-parla-la-lingua-dei-segni/",
+   "titolo": "La Perdonanza parla la lingua dei segni",
+   "descrizione": "L’Aquila (Ente Nazionale Sordi Sezione Provinciale dell’Aquila) e realizzato in collaborazione con l’Ufficio del Disability Manager del Comune dell’Aquila · Il progetto ha previsto la realizzazione di tre video guide nella lingua dei segni e sottotitolati, realizzati da una squadra di professionisti sordi e udenti la cui narrazione in LIS è stata affidata a Carlo di Biase, storico dell’arte sordo, uno dei massimi esperti in Italia per l’accessibilità dei luoghi della cultura a persone con disabilità uditiva.",
+   "data": "2026-04-16T12:15:56"
+  },
+  {
+   "q": 4,
+   "url": "https://www.tusciaup.com/susanna-di-pietra-interprete-lingua-dei-segni-protezione-civile/161389",
+   "titolo": "Susanna Di Pietra, interprete lingua dei segni Protezione Civile | TusciaUp",
+   "descrizione": "Nata da genitori sordi, “bilingue”- ... della Protezione Civile – ha accolto con favore ed entusiasmo di incontrare l’associazione del Presidente Alfredo Boldorini. “Da dodici anni lavoro come assistente alla comunicazione e interprete LIS – ricorda Susanna –. Sono iscritta al corso di laurea in Scienze della formazione primaria. Essendo nata da genitori sordi ho subito avuto a che fare con la lingua dei segni, ma con l’aiuto ...",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.gransassovelino.it/news-264",
+   "titolo": "Corso Lis per dipendenti comunali",
+   "descrizione": "Inizierà a gennaio e terminerà ad aprile 2024 il corso per insegnare la lingua dei segni (LIS) al personale del Comune dell’Aquila, delle aziende partecipate e dei dipendenti dell’Ufficio Speciale per la Ricostruzione dell’Aquila.",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://laquila.aci.it/ASSISTENZA-IN-LIS-Lingua-Italiana-dei-Segni-per-gli-utenti-sordi-9083",
+   "titolo": "Automobile Club L'Aquila - ACI",
+   "descrizione": "Grazie alla collaborazione con il call center in Lingua Italiana dei Segni (LIS) di ELISIR, attraverso una semplice video chiamata, sarà possibile dare assistenza agli utenti sordi. Il servizio è gratuito e punta a facilitare l’accesso a tutti i servizi messi a disposizione presso gli Uffici di Sede dell’Automobile Club L’Aquila...",
+   "data": "2024-04-30T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://listube.it/corso-lis-laquila/",
+   "titolo": "Corso LIS L'Aquila 2025 GRATUITO - LISTube",
+   "descrizione": "Con chi segnerai nella LIS a L’Aquila? Ci sono altri corsisti lì? Come riceverai le correzioni necessarie? Non preoccuparti, siamo un grande Team!💪 Tutte le informazioni le riceverai durante il corso gratuito, abbiamo iscritti in tutta Italia, anche a L’Aquila! Questo Corso di lingua dei segni ha ricevuto l’onore di una intervista su Radio 24, che ha chiesto a Teresa come e perché è nato il corso online:",
+   "data": "2025-11-12T11:42:30"
+  },
+  {
+   "q": 4,
+   "url": "https://www.ilcapoluogo.it/2014/03/02/allaquilone-simpara-la-lis-lingua-dei-segni/",
+   "titolo": "All'Aquilone s'impara la Lis: lingua dei segni - Il Capoluogo",
+   "descrizione": "L&#x27;Ente Nazionale Sordi, Sezione Provinciale dell&#x27;Aquila, organizza STAND LIS 1/2 Marzo, presso il Centro Commerciale L&#x27;Aquilone, località Campo di Pile,",
+   "data": "2015-09-29T20:51:32"
+  },
+  {
+   "q": 4,
+   "url": "https://www.abiliaproteggere.net/2020/02/25/conferenze-stampa-lis/",
+   "titolo": "Emergenza Coronavirus: conferenze stampa in LIS - Abili a proteggere",
+   "descrizione": "A partire da oggi 25 febbraio gli appuntamenti con la stampa saranno tradotti in Lingua dei Segni Italiana da un interprete Lis dell&#x27;Ens, Ente Nazionale Sordi, affinché anche i cittadini sordi segnanti possano essere informati riguardo alla ...",
+   "data": "2020-02-25T10:02:28"
+  },
+  {
+   "q": 4,
+   "url": "https://documenti.camera.it/_dati/leg16/lavori/stampati/html/testoarticoli/16PDL0011880.html",
+   "titolo": "Camera",
+   "descrizione": "2. All&#x27;utilizzo della LIS si applicano tutte le tutele e i provvedimenti conseguenti al riconoscimento di cui al comma 1.",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.lissubito.com/",
+   "titolo": "Movimento LIS Subito APS -",
+   "descrizione": "Riepilogo relativo alla situazione dei fondi deliberati in riferimento alla Legge della Regione Lazio n. 6 del 28 maggio 2015, che riguarda il riconoscimento della Lingua dei Segni.",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.sbircialanotizia.it/articoli/2026/10/17/cittadella-trento-8tw8l/",
+   "titolo": "Trento, sette Aquile alla Cittadella della Protezione civile",
+   "descrizione": "Il piano considera un evento capace di oltrepassare la protezione offerta dagli argini, dando ai residenti riferimenti già leggibili prima di un’allerta. I testi sono disponibili anche in inglese e altri materiali sul pericolo alluvionale sono proposti in video e nella lingua dei segni italiana.",
+   "data": "2026-10-17T14:17:00"
+  },
+  {
+   "q": 5,
+   "url": "https://prefettura.interno.gov.it/sites/default/files/47/2024-12/piano-provinciale-di-protezione-civile-aq-def.pdf",
+   "titolo": "2023 Piano Provinciale di Protezione Civile L’Aquila D.G.R. N. 763/2019",
+   "descrizione": "Tabella 38 Azioni previste per ciascuna fase operativa - Risposta del sistema di protezione civile – · Principali azioni per la fase di allarme ............................................................................................. 206 · Tabella 39 Centri Operativi Misti – Provincia di L’Aquila .............................................................",
+   "data": ""
+  },
+  {
+   "q": 5,
+   "url": "https://protezionecivile.regione.abruzzo.it/",
+   "titolo": "Agenzia di Protezione Civile Regione Abruzzo: sito ufficiale",
+   "descrizione": "L’Aquila, 24 giugno 2026 – Con Ordinanza del 22 giugno 2026, il Presidente della Regione, Marco Marsilio, ha dichiarato lo stato di grave pericolosità per gli… · Leggi : Campagna AIB 2026 – Dichiarato lo stato di massima pericolosità per gli incendi boschivi dal 22 giugno al 15 ottobre su tutto il territorio regionale · Tecniche della protezione civile e sicurezza del territorio – Università degli Studi dell’Aquila.",
+   "data": "2024-06-27T10:54:12"
+  },
+  {
+   "q": 5,
+   "url": "https://protezionecivile.regione.abruzzo.it/agenzia/montagna-consapevole/contatti.html",
+   "titolo": "[ Agenzia Regionale di Protezione Civile Regione Abruzzo",
+   "descrizione": "Agenzia Regionale di Protezione Civile Via Salaria Antica est, 27, 67100 L&#x27;Aquila (AQ)",
+   "data": ""
+  },
+  {
+   "q": 5,
+   "url": "https://www.ilcentro.it/l-aquila/protezione-civile-un-libro-sulla-tragedia-dell-aquila-1.2402812",
+   "titolo": "Protezione civile, un libro sulla tragedia dell’Aquila | Il Centro",
+   "descrizione": "L’AQUILA. Prima dello scoppio dell’emergenza sanitaria dovuta al Covid-19 la Protezione civile nazionale aveva completato una trilogia (tre volumi che non sono in commercio ma possono essere scaricati gratuitamente dal sito) dal titolo “Fate Presto-le emergenze nelle prime pagine”. ...",
+   "data": ""
+  },
+  {
+   "q": 5,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/stati-generali-della-protezione-civile-2025-chiude-i-battenti-la-prima-edizione/",
+   "titolo": "Stati Generali della Protezione Civile 2025, chiude i battenti la prima edizione | Dipartimento della Protezione Civile",
+   "descrizione": "“Il Governo dovrà portare in Parlamento le indicazioni emerse in questi giorni e farle diventare la materia prima della riforma del Codice di protezione civile che abbiamo fortemente voluto”. Ha dichiarato il Ministro per le Politiche del Mare e della Protezione Civile, Nello Musumeci, nel discorso che ha chiuso la prima edizione degli Stati Generali della Protezione Civile. Gli Stati Generali si sono conclusi con un confronto dedicato a “Quel 6 aprile 2009 a L’Aquila”, tra Guido Bertolaso, Capo del Dipartimento della Protezione Civile al momento del tragico terremoto che colpì l&#x27;Abruzzo esattamente 16 anni fa, e il giornalista Guido Del Turco.",
+   "data": ""
+  },
+  {
+   "q": 5,
+   "url": "https://www.protezionecivilepivec.com/",
+   "titolo": "Protezione Civile P.I.V.E.C.",
+   "descrizione": "Anche quest’anno la PIVEC Abruzzo ... per la città dell’Aquila, per l’Abruzzo e per l’Italia intera. Con grande orgoglio, i nostri volontari hanno preso parte in diverse forme: - una delegazione con l’Agenzia Regionale di Protezione Civile, accompagnata anche dal nostro ...",
+   "data": ""
+  },
+  {
+   "q": 5,
+   "url": "https://www.csvabruzzo.it/abruzzo/per-i-cittadini/database-associazioni/citta-dellaquila-gruppo-volontari-emergenza-protezione-civile/",
+   "titolo": "Città dell’Aquila – Gruppo Volontari Emergenza Protezione Civile – CSV ABRUZZO",
+   "descrizione": "Tipologia: Associazione di Volontariato Settore: Ambientale e Protezione Civile Destinatari: Persone in genere Comune: L&#x27;Aquila Sede legale: Via Vascarella, 19 - Preturo - 67100 L&#x27;Aquila Sede operativa: Via Vascarella, 19 - Preturo - 67100 L&#x27;Aquila Presidente: Franco Mastri Sito web: Email: ...",
+   "data": ""
+  },
+  {
+   "q": 5,
+   "url": "https://www.csvabruzzo.it/abruzzo/per-i-cittadini/database-associazioni/le-aquile-dellaquila/",
+   "titolo": "Le aquile dell’Aquila – CSV ABRUZZO",
+   "descrizione": "Tipologia: Associazione di Volontariato Settore: Ambientale e Protezione Civile Destinatari: Persone in genere Comune: L&#x27;Aquila Sede legale: Via Scuola della Torretta, 89/B - 67100 L&#x27;Aquila Sede operativa: Via Scuola della Torretta, 89/B - 67100 ...",
+   "data": ""
+  },
+  {
+   "q": 5,
+   "url": "https://www.csvabruzzo.it/abruzzo/per-i-cittadini/database-associazioni/asd-sam-laquila-gruppo-di-protezione-civile/",
+   "titolo": "ASD SAM – L’Aquila Gruppo di Protezione Civile – CSV ABRUZZO",
+   "descrizione": "Tipologia: Associazione di Volontariato Settore: Ambientale e Protezione Civile Destinatari: Persone in genere, Anziani autosufficienti, Disabili fisici, sensoriali o intellettivi Comune: Barisciano Sede legale: Via San Sisto, 73/F - 67100 L&#x27;Aquila Sede operativa: S.S.",
+   "data": ""
+  },
+  {
+   "q": 5,
+   "url": "https://www.csvabruzzo.it/abruzzo/per-i-cittadini/database-associazioni/laquila-2009-onlus/",
+   "titolo": "L’Aquila 2009 ONLUS – CSV ABRUZZO",
+   "descrizione": "Tipologia: Associazione di Volontariato Settore: Ambientale e Protezione Civile Destinatari: Persone in genere Comune: L&#x27;Aquila Sede legale: Via dei Vignali, 23 - 67100 Assergi - L&#x27;Aquila Sede operativa: Via Pretara, snc (ex COGEFAR) - 67100 Assergi - L&#x27;Aquila Presidente: Gabriella Giusti Sito ...",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://protezionecivile.regione.abruzzo.it/",
+   "titolo": "Agenzia di Protezione Civile Regione Abruzzo: sito ufficiale",
+   "descrizione": "L’Aquila, 24 giugno 2026 – Con Ordinanza del 22 giugno 2026, il Presidente della Regione, Marco Marsilio, ha dichiarato lo stato di grave pericolosità per gli… · Leggi : Campagna AIB 2026 – Dichiarato lo stato di massima pericolosità per gli incendi boschivi dal 22 giugno al 15 ottobre su tutto il territorio regionale · Tecniche della protezione civile e sicurezza del territorio – Università degli Studi dell’Aquila.",
+   "data": "2024-06-27T10:54:12"
+  },
+  {
+   "q": 6,
+   "url": "https://www.ilcentro.it/l-aquila/protezione-civile-un-libro-sulla-tragedia-dell-aquila-1.2402812",
+   "titolo": "Protezione civile, un libro sulla tragedia dell’Aquila | Il Centro",
+   "descrizione": "Prima dello scoppio dell’emergenza virus era stata completata una trilogia Non è in commercio per ora, ma può essere scaricata gratuitamente dal sito ... L’AQUILA. Prima dello scoppio dell’emergenza sanitaria dovuta al Covid-19 la Protezione civile nazionale aveva completato una trilogia (tre volumi che non sono in commercio ma possono essere scaricati gratuitamente dal sito) dal titolo “Fate Presto-le emergenze nelle prime pagine”. I tre libri ripercorrono le vicende, tragiche, che hanno segnato la vita di numerose comunità italiane negli ultimi decenni, a partire dal terremoto dell’Irpinia del 1980.",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/formazione/easy-to-read-scuola/",
+   "titolo": "Easy-to-Read per le scuole — Protezione Civile Genzano di Roma",
+   "descrizione": "Schede di protezione civile in linguaggio facile e pittogrammi ARASAAC per alunni con disabilità cognitive, BES, DSA, italiano L2 e bambini piccoli.",
+   "data": "2026-05-01T00:00:00"
+  },
+  {
+   "q": 6,
+   "url": "https://www.ilcentro.it/l-aquila/piano-protezione-civile-via-libera-in-commissione-1.1281191",
+   "titolo": "Piano Protezione civile: via libera in commissione | Il Centro",
+   "descrizione": "Si tratta di un documento di mille pagine corredato da cartine e allegati, con l’esame delle azioni previste in caso di sisma, alluvione, valanga, incendio e altri disastri». Per il 23 aprile (programma da definire) si sta organizzando un’esercitazione di protezione civile.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://prefettura.interno.gov.it/sites/default/files/47/2024-12/piano-provinciale-di-protezione-civile-aq-def.pdf",
+   "titolo": "2023 Piano Provinciale di Protezione Civile L’Aquila D.G.R. N. 763/2019",
+   "descrizione": "PIANO PROVINCIALE DI PROTEZIONE CIVILE DELLA PROVINCIA DI L’AQUILA ... La provincia di L’Aquila è composta da 108 comuni, ha un’estensione di 5.047,34 km² e presenta",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://protezionecivile.regione.abruzzo.it/",
+   "titolo": "Agenzia di Protezione Civile Regione Abruzzo: sito ufficiale",
+   "descrizione": "(…)Continua a leggere Previsioni meteorologiche dal 01 al 02 novembre 2026 (C) Allarmeteo powered by gairgoyle Disim University of L’Aquila 2015 All Rights Reserved for allarmeteo.regione.abruzzo.it. | Permalink · Avviso condizioni meteo avverse del 01 novembre 2026 ... Il Centro Funzionale d’Abruzzo comunica che è stato emesso dal Dipartimento della Protezione Civile Nazionale l’Avviso di condizioni meteorologiche avverse N° 26070 DPC-DPC_Generale-P-STELEX-0049922-01/11/2026, recante: “DALLE PRIME ORE DI DOMANI, LUNEDÌ 2 NOVEMBRE 2026, E PER LE SUCCESSIVE 24-36 ORE, SI PREVEDONO",
+   "data": "2024-06-27T10:54:12"
+  },
+  {
+   "q": 7,
+   "url": "https://www.neuropsicomotricista.it/tag/comunicazione-aumentativa-e-alternativa-caa.html",
+   "titolo": "Comunicazione Aumentativa e Alternativa (CAA) - www.neuropsicomotricista.it",
+   "descrizione": "... La comunicazione nasce nell’uomo ... Aumentativa e Alternativa (CAA) è definita come “ogni comunicazione che sostituisce o aumenta il linguaggio verbale” ....",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.abiliaproteggere.net/2020/09/19/comunicazione-aumentativa-e-alternativa-che-cose/",
+   "titolo": "Abili a proteggere : Comunicazione Aumentativa e Alternativa: che cos’è?",
+   "descrizione": "Questo tipo di comunicazione viene denominata “Aumentativa”, in quanto non si sostituisce in toto alle potenzialità e possibilità comunicative del soggetto, ma le integra, fornendo, nel contempo, indicazioni e suggerimenti per come potenziarle ed incrementarle attraverso il ricorso alle vocalizzazioni, ai gesti e ai segni. Viene poi denominata “Alternativa”, in quanto impiega strategie e tecniche differenti, appunto alternative, rispetto al linguaggio parlato e scritto. La CAA, come detto, non si propone di sostituire il linguaggio verbale, ma, al contrario, proprio perché “aumentativa”, prevede l’intervento simultaneo di un medium o di uno strumento alternativo insieme al linguaggio orale standard, che accompagna il simbolo mediante il rinforzo da parte del partner comunicativo che pronuncia ad alta voce.",
+   "data": "2022-09-19T16:22:23"
+  },
+  {
+   "q": 7,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/abruzzo/",
+   "titolo": "Abruzzo | Dipartimento della Protezione Civile",
+   "descrizione": "Comuni dotati di piano della Provincia di L&#x27;Aquila Comuni dotati di piano della Provincia di Teramo Comuni dotati di piano della Provincia di Pescara Comuni dotati di piano della Provincia di Chieti",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://protezionecivile.regione.abruzzo.it/agenzia/montagna-consapevole/contatti.html",
+   "titolo": "[ Agenzia Regionale di Protezione Civile Regione Abruzzo",
+   "descrizione": "Agenzia Regionale di Protezione Civile Via Salaria Antica est, 27, 67100 L&#x27;Aquila (AQ)",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.protezionecivilegenzano.it/formazione/schede-stampabili/tabella-caa-emergenza-primaria/",
+   "titolo": "Scheda stampabile: Comunicare con i simboli in emergenza (CAA) — Scuola Primaria",
+   "descrizione": "Scheda fotocopiabile per la Scuola Primaria. Tabella di Comunicazione Aumentativa Alternativa con 12 pittogrammi ARASAAC da indicare quando in emergenza non si riesce a parlare.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.centromedicoriabilitativo.it/blog/la-comunicazione-aumentativa-alternativa/",
+   "titolo": "La comunicazione aumentativa alternativa - CMR",
+   "descrizione": "La Comunicazione Aumentativa Alternativa (CAA) supporta persone con difficoltà di linguaggio, utilizzando strumenti come simboli, immagini, gesti o dispositivi elettronici per facilitare la comunicazione.",
+   "data": "2025-03-12T21:21:03"
+  },
+  {
+   "q": 7,
+   "url": "https://www.abruzzoweb.it/chiarezza-su-fondi-mezzi-e-personale-della-pc-piano-antincendi-abruzzo-interpellanza-paolucci/",
+   "titolo": "\"CHIAREZZA SU FONDI, MEZZI E PERSONALE DELLA PC\": PIANO ANTINCENDI ABRUZZO, INTERPELLANZA PAOLUCCI | Notizie di cronaca - AbruzzoWeb",
+   "descrizione": "che, secondo quanto riportato da L’Aquila Blog, nell’edizione del 5 agosto 2026, l’Agenzia regionale di Protezione civile avrebbe disposto alle ore 12:36 del medesimo giorno l’attivazione della procedura prevista dall’articolo 39 del decreto legislativo n.",
+   "data": "2026-08-31T07:53:24"
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiclaquila.it/",
+   "titolo": "Unione Italiana Ciechi ed Ipovedenti – Sezione di L'Aquila",
+   "descrizione": "ECOCALENDARIO 2024 per i comuni di L’Aquila, S. Pio delle Camere, Montereale, Capitignano, Campotosto, Pizzoli e Scoppito · CONSULTABILE E SCARICABILE ECOCALENDARIO 2024 – RIVOLGERSI ALLA SEDE PER COPIA CARTACEA IN BRAILLE O INGRADITO",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.uicchi.it/wp-content/uploads/2026/03/SCU-Progetto-SIGHT-FIRST-2026-2027.pdf",
+   "titolo": "UNIONE ITALIANA DEI CIECHI E DEGLI IPOVEDENTI Progetto: SIGHT FIRST",
+   "descrizione": "occupandosi della registrazione audio di testi, della trascrizione in Braille, della stampa in Large Print",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.disabilivisivi.it/ausili-tiflotecnici",
+   "titolo": "AUSILI TIFLOTECNICI - Disabilivisivi.it",
+   "descrizione": "Questo numero contiene: 1. Sommario ... tiflotecnici numero 6 del 2026 ... Etichettatrice semplicissima da usare che permette ai ciechi di scrivere etichette braille su nastro dymo trasparente....",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://uiclaquila.wordpress.com/info/",
+   "titolo": "Home – unione italiana dei ciechi ed ipovedenti – L'Aquila",
+   "descrizione": "UNIONE ITALIANA CIECHI ED IPOVEDENTI - ONLUS SEZIONE PROVINCIALE L&#x27;AQUILA via Guido Polidoro n. 1, pal B int 4 – 67100 L’Aquila – tel 0862 319904 Orario d&#x27;ufficio: dal lunedì al venerdì dalle ore 9 alle ore 13, martedì mercoledì e ...",
+   "data": "2017-04-27T12:50:49"
+  },
+  {
+   "q": 8,
+   "url": "https://protezionecivile.comune.fi.it/?p=8988",
+   "titolo": "Protezione civile a misura di non vedenti e ipovedenti – Protezione Civile",
+   "descrizione": "Sono disponibili e scaricabili i file audio su come prepararsi e quali comportamenti adottare in caso di rischio alluvione, terremoto, neve e ghiaccio e ondate di calore. «La collaborazione tra l’unione italiana ciechi e ipovedenti e la protezione civile – ha ricordato l’assessore Alessia ...",
+   "data": "2017-09-15T22:05:25"
+  },
+  {
+   "q": 8,
+   "url": "https://www.ilcapoluogo.it/2019/08/26/perdonanza-inclusiva-informazioni-in-braille-e-lettura-della-bolla-anche-in-lis",
+   "titolo": "Perdonanza inclusiva, informazioni in Braille e lettura della Bolla anche in Lis - Il Capoluogo",
+   "descrizione": "All’interno della Basilica di Santa Maria di Collemaggio (vicino alla porta centrale) è stato posizionato un pannello con l’immagine in rilievo della chiesa e con il testo della Bolla del Perdono in Braille, l’alfabeto che utilizzano i non vedenti. “Inoltre – ha spiegato Antonio Rotondi, presidente del consiglio provinciale dell’Unione italiana ciechi (Uic), che ha realizzato il progetto di concerto con il sindaco – attraverso il codice QR che si trova sotto l’immagine dell’edificio sacro, si potrà ascoltare sia il programma della Perdonanza celestiniana che ricevere informazioni su Collemaggio.",
+   "data": "2019-08-27T13:50:42"
+  },
+  {
+   "q": 8,
+   "url": "https://www.ipovedentienonvedenti.it/ausili-per-non-vedenti/",
+   "titolo": "Ausili per non vedenti: strumenti e dispositivi per ciechi e ipovedenti | IPOVEDENTI E NON VEDENTI",
+   "descrizione": "Tra questi ausili per non vedenti rientrano anche quelli che facilitano la deambulazione come carrozzine e sedie ergonomiche. ... codice Braille permette la lettura e la scrittura a ciechi e ipovedenti.",
+   "data": "2024-03-21T09:26:55"
+  },
+  {
+   "q": 8,
+   "url": "https://www.unioneciechi.bz.it/218",
+   "titolo": "Leggere | Unione Italiana dei Ciechi e degli Ipovedenti ETS APS Sezione Territoriale Alto Adige",
+   "descrizione": "Questi possono essere ordinati in audioteche, di norma gratuitamente. Gli audiolibri su CD vengono spediti per posta senza bisogno di affrancatura. I ciechi che conoscono la scrittura braille possono noleggiare, presso specifiche biblioteche, libri e riviste in scrittura braille.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://newsletter.rotaryitalia.it/archivio-newsletter/il-progetto-la-basilica-per-tutti/",
+   "titolo": "Il progetto “la Basilica per tutti” – Newsletter Rotary",
+   "descrizione": "La Basilica di Aquileia adesso ... non vedenti e ipovedenti. L’iniziativa è nata dalla collaborazione tra l’Arcidiocesi di Gorizia, la Società per la conservazione della Basilica (Socoba) e il Club Rotary Aquileia – Cervignano – Palmanova. Il progetto è stato inaugurato sabato 7 dicembre alla presenza del deputato Vincenzo Zoccano già presidente del Forum Italiano sulla Disabilità e componente della Direzione Nazionale dell’Unione Italiana dei Ciechi e degli ...",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://siriomedical.it/ausili-non-vedenti/",
+   "titolo": "Ausili per non vedenti – Sirio Medical",
+   "descrizione": "Gestisce sintesi vocali e display Braille in ambiente Windows Vista, Windows 7, Windows 8 e Windows 10.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.ipovedentienonvedenti.it/tecnologie-assistive-per-non-vedenti-e-ipovedenti/",
+   "titolo": "Tecnologie assistive per non vedenti e ipovedenti | IPOVEDENTI E NON VEDENTI",
+   "descrizione": "Le tecnologie assistive per non vedenti e ipovedenti sono strumenti innovativi progettati per migliorare l’autonomia e la qualità della vita delle persone con disabilità visive: tali strumenti permettono di abbattere le barriere legate al deficit della vista. Tra le principali tecnologie assistive digitali troviamo gli screen reader, che trasformano il testo in audio, e i display braille, che consentono di leggere il contenuto digitale in braille.",
+   "data": "2024-08-27T13:22:24"
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiciechi.it/servizi/riviste/TestoRiv.asp?Id_Art=23423",
+   "titolo": "Unione Italiana dei Ciechi e degli Ipovedenti ETS - APS",
+   "descrizione": "Trasformano l&#x27;immagine di questi caratteri in un documento elettronico che potrà essere memorizzato su disco, stampato (in nero o in Braille), letto con la barra Braille o la sintesi vocale. Sia scanner che OCR sono prodotti di uso generale. Esistono però dei programmi OCR progettati espressamente per l&#x27;uso da parte di persone non vedenti.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.055firenze.it/art/209943/Un-bastone-elettronico-per-non-vedenti-lo-user-la-Protezione-civile-nelle-emergenze",
+   "titolo": "Un bastone elettronico per non vedenti: lo userà la Protezione civile nelle emergenze",
+   "descrizione": "Il secondo dispositivo si chiama LETIsmart VOCE, una sofisticata microelettronica, dal peso di soli 8 grammi, che si nasconde nel manico, fornendo informazioni vocali al non vedente su quello che lo circonda e permettendogli di interagire con ...",
+   "data": "2026-10-28T12:25:00"
+  },
+  {
+   "q": 8,
+   "url": "http://www.uiciechi.it/sardegna/crt.htm",
+   "titolo": "Unione Italiana dei Ciechi e degli Ipovedenti - Consiglio Regionale Della Sardegna",
+   "descrizione": "via del platano, 27 - 09131 - CAGLIARI - tel. 070554650 · e-mail: uicsard@uiciechi.it - codice fiscale 80015610928",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "http://www.ausilivisivi.it/",
+   "titolo": "home Ausili per ciechi e ipovedenti",
+   "descrizione": "Centro di Promozione Tiflotecnica U.I.C.I.: ausili per l&#x27;autonomia e mobilità di non vedenti ed ipovedenti. Tel. 0692936905 ... Guarda il video La ArithmeticBraille a 4 punti è una macchina dattilo che consente la scrittura in colonne e l&#x27;esecuzione delle operazioni aritmetiche senza l&#x27;uso ...",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiciechi.it/",
+   "titolo": "Unione Italiana dei Ciechi e degli Ipovedenti - ETS-APS - Pagina iniziale",
+   "descrizione": "Servizio Civile Universale · Istituzioni collegate all&#x27;UICI",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.legadelfilodoro.it/it/come-aiutiamo/ausili-tecnologici",
+   "titolo": "Ausili tecnologici | Lega Del Filo d'Oro",
+   "descrizione": "Per le persone che leggono il Braille c’è la Barra Braille, composta da un numero variabile da 20 a 80 celle che elettronicamente rappresentano una parte delle informazioni presenti sul video del pc.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.abiliaproteggere.net/2025/01/17/dal-braille-allintelligenza-artificiale-come-plasmare-un-futuro-piu-accessibile/",
+   "titolo": "Abili a proteggere : Dal Braille all’intelligenza artificiale: come plasmare un futuro più accessibile",
+   "descrizione": "Le immagini o le infografiche diventano senza significato senza descrizioni per un utente cieco. Se potessi dare tre consigli per una comunicazione più inclusiva, sarebbero: utilizzare il testo alternativo per tutte le immagini, consentendo ai lettori di schermo di descriverle; aggiungere sottotitoli e descrizioni audio ai video per renderli più accessibili; riassumere i messaggi chiave di qualsiasi contenuto visivo, ad esempio delle infografiche». Ci sono delle idee sbagliate che le persone vedenti potrebbero avere riguardo al Braille?",
+   "data": "2025-01-17T09:15:49"
+  },
+  {
+   "q": 8,
+   "url": "https://www.uicpiemonte.it/per-vedere-oltre/manuale-per-vedere-oltre/gli-ausili/",
+   "titolo": "Gli Ausili « Unione Italiana Ciechi e Ipovedenti - Consiglio Regionale del Piemonte",
+   "descrizione": "Questi dispositivi sono dotati di software di traduzione in braille e sono vocalizzati per essere utilizzabili anche da utenti non vedenti.",
+   "data": "2024-07-03T05:04:48"
+  },
+  {
+   "q": 8,
+   "url": "https://www.superabile.it/portale/it/risorse-utili-normative-disabilita/decreti-leggi-disabilita/dettaglio-decreti-e-leggi.2024.07.codice-braille-non-vedenti.html",
+   "titolo": "Scrittura Braille per ciechi: come funziona?",
+   "descrizione": "Siamo qui per te, chiamaci. Numero Verde 800 810 810. Da cellulare e dall’estero 06 45539607 · SuperAbile - il Contact Center Inail per il mondo della disabilità",
+   "data": "2024-07-17T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://www.studioaquilani.it/sordit%C3%A0-civile/benefici-i-sordi",
+   "titolo": "Benefici per i sordi | Studio Legale Aquilani",
+   "descrizione": "Pensione non reversibile per sordi di cui all&#x27;art. 1 L. 381/1970 - requisito anagrafico - non spetta dopo il 65° anno d&#x27;età - possibile conversione in assegno sociale.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.abiliaproteggere.net/2014/10/27/sos-sordi-lapp-per-laccesso-ai-servizi-di-emergenza/",
+   "titolo": "Abili a proteggere : Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens",
+   "descrizione": "L&#x27;Aquila, Questura dell&#x27;Aquila, L&#x27;Aquila - rinnovato il protocollo &quot;S.O.S. SORDI&quot;, 19/10/2017. Salerno, Questura di Salerno, Rinnovato il progetto SOS Sordi per garantire alle persone sorde l&#x27;accesso ai servizi di emergenza, 30/10/2017.",
+   "data": "2022-01-24T08:19:54"
+  },
+  {
+   "q": 9,
+   "url": "https://www.laquilablog.it/provvedimenti-giunta-abruzzo-aquila-2025/",
+   "titolo": "Maurizio Scelli alla Protezione Civile. Nuovi fondi, bilanci e ...",
+   "descrizione": "– Aggiornamento per il 2025 del Piano di vendita ERP del Comune di Celano. – Conferma dell’utilizzo dei fondi per l’inclusione delle persone sorde e ipoacusiche, con focus sui servizi sanitari di emergenza nel territorio. – Stanziamento di 29,3 milioni di euro dal Fondo nazionale per i servizi sociali.",
+   "data": "2025-06-26T16:03:11"
+  },
+  {
+   "q": 9,
+   "url": "https://questure.poliziadistato.it/it/LAquila/articolo/129259e88998d0464861731040/",
+   "titolo": "L'AQUILA - rinnovato il protocollo \"S.O.S. SORDI\" - Questura dell'Aquila | Polizia di Stato",
+   "descrizione": "Nella mattinata odierna è stato rinnovato, per la durata di tre anni, il protocollo d’intesa, già sottoscritto in data 17 settembre 2014, tra il locale ENS (Ente Nazionale per la protezione e l’assistenza dei Sordi – Onlus) e la Questura di L’Aquila, che prevede l’attuazione del progetto S.O.S. Sordi. Il progetto si pone in linea con i principi e le linee sanciti dalla “Convenzione ONU sui Diritti delle Persone con Disabilità” in quanto ideato con la precisa finalità di facilitare l’integrazione sociale delle persone con disabilità.",
+   "data": "2017-10-19T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://www.csvabruzzo.it/abruzzo/per-i-cittadini/database-associazioni/ens-ente-nazionale-sordi-sezione-provinciale/",
+   "titolo": "ENS – Ente Nazionale Sordi – Sezione Provinciale – CSV ABRUZZO",
+   "descrizione": "Tipologia: Associazione Settore: ... Franco Di Domenico Sito web: www.ens.it Email: enslaquila@libero.it Telefono: 0862452870 - 3281399102 ......",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/contact-center-del-dipartimento--da-oggi-disponibile-un-servizio-dedicato-alle-persone-sorde/",
+   "titolo": "Contact Center del Dipartimento: da oggi disponibile un servizio dedicato alle persone sorde | Dipartimento della Protezione Civile",
+   "descrizione": "Da Ottobre 2020, il Contact Center del Dipartimento della protezione civile, che risponde al numero verde 800 840 840, può essere contattato senza intermediari anche dalle persone sorde attraverso l’App Mobile Pedius, l’applicazione che ...",
+   "data": "2020-10-26T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://www.sportellosociale-na.fe.it/?page_id=432",
+   "titolo": "Agevolazioni specifiche per persone sorde - Sportello Sociale Non Autosufficienza",
+   "descrizione": "Le persone sorde, sordocieche o con disabilità uditiva, oltre alle altre agevolazioni e contributi già previsti in caso di possesso della certificazione di legge 104/92 in condizione di gravità, possono accedere ad agevolazioni specifiche quali: Le seguenti agevolazioni sono relative a sordi civili ex.",
+   "data": "2026-02-17T10:51:58"
+  },
+  {
+   "q": 9,
+   "url": "https://www.abruzzoweb.it/asl-laquila-attivato-il-servizio-di-prenotazione-al-cup-tramite-whatsapp-per-utenti-sordi/",
+   "titolo": "ASL L'AQUILA: ATTIVATO IL SERVIZIO DI PRENOTAZIONE AL CUP TRAMITE WHATSAPP PER UTENTI SORDI | Notizie di cronaca - AbruzzoWeb",
+   "descrizione": "L’AQUILA – La ASL 1 Avezzano-Sulmona-L’Aquila attiva un nuovo servizio dedicato alle persone sorde: da oggi è possibile prenotare visite ed esami tramite WhatsApp, in modo semplice, diretto e accessibile.",
+   "data": "2026-05-05T11:29:15"
+  },
+  {
+   "q": 9,
+   "url": "https://abruzzoweb.it/perdonanza-laquila-presentato-un-progetto-per-la-inclusione-delle-persone-sorde/",
+   "titolo": "PERDONANZA L'AQUILA: PRESENTATO UN PROGETTO PER L' INCLUSIONE DELLE PERSONE SORDE | Ultime notizie di cronaca Abruzzo - AbruzzoWeb",
+   "descrizione": "L’AQUILA – E’ stato presentato a Palazzo Fibbioni del Comune dell’Aquila: “Perdonanza LIS”, primo progetto per l’inclusione delle persone sorde all’interno degli eventi in calendario per la 729ma edizione della Perdonanza Celestiniana, in programma dal 23 al 30 agosto all’Aquila.",
+   "data": "2023-08-18T12:55:15"
+  },
+  {
+   "q": 9,
+   "url": "https://www.emergenzasordi.org/it/news/133650/concluso-seminario-112-where-are-u-ad-acilia",
+   "titolo": "Concluso seminario 112 Where Are U ad Acilia - Emergenza Sordi APS",
+   "descrizione": "Dal 10 marzo 2025 è attivo il servizio SOS Polizia Locale a supporto dei cittadini sordi tramite la app Municipium",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit-di-comunicazione-ai-sordi.html",
+   "titolo": "Portale Inps - Indennità di comunicazione ai sordi",
+   "descrizione": "L’indennità viene corrisposta per 12 mensilità a decorrere dal primo giorno del mese successivo alla presentazione della domanda. L’importo per il 2026 è di 272,13 euro mensili. Hanno diritto all’indennità di comunicazione le persone ...",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.disabili.com/legge-e-fisco/speciali-legge-a-fisco/invalidita-civile/pensione-per-i-sordomuti",
+   "titolo": "PENSIONE PER I SORDI | Disabili.com",
+   "descrizione": "La pensione per i sordi è una pensione non reversibile che spetta alla persona riconosciuta sorda, ossia con sordità congenita o acquisita durante l’età evolutiva ma non di natura psichica o dipendente da causa di guerra, di lavoro o di servizio, in stato di bisogno economico.",
+   "data": "2010-06-09T14:39:41"
+  },
+  {
+   "q": 9,
+   "url": "https://www.legge104.it/invalidita-civile/sordi-civili",
+   "titolo": "Sordi civili 2026: requisiti, pensione, indennità comunicazione | Legge104.it",
+   "descrizione": "Tutto sui diritti dei sordi civili in Italia, con importi 2026 e riferimenti normativi. Definizione — ipoacusia ≥ 75 dB (media 500-1000-2000 Hz) insorta prima dei 12 anni · Indennità di comunicazione — €274,17/mese × 12 nel 2026 · Pensione sordi — €340,71/mese × 13 nel 2026 (annuo €4.429,23), limite di reddito personale €20.029,55",
+   "data": "2026-07-02T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://www.inas.it/sordi-pensione-indennita/",
+   "titolo": "Sordi: pensione e indennità | Come chiedere il riconoscimento",
+   "descrizione": "L’indennità di comunicazione è concessa ai sordi, indipendentemente dall’età e dal requisito reddituale.",
+   "data": "2023-10-06T12:31:20"
+  },
+  {
+   "q": 9,
+   "url": "https://www.emergenzasordi.org/it/news/domani-conferenza-stampa-app-municipium-polizia-locale-di-palestrina",
+   "titolo": "Domani Conferenza Stampa App Municipium Polizia Locale di Palestrina - Emergenza Sordi APS",
+   "descrizione": "Domani, mercoledì 28 settembre 2022, alle ore 15:00, presso la Biblioteca Comunale di Palestrina in Via Madonna dell’Aquila - Ex mattatoio, si terrà l’evento di presentazione di un nuovo servizio riservato a persone sorde ed ipoacusiche, che permetterà loro di comunicare eventuali situazioni di difficoltà in ambito stradale, come incidenti, forature o anomalie del veicolo, tramite un’App &quot;Municipium&quot; direttamente collegata alla Polizia Locale del Comune di Palestrina.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.pensione-ai-sordi.html",
+   "titolo": "Portale Inps - Pensione ai sordi",
+   "descrizione": "La pensione è concessa a chi è stato riconosciuto sordo dalla competente Commissione medica, ha un’età compresa tra i 18 e i 67 anni ed è in possesso dei requisiti economici previsti dalla legge. La pensione viene corrisposta per 13 mensilità, a decorrere dal primo giorno del mese successivo alla presentazione della domanda. La pensione è erogata entro limiti di reddito personale stabiliti ogni anno (per il 2026 il limite è di 20.029,55 euro) e anche in caso di ricovero in un istituto pubblico che provvede al sostentamento del sordo.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.emergenzasordi.org/it/news/coreir-ed-emergenza-sordi-insieme-per-lassistenza-alle-persone-sorde-ed-ipoacusiche",
+   "titolo": "Coreir ed Emergenza Sordi insieme per l’assistenza alle persone sorde ed ipoacusiche - Emergenza Sordi APS",
+   "descrizione": "Sottoscritto a Roma il protocollo d’intesa tra il Corpo Regionale di Intervento Rapido (COREIR) e l’Emergenza Sordi APS per lo sviluppo di azioni volte a migliorare la capacità operativa delle #volontarie e dei #volontari di protezione civile per l’assistenza alle persone sorde ed ipoacusiche negli scenari emergenziali nell&#x27;ambito del dispositivo di colonna Mobile della Regione Lazio.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.emergenzasordi.org/it/news/133643/aprilia-protagonista-dellinnovazione-inclusiva-per-le-persone-sorde",
+   "titolo": "Aprilia protagonista dell'innovazione inclusiva per le persone sorde - Emergenza Sordi APS",
+   "descrizione": "Il relatore Luca Rotondi, presidente di Emergenza Sordi APS, ha illustrato nel dettaglio due strumenti fondamentali per la sicurezza e l’inclusione delle persone sorde: - Where Are U, l’app dell’AREU Lombardia attiva anche nel Lazio e in altre 15 regioni, che consente di contattare il Numero Unico europeo di Emergenza 112 in modo accessibile anche per le persone sorde; - Municipium, l’app del Gruppo Maggioli che permette la comunicazione diretta per le persone sorde con la Polizia Locale del Comune di Aprilia, con la partecipazione del Commissario della Polizia Locale di Aprilia, delegato del Comandante Dott.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://inca.it/tutto-su-salute-e-benessere/2645-prestazioni-per-sordita-civile.html",
+   "titolo": "Patronato INCA CGIL - PRESTAZIONI PER SORDITÀ CIVILE",
+   "descrizione": "Con pensioni dirette di invalidità e prestazioni per invalidità di guerra, lavoro o servizio Con attività lavorativa In caso di pluriminorazioni, cumulabile con pensioni per cecità e invalidità civile · La pensione viene sostituita dall’assegno sociale sostitutivo. Persone sorde di qualsiasi età Prestazione riconosciuta al solo titolo della minorazione, senza limiti di reddito",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.emergenzasordi.org/it/news/solidarieta-e-vicinanza-alle-persone-sorde-del-circolo-acilia-sordi",
+   "titolo": "Solidarietà e vicinanza alle persone sorde del Circolo Acilia Sordi - Emergenza Sordi APS",
+   "descrizione": "Il Consiglio Direttivo di Emergenza Sordi esperime tutta sua la solidarietà e vicinanza alle persone sorde del Circolo Ricreativo Acilia Sordi, vittime di un grave espisodio da parte di un ristorante di Ostia (Roma).Combatteremo, insieme alle ...",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://prefettura.interno.gov.it/sites/default/files/47/2024-12/piano-provinciale-di-protezione-civile-aq-def.pdf",
+   "titolo": "2023 Piano Provinciale di Protezione Civile L’Aquila D.G.R. N. 763/2019",
+   "descrizione": "Figura 8 Distribuzione dei fenomeni franosi della provincia di L’Aquila ......................................... 51 · Figura 9 Livello di criticità idraulico e idrogeologico desunti dai Piani degli interventi di · protezione civile (OCDPC e DPCM) per la Provincia di L’Aquila ..................................................",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/static/2ea242ef9eb8c7f7198774ac828934ad/indicazioni-operative-la-pianificazione-degli-interventi-di-protezione-civile-favore-di-persone-con-specifiche-necessita.pdf",
+   "titolo": "indicazioni-operative-la-pianificazione-degli-interventi-di- ...",
+   "descrizione": "Nell’individuazione degli strumenti (da utilizzare sia in ordinario sia in emergenza) è fondamentale · garantire l’accessibilità dei contenuti in particolare alle persone con disabilità sensoriale e intellettiva. Inoltre, nel caso sia prevista l’erogazione di servizi attraverso il sito web istituzionale o applicazioni · mobili, nell’ambito del Piano di protezione civile, è fondamentale garantirne la piena accessibilità e",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://protezionecivile.regione.abruzzo.it/",
+   "titolo": "Agenzia di Protezione Civile Regione Abruzzo: sito ufficiale",
+   "descrizione": "L’Aquila, 24 giugno 2026 – Con Ordinanza del 22 giugno 2026, il Presidente della Regione, Marco Marsilio, ha dichiarato lo stato di grave pericolosità per gli… · Leggi : Campagna AIB 2026 – Dichiarato lo stato di massima pericolosità per gli incendi boschivi dal 22 giugno al 15 ottobre su tutto il territorio regionale · Tecniche della protezione civile e sicurezza del territorio – Università degli Studi dell’Aquila.",
+   "data": "2024-06-27T10:54:12"
+  },
+  {
+   "q": 10,
+   "url": "https://www.abruzzoweb.it/emergenza-incendi-marsilio-visita-protezione-civile-presto-17-nuove-unita-e-ulteriori-fondi/",
+   "titolo": "EMERGENZA INCENDI: MARSILIO VISITA PROTEZIONE CIVILE, \"PRESTO 17 NUOVE UNITÀ E ULTERIORI FONDI\" | Notizie di cronaca - AbruzzoWeb",
+   "descrizione": "L&#x27;AQUILA - &quot;Oltre 240 mila euro di risorse per garantire la continuità di importanti servizi sociali, sostenere persone con disabilità, anziani non…",
+   "data": "2026-08-14T17:43:54"
+  },
+  {
+   "q": 10,
+   "url": "https://www.abruzzoweb.it/carta-europea-disabilita-santangelo-via-libera-cdm-passo-avanti-per-diritti-e-inclusione/",
+   "titolo": "CARTA EUROPEA DISABILITÀ: SANTANGELO, \"VIA LIBERA CDM PASSO AVANTI PER DIRITTI E INCLUSIONE\" | Notizie di cronaca - AbruzzoWeb",
+   "descrizione": "L&#x27;AQUILA - Prosegue sul territorio regionale l’attività di controllo, monitoraggio e bonifica delle aree interessate dagli incendi dei giorni scorsi. Funzionari dell’Agenzia di Protezione Civile regionale, volontari di Protezione Civile…",
+   "data": "2026-08-09T11:40:17"
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivilepivec.com/",
+   "titolo": "Protezione Civile P.I.V.E.C.",
+   "descrizione": "L’Associazione P.I.V.E.C. – Pronto Intervento Volontario Emergenze Civili apre le iscrizioni al Corso Base 2026/2027, rivolto a tutti i cittadini che vogliono avvicinarsi al mondo della Protezione Civile. ✅ Il corso è gratuito ✅ Aperto a tutti i cittadini con età superiore ai 16 anni · 📅 Inizio corso: Sabato 14 Marzo 🕘 Ore: 09:00 📍 Luogo: Sala Conferenze Casa del Volontariato – Via Giuseppe Saragat, L’Aquila",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.reteabruzzo.com/2026/08/22/il-governo-marsilio-ha-tagliato-i-fondi-alla-protezione-civile-triennio-2026-2028-la-colpa-e-di-altri/",
+   "titolo": "IL GOVERNO MARSILIO HA TAGLIATO I FONDI ALLA PROTEZIONE CIVILE (TRIENNIO 2026-2028). LA COLPA? E' DI ALTRI - ReteAbruzzo.com",
+   "descrizione": "La Giunta regionale in carica ha ... dai numeri contenuti nei documenti ufficiali del governo regionale guidato da Marco Marsilio....",
+   "data": "2026-08-22T15:41:50"
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivilecalabria.it/?page_id=107",
+   "titolo": "» Piani di Emergenza Comunali",
+   "descrizione": "Integrazione Linee guida regionali: programma integrativo al corso base di protezione civile pianificazione d’emergenza – direttiva disabilità",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.leaquile.it/protezione-civile/",
+   "titolo": "Protezione Civile – Le Aquile",
+   "descrizione": "Vengono utilizzate per le esercitazioni, ma sono a disposizione della popolazione in caso di emergenza per realizzare tendopoli, come già fatto in passato, nei tremendi terremoti che hanno colpito la nostra penisola.&lt;em&gt; Il direttivo&lt;/em&gt;&lt;em&gt; Le Aquile &lt;/em&gt;&lt;/p&gt;",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.univaq.it/section.php?id=1670&idcorso=1685",
+   "titolo": "Didattica - Scheda del corso: Tecniche della protezione civile e sicurezza del territorio",
+   "descrizione": "Palazzo Camponeschi, piazza Santa Margherita 2, 67100 L&#x27;Aquila",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://prefettura.interno.gov.it/sites/default/files/47/2024-12/piano-provinciale-di-protezione-civile-aq-def.pdf",
+   "titolo": "2023 Piano Provinciale di Protezione Civile L’Aquila D.G.R. N. 763/2019",
+   "descrizione": "4.5.5. I Centri operativi Misti della Provincia di L’Aquila ................................................................................................... 225 · 4.6. Informazione alla popolazione e autoprotezione .........................................................................",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://www.ilcentro.it/l-aquila/ecco-gli-incontri-per-spiegare-il-piano-di-emergenza-1.204590",
+   "titolo": "Ecco gli incontri per spiegare il piano di emergenza | Il Centro",
+   "descrizione": "Cinque piazze, tra il centro storico e la periferia, per informare i cittadini e sensibilizzarli su rischio sismico, alluvioni e maremoti. Si declina così all’Aquila l’evento voluto dal Dipartimento nazionale di Protezione civile, “Io ...",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://news-town.it/cronaca/30230-cosa-fare-in-caso-di-scossa-di-terremoto-in-tempi-di-pandemia-comune-dell-aquila-aggiorna-piano-di-protezione-civile.html",
+   "titolo": "Pandemia, che fare in caso di terremoto: Comune aggiorna piano di protezione civile",
+   "descrizione": "Nardis ha spiegato che le nuove disposizioni sono state già inserite nel piano comunale di protezione civile – il cui aggiornamento, in fase di elaborazione, dovrà essere approvato definitivamente dal consiglio comunale – e caricate sul sito del Comune e sulla app Comunicare per proteggere. Biondi e Taranta hanno assicurato che l’amministrazione metterà in campo una capillare campagna di informazione per raggiungere anche tutti coloro che non hanno accesso a internet.",
+   "data": "2020-05-07T00:00:00"
+  },
+  {
+   "q": 11,
+   "url": "https://www.ilcentro.it/l-aquila/piano-protezione-civile-via-libera-in-commissione-1.1281191",
+   "titolo": "Piano Protezione civile: via libera in commissione | Il Centro",
+   "descrizione": "L’AQUILA. A sei anni dal terremoto il Comune si dota del piano di emergenza comunale, la cui versione completata e aggiornata ha avuto ieri mattina il via libera nel corso della riunione della commissione consiliare Gestione del territorio presieduta dal consigliere Enrico Perilli di Rifondazione comunista.",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://www.laquilablog.it/protezione-civile-via-libera-al-progetto-educativo-sul-piano-di-emergenza-comunale/",
+   "titolo": "Protezione civile: via libera al progetto educativo sul Piano di emergenza comunale",
+   "descrizione": "“Insieme con il laboratorio di geologia e radioprotezione del dipartimento MESVA dell’Università dell’Aquila, la Protezione Civile del Comune dell’Aquila torna nelle scuole, dopo la forzata interruzione dovuta alle restrizioni del covid-19, con un’iniziativa che negli anni passati ha visto un’ampia partecipazione, con circa 1600 studenti e insegnati l’anno” dichiara Taranta. “Scopo del progetto è educare i bambini alla cultura della protezione civile, per renderli in futuro cittadini consapevoli non solo delle situazioni di pericolo, ma anche degli strumenti di prevenzione, soprattutto in caso di terremoto, in modo che essi stessi possano diventare divulgatori del messaggio sulle buone pratiche di protezione civile anche nelle loro famiglie” conclude l’assessore alla Protezione civile.",
+   "data": "2022-11-21T10:30:17"
+  },
+  {
+   "q": 11,
+   "url": "https://www.reteabruzzo.com/2026/08/19/tomassoni-gruppo-misto-aggiornare-il-piano-comunale-di-emergenza-non-basta-a-risolvere-i-problemi/",
+   "titolo": "TOMASSONI (GRUPPO MISTO): AGGIORNARE IL PIANO COMUNALE DI EMERGENZA NON BASTA A RISOLVERE I PROBLEMI - ReteAbruzzo.com",
+   "descrizione": "L’AQUILA – Il Comune dell’Aquila annuncia a mezzo stampa l’affidamento di oltre 70 mila euro per l’aggiornamento del Piano Comunale di Emergenza, definendolo un «passo decisivo verso il rafforzamento della risposta alle emergenze». ...",
+   "data": "2026-08-19T15:31:04"
+  },
+  {
+   "q": 11,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/abruzzo/",
+   "titolo": "Abruzzo | Dipartimento della Protezione Civile",
+   "descrizione": "L&#x27;elenco dei Comuni(34 Kb) dotati di piani di emergenza comunale trasmesso al Dipartimento dalla Regione Abruzzo: top · Comuni dotati di piano della Provincia di L&#x27;Aquila Comuni dotati di piano della Provincia di Teramo Comuni dotati di piano della Provincia di Pescara Comuni dotati di piano della Provincia di Chieti",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://protezionecivile.regione.abruzzo.it/",
+   "titolo": "Agenzia di Protezione Civile Regione Abruzzo: sito ufficiale",
+   "descrizione": "Si invitano i Comuni delle zone di allerta in cui è prevista criticità a prestare particolare attenzione e a mettere in atto le azioni previste dal Piano di Emergenza Comunale, in special modo nelle zone in cui sono presenti movimenti franosi in atto e sulle aree percorse da incendi. (…)Continua a leggere Criticità per il giorno 1° Novembre 2026 (C) Allarmeteo powered by gairgoyle Disim University of L’Aquila 2015 All Rights Reserved for allarmeteo.regione.abruzzo.it.",
+   "data": "2024-06-27T10:54:12"
+  },
+  {
+   "q": 12,
+   "url": "https://protezionecivile.regione.abruzzo.it/agenzia/agenzia-regionale-di-protezione-civile-abruzzo/ufficio-volontariato-comunicazione-e-pianificazione-di-emergenza-2/",
+   "titolo": "[ Volontari della Protezione Civile in Abruzzo: elenco, attività",
+   "descrizione": "Modalità e termini d’iscrizione nell’Elenco Territoriale Le Organizzazioni che intendono iscriversi all’Elenco Territoriale delle Organizzazioni di Volontariato di…",
+   "data": "2026-08-05T09:06:34"
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/sistema-di-allarme-pubblico-it-alert-attivita-di-protezione-civile-pubblicata-la-direttiva-di-aggiornamento/",
+   "titolo": "Sistema di allarme pubblico IT-Alert per attività di protezione civile: pubblicata la Direttiva di aggiornamento | Dipartimento della Protezione Civile",
+   "descrizione": "È stata pubblicata in Gazzetta Ufficiale la Direttiva del Ministro per la protezione civile e le politiche del mare del 7 febbraio 2023 “Allertamento di protezione civile e sistema di allarme pubblico IT-Alert”. Il testo aggiorna la precedente Direttiva del Presidente del Consiglio dei Ministri del 23 ottobre 2020 per allinearla alle modifiche introdotte al Codice delle comunicazioni elettroniche dal decreto legislativo 8 novembre 2021, n.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/",
+   "titolo": "Dipartimento della Protezione Civile",
+   "descrizione": "L&#x27;allerta gialla ti avvisa che potresti trovarti in situazioni di pericolo. Consulta il bollettino nazionale di criticità e allerta per conoscere le criticità previste per oggi e domani.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://rischi.protezionecivile.gov.it/it/meteo-idro/allertamento/",
+   "titolo": "Allertamento meteo-idro | Dipartimento della Protezione Civile",
+   "descrizione": "In questa sezione trovi il Bollettino di vigilanza e il Bollettino di criticità nazionale/allerta grazie al quale puoi verificare se nel luogo in cui ti trovi o dove sei diretto sono previste criticità/allerte legate a fenomeni meteo-idrogeologici e idraulici.",
+   "data": "2026-11-02T15:43:02"
+  },
+  {
+   "q": 12,
+   "url": "https://www.regione.puglia.it/web/protezionecivile/messaggi-di-allerta",
+   "titolo": "Messaggi di allerta - Protezione Civile Puglia - Regione Puglia",
+   "descrizione": "Il Messaggio di allerta contiene ... di Protezione Civile, il periodo di validità della fase di allertamento*.All’emissione di un Messaggio di allerta i soggetti e gli enti interessati ricevono un SMS di notifica dell’avvenuta pubblicazione del Messaggio sul sito web.*In ottemperanza alle “Procedure di allertamento del sistema regionale ...",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://protezionecivileaq.wixsite.com/ilmiosito",
+   "titolo": "Organizzazione Nazionale Volontariato di Protezione Civile Italia",
+   "descrizione": "Organizzazione Volontariato di Protezione Civile. Vuoi renderTi disponibile per la Tua comunità e per la tutela del Tuo territorio? Vuoi dedicare il Tuo tempo libero per il sociale e per l&#x27;ambiente ? Sali a bordo e diventa un Volontario delle AQUILE",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://sportellotelematico.comune.rosignano.livorno.it/action:c_h570:sistema.allerta.telefonico",
+   "titolo": "Iscriversi al sistema di allerta telefonico AlertSystem | Sportello Telematico Unificato",
+   "descrizione": "AlertSystem è un sistema di allerta telefonico per comunicare alla popolazione possibili emergenze di protezione civile o criticità meteo, attraverso messaggi vocali registrati.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.it-alert.it/",
+   "titolo": "Loading...",
+   "descrizione": "Loading",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.ravennatoday.it/cronaca/la-protezione-civile-si-fa-smart-le-emergenze-si-segnalano-con-un-sms.html",
+   "titolo": "La Protezione Civile si fa \"smart\": le emergenze si segnalano con un sms",
+   "descrizione": "L&#x27;Alert System consente di effettuare fino a 3.600 chiamate vocali contemporaneamente e inviare un messaggio telefonico sulle procedure da adottare per l’emergenza in corso",
+   "data": "2018-11-14T12:44:58"
+  },
+  {
+   "q": 12,
+   "url": "https://protezionecivile.regione.emilia-romagna.it/allerte-avvisi-protezione-civile",
+   "titolo": "Sistema di allertamento - Agenzia per la sicurezza territoriale e la protezione civile",
+   "descrizione": "Per tutti gli eventi associati ... organizzativa e funzionale del sistema regionale di allertamento per il rischio meteo idrogeologico, idraulico, costiero ed il rischio valanghe, ai fini di protezione civile” DGR 1761/2020....",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.labassaromagna.it/Novita/Comunicati/I-sistemi-di-allerta-della-Protezione-civile-quali-sono-e-come-utilizzarli",
+   "titolo": "I sistemi di allerta della Protezione civile, quali sono e come utilizzarli / Comunicati / Novità / Homepage - Unione dei Comuni della Bassa Romagna",
+   "descrizione": "Anzitutto, è possibile iscriversi all’allertamento telefonico Alert System, già attivo da tempo e utilizzato esclusivamente per eventi di rilevante criticità: i cittadini ricevono una chiamata proveniente dal numero 0545 38300, per essere ...",
+   "data": "2026-01-28T12:37:47"
+  },
+  {
+   "q": 12,
+   "url": "https://www.regione.lombardia.it/sicurezza-e-protezione-civile/pianificazione-allertamento-e-gestione-emergenze/monitoraggio-e-allertamento/it-alert--in-lombardia-nuovo-test-il-1--ottobre",
+   "titolo": "IT - ALERT: il sistema di allarme pubblico nazionale",
+   "descrizione": "In questa fase iniziale l’invio dei messaggi è effettuato dal Dipartimento della Protezione Civile; in prospettiva, secondo la Direttiva del Ministro per la Protezione Civile e le politiche del mare del 7 febbraio 2023, tutte le componenti del Servizio Nazionale di Protezione Civile potranno utilizzarlo direttamente.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivileacquasantaterme.it/comunica/iscrizione/",
+   "titolo": "Iscrizione al servizio di allertamento e prevenzione della Protezione Civile – Protezione Civile di Acquasanta Terme",
+   "descrizione": "In questa pagina puoi iscriverti e accedere ai servizi dedicati al cittadino per ricevere le allerte più importanti via SMS e altri canali in tempo reale.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://protezionecivile.unionerenolavinosamoggia.bo.it/index.php/aree-tematiche/alert-system",
+   "titolo": "Alert System - servizio di allerta telefonica",
+   "descrizione": "Il servizio è completamente gratuito per i cittadini e permette di raggiungere in pochissimo tempo coloro che hanno un’utenza telefonica fissa e coloro che si sono iscritti al servizio, anche registrando numeri telefonici di operatori mobile, con un messaggio vocale registrato per informare la popolazione su eventi di pubblica utilità e di protezione civile (a titolo di esempio non esaustivo allerte meteo, evacuazioni, ecc.).",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.regione.lombardia.it/sicurezza-e-protezione-civile/pianificazione-allertamento-e-gestione-emergenze/monitoraggio-e-allertamento/it-alert-sistema-nazionale-allarme-pubblico",
+   "titolo": "IT-alert: il sistema nazionale di allarme pubblico - Regione Lombardia",
+   "descrizione": "In questa fase iniziale l’invio dei messaggi è effettuato dal Dipartimento della Protezione Civile; in prospettiva, secondo la Direttiva del Ministro per la Protezione Civile e le politiche del mare del 7 febbraio 2023, tutte le componenti del Servizio Nazionale di Protezione Civile potranno utilizzarlo direttamente.",
+   "data": "2026-10-13T00:00:00"
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF1296667",
+   "titolo": "Roma Capitale | Sito Istituzionale | Avvisi di Protezione Civile | Protezione civile | Sicurezza Urbana e Protezione Civile",
+   "descrizione": "La piattaforma rappresenta un sistema di comunicazione capillare, che si affianca alle informazioni già disponibili sul portale istituzionale di Roma Capitale. Attraverso banner di allerta e notizie pubblicate sulle pagine della Protezione Civile, il servizio garantisce una diffusione tempestiva e mirata delle informazioni.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivilesenigallia.it/allerte/",
+   "titolo": "Allerte – Allerte attive e Archivio Allerte della Protezione Civile – Protezione Civile Senigallia",
+   "descrizione": "In questa pagina di Allerte puoi trovare tutte le allerte recenti emanate dalla Protezione Civile e tutte quelle pubblicate in passato raccolte nell&#x27;archivio allerte.",
+   "data": ""
+  }
+ ],
+ "video": [
+  {
+   "id": "apM5sATglMg",
+   "da": "pagina",
+   "canale": "AbruzzoWeb",
+   "data": "2024-08-12",
+   "titolo": "Rugby L'Aquila - Aterno Gas e Power - Comunità eneregetiche",
+   "descrizione": "",
+   "durata": "PT1M41S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "sp9y-wWXwtw",
+   "da": "ricerca",
+   "canale": "L'Aquila Blog - Web News",
+   "data": "2020-07-09",
+   "titolo": "Protezione civile, all’Aquila il primo corso di laurea",
+   "descrizione": "\"Un corso di laurea che si propone come anello di congiunzione tra istituzioni, ricerca e territorio. L'obiettivo è far crescere la struttura della protezione civile abruzzese fino a farla diventare un modello esemplare per l’Italia e per il mondo\". Così il presidente della Regione Abruzzo, Marco Marsilio, ha presentato oggi, a L'Aquila, nell'auditorium di Palazzo Silone, il Corso di Laurea \"Tecniche della Protezione civile e sicurezza del territorio\" insieme al Rettore Edoardo Alesse, al Capo dipartimento della Protezione civile, Angelo Borrelli e al dirigente della Protezione civile regional",
+   "durata": "PT2M12S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "q965B5Uk5e0",
+   "da": "ricerca",
+   "canale": "Rete8",
+   "data": "2018-12-10",
+   "titolo": "L’Aquila - Una guida per la Protezione Civile",
+   "descrizione": "www.rete8.it",
+   "durata": "PT2M10S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "iY94vCqBMfc",
+   "da": "ricerca",
+   "canale": "LAQTV",
+   "data": "2023-07-20",
+   "titolo": "L'AQUILA. PROTEZIONE CIVILE E PIANIFICAZIONE D'EMERGENZA",
+   "descrizione": "SONO STATI PRESENTATI QUESTA MATTINA I RISULTATI DELLA COLLABORAZIONE TRA COMUNE DELL’AQUILA E UNIVERSITÀ DEGLI STUDI DELL’AQUILA SUL TEMA “PROTEZIONE CIVILE E PIANIFICAZIONE D’EMERGENZA”.\n\nDI MARCO GIANCARLI",
+   "durata": "PT2M2S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "RVHGSYcURSU",
+   "da": "ricerca",
+   "canale": "AbruzzoWeb",
+   "data": "2016-11-17",
+   "titolo": "L'AQUILA: IL PIANO DI PROTEZIONE CIVILE SPIEGATO AI CITTADINI",
+   "descrizione": "",
+   "durata": "PT10M13S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "seHakxkLPjM",
+   "da": "ricerca",
+   "canale": "L'Aquila Blog - Web News",
+   "data": "2023-10-14",
+   "titolo": "Formazione. Stipulata convenzione tra Ese- Cpt L'Aquila e Apc Regione Abruzzo",
+   "descrizione": "Collaborare nella diffusione della cultura dell’informazione e formazione delle buone prassi per la riduzione dei rischi durante lo svolgimento delle attività di protezione civile.\n\nQuesta la mission della convenzione stipulata nel pomeriggio di ieri tra l'Ese- Cpt L'Aquila e l'Agenzia di Protezione Civile della Regione Abruzzo.\n\nAlla cerimonia di stipula della convenzione, tenutasi presso la palestra della Scuola Edile, erano presenti il Presidente Ese Cpt L'Aquila, Sergio Palombizio; il vicepresidente Pietro Di Natale; il direttore della Apc Regione Abruzzo, Mauro Casinghini e gruppi di prot",
+   "durata": "PT3M23S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "l_i1gfJ9kNg",
+   "da": "ricerca",
+   "canale": "TeleRegione TV",
+   "data": "2024-03-02",
+   "titolo": "L'Aquila, Marsilio inaugura il centro logistico della Protezione civile - 02/03/2024",
+   "descrizione": "Servizi TG | L'Aquila, Marsilio inaugura il centro logistico della Protezione civile | 02/03/2024",
+   "durata": "PT1M51S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "YYyLID0hi-0",
+   "da": "ricerca",
+   "canale": "Rete8",
+   "data": "2018-09-21",
+   "titolo": "L’Aquila - Maxi esercitazione di Protezione Civile",
+   "descrizione": "www.rete8.it",
+   "durata": "PT2M27S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "bRhjXTraZgM",
+   "da": "ricerca",
+   "canale": "SUPER J",
+   "data": "2024-03-02",
+   "titolo": "L'Aquila | Inaugurato a Preturo il nuovo polo logistico di Protezione Civile",
+   "descrizione": "| SUPER J |\nL'Aquila | Inaugurato a Preturo il nuovo polo logistico di Protezione Civile\n\nSiamo in onda in tutto Abruzzo e Molise sul Digitale Terrestre (canale 16). Visibili anche in streaming su www.superj.it\n\nContatti Redazione: \nredazione@superj.it\n0861.416802\n\nSeguiteci su:\nFB: https://www.facebook.com/superjtv/\nInstagram: https://www.instagram.com/superjtv/",
+   "durata": "PT2M",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "RICPPKvL_gU",
+   "da": "ricerca",
+   "canale": "Telemax",
+   "data": "2026-01-19",
+   "titolo": "Protezione civile: a L’Aquila visita di un quotidiano giapponese",
+   "descrizione": "Telemax | In onda dal 1977 | Canale 14 del digitale terrestre in Abruzzo e Molise.",
+   "durata": "PT2M3S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "rc0oAJH1xgo",
+   "da": "ricerca",
+   "canale": "LAQTV",
+   "data": "2026-02-15",
+   "titolo": "L'Aquila. Protezione civile all'ex Autoparco: passi avanti",
+   "descrizione": "All'Aquila passi in avanti per la realizzazione di polo di Protezione civile nella zona dell'ex Autoparco.\nChiuso il concorso di progettazione, è stato affidato il piano di fattibilità tecnico economica.\n\ndi Angelo Liberatore",
+   "durata": "PT1M48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "0SbhMVBaDXo",
+   "da": "ricerca",
+   "canale": "Unione SindacalediBase",
+   "data": "2010-02-03",
+   "titolo": "L'Aquila, 23 gennaio 2010. Incontro \"Protezione Civile Spa\" F.Morabito",
+   "descrizione": "Intervento di Fabio Morabito, delle RdB Pubblico Impiego, all'incontro informativo sulle trasformazioni che ha subito la Protezione Civile fino a diventare S.p.A., sull'operato all'Aquila e in altre realtà italiane. Emergenza, grandi eventi, grandi opere; incontro svoltosi sabato 23 gennaio 2010 a L'Aquila. (servizio IK Produzioni)\r\n\r\nHanno partecipano:\r\nManuele Bonaccorsi, giornalista e autore del libro Potere assoluto. La Protezione Civile al tempo di Bertolaso\r\nAlberto Puliafito, giornalista\r\nPaola Agnello Modica, segr. conf. CGIL\r\nDaniele Nalbone, giornalista esperto sui Mondiali di Nuoto ",
+   "durata": "PT10M16S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "oz4Zbv9WufQ",
+   "da": "ricerca",
+   "canale": "Rete8",
+   "data": "2016-11-24",
+   "titolo": "L’Aquila - Preturo scalo della Protezione Civile?",
+   "descrizione": "www.rete8.it",
+   "durata": "PT2M1S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "L9dnrpVTxdk",
+   "da": "ricerca",
+   "canale": "Rete8",
+   "data": "2019-04-07",
+   "titolo": "L'Aquila al Centro - La forza della Protezione civile",
+   "descrizione": "www.rete8.it",
+   "durata": "PT27M1S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "rSIC0FCHT_4",
+   "da": "ricerca",
+   "canale": "il24ore it",
+   "data": "2010-07-29",
+   "titolo": "Cialente: L'Aquila non è Kabul, no al ritorno di Protezione civile",
+   "descrizione": "''Berlusconi scostumato''\nCialente: L'Aquila non è Kabul, no al ritorno di Protezione civile",
+   "durata": "PT58S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "vXR5TpNWkWE",
+   "da": "ricerca",
+   "canale": "BlacKouTotaleReturn",
+   "data": "2010-11-26",
+   "titolo": "Berlusconi: \"la Protezione civile rischia spari in testa a l'Aquila\"",
+   "descrizione": "Ennesimo attacco a PM e stampa da parte di Silvio Berlusconi\r\nBerlusconi: \"Protezione civile mai più a L'Aquila\" La Protezione Civile non si recherà più in Abruzzo finché esisterà l'accusa di omicidio colposo\". Lo ha detto il presidente del Consiglio Silvio Berlusconi, intervenendo all'Assemblea di Federalberghi, a Roma. E il premier rivela di aver dato disposizione agli uomini della Protezione civile di non recarsi nelle zone terremotate in Abruzzo o, quanto meno, di farlo senza rendersi riconoscibili perché \"qualcuno con la mente fragile rischia che gli spari in testa\". Il presidente del Con",
+   "durata": "PT2M52S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "R_SCVpIDSCM",
+   "da": "ricerca",
+   "canale": "federvolmonsampolo",
+   "data": "2011-10-03",
+   "titolo": "L' Aquila per non dimenticare PROTEZIONE CIVILE FEDERVOL",
+   "descrizione": "PER NON DIMENTICARE",
+   "durata": "PT11M56S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "TDqjXXXCvpI",
+   "da": "ricerca",
+   "canale": "GO-TV CHANNEL",
+   "data": "2026-06-11",
+   "titolo": "TERREMOTO DELL'AQUILA 2009: LA PRIMA MISSIONE DELLA PROTEZIONE CIVILE DI CINISELLO",
+   "descrizione": "Raffaello Tonon torna a far visita alla Protezione Civile di Cinisello.\nInsieme al presidente e al vicepresidente ripercorreremo una delle pagine più intense della loro storia: la missione umanitaria svolta in occasione del terremoto de L’Aquila, tra ricordi, emozioni e testimonianze di grande valore.\nUn viaggio nel cuore del volontariato e dell’impegno al servizio della comunità.\n\nwww.go-tv.org",
+   "durata": "PT22M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "H2nEf8Hainc",
+   "da": "ricerca",
+   "canale": "L'Aquila Blog - Web News",
+   "data": "2025-03-16",
+   "titolo": "Inaugurato a L'Aquila il nuovo Centro regionale di Formazione per la Protezione Civile",
+   "descrizione": "#laquilablog \n#laquila \n#news\n\n☼ Teniamoci in contatto:\n🍿 Iscriviti al canale https://www.youtube.com/c/LAquilaBlogNews e attiva la campanella! 🔔\n📸 Instagram: @laquilablog.it\n🆕 https://www.facebook.com/laquilablog.it\n🆕 Twitter: @laquilablog\n💻 Sito web: https://www.laquilablog.it\n📩 Email: laquilablog@gmail.comE' stato inaugurato ieri all'Aquila il nuovo Centro di Formazione per la Protezione Civile presso il polo logistico di Preturo. Alla cerimonia hanno partecipato il Capo del Dipartimento della Protezione Civile nazionale, Fabio Ciciliano, il Presidente della Regione Abruzzo, Marco Marsilio,",
+   "durata": "PT1M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "i-QkkIkHBq8",
+   "da": "ricerca",
+   "canale": "Rete8",
+   "data": "2018-04-12",
+   "titolo": "L’Aquila - Protezione Civile: puntare anche su Preturo",
+   "descrizione": "www.rete8.it",
+   "durata": "PT2M7S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "zjfPHrkP-Tk",
+   "da": "ricerca",
+   "canale": "Rete8",
+   "data": "2016-04-30",
+   "titolo": "L’Aquila - Il piano di Protezione Civile",
+   "descrizione": "www.rete8.it",
+   "durata": "PT2M9S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "cnPrvsyodxY",
+   "da": "ricerca",
+   "canale": "Telemax",
+   "data": "2023-10-20",
+   "titolo": "L'Aquila, protezione civile a convegno",
+   "descrizione": "#Telemax #lAquila #protezionecivile",
+   "durata": "PT2M32S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "FJo5c8PDvYo",
+   "da": "ricerca",
+   "canale": "Rete8",
+   "data": "2016-10-10",
+   "titolo": "Protezione civile - Anche L’Aquila per la campagna “Io Non rischio”",
+   "descrizione": "www.rete8.it",
+   "durata": "PT2M9S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "OQcm07tmPXs",
+   "da": "ricerca",
+   "canale": "Rete8",
+   "data": "2019-01-28",
+   "titolo": "L’Aquila - In lutto il mondo della Protezione Civile",
+   "descrizione": "www.rete8.it",
+   "durata": "PT3M17S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "X9FFRwYSfG8",
+   "da": "ricerca",
+   "canale": "Rete8",
+   "data": "2022-12-22",
+   "titolo": "L’Aquila - Protezione Civile: \"Diamoci una mano\"",
+   "descrizione": "#Rete8 #LAquila #protezionecivile",
+   "durata": "PT1M26S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "OXvmoy_c1_w",
+   "da": "ricerca",
+   "canale": "LAQTV",
+   "data": "2026-08-08",
+   "titolo": "A L'Aquila incendi e polemiche, Tinari difende i soccorsi e attacca Fratoianni",
+   "descrizione": "L'assessore comunale interviene dopo le critiche del leader di Alleanza Verdi e Sinistra sulla gestione dei roghi nell'aquilano. \nDifende il lavoro di Vigili del fuoco, Protezione civile e tecnici, invita a concentrare l'attenzione sulle responsabilità degli incendiari e denuncia anche i danni all'immagine del territorio.\n\ndi Vanni Biordi",
+   "durata": "PT46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "vCqTk7ZGX7Q",
+   "da": "ricerca",
+   "canale": "Croce Rossa Italiana",
+   "data": "2020-10-02",
+   "titolo": "Le manovre salvavita e la lingua dei segni",
+   "descrizione": "👉 Costruiamo una comunità più forte e inclusiva, insieme. Da un'idea della Croce Rossa Italiana - Comitato Municipi 8-11-12 di Roma, sostenuta dalla Croce Rossa Italiana - Comitato Regionale Lazio e CREI - Interpreti LIS, un progetto per le persone sorde. Rendere accessibili corsi e iniziative della #CroceRossa per tutti, traducendoli nella lingua dei segni.\n\n#UnItaliaCheAiuta",
+   "durata": "PT2M20S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "g_410yKwW-M",
+   "da": "ricerca",
+   "canale": "TGCeventi",
+   "data": "2013-05-18",
+   "titolo": "Mirandola riparte: servizio di Rai TG3",
+   "descrizione": "18 maggio 2013",
+   "durata": "PT2M",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "p5LtgeUKjcM",
+   "da": "ricerca",
+   "canale": "Dipartimento della Protezione Civile",
+   "data": "2019-10-17",
+   "titolo": "Incontri con la popolazione della zona rossa – EXE Flegrei 2019",
+   "descrizione": "Incontri informativi con i cittadini dei Comuni di Bacoli, Monte di Procida, Pozzuoli e Quarto in vista dell’esercitazione \"EXE Flegrei 2019\", dal 16 al 20 ottobre. Hanno partecipato rappresentanti del Dipartimento della Protezione Civile, della Regione Campania, dell’Osservatorio Vesuviano dell'INGV, dell’Università di Pisa e i Sindaci dei Comuni coinvolti.\n\n------------------------\n\n► Website: http://www.protezionecivile.gov.it\n\n► Facebook: https://www.facebook.com/DPCgov/\n\n► Twitter: https://twitter.com/DPCgov\n\n► Flickr: https://www.flickr.com/photos/dpcgov/",
+   "durata": "PT18M40S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "MvhxyXFBgMY",
+   "da": "ricerca",
+   "canale": "Vista Agenzia Televisiva Nazionale",
+   "data": "2013-04-17",
+   "titolo": "BOLDRINI INCONTRA RADIO KAOS ITALIS PER RICONOSCIMENTO LIS IMMAGINI-agenzia vistatv",
+   "descrizione": "BOLDRINI INCONTRA RADIO KAOS ITALIS PER RICONOSCIMENTO LIS IMMAGINI-agenzia vistatv\nAlexander Jakhnagiev\nVISTA Agenzia Televisiva Parlamentare",
+   "durata": "PT1M6S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "d4nCuEPkIMw",
+   "da": "ricerca",
+   "canale": "TG2000",
+   "data": "2016-10-18",
+   "titolo": "Terremoto:addio alle tendopoli ad Amatrice. Ad Arquata del Tronto arrivano i fondi per ricostruire",
+   "descrizione": "Con l'arrivo dei moduli prefabbricati è iniziato ad Amatrice l'abbandono delle tendopoli. Ad Arquata del Tronto invece arrivano e continuano ad arrivare fondi per la ricostruzione.\nServizio di Daniele Morini",
+   "durata": "PT1M48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "6JLdtvv_9Mc",
+   "da": "ricerca",
+   "canale": "diregiovani",
+   "data": "2012-03-30",
+   "titolo": "diregiovani.it - Scientificamente: Cosmo Skymed, nuove applicazioni per il futuro",
+   "descrizione": "seguici anche su http://www.diregiovani.it\n\nVeloce, preciso, infaticabile. Cosmo SkyMed danza sballottolato nello spazio, inseguendo le grandi emergenze del mondo, controllando la Terra 24 ore su 24, con ogni condizione meteo. La costellazione di quattro satelliti made in Italy è stata concepita come un sistema multi-missione in grado di integrarsi con altri sistemi spaziali per soddisfare le crescenti esigenze della protezione civile nella gestione sia dei rischi naturali sia delle risorse ambientali e della sicurezza.\nAll'inizio del 2010, l'Agenzia Spaziale Italiana ha avviato più di centoci",
+   "durata": "PT1M23S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "iZS-Qo5YwXg",
+   "da": "ricerca",
+   "canale": "Alfred writes books",
+   "data": "2026-10-31",
+   "titolo": "The Dragons Jaw – China Invades Taiwan, One SEAL Is Already There | Full Military Thriller Audiobook",
+   "descrizione": "At 04:58 on May 23, 2025, Taiwan's power grid dies, its command network goes blind, and the missiles follow. The only American inside the island's coastal defense is a SEAL with no official reason to be there.\n\nLieutenant Commander Scott Boston, callsign Nomad, is a deniable liaison in a concrete bunker above the \"Red Beaches\" near Tainan when General Wei Feng's Operation Dragon's Fury begins: a cyber strike codenamed Digital Typhoon, then the Rocket Force barrage, then the Type 075s and their marines. Major Lin's Taiwanese \"porcupine\" defense fights as it was built to, but the scale of what i",
+   "durata": "PT7H22M34S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "yPxlrWNGBu8",
+   "da": "ricerca",
+   "canale": "Comune di Montalto di Castro",
+   "data": "2022-07-30",
+   "titolo": "Live streaming Consiglio Comunale del 30 Luglio 2022",
+   "descrizione": "",
+   "durata": "PT41M6S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "gdAlJlTDg8s",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2026-09-15",
+   "titolo": "Il jazz italiano per le terre del sisma 2026",
+   "descrizione": "Fermarsi ad ascoltare, ritrovarsi davanti a un palco, scoprire un concerto mentre si cammina per la città. Il jazz all’Aquila è stato soprattutto questo: condividere la musica e sentirsi parte di qualcosa.\n\nIl 5 e 6 settembre, “Il jazz italiano per le terre del sisma” ci ha regalato due giornate piene di musica, arte e incontri.\n\nLe immagini e le voci dei tre direttori artistici ci riportano tra quei momenti, per chi c’era e per chi li scopre adesso.\n\nE con il jazz, ci diamo appuntamento sempre all'Aquila, il prossimo anno!",
+   "durata": "PT2M54S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "wJyW8O8vCOE",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2024-01-16",
+   "titolo": "Video per la candidatura della città dell'Aquila a Capitale Italiana della cultura per il 2026",
+   "descrizione": "Ecco il video promosso dall’amministrazione comunale per supportare la candidatura della città a Capitale Italiana della cultura per il 2026.\nLa clip, della durata di 45 secondi, racconta, tra immagini e musica, il viaggio intrapreso dal capoluogo d’Abruzzo nel suo percorso di candidatura, sostenuto dal Comune di Rieti e supportato da Regione Abruzzo, Usra, Usrc e Usr (gli uffici speciali per la ricostruzione dell’Aquila e del cratere 2009 e dei territori colpiti dal sisma del Centro Italia) che finora ha consentito di entrare nella short list delle dieci realtà italiane che ambiscono alla con",
+   "durata": "PT46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Gno5awXqdko",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2023-04-28",
+   "titolo": "LE AREE SISMA ALLA PROVA DEL PNRR.",
+   "descrizione": "LE AREE SISMA ALLA PROVA DEL PNRR.",
+   "durata": "PT1H19M6S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "IfI_4_TV71I",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2023-04-05",
+   "titolo": "SANTA MESSA IN SUFFRAGIO DEI 309 DEFUNTI NEL TERREMOTO DEL 2009",
+   "descrizione": "SANTA MESSA IN SUFFRAGIO DEI 309 DEFUNTI NEL TERREMOTO DEL 2009",
+   "durata": "PT1H41M13S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "KVc9Md-RBds",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2023-04-05",
+   "titolo": "DIRETTA DAL PARCO DELLA MEMORIA, COMMEMORAZIONE VITTIME DEL TERREMOTO 2009 - L'AQUILA",
+   "descrizione": "DIRETTA DAL PARCO DELLA MEMORIA, COMMEMORAZIONE VITTIME DEL TERREMOTO 2009 - L'AQUILA",
+   "durata": "PT1H8M31S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "xdrhCYvSnxY",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-12-29",
+   "titolo": "Clip 8 - Safety bag",
+   "descrizione": "\"Diamoci una mano\", campagna di diffusione del piano di emergenza comunale a cura dell'Ufficio di Protezione civile dell'Aquila",
+   "durata": "PT1M1S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "HC8SYKIncP4",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-12-29",
+   "titolo": "Clip 7 - Vento forte",
+   "descrizione": "\"Diamoci una mano\", campagna di diffusione del piano di emergenza comunale a cura dell'Ufficio di Protezione civile dell'Aquila",
+   "durata": "PT1M17S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Wxd6rCsnbRQ",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-12-29",
+   "titolo": "Clip 6 - Temporali e tempeste",
+   "descrizione": "\"Diamoci una mano\", campagna di diffusione del piano di emergenza comunale a cura dell'Ufficio di Protezione civile dell'Aquila",
+   "durata": "PT1M18S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "gi53DFSaTvM",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-12-29",
+   "titolo": "Clip 5 - Frane e smottamenti",
+   "descrizione": "\"Diamoci una mano\", campagna di diffusione del piano di emergenza comunale a cura dell'Ufficio di Protezione civile dell'Aquila",
+   "durata": "PT1M9S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "rCAKHAhkG5k",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-12-29",
+   "titolo": "Clip 4 - Neve e ghiaccio",
+   "descrizione": "\"Diamoci una mano\", campagna di diffusione del piano di emergenza comunale a cura dell'Ufficio di Protezione civile dell'Aquila",
+   "durata": "PT1M13S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "bNfoVj1XuEE",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-12-29",
+   "titolo": "Clip 3 - Terremoti",
+   "descrizione": "\"Diamoci una mano\", campagna di diffusione del piano di emergenza comunale a cura dell'Ufficio di Protezione civile dell'Aquila",
+   "durata": "PT1M41S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "jk4dvqCpJpA",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-12-29",
+   "titolo": "Clip 1 - Alluvioni",
+   "descrizione": "\"Diamoci una mano\", campagna di diffusione del piano di emergenza comunale a cura dell'Ufficio di Protezione civile dell'Aquila",
+   "durata": "PT1M22S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "tW8WF3Fl8Dk",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-12-22",
+   "titolo": "Clip 2 - Incendi boschivi",
+   "descrizione": "\"Diamoci una mano\", campagna di diffusione del piano di emergenza comunale a cura dell'Ufficio di Protezione civile dell'Aquila",
+   "durata": "PT1M27S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "y_YrxRr55fg",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-12-21",
+   "titolo": "Video del dirigente comunale alla Protezione civile Luca Iagnemma",
+   "descrizione": "Il dirigente alla protezione civile del Comune dell'Aquila, Luca Iagnemma, per la campagna informativa \"Diamoci una mano\"",
+   "durata": "PT2M3S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "VBMmmU8pMlI",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-12-21",
+   "titolo": "Video dell’assessore alla Protezione civile del Comune dell'Aquila Fabrizio Taranta",
+   "descrizione": "L'assessore comunale alla Protezione civile, Fabrizio Taranta, per la campagna informativa “Diamoci una mano”.",
+   "durata": "PT2M19S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "HE5Nu-oruXY",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-12-21",
+   "titolo": "Video del sindaco dell'Aquila Pierluigi Biondi",
+   "descrizione": "Il sindaco dell'Aquila Pierluigi Biondi per la campagna di informazione del servizio di Protezione civile della municipalità dal titolo “Diamoci una mano”.",
+   "durata": "PT2M34S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Ir6Qf7NYr18",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-04-06",
+   "titolo": "13° ANNIVERSARIO SISMA 2009. CASA DELLO STUDENTE E PARCO DELLA MEMORIA. 06.04.2022.",
+   "descrizione": "Il Sindaco Pierluigi Biondi depone un omaggio floreale davanti la ex Casa dello Studente.",
+   "durata": "PT1M23S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "qE-c-bPWD2o",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-04-06",
+   "titolo": "Anniversario sisma 2009: il discorso del sindaco dell'Aquila Pierluigi Biondi",
+   "descrizione": "",
+   "durata": "PT1M58S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "7llejsPK03E",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-04-06",
+   "titolo": "Fiaccolata in memoria delle vittime del sisma 2009",
+   "descrizione": "Fiaccolata in memoria delle vittime del sisma 2009\n5 e 6 Aprile 2022",
+   "durata": "PT6H19M45S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "HlPmVxeAr1Q",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-04-01",
+   "titolo": "PRESENTAZIONE FIORE DELLAMEMORIA. 01.04.2022",
+   "descrizione": "Il sindaco dell’Aquila, Pierluigi Biondi, ha presentato oggi nella Sala Rivera di Palazzo Fibbioni, l'iniziativa legata alle commemorazioni del sisma 2009. Alla presentazione hanno partecipato il coordinatore dei sindaci del cratere, Gianni Anastasio, e il sindaco di Fossa, Fabrizio Boccabella, in rappresentanza degli altri primi cittadini dei centri colpiti dal terremoto di tredici anni fa.\nÈ un croco di colore viola, il fiore dello zafferano, raffigurato su una spilla che verrà distribuita gratuitamente, il simbolo individuato dal Comune dell’Aquila per ricordare le vittime del sisma del 6 a",
+   "durata": "PT1M22S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "IjPzKPHoFRU",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-03-11",
+   "titolo": "CONVEGNO RICOSTRUIRE L'ECONOMIA. 11.03.2022",
+   "descrizione": "Convegno \"Ricostruire l’economia”: un confronto costruttivo su come trasformare in opportunità i 700milioni di euro del fondo complementare al #PNRR per le imprese delle aree colpite dal sisma del 2009 e del 2016.",
+   "durata": "PT3M35S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "t9MtkN56fz8",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-03-11",
+   "titolo": "Ricostruire l'economia",
+   "descrizione": "Trasformare in opportunità i 700 milioni di euro del fondo complementare al PNRR\nper le imprese delle aree sisma 2009 e 2016",
+   "durata": "PT3H41M38S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "EL2PKw82x7I",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2022-03-11",
+   "titolo": "Ricostruire l'economia",
+   "descrizione": "Trasformare in opportunità i 700 milioni di euro del fondo complementare al PNRR\nper le imprese delle aree sisma 2009 e 2016",
+   "durata": "PT15S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ufQXgn3frKY",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2021-12-10",
+   "titolo": "Italiadomani - Dialoghi sul Piano Nazionale di Ripresa e Resilienza",
+   "descrizione": "Quinta tappa del tour nazionale “Italiadomani”, organizzato dalla Presidenza del Consiglio dei Ministri, con il supporto del Comune dell’Aquila e la Prefettura dell’Aquila, per illustrare i contenuti e le opportunità del PNRR - Piano Nazionale di Ripresa e Resilienza.\n\nLa tappa abruzzese si svolgerà venerdì 10 dicembre 2021, alle 11.00, presso il Ridotto del Teatro comunale in piazza del Teatro.\n\nParteciperanno il Ministro delle Infrastrutture e della Mobilità sostenibile, Enrico Giovannini, il Capo del Dipartimento della Protezione Civile, Fabrizio Curcio, il Capo del Dipartimento della Progr",
+   "durata": "PT1H55M35S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "qnmDIwZtCa4",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2021-09-28",
+   "titolo": "PARCO DELLA MEMORIA: CERIMONIA INAUGURALE CON PRESIDENTE DRAGHI E MINISTRO CARFAGNA",
+   "descrizione": "L’Aquila, 28 Settembre 2021. Cerimonia di inaugurazione del Parco della Memoria, il monumento realizzato per rendere omaggio alle vittime del sisma del 6 Aprile 2009 che ha causato la scomparsa di 309 persone.\nPresente il Presidente del Consiglio dei Ministri, Mario Draghi, e il Ministro per il Sud e la Coesione Territoriale, Mara Carfagna.",
+   "durata": "PT1H4M23S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "XmYXJE8I8HY",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2021-08-06",
+   "titolo": "PURGATORIO - Canto XXI",
+   "descrizione": "L’Avvocato Alessandra Lopardi legge nel parco del Castello cinquecentesco il canto XXI del Purgatorio.\nDante e Virgilio incontrano un’ombra che li annuncia col saluto della pace. Virgilio gli domanda come sia stato possibile un così forte terremoto che ha scosso tutta la montagna del Purgatorio: l’ombra spiega che esso non è legato ad un fenomeno naturale, bensì la causa di tutte le cose celesti deriva sempre da Dio. Si trema – spiega ancora l’ombra, “quando alcuna anima monda sentesi, sì che surga o che si mova per salir su”, cioè per un avvenimento spirituale: la salita di un’anima pura e di",
+   "durata": "PT3M28S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "gF3CtHmz_y0",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2021-07-29",
+   "titolo": "PURGATORIO - Canto XIII",
+   "descrizione": "L'infermiera Piera Di Lellio, in uno e suggestivi scorci dei vicoli del centro storico della città, legge il canto XIII del Purgatorio.\nDante e Virgilio percorrono il secondo girone del “monte che salendo altrui dismala”, dove si punisce la colpa dell’invidia. Dopo aver lodato il Sole, il dolce lume che accompagna nel cammino ancora sconosciuto, Virgilio invita Dante a ficcare “gli occhi per l’aere ben fiso” nel punto dove s’incontrano gli invidiosi “con manti al color de la pietra non diversi” e vestiti di vile cilicio: come ciechi, essi si aggirano senza essere guidati dalla luce solare, evi",
+   "durata": "PT2M50S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "VRzdqpmaE4o",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2021-07-19",
+   "titolo": "PURGATORIO - Canto IX",
+   "descrizione": "È la docente dell’I.I.S. “Da Vinci-Colecchi” Valeria Valeri a leggere il canto IX del Purgatorio. La location è quella dell'Amphisculpture: l'opera ideata dalla scultrice americana Beverly Pepper nel post terremoto nell'ambito dell'inziativa \"9 Artisti per la Ricostruzione\", è un teatro all'aperto ricavato nella cavea naturale del parco del Sole, l'area verde che circonda il Collemaggio.\nDante, in compagnia di Virgilio, Sordello, Nino e Corrado, s’inchina sull’erba assopendosi. In sogno vede un’aquila con penne dorate, che lo afferra per trasportarlo in un altro posto: “terribil come folgor”, ",
+   "durata": "PT4M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "5oSIZxznAu4",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2021-07-12",
+   "titolo": "PURGATORIO - Canto I",
+   "descrizione": "Dante e Virgilio si lasciano alle spalle il “cieco mondo” con Lucifero, il “vermo reo che ‘l mondo fora”. Ora la navicella dell’ingegno alza le vele e Dante può perciò invocare le Muse per una poesia risorta. Stimolo alla rinascita è il “dolce color d’oriental zaffiro” del cielo, primo elemento che permette l’aspirazione al divino. Mentre “lo bel pianeta” Venere “faceva tutto ridere l’orïente”, Dante vede un “veglio solo”: si tratta di Catone Uticense, guida del Purgatorio dantesco, pagano, suicida e oppositore di Cesare che ebbe a cuore la libertà della volontà. Dopo l’intervento bonario e co",
+   "durata": "PT2M13S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "b1J5hF0G8ns",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2021-07-07",
+   "titolo": "INFERNO - Canto XXV",
+   "descrizione": "L’Architetto Giuseppe Cimmino è il lettore del canto XXV dell’Inferno ambientato all’interno di un cantiere della ricostruzione post sisma.\nDante e Virgilio si trovano ancora nella bolgia dei ladri, dove il bestiale Vanni Fucci, superbamente audace, si esibisce con dei gesti di offesa rivolti a Dio: subito i serpenti lo avvolgono al collo e alle braccia. Dante inveisce contro la città di Pistoia, “degna tana” dove nacquero simili superbi. D’un tratto i due poeti incontrano Caco, il mostruoso figlio di Vulcano, rappresenta complessivamente il peccato di fraudolenza tipico dei ladri: egli rubò, ",
+   "durata": "PT2M24S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "CVgEjkNA9Jo",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2021-07-07",
+   "titolo": "INFERNO - Canto XXIV",
+   "descrizione": "brahim fay e Yacoub Ben Mariam Diane, ex beneficiari del progetto SPRAR Arci l'Aquila leggono nella suggestiva, quanto simbolica, location di Ponte Belvedere. Molto presto questo ponte lascerà il passo ad una nuova ed iconica opera pensata e realizzata non secondo la logica del ‘dov’era e com’era’, e mostrerà un giorno che anche gli uomini nel XXI secolo sono stati in grado di lasciare il segno, in una ricostruzione post-sismica.\nVirgilio è ancora spossato dalla vista del sommo sacerdote Caifa, controfigura maligna del Cristo salvatore, vilmente crocifisso per l’eternità nella bolgia degl’ipoc",
+   "durata": "PT2M41S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "f9NeAs1dW4c",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2021-04-06",
+   "titolo": "Accendi la tua luce, in ricordo delle vittime del sisma 2009 - Web Tv del Comune dell'Aquila",
+   "descrizione": "Celebrazione 5 aprile 2021",
+   "durata": "PT2M21S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ipdQdzED2Yk",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2021-04-05",
+   "titolo": "Cerimonia di commemorazione vittime sisma 2009",
+   "descrizione": "Cerimonia di commemorazione vittime sisma 2009",
+   "durata": "PT35M48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "lMp-2GSxck8",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-11-25",
+   "titolo": "Rete ciclabile per la mobilità di emergenza - Web Tv del Comune dell'Aquila",
+   "descrizione": "Presentato oggi il progetto che prevede venti chilometri di pista ciclabile per raggiungere  punti principali della città. Presente l'assessore alla Mobilità del Comune dell'Aquila, Carla Mannetti",
+   "durata": "PT23M5S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "5stE2O36VW8",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-09-24",
+   "titolo": "Inaugurazione scuola di Arischia - Web Tv del Comune dell'Aquila",
+   "descrizione": "Il vice ministro all'istruzione Anna Ascani ha partecipato all'inaugurazione della scuola di Arischia, il primo istituto scolastico ricostruito dopo il terremoto. intervista al vice ministro Ascani, al sindaco dell'Aquila, Pierluigi Biondi, al direttore generale dell'ufficio scolastico, Antonella Tozza e la dirigente scolastica Gabriella Liberatore.",
+   "durata": "PT8M8S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "SUJzP3Ep1Zc",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-09-24",
+   "titolo": "Inaugurazione scuola di Arischia: la cerimonia - Web Tv del Comune dell'Aquila",
+   "descrizione": "",
+   "durata": "PT43M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "TzOUZLK61v4",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-09-24",
+   "titolo": "Inaugurazione scuola di Arischia: il taglio del nastro - Web Tv del Comune dell'Aquila",
+   "descrizione": "",
+   "durata": "PT18M18S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "JyEypBFgJ1c",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-09-03",
+   "titolo": "Conferenza Stampa “Terremoto, ricostruzione e la collaborazione dell’onorevole Stefania Pezzopane”.",
+   "descrizione": "Il sindaco Dell’Aquila Pierluigi Biondi ha tenuto una conferenza stampa dal titolo “Terremoto, ricostruzione e la collaborazione dell’onorevole Stefania Pezzopane”.",
+   "durata": "PT31M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "tbsMEQU_mDA",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-09-03",
+   "titolo": "Il 5 e 6 settembre torna “Il Jazz italiano per le terre del sisma” - Web Tv del Comune dell'Aquila",
+   "descrizione": "",
+   "durata": "PT3M",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "t6O3g73a7x4",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-08-23",
+   "titolo": "Vigili del Fuoco, Protezione Civile e Alpini tedofori della Perdonanza Web Tv del Comune dell'Aquila",
+   "descrizione": "Gli uomini e le donne che hanno combattuto l'incendio sulle montagne aquilane porteranno il Fuoco della Vita a Collemaggio per l'Apertura della Perdonanza Celestiniana il 23 agosto",
+   "durata": "PT56S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "JwHcBCnFtl4",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-06-04",
+   "titolo": "Allarme abbandono guanti e mascherine - Web Tv del Comune dell'Aquila",
+   "descrizione": "Campagna di sensibilizzazione Asm Spa contro l'abbandono di guanti e mascherine.",
+   "durata": "PT44S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ehn6bEqhUsA",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-05-04",
+   "titolo": "Emergenza Covid Fase 2: riorganizzazione trasporto pubblico locale - Web Tv del Comune dell'Aquila",
+   "descrizione": "Ama, nuove regole per il trasporto pubblico locale. Pierluigi Biondi, sindaco dell'Aquila e Giammarco Berardi, amministratore unico Ama",
+   "durata": "PT3M45S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Li2EyGO7X9U",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-29",
+   "titolo": "Covid 19, riconsegna delle chiavi di ristoranti e alberghi al Sindaco",
+   "descrizione": "Emergenza covid 19: anche a L’Aquila come nel resto d’Italia, la simbolica consegna delle chiavi di ristoranti e alberghi al sindaco per sollecitare il governo ad adottare misure più idonee alla ripresa del loro lavoro",
+   "durata": "PT1M58S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "zjBnBIN6ABg",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-23",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 23.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 23.04.2020 con traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT20M36S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "L-nB9WjNyAM",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-20",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 20.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 20.04.2020 con traduzione nella Lingua Italiana dei Segni\nMOSTRA ALTRO",
+   "durata": "PT21M3S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "rS6YsTEoZOg",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-17",
+   "titolo": "Web Tv del Comune dell'Aquila - Quinta commissione consiliare",
+   "descrizione": "Riunione in videoconferenza della commissione \"Garanzia e Controllo\" del Consiglio comunale per l'esame della situazione dell'Ama e dei provvedimenti comunali in materia di emergenza coronavirus",
+   "durata": "PT2H15M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "1EZ2v2Q6o30",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-17",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 17.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 17.04.2020 con traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT10M33S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "mZAuhT-WlLg",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-16",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 16.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 16.04.2020 con traduzione nella Lingua Italiana dei Segni\nMOSTRA ALTRO",
+   "durata": "PT7M48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "yIZhLOhpWQw",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-15",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 15.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 15.04.2020 con traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT18M29S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "zP1wVJ8Drbs",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-14",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 14.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 14.04.2020 con traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT11M41S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "M9CLipZpJUQ",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-10",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 10.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 10.04.2020 con traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT10M38S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "f5ygyu0w54w",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-09",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 09.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 09.04.2020 con traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT14M23S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "_JHeh1ESMYU",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-08",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 08.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 08.04.2020 con traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT10M45S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "q9hCkUEzbPI",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-07",
+   "titolo": "Web Tv del Comune dell'Aquila - 6 aprile 2020, ecco chi ha acceso una luce",
+   "descrizione": "I Comuni e le istituzioni che hanno aderito all'appello del sindaco dell'Aquila, Pierluigi Biondi, di accendere una luce in segno di solidarietà per gli 11 anni dal sisma e per coloro che, anche oggi, muoiono in solitudine a causa del coronavirus. Grazie da tutti gli Aquilani.",
+   "durata": "PT1M",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "FtcK8SM06KM",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-07",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 07.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 07.04.2020 con traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT12M12S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "voaEX-iqvYY",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-06",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 06.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 06.04.2020 con traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT10M25S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "hk92ddz3JPQ",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-05",
+   "titolo": "Commemorazione vittime Sisma 2009",
+   "descrizione": "",
+   "durata": "PT29M25S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "o6rOEpfaFEk",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-04",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 04.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 04.04.2020 con traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT8M48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "zekYVrF2K70",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-03",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 03.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 03.04.2020 con traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT16M45S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "wFkle-6f9Vo",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-02",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 02.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online di Pierluigi Biondi Sindaco dell'Aquila del 02.04.2020 con traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT11M2S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "1o71X242KmA",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-04-01",
+   "titolo": "Emergenza Covid: Conferenza Stampa Sindaco 01.04.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza Stampa online di Pierluigi Biondi Sindaco dell'Aquila del 01.04.2020 con traduzione in Lingua Italiana dei Segni",
+   "durata": "PT17M31S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "raBNC2P3C60",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-31",
+   "titolo": "Emergenza Coronavirus: Conferenza stampa del Sindaco 31.03.2020 -Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online del Sindaco Pierluigi Biondi, con la traduzione simultanea nella Lingua Italiana dei Segni.",
+   "durata": "PT17M6S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "XdZbAx7mnP4",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-30",
+   "titolo": "Emergenza Coronavirus: Conferenza stampa Sindaco 30.03.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online del Sindaco Pierluigi Biondi del 30.03.2020 con la traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT22M23S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Vx6ons1otCo",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-28",
+   "titolo": "Emergenza Coronavirus: Conferenza stampa Sindaco 28.03.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online del Sindaco Pierluigi Biondi del 28.03.2020 con la traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT17M22S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "BEHvIZjXA6s",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-27",
+   "titolo": "Emergenza Coronavirus: Conferenza stampa Sindaco 27.03.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online del Sindaco del 27.03.2020 con traduzione simultanea in Lingua Italiana dei segni",
+   "durata": "PT18M51S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Gjsz8wDoqUM",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-26",
+   "titolo": "Emergenza Coronavirus: Conferenza stampa Sindaco 26.03.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa del Sindaco Pierluigi Biondi del 26.03.2020 con la traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT17M48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "kMt8RMGO07s",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-25",
+   "titolo": "Emergenza Coronavirus: conferenza stampa del Sindaco 25.03.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online del Sindaco 25.03.2020 con la traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT24M33S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "cvgHqAIilRY",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-24",
+   "titolo": "Consegna alloggi Progetto Case alla Asl - Web Tv del Comune dell'Aquila",
+   "descrizione": "Consegnati i primi sette alloggi del Progetto Case di Roio 1 alla Asl dell'Aquila che li destinerà agli operatori sanitari in servizio per Emergenza Coronavirus.",
+   "durata": "PT1M45S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "vx41LuNEhr8",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-24",
+   "titolo": "Emergenza Coronavirus: Conferenza stampa Sindaco 24.03.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online del Sindaco Pierluigi Biondi del 24.03.2020 con la traduzione nella Lingua Italiana dei Segni",
+   "durata": "PT6M23S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "x4144WNXMwg",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-23",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 23.03.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online del Sindaco Pierluigi Biondi del 23.03.2020 con la traduzione in lingua dei segni italiana.",
+   "durata": "PT10M54S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "JMP1uQIkfXs",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-21",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 21.03.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online del Sindaco Pierluigi Biondi del 21.03.2020. Con la traduzione simultanea nel lingua dei segni",
+   "durata": "PT13M24S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "vsVDQtSFC4E",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-20",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 20.03.2020 -  Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa online del sindaco di 20.03.2020. Con la traduzione simultanea nella lingua dei segni.",
+   "durata": "PT15M27S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "gMJs6ri4skI",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-19",
+   "titolo": "Emergenza Coronavirus: conferenza stampa Sindaco 19.03.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa del sindaco online del 19.03.2020. Con il servizio di traduzione della lingua dei segni.",
+   "durata": "PT24M31S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "spXKyU-Cra8",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-17",
+   "titolo": "Emergenza Coronavirus: Conferenza stampa Sindaco - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa streaming con i giornalisti del Sindaco Biondi del 17.03.2020. La conferenza è dotata del servizio di linguaggio dei segni.",
+   "durata": "PT18M54S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "kD4MrGhPXWg",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-16",
+   "titolo": "Emergenza Coronavirus: Conferenza Stampa Sindaco 16.03.2020 - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa streaming del Sindaco dell'Aquila del 16.03.2020",
+   "durata": "PT16M36S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "qsJpkESnBb8",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-15",
+   "titolo": "Emergenza Coronavirus: Scarica App Comunicare per Proteggere AQ",
+   "descrizione": "sull'app di Protezione Civile del Comune una sezione dedicata al Coronavirus. Scarica l'app sul telefonino per aggiornamenti in tempo reale.",
+   "durata": "PT2M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "480NjvbtNbI",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-14",
+   "titolo": "Emergenza Coronavirus: Conferenza Stampa Sindaco - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa streaming live del Sindaco del 14.03.2020",
+   "durata": "PT4M23S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "lIYZu3SuCjk",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-13",
+   "titolo": "Emergenza Coronavirus: Conferenza Stampa Sindaco - Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa streaming del Sindaco dell'Aquila con traduzione simultanea per i non udenti  13.03.2020",
+   "durata": "PT14M32S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Uw8h-FtstXU",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-03-12",
+   "titolo": "Emergenza Corona Virus: conferenza stampa Sindaco -  Web Tv del Comune dell'Aquila",
+   "descrizione": "La conferenza stampa streaming live del Sindaco Pierluigi Biondi del 12.03.2020",
+   "durata": "PT15M38S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "wtIml0pW7Eg",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2020-01-16",
+   "titolo": "Tavoli di lavoro del PUMS con gli Stakeholder 15 gennaio 2020",
+   "descrizione": "Il Comune dell’Aquila nell’ambito del Percorso Partecipato del PUMS – Piano Urbano della Mobilità Sostenibile dell’Aquila, ha organizzato in data odierna un evento partecipativo di grande rilievo presso la Sala Rivera di Palazzo Fibbioni, che ha visto il coinvolgimento circa 100 stakeholder in rappresentanza dei cittadini aquilani. \nTale evento, a cui hanno partecipato associazioni, scuole, università, ASL, esercizi commerciali, imprese di trasporto, protezione civile può essere considerato un passo fondamentale nel processo di consolidamento del PUMS. In particolare, attraverso un confronto s",
+   "durata": "PT2M50S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "TleiUlTuiuY",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2019-12-23",
+   "titolo": "Web Tv del Comune dell'Aquila",
+   "descrizione": "Bonus economico per le famiglie con fragilità sociali intervista all'assessore alle Politiche Sociali Francesco Bignotti",
+   "durata": "PT5M",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "XX0xqUdtwYg",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2017-03-31",
+   "titolo": "Ottavo anniversario del sisma",
+   "descrizione": "Oggi a Palazzo Fibbioni si è tenuta la conferenza per la presentazione delle intere giornate del 5 e 6 Aprile.\nIn calendario moltissime sono le iniziative proposte con la ormai nota fiaccolata commemorativa del 5 Aprile.",
+   "durata": "PT3M59S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "PYS2E8Ej6G4",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2016-04-01",
+   "titolo": "Settimo anniversario del sisma, fiaccolata e le altre iniziative di commemorazione",
+   "descrizione": "In occasione del settimo anniversario del sisma, il comune dell' Aquila organizza su iniziativa dei comitati dei familiari delle vittime, la fiaccolata delle 309 vittime del terremoto.\nIn conferenza stampa il sindaco dell'Aquila e l'assessore Betty Leone hanno presentato anche il calendario integrale delle altre iniziative di commemorazione.\n\n\nServizio: Giovanna Laglia\nRiprese e montaggio: Alessio Attardi | 3D Vision sas",
+   "durata": "PT5M24S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "CT2jXgWDf7Y",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2015-05-28",
+   "titolo": "Manifestazione '' Oltre il banco''",
+   "descrizione": "Progetto formativo-sportivo strutturato sull'azione sinergica delle Federazioni FASI/ FISO/ FITARCO per le scuole primarie del cratere e del resto della Regione.\n\nNella conferenza stampa di oggi, giorno 5 Maggio, è stata presentata l'attività dell 'Ufficio di Protezione Civile e gli eventi di rilevanza territoriale.\n\nServizio di Simona Malavolta.\nRiprese e montaggio di Attardi Alessio - 3D Vision",
+   "durata": "PT2M22S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "-rrXOfJ3s3M",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2015-05-05",
+   "titolo": "Ufficio di Protezione Civile ed eventi di rilevanza territoriale",
+   "descrizione": "Nella conferenza stampa di oggi, giorno 5 Maggio, è stata presentata l'attività dell 'Ufficio di Protezione Civile e gli eventi di rilevanza territoriale.\n\nServizio di Simona Malavolta.\nRiprese e montaggio di Attardi Alessio - 3D Vision",
+   "durata": "PT2M28S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "R_qEnghd1iU",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2015-04-20",
+   "titolo": "Assegnazioni degli alloggi per i nuclei con fragilità sociali",
+   "descrizione": "Nuovi criteri per dare una risposta al fabbisogno abitativo dei nuclei familiari con fragilità sociali: il Comune dell'Aquila emana un avviso pubblico.\n\nServizio di Simona Malavolta.\nRiprese e montaggio di Attardi Alessio - 3D Vision",
+   "durata": "PT2M41S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "QN9nWsZTR-w",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2014-07-18",
+   "titolo": "Rilancio dell'aeroporto dei Parchi. Le Proposte della minoranza",
+   "descrizione": "Il prendente della 5 commissione Raffaele Daniele, propone insieme a altri componenti dell'opposizione,  cinque attività di rilancio dello scalo di Preturo: 1 Scuola di Volo, 2 Volo a Vela, 3 Scalo di Protezione Civile, 4 Officina per manutenzione di piccoli aerei, 5 Aerotaxi",
+   "durata": "PT2M33S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "-Nir0sQZglE",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2014-04-05",
+   "titolo": "Convegno Quinto Anniversario del terremoto",
+   "descrizione": "Convegno sul Quinto anniversario del terremoto. Mattina di riflessioni e confronto sull'attività di ricostruzione della città dell'Aquila. Tra gli intervenuti il Sottosegretario all'Economia, Giovanni Legnini.",
+   "durata": "PT4M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "KlSq_eLYF6I",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2014-04-02",
+   "titolo": "Presentazione calendario delle celebrazioni del 6 Aprile",
+   "descrizione": "Presentazione del calendario delle celebrazioni in ricordo del terremoto del 6 Aprile 2009",
+   "durata": "PT4M47S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "EXZ5VF4HySk",
+   "da": "canale",
+   "canale": "Web Tv del Comune dell'Aquila",
+   "data": "2014-01-03",
+   "titolo": "Terremoto tra diritto e scienza, il processo dell'Aquila alla commissione Grandi Rischi",
+   "descrizione": "Terremoto tra diritto e scienza, il processo dell'Aquila alla commissione Grandi Rischi. Il libro dell'avvocato Fabrizio Marinelli pubblicato dall'Università dell'Aquila",
+   "durata": "PT4M57S",
+   "sottotitoli_traccia": false
+  }
+ ],
+ "ostacoli": [
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/DF%20DOCUMENTAZIONE%20FOTOGRAFICA_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "DF DOCUMENTAZIONE FOTOGRAFICA"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/QE%20QUADRO%20ECONOMICO%20LAVORI_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "QE QUADRO ECONOMICO LAVORI"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SC%20STIMA%20DEI%20COSTI_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SC STIMA DEI COSTI"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA00%20Corografia_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SA00 Corografia"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA01%20Sovrapposizione%20Rilievo%20e%20Catastale_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SA01 Sovrapposizione Rilievo e Catastale"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA02%20Verifica%20Distanze_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SA02 Verifica Distanze"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA03%20Rilievo%201_200_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SA03 Rilievo 1_200"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA04%20Pianta%20Seminterrato_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SA04 Pianta Seminterrato"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA05%20Pianta%20Terra_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SA05 Pianta Terra"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA06%20Pianta%20Primo%20e%20Secondo_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SA06 Pianta Primo e Secondo"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA07%20Pianta%20Terzo%20e%20Quarto_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SA07 Pianta Terzo e Quarto"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA08%20Copertura_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SA08 Copertura"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA09%20Prospetti_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SA09 Prospetti"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SA10%20Prospetti%20e%20Sezioni_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SA10 Prospetti e Sezioni"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF01%20Sovrapposizione%20Sagome_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SF01 Sovrapposizione Sagome"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF02%20Parametri%20Urbanistici%20nuova%20sagoma_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SF02 Parametri Urbanistici nuova sagoma"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF03%20Pianta%20Seminterrato_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SF03 Pianta Seminterrato"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF04%20Pianta%20Terra_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SF04 Pianta Terra"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF05%20Pianta%20Primo%20e%20Secondo_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SF05 Pianta Primo e Secondo"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF06%20Pianta%20Terzo%20e%20Quarto_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SF06 Pianta Terzo e Quarto"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF07%20Copertura_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SF07 Copertura"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF08%20Prospetti%201%20di%202_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SF08 Prospetti 1 di 2"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF09%20Prospetti%202%20di%202_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SF09 Prospetti 2 di 2"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF10%20Sezioni_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SF10 Sezioni"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF11%20Render_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SF11 Render"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF12%20Render%20Planivolumetrici%20e%20Spaccati%20Prospettici_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SF12 Render Planivolumetrici e Spaccati Prospettici"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/SF13%20Ipotesi%20Stessa%20Sagoma_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "SF13 Ipotesi Stessa Sagoma"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/A3_01%20NS%20Pianta%20Seminterrato_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "A3_01 NS Pianta Seminterrato"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/A3_02%20NS%20Pianta%20Piano%20Terra_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "A3_02 NS Pianta Piano Terra"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/A3_03%20NS%20Pianta%20Piano%20Primo_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "A3_03 NS Pianta Piano Primo"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/A3_04%20NS%20Pianta%20Piano%20Secondo_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "A3_04 NS Pianta Piano Secondo"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/A3_05%20NS%20Pianta%20Piano%20Terzo_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "A3_05 NS Pianta Piano Terzo"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/A3_06%20NS%20Pianta%20Sottotetto_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "A3_06 NS Pianta Sottotetto"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/A3_07%20NS%20Prospetti%20Stato%20Futuro_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "A3_07 NS Prospetti Stato Futuro"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/A3_08%20NS%20Prospetti%20Stato%20Futuro_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "A3_08 NS Prospetti Stato Futuro"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/A3_09%20NS%20Sezioni%20Stato%20Futuro_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "A3_09 NS Sezioni Stato Futuro"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/A3_10%20NS%20Render_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "A3_10 NS Render"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it/moduli/downloadFile.php?file=oggetto_modulistica_regolamenti/162491137270O__O01_ISTANZA_DI_SOPRALLUOGO_IPP.pdf",
+   "esito": "robots_blocco (regola: /*?)",
+   "etichetta": "01_ISTANZA_DI_SOPRALLUOGO_IPP.pdf"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/EE%20ELENCO%20ELABORATI%20USR%20USP_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "EE ELENCO ELABORATI USR USP"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/RELAZIONE%20PRELIMINARE%20AL%20PFTE%20-%20USR%20AQ_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "RELAZIONE PRELIMINARE AL PFTE - USR AQ"
+  },
+  {
+   "url": "https://trasparenza.comune.laquila.it//../archiviofile/laquila/archivio_file/Pianificazione_e_governo_del_territorio/PFTE_Via%20Strinella/File%202025/RI%20RELAZIONE%20ILLUSTRATIVA_signed.pdf",
+   "esito": "HTTP 400",
+   "http": 400,
+   "etichetta": "RI RELAZIONE ILLUSTRATIVA"
+  }
+ ],
+ "secondi": 127
+}

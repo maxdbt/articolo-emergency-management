@@ -1,0 +1,134 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "9Gjc0vucGl_uNzZdEgOx7WXDz1o",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 3,
+  "resultsPerPage": 3
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "OZp5dw7mAkTHVA8TJ_zJR-D8h2E",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "3PxSBtXDh2I"
+   },
+   "snippet": {
+    "publishedAt": "2020-07-25T10:32:26Z",
+    "channelId": "UCXdqyndCxSSt4JRyaj6KCAA",
+    "title": "Protezione civile: incendi boschivi, partito il monitoraggio. Quaranta volontari in campo",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/3PxSBtXDh2I/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/3PxSBtXDh2I/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/3PxSBtXDh2I/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "Telelibertà Piacenza",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-07-25T10:32:26Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CoHacYIaGZDIV3TH1wXyL9-agqA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "2prukd2PiQ4"
+   },
+   "snippet": {
+    "publishedAt": "2022-04-03T09:22:25Z",
+    "channelId": "UCA97hGD0SHQNIvXK8aEpxrw",
+    "title": "Ucraina, la polizia aiuta un gruppo di profughi sordomuti in A21",
+    "description": "Ucraina, la polizia aiuta un gruppo di profughi sordomuti in A21 Avevano difficoltà a contattare i parenti residenti in Italia (Milano).",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/2prukd2PiQ4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/2prukd2PiQ4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/2prukd2PiQ4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/2prukd2PiQ4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/2prukd2PiQ4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "alanews",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-04-03T09:22:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "aGWn_KRyeVYPjO_H5k_uegndz74",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "6G9UG8P7PbM"
+   },
+   "snippet": {
+    "publishedAt": "2018-03-13T22:20:29Z",
+    "channelId": "UClxAZnsU6AK4pX3dcFdSDPQ",
+    "title": "Comunicazione selezione di un Segretario CGSI",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/6G9UG8P7PbM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/6G9UG8P7PbM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/6G9UG8P7PbM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/6G9UG8P7PbM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/6G9UG8P7PbM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "CGSI Nazionale",
+    "liveBroadcastContent": "none",
+    "publishTime": "2018-03-13T22:20:29Z"
+   }
+  }
+ ],
+ "query": "Piacenza protezione civile LIS lingua dei segni"
+}

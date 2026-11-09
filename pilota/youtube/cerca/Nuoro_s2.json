@@ -1,0 +1,56 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "wV0aHlDMxnm0sM3zjcbrBQDlmZA",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 1,
+  "resultsPerPage": 1
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "BF0QjpL9NkI_4zA2AT8VB_uBdmI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "npHq4qUJvhs"
+   },
+   "snippet": {
+    "publishedAt": "2020-05-16T08:00:11Z",
+    "channelId": "UC7JuChYmxhljc49dE3JG6Zw",
+    "title": "Ripresa celebrazioni con il popolo. Card. Bassetti: torniamo a manifestare il nostro essere comunità",
+    "description": "Carissimi confratelli nell'episcopato e nel presbiterato, parroci, consacrati e consacrate, catechisti e fedeli, in particolare le ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/npHq4qUJvhs/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/npHq4qUJvhs/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/npHq4qUJvhs/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/npHq4qUJvhs/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/npHq4qUJvhs/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "CEI Chiesa Cattolica Italiana",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-05-16T08:00:11Z"
+   }
+  }
+ ],
+ "query": "Nuoro protezione civile LIS lingua dei segni"
+}

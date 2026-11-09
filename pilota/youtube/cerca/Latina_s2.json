@@ -1,0 +1,139 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "FkxAGD8Egi13lRat9O7jPdKRA9c",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 3,
+  "resultsPerPage": 3
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "M2CbPWlHrs9qLIlCkCGZqwRPBZo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "mj7zBV8BgDg"
+   },
+   "snippet": {
+    "publishedAt": "2014-12-30T16:28:04Z",
+    "channelId": "UCzSE4pxSZsGBlEQGX3IX5Qg",
+    "title": "Roccasecca dei Volsci &quot;Approvazione Riconoscimento LIS&quot; 29.12.2014",
+    "description": "Descrizione.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/mj7zBV8BgDg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/mj7zBV8BgDg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/mj7zBV8BgDg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/mj7zBV8BgDg/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "ENS latina",
+    "liveBroadcastContent": "none",
+    "publishTime": "2014-12-30T16:28:04Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "tNCVcZJeYuWXMbR6-W4coQoQme4",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "_khVSCcywqM"
+   },
+   "snippet": {
+    "publishedAt": "2020-04-22T15:46:22Z",
+    "channelId": "UCV9cCRfE2cBeCFd6dD8zlsQ",
+    "title": "Luigi Fabbri - Cosa può fare un volontario nell&#39;emergenza Coronavirus e come può proteggersi (LIS)",
+    "description": "Versione LIS del video nel quale abbiamo chiesto a Luigi Fabbri, medico del lavoro CSV Lazio, di fare chiarezza su chi può ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/_khVSCcywqM/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/_khVSCcywqM/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/_khVSCcywqM/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/_khVSCcywqM/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/_khVSCcywqM/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "CSV Lazio ETS",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-04-22T15:46:22Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "ZZRU2Uy206QTXwmLlOSt7ZiLHFg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "dU7KVIev7xI"
+   },
+   "snippet": {
+    "publishedAt": "2024-08-27T02:00:06Z",
+    "channelId": "UCOps5_6IGFNcC4nY6t_2AoQ",
+    "title": "🕵️ The Greene Murder Case by S. S. Van Dine | Philo Vance Classic Mystery Audiobook",
+    "description": "Welcome to Storytime Haven! Enter the dark and suspenseful world of The Greene Murder Case by S. S. Van Dine, a classic ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/dU7KVIev7xI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/dU7KVIev7xI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/dU7KVIev7xI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/dU7KVIev7xI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/dU7KVIev7xI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Storytime Haven",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-08-27T02:00:06Z"
+   }
+  }
+ ],
+ "query": "Latina protezione civile LIS lingua dei segni"
+}
