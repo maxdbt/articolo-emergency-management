@@ -1651,3 +1651,86 @@ sa leggere quale legge il piano citi.
 Il piano vigente di Campobasso, approvato il 26/01/2026, **non lo abbiamo**: la pagina lo
 attesta e non lo pubblica. Si aggiunge ai comuni `attestato_non_pubblicato`, per cui l'accesso
 civico resta l'unica via (§9.4).
+
+---
+
+# Fase A sulla v0.7 — il cancello tiene, 10 novembre 2026
+
+*Sei comuni, un codificatore cieco, strumento redatto dalla v0.7. Sottocampione annidato dei 12,
+scelto per **densità di casi al confine** e non per volume: criterio e ragione in
+`fase2/verifica_cieca_v04/_sottocampione_v07.json`. Rapporto generato in
+`log/fase2_affidabilita_v07.md`.*
+
+## L'esito
+
+| | v0.3 | **v0.7** |
+|---|---|---|
+| accordo esatto sul **confine 1/2** | 0,306 | ⚠️ **0,731** |
+| intervallo di Wilson 95% | — | **[0,615 – 0,823]** |
+| accordo esatto su **tutti i requisiti** | 0,337 | **0,741** |
+| accordo esatto sugli **obiettivi** | — | **0,833** |
+| ⚠️ `req_formazione_esercitazioni`, accordo esatto | **0,000** | **0,833** |
+| asimmetria sul confine 1/2 (io più alto / cieco più alto) | 38 / 7 | **4 / 2** |
+
+**Il cancello era ≥ 0,60 sull'accordo esatto del confine 1/2, dichiarato prima della misura.
+Passa.**
+
+⚠️ **E va riportato con l'intervallo, non da solo.** Con 67 casi al confine il limite inferiore
+di Wilson è **0,615**: clear la soglia, ma di poco. Chi legge il paper deve vedere l'intervallo,
+perché 0,731 su sei comuni non è 0,731 su sessanta.
+
+⚠️ **Due ragioni per cui questa è una stima conservativa**, e vanno dette entrambe perché tirano
+nella stessa direzione: il sottocampione **concentra** i casi difficili (67 casi al confine su
+108 confronti, contro il 58% della tornata precedente), e i 13 campi codificati sono i soli
+ordinali, cioè quelli su cui il disaccordo vive — formati e `tipi_*`, che concordano facilmente,
+non entrano a diluire.
+
+## Il reperto che vale più del numero di testa
+
+`req_formazione_esercitazioni` passa da **0,000 a 0,833**. Nella tornata v0.3 due codificatori
+con lo stesso strumento e lo stesso dossier **non avevano concordato nemmeno una volta su dodici
+comuni**, e l'AC1 pesato chiamava quel disastro «discreto». ⚠️ **Quella variabile non era
+difficile: era mal definita**, e la differenza fra le due cose non si vede da un coefficiente —
+si vede riscrivendo la regola e rimisurando.
+
+## L'asimmetria sistematica è scomparsa, e se n'è formata una più piccola altrove
+
+Sul confine 1/2 l'autore era più alto del cieco in **38 casi contro 7**; ora è **4 contro 2**,
+cioè rumore. Ma sul complesso dei confronti resta **13 contro 5** nella stessa direzione, e si è
+spostata:
+
+> ⚠️ **Il nuovo fronte è il confine 0/1:** dico 1 dove il cieco dice 0 in **9 casi**, e il
+> contrario in 3. È il §6.1-bis — *quali espressioni contano come «nominare il gruppo»* — e il
+> codificatore l'ha nominato al punto 3 della propria lista: «persone fragili», «soggetti con
+> fragilità», «categorie vulnerabili della popolazione» sono varianti che la lista chiusa non
+> contempla.
+
+**Non è un cancello mancato** — il cancello era sul gradino 1/2 — **ma è il prossimo numero da
+sorvegliare**, e va dichiarato nel paper accanto a quello che passa. Lo 0/1 separa «il piano non
+ha pensato a questa popolazione» da «la nomina e non provvede»: è il confine su cui poggia la
+risposta alla prima domanda di ricerca.
+
+## La variabile più debole, e dove sta il suo problema
+
+`req_reti_supporto`: accordo esatto **0,333**, e **4 dei 18 disaccordi**. Il codificatore ha
+indicato la causa al punto 11: a Pescara la **rete di supporto** ha composizione e termine di un
+anno mentre il **coordinamento del §2.1.2** non è costituito, e il §6 non dice se la rete possa
+valere come coordinamento. Due campi che si contendono lo stesso passo del piano.
+
+## Che cosa questo chiude, e che cosa no
+
+**Chiude** la questione aperta il 27 ottobre: la scala del §6, nella forma v0.7, si riproduce sul
+gradino che il paper usa. I numeri di Fase 2 sono utilizzabili, **con l'intervallo dichiarato**.
+
+**Non chiude**, e nessuno lo scambi per chiuso:
+
+1. la misura è su **sei comuni su 32 codificati**, e su **32 su 100** comuni con un piano;
+2. il **confine 0/1** ha un'asimmetria di 9 contro 3;
+3. il **codice 3 è vuoto** su tutte le celle, Viterbo compreso — il §6.4 lo dichiara in anticipo
+   come reperto («*i piani prescrivono e non si danno i mezzi di verificare di aver
+   prescritto*»), e la Fase 1 ha chiuso allo stesso modo sulla propria scala;
+4. i **quattordici punti** che il codificatore ha elencato restano aperti, e i tre che toccano più
+   celle sono: le varianti di «fragilità» (§6.1-bis), la funzione **senza alcun responsabile
+   nominato** — che cade fra la riga che passa e la riga che non passa del Test B — e il
+   **testo da modello** condiviso fra comuni, che la scala non distingue dal testo proprio perché
+   F2 sta nel §4 e non nel §6.
