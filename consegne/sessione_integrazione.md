@@ -47,7 +47,7 @@
 
 | domanda | stato | risposta oggi |
 |---|---|---|
-| 1. i piani sono inclusivi? | ⚠️ non pubblicabile | scala v0.6 su 32 comuni: 36% a 0, 56% a 1, 8% a 2, **nessun 3**; somme da 0 a 10, mediana 6. **Mai verificata con una doppia codifica cieca** |
+| 1. i piani sono inclusivi? | strumento validato, dati da rifare | scala **v0.7**, cancello superato il 10/11 (sotto, §3 punto 1). I 32 record esistenti sono però alla v0.6: su di essi 36% a 0, 56% a 1, 8% a 2, **nessun 3**, somme da 0 a 10, mediana 6 |
 | 2. coinvolgimento nella redazione? | ✅ chiusa | **102 zeri su 109**, nessun codice 3; 42 zeri documentati da un atto; in 44 atti letti nessuno motiva l'esclusione |
 | 3. comunicazione accessibile? | provvisoria | la LIS c'è in **2 comuni**, Trento e Cagliari, ed è di natura opposta: Trento traduce il *piano*, Cagliari l'*accesso all'allerta SMS*. È un limite inferiore: la raccolta del clone è ancora in corso |
 | 4. caregiver formati o attrezzati? | misurata da poco | `req_caregiver`: 0 in 17 comuni, 1 in 8, `nr` in 7, **mai 2** |
@@ -71,9 +71,14 @@
 
 ## 3. Problemi aperti
 
-1. ⚠️ **La doppia codifica cieca della v0.6 non è mai stata fatta.** Senza, i numeri di Fase 2 non sono pubblicabili. Prima vanno corretti nel codebook di Fase 2:
-   - la **contraddizione del Test C**: «*non sono procedure: un elenco di canali senza chi li attiva e quando*» contro «*serve almeno uno fra… un passo più il mezzo*». L'hanno nominata due codificatori indipendenti;
-   - **«fragilità sociale»** fra le etichette che contano, e **`req_caregiver` dentro la somma**.
+1. ✅ **Il cancello della Fase 2 è superato, ma con due riserve, e i 32 record vanno rifatti.**
+   *Aggiornato il 10/11/2026: quando ho scritto questo resoconto la doppia codifica cieca non era mai stata fatta, ed era il problema numero uno. La sessione del §6 l'ha eseguita.* Codebook alla **v0.7**, commit `5d76b5f`, log in `log/fase2_affidabilita_v07.md`:
+   - accordo esatto sul confine 1/2 **0,731** contro la soglia dichiarata di 0,60, dove la v0.3 era a 0,306;
+   - la variabile che stava a **0,000**, `req_formazione_esercitazioni`, è a **0,833**;
+   - ✅ **`req_caregiver` è stato rimesso nella somma** (commit `8943ccf`), sul reperto del decreto riportato qui al §2.
+   - ⚠️ **Prima riserva: la tornata è su 6 comuni** (Ascoli Piceno, Avellino, Caserta, Fermo, Pescara, Trento), scelti come sottocampione per risparmiare token. L'intervallo di Wilson dichiarato è **[0,615–0,823]**: il limite inferiore sfiora la soglia. Un revisore guarderà questo numero, e va dichiarato nel paper con l'ampiezza dell'intervallo, non col solo 0,731.
+   - ⚠️ **Seconda riserva: l'asimmetria sistematica non è scomparsa, si è spostata.** Era sul gradino 1/2, ora è sul confine **0/1**, 9 casi contro 3. E `req_reti_supporto` ha accordo esatto **0,333** su 6 comuni.
+   - ⚠️ **Conseguenza operativa: i 32 record in `fase2/codifica/` sono alla v0.6 e lo strumento è alla v0.7.** Un corpus misto mescola due strumenti, e la regola 5 del `CLAUDE.md` impone la ricodifica dei comuni toccati. **I numeri della prima domanda non sono ancora leggibili.**
 2. **Venezia (Fase 2)** poggia su un OCR che non sta nel dossier: la lettura onesta è `nr` su quasi tutto.
 3. **Imperia**: la D.C.C. 21/2026 l'abbiamo ma non l'abbiamo letta.
 4. **Novara**: fra gli allegati c'è un «3.A Piano di Comunicazione», forse il primo documento dedicato del corpus.
