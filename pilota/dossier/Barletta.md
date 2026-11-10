@@ -22,7 +22,32 @@ Raccolto il 2026-11-01T23:04:20 con `pilota_raccogli.py` (protocollo v0.3). Host
   "id_da_pagine": 20,
   "video": 52,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UClHnX88BRzM--FUi58jDtYQ",
+    "origine": "ricerca_canale",
+    "id": "UClHnX88BRzM--FUi58jDtYQ",
+    "titolo": "Comune di Barletta - CED",
+    "video_caricati_letti": 0,
+    "errore": "HTTP 404",
+    "fuori_tema_scartati": 0
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune di Barletta - CED",
+    "LA BUONA POLITICA BARLETTA",
+    "Gianfranco Pastore",
+    "Bar.S.A. Barletta Servizi Ambientali",
+    "Gabetti Agenzia di Barletta",
+    "Aggiustiamoci",
+    "Associazione Barletta Ricettiva",
+    "Amica9tv",
+    "Carmela Peschechera",
+    "Salute & Nutrizione - Podcast"
+   ]
+  }
  }
 }
 ```
@@ -57,9 +82,9 @@ HTTP 404 × 67
 - `https://www3.comune.barletta.bt.it/retecivica/avvisi17/171126_messaggio_allerta_idro.pdf` — HTTP 404 — link: «Allerta Idro Protezione Civile»
 - `https://www3.comune.barletta.bt.it/retecivica/avvisi17/171116_messaggio_allerta_idro.pdf` — HTTP 404 — link: «Allerta Idro Protezione Civile»
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (1)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Barletta - CED (`UClHnX88BRzM--FUi58jDtYQ`, da ricerca_canale): 0 video caricati letti, 0 fuori tema scartati — **HTTP 404**
 
 ## C1 — pagine e documenti aperti (9 con segnali o documenti, 23 senza)
 

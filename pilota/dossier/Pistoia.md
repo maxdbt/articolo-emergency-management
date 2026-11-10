@@ -22,7 +22,41 @@ Raccolto il 2026-11-09T00:43:34 con `pilota_raccogli.py` (protocollo v0.3). Host
   "id_da_pagine": 1,
   "video": 26,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UC4gaufSQ725Rqaxnzs_FcUg",
+    "origine": "ricerca_canale",
+    "id": "UC4gaufSQ725Rqaxnzs_FcUg",
+    "titolo": "Comune di Pistoia",
+    "video_caricati_letti": 1,
+    "errore": "",
+    "fuori_tema_scartati": 78
+   },
+   {
+    "rif": "id:UCf14GjQlZeJxjIi96aA_DwQ",
+    "origine": "ricerca_canale",
+    "id": "UCf14GjQlZeJxjIi96aA_DwQ",
+    "titolo": "Comune Pistoia - Pagina Ufficiale",
+    "video_caricati_letti": 77,
+    "errore": "",
+    "fuori_tema_scartati": 78
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune di Pistoia",
+    "Comune Pistoia - Pagina Ufficiale",
+    "Dialoghi di Pistoia ",
+    "Pistoia in Comune",
+    "Tre giornate di Architettura",
+    "Parliamo di Pistoia",
+    "Comune di Montale",
+    "comitatobba",
+    "Intelligit",
+    "Teatri di Pistoia"
+   ]
+  }
  }
 }
 ```
@@ -35,9 +69,10 @@ HTTP 410 × 2, robots_non_verificabile × 1
 - `https://www.comune.pistoia.it/it/news/pistoia-attiva-alert-system-e-canale-whatsapp-informazioni-tempestive-via-telefono-su-emergenze-e-maltempo-al-via-le-iscrizioni` — HTTP 410 — link: «Pistoia attiva Alert System e canale whatsapp, informazioni tempestive via telefono su eme»
 - `https://archivioconsiglio.comune.pistoia.it/comunicati-stampa/pistoia-attiva-alert-system-e-canale-whatsapp-informazioni-tempestive-telefono-su` — robots_non_verificabile (HTTP 502 sul robots.txt: irraggiungibile, divieto) — link: «Pistoia attiva Alert System e canale whatsapp, informazioni tempestive via telefono su eme»
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (2)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Pistoia (`UC4gaufSQ725Rqaxnzs_FcUg`, da ricerca_canale): 1 video caricati letti, 78 fuori tema scartati
+- Comune Pistoia - Pagina Ufficiale (`UCf14GjQlZeJxjIi96aA_DwQ`, da ricerca_canale): 77 video caricati letti, 78 fuori tema scartati
 
 ## Siti collegati dalle pagine pertinenti (non aperti)
 

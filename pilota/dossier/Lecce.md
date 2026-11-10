@@ -22,7 +22,50 @@ Raccolto il 2026-11-08T23:17:22 con `pilota_raccogli.py` (protocollo v0.3). Host
   "id_da_pagine": 1,
   "video": 31,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCZbiQ6hGNCuCbu6TZhGU8tQ",
+    "origine": "ricerca_canale",
+    "id": "UCZbiQ6hGNCuCbu6TZhGU8tQ",
+    "titolo": "Comune di Lecce",
+    "video_caricati_letti": 1000,
+    "errore": "",
+    "fuori_tema_scartati": 1009
+   },
+   {
+    "rif": "id:UCKoEVlHMrW1Ni6SmyUpPCdQ",
+    "origine": "ricerca_canale",
+    "id": "UCKoEVlHMrW1Ni6SmyUpPCdQ",
+    "titolo": "Ufficio stampa Comune di Lecce",
+    "video_caricati_letti": 8,
+    "errore": "",
+    "fuori_tema_scartati": 1009
+   },
+   {
+    "rif": "id:UCOqyW9jNNT3sQf4BKy70FhQ",
+    "origine": "ricerca_canale",
+    "id": "UCOqyW9jNNT3sQf4BKy70FhQ",
+    "titolo": "Consigliera Comune di Lecce Lara Cataldo",
+    "video_caricati_letti": 1,
+    "errore": "",
+    "fuori_tema_scartati": 1009
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune di Lecce",
+    "Comune di Minervino di Lecce",
+    "Comune Monteroni di Lecce",
+    "Comune di Salve",
+    "salentowebtv",
+    "Ufficio stampa Comune di Lecce",
+    "Lecce Bene Comune",
+    "OMCeO Lecce",
+    "Comune Castri di Lecce",
+    "Consigliera Comune di Lecce Lara Cataldo"
+   ]
+  }
  }
 }
 ```
@@ -47,9 +90,11 @@ robots_non_verificabile × 15
 - `https://www.comune.lecce.it/sitemap.xml` — robots_non_verificabile (robots.txt non raggiungibile (TimeoutError))
 - `https://www.trmtv.it/attualita/2026_07_10/556824.html` — robots_non_verificabile (HTTP 502 sul robots.txt: irraggiungibile, divieto)
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (3)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Lecce (`UCZbiQ6hGNCuCbu6TZhGU8tQ`, da ricerca_canale): 1000 video caricati letti, 1009 fuori tema scartati
+- Ufficio stampa Comune di Lecce (`UCKoEVlHMrW1Ni6SmyUpPCdQ`, da ricerca_canale): 8 video caricati letti, 1009 fuori tema scartati
+- Consigliera Comune di Lecce Lara Cataldo (`UCOqyW9jNNT3sQf4BKy70FhQ`, da ricerca_canale): 1 video caricati letti, 1009 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (4 con segnali o documenti, 0 senza)
 

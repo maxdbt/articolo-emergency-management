@@ -20,9 +20,43 @@ Raccolto il 2026-11-09T16:06:22 con `pilota_raccogli.py` (protocollo v0.3). Host
  },
  "C2": {
   "id_da_pagine": 0,
-  "video": 25,
+  "video": 37,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCqljbl_Xk28FoM54GiFNZig",
+    "origine": "ricerca_canale",
+    "id": "UCqljbl_Xk28FoM54GiFNZig",
+    "titolo": "Città di Vercelli",
+    "video_caricati_letti": 245,
+    "errore": "",
+    "fuori_tema_scartati": 239
+   },
+   {
+    "rif": "id:UCE08lLkYasWj99YcZTLZyig",
+    "origine": "ricerca_canale",
+    "id": "UCE08lLkYasWj99YcZTLZyig",
+    "titolo": "Comune Vercelli",
+    "video_caricati_letti": 6,
+    "errore": "",
+    "fuori_tema_scartati": 239
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Città di Vercelli",
+    "Comune Vercelli",
+    "radiocityvcbino",
+    "SiAmo Vercelli",
+    "Carlo Rossi",
+    "Vercelli Natur Bricc",
+    "Bilancio & PA",
+    "Città di Varallo",
+    "Città di Varallo",
+    "Senso Comune Torino"
+   ]
+  }
  }
 }
 ```
@@ -48,9 +82,10 @@ robots_blocco × 16
 - `https://trasparenza.comune.vercelli.it/disposizioni-generali?sf=131` — robots_blocco (regola: /) — link: «Disposizioni generali | Amministrazione Trasparente»
 - `https://www.comune.vercelli.it/sitemap.xml` — robots_blocco (regola: /)
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (2)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Città di Vercelli (`UCqljbl_Xk28FoM54GiFNZig`, da ricerca_canale): 245 video caricati letti, 239 fuori tema scartati
+- Comune Vercelli (`UCE08lLkYasWj99YcZTLZyig`, da ricerca_canale): 6 video caricati letti, 239 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (5 con segnali o documenti, 0 senza)
 
@@ -157,12 +192,24 @@ Senza segnali di accessibilità:
 - [q11] Piano evacuazione P.O. Vercelli (SPP.PN.1617.00).doc PIANO pag1/16 ASL VC — `https://aslvc.piemonte.it/images/downloads/strutture/SPP/Piano_evacuazione_PO_Vercelli_SPPPN161700.pdf`
 - [q12] Presentato a Vercelli e Varallo il nuovo sistema di allertamento della Protezione Civile - TG Vercel — `https://tgvercelli.it/presentato-vercelli-varallo-sistema-allertamento-della-protezione-civile/`
 
-## C2 — video (25)
+## C2 — video (37)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
 | id | da | canale | data | traccia | titolo |
 |---|---|---|---|---|---|
+| p6RqGEcA9pQ | canale | Città di Vercelli | 2024-03-01 | no | Punto sul Comune del 1 Marzo 2024 |
+| Ux_KJAiOnCI | canale | Città di Vercelli | 2023-10-13 | no | Punto sul Comune del 13 Ottobre 2023 |
+| jNaVN2AlFls | canale | Città di Vercelli | 2023-03-17 | no | Punto sul Comune del 17 Marzo 2023 |
+| 3cEjD7YTpQw | canale | Città di Vercelli | 2023-01-13 | no | Punto sul Comune del 13 Gennaio 2023 |
+| DfTaK_VEk98 | canale | Città di Vercelli | 2022-10-14 | sì | Punto sul Comune del 14 ottobre 2022 |
+| Q-cN4aSPn48 | canale | Città di Vercelli | 2022-04-29 | no | Punto sul Comune del 29 Aprile 2022 |
+| EneEh1sym3w | canale | Città di Vercelli | 2022-03-18 | no | Punto sul Comune del 18 Marzo 2022 |
+| diScBw_Mo80 | canale | Città di Vercelli | 2021-07-16 | no | Punto sul Comune - 16 Luglio 2021 |
+| TBDHoK3OGGE | canale | Città di Vercelli | 2021-07-02 | no | Punto sul Comune - 2 Luglio 2021 |
+| dJzwP9xy-Fo | canale | Città di Vercelli | 2021-03-12 | no | Punto sul Comune - 12 Marzo 2021 |
+| 8GKncVDK5Wk | canale | Città di Vercelli | 2020-07-20 | no | Bentornata Vercelli - Una serata per ricordare e ringraziare |
+| XjItzqexfGE | canale | Città di Vercelli | 2018-05-04 | no | Home Care Premium 2017 - Comune di Vercelli |
 | B6alhUtoUmQ | ricerca | VercelliOggi.it. - Archivio 1 | 2012-05-29 | no | VERCELLI E IL SISMA - Intervista all'Assessore Giovanni Mazzeri |
 | EnIj38EmhBU | ricerca | VercelliOggi.it. - Archivio 1 | 2014-10-05 | no | Protezione Civile 2014 |
 | I-GkRA2LNl4 | ricerca | Vercelligiovani | 2018-08-30 | no | Servizio Civile Vercelli: i nuovi progetti 2018/2019 |
@@ -188,6 +235,13 @@ La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi**
 | yiuAmauOx7Q | ricerca | guido gabotto | 2023-07-31 | no | A scuola di… Protezione Civile |
 | rb_E6CeBHqs | ricerca | pantegana110 | 2008-03-25 | no | protezione civile sommozzatori milano-la storia |
 | UHZckACDKp8 | ricerca | photomorera | 2009-04-08 | no | 01 La mobilitazione della città di Vercelli per il terremoto in Abruzzo |
+
+Video con segnali di accessibilità nel titolo o nella descrizione:
+
+- `p6RqGEcA9pQ` Punto sul Comune del 1 Marzo 2024 — «L’iniziativa "Punto sul Comune" ha lo scopo di comunicare le attività dell’Amministrazione di #Vercelli​. ➡️ Sabato 2 marzo: Raccolta della plastica e dei rifiuti abbandonati organizzata da Plastic Free ➡️ Domenica 3 marzo: Viotti Festival ricorda Giovanni Battista Viotti - celebrazioni a partire da»
+- `Q-cN4aSPn48` Punto sul Comune del 29 Aprile 2022 — «L’iniziativa "Punto sul Comune" ha lo scopo di comunicare le attività dell’Amministrazione di #Vercelli. I temi di questa settimana: ➡️ Consegnato un Doblò attrezzato donato da un gruppo di sponsor al Centro Diurno per persone con disabilità "Cascina Bargé" ➡️ Procedono i lavori nel cantiere di demo»
+- `diScBw_Mo80` Punto sul Comune - 16 Luglio 2021 — «L’iniziativa "Punto sul Comune" ha lo scopo di comunicare le attività dell’Amministrazione di #Vercelli​​​. I temi di questa settimana: ➡️ Torna il Luna Park a Vercelli: apertura gratuita in anteprima per i ragazzi con disabilità ➡️ L'Amministrazione Comunale ha aderito al bando "Coltiviamo nuove ab»
+- `XjItzqexfGE` Home Care Premium 2017 - Comune di Vercelli — «Home Care Premium è il progetto dell’INPS finalizzato a garantire la cura a domicilio delle persone non autosufficienti. Il progetto ha preso avvio il 1° Luglio 2017 e terminerà il 31 dicembre 2018, salvo proroghe INPS. Maggiori Informazioni: https://bit.ly/2HPCFfe»
 
 ## Altri risultati di C7 (solo titolo, 117)
 

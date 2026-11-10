@@ -22,7 +22,22 @@ Raccolto il 2026-11-03T20:00:04 con `pilota_raccogli.py` (protocollo v0.3). Host
   "id_da_pagine": 0,
   "video": 31,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [],
+  "ricerca_canale": {
+   "esito": "nessun canale dell'ente",
+   "candidati": [
+    "Consiglio Comunale di Campobasso",
+    "Campobasso Calcio Channel",
+    "visitcampobasso",
+    "Associazione Centro Storico Campobasso",
+    "JustCampobasso",
+    "Comune Sant'Elia a Pianisi-Campobasso",
+    "PAZZI DEL CAMPOBASSO",
+    "Cambuasc",
+    "Ordine Architetti PPC Campobasso",
+    "Casa del Popolo Campobasso"
+   ]
+  }
  }
 }
 ```

@@ -22,7 +22,32 @@ Raccolto il 2026-11-09T16:11:37 con `pilota_raccogli.py` (protocollo v0.3). Host
   "id_da_pagine": 0,
   "video": 25,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCRZjBlZb_PKY0QaH9iHg3Rg",
+    "origine": "ricerca_canale",
+    "id": "UCRZjBlZb_PKY0QaH9iHg3Rg",
+    "titolo": "Comune di Vibo Valentia",
+    "video_caricati_letti": 46,
+    "errore": "",
+    "fuori_tema_scartati": 46
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune di Vibo Valentia",
+    "Associazione Compresi gli Ultimi",
+    "silvano puccio",
+    "ufficiostampavv",
+    "vibonesiamo",
+    "Il Vibonese",
+    "GAL terre Vibonesi",
+    "Appunti di Viaggio",
+    "Paolo Fuscaldo",
+    "FMBTubes"
+   ]
+  }
  }
 }
 ```
@@ -36,9 +61,9 @@ HTTP 404 × 2, troppo_grande × 2
 - `https://www.comune.vibovalentia.vv.it/amministrazione/documenti-e-dati/atti-normativi/regolamenti/cartografia-piano-comunale-di-emergenza-2023/tavola_ct_s2c1-evento-incendi/tavola_ct_s2c1-evento-incendi/@@download/file_principale` — troppo_grande — link: «Scarica in formato PDF»
 - `https://www.comune.vibovalentia.vv.it/sitemap.xml` — HTTP 404
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (1)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Vibo Valentia (`UCRZjBlZb_PKY0QaH9iHg3Rg`, da ricerca_canale): 46 video caricati letti, 46 fuori tema scartati
 
 ## Siti collegati dalle pagine pertinenti (non aperti)
 

@@ -20,9 +20,52 @@ Raccolto il 2026-11-03T20:52:59 con `pilota_raccogli.py` (protocollo v0.3). Host
  },
  "C2": {
   "id_da_pagine": 0,
-  "video": 28,
+  "video": 31,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCLQoQHZbpRfUEBH4xT7CP9g",
+    "origine": "ricerca_canale",
+    "id": "UCLQoQHZbpRfUEBH4xT7CP9g",
+    "titolo": "Comune di Cremona",
+    "video_caricati_letti": 170,
+    "errore": "",
+    "fuori_tema_scartati": 169
+   },
+   {
+    "rif": "id:UCxVA_xmUka-nCNidSNaf2nw",
+    "origine": "ricerca_canale",
+    "id": "UCxVA_xmUka-nCNidSNaf2nw",
+    "titolo": "Ufficio per l'Unesco Comune di Cremona",
+    "video_caricati_letti": 1,
+    "errore": "",
+    "fuori_tema_scartati": 169
+   },
+   {
+    "rif": "id:UCNd5WXYyWshlc2_CGgxu5RA",
+    "origine": "ricerca_canale",
+    "id": "UCNd5WXYyWshlc2_CGgxu5RA",
+    "titolo": "Centro Interculturale Mondinsieme Comune di Cremona",
+    "video_caricati_letti": 1,
+    "errore": "",
+    "fuori_tema_scartati": 169
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune di Cremona",
+    "Quotidiano La Provincia di Cremona",
+    "politiche giovanili cremona",
+    "Ufficio per l'Unesco Comune di Cremona",
+    "Centro Interculturale Mondinsieme Comune di Cremona",
+    "Comune di Crema",
+    "3C Compagnia Corridori Cremonesi",
+    "Comune di Trigolo",
+    "La Quinta T di Cremona",
+    "Redazione PD Cremona"
+   ]
+  }
  }
 }
 ```
@@ -55,9 +98,11 @@ robots_blocco × 19, robots_non_verificabile × 3, TimeoutError × 1
 - `https://www.comune.cremona.it/sitemap.xml` — robots_blocco (regola: /)
 - `https://www1.prefettura.it/cremona/contenuti/Numero_unico_di_emergenza_europeo_sistema_quot_112_sordi_quot-12294637.htm` — TimeoutError
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (3)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Cremona (`UCLQoQHZbpRfUEBH4xT7CP9g`, da ricerca_canale): 170 video caricati letti, 169 fuori tema scartati
+- Ufficio per l'Unesco Comune di Cremona (`UCxVA_xmUka-nCNidSNaf2nw`, da ricerca_canale): 1 video caricati letti, 169 fuori tema scartati
+- Centro Interculturale Mondinsieme Comune di Cremona (`UCNd5WXYyWshlc2_CGgxu5RA`, da ricerca_canale): 1 video caricati letti, 169 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (5 con segnali o documenti, 0 senza)
 
@@ -152,12 +197,15 @@ Senza segnali di accessibilità:
 - [q11] Emergenza caldo, informazioni utili — `https://www.mondopadano.it/news/attualita/emergenza-caldo-informazioni-utili/24313`
 - [q12] IT-alert: il sistema nazionale di allarme pubblico - Regione Lombardia — `https://www.regione.lombardia.it/sicurezza-e-protezione-civile/pianificazione-allertamento-e-gestione-emergenze/monitoraggio-e-allertamento/it-alert-sistema-nazionale-allarme-pubblico`
 
-## C2 — video (28)
+## C2 — video (31)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
 | id | da | canale | data | traccia | titolo |
 |---|---|---|---|---|---|
+| 2kMIHeT0Ygs | canale | Comune di Cremona | 2024-01-18 | sì | L’inclusione si fa solo insieme - il progetto di vita indipendente delle persone con disab |
+| f4WK1glRrGc | canale | Comune di Cremona | 2021-10-07 | no | Diversità e inclusione tra le potenzialità e i rischi del web" con Maura Gancitano. |
+| lj05kf1gzsY | canale | Comune di Cremona | 2015-05-28 | no | Cremona per EXPO 2015 |
 | A2F3Wy5lWlc | ricerca | Cremona Oggi | 2022-10-23 | no | Protezione Civile, 370 volontari mobilitati in Provincia di Cremona. |
 | 2_1QhcAR90c | ricerca | Cremona Oggi | 2022-10-23 | no | Protezione Civile, l'esercitazione: il videointervento della funzionaria Milaanesi |
 | iOHDA_VZ1s8 | ricerca | Cremona Oggi | 2022-10-23 | no | Esercitazione protezione civile/3 La mattinata tra Bosco ex P. e Stagno L. |
@@ -190,6 +238,8 @@ La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi**
 Video con segnali di accessibilità nel titolo o nella descrizione:
 
 - `z16w2yYm-8Y` Io non rischio 2018 - La piazza di Pescara in LIS — «Uno sguardo ad una delle nostre piazze dell'edizione del 2018 di Io non rischio e ai nostri volontari, cuore della Campagna nazionale di buone pratiche di protezione civile. Nel video, una volontaria di Pescara, Fabrizia Longa, invita nella lingua dei segni (LIS) i cittadini a partecipare in piazza »
+- `2kMIHeT0Ygs` L’inclusione si fa solo insieme - il progetto di vita indipendente delle persone con disab — «Seminario pubblico Martedì 16 gennaio 2024 - Teatro Monteverdi, Cremona Scarica la locandina dell'evento https://documenti.comune.cremona.it/advanced/comunicazione/16-01-24-programma-con-relatori.pdf»
+- `lj05kf1gzsY` Cremona per EXPO 2015 — «Cremona e le sue eccellenze tra tradizione e futuro. Also available in English language (versione in inglese): https://youtu.be/tZN4HbEy4d0 也用中文字幕 (versione con sottotitoli in cinese): https://youtu.be/_AgzyH-brqE»
 
 ## Altri risultati di C7 (solo titolo, 93)
 

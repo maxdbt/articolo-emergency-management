@@ -20,9 +20,43 @@ Raccolto il 2026-11-01T22:44:13 con `pilota_raccogli.py` (protocollo v0.3). Host
  },
  "C2": {
   "id_da_pagine": 0,
-  "video": 26,
+  "video": 27,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCsvFMbrSl-l9mt0R8W-Br-g",
+    "origine": "ricerca_canale",
+    "id": "UCsvFMbrSl-l9mt0R8W-Br-g",
+    "titolo": "Comune di Alessandria",
+    "video_caricati_letti": 685,
+    "errore": "",
+    "fuori_tema_scartati": 689
+   },
+   {
+    "rif": "id:UC7AniVahoDm4iCUgynZC0_Q",
+    "origine": "ricerca_canale",
+    "id": "UC7AniVahoDm4iCUgynZC0_Q",
+    "titolo": "Comune di Alessandria del Carretto",
+    "video_caricati_letti": 5,
+    "errore": "",
+    "fuori_tema_scartati": 689
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune di Alessandria",
+    "Comune di Alessandria del Carretto",
+    "Concorsi Polizia Locale",
+    "comuneal",
+    "COMUNE DI STREVI",
+    "COMUNE DI TORTONA",
+    "TVNotizieDalComune",
+    "CISL FP Alessandria Asti",
+    "Massimo Alessandria",
+    "Provincia di Alessandria - Protezione Civile"
+   ]
+  }
  }
 }
 ```
@@ -46,9 +80,10 @@ robots_blocco × 14
 - `https://comune.alessandria.it/servizi/lavori-pubblici-e-urbanistica/programmazione-e-pianificazione-attuativa` — robots_blocco (regola: /) — link: «Città di Alessandria - Home»
 - `https://www.comune.alessandria.it/sitemap.xml` — robots_blocco (regola: /)
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (2)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Alessandria (`UCsvFMbrSl-l9mt0R8W-Br-g`, da ricerca_canale): 685 video caricati letti, 689 fuori tema scartati
+- Comune di Alessandria del Carretto (`UC7AniVahoDm4iCUgynZC0_Q`, da ricerca_canale): 5 video caricati letti, 689 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (0 con segnali o documenti, 0 senza)
 
@@ -104,12 +139,13 @@ Senza segnali di accessibilità:
 - [q11] Protezione Civile Provincia di Alessandria - Numero Unico Emergenze 112 — `https://cobra.provincia.alessandria.it/protezionecivile/index.php/38-documentazione/508-numero-unico-emergenze-112`
 - [q12] Coordinamento Territoriale Volontariato di Protezione Civile ... — `https://www.facebook.com/p/Coordinamento-Territoriale-Volontariato-di-Protezione-Civile-Alessandria-100064329564123/`
 
-## C2 — video (26)
+## C2 — video (27)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
 | id | da | canale | data | traccia | titolo |
 |---|---|---|---|---|---|
+| nDQyYtUQZP8 | canale | Comune di Alessandria | 2021-12-13 | no | TERZO SCAMBIO PEDAGOGICO DEL PROGETTO ALLEANZE EDUCATIVE "FACCIAMO TESORO di QUESTI MESI"  |
 | wdyqG-3MPCM | ricerca | Provincia di Alessandria - Pro | 2022-11-15 | no | Giornata Regionale della Protezione Civile 2022 - Istituto G. galilei di Alessandria  HD 7 |
 | b6Bixu7hQSk | ricerca | Consiglio regionale del Piemon | 2014-11-10 | no | CRP Tg LIS n. 26 - ottobre 2014 |
 | dcrGGnJt12E | ricerca | Coordinamento Territoriale Pro | 2023-07-01 | no | 04 - La Protezione Civile in Piemonte - Pillole di Protezione Civile |

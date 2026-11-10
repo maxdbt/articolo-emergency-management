@@ -20,7 +20,32 @@
    "id_da_pagine": 20,
    "video": 52,
    "errori": [],
-   "canali_ufficiali": []
+   "canali_ufficiali": [
+    {
+     "rif": "id:UClHnX88BRzM--FUi58jDtYQ",
+     "origine": "ricerca_canale",
+     "id": "UClHnX88BRzM--FUi58jDtYQ",
+     "titolo": "Comune di Barletta - CED",
+     "video_caricati_letti": 0,
+     "errore": "HTTP 404",
+     "fuori_tema_scartati": 0
+    }
+   ],
+   "ricerca_canale": {
+    "esito": "trovato",
+    "candidati": [
+     "Comune di Barletta - CED",
+     "LA BUONA POLITICA BARLETTA",
+     "Gianfranco Pastore",
+     "Bar.S.A. Barletta Servizi Ambientali",
+     "Gabetti Agenzia di Barletta",
+     "Aggiustiamoci",
+     "Associazione Barletta Ricettiva",
+     "Amica9tv",
+     "Carmela Peschechera",
+     "Salute & Nutrizione - Podcast"
+    ]
+   }
   }
  },
  "host_collegati": [],

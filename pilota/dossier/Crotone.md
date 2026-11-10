@@ -22,7 +22,50 @@ Raccolto il 2026-11-03T20:54:46 con `pilota_raccogli.py` (protocollo v0.3). Host
   "id_da_pagine": 4,
   "video": 33,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UC2i1iLNhQjDbBcILYYcuUOw",
+    "origine": "ricerca_canale",
+    "id": "UC2i1iLNhQjDbBcILYYcuUOw",
+    "titolo": "Comune di Crotone",
+    "video_caricati_letti": 130,
+    "errore": "",
+    "fuori_tema_scartati": 134
+   },
+   {
+    "rif": "id:UCEv_0-W0jfeq6L3cVlHUTBw",
+    "origine": "ricerca_canale",
+    "id": "UCEv_0-W0jfeq6L3cVlHUTBw",
+    "titolo": "Comune di Crotone - Uff. Comunicazione",
+    "video_caricati_letti": 2,
+    "errore": "",
+    "fuori_tema_scartati": 134
+   },
+   {
+    "rif": "id:UCbEjDrUwDXLt-c3m_5FNoZQ",
+    "origine": "ricerca_canale",
+    "id": "UCbEjDrUwDXLt-c3m_5FNoZQ",
+    "titolo": "Comune Crotone Streaming",
+    "video_caricati_letti": 2,
+    "errore": "",
+    "fuori_tema_scartati": 134
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune di Crotone",
+    "Comune di Crotone - Uff. Comunicazione",
+    "Comune Crotone Streaming",
+    "Federico Casanova",
+    "Antica Kroton Futura",
+    "VeritasNews24 TV",
+    "Verso il Cambiamento",
+    "Villa In rete Crotone",
+    "SMOb Mobility",
+    "Antonio Messina"
+   ]
+  }
  }
 }
 ```
@@ -42,9 +85,11 @@ HTTP 404 × 10
 - `https://www.comune.crotone.it/wp-sitemap-posts-notizia-2.xml` — HTTP 404
 - `https://www.comune.crotone.it/wp-sitemap-posts-notizia-3.xml` — HTTP 404
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (3)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Crotone (`UC2i1iLNhQjDbBcILYYcuUOw`, da ricerca_canale): 130 video caricati letti, 134 fuori tema scartati
+- Comune di Crotone - Uff. Comunicazione (`UCEv_0-W0jfeq6L3cVlHUTBw`, da ricerca_canale): 2 video caricati letti, 134 fuori tema scartati
+- Comune Crotone Streaming (`UCbEjDrUwDXLt-c3m_5FNoZQ`, da ricerca_canale): 2 video caricati letti, 134 fuori tema scartati
 
 ## Siti collegati dalle pagine pertinenti (non aperti)
 

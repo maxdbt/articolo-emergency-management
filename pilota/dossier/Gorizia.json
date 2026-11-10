@@ -18,9 +18,52 @@
   },
   "C2": {
    "id_da_pagine": 0,
-   "video": 26,
+   "video": 28,
    "errori": [],
-   "canali_ufficiali": []
+   "canali_ufficiali": [
+    {
+     "rif": "id:UCT6IL0r8R3LMHy9wKsop67g",
+     "origine": "ricerca_canale",
+     "id": "UCT6IL0r8R3LMHy9wKsop67g",
+     "titolo": "Comune Gorizia",
+     "video_caricati_letti": 103,
+     "errore": "",
+     "fuori_tema_scartati": 130
+    },
+    {
+     "rif": "id:UCpks_R6oX9TE0jbZUeeESRg",
+     "origine": "ricerca_canale",
+     "id": "UCpks_R6oX9TE0jbZUeeESRg",
+     "titolo": "Comune Gorizia",
+     "video_caricati_letti": 6,
+     "errore": "",
+     "fuori_tema_scartati": 130
+    },
+    {
+     "rif": "id:UCMb-ALI7zHKUo0Yn2S84eCw",
+     "origine": "ricerca_canale",
+     "id": "UCMb-ALI7zHKUo0Yn2S84eCw",
+     "titolo": "Comune di Gorizia 360 Evolution",
+     "video_caricati_letti": 24,
+     "errore": "",
+     "fuori_tema_scartati": 130
+    }
+   ],
+   "ricerca_canale": {
+    "esito": "trovato",
+    "candidati": [
+     "Comune Gorizia",
+     "Comune Gorizia",
+     "Comune di Gorizia 360 Evolution",
+     "Azione Cattolica Gorizia",
+     "goriziatv roberto Borghes",
+     "cittadelluomogorizia",
+     "Bartolomeo Conti",
+     "GiuseppeCingolani",
+     "Comune di Sagrado",
+     "SERVIZIO CASA IMMOBILIARE "
+    ]
+   }
   }
  },
  "host_collegati": [],
@@ -1421,6 +1464,26 @@
    "titolo": "CINEDEAF Concorso Scuole",
    "descrizione": "Ciao a tutti! Stiamo organizzando la 3° edizione del Cinedeaf e invitiamo tutti gli studenti delle scuole medie e superiori a partecipare al Concorso CINEDEAF - Sezione Scuole per presentare opere video realizzate da soli o insieme ai compagni di classe.   \nVisto?! \nPer partecipare al concorso:\n1. LEGGI IL REGOLAMENTO\n2. COMPILA LA SCHEDA DI ISCRIZIONE\n3. INVIA DUE COPIE DEL TUO VIDEO\nATTENZIONE! Il cosncorso scade il 27 Marzo 2015!!     \n\nLe opere selezionate saranno proiettate durante il  CINEDEAF - Festival Internazionale del Cinema Sordo di Roma che si terrà al Teatro Palladium (Garbatella",
    "durata": "PT2M1S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "gzyxbdL0gUg",
+   "da": "canale",
+   "canale": "Comune Gorizia",
+   "data": "2020-12-07",
+   "titolo": "GORIZIA AL FEMMINILE - CONFERENZA SUL TEMA",
+   "descrizione": "La conciliazione dei tempi di cura e di lavoro: punti di forza e di criticità della modalità del lavoro agile nella sua applicazione a regime ed a quella che è stata l'applicazione in emergenza",
+   "durata": "PT2H3M21S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "m9-Cy3CLuoE",
+   "da": "canale",
+   "canale": "Comune Gorizia",
+   "data": "2020-04-05",
+   "titolo": "Tutorial per la sanificazione e riutilizzo mascherine",
+   "descrizione": "Video realizzato dalla Protezione Civile di Udine",
+   "durata": "PT2M25S",
    "sottotitoli_traccia": false
   }
  ],

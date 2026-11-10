@@ -20,9 +20,43 @@ Raccolto il 2026-11-03T19:54:31 con `pilota_raccogli.py` (protocollo v0.3). Host
  },
  "C2": {
   "id_da_pagine": 1,
-  "video": 28,
+  "video": 30,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCA7-sfFfZ3DxRWiku0zejsw",
+    "origine": "ricerca_canale",
+    "id": "UCA7-sfFfZ3DxRWiku0zejsw",
+    "titolo": "Comune di Brindisi",
+    "video_caricati_letti": 29,
+    "errore": "",
+    "fuori_tema_scartati": 42
+   },
+   {
+    "rif": "id:UCbnzso9uR0khgV9NZgBbZhg",
+    "origine": "ricerca_canale",
+    "id": "UCbnzso9uR0khgV9NZgBbZhg",
+    "titolo": "Sportello Informagiovani Comune di Brindisi",
+    "video_caricati_letti": 15,
+    "errore": "",
+    "fuori_tema_scartati": 42
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune di Brindisi",
+    "Sportello Informagiovani Comune di Brindisi",
+    "Brindisi Medioevale",
+    "Comune di Basiglio",
+    "Brindisi WebGIS",
+    "AreaPromozione del Volontariato CSV Brindisi Lecce",
+    "ProLoco Brindisi Montagna",
+    "Pasion Sportiva",
+    "Ugo Poli",
+    "DOPOLAVORO BRINDISI"
+   ]
+  }
  }
 }
 ```
@@ -50,9 +84,10 @@ HTTP 404 × 17, robots_non_verificabile × 1
 - `https://comune.brindisi.it/protezionecivile` — robots_non_verificabile (HTTP 502 sul robots.txt: irraggiungibile, divieto) — link: «Comune di Brindisi»
 - `https://www.comune.brindisi.it/brindisi/zf/index.php/servizi-aggiuntivi/index/index/idtesto/21` — HTTP 404 — link: «Comune di Brindisi»
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (2)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Brindisi (`UCA7-sfFfZ3DxRWiku0zejsw`, da ricerca_canale): 29 video caricati letti, 42 fuori tema scartati
+- Sportello Informagiovani Comune di Brindisi (`UCbnzso9uR0khgV9NZgBbZhg`, da ricerca_canale): 15 video caricati letti, 42 fuori tema scartati
 
 ## Siti collegati dalle pagine pertinenti (non aperti)
 
@@ -413,12 +448,14 @@ Senza segnali di accessibilità:
 - [q12] Protezione civile: riparte il sistema di allerta tramite Sms e Whatsapp — `https://www.brindisireport.it/cronaca/protezione-civile-parte-il-meteo-city-alert-tramite-sms-e-whatsapp.html`
 - [q12] Protezione civile: aggiornato sistema di allertamento meteo-idrogeologico - vincenzogalasso.eu — `https://www.vincenzogalasso.eu/protezione-civile-aggiornato-sistema-allertamento-anche-nuovo-radar-per-monitoraggio-meteo/`
 
-## C2 — video (28)
+## C2 — video (30)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
 | id | da | canale | data | traccia | titolo |
 |---|---|---|---|---|---|
+| dSHdTtuzc54 | canale | Comune di Brindisi | 2020-05-12 | no | video tutorial buoni spesa |
+| LZgf9oXshaE | canale | Comune di Brindisi | 2020-05-03 | no | FASE 2 EMERGENZA COVID-19 / IL SINDACO RICCARDO ROSSI |
 | P-Ne-fy-bOs | ricerca | telebrindisitv | 2011-07-28 | no | Brindisi, Inaugurata la Sede Comunale della Protezione Civile |
 | 6qwh423c8EM | ricerca | telebrindisitv | 2012-06-19 | no | Protezione Civile - Al via la Campagna Antincendio Boschivo in provincia di Brindisi |
 | p_R_Z00JRec | ricerca | telebrindisitv | 2016-08-25 | no | Brindisi, aiuti alimentari e non terremoto Amatrice. Protezione Civile ''evitare iniziativ |

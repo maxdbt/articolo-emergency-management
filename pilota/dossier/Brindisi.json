@@ -18,9 +18,43 @@
   },
   "C2": {
    "id_da_pagine": 1,
-   "video": 28,
+   "video": 30,
    "errori": [],
-   "canali_ufficiali": []
+   "canali_ufficiali": [
+    {
+     "rif": "id:UCA7-sfFfZ3DxRWiku0zejsw",
+     "origine": "ricerca_canale",
+     "id": "UCA7-sfFfZ3DxRWiku0zejsw",
+     "titolo": "Comune di Brindisi",
+     "video_caricati_letti": 29,
+     "errore": "",
+     "fuori_tema_scartati": 42
+    },
+    {
+     "rif": "id:UCbnzso9uR0khgV9NZgBbZhg",
+     "origine": "ricerca_canale",
+     "id": "UCbnzso9uR0khgV9NZgBbZhg",
+     "titolo": "Sportello Informagiovani Comune di Brindisi",
+     "video_caricati_letti": 15,
+     "errore": "",
+     "fuori_tema_scartati": 42
+    }
+   ],
+   "ricerca_canale": {
+    "esito": "trovato",
+    "candidati": [
+     "Comune di Brindisi",
+     "Sportello Informagiovani Comune di Brindisi",
+     "Brindisi Medioevale",
+     "Comune di Basiglio",
+     "Brindisi WebGIS",
+     "AreaPromozione del Volontariato CSV Brindisi Lecce",
+     "ProLoco Brindisi Montagna",
+     "Pasion Sportiva",
+     "Ugo Poli",
+     "DOPOLAVORO BRINDISI"
+    ]
+   }
   }
  },
  "host_collegati": [
@@ -2849,6 +2883,26 @@
    "titolo": "Sanificazione locali ENS di Bologna",
    "descrizione": "Dimostrazione dei lavori di igiene e santificazione presso l'ENS di Bologna",
    "durata": "PT8M28S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "dSHdTtuzc54",
+   "da": "canale",
+   "canale": "Comune di Brindisi",
+   "data": "2020-05-12",
+   "titolo": "video tutorial buoni spesa",
+   "descrizione": "Video guida per l'invio della domanda per i buoni spesa emergenza COVID-19",
+   "durata": "PT4M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "LZgf9oXshaE",
+   "da": "canale",
+   "canale": "Comune di Brindisi",
+   "data": "2020-05-03",
+   "titolo": "FASE 2 EMERGENZA COVID-19 | IL SINDACO RICCARDO ROSSI",
+   "descrizione": "Il sindaco di Brindisi Riccardo Rossi aggiorna la cittadinanza su ciò che è consentito fare nella Fase 2 dell'emergenza Covid-19, che comincia il 4 maggio 2020.\nIl video è la diretta facebook del  3 maggio 2020.",
+   "durata": "PT30M47S",
    "sottotitoli_traccia": false
   }
  ],

@@ -20,9 +20,43 @@ Raccolto il 2026-11-09T00:15:13 con `pilota_raccogli.py` (protocollo v0.3). Host
  },
  "C2": {
   "id_da_pagine": 0,
-  "video": 29,
+  "video": 50,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCvt-Hn62yVgPyCJurHokIPA",
+    "origine": "ricerca_canale",
+    "id": "UCvt-Hn62yVgPyCJurHokIPA",
+    "titolo": "Comune di Pavia",
+    "video_caricati_letti": 1000,
+    "errore": "",
+    "fuori_tema_scartati": 981
+   },
+   {
+    "rif": "id:UCjpSxcYaJpvoXG6_lG3toVw",
+    "origine": "ricerca_canale",
+    "id": "UCjpSxcYaJpvoXG6_lG3toVw",
+    "titolo": "Comune di Pavia Servizi",
+    "video_caricati_letti": 2,
+    "errore": "",
+    "fuori_tema_scartati": 981
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Consiglio Comunale Pavia",
+    "Comune di Pavia",
+    "Convivio Pavia",
+    "Comune di Pavia Servizi",
+    "Epoché - Pavia",
+    "PariOpportunita ComunePavia",
+    "UfficioEuropa ComunePavia",
+    "PROGETTO COMUNE - PAVIA DI UDINE",
+    "Scuola di Cittadinanza e Partecipazione Pavia",
+    "Activators Pavia"
+   ]
+  }
  }
 }
 ```
@@ -45,9 +79,10 @@ robots_blocco × 13
 - `https://www.comune.pavia.it/media/3743` — robots_blocco (regola: /) — link: «Piano di Protezione Civile Comunale»
 - `https://www.comune.pavia.it/sitemap.xml` — robots_blocco (regola: /)
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (2)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Pavia (`UCvt-Hn62yVgPyCJurHokIPA`, da ricerca_canale): 1000 video caricati letti, 981 fuori tema scartati
+- Comune di Pavia Servizi (`UCjpSxcYaJpvoXG6_lG3toVw`, da ricerca_canale): 2 video caricati letti, 981 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (0 con segnali o documenti, 0 senza)
 
@@ -98,12 +133,33 @@ Senza segnali di accessibilità:
 - [q11] Emergenza maltempo, poche informazioni ai cittadini. La prefettura: «Ma disagi limitati» - La Provin — `https://laprovinciapavese.gelocal.it/pavia/cronaca/2019/11/27/news/poche-informazioni-ai-cittadini-la-prefettura-ma-disagi-limitati-1.38021513`
 - [q12] Antifurto Pavia - Sims Pavia — `https://simssicurezza.it/antifurto-pavia/`
 
-## C2 — video (29)
+## C2 — video (50)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
 | id | da | canale | data | traccia | titolo |
 |---|---|---|---|---|---|
+| 3NqbrUMQAGw | canale | Comune di Pavia | 2026-09-07 | no | Al mio fianco sulla mia strada |
+| qWRWzlNOqdk | canale | Comune di Pavia | 2026-07-09 | no | I City Angels a Pavia |
+| PLtl6oVdQ_8 | canale | Comune di Pavia | 2025-12-19 | no | Progetto InScena. Inclusione creatività per giovani con disabilità |
+| dO807-BMH1A | canale | Comune di Pavia | 2025-06-03 | no | Convenzione con CISOM per il Servizio Volontario di Prossimità |
+| nXqwa8I_VSU | canale | Comune di Pavia | 2024-12-02 | no | Iniziative per la Giornata Internazionale delle Persone con Disabilità |
+| r5-zfpXqR-g | canale | Comune di Pavia | 2024-01-23 | no | Campagna informativa della Rete Territoriale Antiviolenza |
+| fK68TuFV5ZY | canale | Comune di Pavia | 2023-12-06 | no | Mostra Fotografica “Siamo un’opera d’arte” |
+| jJoK7suGI_Y | canale | Comune di Pavia | 2023-10-16 | no | Verde giallo e... stop |
+| 2K030-Q7E9w | canale | Comune di Pavia | 2023-06-15 | no | La casa della luna a Villa Maria |
+| N5yEKfFDxJ8 | canale | Comune di Pavia | 2023-06-07 | no | Una cena al buio |
+| iadr7PteSIQ | canale | Comune di Pavia | 2023-03-29 | no | Disabilità e Formazione Professionale |
+| 8NtO_uMM2QQ | canale | Comune di Pavia | 2021-08-10 | no | Contributo alle famiglie con bebè |
+| 3yX1GO1hjUY | canale | Comune di Pavia | 2021-08-05 | no | Tavolo fragilita Firma del protocollo |
+| 46IAclvz0Eg | canale | Comune di Pavia | 2021-03-29 | no | Uova di Pasqua per i bimbi del Villaggio San Francesco e via De Motis |
+| PLX3WQNENFs | canale | Comune di Pavia | 2019-10-30 | no | "Badante di condominio"  al via il progetto sperimentale |
+| 7goaMJ6XCZc | canale | Comune di Pavia | 2019-08-05 | no | Morosità incolpevole |
+| J2PZo4J72PY | canale | Comune di Pavia | 2019-03-25 | no | Progetto n 11 - RI-FACCIO COSE VEDO GENTE |
+| Hpa921eFwAE | canale | Comune di Pavia | 2019-03-25 | no | Progetto n 20 - UN PULMINO PER IL PAVIA SPECIAL TEAM |
+| HcvmqqvpQuc | canale | Comune di Pavia | 2019-03-14 | no | Sport e disabilità |
+| DdSZMDWjZ5A | canale | Comune di Pavia | 2018-12-19 | no | Festività e animali domestici, ecco come comportarsi |
+| NRG9azw1w4w | canale | Comune di Pavia | 2018-07-10 | no | Municipium - la app del Comune di Pavia |
 | _bErbqghnFc | ricerca | LaVocediPavia | 2025-10-24 | no | Baywatch del Ticino: la nuova squadra di Pavia che sfida le alluvioni 💦 |
 | 9CHiaCp_N2I | ricerca | Milano Pavia NEWS, l'informazi | 2026-06-27 | no | Bastida Pancarana, i test della Protezione Civile per prevenire i rischi di alluvione del  |
 | 5GUazxsrjrc | ricerca | Milano Pavia NEWS, l'informazi | 2024-12-16 | no | La Protezione Civile di Pavia guarda al 2025: verrà aggiornato il piano di emergenza comun |
@@ -138,6 +194,20 @@ Video con segnali di accessibilità nel titolo o nella descrizione:
 
 - `nUyewFwTz2w` Vigili polizia municipale 2 livello x amore LIS. — «»
 - `qC2sGgfA7lU` 13 Marzo 2022 - Gropello Cairoli (PV) la commemorazione dell'ex Presidente ENS Furio Bonor — «Ente Nazionale Sordi ONLUS - http://www.ens.it/ -»
+- `3NqbrUMQAGw` Al mio fianco sulla mia strada — «Dimostrazione di addestramento dei cani guida, a parlarne sono l'Assessora alla Cura e Benessere degli Animali Angela Gregorini, la Presidente di Lions Club Pavia Host Maria Luisa De Margheriti e Alberto Piovani - Unione Italiana dei Ciechi e degli Ipovedenti ETS - APS»
+- `qWRWzlNOqdk` I City Angels a Pavia — «Comune di Pavia e City Angels: presentato l'accordo di collaborazione per attività di prossimità, presidio civico e supporto alle fragilità. Parlano Rodolfo Faldini assessore alla Polizia Locale, Francesco Brendolise Assessore alle Politiche Sociali e Mario Furlan Presidente dei City Angels»
+- `PLtl6oVdQ_8` Progetto InScena. Inclusione creatività per giovani con disabilità — «A parlare del progetto sono l' Assessore alle Politiche Sociali Francesco Brendolise, il Presidente della Fondazione Le Vele Giovanbattista Bernardo e Katia Verzica Presidente Associazione Genitori Istituto Dosso Verde»
+- `nXqwa8I_VSU` Iniziative per la Giornata Internazionale delle Persone con Disabilità — «A Parlarne è l'assessore alle Politiche Sociali Francesco Brendolise»
+- `fK68TuFV5ZY` Mostra Fotografica “Siamo un’opera d’arte” — «In occasione della Giornata internazionale delle persone con disabilità. A parlare sono il Presidente di UILDM Pavia Fabio Pirastu e l' Assessore alle Pari Opportunità Mara Torti»
+- `2K030-Q7E9w` La casa della luna a Villa Maria — «Progetto per la coabitazione di ragazzi autistici a basso funzionamento. Ne parlano l'assessore ai Servizi Sociali Anna Zucconi, Elena Lucchini assessore alla Famiglia e Disabilità di Regione Lombardia e Ilaria Marzi Direttore Sociosanitario di ATS Pavia»
+- `N5yEKfFDxJ8` Una cena al buio — «Per donareai ciechi un bastone elettronico. Ne parlano l'Assessore ai Servizi Sociali Anna Zucconi, il Presidente Provinciale di A.N.M.I.C. Angelo Achilli e Egidio Carantini dell'Unione Italiana Ciechi»
+- `iadr7PteSIQ` Disabilità e Formazione Professionale — «Progetto del Comune di Pavia con APOLF a parlarne sono l' Assessore ai Servizi Sociali Anna Zucconi e il Direttore Generale di APOLF Piero Giacomo Iannello»
+- `3yX1GO1hjUY` Tavolo fragilita Firma del protocollo
+- `PLX3WQNENFs` "Badante di condominio"  al via il progetto sperimentale — «Una figura qualificata ad assistere gli inquilini più fragili. Ne parlano l' assessore ai Servizi Sociali Anna Zucconi e Giovan Battista Sansica Coordinatore Onlus "I vasi di creta"»
+- `7goaMJ6XCZc` Morosità incolpevole — «Contributi di sostegno economico alle famiglie in affitto che vivono una situazione di fragilità economica. Ne parla l' assessore ai Servizi Sociali Anna Zucconi»
+- `J2PZo4J72PY` Progetto n 11 - RI-FACCIO COSE VEDO GENTE — «Una serie di laboratori e percorsi finalizzati a favorire l'ascolto, socializzazione, autonomia, espressività e empowerment personale. Continua un'idea realizzata in "Faccio cose vedo gente": spazi socializzanti inclusivi che promuovano benessere psico-fisico e corretti stili di vita per adolescenti»
+- `Hpa921eFwAE` Progetto n 20 - UN PULMINO PER IL PAVIA SPECIAL TEAM — «L'associazione Sportiva Dilettantistica Pavia Special Team, fondata nell'ottobre 2018, è una squadra di calcio SPECIALE, formata da atleti diversamente abili (disabilità intellettivo cognitiva), che partecipa a tornei regionali e nazionali. Viste le adesioni in costante aumento, cresce l'esigenza di»
+- `HcvmqqvpQuc` Sport e disabilità — «Progetti di spor per tutti sostenuti dal Comune di Pavia»
 
 ## Altri risultati di C7 (solo titolo, 93)
 

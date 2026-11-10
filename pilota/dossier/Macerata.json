@@ -18,9 +18,52 @@
   },
   "C2": {
    "id_da_pagine": 0,
-   "video": 28,
+   "video": 29,
    "errori": [],
-   "canali_ufficiali": []
+   "canali_ufficiali": [
+    {
+     "rif": "id:UCkfaUkmtjf7vwbYqqqsGwdg",
+     "origine": "ricerca_canale",
+     "id": "UCkfaUkmtjf7vwbYqqqsGwdg",
+     "titolo": "Comune Macerata",
+     "video_caricati_letti": 176,
+     "errore": "",
+     "fuori_tema_scartati": 207
+    },
+    {
+     "rif": "id:UCi9Kg16LanvYl4M4tGG_pOg",
+     "origine": "ricerca_canale",
+     "id": "UCi9Kg16LanvYl4M4tGG_pOg",
+     "titolo": "Consiglio Comune di Macerata",
+     "video_caricati_letti": 28,
+     "errore": "",
+     "fuori_tema_scartati": 207
+    },
+    {
+     "rif": "id:UC1q9g-i52uJEiRoMKXG524w",
+     "origine": "ricerca_canale",
+     "id": "UC1q9g-i52uJEiRoMKXG524w",
+     "titolo": "Strada Comune Macerata",
+     "video_caricati_letti": 4,
+     "errore": "",
+     "fuori_tema_scartati": 207
+    }
+   ],
+   "ricerca_canale": {
+    "esito": "trovato",
+    "candidati": [
+     "Comune Macerata",
+     "Consiglio Comune di Macerata",
+     "Strada Comune Macerata",
+     "Pastellesse Sound Group Bottari Macerata Campania",
+     "UniMacerata -  AC / DC ",
+     "Impegno Comune per Macerata Campania",
+     "Comune di Santa Luce",
+     "Macerata Insieme",
+     "UFFICIO EUROPA COMUNE MC",
+     "mccamcom"
+    ]
+   }
   }
  },
  "host_collegati": [],
@@ -1404,6 +1447,16 @@
    "descrizione": "When merchant marine officer Dick Helmsworth loses his position due to the malice of a vindictive captain, he accepts a lucrative scheme offered by Don Guzman de Silvestre. Posing as a wealthy, eccentric gentleman named Trevelyan, Dick travels to the Caribbean island republic of Equinata to assist in a bloodless conspiracy to depose President Fernandez. Navigating high-society balls, night‑time rendezvous, and political unrest, Dick must balance the extreme risks of maritime conspiracy against his own sense of honor. This is a full audiobook presentation.\n\nThis spoiler-safe presentation follow",
    "durata": "PT6H45M22S",
    "sottotitoli_traccia": true
+  },
+  {
+   "id": "qxm2Y6nhjfE",
+   "da": "canale",
+   "canale": "Comune Macerata",
+   "data": "2020-01-08",
+   "titolo": "CAMPUS ALIGHIERI-MESTICA - Inaugurazione e primo giorno di scuola",
+   "descrizione": "Campus #alighierimestica Macerata, 21 dicembre 2019 e 7 gennaio 2020. \nTaglio del nastro e primo giorno di scuola al nuovo complesso scolastico realizzato in 400 giorni nell'area ex Saram dopo il terremoto. Il sindaco Romano Carancini: \"Agire con il cuore ha orientato e ispirato gli ultimi 400 giorni. Credo si possa sostenere che il coraggio è stato premiato\". \nVideo di Andrea Petinari",
+   "durata": "PT2M24S",
+   "sottotitoli_traccia": false
   }
  ],
  "ostacoli": [

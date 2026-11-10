@@ -20,9 +20,34 @@ Raccolto il 2026-11-09T15:21:43 con `pilota_raccogli.py` (protocollo v0.3). Host
  },
  "C2": {
   "id_da_pagine": 73,
-  "video": 123,
+  "video": 249,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCG-tEY0Et7jQKmJ9OY6i-Uw",
+    "origine": "ricerca_canale",
+    "id": "UCG-tEY0Et7jQKmJ9OY6i-Uw",
+    "titolo": "Musei in Comune Roma",
+    "video_caricati_letti": 950,
+    "errore": "",
+    "fuori_tema_scartati": 824
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Roma Capitale",
+    "MUNICIPIO ROMA I CENTRO",
+    "Roma Comune",
+    "Dipartimento Urbanistica Roma",
+    "Musei in Comune Roma",
+    "WEB TV COMUNE DI RAVELLO",
+    "Confartigianato Roma Città Metropolitana",
+    "Porti di Roma - AdSP MTCS",
+    "Comune di Campagnano di Roma",
+    "Comune Fabrica di Roma"
+   ]
+  }
  }
 }
 ```
@@ -57,9 +82,9 @@ robots_non_verificabile × 63
 - `https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF1170607&stem=piano_generale_di_emergenza` — robots_non_verificabile (HTTP 500 sul robots.txt: irraggiungibile, divieto) — link: «Roma Capitale | Sito Istituzionale | Piano di Protezione Civile 2024 | Piano di Protezione»
 - `https://www.comune.roma.it/web/it/dipartimento-protezione-civile-uffici-e-contatti.page?contentId=UFF1142084` — robots_non_verificabile (HTTP 500 sul robots.txt: irraggiungibile, divieto) — link: «Roma Capitale | Sito Istituzionale | Ufficio VII - Comunicazione e Informazione alla Popol»
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (1)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Musei in Comune Roma (`UCG-tEY0Et7jQKmJ9OY6i-Uw`, da ricerca_canale): 950 video caricati letti, 824 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (17 con segnali o documenti, 0 senza)
 
@@ -289,7 +314,7 @@ Senza segnali di accessibilità:
 - [q12] Protezione civile, da domani IT-Alert avviserà di gravi emergenze via SMS - Anci Lazio — `https://www.ancilazio.it/protezione-civile-da-domani-it-alert-avvisera-di-gravi-emergenze-via-sms/`
 - [q12] Termini e condizioni – Protezione Civile Senigallia — `https://www.protezionecivilesenigallia.it/termini-e-condizioni/`
 
-## C2 — video (123)
+## C2 — video (249)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
@@ -298,6 +323,132 @@ La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi**
 | rkm7uQ9T7sE | ricerca | AEOPC Roma | 2015-06-02 | no | Protezione civile AEOPC Roma - utilizzo idrovora |
 | D8mbOLGJIJw | ricerca | AEOPC Roma | 2015-06-02 | no | Protezione civile AEOPC Roma - simulazione spegnimento incendio |
 | 0wqyIY8ro_c | ricerca | ANC ROMA EUR | 2018-05-01 | no | ANC  Protezione Civile emozionale |
+| yrgc36jbLWE | canale | Musei in Comune Roma | 2026-11-02 | no | Prologo: Il potere del ritratto / Video LIS |
+| aRXCyhOHNG4 | canale | Musei in Comune Roma | 2026-11-02 | no | Ritratto dei due fratelli: Il potere del ritratto / Video LIS |
+| NrcemuMOtlA | canale | Musei in Comune Roma | 2026-11-02 | no | Sezione V: Il potere del ritratto / Video LIS |
+| pl8LU-djtLw | canale | Musei in Comune Roma | 2026-11-02 | no | Sezione IV: Il potere del ritratto / Video LIS |
+| 7VxiBAAEF4g | canale | Musei in Comune Roma | 2026-11-02 | no | Sezione III: Il potere del ritratto / Video LIS |
+| 4xScp3EDybw | canale | Musei in Comune Roma | 2026-11-02 | no | Sezione II: Il potere del ritratto / Video LIS |
+| xvlz39zMzNY | canale | Musei in Comune Roma | 2026-10-30 | no | Sezione I: Il potere del ritratto / Video LIS |
+| 0VmNh3-xAfE | canale | Musei in Comune Roma | 2026-10-28 | no | Canonica virtuale e Digital Atatürk |
+| HkRjKsECTlg | canale | Musei in Comune Roma | 2026-05-29 | no | Robert Mapplethorpe. Le forme della bellezza - VIDEO LIS / Andy Warhol |
+| 75QdyKRNvGU | canale | Musei in Comune Roma | 2026-05-28 | no | Robert Mapplethorpe. Le forme della bellezza - VIDEO LIS /  Autoritratto |
+| BLgBZCC-Kqg | canale | Musei in Comune Roma | 2026-05-28 | no | Robert Mapplethorpe. Le forme della bellezza - VIDEO LIS /  Calla Lily |
+| j6KGIUEZUJI | canale | Musei in Comune Roma | 2026-05-28 | no | Robert Mapplethorpe. Le forme della bellezza - VIDEO LIS /  Derrick Cross |
+| kukayAcv11g | canale | Musei in Comune Roma | 2026-05-28 | no | Robert Mapplethorpe. Le forme della bellezza - VIDEO LIS /  Lisa Marie |
+| -bggjUROXfo | canale | Musei in Comune Roma | 2026-05-28 | no | Robert Mapplethorpe. Le forme della bellezza - VIDEO LIS / Patti Smith |
+| dyQF2FYD0uA | canale | Musei in Comune Roma | 2025-12-11 | no | Impressionismo e oltre / Video LIS Opere – Matisse |
+| mIeZPpsHuVA | canale | Musei in Comune Roma | 2025-12-11 | no | Impressionismo e oltre / Video LIS Opere – Modigliani |
+| 2HexnS3l1EQ | canale | Musei in Comune Roma | 2025-12-11 | no | Impressionismo e oltre / Video LIS Opere – Kandinskij |
+| LiJxnKkwVY0 | canale | Musei in Comune Roma | 2025-12-11 | no | Impressionismo e oltre / Video LIS Opere – Cezanne |
+| --lF7BeIcLU | canale | Musei in Comune Roma | 2025-12-11 | no | Impressionismo e oltre / Video LIS Opere – Van Gogh |
+| 3k6SsPbhKSg | canale | Musei in Comune Roma | 2025-12-11 | no | Impressionismo e oltre / Video LIS Opere –Renoir |
+| gp2siRkC1OU | canale | Musei in Comune Roma | 2025-12-11 | no | Impressionismo e oltre / Video LIS Opere – Picasso |
+| hu6TpwP8cUE | canale | Musei in Comune Roma | 2025-12-11 | no | Impressionismo e oltre / Video LIS #4 – Fauves, Cubismo, Ecole de Paris |
+| oz0hxrf6z08 | canale | Musei in Comune Roma | 2025-12-11 | no | Impressionismo e oltre / Video LIS #3 – Dopo l’Impressionismo |
+| ReNxdz-4oA0 | canale | Musei in Comune Roma | 2025-12-11 | no | Impressionismo e oltre / Video LIS #2 – La realtà, la vita moderna e la luce |
+| KNnpplykvY4 | canale | Musei in Comune Roma | 2025-12-11 | no | Impressionismo e oltre. Capolavori dal Detroit Institute of Arts / Video LIS #1 – Introduz |
+| waBpUq8HTIE | canale | Musei in Comune Roma | 2025-12-11 | no | Ipressionismo e oltre / Video LIS #5 - L’avanguardia di lingua tedesca |
+| vNyis7wDd_8 | canale | Musei in Comune Roma | 2025-08-06 | no | Video LIS Museo Civico di Zoologia |
+| MpNxCnRVi6A | canale | Musei in Comune Roma | 2025-07-17 | no | Pysanka - La bellezza fragile dell'arte Ucraina |
+| aEBnS2JP3pk | canale | Musei in Comune Roma | 2025-04-01 | no | VIDEO LIS  Museo della Repubblica Romana e della Memoria Garibaldina |
+| l200_svTdTE | canale | Musei in Comune Roma | 2024-12-19 | no | Franco Fontana. Retrospective / Video LIS |
+| 6M28IfUV2Sk | canale | Musei in Comune Roma | 2024-12-18 | no | Franco Fontana. Retrospective / Video LIS - Altri Tempi |
+| gRmrMo-AgYY | canale | Musei in Comune Roma | 2024-12-18 | no | Franco Fontana. Retrospective / Video LIS - Paesaggio |
+| sAGYTI0uJjY | canale | Musei in Comune Roma | 2024-12-18 | no | Franco Fontana. Retrospective / Video LIS - Biografia |
+| 8R5l1OA4rdE | canale | Musei in Comune Roma | 2024-12-18 | no | Franco Fontana. Retrospective / Video LIS - Introduzione |
+| Kr5439mEZJY | canale | Musei in Comune Roma | 2024-06-03 | no | Garbatella - Il cuore di un quartiere in 100 battiti di luce |
+| 7OWo0aZkzcg | canale | Musei in Comune Roma | 2024-05-28 | no | Attualità del Teatro Antico / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| E5Nfc8g9Qtc | canale | Musei in Comune Roma | 2024-05-28 | no | In principio era Dioniso / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| kxNtMYmVPbE | canale | Musei in Comune Roma | 2024-05-28 | no | Le grandi Dionisie / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| pSRPfhdn8MA | canale | Musei in Comune Roma | 2024-05-28 | no | Vaso di Pronomos / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| SSnTNb7ejd0 | canale | Musei in Comune Roma | 2024-05-28 | no | Dall'Etruria a Roma / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| PARcs2-unn4 | canale | Musei in Comune Roma | 2024-05-28 | no | Radici Italiche e Magno Greche / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| AEv2UwG7SCs | canale | Musei in Comune Roma | 2024-05-28 | no | Maschera di Attore / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| fQz0lHk0kCI | canale | Musei in Comune Roma | 2024-05-28 | no | Feste e spettacoli a Roma / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| BAOVRTW1rJo | canale | Musei in Comune Roma | 2024-05-28 | no | Dioniso a Roma / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| A2a3uEciBb4 | canale | Musei in Comune Roma | 2024-05-28 | no | Maschera di Satiro barbato / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| peksTxYDfPY | canale | Musei in Comune Roma | 2024-05-28 | no | Protagonisti in scena / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| vMa_uIjbUUM | canale | Musei in Comune Roma | 2024-05-28 | no | Mosaico con spettacolo di Mime / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| VRYmiaCwoTQ | canale | Musei in Comune Roma | 2024-05-28 | no | Musicisti in scena / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| eV4FEUSgvH8 | canale | Musei in Comune Roma | 2024-05-28 | no | L'architettura teatrale / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| a10OfwU5E8k | canale | Musei in Comune Roma | 2024-05-28 | no | Augusto e il Teatro / Teatro. Autori, attori e pubblico nell'Antica Roma |
+| gQD9lbDOUnQ | canale | Musei in Comune Roma | 2024-05-28 | no | Il teatro antico sulle scene contemporanee / Teatro. Autori, attori e pubblico nell'Antica |
+| 9LUaST3dhY0 | canale | Musei in Comune Roma | 2023-11-14 | no | Imago Augusti / Audiodescrizione del ritratto Ritratto di Augusto di Isernia |
+| dCtt6eMO8Rc | canale | Musei in Comune Roma | 2023-11-14 | no | Imago Augusti / Audiodescrizione del ritratto di Ottaviano Augusto di via Alessandrina |
+| UUC4yiSF1_g | canale | Musei in Comune Roma | 2023-10-18 | no | VideoLIS della mostra "Helmut Newton. Legacy" |
+| zvDoWtzh6ME | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / Anni '80 |
+| vY0arZsS5cE | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / Introduzione |
+| uHXLKs0nglA | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton Legacy / Video LIS / Catherine Deneuve |
+| rFpX6OwKI38 | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton Legacy / Video LIS / Carré Otis by Helmut Newton for Blumarine |
+| r194-5SjDcg | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton Legacy / Video LIS / At the French Belgian Border French Vogue |
+| noHKNw-44OU | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / John Bates |
+| movI13BxeCE | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / Anni '90 |
+| mi_Z0wF1FaE | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / Rue Aubriot |
+| _rQiigexpms | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / Ritratto Newton |
+| _QAk57URwAc | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / Gli ultimi anni |
+| Zc5QcZ-uygg | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / Mansfield |
+| So6Ok9Fsl7w | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / Anni '60 |
+| HgdrEARkGow | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / June come Hedda Gabler |
+| GJixu4MZ1ak | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / Big Nudes |
+| BWpYJTYV9yg | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton Legacy / Video LIS / 11.00 AM - 12.30 PM |
+| 9YlXbi6WEbM | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / Italian Vogue |
+| 9F9ftoJPndk | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / Anni '70 |
+| 4mgDlwulEFw | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / Self-portrait with wife and models |
+| 0Q-0LK2zVQM | canale | Musei in Comune Roma | 2023-10-17 | no | Helmut Newton. Legacy / Video LIS / Gli esordi |
+| raqFdPMJlrA | canale | Musei in Comune Roma | 2023-07-19 | no | Imago Augusti / Augusto allo specchio [Video LIS] |
+| SdmVHhhZWjk | canale | Musei in Comune Roma | 2023-07-19 | no | Imago Augusti / Introduzione [Video LIS] |
+| rRr_7T4pt14 | canale | Musei in Comune Roma | 2023-07-19 | no | Imago Augusti / Concept [Video LIS] |
+| G1JlETTRC54 | canale | Musei in Comune Roma | 2023-07-19 | no | Imago Augusti / La scoperta del Ritratto di Augusto di Isernia [Video LIS] |
+| cJOXSfE4Rzg | canale | Musei in Comune Roma | 2023-07-19 | no | Imago Augusti / La scoperta del ritratto di Ottaviano Augusto di via Alessandrina [Video L |
+| 8Utw_smtHGE | canale | Musei in Comune Roma | 2023-07-19 | no | Imago Augusti / Il ritratto di Ottaviano Augusto di via Alessandrina [Video LIS] |
+| DFMl1SzQSsc | canale | Musei in Comune Roma | 2023-07-19 | no | Imago Augusti / Il ritratto di Augusto da via Occidentale [Video LIS] |
+| NpBQ6LGkooA | canale | Musei in Comune Roma | 2023-07-19 | no | Imago Augusti / Il restauro dei ritratti di Isernia e di Roma [Video LIS] |
+| aMyorBhqXl8 | canale | Musei in Comune Roma | 2023-05-18 | no | La Pinacoteca Capitolina / Video promozionale |
+| XVAkSSG8dhg | canale | Musei in Comune Roma | 2023-04-06 | no | Tutorial MIC Card con sottotitoli |
+| KIyAKCXnLPg | canale | Musei in Comune Roma | 2023-02-22 | no | Mauro Iandolo interpreta "Cara" di Lucio Dalla |
+| 2MoyYeGpCj0 | canale | Musei in Comune Roma | 2023-02-22 | no | Mauro Iandolo interpreta "4 marzo 1943" di Lucio Dalla |
+| FzoZ0NGrr80 | canale | Musei in Comune Roma | 2022-12-03 | no | video sensoriale Giornata internazionale dei diritti delle persone con disabilità |
+| Q0F_0Dj-zSY | canale | Musei in Comune Roma | 2022-11-04 | no | Mauro Iandolo interpreta "La sera dei miracoli" di Lucio Dalla |
+| THMNbjTYzNQ | canale | Musei in Comune Roma | 2022-10-13 | no | LUCIO DALLA - visite in LIS |
+| CYbn7ujcuvg | canale | Musei in Comune Roma | 2022-10-09 | no | Che storia! L'Ara Pacis si racconta II - #GEP2022 |
+| nbuJ6Ohzyjc | canale | Musei in Comune Roma | 2022-06-10 | no | MOSTRA ROBERT DOISNEAU - VIDEO LIS |
+| VhEg_3FxG9c | canale | Musei in Comune Roma | 2021-11-25 | no | Video LIS del Museo di Roma in Trastevere |
+| 2c0EMEHFQ7c | canale | Musei in Comune Roma | 2021-11-25 | no | Video LIS del Museo delle Mura |
+| oowTq6R-rbI | canale | Musei in Comune Roma | 2021-11-25 | no | Video LIS del Museo Civico di Zoologia |
+| PWAw__Z1pNo | canale | Musei in Comune Roma | 2021-11-25 | no | Video LIS del Museo Barracco |
+| qcqo6Oa04Gs | canale | Musei in Comune Roma | 2021-11-25 | no | Video LIS dei Fori Imperiali |
+| Nv4LfandQwM | canale | Musei in Comune Roma | 2021-11-25 | no | Video LIS del deposito delle sculture di Villa Borghese |
+| uItOzuUOi_M | canale | Musei in Comune Roma | 2021-11-25 | no | Video LIS di Villa Massenzio |
+| MI9rpSNUJp8 | canale | Musei in Comune Roma | 2021-09-23 | no | Che storia! L'Ara Pacis si racconta - #GEP2021 |
+| Tk_2uj3Bi50 | canale | Musei in Comune Roma | 2021-07-08 | no | Il Viaggio di Darwin... accessibile! |
+| 0gkyEeWp1d0 | canale | Musei in Comune Roma | 2021-07-01 | no | "Napoleone: una lettura sensoriale" Video-racconto sinestetico a cura di Laura Panarese |
+| hnJwUTxQ524 | canale | Musei in Comune Roma | 2021-05-07 | no | Il Mercoledì del SCU - Giornata Mondiale della Salute |
+| g1f8vUiWlCE | canale | Musei in Comune Roma | 2021-02-06 | no | #ilmuseoincasa - Paolina, una lettura sensoriale |
+| QwG-Es6k7a8 | canale | Musei in Comune Roma | 2021-01-06 | no | Natale nei musei online: visita alla mostra “Per gioco” |
+| mpmFkhRqsK8 | canale | Musei in Comune Roma | 2020-12-10 | no | Giornata delle Persone con Disabilità 2020 -  Museo di Casal de' Pazzi |
+| BUw2x2eni5w | canale | Musei in Comune Roma | 2020-12-10 | no | Giornata internazionale dei diritti delle persone con disabilità 2020 – Museo Napoleonico |
+| Y-AFs8aFOGo | canale | Musei in Comune Roma | 2020-05-28 | sì | #ilmuseoincasa - Napoleone a cavallo sul campo di Wagram con video descrizione in LIS |
+| ZCiZ2ux2Y4A | canale | Musei in Comune Roma | 2020-05-26 | no | #ilmuseoincasa La storia della Centrale Montemartini - Episodio 5 |
+| gep8F_tcW0Y | canale | Musei in Comune Roma | 2020-05-18 | no | #ilmuseoincasa - Napoleone a cavallo sul campo di Wagram. Una lettura sensoriale |
+| 6sZYDSV3sLs | canale | Musei in Comune Roma | 2020-04-30 | no | #ilmuseoincasa - La storia della Centrale Montemartini - Episodio 4 |
+| xmFs8OUWbEM | canale | Musei in Comune Roma | 2020-04-17 | no | #ilmuseoincasa - La storia della Centrale Montemartini - Episodio 3 |
+| tGr5fG7MjSM | canale | Musei in Comune Roma | 2019-01-10 | no | Videoguida in LIS su Piazza del Campidoglio |
+| BRis1o4tLMs | canale | Musei in Comune Roma | 2019-01-09 | no | Video LIS dei Musei Capitolini |
+| c3e0WARNdR8 | canale | Musei in Comune Roma | 2018-07-12 | no | Video LIS del Museo Pietro Canonica |
+| o_U7dPZLWaY | canale | Musei in Comune Roma | 2018-07-12 | no | Video LIS del Museo Napoleonico |
+| uvdJdNtiHvI | canale | Musei in Comune Roma | 2018-07-12 | no | Video LIS del Museo dell'Ara Pacis |
+| kak5SGF3mcc | canale | Musei in Comune Roma | 2018-07-12 | no | Video LIS del Museo Carlo Bilotti |
+| WoRijuvlr8Q | canale | Musei in Comune Roma | 2018-07-12 | no | Video LIS dei Mercati di Traiano |
+| gxviW2yUIac | canale | Musei in Comune Roma | 2018-07-12 | no | Video LIS della Galleria Arte Moderna |
+| xKqhYvEdikk | canale | Musei in Comune Roma | 2018-07-12 | no | Video LIS di Centrale Montemartini |
+| 61yoj3XFQwU | canale | Musei in Comune Roma | 2018-07-12 | no | Video LIS del Casino Nobile |
+| TnqomnBfTbo | canale | Musei in Comune Roma | 2018-07-12 | no | Video LIS di Casino delle Civette |
+| DFxD7sW4NMc | canale | Musei in Comune Roma | 2018-07-09 | no | Video LIS del Museo di Roma |
+| G_or3Y4greY | canale | Musei in Comune Roma | 2017-10-12 | no | Video LIS nei Musei in Comune - TG3 Giovedì 5 Ottobre 2017 |
+| B7jbVUz3IGM | canale | Musei in Comune Roma | 2017-10-04 | no | Video LIS nei Musei in Comune di Roma |
+| OGFC4syo_6s | canale | Musei in Comune Roma | 2012-04-11 | no | Videoguida LIS Museo della Civiltà Romana |
+| fllqBX3O484 | canale | Musei in Comune Roma | 2010-12-23 | no | Videoguida LIS Mercati di Traiano |
 | hUSuxU9NXm0 | ricerca | Roma Capitale | 2021-12-20 | no | Piano di Protezione Civile di Roma Capitale |
 | LBvarYDGdZw | ricerca | Roma Capitale | 2016-03-21 | no | Punto Lis |
 | 4-E9vs-j3zI | ricerca | Roma Capitale | 2016-03-25 | no | Punto Lis Protezione Civile del 27 marzo 2016 |
@@ -504,6 +655,130 @@ Video con segnali di accessibilità nel titolo o nella descrizione:
 - `pD7i8nO7eO8` Intervista a Marcello Cardarelli - L'interprete Lis in contesto penale (parte 1) — «In contesto giuridico/legale l'interprete di Lingua dei Segni ha delle responsabilità professionali. Ne parliamo insieme a Marcello Cardarelli, interprete Lis»
 - `wZ_AYHMdlbA` Dietro ai segni: normalizzare la LIS (con LIS) | Susanna Di Pietra & Gloria Antognozzi | T — «Susanna Di Pietra e Gloria Antognozzi sono delle CODA (Child Of Death Adults), figlie udenti di genitori sordi e sono interpreti della Lingua dei Segni Italiana (LIS), lingua riconosciuta ufficialmente solo da poco tempo. Susanna ha ottenuto visibilità durante la pandemia anche grazie al servizio di»
 - `IlJyEti3if0` Corso Animazione in Lis a Roma — «info su www.grupposilis.it o mail pimpanimazione@gmail.com DATE: 25 febbraio 4-11-18-25 marzo -dalle 18,30 alle 21 DOVE: HULA HOOP via l.f. de magistris 91 (pigneto, roma) COSTO DEL CORSO: 80 EURO SCADENZA ISCRIZIONI: 18febbraio evento facebook: https://www.facebook.com/events/1387694671496410/?cont»
+- `yrgc36jbLWE` Prologo: Il potere del ritratto | Video LIS — «Un affascinante confronto tra antiche maschere e ritratti provenienti da El Fayum e altre regioni dell’Egitto Attraverso oltre 110 opere tra tavole, sudari, maschere funerarie, marmi, calchi in gesso e oreficerie antiche, l'esposizione racconta una delle più affascinanti espressioni artistiche dell'»
+- `aRXCyhOHNG4` Ritratto dei due fratelli: Il potere del ritratto | Video LIS
+- `NrcemuMOtlA` Sezione V: Il potere del ritratto | Video LIS
+- `pl8LU-djtLw` Sezione IV: Il potere del ritratto | Video LIS
+- `7VxiBAAEF4g` Sezione III: Il potere del ritratto | Video LIS
+- `4xScp3EDybw` Sezione II: Il potere del ritratto | Video LIS
+- `xvlz39zMzNY` Sezione I: Il potere del ritratto | Video LIS
+- `HkRjKsECTlg` Robert Mapplethorpe. Le forme della bellezza - VIDEO LIS | Andy Warhol
+- `75QdyKRNvGU` Robert Mapplethorpe. Le forme della bellezza - VIDEO LIS |  Autoritratto
+- `BLgBZCC-Kqg` Robert Mapplethorpe. Le forme della bellezza - VIDEO LIS |  Calla Lily
+- `j6KGIUEZUJI` Robert Mapplethorpe. Le forme della bellezza - VIDEO LIS |  Derrick Cross
+- `kukayAcv11g` Robert Mapplethorpe. Le forme della bellezza - VIDEO LIS |  Lisa Marie
+- `-bggjUROXfo` Robert Mapplethorpe. Le forme della bellezza - VIDEO LIS | Patti Smith
+- `dyQF2FYD0uA` Impressionismo e oltre | Video LIS Opere – Matisse — «Dal Detroit Institute of Arts arriva al Museo dell’Ara Pacis una selezione straordinaria di cinquantadue capolavori, dei grandi maestri dell’arte europea dal XIX al XX secolo. In mostra i pionieri dell’impressionismo Degas e Renoir, i protagonisti delle avanguardie parigine Matisse e Picasso, passan»
+- `mIeZPpsHuVA` Impressionismo e oltre | Video LIS Opere – Modigliani
+- `2HexnS3l1EQ` Impressionismo e oltre | Video LIS Opere – Kandinskij
+- `LiJxnKkwVY0` Impressionismo e oltre | Video LIS Opere – Cezanne
+- `--lF7BeIcLU` Impressionismo e oltre | Video LIS Opere – Van Gogh
+- `3k6SsPbhKSg` Impressionismo e oltre | Video LIS Opere –Renoir
+- `gp2siRkC1OU` Impressionismo e oltre | Video LIS Opere – Picasso
+- `hu6TpwP8cUE` Impressionismo e oltre | Video LIS #4 – Fauves, Cubismo, Ecole de Paris
+- `oz0hxrf6z08` Impressionismo e oltre | Video LIS #3 – Dopo l’Impressionismo
+- `ReNxdz-4oA0` Impressionismo e oltre | Video LIS #2 – La realtà, la vita moderna e la luce
+- `KNnpplykvY4` Impressionismo e oltre. Capolavori dal Detroit Institute of Arts | Video LIS #1 – Introduz
+- `waBpUq8HTIE` Ipressionismo e oltre | Video LIS #5 - L’avanguardia di lingua tedesca
+- `vNyis7wDd_8` Video LIS Museo Civico di Zoologia — «Il Museo Civico di Zoologia ha realizzato un video LIS che descrive la storia del luogo e il Museo. Disponibile all'interno del Museo e on-line»
+- `MpNxCnRVi6A` Pysanka - La bellezza fragile dell'arte Ucraina — «Laboratori didattici e dimostrativi con gli artisti che spiegano ai partecipanti la tecnica e i materiali per realizzare un uovo dipinto, raccontando la storia e la tradizione della Pysanka I laboratori, della durata di circa 2 ore, sono rivolti a un pubblico di tutte le età (dai 10 anni in su) e so»
+- `aEBnS2JP3pk` VIDEO LIS  Museo della Repubblica Romana e della Memoria Garibaldina
+- `l200_svTdTE` Franco Fontana. Retrospective | Video LIS — «4 VIDEO LIS accompagnano il visitatore nel percorso espositivo. I video LIS con sottotitoli sono fruibili gratuitamente tramite tablet da richiedere in biglietteria, dietro presentazione di un documento di identità. Grazie a una Media Partnership tra la Sovrintendenza Capitolina e la Direzione Rai P»
+- `6M28IfUV2Sk` Franco Fontana. Retrospective | Video LIS - Altri Tempi
+- `gRmrMo-AgYY` Franco Fontana. Retrospective | Video LIS - Paesaggio
+- `sAGYTI0uJjY` Franco Fontana. Retrospective | Video LIS - Biografia
+- `8R5l1OA4rdE` Franco Fontana. Retrospective | Video LIS - Introduzione
+- `Kr5439mEZJY` Garbatella - Il cuore di un quartiere in 100 battiti di luce — «Il videofilm "Garbatella - Il cuore di un quartiere in 100 battiti di luce" ha accompagnato l'omonima mostra fotografica della fotografa, pianista e compositrice Zhanna Stankovych, a cura di Enrico Graziani, ospitata dal Museo delle Mura dal 16 dicembre 2023 al 23 marzo 2024 e promossa da Roma Capit»
+- `7OWo0aZkzcg` Attualità del Teatro Antico | Teatro. Autori, attori e pubblico nell'Antica Roma — «Grazie a una Media Partnership tra la Sovrintendenza Capitolina e la Direzione Rai Pubblica Utilità (RAI EASY WEB e Facebook Rai Accessibilità), la mostra "Teatro. Autori, attori e pubblico nell'Antica Roma" è in parte resa accessibile attraverso contenuti audio e video completi di sottotitoli e tra»
+- `E5Nfc8g9Qtc` In principio era Dioniso | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `kxNtMYmVPbE` Le grandi Dionisie | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `pSRPfhdn8MA` Vaso di Pronomos | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `SSnTNb7ejd0` Dall'Etruria a Roma | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `PARcs2-unn4` Radici Italiche e Magno Greche | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `AEv2UwG7SCs` Maschera di Attore | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `fQz0lHk0kCI` Feste e spettacoli a Roma | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `BAOVRTW1rJo` Dioniso a Roma | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `A2a3uEciBb4` Maschera di Satiro barbato | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `peksTxYDfPY` Protagonisti in scena | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `vMa_uIjbUUM` Mosaico con spettacolo di Mime | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `VRYmiaCwoTQ` Musicisti in scena | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `eV4FEUSgvH8` L'architettura teatrale | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `a10OfwU5E8k` Augusto e il Teatro | Teatro. Autori, attori e pubblico nell'Antica Roma
+- `gQD9lbDOUnQ` Il teatro antico sulle scene contemporanee | Teatro. Autori, attori e pubblico nell'Antica
+- `9LUaST3dhY0` Imago Augusti | Audiodescrizione del ritratto Ritratto di Augusto di Isernia — «La mostra presenta agli studiosi e al grande pubblico le due teste-ritratto marmoree dell’imperatore Augusto recentemente rinvenute a Roma, in occasione degli scavi archeologici condotti presso la via Alessandrina a Roma, nell’area del Foro di Traiano, e lungo la via Occidentale a Isernia, nel corso»
+- `dCtt6eMO8Rc` Imago Augusti | Audiodescrizione del ritratto di Ottaviano Augusto di via Alessandrina
+- `UUC4yiSF1_g` VideoLIS della mostra "Helmut Newton. Legacy" — «Dal 18 ottobre al Museo dell'Ara Pacis arriva "Helmut Newton. Legacy", la mostra che celebra l'opera di uno dei più grandi fotografi di #moda di tutti i tempi. L’esposizione, attraverso circa 250 fotografie, riviste e documenti, racconta con un nuovo sguardo l’unicità, lo stile e il lato provocatori»
+- `zvDoWtzh6ME` Helmut Newton. Legacy | Video LIS | Anni '80 — «Grazie a una Media Partnership tra la Sovrintendenza Capitolina e la Direzione Rai Pubblica Utilità, la mostra Helmut Newton. Legacy è progettata per essere fruibile anche attraverso contenuti audio e video completi di sottotitoli e traduzione LIS.»
+- `vY0arZsS5cE` Helmut Newton. Legacy | Video LIS | Introduzione
+- `uHXLKs0nglA` Helmut Newton Legacy | Video LIS | Catherine Deneuve
+- `rFpX6OwKI38` Helmut Newton Legacy | Video LIS | Carré Otis by Helmut Newton for Blumarine
+- `r194-5SjDcg` Helmut Newton Legacy | Video LIS | At the French Belgian Border French Vogue
+- `noHKNw-44OU` Helmut Newton. Legacy | Video LIS | John Bates
+- `movI13BxeCE` Helmut Newton. Legacy | Video LIS | Anni '90
+- `mi_Z0wF1FaE` Helmut Newton. Legacy | Video LIS | Rue Aubriot
+- `_rQiigexpms` Helmut Newton. Legacy | Video LIS | Ritratto Newton
+- `_QAk57URwAc` Helmut Newton. Legacy | Video LIS | Gli ultimi anni
+- `Zc5QcZ-uygg` Helmut Newton. Legacy | Video LIS | Mansfield
+- `So6Ok9Fsl7w` Helmut Newton. Legacy | Video LIS | Anni '60
+- `HgdrEARkGow` Helmut Newton. Legacy | Video LIS | June come Hedda Gabler
+- `GJixu4MZ1ak` Helmut Newton. Legacy | Video LIS | Big Nudes
+- `BWpYJTYV9yg` Helmut Newton Legacy | Video LIS | 11.00 AM - 12.30 PM
+- `9YlXbi6WEbM` Helmut Newton. Legacy | Video LIS | Italian Vogue
+- `9F9ftoJPndk` Helmut Newton. Legacy | Video LIS | Anni '70
+- `4mgDlwulEFw` Helmut Newton. Legacy | Video LIS | Self-portrait with wife and models
+- `0Q-0LK2zVQM` Helmut Newton. Legacy | Video LIS | Gli esordi
+- `raqFdPMJlrA` Imago Augusti | Augusto allo specchio [Video LIS]
+- `SdmVHhhZWjk` Imago Augusti | Introduzione [Video LIS]
+- `rRr_7T4pt14` Imago Augusti | Concept [Video LIS]
+- `G1JlETTRC54` Imago Augusti | La scoperta del Ritratto di Augusto di Isernia [Video LIS]
+- `cJOXSfE4Rzg` Imago Augusti | La scoperta del ritratto di Ottaviano Augusto di via Alessandrina [Video L
+- `8Utw_smtHGE` Imago Augusti | Il ritratto di Ottaviano Augusto di via Alessandrina [Video LIS]
+- `DFMl1SzQSsc` Imago Augusti | Il ritratto di Augusto da via Occidentale [Video LIS]
+- `NpBQ6LGkooA` Imago Augusti | Il restauro dei ritratti di Isernia e di Roma [Video LIS]
+- `aMyorBhqXl8` La Pinacoteca Capitolina | Video promozionale — «Video guida LIS della Pinacoteca Capitolina con voce narrante: dieci episodi per approfondire, sala per sala, la conoscenza dell'immenso patrimonio storico-artistico della Galleria. Sala I - L’Italia centrale dal Medioevo al Rinascimento Sala II - Il Cinquecento a Ferrara Sala III - Venezia e il suo»
+- `XVAkSSG8dhg` Tutorial MIC Card con sottotitoli — «Nel video tutorial, tutti i passaggi per l’installazione dell’app da cui acquistare, rinnovare e/o regalare la #MICRomaCard! Se abiti o studi a Roma o nella Città Metropolitana con la #MICRomaCard per un anno puoi entrare gratis e senza fare file nei musei civici di Roma e in 25 siti archeologici e »
+- `KIyAKCXnLPg` Mauro Iandolo interpreta "Cara" di Lucio Dalla — «Per la mostra "LUCIO DALLA. Anche se il tempo passa" al Museo dell'Ara Pacis il performer LIS Mauro Iandolo interpreta "Cara" di Lucio Dalla»
+- `2MoyYeGpCj0` Mauro Iandolo interpreta "4 marzo 1943" di Lucio Dalla — «Per la mostra "LUCIO DALLA. Anche se il tempo passa" al Museo dell'Ara Pacis il performer LIS Mauro Iandolo interpreta "4 marzo 1943" di Lucio Dalla»
+- `FzoZ0NGrr80` video sensoriale Giornata internazionale dei diritti delle persone con disabilità — «Il Napoleonico partecipa alla Giornata internazionale dei diritti delle persone con disabilità. Nell'ultimo video-racconto per il pubblico ipo- e non-vedente, ma non solo, il curatore invita il fruitore a prendersi del tempo di qualità per accedere all'opera con i sensi. Protagonista è ancora la scu»
+- `Q0F_0Dj-zSY` Mauro Iandolo interpreta "La sera dei miracoli" di Lucio Dalla — «🌠 Nella mostra LUCIO DALLA. Anche se il tempo passa il performer LIS Mauro Iandolo ci accompagna nella Roma de La sera dei miracoli. Nel video, interpretato in lingua italiana dei segni (LIS), il corpo traduce in un linguaggio universale non solo le parole del testo ma anche i suoni, le melodie e i »
+- `THMNbjTYzNQ` LUCIO DALLA - visite in LIS — «Fino al 6 gennaio 2023, il Museo dell'Ara Pacis ospita la mostra dedicata a uno dei più celebri artisti italiani, Lucio Dalla. Immagini, oggetti, documenti raccontano la sua storia, la sua vita, il suo talento. Nella mostra tre video in cui il performer Mauro Iandolo interpreta in lingua italiana de»
+- `CYbn7ujcuvg` Che storia! L'Ara Pacis si racconta II - #GEP2022 — «Il Museo dell'Ara Pacis presenta il secondo episodio di "Che storia! L'Ara Pacis si racconta" destinato a tutti bambini, normodotati, sordi (segnanti e non) e non vedenti (o ipovedenti), per avvicinarli al Museo dell'Ara Pacis e alla sua storia. L'obiettivo è stimolare la loro curiosità e quella del»
+- `nbuJ6Ohzyjc` MOSTRA ROBERT DOISNEAU - VIDEO LIS — «Fino al 4 settembre 2022, il Museo dell’Ara Pacis ospita la mostra dedicata al fotografo francese Robert Doisneau. 133 fotografie in bianco e nero scattate tra il 1930 e il 1960 raccontano la storia, la vita, l’amore a Parigi. Un'attenzione particolare per questa mostra è stata dedicata all'accessib»
+- `VhEg_3FxG9c` Video LIS del Museo di Roma in Trastevere — «Grazie alla ricchezza e varietà delle collezioni del Museo di Roma è stato possibile dar vita nel 1977 ad una nuova istituzione museale nell’appena restaurato convento carmelitano di Sant’Egidio individuando all’epoca nella sua denominazione, Museo del Folklore e dei poeti romaneschi, uno specifico »
+- `2c0EMEHFQ7c` Video LIS del Museo delle Mura — «Il Museo delle Mura ha sede nella porta San Sebastiano, una delle più grandi e meglio conservate delle Mura Aureliane. Il percorso museale ripercorre la storia delle fortificazioni della Città: quelle di età regia e repubblicana e quelle di Aureliano (III sec. d.C.).»
+- `oowTq6R-rbI` Video LIS del Museo Civico di Zoologia — «Fondato nel 1932, il Museo Civico di Zoologia possiede un patrimonio di circa 5 milioni di esemplari conservati, che vanno dalle conchiglie di Molluschi di pochi millimetri alla balenottera di 16 metri.»
+- `PWAw__Z1pNo` Video LIS del Museo Barracco — «La prestigiosa collezione di sculture antiche donata da Giovanni Barracco nel 1904 al Comune, ritenuta una delle più belle raccolte museali del panorama romano, grazie ai recenti lavori e a seguito della riapertura del Museo è a disposizione del grande pubblico. www.museobarracco.it»
+- `qcqo6Oa04Gs` Video LIS dei Fori Imperiali — «Con la denominazione “Fori Imperiali” sono indicati i cinque complessi monumentali di committenza imperiale costruiti in continuità topografica con il Foro Romano di età regio-repubblicana e in sua sostituzione religiosa, politica ed amministrativa. www.mercatiditraiano.it»
+- `Nv4LfandQwM` Video LIS del deposito delle sculture di Villa Borghese — «Il deposito delle sculture di Villa Borghese raccoglie circa ottanta opere provenienti in gran parte dalla Collezione Borghese, originariamente ubicate a decoro del parco. Tra il 1986 e il 1999, per ragioni di sicurezza, le sculture sono state rimosse dalle loro sedi originarie, sostituite da copie,»
+- `uItOzuUOi_M` Video LIS di Villa Massenzio — «Il complesso massenziano, una delle aree archeologiche più suggestive della campagna romana, si estende tra il II ed il III miglio della via Appia Antica ed è costituito da tre edifici principali: il palazzo, il circo ed un mausoleo dinastico, progettati in una inscindibile unità architettonica per »
+- `MI9rpSNUJp8` Che storia! L'Ara Pacis si racconta - #GEP2021 — «Il Museo dell'Ara Pacis presenta "Che storia! L'Ara Pacis si racconta", un progetto per i piccoli visitatori del museo pensato per narrare, divertendo, gli aspetti più salienti del monumento e della sua decorazione. I brevi video-racconti sono destinati ai bambini normodotati, sordi (segnanti e non)»
+- `Tk_2uj3Bi50` Il Viaggio di Darwin... accessibile! — «I volontari del Servizio Civile Universale del Museo di Casal de'Pazzi propongono un piccolo approfondimento sul viaggio di Darwin e le importanti scoperte scientifiche ad esso collegate in una veste accessibile alle persone con disabilità sensoriali.»
+- `0gkyEeWp1d0` "Napoleone: una lettura sensoriale" Video-racconto sinestetico a cura di Laura Panarese — «"Napoleone: una lettura sensoriale" Video-racconto sinestetico a cura di Laura Panarese Museo Napoleonico Questo video-racconto appartiene ad una serie pensata per il pubblico non e ipovedente, ma non solo. Vuole invitare il fruitore a fermarsi un momento, a prendersi del tempo di qualità e accedere»
+- `hnJwUTxQ524` Il Mercoledì del SCU - Giornata Mondiale della Salute — «Il 7 Aprile si celebra la Giornata Mondiale della Salute. Per questa ragione, insieme al nostro Pietro del #scu, oggi al #museocasaldepazzi torniamo a parlarvi di come i parenti più prossimi degli Homo sapiens, ovvero i Neanderthal, affrontavano la malattia, aiutandosi a vicenda proprio come noi e c»
+- `g1f8vUiWlCE` #ilmuseoincasa - Paolina, una lettura sensoriale — «Per un museo sempre più accessibile, il Museo Napoleonico propone un video-racconto realizzato per ipo- e non vedenti, dedicato a Paolina la Bella, sorella minore di Napoleone, protagonista della sesta sala dello spazio espositivo. Nel video una minuziosa descrizione dei busti e dei dipinti esposti.»
+- `mpmFkhRqsK8` Giornata delle Persone con Disabilità 2020 -  Museo di Casal de' Pazzi — «La Convenzione sui diritti delle persone con disabilità invita ad adottare le misure che consentano alle persone con disabilità di vivere in modo indipendente e di partecipare pienamente a tutti gli aspetti della vita e dello sviluppo. Il Museo di Casal de’ Pazzi, quest’anno fa proprio il tema 2020 »
+- `BUw2x2eni5w` Giornata internazionale dei diritti delle persone con disabilità 2020 – Museo Napoleonico — «In occasione della Giornata internazionale dei diritti delle persone con disabilità, il Museo Napoleonico propone la descrizione multisensoriale della scultura in bronzo "Ritratto del Re di Roma", pensata per un pubblico ipovedente e non vedente, e per tutti coloro che vogliono partecipare, sperimen»
+- `Y-AFs8aFOGo` #ilmuseoincasa - Napoleone a cavallo sul campo di Wagram con video descrizione in LIS — «Per un museo sempre più accessibile, attento ai diversi tipi di disabilità, pubblichiamo una video descrizione in LIS per il pubblico sordo realizzata dall'Istituto Statale Sordi di Roma. Il video-racconto del dipinto "Napoleone a cavallo sul campo di Wagram", di Joseph Chabord, arricchisce la video»
+- `ZCiZ2ux2Y4A` #ilmuseoincasa La storia della Centrale Montemartini - Episodio 5 — «Vi proponiamo una passeggiata nel piazzale esterno della Centrale Montemartini fra le decorazioni dei due lampioni in ghisa realizzati da Duilio Cambellotti nei primi anni del 900. Il racconto, ricco di dettagli descrittivi per permettere anche alle persone con disabilità visiva di seguirci, è della»
+- `gep8F_tcW0Y` #ilmuseoincasa - Napoleone a cavallo sul campo di Wagram. Una lettura sensoriale — «Per approfondire ulteriormente, sulla base delle esperienze condotte con l'iniziativa Musei da toccare, i contenuti a disposizione del pubblico ipo-vedente e non vedente e dei sordi, offrendo dei video-audio, fruibili da remoto, in questa fase di emrgenza. Cominciamo con l'audiodescrizione in video »
+- `6sZYDSV3sLs` #ilmuseoincasa - La storia della Centrale Montemartini - Episodio 4 — «Continuiamo a raccontare la Centrale Montemartini con la presentazione del frontone del tempio di Apollo Sosiano, uno dei contesti più celebri esposti nel museo. Il frontone è decorato da un gruppo di preziose statue in marmo che compongono una Ammazzonomachia, una battaglia tra Greci ed Amazzoni. A»
+- `xmFs8OUWbEM` #ilmuseoincasa - La storia della Centrale Montemartini - Episodio 3 — «Nel terzo episodio del videoracconto della Centrale Montemartini per #laCulturainCasa la curatrice Serena Guglielmi ci accompagna nelle sale del museo, alla scoperta delle opere d'arte esposte: le statue, i mosaici e gli altri reperti archeologici di età romana che rendono eccezionale questo luogo. »
+- `tGr5fG7MjSM` Videoguida in LIS su Piazza del Campidoglio — «Videoguida in LIS su Piazza del Campidoglio»
+- `BRis1o4tLMs` Video LIS dei Musei Capitolini — «Video LIS dei Musei Capitolini»
+- `c3e0WARNdR8` Video LIS del Museo Pietro Canonica — «www.museocanonica.it»
+- `o_U7dPZLWaY` Video LIS del Museo Napoleonico — «www.museonapoleonico.it»
+- `uvdJdNtiHvI` Video LIS del Museo dell'Ara Pacis — «www.arapacis.it»
+- `kak5SGF3mcc` Video LIS del Museo Carlo Bilotti — «www.museocarlobilotti.it»
+- `WoRijuvlr8Q` Video LIS dei Mercati di Traiano — «www.mercatiditraiano.it»
+- `gxviW2yUIac` Video LIS della Galleria Arte Moderna — «www.galleriaartemodernaroma.it»
+- `xKqhYvEdikk` Video LIS di Centrale Montemartini — «www.centralemontemartini.org»
+- `61yoj3XFQwU` Video LIS del Casino Nobile — «Il Casino Nobile fa parte dei Musei di Villa Torlonia www.museivillatorlonia.it»
+- `TnqomnBfTbo` Video LIS di Casino delle Civette — «Il Casino Nobile fa parte dei Musei di Villa Torlonia. www.museivillatorlonia.it»
+- `DFxD7sW4NMc` Video LIS del Museo di Roma
+- `G_or3Y4greY` Video LIS nei Musei in Comune - TG3 Giovedì 5 Ottobre 2017 — «Undici video in Lingua dei Segni Italiana dedicati alle persone sorde nell’ambito dei progetti di accessibilità del programma “Musei da toccare”. INFO: http://www.museiincomuneroma.it/servizi/news/l_arte_ti_accoglie_video_lis_nei_musei_civici»
+- `B7jbVUz3IGM` Video LIS nei Musei in Comune di Roma — «Undici video in Lingua dei Segni Italiana dedicati alle persone sorde nell’ambito dei progetti di accessibilità del programma “Musei da toccare”.»
+- `OGFC4syo_6s` Videoguida LIS Museo della Civiltà Romana
+- `fllqBX3O484` Videoguida LIS Mercati di Traiano — «I Mercati di Traiano sono un complesso archeologico dalle caratteristiche assolutamente uniche a Roma e possiamo dire nel mondo; rappresentano infatti un "quartiere" che ha vissuto l'evoluzione della città dall'età imperiale ai giorni nostri, costantemente riutilizzato e trasformato: da centro ammin»
 
 ## Altri risultati di C7 (solo titolo, 68)
 

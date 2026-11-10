@@ -22,14 +22,49 @@ Raccolto il 2026-11-09T15:51:44 con `pilota_raccogli.py` (protocollo v0.3). Host
   "id_da_pagine": 0,
   "video": 29,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCds0xb2AD44y9PVQPJuQo2w",
+    "origine": "ricerca_canale",
+    "id": "UCds0xb2AD44y9PVQPJuQo2w",
+    "titolo": "Comune di Trapani",
+    "video_caricati_letti": 5,
+    "errore": "",
+    "fuori_tema_scartati": 8
+   },
+   {
+    "rif": "id:UC32lJTBiskfEbJPEHlttDfw",
+    "origine": "ricerca_canale",
+    "id": "UC32lJTBiskfEbJPEHlttDfw",
+    "titolo": "Comune Trapani",
+    "video_caricati_letti": 3,
+    "errore": "",
+    "fuori_tema_scartati": 8
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune di Trapani",
+    "Comune Trapani",
+    "consiglio comunale trapani Presidenza Consiglio",
+    "TrapaniSì",
+    "Comune di Poggioreale (TP)",
+    "La Sentenza Trapani Gruppo Sacro",
+    "TurismoTrapaniCom - Carollo Travel",
+    "Addolorata Misteri Trapani",
+    "FUTUROTP",
+    "Antonini"
+   ]
+  }
  }
 }
 ```
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (2)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Trapani (`UCds0xb2AD44y9PVQPJuQo2w`, da ricerca_canale): 5 video caricati letti, 8 fuori tema scartati
+- Comune Trapani (`UC32lJTBiskfEbJPEHlttDfw`, da ricerca_canale): 3 video caricati letti, 8 fuori tema scartati
 
 ## Siti collegati dalle pagine pertinenti (non aperti)
 

@@ -22,7 +22,22 @@ Raccolto il 2026-11-01T22:42:18 con `pilota_raccogli.py` (protocollo v0.3). Host
   "id_da_pagine": 0,
   "video": 34,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [],
+  "ricerca_canale": {
+   "esito": "nessun canale dell'ente",
+   "candidati": [
+    "Agrigento Oggi (Agrigento Oggi)",
+    "TeleVideo Agrigento",
+    "Comune di Santa Elisabetta (Agrigento)",
+    "TeleacrasTUBE",
+    "Agrigento Differenzia",
+    "agrigento sicilia",
+    "AgrigentoControcorrente",
+    "Akra Podcast",
+    "Sicilymovie Festival del cinema di Agrigento",
+    "Comune di Naro"
+   ]
+  }
  }
 }
 ```

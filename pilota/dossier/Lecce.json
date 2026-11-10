@@ -20,7 +20,50 @@
    "id_da_pagine": 1,
    "video": 31,
    "errori": [],
-   "canali_ufficiali": []
+   "canali_ufficiali": [
+    {
+     "rif": "id:UCZbiQ6hGNCuCbu6TZhGU8tQ",
+     "origine": "ricerca_canale",
+     "id": "UCZbiQ6hGNCuCbu6TZhGU8tQ",
+     "titolo": "Comune di Lecce",
+     "video_caricati_letti": 1000,
+     "errore": "",
+     "fuori_tema_scartati": 1009
+    },
+    {
+     "rif": "id:UCKoEVlHMrW1Ni6SmyUpPCdQ",
+     "origine": "ricerca_canale",
+     "id": "UCKoEVlHMrW1Ni6SmyUpPCdQ",
+     "titolo": "Ufficio stampa Comune di Lecce",
+     "video_caricati_letti": 8,
+     "errore": "",
+     "fuori_tema_scartati": 1009
+    },
+    {
+     "rif": "id:UCOqyW9jNNT3sQf4BKy70FhQ",
+     "origine": "ricerca_canale",
+     "id": "UCOqyW9jNNT3sQf4BKy70FhQ",
+     "titolo": "Consigliera Comune di Lecce Lara Cataldo",
+     "video_caricati_letti": 1,
+     "errore": "",
+     "fuori_tema_scartati": 1009
+    }
+   ],
+   "ricerca_canale": {
+    "esito": "trovato",
+    "candidati": [
+     "Comune di Lecce",
+     "Comune di Minervino di Lecce",
+     "Comune Monteroni di Lecce",
+     "Comune di Salve",
+     "salentowebtv",
+     "Ufficio stampa Comune di Lecce",
+     "Lecce Bene Comune",
+     "OMCeO Lecce",
+     "Comune Castri di Lecce",
+     "Consigliera Comune di Lecce Lara Cataldo"
+    ]
+   }
   }
  },
  "host_collegati": [],

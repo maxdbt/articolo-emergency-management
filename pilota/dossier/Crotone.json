@@ -20,7 +20,50 @@
    "id_da_pagine": 4,
    "video": 33,
    "errori": [],
-   "canali_ufficiali": []
+   "canali_ufficiali": [
+    {
+     "rif": "id:UC2i1iLNhQjDbBcILYYcuUOw",
+     "origine": "ricerca_canale",
+     "id": "UC2i1iLNhQjDbBcILYYcuUOw",
+     "titolo": "Comune di Crotone",
+     "video_caricati_letti": 130,
+     "errore": "",
+     "fuori_tema_scartati": 134
+    },
+    {
+     "rif": "id:UCEv_0-W0jfeq6L3cVlHUTBw",
+     "origine": "ricerca_canale",
+     "id": "UCEv_0-W0jfeq6L3cVlHUTBw",
+     "titolo": "Comune di Crotone - Uff. Comunicazione",
+     "video_caricati_letti": 2,
+     "errore": "",
+     "fuori_tema_scartati": 134
+    },
+    {
+     "rif": "id:UCbEjDrUwDXLt-c3m_5FNoZQ",
+     "origine": "ricerca_canale",
+     "id": "UCbEjDrUwDXLt-c3m_5FNoZQ",
+     "titolo": "Comune Crotone Streaming",
+     "video_caricati_letti": 2,
+     "errore": "",
+     "fuori_tema_scartati": 134
+    }
+   ],
+   "ricerca_canale": {
+    "esito": "trovato",
+    "candidati": [
+     "Comune di Crotone",
+     "Comune di Crotone - Uff. Comunicazione",
+     "Comune Crotone Streaming",
+     "Federico Casanova",
+     "Antica Kroton Futura",
+     "VeritasNews24 TV",
+     "Verso il Cambiamento",
+     "Villa In rete Crotone",
+     "SMOb Mobility",
+     "Antonio Messina"
+    ]
+   }
   }
  },
  "host_collegati": [

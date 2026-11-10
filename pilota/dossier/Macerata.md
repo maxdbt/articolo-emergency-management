@@ -20,9 +20,52 @@ Raccolto il 2026-11-08T23:35:24 con `pilota_raccogli.py` (protocollo v0.3). Host
  },
  "C2": {
   "id_da_pagine": 0,
-  "video": 28,
+  "video": 29,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCkfaUkmtjf7vwbYqqqsGwdg",
+    "origine": "ricerca_canale",
+    "id": "UCkfaUkmtjf7vwbYqqqsGwdg",
+    "titolo": "Comune Macerata",
+    "video_caricati_letti": 176,
+    "errore": "",
+    "fuori_tema_scartati": 207
+   },
+   {
+    "rif": "id:UCi9Kg16LanvYl4M4tGG_pOg",
+    "origine": "ricerca_canale",
+    "id": "UCi9Kg16LanvYl4M4tGG_pOg",
+    "titolo": "Consiglio Comune di Macerata",
+    "video_caricati_letti": 28,
+    "errore": "",
+    "fuori_tema_scartati": 207
+   },
+   {
+    "rif": "id:UC1q9g-i52uJEiRoMKXG524w",
+    "origine": "ricerca_canale",
+    "id": "UC1q9g-i52uJEiRoMKXG524w",
+    "titolo": "Strada Comune Macerata",
+    "video_caricati_letti": 4,
+    "errore": "",
+    "fuori_tema_scartati": 207
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune Macerata",
+    "Consiglio Comune di Macerata",
+    "Strada Comune Macerata",
+    "Pastellesse Sound Group Bottari Macerata Campania",
+    "UniMacerata -  AC / DC ",
+    "Impegno Comune per Macerata Campania",
+    "Comune di Santa Luce",
+    "Macerata Insieme",
+    "UFFICIO EUROPA COMUNE MC",
+    "mccamcom"
+   ]
+  }
  }
 }
 ```
@@ -57,9 +100,11 @@ robots_blocco × 40
 - `https://www.comune.sarnano.mc.it/sitemap.xml` — robots_blocco (regola: /)
 - `https://www.comune.santangeloinpontano.mc.it/sitemap.xml` — robots_blocco (regola: /)
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (3)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune Macerata (`UCkfaUkmtjf7vwbYqqqsGwdg`, da ricerca_canale): 176 video caricati letti, 207 fuori tema scartati
+- Consiglio Comune di Macerata (`UCi9Kg16LanvYl4M4tGG_pOg`, da ricerca_canale): 28 video caricati letti, 207 fuori tema scartati
+- Strada Comune Macerata (`UC1q9g-i52uJEiRoMKXG524w`, da ricerca_canale): 4 video caricati letti, 207 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (2 con segnali o documenti, 0 senza)
 
@@ -121,12 +166,13 @@ Senza segnali di accessibilità:
 - [q11] Piano di protezione civile – Protezione Civile — `https://maceratacampania.protezionecivile.geourba.it/index.php/protezione-civile/`
 - [q11] Comune di Macerata - IO, l’app dei servizi pubblici — `https://io.italia.it/enti/comune-di-macerata/`
 
-## C2 — video (28)
+## C2 — video (29)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
 | id | da | canale | data | traccia | titolo |
 |---|---|---|---|---|---|
+| qxm2Y6nhjfE | canale | Comune Macerata | 2020-01-08 | no | CAMPUS ALIGHIERI-MESTICA - Inaugurazione e primo giorno di scuola |
 | TwkAb7ZalZA | ricerca | Movimento 5 stelle Macerata | 2019-09-11 | no | PIANO DI PROTEZIONE CIVILE COMUNALE |
 | AhxBKGZBXWE | ricerca | Movimento 5 stelle Macerata | 2015-10-04 | no | M5S Macerata: interpellanza su Piano di Protezione Civile |
 | Ik6GvsfScHg | ricerca | serviziovolontariatosociale ma | 2025-07-11 | no | CAMPI SCUOLA ANCHE IO SONO LA PROTEZIONE CIVILE 2025 SERVIZIO VOLONTARIATO SOCIALE MACERAT |

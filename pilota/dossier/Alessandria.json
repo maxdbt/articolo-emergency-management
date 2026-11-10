@@ -18,9 +18,43 @@
   },
   "C2": {
    "id_da_pagine": 0,
-   "video": 26,
+   "video": 27,
    "errori": [],
-   "canali_ufficiali": []
+   "canali_ufficiali": [
+    {
+     "rif": "id:UCsvFMbrSl-l9mt0R8W-Br-g",
+     "origine": "ricerca_canale",
+     "id": "UCsvFMbrSl-l9mt0R8W-Br-g",
+     "titolo": "Comune di Alessandria",
+     "video_caricati_letti": 685,
+     "errore": "",
+     "fuori_tema_scartati": 689
+    },
+    {
+     "rif": "id:UC7AniVahoDm4iCUgynZC0_Q",
+     "origine": "ricerca_canale",
+     "id": "UC7AniVahoDm4iCUgynZC0_Q",
+     "titolo": "Comune di Alessandria del Carretto",
+     "video_caricati_letti": 5,
+     "errore": "",
+     "fuori_tema_scartati": 689
+    }
+   ],
+   "ricerca_canale": {
+    "esito": "trovato",
+    "candidati": [
+     "Comune di Alessandria",
+     "Comune di Alessandria del Carretto",
+     "Concorsi Polizia Locale",
+     "comuneal",
+     "COMUNE DI STREVI",
+     "COMUNE DI TORTONA",
+     "TVNotizieDalComune",
+     "CISL FP Alessandria Asti",
+     "Massimo Alessandria",
+     "Provincia di Alessandria - Protezione Civile"
+    ]
+   }
   }
  },
  "host_collegati": [],
@@ -1213,6 +1247,16 @@
    "titolo": "CRP Tg LIS n. 26 - ottobre 2014",
    "descrizione": "IN QUESTO NUMERO\n\nSopralluogo alla Protezione civile\nMonitoraggio sulle spese dei gruppi\nOsservatorio sull’usura\nCorecom, conciliazioni anche via web\n\nSETTE GIORNI IN CONSIGLIO\nAttività settimanale delle Commissioni: la Bilancio per il disegno di legge sulla Società di Committenza regionale Scr. Audizioni in 2a, Trasporti, con Sadem e Agenzia metropolitana sui collegamenti con l’aeroporto di Caselle, e in 3a, Attività Produttive, sui Confidi. La 4a, Sanità, ha esaminato i bilanci delle Asl mentre la Commissione Ambiente ha svolto un sopralluogo nella sede della Protezione Civile. Dimensionamen",
    "durata": "PT3M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "nDQyYtUQZP8",
+   "da": "canale",
+   "canale": "Comune di Alessandria",
+   "data": "2021-12-13",
+   "titolo": "TERZO SCAMBIO PEDAGOGICO DEL PROGETTO ALLEANZE EDUCATIVE \"FACCIAMO TESORO di QUESTI MESI\" 13/12/2021",
+   "descrizione": "Terzo scambio Pedagogico del Progetto Alleanze Educative \"Facciamo tesoro di questi mesi.  Quali buone pratiche abbiamo messo in atto e com’è cambiato il modo di proporre i servizi all’infanzia durante l’emergenza sanitaria.\" - Alessandria il 13/12/2021",
+   "durata": "PT2H54M56S",
    "sottotitoli_traccia": false
   }
  ],

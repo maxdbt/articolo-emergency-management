@@ -20,9 +20,43 @@ Raccolto il 2026-11-03T19:32:39 con `pilota_raccogli.py` (protocollo v0.3). Host
  },
  "C2": {
   "id_da_pagine": 0,
-  "video": 30,
+  "video": 42,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCyaZC269HjiXaSDf_0X8GBg",
+    "origine": "ricerca_canale",
+    "id": "UCyaZC269HjiXaSDf_0X8GBg",
+    "titolo": "Comune di Belluno",
+    "video_caricati_letti": 169,
+    "errore": "",
+    "fuori_tema_scartati": 161
+   },
+   {
+    "rif": "id:UCIar5XILNysKuaMUSN14YLA",
+    "origine": "ricerca_canale",
+    "id": "UCIar5XILNysKuaMUSN14YLA",
+    "titolo": "Archivio Storico Comune di Belluno",
+    "video_caricati_letti": 4,
+    "errore": "",
+    "fuori_tema_scartati": 161
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune di Belluno",
+    "Insieme per Belluno Bene Comune",
+    "Confcommercio Belluno - Dolomiti",
+    "Telebelluno",
+    "Archivio Storico Comune di Belluno",
+    "Progetto Quercon -  Insieme, il bosco si rinnova.",
+    "Comune Feltre",
+    "Franco Roccon Civiltà Bellunese",
+    "Belluno 5 Stelle",
+    "wgcomunicazione"
+   ]
+  }
  }
 }
 ```
@@ -34,9 +68,10 @@ HTTP 500 × 1, robots_non_verificabile × 1
 - `https://www.comune.belluno.it/myportal/C_A757/api/content/download?id=5e96b3562fe4c1d876476da4` — HTTP 500 — link: «Comune»
 - `https://www.riccoinpocheore.it/associazioni/ente-nazionale-sordomuti-ens/` — robots_non_verificabile (HTTP 502 sul robots.txt: irraggiungibile, divieto)
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (2)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Belluno (`UCyaZC269HjiXaSDf_0X8GBg`, da ricerca_canale): 169 video caricati letti, 161 fuori tema scartati
+- Archivio Storico Comune di Belluno (`UCIar5XILNysKuaMUSN14YLA`, da ricerca_canale): 4 video caricati letti, 161 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (6 con segnali o documenti, 1 senza)
 
@@ -151,13 +186,25 @@ Senza segnali di accessibilità:
 - [q11] KeepCalm Belluno: bellunesi più sicuri grazie ad un'app - iPhone Italia — `https://www.iphoneitalia.com/527185/keepcalm-belluno-bellunesi-piu-sicuri-grazie-ad-unapp`
 - [q11] ITALIA SCHEDA ELEMENTI ESSENZIALI DEL PROGETTO ASSOCIATO AL PROGRAMMA — `https://www.feltrino.bl.it/myportal/CMF64/api/content/download?id=5fe1af2d33ccf900d83834fe`
 
-## C2 — video (30)
+## C2 — video (42)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
 | id | da | canale | data | traccia | titolo |
 |---|---|---|---|---|---|
 | cx1glPjmzFU | ricerca | ANA Belluno | 2024-11-16 | no | Sede di Protezione Civile ANA Belluno (Ristrutturazione e Inaugurazione) |
+| u_YQiRDGygY | canale | Comune di Belluno | 2023-07-18 | no | Impianti di Fisterre: completato il restyling con efficientamento energetico - assessore R |
+| voUUpN_aP7g | canale | Comune di Belluno | 2023-07-18 | no | Impianti di Fisterre: completato il restyling con efficientamento energetico |
+| Zew6U2gSTWc | canale | Comune di Belluno | 2023-03-01 | no | Al via il Piano del Verde: in corso l’analisi degli alberi cittadini. |
+| petIXSjC1KA | canale | Comune di Belluno | 2023-01-03 | no | Nuovo contributo dalla Regione. 5 mila euro per i DPI della Protezione Civile |
+| khyS0MqmHmw | canale | Comune di Belluno | 2021-02-23 | no | COndiVIDere. Prospettive sulla vita e sulla morte dal lockdown. |
+| Zp0s8LOMTX4 | canale | Comune di Belluno | 2020-10-23 | no | Accoglienza e promozione turistica. Il bilancio della stagione estiva - assessore d'Emilia |
+| d0VgbgxBLE8 | canale | Comune di Belluno | 2020-06-11 | no | Jacopo Massaro, Sindaco di Belluno, sul nuovo ponte sul Piave. |
+| kSWPBMEf2tY | canale | Comune di Belluno | 2020-04-25 | no | Coronavirus: nuove disposizioni Ordinanza 42 della Regione Veneto -  Sabato 25/04/2020 ore |
+| NwT-D7OPUXQ | canale | Comune di Belluno | 2020-04-01 | no | Aggiornamento #coronavirus, a cura del Sindaco Jacopo Massaro sui buoni spesa - 1 aprile 2 |
+| eOXX0fF50wE | canale | Comune di Belluno | 2020-03-10 | no | Aggiornamento Coronavirus 10 marzo 2020 - ore 13 |
+| Pkh3aaTRJmk | canale | Comune di Belluno | 2020-03-09 | no | Video Massaro Padrin 9 marzo 2020 |
+| HpqbcvQ8bm4 | canale | Comune di Belluno | 2020-02-26 | no | Massaro - Appello ANCI economia Coronavirus |
 | fA3RMzmQDe8 | ricerca | Telebelluno | 2026-09-07 | no | Protezione civile, niente soldi ai volontari bellunesi |
 | 6br8DzKZ7Lk | ricerca | Telebelluno | 2025-05-16 | no | Nuovo mezzo per la Protezione civile di Belluno |
 | dyLsOlGnTEw | ricerca | Telebelluno | 2026-02-11 | no | Presentati i nuovi mezzi del gruppo comunale di Protezione civile di Belluno |
@@ -192,6 +239,8 @@ Video con segnali di accessibilità nel titolo o nella descrizione:
 
 - `NxBlEge8v2g` Punti LIS Madre Teresa Calcutta — «La Protezione Civile di Roma Capitale attiva due punti LIS nei pressi del Vaticano per le celebrazioni di Madre Teresa di Calcutta dei prossimi 3 e 4 settembre 2016»
 - `m0yrjScycOY` Provincia autonoma di Bolzano - Conferenza stampa COVID19 09/04/20 in LIS e ÖGS — «Conferenza stampa del Presidente della Provincia autonoma di Bolzano, Arno Kompatscher, e rappresentanti delle istituzioni e del mondo sanitario, tradotta in lingua dei segni italiana (LIS) e lingua dei segni austriaca (Österreichische Gebärdensprache ÖGS) - 09/04/2020. Traduzione a cura di VEASYT s»
+- `u_YQiRDGygY` Impianti di Fisterre: completato il restyling con efficientamento energetico - assessore R — «Interventi di efficientamento energetico che porteranno a risparmi fino all’ 80%, eliminazione delle barriere architettoniche e adeguamento dei bagni alle persone con disabilità. È terminato nei giorni scorsi il cantiere alle strutture che ospitano i servizi nell’area dei campi da tennis di Fisterre»
+- `voUUpN_aP7g` Impianti di Fisterre: completato il restyling con efficientamento energetico — «Interventi di efficientamento energetico che porteranno a risparmi fino all’80%, eliminazione delle barriere architettoniche e adeguamento dei bagni alle persone con disabilità. È terminato nei giorni scorsi il cantiere alle strutture che ospitano i servizi nell’area dei campi da tennis di Fisterre.»
 
 ## Altri risultati di C7 (solo titolo, 100)
 

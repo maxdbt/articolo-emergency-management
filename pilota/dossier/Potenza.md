@@ -20,9 +20,43 @@ Raccolto il 2026-11-09T00:50:25 con `pilota_raccogli.py` (protocollo v0.3). Host
  },
  "C2": {
   "id_da_pagine": 0,
-  "video": 34,
+  "video": 38,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCMHbWRCYdw3jqmQSSlbFcAw",
+    "origine": "ricerca_canale",
+    "id": "UCMHbWRCYdw3jqmQSSlbFcAw",
+    "titolo": "Comune Potenza",
+    "video_caricati_letti": 261,
+    "errore": "",
+    "fuori_tema_scartati": 281
+   },
+   {
+    "rif": "id:UCy3_lRQpZDmiYU921ou-Pdw",
+    "origine": "ricerca_canale",
+    "id": "UCy3_lRQpZDmiYU921ou-Pdw",
+    "titolo": "Città di Potenza Picena",
+    "video_caricati_letti": 24,
+    "errore": "",
+    "fuori_tema_scartati": 281
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune Potenza",
+    "Comune Vietri di Potenza",
+    "Comune Di Filiano",
+    "UICI Potenza",
+    "Comune di Picerno",
+    "Comune Sant'Arcangelo Potenza",
+    "Comune di Lauria",
+    "ANCI Associazione Nazionale Comuni Italiani",
+    "DARK A3 PROJECT",
+    "Città di Potenza Picena"
+   ]
+  }
  }
 }
 ```
@@ -36,9 +70,10 @@ HTTP 404 × 1, robots_non_verificabile × 1, robots_blocco × 1, URLError × 1
 - `https://www.ansa.it/responsabilmente/notizie/territori_virtuosi/2026/01/21/protezione-civilea-potenza-una-giornata-formativa-dedicata-alle-persone-con_06d5fb5e-017a-42af-ba6c-aaed7cfac9cd.html` — robots_blocco (regola: /)
 - `https://www.radiolaser.it/giornata-formativa-dedicata-a-persone-con-fragilita/` — URLError
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (2)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune Potenza (`UCMHbWRCYdw3jqmQSSlbFcAw`, da ricerca_canale): 261 video caricati letti, 281 fuori tema scartati
+- Città di Potenza Picena (`UCy3_lRQpZDmiYU921ou-Pdw`, da ricerca_canale): 24 video caricati letti, 281 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (3 con segnali o documenti, 19 senza)
 
@@ -128,12 +163,16 @@ Senza segnali di accessibilità:
 - [q11] Potenza Picena, nuovo Piano Comunale di emergenza di Protezione Civile – Comune di Potenza Picena — `https://www.comune.potenza-picena.mc.it/novita/potenza-picena-nuovo-piano-comunale-di-emergenza-di-protezione-civile/`
 - [q11] Protezione civile – Comune di Potenza Picena — `https://www.comune.potenza-picena.mc.it/argomento/protezione-civile/`
 
-## C2 — video (34)
+## C2 — video (38)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
 | id | da | canale | data | traccia | titolo |
 |---|---|---|---|---|---|
+| tg0Tekx_iO0 | canale | Comune Potenza | 2026-09-15 | no | “SOSteniamo  Video 2 All'inizio non sembra |
+| VIC8lWKEbCo | canale | Comune Potenza | 2026-09-15 | no | “SOSteniamo Video 1 La gelosia |
+| OfrTGqnuJl4 | canale | Comune Potenza | 2026-05-18 | no | Laboratorio di narrazione interculturale - sottolitoli in inglese |
+| jRPqmU7mSv8 | canale | Comune Potenza | 2026-05-18 | no | Laboratorio di narrazione interculturale - Sottotitoli in Italiano |
 | GSruNwYfjcw | ricerca | Alfred writes books | 2026-11-08 | sì | The Arithmetic of Mercy – 8,600 Colonists, 20 Days, One Missing Ledger Line / Full Audiobo |
 | s42S38Z9MzY | ricerca | Antenna Sud - canale 14 | 2026-10-14 | no | 14 OTTOBRE 2026   POTENZA   DETENUTI “CUSTODI DI BENE” CON LA PROTEZIONE CIVILE |
 | JrEi12L2zg0 | ricerca | Antenna Sud - canale 14 | 2022-10-13 | no | 13 ottobre 2022 - Potenza, convegno della Protezione Civile |
@@ -175,6 +214,8 @@ Video con segnali di accessibilità nel titolo o nella descrizione:
 - `lBYoFy8M_VA` I CONSIGLI DELLA PROTEZIONE CIVILE DI POTENZA PER AFFRONTARE IL GRANDE CALDO  — «Il grande caldo delle ultime settimane ha messo a dura prova la resistenza di tutti, ma soprattutto di fragili e anziani a cui è dedicata particolare cura e attenzione, come spiega il responsabile della Protezione civile di Potenza, Pino Brindisi.»
 - `4-E9vs-j3zI` Punto Lis Protezione Civile del 27 marzo 2016 — «»
 - `KSXOlj3cYTE` Chi è Susanna Di Pietra, l’interprete Lis scelta dalla Protezione Civile. La sua storia — «Chi è Susanna Di Pietra, l’interprete Lis scelta dalla Protezione Civile. La sua storia Da circa 3 settimane a questa parte ogni giorno, alle ore 18, gli italiani seguono la conferenza stampa in diretta dalla sala della Protezione Civile sugli aggiornamenti del coronavirus in Italia. A quell’ora il »
+- `OfrTGqnuJl4` Laboratorio di narrazione interculturale - sottolitoli in inglese — «Laboratorio di narrazione interculturale nell’ambito del progetto LGNet3: Iniziative di Civic Engagement e interventi ricreativi e culturali rivolti a cittadini migranti Sottotitoli in Inglese Protagonisti Lamin Touray Sphora Agossa Zoukouhi Marina Boughie Golzar Hasain Mia Moammed Amadid UAMIN Unio»
+- `jRPqmU7mSv8` Laboratorio di narrazione interculturale - Sottotitoli in Italiano — «Laboratorio di narrazione interculturale nell’ambito del progetto LGNet3: Iniziative di Civic Engagement e interventi ricreativi e culturali rivolti a cittadini migranti Sottotitoli in Italiano Protagonisti Lamin Touray Sphora Agossa Zoukouhi Marina Boughie Golzar Hasain Mia Moammed Amadid UAMIN Uni»
 
 ## Altri risultati di C7 (solo titolo, 169)
 

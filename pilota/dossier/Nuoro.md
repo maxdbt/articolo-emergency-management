@@ -22,7 +22,22 @@ Raccolto il 2026-11-08T23:57:47 con `pilota_raccogli.py` (protocollo v0.3). Host
   "id_da_pagine": 1,
   "video": 27,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [],
+  "ricerca_canale": {
+   "esito": "nessun canale dell'ente",
+   "candidati": [
+    "Consiglio Comunale di Nuoro",
+    "Consiglio Comunale Nuoro",
+    " A.T.P. - Azienda Trasporti Pubblici Nuoro ",
+    "Europe Direct Nuoro",
+    "Europeade Nuoro",
+    "Claudio Fancello",
+    "Mira Sardegna",
+    "Cucciari Arredamenti",
+    "SarDrone",
+    "Ceas Montalbo di Lodè"
+   ]
+  }
  }
 }
 ```

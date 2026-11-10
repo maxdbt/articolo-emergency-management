@@ -20,9 +20,52 @@ Raccolto il 2026-11-08T23:14:49 con `pilota_raccogli.py` (protocollo v0.3). Host
  },
  "C2": {
   "id_da_pagine": 0,
-  "video": 28,
+  "video": 73,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UC_ZYEwE_n009Lunz0rVnC1A",
+    "origine": "ricerca_canale",
+    "id": "UC_ZYEwE_n009Lunz0rVnC1A",
+    "titolo": "Comune di Latina Canale ufficiale",
+    "video_caricati_letti": 75,
+    "errore": "",
+    "fuori_tema_scartati": 44
+   },
+   {
+    "rif": "id:UC7PwCn4m-7cN7LNZHw6Kb_g",
+    "origine": "ricerca_canale",
+    "id": "UC7PwCn4m-7cN7LNZHw6Kb_g",
+    "titolo": "Comune di Latina",
+    "video_caricati_letti": 13,
+    "errore": "",
+    "fuori_tema_scartati": 44
+   },
+   {
+    "rif": "id:UClk_4xWdRIn1QNRLxDFga_Q",
+    "origine": "ricerca_canale",
+    "id": "UClk_4xWdRIn1QNRLxDFga_Q",
+    "titolo": "Programma Eco-Schools Comune di Latina",
+    "video_caricati_letti": 1,
+    "errore": "",
+    "fuori_tema_scartati": 44
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune di Latina Canale ufficiale",
+    "Comune di Latina",
+    "ComuneCisterna Latina",
+    "Programma Eco-Schools Comune di Latina",
+    "Azienda per i Beni Comuni di Latina",
+    "Rugby Club Latina",
+    "Latina Oggi",
+    "fregto1",
+    "Affari Immobiliari",
+    "Comune di Minturno"
+   ]
+  }
  }
 }
 ```
@@ -34,9 +77,11 @@ HTTP 404 × 1, troppo_grande × 1
 - `https://www.comune.latina.it/sitemap.xml` — HTTP 404
 - `https://www.comune.latina.it/dam/jcr:c4fcc2a3-e789-4e13-9e98-e86bbb71ab42/PEE_LANXESS_2026_compressed.pdf` — troppo_grande
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (3)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Latina Canale ufficiale (`UC_ZYEwE_n009Lunz0rVnC1A`, da ricerca_canale): 75 video caricati letti, 44 fuori tema scartati
+- Comune di Latina (`UC7PwCn4m-7cN7LNZHw6Kb_g`, da ricerca_canale): 13 video caricati letti, 44 fuori tema scartati
+- Programma Eco-Schools Comune di Latina (`UClk_4xWdRIn1QNRLxDFga_Q`, da ricerca_canale): 1 video caricati letti, 44 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (40 con segnali o documenti, 32 senza)
 
@@ -377,12 +422,57 @@ Senza segnali di accessibilità:
 - [q11] Sicurezza e decoro: a Latina i cittadini fanno rete — `https://www.latinatoday.it/attualita/sicurezza-decoro-cittadini-riunione-camp.html`
 - [q11] piano comunale emergenza Archivi - Latina Quotidiano — `https://www.latinaquotidiano.it/tag/piano-comunale-emergenza/`
 
-## C2 — video (28)
+## C2 — video (73)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
 | id | da | canale | data | traccia | titolo |
 |---|---|---|---|---|---|
+| 5gD8WrHHaU0 | canale | Comune di Latina | 2012-12-05 | no | Latina80: INVICTUS, Intervento Polonia 24-11-2012 |
+| l9LBuoFHr1M | canale | Comune di Latina | 2012-12-05 | no | Latina80: INVICTUS, Intervento Qatar 24-11-2012 |
+| AvCOaQvugGU | canale | Comune di Latina | 2012-12-05 | no | Latina80: INVICTUS, Intervento Petrucci 24-11-2012 |
+| s6tuXE1w8jU | canale | Comune di Latina | 2012-12-04 | no | Latina80: INVICTUS, Michele Placido 24-11-2012 |
+| SnefrdWUxjs | canale | Comune di Latina | 2012-12-04 | no | Latina80: INVICTUS, Intervento Pancalli 24-11-2012 |
+| uIF2cfmFWSc | canale | Comune di Latina | 2012-12-04 | no | Latina80: INVICTUS, Intervento Minetti 24-11-2012 |
+| MktyHIGFM7M | canale | Comune di Latina | 2012-12-04 | no | Latina80: INVICTUS, intervento Zanardi 24-11- 2012 |
+| jjjOn_Nf_6k | canale | Comune di Latina | 2012-12-04 | no | Latina80: INVICTUS, intervento Sindaco Di Giorgi 24-11-2012 |
+| gZrz5Uy5iJg | canale | Comune di Latina Canale uffici | 2021-09-03 | no | GIORNATA DEL MIGRANTE acantus |
+| MtbB3sRCx5I | canale | Comune di Latina Canale uffici | 2021-05-29 | no | Emergenza Covid-19, il punto del Sindaco - 28 maggio 2021 |
+| -taaXFUNs-8 | canale | Comune di Latina Canale uffici | 2021-05-22 | no | Emergenza Covid-19, il punto del Sindaco - 21 maggio 2021 |
+| KP9Pt4F145A | canale | Comune di Latina Canale uffici | 2021-05-08 | no | Emergenza Covid-19, il punto del Sindaco - 7 maggio 2021 |
+| zXlJEDbTZvE | canale | Comune di Latina Canale uffici | 2021-05-01 | no | Emergenza Covid-19, il punto del Sindaco - 30 aprile 2021 |
+| UWNITvt0vqc | canale | Comune di Latina Canale uffici | 2021-04-24 | no | Emergenza Covid-19, il punto del Sindaco - 23 aprile 2021 |
+| DHZ5WvYt9qE | canale | Comune di Latina Canale uffici | 2021-04-17 | no | Emergenza Covid-19, il punto del Sindaco - 16 aprile 2021 |
+| fBSrK09AThg | canale | Comune di Latina Canale uffici | 2021-04-10 | no | Le cose in Comune - 9 aprile 2021 |
+| VDkzPD4cTDk | canale | Comune di Latina Canale uffici | 2021-04-03 | no | Emergenza Covid-19, il punto del Sindaco - 2 aprile 2021 |
+| oi6ol9sflu4 | canale | Comune di Latina Canale uffici | 2021-03-27 | no | Emergenza Covid-19, il punto del Sindaco - 26 marzo 2021 |
+| H3BwPoKO6tg | canale | Comune di Latina Canale uffici | 2021-03-20 | no | Emergenza Covid-19, il punto del Sindaco - 19 marzo 2021 |
+| oNZMJNUmEuE | canale | Comune di Latina Canale uffici | 2021-03-13 | no | Emergenza Covid-19, il punto del Sindaco - 12 marzo 2021 |
+| 2aLux9QJl9E | canale | Comune di Latina Canale uffici | 2021-03-06 | no | Emergenza Covid-19, il punto del Sindaco - 5 marzo 2021 |
+| NQ0_tcba9lo | canale | Comune di Latina Canale uffici | 2021-02-27 | no | Emergenza Covid-19, il punto del Sindaco - 26 febbraio 2021 |
+| aTyaz6B3lTc | canale | Comune di Latina Canale uffici | 2021-02-20 | no | Emergenza Covid-19, il punto del Sindaco - 19 febbraio 2021 |
+| FKcYTwV-bKw | canale | Comune di Latina Canale uffici | 2021-02-12 | no | Emergenza Covid-19, il punto del Sindaco - 11 febbraio 2021 |
+| E2vuFW6kAf4 | canale | Comune di Latina Canale uffici | 2021-02-05 | no | Emergenza Covid-19, il punto del Sindaco - 4 febbraio 2021 |
+| 8li_uxQdCDU | canale | Comune di Latina Canale uffici | 2021-01-17 | no | Emergenza Covid-19, il punto del Sindaco - 16 gennaio 2021 |
+| _Fhm821jTKo | canale | Comune di Latina Canale uffici | 2021-01-01 | no | Emergenza Covid-19, il punto del Sindaco - 31 dicembre 2020 |
+| 93MlZEQuXIY | canale | Comune di Latina Canale uffici | 2020-12-19 | no | Latina 2032 - Una città a portata di futuro |
+| ZNEPq1l88eY | canale | Comune di Latina Canale uffici | 2020-12-17 | no | Emergenza Covid-19, il punto del Sindaco - 16 dicembre 2020 |
+| 3NvG8wAtG28 | canale | Comune di Latina Canale uffici | 2020-12-11 | no | Emergenza Covid-19, il punto del Sindaco - 10 dicembre 2020 |
+| R673EvVl_Ew | canale | Comune di Latina Canale uffici | 2020-12-05 | no | Emergenza Covid-19, il punto del Sindaco - 4 dicembre 2020 |
+| drt3tE11sII | canale | Comune di Latina Canale uffici | 2020-11-25 | no | Emergenza Covid-19, il punto del Sindaco - 25 novembre 2020 |
+| 0eJBJ-dFtN4 | canale | Comune di Latina Canale uffici | 2020-11-21 | no | Emergenza Covid-19, il punto del Sindaco - 20 novembre 2020 |
+| CYvWqSInnjI | canale | Comune di Latina Canale uffici | 2020-11-18 | no | Emergenza Covid-19, il punto del Sindaco - 17 novembre 2020 |
+| b-RB_aickyE | canale | Comune di Latina Canale uffici | 2020-11-14 | no | Emergenza Covid-19, il punto del Sindaco - 13 novembre 2020 |
+| M_GxPsFkX68 | canale | Comune di Latina Canale uffici | 2020-11-13 | no | Emergenza Covid-19, il punto del Sindaco - 12 novembre 2020 |
+| VpvNCFiKx1U | canale | Comune di Latina Canale uffici | 2020-11-11 | no | Emergenza Covid-19, il punto del Sindaco - 10 novembre 2020 |
+| yq6HqVWGyk8 | canale | Comune di Latina Canale uffici | 2020-11-07 | no | Emergenza Covid-19, il punto del Sindaco - 6 novembre 2020 |
+| avf4m3LVm_0 | canale | Comune di Latina Canale uffici | 2020-11-04 | no | Emergenza Covid-19, il punto del Sindaco - 3 novembre 2020 |
+| x1RjBzD0W-c | canale | Comune di Latina Canale uffici | 2020-10-31 | no | Emergenza Covid-19, il punto del Sindaco - 30 ottobre 2020 |
+| siYoPSzmlwE | canale | Comune di Latina Canale uffici | 2020-10-26 | no | Emergenza Covid-19, il punto del Sindaco - 26 ottobre 2020 |
+| ft8ICnSWODk | canale | Comune di Latina Canale uffici | 2020-10-23 | no | Emergenza Covid-19, il punto del Sindaco |
+| IM3YCaF4kH4 | canale | Comune di Latina Canale uffici | 2020-03-20 | no | DECRETO CURA ITALIA |
+| YI_PbczVeHk | canale | Comune di Latina Canale uffici | 2016-09-13 | no | Cosa succede in Comune - Settimana dal 5 all'11 settembre 2016 |
+| sWsW8UnsT-Q | canale | Comune di Latina Canale uffici | 2016-08-29 | no | Cosa succede in Comune – Settimana dal 22 al 28 agosto 2016 |
 | mj7zBV8BgDg | ricerca | ENS latina | 2014-12-30 | no | Roccasecca dei Volsci "Approvazione Riconoscimento LIS" 29.12.2014 |
 | YpDcJpQM0Gg | ricerca | Fly Cam Latina | 2024-05-06 | no | reel esercitazione protezione civile |
 | wJ4BYMawbtE | ricerca | Latina Oggi | 2020-04-25 | no | Forze di polizia e protezione civile omaggiano medici e operatori degli ospedali di Anzio  |
@@ -416,6 +506,44 @@ Video con segnali di accessibilità nel titolo o nella descrizione:
 
 - `mj7zBV8BgDg` Roccasecca dei Volsci "Approvazione Riconoscimento LIS" 29.12.2014 — «Descrizione»
 - `_khVSCcywqM` Luigi Fabbri - Cosa può fare un volontario nell'emergenza Coronavirus e come può protegger — «Versione LIS del video nel quale abbiamo chiesto a Luigi Fabbri, medico del lavoro CSV Lazio, di fare chiarezza su chi può svolgere attività di volontariato durante l'emergenza Coronavirus-Covid19, su quali servizi si possono svolgere e su quali DPI (Dispositivi di Protezione Individuale) usare. Que»
+- `gZrz5Uy5iJg` GIORNATA DEL MIGRANTE acantus — «Il centro servizi One-Stop-Shop è stato intitolato a Wangari Maathai, prima donna del continente africano a ricevere il Premio Nobel per aver contribuito alla costruzione della pace e la difesa dell’ambiente. Si tratta di un centro innovativo rivolto a tutte le persone con fragilità sociali, compres»
+- `MtbB3sRCx5I` Emergenza Covid-19, il punto del Sindaco - 28 maggio 2021 — «Aggiornamento in diretta del Sindaco Damiano Coletta sull’emergenza Covid-19. Con la partecipazione del Prof. Francesco Le Foche, immunologo clinico. Interprete LIS: Debora Iannaccone.»
+- `KP9Pt4F145A` Emergenza Covid-19, il punto del Sindaco - 7 maggio 2021 — «Aggiornamento in diretta del Sindaco Damiano Coletta su emergenza epidemiologica e vaccino anti-Covid19. Con la partecipazione di Ennio Tasciotti, esperto di nanomedicina e tecnologie biomedicali. Interprete LIS: Debora Iannaccone.»
+- `zXlJEDbTZvE` Emergenza Covid-19, il punto del Sindaco - 30 aprile 2021 — «Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19. Con la partecipazione del Dott. Loreto Bevilacqua, responsabile della campagna vaccinazioni della Asl di Latina. Interprete LIS: Matilde Castellani.»
+- `UWNITvt0vqc` Emergenza Covid-19, il punto del Sindaco - 23 aprile 2021 — «Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19. Interprete LIS: Debora Iannaccone.»
+- `DHZ5WvYt9qE` Emergenza Covid-19, il punto del Sindaco - 16 aprile 2021
+- `fBSrK09AThg` Le cose in Comune - 9 aprile 2021 — «LIVE - Le città al tempo del Covid: gestione della pandemia e prospettive future. Dialogo tra il Sindaco di Latina Damiano Coletta e il Sindaco di Milano Giuseppe Sala. Modera la giornalista Francesca Balestrieri. Interprete LIS: Debora Iannaccone.»
+- `VDkzPD4cTDk` Emergenza Covid-19, il punto del Sindaco - 2 aprile 2021 — «Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19. Con la Prof.ssa Miriam Lichtner, Dirigente di Malattie Infettive all'ospedale Santa Maria Goretti di Latina. Interprete LIS: Matilde Castellani.»
+- `oi6ol9sflu4` Emergenza Covid-19, il punto del Sindaco - 26 marzo 2021 — «Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19. Con la partecipazione del Dott. Loreto Bevilacqua, responsabile della campagna vaccinazioni della Asl di Latina. Interprete LIS: Debora Iannaccone.»
+- `H3BwPoKO6tg` Emergenza Covid-19, il punto del Sindaco - 19 marzo 2021 — «Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19. Con la partecipazione di Italo Tempera, virologo molecolare. Interprete LIS: Matilde Castellani.»
+- `oNZMJNUmEuE` Emergenza Covid-19, il punto del Sindaco - 12 marzo 2021
+- `2aLux9QJl9E` Emergenza Covid-19, il punto del Sindaco - 5 marzo 2021 — «Aggiornamento in diretta del Sindaco Damiano Coletta sull’emergenza Covid-19. Con la partecipazione del Prof. Francesco Le Foche, immunologo clinico. Interprete LIS: Matilde Castellani.»
+- `NQ0_tcba9lo` Emergenza Covid-19, il punto del Sindaco - 26 febbraio 2021 — «Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19. Con la Prof.ssa Miriam Lichtner, Dirigente di Malattie Infettive all'ospedale Santa Maria Goretti di Latina. Interprete LIS: Debora Iannaccone.»
+- `aTyaz6B3lTc` Emergenza Covid-19, il punto del Sindaco - 19 febbraio 2021
+- `FKcYTwV-bKw` Emergenza Covid-19, il punto del Sindaco - 11 febbraio 2021 — «Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid19. Con la partecipazione dell'Assessore alla Sanità della Regione Lazio, Alessio D'Amato. Interprete LIS: Debora Iannaccone.»
+- `8li_uxQdCDU` Emergenza Covid-19, il punto del Sindaco - 16 gennaio 2021
+- `93MlZEQuXIY` Latina 2032 - Una città a portata di futuro — «Il Sindaco Damiano Coletta e il Coordinatore del Comitato tecnico per il Piano Strategico Paolo Marini illustrano alla cittadinanza il Piano Strategico della città di Latina. Interprete LIS: Matilde Castellani.»
+- `ZNEPq1l88eY` Emergenza Covid-19, il punto del Sindaco - 16 dicembre 2020
+- `3NvG8wAtG28` Emergenza Covid-19, il punto del Sindaco - 10 dicembre 2020 — «Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19. Con il Direttore Generale della Asl di Latina Giorgio Casati. Interprete LIS: Matilde Castellani.»
+- `R673EvVl_Ew` Emergenza Covid-19, il punto del Sindaco - 4 dicembre 2020
+- `drt3tE11sII` Emergenza Covid-19, il punto del Sindaco - 25 novembre 2020 — «Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19. Interprete LIS: Matilde Castellani.»
+- `0eJBJ-dFtN4` Emergenza Covid-19, il punto del Sindaco - 20 novembre 2020 — «In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19. Con il Dr. Valentino Coppola, Dirigente infermieristico e Responsabile del territorio e dei "drive in" della Asl di Latina. Interprete LIS: Debora Iannaccone.»
+- `CYvWqSInnjI` Emergenza Covid-19, il punto del Sindaco - 17 novembre 2020 — «In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19. Con il Dr. Massimo Aiuti, Responsabile del Reparto di Medicina d'Urgenza dell'ospedale Santa Maria Goretti di Latina. Interprete LIS: Matilde Castellani.»
+- `b-RB_aickyE` Emergenza Covid-19, il punto del Sindaco - 13 novembre 2020 — «In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19. Con la Dr.ssa Rita Dal Piaz, Responsabile del Pronto Soccorso dell'ospedale Santa Maria Goretti di Latina. Interprete LIS: Debora Iannaccone.»
+- `M_GxPsFkX68` Emergenza Covid-19, il punto del Sindaco - 12 novembre 2020 — «In diretta dal Comune di Latina, un aggiornamento del Sindaco Damiano Coletta sull'emergenza Covid-19. Interprete LIS: Rossana Fiorini.»
+- `VpvNCFiKx1U` Emergenza Covid-19, il punto del Sindaco - 10 novembre 2020 — «In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19. Con il Dott. Antonio Sabatucci, Responsabile del Dipartimento di Prevenzione Covid della Asl di Latina. Interprete LIS: Debora Iannaccone.»
+- `yq6HqVWGyk8` Emergenza Covid-19, il punto del Sindaco - 6 novembre 2020 — «In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19. Interprete LIS: Debora Iannaccone.»
+- `x1RjBzD0W-c` Emergenza Covid-19, il punto del Sindaco - 30 ottobre 2020 — «In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19. Interprete LIS: Matilde Castellani.»
+- `siYoPSzmlwE` Emergenza Covid-19, il punto del Sindaco - 26 ottobre 2020
+- `ft8ICnSWODk` Emergenza Covid-19, il punto del Sindaco
+- `5gD8WrHHaU0` Latina80: INVICTUS, Intervento Polonia 24-11-2012 — «Invictus è un meeting di sport e disabilità. Una due giorni di cultura sportiva e sociale, con ragazzi e atleti pronti a gareggiare e a sfidarsi l'un l'altro in nome del vero sport e dei suoi originari valori. Dopo il successo delle Paralimpiadi di Londra 2012, Invictus accende ancora una volta i ri»
+- `l9LBuoFHr1M` Latina80: INVICTUS, Intervento Qatar 24-11-2012
+- `AvCOaQvugGU` Latina80: INVICTUS, Intervento Petrucci 24-11-2012
+- `s6tuXE1w8jU` Latina80: INVICTUS, Michele Placido 24-11-2012
+- `SnefrdWUxjs` Latina80: INVICTUS, Intervento Pancalli 24-11-2012
+- `uIF2cfmFWSc` Latina80: INVICTUS, Intervento Minetti 24-11-2012
+- `MktyHIGFM7M` Latina80: INVICTUS, intervento Zanardi 24-11- 2012
+- `jjjOn_Nf_6k` Latina80: INVICTUS, intervento Sindaco Di Giorgi 24-11-2012
 
 ## Altri risultati di C7 (solo titolo, 140)
 

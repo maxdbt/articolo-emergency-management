@@ -20,9 +20,79 @@ Raccolto il 2026-11-09T15:18:45 con `pilota_raccogli.py` (protocollo v0.3). Host
  },
  "C2": {
   "id_da_pagine": 2,
-  "video": 35,
+  "video": 55,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCj90bQkINH5KUkLJQVXmzSA",
+    "origine": "ricerca_canale",
+    "id": "UCj90bQkINH5KUkLJQVXmzSA",
+    "titolo": "Comune di Rimini",
+    "video_caricati_letti": 510,
+    "errore": "",
+    "fuori_tema_scartati": 577
+   },
+   {
+    "rif": "id:UCfC7bLbGsxoN5pDJG4fybtQ",
+    "origine": "ricerca_canale",
+    "id": "UCfC7bLbGsxoN5pDJG4fybtQ",
+    "titolo": "Musei Comune di Rimini",
+    "video_caricati_letti": 74,
+    "errore": "",
+    "fuori_tema_scartati": 577
+   },
+   {
+    "rif": "id:UCWrmh2soEMBqRV85NCKVWLQ",
+    "origine": "ricerca_canale",
+    "id": "UCWrmh2soEMBqRV85NCKVWLQ",
+    "titolo": "Tutorials Comune di Rimini",
+    "video_caricati_letti": 1,
+    "errore": "",
+    "fuori_tema_scartati": 577
+   },
+   {
+    "rif": "id:UCKiHFAQjqDg_9eRkbwSyepQ",
+    "origine": "ricerca_canale",
+    "id": "UCKiHFAQjqDg_9eRkbwSyepQ",
+    "titolo": "Giuliano Zamagni Consigliere del Comune di Rimini",
+    "video_caricati_letti": 3,
+    "errore": "",
+    "fuori_tema_scartati": 577
+   },
+   {
+    "rif": "id:UCvp2bdH4gotg-PpDs4vYrJw",
+    "origine": "ricerca_canale",
+    "id": "UCvp2bdH4gotg-PpDs4vYrJw",
+    "titolo": "SIT Comune di Rimini",
+    "video_caricati_letti": 1,
+    "errore": "",
+    "fuori_tema_scartati": 577
+   },
+   {
+    "rif": "id:UCZaUxjBH_EXGla1zxCbjCzg",
+    "origine": "ricerca_canale",
+    "id": "UCZaUxjBH_EXGla1zxCbjCzg",
+    "titolo": "Scuola Sostenibile Comune di Rimini",
+    "video_caricati_letti": 8,
+    "errore": "",
+    "fuori_tema_scartati": 577
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune di Rimini",
+    "Consiglio Comunale Rimini",
+    "Musei Comune di Rimini",
+    "Tutorials Comune di Rimini",
+    "Fattor Comune",
+    "Giuliano Zamagni Consigliere del Comune di Rimini",
+    "VisitRimini",
+    "SIT Comune di Rimini",
+    "Scuola Sostenibile Comune di Rimini",
+    "Rimini Life"
+   ]
+  }
  }
 }
 ```
@@ -57,9 +127,14 @@ robots_non_verificabile × 42
 - `https://www.comune.rimini.it/novita/notizie/videosorveglianza-la-giunta-approva-il-potenziamento-del-progetto-city-vision` — robots_non_verificabile (HTTP 502 sul robots.txt: irraggiungibile, divieto) — link: «Videosorveglianza, la Giunta approva il potenziamento del progetto City Vision | Comune di»
 - `https://www.comune.rimini.it/novita/notizie/al-il-progetto-centro-sicurezza-10-nuove-videocamere-intelligenti-con-lettura-della` — robots_non_verificabile (HTTP 502 sul robots.txt: irraggiungibile, divieto) — link: «Al via il progetto “Centro Sicurezza”: 10 nuove videocamere ‘intelligenti’ con lettura del»
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (6)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Rimini (`UCj90bQkINH5KUkLJQVXmzSA`, da ricerca_canale): 510 video caricati letti, 577 fuori tema scartati
+- Musei Comune di Rimini (`UCfC7bLbGsxoN5pDJG4fybtQ`, da ricerca_canale): 74 video caricati letti, 577 fuori tema scartati
+- Tutorials Comune di Rimini (`UCWrmh2soEMBqRV85NCKVWLQ`, da ricerca_canale): 1 video caricati letti, 577 fuori tema scartati
+- Giuliano Zamagni Consigliere del Comune di Rimini (`UCKiHFAQjqDg_9eRkbwSyepQ`, da ricerca_canale): 3 video caricati letti, 577 fuori tema scartati
+- SIT Comune di Rimini (`UCvp2bdH4gotg-PpDs4vYrJw`, da ricerca_canale): 1 video caricati letti, 577 fuori tema scartati
+- Scuola Sostenibile Comune di Rimini (`UCZaUxjBH_EXGla1zxCbjCzg`, da ricerca_canale): 8 video caricati letti, 577 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (6 con segnali o documenti, 0 senza)
 
@@ -174,7 +249,7 @@ Senza segnali di accessibilità:
 - [q12] L’allerta viaggia sugli smartphone di ventimila riminesi — `https://www.ilrestodelcarlino.it/rimini/cronaca/lallerta-viaggia-sugli-smartphone-di-de5db4dd`
 - [q12] Alert System. Un messaggio di prova per i cittadini della Riviera del Conca — `https://www.newsrimini.it/ultima-ora/alert-system-un-messaggio-di-prova-per-i-cittadini-della-riviera-del-conca`
 
-## C2 — video (35)
+## C2 — video (55)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
@@ -182,7 +257,27 @@ La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi**
 |---|---|---|---|---|---|
 | KnWv7KnDj2k | ricerca | Caritas Rimini | 2021-07-08 | no | RAPPORTO POVERTA: PROTEZIONE CIVILE |
 | pHvFdD5CJwU | ricerca | Cisom Gruppo Rimini | 2018-02-23 | no | La Protezione Civile e il Metodo Augustus |
+| Lx5a7aYydQY | canale | Comune di Rimini | 2026-08-24 | no | Omero sotto le stelle - Il coraggio di essere fragili / Lapidario #Rimini - 1 luglio 2026 |
+| GClW4bhF600 | canale | Comune di Rimini | 2026-02-05 | no | Alert System a #Rimini: cittadini sempre informati su allerte meteo ed emergenze #alertsys |
+| IHofPa78q_A | canale | Comune di Rimini | 2026-01-01 | no | Rimini, il Capodanno più lungo del mondo! Buon 2026! #rimini |
+| WN5Kch0vzdo | canale | Comune di Rimini | 2025-12-24 | no | Manca una settimana al Capodanno Più Lungo del Mondo di Rimini! #rimini #capodanno #eventi |
+| R3wP6-e2DCM | canale | Comune di Rimini | 2024-12-20 | no | Sigismondo d'Oro 2024 |
+| aCGi1q_mhG8 | canale | Comune di Rimini | 2024-05-10 | no | Biennale del Disegno 2024 |
+| 0fcurHit3ps | canale | Comune di Rimini | 2023-10-02 | no | Fatto in casa - Lorenza Ghinelli e le "Tracce dal silenzio" |
+| dxGlYNSnViA | canale | Comune di Rimini | 2023-10-02 | no | Fatto in casa  - Quando il cielo è fragile - Lorenzo Semprini (Miami and the Groovers) |
+| T7OogRIfXrA | canale | Comune di Rimini | 2023-01-03 | no | Il Capodanno di Rimini |
+| AT4WLOW5dgY | canale | Comune di Rimini | 2022-12-20 | no | Rimini - Capodanno 2022 |
+| AIqrDRaQkbU | canale | Comune di Rimini | 2021-06-29 | no | Sport oltre le barriere: "Two l'è mej che one", in tandem da Roma a Rimini. |
+| pbhZo_Indus | canale | Comune di Rimini | 2020-12-16 | no | Sl’è nota us’ farà dè / Se è notte, si farà giorno |
+| 1lkLhJwb3CE | canale | Comune di Rimini | 2020-03-09 | no | COVID19   - Il videomessaggio del Sindaco Andrea Gnassi  del  9 marzo |
+| M0B1-tLg8PU | canale | Comune di Rimini | 2019-06-03 | no | Riqualificazione area Castel Sismondo  -  intervista Gnassi |
+| a4Ttlz_uQFI | canale | Comune di Rimini | 2018-10-22 | no | Museo Internazionale Federico Fellini -   L'intervista a A Gnassi |
+| RAX1ZEjdmqw | canale | Comune di Rimini | 2018-01-23 | no | Aperta alla Corte a mare di Castel Sismondo l'intervista al Sindaco A Gnassi |
+| Tfn4g_92zMk | canale | Comune di Rimini | 2017-12-22 | no | rimini: il capodanno più lungo del mondo |
+| FYpNwtSjH9g | canale | Comune di Rimini | 2017-07-06 | no | Campagna informativa Pallinari - 'Non fare il pollo' |
 | aV02mWfMECk | ricerca | Coordinamento Rimini (Protezio | 2018-01-27 | no | Promo Emerge Rimini 2018 |
+| BlIGvSg8o-8 | canale | Musei Comune di Rimini | 2021-03-12 | no | Time to Resume |
+| EZI_w6DJ2tw | canale | Musei Comune di Rimini | 2020-06-16 | no | FACE TO FACE L'arte trasforma la vita (l'emergenza, anche) |
 | HCJ7SqX_xDI | pagina | SP ENS Rimini | 2020-04-18 | sì | #andràtuttobene con disegni dei bambini |
 | znJusRUC-1Q | ricerca | altarimini | 2013-01-29 | no | Protezione civile, giornata di esercitazioni al Castelsismondo di Rimini |
 | j1Dh0jR-epY | ricerca | altarimini | 2020-03-13 | no | Rimini, la protezione civile con i megafoni: "Rimanete in casa" |
@@ -221,6 +316,13 @@ Video con segnali di accessibilità nel titolo o nella descrizione:
 - `b5W1-Cj7eu0` Giornata internazionale delle persone con disabilità — «»
 - `7v5b5pVbGzg` n.9/2013 - WEB TV - Progetto 118 — «Trascrizione del video: Il 13 Dicembre 2012 la Regione Lombardia ha fatto partire il progetto 118-SMS per i sordi, delegando all'ENS di Milano la possibilità di informare. C'è il depliant che spiega tutto chiaro con informazioni piene su come funziona questo progetto, come inserire nome/cognome e nu»
 - `bETUQiSJp-s` Emergenza Coronavirus: il nuovo decreto proroga le misure restrittive fino al 13 aprile — «Ente Nazionale Sordi ONLUS - http://www.ens.it/»
+- `Lx5a7aYydQY` Omero sotto le stelle - Il coraggio di essere fragili | Lapidario #Rimini - 1 luglio 2026 — «Il primo di sei appuntamenti per rileggere Omero alla luce delle domande del nostro tempo ✨ 𝐎𝐦𝐞𝐫𝐨 𝐬𝐨𝐭𝐭𝐨 𝐥𝐞 𝐬𝐭𝐞𝐥𝐥𝐞, a cura di Marinella De Luca, propone un percorso tra letteratura, mito e riflessione che accompagna il pubblico alla scoperta della straordinaria attualità dell’Iliade e dell’Odissea. O»
+- `R3wP6-e2DCM` Sigismondo d'Oro 2024 — «La cerimonia di consegna all’Istituto Maccolini e a Mario Guaraldi che festeggia, in questa edizione, i suoi trent'anni. All’Istituto Maccolini, la storica residenza per anziani nel cuore della città che da 124 anni opera al servizio degli altri e alla cura delle persone più fragili, e a Mario Guara»
+- `0fcurHit3ps` Fatto in casa - Lorenza Ghinelli e le "Tracce dal silenzio" — «Nina ha dieci anni ed è sorda. Una sera, dopo aver spento come sempre l’impianto cocleare che le permette di sentire, Nina viene svegliata da una musica che solo lei riesce a percepire. Nello stesso istante un ragazzo viene ucciso. Per l’appuntamento quotidiano con la rubrica “Fatto in casa” la scri»
+- `dxGlYNSnViA` Fatto in casa  - Quando il cielo è fragile - Lorenzo Semprini (Miami and the Groovers)
+- `AIqrDRaQkbU` Sport oltre le barriere: "Two l'è mej che one", in tandem da Roma a Rimini. — «progetto che unisce sport, solidarietà e promozione turistica ideato da Davide Ugolini e Matteo Cevoli, insieme alla Associazione Esplora. Un’impresa in tandem in giro per l’Italia nata per sensibilizzare sul tema della disabilità e sulla necessità di superare i pregiudizi ad essa connessi.»
+- `pbhZo_Indus` Sl’è nota us’ farà dè | Se è notte, si farà giorno — «Sl’è nota us’ farà dè. Se è notte, si farà giorno. In questi tempi duri un messaggio che incoraggia a vedere la luce. Prendiamo il messaggio che i nostri vecchi, cioè le nostre radici, cioè la nostra terra, ci hanno trasmesso anche in tempi di rovina e distruzione: provare a tenere duro è un modo pe»
+- `1lkLhJwb3CE` COVID19   - Il videomessaggio del Sindaco Andrea Gnassi  del  9 marzo — «Il sindaco di Rimini, Andrea Gnassi: ‘I nostri comportamenti individuali sono fondamentali per sconfiggere il Coronavirus. Non va bene quello che è successo ieri a Rimini, come in diverse altre città d’Italia, in cui in troppi non hanno osservato le necessarie precauzioni. E’ indispensabile stare a »
 
 ## Altri risultati di C7 (solo titolo, 68)
 

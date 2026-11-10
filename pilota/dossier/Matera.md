@@ -22,7 +22,32 @@ Raccolto il 2026-11-08T23:41:40 con `pilota_raccogli.py` (protocollo v0.3). Host
   "id_da_pagine": 0,
   "video": 36,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCgpXIx7mdsM-jsNY888rhEg",
+    "origine": "ricerca_canale",
+    "id": "UCgpXIx7mdsM-jsNY888rhEg",
+    "titolo": "Comune di Matera",
+    "video_caricati_letti": 1,
+    "errore": "",
+    "fuori_tema_scartati": 1
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Streaming Matera",
+    "Comune di Matera",
+    "Matera Welcome",
+    "Materasocial",
+    "UNAHOTELS MH Matera",
+    "Matera Inside",
+    "visitMatera",
+    "Matera City Pass",
+    "casagrottamatera",
+    "Programma Matera"
+   ]
+  }
  }
 }
 ```
@@ -34,9 +59,9 @@ HTTP 404 × 2
 - `https://dati.comune.matera.it/dataset/piano-comunale-di-protezione-civile-elementi-di-gestione-dell-emergenza-comune-di-matera/resource/harvest_list` — HTTP 404 — link: «Lista cataloghi»
 - `https://www.comune.matera.it/sitemap.xml` — HTTP 404
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (1)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Matera (`UCgpXIx7mdsM-jsNY888rhEg`, da ricerca_canale): 1 video caricati letti, 1 fuori tema scartati
 
 ## Siti collegati dalle pagine pertinenti (non aperti)
 

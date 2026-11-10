@@ -20,9 +20,52 @@ Raccolto il 2026-11-03T21:21:31 con `pilota_raccogli.py` (protocollo v0.3). Host
  },
  "C2": {
   "id_da_pagine": 0,
-  "video": 26,
+  "video": 28,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCT6IL0r8R3LMHy9wKsop67g",
+    "origine": "ricerca_canale",
+    "id": "UCT6IL0r8R3LMHy9wKsop67g",
+    "titolo": "Comune Gorizia",
+    "video_caricati_letti": 103,
+    "errore": "",
+    "fuori_tema_scartati": 130
+   },
+   {
+    "rif": "id:UCpks_R6oX9TE0jbZUeeESRg",
+    "origine": "ricerca_canale",
+    "id": "UCpks_R6oX9TE0jbZUeeESRg",
+    "titolo": "Comune Gorizia",
+    "video_caricati_letti": 6,
+    "errore": "",
+    "fuori_tema_scartati": 130
+   },
+   {
+    "rif": "id:UCMb-ALI7zHKUo0Yn2S84eCw",
+    "origine": "ricerca_canale",
+    "id": "UCMb-ALI7zHKUo0Yn2S84eCw",
+    "titolo": "Comune di Gorizia 360 Evolution",
+    "video_caricati_letti": 24,
+    "errore": "",
+    "fuori_tema_scartati": 130
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune Gorizia",
+    "Comune Gorizia",
+    "Comune di Gorizia 360 Evolution",
+    "Azione Cattolica Gorizia",
+    "goriziatv roberto Borghes",
+    "cittadelluomogorizia",
+    "Bartolomeo Conti",
+    "GiuseppeCingolani",
+    "Comune di Sagrado",
+    "SERVIZIO CASA IMMOBILIARE "
+   ]
+  }
  }
 }
 ```
@@ -36,9 +79,11 @@ robots_non_verificabile × 4
 - `http://www3.comune.gorizia.it/it/pianificazione-governo-del-territorio` — robots_non_verificabile (robots.txt non raggiungibile (TimeoutError)) — link: «Pianificazione e governo del territorio | Comune di Gorizia»
 - `http://www3.comune.gorizia.it/it/alert-system` — robots_non_verificabile (robots.txt non raggiungibile (TimeoutError)) — link: «Alert System | Comune di Gorizia»
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (3)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune Gorizia (`UCT6IL0r8R3LMHy9wKsop67g`, da ricerca_canale): 103 video caricati letti, 130 fuori tema scartati
+- Comune Gorizia (`UCpks_R6oX9TE0jbZUeeESRg`, da ricerca_canale): 6 video caricati letti, 130 fuori tema scartati
+- Comune di Gorizia 360 Evolution (`UCMb-ALI7zHKUo0Yn2S84eCw`, da ricerca_canale): 24 video caricati letti, 130 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (2 con segnali o documenti, 2 senza)
 
@@ -105,13 +150,15 @@ Senza segnali di accessibilità:
 - [q11] Servizio di Prevenzione e Protezione 0 Piano di Emergenza PIANO DI EMERGENZA — `https://portale.units.it/sites/default/files/2023-10/via_alviano_18_gorizia_piano_di_emergenza2020.pdf`
 - [q11] Emergenza caldo: attivato dal Comune di Gorizia un numero di telefono dedicato — `https://www.il-meridiano.it/notizie/24538-emergenza-caldo-attivato-dal-comune-di-gorizia-un-numero-di-telefono-dedicato.html`
 
-## C2 — video (26)
+## C2 — video (28)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
 | id | da | canale | data | traccia | titolo |
 |---|---|---|---|---|---|
 | 6DlWyk1OVOg | ricerca | Comune Gorizia | 2020-03-29 | no | 30 anni della Protezione Civile di Gorizia |
+| gzyxbdL0gUg | canale | Comune Gorizia | 2020-12-07 | no | GORIZIA AL FEMMINILE - CONFERENZA SUL TEMA |
+| m9-Cy3CLuoE | canale | Comune Gorizia | 2020-04-05 | no | Tutorial per la sanificazione e riutilizzo mascherine |
 | VYuQpReh3j0 | ricerca | Redazione Il Goriziano | 2023-07-23 | no | È il giorno della bomba a Gorizia e Nova Gorica, evacuati 2350 abitanti |
 | xTz-iKPICkE | ricerca | TV CONTI - GORIZIA | 2022-08-04 | no | Aerei e protezione civile -proposte |
 | xfMu8jWgECs | ricerca | goriziatv roberto Borghes | 2016-01-07 | no | Gorizia sepolta sotto la neve protezione civile super 4 1 2016 goriziatv news copyright |

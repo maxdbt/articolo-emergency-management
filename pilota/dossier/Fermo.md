@@ -20,9 +20,52 @@ Raccolto il 2026-11-03T21:01:39 con `pilota_raccogli.py` (protocollo v0.3). Host
  },
  "C2": {
   "id_da_pagine": 0,
-  "video": 36,
+  "video": 38,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCAlVAlYW72mtMxZubYLWN7Q",
+    "origine": "ricerca_canale",
+    "id": "UCAlVAlYW72mtMxZubYLWN7Q",
+    "titolo": "Comune di Fermo - Distretto Culturale Evoluto",
+    "video_caricati_letti": 7,
+    "errore": "",
+    "fuori_tema_scartati": 41
+   },
+   {
+    "rif": "id:UCL_cKujJaV2V-51rrzydJQQ",
+    "origine": "ricerca_canale",
+    "id": "UCL_cKujJaV2V-51rrzydJQQ",
+    "titolo": "Comune Fermo",
+    "video_caricati_letti": 6,
+    "errore": "",
+    "fuori_tema_scartati": 41
+   },
+   {
+    "rif": "id:UCi9xYwXSSZc4zplnLFVLhQw",
+    "origine": "ricerca_canale",
+    "id": "UCi9xYwXSSZc4zplnLFVLhQw",
+    "titolo": "Sprar ERA DOMANI Comune di Fermo",
+    "video_caricati_letti": 30,
+    "errore": "",
+    "fuori_tema_scartati": 41
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Consiglio Comunale Fermo",
+    "Visit Fermo",
+    "Comune di Fermo - Distretto Culturale Evoluto",
+    "Comune Fermo",
+    "Sprar ERA DOMANI Comune di Fermo",
+    "Comune di San Fermo della Battaglia",
+    "FERMO NEWS IT",
+    "comune Monteleone di Fermo",
+    "Provincia di Fermo marche",
+    "Comune Piuro"
+   ]
+  }
  }
 }
 ```
@@ -35,9 +78,11 @@ HTTP 410 × 2, robots_blocco × 1
 - `https://www.comune.fermo.it/it/protezione-civile-chi-siamo/` — HTTP 410 — link: «Comune di Fermo»
 - `https://www.comune.fermo.it/backend/sitemap.xml` — robots_blocco (regola: /backend/)
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (3)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Fermo - Distretto Culturale Evoluto (`UCAlVAlYW72mtMxZubYLWN7Q`, da ricerca_canale): 7 video caricati letti, 41 fuori tema scartati
+- Comune Fermo (`UCL_cKujJaV2V-51rrzydJQQ`, da ricerca_canale): 6 video caricati letti, 41 fuori tema scartati
+- Sprar ERA DOMANI Comune di Fermo (`UCi9xYwXSSZc4zplnLFVLhQw`, da ricerca_canale): 30 video caricati letti, 41 fuori tema scartati
 
 ## Siti collegati dalle pagine pertinenti (non aperti)
 
@@ -279,12 +324,14 @@ Senza segnali di accessibilità:
 - [q11] Fermo: il Comune partner di un progetto europeo per la digitalizzazione dei piani della protezione c — `https://www.viverefermo.it/2024/07/05/fermo-il-comune-partner-di-un-progetto-europeo-per-la-digitalizzazione-dei-piani-della-protezione-civile/306572/`
 - [q11] Piano di emergenza. C’è un’esercitazione — `https://www.ilrestodelcarlino.it/fermo/cronaca/piano-di-emergenza-ce-unesercitazione-53cc7fe2`
 
-## C2 — video (36)
+## C2 — video (38)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
 | id | da | canale | data | traccia | titolo |
 |---|---|---|---|---|---|
+| f2PmRLWHL-U | canale | Comune Fermo | 2015-07-22 | no | Fermo città aperta LIS 1080p |
+| iuLsSSBwCvk | canale | Comune Fermo | 2015-07-22 | no | La Sala del Mappamondo LIS 1080p |
 | MqOH15Ep5lo | ricerca | Infofermo | 2016-10-24 | no | Open Day. Francesco Lusek racconta la Protezione Civile di Fermo |
 | JwHds5FnmUA | ricerca | Infofermo | 2016-08-25 | no | Terremoto- Francesco Lusek della Protezione Civile di Fermo fa il punto della situazione |
 | kzkt02LrHbs | ricerca | Protezione Civile San Fermo de | 2015-01-25 | no | La Protezione Civile |
@@ -326,6 +373,8 @@ Video con segnali di accessibilità nel titolo o nella descrizione:
 
 - `9ul8tdhyAKQ` Dietro i miei segni: normalizzare la LIS | Susanna Di Pietra & Gloria Antognozzi | TEDxUNI — «Susanna Di Pietra e Gloria Antognozzi sono delle CODA (Child Of Deaf Adults), figlie udenti di genitori sordi e sono interpreti della Lingua dei Segni Italiana (LIS), lingua riconosciuta ufficialmente solo da poco tempo. Susanna ha ottenuto visibilità durante la pandemia anche grazie al servizio di »
 - `wZ_AYHMdlbA` Dietro ai segni: normalizzare la LIS (con LIS) | Susanna Di Pietra & Gloria Antognozzi | T — «Susanna Di Pietra e Gloria Antognozzi sono delle CODA (Child Of Death Adults), figlie udenti di genitori sordi e sono interpreti della Lingua dei Segni Italiana (LIS), lingua riconosciuta ufficialmente solo da poco tempo. Susanna ha ottenuto visibilità durante la pandemia anche grazie al servizio di»
+- `f2PmRLWHL-U` Fermo città aperta LIS 1080p — «»
+- `iuLsSSBwCvk` La Sala del Mappamondo LIS 1080p
 
 ## Altri risultati di C7 (solo titolo, 139)
 

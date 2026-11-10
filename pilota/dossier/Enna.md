@@ -22,14 +22,39 @@ Raccolto il 2026-11-03T21:00:27 con `pilota_raccogli.py` (protocollo v0.3). Host
   "id_da_pagine": 0,
   "video": 35,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UC2Bde1IK1y6THVRtLwisUBQ",
+    "origine": "ricerca_canale",
+    "id": "UC2Bde1IK1y6THVRtLwisUBQ",
+    "titolo": "Coro Passio Hennensis E Corpo Bandistico Città Di Enna - Topic",
+    "video_caricati_letti": 0,
+    "errore": "HTTP 404",
+    "fuori_tema_scartati": 0
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Enna Live",
+    "Coro Passio Hennensis E Corpo Bandistico Città Di Enna - Topic",
+    "Quetzal",
+    "CRI Enna",
+    "TrovatoJose",
+    "ennese22",
+    "Venerabile Confraternita Spirito Santo - Enna",
+    "Campo Visivo",
+    "Settimana Federiciana",
+    "francioenna"
+   ]
+  }
  }
 }
 ```
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (1)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Coro Passio Hennensis E Corpo Bandistico Città Di Enna - Topic (`UC2Bde1IK1y6THVRtLwisUBQ`, da ricerca_canale): 0 video caricati letti, 0 fuori tema scartati — **HTTP 404**
 
 ## C1 — pagine e documenti aperti (2 con segnali o documenti, 26 senza)
 

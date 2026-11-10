@@ -18,9 +18,52 @@
   },
   "C2": {
    "id_da_pagine": 0,
-   "video": 28,
+   "video": 73,
    "errori": [],
-   "canali_ufficiali": []
+   "canali_ufficiali": [
+    {
+     "rif": "id:UC_ZYEwE_n009Lunz0rVnC1A",
+     "origine": "ricerca_canale",
+     "id": "UC_ZYEwE_n009Lunz0rVnC1A",
+     "titolo": "Comune di Latina Canale ufficiale",
+     "video_caricati_letti": 75,
+     "errore": "",
+     "fuori_tema_scartati": 44
+    },
+    {
+     "rif": "id:UC7PwCn4m-7cN7LNZHw6Kb_g",
+     "origine": "ricerca_canale",
+     "id": "UC7PwCn4m-7cN7LNZHw6Kb_g",
+     "titolo": "Comune di Latina",
+     "video_caricati_letti": 13,
+     "errore": "",
+     "fuori_tema_scartati": 44
+    },
+    {
+     "rif": "id:UClk_4xWdRIn1QNRLxDFga_Q",
+     "origine": "ricerca_canale",
+     "id": "UClk_4xWdRIn1QNRLxDFga_Q",
+     "titolo": "Programma Eco-Schools Comune di Latina",
+     "video_caricati_letti": 1,
+     "errore": "",
+     "fuori_tema_scartati": 44
+    }
+   ],
+   "ricerca_canale": {
+    "esito": "trovato",
+    "candidati": [
+     "Comune di Latina Canale ufficiale",
+     "Comune di Latina",
+     "ComuneCisterna Latina",
+     "Programma Eco-Schools Comune di Latina",
+     "Azienda per i Beni Comuni di Latina",
+     "Rugby Club Latina",
+     "Latina Oggi",
+     "fregto1",
+     "Affari Immobiliari",
+     "Comune di Minturno"
+    ]
+   }
   }
  },
  "host_collegati": [],
@@ -3167,6 +3210,456 @@
    "descrizione": "Welcome to Storytime Haven! 🎧 Enter the dark and suspenseful world of The Greene Murder Case by S. S. Van Dine, a classic Philo Vance detective mystery filled with family secrets, high-society intrigue, and shocking twists. 🕵️‍♂️🔍\n\nWhen violence strikes the wealthy Greene family, their grand mansion becomes the center of a chilling murder investigation. What begins as a shocking tragedy soon grows into a complex case of hidden motives, suspicious behavior, missing evidence, and deadly secrets. With the police facing a baffling puzzle, the brilliant and sophisticated Philo Vance steps in to exa",
    "durata": "PT9H27M39S",
    "sottotitoli_traccia": true
+  },
+  {
+   "id": "gZrz5Uy5iJg",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-09-03",
+   "titolo": "GIORNATA DEL MIGRANTE acantus",
+   "descrizione": "Il centro servizi One-Stop-Shop è stato intitolato a Wangari Maathai, prima donna del continente africano a ricevere il Premio Nobel per aver contribuito alla costruzione della pace e la difesa dell’ambiente.\n\nSi tratta di un centro innovativo rivolto a tutte le persone con fragilità sociali, compresi gli immigrati extracomunitari in emergenza socio-abitativa.\n\nÈ una iniziativa rivolta prioritariamente agli “ultimi” in diversi ambiti e quartieri della città quali Villaggio Trieste, Nicolosi e Viale Nervi, soprattutto in questo periodo in cui l’emergenza Covid ha ampliato il disagio in ampi str",
+   "durata": "PT3M23S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "MtbB3sRCx5I",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-05-29",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 28 maggio 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull’emergenza Covid-19.\n\nCon la partecipazione del Prof. Francesco Le Foche, immunologo clinico.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT22M38S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "-taaXFUNs-8",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-05-22",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 21 maggio 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon la partecipazione del Dott. Loreto Bevilacqua, responsabile della campagna vaccinazioni della Asl di Latina.",
+   "durata": "PT23M30S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "KP9Pt4F145A",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-05-08",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 7 maggio 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta su emergenza epidemiologica e vaccino anti-Covid19.\n\nCon la partecipazione di Ennio Tasciotti, esperto di nanomedicina e tecnologie biomedicali.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT27M52S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "zXlJEDbTZvE",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-05-01",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 30 aprile 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon la partecipazione del Dott. Loreto Bevilacqua, responsabile della campagna vaccinazioni della Asl di Latina.\n\nInterprete LIS: Matilde Castellani.",
+   "durata": "PT28M34S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "UWNITvt0vqc",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-04-24",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 23 aprile 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT28M12S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "DHZ5WvYt9qE",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-04-17",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 16 aprile 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon la partecipazione del Dott. Loreto Bevilacqua, responsabile della campagna vaccinazioni della Asl di Latina.\n\nInterprete LIS: Matilde Castellani.",
+   "durata": "PT35M50S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "fBSrK09AThg",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-04-10",
+   "titolo": "Le cose in Comune - 9 aprile 2021",
+   "descrizione": "LIVE - Le città al tempo del Covid: gestione della pandemia e prospettive future.\n\nDialogo tra il Sindaco di Latina Damiano Coletta e il Sindaco di Milano Giuseppe Sala.\n\nModera la giornalista Francesca Balestrieri.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT40M35S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "VDkzPD4cTDk",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-04-03",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 2 aprile 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon la Prof.ssa Miriam Lichtner, Dirigente di Malattie Infettive all'ospedale Santa Maria Goretti di Latina.\n\nInterprete LIS: Matilde Castellani.",
+   "durata": "PT38M8S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "oi6ol9sflu4",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-03-27",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 26 marzo 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon la partecipazione del Dott. Loreto Bevilacqua, responsabile della campagna vaccinazioni della Asl di Latina.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT39M59S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "H3BwPoKO6tg",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-03-20",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 19 marzo 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon la partecipazione di Italo Tempera, virologo molecolare.\n\nInterprete LIS: Matilde Castellani.",
+   "durata": "PT38M1S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "oNZMJNUmEuE",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-03-13",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 12 marzo 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon la partecipazione del Dott. Loreto Bevilacqua, responsabile della campagna vaccinazioni della Asl di Latina.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT39M37S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "2aLux9QJl9E",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-03-06",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 5 marzo 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull’emergenza Covid-19.\n\nCon la partecipazione del Prof. Francesco Le Foche, immunologo clinico.\n\nInterprete LIS: Matilde Castellani.",
+   "durata": "PT25M27S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "NQ0_tcba9lo",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-02-27",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 26 febbraio 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon la Prof.ssa Miriam Lichtner, Dirigente di Malattie Infettive all'ospedale Santa Maria Goretti di Latina.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT26M35S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "aTyaz6B3lTc",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-02-20",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 19 febbraio 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon la partecipazione del Dott. Loreto Bevilacqua, responsabile della campagna vaccinazioni della Asl di Latina.\n\nInterprete LIS: Matilde Castellani.",
+   "durata": "PT33M25S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "FKcYTwV-bKw",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-02-12",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 11 febbraio 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid19.\n\nCon la partecipazione dell'Assessore alla Sanità della Regione Lazio, Alessio D'Amato.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT28M29S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "E2vuFW6kAf4",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-02-05",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 4 febbraio 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta su emergenza epidemiologica e anticorpi monoclonali.\n\nCon la partecipazione del Prof. Francesco Le Foche, immunologo clinico.",
+   "durata": "PT34M59S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "8li_uxQdCDU",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-01-17",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 16 gennaio 2021",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon la Prof.ssa Miriam Lichtner, Dirigente di Malattie Infettive all'ospedale Santa Maria Goretti di Latina.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT45M13S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "_Fhm821jTKo",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2021-01-01",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 31 dicembre 2020",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta su emergenza epidemiologica e vaccino anti-Covid19.\n\nCon la partecipazione di Ennio Tasciotti, esperto di nanomedicina e tecnologie biomedicali.",
+   "durata": "PT39M15S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "93MlZEQuXIY",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-12-19",
+   "titolo": "Latina 2032 - Una città a portata di futuro",
+   "descrizione": "Il Sindaco Damiano Coletta e il Coordinatore del Comitato tecnico per il Piano Strategico Paolo Marini illustrano alla cittadinanza il Piano Strategico della città di Latina.\n\nInterprete LIS: Matilde Castellani.",
+   "durata": "PT50M49S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ZNEPq1l88eY",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-12-17",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 16 dicembre 2020",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon la Prof.ssa Miriam Lichtner, Dirigente di Malattie Infettive all'ospedale Santa Maria Goretti di Latina.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT27M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "3NvG8wAtG28",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-12-11",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 10 dicembre 2020",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon il Direttore Generale della Asl di Latina Giorgio Casati.\n\nInterprete LIS: Matilde Castellani.",
+   "durata": "PT25M49S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "R673EvVl_Ew",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-12-05",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 4 dicembre 2020",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT21M33S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "drt3tE11sII",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-11-25",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 25 novembre 2020",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nInterprete LIS: Matilde Castellani.",
+   "durata": "PT14M40S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "0eJBJ-dFtN4",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-11-21",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 20 novembre 2020",
+   "descrizione": "In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon il Dr. Valentino Coppola, Dirigente infermieristico e Responsabile del territorio e dei \"drive in\" della Asl di Latina.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT35M46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "CYvWqSInnjI",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-11-18",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 17 novembre 2020",
+   "descrizione": "In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon il Dr. Massimo Aiuti, Responsabile del Reparto di Medicina d'Urgenza dell'ospedale Santa Maria Goretti di Latina.\n\nInterprete LIS: Matilde Castellani.",
+   "durata": "PT35M36S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "b-RB_aickyE",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-11-14",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 13 novembre 2020",
+   "descrizione": "In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon la Dr.ssa Rita Dal Piaz, Responsabile del Pronto Soccorso dell'ospedale Santa Maria Goretti di Latina.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT35M46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "M_GxPsFkX68",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-11-13",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 12 novembre 2020",
+   "descrizione": "In diretta dal Comune di Latina, un aggiornamento del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nInterprete LIS: Rossana Fiorini.",
+   "durata": "PT20M55S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "VpvNCFiKx1U",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-11-11",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 10 novembre 2020",
+   "descrizione": "In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon il Dott. Antonio Sabatucci, Responsabile del Dipartimento di Prevenzione Covid della Asl di Latina.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT34M55S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "yq6HqVWGyk8",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-11-07",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 6 novembre 2020",
+   "descrizione": "In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nInterprete LIS: Debora Iannaccone.",
+   "durata": "PT32M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "avf4m3LVm_0",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-11-04",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 3 novembre 2020",
+   "descrizione": "Aggiornamento in diretta del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nCon la Prof.ssa Miriam Lichtner, Dirigente di Malattie Infettive all'ospedale Santa Maria Goretti di Latina.",
+   "durata": "PT36M33S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "x1RjBzD0W-c",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-10-31",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 30 ottobre 2020",
+   "descrizione": "In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nInterprete LIS: Matilde Castellani.",
+   "durata": "PT30M27S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "siYoPSzmlwE",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-10-26",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco - 26 ottobre 2020",
+   "descrizione": "In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nInterprete LIS: Matilde Castellani.",
+   "durata": "PT17M30S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ft8ICnSWODk",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-10-23",
+   "titolo": "Emergenza Covid-19, il punto del Sindaco",
+   "descrizione": "In diretta dal Comune di Latina, il punto del Sindaco Damiano Coletta sull'emergenza Covid-19.\n\nInterprete LIS: Matilde Castellani.",
+   "durata": "PT35M53S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "IM3YCaF4kH4",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2020-03-20",
+   "titolo": "DECRETO CURA ITALIA",
+   "descrizione": "Emergenza coronavirus: misure a sostegno di imprese, lavoratori e famiglie.",
+   "durata": "PT2M55S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "YI_PbczVeHk",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2016-09-13",
+   "titolo": "Cosa succede in Comune - Settimana dal 5 all'11 settembre 2016",
+   "descrizione": "Intervento del Sindaco di Latina Damiano Coletta sulle attività istituzionali svolte nella settimana dal 5 all’11 settembre 2016.\n\nL’approvazione del bilancio di Acqualatina con i Comuni intenzionati a proseguire la battaglia per la ripubblicizzazione del servizio ricorrendo alle vie legali; al vaglio un progetto strutturato per il sostegno alle popolazioni colpite dal sisma lo scorso 24 agosto, con il Comune di Latina nel ruolo di mediatore tra le numerose iniziative di solidarietà attivate sul territorio; una visita a Roma per recuperare il contributo destinato alla riqualificazione dell’ex ",
+   "durata": "PT8M22S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "sWsW8UnsT-Q",
+   "da": "canale",
+   "canale": "Comune di Latina Canale ufficiale",
+   "data": "2016-08-29",
+   "titolo": "Cosa succede in Comune – Settimana dal 22 al 28 agosto 2016",
+   "descrizione": "Intervento del Sindaco di Latina Damiano Coletta sulle attività istituzionali svolte nella settimana dal 22 al 28 agosto 2016.\n\nLa settimana ha visto l’Amministrazione impegnata nel coordinamento delle attività di supporto alle popolazioni colpite dal sisma del 24 agosto. Il Sindaco ricorda nel video la risposta generosa e immediata dei cittadini di Latina all’appello lanciato dall’Amministrazione e il senso dell’iniziativa “Suoni di Fine Estate” che la Giunta ha deciso di non annullare perché «la cultura non è solo un momento di festa, ma può essere un’occasione per sentirsi comunità ed espri",
+   "durata": "PT6M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "5gD8WrHHaU0",
+   "da": "canale",
+   "canale": "Comune di Latina",
+   "data": "2012-12-05",
+   "titolo": "Latina80: INVICTUS, Intervento Polonia 24-11-2012",
+   "descrizione": "Invictus è un meeting di sport e disabilità. Una due giorni di cultura sportiva e sociale, con ragazzi e atleti pronti a gareggiare e a sfidarsi l'un l'altro in nome del vero sport e dei suoi originari valori. Dopo il successo delle Paralimpiadi di Londra 2012, Invictus accende ancora una volta i riflettori sull'integrazione sportiva tra disabili e normodotati.",
+   "durata": "PT3M19S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "l9LBuoFHr1M",
+   "da": "canale",
+   "canale": "Comune di Latina",
+   "data": "2012-12-05",
+   "titolo": "Latina80: INVICTUS, Intervento Qatar 24-11-2012",
+   "descrizione": "Invictus è un meeting di sport e disabilità. Una due giorni di cultura sportiva e sociale, con ragazzi e atleti pronti a gareggiare e a sfidarsi l'un l'altro in nome del vero sport e dei suoi originari valori. Dopo il successo delle Paralimpiadi di Londra 2012, Invictus accende ancora una volta i riflettori sull'integrazione sportiva tra disabili e normodotati.",
+   "durata": "PT1M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "AvCOaQvugGU",
+   "da": "canale",
+   "canale": "Comune di Latina",
+   "data": "2012-12-05",
+   "titolo": "Latina80: INVICTUS, Intervento Petrucci 24-11-2012",
+   "descrizione": "Invictus è un meeting di sport e disabilità. Una due giorni di cultura sportiva e sociale, con ragazzi e atleti pronti a gareggiare e a sfidarsi l'un l'altro in nome del vero sport e dei suoi originari valori. Dopo il successo delle Paralimpiadi di Londra 2012, Invictus accende ancora una volta i riflettori sull'integrazione sportiva tra disabili e normodotati.",
+   "durata": "PT5M28S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "s6tuXE1w8jU",
+   "da": "canale",
+   "canale": "Comune di Latina",
+   "data": "2012-12-04",
+   "titolo": "Latina80: INVICTUS, Michele Placido 24-11-2012",
+   "descrizione": "Invictus è un meeting di sport e disabilità. Una due giorni di cultura sportiva e sociale, con ragazzi e atleti pronti a gareggiare e a sfidarsi l'un l'altro in nome del vero sport e dei suoi originari valori. Dopo il successo delle Paralimpiadi di Londra 2012, Invictus accende ancora una volta i riflettori sull'integrazione sportiva tra disabili e normodotati.",
+   "durata": "PT2M2S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "SnefrdWUxjs",
+   "da": "canale",
+   "canale": "Comune di Latina",
+   "data": "2012-12-04",
+   "titolo": "Latina80: INVICTUS, Intervento Pancalli 24-11-2012",
+   "descrizione": "Invictus è un meeting di sport e disabilità. Una due giorni di cultura sportiva e sociale, con ragazzi e atleti pronti a gareggiare e a sfidarsi l'un l'altro in nome del vero sport e dei suoi originari valori. Dopo il successo delle Paralimpiadi di Londra 2012, Invictus accende ancora una volta i riflettori sull'integrazione sportiva tra disabili e normodotati.",
+   "durata": "PT1M19S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "uIF2cfmFWSc",
+   "da": "canale",
+   "canale": "Comune di Latina",
+   "data": "2012-12-04",
+   "titolo": "Latina80: INVICTUS, Intervento Minetti 24-11-2012",
+   "descrizione": "Invictus è un meeting di sport e disabilità. Una due giorni di cultura sportiva e sociale, con ragazzi e atleti pronti a gareggiare e a sfidarsi l'un l'altro in nome del vero sport e dei suoi originari valori. Dopo il successo delle Paralimpiadi di Londra 2012, Invictus accende ancora una volta i riflettori sull'integrazione sportiva tra disabili e normodotati.",
+   "durata": "PT4M15S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "MktyHIGFM7M",
+   "da": "canale",
+   "canale": "Comune di Latina",
+   "data": "2012-12-04",
+   "titolo": "Latina80: INVICTUS, intervento Zanardi 24-11- 2012",
+   "descrizione": "Invictus è un meeting di sport e disabilità. Una due giorni di cultura sportiva e sociale, con ragazzi e atleti pronti a gareggiare e a sfidarsi l'un l'altro in nome del vero sport e dei suoi originari valori. Dopo il successo delle Paralimpiadi di Londra 2012, Invictus accende ancora una volta i riflettori sull'integrazione sportiva tra disabili e normodotati.",
+   "durata": "PT2M34S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "jjjOn_Nf_6k",
+   "da": "canale",
+   "canale": "Comune di Latina",
+   "data": "2012-12-04",
+   "titolo": "Latina80: INVICTUS, intervento Sindaco Di Giorgi 24-11-2012",
+   "descrizione": "Invictus è un meeting di sport e disabilità. Una due giorni di cultura sportiva e sociale, con ragazzi e atleti pronti a gareggiare e a sfidarsi l'un l'altro in nome del vero sport e dei suoi originari valori. Dopo il successo delle Paralimpiadi di Londra 2012, Invictus accende ancora una volta i riflettori sull'integrazione sportiva tra disabili e normodotati.",
+   "durata": "PT10M46S",
+   "sottotitoli_traccia": false
   }
  ],
  "ostacoli": [

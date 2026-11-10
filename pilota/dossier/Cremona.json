@@ -18,9 +18,52 @@
   },
   "C2": {
    "id_da_pagine": 0,
-   "video": 28,
+   "video": 31,
    "errori": [],
-   "canali_ufficiali": []
+   "canali_ufficiali": [
+    {
+     "rif": "id:UCLQoQHZbpRfUEBH4xT7CP9g",
+     "origine": "ricerca_canale",
+     "id": "UCLQoQHZbpRfUEBH4xT7CP9g",
+     "titolo": "Comune di Cremona",
+     "video_caricati_letti": 170,
+     "errore": "",
+     "fuori_tema_scartati": 169
+    },
+    {
+     "rif": "id:UCxVA_xmUka-nCNidSNaf2nw",
+     "origine": "ricerca_canale",
+     "id": "UCxVA_xmUka-nCNidSNaf2nw",
+     "titolo": "Ufficio per l'Unesco Comune di Cremona",
+     "video_caricati_letti": 1,
+     "errore": "",
+     "fuori_tema_scartati": 169
+    },
+    {
+     "rif": "id:UCNd5WXYyWshlc2_CGgxu5RA",
+     "origine": "ricerca_canale",
+     "id": "UCNd5WXYyWshlc2_CGgxu5RA",
+     "titolo": "Centro Interculturale Mondinsieme Comune di Cremona",
+     "video_caricati_letti": 1,
+     "errore": "",
+     "fuori_tema_scartati": 169
+    }
+   ],
+   "ricerca_canale": {
+    "esito": "trovato",
+    "candidati": [
+     "Comune di Cremona",
+     "Quotidiano La Provincia di Cremona",
+     "politiche giovanili cremona",
+     "Ufficio per l'Unesco Comune di Cremona",
+     "Centro Interculturale Mondinsieme Comune di Cremona",
+     "Comune di Crema",
+     "3C Compagnia Corridori Cremonesi",
+     "Comune di Trigolo",
+     "La Quinta T di Cremona",
+     "Redazione PD Cremona"
+    ]
+   }
   }
  },
  "host_collegati": [],
@@ -1488,6 +1531,36 @@
    "titolo": "02 Servizio TRS: la nuova giunta del sindaco Franco Valenti insediata",
    "descrizione": "Lunedi 27-01-2014 . Si è appena insediata la nuova giunta del Sindaco Franco Valenti, ed assegnate le deleghe assessoriali. Intervista a Franco Valenti, alla deputata regionale Margherita La Rocca Ruvolo (delega all'integrazione e pari opportunità,  famiglia e  politiche ambientali),  Tanino Bonifacio (decoro ed arredo urbano, programmazione,  attività produttive, cultura e turismo, servizi a rete  e polizia municipale), Filippo Rabito  (economia e finanza,  agricoltura e zootecnia,  viabilità e verde pubblico),  Vita Morreale (politiche sociali e giovanili,  istruzione,  sport , sanità e prot",
    "durata": "PT9M34S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "2kMIHeT0Ygs",
+   "da": "canale",
+   "canale": "Comune di Cremona",
+   "data": "2024-01-18",
+   "titolo": "L’inclusione si fa solo insieme - il progetto di vita indipendente delle persone con disabilità",
+   "descrizione": "Seminario pubblico \nMartedì 16 gennaio 2024 - Teatro Monteverdi,  Cremona \nScarica la locandina dell'evento https://documenti.comune.cremona.it/advanced/comunicazione/16-01-24-programma-con-relatori.pdf",
+   "durata": "PT3H30M31S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "f4WK1glRrGc",
+   "da": "canale",
+   "canale": "Comune di Cremona",
+   "data": "2021-10-07",
+   "titolo": "Diversità e inclusione tra le potenzialità e i rischi del web\" con Maura Gancitano.",
+   "descrizione": "vi preghiamo di compilare il questionario di gradimento relativo all'incontro di questa sera:\nhttps://forms.gle/mM6ccuAdrU5yW8BB8",
+   "durata": "PT1H18M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "lj05kf1gzsY",
+   "da": "canale",
+   "canale": "Comune di Cremona",
+   "data": "2015-05-28",
+   "titolo": "Cremona per EXPO 2015",
+   "descrizione": "Cremona e le sue eccellenze tra tradizione e futuro.\nAlso available in English language (versione in inglese): https://youtu.be/tZN4HbEy4d0\n也用中文字幕 (versione con sottotitoli in cinese): https://youtu.be/_AgzyH-brqE",
+   "durata": "PT3M58S",
    "sottotitoli_traccia": false
   }
  ],

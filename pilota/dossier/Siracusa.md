@@ -22,7 +22,41 @@ Raccolto il 2026-11-09T15:37:07 con `pilota_raccogli.py` (protocollo v0.3). Host
   "id_da_pagine": 0,
   "video": 40,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCXsoELEh7FZr_ae1lB76oCg",
+    "origine": "ricerca_canale",
+    "id": "UCXsoELEh7FZr_ae1lB76oCg",
+    "titolo": "TG WEB COMUNE DI SIRACUSA",
+    "video_caricati_letti": 3,
+    "errore": "",
+    "fuori_tema_scartati": 10
+   },
+   {
+    "rif": "id:UC6_m9KIUW8RT_EiEkIX4BdQ",
+    "origine": "ricerca_canale",
+    "id": "UC6_m9KIUW8RT_EiEkIX4BdQ",
+    "titolo": "TG WEB COMUNE DI SIRACUSA",
+    "video_caricati_letti": 7,
+    "errore": "",
+    "fuori_tema_scartati": 10
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Siracusa - La gloria dimenticata",
+    "TG WEB COMUNE DI SIRACUSA",
+    "TG WEB COMUNE DI SIRACUSA",
+    "Tour Siracusa",
+    "Siracusa Arte e Cultura",
+    "Siracusanelmondo.com",
+    "Le linee del cuore",
+    "SiracusaTurismo",
+    "LIVESTREAM SIRACUSA UNO",
+    "Meetup Siracusa"
+   ]
+  }
  }
 }
 ```
@@ -35,9 +69,10 @@ HTTP 403 × 1, HTTP 404 × 1, robots_blocco × 1
 - `https://siracusa.ens.it/chi-siamo/2-non-categorizzato/370-comunicazione-emergenza-meteo-uragano` — HTTP 404
 - `https://www.ansa.it/sicilia/notizie/sanita_regionale/2026/05/25/asp-siracusa-scatta-piano-per-emergenza-da-ondate-di-calore_d537f68e-1833-45ad-a5da-bf1bd1cb1f1d.html` — robots_blocco (regola: /)
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (2)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- TG WEB COMUNE DI SIRACUSA (`UCXsoELEh7FZr_ae1lB76oCg`, da ricerca_canale): 3 video caricati letti, 10 fuori tema scartati
+- TG WEB COMUNE DI SIRACUSA (`UC6_m9KIUW8RT_EiEkIX4BdQ`, da ricerca_canale): 7 video caricati letti, 10 fuori tema scartati
 
 ## Siti collegati dalle pagine pertinenti (non aperti)
 

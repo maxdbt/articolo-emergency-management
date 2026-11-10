@@ -22,7 +22,32 @@ Raccolto il 2026-11-01T23:02:23 con `pilota_raccogli.py` (protocollo v0.3). Host
   "id_da_pagine": 0,
   "video": 28,
   "errori": [],
-  "canali_ufficiali": []
+  "canali_ufficiali": [
+   {
+    "rif": "id:UCmDgWDpdMLE_DEwUxlWOoSg",
+    "origine": "ricerca_canale",
+    "id": "UCmDgWDpdMLE_DEwUxlWOoSg",
+    "titolo": "Comune di Avellino",
+    "video_caricati_letti": 185,
+    "errore": "",
+    "fuori_tema_scartati": 185
+   }
+  ],
+  "ricerca_canale": {
+   "esito": "trovato",
+   "candidati": [
+    "Comune di Avellino",
+    "Lorena Battista",
+    "ammptcond92053150642",
+    "ALFAN PHOTO",
+    "GerardoAdiglietti",
+    "Y Avellino",
+    "AV LIVE",
+    "Dammi ilcinque",
+    "STUDIO AVELLINO TECNOIMPRESA SRL",
+    "Piu Economia"
+   ]
+  }
  }
 }
 ```
@@ -34,9 +59,9 @@ HTTP 404 × 1, HTTP 403 × 1
 - `https://serviziweb.comune.avellino.it/kweb/at/avellino/5111-interventi-straordinari-e-di-emergenza` — HTTP 403 — link: «Interventi straordinari e di emergenza»
 - `https://www.comune.avellino.it/sitemap.xml` — HTTP 404
 
-## Canali YouTube del comune (0)
+## Canali YouTube del comune (1)
 
-Nessun canale trovato né dai link del sito né dalla ricerca: non vuol dire che non esista.
+- Comune di Avellino (`UCmDgWDpdMLE_DEwUxlWOoSg`, da ricerca_canale): 185 video caricati letti, 185 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (7 con segnali o documenti, 58 senza)
 
