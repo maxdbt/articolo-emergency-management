@@ -1,0 +1,39 @@
+{
+  "comune": "Agrigento",
+  "protocollo": "v0.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-10",
+  "prelievi_aggiuntivi": 6,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "C1: il dossier ha raggiunto il tetto di 100 richieste, quasi tutte su avvisi di allerta (meteo DRPC e incendi/calore). Prelievi aggiuntivi: pagina ufficio Protezione civile (solo competenze, contatti, link alle Funzioni di supporto del piano e alla delibera di approvazione), pagina argomento Protezione civile (elenca solo notizie/avvisi), avviso di preallertamento calore del 14/07/2026, tre ricerche interne al sito (norme di comportamento, vademecum, piano protezione civile): nessun materiale informativo. Pagina ufficio: dichiara 'programmi di sensibilizzazione per i cittadini' ma non linka alcun materiale. Il Regolamento di protezione civile (PDF) e le Funzioni di supporto sono atti, non materiali. La pagina ufficio e il piano (2022, DGC 256/2022) non sono artefatti. C2: nessun canale YouTube del comune trovato; i 34 video sono di emittenti locali o di altri enti (cronaca, esercitazioni). C7: 38 esterni pertinenti, solo notizie e pagine di altri enti; un articolo di stampa (agrigentonotizie, luglio 2026) riporta 'i consigli del Comune' sull'ondata di calore, coerente con l'avviso di preallertamento, quindi contenuto di un avviso."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [
+    {
+      "nome": "Avvisi alla cittadinanza pubblicati sul sito comunale (allerta meteo DRPC, rischio incendi e ondate di calore)",
+      "url": "https://comune.agrigento.it/argomento/protezione-civile/",
+      "canali": [],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "Avviso di preallertamento 14/07/2026: 'l'Amministrazione invita la cittadinanza a osservare le seguenti raccomandazioni: evitare la permanenza all'aperto ... per i soggetti fragili (anziani, persone con patologie croniche, donne in gravidanza, neonati e allettati), permanere in locali climatizzati'. Gli avvisi DRPC sono ripubblicati anche come immagini JPG/PNG accanto al PDF testuale. Nessun canale dichiarato per persone sorde o cieche."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [],
+  "esito": "E3_assenza_documentata",
+  "motivazione_esito": "Sito esplorato (dossier + 6 prelievi), 12 ricerche C7 eseguite, video cercati: nessun materiale comunicativo del comune rivolto alla popolazione. Le sole indicazioni di comportamento stanno dentro avvisi di allerta e, per il brief, sono contenuto del sistema.",
+  "dubbi": [
+    {
+      "caso": "Gli avvisi di allerta pubblicati sul sito come notizie (con raccomandazioni di comportamento, anche per 'soggetti fragili') non sono SMS/app/sirene: li ho registrati in sistemi_allerta con canali vuoti, perche' l'elenco dei canali non prevede 'web'.",
+      "frase_del_brief_insufficiente": "\"canali\": [\"sms\",\"voce\",\"app\",\"email\",\"telegram\",\"sirena\"] / \"Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì.\""
+    },
+    {
+      "caso": "L'avviso di preallertamento calore nomina 'soggetti fragili ... allettati' (non la disabilita' in senso stretto); non essendo un artefatto, non ho codificato orientamento.",
+      "frase_del_brief_insufficiente": "\"La lista resta vuota se la disabilità non è nominata.\""
+    }
+  ]
+}

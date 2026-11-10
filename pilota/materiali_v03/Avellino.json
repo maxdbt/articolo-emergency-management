@@ -1,0 +1,54 @@
+{
+  "comune": "Avellino", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-10",
+  "prelievi_aggiuntivi": 11,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Il sito www.comune.avellino.it e' un'applicazione Angular (Kportal): tutte le 58 pagine del dominio comunale aperte dal dossier restituiscono solo il titolo (20-48 caratteri), nessun testo ne' link. Il C1 del dossier e' quindi di fatto vuoto per il sito istituzionale; serviziweb.comune.avellino.it ha risposto 403 (limite nostro). Il portale di protezione civile del Comune, www.pecavellino.it ('Avellino non rischia', presentato come 'nuovo portale della Protezione Civile del Comune di Avellino', contatti PEC del Comune), era nel dossier solo come titolo C7 e l'ho esplorato con i prelievi aggiuntivi. Il canale YouTube 'Comune di Avellino' esiste: 185 video letti, tutti fuori tema. Nessun video sul tema prodotto dal Comune."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.pecavellino.it/wp-content/uploads/2024/01/AvelliNOrisk.pdf",
+      "provenienza": "flipbook incorporato nella pagina https://www.pecavellino.it/piano-di-emergenza/piano-di-emergenza-comunale-2023/rischi-e-norme-comportamentali/ ('Rischi e Norme Comportamentali: materiale informativo')",
+      "canale": "C1",
+      "titolo": "AvelliNOrisk - Rischi e Norme Comportamentali: materiale informativo",
+      "data": "2024-01",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "La pagina pubblica del portale comunale di protezione civile lo presenta come materiale informativo su rischi e norme comportamentali; e' una pagina propria, rivolta ai cittadini, voce di menu del portale.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "no",
+      "info_solo_visiva": "si",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "PDF di 2 pagine, 2,5 MB: pilota_preleva.py non estrae alcun testo. Pagina: 'Rischi e Norme Comportamentali: materiale informativo' (flipbook dearpdf)."
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.pecavellino.it/wp-content/uploads/2024/01/AvelliNOrisk.pdf", "motivo": "PDF senza strato di testo: non ho potuto leggerne il contenuto. Ho dato info_solo_visiva 'si' perche' tutto cio' che contiene e' solo immagine; i formati restano non_accertato e la menzione della disabilita' e' ignota. Serve una lettura visiva (o OCR) per stabilire contenuto, numeri utili, menzione delle persone con disabilita'."},
+    {"dove": "App AvelliNOrisk (Google Play it.ligeatech.avellino_risk; Apple id6475892373)", "motivo": "App del portale comunale ('Information on the Civil Protection plan of the municipality of Avellino'). Non vista: non so se contenga schede di autoprotezione consultabili, ne' se invii notifiche di allerta. Non l'ho registrata ne' come artefatto ne' come sistema di allerta."},
+    {"dove": "https://www.comune.avellino.it/sito/pagina/6329322-protezione-civile", "motivo": "Pagina del sito istituzionale non leggibile dallo strumento (SPA Angular): non so se proponga materiali o rimandi a pecavellino.it."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto sopra soglia: il materiale informativo 'Rischi e Norme Comportamentali' (AvelliNOrisk.pdf) pubblicato su una pagina propria del portale comunale di protezione civile. E' pero' un PDF solo immagine, illeggibile da uno screen reader. Il sito istituzionale resta inesplorabile per un limite dello strumento.",
+  "dubbi": [
+    {"caso": "Il portale pecavellino.it e' un dominio separato, realizzato da societa' esterne, che si dichiara 'portale della Protezione Civile del Comune di Avellino'. Non ho potuto verificare se il sito istituzionale lo linki, perche' quel sito e' una SPA.", "frase_del_brief_insufficiente": "«È raggiungibile da un contesto rivolto ai cittadini: una pagina propria, una pagina tematica o di rischio che lo propone al pubblico, o un canale ufficiale del comune»: il brief non dice se un dominio di progetto non linkato (o non verificabilmente linkato) dal sito istituzionale valga come canale ufficiale del comune."},
+    {"caso": "Il dossier non conteneva di fatto nulla del sito istituzionale: 58 pagine aperte, solo i titoli. La parte utile e' venuta dai prelievi su un dominio che il dossier aveva solo come titolo C7.", "frase_del_brief_insufficiente": "«Il tuo lavoro è giudicare. Lo strumento di rete serve solo per approfondire ciò che il dossier indica e non basta a decidere»: qui il dossier non bastava, e lo strumento non legge le SPA."},
+    {"caso": "info_solo_visiva per un PDF senza testo che non ho potuto vedere.", "frase_del_brief_insufficiente": "«info_solo_visiva: si se un'informazione essenziale (per esempio i numeri da chiamare) è data solo per immagine ... Si giudica sull'artefatto»: non e' detto se un PDF interamente immagine basti a dare 'si' senza aver visto quali informazioni contenga."}
+  ],
+  "note": "Le pagine 'Rischio - approfondimento' di pecavellino.it (sismico, idrogeologico, ecc.) rimandano soltanto a contenuti del Dipartimento della Protezione Civile e ad altri enti: non sono artefatti del Comune. Il portale linka anche 'Io non rischio' (campagna nazionale, non prodotta dal Comune). Sul sito istituzionale ci sono decine di avvisi di allerta meteo (contenuto del sistema di allerta, non materiali; testo non leggibile). Notizie stampa sull'esercitazione 'Avellino Si-Cura' (ottobre 2026) e sull'adesione a 'Io non rischio' (2019): eventi, non artefatti. I seminari sull'app 112 Where Are U (Emergenza Sordi APS, Atripalda) non sono del Comune."
+}

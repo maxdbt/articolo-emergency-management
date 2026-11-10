@@ -146,6 +146,17 @@ dossier dice che nessun canale è stato trovato ma tu ne vedi uno linkato dal si
 
 Un blocco di robots.txt o un 403 sono un limite **nostro**, non del comune.
 
+**Chiarimenti v0.3.1 (10/11/2026, additivi: non cambiano le codifiche già fatte).**
+- **Sito costruito in JavaScript** (SPA: Kportal, MyPortal e simili; ogni URL restituisce lo stesso
+  guscio): è un limite **nostro**, come robots.txt. Se nient'altro emerge, l'esito è `E4`, mai `E3`.
+- **Domini dedicati alla protezione civile** del comune (es. un portale «<Comune> non rischia», una
+  piattaforma di allerta con sezione di autoprotezione) che compaiono fra i risultati di C7 o fra i
+  siti collegati: **aprili**, sono spesso il posto dei materiali.
+- **Pagina che risponde 404** dopo un rifacimento del sito: è un fatto del comune (il materiale non è
+  più raggiungibile), non un limite nostro.
+- **Canali YouTube «ufficiali»**: il dossier li prende dai link del sito o dal titolo; verifica dal
+  titolo e dalla descrizione se sono del comune o di un'associazione, di un consiglio, di un altro ente.
+
 ## Output: un file per comune, scritto APPENA finito quel comune
 
 `pilota/materiali_v03/<Comune>.json`, in UTF-8. **Scrivilo prima di passare al comune successivo.**

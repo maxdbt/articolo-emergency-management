@@ -1,0 +1,208 @@
+{
+  "comune": "Arezzo",
+  "protocollo": "v0.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-10",
+  "prelievi_aggiuntivi": 14,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "C1: il dossier ha raggiunto il tetto di 100 richieste e la sitemap e' 404, ma la pagina argomento 'Protezione civile' (2 pagine di elenco, riaperte) mostra l'intero insieme: Protezione Civile (descrizione del servizio), Cosa fare in caso di calamita' (indice delle 4 pagine di rischio), Informazioni di protezione civile (aree e mezzi, con planimetria), Cittadino Informato (app), Io non rischio (rimando al sito nazionale), Allerta meteo (solo link al sito regionale), Informativa RIR, Revisione piano comunale (pagina di atterraggio del piano, con estratto di 156 pagine e tavole: non artefatto), notizie su allerte, esercitazioni (Prometheus 2026), HEATSAFE. Non artefatti, in nota: la pagina 'Io non rischio' rimanda soltanto alla campagna nazionale; la 'brochure_abbruciamenti' allegata alla notizia sul divieto di abbruciamento riporta le 'Norme di prevenzione del territorio toscano' (norme regionali non specifiche per il comune); le notizie 'Allerta meteo' con i PDF degli avvisi regionali sono contenuto del sistema di allerta; la notizia 'La prima ondata di calore in citta' e' arrivata!' descrive il progetto HEATSAFE senza consigli di comportamento. C2: canale ufficiale 'Comune di Arezzo' (224 video letti, 1 a tema): 'Signal for help' e' una campagna sulla richiesta silenziosa di aiuto (violenza), non di protezione civile. I video LIS sui rischi (8, 2017) sono della Provincia di Arezzo, non del comune. C4: app 'Cittadino Informato' di ANCI Toscana promossa dal comune; nessun SMS o chiamata automatica comunale trovati. C7: risultati dominati dalla Provincia di Arezzo (progetto 'Sei preparato?' con brochure e video LIS), Questura (SOS Sordi / Where Are U), Prefettura (PEE). Ostacoli del dossier: 4 vecchie URL del comune in 404 e il vecchio host www3/www2.comune.arezzo.it con robots.txt irraggiungibile (502), fra cui la vecchia notizia sull'app Cittadino Informato, ora sostituita dalla pagina nuova riaperta; il vecchio sito della Provincia (robots 502)."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.arezzo.it/tutti-gli-argomenti/cosa-fare-caso-di-calamita",
+      "provenienza": "pagina argomento 'Cosa fare in caso di calamita'' > Rischio sismico, Rischio meteo-idrogeologico ed idraulico, Rischio incendi boschivi, Rischio neve e gelo",
+      "canale": "C1",
+      "titolo": "Cosa fare in caso di calamita': pagine di rischio (sismico, meteo-idrogeologico e idraulico, incendi boschivi, neve e gelo)",
+      "data": "2025-03-14",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Pagine del comune con norme di comportamento prima/durante/dopo per ciascun rischio, raggiungibili dalla sezione Protezione civile del sito. Il testo ricalca in larga parte i materiali nazionali (Io non rischio / DPC), ma e' pubblicato come pagina propria del comune.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "Rischio alluvione: 'Aiuta gli anziani e le persone con disabilita' che si trovano nell'edificio'; 'Se nella tua famiglia ci sono persone che hanno bisogno di particolare assistenza verifica che nel Piano di emergenza comunale siano previste misure specifiche'. Frana: 'Verifica se vi sono persone che necessitano assistenza, in particolar modo bambini, anziani e persone disabili'."
+    },
+    {
+      "url": "https://www.comune.arezzo.it/cittadino-informato-0",
+      "provenienza": "pagina comunale '\"Cittadino Informato\"' nella sezione Protezione civile",
+      "canale": "C1",
+      "titolo": "App 'Cittadino Informato': norme comportamentali per tipologia di rischio, aree a rischio e zone sicure",
+      "data": "non indicata",
+      "tipo": "altro",
+      "autore": "altro",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Contenuti consultabili nell'app in ogni momento (norme di comportamento per rischio, aree a rischio, zone sicure), attestati dalla pagina del comune che invita a scaricarla; app di ANCI Toscana configurata per il comune e promossa da una pagina comunale. App non vista.",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'i cittadini potranno consultare ... quali sono le aree a rischio del proprio territorio, dove sono collocate le zone sicure ... e conoscere quali sono le norme comportamentali corrette da adottare per ogni tipologia di rischio'"
+    },
+    {
+      "url": "https://www.comune.arezzo.it/sites/default/files/planimetria_luoghi_emergenza.pdf",
+      "provenienza": "pagina 'Informazioni di protezione civile' (contenuti correlati: Planimetria luoghi emergenza, Legenda)",
+      "canale": "C1",
+      "titolo": "Planimetria luoghi emergenza (con Legenda)",
+      "data": "non indicata",
+      "tipo": "infografica",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Mappa delle aree di attesa e ricovero proposta ai cittadini dalla pagina 'Informazioni di protezione civile'; funzione informativa (dove andare), non norme di comportamento: vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "no",
+      "info_solo_visiva": "si",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Dossier: planimetria e legenda, PDF di 1 pagina ciascuno, testo estraibile: no. La pagina che le contiene elenca le aree anche in testo (non riportate qui)."
+    },
+    {
+      "url": "https://www.comune.arezzo.it/sites/default/files/arezzo_gas-informativa_alla_popolazione_0.pdf",
+      "provenienza": "pagina 'Informativa alla popolazione riguardo le industrie a rischio di incidente rilevante' (sezione Protezione civile)",
+      "canale": "C1",
+      "titolo": "Informativa alla popolazione riguardante la ditta Arezzo gas (rischio di incidente rilevante)",
+      "data": "non indicata",
+      "tipo": "opuscolo",
+      "autore": "altro",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Informazione alla popolazione sul rischio industriale prevista dalla normativa Seveso, pubblicata dal comune su una pagina rivolta ai cittadini. Contenuto non letto (PDF senza testo); redatta presumibilmente su modulo del gestore: vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "no",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Dossier: PDF di 14 pagine, testo estraibile: no (13 caratteri). La pagina spiega che il gestore invia 'le informazioni destinate al pubblico'."
+    },
+    {
+      "url": "https://www.comune.arezzo.it/sites/default/files/2025-11/Heatsafe%20volantino%20questionario%20rev1.pdf",
+      "provenienza": "notizie 'Ondate di calore: Arezzo si prepara alle prossime estati' e 'Primo incontro ... HEATSAFE' (argomento Iniziative di Protezione Civile)",
+      "canale": "C1",
+      "titolo": "HEATSAFE - volantino del questionario sulla percezione del rischio calore",
+      "data": "2025-11",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Funzione non informativa: invita a compilare un questionario (QR code), non da' norme di comportamento; raggiungibile solo come allegato di notizie.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "si",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'Anziani e persone fragili, Persone con malattie croniche ... Scansiona il QR code e rispondi alle domande' (il link al questionario e' dato solo come QR code)."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "App 'Cittadino Informato' (ANCI Toscana)",
+      "url": "https://www.comune.arezzo.it/cittadino-informato-0",
+      "canali": ["app"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "'Per essere costantemente aggiornato sulle allerta meteo emanate dalla Regione Toscana sul territorio comunale ... scaricare ... l'app gratuita di Anci Toscana \"Cittadino Informato\"'. Nessuna menzione di persone con disabilita'."
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://www.protezionecivileprovinciadiarezzo.it/sei-preparato/video-lis/",
+      "ente": "Provincia di Arezzo (con ENS Arezzo)",
+      "formato": "LIS: 8 video del 2017 sui rischi del territorio (che cos'e' la protezione civile, neve, sismico, alluvione, frane, crisi idrica, incendi boschivi), traduzione delle brochure provinciali"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.arezzo.it/cittadino-informato-0",
+      "motivo": "Contenuti dell'app non visti: verificare se le schede di autoprotezione sono davvero presenti per Arezzo e se nominano la disabilita' o offrono formati accessibili."
+    },
+    {
+      "dove": "https://www.comune.arezzo.it/sites/default/files/arezzo_gas-informativa_alla_popolazione_0.pdf",
+      "motivo": "PDF senza testo: verificarne a vista contenuto, autore (comune o gestore) e presenza di indicazioni per persone con disabilita'."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Quattro artefatti sopra soglia: la serie di 4 pagine di rischio con norme di comportamento (nominano la disabilita' in chiave assistenziale), i contenuti dell'app Cittadino Informato (noti da resoconto), la planimetria dei luoghi di emergenza e l'informativa RIR; uno sotto soglia (volantino HEATSAFE). Nessun formato accessibile del comune accertato; formati LIS esistono solo per materiali della Provincia.",
+  "dubbi": [
+    {
+      "caso": "Planimetria dei luoghi di emergenza: mappa delle aree di attesa e ricovero, senza norme di comportamento.",
+      "frase_del_brief_insufficiente": "'norme di comportamento, consigli di autoprotezione, schede \"cosa fare se\", guide, video informativi' e 'Non scaricare cartografie': non e' chiaro se una mappa delle aree per i cittadini sia un materiale comunicativo o una cartografia del piano."
+    },
+    {
+      "caso": "Informativa RIR della ditta Arezzo gas: informazione alla popolazione obbligatoria per legge, specifica del territorio, ma redatta dal gestore e solo pubblicata dal comune.",
+      "frase_del_brief_insufficiente": "'materiali generici di altre istituzioni ospitati o linkati dal comune': il brief non dice come trattare un materiale specifico del territorio prodotto da un privato (gestore) e pubblicato dal comune; non c'e' un valore di 'autore' che distingua comune da gestore."
+    },
+    {
+      "caso": "Pagine di rischio il cui testo e' copiato dai materiali nazionali (Io non rischio / DPC) ma pubblicato come pagina propria del comune.",
+      "frase_del_brief_insufficiente": "'Io non rischio non prodotto dal comune': non e' detto se il testo nazionale riprodotto su una pagina comunale sia un artefatto del comune o un materiale di altro ente."
+    },
+    {
+      "caso": "App Cittadino Informato: app regionale di ANCI Toscana, configurata per il comune, promossa da una pagina comunale.",
+      "frase_del_brief_insufficiente": "'materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina': qui il comune la promuove, quindi l'ho messa sopra soglia, ma il valore 'autore' resta 'altro'."
+    }
+  ]
+}

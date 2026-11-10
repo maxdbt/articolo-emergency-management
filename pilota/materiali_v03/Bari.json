@@ -1,0 +1,97 @@
+{
+  "comune": "Bari", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-10",
+  "prelievi_aggiuntivi": 9,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Il portale comunale e' stato rifatto: tutte le vecchie pagine della sezione /web/sicurezza (piano, servizio di protezione civile, prevenzione, Bariallerta, allerta meteo) rispondono 404, cosi' come i vecchi comunicati sull'accordo con la ASL per le fasce fragili. Sono 404 del sito del comune, non limiti nostri. Nelle pagine attuali di protezione civile (argomento 'Protezione civile', 'Risposta alle emergenze', 'Introduzione sezione Servizio Protezione Civile') non ho trovato norme di comportamento ne' materiali scaricabili; restano i comunicati. Il canale YouTube ufficiale 'Comune Di Bari' e' stato trovato: 40 video letti, l'unico tenuto e' una visita al Teatro Piccinni con LIS (2019), che non riguarda la protezione civile. Il sito della Polizia Locale (poliziamunicipalebari.it), che potrebbe ospitare materiali, e' BLOCCATO: robots.txt non raggiungibile. Anche telebari.it e' BLOCCATO (robots_blocco). La ricerca interna del portale non filtra per pertinenza: tre interrogazioni senza risultati utili."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.bari.it/-/la-protezione-civile-spiega-ai-bambini-il-nuovo-piano-comunale-tour-nelle-scuole-con-opuscolo-e-colonna-mobile",
+      "provenienza": "comunicato stampa del Comune, 30 gennaio 2025",
+      "canale": "C1",
+      "titolo": "Opuscolo per i bambini delle scuole primarie sul Piano di protezione civile (Polizia Locale di Bari)",
+      "data": "2025",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "destinatario": "scuole",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Dal resoconto risultano entrambe le condizioni: la funzione informativa ('consigli utili su come comportarsi in situazioni di rischio o allarme') e la destinazione ai cittadini (distribuito a ciascun bambino delle primarie).",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'sarà distribuito a ciascun bambino un opuscolo realizzato dalla Polizia Locale di Bari che, attraverso disegni, fumetti e spiegazioni semplici, fornisce consigli utili su come comportarsi in situazioni di rischio o allarme'"
+    },
+    {
+      "url": "https://www.comune.bari.it/-/novita/comunicati-stampa/bari-non-rischia-domani-iniziativa-promossa-da-protezione-civile-al-waterfront-san-girolamo",
+      "provenienza": "comunicati stampa del Comune del 19 e 22 giugno e del 21 luglio 2026 ('Bari non rischia', spiagge di Pane e Pomodoro e San Girolamo)",
+      "canale": "C1",
+      "titolo": "Opuscolo informativo 'Bari non rischia' sulle buone norme di protezione civile, con QR code per l'APP24",
+      "data": "2026",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Dal resoconto risultano la funzione informativa ('buone norme di protezione civile', 'corrette norme di comportamento') e la destinazione ai cittadini (distribuito ai bagnanti). Contiene il QR code dell'app comunale, quindi e' personalizzato dal Comune anche se l'iniziativa e' detta parte della campagna nazionale Io non rischio.",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'sarà distribuito ai bagnanti un opuscolo informativo dedicato alle buone norme di protezione civile. Al suo interno sarà presente anche un QR code che consentirà di scaricare ... l'APP24 della protezione civile'"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Bariallerta",
+      "url": "https://telegram.me/bariallerta",
+      "canali": ["sms", "telegram", "app", "email"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Il link al canale Telegram e' nel pie' di pagina di tutte le pagine del portale. La vecchia pagina comunale /bariallerta risponde 404; la descrizione citata da Abili a proteggere (fonte: Citta' di Bari) elenca SMS, Telegram, social, notifiche push su BARInforma, portale ed e-mail, senza menzione di persone sorde o cieche. Nato nel 2018 (BariToday), allora anche via WhatsApp."
+    },
+    {
+      "nome": "APP24 della Protezione civile",
+      "url": "",
+      "canali": ["app"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Presentata a marzo 2026 (Antenna Sud, TeleRegione Color): 'ricevere allerte, informazioni operative e comunicazioni di pubblica utilità in tempo reale'. Non ho trovato una pagina comunale dedicata; l'articolo di Telebari e' bloccato da robots.txt."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "Opuscolo per le scuole (Polizia Locale, 2025) e opuscolo 'Bari non rischia' (2026)", "motivo": "Noti solo da comunicati stampa; non sono online sul portale. Non so se esistano in formati accessibili ne' se nominino le persone con disabilita'."},
+    {"dove": "https://www.poliziamunicipalebari.it/home-page/protezione-civile/", "motivo": "Pagina di protezione civile del sito della Polizia Locale non aperta: robots.txt non raggiungibile (limite nostro). Potrebbe ospitare gli opuscoli o norme di comportamento."},
+    {"dove": "Piano 2023 (documents/115119/52785211/Piano+Protezione+Civile+2023...)", "motivo": "Secondo Abili a proteggere il piano prevede un database delle persone con disabilita' per la Funzione 2 e visite a domicilio in emergenza; non risulta collegato al sistema di allerta, per cui attenzione_mobilita resta non_accertato. Non ho aperto il PDF tecnico."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Due artefatti sopra soglia, entrambi noti solo da resoconto: l'opuscolo a fumetti della Polizia Locale per le scuole primarie (2025) e l'opuscolo 'Bari non rischia' sulle buone norme di protezione civile distribuito sulle spiagge (2026). Nessun materiale comunicativo e' oggi consultabile online sul portale comunale, e nessuno ha formati accessibili accertati.",
+  "dubbi": [
+    {"caso": "L'opuscolo 'Bari non rischia' e' distribuito 'nell'ambito della campagna nazionale Io Non Rischio' ma contiene il QR code dell'app comunale. Non so se sia un prodotto del Comune o il materiale nazionale con un'aggiunta.", "frase_del_brief_insufficiente": "«materiali generici di altre istituzioni ospitati o linkati dal comune (... Io non rischio non prodotto dal comune ...)»: il brief non dice come trattare un materiale della campagna nazionale personalizzato dal Comune e noto solo da resoconto."},
+    {"caso": "Tutti i materiali del Comune sono noti solo da resoconto: online non c'e' nulla di consultabile. L'esito E1 non distingue questo caso da quello di un comune che pubblica opuscoli scaricabili.", "frase_del_brief_insufficiente": "«Può essere sopra soglia se dal resoconto risultano le due condizioni»: e' applicabile, ma lascia uguali nell'esito un comune con materiali consultabili e uno con soli materiali distribuiti a mano."},
+    {"caso": "Le vecchie pagine di protezione civile (piano, Bariallerta, prevenzione) rispondono 404 dopo il rifacimento del portale. Le considero un fatto del comune (pagine rimosse) e non un limite nostro.", "frase_del_brief_insufficiente": "«Un blocco di robots.txt o un 403 sono un limite nostro, non del comune»: il brief non nomina il 404 di pagine linkate da terzi o da vecchi indici."}
+  ],
+  "note": "Non sono artefatti: la pagina 'Introduzione sezione Servizio Protezione Civile' (2016, aggiornata 2025), che descrive il servizio ed elenca numeri utili senza norme di comportamento; i comunicati sulla presentazione e l'approvazione del piano; le notizie su esercitazioni, incontri, ordinanze antincendio. L'ordine del giorno del Consiglio comunale di adesione alla LIS (2020) non e' un materiale di protezione civile. Il video del canale comunale sul Teatro Piccinni con LIS e' culturale e fuori tema. I video Io non rischio in LIS con audiodescrizione (D3SLHWmR8J4) sono del Dipartimento, non del Comune."
+}

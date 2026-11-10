@@ -1,0 +1,89 @@
+{
+  "comune": "Barletta", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-10",
+  "prelievi_aggiuntivi": 8,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "parziale",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Il nuovo sito www.comune.barletta.bt.it e' una SPA (Kportal): le pagine 'Piano di Protezione Civile', 'Protezione civile' e 'Risposta alle emergenze' restituiscono solo il titolo. Il vecchio sito www3 della Polizia Locale e' leggibile: la voce 'Piano Protezione Civile' rimanda alla pagina SPA, e un banner laterale porta a InfoALERT365 BARLETTA (barletta.infoalert365.it, 'Protezione Civile Comunale di Barletta', servizio realizzato da 3P LAB). Il dossier aveva InfoALERT365 solo come titolo C7: l'ho esplorato con i prelievi aggiuntivi. I 67 ostacoli del dossier sono tutti 404 del vecchio sito (avvisi di allerta 2010-2018), cioe' pagine rimosse dal Comune. Il canale YouTube 'Comune di Barletta - CED' risulta HTTP 404 all'API, quindi i video caricati non sono stati letti. I 17 video del CED linkati dalle pagine sono tutti fuori tema (cultura, violenza di genere, truffe, vaccini)."
+  },
+  "artefatti": [
+    {
+      "url": "https://barletta.infoalert365.it/autoprotezione/",
+      "provenienza": "InfoALERT365 BARLETTA, sezione 'Autoprotezione', linkato dal banner della pagina della Polizia Locale e Protezione Civile del sito comunale (www3.comune.barletta.bt.it/retecivica/vigili/)",
+      "canale": "C1",
+      "titolo": "Autoprotezione: norme di comportamento per rischio, compresa 'Assistenza ai disabili' (motorio, sensoriale, cognitivo)",
+      "data": "non indicata",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Pagine di norme di autoprotezione rivolte al 'singolo cittadino', su un portale che si presenta come 'Protezione Civile Comunale di Barletta' e che il Comune linka da una pagina propria. I contenuti sono tratti dichiaratamente dalla DGR Puglia 1571/2017 e da pubblicazioni del Dipartimento, e la piattaforma e' un prodotto commerciale (3P LAB).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 22,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no",
+      "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "'Prestare assistenza ai disabili in situazioni di emergenza richiede alcuni accorgimenti particolari... È bene che tutti abbiano almeno le nozioni di base per prestare soccorso alle persone disabili'; 'Disabile sensoriale: Facilita la lettura labiale...'. Pagine HTML con testo; c'e' un widget di accessibilita' (ingrandimento, contrasto), non una dichiarazione di conformita'."
+    },
+    {
+      "url": "https://dns.comune.barletta.bt.it/retecivica/vigili/protciv/piano_protezione_civile_barletta_A.pdf",
+      "provenienza": "Piano comunale di protezione civile 2013, Sezione 5 'Norme di comportamento per la popolazione' (pp. 111 ss.)",
+      "canale": "C1",
+      "titolo": "Piano comunale di protezione civile - Sezione 5: Norme di comportamento per la popolazione",
+      "data": "2013",
+      "tipo": "altro",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Le norme per la popolazione sono una sezione interna del PDF tecnico del piano (221 pagine), non un prodotto proposto ai cittadini da una pagina propria.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Indice: 'SEZIONE 5 – Norme di comportamento per la popolazione 1 Sistemi di allertamento della popolazione ... pag. 111 2 Norme di comportamento generali per la popolazione'"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "InfoALERT365 BARLETTA",
+      "url": "https://barletta.infoalert365.it/",
+      "canali": ["app", "telegram"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Web app installabile sullo smartphone ('Installazione della Web App') e canale Telegram t.me/infoalert365_barletta. La home mostra lo stato di allerta per rischio con colori e rimanda alle norme di autoprotezione per ciascun rischio. Nelle pagine viste non c'e' menzione di canali per persone sorde o cieche ne' di avvisi mirati alle persone con disabilita'."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.barletta.bt.it/sito/pagina/210515-piano-di-protezione-civile", "motivo": "Pagina del sito istituzionale non leggibile dallo strumento (SPA): non so se proponga materiali propri o linki InfoALERT365."},
+    {"dove": "Canale YouTube UClHnX88BRzM--FUi58jDtYQ (Comune di Barletta - CED)", "motivo": "L'API ha risposto HTTP 404: i video caricati non sono stati letti. Non e' accertato se ci siano video di protezione civile."},
+    {"dove": "https://barletta.infoalert365.it/autoprotezione/", "motivo": "La stessa piattaforma 3P LAB, con testi tratti da DGR regionale e pubblicazioni DPC, e' probabilmente usata da altri comuni: va deciso se conta come materiale del Comune."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto sopra soglia: la sezione 'Autoprotezione' del portale comunale InfoALERT365 (22 pagine di norme di comportamento, comprese tre pagine sull'assistenza alle persone con disabilita' motoria, sensoriale e cognitiva, in chiave assistenziale), linkata dalla pagina della Polizia Locale e Protezione Civile. Testo HTML leggibile, nessun formato accessibile specifico. Le norme del piano 2013 sono sotto soglia.",
+  "dubbi": [
+    {"caso": "InfoALERT365 e' una piattaforma commerciale (3P LAB) con contenuti presi dalla DGR Puglia 1571/2017 e dal Dipartimento, personalizzata con il nome, i contatti e le allerte del Comune, e promossa da un banner del sito comunale. L'ho considerata sopra soglia e del Comune.", "frase_del_brief_insufficiente": "«materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina»: qui il template non e' regionale ma di un fornitore privato, e il Comune lo promuove con un banner; il brief non dice se un banner basti come 'promozione da una sua pagina'."},
+    {"caso": "La pagina della Polizia Locale linka la 'Scheda di informazione alla popolazione sui rischi di incidente rilevante' (D.Lgs. 105/2015, parte del Piano di emergenza esterno della Prefettura), ma il PDF risponde 404. L'ho messa in nota come materiale di altro ente (gestore/Prefettura) e non come artefatto.", "frase_del_brief_insufficiente": "«Artefatto attestato ma bloccato ... robots.txt, 403»: il brief non tratta il link del Comune che porta a un 404, ne' dice se una scheda prevista per legge e prodotta per il PEE della Prefettura sia del Comune."},
+    {"caso": "La serie 'Autoprotezione' contiene sia norme generali sia tre pagine dedicate alla disabilita'. L'ho registrata come un solo artefatto con n_elementi 22, ma per l'analisi di inclusivita' le pagine sulla disabilita' potrebbero meritare un artefatto a parte.", "frase_del_brief_insufficiente": "«Una serie ... si registra come un artefatto con n_elementi; se i formati differiscono fra gli elementi, si registrano separatamente»: il criterio e' solo il formato, non il contenuto."}
+  ],
+  "note": "La 'Scheda di informazione alla popolazione sui rischi di incidente rilevante' (depositi costieri di idrocarburi nel porto, 2021), linkata dalla pagina della Polizia Locale, risponde HTTP 404: e' un 404 del Comune, non un limite nostro; e' comunque un documento del Piano di emergenza esterno prefettizio. La presentazione del piano 2013 (slide) e le carte delle aree di emergenza sono documenti di piano, non artefatti. Notizie stampa su incontri nelle scuole, Settimana della protezione civile, 'Io non rischio' (campagna nazionale) e convegno regionale 'Protezione civile e disabili' (2020): eventi, non artefatti. Il seminario 112 Where Are U / 118Sordi (2023, patrocinio del Comune) e' di Emergenza Sordi APS."
+}
