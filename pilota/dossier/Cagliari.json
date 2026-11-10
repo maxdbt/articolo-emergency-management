@@ -1,8 +1,8 @@
 {
  "comune": "Cagliari",
  "host": "www.comune.cagliari.it",
- "data": "2026-10-31T01:14:32",
- "protocollo": "v0.2",
+ "data": "2026-11-10T12:17:46",
+ "protocollo": "v0.3",
  "canali": {
   "C1": {
    "sitemap_lette": 1,
@@ -18,10 +18,42 @@
   },
   "C2": {
    "id_da_pagine": 0,
-   "video": 34,
-   "errori": []
+   "video": 56,
+   "errori": [],
+   "canali_ufficiali": [
+    {
+     "rif": "user:ComuneCagliariNews",
+     "origine": "sito",
+     "id": "UCp9CMBa8SvcnldY6CUl7tww",
+     "titolo": "Comune di Cagliari",
+     "video_caricati_letti": 1000,
+     "errore": "",
+     "fuori_tema_scartati": 978
+    },
+    {
+     "rif": "id:UCp9CMBa8SvcnldY6CUl7tww",
+     "origine": "ricerca",
+     "id": "UCp9CMBa8SvcnldY6CUl7tww",
+     "titolo": "Comune di Cagliari",
+     "video_caricati_letti": 1000,
+     "errore": "",
+     "fuori_tema_scartati": 978
+    }
+   ]
   }
  },
+ "host_collegati": [
+  {
+   "url": "https://telegram.me/comunecagliari",
+   "testo": "Seguici su Telegram",
+   "da": "https://www.comune.cagliari.it/portale/page/it/carta_dei_servizi_protezione_civile?contentId=DOC65064"
+  },
+  {
+   "url": "https://eventi.protezionecivile.gov.it/it/settimana-della-protezione-civile/",
+   "testo": "Il sito della Settimana Nazionale della Protezione Civile",
+   "da": "https://www.comune.cagliari.it/portale/page/it/cagliari_partecipa_alla_settimana_nazionale_della_protezione_civile?contentId=NVT162839"
+  }
+ ],
  "pagine": [
   {
    "url": "https://www.comune.cagliari.it:443/portale/",
@@ -31,13 +63,17 @@
    "titolo": "Comune di Cagliari",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 5931,
-   "file": "43d844b33bdf_portale.html",
+   "caratteri": 5930,
+   "file": "b33d49ac0a19_portale.html",
    "accessibilita": [],
    "allerta": [
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram Se",
     "ico Numero verde: 800 016 058 Seguici su X Seguici su Facebook Seguici su Instagram Seguici su YouTube Seguici su Telegram Seguici su LinkedIn RSS Numeri utili Posta Elettronica Certificata Centralino unico: 070 6771 Call center per ci"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": true,
    "inizio": "Comune di Cagliari Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Se",
    "documenti_linkati": [],
    "video_linkati": []
@@ -51,12 +87,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3704,
-   "file": "c201817db5e0_portale-page-it-carta_dei_servizi_protezione_civile.html",
+   "file": "b99f44eaf26a_portale-page-it-carta_dei_servizi_protezione_civile.html",
    "accessibilita": [],
    "allerta": [
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "ompartecipazione alla Gestione di Eventi Culturali, Religiosi e Sportivi Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Scarica Stampa Invia Argomenti Sicurezza pubblica Indice della pagina Oggetto P"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | Carta servizi protezione civile Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici",
    "documenti_linkati": [],
    "video_linkati": []
@@ -70,12 +110,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4464,
-   "file": "0c6018abf450_portale-page-it-protezione_civile.html",
+   "file": "52dfde51c04d_portale-page-it-protezione_civile.html",
    "accessibilita": [],
    "allerta": [
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "gestione dei rischi di eventi straordinari che insistono sul territorio. Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Scarica Stampa Invia Argomenti Sicurezza pubblica Coronavirus Salute Indice del"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | Protezione Civile Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook S",
    "documenti_linkati": [],
    "video_linkati": []
@@ -89,12 +133,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4966,
-   "file": "c12ad0a5cb59_rotezione_civile_autoparco_protezione_e_sicurezza_sul_lavoro.html",
+   "file": "3947f5391e95_rotezione_civile_autoparco_protezione_e_sicurezza_sul_lavoro.html",
    "accessibilita": [],
    "allerta": [
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "rco ed esercita le funzioni in materia di sicurezza sul posto di lavoro. Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Scarica Stampa Invia Argomenti Sicurezza pubblica Indice della pagina Cosa fa U"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | Protezione civile, autoparco, protezione e sicurezza sul lavoro Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti",
    "documenti_linkati": [],
    "video_linkati": []
@@ -114,6 +162,10 @@
     "ttadino; - l'attivazione, su disposizione del Sindaco o dell'Assessore delegato, del C.C.C. o de l C.O.C., in caso di allerte meteo o in scenari di emergenza; - l'organizzazione delle modalità di impiego di personale qualificato da mobi",
     "à (H24), che costituisce una garanzia di primo intervento per ogni necessità imprevista ed urgente, sia relativa alle allerte meteo che agli altri eventi inerenti la salvaguardia della sicurezza di persone, animali e cose; 2. Il servizio comun"
    ],
+   "materiali": [
+    "delle emergenze (sala radio, monitor di controllo di impianti di videosorveglianza della mobilità, controllo della sensoristica distribuita sul territorio etc.). Art. 8 - L'UFFICIO COMUNALE DI PROTEZIONE CIVILE 1. L'Ufficio comunale di Protezione civile ha sede presso il Palazzo"
+   ],
+   "disabilita_nominata": false,
    "inizio": "S E R V I Z I O P A T R I M O N I O , P R O T E Z I O N E E S I C U R E Z Z A REGOLAMENTO COMUNALE DI PROTEZIONE CIVILE S E S E R V I Z I O P A T R I M O N I O , P R O T E Z I O N E E S I C U R E Z Z A REGOLAMENTO COMUNALE DI PROTEZIONE CIVILE INDICE TITOLO I – DISPOSIZIONI GENERALI Art. 1 – FINALITA’ Art. 2 – IL SERVIZIO COMUNALE DI PROTEZIONE CIV",
    "documenti_linkati": [],
    "video_linkati": []
@@ -133,6 +185,8 @@
     "anente (S.O.U.P.) .................................................................................. 2 2 IL SISTEMA DI ALLERTAMENTO PER RISCHIO INCENDI ......................................................................................... 3 3 PROC",
     "a normativa regionale ............................................................................ 7 3.2.1. Fase di Preallerta ......................................................................................................................."
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari Servizio Protezione Civile, Autoparco, Protezione e Sicurezza sul Lavoro PIANO DI PROTEZIONE CIVILE SINDACO Massimo ZEDDA UFFICIO PROTEZIONE CIVILE Dirigente: Ing. Evandro PILLOSU Funzionari: Ing. Anna Maria PES Ing. Giovanni Battista SPINA SOCIETA’ INCARICATA DELLA REVISIONE DEL PIANO www.artambiente.it Gruppo di lavoro: Dott. G",
    "documenti_linkati": [],
    "video_linkati": []
@@ -146,12 +200,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3184,
-   "file": "05d5a517ec64_portale-page-it-protezione_civile_it_1.html",
+   "file": "8500933dab9e_portale-page-it-protezione_civile_it_1.html",
    "accessibilita": [],
    "allerta": [
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "otezione civile Protezione civile Regolamento per la protezione civile Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Scarica Stampa Invia Argomenti Sicurezza pubblica Indice della pagina Pubblicazio"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | Protezione civile Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook S",
    "documenti_linkati": [],
    "video_linkati": []
@@ -165,12 +223,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3323,
-   "file": "d2b14ced4490_ale-page-it-allerta_gialla_della_protezione_civile_regionale.html",
+   "file": "d357365f04f1_ale-page-it-allerta_gialla_della_protezione_civile_regionale.html",
    "accessibilita": [],
    "allerta": [
     "Comune di Cagliari | Allerta gialla della Protezione Civile Regionale Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma",
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | Allerta gialla della Protezione Civile Regionale Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seg",
    "documenti_linkati": [
     {
@@ -197,6 +259,8 @@
     "rticolato in diverse sedi per l'accoglienza serale e notturna e di una sede per l'accoglienza diurna e notturna (H24), a favore di particolari situazioni di fragilità che non trovano risposta nelle strutture socio-assitenziali o socio-sanitarie come disciplinate dalle disposizioni regionali vigenti B.1 Accoglienza seral"
    ],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Programma Nazionale Metro Plus e città medie Sud 2021-2027 - Priorità 4 \"Serv izi per l’inclusione e l’innovazione sociale\"- Operazione CA4.4.12.1.a CUP G21H23000370006 - Fondo Nazionale di contrasto alla Povertà - Quota Povertà estrema (annualità 2018-2019-2020-2021). CUP G21H18000070001 -G21H19000020001 – G21H20000280001 – G21H21000070001 OGGETTO",
    "documenti_linkati": [],
    "video_linkati": []
@@ -210,12 +274,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 2612,
-   "file": "898c5abbbe8c_portale-it-notfound.page.html",
+   "file": "2887cc21dcb4_portale-it-notfound.page.html",
    "accessibilita": [],
    "allerta": [
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "ico Numero verde: 800 016 058 Seguici su X Seguici su Facebook Seguici su Instagram Seguici su YouTube Seguici su Telegram Seguici su LinkedIn RSS Numeri utili Posta Elettronica Certificata Centralino unico: 070 6771 Call center per ci"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | Pagina non trovata Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -229,12 +297,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 2612,
-   "file": "85cdfd44f5a9_portale-it-notfound.page.html",
+   "file": "f0796f2f1c2a_portale-it-notfound.page.html",
    "accessibilita": [],
    "allerta": [
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "ico Numero verde: 800 016 058 Seguici su X Seguici su Facebook Seguici su Instagram Seguici su YouTube Seguici su Telegram Seguici su LinkedIn RSS Numeri utili Posta Elettronica Certificata Centralino unico: 070 6771 Call center per ci"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | Pagina non trovata Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -248,12 +320,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3714,
-   "file": "94da05883ace_portale-page-it-interventi_straordinari_emergenza.html",
+   "file": "32fcb6d68aeb_portale-page-it-interventi_straordinari_emergenza.html",
    "accessibilita": [],
    "allerta": [
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "emergenza, come indicato nel Decreto Legislativo n. 33 del 14 marzo 2013 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Scarica Stampa Invia Indice della pagina Descrizione Allegati Link correlati"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | Interventi straordinari di emergenza Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Se",
    "documenti_linkati": [],
    "video_linkati": []
@@ -267,12 +343,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6278,
-   "file": "63359fe2953f_portale-page-it-argomento.html",
+   "file": "f47457bc5bab_portale-page-it-argomento.html",
    "accessibilita": [],
    "allerta": [
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "ca Ordine pubblico, sicurezza, eventi calamitosi di vario genere e pericolosità, piani di emergenza comunale, stati di allerta meteo in corso. Questo argomento è gestito da Caricamento... In evidenza {{contents.length}} risultati trovati r"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | Sicurezza pubblica Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -289,6 +369,10 @@
    "file": "aafec83035f6_portale-protected-41256-0-def-ref-STR218471I.pdf",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [
+    "rigenti alcun punteggio per il singolo indicatore. In caso di concreta inapplicabilità di un indicatore, il relativo peso percentuale sarà distribuito in misura proporzionale sugli altri indicatori previsti per il medesimo obiettivo. Sempre in ordine alle componenti di “A. performance org"
+   ],
+   "disabilita_nominata": false,
    "inizio": "PIANO DELLA PERFORMANCE 2020/2021/2022 PIANO ESECUTIVO DI GESTIONE 2020/2021/2022 Piano della Performance e Piano dettagliato degli obiettivi PIANO DELLA PERFORMANCE 2020/2021/2022 INDICE PREMESSA 1. IL CICLO DI GESTIONE DELLA PERFORMANCE E L’EMERGENZA CORONAVIRUS 2. LA PIANIFICAZIONE TRIENNALE: IL QUADRO DELLE PRIORITÀ POLITICHE PER IL TRIENNIO 20",
    "documenti_linkati": [],
    "video_linkati": []
@@ -302,12 +386,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3537,
-   "file": "bc96464814d1_portale-page-it-registrazione_allerta_meteo_pass_ztl.html",
+   "file": "6fcaeb0a7570_portale-page-it-registrazione_allerta_meteo_pass_ztl.html",
    "accessibilita": [],
    "allerta": [
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "menti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Home/ Servizi/ Giustizia e sicurezza pubblica/ SMS allerta meteo/ Registrazione Registrazione SMS allerta meteo Richiesta iscrizione e attivazione del servizio di noti"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | Registrazione Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Segui",
    "documenti_linkati": [],
    "video_linkati": []
@@ -321,12 +409,17 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4731,
-   "file": "5d7a272427dd_i_partecipa_alla_settimana_nazionale_della_protezione_civile.html",
+   "file": "11bbff2ac050_i_partecipa_alla_settimana_nazionale_della_protezione_civile.html",
    "accessibilita": [],
    "allerta": [
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "in Piazza Garibaldi con le attività di informazione e sensibilizzazione Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Scarica Stampa Invia Argomenti Sicurezza pubblica Data: 13 ottobre 2023 Settimana"
    ],
+   "materiali": [
+    "iazza Garibaldi dalle 9 alle 19. L'Ufficio Protezione Civile del Comune di Cagliari sarà presente con un gazebo all'interno del quale verrà distribuito materiale divulgativo delle pratiche di prevenzione e comportamento da seguire in caso di allerta meteo. Il personale tecnico, amministrati",
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | Cagliari partecipa alla Settimana Nazionale della Protezione Civile Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argom",
    "documenti_linkati": [],
    "video_linkati": []
@@ -340,12 +433,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3714,
-   "file": "5c4fc59d7ee5_portale-page-it-interventi_straordinari_emergenza.html",
+   "file": "57c5971d3e72_portale-page-it-interventi_straordinari_emergenza.html",
    "accessibilita": [],
    "allerta": [
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "emergenza, come indicato nel Decreto Legislativo n. 33 del 14 marzo 2013 Condividi Facebook Twitter Linkedin WhatsApp Telegram Vedi azioni Scarica Stampa Invia Indice della pagina Descrizione Allegati Link correlati"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | Interventi straordinari di emergenza Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Se",
    "documenti_linkati": [],
    "video_linkati": []
@@ -359,12 +456,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 2717,
-   "file": "a18d31da0941_portale-page-it-sms_allerta_meteo.html",
+   "file": "cbeb74c74dce_portale-page-it-sms_allerta_meteo.html",
    "accessibilita": [],
    "allerta": [
     "Comune di Cagliari | SMS allerta meteo Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai",
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | SMS allerta meteo Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook S",
    "documenti_linkati": [],
    "video_linkati": []
@@ -378,12 +479,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3537,
-   "file": "359a0c026f2f_portale-page-it-registrazione_allerta_meteo_pass_ztl.html",
+   "file": "3ed2b60bc084_portale-page-it-registrazione_allerta_meteo_pass_ztl.html",
    "accessibilita": [],
    "allerta": [
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "menti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Home/ Servizi/ Giustizia e sicurezza pubblica/ SMS allerta meteo/ Registrazione Registrazione SMS allerta meteo Richiesta iscrizione e attivazione del servizio di noti"
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Comune di Cagliari | Registrazione Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Segui",
    "documenti_linkati": [],
    "video_linkati": []
@@ -397,7 +502,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3300,
-   "file": "514722b822e0_portale-page-it-cancellazione_allerta_meteo_pass_ztl.html",
+   "file": "ba3bc7da5802_portale-page-it-cancellazione_allerta_meteo_pass_ztl.html",
    "accessibilita": [
     "ampi contrassegnati con l'asterisco (*) sono obbligatori Numero telefono cellulare* Lista Servizi * Selezionare uno o più servizi dei i quali si vogliono disabilitare le notifiche Allerta Meteo Comune di Cagliari Amministrazione Organi di governo Aree amministrative Uffici Enti e fondazioni Politici Personale amministr"
    ],
@@ -405,6 +510,10 @@
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "menti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Home/ Servizi/ Giustizia e sicurezza pubblica/ SMS allerta meteo/ Cancellazione Cancellazione SMS allerta meteo Richiesta disattivazione del servizio di notifica SMS."
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": true,
    "inizio": "Comune di Cagliari | Cancellazione Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Segui",
    "documenti_linkati": [],
    "video_linkati": []
@@ -418,7 +527,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3300,
-   "file": "65110e082d84_portale-page-it-cancellazione_allerta_meteo_pass_ztl.html",
+   "file": "f8cf84837348_portale-page-it-cancellazione_allerta_meteo_pass_ztl.html",
    "accessibilita": [
     "ampi contrassegnati con l'asterisco (*) sono obbligatori Numero telefono cellulare* Lista Servizi * Selezionare uno o più servizi dei i quali si vogliono disabilitare le notifiche Allerta Meteo Comune di Cagliari Amministrazione Organi di governo Aree amministrative Uffici Enti e fondazioni Politici Personale amministr"
    ],
@@ -426,6 +535,10 @@
     "e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Seguici su YouTube Seguici su Telegram RSS Comune di Cagliari Comune di Cagliari Seguici su Seguici su X Seguici su Facebook Seguici su Instagram S",
     "menti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Home/ Servizi/ Giustizia e sicurezza pubblica/ SMS allerta meteo/ Cancellazione Cancellazione SMS allerta meteo Richiesta disattivazione del servizio di notifica SMS."
    ],
+   "materiali": [
+    "rtnership Sezione Link Utili Privacy policy | Note legali | Dichiarazione di accessibilità | Mappa del sito | Il progetto| Manuale identità visiva “Progetto cofinanziato dall’Unione europea - Fondi Strutturali e di Investimento Europei | Programma Operativo Città Metro"
+   ],
+   "disabilita_nominata": true,
    "inizio": "Comune di Cagliari | Cancellazione Vai ai contenuti Vai al menu di navigazione Vai al footer Regione Autonoma della Sardegna Accedi ai servizi Toggle navigation Comune di Cagliari Menu principale Home Amministrazione Servizi Novità Documenti e dati Elezioni Arte e cultura Turismo Tutti gli argomenti Seguici su Seguici su X Seguici su Facebook Segui",
    "documenti_linkati": [],
    "video_linkati": []
@@ -438,18 +551,20 @@
    "titolo": "“In reciproco ascolto: interagire con il cittadino sordo in situazione ordinaria e di emergenza”, concluso con successo il primo seminario formativo a Ladispoli - Emergenza Sordi APS",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 3195,
-   "file": "43334c8f602a_ncluso-con-successo-il-primo-seminario-formativo-a-ladispoli.html",
+   "caratteri": 3258,
+   "file": "2fc5e2741d63_ncluso-con-successo-il-primo-seminario-formativo-a-ladispoli.html",
    "accessibilita": [
     "“In reciproco ascolto: interagire con il cittadino sordo in situazione ordinaria e di emergenza”, concluso con successo il primo seminario formativo a Ladispoli - Emergenza Sordi APS Salta al contenuto principale R",
     "Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Salute > “In reciproco ascolto: interagire con il cittadino sordo in situazione ordinaria e di emergenza”, concluso con successo il primo seminario formativo a Ladispoli “In reciproco ascolto: interagire con il cittadino sor",
     "ivile , Salute , Sociale Concluso il Seminario formativo teorico-pratico di sensibilizzazione col titolo “In reciproco ascolto: interagire con il cittadino sordo in situazione ordinaria e di emergenza”, presso la Biblioteca comunale di Ladispoli, dedicato ai partecipanti provenienti di diversi ambiti lavorativi, dalla p",
-    "Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna"
+    "ondazione Protettorato di S. Giuseppe ETS Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna"
    ],
    "allerta": [
-    "etta organizzazione del seminario. Rendiamo la Città di Ladispoli sempre più inclusiva. Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria",
+    "etta organizzazione del seminario. Rendiamo la Città di Ladispoli sempre più inclusiva. Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Formazione, Sicurezza e Inclusione nella s",
     "quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Gio"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "“In reciproco ascolto: interagire con il cittadino sordo in situazione ordinaria e di emergenza”, concluso con successo il primo seminario formativo a Ladispoli - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistem",
    "documenti_linkati": [],
    "video_linkati": []
@@ -462,8 +577,8 @@
    "titolo": "Solidarietà e vicinanza alle persone sorde del Circolo Acilia Sordi - Emergenza Sordi APS",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 2474,
-   "file": "25f1976446db_ieta-e-vicinanza-alle-persone-sorde-del-circolo-acilia-sordi.html",
+   "caratteri": 2584,
+   "file": "1ba19b6b0c2f_ieta-e-vicinanza-alle-persone-sorde-del-circolo-acilia-sordi.html",
    "accessibilita": [
     "Solidarietà e vicinanza alle persone sorde del Circolo Acilia Sordi - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home",
     "i Trasparenza Privacy Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Solidarietà e vicinanza alle persone sorde del Circolo Acilia Sordi Solidarietà e vicinanza alle persone sorde del Circolo Acilia Sordi Pubblicato il 22 agosto 2022 • Sociale Il Consiglio Direttivo",
@@ -471,9 +586,11 @@
     "lidarietà e vicinanza a Vincenzo Lucisano Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al SICC 2026 Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi APS s"
    ],
    "allerta": [
-    "altre associazioni, affinché questi episodi di discriminazione non si verifichino più. Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Solidarietà e vicinanza a Vincenzo Lucisan",
+    "altre associazioni, affinché questi episodi di discriminazione non si verifichino più. Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Tradizione, territorio e condivisione: una",
     "quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al SICC 2026 Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 20"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Solidarietà e vicinanza alle persone sorde del Circolo Acilia Sordi - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Solidari",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1530,16 +1647,6 @@
    "sottotitoli_traccia": false
   },
   {
-   "id": "5fpU3hDc6zE",
-   "da": "ricerca",
-   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
-   "data": "2023-03-28",
-   "titolo": "Magenta, nove gruppi e quasi 150 volontari all’esercitazione della protezione civile",
-   "descrizione": "Nove gruppi di Protezione Civile, 122 volontari, quattro diversi interventi suddivisi in un weekend. È stata una successo la \"Tre giorni di Magenta\", l’esercitazione di Protezione Civile organizzata e coordinata dal gruppo magentino guidato da Fabio Abbiati. In piazza Mercato, si  sono ritrovati oltre a quello di Magenta, altri 8 gruppi di tute gialle di Corbetta, Arluno, Vittuone, Bareggio, Se-driano, Cornaredo, Settimo Milanese e Buscate per dare il via alla maxi esercitazione.",
-   "durata": "PT3M8S",
-   "sottotitoli_traccia": false
-  },
-  {
    "id": "AgUvJyeD73g",
    "da": "ricerca",
    "canale": "Comune di Cagliari",
@@ -1547,16 +1654,6 @@
    "titolo": "Rischio idrogeologico. Tutorial del Servizio Protezione Civile di Cagliari",
    "descrizione": "",
    "durata": "PT3M38S",
-   "sottotitoli_traccia": false
-  },
-  {
-   "id": "IeaW19sON9M",
-   "da": "ricerca",
-   "canale": "Comune di Cagliari",
-   "data": "2015-06-22",
-   "titolo": "Come chiedere aiuto: Tutorial del Servizio Protezione Civile di Cagliari",
-   "descrizione": "",
-   "durata": "PT1M8S",
    "sottotitoli_traccia": false
   },
   {
@@ -1570,6 +1667,16 @@
    "sottotitoli_traccia": false
   },
   {
+   "id": "IeaW19sON9M",
+   "da": "ricerca",
+   "canale": "Comune di Cagliari",
+   "data": "2015-06-22",
+   "titolo": "Come chiedere aiuto: Tutorial del Servizio Protezione Civile di Cagliari",
+   "descrizione": "",
+   "durata": "PT1M8S",
+   "sottotitoli_traccia": false
+  },
+  {
    "id": "65oVnC_5kQo",
    "da": "ricerca",
    "canale": "Comune di Cagliari",
@@ -1577,6 +1684,26 @@
    "titolo": "Rischio incendi. Tutorial del Servizio Protezione Civile di Cagliari",
    "descrizione": "",
    "durata": "PT4M45S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "5fpU3hDc6zE",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2023-03-28",
+   "titolo": "Magenta, nove gruppi e quasi 150 volontari all’esercitazione della protezione civile",
+   "descrizione": "Nove gruppi di Protezione Civile, 122 volontari, quattro diversi interventi suddivisi in un weekend. È stata una successo la \"Tre giorni di Magenta\", l’esercitazione di Protezione Civile organizzata e coordinata dal gruppo magentino guidato da Fabio Abbiati. In piazza Mercato, si  sono ritrovati oltre a quello di Magenta, altri 8 gruppi di tute gialle di Corbetta, Arluno, Vittuone, Bareggio, Se-driano, Cornaredo, Settimo Milanese e Buscate per dare il via alla maxi esercitazione.",
+   "durata": "PT3M8S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "JRy5muP_xos",
+   "da": "ricerca",
+   "canale": "T.C.S. TELE COSTA SMERALDA",
+   "data": "2026-01-22",
+   "titolo": "AL POETTO IL SOPRALLUOGO DEL CAPO DELLA PROTEZIONE CIVILE: ’’INTERE SPIAGGE CANCELLATE’’",
+   "descrizione": "Una produzione TCS S.r.l. 2026 www.telecostasmeralda.tv",
+   "durata": "PT1M54S",
    "sottotitoli_traccia": false
   },
   {
@@ -1610,33 +1737,13 @@
    "sottotitoli_traccia": false
   },
   {
-   "id": "JRy5muP_xos",
+   "id": "OILPAyFY8TI",
    "da": "ricerca",
-   "canale": "T.C.S. TELE COSTA SMERALDA",
-   "data": "2026-01-22",
-   "titolo": "AL POETTO IL SOPRALLUOGO DEL CAPO DELLA PROTEZIONE CIVILE: ’’INTERE SPIAGGE CANCELLATE’’",
-   "descrizione": "Una produzione TCS S.r.l. 2026 www.telecostasmeralda.tv",
-   "durata": "PT1M54S",
-   "sottotitoli_traccia": false
-  },
-  {
-   "id": "UK5u6EexldU",
-   "da": "ricerca",
-   "canale": "Comune di Cagliari",
-   "data": "2015-06-26",
-   "titolo": "Rischio venti. Tutorial del Servizio Protezione Civile di Cagliari",
-   "descrizione": "",
-   "durata": "PT1M45S",
-   "sottotitoli_traccia": false
-  },
-  {
-   "id": "4TN0VvmNdog",
-   "da": "ricerca",
-   "canale": "Telesardegna",
-   "data": "2024-08-20",
-   "titolo": "Cagliari. Emergenza incendi.  Massima allerta della Protezione Civile Regionale 20 08 24",
-   "descrizione": "",
-   "durata": "PT2M24S",
+   "canale": "Teleregione Live - Sardegna",
+   "data": "2026-07-03",
+   "titolo": "Protezione civile, assessore Laconi illustra i dati della campagna antincendio",
+   "descrizione": "© Tutti i diritti riservati.\nChiunque utilizzi materiale di proprietà di Teleregione Live senza espressa richiesta scritta e conseguente nostra risposta di cessione sarà perseguito ai sensi di legge.",
+   "durata": "PT3M14S",
    "sottotitoli_traccia": false
   },
   {
@@ -1650,83 +1757,13 @@
    "sottotitoli_traccia": false
   },
   {
-   "id": "BU7aSD5oilA",
+   "id": "UK5u6EexldU",
    "da": "ricerca",
    "canale": "Comune di Cagliari",
-   "data": "2015-06-23",
-   "titolo": "La Protezione Civile e le sue funzioni. Tutorial del Servizio Protezione Civile di Cagliari",
+   "data": "2015-06-26",
+   "titolo": "Rischio venti. Tutorial del Servizio Protezione Civile di Cagliari",
    "descrizione": "",
-   "durata": "PT1M43S",
-   "sottotitoli_traccia": false
-  },
-  {
-   "id": "74LnKlRrX7E",
-   "da": "ricerca",
-   "canale": "Redazione Casteddu Online",
-   "data": "2017-05-26",
-   "titolo": "Cagliari, arrivo dei migranti: le operazioni della Protezione Civile Regionale",
-   "descrizione": "",
-   "durata": "PT2M11S",
-   "sottotitoli_traccia": false
-  },
-  {
-   "id": "OILPAyFY8TI",
-   "da": "ricerca",
-   "canale": "Teleregione Live - Sardegna",
-   "data": "2026-07-03",
-   "titolo": "Protezione civile, assessore Laconi illustra i dati della campagna antincendio",
-   "descrizione": "© Tutti i diritti riservati.\nChiunque utilizzi materiale di proprietà di Teleregione Live senza espressa richiesta scritta e conseguente nostra risposta di cessione sarà perseguito ai sensi di legge.",
-   "durata": "PT3M14S",
-   "sottotitoli_traccia": false
-  },
-  {
-   "id": "Dkhk42LUAI8",
-   "da": "ricerca",
-   "canale": "Uno4 TV ",
-   "data": "2025-04-01",
-   "titolo": "Esercitazioni internazionali della Protezione civile in Sardegna",
-   "descrizione": "segui #uno4notizie in TV al canale 14 del digitale terrestre Sardegna.",
-   "durata": "PT2M3S",
-   "sottotitoli_traccia": false
-  },
-  {
-   "id": "yTgepCxbX_0",
-   "da": "ricerca",
-   "canale": "Telesardegna",
-   "data": "2024-01-10",
-   "titolo": "Cagliari. Protezione Civile Regionale. Presentato il Piano Multirischio Multilivello 10 01 24",
-   "descrizione": "",
-   "durata": "PT1M26S",
-   "sottotitoli_traccia": false
-  },
-  {
-   "id": "mMFJpHu9VhQ",
-   "da": "ricerca",
-   "canale": "Telesardegna",
-   "data": "2024-10-07",
-   "titolo": "CAGLIARI. SETTIMANA NAZIONALE DELLA  PROTEZIONE CIVILE. GLI EVENTI IN SARDEGNA 07 10 24",
-   "descrizione": "",
-   "durata": "PT2M11S",
-   "sottotitoli_traccia": false
-  },
-  {
-   "id": "axZs2H1BBgY",
-   "da": "ricerca",
-   "canale": "Telesardegna",
-   "data": "2023-08-07",
-   "titolo": "Cagliari.  Protezione Civile regionale. Il punto sull'emergenza incendi 07 08 23",
-   "descrizione": "",
-   "durata": "PT1M26S",
-   "sottotitoli_traccia": false
-  },
-  {
-   "id": "RMYwAte4Arw",
-   "da": "ricerca",
-   "canale": "Comune di Cagliari",
-   "data": "2014-01-07",
-   "titolo": "Esercitazione della Protezione civile di Cagliari del 19 dicembre 2013",
-   "descrizione": "",
-   "durata": "PT2M20S",
+   "durata": "PT1M45S",
    "sottotitoli_traccia": false
   },
   {
@@ -1740,13 +1777,103 @@
    "sottotitoli_traccia": false
   },
   {
-   "id": "0QFrf35pPXU",
+   "id": "Dkhk42LUAI8",
+   "da": "ricerca",
+   "canale": "Uno4 TV ",
+   "data": "2025-04-01",
+   "titolo": "Esercitazioni internazionali della Protezione civile in Sardegna",
+   "descrizione": "segui #uno4notizie in TV al canale 14 del digitale terrestre Sardegna.",
+   "durata": "PT2M3S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "74LnKlRrX7E",
+   "da": "ricerca",
+   "canale": "Redazione Casteddu Online",
+   "data": "2017-05-26",
+   "titolo": "Cagliari, arrivo dei migranti: le operazioni della Protezione Civile Regionale",
+   "descrizione": "",
+   "durata": "PT2M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "BU7aSD5oilA",
+   "da": "ricerca",
+   "canale": "Comune di Cagliari",
+   "data": "2015-06-23",
+   "titolo": "La Protezione Civile e le sue funzioni. Tutorial del Servizio Protezione Civile di Cagliari",
+   "descrizione": "",
+   "durata": "PT1M43S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "yTgepCxbX_0",
    "da": "ricerca",
    "canale": "Telesardegna",
-   "data": "2023-08-18",
-   "titolo": "Cagliari. Emergenza incendi. Visita di Fabrizio Curcio Capo Protezione Civile Nazionale 18 08 23",
+   "data": "2024-01-10",
+   "titolo": "Cagliari. Protezione Civile Regionale. Presentato il Piano Multirischio Multilivello 10 01 24",
    "descrizione": "",
-   "durata": "PT2M29S",
+   "durata": "PT1M26S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "3efDHIkWdU4",
+   "da": "ricerca",
+   "canale": "Redazione Casteddu Online",
+   "data": "2020-03-12",
+   "titolo": "Assemini e Coronavirus, la Protezione Civile avvisa i cittadini col megafono",
+   "descrizione": "",
+   "durata": "PT20S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "EA--q0cVxaQ",
+   "da": "ricerca",
+   "canale": "Ambiente Ambienti",
+   "data": "2020-10-21",
+   "titolo": "Guardia di Finanza Cagliari, frode alla Protezione Civile: sequestrate 2,7 milioni di mascherine",
+   "descrizione": "Guardia di Finanza Cagliari, frode alla Protezione Civile: sequestrate 2,7 milioni di mascherine",
+   "durata": "PT1M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "RMYwAte4Arw",
+   "da": "ricerca",
+   "canale": "Comune di Cagliari",
+   "data": "2014-01-07",
+   "titolo": "Esercitazione della Protezione civile di Cagliari del 19 dicembre 2013",
+   "descrizione": "",
+   "durata": "PT2M20S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "-wTKZ_jyEMU",
+   "da": "ricerca",
+   "canale": "Canale 12",
+   "data": "2020-04-14",
+   "titolo": "CARICO DI MASCHERINE A CAGLIARI PER LA PROTEZIONE CIVILE",
+   "descrizione": "Un modo nuovo di fare informazione locale, sia in tv che sul web.",
+   "durata": "PT1M29S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "_I7BMapLaQI",
+   "da": "ricerca",
+   "canale": "Telesardegna",
+   "data": "2020-12-07",
+   "titolo": "Bitti. Intervista ad Antonio Belloi Direttore Regionale Protezione Civile 07 12 20",
+   "descrizione": "",
+   "durata": "PT1M54S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "g_qmlkfXv60",
+   "da": "ricerca",
+   "canale": "Telesardegna",
+   "data": "2022-10-07",
+   "titolo": "Cagliari. Presentato il programma della \"Settimana della Protezione Civile\"  07 10 22",
+   "descrizione": "",
+   "durata": "PT1M52S",
    "sottotitoli_traccia": false
   },
   {
@@ -1848,44 +1975,262 @@
    "descrizione": "Ente Nazionale Sordi ONLUS - http://www.ens.it/",
    "durata": "PT9M49S",
    "sottotitoli_traccia": true
+  },
+  {
+   "id": "kjsBMckXNjo",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2025-06-11",
+   "titolo": "Campagna di comunicazione sulla raccolta differenziata dei rifiuti - Video promozionale",
+   "descrizione": "",
+   "durata": "PT31S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "qQruIHIbCvI",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2023-05-26",
+   "titolo": "Alluvione",
+   "descrizione": "",
+   "durata": "PT1M",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "KQ_AC3jyCX8",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2023-04-12",
+   "titolo": "ProssimaMente2 - Buone pratiche nella scuola",
+   "descrizione": "",
+   "durata": "PT11M10S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Bkt1SjQQLgM",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2021-11-22",
+   "titolo": "Campagna informativa sulla cremazione #3 In mare",
+   "descrizione": "“Una scelta che non muore mai”. La campagna informativa sulla pratica della cremazione promossa dal Comune di Cagliari fa tappa al Poetto.  \n\nOggi infatti vi proponiamo il terzo video emozionale realizzato: le ceneri (raccolte in un’apposita urna cineraria), oltre ad essere tumulate in nicchie o cinerari familiari, affidate in abitazione o disperse nell’area cimiteriale del Comune di Cagliari denominata “Il Giardino dei Ricordi”, possono anche essere disperse in natura, per esempio in mare. \nPer ulteriori informazioni visitate il nostro sito www.comune.cagliari.it",
+   "durata": "PT55S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "809Flscl6Es",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2021-11-10",
+   "titolo": "Campagna informativa sulla cremazione #2 A casa",
+   "descrizione": "Oggi vi proponiamo il secondo dei video emozionali realizzati: le ceneri, raccolte in un’apposita urna cineraria sigillata, possono – tra le varie modalità – essere anche affidate in abitazione, per restare per sempre accanto ai propri cari.\n\nIl Comune di Cagliari promuove la campagna informativa sulla cremazione: “Una scelta che non muore mai”. \nPratica antichissima, la cremazione nel corso del tempo si è affermata sia come espressione di un pensiero libero e razionale, sia come soluzione efficace ai problemi territoriali, igienici e urbanistici.",
+   "durata": "PT47S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "0kj8KhGhXmw",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2021-11-02",
+   "titolo": "Campagna informativa sulla cremazione #1 Il cimitero di Bonaria",
+   "descrizione": "Possono essere raccolte in un'urna e custodite nel cimitero o in casa propria. Ma anche disperse in natura, nella terra, nel mare, nei fiumi e nei laghi. Sono le ceneri dei cari defunti. Tutto dipende dalle loro volontà testamentarie, oppure, in mancanza di quelle, dai familiari che al posto della sepoltura tradizionale scelgono di avvalersi del servizio di cremazione proposto dal Comune di Cagliari.",
+   "durata": "PT46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "aaArUfk74YE",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2021-10-29",
+   "titolo": "Campagna informativa sulla pratica della cremazione",
+   "descrizione": "",
+   "durata": "PT2M58S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "mJLm7bYR47A",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2021-09-17",
+   "titolo": "Riaperto il ponte di legno nel Parco di Terramaini",
+   "descrizione": "Il ponte all'interno del Parco di Terramaini, danneggiato nel 2016 a seguito dell'incendio che coinvolse i canneti adiacenti allo stagno, “torna agibile e restituisce ai la piena fruibilità di un importante spazio verde cittadino”, ma anche “vero e proprio parco metropolitano”, al servizio com'è di tante persone che risiedono nell'hinterland e che quotidianamente lo frequentano.\n\nMaggiori informazioni: https://www.comune.cagliari.it/portale/page/it/riapre_il_ponte_in_legno_del_parco_di_terramaini_danneggiato_dallincendio_del_2016?contentId=NVT70368",
+   "durata": "PT6M17S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "M_DtatZ245o",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2021-04-20",
+   "titolo": "Inclusione lavorativa? Si può fare!",
+   "descrizione": "Gli inserimenti lavorativi come opportunità di Inclusione reale. \n\nEvento finale INCLUDIS- ATS del Plus di Cagliari- Progetti di inclusione socio-lavorativa di persone con disabilità",
+   "durata": "PT1H33M48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ZRf1H34zOo4",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2021-01-22",
+   "titolo": "L'assessore Sorgia incontra gli operatori cagliaritani del comparto extra alberghiero",
+   "descrizione": "Ripresa, rilancio e promozione del territorio. “Senza rischi”, sottolinea Alessandro Sorgia. All’assessore comunale alle Attività produttive e Turismo lo hanno chiesto gli operatori del comparto extra-alberghiero dell'associazione Extra e dell'associazione b&b Cagliari che solo in città riuniscono oltre 400 tra proprietari o gestori di appartamenti, case vacanza, ville, bed and brekfast e affittacamere, stroncati dalla pandemia da Covid-19.\n\nMaggiori informazioni: https://www.comune.cagliari.it/portale/it/notizia.page?contentId=NVT51452",
+   "durata": "PT9M3S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "GOiOFFL0ElU",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2019-12-23",
+   "titolo": "Ultime deliberazioni della giunta comunale e i lavori pubblici in programma",
+   "descrizione": "Presentata dal sindaco Truzzu e dall’assessore Deidda la mappa dei cantieri comunali 2020. Complessivamente ammontano a circa 18 milioni di euro gli interventi ripartiti fra lavori pubblici, mobilità e attenuazione del rischio idrogeologico",
+   "durata": "PT6M12S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "W4Qi2twMqNQ",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2018-12-21",
+   "titolo": "LIS Tutorial.  Cremazione e destinazione delle ceneri",
+   "descrizione": "",
+   "durata": "PT4M30S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "PwYs9hkKF7o",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2018-12-21",
+   "titolo": "LIS Tutorial Dat  Registro delle Disposizioni Anticipate di Trattamento o testamento biologico",
+   "descrizione": "",
+   "durata": "PT4M55S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "B7fqGi9g32s",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2018-12-21",
+   "titolo": "LIS Tuorial. La Carta d'Identità elettronica",
+   "descrizione": "",
+   "durata": "PT7M16S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "8nGUsJXuPqg",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2018-12-21",
+   "titolo": "LIS. Incontri didattici con la Polizia Municipale",
+   "descrizione": "",
+   "durata": "PT5M8S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "WiNZpF6ZLa0",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2018-12-21",
+   "titolo": "LIS Tutorial. Cosa fare per adottare un cane del Canile comunale di Cagliari",
+   "descrizione": "",
+   "durata": "PT2M54S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "qcP_Ldu5DTM",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2018-09-21",
+   "titolo": "Tutorial Ctm BusFinder: app con funzioni per non vedenti",
+   "descrizione": "",
+   "durata": "PT1M47S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "xiD7eyJxoR8",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2017-12-21",
+   "titolo": "Tutorial. Come registrarsi al servizio SMS Allerta Meteo",
+   "descrizione": "",
+   "durata": "PT3M33S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "k6nHtJMPi2w",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2017-11-23",
+   "titolo": "Corepla School Contest: le buone pratiche della differenziata a scuola",
+   "descrizione": "",
+   "durata": "PT8M16S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "s5NqKQQzESs",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2017-10-25",
+   "titolo": "Gioco anch'io: a Terramaini nasce il primo parco inclusivo di Cagliari",
+   "descrizione": "A Terramaini, attraverso l'integrazione di un parco giochi già esistente, nasce un'area interamente dedicata ai giochi inclusivi, che permetterà ai bambini, con e senza disabilità, di divertirsi assieme senza pericoli. \n\nIl progetto è nato dalla collaborazione tra amministrazione comunale e associazione onlus “Give Him a Chance” e prevede l'installazione di un'altalena “Grenoble” per carrozzine, una giostra “Carosello”, un gioco a molla “Green Car”, un'altalena “Giamaica” a 2 posti con 1 seggiolino piano e 1 seggiolino ad amaca, un “Percorso per un sorriso”. \n\nSaranno inoltre installati tre pa",
+   "durata": "PT10M25S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ZawUbgATKYw",
+   "da": "canale",
+   "canale": "Comune di Cagliari",
+   "data": "2017-10-11",
+   "titolo": "Campagna nazionale di protezione civile Io Non Rischio",
+   "descrizione": "",
+   "durata": "PT13M25S",
+   "sottotitoli_traccia": false
   }
  ],
  "ostacoli": [
   {
    "url": "https://www.comune.cagliari.it/sitemap.xml",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": ""
   },
   {
    "url": "https://old.comune.cagliari.it/portale/protezionecivile/at12_servizio_prot_civile",
-   "esito": "robots_non_verificabile (HTTP 502 sul robots.txt: irraggiungibile, divieto)"
+   "esito": "robots_non_verificabile (robots.txt non raggiungibile (URLError))",
+   "etichetta": "Comune di Cagliari - Sito istituzionale"
   },
   {
    "url": "https://old.comune.cagliari.it/portale/protezionecivile/at12_intervento_urgente",
-   "esito": "robots_non_verificabile (HTTP 502 sul robots.txt: irraggiungibile, divieto)"
-  },
-  {
-   "url": "https://servizi.comune.cagliari.it/portale/it/servizio_sms_reg.page",
-   "esito": "robots_non_verificabile (HTTP 502 sul robots.txt: irraggiungibile, divieto)"
-  },
-  {
-   "url": "https://old.comune.cagliari.it/portale/protezionecivile/smsmeteo",
-   "esito": "robots_non_verificabile (HTTP 502 sul robots.txt: irraggiungibile, divieto)"
-  },
-  {
-   "url": "https://pianificazione.comune.cagliari.it/portale/page/it/sms_allerta_meteo",
-   "esito": "robots_non_verificabile (HTTP 502 sul robots.txt: irraggiungibile, divieto)"
+   "esito": "robots_non_verificabile (robots.txt non raggiungibile (URLError))",
+   "etichetta": "Comune di Cagliari - Sito istituzionale"
   },
   {
    "url": "https://www.comune.cagliari.it/portale/protezionecivile/at12_allerte_comportamento",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Norme di comportamento"
+  },
+  {
+   "url": "https://servizi.comune.cagliari.it/portale/it/servizio_sms_reg.page",
+   "esito": "robots_non_verificabile (robots.txt non raggiungibile (URLError))",
+   "etichetta": "Registrazione al servizio SMS allerta meteo"
+  },
+  {
+   "url": "https://old.comune.cagliari.it/portale/protezionecivile/smsmeteo",
+   "esito": "robots_non_verificabile (robots.txt non raggiungibile (URLError))",
+   "etichetta": "Comune di Cagliari - Sito istituzionale"
+  },
+  {
+   "url": "https://pianificazione.comune.cagliari.it/portale/page/it/sms_allerta_meteo",
+   "esito": "robots_non_verificabile (robots.txt non raggiungibile (URLError))",
+   "etichetta": "Comune di Cagliari | SMS allerta meteo"
   },
   {
    "url": "https://www.comune.cagliari.it/portale/protezionecivile/smsmeteo",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Servizio di SMS Allerta Meteo"
   }
  ],
- "secondi": 44
+ "secondi": 99
 }

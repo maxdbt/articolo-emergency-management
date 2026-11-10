@@ -1,0 +1,56 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "z_BN37TznjWJ7a_nJKEMPSRPr_s",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 1,
+  "resultsPerPage": 1
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "zzJ1Sk0itk-VAxeCULK7gMBnU64",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ZCHq2vJwbN0"
+   },
+   "snippet": {
+    "publishedAt": "2020-04-16T12:32:23Z",
+    "channelId": "UC19Z1Ml7Btjofpa00kMR4MA",
+    "title": "Protezisi al è fondamentâl - Cemût sanificâ lis mascarutis protetivis",
+    "description": "Protezisi al è fondamentâl. In colaborazion cul Assessorât ae Protezion Civîl, la ARLeF e à realizât in lenghe furlane il ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ZCHq2vJwbN0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ZCHq2vJwbN0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ZCHq2vJwbN0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/ZCHq2vJwbN0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/ZCHq2vJwbN0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Agjenzie Arlef",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-04-16T12:32:23Z"
+   }
+  }
+ ],
+ "query": "Udine protezione civile LIS lingua dei segni"
+}

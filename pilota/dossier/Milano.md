@@ -1,6 +1,6 @@
 # Dossier — Milano
 
-Raccolto il 2026-10-31T10:36:55 con `pilota_raccogli.py` (protocollo v0.2). Host: `www.comune.milano.it`. Tempo: 42 s.
+Raccolto il 2026-11-10T12:21:38 con `pilota_raccogli.py` (protocollo v0.3). Host: `www.comune.milano.it`. Tempo: 101 s.
 
 ## Canali
 
@@ -20,8 +20,19 @@ Raccolto il 2026-10-31T10:36:55 con `pilota_raccogli.py` (protocollo v0.2). Host
  },
  "C2": {
   "id_da_pagine": 0,
-  "video": 50,
-  "errori": []
+  "video": 75,
+  "errori": [],
+  "canali_ufficiali": [
+   {
+    "rif": "user:UfficioStampaMilano",
+    "origine": "sito",
+    "id": "UC9kIzWfPtohI77rg47gGq7w",
+    "titolo": "Ufficio stampa Comune di Milano",
+    "video_caricati_letti": 897,
+    "errore": "",
+    "fuori_tema_scartati": 872
+   }
+  ]
  }
 }
 ```
@@ -30,75 +41,93 @@ Raccolto il 2026-10-31T10:36:55 con `pilota_raccogli.py` (protocollo v0.2). Host
 
 HTTP 403 × 28
 
-- `https://www.comune.milano.it/sitemap.xml` — HTTP 403
-- `https://www.comune.milano.it/` — HTTP 403
-- `https://servizicrm.comune.milano.it/centro-supporto/KA-04085/Protezione-Civile-cose-e-con-chi-collabora` — HTTP 403
-- `https://servizicrm.comune.milano.it/centro-supporto/KA-00790/Piano-di-Protezione-Civile-comunale` — HTTP 403
-- `https://www.comune.milano.it/servizi/polizia-locale-e-sicurezza/sistema-di-allerta-della-protezione-civile` — HTTP 403
-- `https://www.comune.milano.it/amministrazione/amministrazione-trasparente/organizzazione/articolazione-degli-uffici/organigramma/direzione-sicurezza-urbana/area-sicurezza-integrata-e-protezione-civile` — HTTP 403
-- `https://servizicrm.comune.milano.it/centro-supporto/KA-00684/Sistema-allerta-Protezione-Civile-Milano` — HTTP 403
-- `https://servizicrm.comune.milano.it/centro-supporto/KA-00682/Attivita-della-Protezione-Civile` — HTTP 403
-- `https://servizicrm.comune.milano.it/centro-supporto/KA-00830/Attivita-dei-Volontari-Protezione-Civile` — HTTP 403
-- `https://www.comune.milano.it/servizi/volontariato/volontariato-nella-protezione-civile` — HTTP 403
-- `https://servizicrm.comune.milano.it/centro-supporto/KA-00827/Info-situazioni-critiche-citta-dove-trovarle` — HTTP 403
-- `https://www.comune.milano.it/web/municipio-2/-/corso-l.i.s.-lingua-dei-segni-italiana` — HTTP 403
-- `https://www.comune.milano.it/en/web/municipio-2/w/corso-l.i.s.-lingua-dei-segni-italiana` — HTTP 403
-- `https://www.comune.milano.it/wps/portal?urile=wcm%3Apath%3Aist_it_contentlibrary%2Fothers%2Fextra%2Fmilano_da_leggere%2Fmilano_da_leggere` — HTTP 403
-- `https://www2.comune.milano.it/-/20230428-milano-da-leggere` — HTTP 403
+- `https://www.comune.milano.it/` — HTTP 403 — link: «home»
+- `https://servizicrm.comune.milano.it/centro-supporto/KA-04085/Protezione-Civile-cose-e-con-chi-collabora` — HTTP 403 — link: «Cos’è la Protezione Civile e con chi collabora a Milano? - Comune di Milano»
+- `https://servizicrm.comune.milano.it/centro-supporto/KA-00790/Piano-di-Protezione-Civile-comunale` — HTTP 403 — link: «Cosa prevede il Piano di Protezione Civile comunale? - Comune di Milano»
+- `https://www.comune.milano.it/servizi/polizia-locale-e-sicurezza/sistema-di-allerta-della-protezione-civile` — HTTP 403 — link: «Sistema di allerta della Protezione civile - Comune di Milano»
+- `https://www.comune.milano.it/amministrazione/amministrazione-trasparente/organizzazione/articolazione-degli-uffici/organigramma/direzione-sicurezza-urbana/area-sicurezza-integrata-e-protezione-civile` — HTTP 403 — link: «Area Sicurezza Integrata e Protezione Civile - Comune di Milano»
+- `https://servizicrm.comune.milano.it/centro-supporto/KA-00684/Sistema-allerta-Protezione-Civile-Milano` — HTTP 403 — link: «Cos'è il Sistema di allerta della Protezione civile di Milano? - Comune di Milano»
+- `https://servizicrm.comune.milano.it/centro-supporto/KA-00682/Attivita-della-Protezione-Civile` — HTTP 403 — link: «Cosa fa la Protezione Civile? - Comune di Milano»
+- `https://servizicrm.comune.milano.it/centro-supporto/KA-00830/Attivita-dei-Volontari-Protezione-Civile` — HTTP 403 — link: «Cosa fanno i Volontari della Protezione Civile? - Comune di Milano»
+- `https://www.comune.milano.it/servizi/volontariato/volontariato-nella-protezione-civile` — HTTP 403 — link: «Volontariato nella Protezione civile - Comune di Milano»
+- `https://servizicrm.comune.milano.it/centro-supporto/KA-00827/Info-situazioni-critiche-citta-dove-trovarle` — HTTP 403 — link: «Dove vengono pubblicate informazioni e aggiornamenti durante situazioni critiche relative »
+- `https://www.comune.milano.it/web/municipio-2/-/corso-l.i.s.-lingua-dei-segni-italiana` — HTTP 403 — link: «Corso L.I.S. Lingua dei Segni Italiana - Municipio 2 - Comune di Milano»
+- `https://www.comune.milano.it/en/web/municipio-2/w/corso-l.i.s.-lingua-dei-segni-italiana` — HTTP 403 — link: «Corso L.I.S. Lingua dei Segni Italiana - Municipio 2»
+- `https://www.comune.milano.it/wps/portal?urile=wcm%3Apath%3Aist_it_contentlibrary%2Fothers%2Fextra%2Fmilano_da_leggere%2Fmilano_da_leggere` — HTTP 403 — link: «Milano da leggere»
+- `https://www2.comune.milano.it/-/20230428-milano-da-leggere` — HTTP 403 — link: «Milano da leggere. Una selezione di ebook gratuiti per scoprire e riscoprire la città - Co»
+- `https://www.comune.milano.it/aree-tematiche/polizia-locale-e-sicurezza/sistema-di-allerta-della-protezione-civile-cos-e-come-funziona` — HTTP 403 — link: «Sistema di allerta della Protezione civile: cos'è, come funziona - Comune di Milano»
+- `https://www.comune.milano.it/servizi/welfare/servizi-per-persone-con-disabilita-uditiva` — HTTP 403 — link: «Servizi per persone con disabilità uditiva - Comune di Milano»
+- `https://www.comune.milano.it/argomenti/polizia-locale-e-sicurezza/protezione-civile.-piano-di-emergenza-esterno-pee-della-societa-bisi-logistica-srl` — HTTP 403 — link: «Protezione civile. Piano di Emergenza Esterno (PEE) della società Bisi Logistica Srl - Com»
+- `https://servizicrm.comune.milano.it/centro-supporto/KA-01840/Sistema-di-Allerta-della-Protezione-Civile-come-funziona` — HTTP 403 — link: «Come funziona il Sistema di Allerta della Protezione civile per i cittadini del Comune di »
+- `https://partecipazione.comune.milano.it/processes/piano-aria-clima/f/20/proposals/139?component_id=20&locale=it&participatory_process_slug=piano-aria-clima` — HTTP 403 — link: «Azione 1.9.1 Anticipazione e comunicazione del rischio e gestione resiliente delle emergen»
+- `https://servizicrm.comune.milano.it/centro-supporto/KA-04086/Sistema-di-allerta-della-Protezione-Civile-registrazione-e-App` — HTTP 403 — link: «Dove posso scaricare l'app del Sistema di allerta della Protezione Civile e come ci si reg»
+- `https://www.comune.milano.it/policy/privacy/informativa-privacy-adesione-al-sistema-di-allerta-protezione-civile` — HTTP 403 — link: «Informativa privacy ADESIONE AL SISTEMA DI ALLERTA PROTEZIONE CIVILE - Comune di Milano»
+- `https://www.comune.milano.it/polizia-locale-e-sicurezza/sistema-di-allerta-della-protezione-civile-scarica-l-app` — HTTP 403 — link: «Sistema di allerta della Protezione civile: scarica l'app - Comune di Milano»
+- `https://servizicrm.comune.milano.it/centro-supporto/KA-00829/Sistema-di-allerta-registrazione-mobile-e-fissa` — HTTP 403 — link: «Qual è la procedura di registrazione al sistema di allerta della Protezione Civile per i t»
+- `https://servizicrm.comune.milano.it/centro-supporto/KA-00826/Chiamate-automatiche-allerta-Protezione-Civile` — HTTP 403 — link: «Chi riceve automaticamente le chiamate del sistema di allerta della Protezione Civile? - C»
+- `https://www.comune.milano.it/w/protezione-civile.-it-alert-domani-anche-a-milano-il-test-del-sistema-nazionale` — HTTP 403 — link: «Protezione civile. It-Alert, domani anche a Milano il test del sistema nazionale»
+
+## Canali YouTube del comune (1)
+
+- Ufficio stampa Comune di Milano (`UC9kIzWfPtohI77rg47gGq7w`, da sito): 897 video caricati letti, 872 fuori tema scartati
 
 ## C1 — pagine e documenti aperti (7 con segnali o documenti, 5 senza)
 
 ### Evento One Health Day a Milano: diritti, inclusione e sicurezza per tutti - Emergenza Sordi APS
 
-`https://emergenzasordi.org/it/news/133650/evento-one-health-day-a-milano-diritti-inclusione-e-sicurezza-per-tutti` · html · da: C7 esterno q9 · prof. 0 · 3345 car.
-- accessibilità/disabilità: «Evento One Health Day a Milano: diritti, inclusione e sicurezza per tutti - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra» ‖ «, Salute , Sociale Oggi, in occasione dell' "One Health Day" a Milano, con la collaborazione della Regione Lombardia, abbiamo portato la voce delle persone sorde e ipoacusiche nel tema della Settimana Internazionale delle Persone Sorde: “𝐃𝐢𝐫𝐢𝐭𝐭𝐢 𝐝𝐞𝐥𝐥𝐞 𝐩𝐞𝐫𝐬𝐨𝐧𝐞 𝐬𝐨𝐫𝐝𝐞 𝐧𝐞𝐥𝐥𝐞 𝐬𝐢𝐭𝐮𝐚𝐳𝐢𝐨𝐧𝐢 𝐝𝐢 𝐞𝐦𝐞𝐫𝐠𝐞𝐧𝐳𝐚 – 𝐀𝐫𝐭. 𝟏𝟏 𝐝𝐞𝐥𝐥𝐚 𝐂𝐨𝐧𝐯𝐞𝐧𝐳𝐢𝐨» ‖ «sabile dell’App Municipium del Gruppo Maggioli, hanno presentato uno strumento innovativo e inclusivo: 𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐢𝐮𝐦 𝐒𝐎𝐒 𝐏𝐨𝐥𝐢𝐳𝐢𝐚 𝐋𝐨𝐜𝐚𝐥𝐞, che permette alle persone sorde e ipoacusiche di comunicare in modo diretto ed efficace con la Polizia Locale in caso di emergenza. Un passo concreto verso una società più equa, accessibile e» ‖ «Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio "SOS Emergenza Sordi" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna»
-- allerta: «𝐚𝐛𝐢𝐥𝐢𝐭𝐚̀”. Il Presidente di Emergenza Sordi APS, dott. Luca Rotondi, insieme all’Ing. Stefano Ciceri, Responsabile dell’App Municipium del Gruppo Maggioli, hanno presentato uno strumento innovativo e inclusivo: 𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐢𝐮𝐦 𝐒𝐎𝐒 𝐏𝐨𝐥𝐢𝐳𝐢𝐚 𝐋𝐨𝐜𝐚𝐥𝐞, c» ‖ «ema così Programma completa One Health Day Allegato 13.95 MB formato pdf PDF Scarica Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria»
-- documenti linkati: [Programma completa One Health Day](https://emergenza-sordi-aps-api.municipiumapp.it/s3/20157/allegati/programma_finale.pdf) · [PDF Scarica](https://emergenza-sordi-aps-api.municipiumapp.it/s3/20157/allegati/programma_finale.pdf)
+`https://emergenzasordi.org/it/news/133650/evento-one-health-day-a-milano-diritti-inclusione-e-sicurezza-per-tutti` · html · da: C7 esterno q9 · prof. 0 · 3408 car.
+- accessibilità/disabilità: «Evento One Health Day a Milano: diritti, inclusione e sicurezza per tutti - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra» ‖ «, Salute , Sociale Oggi, in occasione dell' "One Health Day" a Milano, con la collaborazione della Regione Lombardia, abbiamo portato la voce delle persone sorde e ipoacusiche nel tema della Settimana Internazionale delle Persone Sorde: “𝐃𝐢𝐫𝐢𝐭𝐭𝐢 𝐝𝐞𝐥𝐥𝐞 𝐩𝐞𝐫𝐬𝐨𝐧𝐞 𝐬𝐨𝐫𝐝𝐞 𝐧𝐞𝐥𝐥𝐞 𝐬𝐢𝐭𝐮𝐚𝐳𝐢𝐨𝐧𝐢 𝐝𝐢 𝐞𝐦𝐞𝐫𝐠𝐞𝐧𝐳𝐚 – 𝐀𝐫𝐭. 𝟏𝟏 𝐝𝐞𝐥𝐥𝐚 𝐂𝐨𝐧𝐯𝐞𝐧𝐳𝐢𝐨» ‖ «sabile dell’App Municipium del Gruppo Maggioli, hanno presentato uno strumento innovativo e inclusivo: 𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐢𝐮𝐦 𝐒𝐎𝐒 𝐏𝐨𝐥𝐢𝐳𝐢𝐚 𝐋𝐨𝐜𝐚𝐥𝐞, che permette alle persone sorde e ipoacusiche di comunicare in modo diretto ed efficace con la Polizia Locale in caso di emergenza. Un passo concreto verso una società più equa, accessibile e» ‖ «ondazione Protettorato di S. Giuseppe ETS Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio "SOS Emergenza Sordi" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna»
+- allerta: «𝐚𝐛𝐢𝐥𝐢𝐭𝐚̀”. Il Presidente di Emergenza Sordi APS, dott. Luca Rotondi, insieme all’Ing. Stefano Ciceri, Responsabile dell’App Municipium del Gruppo Maggioli, hanno presentato uno strumento innovativo e inclusivo: 𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐢𝐮𝐦 𝐒𝐎𝐒 𝐏𝐨𝐥𝐢𝐳𝐢𝐚 𝐋𝐨𝐜𝐚𝐥𝐞, c» ‖ «ema così Programma completa One Health Day Allegato 13.95 MB formato pdf PDF Scarica Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Formazione, Sicurezza e Inclusione nella s»
+- documenti linkati: [Programma completa One Health Day](https://emergenzasordi.org/s3/20157/allegati/programma_finale.pdf) · [PDF Scarica](https://emergenzasordi.org/s3/20157/allegati/programma_finale.pdf)
 
 ### Come gestire la relazione con le persone sorde in emergenza - Pio Istituto dei Sordi
 
 `https://www.pioistitutodeisordi.org/come-gestire-la-relazione-con-le-persone-sorde-in-emergenza/` · html · da: C7 esterno q9 · prof. 0 · 6556 car.
+- materiali citati: «de in emergenza 13 Ottobre 2026 Altre notizie Il 1° ottobre scorso, come segnalato anche su queste pagine, è stato presentato a Milano il manuale La persona sorda e l’emergenza, una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta,» ‖ «e specifiche necessità delle persone con disabilità. Titolo del suo intervento, Le persone con disabilità e l’emergenza: l’importanza di un manuale. Valentina Foa si è invece soffermata sul tema Emergenza, persone sorde e vulnerabilità, con l’obiettivo di far conoscere meglio il profilo» ‖ «are l’ambiente e gestire la relazione con le persone sorde in emergenza, aspetti che possono essere considerati come il cuore operativo del manuale. In tale contesto si è soffermata su come utilizzarlo, visto che contiene anche dei QR Code che permettono a chi lo consulta di accedere a»
 - accessibilità/disabilità: «Come gestire la relazione con le persone sorde in emergenza - Pio Istituto dei Sordi Iscriviti alla NEWSLETTER Chi siamo Storia Organizzazione Trasparenza Bilancio sociale Attività Attività istituzionali I» ‖ «a Sostienici 5×1000 Contatti Resta informato Scopri tutte le notizie e rimani aggiornato iscrivendoti alla newsletter Come gestire la relazione con le persone sorde in emergenza 13 Ottobre 2026 Altre notizie Il 1° ottobre scorso, come segnalato anche su queste pagine, è stato presentato a Milano il manuale La persona sor» ‖ «ergenza, una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta, Valentina Foa, psicologa, entrambe persone sorde, e da Stefano Zanut, già direttore vicedirigente dei Vigili del Fuoco del Comando di Pordenone, nonché già membro dell’Osservatorio sulla Sicurezza e il Soccor» ‖ «in emergenza. Tre persone ben note, dunque, nel campo della sicurezza inclusiva. L’incontro di presentazione è stato aperto dal presidente del Pio Istituto dei Sordi, Marco Petrillo, che ha evidenziato l’importanza di questa iniziativa, seguito da Stefano Zanut con un intervento finalizzato ad argomentare l’importanza di co»
 - allerta: «Come gestire la relazione con le persone sorde in emergenza - Pio Istituto dei Sordi Iscriviti alla NEWSLETTER Chi siamo Storia Organizzazione Trasparenza Bilancio sociale Attività Attività istituzionali I nostri P» ‖ «i Progetti Progetti sostenuti Premio “Giulio Tarra” Borse di Studio Pubblicazioni sostenute Contributi Notizie Archivio Iscriviti alla Newsletter Centro di documentazione Archivio Fotografico Archivio Storico Biblioteca Pubblicazioni Rivista Giulio»
 - documenti linkati: [questo link](https://superando.it/wp-content/uploads/2026/10/manuale-la-persona-sorda-e-lemergenza.pdf)
 
 ### Come gestire la relazione con le persone sorde in emergenza - Superando
 
-`https://superando.it/2026/10/12/come-gestire-la-relazione-con-le-persone-sorde-in-emergenza/` · html · da: C7 esterno q9 · prof. 0 · 8481 car.
-- accessibilità/disabilità: «Come gestire la relazione con le persone sorde in emergenza - Superando Vai al contenuto FISH FORMAZIONE HANDYLEX Newsletter sabato 31 Ottobre 2026, 10:37 Il Giornale di oggi Cerca Cerca Newslett» ‖ «ro Salute & Ricerca Società Sport & Turismo Editoriali Opinioni Regioni In Sintesi Redazione Archivio Storico Contatti Come gestire la relazione con le persone sorde in emergenza 12 Ottobre, 2026 Presentato recentemente a Milano, il manuale “La persona sorda e l’emergenza” è una pubblicazione del Pio Istituto dei Sordi» ‖ «genza” è una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta, Valentina Foa, psicologa, entrambe persone sorde, e da Stefano Zanut, già membro dell’Osservatorio sulla Sicurezza e il Soccorso delle Persone con Esigenze Speciali attivato dai Vigili del Fuoco. Tre persone» ‖ «ote, dunque, nel campo della sicurezza inclusiva Il 1° ottobre scorso, come segnalato anche su queste pagine, è stato presentato a Milano il manuale La persona sorda e l’emergenza, una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta, Valentina Foa, psicologa, entrambe p»
+`https://superando.it/2026/10/12/come-gestire-la-relazione-con-le-persone-sorde-in-emergenza/` · html · da: C7 esterno q9 · prof. 0 · 8483 car.
+- materiali citati: «ivio Storico Contatti Come gestire la relazione con le persone sorde in emergenza 12 Ottobre, 2026 Presentato recentemente a Milano, il manuale “La persona sorda e l’emergenza” è una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architet» ‖ «te, dunque, nel campo della sicurezza inclusiva Il 1° ottobre scorso, come segnalato anche su queste pagine, è stato presentato a Milano il manuale La persona sorda e l’emergenza, una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta,» ‖ «e specifiche necessità delle persone con disabilità. Titolo del suo intervento, Le persone con disabilità e l’emergenza: l’importanza di un manuale. Valentina Foa si è invece soffermata sul tema Emergenza, persone sorde e vulnerabilità, con l’obiettivo di far conoscere meglio il profilo»
+- accessibilità/disabilità: «Come gestire la relazione con le persone sorde in emergenza - Superando Vai al contenuto FISH FORMAZIONE HANDYLEX Newsletter martedì 10 Novembre 2026, 12:22 Il Giornale di oggi Cerca Cerca Newsle» ‖ «ro Salute & Ricerca Società Sport & Turismo Editoriali Opinioni Regioni In Sintesi Redazione Archivio Storico Contatti Come gestire la relazione con le persone sorde in emergenza 12 Ottobre, 2026 Presentato recentemente a Milano, il manuale “La persona sorda e l’emergenza” è una pubblicazione del Pio Istituto dei Sordi» ‖ «genza” è una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta, Valentina Foa, psicologa, entrambe persone sorde, e da Stefano Zanut, già membro dell’Osservatorio sulla Sicurezza e il Soccorso delle Persone con Esigenze Speciali attivato dai Vigili del Fuoco. Tre persone» ‖ «ote, dunque, nel campo della sicurezza inclusiva Il 1° ottobre scorso, come segnalato anche su queste pagine, è stato presentato a Milano il manuale La persona sorda e l’emergenza, una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta, Valentina Foa, psicologa, entrambe p»
 - allerta: «ti il mondo del lavoro, e segnatamente le possibili conseguenze per i lavoratori e… Previous Next Share the Post: Iscriviti alla nostra newsletter Email* Invia Testata giornalistica registrata presso il Tribunale di Roma - Registro Stampa»
 - documenti linkati: [questo link](https://superando.it/wp-content/uploads/2026/10/manuale-la-persona-sorda-e-lemergenza.pdf)
 
 ### Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio Sanitario Lombardo” al 1º Convegno Nazionale Sismax 2024 - Emergenza Sordi APS
 
-`https://www.emergenzasordi.org/it/news/133653/presentato-un-poster-servizio-accessibile-per-le-persone-sorde-nel-sistema-socio-sanitario-lombardo-al-1o-convegno-nazionale-sismax-2024` · html · da: C7 esterno q9 · prof. 0 · 2857 car.
+`https://www.emergenzasordi.org/it/news/133653/presentato-un-poster-servizio-accessibile-per-le-persone-sorde-nel-sistema-socio-sanitario-lombardo-al-1o-convegno-nazionale-sismax-2024` · html · da: C7 esterno q9 · prof. 0 · 2855 car.
 - accessibilità/disabilità: «Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio Sanitario Lombardo” al 1º Convegno Nazionale Sismax 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi» ‖ «Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Pari opportunità > Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio Sanitario Lombardo” al 1º Convegno Nazionale Sismax 2024 Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio S» ‖ «ciale Oggi abbiamo presentato, in stretta collaborazione con ATS Città Metropolitana di Milano e AREU lombardia, un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio Sanitario Lombardo” al 1º Convegno Nazionale Sismax 2024 - Verso la Cultura nelle Maxi-Emergenze a Pisa, con tanti patrocini di cui Emergenza» ‖ «a Pisa, con tanti patrocini di cui Emergenza Sordi APS. Questo importante servizio accessibile rappresenta un importante passo verso l'inclusione dei pazienti sordi nel sistema socio sanitario lombardo e nell'accesso alle cure mediche di emergenza in tutta la Regione Lombardia. Condividi: Facebook Twitter Whatsapp Tel»
 - allerta: «o lombardo e nell'accesso alle cure mediche di emergenza in tutta la Regione Lombardia. Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Emergenza Sordi al Meeting Giovani ANPAS E» ‖ «munali, nelle Farmacie Comunali, nella Biblioteca Comunale e nella stazione della Polizia Locale Concluso il seminario App 112 Where Are U a Montepaone Lido (CZ) Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Soc»
 
 ### Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente - Vita.it
 
-`https://www.vita.it/storie-e-persone/pio-istituto-dei-sordi-dal-1854-a-milano-la-filantropia-dalla-parte-di-chi-non-sente/` · html · da: C7 esterno q9 · prof. 0 · 9383 car.
-- accessibilità/disabilità: «Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente - Vita.it About Accedi Abbònati / Regala Magazine Newsletter Menù About Accedi Abbònati / Regal» ‖ «odcast Newsletter Ottobre 2026 Dove va a finire la filantropia Abbònati / Regala Magazine Newsletter Le organizzazioni del Comitato editoriale Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente di Antonietta Nembri 4 Agosto 2026 Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dal» ‖ «nte, dei tanti progetti in corso: dall’inclusione lavorativa allo sport, dai manuali per gli operatori delle emergenze che si devono relazionare con le persone sorde ai bandi e al sostegno alla cooperazione nel sud del mondo Quando nacque il “Pio istituto sordomuti di campagna” (queste le parole che si usavano all’epoca) n» ‖ «ritratto dell’imperatore Francesco Giuseppe. «Arriviamo da una lunga storia di filantropia», constata Stefano Cattaneo, direttore generale del Pio Istituto dei Sordi, ente presieduto da Marco Petrillo. Formazione e inclusione obiettivi fin dalle origini Il Pio Istituto Sordi di Milano «nacque per occuparsi dell’educazione,»
+`https://www.vita.it/storie-e-persone/pio-istituto-dei-sordi-dal-1854-a-milano-la-filantropia-dalla-parte-di-chi-non-sente/` · html · da: C7 esterno q9 · prof. 0 · 9272 car.
+- materiali citati: ««come un libro per bambini “Le mie preghiere in Lis”, curato da Marisa Bonomi, che abbiamo donato a papa Francesco», continua Cattaneo. Un manuale per le emergenze inclusive Rientra tra i progetti recenti un manuale per le “emergenze inclusive”. «Un testo da distribuire agli operatori» ‖ «formare gli operatori a relazionarsi con le persone sorde, penso alla Croce rossa, alla protezione civile o ai Vigili del fuoco. Accanto al manuale c’è anche un corso di formazione, rivolto ai soccorritori. Il coordinatore del progetto è Stefano Zanut di Padova con due persone sorde. Al» ‖ «con il mondo del lavoro. Su questo fronte Francesca Di Meo, responsabile Area Progetti del Pio Istituto dei Sordi ha realizzato delle linee guida per l’inclusione lavorativa. Il problema non è la disabilità. Il problema è un mondo progettato come se le persone con disabilità non esistess»
+- accessibilità/disabilità: «Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente - Vita.it About Accedi Abbònati / Regala Magazine Newsletter Menù About Accedi Abbònati / Regal» ‖ «Podcast Newsletter Novembre 2026 Periferie, qui si fa l’Italia Abbònati / Regala Magazine Newsletter Le organizzazioni del Comitato editoriale Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente di Antonietta Nembri 4 Agosto 2026 Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dal» ‖ «nte, dei tanti progetti in corso: dall’inclusione lavorativa allo sport, dai manuali per gli operatori delle emergenze che si devono relazionare con le persone sorde ai bandi e al sostegno alla cooperazione nel sud del mondo Quando nacque il “Pio istituto sordomuti di campagna” (queste le parole che si usavano all’epoca) n» ‖ «ritratto dell’imperatore Francesco Giuseppe. «Arriviamo da una lunga storia di filantropia», constata Stefano Cattaneo, direttore generale del Pio Istituto dei Sordi, ente presieduto da Marco Petrillo. Formazione e inclusione obiettivi fin dalle origini Il Pio Istituto Sordi di Milano «nacque per occuparsi dell’educazione,»
 
 ### Associazione Sordi - Notizie Milano - Cronaca Milano
 
-`https://cronacamilano.it/salute-benessere/89641-si-rinnova-laccordo-con-lassociazione-sordi.html` · html · da: C7 esterno q9 · prof. 0 · 4069 car.
-- accessibilità/disabilità: «Associazione Sordi - Notizie Milano - Cronaca Milano sabato, Ottobre 31 2026 Ultime notizie Sinapsi artificiali: dal CNR il chip che imita il cervello, anche nell’oblio I» ‖ «e Motori Animali e Ambiente Salute e Benessere Scienza e Tecnologia Economia Cerca per Home/Salute e Benessere/Si rinnova l’accordo con l’Associazione Sordi Salute e Benessere Si rinnova l’accordo con l’Associazione Sordi CronacaMilano8 Gennaio 2024 14:00 1.619 minuto di lettura 8 gennaio 2024 – Per il terz» ‖ «la positiva e arricchente esperienza di collaborazione di questi anni. L’Associazione continuerà così a garantire un supporto nella relazione con i cittadini sordi che si rivolgono agli sportelli e ai servizi comunali, ma anche alle altre associazioni del territorio. Saranno quindi confermate e promosse tutte le azioni ut» ‖ «plessità e realizzazione di un percorso di aggiornamento e formazione per le associazioni del territorio che hanno necessità di entrare in contatto con persone sorde, come ad esempio la Croce Rossa Italiana e la Protezione Civile, ma anche i dipendenti comunali che operano a contatto con il pubblico. Il Comune, da parte su»
-- allerta: «ni e versatilità su strada 22 ore fa Visibileweb - IT03270560802 - info@cronacamilano.it Privacy Policy Facebook X WhatsApp Telegram Pulsante per tornare all'inizio Chiudi Ricerca per: Chiudi Cerca per Chiudi Accedi Dimenticato?»
+`https://cronacamilano.it/salute-benessere/89641-si-rinnova-laccordo-con-lassociazione-sordi.html` · html · da: C7 esterno q9 · prof. 0 · 3805 car.
+- materiali citati: «CronacaMilano Articoli Correlati Cannabis per uso medico, 100mila prescrizioni tra il 2019 e il 2024 20 Febbraio 2025 15:15 Una nuova guida per AISLA Brescia: nasce il direttivo del fare, tra esperienza, cura e futuro 12 Giugno 2025 10:54 I tabagisti perdono 10 anni di vita, 93.00»
+- accessibilità/disabilità: «Associazione Sordi - Notizie Milano - Cronaca Milano martedì, Novembre 10 2026 Ultime notizie Via Foppa, lavori per il completamento del percorso ciclabile Tari 2026: bol» ‖ «e Motori Animali e Ambiente Salute e Benessere Scienza e Tecnologia Economia Cerca per Home/Salute e Benessere/Si rinnova l’accordo con l’Associazione Sordi Salute e Benessere Si rinnova l’accordo con l’Associazione Sordi CronacaMilano8 Gennaio 2024 14:00 1.658 minuto di lettura 8 gennaio 2024 – Per il terz» ‖ «la positiva e arricchente esperienza di collaborazione di questi anni. L’Associazione continuerà così a garantire un supporto nella relazione con i cittadini sordi che si rivolgono agli sportelli e ai servizi comunali, ma anche alle altre associazioni del territorio. Saranno quindi confermate e promosse tutte le azioni ut» ‖ «plessità e realizzazione di un percorso di aggiornamento e formazione per le associazioni del territorio che hanno necessità di entrare in contatto con persone sorde, come ad esempio la Croce Rossa Italiana e la Protezione Civile, ma anche i dipendenti comunali che operano a contatto con il pubblico. Il Comune, da parte su»
+- allerta: «astelli a Ornella Vanoni 1 giorno fa Visibileweb - IT03270560802 - info@cronacamilano.it Privacy Policy Facebook X WhatsApp Telegram Pulsante per tornare all'inizio Chiudi Ricerca per: Chiudi Cerca per Chiudi Accedi Dimenticato?»
 
 ### Piano%20per%20Emergenze.pdf
 
 `https://sslcommil.comune.milano.it/documents/296431/2175456/Piano%20per%20Emergenze.pdf` · pdf · da: seme · prof. 0 · 5992 car.
-PDF, 12 pagine, **testo estraibile: si**
+PDF, 12 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: sì
 - inizio: «GESTIONE DELL’EMERGENZA NEL COMUNE DI MILANO ARTICOLO 43 – DLGS 81/08 DISPOSIZIONI GENERALI 1. Ai fini degli adempimenti di cui all’articolo 18, comma 1, lettera t), il Datore di Lavoro: a) organizza i necessari rapporti con i servizi pubblici compet»
 
 Pagine aperte senza segnali né documenti:
 
 - Registrazione al Sistema di Allerta — `https://allertaprotezionecivile.comune.milano.it/`
 - Volontariato a Milano | Volontariato a Milano — `https://volontariato.comune.milano.it/`
--  — `https://allertaprotezionecivile.comune.milano.it/captcha.php?op=audio&cid=9556d187-0528-45d7-8a94-53913e2424f5&id=6ae5b6c2d2b67`
-- Registrazione al Sistema di Allerta — `https://allertaprotezionecivile.comune.milano.it/remove?uid=9556d187-0528-45d7-8a94-53913e2424f5`
-- Registrazione al Sistema di Allerta — `https://allertaprotezionecivile.comune.milano.it/recover?uid=9556d187-0528-45d7-8a94-53913e2424f5`
+-  — `https://allertaprotezionecivile.comune.milano.it/captcha.php?op=audio&cid=335dbd82-a6e2-49f7-ab62-57845d224525&id=6af2fe4c868d9`
+- Registrazione al Sistema di Allerta — `https://allertaprotezionecivile.comune.milano.it/remove?uid=335dbd82-a6e2-49f7-ab62-57845d224525`
+- Registrazione al Sistema di Allerta — `https://allertaprotezionecivile.comune.milano.it/recover?uid=335dbd82-a6e2-49f7-ab62-57845d224525`
 
 ## C7 — risultati fuori dal sito su comune ed emergenza (45, 6 con segnali di accessibilità)
 
@@ -114,7 +143,7 @@ Pagine aperte senza segnali né documenti:
   → «ergenza, una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta, Valentina Foa, psicologa, entrambe persone sorde, e da Stefano Zanut, già direttore vicedirigente dei Vigili del Fuoco del Comando di Pordenone, nonché già membro dell’Osservatorio sulla Sicurezza e il Soccor»
 - [q9] Come gestire la relazione con le persone sorde in emergenza - Superando — `https://superando.it/2026/10/12/come-gestire-la-relazione-con-le-persone-sorde-in-emergenza/` · aperto: ok
   «Cristiano Cozzi, responsabile della Protezione Civile del Comune di Milano, ha portato invece la propria esperienza in questo campo con l’avvio di esercitazioni capaci di coinvolgere le persone con disabilità del territorio. Per questo si è soffermato anche su»
-  → «Come gestire la relazione con le persone sorde in emergenza - Superando Vai al contenuto FISH FORMAZIONE HANDYLEX Newsletter sabato 31 Ottobre 2026, 10:37 Il Giornale di oggi Cerca Cerca Newslett»
+  → «Come gestire la relazione con le persone sorde in emergenza - Superando Vai al contenuto FISH FORMAZIONE HANDYLEX Newsletter martedì 10 Novembre 2026, 12:22 Il Giornale di oggi Cerca Cerca Newsle»
   → «ro Salute & Ricerca Società Sport & Turismo Editoriali Opinioni Regioni In Sintesi Redazione Archivio Storico Contatti Come gestire la relazione con le persone sorde in emergenza 12 Ottobre, 2026 Presentato recentemente a Milano, il manuale “La persona sorda e l’emergenza” è una pubblicazione del Pio Istituto dei Sordi»
   → «genza” è una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta, Valentina Foa, psicologa, entrambe persone sorde, e da Stefano Zanut, già membro dell’Osservatorio sulla Sicurezza e il Soccorso delle Persone con Esigenze Speciali attivato dai Vigili del Fuoco. Tre persone»
 - [q9] Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio Sanitario Lombardo” al 1º Co — `https://www.emergenzasordi.org/it/news/133653/presentato-un-poster-servizio-accessibile-per-le-persone-sorde-nel-sistema-socio-sanitario-lombardo-al-1o-convegno-nazionale-sismax-2024` · aperto: ok
@@ -125,12 +154,12 @@ Pagine aperte senza segnali né documenti:
 - [q9] Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente - Vita.it — `https://www.vita.it/storie-e-persone/pio-istituto-dei-sordi-dal-1854-a-milano-la-filantropia-dalla-parte-di-chi-non-sente/` · aperto: ok
   ««L’obiettivo è formare gli operatori a relazionarsi con le persone sorde, penso alla Croce rossa, alla protezione civile o ai Vigili del fuoco. Accanto al manuale c’è anche un corso di formazione, rivolto ai soccorritori. Il coordinatore del progetto è Stefano»
   → «Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente - Vita.it About Accedi Abbònati / Regala Magazine Newsletter Menù About Accedi Abbònati / Regal»
-  → «odcast Newsletter Ottobre 2026 Dove va a finire la filantropia Abbònati / Regala Magazine Newsletter Le organizzazioni del Comitato editoriale Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente di Antonietta Nembri 4 Agosto 2026 Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dal»
+  → «Podcast Newsletter Novembre 2026 Periferie, qui si fa l’Italia Abbònati / Regala Magazine Newsletter Le organizzazioni del Comitato editoriale Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente di Antonietta Nembri 4 Agosto 2026 Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dal»
   → «nte, dei tanti progetti in corso: dall’inclusione lavorativa allo sport, dai manuali per gli operatori delle emergenze che si devono relazionare con le persone sorde ai bandi e al sostegno alla cooperazione nel sud del mondo Quando nacque il “Pio istituto sordomuti di campagna” (queste le parole che si usavano all’epoca) n»
 - [q9] Associazione Sordi - Notizie Milano - Cronaca Milano — `https://cronacamilano.it/salute-benessere/89641-si-rinnova-laccordo-con-lassociazione-sordi.html` · aperto: ok
   «Nel dettaglio si tratta di momenti di affiancamento, durante le giornate di apertura al pubblico, riguardo i servizi svolti negli spazi del Polifunzionale; supporto ai dipendenti comunali per lo svolgimento di colloqui specifici di particolare complessità e re»
-  → «Associazione Sordi - Notizie Milano - Cronaca Milano sabato, Ottobre 31 2026 Ultime notizie Sinapsi artificiali: dal CNR il chip che imita il cervello, anche nell’oblio I»
-  → «e Motori Animali e Ambiente Salute e Benessere Scienza e Tecnologia Economia Cerca per Home/Salute e Benessere/Si rinnova l’accordo con l’Associazione Sordi Salute e Benessere Si rinnova l’accordo con l’Associazione Sordi CronacaMilano8 Gennaio 2024 14:00 1.619 minuto di lettura 8 gennaio 2024 – Per il terz»
+  → «Associazione Sordi - Notizie Milano - Cronaca Milano martedì, Novembre 10 2026 Ultime notizie Via Foppa, lavori per il completamento del percorso ciclabile Tari 2026: bol»
+  → «e Motori Animali e Ambiente Salute e Benessere Scienza e Tecnologia Economia Cerca per Home/Salute e Benessere/Si rinnova l’accordo con l’Associazione Sordi Salute e Benessere Si rinnova l’accordo con l’Associazione Sordi CronacaMilano8 Gennaio 2024 14:00 1.658 minuto di lettura 8 gennaio 2024 – Per il terz»
   → «la positiva e arricchente esperienza di collaborazione di questi anni. L’Associazione continuerà così a garantire un supporto nella relazione con i cittadini sordi che si rivolgono agli sportelli e ai servizi comunali, ma anche alle altre associazioni del territorio. Saranno quindi confermate e promosse tutte le azioni ut»
 
 Senza segnali di accessibilità:
@@ -175,7 +204,7 @@ Senza segnali di accessibilità:
 - [q11] Città Metropolitana di Milano - Archivio interventi straordinari e di emergenza — `https://www.cittametropolitana.mi.it/citta-metropolitana/amministrazione-trasparente/interventi_straordinari_e_di_emergenza/Archivio-interventi-straordinari-e-di-emergenza`
 - [q12] Martedì arriverà un messaggio di allerta a tutti i telefoni di Milano — `https://www.milanotoday.it/cronaca/allerta-messaggio-19-settembre-2023.html`
 
-## C2 — video (50)
+## C2 — video (75)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
@@ -196,6 +225,31 @@ La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi**
 | 7v5b5pVbGzg | ricerca | MultimediaEnsMilano | 2013-01-31 | no | n.9/2013 - WEB TV - Progetto 118 |
 | kx7oiasNCkY | ricerca | MultimediaEnsMilano | 2013-02-26 | no | n.33/2013 - WEB TV - Intervista CGSI Android vs IOS |
 | 5ijo1ueBwM4 | ricerca | Polizia Locale di Milano | 2016-09-09 | no | TERREMOTO, POLIZIA LOCALE E PROTEZIONE CIVILE AD AMATRICE |
+| L0clyarfqCU | canale | Ufficio stampa Comune di Milan | 2026-05-14 | no | Disability Pride Milano 2026 |
+| aY5XK3VsYe4 | canale | Ufficio stampa Comune di Milan | 2022-11-25 | no | 25 novembre: Milano contro la violenza sulle donne |
+| kt4M0MmHDVQ | canale | Ufficio stampa Comune di Milan | 2022-03-17 | no | Inaugurazione hub Mortirolo per l'emergenza Ucraina |
+| pCA8gu4MFtg | canale | Ufficio stampa Comune di Milan | 2021-11-30 | no | Prosegue la messa in sicurezza dopo lo sgombero delle palazzine Liberty e dell'area dell'e |
+| _-e5iTIYXE0 | canale | Ufficio stampa Comune di Milan | 2021-05-19 | no | Manteniamo la vicinanza: pensare e fare per le persone con disabilità in tempi di Covid |
+| H5afknvhB4M | canale | Ufficio stampa Comune di Milan | 2021-02-19 | no | Gli assessori alla Cultura delle grandi città propongono un’alleanza con il Governo |
+| EZpF9uz_g_A | canale | Ufficio stampa Comune di Milan | 2021-01-20 | no | Il Comune di Milano a sostegno delle imprese durante l'emergenza Covid |
+| 6GtL55k-G_Y | canale | Ufficio stampa Comune di Milan | 2020-12-11 | sì | PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Laboratorio Ambito 1 - Milano sana e inclusiva |
+| w8W6UVsms0M | canale | Ufficio stampa Comune di Milan | 2020-12-10 | sì | PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Laboratorio Ambito 4 - Milano più fresca |
+| xJ3AI3JJ9Gc | canale | Ufficio stampa Comune di Milan | 2020-12-03 | sì | PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Laboratorio Ambito 3 - Milano a energia positiva |
+| 6XpZ54dpi5w | canale | Ufficio stampa Comune di Milan | 2020-12-02 | sì | PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Incontro Territoriale Municipio 7 |
+| Rp91rA-zxh0 | canale | Ufficio stampa Comune di Milan | 2020-12-01 | no | PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Incontro Territoriale Municipio 4 |
+| iNcX46VxYJA | canale | Ufficio stampa Comune di Milan | 2020-11-25 | no | PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Laboratorio Ambito 2 - Milano connessa e altamen |
+| bMjRO-SyIUA | canale | Ufficio stampa Comune di Milan | 2020-04-16 | no | Coronavirus. Proseguirà venerdì e sabato la distribuzione dei kit sicurezza per i rider |
+| cnPenMQH7h4 | canale | Ufficio stampa Comune di Milan | 2018-03-02 | no | Emergenza freddo a Milano |
+| 7wmb_C7bTXY | canale | Ufficio stampa Comune di Milan | 2016-02-03 | no | 17 nuove residenza temporanee per emergenza |
+| 4OcBEB5M6IA | canale | Ufficio stampa Comune di Milan | 2016-01-21 | no | City Angels. Il Sindaco Pisapia al premio "Il Campione" |
+| Ay_WETYiwGE | canale | Ufficio stampa Comune di Milan | 2015-07-10 | no | Hub du via Tonale |
+| 15a8IZJHCIU | canale | Ufficio stampa Comune di Milan | 2015-07-02 | no | Piano Anti-caldo |
+| Yoi27ptvFcs | canale | Ufficio stampa Comune di Milan | 2015-02-26 | no | Milano è |
+| LwwW5a-Qy-M | canale | Ufficio stampa Comune di Milan | 2015-02-24 | no | La Stivaleria Savoia |
+| i6xX-VAmV78 | canale | Ufficio stampa Comune di Milan | 2015-02-20 | no | We Make |
+| _ddWQzYvGtM | canale | Ufficio stampa Comune di Milan | 2014-11-26 | no | 2611201 COMUNE SENTINELLE PER PULIZIA  FRAGILITa SOCIALE   NASCONO SQUADRE ANTIDEGRADO |
+| tf_PlP8f_-o | canale | Ufficio stampa Comune di Milan | 2014-07-09 | no | Sport&Polis. Sport e disabilita |
+| y7Dsgih5xy8 | canale | Ufficio stampa Comune di Milan | 2014-02-05 | no | Primo vademecum sulla gestione dei casi di maltrattamento sui bambini |
 | 8c7cDpPFrPg | ricerca | nevemilano | 2009-11-23 | no | Protezione Civile Corsico - Com 2 Milano, |
 | h_AnuFtDGEE | ricerca | BNL BNP Paribas | 2016-04-01 | no | BNL e Pedius per i sordi |
 | 1CR5VIl-FOg | ricerca | Basta il Cuore Perugia | 2017-03-04 | no | WhatsApp Line - Messaggio Lis |
@@ -251,6 +305,14 @@ Video con segnali di accessibilità nel titolo o nella descrizione:
 - `Xbz0ClsA49k` CINEDEAF Concorso Scuole — «Ciao a tutti! Stiamo organizzando la 3° edizione del Cinedeaf e invitiamo tutti gli studenti delle scuole medie e superiori a partecipare al Concorso CINEDEAF - Sezione Scuole per presentare opere video realizzate da soli o insieme ai compagni di classe. Visto?! Per partecipare al concorso: 1. LEGGI»
 - `h_AnuFtDGEE` BNL e Pedius per i sordi — «Siamo la prima banca che permette ai sordi di chiamare l’assistenza clienti, attraverso l'App di Pedius, per la richiesta di informazioni commerciali, per servizi come il blocco e lo sblocco delle carte di pagamento e per comunicare con il personale interno. In un mondo che cambia, BNL ha una rispos»
 - `I0cqOGr4jOY` Nuova ordinanza per velocizzare vaccinazione delle persone con disabilità grave
+- `L0clyarfqCU` Disability Pride Milano 2026 — «Sei interessato a ricevere InformaMi, la newsletter del Comune di Milano? lscriviti su 👉 www.comune.milano.it/servizi/newsletter-informami»
+- `_-e5iTIYXE0` Manteniamo la vicinanza: pensare e fare per le persone con disabilità in tempi di Covid — «Il distanziamento introdotto dalla pandemia ha un impatto significativo sulle persone con disabilità. Attraverso progetti concreti, proponiamoci di fare in modo che non aumenti il loro isolamento dalla collettività, ma continuino a mantenere connessioni vitali con il mondo esterno. Un confronto tra »
+- `H5afknvhB4M` Gli assessori alla Cultura delle grandi città propongono un’alleanza con il Governo — «A un anno dall’inizio della pandemia, i dodici assessori alla Cultura delle grandi città italiane hanno presentato alla stampa le loro proposte a sostegno degli ecosistemi culturali urbani, resi fragili da un anno di emergenza sanitaria e dall’incertezza che ancora governa la loro attività. https://»
+- `Yoi27ptvFcs` Milano è — «Milano è. 10 clip per 10 storie. Lorenzo Faggi, autore Ruggero Longoni, direttore della fotografia Davide Cipolat, assistente operatore Chiara Campara, montaggio Le Gros Ballon, musica Gruppo Di Terlizzi, sottotitoli Giulia Capodieci, assistente di produzione Un progetto partecipato promosso da: Com»
+- `LwwW5a-Qy-M` La Stivaleria Savoia — «Milano è. 10 clip per 10 storie - Esempio di un made in Italy ricercato e artigianale che ha saputo ritagliarsi una sua nicchia riscoprendo e portando avanti un mestiere antico. Lorenzo Faggi, autore Ruggero Longoni, direttore della fotografia Davide Cipolat, assistente operatore Chiara Campara, mon»
+- `i6xX-VAmV78` We Make — «Milano è. 10 clip per 10 storie - Aperto l’anno scorso nella zona 2 e punto di riferimento per la community maker, fornendo non solo un luogo dove trovare tecnologie ma soprattutto mescolare i know-how. Lorenzo Faggi, autore Matteo Ninni, direttore della fotografia Davide Cipolat, assistente operato»
+- `_ddWQzYvGtM` 2611201 COMUNE SENTINELLE PER PULIZIA  FRAGILITa SOCIALE   NASCONO SQUADRE ANTIDEGRADO
+- `tf_PlP8f_-o` Sport&Polis. Sport e disabilita
 
 ## Altri risultati di C7 (solo titolo, 92)
 

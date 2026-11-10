@@ -1,13 +1,13 @@
 {
  "comune": "Prato",
  "host": "www.comune.prato.it",
- "data": "2026-10-31T10:39:56",
- "protocollo": "v0.2",
+ "data": "2026-11-10T12:29:58",
+ "protocollo": "v0.3",
  "canali": {
   "C1": {
    "sitemap_lette": 1,
    "url_pertinenti_da_sitemap": 0,
-   "richieste": 80,
+   "richieste": 100,
    "tetto_raggiunto": true
   },
   "C7": {
@@ -18,10 +18,37 @@
   },
   "C2": {
    "id_da_pagine": 0,
-   "video": 50,
-   "errori": []
+   "video": 97,
+   "errori": [],
+   "canali_ufficiali": [
+    {
+     "rif": "id:UC_3yF38KZFGg7hqA1tkOWrw",
+     "origine": "sito",
+     "id": "UC_3yF38KZFGg7hqA1tkOWrw",
+     "titolo": "Comune di Prato",
+     "video_caricati_letti": 733,
+     "errore": "",
+     "fuori_tema_scartati": 683
+    },
+    {
+     "rif": "custom:ComunediPratoOfficial",
+     "origine": "sito",
+     "id": "UC_3yF38KZFGg7hqA1tkOWrw",
+     "titolo": "Comune di Prato",
+     "video_caricati_letti": 733,
+     "errore": "",
+     "fuori_tema_scartati": 683
+    }
+   ]
   }
  },
+ "host_collegati": [
+  {
+   "url": "https://www.regione.toscana.it/-/rischio-idrogeologico-idraulico",
+   "testo": "rischi e norme di comportamento in caso di temporali forti",
+   "da": "https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_334_2414_6.html"
+  }
+ ],
  "pagine": [
   {
    "url": "https://mappeprotezionecivile.comune.prato.it/mappeprocivbinj/",
@@ -35,6 +62,8 @@
    "file": "f4fdb97ead6d_mappeprocivbinj.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "I rischi di casa tua - Protezione Civile del Comune di Prato Comune di Prato Protezione Civile I rischi di casa tua indietro Protezione civile: i rischi di casa tua Indicando via e numero civico puoi conoscere quali rischi ci sono a casa tua o in un altro punto del territorio comunale. Sul sito della protezione civile puoi trovare le schede informa",
    "documenti_linkati": [],
    "video_linkati": []
@@ -51,6 +80,8 @@
    "file": "ec2ddd744b0f_tema-122.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Sicurezza e protezione civile | Servizi online del Comune di Prato Salta al contenuto principale Skip to site navigation Vai al Contenuto Vai alla navigazione del sito Comune di Prato Login menu Accedi Menu Servizi online del Comune di Prato Seguici su: Facebook Twitter Youtube Cerca nel sito: Domande frequenti Menu di navigazione G999-RC - Menu a ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -67,6 +98,8 @@
    "file": "4e86902d7b4d_mappeprocivbinj-jsp-mappa.jsp.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Mappa dei rischi e delle aree - Protezione Civile del Comune di Prato Comune di Prato Protezione Civile I rischi di casa tua Mappa cartografica dei rischi e delle aree Protezione Civile del Comune di Prato Mappa dei rischi e delle aree indietro inizio pagina © Comune di Prato",
    "documenti_linkati": [],
    "video_linkati": []
@@ -80,12 +113,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3664,
-   "file": "0bdfcb2ec15b_mirror_emergenze-it-pagina2413.html",
+   "file": "eb549a20e583_mirror_emergenze-it-pagina2413.html",
    "accessibilita": [],
    "allerta": [
-    "Vedi azioni Stampa Invia 31.10.2026 ore 10:25 - Stato di normalit\u0000 al momento non ci sono dichiarazioni di \"Stato di Allerta\" del CFR (Centro Funzionale Regionale della Toscana) Ti potrebbe interessare Galleria multimedia Fotografie delle e",
+    "Vedi azioni Stampa Invia 10.11.2026 ore 12:25 - Stato di normalit\u0000 al momento non ci sono dichiarazioni di \"Stato di Allerta\" del CFR (Centro Funzionale Regionale della Toscana) Ti potrebbe interessare Galleria multimedia Fotografie delle e",
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Informazioni sulle emergenze in corso - Protezione civile - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -105,6 +140,8 @@
     "Mozione presentata dal Capogruppo del Gruppo Consiliare “Lega – Salvini Premier, George Claudiu Stanasel, in merito all’introduzione dell'insegnamento della Lingua dei Segni Italiana (LIS) e del Metodo Braille nel Comune di Prato sin dalla scuola dell'infanzia. Rinviata Mozione presentata dal Capogruppo del Gruppo Consiliare “Le"
    ],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Consiglio comunale di Prato - Seduta del 29/05/2025 Comune di Prato Amministrazione Consiglio comunale Sedute Archivio anno 2025 Seduta del 29/05/2025: interrogazioni e interpellanze indietro Consiglio comunale di Prato Esito della seduta del Consiglio Comunale Giovedì 29/05/2025 Question time, interrogazioni, interpellanze, mozioni e ordini del gi",
    "documenti_linkati": [],
    "video_linkati": []
@@ -118,12 +155,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3664,
-   "file": "970142560e0a_mirror_emergenze-index.html",
+   "file": "e33859f93074_mirror_emergenze-index.html",
    "accessibilita": [],
    "allerta": [
-    "Vedi azioni Stampa Invia 31.10.2026 ore 02:00 - Stato di normalit\u0000 al momento non ci sono dichiarazioni di \"Stato di Allerta\" del CFR (Centro Funzionale Regionale della Toscana) Ti potrebbe interessare Galleria multimedia Fotografie delle e",
+    "Vedi azioni Stampa Invia 10.11.2026 ore 02:00 - Stato di normalit\u0000 al momento non ci sono dichiarazioni di \"Stato di Allerta\" del CFR (Centro Funzionale Regionale della Toscana) Ti potrebbe interessare Galleria multimedia Fotografie delle e",
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Informazioni sulle emergenze in corso - Protezione civile - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -143,6 +182,8 @@
     "enze Archivio emergenze Protezione civile dal 2022 Condividi Facebook Twitter Linkedin Vedi azioni Stampa Invia Allerta meteo codice giallo per martedì 20 e mercoledì 21 ottobre 2026 Allerta meteo a codice giallo/arancione per mercoledì 7,",
     "per mercoledì 7, giovedì 8 e venerdì 9 ottobre Allerta meteo a codice Giallo per giovedì 17 e venerdì 18 settembre 2026 Allerta meteo a codice giallo/arancione per mercoledì 9 e giovedì 10 settembre Incendio Macrolotto 2 - Mezzana - martedì 1° set"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Archivio emergenze Protezione civile - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Twitter Youtube close",
    "documenti_linkati": [],
    "video_linkati": []
@@ -166,6 +207,8 @@
     "oter svolgere il compito di scrutatore di seggio durante le consultazioni elettorali è necessario presentare domanda di iscrizione nell'apposito Albo, tramite il servizio online aperto da febbraio a novembre di ogni anno. Tale iscrizione, si fa una s",
     "chiamato solo in caso di sostituzione di persone iscritte, che hanno presentato rinuncia. Per tutte informazioni sull'iscrizione all'albo vedi la pagina: Iscrizione o cancellazione all'Albo degli scrutatori per i seggi elettorali Per dare la dispo"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Domande frequenti - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Twitter Youtube close Home / Domande fre",
    "documenti_linkati": [],
    "video_linkati": []
@@ -185,6 +228,8 @@
     "Allerta meteo codice giallo per martedì 20 e mercoledì 21 ottobre 2026 - Comune di Prato Regione Toscana Accedi all'area per",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per martedì 20 e mercoledì 21 ottobre 2026 Allerta meteo codice giallo per martedì 20 e mercoledì"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per martedì 20 e mercoledì 21 ottobre 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -204,6 +249,8 @@
     "Allerta meteo a codice giallo/arancione per mercoledì 7, giovedì 8 e venerdì 9 ottobre - Comune di Prato Regione Toscana Acc",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo a codice giallo/arancione per mercoledì 7, giovedì 8 e venerdì 9 ottobre Allerta meteo a codice giallo/arancione"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo a codice giallo/arancione per mercoledì 7, giovedì 8 e venerdì 9 ottobre - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Ar",
    "documenti_linkati": [],
    "video_linkati": []
@@ -223,6 +270,8 @@
     "Allerta meteo a codice Giallo per giovedì 17 e venerdì 18 settembre 2026 - Comune di Prato Regione Toscana Accedi all'area p",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo a codice Giallo per giovedì 17 e venerdì 18 settembre 2026 Allerta meteo a codice Giallo per giovedì 17 e venerd"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo a codice Giallo per giovedì 17 e venerdì 18 settembre 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguic",
    "documenti_linkati": [],
    "video_linkati": []
@@ -242,6 +291,8 @@
     "Allerta meteo a codice giallo/arancione per mercoledì 9 e giovedì 10 settembre - Comune di Prato Regione Toscana Accedi all'",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo a codice giallo/arancione per mercoledì 9 e giovedì 10 settembre Allerta meteo a codice giallo/arancione per mer"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Allerta meteo a codice giallo/arancione per mercoledì 9 e giovedì 10 settembre - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -260,6 +311,8 @@
    "allerta": [
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Incendio Macrolotto 2 - Mezzana - martedì 1° settembre 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Facebooo",
    "documenti_linkati": [],
    "video_linkati": []
@@ -279,6 +332,8 @@
     "Allerta meteo a codice giallo per martedì 25 agosto 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo a codice giallo per martedì 25 agosto 2026 Allerta meteo a codice giallo per martedì 25 agosto 2026 Aggiornament"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo a codice giallo per martedì 25 agosto 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook T",
    "documenti_linkati": [],
    "video_linkati": []
@@ -298,6 +353,8 @@
     "Allerta meteo codice giallo e arancione per giovedì 20 e venerdì 21 agosto 2026 - Comune di Prato Regione Toscana Accedi all",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo e arancione per giovedì 20 e venerdì 21 agosto 2026 Allerta meteo codice giallo e arancione per gi"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo e arancione per giovedì 20 e venerdì 21 agosto 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti",
    "documenti_linkati": [],
    "video_linkati": []
@@ -317,6 +374,8 @@
     "Allerta meteo a codice Giallo per lunedì 17 agosto 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune d",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo a codice Giallo per lunedì 17 agosto 2026 Allerta meteo a codice Giallo per lunedì 17 agosto 2026 Aggiornamento"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo a codice Giallo per lunedì 17 agosto 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Tw",
    "documenti_linkati": [],
    "video_linkati": []
@@ -336,6 +395,8 @@
     "Allerta meteo a codice arancione per domenica 26 luglio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Com",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo a codice arancione per domenica 26 luglio 2026 Allerta meteo a codice arancione per domenica 26 luglio 2026 Doma"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo a codice arancione per domenica 26 luglio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboo",
    "documenti_linkati": [],
    "video_linkati": []
@@ -355,6 +416,8 @@
     "Allerta meteo codice giallo per martedì 21 luglio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per martedì 21 luglio 2026 Allerta meteo codice giallo per martedì 21 luglio 2026 Aggiornamento de"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per martedì 21 luglio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Twi",
    "documenti_linkati": [],
    "video_linkati": []
@@ -374,6 +437,8 @@
     "Incendio a Mezzana e allerta meteo codice giallo per martedì 21 luglio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di",
     "r Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Incendio a Mezzana e allerta meteo codice giallo per martedì 21 luglio 2026 Incendio a Mezzana e allerta meteo codice giallo per martedì 21 luglio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Incendio a Mezzana e allerta meteo codice giallo per martedì 21 luglio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seg",
    "documenti_linkati": [],
    "video_linkati": []
@@ -392,6 +457,8 @@
    "allerta": [
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Incendio Boschivo di venerdì 3 luglio zona Cerreto - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Twitter",
    "documenti_linkati": [],
    "video_linkati": []
@@ -411,6 +478,8 @@
     "Allerta meteo codice giallo mercoledì 01 e giovedì 02 luglio 2026 - Comune di Prato Regione Toscana Accedi all'area personal",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo mercoledì 01 e giovedì 02 luglio 2026 Allerta meteo codice giallo mercoledì 01 e giovedì 02 luglio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo mercoledì 01 e giovedì 02 luglio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Fa",
    "documenti_linkati": [],
    "video_linkati": []
@@ -430,6 +499,8 @@
     "Allerta meteo codice giallo per martedì 30 giugno e mercoledì 1° luglio 2026 - Comune di Prato Regione Toscana Accedi all'ar",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per martedì 30 giugno e mercoledì 1° luglio 2026 Allerta meteo codice giallo per martedì 30 giugno"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per martedì 30 giugno e mercoledì 1° luglio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Se",
    "documenti_linkati": [],
    "video_linkati": []
@@ -449,6 +520,8 @@
     "Allerta meteo codice giallo per martedì 2 e mercoledì 3 giugno 2026 - Comune di Prato Regione Toscana Accedi all'area person",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per martedì 2 e mercoledì 3 giugno 2026 Allerta meteo codice giallo per martedì 2 e mercoledì 3 gi"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per martedì 2 e mercoledì 3 giugno 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -467,6 +540,8 @@
    "allerta": [
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Possibili abbassamenti di pressione idrica anche a Prato 15-17 maggio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Segu",
    "documenti_linkati": [],
    "video_linkati": []
@@ -486,6 +561,8 @@
     "Allerta meteo a codice giallo per lunedì 11 maggio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune d",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo a codice giallo per lunedì 11 maggio 2026 Allerta meteo a codice giallo per lunedì 11 maggio 2026 Aggiornamento"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo a codice giallo per lunedì 11 maggio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Tw",
    "documenti_linkati": [],
    "video_linkati": []
@@ -505,6 +582,8 @@
     "Allerta meteo codice giallo per martedì 5 e mercoledì 6 maggio 2026 - Comune di Prato Regione Toscana Accedi all'area person",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per martedì 5 e mercoledì 6 maggio 2026 Allerta meteo codice giallo per martedì 5 e mercoledì 6 ma"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per martedì 5 e mercoledì 6 maggio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -524,6 +603,8 @@
     "Allerta meteo codice giallo per giovedì 30 aprile e venerdì 1 maggio 2026 - Comune di Prato Regione Toscana Accedi all'area",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per giovedì 30 aprile e venerdì 1 maggio 2026 Allerta meteo codice giallo per giovedì 30 aprile e"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per giovedì 30 aprile e venerdì 1 maggio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Segui",
    "documenti_linkati": [],
    "video_linkati": []
@@ -543,6 +624,8 @@
     "Allerta meteo codice giallo per giovedì 19 marzo 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per giovedì 19 marzo 2026 Allerta meteo codice giallo per giovedì 19 marzo 2026 Aggiornamento dell"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per giovedì 19 marzo 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Twit",
    "documenti_linkati": [],
    "video_linkati": []
@@ -562,6 +645,8 @@
     "Allerta meteo codice giallo per mercoledì 18 marzo 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune d",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per mercoledì 18 marzo 2026 Allerta meteo codice giallo per mercoledì 18 marzo 2026 Aggiornamento"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per mercoledì 18 marzo 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Tw",
    "documenti_linkati": [],
    "video_linkati": []
@@ -581,6 +666,8 @@
     "Allerta meteo a codice Giallo per giovedì 19 febbraio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comun",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo a codice Giallo per giovedì 19 febbraio 2026 Allerta meteo a codice Giallo per giovedì 19 febbraio 2026 Aggiorna"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo a codice Giallo per giovedì 19 febbraio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook",
    "documenti_linkati": [],
    "video_linkati": []
@@ -600,6 +687,8 @@
     "Allerta meteo codice giallo per sabato 14 febbraio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune d",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per sabato 14 febbraio 2026 Allerta meteo codice giallo per sabato 14 febbraio 2026 Si ricorda che"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per sabato 14 febbraio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Tw",
    "documenti_linkati": [],
    "video_linkati": []
@@ -619,6 +708,8 @@
     "Allerta meteo codice giallo per martedì 10, mercoledì 11 e giovedì 12 febbraio 2026 - Comune di Prato Regione Toscana Accedi",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per martedì 10, mercoledì 11 e giovedì 12 febbraio 2026 Allerta meteo codice giallo per martedì 10"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per martedì 10, mercoledì 11 e giovedì 12 febbraio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argom",
    "documenti_linkati": [],
    "video_linkati": []
@@ -638,6 +729,8 @@
     "Allerta meteo codice giallo per venerdì 6 febbraio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune d",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per venerdì 6 febbraio 2026 Allerta meteo codice giallo per venerdì 6 febbraio 2026 Si ricorda che"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per venerdì 6 febbraio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Tw",
    "documenti_linkati": [],
    "video_linkati": []
@@ -657,6 +750,8 @@
     "Allerta meteo codice giallo per martedì 3 e mercoledì 4 febbraio 2026 - Comune di Prato Regione Toscana Accedi all'area pers",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per martedì 3 e mercoledì 4 febbraio 2026 Allerta meteo codice giallo per martedì 3 e mercoledì 4"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per martedì 3 e mercoledì 4 febbraio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici s",
    "documenti_linkati": [],
    "video_linkati": []
@@ -676,6 +771,8 @@
     "Allerta meteo codice giallo per martedì 27 e mercoledì 28 gennaio 2026 - Comune di Prato Regione Toscana Accedi all'area per",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per martedì 27 e mercoledì 28 gennaio 2026 Allerta meteo codice giallo per martedì 27 e mercoledì"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per martedì 27 e mercoledì 28 gennaio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -695,6 +792,8 @@
     "rossime ore di oggi, domenica 25 e per domani, lunedì 26 gennaio, emesso poco fa, ha dichiarato codice \"verde\" (nessuna allerta meteo) per tutte le 26 zone di allerta della Regione. Aggiornamento delle 13.00 del 25.01.2026 Riassumiamo brevemente",
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Criticità cittadine di sabato 24 e domenica 25 gennaio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Facebooo",
    "documenti_linkati": [],
    "video_linkati": []
@@ -714,6 +813,8 @@
     "fino alla mezzanotte di domani, martedì 20. Aggiornamento delle 13.15 del 18.01.2026 Il Comune di Prato è in zona di allerta B Rischio “vento” – codice Giallo dalle ore 13.00 alla mezzanotte del 19.01.2026 Previsioni Come pubblicato nella pa",
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo a codice Giallo per lunedì 19 e martedì 20 gennaio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomen",
    "documenti_linkati": [],
    "video_linkati": []
@@ -733,6 +834,8 @@
     "te al rischio \"idrogeologfico-idraulico\" (reticolo minore) fino alla mezzanotte di oggi, venerdì 9 dopodiché la zona di allerta di riferimento del nostro Comune (zona \"B\") viene individuata a codice Verde. Al momento, malgrado l'incessante pioggi",
     "particolari sul nostro territorio comunale. Aggiornamento delle 14.00 del 08.01.2026 Il Comune di Prato è in zona di allerta B Rischio \"idrogeologico-idraulico\" (reticolo minore) - codice Giallo dalle 08.00 alla mezzanotte del 09.01.2026 Prev"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo codice colore Giallo per venerdì 09 gennaio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Segu",
    "documenti_linkati": [],
    "video_linkati": []
@@ -746,12 +849,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5640,
-   "file": "6384ca2ecb2a_index.php.html",
+   "file": "147143c636eb_index.php.html",
    "accessibilita": [],
    "allerta": [
     "enze Archivio emergenze Protezione civile dal 2022 Condividi Facebook Twitter Linkedin Vedi azioni Stampa Invia Allerta gialla per mercoledì 7 e giovedì 8 gennaio 2026 Avviso di criticità meteo codice colore Giallo per martedì 6 e mercoled",
     "iticità meteo Gialla per giovedì 1° gennaio 2026 Avviso di criticità meteo codice Giallo per mercoledì 24 dicembre 2025 Allerta meteo codice giallo per lunedì 24 novembre 2025 Allerta meteo codice Arancione per lunedì 24 e martedì 25 novembre 2025"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Archivio emergenze Protezione civile - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Twitter Youtube close",
    "documenti_linkati": [],
    "video_linkati": []
@@ -765,12 +870,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5754,
-   "file": "28ed13bd56ed_index.php.html",
+   "file": "e424e1f7320b_index.php.html",
    "accessibilita": [],
    "allerta": [
     "re Arancione per lunedì 5 maggio e Giallo per martedì 6 maggio 2025 Riaperte le piste ciclabili domenica 20 aprile 2025 Allerta meteo codice Giallo per giovedì 17 e venerdì 18 aprile 2025 Allerta meteo codice Giallo per lunedì 14, martedì 15 e mer",
     "ore Giallo per domenica 13 e lunedì 14 aprile 2025 Avviso di criticità meteo a codice Giallo per domenica 6 aprile 2025 Allerta meteo codice Giallo per martedì 1 aprile 2025 Avviso di criticità meteo a codice giallo per sabato 29 marzo 2025 Avviso"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Archivio emergenze Protezione civile - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Twitter Youtube close",
    "documenti_linkati": [],
    "video_linkati": []
@@ -784,12 +891,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5173,
-   "file": "74ef27142790_index.php.html",
+   "file": "9d8450ff2e0a_index.php.html",
    "accessibilita": [],
    "allerta": [
     "enze Archivio emergenze Protezione civile dal 2022 Condividi Facebook Twitter Linkedin Vedi azioni Stampa Invia Allerta meteo codice arancione per il 15.09.2022 Avviso di criticità meteo gialla per il 15.09.2022 Avviso di criticità meteo g",
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Archivio emergenze Protezione civile - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Twitter Youtube close",
    "documenti_linkati": [],
    "video_linkati": []
@@ -809,6 +918,8 @@
     "tps://ordinanzeviabilita.comune.prato.it/ Servizio Mobilità e Infrastrutture - Ufficio Ordinanze Ordinanza n. 2668/2026 Allerta meteo: chiusura al traffico del sottopasso ferroviario di via don L. Ciulli (loc. Narnali), dalle ore 19:00 del 7 ottob",
     "el tratto compreso tra l'intersezione con via Dosso Faiti e l'intersezione con via Alessandro Scarlatti, a seguito dell'allerta meteo a codice arancione, prevista dalle ore 19:00 del 7 ottobre 2026 alle ore 17:00 del giorno 8 ottobre 2026; ritenut"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Piazza Mercatale 31/33 - 59100 Prato - https://ordinanzeviabilita.comune.prato.it/ Servizio Mobilità e Infrastrutture - Ufficio Ordinanze Ordinanza n. 2668/2026 Allerta meteo: chiusura al traffico del sottopasso ferroviario di via don L. Ciulli (loc. Narnali), dalle ore 19:00 del 7 ottobre fino alle ore 17:00 dell'8 ottobre: provvedimenti a corolla",
    "documenti_linkati": [],
    "video_linkati": []
@@ -828,6 +939,8 @@
     "ucative e/o ludiche e divieto di svolgimento di attività commerciali e sportive all’aperto per l’intera validità dell’allerta meteo a codice “arancione” emessa dalla Regione Toscana (dalle ore 00.00 alle ore 18.00 del 10/09/2026). Propone",
     "tà meteo emesso in data odierna alle ore 12,45 dal Centro Funzionale della Regione Toscana nel quale tutte le zone di allerta in cui è suddivisa la Regione Toscana ai sensi della DGR n. 1526/2025 e quindi, anche la zona di allerta “B” in cui r"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "1 Di 5 COMUNE DI PRATO Ordinanza n.2352 del 09/09/2026 Oggetto: Protezione civile - Chiusura precauzionale di: sottopasso ferroviario di Via Ciulli, cimiteri, parchi, giardini pubblici, tratti a livello di sponda delle piste ciclabili cittadine e dei plessi scolastici eventualmente aperti nonché interruzione delle attività educative e/o ludiche e d",
    "documenti_linkati": [],
    "video_linkati": []
@@ -847,6 +960,8 @@
     "etto: Protezione civile - integrazione ordinanza n. 2352 del 09/09/2026 per chiusura di altre strutture a seguito dell'Allerta meteo regionale a codice \"arancione\" dalle ore 00.00 alle ore 18.00 di giovedì 10/09/2026 Proponente: PX Serviz",
     "n. 2352 del 09/09/2026 relativa a chiusure e limitazioni assunte in via precauzionale per il periodo di validità dell’Allerta meteo a codice colore “arancione” emessa stamani da Regione Toscana alle ore 12,55 che qui si richiama integralmente;"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "1 Di 3 COMUNE DI PRATO Ordinanza n.2353 del 09/09/2026 Oggetto: Protezione civile - integrazione ordinanza n. 2352 del 09/09/2026 per chiusura di altre strutture a seguito dell'Allerta meteo regionale a codice \"arancione\" dalle ore 00.00 alle ore 18.00 di giovedì 10/09/2026 Proponente: PX Servizio Protezione civile e interventi strategici U.O. prop",
    "documenti_linkati": [],
    "video_linkati": []
@@ -866,6 +981,8 @@
     "volgimento di attività commerciali, sportive, educative e/o ludiche all'aperto a seguito dell’adozione dello stato di allerta regionale a codice arancione. Proponente: PX Servizio Protezione civile e interventi strategici U.O. proponent",
     "tà meteo emesso in data odierna alle ore 12,45 dal Centro Funzionale della Regione Toscana nel quale anche la zona di allerta “B” in cui è collocato, per la sua totalità, il territorio del Comune di Prato è stata individuata a codice colore “A"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "1 Di 4 COMUNE DI PRATO Ordinanza n.2251 del 20/08/2026 Oggetto: Protezione civile - Chiusura precauzionale di cimiteri, parchi, giardini pubblici e tratti a livello di sponda delle piste ciclabili cittadine nonchè divieto di svolgimento di attività commerciali, sportive, educative e/o ludiche all'aperto a seguito dell’adozione dello stato di allert",
    "documenti_linkati": [],
    "video_linkati": []
@@ -885,6 +1002,8 @@
     "l sottopasso ferroviario di Via Ciulli - tratto da Via Faiti a Via Scarlatti - a seguito dell’adozione dello stato di allerta regionale a codice arancione Proponente: PX Servizio Protezione civile e interventi strategici U.O. proponente",
     "tà meteo emesso in data odierna alle ore 12,45 dal Centro Funzionale della Regione Toscana nel quale anche la zona di allerta “B” in cui è collocato, per la sua totalità, il territorio del Comune di Prato è stata individuata a codice colore “Ar"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "1 Di 4 COMUNE DI PRATO Ordinanza n.2254 del 20/08/2026 Oggetto: Protezione civile - Chiusura precauzionale del sottopasso ferroviario di Via Ciulli - tratto da Via Faiti a Via Scarlatti - a seguito dell’adozione dello stato di allerta regionale a codice arancione Proponente: PX Servizio Protezione civile e interventi strategici U.O. proponente: PX1",
    "documenti_linkati": [],
    "video_linkati": []
@@ -904,6 +1023,8 @@
     "giardini pubblici e tratti a livello di sponda delle piste ciclabili cittadine a seguito dell’adozione dello stato di allerta regionale. Proponente: PX Servizio Protezione civile e interventi strategici U.O. proponente: PX1 Protezione",
     "tà meteo emesso in data odierna alle ore 12,51 dal Centro Funzionale della Regione Toscana nel quale anche la zona di allerta “B” in cui integralmente si trova il territorio del Comune di Prato è stata individuata a codice colore “Arancione” pe"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "1 Di 3 COMUNE DI PRATO Ordinanza n.2043 del 25/07/2026 Oggetto: Protezione civile - Chiusura precauzionale dei cimiteri, parchi, giardini pubblici e tratti a livello di sponda delle piste ciclabili cittadine a seguito dell’adozione dello stato di allerta regionale. Proponente: PX Servizio Protezione civile e interventi strategici U.O. proponente: P",
    "documenti_linkati": [],
    "video_linkati": []
@@ -923,6 +1044,8 @@
     "e criticità emess o dal Centro Funzionale della Regione Toscana in data 02,06,2026 alle ore 12,51 nel quale la zona di allerta di competenza del Comune di Prato è stata individuata a codice colore “Giallo” per il rischio di “Temporali forti con",
     "ologico reticolo minore” dalle ore 22,00 del 02,06,2026 alle ore 12,00 del 03,06,2026; • • il conseguente stato di “Allerta meteo” a codice g iallo emesso dalla Regione Toscana ai sensi della DGR 1526/2025; • • il Bollettino di Monitoraggi"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "1 Di 3 COMUNE DI PRATO Ordinanza n. 1533 del 03/06/2026 Oggetto: Protezione civile_ Chiusura piste ciclabili a livello di sponda lungo Fiume Bisenzio Proponente: PX Servizio Protezione civile e interventi strategici U.O. proponente: PX1 Protezione civile Ordinanza n. 1533 del 03/06/2026 Pagina 2 di 3 Il Sindaco nella sua qualità di Ufficiale di Gov",
    "documenti_linkati": [],
    "video_linkati": []
@@ -941,6 +1064,8 @@
    "allerta": [
     "ne delle criticità meteo emesso dal Centro Funzionale Regionale (CFR) in data 05/05/2026, rela tivamente alla zona di allerta di riferimento del Comune di Prato (zona B) per temporali forti con rischio idrogeologico idraulico reticolo minore;"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "1 Di 3 COMUNE DI PRATO Ordinanza n. 1251 del 06/05/2026 Oggetto: Protezione civile_ Chiusura piste ciclabili a livello di sponda lungo Fiume Bisenzio Proponente: PX Servizio Protezione civile e interventi strategici U.O. proponente: PX1 Protezione civile Ordinanza n. 1251 del 06/05/2026 Pagina 2 di 3 Il Commissario straordinario Visto il decreto de",
    "documenti_linkati": [],
    "video_linkati": []
@@ -959,6 +1084,8 @@
    "allerta": [
     "delle criticità meteo emesso dal Centro Funzionale Regionale (CFR) in data 10/02/2026, relativamente alla zona di allerta di riferimento del Comune di Prato (zona B); Preso atto che per la criticità prevista - rischio idrogeologico reticolo"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "COMUNE DI PRATO Ordinanza n.303 del 11/02/2026 Oggetto: Protezione civile_ Chiusura piste ciclabili a livello di sponda lungo Fiume Bisenzio Proponente: PG Servizio Urbanistica, transizione ecologica e Protezione Civile U.O. proponente: PG3 Protezione Civile 1 Di 3 Ordinanza n. 303 del 11/02/2026 Il Commissario straordinario Visto il decreto del Pr",
    "documenti_linkati": [],
    "video_linkati": []
@@ -978,6 +1105,8 @@
     "delle criticità meteo emesso dal Centro Funzionale Regionale (CFR) in data 02/02/2026, relativamente alla zona di allerta di riferimento del Comune di Prato (zona B); Preso atto che per le criticità previste - rischio idrogeologico reticolo",
     "icità previste - rischio idrogeologico reticolo minore e idraulico (reticolo principale) - è stato adottato lo stato di allerta codice giallo; Visto il Bollettino di previsione emesso dal Centro Funzionale Regionale (CFR) aggiornato alle ore 15,2"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "COMUNE DI PRATO Ordinanza n.225 del 03/02/2026 Oggetto: Protezione civile_ Chiusura piste ciclabili a livello di sponda lungo Fiume Bisenzio Proponente: PG Servizio Urbanistica, transizione ecologica e Protezione Civile U.O. proponente: PG3 Protezione Civile 1 Di 3 Ordinanza n. 225 del 03/02/2026 Il Commissario straordinario Visto il decreto del Pr",
    "documenti_linkati": [],
    "video_linkati": []
@@ -996,6 +1125,8 @@
    "allerta": [
     "e delle criticità meteo emesso dal Centro Funzionale Regionale (CFR) in data 23/01/2026 , rel ativamente alla zona di allerta di riferimento del Comune di Prato (zona B) individuasse per questa zona lo “Stato di normalità” (codice colore “verd"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "1 Di 4 COMUNE DI PRATO Ordinanza n. 162 del 24/01/2026 Oggetto: Protezione civile - Chiusura tratti piste ciclabili lungo il Fiume Bisenzio Proponente: PG Servizio Urbanistica, transizione ecologica e Protezione Civile U.O. proponente: PG3 Protezione Civile Ordinanza n. 162 del 24/01/2026 Pagina 2 di 4 Il Commissario straordinario Visto il decreto ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1009,12 +1140,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3665,
-   "file": "f26d6d46383a_.html",
+   "file": "7947d5e6b932_.html",
    "accessibilita": [],
    "allerta": [
-    "edi azioni Stampa Invia 31.10.2026 ore 10:41 - Stato di normalit�: al momento non ci sono dichiarazioni di \"Stato di Allerta\" del CFR (Centro Funzionale Regionale della Toscana) Ti potrebbe interessare Galleria multimedia Fotografie delle e",
+    "edi azioni Stampa Invia 10.11.2026 ore 12:31 - Stato di normalit�: al momento non ci sono dichiarazioni di \"Stato di Allerta\" del CFR (Centro Funzionale Regionale della Toscana) Ti potrebbe interessare Galleria multimedia Fotografie delle e",
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Informazioni sulle emergenze in corso - Protezione civile - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1034,6 +1167,8 @@
     "Allerta gialla per mercoledì 7 e giovedì 8 gennaio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune d",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta gialla per mercoledì 7 e giovedì 8 gennaio 2026 Allerta gialla per mercoledì 7 e giovedì 8 gennaio 2026 Probabile pres"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta gialla per mercoledì 7 e giovedì 8 gennaio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Tw",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1053,6 +1188,8 @@
     ".2026 Appena emesso il nuovo Bollettino previsionale dal Centro Funzionale Regionale. Il Comune di Prato è in zona di allerta “B”. Rischio “Neve” – codice Giallo attualmente in corso fino alle ore 18.00 del 06.01.2026 Rischio “Ghiaccio” – codic",
     "dare con prudenza in presenza di innevamento. Aggiornamento delle 13.45 del 5.01.2026 Il Comune di Prato è in zona di allerta B Rischio “neve” – codice Giallo dalle ore 06.00 alle ore 15.00 di martedì 06 gennaio 2026 Previsioni Sulla base de"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo codice colore Giallo per martedì 6 e mercoledì 7 gennaio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi A",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1072,6 +1209,8 @@
     "cità meteo Gialla per giovedì 1° gennaio 2026 Aggiornamento delle 13.30 del 31.12.2025 Il Comune di Prato è in zona di allerta \"B\". Rischio \"Ghiaccio\" - codice Giallo dalla mezzanotte di oggi 31.12.2025 alle 12.00 di domani 01.01.2026 Prevision",
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo Gialla per giovedì 1° gennaio 2026 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboo",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1091,6 +1230,8 @@
     "codice Giallo per mercoledì 24 dicembre 2025 Aggiornamento delle 13.30 del 23.12.2025 Il Comune di Prato è in zona di allerta B Rischio vento – codice giallo dalle 12.00 alla mezzanotte del 24.12.2025 Previsioni Il vortice di bassa pressione",
     "ni di tempo instabile con precipitazioni frequenti soprattutto sulle aree appenniniche orientali. Per la nostra zona di allerta, a partire dalla tarda mattinata di domani, mercoledì 24 dicembre, è previsto il rinforzo dei venti di Grecale (NE) con"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo codice Giallo per mercoledì 24 dicembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1110,6 +1251,8 @@
     "Allerta meteo codice giallo per lunedì 24 novembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune d",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice giallo per lunedì 24 novembre 2025 Allerta meteo codice giallo per lunedì 24 novembre 2025 Aggiornamento"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice giallo per lunedì 24 novembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Tw",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1129,6 +1272,8 @@
     "Allerta meteo codice Arancione per lunedì 24 e martedì 25 novembre 2025 - Comune di Prato Regione Toscana Accedi all'area pe",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice Arancione per lunedì 24 e martedì 25 novembre 2025 Allerta meteo codice Arancione per lunedì 24 e martedì"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice Arancione per lunedì 24 e martedì 25 novembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1148,6 +1293,8 @@
     "cità meteo giallo per sabato 22 novembre 2025 Aggiornamento delle 13.45 del 21.11.2025 Il Comune di Prato è in zona di allerta B Rischio vento – codice giallo dalla mezzanotte del 21.11.2025 alle 20.00 del 22.11.2025 Previsioni Dalla serata di",
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo giallo per sabato 22 novembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboo",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1167,6 +1314,8 @@
     "Allerta gialla per vento mercoleì' 26 e giovedì 27 novembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta gialla per vento mercoleì' 26 e giovedì 27 novembre 2025 Allerta gialla per vento mercoleì' 26 e giovedì 27 novembre 2"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta gialla per vento mercoleì' 26 e giovedì 27 novembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Fac",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1186,6 +1335,8 @@
     "Allerta gialla per vento mercoledì 26 e giovedì 27 novembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta gialla per vento mercoledì 26 e giovedì 27 novembre 2025 Allerta gialla per vento mercoledì 26 e giovedì 27 novembre 2"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta gialla per vento mercoledì 26 e giovedì 27 novembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Fac",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1205,6 +1356,8 @@
     "per ragioni di sicurezza, saranno riaperti. Aggiornamento delle 13.45 del 17.11.2025 Il Comune di Prato è in zona di allerta B * Rischio “idrogeologico-idraulico” (reticolo minore) - codice Giallo attualmente in corso e prorogato fino alle ore",
     "del Centro Funzionale del bollettino odierno di valutazione delle condizioni meteo si ribadisce che la nostra zona di allerta (zona \"B\") è a codice colore Giallo per lìintera giornata di oggi, lunedì 17 novembre, in relazione al rischio di piogg"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo a codice Giallo per domenica 16, lunedì 17 e martedì 18 novembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Mu",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1224,6 +1377,8 @@
     "llo per sabato 15 e domenica 16 novembre 2025 Aggiornamento delle 16.00 del 15.11.2025 Il Comune di Prato è in zona di allerta \"B\". * Rischio “idrogeologico-idraulico” (reticolo minore) codice Giallo dalle ore 18.00 del 15.11.2025 alle ore 23.59",
     "gione sarà interessata dal transito di una perturbazione consistente. Specificatamente a riguardo della nostra zona di allerta (zona \"B\") i cumulati medi previsto dovrebbero oscillare fra i 10 ed i 20 mm. In ogni caso le precipitazioni potrebbero"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo a codice Giallo per sabato 15 e domenica 16 novembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argom",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1243,6 +1398,8 @@
     "ore della notte con cessazione delle piogge. Aggiornamento delle 14.20 del 01.11.2025 Il Comune di Prato è in zona di allerta B Rischio idrogeologico-idraulico (reticolo minore) - codice giallo dalle 13.00 alla mezzanotte del 02.11.2025 Previs",
     "tire dalle aree di nord-ovest, che poi dal pomeriggio si estenderanno su gran parte della regione. Sulla nostra zona di allerta (B) sono previsti cumulati medi di pioggia tra i 20 e i 30 mm, cumulati massimi fino a 60-80 mm sui rilievi. Intensità"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo gialla per domenica 2 e lunedì 3 novembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguic",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1262,6 +1419,8 @@
     "10/2025 (39.6 KB) . Il bollettino del Centro Funzionale della Regione emesso poco fa ha classificato tutte le zone di allerta regionali Toscane a codice colore \"Verde\" per il resto della giornata di oggi, venerdì 31 e per la giornata di domani,",
     "l monitoraggio da parte dei tecnici del Centro Situazioni di Protezione civile. Squadre del Volontariato sono già state allertate e sono pronte ad intervenire immediatamente qualora si presentassero criticità sul territorio comunale. Eventuali aggio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo a codice colore Giallo per mercoledì 29, giovedì 30 e venerdì 31 ottobre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le im",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1281,6 +1440,8 @@
     "che è previsto per l'intera serata di oggi. Aggiornamento delle 15.00 del 22.10.2025 Il Comune di Prato è in zona di allerta \"B\". * Rischio “idrogeologico-idraulico” (reticolo minore) codice Giallo attualmente in corso fino alle ore 20.00 del",
     "ti meridionali e seguita da forti venti occidentali. Nel pomeriggio di oggi, mercoledì 22 ottobre, sulla nostra zona di allerta (zona “B”) le precipitazioni risulteranno più sparse e di minore intensità (anche se a comunque a carattere di rovescio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo a codice Giallo per mercoledì 22 e giovedì 23 ottobre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argo",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1300,6 +1461,8 @@
     "tà meteo Gialla per mercoledì 22 ottobre 2025 Aggiornamento delle 14.00 del 21.10.2025 Il Comune di Prato è in zona di allerta B Rischio idrogeologico-idraulico (reticolo minore) - codice Giallo dalla mezzanotte del 21.10.2025 alla mezzanotte de",
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo Gialla per mercoledì 22 ottobre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceb",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1319,6 +1482,8 @@
     "tà meteo Gialla per mercoledì 22 ottobre 2025 Aggiornamento delle 14.00 del 21.10.2025 Il Comune di Prato è in zona di allerta B Rischio idrogeologico-idraulico (reticolo minore) - codice Giallo dalla mezzanotte del 21.10.2025 alla mezzanotte de",
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo Gialla per mercoledì 22 ottobre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceb",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1338,6 +1503,8 @@
     "ice colore Giallo per martedì 21 ottobre 2025 Aggiornamento delle 15.00 del 20.10.2025 Il Comune di Prato è in zona di allerta B * Rischio idrogeologico-idraulico (reticolo minore) codice Giallo dalla mezzanotte del 20.10.2025 alle ore 13.00 di",
     "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Avviso di criticità meteo a codice colore Giallo per martedì 21 ottobre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Se",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1357,6 +1524,8 @@
     "Allerta codice giallo per mercoledì 01 e giovedì 02 ottobre 2025 - Comune di Prato Regione Toscana Accedi all'area personale",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta codice giallo per mercoledì 01 e giovedì 02 ottobre 2025 Allerta codice giallo per mercoledì 01 e giovedì 02 ottobre 2"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta codice giallo per mercoledì 01 e giovedì 02 ottobre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Fac",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1378,6 +1547,8 @@
     "Allerta meteo codice Giallo per lunedì 22 e martedì 23 settembre 2025 - Comune di Prato Regione Toscana Accedi all'area pers",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice Giallo per lunedì 22 e martedì 23 settembre 2025 Allerta meteo codice Giallo per lunedì 22 e martedì 23 s"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice Giallo per lunedì 22 e martedì 23 settembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici s",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1397,7 +1568,392 @@
     "Allerta meteo codice Giallo per martedì 9 e mercoledì 10 settembre 2025 - Comune di Prato Regione Toscana Accedi all'area pe",
     "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice Giallo per martedì 9 e mercoledì 10 settembre 2025 Allerta meteo codice Giallo per martedì 9 e mercoledì"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo codice Giallo per martedì 9 e mercoledì 10 settembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_248_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=30&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Allerta meteo codice Giallo per lunedì 1 e martedì 2 settembre 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6113,
+   "file": "e744878885e8_it-archivio-archivio44_0_248_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta meteo codice Giallo per lunedì 1 e martedì 2 settembre 2025 - Comune di Prato Regione Toscana Accedi all'area person",
+    "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice Giallo per lunedì 1 e martedì 2 settembre 2025 Allerta meteo codice Giallo per lunedì 1 e martedì 2 sette"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta meteo codice Giallo per lunedì 1 e martedì 2 settembre 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_247_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=30&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Avviso di criticità meteo a codice colore Giallo per sabato 30 agosto 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6493,
+   "file": "ddea97276689_it-archivio-archivio44_0_247_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "odice colore Giallo per sabato 30 agosto 2025 Aggiornamento delle 12.10 del 30.08.2025 Il Comune di Prato è in zona di allerta B Rischio idrogeologico-idraulico (reticolo minore) * codice Giallo dalle ore 13.00 alle ore 19.00 del 30.08.2025 Risc",
+    "a iniziando ad interessare la nostra Regione la quale, a breve, potrebbe condurre a rovesci e temporali. Nelle zone di allerta indicate a codice Giallo – vedi pianta qui pubblicata – secondo i previsori del CFR, durante le ore pomeridiane di oggi"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso di criticità meteo a codice colore Giallo per sabato 30 agosto 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Segu",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_245_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=30&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Allerta meteo codice colore Giallo per martedì 19, mercoledì 20 e giovedì 21 agosto 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 17000,
+   "file": "0f7023f575bc_it-archivio-archivio44_0_245_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta meteo codice colore Giallo per martedì 19, mercoledì 20 e giovedì 21 agosto 2025 - Comune di Prato Regione Toscana A",
+    "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice colore Giallo per martedì 19, mercoledì 20 e giovedì 21 agosto 2025 Allerta meteo codice colore Giallo pe"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta meteo codice colore Giallo per martedì 19, mercoledì 20 e giovedì 21 agosto 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_244_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=30&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Incendio in località Cerreto - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7889,
+   "file": "37f1fccaea67_it-archivio-archivio44_0_244_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Incendio in località Cerreto - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Twitter Youtube close Home / ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_243_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=30&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Avviso di criticità meteo a codice Giallo per domenica 3 agosto 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 8454,
+   "file": "ff4288af63bc_it-archivio-archivio44_0_243_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "eo a codice Giallo per domenica 3 agosto 2025 Aggiornamento delle 15.45 del 02.08.2025 Il Comune di Prato è in zona di allerta B Rischio idrogeologico-idraulico (reticolo minore) codice Giallo dalla mezzanotte del 02.08.2025 alle ore 15.00 del 0",
+    "lle interne. In ogni caso i tecnici del Centro Funzionale prevedono cumulati medi non significativi in nessuna zona di allerta con massimi fino a 30-50 mm su alcune aree della fascia settentrionale della Toscana e lungo la costa settentrionale."
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso di criticità meteo a codice Giallo per domenica 3 agosto 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_242_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=30&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Avviso di criticità meteo codice colore Giallo per lunedì 28 luglio 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7680,
+   "file": "6187f9caab92_it-archivio-archivio44_0_242_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "odice colore Giallo per lunedì 28 luglio 2025 Aggiornamento delle 15.00 del 27.07.2025 Il Comune di Prato è in zona di allerta B * Rischio idrogeologico-idraulico (reticolo minore) codice Giallo dalla mezzanotte del 27.07.2025 alle ore 20.00 del",
+    "ggio di oggi, domenica 27, saranno possibili rovesci sui rilievi con cumulati medi non significativi in nessuna zona di allerta. Anche i cumulati massimi non dovrebbero raggiungere valori elevati (massimi previsti fra i 20 ed i 30 mm). Lunedì 28"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso di criticità meteo codice colore Giallo per lunedì 28 luglio 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguic",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_246_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=30&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Avviso di criticità meteo codice colore Arancione per giovedì 28 e venerdì 29 agosto 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 12705,
+   "file": "bee552e3ae64_it-archivio-archivio44_0_246_2414_6.html",
+   "accessibilita": [
+    "ulati massimi che non superano i 20 mm nelle prossime ore. Continua il monitoraggio del nostro sistema di protezione civile, anche con presidi nelle zone più fragili del nostro territorio. Non sono previsti ulteriori aggiornamenti di questa pagina. Aggiornamento delle 00.08 del 29.08.2025 Il Centro Funzionale della Regi"
+   ],
+   "allerta": [
+    "Ordinanza n.2611 del 28/08/2025 (84.03 KB) Aggiornamento delle 13.20 del 28.08.2025 Il Comune di Prato è in zona di allerta B Rischio idrogeologico-idraulico (reticolo minore) * codice Giallo dalle ore 14.00 alle ore 18.00 del 28.08.2025 * c",
+    "idionali della Toscana. Fino alla prima mattinata di domani i cumulati di pioggia al suolo (relativamente alla zona di allerta di riferimento di Prato) dovrebbero mediamente risultare variabili fra i 20 ed i 30 mm con cumulati massimi fino a 40-6"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso di criticità meteo codice colore Arancione per giovedì 28 e venerdì 29 agosto 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_241_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=30&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Avviso di criticità meteo a codice colore Giallo per domenica 13 luglio 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 10738,
+   "file": "fdeddcb11c9a_it-archivio-archivio44_0_241_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "ice colore Giallo per domenica 13 luglio 2025 Aggiornamento delle 16.15 del 13.07.2025 Il Comune di Prato è in zona di allerta B * Rischio idrogeologico-idraulico (reticolo minore) codice Giallo attualmente in corso e fino alle ore 20.00 del 12.",
+    "re 20.00 del 12.07.2025 Previsioni Nel bollettino di oggi il CFR ha confermato, per quanto riguarda la nostra zona di allerta, la criticità a codice Giallo già attiva dalle ore 07.00 di questa mattina fino alle ore 20.00 di stasera, domenica 13"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso di criticità meteo a codice colore Giallo per domenica 13 luglio 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Se",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_240_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=30&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Allerta meteo codice Giallo per martedì 8 luglio 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5197,
+   "file": "769638535c6b_it-archivio-archivio44_0_240_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta meteo codice Giallo per martedì 8 luglio 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di",
+    "su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice Giallo per martedì 8 luglio 2025 Allerta meteo codice Giallo per martedì 8 luglio 2025 Aggiornamento dell"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta meteo codice Giallo per martedì 8 luglio 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Twit",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_239_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=30&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Avviso di criticità meteo codice colore Giallo per lunedì 7 e martedì 8 luglio 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7513,
+   "file": "8941b5eed195_it-archivio-archivio44_0_239_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "e Giallo per lunedì 7 e martedì 8 luglio 2025 Aggiornamento delle 13.20 del 07.07.2025 Il Comune di Prato è in zona di allerta B * Rischio idrogeologico-idraulico (reticolo minore) codice Giallo dalle ore 22.00 del 07.07.2025 alle ore 08.00 del",
+    "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso di criticità meteo codice colore Giallo per lunedì 7 e martedì 8 luglio 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argom",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=0&limite=30&id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&limite=30&cerca_sn=&gtp=1&id_sez_ori=0&template_ori=0&aa=2026&mm=11&gg=10&id_import_pat=0&gtp=1",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=30&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Archivio emergenze Protezione civile - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5490,
+   "file": "89e196e470bb_index.php.html",
+   "accessibilita": [],
+   "allerta": [
+    "enze Archivio emergenze Protezione civile dal 2022 Condividi Facebook Twitter Linkedin Vedi azioni Stampa Invia Allerta meteo codice giallo per martedì 20 e mercoledì 21 ottobre 2026 Allerta meteo a codice giallo/arancione per mercoledì 7,",
+    "per mercoledì 7, giovedì 8 e venerdì 9 ottobre Allerta meteo a codice Giallo per giovedì 17 e venerdì 18 settembre 2026 Allerta meteo a codice giallo/arancione per mercoledì 9 e giovedì 10 settembre Incendio Macrolotto 2 - Mezzana - martedì 1° set"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Archivio emergenze Protezione civile - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Twitter Youtube close",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=90&limite=30&id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&limite=30&cerca_sn=&gtp=1&id_sez_ori=0&template_ori=0&aa=2026&mm=11&gg=10&id_import_pat=0&gtp=1",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=30&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Archivio emergenze Protezione civile - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5398,
+   "file": "2bf8b3c695b9_index.php.html",
+   "accessibilita": [],
+   "allerta": [
+    "one civile dal 2022 Condividi Facebook Twitter Linkedin Vedi azioni Stampa Invia Chiusura tratti piste ciclabili Allerta meteo codice Giallo per sabato 04 gennaio 2025 Allerta meteo codice Giallo per venerdì 20 dicembre 2024 Allerta meteo c",
+    "iallo per giovedì 21 e venerdì 22 novembre 2024 Allerta meteo codice Giallo per mercoledì 20 e giovedì 21 novembre 2024 Allerta meteo codice Arancione per venerdì 25 ottobre 2024 Allerta meteo codice Giallo per mercoledì 23 e giovedì 24 ottobre 20"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Archivio emergenze Protezione civile - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Twitter Youtube close",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/domande-frequenti/pagina4215.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=30&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Domande frequenti - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 15775,
+   "file": "80748a93605d_it-domande-frequenti-pagina4215.html",
+   "accessibilita": [
+    "ate Modelli di buona amministrazione Per i cittadini Abitare e avere una casa Ambiente vivibile e sostenibile Cittadinanza, identità e elezioni Con animali Con disabilità Coppia o famiglia Cosa fare nel tempo libero Da anziani Figli e figlie Giovani e studenti In salute Migranti Partecipazione civica Sicurezza e lotta al degrad",
+    "ico Edilizia e Attività Produttive Urbanistica e territorio Trova un lavoro Whistleblowing Muoversi Arrivare a Prato A piedi e in bicicletta Auto e veicoli Con disabilità o difficoltà motorie Mobilità sostenibile Multe e incidenti stradali Parcheggi e sosta Permessi per la circolazione Trasporto pubblico, taxi e noleggio mezzi",
+    "sta per votare a casa. In tutti gli altri casi, gli elettori disabili, che per recarsi a votare hanno bisogno dell'ambulanza oppure di un mezzo attrezzato per disabilità, possono essere assistiti nel trasporto, gratuitamente. Il servizio, pagato dai Comuni, è disponibile su prenotazione contattando le associazione convenzionat"
+   ],
+   "allerta": [
+    "oter svolgere il compito di scrutatore di seggio durante le consultazioni elettorali è necessario presentare domanda di iscrizione nell'apposito Albo, tramite il servizio online aperto da febbraio a novembre di ogni anno. Tale iscrizione, si fa una s",
+    "chiamato solo in caso di sostituzione di persone iscritte, che hanno presentato rinuncia. Per tutte informazioni sull'iscrizione all'albo vedi la pagina: Iscrizione o cancellazione all'Albo degli scrutatori per i seggi elettorali Per dare la dispo"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "Domande frequenti - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su Faceboook Twitter Youtube close Home / Domande fre",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_238_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=60&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Avviso di criticità meteo a codice colore Giallo per domenica 6 e lunedì 7 luglio 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 12365,
+   "file": "16d376e98b5a_it-archivio-archivio44_0_238_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "Giallo per domenica 6 e lunedì 7 luglio 2025 Aggiornamento delle 12.50 del 06.07.2025 Il Comune di Prato è in zona di allerta B Confermato e prorogato a domani mattina lo stato di criticità meteo su tutte le zone di allerta della Toscana da par",
+    "centrali della nostra Regione e, probabilmente, durante le prime ore pomeridiane transiterà anche sulla nostra zona di allerta (zona “B”). I meteorologi prevedono, per quanto riguarda la nostra zona di interesse, cumulati medi al suolo fino a 20"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso di criticità meteo a codice colore Giallo per domenica 6 e lunedì 7 luglio 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Ar",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_237_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=60&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Avviso di criticità meteo codice Giallo per mercoledì 02 luglio 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 9483,
+   "file": "59065a3e1e1e_it-archivio-archivio44_0_237_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "ria. Provvederemo a ulteriori aggiornamenti Aggiornamento delle 13.10 del 02.07.2025 Il Comune di Prato è in zona di allerta B Rischio idrogeologico-idraulico (reticolo minore) codice Giallo dalle ore 13.00 alle ore 22.00 del 02.07.2025 Risch",
+    "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso di criticità meteo codice Giallo per mercoledì 02 luglio 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Seguici su",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_236_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=60&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Avviso di criticità meteo codice colore Giallo per domenica 22 giugno 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7239,
+   "file": "d4544d175719_it-archivio-archivio44_0_236_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "ice colore Giallo per domenica 22 giugno 2025 Aggiornamento delle 15.30 del 21.06.2025 Il Comune di Prato è in zona di allerta B Rischio idrogeologico-idraulico (reticolo minore) codice Giallo dalla mezzanotte del 21.06.2025 alle 08.00 del 22.06",
+    "mani, domenica, mediamente dovrebbero assestarsi fra i 10 ed i 15 mm con massimi (per quanto riguarda la nostra zona di allerta) variabili fra i 20 ed i 40 mm. I previsori del CFR non escludono la possibilità, in occasione dei fenomeni a maggior"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso di criticità meteo codice colore Giallo per domenica 22 giugno 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Segu",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_235_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=60&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Avviso di criticità meteo a codice colore Giallo per lunedì 16 giugno 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7055,
+   "file": "21302cf4ce88_it-archivio-archivio44_0_235_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "odice colore Giallo per lunedì 16 giugno 2025 Aggiornamento delle 15.00 del 15.06.2025 Il Comune di Prato è in zona di allerta B Rischio idrogeologico-idraulico (reticolo minore) codice Giallo dalle ore 12.00 alla mezzanotte del 16.06.2025 Risc",
+    "tazione appuntamento Segnalazione disservizio Richiedi assistenza (ex Comune ti scrivo) Info dal Comune: newsletter, app e social Attuazione misure PNRR Redazione Amministrazione trasparente Informativa Privacy Note legali Dichiarazio"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso di criticità meteo a codice colore Giallo per lunedì 16 giugno 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Segu",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_234_2414_6.html",
+   "da": "https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=60&limite=30&cerca_sn=&gtp=1",
+   "profondita": 3,
+   "tipo": "html",
+   "titolo": "Avviso di criticità meteo codice colore Giallo per martedì 20 maggio 2025 - Comune di Prato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7113,
+   "file": "cb762c43f841_it-archivio-archivio44_0_234_2414_6.html",
+   "accessibilita": [],
+   "allerta": [
+    "oggi, martedì 20 maggio, il codice giallo in corso per i rischi idrogeologico-idraulico e temporali forti, estendendo l'allerta a tutta la regione. Per la giornata di domani, mercoledì 21, ancora condizioni di modesta instabilità con possibilità d",
+    "vento e grandinate a carattere occasionale. Aggiornamento delle 13.45 del 19.05.2025 Il Comune di Prato è in zona di allerta B Rischio idrogeologico-idraulico (reticolo minore) - codice Giallo dalle ore 11.00 alle ore 22.00 del 20.05.2025 Ris"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso di criticità meteo codice colore Giallo per martedì 20 maggio 2025 - Comune di Prato Regione Toscana Accedi all'area personale Comune di Prato Un comune da vivere Seguici su Faceboook X Youtube Cerca Nascondi la navigazione Comune di Prato Amministrazione Novità Servizi Vivere il Comune Per i cittadini Per le imprese Muoversi Argomenti Segui",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -1420,6 +1976,10 @@
    "allerta": [
     "- Lingua dei Segni Italiana - ama la scrittura e Star Wars. Dal 2015 lavora in Pedius dove si occupa di comunicazione. Iscriviti alla newsletter: Email Invia ﻿"
    ],
+   "materiali": [
+    "emia di COVID-19, è essenziale che l’accesso alle informazioni e ai servizi di emergenza sia garantito a tutti. Conferenze in televisione, video informativi sui vari canali social dedicati all’informazione e alla prevenzione, numeri verdi informativi e servizi telefonici di emergenza: soluzioni"
+   ],
+   "disabilita_nominata": true,
    "inizio": "﻿ I servizi di emergenza per le persone sorde ai tempi del COVID-19 - Pedius Home Telefonia Assistenza Offerta Aziende Education Eventi Blog Contatti Italiano English US Italiano Español Français Português Deutsch English UK 中文 (香港) Pedius PHONE CALLS FOR THE DEAF FacebookTwitterInstagram Salta il contenuto Home Telefonia Assistenza Offerta Aziende",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1432,18 +1992,20 @@
    "titolo": "Seminario \"Where Are U 112 a Prato il 18 maggio 2024 - Emergenza Sordi APS",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 2830,
-   "file": "1fae34e4b4a0_s-133650-seminario-where-are-u-112-a-prato-il-18-maggio-2024.html",
+   "caratteri": 2893,
+   "file": "d012d4deed44_s-133650-seminario-where-are-u-112-a-prato-il-18-maggio-2024.html",
    "accessibilita": [
     "Seminario \"Where Are U 112 a Prato il 18 maggio 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra",
     "00 alle ore 19:00 (14:30 inizio registrazione) presso Circolo M.C.L. Cafaggio in Via Caduti nei Lager a Prato si terrà un importante seminario, organizzato dai Sordi di Prato, sull'\"App 112 Where Are U\" dell'AREU Lombardia. Il relatore, Dott. Luca Rotondi, spiegherà dattagliatamente sul funzionamento dell'App per le chiamat",
-    "Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna",
+    "ondazione Protettorato di S. Giuseppe ETS Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna",
     "ilia-Romagna: il valore del passaggio del testimone Emergenza Sordi APS su Antennatre per aver raccontato il seminario informativo “L’approccio con le persone sorde” per i Vigili del Fuoco del Veneto e Trentino Alto Adige Concluso a Venezia Mestre il seminario informativo \"L'approccio con le persone sorde\" in collaborazio"
    ],
    "allerta": [
     "M.C.L. Cafaggio in Via Caduti nei Lager a Prato si terrà un importante seminario, organizzato dai Sordi di Prato, sull'\"App 112 Where Are U\" dell'AREU Lombardia. Il relatore, Dott. Luca Rotondi, spiegherà dattagliatamente sul funzionamento del",
-    "tte le domande dei partecipanti. Informazioni e/o prenotazioni: ambra.nardini@gmail.com Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria"
+    "tte le domande dei partecipanti. Informazioni e/o prenotazioni: ambra.nardini@gmail.com Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Formazione, Sicurezza e Inclusione nella s"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Seminario \"Where Are U 112 a Prato il 18 maggio 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Sociale > Seminario \"Wh",
    "documenti_linkati": [],
    "video_linkati": []
@@ -1686,7 +2248,7 @@
    "frammenti": [
     "Seminario \"Where Are U 112 a Prato il 18 maggio 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra",
     "00 alle ore 19:00 (14:30 inizio registrazione) presso Circolo M.C.L. Cafaggio in Via Caduti nei Lager a Prato si terrà un importante seminario, organizzato dai Sordi di Prato, sull'\"App 112 Where Are U\" dell'AREU Lombardia. Il relatore, Dott. Luca Rotondi, spiegherà dattagliatamente sul funzionamento dell'App per le chiamat",
-    "Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna"
+    "ondazione Protettorato di S. Giuseppe ETS Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna"
    ]
   },
   {
@@ -2970,156 +3532,667 @@
    "descrizione": "📚 **The Riddle of the Sands** by Erskine Childers is a thrilling nautical adventure full of mystery, intrigue, and secrets! 🌍 Set against the backdrop of the North Sea, this classic novel follows the journey of two friends, Carruthers and Davies, who uncover a dangerous plot while sailing through the treacherous waters of the German coast. With its blend of espionage, suspense, and historical context, it's a captivating tale that keeps readers at the edge of their seats! ⚓️\n\n🕵️‍♂️ **Story Overview**:\n\nIn this gripping story, Carruthers, a young Englishman, is invited by his eccentric friend Da",
    "durata": "PT10H4M16S",
    "sottotitoli_traccia": true
+  },
+  {
+   "id": "PlK1VDoHFn4",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2026-09-15",
+   "titolo": "Presentazione Libro \"Fuori dalle Emergenze\" - Salone Consiliare ore 18:00",
+   "descrizione": "Presentazione Libro \"Fuori dalle Emergenze\" - Salone Consiliare ore 18:00",
+   "durata": "PT1H15M19S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "cXxPWszVmKc",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2025-11-24",
+   "titolo": "LA NOSTRACITTA TV 21 novembre",
+   "descrizione": "In questo numero de La Nostra Città tv parleremo del Tavolo di Distretto coordinato dal Comune di Prato che è tornato a riunirsi con importanti novità per l'erogazione di una fetta importante di finanziamenti per le imprese. Secondo servizio dedicato al contenimento del rischio idrogeologico con la mappa condivisa delle criticità e delle opere necessarie che il Comune di Prato sta predisponendo con il contributo degli altri enti competenti e della Protezione civile.",
+   "durata": "PT4M54S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "mFR_8J6QZqc",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2025-10-21",
+   "titolo": "LANOSTRACITTA TV 21/10/2025",
+   "descrizione": "In questa puntata de La Nostra Città Tv, trasmissione di informazione e approfondimento del Comune di Prato in onda ogni venerdì alle 18:30 su Toscana tv (canale 11 del dt), parliamo della task force comunale per la prevenzione del rischio idrogeologico e dell'aggiornamento del piano stralcio di Protezione Civile. \n\nNel secondo servizio, approfondiamo gli interventi di pulizia delle caditoie su tutto il territorio comunale, che l’Amministrazione ha chiesto di anticipare a Publiacqua e Alia con l’obiettivo di completare le operazioni entro il mese di novembre.",
+   "durata": "PT5M7S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "2ocCgEa23NY",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2024-12-16",
+   "titolo": "LANOSTRACITTATV 23/2024 – NIDO ARCOBALENO E DORMITORIO LA PIRA, TERMINATI I LAVORI",
+   "descrizione": "In questa puntata parleremo dell’asilo nido Arcobaleno, riaperto a ottobre scorso al termine del lavoro di ristrutturazione eseguito in seguito all’incendio di cui è stato oggetto nel marzo del 2019, che ne aveva comportato la completa inagibilità. \nParleremo anche dei nuovi locali del Dormitorio La Pira in via del Carmine 16, anch'essi inaugurati in seguito ad un lungo e complesso lavoro di ristrutturazione iniziato nel mese di settembre 2021.",
+   "durata": "PT5M27S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "1-jt3vK7w5M",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2024-10-30",
+   "titolo": "LANOSTRACITTATV 17/2024 – IL PUNTO SUI LAVORI POST ALLUVIONE E QUELLI FATTI NEI CIMITERI COMUNALI",
+   "descrizione": "In questa puntata parleremo dei lavori fatti e di quelli da fare ad un anno dall’alluvione del 2 novembre 2023. Il punto della situazione è stato fatto durante un incontro pubblico lo scorso 22 ottobre a Santa Lucia a cui - oltre alla sindaca di Prato Ilaria Bugetti - ha partecipato anche l’assessora regionale alla Protezione Civile e Difesa del suolo Monia Monni. \nA seguire gli interventi realizzati quest’anno in diversi cimiteri comunali per un totale di oltre 800mila euro.",
+   "durata": "PT6M36S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "qvi4P68W2_A",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2024-10-21",
+   "titolo": "LANOSTRACITTATV 16/2024 – BARDENA AL SICURO E LE LEZIONI DI PANIFICAZIONE AL DATINI",
+   "descrizione": "È arrivato il via libera della Soprintendenza per i lavori di messa in sicurezza dell’argine lungo la Bardena. Si tratta di uno dei tanti interventi attivati dal Comune di Prato in seguito all’alluvione del novembre scorso. \nAl Datini il primo laboratorio dedicato al pane del progetto “Artigiani in classe: insegnami un mestiere”. Numerose pasticcerie e panifici hanno aderito ad una serie di incontri che si terranno durante tutto l’anno scolastico, direttamente nelle cucine dell’istituto.",
+   "durata": "PT6M14S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Q48cT0FxMRg",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2024-07-29",
+   "titolo": "Incendio Galceti - 26 luglio 2024",
+   "descrizione": "L'Associazione Nazionale della Polizia di Stato ha ripreso dall'alto con un drone l'area interessata dall'incendio che è divampato a partire dal tiro a segno nazionale di Prato e si è sviluppato verso il parco di Galceti il 26 luglio.",
+   "durata": "PT1M57S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Qx7GNLaNl5s",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2024-07-05",
+   "titolo": "Visioloom",
+   "descrizione": "Progetto di Ricerca & Sviluppo selezionato attraverso il bando PRISMA.\nL'obiettivo del progetto Visioloom è realizzare un sistema di visione per il controllo di errori nell’inserimento trame nelle reti trama-ordito ortogonali per zanzariere. Il sistema di visione artificiale permetterà di rilevare l’inserimento non corretto di fili di trama che, talvolta, può avvenire sui telai. Questo sistema sarà sviluppato per rilevare la presenza del difetto su tutta l’altezza del tessuto e durante la tessitura per generare un segnale di allarme, quando ciò si verifica.",
+   "durata": "PT3M20S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "MzXQaKpJKa8",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2023-12-27",
+   "titolo": "#APratosifa 42/2023. Il sindaco Matteo Biffoni fa gli auguri di buon Natale e buon anno alla città",
+   "descrizione": "E siamo arrivati a Natale! Dopo un novembre difficilissimo per il nostro territorio, devastato dall'alluvione, Il sindaco Matteo Biffoni fa gli auguri di buon Natale e buon anno alla città, che sa reagire sempre con grande spirito alle avversità. Biffoni traccia anche il bilancio quasi al termine del suo secondo mandato da sindaco.",
+   "durata": "PT3M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "2pOoXxoQhrM",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2023-11-27",
+   "titolo": "📌 #APratosifa - La nostra Città tv - Alluvione. Prato non si piega",
+   "descrizione": "📌 #APratosifa - La nostra Città tv - Alluvione. Prato non si piega \n\nUn territorio ferito, ma che nell'emergenza si è anche subito rialzato, reagendo con forza.\n \nIn questa puntata vedremo le immagini degli innumerevoli danni causati dalla pioggia, con la parte nord ovest della città invasa da acqua e fango. Ma anche quella che è stata l'azione della Protezione Civile, attiva dai primi minuti dell'emergenza, senza dimenticare la grande solidarietà messa in campo dai moltissimi cittadini venuti in soccorso dei meno fortunati.",
+   "durata": "PT3M47S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "F6OpRlv_4g4",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2023-11-11",
+   "titolo": "Rottura argine torrente Bagnolo a Prato (Alluvione novembre 2023)",
+   "descrizione": "Il 2 novembre 2023, nell'arco di poche ore, sul territorio pratese si sono registrate intense precipitazioni che hanno determinato diffusi fenomeni di allagamento e dissesti idrogeologici.\nAd aggravare la situazione hanno contribuito alcune rotte arginali sui corsi d'acqua minori.\n\nIl Genio Civile è subito intervenuto per il ripristino degli argini ma il 10 novembre, in una situazione già fragile a causa della saturazione del terreno, un nuovo fenomeno temporalesco ha causato l'innalzamento dei livelli idrometrici e nuove criticità sugli argini precedentemente danneggiati.\n\nNel video si mostra",
+   "durata": "PT3M45S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "zW4Ed2Z32Ak",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2023-10-15",
+   "titolo": "Convegno UNICEF - \"Dall'emergenza turca e siriana ai percorsi di accoglienza e cura dei minori\"",
+   "descrizione": "Convegno UNICEF - \"Dall'emergenza turca e siriana ai percorsi di accoglienza e cura dei minori\"",
+   "durata": "PT1H30M24S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "-AqbEiIV6D8",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2022-10-14",
+   "titolo": "Io non rischio 2022 - Prato: spot del Sindaco Matteo Biffoni",
+   "descrizione": "Sabato 15 e domenica 16 ottobre dalle 9 alle 18, il volontariato di Protezione Civile, le istituzioni e il mondo della ricerca scientifica saranno ancora una volta insieme per diffondere la cultura della prevenzione e sensibilizzare i cittadini sul rischio sismico (terremoto), sul rischio idraulico (alluvione) e sul maremoto. Prato infatti partecipa alla campagna di comunicazione nazionale con una piazza fisica, il 15 ottobre in piazza del Comune e con \nuna \"piazza digitale\" il 16 ottobre sui canali social, allestite dai volontari e dalle volontarie per parlare delle buone pratiche di Protezio",
+   "durata": "PT1M31S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "CkeqVqNNX-g",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2022-10-10",
+   "titolo": "Io non rischio 2022 - Prato: testimonial di questa edizione Sandro Veronesi",
+   "descrizione": "Sabato 15 e domenica 16 ottobre dalle 9 alle 18, il volontariato di Protezione Civile, le istituzioni e il mondo della ricerca scientifica saranno ancora una volta insieme per diffondere la cultura della prevenzione e sensibilizzare i cittadini sul rischio sismico (terremoto), sul rischio idraulico (alluvione) e sul maremoto. Prato infatti partecipa alla campagna di comunicazione nazionale con una piazza fisica, il 15 ottobre in piazza del Comune e con una \"piazza digitale\" il 16 ottobre sui canali social, allestite dai volontari e dalle volontarie per parlare delle buone pratiche di Protezion",
+   "durata": "PT1M48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ZVaaVXspzUw",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2021-06-30",
+   "titolo": "Cybersecurity in ambito industria 4.0 - Webinar PRISMA",
+   "descrizione": "Il webinar si pone l’obiettivo di illustrare i principali fattori di rischio nella transizione verso l’Industria 4.0 relativamente alla cybersecurity. Nel seminario verranno evidenziati i principali pericoli della violazione della cybersecurity e gli approcci sistemici necessari per la prevenzione e mitigazione dei rischi connessi con la digitalizzazione dei processi.",
+   "durata": "PT1H17M37S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "4G-e2LyJv9Q",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2020-11-25",
+   "titolo": "L'ArteMiSia Gentile",
+   "descrizione": "In occasione del 25 novembre, la giornata internazionale per l'eliminazione della violenza contro le donne, presentazione online di un estratto del docufilm \"Che l'ArteMiSia Gentile\".\n\nLo spettacolo teatrale, vede ideazione e regia di Stefano Luci ed è il racconto della storia della pittrice Artemisia Gentileschi intervallato da rappresentazioni delle relazioni di oggi tra adolescenti, che mettono in luce inquietanti legami tra la storia della pittrice coi rischi in cui incorrono gli/le adolescenti dei nostri giorni: bullismo, revenge porn, teen dating violence, colpevolizzazione sulla forma f",
+   "durata": "PT15M20S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "dVy1PziugaI",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2020-05-15",
+   "titolo": "Il Comune di Prato c'è, sempre",
+   "descrizione": "Anche se gli uffici sono chiusi al pubblico per il lockdown imposto dalle normative nazionali anti Covid 19, in realtà il Comune di Prato non si è mai fermato, sia per affrontare l’emergenza, sia per dare risposta ai bisogni quotidiani di cittadini e imprese.\n\nUn modo diverso di esserci, che ha trovato altre strade anche grazie alla tecnologia. Per garantire la continuità amministrativa in 50 giorni 5 sono state le sedute del Consiglio comunale, 10 le sedute della Giunta comunale, 17 le Commissioni consiliari.\n\nInoltre 550 dipendenti sono in telelavoro per fornire servizi e risposte ai cittadi",
+   "durata": "PT1M3S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ubMfmqvrSH4",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2020-05-14",
+   "titolo": "Premio Città di Prato Arte di Parole \"Gianni Conti\" - 9 maggio 2020",
+   "descrizione": "L'IX edizione del Premio Città di Prato Arte di Parole \"Gianni Conti\", Premio letterario nazionale dedicato alle scuole superiori di II grado, si è conclusa con una cerimonia on line a causa della situazione di emergenza determinata dall'epidemia di COVID-19. La consegna del premio è avvenuta sabato 9 maggio alle 11 ed era visibile in diretta streaming.\n\n\nTema dell'edizione 2020 è stato Dentro/Fuori.\n\n\nAlla cerimonia, condotta dal giornalista Maurizio Ciampolini, hanno partecipato l'Assessore alla Cultura del Comune di Prato Simone Mangani, il dirigente scolastico dell'Istituto Gramsci Keynes ",
+   "durata": "PT1H22M6S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "TqcQwEbBFHY",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2020-05-06",
+   "titolo": "Qualità Alimentare - La frequenza settimanale dei secondi piatti per i bambini da 0 a 6 anni",
+   "descrizione": "Come strutturare il menu settimanale per una sana alimentazione dei nostri bambini nella fascia di età 0-6 anni?  Spunti concreti e consigli pratici per i genitori da parte delle nostre dietiste per alternare durante l'arco della settimana i secondi piatti e garantire un corretto apporto di tutti i nutrienti. Anche in situazioni di emergenza!",
+   "durata": "PT4M18S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "jO3840ToEaQ",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2020-05-06",
+   "titolo": "Bianca Cipolla ASILO NIDO",
+   "descrizione": "L'U.O. Refezione del Comune di Prato e l'Associazione ECO presentano, all'interno dei percorsi di \"Didattica di Vicinanza\" attivati dai nidi e dalle scuole dell'infanzia comunali per gestire l'emergenza legata al COVID-19, questo servizio di promozione della QUALITA' ALIMENTARE dedicato ai bambini e alle loro famiglie  attraverso un ampio ventaglio di proposte: video di approfondimento tematico, video tutorial con attività per grandi e piccini , pillole di sana alimentazione,  videoconferenze, reperibilità per consulenze personalizzate e tanto altro ancora. Un progetto innovativo, al servizio ",
+   "durata": "PT3M8S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Ueg0yC4DJGs",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2020-05-06",
+   "titolo": "Bianca Cipolla INFANZIA",
+   "descrizione": "L'U.O. Refezione del Comune di Prato e l'Associazione ECO presentano, all'interno dei percorsi di \"Didattica di Vicinanza\" attivati dai nidi e dalle scuole dell'infanzia comunali per gestire l'emergenza legata al COVID-19, questo servizio di promozione della QUALITA' ALIMENTARE dedicato ai bambini e alle loro famiglie  attraverso un ampio ventaglio di proposte: video di approfondimento tematico, video tutorial con attività per grandi e piccini , pillole di sana alimentazione,  videoconferenze, reperibilità per consulenze personalizzate e tanto altro ancora. Un progetto innovativo, al servizio ",
+   "durata": "PT3M8S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ccPmiD9W9ME",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2020-04-26",
+   "titolo": "COVID 19 | Distribuzione mascherine | Comune di Prato",
+   "descrizione": "Il sistema di protezione civile pratese ha organizzato la distribuzione di mascherine in tutta Prato, senza obbligare i cittadini a recarsi nelle farmacie o nei punti vendita della grande distribuzione, garantendo a ciascuna famiglia un ulteriore quantitativo di mascherine.",
+   "durata": "PT53S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "gTuy0VaKTdk",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2018-10-10",
+   "titolo": "Io non rischio - 13 e 14 ottobre 2018 - Prato piazza Duomo",
+   "descrizione": "Il 13 e 14 ottobre 2018 due giorni dedicati alla campagna informativa \"Io Non Rischio\" promossa dal Dipartimento della Protezione Civile della Presidenza del Consiglio dei Ministri.\nSiamo all'8° edizione di questa manifestazione nazionale incentrata sull'informazione alla cittadinanza circa i rischi più ricorrenti e le \"buone pratiche\" di Protezione Civile.\nI rischi che il Dipartimento ha deciso di affrontare quest'anno (per quanto riguarda il nostro territorio) sono il \"Rischio alluvioni\" e il \"Rischio sismico\".\nTestimonial dell'iniziativa è lo scrittore e giornalista Gigi Paoli. In questi ul",
+   "durata": "PT58S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "JY78dIKkV4g",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2018-03-01",
+   "titolo": "Percorrendo via di Cantagallo in direzione Figline di Prato - 1 marzo 2018",
+   "descrizione": "Breve video girato dalla Protezione Civile mentre effettua un sopralluogo nella zona Nord di Prato",
+   "durata": "PT38S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "FL-ZlRiHEW8",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2017-07-13",
+   "titolo": "LA NOSTRA CITTA TV PUNTATA 41",
+   "descrizione": "In questa ultima puntata prima della pausa estiva de La Nostra Città Tv, la trasmissione di approfondimento ed informazione del Comune di Prato a cura dell'Ufficio Stampa, condotta da Caterina Barbieri, la partenza al Centro Pecci del percorso partecipativo che porterà alla redazione del nuovo Piano operativo del Comune di Prato, la presentazione della nuova app di Protezione civile per smartphone e tablet \"Cittadino informato\", la nuova mappa interattiva Use-it per visitare Prato e la 36a edizione della classica delle due ruote Prato-Abetone.\nArrivederci a settembre!",
+   "durata": "PT8M3S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "_uZ1dWZrCPo",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2017-04-10",
+   "titolo": "LA NOSTRA CITTA TV PUNTATA 28 2017",
+   "descrizione": "In questa puntata de La Nostra Città Tv, la trasmissione di approfondimento ed informazione del Comune di Prato a cura dell'Ufficio Stampa, condotta da Caterina Barbieri, la 2a fase dei controlli nelle ditte del Progetto Lavoro Sicuro della Regione Toscana, la 3a edizione del mercatino di Pasqua \"Riciclao. Ti regalo un sogno\", a cura dell'Operazione Mato Grosso, la donazione di due automezzi al Comune terremotato di Acquasanta e il nuovo bando di Creazioni Urbane per l'integrazione e la rivitalizzazione delle periferie.",
+   "durata": "PT7M9S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "lsThP_fEdFU",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2017-01-19",
+   "titolo": "Acquasanta Terme - 19 gennaio 2017 - Centro storico",
+   "descrizione": "Breve ripresa di una strada del Centro Storico di Acquasanta Terme coperta di neve. E' una situazione spettrale con continue scosse di terremoto che anche oggi sono senza sosta",
+   "durata": "PT16S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "hDXAT2K8-8A",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2017-01-19",
+   "titolo": "Acquasanta Terme 17 gennaio 2017",
+   "descrizione": "Breve veduta della via Salaria ad Acquasanta il giorno prima del violento sciame sismico avvenuto il 18 gennaio 2017.\nGià dal 15 la neve aveva invaso le zone già tragicamente colpite dal terremoto.",
+   "durata": "PT18S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ioKgJ8ZaKZk",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2016-12-19",
+   "titolo": "La nostra città TV puntata 14 (16 dicembre 2016): Protezione civile, mobilità...",
+   "descrizione": "In questa nuova puntata de La Nostra città tv, in onda ogni venerdì alle 21.10 su Toscana tv (canale 18), gli approfondimenti sono dedicati al bilancio 2016 della Protezione civile, al buon piazzamento di Prato nella classifica italiana sulla mobilità sostenibile nei 50 principali capoluoghi di provincia, alla riapertura del Caffè delle Logge nel centro storico e alla mostra a Palazzo Banci Buonamici dedicata a Paolo Rossi, l'eroe azzurro dei Mondiali di calcio del 1982.",
+   "durata": "PT7M1S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "TfclhoVTs1Y",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2016-11-07",
+   "titolo": "La nostra città tv: PUMS, PIU, Sportello animali (puntata 8 - 4 novembre 2016)",
+   "descrizione": "In questa puntata il nuovo Piano urbano della Mobilità sostenibile, il  Progetto di Innovazione Urbana che ridisegnerà il Macrolotto Zero,  il nuovo sportello animali del Comune in via Tintori e il libro “L’altra alluvione” di Aurora Castellani, che nel 50° anniversario del 4 Novembre 1966 ricorda gli eventi che colpirono anche i territori a sud di Prato.",
+   "durata": "PT6M48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "BX3l-FO5OyY",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2016-09-21",
+   "titolo": "La nostra città: \"Eventi in città e riapertura del Centro Pecci\" (puntata 1 - 16 settembre 2016)",
+   "descrizione": "Nella prima puntata si parla dell'anno scolastico appena iniziato, dell'attesa riapertura del Centro Pecci il 16 ottobre, del primo bilancio di \"Settembre Prato è spettacolo\" e delle iniziative di solidarietà in favore delle popolazioni colpite dal terremoto nel centro Italia del 24 agosto.",
+   "durata": "PT6M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "BLq42vyJP-A",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2015-04-29",
+   "titolo": "29.04.2015 - Incendio alla falegnameria Puggelli",
+   "descrizione": "Ripresa amatoriale dell'incendio della falegnameria Puggelli dal cavalcavia di viale Leonardo da Vinci",
+   "durata": "PT48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "o4OZMSwWiqk",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2015-03-05",
+   "titolo": "05.03.2015 emergenza vento a Prato: via Dragoni",
+   "descrizione": "Abbattimento di un albero parzialmente sradicato dal vento in via Dragoni a Prato. L'abbattimento d'urgenza è stato necessario perché metteva in serio pericolo la sicurezza delle persone nella sede stradale.",
+   "durata": "PT28S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "s8Q3HcbnDfU",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2014-08-03",
+   "titolo": "3.08.2014 emergenza pioggia a Prato: via del Ferro",
+   "descrizione": "Fognatura in pressione in via del Ferro a Prato dopo i 72mm di pioggia caduta in due ore (dalle 15.30 alle 17.30).",
+   "durata": "PT11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "OZORen7BKwA",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2014-07-02",
+   "titolo": "I Sub di Prato alla Lazzerini - Pulizia della vasca alla ex Campolmi (24 maggio 2014)",
+   "descrizione": "Il 24 maggio 2014 la squadra di sub di Prato ha eseguito una complessa operazione di pulizia della grande vasca nella corte della ex-fabbrica Campolmi che si trova sotto la grande ciminiera.\nL'operazione è stata condotta dall'Associazione Sub Prato e coordinata dal servizio Politiche Energetiche del Comune. L'Associazione dei Sub collabora regolarmente con il Comune di Prato per le esercitazioni e per gli interventi di protezione civile.\n\nL'intervento si è svolta in una sola giornata; la manutenzione dell'impianto di pompaggio era stata programmata per agosto 2014 ma è stata anticipata per far",
+   "durata": "PT4M22S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Fnpc3_4XGC4",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2014-01-31",
+   "titolo": "31.01.2014: emergenza pioggia, località le Pantanelle",
+   "descrizione": "Video realizzato durante una ricognizione dei volontari della Protezione civile per l'emergenza pioggia del 29, 30 e 31 gennaio 2014, in zona Pantanelle a Prato.",
+   "durata": "PT1M48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "sGSCkNEGYuM",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2014-01-31",
+   "titolo": "31.01.2014: emergenza pioggia, torrente Ombrone - Ponte al Molino",
+   "descrizione": "Video realizzato durante una ricognizione dei volontari della Protezione civile per l'emergenza pioggia del 29, 30 e 31 gennaio 2014 presso il ponte al Molino sul torrente Ombrone.",
+   "durata": "PT28S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "5VZo061M0wA",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2014-01-31",
+   "titolo": "31.01.2014: emergenza pioggia, torrente Ombrone - Ponte Attigliano",
+   "descrizione": "Video realizzato durante una ricognizione dei volontari della Protezione civile per l'emergenza pioggia del 29, 30 e 31 gennaio 2014 presso il ponte Attigliano sul torrente Ombrone.",
+   "durata": "PT30S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "r_wWoELyudc",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2014-01-31",
+   "titolo": "31.1.2014 - emergenza pioggia - Località Castelnuovo a Prato",
+   "descrizione": "Video realizzato durante una ricognizione dei volontari della Protezione civile per l'emergenza pioggia del 29, 30 e 31 gennaio 2014, in zona Castelnuovo a Prato.",
+   "durata": "PT1M32S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "qu60XvNEjOo",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2014-01-05",
+   "titolo": "5.01.2014: emergenza pioggia, torrente Ombrone - Prato",
+   "descrizione": "Video realizzato durante una ricognizione dei volontari della Protezione civile per l'emergenza pioggia del 4 e 5 gennaio 2014, in zona Case Coveri a Prato.",
+   "durata": "PT15S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "40JPoauJfKE",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2014-01-05",
+   "titolo": "5.01.2014: emergenza pioggia, torrente Ombrone - Prato",
+   "descrizione": "Livello del torrente Ombrone e situazione in via Mozza per l'Ombrone durante la mattina del 5 gennaio 2014.",
+   "durata": "PT14S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "BCrM4HC6W9M",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2014-01-05",
+   "titolo": "5.01.2014: cassa di espansione Ponte alle Vanne - Prato",
+   "descrizione": "Video della cassa di espansione di Ponte alle Vanne aperta per far fronte all'emergenza del 4 e 5 gennaio 2014. Nel video ripresa anche l'area del Calice.",
+   "durata": "PT20S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "R7wtReb2IJ8",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2014-01-05",
+   "titolo": "5.01.2014: smottamento argine sul fiume Bisenzio - Prato",
+   "descrizione": "Video girato durante l'emergenza pioggia del 4 e 5 gennaio a Prato. Nel video lo smottamento dell'argine del Bisenzio sinistra idraulica lato Canneto nella zona del Cavalciotto di Santa Lucia.",
+   "durata": "PT1M1S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "cUwB4Q84XG8",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2014-01-05",
+   "titolo": "5.01.2014: emergenza pioggia - il Ficarello - Prato",
+   "descrizione": "Video girato durante l'emergenza pioggia del 4 e 5 gennaio 2014 a Prato. Il video riprende la rottura dell'argine del Ficarello.",
+   "durata": "PT36S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Ab8pbN9XZHQ",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2014-01-05",
+   "titolo": "5.01.2014: il Calice - Prato",
+   "descrizione": "Video girato durante l'emergenza pioggia del 4 e 5 gennaio 2014.",
+   "durata": "PT13S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Ws3iOZ2KixA",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2014-01-05",
+   "titolo": "5.01.2014: il Calicino in via Casale e Fatticci - Prato",
+   "descrizione": "Video girato durante l'emergenza pioggia del 4 - 5 gennaio 2014 a Prato.",
+   "durata": "PT47S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Hlf_owGDLLc",
+   "da": "canale",
+   "canale": "Comune di Prato",
+   "data": "2013-03-18",
+   "titolo": "18 marzo 2013 emergenza acqua - Prato, ponte alle Caserane sul fiume Ombrone",
+   "descrizione": "Situazione alle 13.45 del 18 marzo 2013 durante l'allerta meteo per pioggia trasmessa dal Centro Funzionale della Regione Toscana il 17 marzo: fiume Ombrone sul ponte delle Caserane che unisce il Comune di Prato e il Comune di Quarrata.",
+   "durata": "PT8S",
+   "sottotitoli_traccia": false
   }
  ],
  "ostacoli": [
   {
    "url": "https://www.comune.prato.it/sitemap.xml",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": ""
   },
   {
    "url": "https://www.comune.prato.it/",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "home"
   },
   {
    "url": "https://www.comune.prato.it/it/amministrazione/uffici/protezione-civile/archivio61_0_130.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Protezione civile - Comune di Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/pagina3558.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Protezione civile Prato - Comune di Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/pianificazione-2024/allegati-operativi/pagina4230.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Allegati operativi al Piano del Comune di Prato - Protezione civile Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/minisiti/protezione-civile/pianificazione-di-protezione-civile/piano-revisione-2024/allegati/media16649.php",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "REVISIONE 2024 PIANO DI PROTEZIONE CIVILE COMUNE DI PRATO ALLEGATO"
+  },
+  {
+   "url": "https://protezionecivile.comune.prato.it/it/rischi-sul-territorio/pagina3575.html",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Schede descrittive dei rischi e comportamenti in caso di ..."
   },
   {
    "url": "https://emergenze.comune.prato.it/it/archivio/pagina2414.html",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Archivio emergenze Protezione civile dal 2022 - Comune di Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/pianificazione/pagina3601.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Pianificazione di Protezione civile - DA ELIMINARE VECCHIO PIANO - Comune di Prato"
   },
   {
    "url": "https://www.comune.prato.it/it/pagina2413.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Informazioni sulle emergenze in corso - Protezione civile - Comune di Prato"
   },
   {
    "url": "https://www.comune.prato.it/it/per-i-cittadini/sicurezza/pagina22.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Sicurezza e lotta al degrado - Comune di Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/essere-informati/pagina3689.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Come rimanere informati - Protezione civile Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/rischi-sul-territorio/alluvione/pagina3590.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Rischio di alluvione - Protezione civile Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/rischi-sul-territorio/ondata-di-calore/pagina3623.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Ondata di calore - Protezione civile - Comune di Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/home3558.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Protezione civile - Comune di Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/volontariato/pagina3582.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Volontariato di Protezione civile - Protezione civile Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/organizzazione/pagina3581.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Organizzazione della Protezione civile di Prato - Protezione civile Prato"
   },
   {
    "url": "http://protezionecivile.comune.prato.it/?act=f&fid=4973",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Protezione Civile - Protezione Civile del Comune di Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/gallery/pagina3677.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Galleria multimediale - Protezione civile Prato - Comune di Prato"
   },
   {
    "url": "http://protezionecivile.comune.prato.it/?act=f&fid=5871",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Protezione Civile - Protezione Civile del Comune di Prato"
   },
   {
    "url": "https://emergenze.comune.prato.it/home2413.html",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Informazioni sulle emergenze in corso - Protezione civile - Comune di Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/pianificazione-2024/cartografia/pagina4229.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Cartografia del Piano del Comune di Prato - Protezione civile Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/minisiti/protezione-civile/pianificazione-di-protezione-civile/nuovo-piano-operativo-di-protezione-civile-in-fase-di-adozione/piano/media15743.php",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "REVISIONE 2023 PIANO DI PROTEZIONE CIVILE COMUNE DI PRATO PIANO OPERATIVO"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/pianificazione-2024/pagina4228.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Pianificazione di Protezione civile in vigore dal 2024 - Protezione civile Prato"
   },
   {
    "url": "https://www.comune.prato.it/it/amministrazione/uffici/numeri-utili/pagina73.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Numeri utili per emergenze e guasti - Comune di Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/minisiti/protezione-civile/pianificazione-di-protezione-civile/piano-revisione-2024/piano-operatrivo/media16638.php",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "REVISIONE 2024 PIANO DI PROTEZIONE CIVILE COMUNE DI PRATO PIANO OPERATIVO"
   },
   {
    "url": "https://www.comune.prato.it/minisiti/protezione-civile/pianificazione-di-protezione-civile/allegati-operativi/media14948.php",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Piano di Emergenza Esterno dello stabilimento"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/protezionecivile/la-protezione-civile/organizzazione/pagina3581.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Organizzazione della Protezione civile di Prato - Protezione civile Prato"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/iniziative-e-campagne/it-allert/pagina3856.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "IT-Alert - Sistema nazionale di allarme pubblico - Protezione civile Prato"
   },
   {
    "url": "http://protezionecivile.comune.prato.it/",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Protezione Civile"
   },
   {
    "url": "https://protezionecivile.comune.prato.it/it/pianificazione/cartografia/pagina3665.html",
-   "esito": "robots_blocco (regola: /)"
-  },
-  {
-   "url": "https://protezionecivile.comune.prato.it/it/rischi-sul-territorio/pagina3575.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "aree destinate all'utilizzo di protezione civile"
   },
   {
    "url": "https://www.protezionecivile.comune.prato.it/",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": ""
   },
   {
    "url": "https://protezionecivile.comune.prato.it/",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Protezione Civile"
   },
   {
    "url": "https://emergenze.comune.prato.it/mirror_emergenze/it/index.html",
    "esito": "HTTP 404",
-   "http": 404
+   "http": 404,
+   "etichetta": "Stampa"
+  },
+  {
+   "url": "https://www.comune.prato.it/it/per-i-cittadini/tempo-libero/pagina10.html",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Cosa fare nel tempo libero"
   },
   {
    "url": "https://www.comune.prato.it/it/amministrazione/uffici/numeri-verdi/pagina73.html",
-   "esito": "robots_blocco (regola: /)"
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Numeri verdi emergenze ed utilità"
   },
   {
    "url": "https://archiviositi.comune.prato.it/storico-emergenze/",
-   "esito": "robots_blocco (regola: /storico-emergenze/)"
+   "esito": "robots_blocco (regola: /storico-emergenze/)",
+   "etichetta": "Storico segnalazioni dal 2007 al 2021 compresi"
   }
  ],
- "secondi": 91
+ "secondi": 162
 }

@@ -1,6 +1,6 @@
 # Dossier — Prato
 
-Raccolto il 2026-10-31T10:39:56 con `pilota_raccogli.py` (protocollo v0.2). Host: `www.comune.prato.it`. Tempo: 91 s.
+Raccolto il 2026-11-10T12:29:58 con `pilota_raccogli.py` (protocollo v0.3). Host: `www.comune.prato.it`. Tempo: 162 s.
 
 ## Canali
 
@@ -9,7 +9,7 @@ Raccolto il 2026-10-31T10:39:56 con `pilota_raccogli.py` (protocollo v0.2). Host
  "C1": {
   "sitemap_lette": 1,
   "url_pertinenti_da_sitemap": 0,
-  "richieste": 80,
+  "richieste": 100,
   "tetto_raggiunto": true
  },
  "C7": {
@@ -20,49 +20,95 @@ Raccolto il 2026-10-31T10:39:56 con `pilota_raccogli.py` (protocollo v0.2). Host
  },
  "C2": {
   "id_da_pagine": 0,
-  "video": 50,
-  "errori": []
+  "video": 97,
+  "errori": [],
+  "canali_ufficiali": [
+   {
+    "rif": "id:UC_3yF38KZFGg7hqA1tkOWrw",
+    "origine": "sito",
+    "id": "UC_3yF38KZFGg7hqA1tkOWrw",
+    "titolo": "Comune di Prato",
+    "video_caricati_letti": 733,
+    "errore": "",
+    "fuori_tema_scartati": 683
+   },
+   {
+    "rif": "custom:ComunediPratoOfficial",
+    "origine": "sito",
+    "id": "UC_3yF38KZFGg7hqA1tkOWrw",
+    "titolo": "Comune di Prato",
+    "video_caricati_letti": 733,
+    "errore": "",
+    "fuori_tema_scartati": 683
+   }
+  ]
  }
 }
 ```
 
-## Ostacoli (36 richieste non riuscite o non fatte)
+## Ostacoli (37 richieste non riuscite o non fatte)
 
-robots_blocco × 33, HTTP 404 × 3
+robots_blocco × 34, HTTP 404 × 3
 
-- `https://www.comune.prato.it/sitemap.xml` — robots_blocco (regola: /)
-- `https://www.comune.prato.it/` — robots_blocco (regola: /)
-- `https://www.comune.prato.it/it/amministrazione/uffici/protezione-civile/archivio61_0_130.html` — robots_blocco (regola: /)
-- `https://protezionecivile.comune.prato.it/it/pagina3558.html` — robots_blocco (regola: /)
-- `https://protezionecivile.comune.prato.it/it/pianificazione-2024/allegati-operativi/pagina4230.html` — robots_blocco (regola: /)
-- `https://protezionecivile.comune.prato.it/minisiti/protezione-civile/pianificazione-di-protezione-civile/piano-revisione-2024/allegati/media16649.php` — robots_blocco (regola: /)
-- `https://emergenze.comune.prato.it/it/archivio/pagina2414.html` — HTTP 404
-- `https://protezionecivile.comune.prato.it/it/pianificazione/pagina3601.html` — robots_blocco (regola: /)
-- `https://www.comune.prato.it/it/pagina2413.html` — robots_blocco (regola: /)
-- `https://www.comune.prato.it/it/per-i-cittadini/sicurezza/pagina22.html` — robots_blocco (regola: /)
-- `https://protezionecivile.comune.prato.it/it/essere-informati/pagina3689.html` — robots_blocco (regola: /)
-- `https://protezionecivile.comune.prato.it/it/rischi-sul-territorio/alluvione/pagina3590.html` — robots_blocco (regola: /)
-- `https://protezionecivile.comune.prato.it/it/rischi-sul-territorio/ondata-di-calore/pagina3623.html` — robots_blocco (regola: /)
-- `https://protezionecivile.comune.prato.it/home3558.html` — robots_blocco (regola: /)
-- `https://protezionecivile.comune.prato.it/it/volontariato/pagina3582.html` — robots_blocco (regola: /)
+- `https://www.comune.prato.it/` — robots_blocco (regola: /) — link: «home»
+- `https://www.comune.prato.it/it/amministrazione/uffici/protezione-civile/archivio61_0_130.html` — robots_blocco (regola: /) — link: «Protezione civile - Comune di Prato»
+- `https://protezionecivile.comune.prato.it/it/pagina3558.html` — robots_blocco (regola: /) — link: «Protezione civile Prato - Comune di Prato»
+- `https://protezionecivile.comune.prato.it/it/pianificazione-2024/allegati-operativi/pagina4230.html` — robots_blocco (regola: /) — link: «Allegati operativi al Piano del Comune di Prato - Protezione civile Prato»
+- `https://protezionecivile.comune.prato.it/minisiti/protezione-civile/pianificazione-di-protezione-civile/piano-revisione-2024/allegati/media16649.php` — robots_blocco (regola: /) — link: «REVISIONE 2024 PIANO DI PROTEZIONE CIVILE COMUNE DI PRATO ALLEGATO»
+- `https://protezionecivile.comune.prato.it/it/rischi-sul-territorio/pagina3575.html` — robots_blocco (regola: /) — link: «Schede descrittive dei rischi e comportamenti in caso di ...»
+- `https://emergenze.comune.prato.it/it/archivio/pagina2414.html` — HTTP 404 — link: «Archivio emergenze Protezione civile dal 2022 - Comune di Prato»
+- `https://protezionecivile.comune.prato.it/it/pianificazione/pagina3601.html` — robots_blocco (regola: /) — link: «Pianificazione di Protezione civile - DA ELIMINARE VECCHIO PIANO - Comune di Prato»
+- `https://www.comune.prato.it/it/pagina2413.html` — robots_blocco (regola: /) — link: «Informazioni sulle emergenze in corso - Protezione civile - Comune di Prato»
+- `https://www.comune.prato.it/it/per-i-cittadini/sicurezza/pagina22.html` — robots_blocco (regola: /) — link: «Sicurezza e lotta al degrado - Comune di Prato»
+- `https://protezionecivile.comune.prato.it/it/essere-informati/pagina3689.html` — robots_blocco (regola: /) — link: «Come rimanere informati - Protezione civile Prato»
+- `https://protezionecivile.comune.prato.it/it/rischi-sul-territorio/alluvione/pagina3590.html` — robots_blocco (regola: /) — link: «Rischio di alluvione - Protezione civile Prato»
+- `https://protezionecivile.comune.prato.it/it/rischi-sul-territorio/ondata-di-calore/pagina3623.html` — robots_blocco (regola: /) — link: «Ondata di calore - Protezione civile - Comune di Prato»
+- `https://protezionecivile.comune.prato.it/home3558.html` — robots_blocco (regola: /) — link: «Protezione civile - Comune di Prato»
+- `https://protezionecivile.comune.prato.it/it/volontariato/pagina3582.html` — robots_blocco (regola: /) — link: «Volontariato di Protezione civile - Protezione civile Prato»
+- `https://protezionecivile.comune.prato.it/it/organizzazione/pagina3581.html` — robots_blocco (regola: /) — link: «Organizzazione della Protezione civile di Prato - Protezione civile Prato»
+- `http://protezionecivile.comune.prato.it/?act=f&fid=4973` — robots_blocco (regola: /) — link: «Protezione Civile - Protezione Civile del Comune di Prato»
+- `https://protezionecivile.comune.prato.it/it/gallery/pagina3677.html` — robots_blocco (regola: /) — link: «Galleria multimediale - Protezione civile Prato - Comune di Prato»
+- `http://protezionecivile.comune.prato.it/?act=f&fid=5871` — robots_blocco (regola: /) — link: «Protezione Civile - Protezione Civile del Comune di Prato»
+- `https://emergenze.comune.prato.it/home2413.html` — HTTP 404 — link: «Informazioni sulle emergenze in corso - Protezione civile - Comune di Prato»
+- `https://protezionecivile.comune.prato.it/it/pianificazione-2024/cartografia/pagina4229.html` — robots_blocco (regola: /) — link: «Cartografia del Piano del Comune di Prato - Protezione civile Prato»
+- `https://protezionecivile.comune.prato.it/minisiti/protezione-civile/pianificazione-di-protezione-civile/nuovo-piano-operativo-di-protezione-civile-in-fase-di-adozione/piano/media15743.php` — robots_blocco (regola: /) — link: «REVISIONE 2023 PIANO DI PROTEZIONE CIVILE COMUNE DI PRATO PIANO OPERATIVO»
+- `https://protezionecivile.comune.prato.it/it/pianificazione-2024/pagina4228.html` — robots_blocco (regola: /) — link: «Pianificazione di Protezione civile in vigore dal 2024 - Protezione civile Prato»
+- `https://www.comune.prato.it/it/amministrazione/uffici/numeri-utili/pagina73.html` — robots_blocco (regola: /) — link: «Numeri utili per emergenze e guasti - Comune di Prato»
+- `https://protezionecivile.comune.prato.it/minisiti/protezione-civile/pianificazione-di-protezione-civile/piano-revisione-2024/piano-operatrivo/media16638.php` — robots_blocco (regola: /) — link: «REVISIONE 2024 PIANO DI PROTEZIONE CIVILE COMUNE DI PRATO PIANO OPERATIVO»
 
-## C1 — pagine e documenti aperti (16 con segnali o documenti, 59 senza)
+## Canali YouTube del comune (2)
+
+- Comune di Prato (`UC_3yF38KZFGg7hqA1tkOWrw`, da sito): 733 video caricati letti, 683 fuori tema scartati
+- Comune di Prato (`UC_3yF38KZFGg7hqA1tkOWrw`, da sito): 733 video caricati letti, 683 fuori tema scartati
+
+## Siti collegati dalle pagine pertinenti (non aperti)
+
+- `https://www.regione.toscana.it/-/rischio-idrogeologico-idraulico` «rischi e norme di comportamento in caso di temporali forti» — da `https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_334_2414_6.html`
+
+## C1 — pagine e documenti aperti (18 con segnali o documenti, 75 senza)
 
 ### I servizi di emergenza per le persone sorde ai tempi del COVID-19 - Pedius
 
 `https://www.pedius.org/it/i-servizi-di-emergenza-per-le-persone-sorde-ai-tempi-del-covid-19/` · html · da: C7 esterno q9 · prof. 0 · 4568 car.
+- materiali citati: «emia di COVID-19, è essenziale che l’accesso alle informazioni e ai servizi di emergenza sia garantito a tutti. Conferenze in televisione, video informativi sui vari canali social dedicati all’informazione e alla prevenzione, numeri verdi informativi e servizi telefonici di emergenza: soluzioni»
 - accessibilità/disabilità: «﻿ I servizi di emergenza per le persone sorde ai tempi del COVID-19 - Pedius Home Telefonia Assistenza Offerta Aziende Education Eventi Blog Contatti Italiano English US Italiano Español Français Português» ‖ «Español Français Português Deutsch English UK 中文 (香港) I servizi di emergenza per le persone sorde ai tempi del COVID-19 I servizi di emergenza per le persone sorde ai tempi del COVID-19 Oggi, durante i giorni della pandemia di COVID-19, è essenziale che l’accesso alle informazioni e ai servizi di emergenza sia garantito» ‖ «di informativi e servizi telefonici di emergenza: soluzioni per un accesso facile e veloce destinato a tutti i cittadini. Tutti? I video registrati non hanno i sottotitoli; le conferenze live non possono contare sul supporto di un interprete LIS o di un sistema di trascrizione in tempo reale; e i numeri verdi sono -per loro natu» ‖ «o reale; e i numeri verdi sono -per loro natura- inaccessibili a una categoria di persone spesso dimenticata: i sordi. Come è possibile, allora, per le persone sorde (più di 70.000 in Italia, e 70 milioni nel mondo) approcciare a una completa informazione e affrontare le emergenze? Accesso alle informazioni: Emergenza Sord»
 - allerta: «- Lingua dei Segni Italiana - ama la scrittura e Star Wars. Dal 2015 lavora in Pedius dove si occupa di comunicazione. Iscriviti alla newsletter: Email Invia ﻿»
 
 ### Seminario "Where Are U 112 a Prato il 18 maggio 2024 - Emergenza Sordi APS
 
-`https://www.emergenzasordi.org/it/news/133650/seminario-where-are-u-112-a-prato-il-18-maggio-2024` · html · da: C7 esterno q9 · prof. 0 · 2830 car.
-- accessibilità/disabilità: «Seminario "Where Are U 112 a Prato il 18 maggio 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra» ‖ «00 alle ore 19:00 (14:30 inizio registrazione) presso Circolo M.C.L. Cafaggio in Via Caduti nei Lager a Prato si terrà un importante seminario, organizzato dai Sordi di Prato, sull'"App 112 Where Are U" dell'AREU Lombardia. Il relatore, Dott. Luca Rotondi, spiegherà dattagliatamente sul funzionamento dell'App per le chiamat» ‖ «Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio "SOS Emergenza Sordi" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna» ‖ «ilia-Romagna: il valore del passaggio del testimone Emergenza Sordi APS su Antennatre per aver raccontato il seminario informativo “L’approccio con le persone sorde” per i Vigili del Fuoco del Veneto e Trentino Alto Adige Concluso a Venezia Mestre il seminario informativo "L'approccio con le persone sorde" in collaborazio»
-- allerta: «M.C.L. Cafaggio in Via Caduti nei Lager a Prato si terrà un importante seminario, organizzato dai Sordi di Prato, sull'"App 112 Where Are U" dell'AREU Lombardia. Il relatore, Dott. Luca Rotondi, spiegherà dattagliatamente sul funzionamento del» ‖ «tte le domande dei partecipanti. Informazioni e/o prenotazioni: ambra.nardini@gmail.com Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria»
+`https://www.emergenzasordi.org/it/news/133650/seminario-where-are-u-112-a-prato-il-18-maggio-2024` · html · da: C7 esterno q9 · prof. 0 · 2893 car.
+- accessibilità/disabilità: «Seminario "Where Are U 112 a Prato il 18 maggio 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra» ‖ «00 alle ore 19:00 (14:30 inizio registrazione) presso Circolo M.C.L. Cafaggio in Via Caduti nei Lager a Prato si terrà un importante seminario, organizzato dai Sordi di Prato, sull'"App 112 Where Are U" dell'AREU Lombardia. Il relatore, Dott. Luca Rotondi, spiegherà dattagliatamente sul funzionamento dell'App per le chiamat» ‖ «ondazione Protettorato di S. Giuseppe ETS Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio "SOS Emergenza Sordi" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna» ‖ «ilia-Romagna: il valore del passaggio del testimone Emergenza Sordi APS su Antennatre per aver raccontato il seminario informativo “L’approccio con le persone sorde” per i Vigili del Fuoco del Veneto e Trentino Alto Adige Concluso a Venezia Mestre il seminario informativo "L'approccio con le persone sorde" in collaborazio»
+- allerta: «M.C.L. Cafaggio in Via Caduti nei Lager a Prato si terrà un importante seminario, organizzato dai Sordi di Prato, sull'"App 112 Where Are U" dell'AREU Lombardia. Il relatore, Dott. Luca Rotondi, spiegherà dattagliatamente sul funzionamento del» ‖ «tte le domande dei partecipanti. Informazioni e/o prenotazioni: ambra.nardini@gmail.com Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Formazione, Sicurezza e Inclusione nella s»
 
 ### Domande frequenti - Comune di Prato
 
 `https://emergenze.comune.prato.it/mirror_emergenze/it/domande-frequenti/pagina4215.html` · html · da: https://emergenze.comune.prato.it/ · prof. 1 · 15775 car.
+- accessibilità/disabilità: «ate Modelli di buona amministrazione Per i cittadini Abitare e avere una casa Ambiente vivibile e sostenibile Cittadinanza, identità e elezioni Con animali Con disabilità Coppia o famiglia Cosa fare nel tempo libero Da anziani Figli e figlie Giovani e studenti In salute Migranti Partecipazione civica Sicurezza e lotta al degrad» ‖ «ico Edilizia e Attività Produttive Urbanistica e territorio Trova un lavoro Whistleblowing Muoversi Arrivare a Prato A piedi e in bicicletta Auto e veicoli Con disabilità o difficoltà motorie Mobilità sostenibile Multe e incidenti stradali Parcheggi e sosta Permessi per la circolazione Trasporto pubblico, taxi e noleggio mezzi» ‖ «sta per votare a casa. In tutti gli altri casi, gli elettori disabili, che per recarsi a votare hanno bisogno dell'ambulanza oppure di un mezzo attrezzato per disabilità, possono essere assistiti nel trasporto, gratuitamente. Il servizio, pagato dai Comuni, è disponibile su prenotazione contattando le associazione convenzionat»
+- allerta: «oter svolgere il compito di scrutatore di seggio durante le consultazioni elettorali è necessario presentare domanda di iscrizione nell'apposito Albo, tramite il servizio online aperto da febbraio a novembre di ogni anno. Tale iscrizione, si fa una s» ‖ «chiamato solo in caso di sostituzione di persone iscritte, che hanno presentato rinuncia. Per tutte informazioni sull'iscrizione all'albo vedi la pagina: Iscrizione o cancellazione all'Albo degli scrutatori per i seggi elettorali Per dare la dispo»
+
+### Domande frequenti - Comune di Prato
+
+`https://gestione-emergenze.comune.prato.it/it/domande-frequenti/pagina4215.html` · html · da: https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sez · prof. 3 · 15775 car.
 - accessibilità/disabilità: «ate Modelli di buona amministrazione Per i cittadini Abitare e avere una casa Ambiente vivibile e sostenibile Cittadinanza, identità e elezioni Con animali Con disabilità Coppia o famiglia Cosa fare nel tempo libero Da anziani Figli e figlie Giovani e studenti In salute Migranti Partecipazione civica Sicurezza e lotta al degrad» ‖ «ico Edilizia e Attività Produttive Urbanistica e territorio Trova un lavoro Whistleblowing Muoversi Arrivare a Prato A piedi e in bicicletta Auto e veicoli Con disabilità o difficoltà motorie Mobilità sostenibile Multe e incidenti stradali Parcheggi e sosta Permessi per la circolazione Trasporto pubblico, taxi e noleggio mezzi» ‖ «sta per votare a casa. In tutti gli altri casi, gli elettori disabili, che per recarsi a votare hanno bisogno dell'ambulanza oppure di un mezzo attrezzato per disabilità, possono essere assistiti nel trasporto, gratuitamente. Il servizio, pagato dai Comuni, è disponibile su prenotazione contattando le associazione convenzionat»
 - allerta: «oter svolgere il compito di scrutatore di seggio durante le consultazioni elettorali è necessario presentare domanda di iscrizione nell'apposito Albo, tramite il servizio online aperto da febbraio a novembre di ogni anno. Tale iscrizione, si fa una s» ‖ «chiamato solo in caso di sostituzione di persone iscritte, che hanno presentato rinuncia. Per tutte informazioni sull'iscrizione all'albo vedi la pagina: Iscrizione o cancellazione all'Albo degli scrutatori per i seggi elettorali Per dare la dispo»
 
@@ -72,6 +118,12 @@ robots_blocco × 33, HTTP 404 × 3
 - accessibilità/disabilità: «versi è bene rimandi gli spostamenti. Sono in corso controlli da parte di tecnici e volontari in varie zone del nostro territorio, soprattutto nelle aree più fragili (Figline, Castelnuovo, Sant'Ippolito ecc. ). Aggiornamento delle 15.32 del 22.09.2025 Risultano risolte le criticità segnalate dai cittadini in via Anita Ga»
 - allerta: «Allerta meteo codice Giallo per lunedì 22 e martedì 23 settembre 2025 - Comune di Prato Regione Toscana Accedi all'area pers» ‖ «su Faceboook Twitter Youtube close Home / Protezione Civile / Emergenze Protezione civile / Archivio emergenze / Allerta meteo codice Giallo per lunedì 22 e martedì 23 settembre 2025 Allerta meteo codice Giallo per lunedì 22 e martedì 23 s»
 
+### Avviso di criticità meteo codice colore Arancione per giovedì 28 e venerdì 29 agosto 2025 - Comune di Prato
+
+`https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_246_2414_6.html` · html · da: https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sez · prof. 3 · 12705 car.
+- accessibilità/disabilità: «ulati massimi che non superano i 20 mm nelle prossime ore. Continua il monitoraggio del nostro sistema di protezione civile, anche con presidi nelle zone più fragili del nostro territorio. Non sono previsti ulteriori aggiornamenti di questa pagina. Aggiornamento delle 00.08 del 29.08.2025 Il Centro Funzionale della Regi»
+- allerta: «Ordinanza n.2611 del 28/08/2025 (84.03 KB) Aggiornamento delle 13.20 del 28.08.2025 Il Comune di Prato è in zona di allerta B Rischio idrogeologico-idraulico (reticolo minore) * codice Giallo dalle ore 14.00 alle ore 18.00 del 28.08.2025 * c» ‖ «idionali della Toscana. Fino alla prima mattinata di domani i cumulati di pioggia al suolo (relativamente alla zona di allerta di riferimento di Prato) dovrebbero mediamente risultare variabili fra i 20 ed i 30 mm con cumulati massimi fino a 40-6»
+
 ### Consiglio comunale di Prato - Seduta del 29/05/2025
 
 `https://odg.comune.prato.it/odgbinj/archivio/interpel/htm/20250529150000.htm` · html · da: seme · prof. 0 · 16353 car.
@@ -80,77 +132,77 @@ robots_blocco × 33, HTTP 404 × 3
 ### media27442.php
 
 `https://gestione-emergenze.comune.prato.it/emergenze/2026/07-08102026/media27442.php` · pdf · da: https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_313_2414_6.htm · prof. 3 · 7729 car.
-PDF, 4 pagine, **testo estraibile: si**
+PDF, 4 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
 - allerta: «tps://ordinanzeviabilita.comune.prato.it/ Servizio Mobilità e Infrastrutture - Ufficio Ordinanze Ordinanza n. 2668/2026 Allerta meteo: chiusura al traffico del sottopasso ferroviario di via don L. Ciulli (loc. Narnali), dalle ore 19:00 del 7 ottob» ‖ «el tratto compreso tra l'intersezione con via Dosso Faiti e l'intersezione con via Alessandro Scarlatti, a seguito dell'allerta meteo a codice arancione, prevista dalle ore 19:00 del 7 ottobre 2026 alle ore 17:00 del giorno 8 ottobre 2026; ritenut»
 - inizio: «Piazza Mercatale 31/33 - 59100 Prato - https://ordinanzeviabilita.comune.prato.it/ Servizio Mobilità e Infrastrutture - Ufficio Ordinanze Ordinanza n. 2668/2026 Allerta meteo: chiusura al traffico del sottopasso ferroviario di via don L. Ciulli (loc.»
 
 ### media27435.php
 
 `https://gestione-emergenze.comune.prato.it/emergenze/2026/09-10092026/media27435.php` · pdf · da: https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_311_2414_6.htm · prof. 3 · 6049 car.
-PDF, 5 pagine, **testo estraibile: si**
+PDF, 5 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
 - allerta: «ucative e/o ludiche e divieto di svolgimento di attività commerciali e sportive all’aperto per l’intera validità dell’allerta meteo a codice “arancione” emessa dalla Regione Toscana (dalle ore 00.00 alle ore 18.00 del 10/09/2026). Propone» ‖ «tà meteo emesso in data odierna alle ore 12,45 dal Centro Funzionale della Regione Toscana nel quale tutte le zone di allerta in cui è suddivisa la Regione Toscana ai sensi della DGR n. 1526/2025 e quindi, anche la zona di allerta “B” in cui r»
 - inizio: «1 Di 5 COMUNE DI PRATO Ordinanza n.2352 del 09/09/2026 Oggetto: Protezione civile - Chiusura precauzionale di: sottopasso ferroviario di Via Ciulli, cimiteri, parchi, giardini pubblici, tratti a livello di sponda delle piste ciclabili cittadine e dei»
 
 ### media27436.php
 
 `https://gestione-emergenze.comune.prato.it/emergenze/2026/09-10092026/media27436.php` · pdf · da: https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_311_2414_6.htm · prof. 3 · 2477 car.
-PDF, 3 pagine, **testo estraibile: si**
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: sì
 - allerta: «etto: Protezione civile - integrazione ordinanza n. 2352 del 09/09/2026 per chiusura di altre strutture a seguito dell'Allerta meteo regionale a codice "arancione" dalle ore 00.00 alle ore 18.00 di giovedì 10/09/2026 Proponente: PX Serviz» ‖ «n. 2352 del 09/09/2026 relativa a chiusure e limitazioni assunte in via precauzionale per il periodo di validità dell’Allerta meteo a codice colore “arancione” emessa stamani da Regione Toscana alle ore 12,55 che qui si richiama integralmente;»
 - inizio: «1 Di 3 COMUNE DI PRATO Ordinanza n.2353 del 09/09/2026 Oggetto: Protezione civile - integrazione ordinanza n. 2352 del 09/09/2026 per chiusura di altre strutture a seguito dell'Allerta meteo regionale a codice "arancione" dalle ore 00.00 alle ore 18.»
 
 ### media27429.php
 
 `https://gestione-emergenze.comune.prato.it/emergenze/2026/20-21082026/media27429.php` · pdf · da: https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_308_2414_6.htm · prof. 3 · 4759 car.
-PDF, 4 pagine, **testo estraibile: si**
+PDF, 4 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
 - allerta: «volgimento di attività commerciali, sportive, educative e/o ludiche all'aperto a seguito dell’adozione dello stato di allerta regionale a codice arancione. Proponente: PX Servizio Protezione civile e interventi strategici U.O. proponent» ‖ «tà meteo emesso in data odierna alle ore 12,45 dal Centro Funzionale della Regione Toscana nel quale anche la zona di allerta “B” in cui è collocato, per la sua totalità, il territorio del Comune di Prato è stata individuata a codice colore “A»
 - inizio: «1 Di 4 COMUNE DI PRATO Ordinanza n.2251 del 20/08/2026 Oggetto: Protezione civile - Chiusura precauzionale di cimiteri, parchi, giardini pubblici e tratti a livello di sponda delle piste ciclabili cittadine nonchè divieto di svolgimento di attività c»
 
 ### media27430.php
 
 `https://gestione-emergenze.comune.prato.it/emergenze/2026/20-21082026/media27430.php` · pdf · da: https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_308_2414_6.htm · prof. 3 · 4968 car.
-PDF, 4 pagine, **testo estraibile: si**
+PDF, 4 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
 - allerta: «l sottopasso ferroviario di Via Ciulli - tratto da Via Faiti a Via Scarlatti - a seguito dell’adozione dello stato di allerta regionale a codice arancione Proponente: PX Servizio Protezione civile e interventi strategici U.O. proponente» ‖ «tà meteo emesso in data odierna alle ore 12,45 dal Centro Funzionale della Regione Toscana nel quale anche la zona di allerta “B” in cui è collocato, per la sua totalità, il territorio del Comune di Prato è stata individuata a codice colore “Ar»
 - inizio: «1 Di 4 COMUNE DI PRATO Ordinanza n.2254 del 20/08/2026 Oggetto: Protezione civile - Chiusura precauzionale del sottopasso ferroviario di Via Ciulli - tratto da Via Faiti a Via Scarlatti - a seguito dell’adozione dello stato di allerta regionale a cod»
 
 ### media27424.php
 
 `https://gestione-emergenze.comune.prato.it/emergenze/2026/26072026/media27424.php` · pdf · da: https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_306_2414_6.htm · prof. 3 · 3632 car.
-PDF, 3 pagine, **testo estraibile: si**
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
 - allerta: «giardini pubblici e tratti a livello di sponda delle piste ciclabili cittadine a seguito dell’adozione dello stato di allerta regionale. Proponente: PX Servizio Protezione civile e interventi strategici U.O. proponente: PX1 Protezione» ‖ «tà meteo emesso in data odierna alle ore 12,51 dal Centro Funzionale della Regione Toscana nel quale anche la zona di allerta “B” in cui integralmente si trova il territorio del Comune di Prato è stata individuata a codice colore “Arancione” pe»
 - inizio: «1 Di 3 COMUNE DI PRATO Ordinanza n.2043 del 25/07/2026 Oggetto: Protezione civile - Chiusura precauzionale dei cimiteri, parchi, giardini pubblici e tratti a livello di sponda delle piste ciclabili cittadine a seguito dell’adozione dello stato di all»
 
 ### media27418.php
 
 `https://gestione-emergenze.comune.prato.it/emergenze/2026/02-03062026/media27418.php` · pdf · da: https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_299_2414_6.htm · prof. 3 · 3584 car.
-PDF, 3 pagine, **testo estraibile: si**
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
 - allerta: «e criticità emess o dal Centro Funzionale della Regione Toscana in data 02,06,2026 alle ore 12,51 nel quale la zona di allerta di competenza del Comune di Prato è stata individuata a codice colore “Giallo” per il rischio di “Temporali forti con» ‖ «ologico reticolo minore” dalle ore 22,00 del 02,06,2026 alle ore 12,00 del 03,06,2026; • • il conseguente stato di “Allerta meteo” a codice g iallo emesso dalla Regione Toscana ai sensi della DGR 1526/2025; • • il Bollettino di Monitoraggi»
 - inizio: «1 Di 3 COMUNE DI PRATO Ordinanza n. 1533 del 03/06/2026 Oggetto: Protezione civile_ Chiusura piste ciclabili a livello di sponda lungo Fiume Bisenzio Proponente: PX Servizio Protezione civile e interventi strategici U.O. proponente: PX1 Protezione ci»
 
 ### media27412.php
 
 `https://gestione-emergenze.comune.prato.it/emergenze/2026/05-06052026/media27412.php` · pdf · da: https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_295_2414_6.htm · prof. 3 · 3769 car.
-PDF, 3 pagine, **testo estraibile: si**
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
 - allerta: «ne delle criticità meteo emesso dal Centro Funzionale Regionale (CFR) in data 05/05/2026, rela tivamente alla zona di allerta di riferimento del Comune di Prato (zona B) per temporali forti con rischio idrogeologico idraulico reticolo minore;»
 - inizio: «1 Di 3 COMUNE DI PRATO Ordinanza n. 1251 del 06/05/2026 Oggetto: Protezione civile_ Chiusura piste ciclabili a livello di sponda lungo Fiume Bisenzio Proponente: PX Servizio Protezione civile e interventi strategici U.O. proponente: PX1 Protezione ci»
 
 ### media27211.php
 
 `https://gestione-emergenze.comune.prato.it/emergenze/2026/10022026/media27211.php` · pdf · da: https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_277_2414_6.htm · prof. 3 · 3630 car.
-PDF, 3 pagine, **testo estraibile: si**
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
 - allerta: «delle criticità meteo emesso dal Centro Funzionale Regionale (CFR) in data 10/02/2026, relativamente alla zona di allerta di riferimento del Comune di Prato (zona B); Preso atto che per la criticità prevista - rischio idrogeologico reticolo»
 - inizio: «COMUNE DI PRATO Ordinanza n.303 del 11/02/2026 Oggetto: Protezione civile_ Chiusura piste ciclabili a livello di sponda lungo Fiume Bisenzio Proponente: PG Servizio Urbanistica, transizione ecologica e Protezione Civile U.O. proponente: PG3 Protezion»
 
 ### media27148.php
 
 `https://gestione-emergenze.comune.prato.it/emergenze/2026/02022026/media27148.php` · pdf · da: https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_275_2414_6.htm · prof. 3 · 3664 car.
-PDF, 3 pagine, **testo estraibile: si**
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
 - allerta: «delle criticità meteo emesso dal Centro Funzionale Regionale (CFR) in data 02/02/2026, relativamente alla zona di allerta di riferimento del Comune di Prato (zona B); Preso atto che per le criticità previste - rischio idrogeologico reticolo» ‖ «icità previste - rischio idrogeologico reticolo minore e idraulico (reticolo principale) - è stato adottato lo stato di allerta codice giallo; Visto il Bollettino di previsione emesso dal Centro Funzionale Regionale (CFR) aggiornato alle ore 15,2»
 - inizio: «COMUNE DI PRATO Ordinanza n.225 del 03/02/2026 Oggetto: Protezione civile_ Chiusura piste ciclabili a livello di sponda lungo Fiume Bisenzio Proponente: PG Servizio Urbanistica, transizione ecologica e Protezione Civile U.O. proponente: PG3 Protezion»
 
 ### media27003.php
 
 `https://gestione-emergenze.comune.prato.it/emergenze/2026/24012026/media27003.php` · pdf · da: https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_272_2414_6.htm · prof. 3 · 3912 car.
-PDF, 4 pagine, **testo estraibile: si**
+PDF, 4 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
 - allerta: «e delle criticità meteo emesso dal Centro Funzionale Regionale (CFR) in data 23/01/2026 , rel ativamente alla zona di allerta di riferimento del Comune di Prato (zona B) individuasse per questa zona lo “Stato di normalità” (codice colore “verd»
 - inizio: «1 Di 4 COMUNE DI PRATO Ordinanza n. 162 del 24/01/2026 Oggetto: Protezione civile - Chiusura tratti piste ciclabili lungo il Fiume Bisenzio Proponente: PG Servizio Urbanistica, transizione ecologica e Protezione Civile U.O. proponente: PG3 Protezione»
 
@@ -215,6 +267,22 @@ Pagine aperte senza segnali né documenti:
 - Avviso di criticità meteo a codice colore Giallo per martedì 21 ottobre 2025 - Comune di P — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_253_2414_6.html`
 - Allerta codice giallo per mercoledì 01 e giovedì 02 ottobre 2025 - Comune di Prato — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_252_2414_6.html`
 - Allerta meteo codice Giallo per martedì 9 e mercoledì 10 settembre 2025 - Comune di Prato — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_249_2414_6.html`
+- Allerta meteo codice Giallo per lunedì 1 e martedì 2 settembre 2025 - Comune di Prato — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_248_2414_6.html`
+- Avviso di criticità meteo a codice colore Giallo per sabato 30 agosto 2025 - Comune di Pra — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_247_2414_6.html`
+- Allerta meteo codice colore Giallo per martedì 19, mercoledì 20 e giovedì 21 agosto 2025 - — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_245_2414_6.html`
+- Incendio in località Cerreto - Comune di Prato — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_244_2414_6.html`
+- Avviso di criticità meteo a codice Giallo per domenica 3 agosto 2025 - Comune di Prato — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_243_2414_6.html`
+- Avviso di criticità meteo codice colore Giallo per lunedì 28 luglio 2025 - Comune di Prato — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_242_2414_6.html`
+- Avviso di criticità meteo a codice colore Giallo per domenica 13 luglio 2025 - Comune di P — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_241_2414_6.html`
+- Allerta meteo codice Giallo per martedì 8 luglio 2025 - Comune di Prato — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_240_2414_6.html`
+- Avviso di criticità meteo codice colore Giallo per lunedì 7 e martedì 8 luglio 2025 - Comu — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_239_2414_6.html`
+- Archivio emergenze Protezione civile - Comune di Prato — `https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=0&limite=30&id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&limite=30&cerca_sn=&gtp=1&id_sez_ori=0&template_ori=0&aa=2026&mm=11&gg=10&id_import_pat=0&gtp=1`
+- Archivio emergenze Protezione civile - Comune di Prato — `https://gestione-emergenze.comune.prato.it/index.php?id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&id_cat=0&inizio=90&limite=30&id_doc=0&id_cat=0&id_oggetto=0&id_sezione=2414&senso=cre&ordine=data_creazione&limite=30&cerca_sn=&gtp=1&id_sez_ori=0&template_ori=0&aa=2026&mm=11&gg=10&id_import_pat=0&gtp=1`
+- Avviso di criticità meteo a codice colore Giallo per domenica 6 e lunedì 7 luglio 2025 - C — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_238_2414_6.html`
+- Avviso di criticità meteo codice Giallo per mercoledì 02 luglio 2025 - Comune di Prato — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_237_2414_6.html`
+- Avviso di criticità meteo codice colore Giallo per domenica 22 giugno 2025 - Comune di Pra — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_236_2414_6.html`
+- Avviso di criticità meteo a codice colore Giallo per lunedì 16 giugno 2025 - Comune di Pra — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_235_2414_6.html`
+- Avviso di criticità meteo codice colore Giallo per martedì 20 maggio 2025 - Comune di Prat — `https://gestione-emergenze.comune.prato.it/it/archivio/archivio44_0_234_2414_6.html`
 
 ## C7 — risultati fuori dal sito su comune ed emergenza (29, 2 con segnali di accessibilità)
 
@@ -227,7 +295,7 @@ Pagine aperte senza segnali né documenti:
   «Vi avvisiamo che questo sabato, 18 maggio 2024, dalle ore 15:00 alle ore 19:00 (14:30 inizio registrazione) presso Circolo M.C.L. Cafaggio in Via Caduti nei Lager a Prato si terrà un importante seminario, organizzato dai Sordi di Prato, sull&#x27;&quot;App ...»
   → «Seminario "Where Are U 112 a Prato il 18 maggio 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra»
   → «00 alle ore 19:00 (14:30 inizio registrazione) presso Circolo M.C.L. Cafaggio in Via Caduti nei Lager a Prato si terrà un importante seminario, organizzato dai Sordi di Prato, sull'"App 112 Where Are U" dell'AREU Lombardia. Il relatore, Dott. Luca Rotondi, spiegherà dattagliatamente sul funzionamento dell'App per le chiamat»
-  → «Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio "SOS Emergenza Sordi" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna»
+  → «ondazione Protettorato di S. Giuseppe ETS Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio "SOS Emergenza Sordi" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna»
 
 Senza segnali di accessibilità:
 
@@ -259,7 +327,7 @@ Senza segnali di accessibilità:
 - [q11] Toscochimica, piano di emergenza. Come comportarsi per evitare rischi. Nuove regole presentate ai ci — `https://www.lanazione.it/prato/cronaca/toscochimica-piano-di-emergenza-come-2f2fc2e9`
 - [q12] PROTEZIONE CIVILE DEL PRATOMAGNO: Alert System, servizio gratuito di informazione telefonica per tut — `https://www.unionepratomagno.it/node/514`
 
-## C2 — video (50)
+## C2 — video (97)
 
 La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi** non sono rilevabili dall'API (protocollo v0.2 §3).
 
@@ -268,6 +336,53 @@ La traccia di sottotitoli è quella caricata a parte; i sottotitoli **impressi**
 | uILBjX4NNEY | ricerca | Comune di Prato | 2022-11-18 | no | #APratoSiFa - La Nostra Città TV (Puntata del 28 ottobre 2022) |
 | D5mA73i0u1w | ricerca | Comune di Prato | 2015-02-09 | no | Cosa succede in città. Puntata 20 - Comune di Prato - Vigili. Protezione civile |
 | oeILuSBvA5Q | ricerca | Comune di Prato | 2021-10-22 | no | Io non rischio 2021 - Prato: testimonial di questa edizione Francesco Ciampi |
+| PlK1VDoHFn4 | canale | Comune di Prato | 2026-09-15 | no | Presentazione Libro "Fuori dalle Emergenze" - Salone Consiliare ore 18:00 |
+| cXxPWszVmKc | canale | Comune di Prato | 2025-11-24 | no | LA NOSTRACITTA TV 21 novembre |
+| mFR_8J6QZqc | canale | Comune di Prato | 2025-10-21 | no | LANOSTRACITTA TV 21/10/2025 |
+| 2ocCgEa23NY | canale | Comune di Prato | 2024-12-16 | no | LANOSTRACITTATV 23/2024 – NIDO ARCOBALENO E DORMITORIO LA PIRA, TERMINATI I LAVORI |
+| 1-jt3vK7w5M | canale | Comune di Prato | 2024-10-30 | no | LANOSTRACITTATV 17/2024 – IL PUNTO SUI LAVORI POST ALLUVIONE E QUELLI FATTI NEI CIMITERI C |
+| qvi4P68W2_A | canale | Comune di Prato | 2024-10-21 | no | LANOSTRACITTATV 16/2024 – BARDENA AL SICURO E LE LEZIONI DI PANIFICAZIONE AL DATINI |
+| Q48cT0FxMRg | canale | Comune di Prato | 2024-07-29 | no | Incendio Galceti - 26 luglio 2024 |
+| Qx7GNLaNl5s | canale | Comune di Prato | 2024-07-05 | no | Visioloom |
+| MzXQaKpJKa8 | canale | Comune di Prato | 2023-12-27 | no | #APratosifa 42/2023. Il sindaco Matteo Biffoni fa gli auguri di buon Natale e buon anno al |
+| 2pOoXxoQhrM | canale | Comune di Prato | 2023-11-27 | no | 📌 #APratosifa - La nostra Città tv - Alluvione. Prato non si piega |
+| F6OpRlv_4g4 | canale | Comune di Prato | 2023-11-11 | no | Rottura argine torrente Bagnolo a Prato (Alluvione novembre 2023) |
+| zW4Ed2Z32Ak | canale | Comune di Prato | 2023-10-15 | no | Convegno UNICEF - "Dall'emergenza turca e siriana ai percorsi di accoglienza e cura dei mi |
+| -AqbEiIV6D8 | canale | Comune di Prato | 2022-10-14 | no | Io non rischio 2022 - Prato: spot del Sindaco Matteo Biffoni |
+| CkeqVqNNX-g | canale | Comune di Prato | 2022-10-10 | no | Io non rischio 2022 - Prato: testimonial di questa edizione Sandro Veronesi |
+| ZVaaVXspzUw | canale | Comune di Prato | 2021-06-30 | no | Cybersecurity in ambito industria 4.0 - Webinar PRISMA |
+| 4G-e2LyJv9Q | canale | Comune di Prato | 2020-11-25 | no | L'ArteMiSia Gentile |
+| dVy1PziugaI | canale | Comune di Prato | 2020-05-15 | no | Il Comune di Prato c'è, sempre |
+| ubMfmqvrSH4 | canale | Comune di Prato | 2020-05-14 | no | Premio Città di Prato Arte di Parole "Gianni Conti" - 9 maggio 2020 |
+| TqcQwEbBFHY | canale | Comune di Prato | 2020-05-06 | sì | Qualità Alimentare - La frequenza settimanale dei secondi piatti per i bambini da 0 a 6 an |
+| jO3840ToEaQ | canale | Comune di Prato | 2020-05-06 | no | Bianca Cipolla ASILO NIDO |
+| Ueg0yC4DJGs | canale | Comune di Prato | 2020-05-06 | no | Bianca Cipolla INFANZIA |
+| ccPmiD9W9ME | canale | Comune di Prato | 2020-04-26 | no | COVID 19 / Distribuzione mascherine / Comune di Prato |
+| gTuy0VaKTdk | canale | Comune di Prato | 2018-10-10 | no | Io non rischio - 13 e 14 ottobre 2018 - Prato piazza Duomo |
+| JY78dIKkV4g | canale | Comune di Prato | 2018-03-01 | no | Percorrendo via di Cantagallo in direzione Figline di Prato - 1 marzo 2018 |
+| FL-ZlRiHEW8 | canale | Comune di Prato | 2017-07-13 | no | LA NOSTRA CITTA TV PUNTATA 41 |
+| _uZ1dWZrCPo | canale | Comune di Prato | 2017-04-10 | no | LA NOSTRA CITTA TV PUNTATA 28 2017 |
+| lsThP_fEdFU | canale | Comune di Prato | 2017-01-19 | no | Acquasanta Terme - 19 gennaio 2017 - Centro storico |
+| hDXAT2K8-8A | canale | Comune di Prato | 2017-01-19 | no | Acquasanta Terme 17 gennaio 2017 |
+| ioKgJ8ZaKZk | canale | Comune di Prato | 2016-12-19 | no | La nostra città TV puntata 14 (16 dicembre 2016): Protezione civile, mobilità... |
+| TfclhoVTs1Y | canale | Comune di Prato | 2016-11-07 | no | La nostra città tv: PUMS, PIU, Sportello animali (puntata 8 - 4 novembre 2016) |
+| BX3l-FO5OyY | canale | Comune di Prato | 2016-09-21 | no | La nostra città: "Eventi in città e riapertura del Centro Pecci" (puntata 1 - 16 settembre |
+| BLq42vyJP-A | canale | Comune di Prato | 2015-04-29 | no | 29.04.2015 - Incendio alla falegnameria Puggelli |
+| o4OZMSwWiqk | canale | Comune di Prato | 2015-03-05 | no | 05.03.2015 emergenza vento a Prato: via Dragoni |
+| s8Q3HcbnDfU | canale | Comune di Prato | 2014-08-03 | no | 3.08.2014 emergenza pioggia a Prato: via del Ferro |
+| OZORen7BKwA | canale | Comune di Prato | 2014-07-02 | no | I Sub di Prato alla Lazzerini - Pulizia della vasca alla ex Campolmi (24 maggio 2014) |
+| Fnpc3_4XGC4 | canale | Comune di Prato | 2014-01-31 | no | 31.01.2014: emergenza pioggia, località le Pantanelle |
+| sGSCkNEGYuM | canale | Comune di Prato | 2014-01-31 | no | 31.01.2014: emergenza pioggia, torrente Ombrone - Ponte al Molino |
+| 5VZo061M0wA | canale | Comune di Prato | 2014-01-31 | no | 31.01.2014: emergenza pioggia, torrente Ombrone - Ponte Attigliano |
+| r_wWoELyudc | canale | Comune di Prato | 2014-01-31 | no | 31.1.2014 - emergenza pioggia - Località Castelnuovo a Prato |
+| qu60XvNEjOo | canale | Comune di Prato | 2014-01-05 | no | 5.01.2014: emergenza pioggia, torrente Ombrone - Prato |
+| 40JPoauJfKE | canale | Comune di Prato | 2014-01-05 | no | 5.01.2014: emergenza pioggia, torrente Ombrone - Prato |
+| BCrM4HC6W9M | canale | Comune di Prato | 2014-01-05 | no | 5.01.2014: cassa di espansione Ponte alle Vanne - Prato |
+| R7wtReb2IJ8 | canale | Comune di Prato | 2014-01-05 | no | 5.01.2014: smottamento argine sul fiume Bisenzio - Prato |
+| cUwB4Q84XG8 | canale | Comune di Prato | 2014-01-05 | no | 5.01.2014: emergenza pioggia - il Ficarello - Prato |
+| Ab8pbN9XZHQ | canale | Comune di Prato | 2014-01-05 | no | 5.01.2014: il Calice - Prato |
+| Ws3iOZ2KixA | canale | Comune di Prato | 2014-01-05 | no | 5.01.2014: il Calicino in via Casale e Fatticci - Prato |
+| Hlf_owGDLLc | canale | Comune di Prato | 2013-03-18 | no | 18 marzo 2013 emergenza acqua - Prato, ponte alle Caserane sul fiume Ombrone |
 | leMtRwFt8Wc | ricerca | Sub Prato | 2022-09-27 | no | Protezione Civile Sub Prato |
 | a5s92CuGv8A | ricerca | Sub Prato | 2026-04-17 | no | Protezione Civile al Sub Prato |
 | 96nyQTvDXXA | ricerca | Sub Prato | 2018-06-15 | no | Sub Prato - Corso Assistente Operatore di Protezione Civile 2018 |
@@ -325,6 +440,7 @@ Video con segnali di accessibilità nel titolo o nella descrizione:
 - `e9n6t_FipWg` Castelsilano: concluso il campo dell'Unione Ciechi — «Si è conclusa a Castelsilano, nel crotonese, la seconda edizione del progetto “Noi lo facciamo! E tu?”, promosso dall'Irifor e dall'Unione Ciechi di Cosenza, con il supporto della Protezione Civile Regionale e di numerose associazioni di volontariato. Per due settimane, i 35 partecipanti, ragazzi e »
 - `ciVB_UKQ8v8` 2020-04-20 TG PER SORDI — «2020-04-20 TG PER SORDI»
 - `1800zZeHQ5Y` Possibilità di utilizzo per le persone sorde del numero telefonico 118 per l’emergenza san — «Possibilità di avere il soccorso tramite la chiamata telefonica al numero 118 per l’emergenza sanitaria a livello regionale per le persone Sorde.»
+- `F6OpRlv_4g4` Rottura argine torrente Bagnolo a Prato (Alluvione novembre 2023) — «Il 2 novembre 2023, nell'arco di poche ore, sul territorio pratese si sono registrate intense precipitazioni che hanno determinato diffusi fenomeni di allagamento e dissesti idrogeologici. Ad aggravare la situazione hanno contribuito alcune rotte arginali sui corsi d'acqua minori. Il Genio Civile è »
 
 ## Altri risultati di C7 (solo titolo, 106)
 

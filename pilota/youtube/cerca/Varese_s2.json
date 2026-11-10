@@ -1,0 +1,100 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "wbu93Gu4rlXx_vFqNdQFesEflpc",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 2,
+  "resultsPerPage": 2
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "5XMbq1mKrwt5MzdVPG8P0LIQtyM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "h_AnuFtDGEE"
+   },
+   "snippet": {
+    "publishedAt": "2016-04-01T13:54:20Z",
+    "channelId": "UCyINFfBsHsQZRtRkklQ_n3A",
+    "title": "BNL e Pedius per i sordi",
+    "description": "Siamo la prima banca che permette ai sordi di chiamare l'assistenza clienti, attraverso l'App di Pedius, per la richiesta di ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/h_AnuFtDGEE/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/h_AnuFtDGEE/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/h_AnuFtDGEE/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/h_AnuFtDGEE/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/h_AnuFtDGEE/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "BNL BNP Paribas",
+    "liveBroadcastContent": "none",
+    "publishTime": "2016-04-01T13:54:20Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "yeJSsiKez2T2cJFDyjxGsvzS8Do",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "1800zZeHQ5Y"
+   },
+   "snippet": {
+    "publishedAt": "2020-01-23T10:09:08Z",
+    "channelId": "UCDu0XXRzxz8pvm0PsLpPxFA",
+    "title": "Possibilità di utilizzo per le persone sorde del numero telefonico 118 per l’emergenza sanitaria",
+    "description": "Possibilità di avere il soccorso tramite la chiamata telefonica al numero 118 per l'emergenza sanitaria a livello regionale per le ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/1800zZeHQ5Y/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/1800zZeHQ5Y/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/1800zZeHQ5Y/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/1800zZeHQ5Y/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/1800zZeHQ5Y/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "SP ENS Firenze",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-01-23T10:09:08Z"
+   }
+  }
+ ],
+ "query": "Varese protezione civile LIS lingua dei segni"
+}

@@ -1,8 +1,8 @@
 {
  "comune": "Pisa",
  "host": "www.comune.pisa.it",
- "data": "2026-10-31T10:26:20",
- "protocollo": "v0.2",
+ "data": "2026-11-10T12:27:34",
+ "protocollo": "v0.3",
  "canali": {
   "C1": {
    "sitemap_lette": 2,
@@ -18,11 +18,114 @@
   },
   "C2": {
    "id_da_pagine": 0,
-   "video": 50,
-   "errori": []
+   "video": 102,
+   "errori": [],
+   "canali_ufficiali": [
+    {
+     "rif": "id:UCFtfAzJfyOg2g4z-qQlp0QQ",
+     "origine": "sito",
+     "id": "UCFtfAzJfyOg2g4z-qQlp0QQ",
+     "titolo": "Comune di Pisa",
+     "video_caricati_letti": 1000,
+     "errore": "",
+     "fuori_tema_scartati": 944
+    },
+    {
+     "rif": "user:ComunediPisa",
+     "origine": "sito",
+     "id": "UCFtfAzJfyOg2g4z-qQlp0QQ",
+     "titolo": "Comune di Pisa",
+     "video_caricati_letti": 1000,
+     "errore": "",
+     "fuori_tema_scartati": 944
+    }
+   ]
   }
  },
+ "host_collegati": [
+  {
+   "url": "https://www.pisa.opencityitalia.it/Servizi/WhatsApp",
+   "testo": "Whatsapp",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Protezione-Civile-Kit-di-emergenza"
+  },
+  {
+   "url": "whatsapp://send?text==https%3A%2F%2Fwww.comune.pisa.it%2FAmministrazione%2FDocumenti-e-dati%2FDocumenti-tecnici-di-supporto%2FProtezione-Civile-Kit-di-emergenza",
+   "testo": "Whatsapp",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Protezione-Civile-Kit-di-emergenza"
+  },
+  {
+   "url": "https://www.iononrischio.gov.it/it/video/kit-di-emergenza/",
+   "testo": "Io Non Rischio-Kit di emergenza",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Protezione-Civile-Kit-di-emergenza"
+  },
+  {
+   "url": "https://comunepisa.maps.arcgis.com/apps/instant/sidebar/index.html?appid=55d69ac5608744c5bcc319d585dc6058",
+   "testo": "Cartografia del Piano di Protezione Civile su ArcGisonline",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile"
+  },
+  {
+   "url": "https://rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato/",
+   "testo": "https://rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato/",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Cosa-fare-in-caso-di-emergenza"
+  },
+  {
+   "url": "https://flyimg.opencityitalia.it/upload/rf_1,o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fpisa%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fvolontariato-protezione-civile%2F433540-1-ita-IT%2Fvolontariato-protezione-civile_reference.png",
+   "testo": "Volontariato protezione civile",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Come-diventare-Volontario-di-Protezione-Civile"
+  },
+  {
+   "url": "https://www.regione.toscana.it/allertameteo/",
+   "testo": "https://www.regione.toscana.it/allertameteo/",
+   "da": "https://www.comune.pisa.it/Servizi/Allerta-meteo-REGIONE-TOSCANA"
+  }
+ ],
  "pagine": [
+  {
+   "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Protezione-Civile-Kit-di-emergenza",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Protezione Civile-Kit di emergenza / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4830,
+   "file": "4e4e3bdbd18b_menti-tecnici-di-supporto-Protezione-Civile-Kit-di-emergenza.html",
+   "accessibilita": [],
+   "allerta": [
+    "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
+    "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione /Documenti e dati /Documenti tecnici di supporto /Protezione Civile-Kit di emergenza Pr"
+   ],
+   "materiali": [
+    "s, succhi, gallette, frutta in scatola per almeno 3 giorni (meglio preferire cibo non salato) - alimenti speciali per neonati - apriscatole manuale - piatti, bicchieri e posate in plastica - vestiti e biancheria di ricambio, articoli per l’igiene della persona, asciugamani - kit di pron"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "Protezione Civile-Kit di emergenza / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/Novita/Comunicati/Io-non-rischio-tornano-gli-incontri-sulle-buone-pratiche-di-Protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "“Io non rischio”, tornano gli incontri sulle buone pratiche di Protezione civile / Comunicati / Novità / Homepage - Comune di Pisa",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5863,
+   "file": "f177b04cf7cd_rnano-gli-incontri-sulle-buone-pratiche-di-Protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
+    "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Novità /Comunicati /“Io non rischio”, tornano gli incontri sulle buone pratiche di Protezione civile “Io"
+   ],
+   "materiali": [
+    "ertPisa. Alla pagina www.comune.pisa.it/alertpisa il link per procedere alla registrazione al sistema di allertamento. Io non rischio è una campagna di comunicazione pubblica sulle buone pratiche di protezione civile basata sulla sinergia tra scienza, volontariato e istituzioni, che si rivolge a tutti, c"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "“Io non rischio”, tornano gli incontri sulle buone pratiche di Protezione civile / Comunicati / Novità / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Faceboo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
   {
    "url": "https://www.comune.pisa.it/",
    "da": "seme",
@@ -31,15 +134,15 @@
    "titolo": "Comune di Pisa",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 8221,
-   "file": "b8c1eae034f7_.html",
-   "accessibilita": [
-    "ubblicazione: 29/10/2026 Ulteriori dettagli Comunicati Sociale, contributi fino a 2mila euro per il trasporto casa-scuola in autonomia per gli alunni con disabilità Assessore Bonanno: «Sostegno concreto alle famiglie che ogni giorno si fanno carico delle spese e dell’organizzazione del trasporto dei propri figli» Data"
-   ],
+   "caratteri": 7864,
+   "file": "c5e869d7eadc_.html",
+   "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
-    "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Comune di Pisa PNRR, inaugurati la Cisterna di Santa Marta e il Bastione del Barbagianni: due nuovi spazi recuperati"
+    "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Comune di Pisa Beni culturali, in arrivo a Pisa 8,68 milioni dal Ministero della cultura. 1,88 milioni alla Chiesa di"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servi",
    "documenti_linkati": [],
    "video_linkati": []
@@ -53,12 +156,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4268,
-   "file": "4787a9b46365_ati-Documenti-tecnici-di-supporto-Piano-di-Protezione-Civile.html",
+   "file": "08f809b8311b_ati-Documenti-tecnici-di-supporto-Piano-di-Protezione-Civile.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione /Documenti e dati /Documenti tecnici di supporto /Piano di Protezione Civile Piano di P"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Piano di Protezione Civile / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitt",
    "documenti_linkati": [
     {
@@ -117,12 +222,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3948,
-   "file": "e19631424c05_Servizi-Piano-comunale-di-Protezione-Civile.html",
+   "file": "327925e2fda6_Servizi-Piano-comunale-di-Protezione-Civile.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Servizi /Ambiente /Piano comunale di Protezione Civile Piano comunale di Protezione Civile Servizio att"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Piano comunale di Protezione Civile / Servizi / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi",
    "documenti_linkati": [
     {
@@ -140,14 +247,39 @@
    "titolo": "Protezione Civile / Uffici / Amministrazione / Homepage - Comune di Pisa",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 5898,
-   "file": "becd4b68db67_Amministrazione-Uffici-Protezione-Civile.html",
+   "caratteri": 5946,
+   "file": "55bef8cc7646_Amministrazione-Uffici-Protezione-Civile.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione /Uffici /Protezione Civile Protezione Civile Protezione Civile comunale Condividi Fa"
    ],
+   "materiali": [
+    "no - in orario di ufficio: 050910575 Telefono - H24 emergenze nel Comune di Pisa: 3485813848 Fax: 050910496 Allegati AlertPisa-Manuale cittadini registrazione Manuale per la registrazione dei cittadini Sistema di allertamento Protezione Civile-Manuale addetti ai lavori r"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Protezione Civile / Uffici / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Cosa-fare-in-caso-di-emergenza",
+   "da": "https://www.comune.pisa.it/Amministrazione/Uffici/Protezione-Civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Cosa fare in caso di emergenza / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3334,
+   "file": "d77dde4a3e04_Documenti-tecnici-di-supporto-Cosa-fare-in-caso-di-emergenza.html",
+   "accessibilita": [],
+   "allerta": [
+    "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
+    "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione /Documenti e dati /Documenti tecnici di supporto /Cosa fare in caso di emergenza Cosa f"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Cosa fare in caso di emergenza / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook T",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -160,16 +292,18 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3927,
-   "file": "874c644a466f_i-di-supporto-Come-diventare-Volontario-di-Protezione-Civile.html",
+   "file": "aae183b2a3e5_i-di-supporto-Come-diventare-Volontario-di-Protezione-Civile.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione /Documenti e dati /Documenti tecnici di supporto /Come diventare Volontario di Protezio"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Come diventare Volontario di Protezione Civile / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Segui",
    "documenti_linkati": [
     {
-     "url": "https://s3-eu-west-1.amazonaws.com/static.opencity.opencontent.it/var/pisa/storage/images/media/images/volontariato-protezione-civile/433540-1-ita-IT/volontariato-protezione-civile_reference.png",
+     "url": "https://flyimg.opencityitalia.it/upload/rf_1,o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fpisa%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fvolontariato-protezione-civile%2F433540-1-ita-IT%2Fvolontariato-protezione-civile_reference.png",
      "testo": "Volontariato protezione civile"
     },
     {
@@ -188,12 +322,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 2293,
-   "file": "e6809d7800c0_Argomenti-Diritto-Protezione-civile.html",
+   "file": "69b8eda5ce0d_Argomenti-Diritto-Protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Homepage / Argomenti / Diritto / Protezione civile Protezione civile Novità TuttoNotizieComunicati Tutte le n"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Protezione civile / Diritto / Argomenti / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la na",
    "documenti_linkati": [],
    "video_linkati": []
@@ -207,12 +343,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4012,
-   "file": "5633ca5d2e91_Vivere-il-Comune-Luoghi-Sede-Protezione-Civile.html",
+   "file": "d118dc46084e_Vivere-il-Comune-Luoghi-Sede-Protezione-Civile.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Vivere il Comune /Luoghi /Ufficio /Sede Protezione Civile Sede Protezione Civile Sede dell'ufficio C"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Sede Protezione Civile / Luoghi / Vivere il Comune / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nas",
    "documenti_linkati": [],
    "video_linkati": []
@@ -226,51 +364,17 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5587,
-   "file": "81dd7c9ec50c_Servizi-AlertPisa.html",
+   "file": "4cc9917c441c_Servizi-AlertPisa.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Servizi /Ambiente /AlertPisa AlertPisa Servizio attivo Il servizio online al momento non è disponibil"
    ],
+   "materiali": [
+    "il numero di telefono 050/910575 o scrivere a protezionecivile@comune.pisa.it Valido dal 01/02/2021 Ulteriori informazioni AlertPisa-Manuale cittadini registrazione Manuale per la registrazione dei cittadini Sistema di allertamento Protezione Civile-Manuale addetti ai lavori r"
+   ],
+   "disabilita_nominata": false,
    "inizio": "AlertPisa / Servizi / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di ",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Protezione-Civile-Kit-di-emergenza",
-   "da": "seme",
-   "profondita": 0,
-   "tipo": "html",
-   "titolo": "Protezione Civile-Kit di emergenza / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 4830,
-   "file": "ae34c653e4b8_menti-tecnici-di-supporto-Protezione-Civile-Kit-di-emergenza.html",
-   "accessibilita": [],
-   "allerta": [
-    "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
-    "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione /Documenti e dati /Documenti tecnici di supporto /Protezione Civile-Kit di emergenza Pr"
-   ],
-   "inizio": "Protezione Civile-Kit di emergenza / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebo",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/Novita/Comunicati/Io-non-rischio-tornano-gli-incontri-sulle-buone-pratiche-di-Protezione-civile",
-   "da": "seme",
-   "profondita": 0,
-   "tipo": "html",
-   "titolo": "“Io non rischio”, tornano gli incontri sulle buone pratiche di Protezione civile / Comunicati / Novità / Homepage - Comune di Pisa",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 5863,
-   "file": "1661dbc72d81_rnano-gli-incontri-sulle-buone-pratiche-di-Protezione-civile.html",
-   "accessibilita": [],
-   "allerta": [
-    "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
-    "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Novità /Comunicati /“Io non rischio”, tornano gli incontri sulle buone pratiche di Protezione civile “Io"
-   ],
-   "inizio": "“Io non rischio”, tornano gli incontri sulle buone pratiche di Protezione civile / Comunicati / Novità / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Faceboo",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -283,12 +387,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 8050,
-   "file": "0f58b922d6e9_strazione-Trasparente-Interventi-straordinari-e-di-emergenza.html",
+   "file": "77d2f656e09a_strazione-Trasparente-Interventi-straordinari-e-di-emergenza.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione Trasparente /Interventi straordinari e di emergenza Amministrazione Trasparente La traspar"
    ],
+   "materiali": [
+    "zioni per le violazioni del Codice della strada Regolarità amministrativa Spese di rappresentanza Interventi straordinari e di emergenza Guida per il cittadino Contenuto dell'obbligo Provvedimenti adottati concernenti gli interventi straordinari e di emergenza che comportano deroghe"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Interventi straordinari e di emergenza / Amministrazione Trasparente / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsa",
    "documenti_linkati": [],
    "video_linkati": []
@@ -302,12 +410,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9119,
-   "file": "45091da8842a_dati-Documenti-tecnici-di-supporto-Piano-Operativo-Comunale.html",
+   "file": "1e07ee272770_dati-Documenti-tecnici-di-supporto-Piano-Operativo-Comunale.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione /Documenti e dati /Documenti tecnici di supporto /Piano Operativo Comunale Piano Operat"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Piano Operativo Comunale / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter",
    "documenti_linkati": [],
    "video_linkati": []
@@ -321,12 +431,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5186,
-   "file": "ab1078d33f14_si-potenzia-il-sistema-di-allertamento-in-casi-di-emergenza.html",
+   "file": "440bec0c17f3_si-potenzia-il-sistema-di-allertamento-in-casi-di-emergenza.html",
    "accessibilita": [],
    "allerta": [
     "Protezione Civile Comunale: si potenzia il sistema di allertamento in casi di emergenza / Comunicati / Novità / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di nav",
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Protezione Civile Comunale: si potenzia il sistema di allertamento in casi di emergenza / Comunicati / Novità / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -339,13 +451,15 @@
    "titolo": "Segnalazione disservizio / Servizi / Homepage - Comune di Pisa",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 7646,
-   "file": "7966ac1f6132_Servizi-Segnalazione-disservizio.html",
+   "caratteri": 7780,
+   "file": "a100b574218e_Servizi-Segnalazione-disservizio.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Servizi /Autorizzazioni /Segnalazione disservizio Segnalazione disservizio Servizio attivo Il servizi"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Segnalazione disservizio / Servizi / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigaz",
    "documenti_linkati": [],
    "video_linkati": []
@@ -359,12 +473,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 7692,
-   "file": "a5e871547fd0_ativo-Comunale-concluse-le-assemblee-nei-quartieri-cittadini.html",
+   "file": "067abafd7eca_ativo-Comunale-concluse-le-assemblee-nei-quartieri-cittadini.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Novità /Comunicati /Piano Operativo Comunale, concluse le assemblee nei quartieri cittadini Piano Operati"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Piano Operativo Comunale, concluse le assemblee nei quartieri cittadini / Comunicati / Novità / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter",
    "documenti_linkati": [],
    "video_linkati": []
@@ -378,12 +494,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 8391,
-   "file": "4cde206617e3_Servizi-Garante-dell-informazione-e-della-partecipazione.html",
+   "file": "2fc2c8971bac_Servizi-Garante-dell-informazione-e-della-partecipazione.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Servizi /Catasto e urbanistica /Garante dell'informazione e della partecipazione Garante dell'informazion"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Garante dell'informazione e della partecipazione / Servizi / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca C",
    "documenti_linkati": [],
    "video_linkati": []
@@ -397,12 +515,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 7787,
-   "file": "1e0cca65271a_mancanza-di-sicurezza-segnalata-dalla-petizione-dei-genitori.html",
+   "file": "1c303892a48c_mancanza-di-sicurezza-segnalata-dalla-petizione-dei-genitori.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Novità /Comunicati /Emergenza giovanile, il Comune di Pisa mette in campo le prime azioni per rispondere"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Emergenza giovanile, il Comune di Pisa mette in campo le prime azioni per rispondere alla mancanza di sicurezza segnalata dalla petizione dei genitori / Comunicati / Novità / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Alb",
    "documenti_linkati": [],
    "video_linkati": []
@@ -416,12 +536,16 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5188,
-   "file": "f5206278eb82_Civile-volontari-nelle-piazze-cittadine-per-Io-non-rischio2.html",
+   "file": "e3fd633ff5cc_Civile-volontari-nelle-piazze-cittadine-per-Io-non-rischio2.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Novità /Comunicati /Protezione Civile, volontari nelle piazze cittadine per “Io non rischio” Protezione C"
    ],
+   "materiali": [
+    "pisa.it/alertpisa il link per procedere alla registrazione al sistema di allertamento e tutte le informazioni utili. “Io non rischio” è una campagna di comunicazione pubblica sulle buone pratiche di protezione civile basata sulla sinergia tra scienza, volontariato e istituzioni, che si rivolge a tutti, c"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Protezione Civile, volontari nelle piazze cittadine per “Io non rischio” / Comunicati / Novità / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitte",
    "documenti_linkati": [],
    "video_linkati": []
@@ -435,12 +559,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4456,
-   "file": "c5f2ad5d5189_Vivere-il-Comune-Eventi-Io-non-rischio.html",
+   "file": "db073049f135_Vivere-il-Comune-Eventi-Io-non-rischio.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Vivere il Comune /Eventi /Evento culturale /Io non rischio Io non rischio Io non rischio Condividi"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Io non rischio / Eventi / Vivere il Comune / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la",
    "documenti_linkati": [],
    "video_linkati": []
@@ -454,263 +580,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 2283,
-   "file": "4d6bb18968cc_Argomenti-Politica-Risposta-alle-emergenze.html",
+   "file": "5ded87758916_Argomenti-Politica-Risposta-alle-emergenze.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Homepage / Argomenti / Politica / Risposta alle emergenze Risposta alle emergenze Novità TuttoComunicati Tutt"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Risposta alle emergenze / Politica / Argomenti / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascond",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/36882ea071d1a85a8be16ad1027022c0.pdf/file/Allegato%2B1_VOL.%2BA_Piano%2BPC_parte%2Bgenerale_versione%2B2026.pdf",
-   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 87,
-   "testo_estraibile": "si",
-   "caratteri": 33504,
-   "file": "4d2acdb480b1_2B1_VOL.-2BA_Piano-2BPC_parte-2Bgenerale_versione-2B2026.pdf",
-   "accessibilita": [
-    "................................................................................ 33 4.2.6 – Il servizio sanitario e l’assistenza alle persone in condizioni di fragilità sociale, con disabilità e la tutela dei minori ............................................................................................................"
-   ],
-   "allerta": [
-    "............................................................................................. 25 4.2.1 – Il sistema di allertamento .......................................................................................................................",
-    "8 – Prevalenza dei venti per mese nel periodo 2017-2022 (dati registrati alla stazione Pisa Bocca d’Arno) Zona di allerta meteo Ai sensi della Delibera della Giunta regionale n. 395 del 07/04/2015 “ Approvazione aggiornamento delle disposi"
-   ],
-   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE PARTE GENERALE VOLUME A Giugno 2026 Comune di Pisa PPC Parte Generale _______________________________________________________________________________________________________________ Versione 5.1 1 Nessuna parte del presente documento può essere riprodotta senza il consenso",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/97130e2af70bbb2807da35baaed8ef1d.pdf/file/VOL.%2BB_Piano%2BPC_rischio%2Bidraulico.pdf",
-   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 66,
-   "testo_estraibile": "si",
-   "caratteri": 35258,
-   "file": "0ac864f74731_ed8ef1d.pdf-file-VOL.-2BB_Piano-2BPC_rischio-2Bidraulico.pdf",
-   "accessibilita": [
-    "raggio punti critici ALL-F1-03 SANITA’ E ASSISTENZA SOCIALE rimodulazione servizi socio -assistenziali, trasporti e centri diurni e preavviso persone non autosufficienti valutazione attivazione PMA predisposizione personale per attivazione ARP ALL-F1-04 STAMPA E COMUNICAZIONE predisposizione e diffusione avvisi"
-   ],
-   "allerta": [
-    "la FASE DI ALLARME con conseguente convocazione del C.O.C. Nel caso in cui il Centro Funzionale regionale emetta un’allerta codice rosso per rischio idraulico, sarà immediatamente attivata la FASE DI ALLARME; il Sind aco (o suo delegato) conv"
-   ],
-   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO IDRAULICO VOLUME B Marzo 2024 Comune di Pisa PPC Rischio Idraulico __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Ufficio Protezione",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/945dc8a32fc2a96ed7eb836eb7cb30a2.pdf/file/VOL.%2BC_Piano%2BPC_rischio%2Bidrogeologico%2Bidraulico%2Breticolo%2Bminore.pdf",
-   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 20,
-   "testo_estraibile": "si",
-   "caratteri": 38687,
-   "file": "64603e440227__rischio-2Bidrogeologico-2Bidraulico-2Breticolo-2Bminore.pdf",
-   "accessibilita": [],
-   "allerta": [
-    "er un totale di 2 4 letture). In situazioni di emergenza (in caso di pioggia abbondante), invece, i sensori inviano un SMS di allarme quando il livello dell’acqua misurato dal sensore raggiunge la soglia di attivazione che è impostata a circ",
-    "della presente pianificazione sono definite le seguenti fasi: FASE DI PREALLARME Ha inizio con l’emissione dell’allerta meteo codice giallo/arancione/rosso per rischio idrogeologico- idraulico reticolo minore e/o temporali. Attività d"
-   ],
-   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO IDROGEOLOGICO IDRAULICO RETICOLO MINORE VOLUME C Marzo 2024 Comune di Pisa PPC Rischio idrogeologico-idraulico reticolo minore __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/2d8ba5acaef410586c123832aa2049bc.pdf/file/VOL.%2BD_Piano%2BPC_rischio%2Bvento.pdf",
-   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 14,
-   "testo_estraibile": "si",
-   "caratteri": 27312,
-   "file": "a69385c99e2f_832aa2049bc.pdf-file-VOL.-2BD_Piano-2BPC_rischio-2Bvento.pdf",
-   "accessibilita": [],
-   "allerta": [
-    "bella 1 e il relativo grafico (Fig. 3) riporta no i dati registrati dall’anemometro di Bocca d’Arno in occasione delle allerte arancioni emesse nel periodo 2017-2021 per la zona A6. Nel 2022 non sono state emesse allerte meteo arancioni per ven",
-    "massima (in m/s), l’intensità media del vento (in m/s) e la sua direzione. I venti prevalenti in queste situazioni di allerta meteo (Fig. 4) sono stati quelli con direzione E (33,3%) e SW (26,7%) seguiti da venti provenienti da SE (20%). I dan"
-   ],
-   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO VENTO FORTE VOLUME D Marzo 2024 Comune di Pisa PPC Rischio Vento forte __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Ufficio Protez",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/f240c133134ce7b9ea1cc5f7bd20b10e.pdf/file/VOL.%2BE_Piano%2BPC_rischio%2Bmareggiate.pdf",
-   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 13,
-   "testo_estraibile": "si",
-   "caratteri": 25442,
-   "file": "e430d9aa24dc_20b10e.pdf-file-VOL.-2BE_Piano-2BPC_rischio-2Bmareggiate.pdf",
-   "accessibilita": [],
-   "allerta": [
-    "co (Fig. 1) riporta no l’altezza massima delle onde registrate dalle bo e della Gorgona e del Gombo in occasione delle allert e arancioni emesse nel periodo 2017-2023 per la zona A6. Nel 2022 non sono state emesse allerte meteo arancioni. Gli",
-    "ente d a altezze massime d’onda variabili tra 3 e 6 m, compatibili con i modelli stimati dal Centro Funzio nale per le allerte arancioni (4-6 m), con alcune eccezioni (altezza di 9 metri registrata dalla boa di Gorgona in occasione dell’evento d"
-   ],
-   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO MAREGGIATE VOLUME E Marzo 2024 Comune di Pisa PPC Rischio Mareggiate __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Ufficio Protezio",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/68ed277ff4ad1ec7886dc72ea179017d.pdf/file/VOL.%2BF_Piano%2BPC_rischio%2Bneve%2Bghiaccio.pdf",
-   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 24,
-   "testo_estraibile": "si",
-   "caratteri": 39705,
-   "file": "86866be070c2_d.pdf-file-VOL.-2BF_Piano-2BPC_rischio-2Bneve-2Bghiaccio.pdf",
-   "accessibilita": [],
-   "allerta": [
-    "............................... ................. 19 6.3. – Procedura operativa per la salatura preventiva in caso di allerta meteo per ghiaccio .......................... 22 Comune di Pisa",
-    "tradale e tenuto conto che generalmente durante la stagione invernale risulta poso trafficato, in caso di emissione di allerta meteo per neve sarà prevista la chiusura preventiva della Bigattiera la to mare e della viabilità di accesso alla stes"
-   ],
-   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO NEVE E GHIACCIO VOLUME F Marzo 2024 Comune di Pisa PPC Rischio Neve e Ghiaccio __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Uffici",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/5eba447045826812eee5bd0bc6d308ff.pdf/file/VOL.%2BG_Piano%2BPC_rischio%2Bincendio%2Binterfaccia.pdf",
-   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 16,
-   "testo_estraibile": "si",
-   "caratteri": 35971,
-   "file": "8fcd0dbfbe03_ile-VOL.-2BG_Piano-2BPC_rischio-2Bincendio-2Binterfaccia.pdf",
-   "accessibilita": [],
-   "allerta": [
-    "zione Civile nell’Ottobre 2007, si distinguono le seguenti fasi operative attivate in funzione di specifici livelli di allerta (Fig. 6). Figura 6 – Schema delle principali fasi operative in relazione con",
-    "erimentrale, che interesserà zone di interfaccia Evento in atto all’ interno della fascia perimentrale FASE DI PREALLERTA FASE DI ATTENZIONE FASE DI PREALLARME FASE DI ALLARME LIVELLI DI ALLERTA FASI OPERATIVE Comune di Pisa"
-   ],
-   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO INCENDIO D’INTERFACCIA URBANO-RURALE VOLUME G Marzo 2024 Comune di Pisa PPC Rischio Incendio d’Interfaccia Urbano-Rurale __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può esser",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/1ead1e77cd492eb7d5fb7a41f0c67030.pdf/file/VOL.%2BH_Piano%2BPC_rischio%2Bincidente%2Baereo.pdf",
-   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 52,
-   "testo_estraibile": "si",
-   "caratteri": 47845,
-   "file": "8603c0a5540f_pdf-file-VOL.-2BH_Piano-2BPC_rischio-2Bincidente-2Baereo.pdf",
-   "accessibilita": [],
-   "allerta": [
-    "2. – INCIDENTE AEREO INTERNO ALL’AREA AEROPORTUALE ...............................................3 2.1. – Catena di allertamento ........................................................................ ..............................................",
-    "3. – INCIDENTE AEREO ESTERNO ALL’AREA AEROPORTUALE ...............................................6 3.1. – Catena di allertamento ........................................................................ .............................................."
-   ],
-   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO INCIDENTE AEREO PROCEDURE DI INTERVENTO ALL’ESTERNO DEL SEDIME AEROPORTUALE VOLUME H Marzo 2024 Comune di Pisa PPC Rischio incidente aereo __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente d",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/de0e3dbabb177c28314d46b2b2ce3d6c.pdf/file/VOL.%2BI_Piano%2BPC_rischio%2Bsismico.pdf",
-   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 31,
-   "testo_estraibile": "si",
-   "caratteri": 29006,
-   "file": "2ae937a84d45_2b2ce3d6c.pdf-file-VOL.-2BI_Piano-2BPC_rischio-2Bsismico.pdf",
-   "accessibilita": [
-    "mantenimento quadro aggiornato criticità e interventi SISMA-03 SANITA’ E ASSISTENZA SOCIALE verifica danni strutture sanitarie trasferimento persone non autosufficienti presso ARP allertamento/attivazione PMA predisposizione personale per attivazione AAP e ARP SISMA-04 STAMPA E COMUNICAZIONE predispo sizione e diff",
-    "di sicurezza. Predispone eventuali operazioni di soccorso urgente coordinandosi, se necessario, con la Funzione Volontariato. AZIONE: TRASFERIMENTO PERSONE NON AUTOSUFFICIENTI PRESSO ARP DURATA AZIONE : + 6 ORE VERIFICA A ZIONE : ESEGUITA NON ESEGUITA DETTAGLIO AZIONE: Rintraccia telefonicamente e/o c"
-   ],
-   "allerta": [
-    "ITA’ E ASSISTENZA SOCIALE verifica danni strutture sanitarie trasferimento persone non autosufficienti presso ARP allertamento/attivazione PMA predisposizione personale per attivazione AAP e ARP SISMA-04 STAMPA E COMUNICAZIONE predispo si",
-    "EDIATA CON L’INIZIO DELL’EMERGENZA VERIFICA AZIONE : ESEGUITA NON ESEGUITA DETTAGLIO AZIONE: Allerta il Volontariato sanitario per la predisposi zione del Posto Medico Avanzato. Il PMA potrà esser e allestito presso il"
-   ],
-   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO SISMICO VOLUME I Marzo 2024 Comune di Pisa PPC Rischio Sismico __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Ufficio Protezione Civ",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/09c20f1ea8fd444cdb0440379d24b90d.pdf/file/VOL.%2BL_Piano%2BPC_rischio%2Bmaremoto.pdf",
-   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 10,
-   "testo_estraibile": "si",
-   "caratteri": 24463,
-   "file": "c334e8ef4a12_9d24b90d.pdf-file-VOL.-2BL_Piano-2BPC_rischio-2Bmaremoto.pdf",
-   "accessibilita": [],
-   "allerta": [
-    "............................................................ .................................................. 3 2. – ALLERTAMENTO .......................................................................................................................",
-    "di protezione civile ........................................................................................ 5 2.2. – Allertamento della popolazione ................................................................ ...................................."
-   ],
-   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO MAREMOTO VOLUME L Marzo 2024 Comune di Pisa PPC Rischio Maremoto __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Ufficio Protezione C",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/9d4ce29a4128953e4d68e16abb0f7366.pdf/file/VOL.%2BM_Piano%2BPC_allegati.pdf",
-   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 9,
-   "testo_estraibile": "si",
-   "caratteri": 15492,
-   "file": "4107d3fc72a2_3e4d68e16abb0f7366.pdf-file-VOL.-2BM_Piano-2BPC_allegati.pdf",
-   "accessibilita": [],
-   "allerta": [
-    "territorio urbanizzato M1.1 Vol. A § 2.1 magnitudo idraulica_piano strutturale M1.33 Vol. B § 1.3 transenne allerta pioggia M1.10 Vol. C § 1.4 numero passaggi mezzi neve M1.13 Vol. F § 1.1.1 viabilità altri enti M1.14 Vol. F §",
-    "ccanico Consorzio 4 Basso Valdarno Vol. C § 1.1 Rischio idrogeologico- idraulico reticolo minore M1.10 transenne allerta pioggia punto punti di posizionamento preventivo delle transenne per la chiusura di determinate strade Ufficio Pr"
-   ],
-   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE ALLEGATI VOLUME M Marzo 2024 Comune di Pisa Allegati __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Ufficio Protezione Civile del comune di ",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/Vivere-il-Comune/Luoghi/Sede-Protezione-Civile",
-   "da": "https://www.comune.pisa.it/Servizi/Piano-comunale-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "Sede Protezione Civile / Luoghi / Vivere il Comune / Homepage - Comune di Pisa",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 4012,
-   "file": "ecef9c64ccf9_Vivere-il-Comune-Luoghi-Sede-Protezione-Civile.html",
-   "accessibilita": [],
-   "allerta": [
-    "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
-    "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Vivere il Comune /Luoghi /Ufficio /Sede Protezione Civile Sede Protezione Civile Sede dell'ufficio C"
-   ],
-   "inizio": "Sede Protezione Civile / Luoghi / Vivere il Comune / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nas",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/ocmultibinary/download/13556/370241/6/d27a41e3534095988f8f547f6cfb9a04.pdf/file/Pisa%252B-%252Bcondizioni%252Bservizi%252B%25281%2529.pdf",
-   "da": "https://www.comune.pisa.it/Servizi/Piano-comunale-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 1,
-   "testo_estraibile": "si",
-   "caratteri": 2252,
-   "file": "ff5dce7b3f17_le-Pisa-252B--252Bcondizioni-252Bservizi-252B-25281-2529.pdf",
-   "accessibilita": [],
-   "allerta": [],
-   "inizio": "Comune di Pisa I servizi I servizi erogati dall’Ente sono descritti da specifiche pagine, denominate “schede servizio” , disponibili nella sezione “Servizi” del sito web istituzionale. Per i servizi fruibili in modalità digitale la scheda mette a dispo sizione uno specifico link “Accedi al servizio” , attraverso il quale l’utente potrà accedere all",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -723,12 +601,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4003,
-   "file": "13f469a7fa91_Servizi-Allerta-meteo-REGIONE-TOSCANA.html",
+   "file": "da14c4ba6292_Servizi-Allerta-meteo-REGIONE-TOSCANA.html",
    "accessibilita": [],
    "allerta": [
     "Allerta meteo REGIONE TOSCANA / Servizi / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione pr",
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo REGIONE TOSCANA / Servizi / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la na",
    "documenti_linkati": [
     {
@@ -747,12 +627,18 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3379,
-   "file": "1e2c541bcded_to-Protezione-Civile-Manuale-addetti-ai-lavori-registrazione.html",
+   "file": "ab17ebf6f0c6_to-Protezione-Civile-Manuale-addetti-ai-lavori-registrazione.html",
    "accessibilita": [],
    "allerta": [
     "Sistema di allertamento Protezione Civile-Manuale addetti ai lavori registrazione / Documenti tecnici di supporto / Documenti e dati / Amminist",
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru"
    ],
+   "materiali": [
+    "Sistema di allertamento Protezione Civile-Manuale addetti ai lavori registrazione / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa Vai al c",
+    "Tube Whatsapp Home /Amministrazione /Documenti e dati /Documenti tecnici di supporto /Sistema di allertamento Protezione Civile-Manuale addetti ai lavori registrazione Sistema di allertamento Protezione Civile-Manuale addetti ai lavori registrazione Manuale di registrazione",
+    "rganizzativa responsabile Formati disponibili Licenza di distribuzione Servizi collegati Date Ulteriori informazioni Documenti Manuale registrazione ADDETTI AI LAVORI (File pdf 1,17 MB) Unità organizzativa responsabile Protezione Civile Protezione Civile comunale For"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Sistema di allertamento Protezione Civile-Manuale addetti ai lavori registrazione / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'",
    "documenti_linkati": [
     {
@@ -760,25 +646,6 @@
      "testo": "Manuale registrazione ADDETTI AI LAVORI"
     }
    ],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Cosa-fare-in-caso-di-emergenza",
-   "da": "https://www.comune.pisa.it/Amministrazione/Uffici/Protezione-Civile",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "Cosa fare in caso di emergenza / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 3334,
-   "file": "6dfd0772989f_Documenti-tecnici-di-supporto-Cosa-fare-in-caso-di-emergenza.html",
-   "accessibilita": [],
-   "allerta": [
-    "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
-    "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione /Documenti e dati /Documenti tecnici di supporto /Cosa fare in caso di emergenza Cosa f"
-   ],
-   "inizio": "Cosa fare in caso di emergenza / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook T",
-   "documenti_linkati": [],
    "video_linkati": []
   },
   {
@@ -790,16 +657,18 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5085,
-   "file": "6b93625ec982_Documenti-tecnici-di-supporto-Allerta-meteo-i-codici-colore.html",
+   "file": "8f218ade0d39_Documenti-tecnici-di-supporto-Allerta-meteo-i-codici-colore.html",
    "accessibilita": [],
    "allerta": [
     "Allerta meteo-i codici colore / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa",
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Allerta meteo-i codici colore / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Tw",
    "documenti_linkati": [
     {
-     "url": "https://s3-eu-west-1.amazonaws.com/static.opencity.opencontent.it/var/pisa/storage/images/media/images/allerta-meteo-codici-colore/433683-1-ita-IT/Allerta-meteo-codici-colore_reference.png",
+     "url": "https://flyimg.opencityitalia.it/upload/rf_1,o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fpisa%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fallerta-meteo-codici-colore%2F433683-1-ita-IT%2FAllerta-meteo-codici-colore_reference.png",
      "testo": "Codici colore dell'allerta meteo"
     }
    ],
@@ -813,30 +682,16 @@
    "titolo": "Protezione Civile / Uffici / Amministrazione / Homepage - Comune di Pisa",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 4110,
-   "file": "87f67ef64cb0_Amministrazione-Uffici-Protezione-Civile-attachments-10.html",
+   "caratteri": 4158,
+   "file": "b10b693b1404_Amministrazione-Uffici-Protezione-Civile-attachments-10.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione /Uffici /Protezione Civile Protezione Civile Protezione Civile comunale Condividi Fa"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Protezione Civile / Uffici / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi ",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.pisa.it/ocmultibinary/download/17207/433558/4/1346d9cc80ea66ce90444dcf06b70ed0.pdf/file/Associazioni%2Bdi%2BVolontariato%2Bdi%2BProtezione%2BCivile.pdf",
-   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Come-diventare-Volontario-di-Protezione-Civile",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 1,
-   "testo_estraibile": "si",
-   "caratteri": 1069,
-   "file": "73c5431cf2a2_ociazioni-2Bdi-2BVolontariato-2Bdi-2BProtezione-2BCivile.pdf",
-   "accessibilita": [],
-   "allerta": [],
-   "inizio": "Elenco delle Associazioni di Volontariato di Protezione Civile operanti nel Comune di Pisa. Asoociazione Nazionale Finanzieri d'Italia Toscana (A.N.F.I. Toscana) sito web http://www.anfitoscana.it Associazione Nazionale Polizia di Stato di Pisa (A.N.P.S.) sito web http://www.anpspisa.it/ Associazione Guardia Rurale Ausiliaria-Sezione N.O.G.R.A. Pis",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -849,12 +704,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 2833,
-   "file": "f3a631c7b85f_aordinari-e-di-emergenza-Rendicontazione-erogazioni-Covid-19.html",
+   "file": "7c69c6ce32a4_aordinari-e-di-emergenza-Rendicontazione-erogazioni-Covid-19.html",
    "accessibilita": [],
    "allerta": [
     "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
     "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione Trasparente /Interventi straordinari e di emergenza /Rendicontazione erogazioni Covid-19"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Rendicontazione erogazioni Covid-19 / Interventi straordinari e di emergenza / Amministrazione Trasparente / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Fac",
    "documenti_linkati": [
     {
@@ -877,10 +734,301 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 5481,
-   "file": "c2a653a578e3_web-trasparenzaj-papca-g---papca-grid-29250260.html",
+   "file": "46639ea0ecbc_web-trasparenzaj-papca-g---papca-grid-29250260.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "papca-g Accedi Regione Toscana Comune di Pisa Ricerca Cerca nel sito Pubblicità Legale Home / Amministrazione Trasparente / papca-g papca-g Ricerca Categoria Selezionare la categoria da visualizzare: ATTI ORDINANZE TUTTE LE CATEGORIE Oggetto La ricerca nel campo Oggetto pubblicazione Soggetto La ricerca nel campo Soggetto considera le informazioni ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Modulo-Mobile-per-Comunicazioni-in-Emergenza",
+   "da": "https://www.comune.pisa.it/Amministrazione/Uffici/Protezione-Civile/(attachments)/10",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Modulo Mobile per Comunicazioni in Emergenza / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4422,
+   "file": "b62cbc37a97e_ici-di-supporto-Modulo-Mobile-per-Comunicazioni-in-Emergenza.html",
+   "accessibilita": [],
+   "allerta": [
+    "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
+    "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione /Documenti e dati /Documenti tecnici di supporto /Modulo Mobile per Comunicazioni in Em"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Modulo Mobile per Comunicazioni in Emergenza / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici",
+   "documenti_linkati": [
+    {
+     "url": "https://flyimg.opencityitalia.it/upload/rf_1,o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fpisa%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fcarrello-telecomunicazioni%2F443243-1-ita-IT%2FCarrello-Telecomunicazioni_reference.png",
+     "testo": "Carrello Telecomunicazioni"
+    },
+    {
+     "url": "https://www.comune.pisa.it/content/download/17925/443208/file/attrezzature_carrello_Telecomunicazioni.pdf",
+     "testo": "Attrezzature carrello Telecomunicazioni"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/Amministrazione/Uffici/Protezione-Civile/(attachments)/www.comune.pisa.it",
+   "da": "https://www.comune.pisa.it/Amministrazione/Uffici/Protezione-Civile/(attachments)/10",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Protezione Civile / Uffici / Amministrazione / Homepage - Comune di Pisa",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4065,
+   "file": "10372122c908_ione-Uffici-Protezione-Civile-attachments-www.comune.pisa.it.html",
+   "accessibilita": [],
+   "allerta": [
+    "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
+    "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione /Uffici /Protezione Civile Protezione Civile Protezione Civile comunale Condividi Fa"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Protezione Civile / Uffici / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/97130e2af70bbb2807da35baaed8ef1d.pdf/file/VOL.%2BB_Piano%2BPC_rischio%2Bidraulico.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 66,
+   "testo_estraibile": "si",
+   "caratteri": 35258,
+   "file": "0ac864f74731_ed8ef1d.pdf-file-VOL.-2BB_Piano-2BPC_rischio-2Bidraulico.pdf",
+   "accessibilita": [
+    "raggio punti critici ALL-F1-03 SANITA’ E ASSISTENZA SOCIALE rimodulazione servizi socio -assistenziali, trasporti e centri diurni e preavviso persone non autosufficienti valutazione attivazione PMA predisposizione personale per attivazione ARP ALL-F1-04 STAMPA E COMUNICAZIONE predisposizione e diffusione avvisi"
+   ],
+   "allerta": [
+    "la FASE DI ALLARME con conseguente convocazione del C.O.C. Nel caso in cui il Centro Funzionale regionale emetta un’allerta codice rosso per rischio idraulico, sarà immediatamente attivata la FASE DI ALLARME; il Sind aco (o suo delegato) conv"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO IDRAULICO VOLUME B Marzo 2024 Comune di Pisa PPC Rischio Idraulico __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Ufficio Protezione",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/945dc8a32fc2a96ed7eb836eb7cb30a2.pdf/file/VOL.%2BC_Piano%2BPC_rischio%2Bidrogeologico%2Bidraulico%2Breticolo%2Bminore.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 20,
+   "testo_estraibile": "si",
+   "caratteri": 38687,
+   "file": "64603e440227__rischio-2Bidrogeologico-2Bidraulico-2Breticolo-2Bminore.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "er un totale di 2 4 letture). In situazioni di emergenza (in caso di pioggia abbondante), invece, i sensori inviano un SMS di allarme quando il livello dell’acqua misurato dal sensore raggiunge la soglia di attivazione che è impostata a circ",
+    "della presente pianificazione sono definite le seguenti fasi: FASE DI PREALLARME Ha inizio con l’emissione dell’allerta meteo codice giallo/arancione/rosso per rischio idrogeologico- idraulico reticolo minore e/o temporali. Attività d"
+   ],
+   "materiali": [
+    "scarico delle acque drenate dal sistema fognario. L’evento 2012 ha inoltre fatto seguito ad alcune se ttimane di tempo incerto con piogge distribuite che hanno contribuito alla saturazione dei terreni e ad un parziale innalzamento dei livelli dei fossi pri ma dell’evento intenso. L’ev"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO IDROGEOLOGICO IDRAULICO RETICOLO MINORE VOLUME C Marzo 2024 Comune di Pisa PPC Rischio idrogeologico-idraulico reticolo minore __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/2d8ba5acaef410586c123832aa2049bc.pdf/file/VOL.%2BD_Piano%2BPC_rischio%2Bvento.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 14,
+   "testo_estraibile": "si",
+   "caratteri": 27312,
+   "file": "a69385c99e2f_832aa2049bc.pdf-file-VOL.-2BD_Piano-2BPC_rischio-2Bvento.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "bella 1 e il relativo grafico (Fig. 3) riporta no i dati registrati dall’anemometro di Bocca d’Arno in occasione delle allerte arancioni emesse nel periodo 2017-2021 per la zona A6. Nel 2022 non sono state emesse allerte meteo arancioni per ven",
+    "massima (in m/s), l’intensità media del vento (in m/s) e la sua direzione. I venti prevalenti in queste situazioni di allerta meteo (Fig. 4) sono stati quelli con direzione E (33,3%) e SW (26,7%) seguiti da venti provenienti da SE (20%). I dan"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO VENTO FORTE VOLUME D Marzo 2024 Comune di Pisa PPC Rischio Vento forte __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Ufficio Protez",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/f240c133134ce7b9ea1cc5f7bd20b10e.pdf/file/VOL.%2BE_Piano%2BPC_rischio%2Bmareggiate.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 13,
+   "testo_estraibile": "si",
+   "caratteri": 25442,
+   "file": "e430d9aa24dc_20b10e.pdf-file-VOL.-2BE_Piano-2BPC_rischio-2Bmareggiate.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "co (Fig. 1) riporta no l’altezza massima delle onde registrate dalle bo e della Gorgona e del Gombo in occasione delle allert e arancioni emesse nel periodo 2017-2023 per la zona A6. Nel 2022 non sono state emesse allerte meteo arancioni. Gli",
+    "ente d a altezze massime d’onda variabili tra 3 e 6 m, compatibili con i modelli stimati dal Centro Funzio nale per le allerte arancioni (4-6 m), con alcune eccezioni (altezza di 9 metri registrata dalla boa di Gorgona in occasione dell’evento d"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO MAREGGIATE VOLUME E Marzo 2024 Comune di Pisa PPC Rischio Mareggiate __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Ufficio Protezio",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/68ed277ff4ad1ec7886dc72ea179017d.pdf/file/VOL.%2BF_Piano%2BPC_rischio%2Bneve%2Bghiaccio.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 24,
+   "testo_estraibile": "si",
+   "caratteri": 39705,
+   "file": "86866be070c2_d.pdf-file-VOL.-2BF_Piano-2BPC_rischio-2Bneve-2Bghiaccio.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "............................... ................. 19 6.3. – Procedura operativa per la salatura preventiva in caso di allerta meteo per ghiaccio .......................... 22 Comune di Pisa",
+    "tradale e tenuto conto che generalmente durante la stagione invernale risulta poso trafficato, in caso di emissione di allerta meteo per neve sarà prevista la chiusura preventiva della Bigattiera la to mare e della viabilità di accesso alla stes"
+   ],
+   "materiali": [
+    "tragitto totale di Km 8. L’intervento necessario su tali percorsi consiste nelle seguenti azioni: 1. spalatura neve 2. spazzamento manuale 3. spargimento graniglia Questi interventi saranno effettuati dall’Amministrazione Comunale mediante affidamento specifico al gestore",
+    "Fortezza, Solferino e Cittadella. La chiusura al traffico pedonale dei marciapiedi de i ponti su cui non viene effettuato lo spazzamento manuale della neve sarà a cura del personale Protez ione Civile: per ogni marciapiede sarà apposta una Comune di Pisa"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO NEVE E GHIACCIO VOLUME F Marzo 2024 Comune di Pisa PPC Rischio Neve e Ghiaccio __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Uffici",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/5eba447045826812eee5bd0bc6d308ff.pdf/file/VOL.%2BG_Piano%2BPC_rischio%2Bincendio%2Binterfaccia.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 16,
+   "testo_estraibile": "si",
+   "caratteri": 35971,
+   "file": "8fcd0dbfbe03_ile-VOL.-2BG_Piano-2BPC_rischio-2Bincendio-2Binterfaccia.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "zione Civile nell’Ottobre 2007, si distinguono le seguenti fasi operative attivate in funzione di specifici livelli di allerta (Fig. 6). Figura 6 – Schema delle principali fasi operative in relazione con",
+    "erimentrale, che interesserà zone di interfaccia Evento in atto all’ interno della fascia perimentrale FASE DI PREALLERTA FASE DI ATTENZIONE FASE DI PREALLARME FASE DI ALLARME LIVELLI DI ALLERTA FASI OPERATIVE Comune di Pisa"
+   ],
+   "materiali": [
+    "erimento alle indicazioni regionali fornite a Luglio 2023 in materia di incendi boschiv i e di interfaccia. Tali indicazioni, basate sul “Manuale Operativo per la predisposizione di un pian o comunale o intercomunale di protezione civile ” elaborato dal Dipartimento di Protezione Civ",
+    "dificato, possiamo considerare un’interfaccia classica, frammistione fra strutture ravvicinate tr a loro e la vegetazione (definizione dal Manuale Operativo del Dipartimento Protezione Civile del 2007). Nel presente Piano, come da indicazioni regionali, sono state definite una fascia",
+    "essere riprodotta senza il consenso dell'Ufficio Protezione Civile del comune di Pisa 2. – FASI OPERATIVE Secondo quanto indicato nel “ Manuale Operativo per la predisposizione di un pian o comunale o intercomunale di protezione civile ” elaborato dal Dipartimento di Protezione Civ"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO INCENDIO D’INTERFACCIA URBANO-RURALE VOLUME G Marzo 2024 Comune di Pisa PPC Rischio Incendio d’Interfaccia Urbano-Rurale __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può esser",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/1ead1e77cd492eb7d5fb7a41f0c67030.pdf/file/VOL.%2BH_Piano%2BPC_rischio%2Bincidente%2Baereo.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 52,
+   "testo_estraibile": "si",
+   "caratteri": 47845,
+   "file": "8603c0a5540f_pdf-file-VOL.-2BH_Piano-2BPC_rischio-2Bincidente-2Baereo.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "2. – INCIDENTE AEREO INTERNO ALL’AREA AEROPORTUALE ...............................................3 2.1. – Catena di allertamento ........................................................................ ..............................................",
+    "3. – INCIDENTE AEREO ESTERNO ALL’AREA AEROPORTUALE ...............................................6 3.1. – Catena di allertamento ........................................................................ .............................................."
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO INCIDENTE AEREO PROCEDURE DI INTERVENTO ALL’ESTERNO DEL SEDIME AEROPORTUALE VOLUME H Marzo 2024 Comune di Pisa PPC Rischio incidente aereo __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente d",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/de0e3dbabb177c28314d46b2b2ce3d6c.pdf/file/VOL.%2BI_Piano%2BPC_rischio%2Bsismico.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 31,
+   "testo_estraibile": "si",
+   "caratteri": 29006,
+   "file": "2ae937a84d45_2b2ce3d6c.pdf-file-VOL.-2BI_Piano-2BPC_rischio-2Bsismico.pdf",
+   "accessibilita": [
+    "mantenimento quadro aggiornato criticità e interventi SISMA-03 SANITA’ E ASSISTENZA SOCIALE verifica danni strutture sanitarie trasferimento persone non autosufficienti presso ARP allertamento/attivazione PMA predisposizione personale per attivazione AAP e ARP SISMA-04 STAMPA E COMUNICAZIONE predispo sizione e diff",
+    "di sicurezza. Predispone eventuali operazioni di soccorso urgente coordinandosi, se necessario, con la Funzione Volontariato. AZIONE: TRASFERIMENTO PERSONE NON AUTOSUFFICIENTI PRESSO ARP DURATA AZIONE : + 6 ORE VERIFICA A ZIONE : ESEGUITA NON ESEGUITA DETTAGLIO AZIONE: Rintraccia telefonicamente e/o c"
+   ],
+   "allerta": [
+    "ITA’ E ASSISTENZA SOCIALE verifica danni strutture sanitarie trasferimento persone non autosufficienti presso ARP allertamento/attivazione PMA predisposizione personale per attivazione AAP e ARP SISMA-04 STAMPA E COMUNICAZIONE predispo si",
+    "EDIATA CON L’INIZIO DELL’EMERGENZA VERIFICA AZIONE : ESEGUITA NON ESEGUITA DETTAGLIO AZIONE: Allerta il Volontariato sanitario per la predisposi zione del Posto Medico Avanzato. Il PMA potrà esser e allestito presso il"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO SISMICO VOLUME I Marzo 2024 Comune di Pisa PPC Rischio Sismico __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Ufficio Protezione Civ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/09c20f1ea8fd444cdb0440379d24b90d.pdf/file/VOL.%2BL_Piano%2BPC_rischio%2Bmaremoto.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 10,
+   "testo_estraibile": "si",
+   "caratteri": 24463,
+   "file": "c334e8ef4a12_9d24b90d.pdf-file-VOL.-2BL_Piano-2BPC_rischio-2Bmaremoto.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "............................................................ .................................................. 3 2. – ALLERTAMENTO .......................................................................................................................",
+    "di protezione civile ........................................................................................ 5 2.2. – Allertamento della popolazione ................................................................ ...................................."
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE RISCHIO MAREMOTO VOLUME L Marzo 2024 Comune di Pisa PPC Rischio Maremoto __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Ufficio Protezione C",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/ocmultibinary/download/13556/370241/6/d27a41e3534095988f8f547f6cfb9a04.pdf/file/Pisa%252B-%252Bcondizioni%252Bservizi%252B%25281%2529.pdf",
+   "da": "https://www.comune.pisa.it/Servizi/Piano-comunale-di-Protezione-Civile",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 1,
+   "testo_estraibile": "si",
+   "caratteri": 2252,
+   "file": "ff5dce7b3f17_le-Pisa-252B--252Bcondizioni-252Bservizi-252B-25281-2529.pdf",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Pisa I servizi I servizi erogati dall’Ente sono descritti da specifiche pagine, denominate “schede servizio” , disponibili nella sezione “Servizi” del sito web istituzionale. Per i servizi fruibili in modalità digitale la scheda mette a dispo sizione uno specifico link “Accedi al servizio” , attraverso il quale l’utente potrà accedere all",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/ocmultibinary/download/17207/433558/4/1346d9cc80ea66ce90444dcf06b70ed0.pdf/file/Associazioni%2Bdi%2BVolontariato%2Bdi%2BProtezione%2BCivile.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Come-diventare-Volontario-di-Protezione-Civile",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 1,
+   "testo_estraibile": "si",
+   "caratteri": 1069,
+   "file": "73c5431cf2a2_ociazioni-2Bdi-2BVolontariato-2Bdi-2BProtezione-2BCivile.pdf",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Elenco delle Associazioni di Volontariato di Protezione Civile operanti nel Comune di Pisa. Asoociazione Nazionale Finanzieri d'Italia Toscana (A.N.F.I. Toscana) sito web http://www.anfitoscana.it Associazione Nazionale Polizia di Stato di Pisa (A.N.P.S.) sito web http://www.anpspisa.it/ Associazione Guardia Rurale Ausiliaria-Sezione N.O.G.R.A. Pis",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -899,54 +1047,51 @@
     "____ Protezione Civile Comune di Pisa COMUNE DI PISA GUIDA ALLA REGISTRAZIONE AL SERVIZIO DI ALLERTAMENTO DELLA PROTEZIONE CIVILE DEL COMUNE DI PISA Il sistema di allertamento invia una email di invi",
     "i invito contenente il link al portale per la registrazione. Cliccare sul link per accedere al portale del sistema di allertamento. Passo 1- Ricezione email di invito da Protezione Civile Comune di Pisa Guida per addetti ai l"
    ],
+   "materiali": [
+    "Guida per addetti ai lavori-pagina 1 Versione 2.2-3/9/2021 ______________ Protezione Civile Comune di Pisa COMUNE DI PISA",
+    "ere al portale del sistema di allertamento. Passo 1- Ricezione email di invito da Protezione Civile Comune di Pisa Guida per addetti ai lavori-pagina 2 Versione 2.2-3/9/2021 ______________ Protezione Civile Comune di Pisa COMUNE DI PISA Di La Se",
+    "e NOME, COGNOME e creare un NOME UTENTE e una PASSWORD. Passo 2 - Registrazione Passo 2.1 – Informazioni account Guida per addetti ai lavori-pagina 3 Versione 2.2-3/9/2021 ______________ Protezione Civile Comune di Pisa COMUNE DI PISA Viene poi rich"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Guida per addetti ai lavori-pagina 1 Versione 2.2-3/9/2021 ______________ Protezione Civile Comune di Pisa COMUNE DI PISA GUIDA ALLA REGISTRAZIONE AL SERVIZIO DI ALLERTAMENTO DELLA PROTEZIONE CIVILE DEL COMUNE DI PISA Il sistema di allertamento invia una email di invito contenente il link al portale per la registrazione. Cliccare sul link per acced",
    "documenti_linkati": [],
    "video_linkati": []
   },
   {
-   "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Modulo-Mobile-per-Comunicazioni-in-Emergenza",
-   "da": "https://www.comune.pisa.it/Amministrazione/Uffici/Protezione-Civile/(attachments)/10",
+   "url": "https://www.comune.pisa.it/content/download/15399/403097/file/Covid-19%20-%20Donazioni%20liberali.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione-Trasparente/Interventi-straordinari-e-di-emergenza/Rendicontazione-erogazioni-Covid-19",
    "profondita": 2,
-   "tipo": "html",
-   "titolo": "Modulo Mobile per Comunicazioni in Emergenza / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 4422,
-   "file": "3d20a49fb34a_ici-di-supporto-Modulo-Mobile-per-Comunicazioni-in-Emergenza.html",
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 2,
+   "testo_estraibile": "si",
+   "caratteri": 6595,
+   "file": "951f2607a854_ad-15399-403097-file-Covid-19-20--20Donazioni-20liberali.pdf",
    "accessibilita": [],
-   "allerta": [
-    "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
-    "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione /Documenti e dati /Documenti tecnici di supporto /Modulo Mobile per Comunicazioni in Em"
-   ],
-   "inizio": "Modulo Mobile per Comunicazioni in Emergenza / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici",
-   "documenti_linkati": [
-    {
-     "url": "https://s3-eu-west-1.amazonaws.com/static.opencity.opencontent.it/var/pisa/storage/images/media/images/carrello-telecomunicazioni/443243-1-ita-IT/Carrello-Telecomunicazioni_reference.png",
-     "testo": "Carrello Telecomunicazioni"
-    },
-    {
-     "url": "https://www.comune.pisa.it/content/download/17925/443208/file/attrezzature_carrello_Telecomunicazioni.pdf",
-     "testo": "Attrezzature carrello Telecomunicazioni"
-    }
-   ],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "DONAZIONI LIBERALI.xls Capitolo Descrizione Capitolo Anno Impegno Numero Impegno Beneficiario Impegno Descr Atto Impegno Descrizione Impegno Anno Mandato Numero Mandato Importo Liquidazione Beneficiario Liquidazione Descr Beneficiario Liquidazione 112542 IMPIEGO CONTRIBUTI PER TRASFERIMENTO A FAMIGLIE ESCLUSIONE SOCIALE (E 21810, 21900) 2020 1809 1",
+   "documenti_linkati": [],
    "video_linkati": []
   },
   {
-   "url": "https://www.comune.pisa.it/Amministrazione/Uffici/Protezione-Civile/(attachments)/www.comune.pisa.it",
-   "da": "https://www.comune.pisa.it/Amministrazione/Uffici/Protezione-Civile/(attachments)/10",
+   "url": "https://www.comune.pisa.it/content/download/15400/403102/file/Covid-19%20-%20Rendiconto%20raccolta%20fondi.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione-Trasparente/Interventi-straordinari-e-di-emergenza/Rendicontazione-erogazioni-Covid-19",
    "profondita": 2,
-   "tipo": "html",
-   "titolo": "Protezione Civile / Uffici / Amministrazione / Homepage - Comune di Pisa",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 4017,
-   "file": "7c23174ad91f_ione-Uffici-Protezione-Civile-attachments-www.comune.pisa.it.html",
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 4,
+   "testo_estraibile": "si",
+   "caratteri": 9709,
+   "file": "75124a210d7f_403102-file-Covid-19-20--20Rendiconto-20raccolta-20fondi.pdf",
    "accessibilita": [],
-   "allerta": [
-    "te Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi la navigazione Comune di Pisa Amministrazione Novità Servizi Vivere il Comune Istru",
-    "ificazione del territorio Concorsi Tutti gli argomenti... Seguici su Facebook Twitter Instagram YouTube Whatsapp Home /Amministrazione /Uffici /Protezione Civile Protezione Civile Protezione Civile comunale Condividi Fa"
+   "allerta": [],
+   "materiali": [
+    "dei contributi fino ad esaurimento del budget a disposizione del Comune senza formazione di una graduatoria. Le risorse sono state quindi distribuite sulla base dell’ordine temporale di ricevimento delle domande assegnando buoni spesa per i seguenti importi: - Nucleo familiare di 1 pers"
    ],
-   "inizio": "Protezione Civile / Uffici / Amministrazione / Homepage - Comune di Pisa Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Regione Toscana Links Regione Toscana Amministrazione Trasparente Albo Pretorio Accedi all'area personale Comune di Pisa Seguici su Facebook Twitter Instagram YouTube Whatsapp Cerca Cerca nascondi ",
+   "disabilita_nominata": false,
+   "inizio": "RENDICONTO DELLA RACCOLTA FONDI A SOSTEGNO DEL CONTRASTO ALL’EMERGENZA EPIDEMIOLOGICA DA COVID-19 (art. 99, comma 5, del decreto-legge 17 marzo 2020, n. 18, convertito dalla legge 24 aprile 2020, n. 27) Ente/Amministrazione COMUNE DI PISA C.F. 00341620508 Raccolta fondi svolta dal 1/1/2021 al 31/12/2021 Conto corrente utilizzato: conto corrente di ",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -962,7 +1107,55 @@
    "file": "8f4c99fe5e72_7925-443208-file-attrezzature_carrello_Telecomunicazioni.pdf",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/36882ea071d1a85a8be16ad1027022c0.pdf/file/Allegato%2B1_VOL.%2BA_Piano%2BPC_parte%2Bgenerale_versione%2B2026.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 87,
+   "testo_estraibile": "si",
+   "caratteri": 33504,
+   "file": "4d2acdb480b1_2B1_VOL.-2BA_Piano-2BPC_parte-2Bgenerale_versione-2B2026.pdf",
+   "accessibilita": [
+    "................................................................................ 33 4.2.6 – Il servizio sanitario e l’assistenza alle persone in condizioni di fragilità sociale, con disabilità e la tutela dei minori ............................................................................................................"
+   ],
+   "allerta": [
+    "............................................................................................. 25 4.2.1 – Il sistema di allertamento .......................................................................................................................",
+    "8 – Prevalenza dei venti per mese nel periodo 2017-2022 (dati registrati alla stazione Pisa Bocca d’Arno) Zona di allerta meteo Ai sensi della Delibera della Giunta regionale n. 395 del 07/04/2015 “ Approvazione aggiornamento delle disposi"
+   ],
+   "materiali": [
+    "egati” Cap. 1). Sulla base dei dati forniti dai Servizi Demografici (dati marzo 2023 ), risultano residenti n . 90.871 persone così distribuite nelle varie zone del territorio comunale: Comune di Pisa"
+   ],
+   "disabilita_nominata": true,
+   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE PARTE GENERALE VOLUME A Giugno 2026 Comune di Pisa PPC Parte Generale _______________________________________________________________________________________________________________ Versione 5.1 1 Nessuna parte del presente documento può essere riprodotta senza il consenso",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.pisa.it/ocmultibinary/download/13551/370070/14/9d4ce29a4128953e4d68e16abb0f7366.pdf/file/VOL.%2BM_Piano%2BPC_allegati.pdf",
+   "da": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-Protezione-Civile",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 9,
+   "testo_estraibile": "si",
+   "caratteri": 15492,
+   "file": "4107d3fc72a2_3e4d68e16abb0f7366.pdf-file-VOL.-2BM_Piano-2BPC_allegati.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "territorio urbanizzato M1.1 Vol. A § 2.1 magnitudo idraulica_piano strutturale M1.33 Vol. B § 1.3 transenne allerta pioggia M1.10 Vol. C § 1.4 numero passaggi mezzi neve M1.13 Vol. F § 1.1.1 viabilità altri enti M1.14 Vol. F §",
+    "ccanico Consorzio 4 Basso Valdarno Vol. C § 1.1 Rischio idrogeologico- idraulico reticolo minore M1.10 transenne allerta pioggia punto punti di posizionamento preventivo delle transenne per la chiusura di determinate strade Ufficio Pr"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI PISA UFFICIO PROTEZIONE CIVILE PIANO DI PROTEZIONE CIVILE COMUNALE ALLEGATI VOLUME M Marzo 2024 Comune di Pisa Allegati __________________________________________________________________________________ Versione 5.0 1 Nessuna parte del presente documento può essere riprodotta senza il consenso dell'Ufficio Protezione Civile del comune di ",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -974,8 +1167,8 @@
    "titolo": "Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio Sanitario Lombardo” al 1º Convegno Nazionale Sismax 2024 - Emergenza Sordi APS",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 2857,
-   "file": "afe8ee8e7b63_ocio-sanitario-lombardo-al-1o-convegno-nazionale-sismax-2024.html",
+   "caratteri": 2855,
+   "file": "88a5174acb08_ocio-sanitario-lombardo-al-1o-convegno-nazionale-sismax-2024.html",
    "accessibilita": [
     "Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio Sanitario Lombardo” al 1º Convegno Nazionale Sismax 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi",
     "Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Pari opportunità > Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio Sanitario Lombardo” al 1º Convegno Nazionale Sismax 2024 Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio S",
@@ -986,6 +1179,8 @@
     "o lombardo e nell'accesso alle cure mediche di emergenza in tutta la Regione Lombardia. Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Emergenza Sordi al Meeting Giovani ANPAS E",
     "munali, nelle Farmacie Comunali, nella Biblioteca Comunale e nella stazione della Polizia Locale Concluso il seminario App 112 Where Are U a Montepaone Lido (CZ) Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Soc"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio Sanitario Lombardo” al 1º Convegno Nazionale Sismax 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistema Qualità Collaborazio",
    "documenti_linkati": [],
    "video_linkati": []
@@ -998,26 +1193,30 @@
    "titolo": "Seminario \"App 112 Where Are U\" a Pisa il 7 dicembre 2024 - Emergenza Sordi APS",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 3030,
-   "file": "d868c8df3831_news-seminario-app-112-where-are-u-a-pisa-il-7-dicembre-2024.html",
+   "caratteri": 3093,
+   "file": "82a1d1c14636_news-seminario-app-112-where-are-u-a-pisa-il-7-dicembre-2024.html",
    "accessibilita": [
     "Seminario \"App 112 Where Are U\" a Pisa il 7 dicembre 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra",
     "7 dicembre 2024 dalle 15:30 alle 19:30 presso Palestra di ex Scuola Toti, via Tommaso Rook 13 a Pisa, l’Associazione Comunico, in collaborazione con Emergenza Sordi APS ed AREU Lombardia, presenta un importante seminario sull' App 112 \"Where Are U\" dell’AREU Lombardia. L'evento sarà dedicato all'approfondimento sul funzion",
     "cazione App \"112 Where Are U\" dell'AREU Lombardia, che copre la regione Toscana e altre 15 regioni, offrendo un servizio cruciale ed accessibile per le persone sorde per le chiamate d'emergenza NUE 112. Prenotazione obbligatoria tramite mail a iscrizioni@associazionecomunico.it Vi aspettiamo! Locandina ufficiale Allegato",
-    "Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna"
+    "ondazione Protettorato di S. Giuseppe ETS Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna"
    ],
    "allerta": [
     "Seminario \"App 112 Where Are U\" a Pisa il 7 dicembre 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergen",
     "Privacy Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Seminario \"App 112 Where Are U\" a Pisa il 7 dicembre 2024 Seminario \"App 112 Where Are U\" a Pisa il 7 dicembre 2024 Pubblicato il 4"
    ],
+   "materiali": [
+    "sone sorde per le chiamate d'emergenza NUE 112. Prenotazione obbligatoria tramite mail a iscrizioni@associazionecomunico.it Vi aspettiamo! Locandina ufficiale Allegato 196.23 KB formato jpg PDF Scarica Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia St"
+   ],
+   "disabilita_nominata": true,
    "inizio": "Seminario \"App 112 Where Are U\" a Pisa il 7 dicembre 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Seminario \"App 112",
    "documenti_linkati": [
     {
-     "url": "https://emergenza-sordi-aps-api.municipiumapp.it/s3/20157/allegati/locandina-pisa.jpg",
+     "url": "https://www.emergenzasordi.org/s3/20157/allegati/locandina-pisa.jpg",
      "testo": "Locandina ufficiale"
     },
     {
-     "url": "https://emergenza-sordi-aps-api.municipiumapp.it/s3/20157/allegati/locandina-pisa.jpg",
+     "url": "https://www.emergenzasordi.org/s3/20157/allegati/locandina-pisa.jpg",
      "testo": "PDF Scarica"
     }
    ],
@@ -1031,26 +1230,30 @@
    "titolo": "Seminario \"App 112 Where Are U\" a Pisa il 7 dicembre - Emergenza Sordi APS",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 3006,
-   "file": "cffbbb972c8f_ws-133650-seminario-app-112-where-are-u-a-pisa-il-7-dicembre.html",
+   "caratteri": 3069,
+   "file": "addb7b3056c2_ws-133650-seminario-app-112-where-are-u-a-pisa-il-7-dicembre.html",
    "accessibilita": [
     "Seminario \"App 112 Where Are U\" a Pisa il 7 dicembre - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra",
     "7 dicembre 2024 dalle 15:30 alle 19:30 presso Palestra di ex Scuola Toti, via Tommaso Rook 13 a Pisa, l’Associazione Comunico, in collaborazione con Emergenza Sordi APS ed AREU Lombardia, presenta un importante seminario sull' App 112 \"Where Are U\" dell’AREU Lombardia. L'evento sarà dedicato all'approfondimento sul funzion",
     "cazione App \"112 Where Are U\" dell'AREU Lombardia, che copre la regione Toscana e altre 14 regioni, offrendo un servizio cruciale ed accessibile per le persone sorde per le chiamate d'emergenza NUE 112. Prenotazione obbligatoria tramite mail a iscrizioni@associazionecomunico.it Vi aspettiamo! Locandina ufficiale Allegato",
-    "Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna"
+    "ondazione Protettorato di S. Giuseppe ETS Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna"
    ],
    "allerta": [
     "Seminario \"App 112 Where Are U\" a Pisa il 7 dicembre - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza So",
     "istema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Sociale > Seminario \"App 112 Where Are U\" a Pisa il 7 dicembre Seminario \"App 112 Where Are U\" a Pisa il 7 dicembre Pubblicato il 14 novembre"
    ],
+   "materiali": [
+    "sone sorde per le chiamate d'emergenza NUE 112. Prenotazione obbligatoria tramite mail a iscrizioni@associazionecomunico.it Vi aspettiamo! Locandina ufficiale Allegato 216.84 KB formato jpg PDF Scarica Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia St"
+   ],
+   "disabilita_nominata": true,
    "inizio": "Seminario \"App 112 Where Are U\" a Pisa il 7 dicembre - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Sociale > Seminario \"Ap",
    "documenti_linkati": [
     {
-     "url": "https://emergenza-sordi-aps-api.municipiumapp.it/s3/20157/allegati/pisa.jpg",
+     "url": "https://www.emergenzasordi.org/s3/20157/allegati/pisa.jpg",
      "testo": "Locandina ufficiale"
     },
     {
-     "url": "https://emergenza-sordi-aps-api.municipiumapp.it/s3/20157/allegati/pisa.jpg",
+     "url": "https://www.emergenzasordi.org/s3/20157/allegati/pisa.jpg",
      "testo": "PDF Scarica"
     }
    ],
@@ -1065,7 +1268,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 6696,
-   "file": "97616bb9ae57_e-di-pisa-misure-persone-fragili-piano-di-protezione-civile.html",
+   "file": "eee48a8d2ab8_e-di-pisa-misure-persone-fragili-piano-di-protezione-civile.html",
    "accessibilita": [
     "Abili a proteggere : Comune di Pisa: le misure per le persone fragili nel Piano di Protezione Civile abili a proteggere [email protected] Home Chi siamo Progetto Attività News Focus Mappa del sito Abili a protegg",
     "> News > Piani di protezione civile > Comune di Pisa: le misure per le persone fragili nel Piano di Protezione Civile Comune di Pisa: le misure per le persone fragili nel Piano di Protezione Civile Il Piano di Protezione Civile del Comune di Pisa è stato approvato con la Delibera n. 27 del 15/07/2024 del Consiglio Comunale",
@@ -1076,6 +1279,8 @@
     "vviso di criticità ai soggetti interni ed esterni all’Amministrazione del Comune di Pisa avviene tramite il sistema di allertamento, in uso dal 2015 all’Ufficio Protezione Civile, basato sulla piattaforma Everbridge AlertPisa. Tale sistema permette l’",
     "forma Everbridge AlertPisa. Tale sistema permette l’invio di notifiche di massa attraverso più canali di comunicazione (sms, email, notifica app, chiamata verso numeri fissi e cellulari) richiedendo al soggetto destinatario (precedentemente re"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Abili a proteggere : Comune di Pisa: le misure per le persone fragili nel Piano di Protezione Civile abili a proteggere [email protected] Home Chi siamo Progetto Attività News Focus Mappa del sito Abili a proteggere > News > Piani di protezione civile > Comune di Pisa: le misure per le persone fragili nel Piano di Protezione Civile Comune di Pisa: ",
    "documenti_linkati": [
     {
@@ -1105,6 +1310,8 @@
     "situazioni di emergenza >×POS PSC PIMUS DVR EDILIZIACALCOLO RISCHI SPECIFICI WEB APPVALUTAZIONE DEI RISCHI DVR IN WORDISCRIZIONE ALLA NEWSLETTER PROFESSIONALFORMAZIONE SICUREZZA SUL LAVORORACCOLTE SPECIALI E PROMOEXCEL A SUPPORTO DELLA SICUREZZAPIA",
     "ZIONE (D.M. 02/09/2021) PIANO EMERGENZA EVACUAZIONE SEMPLIFICATO DATABASE TUTTO EDILIZIA IN WORD EDILIZIA SUITE PRO WEB APP PLANIMETRIE EMERGENZA ED EVACUAZIONE DVR ALTERNANZA SCUOLA LAVORO/STAGISTA DVR RISCHIO LAVORATORI MINORENNI TESSERINO L"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Disabilità e situazioni di emergenza >×POS PSC PIMUS DVR EDILIZIACALCOLO RISCHI SPECIFICI WEB APPVALUTAZIONE DEI RISCHI DVR IN WORDISCRIZIONE ALLA NEWSLETTER PROFESSIONALFORMAZIONE SICUREZZA SUL LAVORORACCOLTE SPECIALI E PROMOEXCEL A SUPPORTO DELLA SICUREZZAPIANO EMERGENZA ED EVACUAZIONE E RISCHIO INCENDIOMOVARISCH Prevenzione e Sicurezza negli amb",
    "documenti_linkati": [
     {
@@ -2817,41 +3024,554 @@
    "sottotitoli_traccia": true
   },
   {
-   "id": "amUtV5Y0B1M",
-   "da": "ricerca",
-   "canale": "Halo Reel",
-   "data": "2026-10-29",
-   "titolo": "【Eng Dub】Killed for Exposing a Landslide — Reborn as a Dog With Disaster Powers",
-   "descrizione": "Been waiting for this episode? \n\nBet it was worth it. Smash that 👍 like, drop a 💬 comment, and 🔔 subscribe so you never miss the next drop\n\nmore bangers coming right up✨\n\n📺Title：《Born a Dog: The Disaster Sentinel》\n\n🎬Synopsis：Geologist Cole is murdered by a collusive ring of the town mayor and illegal loggers after exposing a landslide risk in the town. He is reborn as a limping puppy named Tucker and awakens a disaster simulation system, foreseeing that the town will be destroyed by a massive flood in two weeks. Rescued by old forest ranger Silas, he repeatedly foils the villains’ schemes with",
-   "durata": "PT1H14M26S",
-   "sottotitoli_traccia": true
+   "id": "pY3cGQw18OI",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-10-08",
+   "titolo": "Pisa. Giornata mondiale della vista.",
+   "descrizione": "Intervista con l'assessora Giovanna Bonanno.\n\nGiornata mondiale della vista, da Pisa la sfida per proteggerla\nLa conferenza a palazzo Gambacorti. Prevenzione, cura e riabilitazione le parole chiave\n\nQuarantatré milioni di persone cieche e 295 milioni con una compromissione visiva moderata o grave: in totale circa 338 milioni di persone nel mondo vivono con una perdita della vista che può cambiare profondamente autonomia e qualità della vita. E si prevede che, entro 10 anni, metà della popolazione mondiale sviluppi miopia, qualora già predisposta, a causa principalmente dell'utilizzo eccessivo ",
+   "durata": "PT2M32S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Uka_tPNcE18",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-09-07",
+   "titolo": "Tirrenia (Pi) - Nona edizione per la mototerapia inclusiva.",
+   "descrizione": "Intervista a  Frida Scarpa\n\nsabato 5 settembre, allo stabilimento Cosmopolitan Beach di Tirrenia, la nona edizione di “Sorriso in moto”, iniziativa di mototerapia inclusiva dedicata a persone con disabilità e ideata dal pilota pisano Francesco Grillandini. \n\nL’appuntamento, realizzato in collaborazione con il Comune di Pisa, è in programma dalle ore 10 alle 12.30 e prevede attività in moto d’acqua e momenti di intrattenimento. La partecipazione è gratuita.\n\n«Un’iniziativa – dichiara l’assessore allo sport del Comune di Pisa, Frida Scarpa – che si rinnova per il nono anno e che sosteniamo con p",
+   "durata": "PT1M31S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "9robNkzFWuQ",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-08-05",
+   "titolo": "Pisa. Scossa di terremoto 4.3 , approfondimento della situazione su Tgcom 24",
+   "descrizione": "TgCom24 dedica un approfondimento allo sciame sismico che ha colpito la città di Pisa nella mattinata di Martedì 4 Agosto 2026",
+   "durata": "PT4M",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "YWGRZFZV-xQ",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-08-05",
+   "titolo": "Pisa: Scossa di terremoto nella mattinata , verifiche in corso.",
+   "descrizione": "Intervista a Michele Conti (sindaco): \"Paure comprensibili, evitiamo allarmismi\".\n\ndettagli\nhttps://www.comune.pisa.it/Novita/Comunicati/Terremoto-8-nuove-scosse-nell-ultima-ora",
+   "durata": "PT2M20S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "rn12VsEBXb0",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-07-24",
+   "titolo": "Marina di Pisa - Nei locali Ex Palp il centro operativo del 118",
+   "descrizione": "Marina di Pisa, inaugurata la nuova base operativa del 118 nella sede ex PALP\nSindaco Conti: «Riportiamo il presidio nella sua sede storica, restituendo al litorale un immobile completamente riqualificato e nuovamente destinato a una funzione sanitaria di grande importanza»\n\nÈ stata inaugurata questa mattina a Marina di Pisa, nei locali dell'ex PALP di via della Repubblica Pisana 68, la nuova base operativa del servizio di emergenza-urgenza 118, che torna nella sua sede storica grazie a un importante intervento di recupero e riqualificazione promosso dal Comune di Pisa, realizzato da Farmacie ",
+   "durata": "PT2M29S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "dfJujlN5Wug",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-06-29",
+   "titolo": "Pisa. Le celebrazioni della notte di San Ranieri e la sua Luminara",
+   "descrizione": "Luminara di San Ranieri.\n\nL'incantesimo della Luminara di San Ranieri si rinnova ogni anno all'imbrunire del 16 giugno. In onore del patrono di Pisa, i Lungarni si illuminano con più di 100.000 lumini disposti sulle facciate di palazzi, chiese, torri e ponti affacciati sul fiume. \nPer tutta la notte, la luce dei “lampanini” è la sola a rischiarare il cuore della città. \n\nLe origini della Luminara come la conosciamo oggi risalgono al 25 marzo 1688. In questa data le spoglie di San Ranieri furono traslate nel Duomo di Pisa, presso la Cappella dell'Incoronata. \nLa festa cittadina fu memorabile: o",
+   "durata": "PT1M58S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "bZUb2fbXRRw",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-06-29",
+   "titolo": "Gioco del Ponte 2026, Mezzogiorno festeggia per la terza volta consecutiva. Necessaria la “bella”",
+   "descrizione": "Gioco del Ponte, Mezzogiorno festeggia per la terza volta consecutiva\nNecessaria la “bella” che dopo venti minuti assegna la vittoria alla parte australe\nMezzogiorno conquista il Ponte di Mezzo e batte Tramontana per la terza volta consecutiva. Anche questa volta, come nelle ultime due battaglie, a decidere il vincitore del Gioco del Ponte 2027 s.p è stata necessaria la “bella” tra le nazionali delle Parti. Dopo un combattimento di oltre 20 minuti, la Parte Australe ha avuto la meglio sugli uomini di Borea.\nMezzogiorno allontana così il rischio sorpasso. Dal 1568, infatti, salgono a 72 le vitt",
+   "durata": "PT2M8S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "5PE2kRY0784",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-06-29",
+   "titolo": "Gioco del Ponte 2026 , Mezzogiorno conquista nuovamente il Ponte di Mezzo",
+   "descrizione": "Gioco del Ponte, Mezzogiorno festeggia per la terza volta consecutiva\nNecessaria la “bella” che dopo venti minuti assegna la vittoria alla parte australe\n\nMezzogiorno conquista il Ponte di Mezzo e batte Tramontana per la terza volta consecutiva. Anche questa volta, come nelle ultime due battaglie, a decidere il vincitore del Gioco del Ponte 2027 s.p è stata necessaria la “bella” tra le nazionali delle Parti. Dopo un combattimento di oltre 20 minuti, la Parte Australe ha avuto la meglio sugli uomini di Borea.\n\nMezzogiorno allontana così il rischio sorpasso. Dal 1568, infatti, salgono a 72 le vi",
+   "durata": "PT2M21S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "vejyNHu1X0E",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-05-25",
+   "titolo": "A Pisa. La terza edizione di \"Pagine d'amare\".",
+   "descrizione": "Intervista Pierpaolo Ribuffo (Capo dipartimento per le Politiche del mare) Dichiarazioni Nello Musumeci (Ministro Protezione Civile Politiche del Mare), Sveva Sagramola (presidente giuria)\n\nSi è svolta Venerdì 8 Maggio, nella Sala delle Baleari di Palazzo Gambacorti a Pisa, la cerimonia di premiazione della III edizione della rassegna letteraria 'Pagine d’aMare', promossa e organizzata dal Ministro per la Protezione civile e le Politiche del mare, Nello Musumeci, in collaborazione con il Ministero della Cultura e, per il 2026, con il Comune di Pisa. \n\nNel corso della cerimonia sono stati premi",
+   "durata": "PT2M32S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "DBy9LKjvc0Y",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-05-25",
+   "titolo": "Pisa - Rischio idraulico: potenziata l'idrovora ai Passi.",
+   "descrizione": "Intervista a Michele Conti (sindaco di Pisa)",
+   "durata": "PT2M37S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "PfewqpHvyM8",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-05-21",
+   "titolo": "Pisa- Premiati gli \"Angeli del Gombo\" che salvarono madre e figlia che rischiavano di annegare",
+   "descrizione": "Il Comune di Pisa premia i tre giovani che hanno tratto in salvo madre e figlia al Gombo nel luglio 2025\nSindaco e assessore Scarpa: “Vi ringraziamo per il grande gesto di solidarietà che unisce e rappresenta tutta la nostra città”\n\nMercoledì 20 maggio, nella Sala Baleari di Palazzo Gambacorti, si è svolta la cerimonia con cui il Comune di Pisa ha conferito un riconoscimento ai tre giovani Lorenzo Pizzone, Simone Candian e Nico De Luca Picione, protagonisti dell’intervento di soccorso avvenuto nei giorni scorsi sulla spiaggia del Gombo, nel Parco di San Rossore. Alla cerimonia erano presenti i",
+   "durata": "PT1M41S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "eCeCtXksNYU",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-05-12",
+   "titolo": "Presentata la sesta ed. del Festival della Robotica, Tecnologie per la disabilità in età evolutiva",
+   "descrizione": "Descrizione\nTre giorni di incontri, laboratori didattici, giochi, sport, dimostrazioni e spettacoli. Il Festival della Robotica arriva alla sua sesta edizione e va oltre le barriere, con una nuova prospettiva che mette al centro disabilità, età evolutiva e tecnologie, per vivere in modo condiviso e partecipato un’esperienza unica, nata dalla collaborazione tra ricerca scientifica, associazioni e imprese.\n\nLa rassegna, da quest’anno intitolata alla memoria del professor Franco Mosca, si terrà al Centro di Preparazione Olimpica di Tirrenia (PI) dal 15 al 17 maggio e accenderà i riflettori sul su",
+   "durata": "PT2M22S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "_d4oaIx8gMw",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-05-11",
+   "titolo": "Pisa - Incendi, il ministro Musumeci insiste sulla prevenzione.",
+   "descrizione": "Intervista a Nello Musumeci (Ministro protezione civile)\n\n«Dalla Regione non ho richieste di emergenza nazionale»\n\n II ministro per la protezione civile Musumeci a Pisa per la premiazione del concorso letterario Pagine d'aMare\n\nRegione Toscana non ha ancora aperto il dossier per riconoscere il maxi rogo sul Monte Faeta come emergenza nazionale. \nLo ha fatto sapere, ieri il ministro della protezione civile e politiche del mare, Nello Musumeci, a Pisa per la cerimonia di premiazione del concorso letterario nazionale Pagine d’aMare\", che si è svolta in Sala delle Baleari. \n\n\"A me non è arrivata l",
+   "durata": "PT2M27S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "OpkhpzMeFw8",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-05-11",
+   "titolo": "“Occhio alle truffe”, riparte la campagna di prevenzione contro le truffe agli anziani",
+   "descrizione": "«Obiettivo è fare prevenzione e rafforzare consapevolezza dei rischi». \nIn programma fino all’autunno incontri pubblici, manifesti, messaggi Social e nei bus cittadini\n\nIncontri formativi, manifesti e brochure e la disponibilità di uno psicologo. Sono alcune delle attività in programma per la nuova edizione della campagna di prevenzione alle truffe agli anziani del Comune di Pisa “Occhio alle truffe”.\nL’obiettivo, come nelle edizioni precedenti, è mettere a conoscenza gli anziani e le famiglie dei tanti pericoli di truffa che li vedono loro malgrado vittime e dei comportamenti corretti da segu",
+   "durata": "PT2M6S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "-6bhutEobOk",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-05-11",
+   "titolo": "Pisa, la cerimonia di premiazione della III edizione della rassegna letteraria Pagine d’aMare 2026",
+   "descrizione": "Si è svolta Venerdì 8 Maggio, nella Sala delle Baleari di Palazzo Gambacorti a Pisa, la cerimonia di premiazione della III edizione della rassegna letteraria 'Pagine d’aMare', promossa e organizzata dal Ministro per la Protezione civile e le Politiche del mare, Nello Musumeci, in collaborazione con il Ministero della Cultura e, per il 2026, con il Comune di Pisa. \n\nNel corso della cerimonia sono stati premiati i vincitori annunciati dalla Giuria, presieduta da Sveva Sagramola e composta da Vittorio Macioce e Alberto Luca Recchi. Per la sezione Narrativa, il riconoscimento è andato a “33 Isole”",
+   "durata": "PT1M4S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "NM-pfm4YTjA",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-05-08",
+   "titolo": "Truffe agli anziani, Pisa si mobilita con la campagna di prevenzione alle truffe agli anziani",
+   "descrizione": "Intervista al sindaco Michele Conti\n\n“Occhio alle truffe”, riparte la campagna di prevenzione contro le truffe agli anziani\n«Obiettivo è fare prevenzione e rafforzare consapevolezza dei rischi». In programma fino all’autunno incontri pubblici, manifesti, messaggi Social e nei bus cittadini\n\nIncontri formativi, manifesti e brochure e la disponibilità di uno psicologo. Sono alcune delle attività in programma per la nuova edizione della campagna di prevenzione alle truffe agli anziani del Comune di Pisa “Occhio alle truffe”.\n\nL’obiettivo, come nelle edizioni precedenti, è mettere a conoscenza gli",
+   "durata": "PT2M5S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "MpyxoGrCwtw",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-03-31",
+   "titolo": "Prevenzione, venerdì 3 aprile in piazza Vittorio Emanuele il Camper della Salute",
+   "descrizione": "Sarà possibile effettuare test gratuiti per diabete ed effettuare visite per prevenire melanoma e tumori del colon retto e seno\n\nVenerdì 3 aprile a Pisa in piazza Vittorio Emanuele II arriva il Camper della Salute. L’iniziativa di prevenzione della salute è organizzata dal Lions Club Pisa Host e dal Lions Pisa Certosa, con la collaborazione di Comune di Pisa, Misericordia di Pisa, ACM (Associazione Contro Melanoma) e Fondazione ISPRO Toscana.\n\nUna giornata intera, dalle ore 9 alle ore 17.30, in cui i cittadini potranno effettuare gratuitamente test per individuare il rischio di sviluppare il d",
+   "durata": "PT1M32S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "fp19_Wo4RvY",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-03-02",
+   "titolo": "Comando in festa per 87° anniversario del Corpo vigili del fuoco",
+   "descrizione": "\"Lì dove serve\": comando in festa per 87° anniversario del Corpo Un'occasione per aprire le porte ai cittadini e nutrirci del loro sostegno fondamentale Pisa \"Lì, dove serve\". \nMolto più che un motto, un modo di vivere la missione e la divisa. \nEssere presenti ovunque ci sia necessità, dal soccorso per le emergenze sulle strade del territorio alle grandi calamità nazionali, dalla prevenzione incendi alla sicurezza nei luoghi di lavoro. \nOra come 87 anni fa, adeguandosi ai tempi ma conservando lo stesso spirito di servizio, perla comunità e per lo Stato. \n\nAlla presenza delle autorità civili e ",
+   "durata": "PT2M22S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "fmoHzOpRZ0k",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-01-26",
+   "titolo": "Trasporto sociale, consegnato ad AUSER Pisa un Fiat Doblò attrezzato",
+   "descrizione": "Assessore Bonanno: \"Esempio concreto di come la collaborazione tra associazioni di volontariato, imprese e istituzioni possa generare risposte efficaci ai bisogni della comunità\"\n\nSi è svolta questa mattina, venerdì 23 gennaio, nell’atrio di Palazzo Gambacorti, l’iniziativa promossa da AUSER Pisa OdV, con il patrocinio del Comune di Pisa, e realizzata in collaborazione con S.M.G. Servizi Mobilità Garantita, che ha portato alla consegna in comodato d’uso gratuito di un FIAT Doblò appositamente attrezzato per il trasporto di persone fragili e non autonome nella deambulazione.\n\nL’iniziativa si in",
+   "durata": "PT1M35S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "eAwH8EE2wsA",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-01-23",
+   "titolo": "Emergenza giovanile, il Comune mette in campo le azioni per rispondere alla petizione dei genitori",
+   "descrizione": "“Istituzioni, comunità scolastica e cittadina devono fare fronte comune seguendo un doppio binario: nell’immediato ristabilire il rispetto delle regole e a lungo termine intensificare percorsi educativi”\n\n’Amministrazione Comunale di Pisa mette in campo le prime azioni per organizzare una risposta al problema della mancanza di sicurezza in città, denunciato da genitori e studenti delle scuole superiori, a partire dalla petizione lanciata in questi giorni dal Comitato di genitori e studenti del Liceo Dini (dopo l’aggressione ai danni di uno studente liceale nel centro storico in orario serale) ",
+   "durata": "PT2M30S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Ph_mbq6sRs0",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-01-19",
+   "titolo": "Pisa - Iran, flash mob di solidarietà sotto la Torre",
+   "descrizione": "Flashmob di solidarietà \"Siate la voce del popolo iraniano\"\nUn'iniziativa del Consiglio Cittadino per le Pari Opportunità in segno di solidarietà alle donne, ai giovani, all'intero popolo iraniano\n\nDi fronte alla cruenta repressione delle proteste che sta avvenendo in Iran, il Consiglio Cittadino per le Pari Opportunità sente il dovere di esprimere la propria piena e convinta solidarietà alle donne, ai giovani, all'intero popolo iraniano che sta coraggiosamente scendendo in piazza a rischio della vita.\n\nL'ondata di violenze e abusi a cui stiamo assistendo è su una scala mai vista finora, confi",
+   "durata": "PT1M46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "fGvizuGAuQ0",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-01-15",
+   "titolo": "Pisa- Piazza Manin, Comune: \"a rischio i fondi Pnrr con lo stop ai avori\".",
+   "descrizione": "PNRR, avviato il cantiere per il rifacimento di piazza Manin\nUltima fase dei lavori per il progetto di riqualificazione del percorso turistico. Sindaco Conti: “Come Amministrazione abbiamo il dovere di tutelare l’interesse della città: i lavori vanno avanti regolarmente”\n\nEntra nel vivo a Pisa l’ultima fase dei lavori per la riqualificazione del percorso turistico che va dal parcheggio scambiatore di via Pietrasantina fino a piazza Manin. Secondo il cronoprogramma stabilito, è stato avviato a partire da lunedì 12 gennaio, il cantiere per la riqualificazione urbana di piazza Manin, nell’ambito ",
+   "durata": "PT2M38S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "aGpu2SyrQMs",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-01-12",
+   "titolo": "A Pisa si rinnova la 249 'Festa del Sacro Voto per ringraziare San Ranieri.",
+   "descrizione": "Intervista con il sindaco Michele Conti e con l'assessore Riccardo Buscemi.\n\nSabato 10 gennaio ore 16.00 nella chiesa di Santa Maria della Spina si ripeterà l’appuntamento per lo scioglimento dell’antico voto fatto a San Ranieri dai Pisani in occasione della “terribile” alluvione di Arno del 2 gennaio 1777.\n\nPer ringraziare il Patrono, a cui era stata rivolta una preghiera di protezione, per avere risparmiato alla città morte e distruzione, i nostri avi, insieme ai governanti, promisero di celebrare in perpetuo ogni anno una messa votiva. Per molti anni Pisa ha sciolto quel voto (la cerimonia ",
+   "durata": "PT1M37S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "y4UmPqZJ7d4",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-01-09",
+   "titolo": "Pisa. Emergenza freddo, cresce il numero di posti letto per i senza fissa dimora.",
+   "descrizione": "Senza fissa dimora e emergenza freddo: aumentano i posti letto all’asilo notturno di Porta a Mare\nAssessore Bonanno: “Con la gestione diretta del Comune garantiti un numero di posti mai raggiunto prima e in tempi rapidi”\n\nIl Comune di Pisa rafforza gli interventi di contrasto alla povertà e all’esclusione sociale, rientrati nella gestione diretta dell’amministrazione a partire dal 1° luglio 2025. Dal primo dicembre scorso e fino al prossimo mese di marzo è stato aumentato di 12 unità il numero di posti letto a disposizione delle persone senza fissa dimora presso l’asilo notturno di via Conte F",
+   "durata": "PT2M14S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "WUKZnFZrFkg",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2026-01-07",
+   "titolo": "Sociale: al Centro SMS il pranzo del Comune di Pisa per homeless e persone in difficoltà",
+   "descrizione": "Assessore Bonanno: “Un segno concreto di attenzione e vicinanza verso chi vive situazioni di fragilità”\n\nDescrizione\nUn momento di convivialità offerto dal Comune di Pisa alle persone più fragili della città e a tutti coloro che hanno bisogno di aiuto, come segno concreto di attenzione, vicinanza e solidarietà. Si è svolta oggi, lunedì 5 gennaio, presso il Centro SMS, l’iniziativa “A tavola insieme nel segno della vicinanza e della solidarietà”, promossa dall’Associazione Le Piagge Convivio con il supporto e il patrocinio del Comune di Pisa.\n\nAd accogliere i commensali, circa un’ottantina, l’a",
+   "durata": "PT2M",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "HFSgTlXmDv8",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-12-29",
+   "titolo": "Il Comune di Pisa sostiene le persone con disabilità nel trasporto sociale",
+   "descrizione": "Assessore Bonanno: \"Un servizio essenziale per garantire autonomia e inclusione, con un nuovo contributo a supporto delle famiglie\"\n\nIl Comune di Pisa ricorda che il servizio di trasporto sociale per persone con disabilità continua a funzionare regolarmente, permettendo agli utenti di raggiungere scuole dell’obbligo, scuole superiori, università, centri diurni disabili o il luogo di lavoro. Nella zona pisana, il servizio è attualmente gestito da un’Associazione Temporanea di Scopo (ATS), costituita da otto enti del terzo settore, con Pubblica Assistenza Pisa nel ruolo di capofila.\n\n“Il servizi",
+   "durata": "PT1M40S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "XInwWs2XduM",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-12-04",
+   "titolo": "Pisa celebra il 3 dicembre, la Giornata dei diritti delle persone con disabilità",
+   "descrizione": "Assessore Gambini: «Un momento per condividere esperienze e promuovere il diritto alla comunicazione»\n\nSi è svolto questa mattina, mercoledì 3 dicembre, nella Sala Baleari di Palazzo Gambacorti, l’appuntamento promosso dal Comune di Pisa in occasione della Giornata Internazionale dei Diritti delle Persone con Disabilità, dedicato quest’anno al tema del diritto alla comunicazione. L’iniziativa — che ha coinvolto associazioni, famiglie, professionisti e cittadini — aveva l’obiettivo di raccontare esperienze, strumenti e percorsi sviluppati sul territorio per rendere questo diritto realmente acce",
+   "durata": "PT1M30S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Nv80iXpbU5g",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-10-23",
+   "titolo": "Sociale, approvato in Giunta il “Bonus Anziani 2025",
+   "descrizione": "”Assessore Bonanno: “Confermiamo e rafforziamo il nostro impegno a sostegno delle persone più vulnerabili della nostra comunità stanziando 460mila euro, 50mila in più rispetto al 2024”\n\nApprovato in Giunta il Bonus Anziani 2025 che prevede lo stanziamento di 460mila euro per l’erogazione di un contributo una tantum, fino ad un massimo di 2400 euro, a sostegno delle persone anziane non autosufficienti residenti nel Comune di Pisa. I destinatari del beneficio saranno individuati attraverso un apposito bando pubblico che verrà pubblicato sul sito internet del Comune di Pisa. Nel 2024 sono stati o",
+   "durata": "PT1M37S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ecwkBXKumEo",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-08-30",
+   "titolo": "Stadio Arena Garibaldi : E' il giorno di Pisa-Roma",
+   "descrizione": "Il sindaco ai tifosi: \"invito ad arrivare con anticipo\"\n\nL’ultimo sopralluogo della Commissione di Vigilanza ha dato parere favorevole: il Pisa Sporting Club non ha mai rischiato di giocare altrove, grazie al grande lavoro di Amministrazione comunale, tecnici, società e maestranze al lavoro da mesi.\nLo stadio aprirà dalle 18.15: invito tutti i tifosi ad arrivare con anticipo, per vivere insieme una serata che resterà nella storia. #Pisa è pronta ad accogliere la #seriea con orgoglio ed emozione. Sarà una festa di tutta la città.",
+   "durata": "PT1M13S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "tmN1zkMgepQ",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-07-30",
+   "titolo": "Campagna informativa del Comune di Pisa contro le truffe agli anziani.",
+   "descrizione": "Intervista a Gabriella Porcaro (Assessora Comune di Pisa)\n\n“Occhio alle truffe”, torna la campagna rivolta agli anziani. Assessore Porcaro: «Puntiamo su prevenzione, vicinanza e coesione sociale»\nManifesti, spazi nei bus e incontri pubblici. Previsti anche due spettacoli sul tema il 5 luglio e 9 agosto\n\nTorna in città la campagna di comunicazione “Occhio alle truffe” finalizzata alla prevenzione e al contrasto alle truffe agli anziani, realizzata dal Comune di Pisa con il finanziamento del Ministero dell’Interno e la collaborazione con Prefettura di Pisa, il gruppo Paim e Autolinee Toscane.\n\nA",
+   "durata": "PT1M48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "01mjCTKy7yc",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-07-17",
+   "titolo": "Pisa. Sopralluogo all'Arena Garibaldi per verificare lo stato dei lavori di adeguamento alla Seria A",
+   "descrizione": "Intervista con il sindaco Michele Conti.\n\n si è svolto un nuovo sopralluogo tecnico presso l’Arena Garibaldi – Stadio Romeo Anconetani, a metà del percorso previsto per i lavori di adeguamento necessari a garantire la conformità dell’impianto ai requisiti richiesti per la Serie A, in seguito alla storica promozione del Pisa Sporting Club. Al sopralluogo hanno partecipato il Sindaco Michele Conti, il vicesindaco con delega all’edilizia sportiva Raffaele Latrofa e l’ingegner Gabriele Cerri, dirigente della Direzione Edilizia Pubblica, Sport e Protezione Civile.\nSia i tecnici del Comune di Pisa s",
+   "durata": "PT1M47S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "0uZfB4Mdv7c",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-04-15",
+   "titolo": ".Pisa. Convegno nazionale sulla disabilità.",
+   "descrizione": "Intervista con l'assessora Giulia Gambini",
+   "durata": "PT2M3S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "gH-oyyqpr4g",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-03-25",
+   "titolo": "Presentazione del Capodanno Pisano 2026 \"LIS\"",
+   "descrizione": "Video presentazione del capodanno pisano 2025-2026 s.p. attraverso la lingua dei segni, grazie al contributo della Prof.ssa Laura Mazzoni\n\nPisa si prepara ad entrare nel 2026. Come ogni anno il 25 marzo si celebra il Capodanno in stile pisano e dunque, secondo la tradizione, Pisa anticiperà di 9 mesi il resto del mondo. Il programma delle iniziative, con appuntamenti dal 20 al 25 marzo, è stato presentato questa mattina dall’assessore alle tradizioni della storia e dell’identità di Pisa Filippo Bedini con una conferenza stampa nella sala Umberto Moschini di Palazzo Gambacorti, sede della Mostr",
+   "durata": "PT2M34S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "anKqAXUuJc4",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-03-17",
+   "titolo": "Piena dell’Arno, il sindaco di Pisa Michele Conti",
+   "descrizione": "DAL PUNTO STAMPA DI SABATO 15 MARZO\n\nIl sindaco di Pisa Michele Conti, insieme al responsabile della Protezione Civile del Comune Luca Padroni, ha tenuto stamani una conferenza stampa a Palazzo Gambacorti per fare un aggiornamento sulla situazione della piena dell’Arno a Pisa. “Il colmo della piena è transitato anche nel tratto cittadino del fiume – ha spiegato Michele Conti -, la notte è passata senza particolari criticità. Il lavoro dello scolmatore di Pontedera e la cassa di espansione di Roffia hanno permesso di mantenere il livello dell’Arno sotto i cinque metri. Le previsioni meteo migli",
+   "durata": "PT2M52S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "fokHGvU_VaU",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-03-15",
+   "titolo": "Maltempo: Pisa allerta rossa per rischio idraulico aggiornamenti sabato 15 marzo",
+   "descrizione": "Maltempo: allerta rossa per rischio idraulico (Arno) - Notizia in aggiornamento\nCriticità rossa per Rischio Idraulico (Arno) dalle 12:00 di venerdì, alle 14:00 di sabato. Allerta arancione per temporali forti e pioggia fino alle 14:00 di sabato. Nella notte il livello dell’Arno è rimasto stabile.\n\nOre 9.45 di sabato 15 marzo, Sindaco Conti: \"Allerta rimane rossa. Al lavoro con organi preposti, Lega e Club per svolgimento Pisa-Mantova domenica pomeriggio\".\n\nChiuse le scuole nella giornata di sabato\n\nTUTTI GLI AGGIORNAMENTI AL LINK\nhttps://www.comune.pisa.it/Novita/Notizie/Maltempo-allerta-rossa",
+   "durata": "PT1M32S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "4PWtl_Agzk8",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-03-14",
+   "titolo": "Allerta meteo, disposta la chiusura al traffico dei ponti cittadini, dalle 16 aperto lo scolmatore",
+   "descrizione": "Sindaco Conti: “Situazione monitorata, ondata di piena prevista nel tardo pomeriggio”",
+   "durata": "PT4M13S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "erVzo4Gi6sw",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-03-14",
+   "titolo": "Pisa Maltempo: allerta rossa per rischio idraulico (Arno)",
+   "descrizione": "Notizia in aggiornamento\nEmessa criticità rossa per Rischio Idraulico (Arno) dalle 12:00 di oggi, venerdì, alle 14:00 di sabato. In corso allerta arancione fino alle 23:59 di oggi per temporali forti e arancione per pioggia fino alle 14:00 di sabato. Chiusura al traffico dei lungarni dalle 12.45 per permettere il montaggio dei panconcelli\nLa protezione civile ha emesso un'allerta criticità ROSSA per rischio idraulico (Arno) dalle 12:00 di oggi, venerdì 14 marzo, alle 14:00 di sabato 15 marzo. In corso fino alle 23:59 di oggi criticità ARANCIONE per temporali forti e ARANCIONE per pioggia fino ",
+   "durata": "PT26S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "_aJ9vWgsPzU",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-02-26",
+   "titolo": "Pisa- Special Olympics invernali, è il giorno del Torch Run",
+   "descrizione": "Intervista a Frida Scarpa (assessora comunale) ed a Michele Conti (sindaco di Pisa)\n\nSi è svolta questa mattina, martedì 25 febbraio, l’accensione del braciere olimpico in piazza del Duomo in vista dei Giochi Mondiali Invernali Special Olympics che si terranno dall’8 al 15 gennaio a Torino, con la partecipazione di oltre 1500 atleti con e senza disabilità intellettive, provenienti da 102 delegazioni di tutto il mondo. In occasione di un evento tanto significativo ed importante come i Giochi Mondiali Invernali, il protocollo internazionale prevedeva il passaggio della Torcia di Special Olympics",
+   "durata": "PT3M13S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "V9yZkgFN_ao",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-02-25",
+   "titolo": "Acceso in piazza dei Miracoli il braciere olimpico dei Giochi Mondiali Invernali Special Olympics",
+   "descrizione": "«Un orgoglio che sia stata scelta Pisa per rappresentare la Toscana»\n\nSi è svolta questa mattina, martedì 25 febbraio, l’accensione del braciere olimpico in piazza del Duomo in vista dei Giochi Mondiali Invernali Special Olympics che si terranno dall’8 al 15 gennaio a Torino, con la partecipazione di oltre 1500 atleti con e senza disabilità intellettive, provenienti da 102 delegazioni di tutto il mondo. In occasione di un evento tanto significativo ed importante come i Giochi Mondiali Invernali, il protocollo internazionale prevedeva il passaggio della Torcia di Special Olympics in tutte le re",
+   "durata": "PT2M16S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "fJF6wtxHt-s",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2025-01-09",
+   "titolo": "Festa del Sacro Voto Giovedì 9 gennaio 2025 nella chiesa di Santa Maria della Spina",
+   "descrizione": "Giovedì 9 gennaio alle ore 17:30 nella chiesa di Santa Maria della Spina si ripeterà l’appuntamento per lo scioglimento dell’antico voto fatto a San Ranieri dai Pisani in occasione della “terribile” alluvione di Arno del 2 gennaio 1777. Per ringraziare il Patrono, a cui era stata rivolta una preghiera di protezione, per avere risparmiato alla città morte e distruzione, i nostri avi, insieme ai governanti, promisero di celebrare in perpetuo ogni anno una messa votiva. \n\nPer molti anni Pisa ha sciolto quel voto (la cerimonia si svolgeva nella chiesa di San Vito dove Ranieri morì), poi tutto si è",
+   "durata": "PT1M41S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "KoOW0QYRf9g",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2024-12-30",
+   "titolo": "Emergenza freddo, all’Asilo Notturno di Porta Mare 6 posti letto in più per i senza dimora",
+   "descrizione": "Li ha messi a disposizione il Comune di Pisa. \n\nl’assessore Giovanna Bonanno\n“Un segno di vicinanza a chi  vive momenti di solitudine e disagio – dichiara l’assessore - in un periodo nel quale l’assenza o la lontananza delle famiglie pesa particolarmente”.\n\nCon l’abbassarsi delle temperature cresce la necessità di offrire ricovero protetto alle persone che vivono per strada. Per questo motivo il Comune di Pisa ha messo  a disposizione della struttura di accoglienza per persone senza dimora della Società della Salute della Zona pisana, situata in via Conte Fazio, due moduli abitativi prefabbric",
+   "durata": "PT1M33S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "hOGc9EPJh4k",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2024-11-18",
+   "titolo": "Inaugurato a Palazzo Gambacorti l’Ufficio del Garante dei diritti delle persone con disabilità",
+   "descrizione": "Sindaco Conti: “Una nuova sede accessibile e senza barriere architettoniche a stretto contatto con gli altri uffici comunali”\n\nInaugurato questa mattina, giovedì 14 ottobre, al piano terra di Palazzo Gambacorti, l’Ufficio del Garante dei diritti delle persone con disabilità del Comune di Pisa, precedentemente situato nel quartiere di San Giusto. L’Ufficio è aperto su appuntamento. E’ possibile chiedere un incontro con il Garante chiamando il numero 3333735573 o inviando una mail all’indirizzo garantedisabili@comune.pisa.it.\n\n“Insieme agli assessori Gambini e Porcaro – dichiara il sindaco di Pi",
+   "durata": "PT2M17S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "nYaAwk3dogE",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2024-08-26",
+   "titolo": "Case popolari: consegnato alloggio a famiglia in emergenza abitativa",
+   "descrizione": "La famiglia è risultata assegnataria di un’abitazione in via Fosso della Bufalina in base alla graduatoria per il conferimento in “Utilizzo Autorizzato”, rivolto a nuclei familiari e persone che necessitino di risolvere in via emergenziale il proprio disagio abitativo, secondo quanto prevede la Legge Regione Toscana n. 2 del 2019.\n\nLEGGI: https://www.comune.pisa.it/Novita/Comunicati/Case-popolari-consegnato-alloggio-a-famiglia-in-emergenza-abitativa",
+   "durata": "PT1M49S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "gjcmLv0B6XM",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2024-08-12",
+   "titolo": "Allarmi anti intrusione in oltre la metà delle scuole del Comune",
+   "descrizione": "Si è concluso nel mese di luglio il primo lotto di lavori, per un importo di circa 170mila euro, per l’installazione di 36 impianti anti intrusione in altrettante scuole cittadine. Tutti i sistemi di allarme possono funzionare anche in assenza di elettricità e sono connessi direttamente con le forze dell’ordine e con la Polizia Municipale.\n\nLEGGI: https://www.comune.pisa.it/Novita/Comunicati/Allarmi-anti-intrusione-in-oltre-la-meta-delle-scuole-del-Comune",
+   "durata": "PT1M41S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "V88ZlILjtwg",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2024-08-05",
+   "titolo": "Occhio alle truffe. Campagna informativa contro le truffe agli anziani",
+   "descrizione": "Ha preso il via la nuova campagna di comunicazione “Occhio alle truffe” per la prevenzione e il contrasto alle truffe agli anziani, realizzata dal Comune di Pisa con il finanziamento del Ministero dell’Interno e la collaborazione con Prefettura di Pisa, il gruppo Paim e Autolinee Toscane\n\nLINK\nhttps://www.comune.pisa.it/Novita/Comunicati/Occhio-alle-truffe-le-regole-per-prevenire-le-truffe-agli-anziani",
+   "durata": "PT1M31S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "VS3YsEHm5Uo",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2023-12-12",
+   "titolo": "Area turistica, deposito bagagli ai parcheggi di via Cammeo e via Piave",
+   "descrizione": "Al via da sabato 16 dicembre, in tempo per essere già operativo durante le vacanza di Natale, il servizio di deposito bagagli presso i parcheggi di via Cammeo e via Piave a Pisa. Il progetto prevede la messa a disposizione di box blindati per il ricovero sicuro di bagagli e generi di valore che altrimenti dovrebbero essere lasciati in auto col conseguente rischio di furti e forzature. \n\nLEGGI: https://www.comune.pisa.it/it/articolo/area-turistica-deposito-bagagli-ai-parcheggi-di-cammeo-e-piave",
+   "durata": "PT2M",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "d3OLqKPCPks",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2023-12-05",
+   "titolo": "Giornata internazionale delle persone con disabilità",
+   "descrizione": "In occasione della giornata internazionale dei diritti delle persone con disabilità, istituita dall'ONU nel 1992, il Comune di Pisa il 2 dicembre ha organizzato una serie di eventi in collaborazione con altri enti e associazioni del territorio per approfondire e sensibilizzare le persone sui alcuni dei temi legati alla disabilità.",
+   "durata": "PT1M36S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ovQN9ZOazX4",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2023-11-06",
+   "titolo": "Mareggiata a Marina di Pisa, quali interventi per evitare altre emergenze",
+   "descrizione": "Intervista al sindaco di Pisa Michele Conti",
+   "durata": "PT2M14S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "2ucJYiN7Ozs",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2023-10-25",
+   "titolo": "Disabilità: al via il progetto “Teatro educativo inclusivo e civico”",
+   "descrizione": "Assessore Gambini: «Progetto importante per la capacità di includere, di fare rete e di coinvolgere le scuole»\n\nhttps://www.comune.pisa.it/it/articolo/disabilita-al-il-progetto-teatro-educativo-inclusivo-e-civico\n\nUn percorso per facilitare l’inclusione, l’empatia, il rispetto delle differenze e la cittadinanza attiva. E’ il progetto “Teatro educativo inclusivo e civico” con il quale l’associazione “Binario Vivo” si è aggiudicato un contributo comunale. L’iniziativa - realizzata in collaborazione l’istituto comprensivo G. Gamerra, Unione Italiana Ciechi e Ipovedenti Pisa Aps, Associazione Ital",
+   "durata": "PT3M8S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "QdmumzzucCs",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2023-10-24",
+   "titolo": "Torre pendente - Scatta l'allarme per Torre Garisenda, come in passato per Torre di Pisa.",
+   "descrizione": "interventi\nMichele Conti (sindaco Pisa), \nMatteo Lepore (sindaco Bologna), \nCostantino D'Orazio (critico d'arte).",
+   "durata": "PT12M16S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "dRhhnwUeBOg",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2023-10-19",
+   "titolo": "Pisa - Le azioni dell'amministrazione nel contrasto alle povertà.",
+   "descrizione": "Intervista al Sindaco Michele Conti\n\nUn documento, quello presentato ieri alla cittadinanza, che non si limita solo all'analisi dello stato attuale, ma prova a dare dei suggerimenti per interventi futuri. «Dobbiamo fare fronte comune - spiega il sindaco di Pisa, Michele Conti , con risposte concrete per aiutare i più fragili. \nÈ tempo di andare oltre le analisi e iniziare tutti insieme a progettare interventi strutturali di contrasto al disagio sociale ed economico».",
+   "durata": "PT2M12S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "vM9DlUDvZOI",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2023-10-05",
+   "titolo": "Pisa - Articolata campagna del Comune contro le truffe agli anziani.",
+   "descrizione": "Assessore Porcaro: «Verso anziani e fragili azioni sempre più sofisticate, vogliamo garantire sicurezza e prevenzione»\n\n“Più informati, più sicuri” prosegue l’impegno dell’amministrazione al fianco dei cittadini per contrastare tentativi di truffe\n\nhttps://www.comune.pisa.it/it/articolo/piu-informati-piu-sicuri-prosegue-limpegno-dellamministrazione-al-fianco-dei-cittadini\n\nIniziative di prevenzione alle truffe nei confronti delle persone anziane e più fragili. Prosegue per la seconda edizione l’impegno dell’amministrazione comunale con il progetto “Più informati, più sicuri” – finanziato dal M",
+   "durata": "PT2M20S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "gZsHO3nS-Yk",
+   "da": "canale",
+   "canale": "Comune di Pisa",
+   "data": "2023-09-06",
+   "titolo": "Litorale, Marina di Pisa ospite della trasmissione di Rai Uno “Camper”",
+   "descrizione": "Giovedi 31 agosto alle ore 12.25, su Rai Uno è andata in onda la puntata della trasmissione “Camper” con il sevizio dedicato a Marina di Pisa condotto in studio dal volto storico di Linea Vede, Marcello Masi.\n\nLa puntata vedrà l’inviata Elisa Silvestrin incontrare i turisti che hanno scelto il Litorale di Marina di Pisa per le proprie vacanze, accompagnata sulla spiaggia dalla associazione “SICS Scuola Cani Salvataggio Firenze”, che con i suoi volontari svolge attività di protezione civile e di salvataggio con unità cinofile in acque marine, lacustri e bianche.\n\nNon mancherà la parte storica c",
+   "durata": "PT3M8S",
+   "sottotitoli_traccia": false
   }
  ],
  "ostacoli": [
   {
    "url": "https://www.comune.pisa.it/backend/sitemap.xml",
-   "esito": "robots_blocco (regola: /backend/)"
+   "esito": "robots_blocco (regola: /backend/)",
+   "etichetta": ""
   },
   {
    "url": "https://www.comune.pisa.it/doc/numeri-utili.htm",
    "esito": "HTTP 410",
-   "http": 410
-  },
-  {
-   "url": "https://www.comune.pisa.it/content/download/15399/403097/file/Covid-19 - Donazioni liberali.pdf",
-   "esito": "InvalidURL",
-   "http": 0
-  },
-  {
-   "url": "https://www.comune.pisa.it/content/download/15400/403102/file/Covid-19 - Rendiconto raccolta fondi.pdf",
-   "esito": "InvalidURL",
-   "http": 0
+   "http": 410,
+   "etichetta": "Rete Civica Pisana - numeri utili"
   },
   {
    "url": "https://www.comune.pisa.it/Amministrazione-Trasparente/Interventi-straordinari-e-di-emergenza/www.comune.pisa.it",
    "esito": "HTTP 410",
-   "http": 410
+   "http": 410,
+   "etichetta": "www.comune.pisa.it"
   }
  ],
- "secondi": 85
+ "secondi": 143
 }

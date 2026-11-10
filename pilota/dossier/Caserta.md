@@ -1,6 +1,6 @@
 # Dossier — Caserta
 
-Raccolto il 2026-10-31T10:34:51 con `pilota_raccogli.py` (protocollo v0.2). Host: `www.comune.caserta.it`. Tempo: 124 s.
+Raccolto il 2026-11-10T12:19:25 con `pilota_raccogli.py` (protocollo v0.3). Host: `www.comune.caserta.it`. Tempo: 106 s.
 
 ## Canali
 
@@ -9,8 +9,8 @@ Raccolto il 2026-10-31T10:34:51 con `pilota_raccogli.py` (protocollo v0.2). Host
  "C1": {
   "sitemap_lette": 1,
   "url_pertinenti_da_sitemap": 0,
-  "richieste": 80,
-  "tetto_raggiunto": true
+  "richieste": 90,
+  "tetto_raggiunto": false
  },
  "C7": {
   "query": 12,
@@ -21,32 +21,37 @@ Raccolto il 2026-10-31T10:34:51 con `pilota_raccogli.py` (protocollo v0.2). Host
  "C2": {
   "id_da_pagine": 0,
   "video": 27,
-  "errori": []
+  "errori": [],
+  "canali_ufficiali": [
+   {
+    "rif": "user:ComuneDiCaserta",
+    "origine": "sito",
+    "id": "UC1Khfg5nFHwUk8B5yHxRrEg",
+    "titolo": "ComuneDiCaserta",
+    "video_caricati_letti": 15,
+    "errore": "",
+    "fuori_tema_scartati": 15
+   }
+  ]
  }
 }
 ```
 
-## Ostacoli (39 richieste non riuscite o non fatte)
+## Ostacoli (5 richieste non riuscite o non fatte)
 
-InvalidURL × 34, HTTP 404 × 3, robots_non_verificabile × 2
+HTTP 404 × 3, robots_non_verificabile × 2
 
-- `https://albopretorio.comune.caserta.it/page/98/details/2746/gruppo-comunale-di-protezione-civile.html` — HTTP 404
-- `https://sit.comune.caserta.it/documenti/513/inmaci-proposta-puc-caserta-2017.pdf` — robots_non_verificabile (robots.txt non raggiungibile (URLError))
-- `https://trasparenza.comune.caserta.it/moduli/downloadFile.php?file=oggetto_modulistica_regolamenti/133631057141O__Ografico+piano+evacuazione+emergenza.pdf` — HTTP 404
-- `https://sit.comune.caserta.it/` — robots_non_verificabile (robots.txt non raggiungibile (URLError))
-- `https://comune.caserta.it/archivio10_notizie-e-comunicati_0_52_12_1.html` — HTTP 404
-- `https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/Ord._21_2026.pdf` — InvalidURL
-- `https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/ord. n. 19.pdf` — InvalidURL
-- `https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/ord. n. 18.pdf` — InvalidURL
-- `https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/ordinanza n. 17.pdf` — InvalidURL
-- `https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/Ordinanza_15_2026.pdf` — InvalidURL
-- `https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/ordinanza n. 12.pdf` — InvalidURL
-- `https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/ordinana n. 5.pdf` — InvalidURL
-- `https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2025/Ordinanza n. 38.pdf` — InvalidURL
-- `https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2025/ordinana n. 35.pdf` — InvalidURL
-- `https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2025/Ordinanza n. 33.pdf` — InvalidURL
+- `https://albopretorio.comune.caserta.it/page/98/details/2746/gruppo-comunale-di-protezione-civile.html` — HTTP 404 — link: «Portale Trasparenza Comune di Caserta - Gruppo Comunale di Protezione Civile»
+- `https://sit.comune.caserta.it/` — robots_non_verificabile (robots.txt non raggiungibile (URLError)) — link: «Ufficio di Piano Comune di Caserta»
+- `https://comune.caserta.it/archivio10_notizie-e-comunicati_0_52_12_1.html` — HTTP 404 — link: «Sit, online il nuovo portale - Comune di Caserta»
+- `https://sit.comune.caserta.it/documenti/513/inmaci-proposta-puc-caserta-2017.pdf` — robots_non_verificabile (robots.txt non raggiungibile (URLError)) — link: «inmaci istituto nazionale per la mobilità autonoma di ciechi ...»
+- `https://trasparenza.comune.caserta.it/moduli/downloadFile.php?file=oggetto_modulistica_regolamenti/133631057141O__Ografico+piano+evacuazione+emergenza.pdf` — HTTP 404 — link: «Comune»
 
-## C1 — pagine e documenti aperti (14 con segnali o documenti, 29 senza)
+## Canali YouTube del comune (1)
+
+- ComuneDiCaserta (`UC1Khfg5nFHwUk8B5yHxRrEg`, da sito): 15 video caricati letti, 15 fuori tema scartati
+
+## C1 — pagine e documenti aperti (51 con segnali o documenti, 36 senza)
 
 ### Abili a proteggere : Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens
 
@@ -89,6 +94,11 @@ InvalidURL × 34, HTTP 404 × 3, robots_non_verificabile × 2
 - allerta: «e durata, criteri soggettivi (requisiti relativi alle capacità economiche, finanziarie, tecniche e professionali) per l’iscrizione al sistema Atti eventualmente adottati recanti l'elencazione delle condotte che costituiscono gravi illeciti profession» ‖ «ei parchi e delle ville pubbliche e dei sottopassaggi cittadini per la giornata del 21 ottobre 2026 in conseguenza dell’allerta meteo arancione. Attivazione del Centro Operativo Comunale (COC). Ordinanza Commissariale n. 21 del 13/08/2026 conting»
 - documenti linkati: [Ordinanza Commissariale n. 21 del 13/08/2026 contingibile e urgente per la disciplina della vendita ](https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/Ord._21_2026.pdf) · [Ordinanza Commissariale n. 19 del 03/07/2026 Applicazione delle misure di prevenzione rischio incend](https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/ord. n. 19.pdf) · [Ordinanza Commissariale n. 18 del 01/07/2026 contingibile e urgente per la disciplina della vendita ](https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/ord. n. 18.pdf) · [Ordinanza Commissarilae n. 17 del 21/05/2026 per la rimozione/smaltimento di manufatto in presunto c](https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/ordinanza n. 17.pdf) · [Ordinanza Commissariale n. 15 del 18/04/2026 per lo sgombero e la messa in sicurezza del fabbricato ](https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/Ordinanza_15_2026.pdf) · [Ordinanza Commissariale n. 12 del 07/04/2026 contingibile ed urgente per l’igiene e la tutela della ](https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/ordinanza n. 12.pdf) · [Ordinanza Commissariale n. 5 del 23/01/2026 contingibile e urgente, pulizia e ripristino delle condi](https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2026/ordinana n. 5.pdf) · [Ordinanza Commissariale n. 38 del 25/11/2025 contingibile ed urgente per l’igiene e la tutela della ](https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2025/Ordinanza n. 38.pdf) · [Ordinanza Commissariale n. 35 del 23/10/2025 contingibile e urgente ai sensi dell’art. 50 comma 5 de](https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2025/ordinana n. 35.pdf) · [Ordinanza Commissariale n. 33 del 08/10/2025 contingibile e urgente ai sensi dell’art. 50 comma 5 de](https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2025/Ordinanza n. 33.pdf) · [Ordinanza Commissariale n. 27 del 23/08/2025 contingibile e urgente per la disciplina della vendita ](https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2025/Ordinanza n. 27.pdf) · [Ordinanza Sindacale n. 4 del 16/01/2025 contingibile ed urgente ex art. 50 del D.lgs n. 267 del 2000](https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi straordinari e di emergenza/2025/Ordinanza  n. 4.pdf)
 
+### Portale Trasparenza Comune di Caserta - Emergenze - prevenzione e comportamenti da adottare
+
+`https://trasparenza.comune.caserta.it/page/98/details/2811/emergenze-prevenzione-e-comportamenti-da-adottare.html` · html · da: https://trasparenza.comune.caserta.it/archivio5_modulistica_0_8810.html · prof. 1 · 17123 car.
+- allerta: «e durata, criteri soggettivi (requisiti relativi alle capacità economiche, finanziarie, tecniche e professionali) per l’iscrizione al sistema Atti eventualmente adottati recanti l'elencazione delle condotte che costituiscono gravi illeciti profession»
+
 ### Portale Trasparenza Comune di Caserta - Interventi straordinari e di emergenza
 
 `https://trasparenza.comune.caserta.it/page/187/interventi-straordinari-e-di-emergenza.html` · html · da: https://trasparenza.comune.caserta.it/page/40/details/3707/protezione-civile.html · prof. 1 · 24154 car.
@@ -98,13 +108,13 @@ InvalidURL × 34, HTTP 404 × 3, robots_non_verificabile × 2
 ### 502139.html
 
 `https://trasparenza.comune.caserta.it/download/502139.html` · pdf · da: https://trasparenza.comune.caserta.it/archivio5_modulistica_0_8810.html · prof. 1 · 14 car.
-PDF, 130 pagine, **testo estraibile: no**
+PDF, 130 pagine, **testo estraibile: no**, disabilità nominata nel testo letto: no
 - inizio: «»
 
 ### 502140.html
 
 `https://trasparenza.comune.caserta.it/download/502140.html` · pdf · da: https://trasparenza.comune.caserta.it/archivio5_modulistica_0_8810.html · prof. 1 · 0 car.
-PDF, 1 pagine, **testo estraibile: no**
+PDF, 1 pagine, **testo estraibile: no**, disabilità nominata nel testo letto: no
 - inizio: «»
 
 ### Portale Trasparenza Comune di Caserta - Interventi straordinari e di emergenza
@@ -122,14 +132,255 @@ PDF, 1 pagine, **testo estraibile: no**
 ### 500201.html
 
 `https://trasparenza.comune.caserta.it/download/500201.html` · pdf · da: https://trasparenza.comune.caserta.it/archivio28_provvedimenti_0_308379.html · prof. 1 · 6 car.
-PDF, 7 pagine, **testo estraibile: no**
+PDF, 7 pagine, **testo estraibile: no**, disabilità nominata nel testo letto: no
 - inizio: «»
 
 ### 500204.html
 
 `https://trasparenza.comune.caserta.it/download/500204.html` · pdf · da: https://trasparenza.comune.caserta.it/archivio28_provvedimenti_0_308379.html · prof. 1 · 2 car.
-PDF, 3 pagine, **testo estraibile: no**
+PDF, 3 pagine, **testo estraibile: no**, disabilità nominata nel testo letto: no
 - inizio: «»
+
+### Ord._21_2026.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2026/Ord._21_2026.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 14716 car.
+PDF, 5 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «ni oppure in via alternativa, Ricorso straordinario al Presidente della Repubblica, da proporre entro 120 giorni dalla notificazione, ex D.P .R. n.1199/1971. DISPONE  che gli appartenenti al Corpo di Polizia Municipale ed alle Forze dell’Ordine» ‖ «’Ente medesimo e che sia immediatamente esecutiva;  che sia demandata al Servizio della Polizia Municipale altresì la notificazione della presente Ordinanza ai titolari dei pubblici esercizi indicati nella stessa;  la revoca di ogni altra prec»
+- inizio: «ORIGINALE Città di Caserta ORDINANZA COMMISSARIALE N. 21 DEL 13/08/2026 OGGETTO: Ordinanza contingibile e urgente per la disciplina della vendita e del consumo di alcolici/superalcolici e altre bevande in bottiglie di vetro e lattine all’interno ed a»
+
+### ord.%20n.%2019.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2026/ord.%20n.%2019.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 16668 car.
+PDF, 5 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- inizio: «ORIGINALE Città di Caserta ORDINANZA COMMISSARIALE N. 19 DEL 03/07/2026 OGGETTO: APPLICAZIONE DELLE MISURE DI PREVENZIONE RISCHIO INCENDI BOSCHIVI NEL PERIODO DI GRA VE PERICOLOSITÀ PER GLI INCENDI – ANNO 2026. LA COMMISSIONE STRAORDINARIA VISTI: § i»
+
+### ord.%20n.%2018.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2026/ord.%20n.%2018.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 7939 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «ni oppure in via alternativa, Ricorso straordinario al Presidente della Repubblica, da proporre entro 120 giorni dalla notificazione, ex D.P .R. n.1199/1971. DISPONE · che gli appartenenti al Corpo di Polizia Municipale e della Forza Pubblica c»
+- inizio: «ORIGINALE Città di Caserta ORDINANZA COMMISSARIALE N. 18 DEL 01/07/2026 OGGETTO: Ordinanza contingibile e urgente per la disciplina della vendita e del consumo di bevande in contenitori di vetro e lattine in occasione della manifestazione “Un’Estate »
+
+### ordinanza%20n.%2017.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2026/ordinanza%20n.%2017.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 8955 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «a rimozione/smaltimento e/o a quanto previsto dalla normativa vigente in materia di cemento amianto entro 45 gg. dalla notifica dell’atto avvenuto il giorno 17/07/2025; VISTO:  che con nota prot. 95917 del 25/09/2025 veniva trasmessa da parte de» ‖ «materiali contenenti amianto presenti negli edifici; - di comunicare al Comune di Caserta entro 7 (sette) giorni dalla notifica della presente Ordinanza, ai sensi del comma 1 art.256 del D.lgs. 81/08, idonea Ditta specializzata, avente i requisi»
+- inizio: «COPIA Città di Caserta ORDINANZA COMMISSARIALE N. 17 DEL 21/05/2026 OGGETTO: ORDINANZA PER LA RIMOZIONE/SMALTIMENTO DI MANUFATTO IN PRESUNTO CEMENTO AMIANTO PRESENTE IN CASERTA ALLA VIA LABRIOLA, 20 IDENTIFICATO AL CATASTO URBANO AL FOGLIO N. 27, PAR»
+
+### Ordinanza_15_2026.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2026/Ordinanza_15_2026.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 16261 car.
+PDF, 5 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «serta alla Via Tommaso Picazio n. 37 (pec: addolorata.canzano@commercialisticaserta.it) DI PREDISPORRE AD HORAS, dalla notifica della presente, - lo sgombero del fabbricato di cinque piani fuori terra e piano seminterrato sito in Piazza Matteott» ‖ «e, da parte di chiunque, e in particolare dei proprietari e/o aventi titolo. DI PROVVEDERE ad eseguire AD HORAS, dalla notifica della presente: - alla nomina di Tecnico abilitato per l’esecuzione di tutte le opere e per il collaudo delle stesse,»
+- inizio: «ORIGINALE Città di Caserta ORDINANZA COMMISSARIALE N. 15 DEL 18/04/2026 OGGETTO: ORDINANZA PER LO SGOMBERO E LA MESSA IN SICUREZZA DEL FABBRICATO SITO IN PIAZZA MATTEOTTI, 60 IN CASERTA, INDIVIDUATO CATASTALMENTE ALLA SEZIONE A, FOGLIO 500, P .LLA 51»
+
+### ordinanza%20n.%2012.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2026/ordinanza%20n.%2012.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 4937 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- inizio: «ORIGINALE Città di Caserta ORDINANZA COMMISSARIALE N. 12 DEL 07/04/2026 OGGETTO: Ordinanza contingibile ed urgente per l’igiene e la tutela della salute pubblica ai sensi dell’art. 50 comma 5 del D.lgs 267/2000 Chiusura degli edifici scolastici e deg»
+
+### ordinana%20n.%205.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2026/ordinana%20n.%205.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 8653 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «a Jenco civ. 45; · di provvedere al ripristino delle idonee condizioni igienico – sanitare entro trenta giorni dalla notifica della presente, rimuovendo e smaltendo nelle forme di legge, ogni rifiuto, effettuando la pulizia, disinfettazione e» ‖ «a nella presente ordinanza. · Al Segretario Generale dell’ente per il completamento delle procedure di pubblicazione e notifica agli interessati ed alle forze di Polizia, presso i presidi territoriali di comando presenti sul territorio. COMUNI»
+- inizio: «ORIGINALE Città di Caserta ORDINANZA COMMISSARIALE N. 5 DEL 23/01/2026 OGGETTO: Ordinanza sindacale, contingibile e urgente, pulizia e ripristino delle condizioni igieniche dell’abitazione finalizzate al ristabilimento dei requisiti minimi di igienic»
+
+### Ordinanza%20n.%2038.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2025/Ordinanza%20n.%2038.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 5927 car.
+PDF, 4 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- inizio: «ORIGINALE Città di Caserta ORDINANZA COMMISSARIALE N. 38 DEL 25/11/2025 OGGETTO: Ordinanza contingibile ed urgente per l’igiene e la tutela della salute pubblica ai sensi dell’art. 50 comma 5 del D.lgs 267/2000 Chiusura degli edifici scolastici e deg»
+
+### ordinana%20n.%2035.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2025/ordinana%20n.%2035.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 8698 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «questa Amministrazione e in Amministrazione trasparente; di rendere immediatamente esecutiva la presente Ordinanza; di notificare la presente Ordinanza al Dirigente scolastico interessato presso la sede sita in Caserta Via Montale snc 81100, pec» ‖ «o giurisdizionale dinanzi al Tribunale Amministrativo Regionale per la Campania entro sessanta giorni decorrenti dalla notifica o comunque piena conoscenza del presente atto, ovvero con Ricorso straordinario al Presidente della Repubblica entro»
+- inizio: «ORIGINALE Città di Caserta ORDINANZA COMMISSARIALE N. 35 DEL 23/10/2025 OGGETTO: ORDINANZA CONTINGIBILE E URGENTE AI SENSI DELL’ART. 50 COMMA 5 DEL D.LGS. N. 267/2000 PER CHIUSURA TEMPORANEA DI ULTERIORI GIORNI 10 DELL’ISTITUTO SCOLASTICO RUGGIERO II»
+
+### Ordinanza%20n.%2033.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2025/Ordinanza%20n.%2033.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 9826 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «questa Amministrazione e in Amministrazione trasparente; di rendere immediatamente esecutiva la presente Ordinanza; di notificare la presente Ordinanza al Dirigente scolastico interessato presso la sede sita in Caserta Via Montale snc 81100, pec» ‖ «o giurisdizionale dinanzi al Tribunale Amministrativo Regionale per la Campania entro sessanta giorni decorrenti dalla notifica o comunque piena conoscenza del presente atto, ovvero con Ricorso straordinario al Presidente della Repubblica entro»
+- inizio: «ORIGINALE Città di Caserta ORDINANZA COMMISSARIALE N. 33 DEL 08/10/2025 OGGETTO: ORDINANZA CONTINGIBILE E URGENTE AI SENSI DELL’ART. 50 COMMA 5 DEL D.LGS. N. 267/2000 PER CHIUSURA TEMPORANEA DELL’ISTITUTO SCOLASTICO RUGGIERO III° CIRCOLO DIDATTICO – »
+
+### Ordinanza%20n.%2027.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2025/Ordinanza%20n.%2027.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 14960 car.
+PDF, 5 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «ni oppure in via alternativa, Ricorso straordinario al Presidente della Repubblica, da proporre entro 120 giorni dalla notificazione, ex D.P .R. n.1199/1971. DISPONE che gli appartenenti al Corpo di Polizia Municipale e della Forza Pubblica com» ‖ «reché̀Ғ sul sito dell’Ente medesimo e che sia esecutiva immediatamente; che sia demandata alla Polizia Municipale la notificazione della presente ordinanza ai titolari dei pubblici esercizi indicati nella stessa; la revoca di ogni altra analo»
+- inizio: «ORIGINALE Città di Caserta ORDINANZA COMMISSARIALE N. 27 DEL 23/08/2025 OGGETTO: Ordinanza contingibile e urgente per la disciplina della vendita e del consumo di alcolici/superalcolici e altre bevande in bottiglie di vetro e lattine all’interno ed a»
+
+### Ordinanza%20%20n.%204.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2025/Ordinanza%20%20n.%204.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 8212 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «4/25 per previste con - dizioni meteorologiche avverse ai fini di protezione civile per il rischio meteo, comunicando l’allerta meteo con il fenomeno rilevante di venti forti da est -nord -est, con raffiche dalle ore 23.59 di giovedì 16 Gennai» ‖ «nte INVITA la popolazione ad attenersi alle norme comportamentali di prudenza e cautela previste in caso di avvi- so di allerta meteo per avverse condizioni meterologiche , in particolare per il fenomeno rilevante di forte vento con raffiche di»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 4 del 16/01/2025 OGGETTO: Ordinanza contingibile ed urgente ex art. 50 del D.lgs n. 267 del 2000 e smi motivata da avverse condizioni meteorologiche, con prescrizioni e disposizioni»
+
+### Ordinanza%20%20n.%202.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2025/Ordinanza%20%20n.%202.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 8212 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «03/25 per previste con - dizioni meteorologiche avverse ai fini di protezione civile per il rischio meteo, prorogando l’allerta meteo per venti forti nord orientali con raffiche almeno fino alle 18.00 di domani ( martedì 14 gen - naio) sulla Zon» ‖ «gitalmente la popolazione ad attenersi alle norme comportamentali di prudenza e cautela previste in caso di avvi- so di allerta meteo per avverse condizioni meterologiche , in particolare per il fenomeno rilevante di forte vento con raffiche di»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 2 del 13/01/2025 OGGETTO: Ordinanza contingibile ed urgente ex art. 50 del D.lgs n. 267 del 2000 e smi motivata da avverse condizioni meteorologiche, con prescrizioni e disposizioni»
+
+### Ordinanza%20n.%201.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2025/Ordinanza%20n.%201.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 7309 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «tà. INVITA la popolazione ad attenersi alle norme comportamentali di prudenza e cautela previste in caso di avvi- so di allerta meteo per avverse condizioni meterologiche , in particolare per il fenomeno rilevante di forte vento con raffiche di»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 1 del 12/01/2025 OGGETTO: Ordinanza contingibile ed urgente ex art. 50 del D.lgs n. 267 del 2000 e smi motivata da avverse condizioni meteorologiche, con prescrizioni e disposizioni»
+
+### Ordinanza%20n.%2042.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2024/Ordinanza%20n.%2042.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 15089 car.
+PDF, 5 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «oppure in via alternativa, Ricorso straordinario al Presi - dente della Repubblica, da proporre entro 120 giorni dalla notificazione, ex D.P.R. n.1199/1971. DISPONE  che gli appartenenti al Corpo di Polizia locale e della Forza Pubblica compete» ‖ «’Ente medesimo e che sia esecutiva immediatamente;  che sia demandata al Servizio della Polizia Municipale altresì la notificazione della presente ordinanza ai titolari dei pubblici esercizi indicati nella stessa;  la revoca di ogni altra pre»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 42 del 24/09/2024 OGGETTO: Ordinanza contingibile ed urgente per la disciplina della vendita e del consumo di alcolici/superalcolici e altre bevande in bottiglie di vetro e lattine »
+
+### Ordinanza%20%20n.%2035.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2024/Ordinanza%20%20n.%2035.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 7215 car.
+PDF, 4 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 35 del 24/06/2024 OGGETTO: Ordinanza contingibile ed urgente per potatura siepi – alberature – erbe infestanti – erbe spontanee - manutenzione del verde lungo la fascia dei tracciat»
+
+### Ordinanza%20%20n.%2060.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2023/Ordinanza%20%20n.%2060.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 5792 car.
+PDF, 2 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «erativa Regionale Unificata (S.O.R.U.) di Protezione Civile del - la Regione Campania ha diramato l’Avviso Regionale di allerta n.75/2023 per previste condizioni meteorologiche avverse ai fini di protezione civile per il rischio meteo, idrogeolog» ‖ «ore 21.00 di oggi – giovedì 02 Novembre 2023 e fino alle ore 21.00 di domani - venerdì 3 Novembre 2023, un livello di allerta (livello di criticità) arancione consistente nei seguenti fenomeni rilevanti: “Venti forti o localmente molto forti p»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 60 del 02/11/2023 OGGETTO: Ordinanza contingibile ed urgente - Chiusura di tutte le attività scolastiche e didattiche delle scuole cittadine pubbliche di ogni ordine e grado compres»
+
+### Ordinanza%20%20n.%2054.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2023/Ordinanza%20%20n.%2054.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 15208 car.
+PDF, 5 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «oppure in via alternativa, Ricorso straordinario al Presi - dente della Repubblica, da proporre entro 120 giorni dalla notificazione, ex D.P.R. n.1199/1971. DISPONE  che gli appartenenti al Corpo di Polizia locale e della Forza Pubblica compete» ‖ «’Ente medesimo e che sia esecutiva immediatamente;  che sia demandata al Servizio della Polizia Municipale altresì la notificazione della presente ordinanza ai titolari dei pubblici esercizi indicati nella stessa;  la revoca di ogni altra pre»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 54 del 16/10/2023 OGGETTO: Ordinanza contingibile ed urgente per la disciplina della vendita e del consumo di alcolici/superalcolici e altre bevande in bottiglie di vetro e lattine »
+
+### Ordinanza%20n.%2050.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2023/Ordinanza%20n.%2050.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 14673 car.
+PDF, 5 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «oppure in via alternativa, Ricorso straordinario al Presi - dente della Repubblica, da proporre entro 120 giorni dalla notificazione, ex D.P.R. n.1199/1971. DISPONE  che gli appartenenti al Corpo di Polizia locale e della Forza Pubblica compete» ‖ «’Ente medesimo e che sia esecutiva immediatamente;  che sia demandata al Servizio della Polizia Municipale altresì la notificazione della presente ordinanza ai titolari dei pubblici esercizi indicati nella stessa;  la revoca di ogni altra pre»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 50 del 30/09/2023 OGGETTO: Ordinanza contingibile ed urgente per la disciplina della vendita e del consumo di alcolici/superalcolici e altre bevande in bottiglie di vetro e lattine »
+
+### Ordinanza%20n.%2036.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2023/Ordinanza%20n.%2036.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 17238 car.
+PDF, 6 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «13 della Legge n° 689/81. Ai sensi dell'art. 16 della Legge n° 689/81 è ammesso, entro 30 giorni dalla contestazione o notificazione della violazione il pagamento in misura ridotta di una somma pari a € 50,00. All'atto della contestazione della»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 36 del 28/06/2023 OGGETTO: Ordinanza contingibile e urgente per la disciplina della vendita e del consumo di bevande e orario degli esercizi pubblici sul territorio comunale - Perio»
+
+### Ordinanza%20%20n.%2035.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2023/Ordinanza%20%20n.%2035.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 14496 car.
+PDF, 7 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «della pubblica e privata incolumità; - Che sono possibili intensi eventi meteorici tali da determinare situazioni di preallerta per tem- porali. RITENUTO - necessario, per tutelare la pubblica e privata incolumità, porre in essere azioni miranti» ‖ «escritte. Il Comando di Polizia Locale e le restanti Forze dell’Ordine operanti sul territorio ai quali la presente è notificata, tengano conto delle presente ordinanza ai fini delle loro specifiche atti- vità. DISPOSIZIONI FINALI Per quanto non»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 35 del 28/06/2023 OGGETTO: ORDINANZA CONTINGIBILE ED URGENTE REGIMENTAZIONE ACQUE SUPERFICIALI SUOLI PUBBLICI E PRIVATI Documento firmato digitalmente IL SINDACO PREMESSO - CHE IL T»
+
+### Ordinanza%20%20n.%2026.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2023/Ordinanza%20%20n.%2026.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 7006 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 26 del 10/05/2023 OGGETTO: Ordinanza contingibile ed urgente per potatura siepi – alberature – erbe infestanti – erbe spontanee - manutenzione del verde lungo la fascia dei tracciat»
+
+### Ordinanza%20%20n.%2025.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2023/Ordinanza%20%20n.%2025.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 8629 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «. 13 della Legge n.689/81. Ai sensi dell'art. 16 della legge n.689/81 è ammesso, entro 60 giorni dalla contestazione o notificazione della violazione il pagamento in misura ridotta di una somma pari a € 50,00. All'atto della contestazione dell»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 25 del 02/05/2023 OGGETTO: Ordinanza contingibile ed urgente per la disciplina della vendita e del consumo di alcolici/superalcolici e altre bevande in bottiglie di vetro e lattine »
+
+### Ordinanza%20%20n.%2023.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2023/Ordinanza%20%20n.%2023.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 8255 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «. 13 della Legge n.689/81. Ai sensi dell'art. 16 della legge n.689/81 è ammesso, entro 60 giorni dalla contestazione o notificazione della violazione il pagamento in misura ridotta di una somma pari a € 50,00. All'atto della contestazione dell»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 23 del 28/04/2023 OGGETTO: Ordinanza contingibile ed urgente per la disciplina della vendita e del consumo di alcolici/superalcolici e altre bevande in bottiglie di vetro e lattine »
+
+### Ordinanza%20n.%2022.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2022/Ordinanza%20n.%2022.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 7394 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 22 del 16/06/2022 OGGETTO: Ordinanza contingibile ed urgente per potatura siepi – alberature – erbe infestanti – erbe spontanee - manutenzione del verde lungo la fascia dei tracciat»
+
+### Ordinanza%20n.%2025.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2022/Ordinanza%20n.%2025.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 18214 car.
+PDF, 5 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «13 della Legge n° 689/81. Ai sensi dell'art. 16 della Legge n° 689/81 è ammesso, entro 30 giorni dalla contestazione o notificazione della viola- zione il pagamento in misura ridotta di una somma pari a € 50,00. All'atto della contestazione della»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 25 del 17/06/2022 OGGETTO: Ordinanza contingibile e urgente per la disciplina della vendita e del consumo di bevande e orario degli esercizi pubblici sul territorio comunale IL SIND»
+
+### Ordinanza%20n.%2043.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2022/Ordinanza%20n.%2043.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 6111 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «in S. Antimo di Napoli via Roma 157 trasmesso alla Po - lizia Locale del Comune di S. Antimo di Napoli in data 3-7-21 e notificato il 28.3.22; • CHE per disposizione dirigenziale il Settore Ecologia del Comune di Caserta in data 24.8.22 ha effettu» ‖ «erta al Viale Lincoln n. 100. Gli interventi ORDINATI di cui prima dovranno essere eseguiti entro trenta giorni dalla notifica della presente ordinanza e dovranno essere ripetuti in maniera periodica e/o alla bisogna. SI SEGNALA L’ URGENZA E L»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 43 del 08/09/2022 OGGETTO: Ordinanza contingibile ed urgente – Degrado igienico/sanitario/strutturale immobile sito in Caserta Viale Lincoln n. 100 - IL SINDACO PREMESSO: • CHE la P»
+
+### Ordinanza%20n.%2048.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2022/Ordinanza%20n.%2048.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 5546 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «o e la manutenzione dei materiali contenenti amianto presenti negli edifici entro e non oltre gg. 60 (sessanta) dalla notifica del presente atto. Le attività sopra ordinate devono essere condotte da aziende idonee all’uopo incaricate che prima»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 48 del 27/09/2022 OGGETTO: Ordinanza contingibile ed urgente – Procedure relative a materiali in presunto cemento amianto immobile sito in Caserta Via F. Renella n.112 - IL SINDACO »
+
+### Ordinanza%20n.%2054.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2022/Ordinanza%20n.%2054.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 7630 car.
+PDF, 3 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «o e la manutenzione dei materiali contenenti amianto presenti negli edifici entro e non oltre gg. 60 (sessanta) dalla notifica del presente atto. Al proprietario ( appartamento 5^ piano via R. Caravaglios n.23 ) : • Sig. Antonio Del Gaudio resi»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 54 del 04/10/2022 OGGETTO: Ordinanza contingibile ed urgente – Procedure relative a materiali in presunto cemento amianto immobile sito in Caserta Via R. Caravaglios n.23 IL SINDACO»
+
+### Ordinanza%20n.%2068.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2021/Ordinanza%20n.%2068.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 13400 car.
+PDF, 5 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «13 della Legge n. 689/81. Ai sensi dell'art. 16 della legge n. 689/81 è ammesso, entro 30 giorni dalla contestazione o notificazione della violazione il pagamento in misura ridotta di una somma pari a € 50,00. All'atto della contestazione della»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 68 del 10/09/2021 OGGETTO: Ordinanza contingibile e urgente per la disciplina della vendita e del consumo di bevande nel territorio cittadino e revoca O.S. n° 67 del 03/09/2021 IL S»
+
+### ORDINANZA%20%20N.67.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2021/ORDINANZA%20%20N.67.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 13250 car.
+PDF, 6 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- allerta: «13 della Legge n. 689/81. Ai sensi dell'art. 16 della legge n. 689/81 è ammesso, entro 30 giorni dalla contestazione o notificazione della violazione il pagamento in misura ridotta di una somma pari a € 50,00. All'atto della contestazione della»
+- inizio: «Città di Caserta GESTIONE ORDINANZE SINDACALI ORDINANZA SINDACALE n. 67 del 03/09/2021 OGGETTO: Ordinanza contingibile e urgente per la disciplina della vendita e del consumo di bevande nel territorio cittadino e revoca O.S. n° 65 del 31/08/2021 IL S»
+
+### DELIBERA%20G.C.%20n.%20233.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2021/DELIBERA%20G.C.%20n.%20233.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 15265 car.
+PDF, 7 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- materiali citati: «’art. 53 del D.L. n. 73/2021 (cd. Decreto Sostegni bis); Dato atto che la dotazione finanziaria complessiva, pari ad € 310.119,69 è stata distribuita come segue:  Distribuzione buoni spesa: € 200.000,00 da destinare ai nuclei familiari più bisognosi, direttamente colpiti dalle conse»
+- inizio: «Città di Caserta Medaglia d’Oro al Merito Civile DELIBERAZIONE DI GIUNTA COMUNALE Delibera n. 233 Oggetto: Emergenza sanitaria legata al diffondersi del virus COVID -19 – Misure urgenti di solidarietà alimentare di cui all’art. 53, comma 1, del D.L. »
+
+### DELIBERA%20G.C.%20n.%20226.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2021/DELIBERA%20G.C.%20n.%20226.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 13646 car.
+PDF, 7 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- inizio: «Città di Caserta Medaglia d’Oro al Merito Civile DELIBERAZIONE DI GIUNTA COMUNALE Delibera n. 226 Oggetto: Emergenza sanitaria legata alla diffusione del contagio da virus COVID-19. Interventi di ammodernamento e potenziamento dell’infrastruttura tec»
+
+### DELIBERA%20G.C.%20n.%20176.pdf
+
+`https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2021/DELIBERA%20G.C.%20n.%20176.pdf` · pdf · da: https://trasparenza.comune.caserta.it/pagina745_interventi-straordinari-e-di-emergenza.htm · prof. 1 · 16027 car.
+PDF, 8 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- inizio: «Città di Caserta Medaglia d’Oro al Merito Civile DELIBERAZIONE DI GIUNTA COMUNALE Delibera n. 176 Oggetto: Emergenza sanitaria legata al diffondersi del virus COVID-19 – Misure urgenti di solidarietà alimentare di cui all’art. 53, comma 1, del D.L. n»
+
+### Portale Trasparenza Comune di Caserta - Norme di comportamento in caso di terremoto
+
+`https://trasparenza.comune.caserta.it/page/101/details/2464/norme-di-comportamento-in-caso-di-terremoto.html` · html · da: https://trasparenza.comune.caserta.it/page/98/details/2811/emergenze-prevenzione-e-comport · prof. 2 · 14645 car.
+- allerta: «e durata, criteri soggettivi (requisiti relativi alle capacità economiche, finanziarie, tecniche e professionali) per l’iscrizione al sistema Atti eventualmente adottati recanti l'elencazione delle condotte che costituiscono gravi illeciti profession»
+
+### 502137.html
+
+`https://trasparenza.comune.caserta.it/download/502137.html` · pdf · da: https://trasparenza.comune.caserta.it/page/101/details/2464/norme-di-comportamento-in-caso · prof. 3 · 6996 car.
+PDF, 1 pagine, **testo estraibile: si**, disabilità nominata nel testo letto: no
+- inizio: «Norme di comportamento in caso di terremoto Conoscere e seguire alcune semplici regole di compo rtamento può aumentare la nostra sicurezza in caso di terremoto. Il primo passo è guardarsi intorno per identificare , anche nella nostra abitazione, tutt»
 
 Pagine aperte senza segnali né documenti:
 
@@ -154,14 +405,21 @@ Pagine aperte senza segnali né documenti:
 - Portale istituzionale del Comune di Caserta - Prorogata allerta meteo di livello giallo fi — `https://www.comune.caserta.it/area_letturaNotizia/600889/pagsistema.html`
 - Portale istituzionale del Comune di Caserta - Allerta meteo gialla per temporali per il 6  — `https://www.comune.caserta.it/area_letturaNotizia/600888/pagsistema.html`
 - Portale Trasparenza Comune di Caserta - Piano comunale delle Emergenze e piano evacuazione — `https://trasparenza.comune.caserta.it//page/30/details/2465/piano-comunale-delle-emergenze-e-piano-evacuazione.html#main`
-- Portale Trasparenza Comune di Caserta - Emergenze - prevenzione e comportamenti da adottar — `https://trasparenza.comune.caserta.it/page/98/details/2811/emergenze-prevenzione-e-comportamenti-da-adottare.html`
 - Portale Trasparenza Comune di Caserta - Ordinanza contingibile e urgente ai sensi dell’art — `https://albopretorio.comune.caserta.it/act/details/533035/ordinanza-contingibile-e-urgente-ai-sensi-dellart-54-comma-4-del-dlgs-n-2672000-chiusura-delle-scuole-dei-cimiteri-comunali-dei-parchi-e-delle-ville-pubbliche-e-dei-sottopassaggi-cittadini-per-la-giornata-del-21-ottobre-2026-in-conseguenza-dellallerta-meteo-arancione-attivazione-del-centro-operativo-comunale-coc.html`
 - Portale Trasparenza Comune di Caserta - ATTIVITA' DI AGGIORNAMENTO DIFFUSIONE ED APPLICAZI — `https://trasparenza.comune.caserta.it//page/9/details/93912/attivita-di-aggiornamento-diffusione-ed-applicazione-del-piano-di-emergenza-di-protezione-civile-d-g-r-n-146-del-27-maggio-2013-approvazione-piano-definitivo.html#main`
 - Portale Trasparenza Comune di Caserta - Archivio — `https://trasparenza.comune.caserta.it//page/40/details/3707/protezione-civile.html#main`
+- Portale Trasparenza Comune di Caserta - Piano comunale delle Emergenze e piano evacuazione — `https://trasparenza.comune.caserta.it/page/101/details/2465/piano-comunale-delle-emergenze-e-piano-evacuazione.html`
 - Portale Trasparenza Comune di Caserta - Affidamenti diretti di lavori, servizi e forniture — `https://trasparenza.comune.caserta.it/page/532/affidamenti-diretti-di-lavori-servizi-e-forniture-di-somma-urgenza-e-di-protezione-civile.html?p=1`
 - Portale Trasparenza Comune di Caserta - Affidamenti diretti di lavori, servizi e forniture — `https://trasparenza.comune.caserta.it/page/532/affidamenti-diretti-di-lavori-servizi-e-forniture-di-somma-urgenza-e-di-protezione-civile.html?p=6`
 - Portale Trasparenza Comune di Caserta - Affidamenti diretti di lavori, servizi e forniture — `https://trasparenza.comune.caserta.it/page/532/affidamenti-diretti-di-lavori-servizi-e-forniture-di-somma-urgenza-e-di-protezione-civile.html?p=7`
 - Portale Trasparenza Comune di Caserta - Affidamenti diretti di lavori, servizi e forniture — `https://trasparenza.comune.caserta.it/page/532/affidamenti-diretti-di-lavori-servizi-e-forniture-di-somma-urgenza-e-di-protezione-civile.html?p=8`
+- Portale Trasparenza Comune di Caserta - Affidamenti diretti di lavori, servizi e forniture — `https://trasparenza.comune.caserta.it/page/532/affidamenti-diretti-di-lavori-servizi-e-forniture-di-somma-urgenza-e-di-protezione-civile.html?p=9`
+- Portale Trasparenza Comune di Caserta - Affidamenti diretti di lavori, servizi e forniture — `https://trasparenza.comune.caserta.it/page/532/affidamenti-diretti-di-lavori-servizi-e-forniture-di-somma-urgenza-e-di-protezione-civile.html?p=10`
+-  — `https://trasparenza.comune.caserta.it/download/502138.html`
+- Portale Trasparenza Comune di Caserta - Affidamento del servizio di portierato,accoglienza — `https://trasparenza.comune.caserta.it/page/532/details/273750/affidamento-del-servizio-di-portieratoaccoglienza-controllo-satellitare-radio-allarme-presso-il-settore-servizi-demografici-e-statistica-via-san-gennaro-falciano-alla-ditta-union-security-spa.html`
+- Portale Trasparenza Comune di Caserta - servizio di portierato, accoglienza, controllo sat — `https://trasparenza.comune.caserta.it/page/532/details/273773/servizio-di-portierato-accoglienza-controllo-satellitare-radio-allarme-presso-il-settore-servizi-demografici-e-statistica-via-san-gennaro-falciano-periodo-5-giugno-21-luglio-alla-ditta-union-security-spa.html`
+- Portale Trasparenza Comune di Caserta - servizio di portierato, accoglienza, controllo sat — `https://trasparenza.comune.caserta.it/page/532/details/273803/servizio-di-portierato-accoglienza-controllo-satellitare-radio-allarme-presso-il-settore-servizi-demografici-e-statistica-via-san-gennaro-falciano-periodo-24-luglio-1-set-alla-ditta-union-security-spa.html`
+- Portale Trasparenza Comune di Caserta - Servizio di portierato, accoglienza, controllo sat — `https://trasparenza.comune.caserta.it/page/532/details/273814/servizio-di-portierato-accoglienza-controllo-satellitare-radio-allarme-presso-il-settore-servizi-demografici-e-statistica-via-san-gennaro-falciano-periodo-4-set-25-set.html`
 
 ## C7 — risultati fuori dal sito su comune ed emergenza (33, 1 con segnali di accessibilità)
 

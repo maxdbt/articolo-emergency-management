@@ -1,8 +1,8 @@
 {
  "comune": "Trento",
  "host": "www.comune.trento.it",
- "data": "2026-10-31T01:10:56",
- "protocollo": "v0.2",
+ "data": "2026-11-10T12:33:23",
+ "protocollo": "v0.3",
  "canali": {
   "C1": {
    "sitemap_lette": 2,
@@ -17,11 +17,53 @@
    "esterni_pertinenti": 70
   },
   "C2": {
-   "id_da_pagine": 2,
-   "video": 43,
-   "errori": []
+   "id_da_pagine": 0,
+   "video": 62,
+   "errori": [],
+   "canali_ufficiali": [
+    {
+     "rif": "handle:@comunediTrentoTn",
+     "origine": "sito",
+     "id": "UCPLqDjO9hERiGOuGOzbELxw",
+     "titolo": "Comune di Trento ",
+     "video_caricati_letti": 176,
+     "errore": "",
+     "fuori_tema_scartati": 147
+    },
+    {
+     "rif": "id:UCPLqDjO9hERiGOuGOzbELxw",
+     "origine": "ricerca",
+     "id": "UCPLqDjO9hERiGOuGOzbELxw",
+     "titolo": "Comune di Trento ",
+     "video_caricati_letti": 176,
+     "errore": "",
+     "fuori_tema_scartati": 147
+    }
+   ]
   }
  },
+ "host_collegati": [
+  {
+   "url": "whatsapp://send?text==https%3A%2F%2Fwww.comune.trento.it%2FAmministrazione%2FDocumenti-e-dati%2FDocumenti-tecnici-di-supporto%2FPiano-di-protezione-civile-comunale",
+   "testo": "Whatsapp",
+   "da": "https://www.comune.trento.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-protezione-civile-comunale"
+  },
+  {
+   "url": "https://www.protezionecivile.gov.it/it/pubblicazione/protezione-civile-famiglia",
+   "testo": "Scarica il PDF del vademecum Protezione Civile in Famiglia",
+   "da": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia"
+  },
+  {
+   "url": "http://www.protezionecivile.tn.it/",
+   "testo": "Allerte",
+   "da": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia"
+  },
+  {
+   "url": "http://www.iononrischio.it/",
+   "testo": "http://www.iononrischio.it/",
+   "da": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Io-non-rischio"
+  }
+ ],
  "pagine": [
   {
    "url": "https://www.comune.trento.it/",
@@ -31,12 +73,12 @@
    "titolo": "Comune di Trento",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 8823,
-   "file": "7d949b72c9ec_.html",
+   "caratteri": 9090,
+   "file": "f3210371a4fe_.html",
    "accessibilita": [],
-   "allerta": [
-    "lio circoscrizionale di Gardolo anno 2025 Voto domiciliare Voto assistito al seggio Scrutatore di seggio elettorale: iscrizione all'albo Presidente di seggio elettorale: iscrizione all'albo Estratto del verbale per l'elezione del consiglio circo"
-   ],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pretorio Accedi all'area personale Comune di Trento Seguici su Facebook Twitter Linkedin Instagram YouTube Cerca Cerca nascondi la navigazione Comune di Tre",
    "documenti_linkati": [],
    "video_linkati": []
@@ -50,11 +92,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4208,
-   "file": "0a763b55d352_enti-tecnici-di-supporto-Piano-di-protezione-civile-comunale.html",
+   "file": "75700c10fcba_enti-tecnici-di-supporto-Piano-di-protezione-civile-comunale.html",
    "accessibilita": [],
    "allerta": [
     "guirà la pubblicazione della documentazione aggiornata Data: 01/04/2021 Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Argomenti Sicurezza pubblica Protezione civile Tipologia di documento Piano/Progetto Ind"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Piano di protezione civile comunale / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pretorio Accedi all'area personale Com",
    "documenti_linkati": [
     {
@@ -85,11 +129,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4246,
-   "file": "96c08bf21534_tti-amministrativi-generali-Piani-Piano-di-protezione-civile.html",
+   "file": "c30d2d9bb35d_tti-amministrativi-generali-Piani-Piano-di-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "lla popolazione, verifiche periodiche ed esercitazioni Data: 19/05/2020 Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Argomenti Sicurezza pubblica Protezione civile Tipologia di documento Piano/Progetto Ind"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Piano di protezione civile / Piani / Atti amministrativi generali / Atti generali / Disposizioni generali / Amministrazione Trasparente / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pretori",
    "documenti_linkati": [
     {
@@ -112,12 +158,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 7051,
-   "file": "648152f08ee3_Argomenti-Sicurezza-pubblica-Protezione-civile.html",
+   "file": "a95bded99cb1_Argomenti-Sicurezza-pubblica-Protezione-civile.html",
    "accessibilita": [
     "i primari strategici e i moltiplicatori di rischio Ulteriori dettagli Ppcc 04 Luoghi e persone Qui si trovano le mappe sui luoghi sensibili, sulle persone non autosufficienti (a consultazione riservata) e sulle aree strategiche disponibili sul territorio per affrontare le emergenze. Ulteriori dettagli Ppcc 05 Emergenza Adige",
     "da un gruppo di studentesse delle Scuole Artigianelli Data di pubblicazione:Mercoledì, 19 Novembre 2025 Leggi di più Il Piano di protezione civile comunale in Lingua dei segni italiana (Lis) I principali concetti di protezione civile comunale comunicati in forma di video con la lingua dei segni. Realizzati in collaborazione con l'En"
    ],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Protezione civile / Sicurezza pubblica / Argomenti / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pretorio Accedi all'area personale Comune di Trento Seguici su Facebook Twitter Linkedin Ins",
    "documenti_linkati": [],
    "video_linkati": []
@@ -131,9 +179,11 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 2378,
-   "file": "e755f38cad16_Argomenti-Sicurezza-pubblica-Risposta-alle-emergenze.html",
+   "file": "38dd7665262e_Argomenti-Sicurezza-pubblica-Risposta-alle-emergenze.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Risposta alle emergenze / Sicurezza pubblica / Argomenti / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pretorio Accedi all'area personale Comune di Trento Seguici su Facebook Twitter Linked",
    "documenti_linkati": [],
    "video_linkati": []
@@ -147,7 +197,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3609,
-   "file": "e8c428f99e2d_protezione-civile-comunale-in-Lingua-dei-segni-italiana-Lis.html",
+   "file": "0570240d3ba5_protezione-civile-comunale-in-Lingua-dei-segni-italiana-Lis.html",
    "accessibilita": [
     "Il Piano di protezione civile comunale in Lingua dei segni italiana (Lis) / Approfondimenti / Vivere il Comune / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al fo",
     ". Seguici su Facebook Twitter Linkedin Instagram YouTube Home /Vivere il Comune /Approfondimenti /Il Piano di protezione civile comunale in Lingua dei segni italiana (Lis) Il Piano di protezione civile comunale in Lingua dei segni italiana (Lis) I principali concetti di protezione civile comunale comunicati in fo",
@@ -157,6 +207,8 @@
    "allerta": [
     "ordi (Ens) e il Tavolo Graziella Anesi. Data di pubblicazione: 19/11/2025 Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Argomenti Ambiente Acqua Sicurezza pubblica Protezione civile Risposta alle emergenze"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Il Piano di protezione civile comunale in Lingua dei segni italiana (Lis) / Approfondimenti / Vivere il Comune / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pretorio Accedi all'area persona",
    "documenti_linkati": [],
    "video_linkati": []
@@ -177,7 +229,49 @@
    "allerta": [
     "i cittadini informazioni utili sui comportamenti da adottare per ogni rischio presente sul territorio italiano. Leggi Allerte Avvisi, comunicati e sistema di allerta provinciale Leggi Scorte di emergenza di cui è bene premunirsi, per la perm"
    ],
+   "materiali": [
+    "azi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Protezione civile in famiglia Protezione civile Un vademecum che fornisce ai cittadini informazioni utili sui comportamenti da adottare per ogni rischio presente sul territorio italiano. Il vademecum",
+    "suddivisa la guida. Un modo pratico ed efficace per costruire il proprio \"Piano familiare di Protezione Civile\". Link Scarica il PDF del vademecum Protezione Civile in Famiglia Tipologia Progetti Info Contatti Protezione civile In caso di emergenze contattare il numero 112 Il resp",
+    "vviare un processo che porti il cittadino ad acquisire un ruolo attivo nella riduzione dei rischi. Leggi Protezione civile in famiglia Un vademecum che fornisce ai cittadini informazioni utili sui comportamenti da adottare per ogni rischio presente sul territorio italiano. Leggi Aller"
+   ],
+   "disabilita_nominata": true,
    "inizio": "SpaziComuni SpaziComuni Prenotazione spazi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Protezione civile in famiglia Protezione civile Un vademecum che fornisce ai cittadini informazioni utili sui comportamenti da adottare per ogni rischio presente sul territorio italiano. Il vademecum “Protezione Civile in Fami",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Piano-emergenza-inondazione-fiume-Adige/Comportamento-della-popolazione-in-caso-di-esondazione-del-fiume-Adige/Scorte-di-emergenza",
+   "da": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "SpaziComuni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 2971,
+   "file": "5723104bff9a_e-in-caso-di-esondazione-del-fiume-Adige-Scorte-di-emergenza.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SpaziComuni SpaziComuni Prenotazione spazi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Scorte di emergenza di cui è bene premunirsi, per la permanenza (mediamente di 24 ore) nei piani superiori degli edifici in caso di allagamento della zona rosa Bevande: 9 litri acqua naturale per persona succhi di frutta monop",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Piano-emergenza-inondazione-fiume-Adige/Comportamento-della-popolazione-in-caso-di-esondazione-del-fiume-Adige/Zaino-di-emergenza",
+   "da": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "SpaziComuni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 2142,
+   "file": "c27093efaaeb_ne-in-caso-di-esondazione-del-fiume-Adige-Zaino-di-emergenza.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SpaziComuni SpaziComuni Prenotazione spazi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Zaino di emergenza Lo zaino di emergenza (o eventualmente una borsa) contiene gli oggetti essenziali da portare con sé in caso di evacuazione. Deve essere di dimensioni quanto più possibili contenute e facilmente trasportabile",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -190,11 +284,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9577,
-   "file": "27a1df07723c_strazione-Trasparente-Interventi-straordinari-e-di-emergenza.html",
+   "file": "156a228a9986_strazione-Trasparente-Interventi-straordinari-e-di-emergenza.html",
    "accessibilita": [],
    "allerta": [
     "nto delle funzioni istituzionali e sull'utilizzo delle risorse pubbliche. Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Amministrazione Trasparente Disposizioni generali Piano triennale per la prevenzione della c"
    ],
+   "materiali": [
+    "Rendiconto 5 per mille Rendiconto proventi violazioni Codice della strada Spese di rappresentanza Interventi straordinari e di emergenza Guida per il cittadino Contenuto dell'obbligo Provvedimenti adottati concernenti gli interventi straordinari e di emergenza che comportano deroghe"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Interventi straordinari e di emergenza / Amministrazione Trasparente / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pretorio Accedi all'area personale Comune di Trento Seguici su Facebook Tw",
    "documenti_linkati": [],
    "video_linkati": []
@@ -208,11 +306,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9054,
-   "file": "2645f13f5c02_ri-e-di-emergenza-Ordinanze-sindacali-contingibili-e-urgenti.html",
+   "file": "b85db5191ce3_ri-e-di-emergenza-Ordinanze-sindacali-contingibili-e-urgenti.html",
    "accessibilita": [],
    "allerta": [
     "nto delle funzioni istituzionali e sull'utilizzo delle risorse pubbliche. Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Amministrazione Trasparente Disposizioni generali Piano triennale per la prevenzione della c"
    ],
+   "materiali": [
+    "iconto 5 per mille Rendiconto proventi violazioni Codice della strada Spese di rappresentanza Ordinanze sindacali contingibili e urgenti Guida per il cittadino Contenuto dell'obbligo Provvedimenti sindacali adottati concernenti gli interventi straordinari e di emergenza che comportan"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Ordinanze sindacali contingibili e urgenti / Interventi straordinari e di emergenza / Amministrazione Trasparente / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pretorio Accedi all'area pers",
    "documenti_linkati": [],
    "video_linkati": []
@@ -226,11 +328,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9446,
-   "file": "0f0ab10253be_nnaio-2024-Procedure-di-somma-urgenza-e-di-protezione-civile.html",
+   "file": "182c8f92e45b_nnaio-2024-Procedure-di-somma-urgenza-e-di-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "nto delle funzioni istituzionali e sull'utilizzo delle risorse pubbliche. Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Amministrazione Trasparente Disposizioni generali Piano triennale per la prevenzione della c"
    ],
+   "materiali": [
+    "5 per mille Rendiconto proventi violazioni Codice della strada Spese di rappresentanza Procedure di somma urgenza e di protezione civile Guida per il cittadino Contenuto dell'obbligo Atti e documenti relativi agli affidamenti di somma urgenza a prescindere dall’importo di affidamento"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Procedure di somma urgenza e di protezione civile / Obblighi dall'1 Gennaio 2024 / Bandi di gara e contratti / Amministrazione Trasparente / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pret",
    "documenti_linkati": [],
    "video_linkati": []
@@ -244,11 +350,15 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9066,
-   "file": "ba1845210564_e-di-emergenza-Determinazioni-dirigenziali-di-somma-urgenza.html",
+   "file": "d81f9d06e932_e-di-emergenza-Determinazioni-dirigenziali-di-somma-urgenza.html",
    "accessibilita": [],
    "allerta": [
     "nto delle funzioni istituzionali e sull'utilizzo delle risorse pubbliche. Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Amministrazione Trasparente Disposizioni generali Piano triennale per la prevenzione della c"
    ],
+   "materiali": [
+    "onto 5 per mille Rendiconto proventi violazioni Codice della strada Spese di rappresentanza Determinazioni dirigenziali di somma urgenza Guida per il cittadino Contenuto dell'obbligo Provvedimenti dirigenziali adottati concernenti gli interventi straordinari e di emergenza che compor"
+   ],
+   "disabilita_nominata": false,
    "inizio": "Determinazioni dirigenziali di somma urgenza / Interventi straordinari e di emergenza / Amministrazione Trasparente / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pretorio Accedi all'area pe",
    "documenti_linkati": [],
    "video_linkati": []
@@ -262,11 +372,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4027,
-   "file": "f89d4125daa5_getto-supporto-geologico-e-geotecnico-alla-protezione-civile.html",
+   "file": "f3c238cd1b17_getto-supporto-geologico-e-geotecnico-alla-protezione-civile.html",
    "accessibilita": [],
    "allerta": [
     "porta le altre strutture con consulenze in ambito geologico e geotecnico. Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Indice della pagina Competenze Struttura Responsabile Persone Sede Contatti Allega"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Progetto supporto geologico e geotecnico alla protezione civile / Uffici / Amministrazione / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pretorio Accedi all'area personale Comune di Trento ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -280,11 +392,13 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 4135,
-   "file": "98f058a31b6a_ta-comunale-per-fronteggiare-emergenze-abitative-transitorie.html",
+   "file": "26c6e50d2715_ta-comunale-per-fronteggiare-emergenze-abitative-transitorie.html",
    "accessibilita": [],
    "allerta": [
     "i familiari colpiti da sfratto o altri bisogni urgenti Data: 01/10/1996 Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Argomenti Pianificazione del territorio Politica della casa Tipologia di documento Regolam"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Regolamento per la disciplina del servizio di offerta alloggi non di proprietà comunale per fronteggiare emergenze abitative transitorie / Documenti funzionamento interno / Documenti e dati / Amministrazione / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Lin",
    "documenti_linkati": [
     {
@@ -303,16 +417,213 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 3923,
-   "file": "902831e2de6c_tecnici-di-supporto-Piano-emergenza-inondazione-fiume-Adige.html",
+   "file": "eab39a5889a8_tecnici-di-supporto-Piano-emergenza-inondazione-fiume-Adige.html",
    "accessibilita": [],
    "allerta": [
     ", sia per tutti gli operatori della Protezione civile. Data: 01/04/2021 Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Argomenti Sicurezza pubblica Protezione civile Tipologia di documento Piano/Progetto Ind"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Piano emergenza inondazione fiume Adige / Documenti tecnici di supporto / Documenti e dati / Amministrazione / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pretorio Accedi all'area personale",
    "documenti_linkati": [
     {
      "url": "https://www.comune.trento.it/content/download/6342/139600/file/Piano_emergenza_inondazione_fiume_Adige.pdf",
      "testo": "Piano emergenza inondazione fiume Adige"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gis.comune.trento.it/it/map/piano-di-protezione-civile-comunale/qdjango/154/",
+   "da": "https://www.comune.trento.it/Argomenti/Sicurezza-pubblica/Protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Comune di Trento | PPCC_01 Cartografia di base",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 46,
+   "file": "bb17a41ea026_it-map-piano-di-protezione-civile-comunale-qdjango-154.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Trento | PPCC_01 Cartografia di base",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gis.comune.trento.it/it/map/piano-di-protezione-civile-comunale/qdjango/165/",
+   "da": "https://www.comune.trento.it/Argomenti/Sicurezza-pubblica/Protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Comune di Trento | PPCC_02 Territorio",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 37,
+   "file": "230de0c616bc_it-map-piano-di-protezione-civile-comunale-qdjango-165.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Trento | PPCC_02 Territorio",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gis.comune.trento.it/it/map/piano-di-protezione-civile-comunale/qdjango/166/",
+   "da": "https://www.comune.trento.it/Argomenti/Sicurezza-pubblica/Protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Comune di Trento | PPCC_03 Infrastrutture e servizi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 51,
+   "file": "08df39378ed7_it-map-piano-di-protezione-civile-comunale-qdjango-166.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Trento | PPCC_03 Infrastrutture e servizi",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gis.comune.trento.it/it/map/piano-di-protezione-civile-comunale/qdjango/167/",
+   "da": "https://www.comune.trento.it/Argomenti/Sicurezza-pubblica/Protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Comune di Trento | PPCC_04 Luoghi e persone",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 43,
+   "file": "08f8f8ea6975_it-map-piano-di-protezione-civile-comunale-qdjango-167.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Trento | PPCC_04 Luoghi e persone",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://gis.comune.trento.it/it/map/piano-di-protezione-civile-comunale/qdjango/168/",
+   "da": "https://www.comune.trento.it/Argomenti/Sicurezza-pubblica/Protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Comune di Trento | PPCC_05 Emergenza Adige",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 42,
+   "file": "713f22f3bb4d_it-map-piano-di-protezione-civile-comunale-qdjango-168.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Trento | PPCC_05 Emergenza Adige",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.trento.it/Vivere-il-Comune/Approfondimenti/La-citta-e-il-fiume.-Il-fiume-Adige-e-il-rischio-alluvionale",
+   "da": "https://www.comune.trento.it/Argomenti/Sicurezza-pubblica/Protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "La città e il fiume. Il fiume Adige e il rischio alluvionale / Approfondimenti / Vivere il Comune / Homepage - Comune di Trento",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3377,
+   "file": "a064c9f2ebbc_La-citta-e-il-fiume.-Il-fiume-Adige-e-il-rischio-alluvionale.html",
+   "accessibilita": [],
+   "allerta": [
+    "i studentesse delle Scuole Artigianelli Data di pubblicazione: 19/11/2025 Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Argomenti Ambiente Acqua Sicurezza pubblica Protezione civile Risposta alle emergenze"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "La città e il fiume. Il fiume Adige e il rischio alluvionale / Approfondimenti / Vivere il Comune / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pretorio Accedi all'area personale Comune di ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Contatti-Protezione-civile",
+   "da": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "SpaziComuni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 1125,
+   "file": "86f4f590b970_one-civile-Documenti-e-iniziative-Contatti-Protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SpaziComuni SpaziComuni Prenotazione spazi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Contatti Protezione civile In caso di emergenze contattare il numero 112 Il responsabile della Protezione civile per il Comune di Trento è il dirigente del servizio Gestione strade e parchi Per partecipare devi iscriverti! Vuo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Io-non-rischio",
+   "da": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "SpaziComuni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 2722,
+   "file": "9238bd5fc1a8_iche-Protezione-civile-Documenti-e-iniziative-Io-non-rischio.html",
+   "accessibilita": [],
+   "allerta": [
+    "i cittadini informazioni utili sui comportamenti da adottare per ogni rischio presente sul territorio italiano. Leggi Allerte Avvisi, comunicati e sistema di allerta provinciale Leggi Scorte di emergenza di cui è bene premunirsi, per la perm"
+   ],
+   "materiali": [
+    "vviare un processo che porti il cittadino ad acquisire un ruolo attivo nella riduzione dei rischi. Leggi Protezione civile in famiglia Un vademecum che fornisce ai cittadini informazioni utili sui comportamenti da adottare per ogni rischio presente sul territorio italiano. Leggi Aller"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "SpaziComuni SpaziComuni Prenotazione spazi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Io non rischio Protezione civile Una campagna volta a promuovere una cultura della prevenzione, formare un volontario più consapevole e specializzato e avviare un processo che porti il cittadino ad acquisire un ruolo attivo ne",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Allerte",
+   "da": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "SpaziComuni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 1031,
+   "file": "3b3c3845ff00_Aree-tematiche-Protezione-civile-Allerte.html",
+   "accessibilita": [],
+   "allerta": [
+    "SpaziComuni Prenotazione spazi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Allerte Avvisi, comunicati e sistema di allerta provinciale Link www.protezionecivile.tn.it Per partecipare devi iscriver"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SpaziComuni SpaziComuni Prenotazione spazi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Allerte Avvisi, comunicati e sistema di allerta provinciale Link www.protezionecivile.tn.it Per partecipare devi iscriverti! Vuoi accedere con SPID? Questo applicativo utilizza il Sistema Pubblico di Identità Digitale SPID per",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.trento.it/Amministrazione-Trasparente/Interventi-straordinari-e-di-emergenza/Rendicontazione-delle-erogazioni-liberali-a-sostegno-emergenza-Covid-19",
+   "da": "https://www.comune.trento.it/Amministrazione-Trasparente/Interventi-straordinari-e-di-emergenza",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Rendicontazione delle erogazioni liberali a sostegno emergenza Covid -19 / Interventi straordinari e di emergenza / Amministrazione Trasparente / Homepage - Comune di Trento",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3330,
+   "file": "042996f57a42_ione-delle-erogazioni-liberali-a-sostegno-emergenza-Covid-19.html",
+   "accessibilita": [],
+   "allerta": [
+    "id -19 Rendiconto fondi da febbraio 2021- marzo 2022. Data: 01/06/2022 Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Argomenti Vita istituzionale Trasparenza amministrativa Tipologia di documento Rapporto"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Rendicontazione delle erogazioni liberali a sostegno emergenza Covid -19 / Interventi straordinari e di emergenza / Amministrazione Trasparente / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.trento.it/content/download/21490/764083/file/Rendiconto.pdf",
+     "testo": "Rendiconto"
     }
    ],
    "video_linkati": []
@@ -335,58 +646,11 @@
     "e per quanto riguarda tempi e modi e portata. Però il modo di affrontarlo può essere determinante: un sistema di allerta efficiente, una suddivisione dei compiti chiara, una catena operativa definita e collaudata possono talvolta",
     "10 -Centro operativo comunale (COC).......................................................49 SCHEDA ORG 11 – Sistema di allertamento comunale, modello di intervento e operatività ........................................................................."
    ],
-   "inizio": "Servizio Gestione Strade e Fabbricati PIANO DI PROTEZIONE CIVILE COMUNALE DEL COMUNE DI TRENTO REVISIONE 2025 - Il coordinatore dott. Geol. Alberto Pisoni La Dirigente dott. Ing. Claudia Patton - 2 - Piano di Protezione Civile del Comune di Trento. PREMESSA Da quando è stato approvato, nel 2015, il piano di protezione civile comunale viene aggiorna",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.trento.it/ocmultibinary/download/6341/139560/11/9fdad8cb1ddfad6d5e0b792ae2a61c42.pdf/file/Allegato%2B1%2B-%2BLa%2Bcarta%2Bdei%2Bdissesti%2Bidrogeologici.pdf",
-   "da": "https://www.comune.trento.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-protezione-civile-comunale",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 56,
-   "testo_estraibile": "si",
-   "caratteri": 27443,
-   "file": "d3326dd32b6e_to-2B1-2B--2BLa-2Bcarta-2Bdei-2Bdissesti-2Bidrogeologici.pdf",
-   "accessibilita": [
-    "centinaia di anni, sia sempre una realtà vulnerabile. Di seguito, attraverso un esame critico dei fatti occorsi e delle criticità, si intende argomentare la fragilità idrogeologica di vaste porzioni del territorio comunale nel caso di eventi alluvionali estremi, nei quali, per alcune importanti zone del fondovalle, ogni",
-    "litologica del suo bacino idrografico, diviene in caso di alluvione un formidabile affluente dell'Adige e giunge a scaricare, immediatamente a monte della fragile area di Trento Nord, portate anche maggiori di 1000 mc/sec. Nel 1966 il suo apporto è stato determinante per l'alluvionamento della città. Ora si sta ipotiz"
+   "materiali": [
+    "to del Sindaco è il dirigente Servizio Gestione Strade e Fabbricati. A seguito dell'approvazione del piano si è proceduto alla stesura del manuale operativo e a quella del “Piano contro il rischio idrogeologico di inondazione del Fiume Adige” e della procedura di emerge"
    ],
-   "allerta": [],
-   "inizio": "Servizio Gestione Strade e Fabbricati PIANO DI PROTEZIONE CIVILE COMUNALE DEL COMUNE DI TRENTO REVISIONE 2025 Il coordinatore dott. Geol. Alberto Pisoni La Dirigente dott. Ing. Claudia Patton ALLEGATO 1) LA CARTA DEI DISSESTI IDROGEOLOGICI * INDICE Introduzione.........................................................................................",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.trento.it/ocmultibinary/download/6341/139560/11/ea0844db224af95aeac495845c6fbd3d.pdf/file/Allegato%2B2a-Risorse%2Bdisponibili%2B-%2Bedifici%2Baree%2Butenze%2Bprivilegiate.pdf",
-   "da": "https://www.comune.trento.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-protezione-civile-comunale",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 33,
-   "testo_estraibile": "si",
-   "caratteri": 27230,
-   "file": "1cafd26e3c54_disponibili-2B--2Bedifici-2Baree-2Butenze-2Bprivilegiate.pdf",
-   "accessibilita": [],
-   "allerta": [],
-   "inizio": "Piano di Protezione Civile del Comune di Trento. Servizio Gestione Strade e Fabbricati PIANO DI PROTEZIONE CIVILE COMUNALE DEL COMUNE DI TRENTO ALLEGATO 1 RISORSE DISPONIBILI REVISIONE 2025 Il coordinatore dott. Geol. Alberto Pisoni La Dirigente dott. Ing. Claudia Patton ALLEGATO 2a RISORSE DISPONIBILI – EDIFICI, AREE ED UTENZE PRIVILEGIATE 1 Piano",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.trento.it/ocmultibinary/download/6341/139560/11/5e8115f88de3cb37c2d0922c16a2511e.pdf/file/Allegato%2B2b%2B-%2BMappe%2Bdelle%2Brisorse%2Bdisponibili.pdf",
-   "da": "https://www.comune.trento.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-protezione-civile-comunale",
-   "profondita": 1,
-   "tipo": "pdf",
-   "titolo": "",
-   "pagine_pdf": 0,
-   "testo_estraibile": "no",
-   "caratteri": 38,
-   "file": "8494ab2bf5a9_llegato-2B2b-2B--2BMappe-2Bdelle-2Brisorse-2Bdisponibili.pdf",
-   "accessibilita": [],
-   "allerta": [],
-   "inizio": "[pdf non leggibile: LimitReachedError]",
+   "disabilita_nominata": true,
+   "inizio": "Servizio Gestione Strade e Fabbricati PIANO DI PROTEZIONE CIVILE COMUNALE DEL COMUNE DI TRENTO REVISIONE 2025 - Il coordinatore dott. Geol. Alberto Pisoni La Dirigente dott. Ing. Claudia Patton - 2 - Piano di Protezione Civile del Comune di Trento. PREMESSA Da quando è stato approvato, nel 2015, il piano di protezione civile comunale viene aggiorna",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -408,6 +672,10 @@
     "dibile per quanto riguarda tempi e modi e portata. Però il modo di affrontarlo può essere determinante: un sistema di allerta efficiente, una suddivisione dei compiti chiara, una catena operativa definita e collaudata possono talvolt",
     "no di Protezione Civile del Comune di Trento. SCHEDA ORG 8 - Centro Operativo Comunale (COC) SCHEDA ORG 9 – Sistema di allertamento comunale, modello di intervento e operatività Sezione 3 Risorse disponibili EDIFICI, AREE ed UTENZE PRIVILEGIATE SCH"
    ],
+   "materiali": [
+    "e Strade e Parchi. 6 Piano di Protezione Civile del Comune di Trento. A seguito dell'approvazione del piano si procederà alla stesura del manuale operativo e a quella di alcuni piani di emergenza quali l'aggiornamento del “ Piano contro il rischio idrogeologico di inondazione del"
+   ],
+   "disabilita_nominata": true,
    "inizio": "Servizio Gestione Strade e Parchi PIANO DI PROTEZIONE CIVILE COMUNALE DEL COMUNE DI TRENTO Approvato con deliberazione del Consiglio Comunale n.48 del 17/03/2015 GENNAIO 2023 Rev. 24.01.2023 versione pubblica Il coordinatore dott. Geol. Alberto Pisoni La Dirigente dott. Ing. Claudia Patton Piano di Protezione Civile del Comune di Trento. PREMESSA D",
    "documenti_linkati": [],
    "video_linkati": []
@@ -428,213 +696,31 @@
    "allerta": [
     "ito in forma di tendopoli (per il Comune di Trento è stato previsto nel campo da calcio di San Bartolomeo) Sistema di allertamento comunale, modello di intervento e operatività – vengono descritte le procedure di comando e controllo adottate dall’"
    ],
+   "materiali": [
+    "codificato e comunicato a tutta la popolazione cittadina attraverso: incontri e seminari pubblici; incontri con le scolaresche; invio di brochure dedicate; servizi di messaggistica su cellulare o via mail/social network; Sito internet del comune e informative. Verranno inoltre condi",
+    "dovrà essere rivisto completamente, oltre che ogni qualvolta se ne ravvisi la necessità. n.b. Il PPCC avrà una sua versione ridotta, il Manuale operativo, a pronta consultazione per gli operatori che riassume tutto quanto visto per agevolare le prime fasi dell'emergenza. Il PPCC no"
+   ],
+   "disabilita_nominata": true,
    "inizio": "Presentazione Piano Protezione Civile – Sintesi – La Provincia autonoma di Trento , con la l.p. n°9 dd. 01 luglio 2011, ha confermato la necessità che tutti i comuni del Trentino si dotassero del piano di Protezione Civile (allineandosi così a quanto già disposto dallo Stato fin dal 1992). I Piani di Protezione Civile devono essere redatti secondo ",
    "documenti_linkati": [],
    "video_linkati": []
   },
   {
-   "url": "https://gis.comune.trento.it/it/map/piano-di-protezione-civile-comunale/qdjango/154/",
-   "da": "https://www.comune.trento.it/Argomenti/Sicurezza-pubblica/Protezione-civile",
+   "url": "https://www.comune.trento.it/content/download/2689/44568/file/C9_Regolamento_per_la_disciplina_del_servizio_di_offerta_alloggi_non_di_propriet%C3%A0_comunale_per_fronteggiare_emergenze_abitative_transitorie.pdf",
+   "da": "https://www.comune.trento.it/Amministrazione/Documenti-e-dati/Documenti-funzionamento-interno/Regolamento-per-la-disciplina-del-servizio-di-offerta-alloggi-non-di-proprieta-comunale-per-fronteggiare-emergenze-abitative-transitorie",
    "profondita": 1,
-   "tipo": "html",
-   "titolo": "Comune di Trento | PPCC_01 Cartografia di base",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 46,
-   "file": "0bbc20bc04df_it-map-piano-di-protezione-civile-comunale-qdjango-154.html",
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 4,
+   "testo_estraibile": "si",
+   "caratteri": 4762,
+   "file": "981cad783430_omunale_per_fronteggiare_emergenze_abitative_transitorie.pdf",
    "accessibilita": [],
    "allerta": [],
-   "inizio": "Comune di Trento | PPCC_01 Cartografia di base",
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Area dei servizi alla persona N. C 9 Regolamento per la disciplina e servizio di offerta alloggi non di proprietà comunale per fronteggiare emergenze abitative transitorie 1996 REGOLAMENTO PER LA DISCIPLINA DEL SERVIZIO DI OFFER TA ALLOGGI NON DI PROPRIETA’ COMUNALE PER FRONTEGGIARE EMERGENZE ABITATIVE TRANSITORIE 1. Il presente regolamento discipl",
    "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://gis.comune.trento.it/it/map/piano-di-protezione-civile-comunale/qdjango/165/",
-   "da": "https://www.comune.trento.it/Argomenti/Sicurezza-pubblica/Protezione-civile",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "Comune di Trento | PPCC_02 Territorio",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 37,
-   "file": "4880e9977929_it-map-piano-di-protezione-civile-comunale-qdjango-165.html",
-   "accessibilita": [],
-   "allerta": [],
-   "inizio": "Comune di Trento | PPCC_02 Territorio",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://gis.comune.trento.it/it/map/piano-di-protezione-civile-comunale/qdjango/166/",
-   "da": "https://www.comune.trento.it/Argomenti/Sicurezza-pubblica/Protezione-civile",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "Comune di Trento | PPCC_03 Infrastrutture e servizi",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 51,
-   "file": "7169ff50f4ad_it-map-piano-di-protezione-civile-comunale-qdjango-166.html",
-   "accessibilita": [],
-   "allerta": [],
-   "inizio": "Comune di Trento | PPCC_03 Infrastrutture e servizi",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://gis.comune.trento.it/it/map/piano-di-protezione-civile-comunale/qdjango/167/",
-   "da": "https://www.comune.trento.it/Argomenti/Sicurezza-pubblica/Protezione-civile",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "Comune di Trento | PPCC_04 Luoghi e persone",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 43,
-   "file": "4b3dbf01680a_it-map-piano-di-protezione-civile-comunale-qdjango-167.html",
-   "accessibilita": [],
-   "allerta": [],
-   "inizio": "Comune di Trento | PPCC_04 Luoghi e persone",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://gis.comune.trento.it/it/map/piano-di-protezione-civile-comunale/qdjango/168/",
-   "da": "https://www.comune.trento.it/Argomenti/Sicurezza-pubblica/Protezione-civile",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "Comune di Trento | PPCC_05 Emergenza Adige",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 42,
-   "file": "ed7b44f7292f_it-map-piano-di-protezione-civile-comunale-qdjango-168.html",
-   "accessibilita": [],
-   "allerta": [],
-   "inizio": "Comune di Trento | PPCC_05 Emergenza Adige",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.trento.it/Vivere-il-Comune/Approfondimenti/La-citta-e-il-fiume.-Il-fiume-Adige-e-il-rischio-alluvionale",
-   "da": "https://www.comune.trento.it/Argomenti/Sicurezza-pubblica/Protezione-civile",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "La città e il fiume. Il fiume Adige e il rischio alluvionale / Approfondimenti / Vivere il Comune / Homepage - Comune di Trento",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 3377,
-   "file": "c5d6ba419f1a_La-citta-e-il-fiume.-Il-fiume-Adige-e-il-rischio-alluvionale.html",
-   "accessibilita": [],
-   "allerta": [
-    "i studentesse delle Scuole Artigianelli Data di pubblicazione: 19/11/2025 Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Argomenti Ambiente Acqua Sicurezza pubblica Protezione civile Risposta alle emergenze"
-   ],
-   "inizio": "La città e il fiume. Il fiume Adige e il rischio alluvionale / Approfondimenti / Vivere il Comune / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo pretorio Accedi all'area personale Comune di ",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Contatti-Protezione-civile",
-   "da": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "SpaziComuni",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 1125,
-   "file": "86f4f590b970_one-civile-Documenti-e-iniziative-Contatti-Protezione-civile.html",
-   "accessibilita": [],
-   "allerta": [],
-   "inizio": "SpaziComuni SpaziComuni Prenotazione spazi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Contatti Protezione civile In caso di emergenze contattare il numero 112 Il responsabile della Protezione civile per il Comune di Trento è il dirigente del servizio Gestione strade e parchi Per partecipare devi iscriverti! Vuo",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Io-non-rischio",
-   "da": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "SpaziComuni",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 2722,
-   "file": "9238bd5fc1a8_iche-Protezione-civile-Documenti-e-iniziative-Io-non-rischio.html",
-   "accessibilita": [],
-   "allerta": [
-    "i cittadini informazioni utili sui comportamenti da adottare per ogni rischio presente sul territorio italiano. Leggi Allerte Avvisi, comunicati e sistema di allerta provinciale Leggi Scorte di emergenza di cui è bene premunirsi, per la perm"
-   ],
-   "inizio": "SpaziComuni SpaziComuni Prenotazione spazi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Io non rischio Protezione civile Una campagna volta a promuovere una cultura della prevenzione, formare un volontario più consapevole e specializzato e avviare un processo che porti il cittadino ad acquisire un ruolo attivo ne",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Allerte",
-   "da": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "SpaziComuni",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 1031,
-   "file": "3b3c3845ff00_Aree-tematiche-Protezione-civile-Allerte.html",
-   "accessibilita": [],
-   "allerta": [
-    "SpaziComuni Prenotazione spazi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Allerte Avvisi, comunicati e sistema di allerta provinciale Link www.protezionecivile.tn.it Per partecipare devi iscriver"
-   ],
-   "inizio": "SpaziComuni SpaziComuni Prenotazione spazi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Allerte Avvisi, comunicati e sistema di allerta provinciale Link www.protezionecivile.tn.it Per partecipare devi iscriverti! Vuoi accedere con SPID? Questo applicativo utilizza il Sistema Pubblico di Identità Digitale SPID per",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Piano-emergenza-inondazione-fiume-Adige/Comportamento-della-popolazione-in-caso-di-esondazione-del-fiume-Adige/Scorte-di-emergenza",
-   "da": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "SpaziComuni",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 2971,
-   "file": "5723104bff9a_e-in-caso-di-esondazione-del-fiume-Adige-Scorte-di-emergenza.html",
-   "accessibilita": [],
-   "allerta": [],
-   "inizio": "SpaziComuni SpaziComuni Prenotazione spazi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Scorte di emergenza di cui è bene premunirsi, per la permanenza (mediamente di 24 ore) nei piani superiori degli edifici in caso di allagamento della zona rosa Bevande: 9 litri acqua naturale per persona succhi di frutta monop",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Piano-emergenza-inondazione-fiume-Adige/Comportamento-della-popolazione-in-caso-di-esondazione-del-fiume-Adige/Zaino-di-emergenza",
-   "da": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "SpaziComuni",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 2142,
-   "file": "c27093efaaeb_ne-in-caso-di-esondazione-del-fiume-Adige-Zaino-di-emergenza.html",
-   "accessibilita": [],
-   "allerta": [],
-   "inizio": "SpaziComuni SpaziComuni Prenotazione spazi pubblici Menu Sale pubbliche Informazioni Faq Privacy Termini di utilizzo Accedi Zaino di emergenza Lo zaino di emergenza (o eventualmente una borsa) contiene gli oggetti essenziali da portare con sé in caso di evacuazione. Deve essere di dimensioni quanto più possibili contenute e facilmente trasportabile",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://www.comune.trento.it/Amministrazione-Trasparente/Interventi-straordinari-e-di-emergenza/Rendicontazione-delle-erogazioni-liberali-a-sostegno-emergenza-Covid-19",
-   "da": "https://www.comune.trento.it/Amministrazione-Trasparente/Interventi-straordinari-e-di-emergenza",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "Rendicontazione delle erogazioni liberali a sostegno emergenza Covid -19 / Interventi straordinari e di emergenza / Amministrazione Trasparente / Homepage - Comune di Trento",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 3330,
-   "file": "2534f32bdaf4_ione-delle-erogazioni-liberali-a-sostegno-emergenza-Covid-19.html",
-   "accessibilita": [],
-   "allerta": [
-    "id -19 Rendiconto fondi da febbraio 2021- marzo 2022. Data: 01/06/2022 Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Invia Argomenti Vita istituzionale Trasparenza amministrativa Tipologia di documento Rapporto"
-   ],
-   "inizio": "Rendicontazione delle erogazioni liberali a sostegno emergenza Covid -19 / Interventi straordinari e di emergenza / Amministrazione Trasparente / Homepage - Comune di Trento Vai al contenuto principale Vai al menù di navigazione principale Vai al footer Provincia autonoma di Trento Links Provincia autonoma di Trento Amministrazione Trasparente Albo",
-   "documenti_linkati": [
-    {
-     "url": "https://www.comune.trento.it/content/download/21490/764083/file/Rendiconto.pdf",
-     "testo": "Rendiconto"
-    }
-   ],
    "video_linkati": []
   },
   {
@@ -652,6 +738,8 @@
     "ivelli di rischio, definendo protocolli e procedure, assegnando compiti e ruoli, facendo corrispondere a ogni tipo di allerta la risposta più appropriata. Ringraziamo dunque chi il piano l'ha redatto e chi continua ad aggiornarlo, a metterlo a",
     "bis – Interazioni con Apss SCHEDA ORG 8 - Centro Operativo Comunale (COC) SCHEDA ORG 9 – Sistema di allertamento comunale. Sezione 3 Modello di intervento ed operatività successivi all'allertamento Premessa Schema generale del"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Provincia di Trento COMUNE DI TRENTO Servizio Gestione Strade e Parchi PIANO DI EMERGENZA INONDAZIONE FIUME ADIGE Rev. Aprile 2021 dd. 30.03.2021 versione pubblica Il coordinatore dott. Geol. Alberto Pisoni Il dirigente dott. Ing. Claudia Patton Il tecnico dott. Ing. Emanuele Damiani 2 PPCC - Piano di Emergenza inondazione Fiume Adige. PREMESSA Per",
    "documenti_linkati": [],
    "video_linkati": []
@@ -668,7 +756,50 @@
    "file": "fc801aa83ddb_content-download-21490-764083-file-Rendiconto.pdf",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "RENDICONTO DELLA RACCOLTA FONDI A SOSTEGNO DEL CONTRASTO ALL’EMERGENZA EPIDEMIOLOGICA DA COVID-19 (art. 99, comma 5, del decreto-legge 17 marzo 2020, n. 18, convertito dalla legge 24 aprile 2020, n. 27) Ente/Amministrazione _____________________ C.F._________________________________ Raccolta fondi svolta dal ____________ al ____________ Conto corre",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.trento.it/ocmultibinary/download/6341/139560/11/9fdad8cb1ddfad6d5e0b792ae2a61c42.pdf/file/Allegato%2B1%2B-%2BLa%2Bcarta%2Bdei%2Bdissesti%2Bidrogeologici.pdf",
+   "da": "https://www.comune.trento.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-protezione-civile-comunale",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 56,
+   "testo_estraibile": "si",
+   "caratteri": 27443,
+   "file": "d3326dd32b6e_to-2B1-2B--2BLa-2Bcarta-2Bdei-2Bdissesti-2Bidrogeologici.pdf",
+   "accessibilita": [
+    "centinaia di anni, sia sempre una realtà vulnerabile. Di seguito, attraverso un esame critico dei fatti occorsi e delle criticità, si intende argomentare la fragilità idrogeologica di vaste porzioni del territorio comunale nel caso di eventi alluvionali estremi, nei quali, per alcune importanti zone del fondovalle, ogni",
+    "litologica del suo bacino idrografico, diviene in caso di alluvione un formidabile affluente dell'Adige e giunge a scaricare, immediatamente a monte della fragile area di Trento Nord, portate anche maggiori di 1000 mc/sec. Nel 1966 il suo apporto è stato determinante per l'alluvionamento della città. Ora si sta ipotiz"
+   ],
+   "allerta": [],
+   "materiali": [
+    "del Comune di Trento. Figura 4: mappa dell'evento di colata detritica del 1942 cod. 11F Nella Val di Gola ci sono corpi in frana o detriti distribuiti, in modo precario, lungo ripidi canaloni. Sempre in questo studio furono stimati detriti sciolti in equilibrio precario (come corpi in"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "Servizio Gestione Strade e Fabbricati PIANO DI PROTEZIONE CIVILE COMUNALE DEL COMUNE DI TRENTO REVISIONE 2025 Il coordinatore dott. Geol. Alberto Pisoni La Dirigente dott. Ing. Claudia Patton ALLEGATO 1) LA CARTA DEI DISSESTI IDROGEOLOGICI * INDICE Introduzione.........................................................................................",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.trento.it/ocmultibinary/download/6341/139560/11/ea0844db224af95aeac495845c6fbd3d.pdf/file/Allegato%2B2a-Risorse%2Bdisponibili%2B-%2Bedifici%2Baree%2Butenze%2Bprivilegiate.pdf",
+   "da": "https://www.comune.trento.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Piano-di-protezione-civile-comunale",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 33,
+   "testo_estraibile": "si",
+   "caratteri": 27230,
+   "file": "1cafd26e3c54_disponibili-2B--2Bedifici-2Baree-2Butenze-2Bprivilegiate.pdf",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Piano di Protezione Civile del Comune di Trento. Servizio Gestione Strade e Fabbricati PIANO DI PROTEZIONE CIVILE COMUNALE DEL COMUNE DI TRENTO ALLEGATO 1 RISORSE DISPONIBILI REVISIONE 2025 Il coordinatore dott. Geol. Alberto Pisoni La Dirigente dott. Ing. Claudia Patton ALLEGATO 2a RISORSE DISPONIBILI – EDIFICI, AREE ED UTENZE PRIVILEGIATE 1 Piano",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -680,16 +811,17 @@
    "titolo": "Protezione civile / Tematiche - Ufficio Stampa della Provincia autonoma di Trento",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 17836,
-   "file": "ec887eab858b_tags-view-Tematiche-Protezione-civile.html",
+   "caratteri": 17855,
+   "file": "02542e8b28be_tags-view-Tematiche-Protezione-civile.html",
    "accessibilita": [
-    "quattro parole chiave che contraddistinguono il diciottesimo Campo scuola nazionale degli Psicologi dell’emergenza “La Psicologia dell’emergenza a tutela delle fragilità e delle vulnerabilità. Sviluppo di modelli innovativi in... Leggi Protezione civile , Salute e benessere Venerdì, 02 Ottobre 2026 Elisoccorso, via all’",
-    "mpo, tra simulazioni e attività pratiche, per conoscere da vicino come funziona il sistema della Protezione civile del Trentino e imparare a “leggere” rischi e fragilità del territorio. È iniziato questa mattina,... Leggi Protezione civile Martedì, 08 Settembre 2026 Temporali e rischi idrogeologici, scatta l’allerta gial"
+    "quattro parole chiave che contraddistinguono il diciottesimo Campo scuola nazionale degli Psicologi dell’emergenza “La Psicologia dell’emergenza a tutela delle fragilità e delle vulnerabilità. Sviluppo di modelli innovativi in... Leggi Protezione civile , Salute e benessere Venerdì, 02 Ottobre 2026 Elisoccorso, via all’"
    ],
    "allerta": [
     "tà, notizie e appuntamenti”, in onda anche su alcune radio locali. Leggi Protezione civile Martedì, 20 Ottobre 2026 Allerta gialla fino a giovedì 22 ottobre per rischio idrogeologico e idraulico La Protezione civile del Trentino ha emesso un’",
     "l pubblico. Il momento clou sarà la Cittadella della Protezione... Leggi Protezione civile Martedì, 13 Ottobre 2026 IT-alert, positiva la simulazione del collasso della diga di Malga Bissina Alle 11.01 scatta l’allarme per il collasso della di"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Protezione civile / Tematiche - Ufficio Stampa della Provincia autonoma di Trento Follow us Toggle navigation Comunicati Riviste Tematiche Focus La Provincia informa - WebTV Newsletter Temi Search: Cerca Accedi Attualità Ambiente Cultura Istruzione e formazione Economia, imprese e attività produttive Lavoro e occupazione Famiglia, sociale e comunit",
    "documenti_linkati": [],
    "video_linkati": []
@@ -710,6 +842,8 @@
    "allerta": [
     "ivi e comunicativi che accompagnano il lavoro dei soccorritori. Martedì 13 ottobre alle 11 è in programma un nuovo test IT-alert , con la simulazione del collasso della diga di Malga Bissina. Alle 17, nella sala InCooperazione di via Segantini a Tr"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "La Settimana della Protezione civile dal 12 al 18 ottobre Follow us Toggle navigation Comunicati Riviste Tematiche Focus La Provincia informa - WebTV Newsletter Temi Search: Cerca Accedi Attualità Ambiente Cultura Istruzione e formazione Economia, imprese e attività produttive Lavoro e occupazione Famiglia, sociale e comunità Protezione civile Salu",
    "documenti_linkati": [
     {
@@ -755,18 +889,20 @@
    "titolo": "\"Emergenza sordi\": quando un'app ti salva la vita - Vita.it",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 14276,
-   "file": "7d935771040e_rie-e-persone-emergenza-sordi-quando-unapp-ti-salva-la-vita.html",
+   "caratteri": 14541,
+   "file": "b395b1d0c6ae_rie-e-persone-emergenza-sordi-quando-unapp-ti-salva-la-vita.html",
    "accessibilita": [
     "\"Emergenza sordi\": quando un'app ti salva la vita - Vita.it About Accedi Abbònati / Regala Magazine Newsletter Menù About Accedi Abbònati / Regala Sezioni Non profit Mondo Eco",
-    "più letti Longform Infografiche Magazine Approfondimenti Podcast Newsletter Ottobre 2026 Dove va a finire la filantropia Abbònati / Regala Magazine Newsletter Disabilità “Emergenza sordi”: quando un’app ti salva la vita di Sara Bellingeri 20 Giugno 2022 “Emergenza sordi”: quando un’app ti salva la vita Commenta e condividi Li",
+    "I più letti Longform Infografiche Magazine Approfondimenti Podcast Newsletter Novembre 2026 Periferie, qui si fa l’Italia Abbònati / Regala Magazine Newsletter Disabilità “Emergenza sordi”: quando un’app ti salva la vita di Sara Bellingeri 20 Giugno 2022 “Emergenza sordi”: quando un’app ti salva la vita Commenta e condividi Li",
     "Link copiato! Restare intrappolati sotto le macerie senza la possibilità di sentire la voce dei soccorritori e rispondere loro: nelle emergenze una persona con disabilità corre un rischio maggiore. Spesso si dà per scontato che ci sia qualcuno pronto a salvarla, ma non è così. Per questo serve un cambio culturale, che passa dal",
     "riceverla o comprenderla. Sono tutte situazioni accadute e che possono continuare ad accadere se non viene concretizzata una vera accessibilità. Per “Emergenza Sordi” è una missione che va di pari passo con il rispetto della Convenzione ONU sui diritti delle persone con disabilità. Inclusione infatti può essere anche questi"
    ],
    "allerta": [
     "\"Emergenza sordi\": quando un'app ti salva la vita - Vita.it About Accedi Abbònati / Regala Magazine Newsletter Menù About Accedi Abbònati / Regala Sezi",
-    "obre 2026 Dove va a finire la filantropia Abbònati / Regala Magazine Newsletter Disabilità “Emergenza sordi”: quando un’app ti salva la vita di Sara Bellingeri 20 Giugno 2022 “Emergenza sordi”: quando un’app ti salva la vita Commenta e condiv"
+    "vembre 2026 Periferie, qui si fa l’Italia Abbònati / Regala Magazine Newsletter Disabilità “Emergenza sordi”: quando un’app ti salva la vita di Sara Bellingeri 20 Giugno 2022 “Emergenza sordi”: quando un’app ti salva la vita Commenta e condiv"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "\"Emergenza sordi\": quando un'app ti salva la vita - Vita.it About Accedi Abbònati / Regala Magazine Newsletter Menù About Accedi Abbònati / Regala Sezioni Non profit Mondo Economia Formazione Famiglia Leggi Cultura Politica Salute Volontariato Sostenibilità Welfare Contenuti Ultimi I più letti Longform Infografiche Magazine Approfondimenti Podcast ",
    "documenti_linkati": [],
    "video_linkati": []
@@ -780,7 +916,7 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 9244,
-   "file": "3b79acd902c2_inque-incontri-per-capire-come-reagiamo-nelle-emergenze.html",
+   "file": "0681b68a82a2_inque-incontri-per-capire-come-reagiamo-nelle-emergenze.html",
    "accessibilita": [
     "mo nelle emergenze Dal 12 al 18 ottobre cinque appuntamenti a Trento e Malé dedicati alla psicologia dell’emergenza. Al centro bambini, comunicazione, persone fragili e reazioni psicologiche di fronte al pericolo Giacomo Baggio Email: redazione@lapiazzaweb.it 08.10.2026 - 16:50 CONDIVIDI Cosa succede alla nostra",
     "fluenzare direttamente fiducia e percezione della sicurezza. Giovedì 15 ottobre, alle 16, Elisabeth Weger affronterà invece il rapporto tra emergenze e persone fragili. Disabilità motorie, sensoriali e cognitive possono richiedere modalità specifiche di intervento. La sfida è conciliare la rapidità necessaria durante un'emer",
@@ -791,6 +927,8 @@
     "ie NordEst Veneto Trentino FriuliVG Rubriche Sport Giochi Pagina Facebook Pagina Twitter Pagina Instagram Canale Telegram Feed Rss EVENTI NOTIZIARIO VENETO24 DENTRO LA NOTIZIA • La Piazza Web • Attualità Attualità Trento, Protezione c",
     "al Rì , Elisabeth Weger , Diego Coelli , Trento , Malé , Protezione civile Resta aggiornato, iscriviti alla nostra newsletter Email ... LaPiazzaweb News La newsletter de LaPiazzaWeb Voglio iscrivermi! No grazie"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Trento, Protezione civile: cinque incontri per capire come reagiamo nelle emergenze - La Piazza Web Ultime Notizie NordEst Veneto Trentino FriuliVG Rubriche Sport Giochi Pagina Facebook Pagina Twitter Pagina Instagram Canale Telegram Feed Rss EVENTI NOTIZIARIO VENETO24 DENTRO LA NOTIZIA • La Piazza Web • Attualità Attualità Trento, Protezione civil",
    "documenti_linkati": [],
    "video_linkati": []
@@ -815,6 +953,8 @@
     "e della Protezione Civile»”; VISTA la direttiva del Presidente del Consiglio dei ministri 23 ottobre 2020, recante “Allertamento di protezione civile e sistema di allarme pubblico IT-Alert”, pubblicata nella Gazzetta Ufficiale della Repubblica Ita",
     "modificata dalla Direttiva del Ministro per la protezione civile e le politiche del mare del 7 febbraio 2023, recante “Allertamento di protezione civile e sistema di allarm e pubblico IT-Alert” pubblicata sulla Gazzetta ufficiale della Repubblica It"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "1 Indicazioni operative per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità IL CAPO DEL DIPARTIMENTO VISTO il decreto del Ministero dei lavori pubblici 14 giugno 1989, n. 236 recante: “Prescrizioni tecniche necessarie a garantire l'accessibilità, l'adattabilità e la visibilità degli edifici priva",
    "documenti_linkati": [],
    "video_linkati": []
@@ -827,8 +967,8 @@
    "titolo": "PAT * «SETTIMANA DELLA PROTEZIONE CIVILE, CINQUE APPUNTAMENTI SULLA PSICOLOGIA DELL'EMERGENZA A TRENTO E MALÉ» - Agenzia giornalistica Opinione. Notizie da Italia - Mondo / Trentino Alto Adige",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 8243,
-   "file": "ec8da07be784_appuntamenti-sulla-psicologia-dellemergenza-a-trento-e-male.html",
+   "caratteri": 8127,
+   "file": "e4e9f4d7a3b6_appuntamenti-sulla-psicologia-dellemergenza-a-trento-e-male.html",
    "accessibilita": [
     "contra un bambino” – Migliorare le conoscenze dei soccorritori sui bisogni dei bambini costituisce un’importante azione di prevenzione. I bambini sono soggetti fragili in quanto immaturi, ma hanno una grande capacità di resilienza, a condizione che l’ambiente fornisca loro sicurezza. All’interno di un’emergenza questo signif",
     "interno di un’emergenza questo significa assicurare loro la vicinanza di una figura di riferimento e aiutarli a comprendere quanto sta accadendo, attraverso un linguaggio semplice e chiaro, ad integrare l’esperienza. Lunedì 12 ottobre, ore 20.30 – con Elisa Zappini e Carla Podetti Malé, presso la Sala della Comunità di Valle “Comunicazio",
@@ -837,16 +977,13 @@
    ],
    "allerta": [
     "me reagiamo davanti a un’emergenza è parte della preparazione. Non significa soltanto sapere cosa fare quando arriva un’allerta o quando scatta un intervento, ma anche comprendere come cambiano le nostre emozioni, la nostra capacità di comunicare",
-    "Opinione”. È comunque sempre vietata la riproduzione delle immagini. Articoli correlati OPINIONMIX admin TASS (TELEGRAM) * «KACZYŃSKI: LA SITUAZIONE DEL TRIBUNAL ... OPINIONMIX admin “L’ADIGE.IT” * ATTUALITÀ: «TENNIS: VIE ... OPINI"
+    "5 STELLE * PARLAMENTO: «SICUREZZA, ... Agenzia giornalistica Opinione Editore e Direttore responsabile: Luca Franceschi Iscrizione registro testate Tribunale di Trento n° 772 del 20/8/1992 Server Opinione: Hosting.com – Usa Comunicati stampa: [email"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "PAT * «SETTIMANA DELLA PROTEZIONE CIVILE, CINQUE APPUNTAMENTI SULLA PSICOLOGIA DELL'EMERGENZA A TRENTO E MALÉ» - Agenzia giornalistica Opinione. Notizie da Italia - Mondo / Trentino Alto Adige HOME CONTATTI DONAZIONI VIDEO CHI SIAMO Popular tags: RSS News 1 Popular tags: RSS News 1 Popular tags: RSS News 1 News immediate, non mediate! HOME CONTATTI",
    "documenti_linkati": [],
-   "video_linkati": [
-    "AHDDTSRP5Gk",
-    "AHDDTSRP5Gk",
-    "2LuTvxKYu_8",
-    "2LuTvxKYu_8"
-   ]
+   "video_linkati": []
   },
   {
    "url": "https://www.protezionecivile.gov.it/it/normativa/indicazioni-operative-cd-pianificazione-interventi-pc-favore-di-persone-con-specifiche-necessita/",
@@ -868,6 +1005,8 @@
     "odice della Protezione Civile»”; VISTA la direttiva del Presidente del Consiglio dei ministri 23 ottobre 2020, recante “Allertamento di protezione civile e sistema di allarme pubblico IT-Alert”, pubblicata nella Gazzetta Ufficiale della Repubblica Ital",
     "modificata dalla Direttiva del Ministro per la protezione civile e le politiche del mare del 7 febbraio 2023, recante “Allertamento di protezione civile e sistema di allarme pubblico IT-Alert” pubblicata sulla Gazzetta ufficiale della Repubblica Itali"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Indicazioni operative CD pianificazione interventi pc a favore di persone con specifiche necessità | Dipartimento della Protezione Civile Vai al contenuto principaleRaggiungi il piè di paginaGoverno Italiano ITA ENG Dipartimento della Protezione Civile Presidenza del Consiglio dei Ministri Seguici su Cerca Inserisci parola chiave Cerca Homepage Min",
    "documenti_linkati": [
     {
@@ -893,6 +1032,8 @@
     "richiesta in contesti critici con approcci mirati e compatibili, anche di tipo comunicativo, che facilitino e permettano la comprensione da parte delle persone fragili di quanto sta accadendo e la necessaria collaborazione. Il tutto alla luce delle indicazioni normative che sollecitano anche in emergenza un approccio inclusi"
    ],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Soccorritori e bambini, tempo e parole giuste perché l'evento traumatico non si trasformi in ferita permanente Follow us Toggle navigation Comunicati Riviste Tematiche Focus La Provincia informa - WebTV Newsletter Temi Search: Cerca Accedi Attualità Ambiente Cultura Istruzione e formazione Economia, imprese e attività produttive Lavoro e occupazion",
    "documenti_linkati": [],
    "video_linkati": []
@@ -905,24 +1046,21 @@
    "titolo": "PAT * «PROTEZIONE CIVILE: SOCCORRITORI E BAMBINI, COMUNICAZIONE CONSAPEVOLE PER PREVENIRE TRAUMI» - Agenzia giornalistica Opinione. Notizie da Italia - Mondo / Trentino Alto Adige",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 9388,
-   "file": "98d0c1ac51d4_ri-e-bambini-comunicazione-consapevole-per-prevenire-traumi.html",
+   "caratteri": 9330,
+   "file": "08c7c6fb111e_ri-e-bambini-comunicazione-consapevole-per-prevenire-traumi.html",
    "accessibilita": [
     "amente, il vissuto traumatico tende a sedimentarsi nel corso dei giorni, trasformandosi in una traccia indelebile. Di fronte a eventi calamitosi tutti rivelano fragilità, ma i bambini scontano un’immaturità strutturale che richiede una tutela specifica” ha premesso Maria Rita Colucci, psicologa e psicoterapeuta dell’età evol",
     "rante l’emergenza” – Preparare la comunità e supportare i soccorritori di Protezione civile alla gestione delle situazioni emergenziali in presenza di soggetti fragili e vulnerabili – persone con disabilità motorie, sensoriali, cognitive, ecc. – significa conciliare la necessaria rapidità richiesta in contesti critici con ap",
     "richiesta in contesti critici con approcci mirati e compatibili, anche di tipo comunicativo, che facilitino e permettano la comprensione da parte delle persone fragili di quanto sta accadendo e la necessaria collaborazione. Il tutto alla luce delle indicazioni normative che sollecitano anche in emergenza un approccio inclusi"
    ],
    "allerta": [
-    "NETO / PADOVA – ROVIGO” * 30/12/20 ... Agenzia giornalistica Opinione Editore e Direttore responsabile: Luca Franceschi Iscrizione registro testate Tribunale di Trento n° 772 del 20/8/1992 Server Opinione: Hosting.com – Usa Comunicati stampa: [email"
+    "A: «ANAS, PIANO ESTATE SICURA 2026 ... Agenzia giornalistica Opinione Editore e Direttore responsabile: Luca Franceschi Iscrizione registro testate Tribunale di Trento n° 772 del 20/8/1992 Server Opinione: Hosting.com – Usa Comunicati stampa: [email"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "PAT * «PROTEZIONE CIVILE: SOCCORRITORI E BAMBINI, COMUNICAZIONE CONSAPEVOLE PER PREVENIRE TRAUMI» - Agenzia giornalistica Opinione. Notizie da Italia - Mondo / Trentino Alto Adige HOME CONTATTI DONAZIONI VIDEO CHI SIAMO Popular tags: RSS News 1 Popular tags: RSS News 1 Popular tags: RSS News 1 News immediate, non mediate! HOME CONTATTI DONAZIONI VI",
    "documenti_linkati": [],
-   "video_linkati": [
-    "AHDDTSRP5Gk",
-    "AHDDTSRP5Gk",
-    "2LuTvxKYu_8",
-    "2LuTvxKYu_8"
-   ]
+   "video_linkati": []
   }
  ],
  "esterni_c7": [
@@ -1333,8 +1471,7 @@
    "apertura": "ok",
    "testo_estraibile": "",
    "frammenti": [
-    "quattro parole chiave che contraddistinguono il diciottesimo Campo scuola nazionale degli Psicologi dell’emergenza “La Psicologia dell’emergenza a tutela delle fragilità e delle vulnerabilità. Sviluppo di modelli innovativi in... Leggi Protezione civile , Salute e benessere Venerdì, 02 Ottobre 2026 Elisoccorso, via all’",
-    "mpo, tra simulazioni e attività pratiche, per conoscere da vicino come funziona il sistema della Protezione civile del Trentino e imparare a “leggere” rischi e fragilità del territorio. È iniziato questa mattina,... Leggi Protezione civile Martedì, 08 Settembre 2026 Temporali e rischi idrogeologici, scatta l’allerta gial"
+    "quattro parole chiave che contraddistinguono il diciottesimo Campo scuola nazionale degli Psicologi dell’emergenza “La Psicologia dell’emergenza a tutela delle fragilità e delle vulnerabilità. Sviluppo di modelli innovativi in... Leggi Protezione civile , Salute e benessere Venerdì, 02 Ottobre 2026 Elisoccorso, via all’"
    ]
   },
   {
@@ -1372,7 +1509,7 @@
    "testo_estraibile": "",
    "frammenti": [
     "\"Emergenza sordi\": quando un'app ti salva la vita - Vita.it About Accedi Abbònati / Regala Magazine Newsletter Menù About Accedi Abbònati / Regala Sezioni Non profit Mondo Eco",
-    "più letti Longform Infografiche Magazine Approfondimenti Podcast Newsletter Ottobre 2026 Dove va a finire la filantropia Abbònati / Regala Magazine Newsletter Disabilità “Emergenza sordi”: quando un’app ti salva la vita di Sara Bellingeri 20 Giugno 2022 “Emergenza sordi”: quando un’app ti salva la vita Commenta e condividi Li",
+    "I più letti Longform Infografiche Magazine Approfondimenti Podcast Newsletter Novembre 2026 Periferie, qui si fa l’Italia Abbònati / Regala Magazine Newsletter Disabilità “Emergenza sordi”: quando un’app ti salva la vita di Sara Bellingeri 20 Giugno 2022 “Emergenza sordi”: quando un’app ti salva la vita Commenta e condividi Li",
     "Link copiato! Restare intrappolati sotto le macerie senza la possibilità di sentire la voce dei soccorritori e rispondere loro: nelle emergenze una persona con disabilità corre un rischio maggiore. Spesso si dà per scontato che ci sia qualcuno pronto a salvarla, ma non è così. Per questo serve un cambio culturale, che passa dal"
    ]
   },
@@ -2167,26 +2304,6 @@
  ],
  "video": [
   {
-   "id": "AHDDTSRP5Gk",
-   "da": "pagina",
-   "canale": "Live news (Cam 2)",
-   "data": "2021-12-24",
-   "titolo": "Fondi europei Trentino - 2",
-   "descrizione": "Video B",
-   "durata": "PT2M31S",
-   "sottotitoli_traccia": false
-  },
-  {
-   "id": "2LuTvxKYu_8",
-   "da": "pagina",
-   "canale": "Live news (Cam 2)",
-   "data": "2022-04-12",
-   "titolo": "Etika * Energia: \"Il mercato libero\"- dottor Roberto Lucin (Cosman Italia)",
-   "descrizione": "Per informazioni tecnico-commerciali consultare il sito di Etika: https://www.etikaenergia.it\nContenuto sponsorizzato\n Video 2 di 5",
-   "durata": "PT2M18S",
-   "sottotitoli_traccia": false
-  },
-  {
    "id": "FR99mB_0zls",
    "da": "ricerca",
    "canale": "IZ2UUF",
@@ -2595,39 +2712,256 @@
    "descrizione": "",
    "durata": "PT3M58S",
    "sottotitoli_traccia": false
+  },
+  {
+   "id": "hm6hcyV4SCI",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2026-10-16",
+   "titolo": "Trento informa del 16 ottobre 2026",
+   "descrizione": "In questa puntata:\n\n- Plateatici, dal primo gennaio si cambia: ecco il nuovo regolamento\n- Parcheggio pertinenziale in via Giovanelli, il 19 ottobre iniziano i lavori\n- Ex Bellesini, un incontro pubblico per avviare il progetto\n- E se l'Adige esondasse? I nuovi opuscoli per affrontare l'emergenza",
+   "durata": "PT6M26S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "3vfouATwmhE",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2026-07-29",
+   "titolo": "Antiche storie d'acqua",
+   "descrizione": "\"Fai un tuffo\" in dipinti e immagini storiche per riscoprire le antiche rogge, i mulini e l'antico corso del fiume Adige di Trento!  Alcune foto storiche significative racconteranno di donne che lavavano i panni nelle rogge e dell'antico aspetto di piazza Duomo, fino all'alluvione disastrosa del 1966. I visitatori potranno così “passeggiare” virtualmente attraverso luoghi della città profondamente mutati, scoprendone i segreti",
+   "durata": "PT9M54S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "1YzIXPjmNYw",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2026-06-03",
+   "titolo": "Realtà virtuale a Cappella Vantini: Antiche storie d'acqua",
+   "descrizione": "Fino al 4 novembre 2026, vieni a \"fare un tuffo\" tra dipinti e immagini storiche per riscoprire le antiche rogge, i mulini e l'antico corso del fiume Adige. Alcune foto storiche significative ti racconteranno di donne che lavavano i panni nelle rogge e dell'antico aspetto di piazza Duomo, fino all'alluvione disastrosa del 1966. Potrai “passeggiare” virtualmente attraverso luoghi della città profondamente mutati, scoprendone i segreti.",
+   "durata": "PT1M58S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "4YA40zUybsU",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2025-11-19",
+   "titolo": "La protezione dalle alluvioni Albere",
+   "descrizione": "\"La città e il fiume. Il fiume Adige e il rischio alluvionale\"\nvideo sul rischio alluvionale della città realizzati da un gruppo di studentesse delle Scuole Artigianelli.",
+   "durata": "PT1M52S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "VCS_yCzAX4A",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2025-11-19",
+   "titolo": "I Danni dell’alluvione Palazzo della Provincia",
+   "descrizione": "\"La città e il fiume. Il fiume Adige e il rischio alluvionale\"\nvideo sul rischio alluvionale della città realizzati da un gruppo di studentesse delle Scuole Artigianelli.",
+   "durata": "PT2M6S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "B9-javQMuPM",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2025-11-19",
+   "titolo": "L'alluvione 1966 Roncafort",
+   "descrizione": "\"La città e il fiume. Il fiume Adige e il rischio alluvionale\"\nvideo sul rischio alluvionale della città realizzati da un gruppo di studentesse delle Scuole Artigianelli.",
+   "durata": "PT2M12S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "mCVxxcH343g",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2025-11-19",
+   "titolo": "L’alluvione del 1882 Piazza Dante",
+   "descrizione": "\"La città e il fiume. Il fiume Adige e il rischio alluvionale\"\nvideo sul rischio alluvionale della città realizzati da un gruppo di studentesse delle Scuole Artigianelli.",
+   "durata": "PT1M26S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "yKmfUxpFF4g",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2025-11-19",
+   "titolo": "Idrometro Piazza della Portela Torre Vanga",
+   "descrizione": "\"La città e il fiume. Il fiume Adige e il rischio alluvionale\"\nvideo sul rischio alluvionale della città realizzati da un gruppo di studentesse delle Scuole Artigianelli.",
+   "durata": "PT1M59S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "3PoLQsmE7Yc",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2025-11-19",
+   "titolo": "Gli spostamenti del fiume Torre Verde",
+   "descrizione": "\"La città e il fiume. Il fiume Adige e il rischio alluvionale\"\nvideo sul rischio alluvionale della città realizzati da un gruppo di studentesse delle Scuole Artigianelli.",
+   "durata": "PT2M2S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "igo2kVEXBRc",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2025-11-19",
+   "titolo": "Il ponte di San Lorenzo",
+   "descrizione": "\"La città e il fiume. Il fiume Adige e il rischio alluvionale\"\nvideo sul rischio alluvionale della città realizzati da un gruppo di studentesse delle Scuole Artigianelli.",
+   "durata": "PT1M29S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "OlbzOd6j_Vc",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2025-10-31",
+   "titolo": "Trento informa del 31 ottobre 2025",
+   "descrizione": "In questa puntata:\n\n- Al via l'iter per la ristrutturazione delle ex Bellesini\n- Alle ex Bellesini 20 donne nei posti letto\n- Una raccolta fondi per la biblioteca del carcere\n- Piano antismog, dall'1 novembre le limitazioni al traffico\n- Altri 140 buoni taxi per donne, over 75 e persone con disabilità",
+   "durata": "PT7M54S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "ZPdrzREY0KM",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2024-07-17",
+   "titolo": "Trento informa del 19 luglio 2024",
+   "descrizione": "In questa puntata:\n- Emergenza abitativa, pronti gli interventi straordinari del Comune\n- Pronto il rilancio delle circoscrizioni: tre le aree di intervento\n- Impatto sociale ed economico del volontariato: due questionari online",
+   "durata": "PT5M31S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "ruaUAUg9Ecs",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2024-06-13",
+   "titolo": "Cerimonia di apertura, la testimonianza di Anna Maria",
+   "descrizione": "Il video che ha accompagnato la testimonianza di Anna Maria Minotto, in rappresentanza di quei volontari che aderiscono a Pronto Pia, una rete solidale a sostegno delle persone anziane, soprattutto di quelle che non hanno una rete familiare o presentano una qualche fragilità. “Il nostro impegno è fare comunità e creare benessere sociale”, ha dichiarato Anna Maria - Esserci per noi vuol dire provare a essere felici insieme, in compagnia”.",
+   "durata": "PT1M10S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "AydZs7adrT0",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2024-03-28",
+   "titolo": "Piano culturale Trento 2024-2034 | Dove finisce la città?",
+   "descrizione": "Sesto appuntamento, 5 marzo 2024\nDove finisce la città?\nSi è discusso delle identità e dei confini di Trento, del suo ruolo culturale nella percezione nazionale ed europea, della sua capacità di unire storia e innovazione, della sua propensione al rischio e dei margini di espressione per chi va controcorrente. Con Elena Granata, Politecnico di Milano.",
+   "durata": "PT1H47S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "aB66K1uYUNE",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2022-12-02",
+   "titolo": "Trento informa del 2 dicembre 2022",
+   "descrizione": "In questa puntata:\n- SUPERTrento, i laboratori per la città del futuro\n- Il Comune cerca partner per la costruzione della \"Torre di legno\" alla ex-Sit\n- Tre percorsi di accompagnamento al lavoro per minori, giovani, persone con disabilità e adulti in situazione di svantaggio ed emarginazione\n- Sistema integrato di servizi per bambini, giovani e famiglie\n- Accoglienza per 12 famiglie di rifugiati in collaborazione con il Centro Astalli\n- Dolomiti ambiente sempre più \"green\"\n- Hyper e Boti, i due nuovi cani antidroga",
+   "durata": "PT7M30S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "zCpYi46U-FU",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2022-11-11",
+   "titolo": "Trento informa dell'11 novembre 2022",
+   "descrizione": "In questa puntata:\nPaesc, riduzione del 40% dei gas climalteranti entro il 2030\nIl giro della Marzola per handbike: percorso dio quasi 40 km\nNuova ciclabile in viale Bolognini sul lungo Fersina\nCiclabile in collina tra Povo e Villazzano\nAdeguamento sismico per le scuole medie di Cognola\nCampus invernale per le materie Stem (Science, technology, engineering and mathematics)",
+   "durata": "PT7M41S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "UT03fIBlV0Q",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2022-07-27",
+   "titolo": "Trento informa del 29 luglio 2022",
+   "descrizione": "Confermata la partecipazione alla missione PNRR per la previsione di un asilo nido a Villamontagna\n\nUna missione che interviene con 1 milione e 800mila euro da parte del ministero e 500mila a carico delle casse comunali. Un’opportunitá di riqualificazione di una zona, di una vecchia scuola in disuso e di potenziare l'offerta nidi sul territorio comunale di 39 posti\n\nVigili del fuoco volontari, indicazioni per evitare gli incendi boschivi\n\nSono intervenuti questa mattina nel corso della consueta conferenza stampa post Giunta Matteo Merz, comandante dei Vigili del fuoco volontari di Romagnano, e",
+   "durata": "PT7M22S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "Pr6bP1uLi7I",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2022-06-30",
+   "titolo": "Trento informa del 1 luglio 2022",
+   "descrizione": "Circonvallazione ferroviaria (esproprio ACI, trovato l'accordo), emergenza idrica a Trento (le dichiarazioni del sindaco Ianeselli e dei responsabili di Novareti).",
+   "durata": "PT5M56S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "LVYFWyZUvfg",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2021-10-08",
+   "titolo": "Trento informa dell'8 ottobre 2021",
+   "descrizione": "Ancora una settimana per il bonus affitto\n\nC'è tempo fino a mezzogiorno del 15 ottobre per presentare domanda per il bonus affitto.\nIl contributo è stato deciso dal Comune di Trento per sostenere le famiglie che hanno problemi a pagare il canone di locazione.\nSi tratta di una misura una tantum pensata per le persone entrate in difficoltà a causa dell'emergenza Covid-19.\nNon a caso viene considerato il cosiddetto Isee corrente che aggiorna il valore dell'Isee ordinario, prendendo a riferimento i redditi relativi a un periodo di tempo più ravvicinato.\nIl contributo  coprirà al massimo 3 mensilit",
+   "durata": "PT5M34S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "KNSDbF5VF0w",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2021-10-01",
+   "titolo": "Trento informa del 1 ottobre 2021",
+   "descrizione": "L'estate dei lidi\n\nÈ stata un'estate positiva quella appena trascorsa nei due lidi di Trento, quello di Trento Nord a Gardolo e quello Manazzon in via Fogazzaro.\nNel primo, dove è rimasta aperta la piscina interna, gli utenti sno stati 44.362 in 92 giorni di apertura.\nNel secondo, rimasto aperto fino al 19 settembre, gli ingressi sono stati 53.575 in 111 giorni di attività.\nSi tratta di numeri importanti in un anno caratterizzato ancora dall'emergenza Covid.\nProprio sul fronte della prevenzione c'è stato un particolare impegno anche grazie al sistema di prenotazione che ha permesso di non supe",
+   "durata": "PT5M34S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "8qq_nc4AbPQ",
+   "da": "canale",
+   "canale": "Comune di Trento ",
+   "data": "2021-07-30",
+   "titolo": "Trento informa del 30 luglio 2021",
+   "descrizione": "Bonus affitto: si preparano le domande\n\nA causa della pandemia sono sempre di più le famiglie che hanno difficoltà a sostenere il pagamento dell’affitto. Spesso si tratta di persone che prima dell’emergenza non avevano di questi problemi.\nIl blocco degli sfratti  per morosità è stato un importante aiuto per gli inquilini, che però in molti casi ha finito per ripercuotersi sui proprietari degli immobili.\nIl Comune di Trento ha deciso di stanziare 700mila euro e di istituire un contributo una tantum per sostenere le famiglie e impedire una contrazione del mercato cittadino delle locazioni.\nI det",
+   "durata": "PT6M2S",
+   "sottotitoli_traccia": false
   }
  ],
  "ostacoli": [
   {
    "url": "https://www.comune.trento.it/backend/sitemap.xml",
-   "esito": "robots_blocco (regola: /backend/)"
+   "esito": "robots_blocco (regola: /backend/)",
+   "etichetta": ""
   },
   {
    "url": "https://www.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia",
    "esito": "HTTP 410",
-   "http": 410
+   "http": 410,
+   "etichetta": "Protezione civile in famiglia / Documenti e iniziative / Protezione civile / Aree tematiche / Trento Città - Sito ufficiale del Comune di Trento - Comune di Trento"
   },
   {
    "url": "https://www.comune.trento.it/Classificazioni/Orari-uffici-e-strutture/Orario-progetto-supporto-geologico-e-geotecnico-alla-protezione-civile",
-   "esito": "robots_blocco (regola: /Classificazioni/)"
+   "esito": "robots_blocco (regola: /Classificazioni/)",
+   "etichetta": ""
   },
   {
    "url": "https://www.comune.trento.it/Classificazioni/Punti-di-contatto/Contatti-Progetto-Supporto-geologico-e-geotecnico-alla-protezione-civile",
-   "esito": "robots_blocco (regola: /Classificazioni/)"
+   "esito": "robots_blocco (regola: /Classificazioni/)",
+   "etichetta": ""
   },
   {
    "url": "https://www.comune.trento.it/Media/Ruoli/Ruolo-Responsabile-di-Progetto-supporto-geologico-e-geotecnico-alla-protezione-civile",
-   "esito": "robots_blocco (regola: /Media/)"
+   "esito": "robots_blocco (regola: /Media/)",
+   "etichetta": ""
   },
   {
    "url": "https://www.comune.trento.it/Classificazioni/Cosa-puoi-richiedere/Accoglienza-e-cura-in-situazioni-di-emergenza",
-   "esito": "robots_blocco (regola: /Classificazioni/)"
+   "esito": "robots_blocco (regola: /Classificazioni/)",
+   "etichetta": ""
   },
   {
-   "url": "https://www.comune.trento.it/content/download/2689/44568/file/C9_Regolamento_per_la_disciplina_del_servizio_di_offerta_alloggi_non_di_proprietà_comunale_per_fronteggiare_emergenze_abitative_transitorie.pdf",
-   "esito": "UnicodeEncodeError",
-   "http": 0
+   "url": "https://www.comune.trento.it/ocmultibinary/download/6341/139560/11/5e8115f88de3cb37c2d0922c16a2511e.pdf/file/Allegato%2B2b%2B-%2BMappe%2Bdelle%2Brisorse%2Bdisponibili.pdf",
+   "esito": "troppo_grande",
+   "http": 200,
+   "etichetta": "Allegato 2b Mappe delle risorse disponibili - File pdf 31,20 MB"
   }
  ],
- "secondi": 204
+ "secondi": 172
 }

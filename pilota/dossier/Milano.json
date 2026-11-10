@@ -1,8 +1,8 @@
 {
  "comune": "Milano",
  "host": "www.comune.milano.it",
- "data": "2026-10-31T10:36:55",
- "protocollo": "v0.2",
+ "data": "2026-11-10T12:21:38",
+ "protocollo": "v0.3",
  "canali": {
   "C1": {
    "sitemap_lette": 1,
@@ -18,10 +18,22 @@
   },
   "C2": {
    "id_da_pagine": 0,
-   "video": 50,
-   "errori": []
+   "video": 75,
+   "errori": [],
+   "canali_ufficiali": [
+    {
+     "rif": "user:UfficioStampaMilano",
+     "origine": "sito",
+     "id": "UC9kIzWfPtohI77rg47gGq7w",
+     "titolo": "Ufficio stampa Comune di Milano",
+     "video_caricati_letti": 897,
+     "errore": "",
+     "fuori_tema_scartati": 872
+    }
+   ]
   }
  },
+ "host_collegati": [],
  "pagine": [
   {
    "url": "https://allertaprotezionecivile.comune.milano.it/",
@@ -32,12 +44,14 @@
    "pagine_pdf": null,
    "testo_estraibile": "",
    "caratteri": 1598,
-   "file": "f4a058a1fbac_.html",
+   "file": "3d90d197d6a9_.html",
    "accessibilita": [],
    "allerta": [
     "Registrazione al Sistema di Allerta Sistema di Allerta della Protezione Civile di Milano Iscriviti al sistema per essere informato in caso di allerta di P",
     "etto le condizioni del servizio.Vedi https://www.comune.milano.it/aree-tematiche/polizia-locale-e-sicurezza/sistema-di-allerta-della-protezione-civile-cos-e-come-funziona Ho letto l'informativa privacy. Vedi https://www.comune.milano.it/policy"
    ],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Registrazione al Sistema di Allerta Sistema di Allerta della Protezione Civile di Milano Iscriviti al sistema per essere informato in caso di allerta di Protezione Civile o rischio di esondazione dei fiumi Lambro e Seveso Nome* Cognome* Telefono fisso / Cellulare* Verrà effettuata una chiamata di verifica al numero indicato. Telefono fisso / Cellul",
    "documenti_linkati": [],
    "video_linkati": []
@@ -54,7 +68,67 @@
    "file": "73510f26fc36_.html",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
    "inizio": "Volontariato a Milano | Volontariato a Milano Comune di Milano Search Search Inserisci i termini da cercare. Volontariato a Milano Il mondo del volontariato a Milano è una realtà ben radicata che opera in diversi settori. Il Comune di Milano riconosce il contributo cruciale che il volontariato offre alla comunità locale in termini di coesione socia",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://allertaprotezionecivile.comune.milano.it/captcha.php?op=audio&cid=335dbd82-a6e2-49f7-ab62-57845d224525&id=6af2fe4c868d9",
+   "da": "https://allertaprotezionecivile.comune.milano.it/",
+   "profondita": 1,
+   "tipo": "php",
+   "titolo": "",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 0,
+   "file": "42c5cf966928_captcha.php",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://allertaprotezionecivile.comune.milano.it/remove?uid=335dbd82-a6e2-49f7-ab62-57845d224525",
+   "da": "https://allertaprotezionecivile.comune.milano.it/",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Registrazione al Sistema di Allerta",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 481,
+   "file": "be8ae150f38a_remove.html",
+   "accessibilita": [],
+   "allerta": [
+    "Registrazione al Sistema di Allerta Sistema di Allerta della Protezione Civile di Milano Iscriviti al sistema per essere informato in caso di allerta di P"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Registrazione al Sistema di Allerta Sistema di Allerta della Protezione Civile di Milano Iscriviti al sistema per essere informato in caso di allerta di Protezione Civile o rischio di esondazione dei fiumi Lambro e Seveso *Numero Telefonico: *PIN: Recupera PIN *Captcha: Il captcha è formato da solo numeri. Avanti *Indica un campo obbligatorio Torna",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://allertaprotezionecivile.comune.milano.it/recover?uid=335dbd82-a6e2-49f7-ab62-57845d224525",
+   "da": "https://allertaprotezionecivile.comune.milano.it/remove?uid=335dbd82-a6e2-49f7-ab62-57845d224525",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Registrazione al Sistema di Allerta",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 748,
+   "file": "ced6860ccd1c_recover.html",
+   "accessibilita": [],
+   "allerta": [
+    "Registrazione al Sistema di Allerta Sistema di Allerta della Protezione Civile di Milano Iscriviti al sistema per essere informato in caso di allerta di P"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Registrazione al Sistema di Allerta Sistema di Allerta della Protezione Civile di Milano Iscriviti al sistema per essere informato in caso di allerta di Protezione Civile o rischio di esondazione dei fiumi Lambro e Seveso Nome* Cognome* Telefono con il quale è stata effettuata la registrazione* Telefono al quale si vuol ricevere la verifica* Verrà ",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -70,59 +144,9 @@
    "file": "9d39e9c0e0c0_documents-296431-2175456-Piano-20per-20Emergenze.pdf",
    "accessibilita": [],
    "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "GESTIONE DELL’EMERGENZA NEL COMUNE DI MILANO ARTICOLO 43 – DLGS 81/08 DISPOSIZIONI GENERALI 1. Ai fini degli adempimenti di cui all’articolo 18, comma 1, lettera t), il Datore di Lavoro: a) organizza i necessari rapporti con i servizi pubblici competenti in materia di primo soccorso, salvataggio, lotta antincendio e gestione dell’emergenza; b) DESI",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://allertaprotezionecivile.comune.milano.it/captcha.php?op=audio&cid=9556d187-0528-45d7-8a94-53913e2424f5&id=6ae5b6c2d2b67",
-   "da": "https://allertaprotezionecivile.comune.milano.it/",
-   "profondita": 1,
-   "tipo": "php",
-   "titolo": "",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 0,
-   "file": "42c5cf966928_captcha.php",
-   "accessibilita": [],
-   "allerta": [],
-   "inizio": "",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://allertaprotezionecivile.comune.milano.it/remove?uid=9556d187-0528-45d7-8a94-53913e2424f5",
-   "da": "https://allertaprotezionecivile.comune.milano.it/",
-   "profondita": 1,
-   "tipo": "html",
-   "titolo": "Registrazione al Sistema di Allerta",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 481,
-   "file": "00ef887b794d_remove.html",
-   "accessibilita": [],
-   "allerta": [
-    "Registrazione al Sistema di Allerta Sistema di Allerta della Protezione Civile di Milano Iscriviti al sistema per essere informato in caso di allerta di P"
-   ],
-   "inizio": "Registrazione al Sistema di Allerta Sistema di Allerta della Protezione Civile di Milano Iscriviti al sistema per essere informato in caso di allerta di Protezione Civile o rischio di esondazione dei fiumi Lambro e Seveso *Numero Telefonico: *PIN: Recupera PIN *Captcha: Il captcha è formato da solo numeri. Avanti *Indica un campo obbligatorio Torna",
-   "documenti_linkati": [],
-   "video_linkati": []
-  },
-  {
-   "url": "https://allertaprotezionecivile.comune.milano.it/recover?uid=9556d187-0528-45d7-8a94-53913e2424f5",
-   "da": "https://allertaprotezionecivile.comune.milano.it/remove?uid=9556d187-0528-45d7-8a94-53913e2424f5",
-   "profondita": 2,
-   "tipo": "html",
-   "titolo": "Registrazione al Sistema di Allerta",
-   "pagine_pdf": null,
-   "testo_estraibile": "",
-   "caratteri": 748,
-   "file": "a957dbd59c49_recover.html",
-   "accessibilita": [],
-   "allerta": [
-    "Registrazione al Sistema di Allerta Sistema di Allerta della Protezione Civile di Milano Iscriviti al sistema per essere informato in caso di allerta di P"
-   ],
-   "inizio": "Registrazione al Sistema di Allerta Sistema di Allerta della Protezione Civile di Milano Iscriviti al sistema per essere informato in caso di allerta di Protezione Civile o rischio di esondazione dei fiumi Lambro e Seveso Nome* Cognome* Telefono con il quale è stata effettuata la registrazione* Telefono al quale si vuol ricevere la verifica* Verrà ",
    "documenti_linkati": [],
    "video_linkati": []
   },
@@ -134,26 +158,28 @@
    "titolo": "Evento One Health Day a Milano: diritti, inclusione e sicurezza per tutti - Emergenza Sordi APS",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 3345,
-   "file": "e1e82439a0e7_health-day-a-milano-diritti-inclusione-e-sicurezza-per-tutti.html",
+   "caratteri": 3408,
+   "file": "ad585cd09698_health-day-a-milano-diritti-inclusione-e-sicurezza-per-tutti.html",
    "accessibilita": [
     "Evento One Health Day a Milano: diritti, inclusione e sicurezza per tutti - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra",
     ", Salute , Sociale Oggi, in occasione dell' \"One Health Day\" a Milano, con la collaborazione della Regione Lombardia, abbiamo portato la voce delle persone sorde e ipoacusiche nel tema della Settimana Internazionale delle Persone Sorde: “𝐃𝐢𝐫𝐢𝐭𝐭𝐢 𝐝𝐞𝐥𝐥𝐞 𝐩𝐞𝐫𝐬𝐨𝐧𝐞 𝐬𝐨𝐫𝐝𝐞 𝐧𝐞𝐥𝐥𝐞 𝐬𝐢𝐭𝐮𝐚𝐳𝐢𝐨𝐧𝐢 𝐝𝐢 𝐞𝐦𝐞𝐫𝐠𝐞𝐧𝐳𝐚 – 𝐀𝐫𝐭. 𝟏𝟏 𝐝𝐞𝐥𝐥𝐚 𝐂𝐨𝐧𝐯𝐞𝐧𝐳𝐢𝐨",
     "sabile dell’App Municipium del Gruppo Maggioli, hanno presentato uno strumento innovativo e inclusivo: 𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐢𝐮𝐦 𝐒𝐎𝐒 𝐏𝐨𝐥𝐢𝐳𝐢𝐚 𝐋𝐨𝐜𝐚𝐥𝐞, che permette alle persone sorde e ipoacusiche di comunicare in modo diretto ed efficace con la Polizia Locale in caso di emergenza. Un passo concreto verso una società più equa, accessibile e",
-    "Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna"
+    "ondazione Protettorato di S. Giuseppe ETS Stalettì (CZ) quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Emergenza Sordi APS al Convegno ANS per la Giornata Mondiale del Sordo 2026 Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna"
    ],
    "allerta": [
     "𝐚𝐛𝐢𝐥𝐢𝐭𝐚̀”. Il Presidente di Emergenza Sordi APS, dott. Luca Rotondi, insieme all’Ing. Stefano Ciceri, Responsabile dell’App Municipium del Gruppo Maggioli, hanno presentato uno strumento innovativo e inclusivo: 𝐌𝐮𝐧𝐢𝐜𝐢𝐩𝐢𝐮𝐦 𝐒𝐎𝐒 𝐏𝐨𝐥𝐢𝐳𝐢𝐚 𝐋𝐨𝐜𝐚𝐥𝐞, c",
-    "ema così Programma completa One Health Day Allegato 13.95 MB formato pdf PDF Scarica Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Stalettì (CZ) quarto comune della Calabria"
+    "ema così Programma completa One Health Day Allegato 13.95 MB formato pdf PDF Scarica Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Formazione, Sicurezza e Inclusione nella s"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Evento One Health Day a Milano: diritti, inclusione e sicurezza per tutti - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> So",
    "documenti_linkati": [
     {
-     "url": "https://emergenza-sordi-aps-api.municipiumapp.it/s3/20157/allegati/programma_finale.pdf",
+     "url": "https://emergenzasordi.org/s3/20157/allegati/programma_finale.pdf",
      "testo": "Programma completa One Health Day"
     },
     {
-     "url": "https://emergenza-sordi-aps-api.municipiumapp.it/s3/20157/allegati/programma_finale.pdf",
+     "url": "https://emergenzasordi.org/s3/20157/allegati/programma_finale.pdf",
      "testo": "PDF Scarica"
     }
    ],
@@ -179,6 +205,12 @@
     "Come gestire la relazione con le persone sorde in emergenza - Pio Istituto dei Sordi Iscriviti alla NEWSLETTER Chi siamo Storia Organizzazione Trasparenza Bilancio sociale Attività Attività istituzionali I nostri P",
     "i Progetti Progetti sostenuti Premio “Giulio Tarra” Borse di Studio Pubblicazioni sostenute Contributi Notizie Archivio Iscriviti alla Newsletter Centro di documentazione Archivio Fotografico Archivio Storico Biblioteca Pubblicazioni Rivista Giulio"
    ],
+   "materiali": [
+    "de in emergenza 13 Ottobre 2026 Altre notizie Il 1° ottobre scorso, come segnalato anche su queste pagine, è stato presentato a Milano il manuale La persona sorda e l’emergenza, una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta,",
+    "e specifiche necessità delle persone con disabilità. Titolo del suo intervento, Le persone con disabilità e l’emergenza: l’importanza di un manuale. Valentina Foa si è invece soffermata sul tema Emergenza, persone sorde e vulnerabilità, con l’obiettivo di far conoscere meglio il profilo",
+    "are l’ambiente e gestire la relazione con le persone sorde in emergenza, aspetti che possono essere considerati come il cuore operativo del manuale. In tale contesto si è soffermata su come utilizzarlo, visto che contiene anche dei QR Code che permettono a chi lo consulta di accedere a"
+   ],
+   "disabilita_nominata": true,
    "inizio": "Come gestire la relazione con le persone sorde in emergenza - Pio Istituto dei Sordi Iscriviti alla NEWSLETTER Chi siamo Storia Organizzazione Trasparenza Bilancio sociale Attività Attività istituzionali I nostri Progetti Progetti sostenuti Premio “Giulio Tarra” Borse di Studio Pubblicazioni sostenute Contributi Notizie Archivio Iscriviti alla News",
    "documenti_linkati": [
     {
@@ -196,10 +228,10 @@
    "titolo": "Come gestire la relazione con le persone sorde in emergenza - Superando",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 8481,
-   "file": "ca9287dc5cbc_come-gestire-la-relazione-con-le-persone-sorde-in-emergenza.html",
+   "caratteri": 8483,
+   "file": "9ee7c04ee4a9_come-gestire-la-relazione-con-le-persone-sorde-in-emergenza.html",
    "accessibilita": [
-    "Come gestire la relazione con le persone sorde in emergenza - Superando Vai al contenuto FISH FORMAZIONE HANDYLEX Newsletter sabato 31 Ottobre 2026, 10:37 Il Giornale di oggi Cerca Cerca Newslett",
+    "Come gestire la relazione con le persone sorde in emergenza - Superando Vai al contenuto FISH FORMAZIONE HANDYLEX Newsletter martedì 10 Novembre 2026, 12:22 Il Giornale di oggi Cerca Cerca Newsle",
     "ro Salute & Ricerca Società Sport & Turismo Editoriali Opinioni Regioni In Sintesi Redazione Archivio Storico Contatti Come gestire la relazione con le persone sorde in emergenza 12 Ottobre, 2026 Presentato recentemente a Milano, il manuale “La persona sorda e l’emergenza” è una pubblicazione del Pio Istituto dei Sordi",
     "genza” è una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta, Valentina Foa, psicologa, entrambe persone sorde, e da Stefano Zanut, già membro dell’Osservatorio sulla Sicurezza e il Soccorso delle Persone con Esigenze Speciali attivato dai Vigili del Fuoco. Tre persone",
     "ote, dunque, nel campo della sicurezza inclusiva Il 1° ottobre scorso, come segnalato anche su queste pagine, è stato presentato a Milano il manuale La persona sorda e l’emergenza, una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta, Valentina Foa, psicologa, entrambe p"
@@ -207,7 +239,13 @@
    "allerta": [
     "ti il mondo del lavoro, e segnatamente le possibili conseguenze per i lavoratori e… Previous Next Share the Post: Iscriviti alla nostra newsletter Email* Invia Testata giornalistica registrata presso il Tribunale di Roma - Registro Stampa"
    ],
-   "inizio": "Come gestire la relazione con le persone sorde in emergenza - Superando Vai al contenuto FISH FORMAZIONE HANDYLEX Newsletter sabato 31 Ottobre 2026, 10:37 Il Giornale di oggi Cerca Cerca Newsletter Argomenti Autonomia & Mobilità Diritti & Pari Opportunità Istruzione, Scuola & Formazione Lavoro Salute & Ricerca Società Sport & Turismo Editoriali Opi",
+   "materiali": [
+    "ivio Storico Contatti Come gestire la relazione con le persone sorde in emergenza 12 Ottobre, 2026 Presentato recentemente a Milano, il manuale “La persona sorda e l’emergenza” è una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architet",
+    "te, dunque, nel campo della sicurezza inclusiva Il 1° ottobre scorso, come segnalato anche su queste pagine, è stato presentato a Milano il manuale La persona sorda e l’emergenza, una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta,",
+    "e specifiche necessità delle persone con disabilità. Titolo del suo intervento, Le persone con disabilità e l’emergenza: l’importanza di un manuale. Valentina Foa si è invece soffermata sul tema Emergenza, persone sorde e vulnerabilità, con l’obiettivo di far conoscere meglio il profilo"
+   ],
+   "disabilita_nominata": true,
+   "inizio": "Come gestire la relazione con le persone sorde in emergenza - Superando Vai al contenuto FISH FORMAZIONE HANDYLEX Newsletter martedì 10 Novembre 2026, 12:22 Il Giornale di oggi Cerca Cerca Newsletter Argomenti Autonomia & Mobilità Diritti & Pari Opportunità Istruzione, Scuola & Formazione Lavoro Salute & Ricerca Società Sport & Turismo Editoriali O",
    "documenti_linkati": [
     {
      "url": "https://superando.it/wp-content/uploads/2026/10/manuale-la-persona-sorda-e-lemergenza.pdf",
@@ -224,8 +262,8 @@
    "titolo": "Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio Sanitario Lombardo” al 1º Convegno Nazionale Sismax 2024 - Emergenza Sordi APS",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 2857,
-   "file": "84f139e98830_ocio-sanitario-lombardo-al-1o-convegno-nazionale-sismax-2024.html",
+   "caratteri": 2855,
+   "file": "3cea5700e02b_ocio-sanitario-lombardo-al-1o-convegno-nazionale-sismax-2024.html",
    "accessibilita": [
     "Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio Sanitario Lombardo” al 1º Convegno Nazionale Sismax 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi",
     "Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Pari opportunità > Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio Sanitario Lombardo” al 1º Convegno Nazionale Sismax 2024 Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio S",
@@ -236,6 +274,8 @@
     "o lombardo e nell'accesso alle cure mediche di emergenza in tutta la Regione Lombardia. Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Emergenza Sordi al Meeting Giovani ANPAS E",
     "munali, nelle Farmacie Comunali, nella Biblioteca Comunale e nella stazione della Polizia Locale Concluso il seminario App 112 Where Are U a Montepaone Lido (CZ) Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Soc"
    ],
+   "materiali": [],
+   "disabilita_nominata": true,
    "inizio": "Presentato un Poster “Servizio Accessibile per le Persone Sorde nel Sistema Socio Sanitario Lombardo” al 1º Convegno Nazionale Sismax 2024 - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistema Qualità Collaborazio",
    "documenti_linkati": [],
    "video_linkati": []
@@ -248,15 +288,21 @@
    "titolo": "Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente - Vita.it",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 9383,
-   "file": "bad826a5fab3_l-1854-a-milano-la-filantropia-dalla-parte-di-chi-non-sente.html",
+   "caratteri": 9272,
+   "file": "ca3bd2ee656b_l-1854-a-milano-la-filantropia-dalla-parte-di-chi-non-sente.html",
    "accessibilita": [
     "Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente - Vita.it About Accedi Abbònati / Regala Magazine Newsletter Menù About Accedi Abbònati / Regal",
-    "odcast Newsletter Ottobre 2026 Dove va a finire la filantropia Abbònati / Regala Magazine Newsletter Le organizzazioni del Comitato editoriale Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente di Antonietta Nembri 4 Agosto 2026 Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dal",
+    "Podcast Newsletter Novembre 2026 Periferie, qui si fa l’Italia Abbònati / Regala Magazine Newsletter Le organizzazioni del Comitato editoriale Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente di Antonietta Nembri 4 Agosto 2026 Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dal",
     "nte, dei tanti progetti in corso: dall’inclusione lavorativa allo sport, dai manuali per gli operatori delle emergenze che si devono relazionare con le persone sorde ai bandi e al sostegno alla cooperazione nel sud del mondo Quando nacque il “Pio istituto sordomuti di campagna” (queste le parole che si usavano all’epoca) n",
     "ritratto dell’imperatore Francesco Giuseppe. «Arriviamo da una lunga storia di filantropia», constata Stefano Cattaneo, direttore generale del Pio Istituto dei Sordi, ente presieduto da Marco Petrillo. Formazione e inclusione obiettivi fin dalle origini Il Pio Istituto Sordi di Milano «nacque per occuparsi dell’educazione,"
    ],
    "allerta": [],
+   "materiali": [
+    "«come un libro per bambini “Le mie preghiere in Lis”, curato da Marisa Bonomi, che abbiamo donato a papa Francesco», continua Cattaneo. Un manuale per le emergenze inclusive Rientra tra i progetti recenti un manuale per le “emergenze inclusive”. «Un testo da distribuire agli operatori",
+    "formare gli operatori a relazionarsi con le persone sorde, penso alla Croce rossa, alla protezione civile o ai Vigili del fuoco. Accanto al manuale c’è anche un corso di formazione, rivolto ai soccorritori. Il coordinatore del progetto è Stefano Zanut di Padova con due persone sorde. Al",
+    "con il mondo del lavoro. Su questo fronte Francesca Di Meo, responsabile Area Progetti del Pio Istituto dei Sordi ha realizzato delle linee guida per l’inclusione lavorativa. Il problema non è la disabilità. Il problema è un mondo progettato come se le persone con disabilità non esistess"
+   ],
+   "disabilita_nominata": true,
    "inizio": "Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente - Vita.it About Accedi Abbònati / Regala Magazine Newsletter Menù About Accedi Abbònati / Regala Sezioni Non profit Mondo Economia Formazione Famiglia Leggi Cultura Politica Salute Volontariato Sostenibilità Welfare Contenuti Ultimi I più letti Longform Infografic",
    "documenti_linkati": [],
    "video_linkati": []
@@ -269,18 +315,22 @@
    "titolo": "Associazione Sordi - Notizie Milano - Cronaca Milano",
    "pagine_pdf": null,
    "testo_estraibile": "",
-   "caratteri": 4069,
-   "file": "10d08130cd7a_ssere-89641-si-rinnova-laccordo-con-lassociazione-sordi.html",
+   "caratteri": 3805,
+   "file": "b6cb504ccef1_ssere-89641-si-rinnova-laccordo-con-lassociazione-sordi.html",
    "accessibilita": [
-    "Associazione Sordi - Notizie Milano - Cronaca Milano sabato, Ottobre 31 2026 Ultime notizie Sinapsi artificiali: dal CNR il chip che imita il cervello, anche nell’oblio I",
-    "e Motori Animali e Ambiente Salute e Benessere Scienza e Tecnologia Economia Cerca per Home/Salute e Benessere/Si rinnova l’accordo con l’Associazione Sordi Salute e Benessere Si rinnova l’accordo con l’Associazione Sordi CronacaMilano8 Gennaio 2024 14:00 1.619 minuto di lettura 8 gennaio 2024 – Per il terz",
+    "Associazione Sordi - Notizie Milano - Cronaca Milano martedì, Novembre 10 2026 Ultime notizie Via Foppa, lavori per il completamento del percorso ciclabile Tari 2026: bol",
+    "e Motori Animali e Ambiente Salute e Benessere Scienza e Tecnologia Economia Cerca per Home/Salute e Benessere/Si rinnova l’accordo con l’Associazione Sordi Salute e Benessere Si rinnova l’accordo con l’Associazione Sordi CronacaMilano8 Gennaio 2024 14:00 1.658 minuto di lettura 8 gennaio 2024 – Per il terz",
     "la positiva e arricchente esperienza di collaborazione di questi anni. L’Associazione continuerà così a garantire un supporto nella relazione con i cittadini sordi che si rivolgono agli sportelli e ai servizi comunali, ma anche alle altre associazioni del territorio. Saranno quindi confermate e promosse tutte le azioni ut",
     "plessità e realizzazione di un percorso di aggiornamento e formazione per le associazioni del territorio che hanno necessità di entrare in contatto con persone sorde, come ad esempio la Croce Rossa Italiana e la Protezione Civile, ma anche i dipendenti comunali che operano a contatto con il pubblico. Il Comune, da parte su"
    ],
    "allerta": [
-    "ni e versatilità su strada 22 ore fa Visibileweb - IT03270560802 - info@cronacamilano.it Privacy Policy Facebook X WhatsApp Telegram Pulsante per tornare all'inizio Chiudi Ricerca per: Chiudi Cerca per Chiudi Accedi Dimenticato?"
+    "astelli a Ornella Vanoni 1 giorno fa Visibileweb - IT03270560802 - info@cronacamilano.it Privacy Policy Facebook X WhatsApp Telegram Pulsante per tornare all'inizio Chiudi Ricerca per: Chiudi Cerca per Chiudi Accedi Dimenticato?"
    ],
-   "inizio": "Associazione Sordi - Notizie Milano - Cronaca Milano sabato, Ottobre 31 2026 Ultime notizie Sinapsi artificiali: dal CNR il chip che imita il cervello, anche nell’oblio Italia-USA, Amcham: le politiche fiscali come leva competitiva, nuove prospettive nel contesto globale PanettoniAMOCi, a Cinisello una domenica tra panettoni, dolciumi e magia natal",
+   "materiali": [
+    "CronacaMilano Articoli Correlati Cannabis per uso medico, 100mila prescrizioni tra il 2019 e il 2024 20 Febbraio 2025 15:15 Una nuova guida per AISLA Brescia: nasce il direttivo del fare, tra esperienza, cura e futuro 12 Giugno 2025 10:54 I tabagisti perdono 10 anni di vita, 93.00"
+   ],
+   "disabilita_nominata": true,
+   "inizio": "Associazione Sordi - Notizie Milano - Cronaca Milano martedì, Novembre 10 2026 Ultime notizie Via Foppa, lavori per il completamento del percorso ciclabile Tari 2026: bollettini in arrivo per 720mila utenti Entangled: apre un punto informativo nel quartiere Crocetta Festa al Convento: Aspettando il Natale Atelier Musicale: l’omaggio di Anna Maria C",
    "documenti_linkati": [],
    "video_linkati": []
   }
@@ -599,7 +649,7 @@
    "apertura": "ok",
    "testo_estraibile": "",
    "frammenti": [
-    "Come gestire la relazione con le persone sorde in emergenza - Superando Vai al contenuto FISH FORMAZIONE HANDYLEX Newsletter sabato 31 Ottobre 2026, 10:37 Il Giornale di oggi Cerca Cerca Newslett",
+    "Come gestire la relazione con le persone sorde in emergenza - Superando Vai al contenuto FISH FORMAZIONE HANDYLEX Newsletter martedì 10 Novembre 2026, 12:22 Il Giornale di oggi Cerca Cerca Newsle",
     "ro Salute & Ricerca Società Sport & Turismo Editoriali Opinioni Regioni In Sintesi Redazione Archivio Storico Contatti Come gestire la relazione con le persone sorde in emergenza 12 Ottobre, 2026 Presentato recentemente a Milano, il manuale “La persona sorda e l’emergenza” è una pubblicazione del Pio Istituto dei Sordi",
     "genza” è una pubblicazione del Pio Istituto dei Sordi del capoluogo lombardo, curata da Consuelo Agnesi, architetta, Valentina Foa, psicologa, entrambe persone sorde, e da Stefano Zanut, già membro dell’Osservatorio sulla Sicurezza e il Soccorso delle Persone con Esigenze Speciali attivato dai Vigili del Fuoco. Tre persone"
    ]
@@ -632,7 +682,7 @@
    "testo_estraibile": "",
    "frammenti": [
     "Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente - Vita.it About Accedi Abbònati / Regala Magazine Newsletter Menù About Accedi Abbònati / Regal",
-    "odcast Newsletter Ottobre 2026 Dove va a finire la filantropia Abbònati / Regala Magazine Newsletter Le organizzazioni del Comitato editoriale Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente di Antonietta Nembri 4 Agosto 2026 Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dal",
+    "Podcast Newsletter Novembre 2026 Periferie, qui si fa l’Italia Abbònati / Regala Magazine Newsletter Le organizzazioni del Comitato editoriale Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente di Antonietta Nembri 4 Agosto 2026 Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dal",
     "nte, dei tanti progetti in corso: dall’inclusione lavorativa allo sport, dai manuali per gli operatori delle emergenze che si devono relazionare con le persone sorde ai bandi e al sostegno alla cooperazione nel sud del mondo Quando nacque il “Pio istituto sordomuti di campagna” (queste le parole che si usavano all’epoca) n"
    ]
   },
@@ -647,8 +697,8 @@
    "apertura": "ok",
    "testo_estraibile": "",
    "frammenti": [
-    "Associazione Sordi - Notizie Milano - Cronaca Milano sabato, Ottobre 31 2026 Ultime notizie Sinapsi artificiali: dal CNR il chip che imita il cervello, anche nell’oblio I",
-    "e Motori Animali e Ambiente Salute e Benessere Scienza e Tecnologia Economia Cerca per Home/Salute e Benessere/Si rinnova l’accordo con l’Associazione Sordi Salute e Benessere Si rinnova l’accordo con l’Associazione Sordi CronacaMilano8 Gennaio 2024 14:00 1.619 minuto di lettura 8 gennaio 2024 – Per il terz",
+    "Associazione Sordi - Notizie Milano - Cronaca Milano martedì, Novembre 10 2026 Ultime notizie Via Foppa, lavori per il completamento del percorso ciclabile Tari 2026: bol",
+    "e Motori Animali e Ambiente Salute e Benessere Scienza e Tecnologia Economia Cerca per Home/Salute e Benessere/Si rinnova l’accordo con l’Associazione Sordi Salute e Benessere Si rinnova l’accordo con l’Associazione Sordi CronacaMilano8 Gennaio 2024 14:00 1.658 minuto di lettura 8 gennaio 2024 – Per il terz",
     "la positiva e arricchente esperienza di collaborazione di questi anni. L’Associazione continuerà così a garantire un supporto nella relazione con i cittadini sordi che si rivolgono agli sportelli e ai servizi comunali, ma anche alle altre associazioni del territorio. Saranno quindi confermate e promosse tutte le azioni ut"
    ]
   },
@@ -1880,149 +1930,427 @@
    "descrizione": "Ente Nazionale Sordi ONLUS - http://www.ens.it/ -",
    "durata": "PT3M58S",
    "sottotitoli_traccia": false
+  },
+  {
+   "id": "L0clyarfqCU",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2026-05-14",
+   "titolo": "Disability Pride Milano 2026",
+   "descrizione": "Sei interessato a ricevere InformaMi, la newsletter del Comune di Milano? \nlscriviti su 👉 www.comune.milano.it/servizi/newsletter-informami",
+   "durata": "PT1H9M9S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "aY5XK3VsYe4",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2022-11-25",
+   "titolo": "25 novembre: Milano contro la violenza sulle donne",
+   "descrizione": "Evento promosso dalla Presidenza del Consiglio comunale\n\nNella Giornata internazionale per l’eliminazione della violenza contro le donne, istituita nel 1999 dall’Assemblea generale delle Nazioni Unite, si terrà un incontro dedicato alla riflessione e all’ascolto di letture.\n\nLa violenza contro le donne nel mondo rappresenta allo stesso tempo un atto di discriminazione di genere e una violazione dei diritti umani. L’Italia ha un ben triste primato che la colloca su un piano di emergenza assoluta: ogni tre giorni viene uccisa una donna da uomini che nella maggior parte dei casi sono mariti, comp",
+   "durata": "PT1H38M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "kt4M0MmHDVQ",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2022-03-17",
+   "titolo": "Inaugurazione hub Mortirolo per l'emergenza Ucraina",
+   "descrizione": "Sei interessato a ricevere InformaMi, la newsletter del Comune di Milano? \nlscriviti su 👉 www.comune.milano.it/servizi/newsletter-informami",
+   "durata": "PT1M36S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "pCA8gu4MFtg",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2021-11-30",
+   "titolo": "Prosegue la messa in sicurezza dopo lo sgombero delle palazzine Liberty e dell'area dell'ex macello",
+   "descrizione": "Il 23 novembre scorso – grazie a un intervento congiunto di Polizia di Stato, Carabinieri, Polizia locale coordinati dalla Questura, oltre ai Servizi sociali del Comune, Protezione civile e AMSA - sono state sgomberate le aree delle palazzine Liberty, dell'ex macello di viale Molise e dell'ex mercato avicunicolo in via Lombroso.\n\n\"Abbiamo posto fine a una situazione di degrado e restituito tranquillità al quartiere – spiega l'assessore alla Sicurezza Marco Granelli –. Lo sgombero, la pulizia e la messa in sicurezza ci consentono di iniziare il percorso di riqualificazione che porterà sviluppo,",
+   "durata": "PT1M9S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "_-e5iTIYXE0",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2021-05-19",
+   "titolo": "Manteniamo la vicinanza: pensare e fare per le persone con disabilità in tempi di Covid",
+   "descrizione": "Il distanziamento introdotto dalla pandemia ha un impatto significativo sulle persone con disabilità. Attraverso progetti concreti, proponiamoci di fare in modo che non aumenti il loro isolamento dalla collettività, ma continuino a mantenere connessioni vitali con il mondo esterno. Un confronto tra diverse voci, accompagnato dall’illustrazione del progetto “Io resto connesso”, creato e realizzato in favore di donne con disabilità da Soroptimist Club Milano alla Scala, Soroptimist Club Bad Ragaz e la Fondazione Roswitha Ott, in partnership con Rosa Cooperativa Sociale.\n\n\nInterverranno:\nMargheri",
+   "durata": "PT1H50M42S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "H5afknvhB4M",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2021-02-19",
+   "titolo": "Gli assessori alla Cultura delle grandi città propongono un’alleanza con il Governo",
+   "descrizione": "A un anno dall’inizio della pandemia, i dodici assessori alla Cultura delle grandi città italiane hanno presentato alla stampa le loro proposte a sostegno degli ecosistemi culturali urbani, resi fragili da un anno di emergenza sanitaria e dall’incertezza che ancora governa la loro attività.\n\nhttps://www.comune.milano.it/-/cultura.-gli-assessori-delle-grandi-citta-propongono-un-alleanza-con-il-governo-e-azioni-concrete-a-sostegno-di-tutti-i-comparti",
+   "durata": "PT3M5S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "EZpF9uz_g_A",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2021-01-20",
+   "titolo": "Il Comune di Milano a sostegno delle imprese durante l'emergenza Covid",
+   "descrizione": "I numeri dello scenario economico milanese, le azioni e i bandi destinati alle imprese. Al termine della presentazione verranno annunciate le prossime iniziative.\n\nLa presentazione può essere scaricata da Flickr o in PDF dai seguenti collegamenti.\n\nhttps://www.flickr.com/photos/comune_milano/50855792536/in/album-72157717967278412/\n\nhttps://www.comune.milano.it/documents/34774/30612744/Il+Comune+di+Milano+a+sostegno+delle+imprese+durante+la+crisi+Covid-19.pdf/5e5af0b5-8676-77fa-6784-a0faafa00ec7?t=1611065973122",
+   "durata": "PT46M46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "6GtL55k-G_Y",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2020-12-11",
+   "titolo": "PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Laboratorio Ambito 1 - Milano sana e inclusiva",
+   "descrizione": "PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Laboratorio Ambito 1 - Milano sana e inclusiva\n\nIl Piano Aria e Clima è il Piano strategico del Comune di Milano per la riduzione dell’inquinamento atmosferico a tutela della salute e dell’ambiente, in risposta all’emergenza climatica dichiarata dal Consiglio Comunale il 20 maggio 2019. \nTutte le informazioni sul Piano sono disponibili su: https://www.comune.milano.it/piano-aria-clima Per informazioni sugli appuntamenti del Percorso di Partecipazione e per fare osservazioni al Piano: https://partecipazione.comune.milano.it/processes/piano-aria-clima \n\n",
+   "durata": "PT3H45M",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "w8W6UVsms0M",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2020-12-10",
+   "titolo": "PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Laboratorio Ambito 4 - Milano più fresca",
+   "descrizione": "PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Laboratorio Ambito 4 - Milano più fresca\n\nIl Piano Aria e Clima è il Piano strategico del Comune di Milano per la riduzione dell’inquinamento atmosferico a tutela della salute e dell’ambiente, in risposta all’emergenza climatica dichiarata dal Consiglio Comunale il 20 maggio 2019. \nTutte le informazioni sul Piano sono disponibili su: https://www.comune.milano.it/piano-aria-clima Per informazioni sugli appuntamenti del Percorso di Partecipazione e per fare osservazioni al Piano: https://partecipazione.comune.milano.it/processes/piano-aria-clima \n\nInviti",
+   "durata": "PT3H42M3S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "xJ3AI3JJ9Gc",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2020-12-03",
+   "titolo": "PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Laboratorio Ambito 3 - Milano a energia positiva",
+   "descrizione": "PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Laboratorio Ambito 3 - Milano a energia positiva\n\nIl Piano Aria e Clima è il Piano strategico del Comune di Milano per la riduzione dell’inquinamento atmosferico a tutela della salute e dell’ambiente, in risposta all’emergenza climatica dichiarata dal Consiglio Comunale il 20 maggio 2019. \nTutte le informazioni sul Piano sono disponibili su: https://www.comune.milano.it/piano-aria-clima Per informazioni sugli appuntamenti del Percorso di Partecipazione e per fare osservazioni al Piano: https://partecipazione.comune.milano.it/processes/piano-aria-clima ",
+   "durata": "PT3H39M30S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "6XpZ54dpi5w",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2020-12-02",
+   "titolo": "PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Incontro Territoriale Municipio 7",
+   "descrizione": "PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Incontro Territoriale Municipio 7\n\nIl Piano Aria e Clima è il Piano strategico del Comune di Milano per la riduzione dell’inquinamento atmosferico a tutela della salute e dell’ambiente, in risposta all’emergenza climatica dichiarata dal Consiglio Comunale il 20 maggio 2019. \nTutte le informazioni sul Piano sono disponibili su: https://www.comune.milano.it/piano-aria-clima Per informazioni sugli appuntamenti del Percorso di Partecipazione e per fare osservazioni al Piano: https://partecipazione.comune.milano.it/processes/piano-aria-clima \n\nInvitiamo tut",
+   "durata": "PT2H36M36S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "Rp91rA-zxh0",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2020-12-01",
+   "titolo": "PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Incontro Territoriale Municipio 4",
+   "descrizione": "PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Incontro Territoriale Municipio 4\n\nIl Piano Aria e Clima è il Piano strategico del Comune di Milano per la riduzione dell’inquinamento atmosferico a tutela della salute e dell’ambiente, in risposta all’emergenza climatica dichiarata dal Consiglio Comunale il 20 maggio 2019. \nTutte le informazioni sul Piano sono disponibili su: https://www.comune.milano.it/piano-aria-clima Per informazioni sugli appuntamenti del Percorso di Partecipazione e per fare osservazioni al Piano: https://partecipazione.comune.milano.it/processes/piano-aria-clima \n\nInvitiamo tut",
+   "durata": "PT2H31M5S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "iNcX46VxYJA",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2020-11-25",
+   "titolo": "PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Laboratorio Ambito 2 - Milano connessa e altamente",
+   "descrizione": "PERCORSO PARTECIPATO PIANO ARIA E CLIMA - Laboratorio Ambito 2 - Milano connessa e altamente\n\nIl Piano Aria e Clima è il Piano strategico del Comune di Milano per la riduzione dell’inquinamento atmosferico a tutela della salute e dell’ambiente, in risposta all’emergenza climatica dichiarata dal Consiglio Comunale il 20 maggio 2019. \nTutte le informazioni sul Piano sono disponibili su: https://www.comune.milano.it/piano-aria-clima Per informazioni sugli appuntamenti del Percorso di Partecipazione e per fare osservazioni al Piano: https://partecipazione.comune.milano.it/processes/piano-aria-clim",
+   "durata": "PT3H57M29S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "bMjRO-SyIUA",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2020-04-16",
+   "titolo": "Coronavirus. Proseguirà venerdì e sabato la distribuzione dei kit sicurezza per i rider",
+   "descrizione": "La distribuzione ai rider rientra nella più ampia azione predisposta dal Comune di Milano per dotare di presidi personali di sicurezza tutte quelle categorie di lavoratori - come commercianti, tassisti, operatori socio sanitari, impiegati di sportello - che quotidianamente e ininterrottamente svolgono la propria attività lavorativa nel periodo di emergenza.",
+   "durata": "PT3M32S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "cnPenMQH7h4",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2018-03-02",
+   "titolo": "Emergenza freddo a Milano",
+   "descrizione": "Servizio di Alfredo D'Amato sul TG3, trasmesso il 2 marzo 2018. Il Comune di Milano ha attivato 2700 posti letto che accolgono le persone senza fissa dimora, ma 200 irriducibili rifiutano l'assistenza.",
+   "durata": "PT2M17S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "7wmb_C7bTXY",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2016-02-03",
+   "titolo": "17 nuove residenza temporanee per emergenza",
+   "descrizione": "",
+   "durata": "PT4M9S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "4OcBEB5M6IA",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2016-01-21",
+   "titolo": "City Angels. Il Sindaco Pisapia al premio \"Il Campione\"",
+   "descrizione": "Il Sindaco: \"Oggi viene premiato il meglio di Milano. Dall’emergenza profughi al sostegno a chi è senza dimora, fino alla collaborazione con le Forze dell’Ordine, sono tantissimi i fronti in cui i baschi blu hanno rappresentato i valori più profondi della nostra città\"",
+   "durata": "PT4M5S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Ay_WETYiwGE",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2015-07-10",
+   "titolo": "Hub du via Tonale",
+   "descrizione": "L’apertura degli spazi dell’ex Dopolavoro ferroviario di via Tonale è un passo importante e rappresenta una risposta all’Europa per quanto riguarda l’emergenza profughi. Milano, che come tutta l’Italia, e forse più di altri, sta affrontando da oltre venti mesi i continui sbarchi di decine di migliaia di persone provenienti da diversi Paesi in cui ci sono situazioni drammatiche e di disperazione, sta dimostrando di sapere coniugare l’accoglienza e la generosità con il decoro urbano",
+   "durata": "PT9M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "15a8IZJHCIU",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2015-07-02",
+   "titolo": "Piano Anti-caldo",
+   "descrizione": "Il Comune di Milano rafforza il piano anti-caldo per tutelare le fasce più a rischio.",
+   "durata": "PT2M17S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Yoi27ptvFcs",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2015-02-26",
+   "titolo": "Milano è",
+   "descrizione": "Milano è. 10 clip per 10 storie.\n\nLorenzo Faggi, autore\nRuggero Longoni, direttore della fotografia\nDavide Cipolat, assistente operatore\nChiara Campara, montaggio\nLe Gros Ballon, musica\nGruppo Di Terlizzi, sottotitoli\nGiulia Capodieci, assistente di produzione\n\nUn progetto partecipato promosso da:\nComune di Milano, Comitato Brand Milano, Triennale di Milano\nCon il coordinamento di \nMattei Digital Communication e Civica Scuola di Cinema\nSi ringraziano: ATM s.p.a., Ass. Amici del Monumentale, Kengiro Azuma, Cesare Battisti, Civica Scuola Interpreti e Traduttori, Cristina Cattaneo, Identità Golos",
+   "durata": "PT1M30S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "LwwW5a-Qy-M",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2015-02-24",
+   "titolo": "La Stivaleria Savoia",
+   "descrizione": "Milano è. 10 clip per 10 storie - Esempio di un made in Italy ricercato e artigianale che ha saputo ritagliarsi una sua nicchia riscoprendo e portando avanti un mestiere antico.\n\nLorenzo Faggi, autore\nRuggero Longoni, direttore della fotografia\nDavide Cipolat, assistente operatore\nChiara Campara, montaggio\nLe Gros Ballon, musica\nGruppo Di Terlizzi, sottotitoli\nGiulia Capodieci, assistente di produzione\n\nUn progetto partecipato promosso da:\nComune di Milano, Comitato Brand Milano, Triennale di Milano\nCon il coordinamento di \nMattei Digital Communication e Civica Scuola di Cinema\nSi ringraziano:",
+   "durata": "PT2M57S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "i6xX-VAmV78",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2015-02-20",
+   "titolo": "We Make",
+   "descrizione": "Milano è. 10 clip per 10 storie - Aperto l’anno scorso nella zona 2 e punto di riferimento per la community maker, fornendo non solo un luogo dove trovare tecnologie ma soprattutto mescolare i know-how.\n\nLorenzo Faggi, autore\nMatteo Ninni, direttore della fotografia\nDavide Cipolat, assistente operatore\nChiara Campara, montaggio\nLe Gros Ballon, musica\nGruppo Di Terlizzi, sottotitoli\nGiulia Capodieci, assistente di produzione\n\nUn progetto partecipato promosso da:\nComune di Milano, Comitato Brand Milano, Triennale di Milano\nCon il coordinamento di Mattei Digital Communication e Civica Scuola di C",
+   "durata": "PT2M24S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "_ddWQzYvGtM",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2014-11-26",
+   "titolo": "2611201 COMUNE SENTINELLE PER PULIZIA  FRAGILITa SOCIALE   NASCONO SQUADRE ANTIDEGRADO",
+   "descrizione": "",
+   "durata": "PT3M17S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "tf_PlP8f_-o",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2014-07-09",
+   "titolo": "Sport&Polis. Sport e disabilita",
+   "descrizione": "",
+   "durata": "PT1M46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "y7Dsgih5xy8",
+   "da": "canale",
+   "canale": "Ufficio stampa Comune di Milano",
+   "data": "2014-02-05",
+   "titolo": "Primo vademecum sulla gestione dei casi di maltrattamento sui bambini",
+   "descrizione": "",
+   "durata": "PT4M22S",
+   "sottotitoli_traccia": false
   }
  ],
  "ostacoli": [
   {
    "url": "https://www.comune.milano.it/sitemap.xml",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": ""
   },
   {
    "url": "https://www.comune.milano.it/",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "home"
   },
   {
    "url": "https://servizicrm.comune.milano.it/centro-supporto/KA-04085/Protezione-Civile-cose-e-con-chi-collabora",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Cos’è la Protezione Civile e con chi collabora a Milano? - Comune di Milano"
   },
   {
    "url": "https://servizicrm.comune.milano.it/centro-supporto/KA-00790/Piano-di-Protezione-Civile-comunale",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Cosa prevede il Piano di Protezione Civile comunale? - Comune di Milano"
   },
   {
    "url": "https://www.comune.milano.it/servizi/polizia-locale-e-sicurezza/sistema-di-allerta-della-protezione-civile",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Sistema di allerta della Protezione civile - Comune di Milano"
   },
   {
    "url": "https://www.comune.milano.it/amministrazione/amministrazione-trasparente/organizzazione/articolazione-degli-uffici/organigramma/direzione-sicurezza-urbana/area-sicurezza-integrata-e-protezione-civile",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Area Sicurezza Integrata e Protezione Civile - Comune di Milano"
   },
   {
    "url": "https://servizicrm.comune.milano.it/centro-supporto/KA-00684/Sistema-allerta-Protezione-Civile-Milano",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Cos'è il Sistema di allerta della Protezione civile di Milano? - Comune di Milano"
   },
   {
    "url": "https://servizicrm.comune.milano.it/centro-supporto/KA-00682/Attivita-della-Protezione-Civile",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Cosa fa la Protezione Civile? - Comune di Milano"
   },
   {
    "url": "https://servizicrm.comune.milano.it/centro-supporto/KA-00830/Attivita-dei-Volontari-Protezione-Civile",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Cosa fanno i Volontari della Protezione Civile? - Comune di Milano"
   },
   {
    "url": "https://www.comune.milano.it/servizi/volontariato/volontariato-nella-protezione-civile",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Volontariato nella Protezione civile - Comune di Milano"
   },
   {
    "url": "https://servizicrm.comune.milano.it/centro-supporto/KA-00827/Info-situazioni-critiche-citta-dove-trovarle",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Dove vengono pubblicate informazioni e aggiornamenti durante situazioni critiche relative alla città? - Comune di Milano"
   },
   {
    "url": "https://www.comune.milano.it/web/municipio-2/-/corso-l.i.s.-lingua-dei-segni-italiana",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Corso L.I.S. Lingua dei Segni Italiana - Municipio 2 - Comune di Milano"
   },
   {
    "url": "https://www.comune.milano.it/en/web/municipio-2/w/corso-l.i.s.-lingua-dei-segni-italiana",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Corso L.I.S. Lingua dei Segni Italiana - Municipio 2"
   },
   {
    "url": "https://www.comune.milano.it/wps/portal?urile=wcm%3Apath%3Aist_it_contentlibrary%2Fothers%2Fextra%2Fmilano_da_leggere%2Fmilano_da_leggere",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Milano da leggere"
   },
   {
    "url": "https://www2.comune.milano.it/-/20230428-milano-da-leggere",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Milano da leggere. Una selezione di ebook gratuiti per scoprire e riscoprire la città - Comune di Milano"
   },
   {
    "url": "https://www.comune.milano.it/aree-tematiche/polizia-locale-e-sicurezza/sistema-di-allerta-della-protezione-civile-cos-e-come-funziona",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Sistema di allerta della Protezione civile: cos'è, come funziona - Comune di Milano"
   },
   {
    "url": "https://www.comune.milano.it/servizi/welfare/servizi-per-persone-con-disabilita-uditiva",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Servizi per persone con disabilità uditiva - Comune di Milano"
   },
   {
    "url": "https://www.comune.milano.it/argomenti/polizia-locale-e-sicurezza/protezione-civile.-piano-di-emergenza-esterno-pee-della-societa-bisi-logistica-srl",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Protezione civile. Piano di Emergenza Esterno (PEE) della società Bisi Logistica Srl - Comune di Milano"
   },
   {
    "url": "https://servizicrm.comune.milano.it/centro-supporto/KA-01840/Sistema-di-Allerta-della-Protezione-Civile-come-funziona",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Come funziona il Sistema di Allerta della Protezione civile per i cittadini del Comune di Milano? - Comune di Milano"
   },
   {
    "url": "https://partecipazione.comune.milano.it/processes/piano-aria-clima/f/20/proposals/139?component_id=20&locale=it&participatory_process_slug=piano-aria-clima",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Azione 1.9.1 Anticipazione e comunicazione del rischio e gestione resiliente delle emergenze - 2. AMBITI DI INTERVENTO - PIANO ARIA E CLIMA - Comune di Milano | Milano Partecipa"
   },
   {
    "url": "https://servizicrm.comune.milano.it/centro-supporto/KA-04086/Sistema-di-allerta-della-Protezione-Civile-registrazione-e-App",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Dove posso scaricare l'app del Sistema di allerta della Protezione Civile e come ci si registra? - Comune di Milano"
   },
   {
    "url": "https://www.comune.milano.it/policy/privacy/informativa-privacy-adesione-al-sistema-di-allerta-protezione-civile",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Informativa privacy ADESIONE AL SISTEMA DI ALLERTA PROTEZIONE CIVILE - Comune di Milano"
   },
   {
    "url": "https://www.comune.milano.it/polizia-locale-e-sicurezza/sistema-di-allerta-della-protezione-civile-scarica-l-app",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Sistema di allerta della Protezione civile: scarica l'app - Comune di Milano"
   },
   {
    "url": "https://servizicrm.comune.milano.it/centro-supporto/KA-00829/Sistema-di-allerta-registrazione-mobile-e-fissa",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Qual è la procedura di registrazione al sistema di allerta della Protezione Civile per i telefoni mobili e fissi non inclusi negli elenchi? - Comune di Milano"
   },
   {
    "url": "https://servizicrm.comune.milano.it/centro-supporto/KA-00826/Chiamate-automatiche-allerta-Protezione-Civile",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Chi riceve automaticamente le chiamate del sistema di allerta della Protezione Civile? - Comune di Milano"
   },
   {
    "url": "https://www.comune.milano.it/w/protezione-civile.-it-alert-domani-anche-a-milano-il-test-del-sistema-nazionale",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Protezione civile. It-Alert, domani anche a Milano il test del sistema nazionale"
   },
   {
    "url": "https://www.comune.milano.it/policy/privacy/informativa-privacy-app-sistema-di-allerta-protezione-civile",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Informativa privacy APP SISTEMA DI ALLERTA PROTEZIONE CIVILE - Comune di Milano"
   },
   {
    "url": "https://www.comune.milano.it/servizi/volontariato-nella-protezione-civile",
    "esito": "HTTP 403",
-   "http": 403
+   "http": 403,
+   "etichetta": "Vai al sito"
   }
  ],
- "secondi": 42
+ "secondi": 101
 }
