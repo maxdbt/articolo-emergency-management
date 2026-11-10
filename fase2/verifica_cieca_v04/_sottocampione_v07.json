@@ -1,0 +1,15 @@
+{
+  "comuni": [
+    "Ascoli Piceno",
+    "Trento",
+    "Avellino",
+    "Caserta",
+    "Pescara",
+    "Fermo"
+  ],
+  "da": "fase2/verifica_cieca_v04/_campione.json",
+  "seme": 20261027,
+  "criterio": "sottoinsieme ANNIDATO dei 12: i sei con piu codici a 1 o 2 nei record v0.7, a parita di casi i meno voluminosi",
+  "perche": "un agente e sei comuni invece di tre agenti e dodici, per il costo. La scelta CONCENTRA i casi al confine 1/2 invece di diluirli, quindi rende il cancello piu severo e non piu indulgente: e una sottostima dell accordo, non una sovrastima.",
+  "campi": "solo i 13 ordinali (9 requisiti + 4 obiettivi): il cancello misura il gradino 1/2, non i formati ne i tipi"
+}
