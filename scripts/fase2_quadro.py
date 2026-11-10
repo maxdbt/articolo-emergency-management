@@ -14,7 +14,12 @@ FUORI = os.path.join('fase2', 'QUADRO_codifica.md')
 REQ = ['req_coordinamento', 'req_reti_supporto', 'req_dati',
        'req_censimento_risorse', 'req_informazione_sul_piano',
        'req_piano_comunicazione', 'req_formazione_esercitazioni',
-       'req_valutazione_necessita']
+       'req_valutazione_necessita',
+       # ⚠️ Nono requisito dalla v0.7: il decreto nomina i caregiver sei
+       # volte in quattro disposizioni e ne definisce la figura nel
+       # glossario. La v0.6 lo teneva fuori dalla somma dichiarandolo
+       # extra-decreto, e quell'errore sottostimava ogni comune.
+       'req_caregiver']
 OB = ['ob_accessibilita_informazioni', 'ob_applicabilita_misure',
       'ob_sistemazione_alloggiativa', 'ob_continuita_terapeutica']
 FMT = ['fmt_lis', 'fmt_sottotitoli', 'fmt_caa', 'fmt_easy_to_read',

@@ -47,7 +47,7 @@ ORDINALI = (
     ['req_coordinamento', 'req_reti_supporto', 'req_dati',
      'req_censimento_risorse', 'req_informazione_sul_piano',
      'req_piano_comunicazione', 'req_formazione_esercitazioni',
-     'req_valutazione_necessita'],
+     'req_valutazione_necessita', 'req_caregiver'],
     ['tipo_motoria', 'tipo_uditiva', 'tipo_visiva', 'tipo_intellettiva',
      'tipo_sanitaria'],
 )

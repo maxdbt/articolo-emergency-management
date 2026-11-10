@@ -1,7 +1,7 @@
 # Codebook della Fase 2 — BOZZA
 ### Valutazione del contenuto dei piani rispetto alle Indicazioni operative 2025
 
-**Versione 0.6 — BOZZA, non congelata** · 12 ottobre 2026; decreto verificato il 23 ottobre; pilota su 10 piani il 24 ottobre, 29 comuni codificati e riapertura degli undici codici aperti il 26 ottobre; §6 riscritto a condizioni verificabili il 30 ottobre, dopo che la doppia codifica cieca sullo strumento v0.3 non ha superato il proprio cancello; **v0.5 lo stesso giorno, perché la v0.4 applicata ai 29 comuni ha fatto collassare la scala a una costante**
+**Versione 0.7 — BOZZA, non congelata** · 12 ottobre 2026; decreto verificato il 23 ottobre; pilota su 10 piani il 24 ottobre, 29 comuni codificati e riapertura degli undici codici aperti il 26 ottobre; §6 riscritto a condizioni verificabili il 30 ottobre, dopo che la doppia codifica cieca sullo strumento v0.3 non ha superato il proprio cancello; **v0.5 lo stesso giorno, perché la v0.4 applicata ai 29 comuni ha fatto collassare la scala a una costante**
 Riferimento normativo: *Indicazioni operative del Capo Dipartimento della Protezione Civile per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità*, 10 marzo 2025, G.U. n. 68 del 22 marzo 2025
 
 > **Stato e avvertenza.** Scritta in una sessione **senza accesso di rete** (verbale in `log/blocco_rete_sessione_cloud.md`), quindi **nessun piano è stato aperto e il testo del decreto non è stato riletto**. L'impalcatura dei requisiti è ricavata dal §A.1 di `FASE1_piano_di_lavoro.md`, che li elenca, e dalle D.G.R. marchigiane documentate nel §7.5 del codebook di Fase 1. **Quel passo e’ stato fatto il 23 ottobre 2026** e le marcature **[DA VERIFICARE SUL DECRETO]** sono sciolte: il PDF ufficiale e’ stato scaricato da `protezionecivile.gov.it` e i §5.2, §5.3 e §5.3-bis sono rinumerati sull’articolato reale, con le citazioni verificate. ⚠️ **Resta vero tutto il resto dell’avvertenza: nessun piano e’ ancora stato letto**, e i §5.4-§5.7 non hanno visto un caso reale.
@@ -205,13 +205,34 @@ una rete di supporto» come una previsione **misurerebbe come adempimento il suo
 contrario**, e sarebbe il falso positivo più grave che questo strumento potrebbe avere, perché
 premierebbe i piani che si sono spogliati del compito.
 
-⚠️ **E il requisito non sta nel decreto come articolo autonomo**, a differenza degli otto del
-§5.3: è ricavato dalla domanda di ricerca, e il decreto lo tocca di lato (le reti di supporto del
-§2.1.3, le professionalità del §2.3, la formazione del §2.5.1). Va quindi **dichiarato nel paper
-come variabile extra-decreto**, e **tenuto fuori dalla somma degli otto requisiti** per non
-rendere i punteggi incomparabili con quanto scritto fin qui. È la stessa disciplina che il §5.3
-impone a `req_evacuazioni_preventive`, eliminato perché non esiste nel decreto: un tema reale si
-misura come variabile descrittiva dichiarata, mai come requisito del decreto.
+⚠️⚠️ **CORREZIONE DEL 10/11/2026: il requisito È nel decreto, e la v0.6 diceva il contrario.**
+La v0.6 lo dichiarava «variabile extra-decreto» e lo teneva **fuori dalla somma**. È falso, e
+l'errore sottostimava ogni comune. La sessione di integrazione l'ha segnalato e l'ho **verificato
+sul PDF** in `bibliografia/fonti/`: «caregiver» compare **sei volte**, in quattro disposizioni, e
+una di esse è una **definizione nel glossario**.
+
+| dove | che cosa dice |
+|---|---|
+| **glossario** | «*Ai sensi dell'articolo 1, comma 255 della Legge 27 dicembre 2017, n. 205, si definisce **caregiver familiare** la persona che assiste e si prende cura del coniuge, dell'altra parte…*» |
+| **tassonomia dei bisogni** | fra le necessità da rilevare: «*necessità di persona di supporto (c.d. "caregiver")*» |
+| **§2.5, formazione** | «*includendo direttamente le persone con specifiche necessità **e le loro famiglie o caregiver***» |
+| **§4** | «*I medici curanti […], i "caregivers", le famiglie e gli stessi soggetti con specifiche necessità **devono prendere parte**…*» |
+| **§2.1.2 / §2.1.3** | la vulnerabilità è definita come minore «*probabilità di autonomia (diretta o tramite **caregiver** o supporto familiare)*» |
+
+> **`req_caregiver` entra nella somma dei requisiti**, come ogni altro, e **non** si dichiara
+> extra-decreto. La somma passa da otto a **nove** requisiti.
+
+⚠️ **E una sovrapposizione da dichiarare, che nasce dal §2.5.** La formazione prescritta dal
+decreto comprende **sia** il sistema di protezione civile **sia** le famiglie e i caregiver:
+`req_formazione_esercitazioni` e `req_caregiver` misurano quindi due metà della stessa
+disposizione, non due disposizioni diverse. Non si fondono — la domanda di ricerca le tiene
+distinte, e `req_formazione_esercitazioni` è la variabile peggio misurata che abbiamo — ma nel
+paper va detto che **una previsione di formazione rivolta alle famiglie alza entrambi i campi**,
+e che la somma la conta due volte.
+
+⚠️ **La correzione non impone ricodifica.** Non cambia nessun codice: cambia che cosa si somma, e
+le somme si ricalcolano dai record. È il tipo di errore peggiore da trovare tardi e il più facile
+da correggere.
 
 ### 5.3-bis Correzione al §5.4-bis: la tassonomia è aperta, e il decreto lo dice
 
@@ -401,6 +422,16 @@ che genera una necessità specifica**:
   menzione e si annota come lessico;
 - **«non autosufficienti», «non deambulanti», «allettati», «persone con ridotta autonomia»**;
 - le condizioni sensoriali, intellettive e sanitarie, nominate o descritte;
+- ⚠️ **«fragilità sociale» riferita alle persone** *(aggiunto il 10/11/2026, verificato sul PDF
+  del decreto).* La locuzione è nel decreto, **una volta**, e sta nella clausola di apertura che
+  il decreto riprende dall'art. 12 del Codice di protezione civile: «*garantendo l'effettività
+  delle funzioni da svolgere con particolare riguardo alle persone in condizioni di fragilità
+  sociale e con disabilità*». Conta **la locuzione intera**, non la radice `fragil*` da sola, che
+  il §7.2 registra fra i falsi positivi.
+  ⚠️ **Ma è anche la formula che i comuni ricopiano dalle premesse di legge**, e il §7.1 resta in
+  vigore: la citazione non squalifica e **non basta**. Un piano che la riporta nelle premesse ha
+  nominato il gruppo — codice **1** — e non ha una misura. Sono i due casi, accertati in Fase 1,
+  di atti che citano l'art. 12 e non consultano nessuno.
 - ⚠️ **«minori» e «anziani».** Il §5.3-bis stabilisce che la tassonomia del decreto è **aperta**
   e che il decreto lo dichiara: sono popolazioni con necessità specifiche nel senso dell'atto. *Il
   caso che ha reso necessaria questa riga è nel registro del §10.*
@@ -502,7 +533,18 @@ individuato**.
 Passa se il piano dice **come**, e non solo *che*. Serve almeno uno fra:
 
 - **due passi collegati** — chi attiva chi, con quale atto, in quale fase;
-- **un passo più il mezzo** — con quale strumento, su quale canale, con quale modulo compilato.
+- **un passo più il mezzo** — un soggetto che fa una cosa **e** lo strumento, il canale o il
+  modulo con cui la fa.
+
+⚠️ **La contraddizione che due codificatori indipendenti hanno nominato, risolta** *(10/11/2026).*
+«Un passo più il mezzo» sembrava ammettere ciò che la riga sotto esclude, «un elenco di canali
+senza chi li attiva e quando». Non si contraddicono, e il discriminante è questo:
+
+> **Il mezzo non sostituisce mai il soggetto e l'azione: li aggiunge.** «Un passo» è un soggetto
+> che fa qualcosa. Un elenco di canali — «*portale, Facebook, opuscoli, scuole*» — è **il mezzo
+> senza il passo**, e non passa il Test C per quanto lungo sia l'elenco. Una riga come
+> «*avvisa telefonicamente le famiglie delle persone non autosufficienti, mettendo a
+> disposizione i volontari*» è un passo **con** il mezzo, e passa.
 
 > **Non sono procedure:** un compito enunciato in una riga dentro una tabella di funzione; un
 > elenco di canali senza chi li attiva e quando; un rinvio a un documento che non è nel piano.
@@ -926,3 +968,4 @@ regola** — che impone la ricodifica — da un **chiarimento additivo**, che no
 | ⚠️ **0.4** | **2026-10-30** | **CAMBIO DI REGOLA. Il §6 è riscritto a condizioni verificabili, ancorandolo alla lettura dei codificatori ciechi e non a quella dell'autore.** *Caso d'origine:* la doppia codifica cieca sullo strumento v0.3 — 12 comuni, 3 codificatori indipendenti — **non ha superato il proprio cancello**: accordo esatto sul confine 1/2 **0,306** contro una soglia dichiarata di 0,60, **0,282** escludendo i due comuni con corpus difettoso, e su `req_formazione_esercitazioni` accordo esatto **0,000** su 12 comuni mentre l'AC1 pesato diceva 0,679 «discreto». Il disaccordo era **sistematico**: l'autore 2 dove i ciechi 1 in **38 casi contro 7**, e dei 14 codici 3 dell'autore **nessuno dei tre ne ha mai assegnato uno**. Le condizioni nuove sono trascritte dai loro campi `motivo`. In sintesi: **§6.1 pertinenza** — un requisito si misura sulla dimensione delle specifiche necessità, non sulla capacità generica, e una misura generica ben costruita vale al massimo 1; **§6.2** risolve la contraddizione §6-contro-§7.5 su `nr` e lo zero su corpus parziale con un discriminante verificabile (un documento mancante *nominato* come portatore del requisito → `nr`); **§6.3** sostituisce «soggetto e procedura» con **quattro test congiunti** — pertinenza, soggetto (con lista chiusa dei nomi collettivi che non valgono), procedura (per gli organismi la procedura è la composizione), registro verbale (deontico e futuro senza termine non passano) — più due squalificanti autonomi, l'inventario che non è la ricognizione prescritta e il modulo vuoto; **§6.4** definisce i sei elementi del codice 3 che la v0.3 elencava per nome senza definirli; **§6.5** decide i due casi indecisi della `misura_programmata` (una periodicità non è un termine; «in corso» senza data vale 1); **§6.6** decide le altre sei domande, fra cui i `tipo_*` che misurano la misura attaccata al gruppo con 1 = nominato senza misura, e `fmt_*` dove prescrivere un «riguardo» vale `assente` — **e quest'ultima rovescia la maggioranza della tornata cieca**, perché su quel punto non c'era convergenza e la questione è la definizione della variabile, non il gradino. Creato questo §10. | ⚠️ **tutti i 29 record** |
 | ⚠️ **0.5** | **2026-10-30** | **CAMBIO DI REGOLA, lo stesso giorno della v0.4 e per un difetto della v0.4.** *Caso d'origine:* la v0.4 è stata applicata ai 29 comuni e **137 codici requisito su 168 sono finiti a 1, l'82%**. Due codificatori indipendenti hanno nominato la causa come **primo punto** delle rispettive liste: il §6.1 diceva che una misura generica che non nomina il gruppo vale «al massimo 1», il §6.2 diceva che 0 è «nulla sul requisito», e le due frasi si contraddicono; letta come «1», la regola «gonfia tutte le somme di circa 3-4 punti». ⚠️ **Una variabile che prende un solo valore su quattro casi su cinque non porta informazione: la v0.4 ha sostituito un problema al confine 1/2 con una costante, che è peggio.** Le correzioni: **§6.1** — una misura generica **non concorre al codice e vale 0**, perché il codice 1 deve restare l'adempimento formale (il piano che nomina il gruppo) e non può contenere anche il piano che non lo ha pensato; la capacità generica non si perde ma si dichiara nel campo nuovo **`misure_generiche_su_requisiti`** (0-8), che rende dicibile il reperto «*in N comuni la capacità c'è e la popolazione non è nominata*»; **§6.2** allineato, e risolta la contraddizione con il §7.5 sugli allegati `.p7m` (titolo che copre il requisito → `nr` e `da_riaprire`, non 0); **§6.3 Test B** — tre casi decisi: «Responsabile della Funzione X» senza nome passa, un referente in bianco o «preferibilmente» no, un ente esterno nominato sì; aggiunti «il COC» e il nome di una piattaforma fra i non-soggetti; **§6.3 Test C** — **una catena di passi fra righe di una tabella per fase è una procedura**, perché è la forma in cui un piano scrive una procedura; **§6.3 Test D** — **l'infinito delle liste di compiti passa**, altrimenti il test escluderebbe la forma standard dei piani italiani e misurerebbe lo stile di redazione; **§6.5** — la dichiarazione che qualcosa esiste già, senza prova nel corpus, vale **1**; **§6.6d** — una funzione del COC con composizione dichiarata e procedura propria può arrivare a 2, e `componenti_decreto_nominate` si conta lì e non solo su un coordinamento formalmente etichettato; **§6.6f** allineato al nuovo 0. **E il 31/10, prima che un solo record fosse codificato con questa versione, il §6.1-bis nuovo:** quali espressioni contano come «nominare il gruppo» — da quando una misura generica vale 0 è questa lista che determina se un passo entri nella misura, quindi è la decisione più pesante del §6. Vi rientrano «minori» e «anziani», perché il §5.3-bis dichiara aperta la tassonomia del decreto e perché senza quella riga la PARTE V di **Viterbo**, interamente dedicata alla «*Protezione dei Minori nella pianificazione di emergenza Comunale*» con «*Censimento e mappatura dei servizi dedicati all'infanzia e all'adolescenza*» — il caso più ricco del corpus su un gruppo specifico, e per questo il più esposto al gradino 2/3 — varrebbe 0 su tutto; ne restano fuori «vulnerabilità» (proprietà strutturale, §7.2) e «popolazione» e simili. E ⚠️ **un'etichetta larga non popola i `tipo_*`**: distribuirla «per prudenza» fra motoria e sanitaria inventa un dato, cioè afferma che il piano ha pensato alle persone sorde quando ha scritto «i disabili». | ⚠️ **di nuovo tutti i 29, più i comuni nuovi** |
 | **0.6** | **2026-10-31** | **Requisito nuovo, `req_caregiver` (§5.3-ter), su richiesta dell'utente.** *Caso d'origine:* la quarta domanda della ricerca — «i caregiver sono formati o attrezzati per soccorrere persone con disabilità?» — **non era misurata da nulla**, e «caregiver» compariva **zero volte in entrambi i codebook**. `req_formazione_esercitazioni` non la copre, perché misura la formazione *del sistema di protezione civile* prescritta dai §2.5.1-2.5.2. Il campo distingue i **caregiver familiari e gli assistenti personali** dagli **operatori socioassistenziali professionali**, che il §2.3 nomina fra le risorse da censire e che `req_censimento_risorse` già misura. ⚠️ **E il testo che rovescia l'onere sulla persona — «se sei una persona con disabilità, crea una rete di supporto che possa aiutarti» — vale 0, non 1:** il §2.1.3 mette le reti di supporto in capo al Comune, quei piani le mettono in capo alla persona, e un campo che le contasse come previsione misurerebbe come adempimento il suo contrario, premiando i piani che si sono spogliati del compito. Il requisito **non è un articolo del decreto**: va dichiarato nel paper come variabile extra-decreto e **tenuto fuori dalla somma degli otto**, con la stessa disciplina applicata a `req_evacuazioni_preventive` nella v0.2. | nessuna in più: entra nella passata v0.5 già dovuta |
+| ⚠️ **0.7** | **2026-11-10** | **Tre correzioni, e la prima rimedia a un errore mio della v0.6.** (a) ⚠️ **`req_caregiver` È nel decreto**, e la v0.6 lo dichiarava extra-decreto tenendolo **fuori dalla somma**: l'errore **sottostimava ogni comune**. Segnalato dalla sessione di integrazione e **verificato sul PDF**: «caregiver» compare **sei volte in quattro disposizioni**, e una è la **definizione di «caregiver familiare» nel glossario** ex art. 1 c. 255 L. 205/2017; il §4 scrive che i caregiver «*devono prendere parte*» e il §2.5 include nella formazione «*le loro famiglie o caregiver*». La somma passa da **otto a nove requisiti**. Dichiarata anche la **sovrapposizione** fra `req_caregiver` e `req_formazione_esercitazioni`, che per il §2.5 misurano due metà della stessa disposizione: una previsione rivolta alle famiglie alza entrambi e la somma la conta due volte. (b) **«fragilità sociale» riferita alle persone entra nel §6.1-bis**: è nel decreto, una volta, nella clausola di apertura ripresa dall'art. 12 del Codice — conta la locuzione intera e non la radice `fragil*`, e resta in vigore il §7.1, perché è anche la formula che i comuni ricopiano dalle premesse di legge (codice 1, non 2). (c) **Risolta la contraddizione del Test C** che due codificatori indipendenti avevano nominato: «un passo più il mezzo» contro «un elenco di canali senza chi li attiva». **Il mezzo non sostituisce il soggetto e l'azione: li aggiunge** — un elenco di canali è il mezzo senza il passo e non passa. | ⚠️ **nessuna: non cambia alcun codice.** Cambia che cosa si somma, e le somme si ricalcolano dai 32 record |

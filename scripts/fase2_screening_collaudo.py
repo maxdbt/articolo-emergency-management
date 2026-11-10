@@ -34,7 +34,7 @@ import unicodedata
 REQ = ['req_coordinamento', 'req_reti_supporto', 'req_dati',
        'req_censimento_risorse', 'req_informazione_sul_piano',
        'req_piano_comunicazione', 'req_formazione_esercitazioni',
-       'req_valutazione_necessita']
+       'req_valutazione_necessita', 'req_caregiver']
 
 
 def chiave(n):
