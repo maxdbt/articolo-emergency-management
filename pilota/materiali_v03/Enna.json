@@ -1,0 +1,97 @@
+{
+  "comune": "Enna",
+  "protocollo": "v0.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-15",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Il sito www.comune.enna.it e' un'applicazione Angular, ma le copie archiviate contengono lo stato server (ng-state) con i testi e gli allegati: il contenuto e' leggibile, quindi non lo tratto come SPA opaca. Sitemap letta, 28 pagine aperte dal dossier. La pagina 'Piano di Emergenza Comunale' elenca solo relazione generale, delibera e cartografie; la descrizione dichiara fra i contenuti del piano 'Le Norme di Autoprotezione: indicazioni su cosa fare e chi contattare in caso di allerta', ma non c'e' un allegato distinto. Le pagine argomento 'Protezione civile' e 'Risposta alle emergenze' non propongono materiali. L'app comunale (enna.comune.digital/protezione-civile) contiene solo un link al bollettino di criticita' del DPC. hub-api.comune.enna.it (host degli allegati) risponde BLOCCATO: robots.txt non raggiungibile. YouTube: nessun canale del comune; l'unico canale 'ufficiale' del dossier e' 'Coro Passio Hennensis E Corpo Bandistico Citta' Di Enna - Topic', non del comune. Video sul piano di Enna (2015-2016) sono del canale Anpas Sicilia, non del comune. Pagina Facebook 'Centro Operativo Comunale Protezione Civile Enna' trovata in C7, non aperta per regola."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.enna.it/servizi/Catasto-e-urbanistica/121/Piano-di-Emergenza-Comunale",
+      "provenienza": "descrizione della scheda servizio 'Piano di Emergenza Comunale' (copia archiviata del dossier)",
+      "canale": "C1",
+      "titolo": "Norme di Autoprotezione (sezione del Piano di Emergenza Comunale)",
+      "data": "2025",
+      "tipo": "altro",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Esistono solo come parte del piano (Relazione Generale, PDF tecnico di 22 MB non scaricato per regola): non c'e' un artefatto distinto proposto al pubblico, analogo all'allegato 'informazione alla popolazione' presente solo dentro il piano.",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Le Norme di Autoprotezione: indicazioni su cosa fare e chi contattare in caso di allerta» (elenco dei contenuti del piano nella scheda servizio)"
+    },
+    {
+      "url": "https://hub-api.comune.enna.it/Resources/Public/21363343380/Allerta - Temperature elevate.jpg",
+      "provenienza": "immagine allegata alla notizia 614 'ONDATE DI CALORE. MISURE DI PREVENZIONE E SALVAGUARDIA DELLA SALUTE RACCOMANDAZIONI ALLA POPOLAZIONE'",
+      "canale": "C1",
+      "titolo": "Allerta - Temperature elevate",
+      "data": "2026-07",
+      "tipo": "infografica",
+      "autore": "altro",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Non apribile (host bloccato da noi). L'etichetta indica un avviso di allerta caldo, non stabilisce una funzione di norme di comportamento; la notizia rinvia per il contenuto a un'ordinanza sindacale (registro amministrativo). Autore dell'immagine non accertabile.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "non_accertato",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Notizia: «Con Ordinanza n. 51 del 15.07.2026 il Sindaco ha disposto opportune misure di prevenzione e salvaguardia della salute... Il testo completo e' consultabile nell'Ordinanza in allegato.»"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "App Comune di Enna (Comune.Digital) - notifiche push",
+      "url": "https://notifiche.comune.digital/storico-notifiche/?app=enna",
+      "canali": ["app"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Archivio notifiche push con categorie 'Notizie, Agenda, Avvisi'; contenuto caricato via JavaScript, non visto. L'uso per allerte di protezione civile non e' accertato."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.enna.it/servizi/Catasto-e-urbanistica/121/Piano-di-Emergenza-Comunale (Relazione Generale.pdf)", "motivo": "Verificare se le 'Norme di Autoprotezione' sono un capitolo della relazione o un documento distinto destinato ai cittadini e se nominano la disabilita'."},
+    {"dove": "https://www.facebook.com/protezionecivilecomuneenna/", "motivo": "Pagina Facebook del COC non apribile per regola: possibile sede di materiali informativi."},
+    {"dove": "https://hub-api.comune.enna.it/Resources/Public/21363343380/", "motivo": "Immagine 'Allerta - Temperature elevate' non apribile (robots.txt non raggiungibile): verificare se contiene raccomandazioni di comportamento."}
+  ],
+  "esito": "E2_solo_sotto_soglia",
+  "motivazione_esito": "Sito leggibile (stato server nelle pagine), ricerca e video eseguiti. Unici artefatti: le norme di autoprotezione dichiarate come parte del piano (non proposte separatamente) e un'immagine di allerta caldo non apribile e di funzione non stabilita. Nessun canale YouTube del comune. Nessun artefatto sopra soglia.",
+  "dubbi": [
+    {"caso": "Norme di autoprotezione dichiarate nella descrizione della pagina del piano come contenuto del piano, senza allegato distinto: e' un artefatto (sotto soglia) o solo la pagina di atterraggio del piano?", "frase_del_brief_insufficiente": "un allegato «informazione alla popolazione» che compare solo nell'elenco degli allegati del piano"},
+    {"caso": "Ondate di calore: il brief non dice se i materiali su rischio sanitario/caldo emessi con ordinanza sindacale rientrano nella protezione civile.", "frase_del_brief_insufficiente": "La funzione dichiarata è informare la popolazione: norme di comportamento, consigli di autoprotezione"},
+    {"caso": "Host degli allegati (hub-api) bloccato per robots.txt non raggiungibile: l'immagine e' registrata come sotto soglia perche' l'etichetta non basta; se fosse una scheda di comportamento sarebbe sopra soglia.", "frase_del_brief_insufficiente": "sopra soglia se l'etichetta basta a stabilirne la funzione"}
+  ]
+}
