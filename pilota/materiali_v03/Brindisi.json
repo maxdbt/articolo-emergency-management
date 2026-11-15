@@ -1,0 +1,75 @@
+{
+  "comune": "Brindisi", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-11",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Sito www.comune.brindisi.it esplorato (tetto di 100 richieste raggiunto). L'indirizzo https://comune.brindisi.it/protezionecivile e' BLOCCATO: robots.txt irraggiungibile (HTTP 502), due tentativi (dossier e prelievo): limite nostro, contenuto non visto. Il vecchio portale halleyweb ('La Protezione Civile - Comune di Brindisi') risponde HTTP 500 e il vecchio indirizzo del comune 404. Le notifiche RIR del vecchio sito rispondono 404 (fatto del comune), quelle nuove sono atti tecnici delle aziende. Il vademecum 'Protezione Civile in famiglia' (vademecum_pc_ita.pdf, pagina documento del 9/1/2025) e' la pubblicazione del Dipartimento: altro ente, non artefatto del comune. La 'Tabella delle allerte e delle criticita'' (PDF) riporta la tabella standard scenari/effetti senza comportamenti: non artefatto del comune (tabella del sistema nazionale/regionale). Il servizio SMS per non udenti 'SMS: sicuri e mai soli' e' della Questura con ENS, non del comune. Nessun video informativo sui canali YouTube del comune (solo notizie, covid, tutorial buoni spesa)."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/06/GuidaAllaSicurezza_manuale.pdf",
+      "provenienza": "pagina 'Protezione Civile' (unita' organizzativa), sezione 'In evidenza' e 'Allegati'; presentata con comunicati e articoli di stampa nell'ottobre 2026",
+      "canale": "C1",
+      "titolo": "Guida alla Sicurezza - Cosa fare prima, durante e dopo un'emergenza. Manuale per il cittadino, ed. 2026",
+      "data": "2026",
+      "tipo": "opuscolo",
+      "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Opuscolo del Comune per i cittadini, a distribuzione gratuita, sui rischi del territorio e i comportamenti; proposto in evidenza sulla pagina della Protezione civile.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "parziale", "info_solo_visiva": "si",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "20 pagine ma solo ~4.900 caratteri estraibili: le schede per rischio (idrogeologico, incendio, industriale, sismico, meteo) hanno solo titoli e poche righe nel livello testo; i 'cosa fare' e il piano familiare risultano solo grafici, e diversi rimandi sono affidati a QR code («inquadra il qr code»)."
+    },
+    {
+      "url": "https://www.comune.brindisi.it/amministrazione/unita_organizzativa/protezione-civile/",
+      "provenienza": "pagina dell'unita' organizzativa Protezione Civile del sito comunale",
+      "canale": "C1",
+      "titolo": "Protezione Civile - Cosa fare (sezioni per rischio e assistenza alle persone disabili)",
+      "data": "non indicata",
+      "tipo": "pagina_web",
+      "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Pagina del comune con norme di comportamento per rischio (temporali, alluvione, vento e mareggiate, neve, sisma, incendi, maremoto, industriale, nucleare) rivolta ai cittadini.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "Sezioni «Per dare assistenza alle persone disabili», «Per soccorrere un disabile motorio / sensoriale / cognitivo»; «Aiuta gli anziani e le persone con disabilita' che si trovano nell'edificio»."
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "APP24 (app comunale di allerta)", "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/06/GuidaAllaSicurezza_manuale.pdf",
+     "canali": ["app"],
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "Guida 2026: «Il Comune di Brindisi si e' dotato di un'app che ... puo' inviare messaggi di pubblica utilita' ... e messaggi di allerta in caso di calamita'»; app non vista."},
+    {"nome": "Allerta via SMS e WhatsApp (Meteo City Alert)", "url": "https://www.brindisireport.it/cronaca/protezione-civile-parte-il-meteo-city-alert-tramite-sms-e-whatsapp.html",
+     "canali": ["sms"],
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "Noto solo dal titolo di un articolo di stampa (C7): «riparte il sistema di allerta tramite Sms e Whatsapp»; non aperto."}
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.brindisi.it/wp-content/uploads/2026/06/GuidaAllaSicurezza_manuale.pdf", "motivo": "Testo estraibile molto ridotto rispetto alle 20 pagine: verificare a vista se le norme di comportamento e i numeri utili sono solo in immagine e se la disabilita' e' nominata."},
+    {"dove": "https://comune.brindisi.it/protezionecivile", "motivo": "Area protezione civile non raggiungibile per robots.txt irraggiungibile (502): possibile sede di materiali non visti."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Due artefatti del comune sopra soglia: la Guida alla Sicurezza 2026 (PDF con testo solo parzialmente estraibile, contenuti essenziali apparentemente in immagine) e la pagina Protezione Civile con i 'cosa fare' e una sezione di assistenza alle persone con disabilita' (orientamento assistenziale). Nessun formato accessibile dichiarato.",
+  "dubbi": [
+    {"caso": "La pagina Protezione Civile riproduce per esteso testi del Dipartimento (Io non rischio, Protezione civile in famiglia: compresi rischio vulcanico/nucleare/maremoto) dentro una pagina propria del comune. L'ho contata come artefatto del comune.", "frase_del_brief_insufficiente": "«materiali generici di altre istituzioni ospitati o linkati dal comune»: non distingue fra materiale altrui linkato e testo altrui riprodotto in una pagina del comune."},
+    {"caso": "Per la Guida 2026 ho codificato info_solo_visiva 'si' dedotto dall'assenza dei contenuti nel livello testo, senza vedere le immagini.", "frase_del_brief_insufficiente": "«info_solo_visiva: si se un'informazione essenziale ... e' data solo per immagine»: non dice se basta dedurlo dal testo estratto o se serve vedere l'artefatto."},
+    {"caso": "Il blocco di comune.brindisi.it/protezionecivile non incide sull'esito (E1), ma potrebbe nascondere materiali.", "frase_del_brief_insufficiente": "Il brief tratta il blocco solo per E4 e per l'artefatto attestato ma bloccato; non dice come annotare un'area intera non vista quando l'esito e' comunque E1."}
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "comune": "Biella", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-11",
+  "prelievi_aggiuntivi": 1,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "C1: tetto di 100 richieste raggiunto, buona parte assorbita da notizie Covid ed Emergenza freddo; le pagine centrali di protezione civile (servizio, unita organizzativa, argomento protezione-civile) sono state lette per intero dall'archivio. Nessuna pagina di norme di comportamento o di rischi. C2: canale 'Citta di Biella' (256 video letti, 1 solo non scartato, un teaser #dilloaBiella fuori tema). C4: nessun sistema di allertamento comunale individuato; la home mostra il bollettino ARPA Piemonte (widget) e il numero SMS/WhatsApp e generale dell'URP, non un servizio di allerta. Le notizie 'Allerta maltempo' (17/4/2024: restare in casa, numeri da chiamare), 'Avviso ondata di calore' (25/5/2026) e 'massima pericolosita incendi boschivi' (7/7/2026, elenco di comportamenti) sono avvisi d'allerta: contenuto di sistema/notizia, non artefatti. Io non rischio: il Gruppo comunale distribuisce in piazza (2019, 9/5/2026) scheda e pieghevole della campagna nazionale: materiale di altro ente, non artefatto del comune. Vademecum Adunata Alpini 2025: informazioni di viabilita per un grande evento, non materiale di protezione civile. Notizia 3/11/2026 su corso UICI per volontari sulla disabilita visiva: formazione per soccorritori, notizia, non artefatto."
+  },
+  "artefatti": [
+    {
+      "url": "https://comune.biella.it/novita/la-protezione-civile-comunale-incontra-la-popolazione/",
+      "provenienza": "comunicato del comune del 02/07/2026 su punto informativo al centro commerciale",
+      "canale": "C1",
+      "titolo": "Materiale informativo sulle buone pratiche di Protezione Civile e sui rischi del territorio biellese (distribuito dal Gruppo comunale)",
+      "data": "2026-07",
+      "tipo": "altro",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Noto da resoconto: il comunicato attesta la distribuzione alla popolazione di materiale informativo su buone pratiche e rischi locali (funzione informativa, destinato ai cittadini). Autorialita non accertata: potrebbe essere materiale Io non rischio.",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«distribuire materiale informativo dedicato alle buone pratiche di Protezione Civile, con particolare attenzione ai rischi che interessano il territorio biellese»"
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [
+    {"url": "https://questure.poliziadistato.it/it/Biella/articolo/5730dead5d28d751173089", "ente": "Questura di Biella / ENS", "formato": "113 accessibile via SMS per persone sorde (protocollo 2013); non e del comune"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://comune.biella.it/novita/la-protezione-civile-comunale-incontra-la-popolazione/", "motivo": "Stabilire se il 'materiale informativo' distribuito a luglio 2026 e prodotto dal comune/Gruppo comunale o e materiale Io non rischio/regionale: da questo dipende l'esito E1."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Unico artefatto sopra soglia noto solo da resoconto (materiale informativo distribuito dal Gruppo comunale nel 2026). Online nessun materiale comunicativo del comune: la pagina di servizio protezione civile e descrittiva/istituzionale. Se l'artefatto risultasse materiale Io non rischio, l'esito sarebbe E3.",
+  "dubbi": [
+    {"caso": "Comunicato che attesta materiale informativo distribuito dai volontari comunali senza dire chi l'ha prodotto; nelle altre piazze lo stesso gruppo distribuisce materiale Io non rischio.", "frase_del_brief_insufficiente": "«Se un comunicato del comune attesta un opuscolo che non è online, registralo come artefatto con noto_da_resoconto: true» insieme a «Io non rischio non prodotto dal comune» (non artefatto): il brief non dice come trattare un resoconto che non indica l'autore."},
+    {"caso": "Avviso del 7/7/2026 sugli incendi boschivi con elenco di comportamenti richiesti ai cittadini, pubblicato come notizia (non arrivato tramite un sistema di allerta).", "frase_del_brief_insufficiente": "«Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema»: qui non c'e un sistema di allerta comunale; l'ho trattato come notizia/avviso, non come artefatto."}
+  ]
+}

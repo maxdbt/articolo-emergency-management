@@ -1,0 +1,55 @@
+{
+  "comune": "Bergamo", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-11",
+  "prelievi_aggiuntivi": 2,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Sito Sportello Telematico Polifunzionale (Drupal). Il dossier ha aperto 88 pagine senza raggiungere il tetto; robots.txt esclude /document:* e /api/* (16 blocchi, quasi tutti modulistica sismica non pertinente, piu' il 'Piano di gestione dell'emergenza e di evacuazione' dello Sportello, che riguarda locali sotterranei). Il link 'Allerte di Protezione Civile' della homepage punta a pagamentipa.comune.bergamo.it/it/civil-defence-alerts, non aperto perche' robots.txt risponde HTTP 500 (limite nostro): sembra un modulo di protezione civile di tipo Municipium che potrebbe contenere schede (vedi da_verificare_umano). La pagina 'Servizio pronto intervento e protezione civile' risponde 404 (fatto del comune). L'argomento Protezione civile, la U.O. Protezione civile e la Direzione polizia locale e protezione civile non linkano materiali informativi: solo il Piano (relazione PDF tecnica, non aperta), l'iscrizione al gruppo volontari e le notizie. La notizia 'Incendi boschivi: stato di alto rischio in tutta la Lombardia - Divieti e comportamenti da adottare' riporta comportamenti indicati da Regione Lombardia per lo stato di alto rischio: norme regionali in una notizia legata a un'allerta, non artefatto del comune. Gli avvisi di allerta meteo allegano i documenti di allerta regionali. Canale YouTube 'Comune di Bergamo': 1000 video letti, 20 in tema largo (truffe, misure COVID per anziani e bambini, disabilita), nessun video informativo di protezione civile. Video trovati con la ricerca: Provincia, TV locali, ENS (COVID): non del comune. Prelievi: articolo Abili a proteggere sull'Alert System (2020); ricerca interna del sito (risultati caricati in JS, nessun esito)."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.bergamo.it/sites/default/files/allegatinews/Vademecum%20r03.pdf",
+      "provenienza": "dossier C1 (URL di partenza, cartella 'allegatinews'); nessuna pagina che lo linki individuata",
+      "canale": "C1", "titolo": "Bergamo aiuta - Emergenza Coronavirus. Informazioni e servizi (vademecum)", "data": "2020",
+      "tipo": "opuscolo", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "Guida del comune ai servizi durante l'emergenza COVID-19 (2020), con la raccomandazione di restare a casa. Raggiungibile solo per URL: allegato di una notizia che non abbiamo individuato, quindi probabilmente orfano. Inoltre l'emergenza e' sanitaria e il contenuto riguarda soprattutto i servizi, non norme di autoprotezione per rischi di protezione civile. Caso dubbio: vedi dubbi.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato", "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "Attivazione della Linea Diretta a favore delle persone disabili e delle loro famiglie in carico ai servizi alla disabilita ... in grado di fornire informazioni, ascolto e orientamento"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Alert System (chiamate vocali registrate, Comunica Italia), attivato nel marzo 2020 per l'emergenza COVID", "url": "https://www.abiliaproteggere.net/2020/04/09/comune-di-bergamo-alert-system/",
+     "canali": ["voce"],
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "no",
+     "evidenza": "La telefonata raggiunge tutti i numeri della citta' presenti sull'elenco Pagine Bianche, ma e' possibile segnalare il proprio numero. Nessun canale dichiarato per persone sorde nel resoconto; non sappiamo se il servizio sia ancora attivo."},
+    {"nome": "Pagina 'Allerte di Protezione Civile' collegata dalla homepage", "url": "https://pagamentipa.comune.bergamo.it/it/civil-defence-alerts",
+     "canali": [],
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "Non aperta: robots.txt dell'host risponde HTTP 500 (robots_non_verificabile)."},
+    {"nome": "Avvisi di allerta pubblicati come notizie, con i documenti di allerta di Regione Lombardia allegati", "url": "https://www.comune.bergamo.it/argomento-di-ricerca/protezione-civile",
+     "canali": [],
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "Allerta meteo: criticita gialla per temporali su Bergamo ... documento n. 2026.46"}
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://www.emergenzasordi.org/it/news/133653/grande-affluenza-dei-presenti-al-seminario-app-112-where-are-u-e-lombardialis-a-bergamo", "ente": "Emergenza Sordi APS / AREU Lombardia (servizio LombardiaLIS)", "formato": "Video-interpretariato LIS per il 112; seminario a Bergamo, non del comune"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://pagamentipa.comune.bergamo.it/it/civil-defence-alerts", "motivo": "Modulo di protezione civile collegato dalla homepage, non aperto per robots.txt non verificabile: potrebbe contenere schede di autoprotezione o una sezione 'Sei preparato?'."},
+    {"dove": "https://www.comune.bergamo.it/sites/default/files/allegatinews/Vademecum%20r03.pdf", "motivo": "Verificare se il vademecum COVID e' ancora linkato da una notizia del sito (orfano o no) e se rientra nel campo della protezione civile."}
+  ],
+  "esito": "E2_solo_sotto_soglia",
+  "motivazione_esito": "Sito esplorato in larga parte, ricerca e video eseguiti. Unico artefatto del comune: un vademecum COVID del 2020, sotto soglia perche' raggiungibile solo per URL e di contenuto prevalentemente sui servizi. Nessun materiale informativo di protezione civile sulle pagine viste. Il modulo 'Allerte di Protezione Civile' della homepage non e' stato aperto per un limite nostro (robots.txt in errore): l'assenza di materiali sopra soglia non e' pienamente accertata.",
+  "dubbi": [
+    {"caso": "Vademecum del comune per l'emergenza COVID-19, divulgativo, trovato solo per URL in una cartella di allegati di notizie.", "frase_del_brief_insufficiente": "«un PDF divulgativo raggiungibile per URL ma non piu' linkato da nessuna pagina (orfano)»: non abbiamo potuto verificare se sia orfano, perche' la ricerca interna non funziona senza JavaScript; il brief inoltre non dice se i materiali per l'emergenza sanitaria rientrino nella protezione civile."},
+    {"caso": "Sezione di protezione civile collegata dalla homepage, su un host il cui robots.txt e' irraggiungibile, mentre sul sito principale si trova un solo artefatto sotto soglia.", "frase_del_brief_insufficiente": "La tabella degli esiti prevede E4 solo se «nessun artefatto»: con un artefatto sotto soglia e una sezione potenzialmente rilevante bloccata da un limite nostro, l'esito E2 puo' sottostimare il comune."},
+    {"caso": "Notizia del comune che riporta i comportamenti indicati da Regione Lombardia per lo stato di alto rischio incendi.", "frase_del_brief_insufficiente": "«norme regionali non specifiche per quel territorio» (non artefatto) contro «Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema»: l'ho trattata come non artefatto."}
+  ]
+}
