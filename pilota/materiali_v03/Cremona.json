@@ -1,0 +1,89 @@
+{
+  "comune": "Cremona", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-15",
+  "prelievi_aggiuntivi": 5,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "bloccato",
+    "C7_motore": "esplorato",
+    "note": "www.comune.cremona.it esclude tutto il sito con robots.txt (regola: /) per il nostro agente: 19 URL pertinenti bloccati nel dossier, ricontrollato 1 volta oggi (BLOCCATO). informagiovani.comune.cremona.it: robots.txt in 503 (non verificabile). Gli artefatti sono attestati solo dalle etichette dei link (dossier) e da articoli di stampa locale. Canale YouTube 'Comune di Cremona': 170 video letti, nessuno di protezione civile (i 3 in tabella riguardano inclusione, web, Expo). Gli altri due canali (Unesco, Mondinsieme) sono uffici comunali fuori tema. Pagine del sito con etichetta 'Io non rischio - buone pratiche di protezione civile' (campagna nazionale, autore presumibilmente non comunale) e 'Aziende a rischio di incidente rilevante' (bloccate, contenuto ignoto) non registrate come artefatti. Il seminario con LIS sull'App 112 Where Are U (11/10/2025) e' di Emergenza Sordi APS/AREU, non del comune: evento, non artefatto."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.cremona.it/schede-informative/cosa-fare-caso-emergenza-vademecum-comportamenti",
+      "provenienza": "dossier, ostacoli: link con etichetta 'Cosa fare in caso di emergenza e vademecum comportamenti | Comune di Cremona'; ricontrollato oggi: BLOCCATO",
+      "canale": "C1", "titolo": "Cosa fare in caso di emergenza e vademecum comportamenti", "data": "non nota",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "artefatto attestato ma bloccato: scheda informativa del sito comunale, l'etichetta ('cosa fare', 'vademecum comportamenti') basta a stabilirne la funzione",
+      "noto_da_resoconto": false, "raggiungibilita": "bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "etichetta del link: «Cosa fare in caso di emergenza e vademecum comportamenti»"
+    },
+    {
+      "url": "https://www.comune.cremona.it/schede-informative/neve-cosa-fare",
+      "provenienza": "articolo La Quinta T 'Il Comune di Cremona annuncia il nuovo piano-neve e i recapiti di emergenza' (archiviato), che cita l'URL",
+      "canale": "C7", "titolo": "Neve: cosa fare (vademecum)", "data": "non nota",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "vademecum 'cosa fare in caso di nevicate' sul sito del comune, attestato dalla stampa e non apribile (robots.txt)",
+      "noto_da_resoconto": true, "raggiungibilita": "bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«disponibile sul sito del Comune il vademecum su cosa fare in caso di nevicate con i recapiti telefonici»"
+    },
+    {
+      "url": "https://www.comune.cremona.it/novita/avvisi/ondate-calore-come-affrontare-caldo-estivo",
+      "provenienza": "articolo Cremonaoggi 24/07/2026 (archiviato) che linka la pagina; dossier: link 'EMERGENZA CALDO ... ONDATA DI CALORE IN CORSO' (media/3978) bloccato",
+      "canale": "C7", "titolo": "Ondate di calore: come affrontare il caldo estivo (pagina e locandina con consigli pratici)", "data": "2026-07",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "campagna informativa del comune con consigli di comportamento e numeri utili (anche della Protezione Civile comunale), su pagina del sito; attestata dalla stampa, non apribile",
+      "noto_da_resoconto": true, "raggiungibilita": "bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«i consigli pratici di comportamento, i contatti per informazioni e richieste di soccorso elencati nella locandina allegata»; campagna per proteggere «soprattutto i più fragili»"
+    },
+    {
+      "url": "https://www.cremonaoggi.it/2024/01/26/cremona-il-comune-aggiorna-il-piano-di-protezione-civile/",
+      "provenienza": "articolo Cremonaoggi 26/01/2024 (archiviato): dichiarazione dell'assessora alla Protezione Civile",
+      "canale": "C7", "titolo": "Segnaletica con informazioni in caso di calamita' nei quartieri", "data": "2024-01",
+      "tipo": "altro", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "noto da resoconto: segnaletica informativa per la popolazione distribuita nei quartieri; funzione informativa e destinatari cittadini dichiarati (vedi dubbi)",
+      "noto_da_resoconto": true, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«È stata predisposta anche una segnaletica con informazioni importanti in caso di calamità, che saranno distribuiti nei vari quartieri»"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Allerte di Protezione Civile (pagina comunale, contenuto ignoto)", "url": "https://www.comune.cremona.it/schede-informative/allerte-protezione-civile",
+     "canali": [], "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "solo etichetta del link nel dossier (bloccato da robots.txt); non e' noto se esista un servizio comunale di avviso (SMS/app) ne' se la pagina spieghi i comportamenti per codice colore"}
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://www.emergenzasordi.org/it/news/133643/11-ottobre-2025-seminario-app-112-where-are-u-e-municipium-sos-polizia-locale-a-cremona", "ente": "Emergenza Sordi APS / AREU Lombardia", "formato": "seminario a Cremona con LIS e sottotitoli sull'App 112 Where Are U e LombardiaLIS (evento, non materiale del comune)"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.cremona.it/schede-informative/cosa-fare-caso-emergenza-vademecum-comportamenti", "motivo": "bloccata da robots.txt: contenuto e formati da verificare a mano, e se sia testo del comune o rimando al vademecum del Dipartimento"},
+    {"dove": "https://www.comune.cremona.it/schede-informative/allerte-protezione-civile", "motivo": "bloccata: stabilire se spiega i comportamenti per livello di allerta (materiale) e se esiste un sistema di allerta comunale"},
+    {"dove": "https://www.comune.cremona.it/argomenti/protezione-civile/schede-informative", "motivo": "elenco delle schede informative di protezione civile, bloccato: possibili altri artefatti"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Sito comunale interamente escluso da robots.txt; artefatti sopra soglia attestati ma bloccati (scheda 'Cosa fare in caso di emergenza e vademecum comportamenti', vademecum neve, campagna ondate di calore) e una segnaletica nota da resoconto. Nessun formato accessibile accertabile.",
+  "dubbi": [
+    {"caso": "Campagna 'ondate di calore' del comune: rischio sanitario, adesione a una campagna del Ministero della Salute; non e' chiaro se rientri nei materiali di protezione civile ne' se la locandina sia un template ministeriale", "frase_del_brief_insufficiente": "La funzione dichiarata è informare la popolazione: norme di comportamento, consigli di autoprotezione, schede «cosa fare se»"},
+    {"caso": "Segnaletica informativa di quartiere (nota da resoconto): non e' chiaro se la segnaletica sia un 'materiale comunicativo' e se un annuncio del 2024 al futuro ('saranno distribuiti') basti ad attestarne l'esistenza", "frase_del_brief_insufficiente": "Se un comunicato del comune attesta un opuscolo che non è online, registralo come artefatto con noto_da_resoconto: true"},
+    {"caso": "Scheda bloccata 'Cosa fare in caso di emergenza e vademecum comportamenti': l'etichetta indica la funzione ma non se il contenuto e' del comune o il vademecum del Dipartimento ospitato (che non sarebbe artefatto)", "frase_del_brief_insufficiente": "sopra soglia se l'etichetta basta a stabilirne la funzione"}
+  ]
+}
