@@ -1,0 +1,93 @@
+{
+  "comune": "Frosinone", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-15",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito comunale (WordPress, tema Designers Italia) letto da 25 sitemap; pagina Servizio di Protezione Civile e pagina servizio Piano di Emergenza Comunale senza materiali informativi per i cittadini (la pagina del piano elenca solo fascicoli e tavole tecniche). Tre ricerche interne aggiuntive (\"norme di comportamento\", \"cosa fare in caso\", \"opuscolo protezione civile\") senza materiali pertinenti. Il sottodominio web.comune.frosinone.it/meteo/fr/ intitolato 'Protezione Civile Frosinone' e' solo una stazione meteo (2014). Due canali YouTube: 'Comune di Frosinone' (402 video, nessuno in tema) e 'Protezione Civile Comune di Frosinone' (solo video della nevicata 2012). Gli avvisi di allerta pubblicati come notizie contengono 'consigli utili e norme di comportamento': contenuto del sistema di allerta."
+  },
+  "artefatti": [
+    {
+      "url": "https://comune.frosinone.it/wp-content/uploads/2026/07/Volantino_Progetto-Emergenza-Caldo-2026.pdf",
+      "provenienza": "allegato del comunicato https://comune.frosinone.it/novita/frosinone-servizio-emergenza-caldo-assistenza-gratuita-per-anziani-e-persone-fragili-2/",
+      "canale": "C1",
+      "titolo": "Progetto Emergenza Caldo 2026 - Un aiuto gratuito per persone in condizione di fragilita' (volantino)",
+      "data": "2026-07-09",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Volantino che promuove un servizio di assistenza sociale (Pronto Intervento Sociale) per l'ondata di calore: elenca le prestazioni del servizio, fra cui 'informazioni sui comportamenti da adottare', ma non contiene esso stesso norme di comportamento o consigli di autoprotezione. Raggiungibile solo come allegato di un comunicato.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "COSA OFFRE IL SERVIZIO: ascolto e valutazione del bisogno; informazioni sui comportamenti da adottare durante le ondate di calore; ..."
+    },
+    {
+      "url": "https://www.youtube.com/channel/UCrieOZ-EGGslftYNsepxV4g",
+      "provenienza": "canale YouTube 'Protezione Civile Comune di Frosinone' (trovato da ricerca, dossier C2)",
+      "canale": "C2",
+      "titolo": "Video sulla nevicata del 3 febbraio 2012 (4D0nFMDZk2E, 9K8JhpEqKSM, A329g5VPdTE, 3tu1d38cHCI)",
+      "data": "2014-03-14",
+      "tipo": "video",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Video storici/documentari sulla nevicata del 2012: non informano su comportamenti.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Titoli: 'Frosinone sommersa dalla neve 3 Febbraio 2012', 'La grande nevicata su Frosinone 3 Febbraio 2012'"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Avvisi di allerta meteo pubblicati come notizie sul sito, con consigli utili e norme di comportamento",
+      "url": "https://comune.frosinone.it/novita/allerta-meteo/",
+      "canali": [],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "Si informa la cittadinanza che e' stata emessa un'Allerta Meteo di colore ARANCIONE ... CONSIGLI UTILI E NORME DI COMPORTAMENTO - Viabilita' ... Sosta all'aperto ... Sicurezza domestica"
+    },
+    {
+      "nome": "Canali WhatsApp e Telegram del Comune (generalisti) e numero verde protezione civile 800 689868",
+      "url": "https://t.me/cittadifrosinone",
+      "canali": ["telegram"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Linkati dalla pagina Servizio di Protezione Civile (WhatsApp channel e t.me/cittadifrosinone); non aperti, non e' dichiarato che servano per l'allertamento."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.youtube.com/channel/UCrieOZ-EGGslftYNsepxV4g", "motivo": "Verificare se il canale 'Protezione Civile Comune di Frosinone' e' del Comune o del Gruppo comunale di volontari (dossier: origine 'ricerca')."}
+  ],
+  "esito": "E2_solo_sotto_soglia",
+  "motivazione_esito": "Sito esplorato, ricerca e video eseguiti. Trovati solo un volantino promozionale di un servizio sociale per l'emergenza caldo e video storici sulla nevicata 2012, entrambi sotto soglia. Nessuna pagina o opuscolo di norme di comportamento/autoprotezione proposto ai cittadini fuori dagli avvisi di allerta. Pagine del piano, comunicati e notizie (esercitazioni, formazione LIS dei carabinieri a cura della Regione) non sono artefatti.",
+  "dubbi": [
+    {"caso": "Volantino che pubblicizza un servizio di assistenza per l'ondata di calore, che tra le prestazioni offre 'informazioni sui comportamenti da adottare' (non le contiene).", "frase_del_brief_insufficiente": "La funzione dichiarata e' informare la popolazione: norme di comportamento, consigli di autoprotezione, schede «cosa fare se», guide, video informativi."},
+    {"caso": "Il volantino sta solo come allegato di un comunicato (notizia): il brief esclude i comunicati come artefatti ma non dice se un allegato di un comunicato sia raggiungibile 'da un contesto rivolto ai cittadini'.", "frase_del_brief_insufficiente": "È raggiungibile da un contesto rivolto ai cittadini: una pagina propria, una pagina tematica o di rischio che lo propone al pubblico, o un canale ufficiale del comune"}
+  ]
+}
