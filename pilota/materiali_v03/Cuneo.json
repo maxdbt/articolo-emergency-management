@@ -1,0 +1,59 @@
+{
+  "comune": "Cuneo", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-15",
+  "prelievi_aggiuntivi": 1,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Portale dedicato protezionecivile.comune.cuneo.it (rifatto, aggiornato 19/11/2025) aperto per intero: pagine Rischi territoriali, Allerta e Fase Operativa (solo rimando al bollettino ARPA), Servizio ALERT (canale WhatsApp), Rischio idrogeologico, Pericolo monossido di carbonio, Sistema comunale, Gruppo volontari, Reperibilita' H24. La pagina indice promette 'le buone norme di comportamento' ma la vecchia pagina 'Buone norme di comportamento' risponde 404 dopo il rifacimento (fatto del comune), cosi' come la vecchia pagina 'Il filmato con Elmo e Pluvio ed il gioco interattivo' e il vecchio servizio SMS WebAlert. Ricerca interna 'comportamento' sul portale: nessun risultato pertinente. Volantino 'rischio monossido di carbonio' (italiano, rumeno, arabo) ospitato sulla pagina comunale ma redatto da ASL CN1 e Maxiemergenza 118: materiale di altro ente, non registrato come artefatto (vedi altri_enti e dubbi). GeoPortale del piano (GisMaster): cartografia del piano, non aperto. Pagine 'Comportamenti di autoprotezione' della Provincia di Cuneo: altro ente. Corso Protezione Civile/UICI per volontari (2024): formazione dei soccorritori, non materiale per cittadini. Canale YouTube 'Comune di Cuneo' (dal sito): 150 video letti, a tema solo i due 'Elmo e Pluvio' (2010)."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.youtube.com/watch?v=G1TLyDcZ0ms",
+      "provenienza": "dossier C2, canale ufficiale 'Comune di Cuneo' (collegato dal sito); video PXpo4dvTxgY e G1TLyDcZ0ms",
+      "canale": "C2", "titolo": "Elmo e Pluvio / Elmo e Pluvio 2", "data": "2010-05-19",
+      "tipo": "video", "autore": "comune", "destinatario": "scuole",
+      "sopra_soglia": "si", "motivo_soglia": "video di sensibilizzazione e didattica sul servizio di protezione civile comunale, pubblicati sul canale ufficiale del comune (vedi dubbi: durata 15-19 s, contenuto sul ruolo del servizio piu' che sui comportamenti)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "descrizione: «Nell'ambito delle attività di sensibilizzazione e didattica sono stati realizzati un filmato ed un gioco interattivo sul ruolo del servizio di protezione civile comunale»"
+    },
+    {
+      "url": "https://protezionecivile.comune.cuneo.it/protezione-civile/rischi-territoriali-e-situazioni-di-emergenza/rischio-idrogeologico/",
+      "provenienza": "dossier C1 (pagina archiviata), portale protezione civile del comune",
+      "canale": "C1", "titolo": "Rischio idrogeologico", "data": "aggiornata 19/11/2025",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "descrizione tecnica del rischio e dei corsi d'acqua del territorio, senza norme di comportamento ne' consigli di autoprotezione",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Le aree a rischio idrogeologico nel Comune di Cuneo ... Fiume Stura di Demonte ... Torrente Gesso ...»"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Servizio ALERT Protezione Civile - canale WhatsApp 'Comune Cuneo - Protezione Civile'", "url": "https://protezionecivile.comune.cuneo.it/protezione-civile/rischi-territoriali-e-situazioni-di-emergenza/servizio-alert-protezione-civile/",
+     "canali": ["app"], "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "no",
+     "evidenza": "«comunicare in tempo reale agli iscritti possibili eventi calamitosi ... tramite l'invio di messaggi attraverso il nuovo canale WhatsApp»; oltre 4.000 iscritti (2025); ha sostituito i precedenti servizi (SMS WebAlert). Nessun canale dichiarato per persone sorde o cieche"}
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://protezionecivile.comune.cuneo.it/protezione-civile/rischi-territoriali-e-situazioni-di-emergenza/pericolo-monossido-di-carbonio/", "ente": "ASL CN1 e Servizio Maxiemergenza 118 Cuneo (ospitato dal comune)", "formato": "volantino in lingua straniera (rumeno, arabo) oltre all'italiano"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://www.youtube.com/watch?v=G1TLyDcZ0ms ; https://www.youtube.com/watch?v=PXpo4dvTxgY", "motivo": "youtube non raggiungibile da qui: verificare contenuto (comportamenti o solo presentazione del servizio), sottotitoli impressi e se siano solo anteprime del filmato completo"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Unico artefatto sopra soglia: i due brevi video didattici 'Elmo e Pluvio' (2010) sul canale ufficiale; la pagina Rischio idrogeologico e' sotto soglia. Le norme di comportamento e il filmato del vecchio sito non sono piu' raggiungibili (404 dopo il rifacimento). Nessun formato accessibile del comune; le uniche traduzioni sono nel volantino CO di ASL/118. Se i video non fossero considerati sopra soglia l'esito sarebbe E2.",
+  "dubbi": [
+    {"caso": "Video 'Elmo e Pluvio' (15-19 secondi, 2010) del canale comunale: dichiarano funzione di 'sensibilizzazione e didattica' sul ruolo del servizio di protezione civile, non su comportamenti; potrebbero essere solo anteprime", "frase_del_brief_insufficiente": "La funzione dichiarata è informare la popolazione: norme di comportamento, consigli di autoprotezione, schede «cosa fare se», guide, video informativi"},
+    {"caso": "Volantino monossido di carbonio redatto da ASL CN1/118 di Cuneo (ente locale, contenuto specifico ma non territoriale), proposto dal portale comunale con traduzioni in rumeno e arabo: non e' chiaro se sia 'materiale generico di altra istituzione' o un artefatto promosso dal comune; ne' se il rischio CO rientri nella protezione civile", "frase_del_brief_insufficiente": "materiali generici di altre istituzioni ospitati o linkati dal comune (Vademecum del Dipartimento, Io non rischio non prodotto dal comune, norme regionali non specifiche per quel territorio)"},
+    {"caso": "La pagina 'Servizio ALERT' e la notizia 'Attivato un canale Whatsapp' spiegano come iscriversi al canale (link, 'basta un clic'): non e' chiaro se una pagina di iscrizione sia un 'prodotto che spiega come usare un sistema di allerta' (artefatto) o parte del sistema", "frase_del_brief_insufficiente": "Rientra anche un prodotto che spiega ai cittadini come usare un sistema di allerta, per esempio un tutorial su come iscriversi agli SMS"}
+  ]
+}
