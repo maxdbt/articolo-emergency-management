@@ -1,0 +1,27 @@
+{
+  "comune": "Chieti", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-15",
+  "prelievi_aggiuntivi": 6,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "nessun sistema di allertamento comunale trovato",
+    "C7_motore": "esplorato",
+    "note": "C1: pagine HTML del sito WordPress esplorate per intero (argomenti 'protezione civile' e 'risposta alle emergenze', documenti pubblici, notizie, sitemap; 4 ricerche interne: allerta, norme di comportamento, opuscolo, consigli). Tutti i PDF del sito sono esclusi da robots.txt (regola /*.pdf): 17 PDF non aperti, fra cui il piano di emergenza, 'Il Piano in sintesi' (piano pluriennale contro il dissesto, presentato in una notizia: per contesto e' un documento di programmazione degli interventi, non di comportamenti) e il 'quaderno incendi' (vedi dubbi). Il vecchio sito comune.chieti.gov.it (pagina 'Direzione Protezione Civile' trovata in C7) non e' raggiungibile: robots.txt non verificabile (URLError), nessuna richiesta inviata. Non sono artefatti: la notizia 'Incendio a Filippone, avviso alla cittadinanza' (07/08/2026) con precauzioni puntuali durante l'evento (avviso su evento in corso); la notizia sulla sospensione idrica di aprile 2026 con il 'vademecum aca per la cittadinanza' allegato (PDF bloccato, autore il gestore idrico ACA, servizio idrico non rischio di protezione civile); le ordinanze; le schede di censimento per volontariato e mezzi; il regolamento. La notizia del 23/06/2026 su 'Io non rischio' riporta poche norme di comportamento antincendio nel testo e rimanda al sito nazionale della campagna. La notizia sull'ordinanza antincendio annuncia che sul sito 'verranno diffusi i materiali della campagna nazionale Io non rischio e il Vademecum ... realizzato da Anci e dal Corpo nazionale dei Vigili del fuoco': materiali di altri enti. C2: canale 'Comune Chieti' (15 video letti, 2 in tema: dichiarazioni del sindaco 2021 su emergenza caldo e contagi, non materiali informativi riconoscibili come tali dal titolo; nessuna descrizione). Gli altri video sono di associazioni, emittenti e privati."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [
+    {"url": "https://questure.poliziadistato.it/it/Chieti/articolo/106259b27b96cb983516219822", "ente": "Questura di Chieti / ENS", "formato": "progetto S.O.S. Sordi: richiesta di emergenza al 113 via e-mail per persone sorde (canale di emergenza, non materiale comunicativo; non del comune)"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://comune.chieti.it/wp-content/uploads/2026/06/381aae3e-f76e-4acb-b56e-a2cd56f329fb.pdf (linkato da https://comune.chieti.it/novita/io-non-rischio-la-campagna-nazionale-di-protezione-civile-per-la-prevenzione-degli-incendi-boschivi/)", "motivo": "PDF 'quaderno incendi' / 'quaderni della prevenzione' caricato sul sito comunale e proposto ai cittadini, bloccato da robots.txt: verificare autore (comune o campagna nazionale/altro ente), contenuto e formati."},
+    {"dove": "https://comune.chieti.it/wp-content/uploads/2026/10/e56c7a36-14b3-48bf-9759-71d4bb819750.pdf", "motivo": "'Il Piano in sintesi' bloccato da robots.txt: verificare che sia solo sintesi tecnica del piano contro il dissesto e non contenga una parte divulgativa con comportamenti."},
+    {"dove": "video YouTube Wp0OF5BK9aM (canale Comune Chieti, 2021)", "motivo": "'Il sindaco Diego Ferrara sull'emergenza caldo': senza descrizione, non visionabile da questa rete; verificare se contiene consigli di autoprotezione."}
+  ],
+  "esito": "E4_non_verificabile",
+  "motivazione_esito": "Nessun artefatto accertato. Le pagine HTML sono state esplorate e i video cercati, ma tutti i PDF del sito sono esclusi da robots.txt; fra questi c'e' l'unico candidato con funzione informativa dichiarata dall'etichetta ('quaderno incendi', proposto ai cittadini in una notizia del comune), di cui non possiamo accertare l'autore. Il vecchio sito non e' raggiungibile per robots.txt non verificabile. L'assenza non e' quindi documentata da noi: limite nostro, non del comune.",
+  "dubbi": [
+    {"caso": "PDF 'quaderno incendi' caricato dal comune e proposto in una notizia su 'Io non rischio', bloccato da robots.txt. L'etichetta basta a stabilirne la funzione, non l'autore: se e' del comune e' un artefatto sopra soglia bloccata_da_noi (esito E1), se e' della campagna nazionale o di un altro ente non e' un artefatto. Ho scelto di non registrarlo e di codificare E4.", "frase_del_brief_insufficiente": "Se una pagina del comune linka un materiale che noi non possiamo aprire (robots.txt, 403), e l'etichetta o il contesto ne dicono la funzione, trattalo come il materiale noto da resoconto ... sopra soglia se l'etichetta basta a stabilirne la funzione. (non dice che fare quando l'etichetta stabilisce la funzione ma non l'autore, e i materiali di altri enti 'non sono artefatti affatto')"},
+    {"caso": "Sito HTML esplorato ma tutti i PDF esclusi da robots.txt: scelta fra E3 e E4.", "frase_del_brief_insufficiente": "E4_non_verificabile: sito o ricerca non eseguibili per un limite nostro (robots.txt, 403, errore di rete), e nessun artefatto (non dice se un blocco parziale, limitato ai PDF, basta per E4)"}
+  ]
+}

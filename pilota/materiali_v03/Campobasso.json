@@ -1,0 +1,34 @@
+{
+  "comune": "Campobasso", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-15",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Il sito principale www.comune.campobasso.it/sito/ è un'applicazione Kportal (Angular): tutte le pagine archiviate (argomento Protezione civile, Risposta alle emergenze, Servizio Protezione Civile, avvisi Emergenza acqua) restituiscono lo stesso guscio di ~19 KB con il solo titolo. Limite nostro (chiarimento v0.3.1). Ho prelevato il bundle main.js solo per verificare la natura SPA (endpoint kapi/api); non ho ricostruito le chiamate API. Il vecchio portale egov.comune.campobasso.it (Halley) ha una pagina 'Protezione civile' che linka solo il piano e le planimetrie (piano rischio sismico 'in fase di aggiornamento'), tutti bloccati da robots.txt (/*/images/*), e comunque documenti tecnici del piano. Nessun canale YouTube del comune trovato (candidato 'Consiglio Comunale di Campobasso' non è il comune come ente comunicante); i 31 video sono servizi giornalistici o di altri enti. C7: articolo Molise Network 26/01/2026 sull'approvazione del nuovo piano, che 'sarà oggetto di una specifica comunicazione pubblica rivolta alla cittadinanza' (annuncio, non attestazione di un materiale); servizi TV su 'Io non rischio' a Campobasso (campagna nazionale, non prodotta dal comune)."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [
+    {
+      "nome": "Campobasso Informa (canale WhatsApp broadcast del Comune)",
+      "url": "https://www.comune.campobasso.it/sito/notizia/202980-il-17-febbraio-2025-parte-il-servizio-whatsapp-campobasso-informa",
+      "canali": ["app"],
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Da articolo Primonumero 05/02/2025: «Emergenze, eventi, appuntamenti, chiusure delle scuole per neve sono solamente alcune delle informazioni che il Comune potrà inviare» agli iscritti; iscrizione con messaggio WhatsApp. Nessun riferimento a persone con disabilità. Pagina comunale non leggibile (SPA)."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.campobasso.it/sito/argomento/202662-protezione-civile", "motivo": "Sito SPA Kportal non leggibile dallo strumento: verificare a browser se la sezione Protezione civile contiene materiali informativi (in particolare la 'comunicazione pubblica rivolta alla cittadinanza' annunciata dopo l'approvazione del piano a gennaio 2026)."}
+  ],
+  "esito": "E4_non_verificabile",
+  "motivazione_esito": "Sito principale costruito in JavaScript (Kportal), illeggibile per lo strumento; documenti del portale egov bloccati da robots.txt. Ricerca C7 e video eseguiti senza trovare materiali del comune. Nessun artefatto e il limite è nostro: E4, non E3.",
+  "dubbi": [
+    {
+      "caso": "Per verificare la natura SPA ho prelevato il bundle JavaScript del sito, che rivela gli endpoint JSON (kapi/api/sito/...). Le API sarebbero probabilmente interrogabili con lo strumento (stesso host, robots non verificato su /kapi), ma non l'ho fatto.",
+      "frase_del_brief_insufficiente": "«Sito costruito in JavaScript (SPA: Kportal, MyPortal e simili ...): è un limite nostro, come robots.txt»: il brief non dice se sia ammesso (o richiesto) interrogare con pilota_preleva gli endpoint JSON pubblici della SPA quando sono individuabili."
+    }
+  ]
+}
