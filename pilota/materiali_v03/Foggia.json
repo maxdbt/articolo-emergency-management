@@ -1,0 +1,51 @@
+{
+  "comune": "Foggia", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-15",
+  "prelievi_aggiuntivi": 7,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito Municipium (www.comune.foggia.it) e sito della Polizia Locale (polizialocale.comune.foggia.it, che ospita la categoria Protezione civile). Il dossier ha raggiunto il tetto di 100 richieste; ho riletto la sitemap (2333 url) e aperto le sezioni Municipium di protezione civile non coperte dal dossier: 'Sei preparato?' (contenuti 'a cura del Dipartimento nazionale'), 'Informazioni' ('Nessuna informazione disponibile'), 'Livelli d'Allerta' (solo codici colore). Il PDF 'PPC Popolazione Foggia - Dicembre 2025' (due URL) non si è potuto aprire: lo strumento risponde 'troppo_grande', limite nostro. Canale YouTube 'Città di Foggia': un solo video, fuori tema."
+  },
+  "artefatti": [
+    {
+      "url": "https://foggia-api.municipiumapp.it/s3/2821/allegati/ppc-per-la-popolazione-foggia-dicembre-2025_cp.pdf",
+      "provenienza": "allegato ai comunicati 'Consultazione pubblica sulla bozza del Piano Comunale di Protezione Civile' (4/12/2025) e 'Piano comunale di Protezione Civile, pubblicata la bozza a disposizione della cittadinanza' (9/12/2025)",
+      "canale": "C1", "titolo": "PPC Popolazione Foggia - Dicembre 2025", "data": "2025-12",
+      "tipo": "altro", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "non aperto (troppo grande per lo strumento); il titolo ('per la popolazione') farebbe pensare a una versione per i cittadini, ma i comunicati lo presentano come 'la bozza del Piano di Protezione Civile comunale' da sottoporre a osservazioni: l'etichetta non basta a stabilirne una funzione informativa",
+      "noto_da_resoconto": false, "raggiungibilita": "bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'si rende disponibile alla cittadinanza la bozza del Piano di Protezione Civile comunale, affinché chiunque possa prenderne visione e segnalare eventuali integrazioni o osservazioni'"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Comunicati di allerta meteo della Polizia Locale (sito polizialocale.comune.foggia.it)", "url": "https://polizialocale.comune.foggia.it/pl/category/protezione-civile/", "canali": [],
+     "attenzione_mobilita": "no", "attenzione_sensoriale": "no",
+     "evidenza": "avvisi pubblicati sul web a ogni messaggio di allerta regionale, con le norme di autoprotezione tratte dal sito del Dipartimento ('Aiuta gli anziani e le persone con disabilità che si trovano nell'edificio'); canale web, non previsto dallo schema"},
+    {"nome": "Avvisi per le ondate di calore sul sito comunale e della Polizia Locale", "url": "https://www.comune.foggia.it/it/news/ondata-di-calore-27-29-giugno-2022", "canali": [],
+     "attenzione_mobilita": "no", "attenzione_sensoriale": "no",
+     "evidenza": "notizie legate al singolo evento (2019, 2022, 2023) con consigli: 'Non lasciare persone non autosufficienti, bambini e anziani ... nella macchina parcheggiata al sole'"},
+    {"nome": "IT-alert (nazionale)", "url": "https://polizialocale.comune.foggia.it/pl/2023/09/08/it-alert-al-via-test-del-nuovo-sistema-di-allarme-pubblico-in-puglia/", "canali": [],
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "solo l'annuncio del test regionale con la nota del Dipartimento; non è un sistema comunale"}
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://foggia-api.municipiumapp.it/s3/2821/allegati/ppc-per-la-popolazione-foggia-dicembre-2025_cp.pdf", "motivo": "PDF non aperto (troppo grande per lo strumento): stabilire se è il piano completo in bozza o una versione divulgativa per la popolazione; da questo dipende l'esito (E2 oppure E1/E3)"}
+  ],
+  "esito": "E2_solo_sotto_soglia",
+  "motivazione_esito": "Nessun materiale informativo del comune sopra soglia: niente pagine di autoprotezione proprie (la sezione Municipium 'Sei preparato?' riproduce contenuti del Dipartimento, 'Informazioni' è vuota), nessun opuscolo, nessun video di protezione civile sul canale comunale. L'unico candidato è il PDF 'PPC Popolazione' della consultazione pubblica sul Piano, che non abbiamo potuto aprire e che il contesto presenta come bozza del Piano. Le norme di comportamento compaiono solo negli avvisi di allerta e di ondata di calore (contenuto del sistema). Esito fragile: dipende dal PDF non aperto.",
+  "note": "Non artefatti: comunicati su approvazione e consultazione del Piano; pagina 'Piano Protezione Civile' della Polizia Locale (atterraggio); ordinanze antincendio e moduli per la bruciatura delle stoppie (regolatori); campagna di cultura di PC nelle scuole con le associazioni ('Protezione Civile, persone straordinarie tra la gente comune'), attività senza un materiale attestato; notizie sull'evacuazione per l'ordigno bellico del 2 giugno 2024 (avvisi legati all'evento, con questionario per i residenti con difficoltà di trasporto e un numero 'per segnalare persone non autosufficienti': attenzione alla mobilità legata a quell'evento, non a un sistema permanente); locandina del Ministero della Salute sul caldo affissa negli uffici (altro ente); 'Sei preparato?' su Municipium, 'a cura del Dipartimento nazionale' (altro ente, formato non accessibile dichiarato); notizie del 2026 sulla mappatura partecipata 'Sicuri Insieme' (solo stampa, non verificato che sia del comune). Video: messaggio del sindaco sul Coronavirus (2020) con interprete dichiarato in descrizione, ma su un canale privato e non di protezione civile; seminari di Emergenza Sordi APS su Where Are U (associazione).",
+  "dubbi": [
+    {"caso": "Notizie del comune legate a una singola ondata di calore (2019, 2022, 2023) che danno consigli di comportamento: avviso (contenuto del sistema) o materiale informativo? Codificate come avvisi, quindi non artefatti. Se fossero materiali, 'Rischi del caldo e relativi metodi di mitigazione' (2019) sarebbe sopra soglia e l'esito diventerebbe E1.", "frase_del_brief_insufficiente": "Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì."},
+    {"caso": "PDF attestato ma non aperto per un limite dello strumento ('troppo_grande', non robots/403): trattato come 'bloccata_da_noi'. Il titolo suggerisce una versione per la popolazione, il contesto una bozza del Piano.", "frase_del_brief_insufficiente": "Se una pagina del comune linka un materiale che noi non possiamo aprire (robots.txt, 403), e l'etichetta o il contesto ne dicono la funzione, trattalo come il materiale noto da resoconto"},
+    {"caso": "Sezione 'Sei preparato?' generata dal template Municipium con contenuti del Dipartimento, dentro la sezione Protezione civile del sito comunale: trattata come materiale di altro ente.", "frase_del_brief_insufficiente": "materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina"}
+  ]
+}
