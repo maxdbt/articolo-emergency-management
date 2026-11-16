@@ -1,0 +1,64 @@
+{
+  "comune": "Imperia", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-16",
+  "prelievi_aggiuntivi": 9,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Il dossier ha raggiunto il tetto di 100 richieste su 430 URL pertinenti e non ha aperto la sezione Municipium 'Protezione civile' (/it/menu/civil-defence: Livelli d'Allerta, Chiamate d'emergenza, Avvisi criticita, Informazioni, Punti di interesse, Sei preparato?), trovata da me via sitemap. 'Sei preparato?' (/it/civil-defence-are-you-prepared, 13 schede di rischio incluse vulcanico e valanga) e dichiarata 'a cura del Dipartimento nazionale': contenuto generico del DPC nel template Municipium, non artefatto del comune (scheda maremoto letta: testo HTML, nessuna menzione della disabilita). 'Livelli d'Allerta' elenca solo i codici colore senza comportamenti (widget). Il dominio protezionecivileimperia.it (dall'indirizzo email del gruppo volontari) risponde 403 su http e errore di rete su https: limite nostro, non approfondito. La notizia 'Prevenzione incendi boschivi: i consigli e le informazioni della Protezione Civile comunale' (3/7/2026) riporta i divieti del decreto regionale 4992/2026 e l'invito a segnalare al 112, e attesta l'affissione di manifesti di una campagna promossa da Regione Liguria e Vigili del Fuoco: notizia + materiale di altri enti, non registrata come artefatto (vedi dubbi). Le notizie di allerta riportano solo livello e orari, senza norme di comportamento. Il piano (Amministrazione trasparente) e la pagina di Abili a proteggere sul piano inclusivo del 2019 non sono artefatti. Canale YouTube del comune: 86 video, tutti fuori tema; gli altri video sono di canali amatoriali o testate locali (ImperiaTV 2019 'nuova cartellonistica e incontri con le scuole': servizio giornalistico su un evento)."
+  },
+  "artefatti": [
+    {
+      "url": "https://imperia-api.municipiumapp.it/s3/3342/allegati/i_10_consigli_per_prevenire_gli_effetti_del_caldo_sulla_salute.pdf",
+      "provenienza": "https://www.comune.imperia.it/it/news/emergenza-caldo-interventi-attivi-dellambito-territoriale-sociale-3-imperiese",
+      "canale": "C1",
+      "titolo": "10 consigli per prevenire gli effetti del caldo sulla salute",
+      "data": "2025-08-04",
+      "tipo": "opuscolo",
+      "autore": "altro",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Guida di tema sanitario (ondate di calore) proposta in una notizia della categoria Salute a cura dell'Ambito Territoriale Sociale 3; il titolo coincide con il decalogo ministeriale e l'autore non e accertabile perche il PDF non restituisce testo: probabile materiale di altro ente e fuori dal perimetro di protezione civile. Registrato per trasparenza, vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "no",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Notizia: 'E disponibile la guida \"10 consigli per prevenire gli effetti del caldo sulla salute\", un utile vademecum con indicazioni semplici e pratiche'; PDF di 3 pagine da cui pilota_preleva non estrae testo."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Sindaci in Contatto 2.0",
+      "url": "https://www.comune.imperia.it/it/page/emergenza-imperia-attiva-nuovo-sistema-di-comunicazione",
+      "canali": ["voce", "sms", "email"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "Pagina comunale: 'In caso di emergenza ... i cittadini riceveranno una chiamata vocale del Sindaco'; chiamate automatiche ai fissi in elenco, iscrizione del cellulare via numero verde o modulo online. L'informativa del modulo cita 'sms; chiamate vocali; fax; mail; posta' ma nessun canale e dichiarato per persone sorde o cieche; nessun campo o opzione per persone con disabilita nel modulo."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "http://protezionecivileimperia.it/", "motivo": "Dominio del gruppo comunale volontari di protezione civile, 403 per noi: possibile sede di materiali non verificata."},
+    {"dove": "https://imperia-api.municipiumapp.it/s3/3342/allegati/i_10_consigli_per_prevenire_gli_effetti_del_caldo_sulla_salute.pdf", "motivo": "Verificare autore (Ministero della Salute o Ambito sociale) e se il PDF e solo immagine."}
+  ],
+  "esito": "E2_solo_sotto_soglia",
+  "motivazione_esito": "Sito, ricerca e video esplorati. Nessun materiale informativo di protezione civile prodotto dal comune: la sezione 'Sei preparato?' e contenuto del Dipartimento nazionale nel template Municipium, le notizie di allerta non contengono comportamenti, i manifesti antincendio sono di una campagna regionale/VVF. Unico artefatto registrato: la guida sul caldo, sotto soglia (tema sanitario, autore probabilmente ministeriale). Se la guida fosse esclusa dal perimetro l'esito sarebbe E3; resta non verificato il dominio protezionecivileimperia.it (403).",
+  "dubbi": [
+    {"caso": "Guida '10 consigli' sul caldo pubblicata dal comune per l'Ambito Territoriale Sociale: tema sanitario, autore incerto. Non so se sia un artefatto sotto soglia o un non-artefatto (materiale di altro ente / fuori tema); la scelta sposta l'esito fra E2 ed E3.", "frase_del_brief_insufficiente": "materiali generici di altre istituzioni ospitati o linkati dal comune (Vademecum del Dipartimento, ...)"},
+    {"caso": "Notizia comunale sulla prevenzione incendi boschivi con divieti e invito a segnalare al 112, che dichiara lo scopo di una cittadinanza 'informata delle misure di autoprotezione': non registrata come artefatto perche notizia che rilancia un decreto e una campagna regionale.", "frase_del_brief_insufficiente": "notizie su eventi, convegni, esercitazioni"},
+    {"caso": "Dominio protezionecivileimperia.it noto solo da un indirizzo email: non so se conti come 'dominio dedicato' da aprire e, bloccato, se pesi sull'esito.", "frase_del_brief_insufficiente": "Domini dedicati alla protezione civile del comune ... che compaiono fra i risultati di C7 o fra i siti collegati: aprili"}
+  ]
+}
