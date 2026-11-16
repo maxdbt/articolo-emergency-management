@@ -1,0 +1,52 @@
+{
+ "comune": "Macerata",
+ "protocollo": "v0.3",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-16",
+ "prelievi_aggiuntivi": 2,
+ "canali": {
+  "C1_sito": "bloccato",
+  "C2_video": "esplorato",
+  "C4_allertamento": "parziale",
+  "C7_motore": "esplorato",
+  "note": "www.comune.macerata.it e' interamente escluso da robots.txt (regola: /): 0 pagine comunali aperte dal dossier, 40 robots_blocco; non si cercano altre vie. Fra gli URL bloccati: la sezione 'ambiente-e-territorio/protezione-civile', 'argomento/protezione-civile', 'argomento/risposta-alle-emergenze' e la notizia 'per macerata, una guida al piano comunale di protezione civile' (contenuto ignoto). C2: canale 'Comune Macerata' (176 video) senza video in tema; nessun video informativo del comune. C7: solo notizie (censimento digitale dei fragili, marzo 2026; giornata regionale del volontariato), il piano (Resto del Carlino: 'documento di quasi 300 pagine con il vademecum'), siti di altri enti. Prelevate 2 pagine dell'associazione Gruppo CB Tigrotto (Villa Potenza), che riassume il piano comunale e ha proprie schede 'Cosa fare in caso di...': materiali di un'associazione, non promossi da pagine del comune che possiamo vedere, quindi non registrati come artefatti del comune. La stessa pagina riporta un passo che sembra ripreso dalla sezione comunale («Questa pubblicazione intende richiamare l'attenzione su alcune semplici norme di comportamento»), ma non e' verificabile."
+ },
+ "artefatti": [],
+ "sistemi_allerta": [
+  {
+   "nome": "Alert System (chiamate del sindaco)",
+   "url": "https://registrazione.alertsystem.it/macerata",
+   "canali": [
+    "voce",
+    "app",
+    "sms"
+   ],
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "non_accertato",
+   "evidenza": "Noto solo da resoconto dell'associazione CB Tigrotto (sito comunale bloccato): attivo dal 2016, chiama i fissi in elenco, cellulari su iscrizione; app 'Alert System' e numero verde 800.18.00.28 ('App non App' via SMS) per telefoni che non installano app. Nessuna menzione di canali per persone sorde o cieche"
+  }
+ ],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.comune.macerata.it/novita/per-macerata-una-guida-al-piano-comunale-di-protezione-civile/",
+   "motivo": "pagina bloccata da robots.txt: verificare se presenta una guida divulgativa al piano per i cittadini (artefatto) o e' solo un comunicato sul piano"
+  },
+  {
+   "dove": "https://www.comune.macerata.it/ambiente-e-territorio/protezione-civile/",
+   "motivo": "sezione protezione civile bloccata da robots.txt: verificare norme di comportamento / pubblicazioni"
+  }
+ ],
+ "esito": "E4_non_verificabile",
+ "motivazione_esito": "Il sito comunale e' interamente escluso da robots.txt (limite nostro); ricerca e video non hanno prodotto artefatti del comune. Nessun artefatto registrato.",
+ "dubbi": [
+  {
+   "caso": "Notizia comunale bloccata intitolata 'per macerata, una guida al piano comunale di protezione civile': noto solo il titolo, non linkata da una pagina che vediamo; non registrata come artefatto (il titolo non basta a dire se e' una guida per i cittadini o un comunicato sul piano). Se fosse registrata sopra soglia l'esito passerebbe a E1",
+   "frase_del_brief_insufficiente": "«Se una pagina del comune linka un materiale che noi non possiamo aprire ... e l'etichetta o il contesto ne dicono la funzione, trattalo come il materiale noto da resoconto»: qui la pagina stessa e' bloccata e abbiamo solo il suo titolo da un risultato di ricerca"
+  },
+  {
+   "caso": "Schede 'Cosa fare in caso di...' e spiegazione di Alert System pubblicate da un'associazione locale di protezione civile (funzione 3 del COC), non da pagine del comune visibili",
+   "frase_del_brief_insufficiente": "autore 'coproduzione_associazione' e' previsto, ma il brief non dice se un materiale prodotto in autonomia da un'associazione inserita nel sistema comunale conti"
+  }
+ ]
+}

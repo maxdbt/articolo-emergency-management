@@ -1,0 +1,228 @@
+{
+ "comune": "Mantova",
+ "protocollo": "v0.3",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-16",
+ "prelievi_aggiuntivi": 5,
+ "canali": {
+  "C1_sito": "esplorato",
+  "C2_video": "esplorato",
+  "C4_allertamento": "esplorato",
+  "C7_motore": "esplorato",
+  "note": "Sito Municipium (Mantova) esplorato dal dossier (83 richieste); prelevati la guida PDF sul rischio di incidente rilevante e gli indici 'Sei preparato?' e 'Informazioni' del modulo protezione civile. 'Sei preparato?' e' dichiarato «a cura del Dipartimento nazionale» (13 rischi, compresi vulcanico, valanga, ciclone, maremoto): materiale generico del DPC ospitato nel modulo della piattaforma, non registrato come artefatto del comune. 'Informazioni': «Nessuna informazione disponibile». 'Livelli d'Allerta': widget con codici colore regionali senza comportamenti. Ostacoli: vecchia sezione 'aree-tematiche/.../protezione-civile' HTTP 410 (fatto del comune); archivio.comune.mantova.it HTTP 500; vecchio dominio comune.mantova.gov.it (risultato C7 'Protezione civile' e 'Piano emergenza') BLOCCATO, robots.txt non verificabile (limite nostro). Non artefatti: piano di emergenza 2024 e tavole, piani di emergenza esterna delle ditte, PGRA, variante PGT, notizie e ordinanze sull'incendio Versalis, servizio sociale 'Emergenza caldo' (numero dedicato, servizio e non materiale). C2: unico canale ufficiale 'Mantova Città d'arte e cultura' (turismo), nessun video in tema; nessun video informativo del comune trovato."
+ },
+ "artefatti": [
+  {
+   "url": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/3824/allegati/protezionecivile/rischi-di-incidente-rilevante-uscita-nuova-la-guida.pdf",
+   "provenienza": "scheda https://www.comune.mantova.it/it/documenti_pubblici/rischi-di-incidente-rilevante-uscita-nuova-la-guida, elencata nella pagina https://www.comune.mantova.it/it/page/protezione-civile",
+   "canale": "C1",
+   "titolo": "Guida sul rischio di incidente rilevante",
+   "data": "2025-06",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Guida elaborata dal comune con le misure comportamentali in caso di allarme, inviata a circa 24mila famiglie e proposta dalla pagina Protezione civile",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "parziale",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "Scheda: «contiene tutte le misure comportamentali da tenere in caso di allarme. E' stata elaborata dal Comune di Mantova e trasmessa a circa 24mila famiglie». PDF di 2 pagine (5,5 MB): testo estratto solo per le didascalie dei pittogrammi («CHIUDERE PORTE E FINESTRE», «NON ANDARE A PRENDERE I BAMBINI A SCUOLA»)"
+  },
+  {
+   "url": "https://www.comune.mantova.it/it/page/buone-prassi-per-affrontare-le-emergenze",
+   "provenienza": "linkata da https://www.comune.mantova.it/it/page/protezione-civile e dagli argomenti Protezione civile, Polizia, Risposta alle emergenze",
+   "canale": "C1",
+   "titolo": "Buone prassi per affrontare le emergenze – Cosa fare in caso di emergenza: una guida per il cittadino",
+   "data": "",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Pagina comunale con i comportamenti da adottare al segnale di rifugio al chiuso (cosa fare / cosa non fare)",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "«Comportamenti da adottare in caso di emergenza con segnale di RIFUGIO AL CHIUSO ... 12) Non andare a prendere i bambini a scuola, sono già protetti e accuditi dalle strutture scolastiche»"
+  },
+  {
+   "url": "https://www.comune.mantova.it/it/news/avvisi-ai-cittadini-in-caso-di-emergenza",
+   "provenienza": "notizia (29/07/2026), categoria Protezione Civile, linkata dall'argomento Protezione civile",
+   "canale": "C1",
+   "titolo": "Avvisi ai cittadini in caso di emergenza",
+   "data": "2026-07-29",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Spiega ai cittadini come iscriversi e ricevere gli avvisi (Nowtice/Allerte Italia, App IO, iscrizione presso la Polizia Locale)",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "«Su telefono cellulare/smartphone Per ricevere le comunicazioni è necessario registrarsi al servizio Nowtice ... E' possibile iscriversi al servizio anche di persona presso gli uffici della Polizia Locale»"
+  },
+  {
+   "url": "https://www.comune.mantova.it/it/documenti_pubblici/schede-informative-ai-cittadini-sul-rischio-di-incidente-rilevante",
+   "provenienza": "Documenti e dati > Documento (tecnico) di supporto, argomento Protezione civile",
+   "canale": "C1",
+   "titolo": "Schede informative ai cittadini sul rischio di incidente rilevante (D.Lgs. 105/2015)",
+   "data": "",
+   "tipo": "altro",
+   "autore": "altro",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "Notifiche/schede di legge dei gestori dei 4 stabilimenti, pubblicate in formato firmato p7m («richiede il software specifico per la lettura»): registro tecnico-amministrativo, non prodotto comunicativo del comune",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 4,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«A norma del D. Lgs. 105/2015 (il formato p7m richiede il software specifico per la lettura del documento)»"
+  },
+  {
+   "url": "https://www.comune.mantova.it/it/civil-defence-alerts",
+   "provenienza": "menu Protezione civile (modulo Municipium)",
+   "canale": "C1",
+   "titolo": "Allerte di Protezione civile – Livelli d'allerta",
+   "data": "",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "Widget con lo stato delle allerte regionali e la legenda dei codici colore, senza comportamenti per livello",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "«Codice colore VERDE - Criticità ASSENTE ... ROSSO - Criticità ELEVATA»"
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "Nowtice / Allerte Italia",
+   "url": "https://www.comune.mantova.it/it/news/avvisi-ai-cittadini-in-caso-di-emergenza",
+   "canali": [
+    "voce",
+    "sms",
+    "email"
+   ],
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "no",
+   "evidenza": "fissi in elenco iscritti d'ufficio; altri su registrazione; «comunicazioni ... sull'indirizzo di posta elettronica e, solo in caso di necessità/emergenza, tramite SMS o chiamate personalizzate»; nessun canale dichiarato per persone sorde o cieche"
+  },
+  {
+   "nome": "App IO",
+   "url": "https://ioapp.it",
+   "canali": [
+    "app"
+   ],
+   "attenzione_mobilita": "no",
+   "attenzione_sensoriale": "no",
+   "evidenza": "«Le persone residenti ... che utilizzano l'App IO ricevono automaticamente le allerte»"
+  },
+  {
+   "nome": "Canali Telegram e WhatsApp del Comune",
+   "url": "https://t.me/comunemantova",
+   "canali": [
+    "telegram"
+   ],
+   "attenzione_mobilita": "no",
+   "attenzione_sensoriale": "no",
+   "evidenza": "canali generali del comune linkati dalla pagina avvisi (WhatsApp: whatsapp.com/channel/0029VbCraI12f3ENcuWSeA1w)"
+  },
+  {
+   "nome": "Segnale di rifugio al chiuso (sirene, rischio industriale)",
+   "url": "https://www.comune.mantova.it/it/page/buone-prassi-per-affrontare-le-emergenze",
+   "canali": [
+    "sirena"
+   ],
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "non_accertato",
+   "evidenza": "la pagina 'Buone prassi' presuppone un «segnale di RIFUGIO AL CHIUSO» e «messaggi diffusi mediante rete telefonica o autoparlanti»; C7: esercitazione con sirene al petrolchimico (RaiNews 2024). Titolare del sistema non accertato"
+  }
+ ],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "rischi-di-incidente-rilevante-uscita-nuova-la-guida.pdf",
+   "motivo": "testo estraibile solo per le didascalie: verificare se le informazioni essenziali (segnali di allarme, numeri) sono solo in immagine"
+  },
+  {
+   "dove": "https://www.comune.mantova.gov.it/index.php/polizia-locale/sicurezza/protezione-civile",
+   "motivo": "vecchio dominio non raggiungibile per robots.txt non verificabile (502): possibili materiali non visti"
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "motivazione_esito": "Guida comunale sul rischio di incidente rilevante distribuita alle famiglie, pagina 'Buone prassi' con i comportamenti al segnale di rifugio al chiuso e pagina su come iscriversi agli avvisi, tutte proposte da pagine pubbliche del comune.",
+ "dubbi": [
+  {
+   "caso": "Sezione 'Sei preparato?' del modulo protezione civile della piattaforma Municipium, «a cura del Dipartimento nazionale», con 13 schede generiche (anche maremoto, vulcanico, valanga) inserite nel menu protezione civile del comune: trattata come materiale generico di altra istituzione, non come artefatto",
+   "frase_del_brief_insufficiente": "«materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina» e «materiali generici di altre istituzioni ospitati ... dal comune»: il template qui e' del fornitore della piattaforma e sta nel menu del comune"
+  },
+  {
+   "caso": "Guida PDF raggiungibile da una scheda 'Documento (tecnico) di supporto' in Amministrazione > Documenti e dati (non Amministrazione trasparente), ma elencata anche nella pagina Protezione civile: ho messo contesto_trasparenza false",
+   "frase_del_brief_insufficiente": "«Se l'unico contesto da cui un materiale è raggiungibile è una pagina di Amministrazione trasparente (procedimenti, modulistica, atti)»"
+  }
+ ]
+}

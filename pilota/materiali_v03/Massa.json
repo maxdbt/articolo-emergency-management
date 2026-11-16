@@ -1,0 +1,64 @@
+{
+  "comune": "Massa", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-16",
+  "prelievi_aggiuntivi": 0,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Due siti comunali: il nuovo portale www.comune.massa.ms.it (solo notizie di allerta, scheda servizio Alert System, scheda ufficio) e il portale dedicato protezionecivile.comune.massa.ms.it con la sezione 'Consigli di comportamento' (5 pagine di rischio). Il portale dedicato non risulta linkato dalle pagine del nuovo sito aperte nel dossier; e' linkato dalla scheda procedimento in Amministrazione trasparente (node/24335). Il link 'Piano di protezione civile' del portale risponde 404 (fatto del comune). Due PDF bloccati da robots.txt (/*.pdf$): 'Piano di comunicazione del Comune di Massa' (documento di comunicazione istituzionale, non materiale per la popolazione) e il modulo di iscrizione Alert System. Canale YouTube del Comune: 195 video letti, nessuno informativo di protezione civile (solo aggiornamenti Covid-19 del 2020 e un progetto di cardiosicurezza). Il canale IT-ALERTgov indicato come 'ufficiale' e' del Dipartimento nazionale, non del comune."
+  },
+  "artefatti": [
+    {
+      "url": "http://protezionecivile.comune.massa.ms.it/",
+      "provenienza": "portale comunale di protezione civile, sezione 'Consigli di comportamento' in home page: Rischio industriale (content/rischio-industriale), Rischio incendio (content/rischio-incendio), Rischio sismico (content/rischio-sismico), Rischio inondazione (node/7), Rischio frana (node/6)",
+      "canale": "C1",
+      "titolo": "Consigli di comportamento (serie di 5 pagine per rischio)",
+      "data": "non indicata",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Funzione dichiarata di informare sulle norme di comportamento ('cosa fare se...') per cinque rischi; pubblicate sul portale comunale di protezione civile e raggiungibili dalla sua home page.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 5,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "Rischio incendio: 'COSA FARE SE UN INCENDIO E' IN CORSO: ... mantieni la calma; telefona immediatamente al numero 1515, 115...'; Rischio sismico: 'COSA FARE SE UN TERREMOTO E' IN CORSO O E' APPENA AVVENUTO'. Testo HTML semplice, nessuna versione alternativa."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Alert System (messaggeria elettronica di allerta della Protezione Civile Comunale)",
+      "url": "https://www.comune.massa.ms.it/servizi/iscrizione-al-servizio-di-messaggeria-elettronica-di-allerta-alert-system-della-protezione",
+      "canali": ["voce", "app"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "'Un messaggio registrato avvertira' l'utente dello stato di emergenza in corso e, in modo sintetico, spieghera' cosa fare.' Iscrizione su registrazione.alertsystem.it/Massa e app Alert System. Nessuna menzione di persone con disabilita' nelle pagine lette; il modulo PDF di iscrizione e' bloccato da robots.txt, quindi non e' accertato se raccolga informazioni su disabilita' o canali alternativi."
+    }
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://www.youtube.com/watch?v=eYJF3ou_2fM", "ente": "Dipartimento della Protezione Civile (canale IT-ALERTgov, linkato dalla pagina IT-alert del portale comunale)", "formato": "LIS ('IT-alert: che cos'e' e come funziona (Versione LIS)')"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://trasparenza.comune.massa.ms.it/sites/trasparenza.sites/files/modulistica/Modulo_Inserimento_Alert_System.pdf", "motivo": "Bloccato da robots.txt: verificare se il modulo di iscrizione all'Alert System prevede la segnalazione di disabilita' o canali alternativi (SMS/email per persone sorde)."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Una serie comunale di 5 pagine di norme di comportamento per rischio sul portale di protezione civile del comune, sopra soglia; nessun formato accessibile e disabilita' non nominata.",
+  "dubbi": [
+    {"caso": "Il portale protezionecivile.comune.massa.ms.it (con le pagine di comportamento, aggiornato al 2023) non e' linkato dal nuovo sito comunale nelle pagine aperte; vi si arriva dalla scheda procedimento di Amministrazione trasparente e dal web. Ho trattato le pagine come raggiungibili da un contesto per i cittadini (il portale stesso), non come orfane ne' come contesto_trasparenza.", "frase_del_brief_insufficiente": "un PDF divulgativo raggiungibile per URL ma non più linkato da nessuna pagina (orfano)"},
+    {"caso": "Video 'Massa - Alert System e il Piano di Protezione Civile' (2026 e 2018) sul canale del fornitore Alert System ComunicaItalia ('L'esperienza del Comune di Massa con Alert System'): testimonianza promozionale del fornitore, non del canale del comune; non registrato come artefatto.", "frase_del_brief_insufficiente": "un canale ufficiale del comune (per esempio il suo canale YouTube)"}
+  ]
+}
