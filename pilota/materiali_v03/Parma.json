@@ -1,0 +1,221 @@
+{
+ "comune": "Parma",
+ "protocollo": "v0.3",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-17",
+ "prelievi_aggiuntivi": 3,
+ "canali": {
+  "C1_sito": "esplorato",
+  "C2_video": "esplorato",
+  "C4_allertamento": "esplorato",
+  "C7_motore": "esplorato",
+  "note": "C1: dossier con tetto di 100 richieste raggiunto, ma il sito tematico protezionecivile.comune.parma.it e' coperto bene (pagine di rischio, Informazione alla popolazione, notizie). Letti in archivio i testi delle pagine; 3 prelievi aggiuntivi: istruzioni PDF dell'app Alert System, presentazione 'Conoscere il terremoto' per le elementari, opuscolo 'incendio boschivo' (risultato: Regione ER/CFS/VVF, non del comune). Le pagine 'Cosa fare in caso di...' Alluvione, Terremoto, Eventi meteorici intensi, Vento, Temperature estreme, Incendi boschivi, Black-out sono brevi introduzioni che rimandano soltanto a materiali di altri enti (Io non rischio, opuscoli Agenzia regionale ER, sito allertameteo ER, Vademecum DPC, brochure VVF): non sono artefatti del comune. La pagina del Piano e relazione/cartografie non sono artefatti. C2: canale ufficiale 'Citta di Parma' (1000 video letti): nessun video informativo di protezione civile; solo due messaggi del Sindaco su evacuazioni per bonifica bellica (2025, 2026), comunicazioni d'evento, e un video tecnico sul Piano gestione rischio alluvioni (2021). Il sito linka due video dell'Agenzia regionale ER (cosa fare in caso di terremoto/alluvione, con voce narrante): altro ente. C7: solo pagine di altri enti, associazioni (ENS, Abili a proteggere) e prefettura. Altri enti linkati dal comune: Vademecum DPC (68 pp., con capitolo 'emergenza e disabilita'), pieghevoli Io non rischio alluvione/terremoto, opuscoli Agenzia regionale ER, brochure VVF incendi di interfaccia: nessuno in formato accessibile accertato."
+ },
+ "artefatti": [
+  {
+   "url": "https://protezionecivile.comune.parma.it/Handlers/Document.ashx?id=fc9f467c-b08c-45be-a1c5-0778a6ea4b90&tipo=ord",
+   "provenienza": "https://protezionecivile.comune.parma.it/Informazione-alla-Popolazione.aspx",
+   "canale": "C1",
+   "titolo": "Manuale di Autoprotezione Famigliare (con versioni in inglese, francese, arabo, cinese)",
+   "data": "2026 (notizia 29.10.26)",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Manuale del comune con comportamenti prima/durante/dopo i principali rischi, proposto dalla pagina 'Informazione alla popolazione' e promosso con notizia dedicata.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [
+    "en",
+    "fr",
+    "ar",
+    "zh"
+   ],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "'Un piccolo manuale per sapere cosa fare quando serve'; 'disponibile ... anche in inglese, francese, in arabo e cinese'. PDF 57 pp., testo estraibile; disabilita' non nominata nel testo letto dal dossier."
+  },
+  {
+   "url": "https://protezionecivile.comune.parma.it/Neve-e-gelo.aspx",
+   "provenienza": "https://protezionecivile.comune.parma.it/Informazione-alla-Popolazione.aspx",
+   "canale": "C1",
+   "titolo": "Neve e gelo (Prima / Durante / Dopo / Ricorda)",
+   "data": "",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Pagina del sito PC comunale con norme di comportamento proprie, non un rimando ad altri enti.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "'Prima Informati sull'evoluzione della situazione meteo...'; 'Dopo una nevicata e' possibile la formazione di ghiaccio...'"
+  },
+  {
+   "url": "https://protezionecivile.comune.parma.it/Handlers/Document.ashx?id=3681f003-82a6-4353-aeea-06da9d820c99&tipo=ord",
+   "provenienza": "https://protezionecivile.comune.parma.it/Pages/pagina_generica.aspx?ID=eb738810-3bcd-4b79-ab11-acec734ab087 ; https://protezionecivile.comune.parma.it/news/2023-11-15/HAI-INSTALLATO-LAPPLICAZIONE-E-TI-SEI-ISCRITTO-AD-ALERT-SYSTEM.aspx",
+   "canale": "C1",
+   "titolo": "Istruzioni per un uso corretto e completo dell'applicazione Alert System",
+   "data": "2023",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Tutorial per i cittadini su come usare il sistema di allerta, linkato dalla pagina 'Allertati e protetti' e da una notizia.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "'ISTRUZIONI PER UN USO CORRETTO E COMPLETO DELL'APPLICAZIONE ALERT SYSTEM'; 'Se ricevi una telefonata dal numero 0521-40521...'. PDF 4 pp."
+  },
+  {
+   "url": "https://protezionecivile.comune.parma.it/Handlers/Document.ashx?id=0e28c475-9430-4360-9503-046218ef6150&tipo=ord",
+   "provenienza": "https://protezionecivile.comune.parma.it/Pages/pagina_generica.aspx?ID=9ebb6f5e-4656-4a4d-93be-19505e82f752",
+   "canale": "C1",
+   "titolo": "Conoscere il terremoto - presentazione per le classi 1-2-3 della scuola elementare",
+   "data": "",
+   "tipo": "altro",
+   "autore": "comune",
+   "destinatario": "scuole",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Presentazione con norme di comportamento prima/durante/dopo il sisma, proposta dalla pagina 'La P.C. spiegata ai piu' piccoli' linkata in ogni pagina del sito PC.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "'analizzeremo ... soprattutto le norme di comportamento da tenere Prima, Durante e Dopo il sisma'. PDF 32 pp.; autore non dichiarato nelle prime pagine lette."
+  },
+  {
+   "url": "https://protezionecivile.comune.parma.it/news/2025-02-21/IL-PIANO-DI-EMERGENZA-FAMILIARE.aspx",
+   "provenienza": "https://protezionecivile.comune.parma.it/Archivio-Notizie.aspx",
+   "canale": "C1",
+   "titolo": "Serie di schede divulgative pubblicate come notizie dalla PC comunale (Safety bag, Piano di emergenza familiare, La grandine, Temporali, Il rischio sismico, I comportamenti corretti in caso di alluvione)",
+   "data": "2023-2026",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Testi del comune con consigli di autoprotezione, nella sezione notizie ma non riferiti a un evento. Vedi dubbi.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 6,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "'PREPARA IL TUO PIANO DI EMERGENZA FAMILIARE. Informati su i rischi del tuo territorio...'; 'Allontanati dalla zona allagata. Stai lontano da argini e ponti. Evita i sottopassi.'"
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "Alert System (Allertati e protetti)",
+   "url": "https://www.comune.parma.it/it/argomenti/protezione-civile/allertati-e-protetti-con-alert-system",
+   "canali": [
+    "voce",
+    "app",
+    "sms"
+   ],
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "no",
+   "evidenza": "messaggi vocali a cellulari iscritti e a fissi in elenco; notifiche app con testo e ri-ascolto; numero verde che invia un SMS con link per telefoni non compatibili con l'app. Nessun canale dichiarato per persone sorde o cieche nella descrizione completa del servizio."
+  },
+  {
+   "nome": "Canale WhatsApp della Protezione civile",
+   "url": "https://whatsapp.com/channel/0029VaR51LxCRs1iHajtgc3a",
+   "canali": [
+    "app"
+   ],
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "non_accertato",
+   "evidenza": "linkato dalla pagina Informazione alla popolazione; non aperto."
+  }
+ ],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://protezionecivile.comune.parma.it/Handlers/Document.ashx?id=0e28c475-9430-4360-9503-046218ef6150&tipo=ord",
+   "motivo": "Autore della presentazione 'Conoscere il terremoto' non dichiarato nelle pagine lette: verificare se e' del comune."
+  },
+  {
+   "dove": "Manuale di Autoprotezione Famigliare (PDF IT, id fc9f467c)",
+   "motivo": "Il dossier riporta 'disabilita nominata: no' su circa 31.000 caratteri di 57 pagine: confermare che non contenga indicazioni per persone con disabilita'."
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "motivazione_esito": "Il comune propone dal proprio sito PC il Manuale di autoprotezione familiare (con quattro traduzioni), una pagina propria di norme su neve e gelo, un tutorial PDF sull'app Alert System e una presentazione per le scuole. Nessun formato accessibile oltre alle lingue straniere; testo estraibile nei PDF.",
+ "dubbi": [
+  {
+   "caso": "Notizie divulgative periodiche della PC comunale (Safety bag, Piano di emergenza familiare, Grandine...) con consigli di autoprotezione: registrate come una serie sopra soglia.",
+   "frase_del_brief_insufficiente": "'Non sono artefatti affatto: notizie su eventi, convegni, esercitazioni' (nulla sulle notizie divulgative non legate a un evento)."
+  },
+  {
+   "caso": "Video del Sindaco sul canale ufficiale per le evacuazioni da bonifica bellica (2025, 2026): comunicazioni d'evento con istruzioni alla popolazione; non registrati come artefatti.",
+   "frase_del_brief_insufficiente": "'notizie su eventi' / 'Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema' (un video-avviso per un'evacuazione programmata non e' chiaramente ne' l'uno ne' l'altro)."
+  },
+  {
+   "caso": "L'app Alert System 'indica i comportamenti piu' corretti ed utili da mettere in atto durante le emergenze': non si sa se siano schede consultabili sempre o solo dentro l'avviso; non registrate.",
+   "frase_del_brief_insufficiente": "'Schede di autoprotezione consultabili nell'app in ogni momento, non solo durante un avviso, sono un materiale'."
+  },
+  {
+   "caso": "Ogni pagina del sito PC linka la Dichiarazione di accessibilita' AGID del sito: non considerata dichiarazione dell'artefatto.",
+   "frase_del_brief_insufficiente": "'dichiarazione_accessibilita: si se l'artefatto o la sua pagina dichiarano conformita' a standard di accessibilita''."
+  }
+ ]
+}

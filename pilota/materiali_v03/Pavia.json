@@ -1,0 +1,26 @@
+{
+ "comune": "Pavia",
+ "protocollo": "v0.3",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-17",
+ "prelievi_aggiuntivi": 2,
+ "canali": {
+  "C1_sito": "bloccato",
+  "C2_video": "esplorato",
+  "C4_allertamento": "bloccato",
+  "C7_motore": "esplorato",
+  "note": "C1: robots.txt di www.comune.pavia.it esclude tutto (regola: /): 13 URL bloccati, fra cui la pagina argomento 'Protezione civile', 'Allerte di Protezione civile', il servizio Sicurezza e Protezione civile e il Piano comunale (media/3743), anche sitemap.xml. Nessuna pagina del comune aperta; non cercate altre vie verso l'host. C4: la pagina 'Allerte di Protezione civile' del comune e' bloccata, quindi il sistema di allertamento comunale non e' verificabile. Sul canale YouTube 'Comune di Pavia' compare un video del 2018 'Municipium - la app del Comune di Pavia': non si sa se l'app invii avvisi di protezione civile. C2: canali 'Comune di Pavia' (1000 video letti) e 'Comune di Pavia Servizi' (2): nessun video informativo di protezione civile; i video trattenuti riguardano disabilita' e sociale fuori tema (sport, cani guida, progetti), uno sugli animali domestici durante le festivita'. C7: 41 esterni pertinenti, solo provincia, prefettura, associazioni di volontariato e stampa locale. 2 prelievi: pavia.app/protezione-civile (spiega i codici colore dell'allerta, ma dichiara di essere 'un progetto indipendente e non ufficiale', realizzato da un privato: non e' del comune) e un articolo di milanopavia.news (dicembre 2024: il piano comunale risale al 2017 e sara' rivisto nel 2025; nessun materiale informativo attestato)."
+ },
+ "artefatti": [],
+ "sistemi_allerta": [],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.comune.pavia.it/argomenti/protezione-civile ; https://www.comune.pavia.it/allerte-meteo",
+   "motivo": "Sito comunale interamente escluso da robots.txt: materiali informativi e sistema di allertamento verificabili solo a mano."
+  }
+ ],
+ "esito": "E4_non_verificabile",
+ "motivazione_esito": "Il sito del comune e' escluso per intero da robots.txt (limite nostro). Su YouTube e nei risultati del motore di ricerca non e' emerso alcun materiale del comune. Nessun artefatto trovato: non e' un'assenza documentata.",
+ "dubbi": []
+}
