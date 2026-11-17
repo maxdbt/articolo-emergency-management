@@ -1,0 +1,89 @@
+{
+  "comune": "Piacenza", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-17",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "C1: 100 richieste (tetto raggiunto); le pagine chiave (argomento Protezione civile, 'Cosa fare in caso di rischi', servizio Alert System, modulo 'Protezione civile' Municipium con Livelli d'allerta / Informazioni / Sei preparato?) sono in archivio e lette. 10 PDF del piano e della microzonazione non scaricati perché 'troppo_grande' (limite nostro): la relazione del piano 2024 non è stata letta, quindi le misure del piano per le persone con disabilità non sono accertate. Una pagina 404 (accoglienza Ucraina, non pertinente). Prelievi: indice 'Sei preparato?' (13 schede), pagina 'Informazioni' del modulo (nessun materiale) e prime 3000 battute della Guida 2026. C2: canale ufficiale 'Comune di Piacenza' (121 video, 119 fuori tema). C7: 12 query; nessun risultato con segnali di accessibilità. La pagina del Piano comunale e le sue tavole sono la pagina di atterraggio del piano: non artefatti. La pagina 'Cosa fare in caso di rischi' rimanda anche alle schede 'Sei preparato?' del Dipartimento (rischi.protezionecivile.gov.it): rinvio ad altro ente. La campagna Io non rischio 2024 a Piacenza (resoconto sestopotere) non è prodotta dal comune. L'elenco PDF delle associazioni di volontariato non è un materiale informativo."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.piacenza.it/s3/5141/allegati/documenti-e-dati/documento-tecnico-di-supporto/protezione-civile/guida-protezione-civile-giugno-2026-lr.pdf",
+      "provenienza": "dossier C1, linkato dalla pagina 'Cosa fare in caso di rischi o calamità naturali - misure di auto protezione' (proposta dalla pagina argomento Protezione civile come 'Come comportarsi in caso di emergenza'); prelievo delle prime 3000 battute",
+      "canale": "C1", "titolo": "Come comportarsi in caso di emergenza – Guida all'uso del Piano comunale di Protezione Civile di Piacenza, edizione 2026", "data": "2026-06",
+      "tipo": "opuscolo", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "opuscolo (anche a stampa) con numeri di emergenza, modalità per informarsi sulle allerte e norme di comportamento; proposto ai cittadini dalla pagina tematica Protezione civile",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato", "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "«In queste pagine sono riportati i numeri da contattare in caso di emergenza, insieme alle modalità per informarsi sulle allerte ... e alle norme di comportamento da seguire» · «aiuta gli anziani e le persone con disabilità che si trovano nell'edificio a mettersi al sicuro». Letti solo frammenti e prime 3000 battute di 16 pagine: formati non accertati; la pagina che lo ospita indica come unico formato disponibile 'pdf'."
+    },
+    {
+      "url": "https://www.comune.piacenza.it/it/civil-defence-are-you-prepared",
+      "provenienza": "dossier C1 (schede 0, 4, 9, 10 lette dalle copie in archivio); indice con 13 schede da prelievo",
+      "canale": "C1", "titolo": "Protezione civile – Sei preparato? (schede per rischio: sismico, alluvione, maremoto, incendio ...)", "data": "n.d.",
+      "tipo": "pagina_web", "autore": "altro", "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "schede 'cosa fare prima/durante/dopo' di un modulo standard della piattaforma del sito (Municipium), con testo generico ripreso dal Dipartimento e non riferito al territorio (comprende il rischio maremoto per una città dell'entroterra); trattato come materiale generato da template e non promosso dalle pagine tematiche del comune (la pagina argomento Protezione civile non lo linka; è raggiungibile dal menu del modulo e dalla descrizione di un video del canale comunale). Vedi dubbi.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 13,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "Scheda Rischio alluvione: «Se nella tua famiglia ci sono persone che hanno bisogno di particolare assistenza verifica che nel Piano di emergenza comunale siano previste misure specifiche» · «Aiuta gli anziani e le persone con disabilità che si trovano nell'edificio». Lette 4 schede su 13."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=GCopgOJ9zRA",
+      "provenienza": "dossier C2, canale ufficiale 'Comune di Piacenza'",
+      "canale": "C2", "titolo": "La PROTEZIONE CIVILE incontra le Scuole piacentine", "data": "2022-12-13",
+      "tipo": "video", "autore": "comune", "destinatario": "scuole",
+      "sopra_soglia": "si", "motivo_soglia": "video del canale ufficiale (1h44') con le lezioni a circa 500 studenti 'su come comportarsi in caso di emergenza'; la descrizione rinvia alla sezione Protezione civile del sito. Vedi dubbi (registrazione di un evento).",
+      "noto_da_resoconto": false, "raggiungibilita": "bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Circa 500 studenti di media e superiori alle lezioni su come comportarsi in caso di emergenza. Scopri di più: https://www.comune.piacenza.it/it/menu/civil-defence»"
+    },
+    {
+      "url": "https://www.comune.piacenza.it/it/documenti_pubblici/linee-guida-sisma-scuole",
+      "provenienza": "dossier C1 (pagina e PDF 2014 e 2026 con testo)",
+      "canale": "C1", "titolo": "Linee guida condivise per la gestione dell'emergenza sismica negli istituti scolastici di Piacenza (2014, aggiornamento 2026)", "data": "2014-09-11 / 2026-04-16",
+      "tipo": "opuscolo", "autore": "comune", "destinatario": "scuole",
+      "sopra_soglia": "no", "motivo_soglia": "protocollo tecnico condiviso per dirigenti scolastici e strutture operative (criteri per decidere il rientro negli edifici dopo una scossa); materiale per professionisti, non informazione alla popolazione",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«LINEE GUIDA condivise per la gestione dell'\"Emergenza Sismica\" negli Istituti Scolastici insediati nel Comune di Piacenza ... alcune semplici valutazioni per consentire in tempi rapidi di giungere alla decisione finale di rientrare nella struttura»"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Alert System – Allerte e avvisi in caso di emergenza", "url": "https://www.comune.piacenza.it/it/servizi/alert-system",
+     "canali": ["voce", "sms", "email", "app"], "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "no",
+     "evidenza": "«telefonata registrata ... sms ... email ... attraverso APP IO ... attraverso App Alert System Plus»; numeri fissi in elenco iscritti d'ufficio; possibilità di richiamare per riascoltare l'ultimo messaggio. La pagina del servizio non dichiara canali per persone sorde o cieche né elenchi per chiamate mirate; il piano (troppo grande per noi) non è stato letto."},
+    {"nome": "Canale Telegram @comunedipiacenza (avvisi e allerte)", "url": "https://www.comune.piacenza.it/it/services/avvisi-sul-canale-telegram-comunedipiacenza",
+     "canali": ["telegram"], "attenzione_mobilita": "no", "attenzione_sensoriale": "no",
+     "evidenza": "«Il Comune di Piacenza utilizza Telegram per diffondere avvisi urgenti, informazioni su allerte di Protezione civile e su altre criticità sul territorio.» (descrizione dalla pagina argomento)"}
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.piacenza.it/s3/5141/allegati/documenti-e-dati/documento-tecnico-di-supporto/protezione-civile/guida-protezione-civile-giugno-2026-lr.pdf", "motivo": "letti solo frammenti: verificare l'intero opuscolo (16 pagine) per formati accessibili, informazioni solo visive (numeri di emergenza in grafica) e indicazioni per persone con disabilità"},
+    {"dove": "https://www.youtube.com/watch?v=GCopgOJ9zRA", "motivo": "verificare se la registrazione delle lezioni ha interprete LIS o sottotitoli impressi"},
+    {"dove": "relazione-del-piano-di-protezione-civile-2024-agg.pdf", "motivo": "non scaricata (troppo grande): verificare se il piano prevede elenchi o canali di allerta dedicati alle persone con disabilità (attenzione_mobilita/sensoriale di Alert System)"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "La Guida comunale 'Come comportarsi in caso di emergenza' (edizione 2026, PDF con testo estraibile), proposta dalla pagina tematica Protezione civile, e il video del canale comunale con le lezioni alle scuole su come comportarsi in emergenza sono sopra soglia. Nessun formato accessibile accertato. Le schede 'Sei preparato?' del modulo Municipium (generiche) e le linee guida sisma per le scuole sono sotto soglia.",
+  "dubbi": [
+    {"caso": "Schede 'Sei preparato?' del modulo Protezione civile della piattaforma Municipium: testo generico del Dipartimento, identico presumibilmente per tutti i comuni che usano la piattaforma, ma pubblicato nel sito del comune e raggiungibile dal suo menu. L'ho messo sotto soglia.", "frase_del_brief_insufficiente": "«materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina»: il template qui è del fornitore della piattaforma, non regionale, e non è chiaro se il menu del modulo conti come 'una sua pagina' che lo promuove."},
+    {"caso": "Video del canale comunale che registra per intero (1h44') le lezioni di protezione civile agli studenti su come comportarsi in emergenza. L'ho contato sopra soglia come video informativo per le scuole.", "frase_del_brief_insufficiente": "«notizie su eventi, convegni, esercitazioni» non sono artefatti, mentre «video informativi» lo sono: il brief non dice come trattare la registrazione integrale di un evento formativo il cui contenuto sono norme di comportamento."}
+  ]
+}
