@@ -1,0 +1,35 @@
+{
+  "comune": "Nuoro", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-17",
+  "prelievi_aggiuntivi": 6,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito www.comune.nuoro.it esplorato dal dossier (86 pagine, tetto di 100 richieste raggiunto); testo letto dalle copie in pilota/archivio/Nuoro. La pagina 'Alert System' (canali tematici), presente nella sitemap ma non aperta dal dossier, l'ho aperta io. Prelievi: pagina Alert System; indice 'Canali tematici' (nessun altro canale di protezione civile); registrazione.alertsystem.it/nuoro (BLOCCATO da robots.txt, nessuna richiesta); web.nuoroapp.it 'Contatti di emergenza' (elenco di numeri utili; proprieta' dell'app non accertata, non e' materiale di protezione civile); old.comune.nuoro.it pagina Protezione civile (BLOCCATO: robots.txt non verificabile, HTTP 502); articolo di stampa shmag.it sulla presentazione di Alert System. Ostacoli: vecchio portale old.comune.nuoro.it non raggiungibile per robots (limite nostro); l'articolo del vecchio new-portal 'RAS - Misure di autoprotezione in caso di alluvione' risponde 404 (fatto del comune; peraltro materiale regionale). Non artefatti: pagine e allegati del Piano di emergenza 2024 e del Piano Monte Ortobene (procedure, relazioni, tavole, modelli di ordinanza), allegati 'Cartelli delle aree di emergenza' e 'Cartelli cancelli' (grafica della segnaletica allegata al piano, plurilingue IT/FR/DE/EN; vedi dubbi), avvisi di allerta con norme di comportamento (contenuto del sistema), notizia IT-alert 2023 (sperimentazione nazionale), pagina Radon (comunicazione dell'Assessorato regionale), ordinanze di chiusura scuole/parchi, evento 'Truffe? No grazie' (non protezione civile). C2: nessun canale YouTube del comune (il dossier esclude correttamente i candidati: Consiglio comunale, ATP, Europe Direct...); i video sul tema sono servizi di emittenti locali (Telesardegna, Cronache Nuoresi) e un servizio TV ricaricato dal fornitore 'Alert System ComunicaItalia'. C7: esiste una pagina Facebook 'Protezione Civile - Comune di Nuoro' (non apribile per protocollo)."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [
+    {"nome": "Alert System (ComunicaItalia) – messaggi vocali preregistrati su fisso/mobile e app", "url": "https://www.comune.nuoro.it/it/sezione/canali-tematici/page/alert-system",
+     "canali": ["voce", "app"], "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "no",
+     "evidenza": "«Una voce pre-registrata comunicherà il messaggio direttamente al numero telefonico indicato ... Per iscrizioni al servizio: registrazione.alertsystem.it/nuoro ... Per la App ...»; liste geolocalizzabili per vie/quartieri (stampa), nessun canale dichiarato per persone sorde o cieche; il modulo di iscrizione non e' stato visto (robots.txt)."},
+    {"nome": "Avvisi di allerta pubblicati come notizie sul sito, con norme di comportamento e rinvio alle norme regionali", "url": "https://www.comune.nuoro.it/it/novita/page/avviso-di-condizioni-meteorologiche-avverse-per-rischio-idrogeologico-codice-arancione-criticita-moderata",
+     "canali": [], "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "no",
+     "evidenza": "«In presenza di fenomeni temporaleschi è consigliabile restare nelle proprie abitazioni ... Le norme di comportamento da adottare prima, durante e dopo fenomeni meteo-idrogeologici e idraulici sono consultabili al seguente...» (link a sardegnaambiente.it)"}
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://www.emergenzasordi.org/it/news/133641/videolis-app-where-are-u-3-aggiornamento-sardegna", "ente": "Emergenza Sordi APS (associazione)", "formato": "VideoLIS sull'app Where Are U per chiamare il NUE 112, attivata anche nel distretto 0784 (Nuoro)"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://www.facebook.com/protezionecivilenuoro/", "motivo": "Pagina Facebook della Protezione civile del Comune (non apribile per protocollo): possibile sede di materiali informativi."},
+    {"dove": "https://old.comune.nuoro.it/index.php/ente/struttura/PROCIV", "motivo": "Vecchio portale con pagina Protezione civile non raggiungibile (robots.txt non verificabile): verificare se ospita ancora materiali e se e' linkato dal sito attuale."},
+    {"dove": "App Alert System / https://registrazione.alertsystem.it/nuoro", "motivo": "Modulo di iscrizione e app non visti: verificare se raccolgono dati su disabilita' (attenzione_mobilita) o offrono canali per persone sorde, e se l'app contiene schede di autoprotezione."}
+  ],
+  "esito": "E3_assenza_documentata",
+  "motivazione_esito": "Sito esplorato (tetto di richieste raggiunto, sitemap letta), ricerca esterna e ricerca video eseguite: nessun materiale comunicativo di protezione civile del comune; c'e' un sistema di allerta (Alert System) e gli avvisi pubblicati con norme di comportamento, che sono contenuto del sistema. Ostacolo residuo: vecchio portale bloccato da robots.txt (vedi dubbi).",
+  "dubbi": [
+    {"caso": "La pagina comunale 'Alert System' presenta il servizio e spiega in due righe come iscriversi (modulo e app). L'ho trattata come pagina del sistema, non come artefatto; se fosse un 'prodotto che spiega come usare un sistema di allerta' l'esito diventerebbe E1.", "frase_del_brief_insufficiente": "Rientra anche un prodotto che spiega ai cittadini come usare un sistema di allerta, per esempio un tutorial su come iscriversi agli SMS."},
+    {"caso": "Sito attuale esplorato, ma il vecchio portale del comune (old.comune.nuoro.it, con una pagina 'Protezione Civile') e' bloccato da robots.txt non verificabile: E3 o E4? Scelto E3 perche' il sito principale e' stato esplorato.", "frase_del_brief_insufficiente": "E4_non_verificabile: sito o ricerca non eseguibili per un limite nostro (robots.txt, 403, errore di rete), e nessun artefatto"},
+    {"caso": "Allegati del piano 'Cartelli delle aree di emergenza' (segnaletica plurilingue): non registrati come artefatti perche' sono grafica della segnaletica, non materiali informativi; potrebbero essere letti come allegati di informazione alla popolazione (sotto soglia).", "frase_del_brief_insufficiente": "un allegato «informazione alla popolazione» che compare solo nell'elenco degli allegati del piano"}
+  ]
+}
