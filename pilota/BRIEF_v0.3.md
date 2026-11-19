@@ -203,6 +203,13 @@ Il registro con le motivazioni è in `pilota/REGISTRO_brief.md` (non leggerlo).
    `autore` ammette anche `intercomunale` (unioni e servizi associati di comuni, che valgono come
    comune).
 
+**Chiarimenti v0.3.2.1 (19/11/2026, additivi).**
+- **Crisi idrica** (siccità, razionamenti, regole per il risparmio d'acqua): rientra nel perimetro
+  come rischio di protezione civile.
+- **Informazione sui rischi senza comportamenti** (mappe o ricerche dei rischi per indirizzo,
+  storymap, descrizioni dei rischi del territorio): **sotto soglia**, con `"motivo_soglia":
+  "rischi senza comportamenti"`. La condizione 1 richiede indicazioni su che cosa fare.
+
 ## Output: un file per comune, scritto APPENA finito quel comune
 
 `pilota/materiali_v03/<Comune>.json`, in UTF-8. **Scrivilo prima di passare al comune successivo.**
