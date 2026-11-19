@@ -1,0 +1,192 @@
+{
+  "comune": "Ragusa", "protocollo": "v0.3.2", "codificatore": "claude-opus-5-5", "data": "2026-11-19",
+  "prelievi_aggiuntivi": 17,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "parziale",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Sito Municipium leggibile. La pagina 'Protezione Civile' (it/page/protezione-civile-12) propone una sezione 'Informazioni al cittadino' con 5 PDF divulgativi (non aperti dal dossier per il tetto di 100 richieste: aperti da me). Il portale dedicato 'Rischio Zero' (rischiozero.org, linkato dalla pagina Rischio incidente rilevante e dal footer del sito) contiene pagine 'Gestione rischio / Cosa sapere / Cosa fare', un pieghevole e 3 video per fasce d'eta; il dominio rischiozero.eu, indicato nei comunicati comunali del 2025, e' oggi in vendita (link morto: fatto del comune). Il canale YouTube 'Comune di Ragusa' (981 video letti) non ha video informativi di protezione civile: l'unico in tema e' una discussione consiliare sul Covid-19 (non materiale). Il canale YouTube @RischioZero-uf2rb e i canali Telegram/WhatsApp di Rischio Zero non sono nel dossier e non sono stati aperti. Le pagine del piano (Parti I-VI, PEE Hybleagas, Tav. popolazione) sono documenti tecnici, non artefatti. Notizie su allerte e ordinanze: atti e comunicati, non artefatti. Dal resoconto di Abili a proteggere (che rinvia a una notizia comunale): censimento dei bisogni delle persone con disabilita dal 2013 tramite scheda informativa, seminario 2014 'La Protezione Civile verso i disabili in situazione di emergenza' (evento, promosso dalla Prefettura)."
+  },
+  "artefatti": [
+    {
+      "url": "https://rischiozero.org/wp-content/uploads/2024/07/Pieghevole.pdf",
+      "provenienza": "rischiozero.org/gestione-rischio/ (portale del Comune linkato da comune.ragusa.it)",
+      "canale": "C1", "titolo": "Pieghevole RischioZero - Terremoto", "data": "2024-07",
+      "tipo": "opuscolo", "autore": "comune", "ente": "Comune di Ragusa - Protezione Civile (realizzazione Promotergroup / Mosaico Elearning)", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "norme di comportamento prima, durante e dopo il terremoto, proposte ai cittadini dal portale comunale",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "«Prepara un kit di emergenza ... Individua i punti sicuri dell'abitazione ... Informati sul Piano di protezione civile del Comune di Ragusa» (letti 3000 caratteri, testo troncato)"
+    },
+    {
+      "url": "https://rischiozero.org/news-e-media/foto-e-video/",
+      "provenienza": "portale Rischio Zero del Comune; annunciati nei comunicati comunali n.603/2024 e n.78/2025",
+      "canale": "C1", "titolo": "Video Rischio Zero: 'Arriva il terremoto!' (3-6 anni), 'Missione antipanico!' (6+), 'Cosa fare in caso di terremoto' (65+)", "data": "2024-05-17",
+      "tipo": "video", "autore": "comune", "ente": "Comune di Ragusa - Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "video informativi su comportamenti in caso di terremoto, per fasce d'eta, proposti dal portale comunale",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 3,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«Questo video è consigliato per un target over 65, con contenuti pensati per informare e sensibilizzare sul rischio sismico in modo chiaro e accessibile» (nessun formato dichiarato; player caricato via JavaScript, non visto)"
+    },
+    {
+      "url": "https://rischiozero.org/gestione-rischio/cosa-fare/",
+      "provenienza": "portale Rischio Zero (anche gestione-rischio/ e gestione-rischio/cosa-sapere/)",
+      "canale": "C1", "titolo": "Gestione rischio - Cosa sapere / Cosa fare", "data": "non_accertata",
+      "tipo": "pagina_web", "autore": "comune", "ente": "Comune di Ragusa - Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "pagine «Approfondisci e formati!» con regole da seguire in caso di terremoto",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«è fondamentale conoscere ... tutte le regole da seguire in caso di terremoto»; nessuna menzione di disabilita nel testo della pagina 'Cosa fare'"
+    },
+    {
+      "url": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/5639/allegati/campagna_antincendio2018.pdf",
+      "provenienza": "https://www.comune.ragusa.it/it/page/protezione-civile-12, sezione 'Informazioni al cittadino'",
+      "canale": "C1", "titolo": "Campagna Antincendio 2018 - Buone pratiche per la prevenzione e l'autoprotezione", "data": "2018",
+      "tipo": "opuscolo", "autore": "comune", "ente": "Comune di Ragusa (testo con «Fonte: DPC - Protezione Civile»)", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "come prevenire e come intervenire in caso d'incendio, proposto ai cittadini dalla pagina di protezione civile",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "no", "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«Come prevenire un incendio? ... Come intervenire in caso d'incendio?»; numeri di emergenza in testo"
+    },
+    {
+      "url": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/5639/allegati/10_regole.pdf",
+      "provenienza": "https://www.comune.ragusa.it/it/page/protezione-civile-12, sezione 'Informazioni al cittadino'",
+      "canale": "C1", "titolo": "10 Regole utili per le ondate di calore", "data": "non_accertata",
+      "tipo": "infografica", "autore": "comune", "ente": "Comune di Ragusa", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "regole di comportamento per le ondate di calore (dall'etichetta), proposte dalla pagina di protezione civile",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "no", "info_solo_visiva": "si", "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "PDF di 1 pagina, 4,2 MB, nessun testo estratto: contenuto solo in immagine"
+    },
+    {
+      "url": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/5639/allegati/norme_meteo.pdf",
+      "provenienza": "https://www.comune.ragusa.it/it/page/protezione-civile-12, sezione 'Informazioni al cittadino'",
+      "canale": "C1", "titolo": "Norme da seguire in caso di avverse condizioni meteo", "data": "non_accertata",
+      "tipo": "opuscolo", "autore": "comune", "ente": "Comune di Ragusa - Sindaco", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "avviso alla popolazione con comportamenti di prudenza nei punti critici della viabilita in caso di piogge intense",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "no", "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«Il Sindaco avverte la popolazione che in caso di avverse condizioni meteo ... è necessario prestare la massima attenzione»"
+    },
+    {
+      "url": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/5639/allegati/piano_emerg_famiglia.pdf",
+      "provenienza": "https://www.comune.ragusa.it/it/page/protezione-civile-12, sezione 'Informazioni al cittadino'",
+      "canale": "C1", "titolo": "Piano di emergenza della famiglia - progetto 'Sicuramente informati'", "data": "2012",
+      "tipo": "opuscolo", "autore": "comune", "ente": "Comune di Ragusa - Assessorati Pubblica Istruzione e Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "scuole",
+      "sopra_soglia": "si", "motivo_soglia": "scheda da compilare con i genitori per la divulgazione del piano, proposta ai cittadini dalla pagina di protezione civile",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "«Progetto per la divulgazione del Piano Comunale di Protezione Civile ... (colora le figure e compila la scheda con i tuoi genitori)» (11 pagine, lette le prime)"
+    },
+    {
+      "url": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/5639/allegati/risparmioidrico.pdf",
+      "provenienza": "https://www.comune.ragusa.it/it/page/protezione-civile-12, sezione 'Informazioni al cittadino'",
+      "canale": "C1", "titolo": "Regole utili per il risparmio idropotabile", "data": "non_accertata",
+      "tipo": "opuscolo", "autore": "comune", "ente": "Comune di Ragusa - Servizio di Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "regole di comportamento per l'emergenza idrica, dal Servizio di protezione civile",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "«In questi giorni di carenza della risorsa idrica è importante seguire alcune regole generali sul risparmio dell'acqua»"
+    },
+    {
+      "url": "https://comune.ragusa.it/de/news/ondate-di-calore-nei-prossimi-giorni-i-consigli-e-le-raccomandazioni-dell-assessorato-alla-salute",
+      "provenienza": "comunicato stampa del Comune (13/7/2026) con allegata locandina_protezione_caldo.jpg",
+      "canale": "C1", "titolo": "Ondate di calore: consigli e raccomandazioni dell'assessorato alla salute (comunicato e locandina)", "data": "2026-07-13",
+      "tipo": "infografica", "autore": "comune", "ente": "Comune di Ragusa - Assessorato alla Salute", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "consigli di autoprotezione per il caldo, pubblicati per i cittadini su pagina propria con locandina",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "no", "info_solo_visiva": "no", "disabilita_nominata": "fragilita", "orientamento": [],
+      "evidenza": "«9- Attenzionare la salute di bambini, anziani e persone fragili»; la locandina e' un JPG senza testo, ma i consigli sono ripetuti nel testo del comunicato"
+    },
+    {
+      "url": "https://www.comune.ragusa.it/it/news/1426872",
+      "provenienza": "resoconto su abiliaproteggere.net (13/2/2023) che rinvia alla notizia del Comune",
+      "canale": "C7", "titolo": "Video in LIS 'Cosa fare durante e dopo un terremoto o un maremoto' (Io non rischio, Gruppo Comunale Volontari)", "data": "non_accertata",
+      "tipo": "video", "autore": "comune", "ente": "Gruppo Comunale Volontari di Protezione Civile di Ragusa (campagna Io non rischio)", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "persone_con_disabilita",
+      "sopra_soglia": "si", "motivo_soglia": "materiale noto da resoconto: video informativo su comportamenti, rivolto alla comunita sorda; il gruppo comunale vale come comune",
+      "noto_da_resoconto": true, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "si", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "si", "orientamento": ["autoprotettivo"],
+      "evidenza": "«I volontari hanno infatti realizzato un video in LIS per la campagna digitale dal titolo: 'Cosa fare durante e dopo un terremoto o un maremoto' diffuso attraverso i canali social dell'associazione e rivolto alla comunità sorda del Comune di Ragusa»"
+    },
+    {
+      "url": "https://www.comune.ragusa.it/it/civil-defence-are-you-prepared",
+      "provenienza": "menu Protezione civile del sito Municipium",
+      "canale": "C1", "titolo": "Sei preparato? (a cura del Dipartimento nazionale)", "data": "non_accertata",
+      "tipo": "pagina_web", "autore": "altro_ente", "ente": "Dipartimento della Protezione Civile (modulo Municipium)", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "modulo standard non promosso (13 schede generiche, compresi rischio vulcanico e valanga; nessun richiamo da pagine o notizie del Comune trovato)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 13,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "«Sei preparato? a cura del Dipartimento nazionale — Rischio sismico, Rischio vulcanico, ... Rischio valanga ...»"
+    },
+    {
+      "url": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/5639/allegati/protezione_civile/PARTE VI - INCIDENTE/allegato-6-2-messaggi-alla-popolazione-in-emergenza.docx",
+      "provenienza": "pagina 'Piano di Protezione Civile - Parte VI - Rischio di Incidente Rilevante'",
+      "canale": "C1", "titolo": "Allegato 6.2 - Messaggi alla popolazione in emergenza", "data": "2022",
+      "tipo": "altro", "autore": "comune", "ente": "Comune di Ragusa", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "allegato del piano che compare solo nell'elenco degli allegati",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "voce dell'elenco allegati della Parte VI del piano (non aperto)"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Rischio Zero: newsletter, alert, Telegram e WhatsApp", "url": "https://rischiozero.org/", "canali": ["email", "telegram"], "direzione": "ente_cittadino", "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "comunicato n.603/2024: «dove è possibile anche iscriversi per ottenere newsletters e alert»; link a t.me/rischiozero e a un canale WhatsApp"},
+    {"nome": "Allerte di Protezione civile (modulo Municipium del sito/app comunale)", "url": "https://www.comune.ragusa.it/it/civil-defence-alerts", "canali": ["app"], "direzione": "ente_cittadino", "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "pagina con livelli di allerta per rischio e legenda dei codici colore, senza comportamenti"},
+    {"nome": "Canale WhatsApp del Comune", "url": "https://whatsapp.com/channel/0029Vb3pyPGAu3aIaAnA8J1q", "canali": ["app"], "direzione": "ente_cittadino", "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "link nell'intestazione del sito; uso per allerte non accertato"}
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.ragusa.it/it/news/1426872", "motivo": "fmt_lis = si per il video LIS del Gruppo Comunale (noto da resoconto, diffuso sui social, non visto): verificare esistenza e contenuto"},
+    {"dove": "http://www.youtube.com/@RischioZero-uf2rb", "motivo": "canale YouTube di Rischio Zero linkato dal portale ma assente dal dossier: verificare video, sottotitoli, LIS"},
+    {"dove": "https://rischiozero.org/gestione-rischio/esperienza-interattiva/", "motivo": "'percorso interattivo' citato nei comunicati, non aperto"},
+    {"dove": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/5639/allegati/10_regole.pdf", "motivo": "PDF solo immagine: verificare contenuto e se nomina persone fragili o con disabilita"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Pagina di protezione civile con 5 PDF divulgativi per i cittadini e portale comunale 'Rischio Zero' con pieghevole, pagine 'cosa fare' e 3 video per fasce d'eta; video LIS del Gruppo Comunale noto da resoconto.",
+  "dubbi": [
+    {"caso": "Il canale YouTube @RischioZero-uf2rb e' linkato dal portale comunale ma il dossier non lo elenca fra i canali; i video del portale non sono stati visti.", "frase_del_brief_insufficiente": "Se il dossier dice che nessun canale è stato trovato ma tu ne vedi uno linkato dal sito, scrivilo in dubbi: non è un'assenza."},
+    {"caso": "Comunicato stampa con 11 consigli per il caldo e locandina JPG: l'ho trattato come artefatto (pagina propria con consigli) e non come semplice notizia; testo_estraibile riferito alla locandina (no) mentre i consigli sono anche nel testo della pagina.", "frase_del_brief_insufficiente": "info_solo_visiva: si se un'informazione essenziale ... è data solo per immagine ... Si giudica sull'artefatto, non sulla pagina che lo contiene."},
+    {"caso": "Video LIS del Gruppo Comunale noto da un sito terzo (Abili a proteggere) che rinvia a una notizia comunale non aperta; registrato con noto_da_resoconto e fmt_lis = si.", "frase_del_brief_insufficiente": "Se un comunicato del comune attesta un opuscolo che non è online, registralo come artefatto con noto_da_resoconto: true e i formati non_accertato."},
+    {"caso": "Regole per il risparmio idrico (emergenza idrica) proposte dalla pagina di protezione civile: messe sopra soglia, ma non so se la crisi idrica rientri nel perimetro dei rischi di protezione civile della ricerca.", "frase_del_brief_insufficiente": "La funzione dichiarata è informare la popolazione: norme di comportamento, consigli di autoprotezione"}
+  ]
+}
