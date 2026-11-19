@@ -28,7 +28,8 @@ Non aprire nient'altro. In particolare non aprire:
 - `raccolta/`, `censimento_fase1.csv`, `codebook.md`, i file `RISULTATI*`, `SINTESI*`, `RUNBOOK*`,
   `abstract*`, `log/`, `fase2/`, `materiali/`;
 - in `pilota/`: `materiali/`, `tecnologie/`, `ESITO*`, `VERIFICA*`, `PROMPT*`, `PROTOCOLLO*`,
-  `BRIEF_agenti*`, `BRIEF_addendum*`, `BRIEF_v0.2*`, `materiali_v02/`, `dossier/_v02/`, i dossier di altri comuni;
+  `BRIEF_agenti*`, `BRIEF_addendum*`, `BRIEF_v0.2*`, `REGISTRO*`, `STATO*`, `materiali_v02/`, `materiali_v03/`
+  (le codifiche degli altri comuni), `dossier/_v02/`, i dossier di altri comuni;
 - la cartella originale del progetto.
 
 ## Vincoli di rete: inderogabili
@@ -157,34 +158,79 @@ Un blocco di robots.txt o un 403 sono un limite **nostro**, non del comune.
 - **Canali YouTube «ufficiali»**: il dossier li prende dai link del sito o dal titolo; verifica dal
   titolo e dalla descrizione se sono del comune o di un'associazione, di un consiglio, di un altro ente.
 
+**Modifiche v0.3.2 (19/11/2026). Sono CAMBI DI REGOLA: prevalgono su quanto scritto sopra.**
+Il registro con le motivazioni è in `pilota/REGISTRO_brief.md` (non leggerlo).
+
+1. **Conta che il cittadino sia informato, non chi ha prodotto il materiale.** Un materiale di
+   un altro ente (Dipartimento, *Io non rischio*, Regione, Ministero, ASL, Prefettura, gestori di
+   impianti) è **sopra soglia** se il comune **lo propone attivamente ai cittadini**: lo linka o lo
+   incorpora in una sua pagina, lo annuncia in una sua notizia, lo distribuisce in una sua
+   campagna. Registralo come artefatto con `"autore": "altro_ente"` e `"ente": "…"`; i suoi
+   formati (`fmt_lis`, `fmt_easy_to_read`, …) **contano** come formati offerti dal comune.
+   Questo sostituisce le righe «materiali generici di altre istituzioni…» e «Pagina del comune che
+   rimanda soltanto a materiali di altri enti» di sopra.
+   - **Non** è proposto attivamente: un materiale trovato solo dal motore di ricerca o su un sito
+     terzo che nessuna pagina del comune linka. Va in `altri_enti_accessibili`, come prima.
+   - **Modulo standard di una piattaforma** (per esempio «Sei preparato?» di Municipium, con
+     schede del Dipartimento comparse nel menu senza intervento del comune): **non** è proposto
+     attivamente, salvo che il comune lo richiami da una sua pagina o notizia o lo abbia
+     personalizzato. Registralo sotto soglia con `"motivo_soglia": "modulo standard non promosso"`.
+2. **Associazioni.** Un materiale di un'associazione vale come materiale del comune se
+   l'associazione opera **per delega o convenzione** del comune, o ha un ruolo nel piano (per
+   esempio una funzione del COC). Campo `"delega": "si|non_accertato|n/a"`. Un **gruppo comunale**
+   di volontariato è il comune.
+3. **Emergenze sanitarie (Covid-19 e simili).** I materiali rientrano, **comprese** le dirette e
+   le conferenze stampa del sindaco rivolte alla popolazione. Aggiungi `"emergenza_sanitaria": true`
+   (false negli altri casi). Le ondate di calore non sono «emergenza sanitaria» ai fini di questo
+   campo: sono un rischio di protezione civile ordinario.
+4. **Disabilità o fragilità.** `disabilita_nominata` prende i valori `si|fragilita|no|non_accertato`.
+   `fragilita` quando il materiale nomina solo categorie fragili generiche («non autosufficienti»,
+   «persone fragili», «soggetti vulnerabili») senza nominare la disabilità.
+5. **Canali accessibili: la direzione.** In `sistemi_allerta` aggiungi a ogni sistema
+   `"direzione": "ente_cittadino|bidirezionale"`. `ente_cittadino`: l'avviso arriva alla persona
+   (SMS, voce, app, sirena). `bidirezionale`: la persona chiede aiuto e riceve risposta (per esempio
+   un canale SOS su Telegram o WhatsApp per persone sorde, una videochiamata con la sala operativa).
+   `attenzione_sensoriale` si giudica per entrambi, sempre solo se il canale è **dichiarato** per
+   persone sorde o cieche. Un **tutorial** che spiega ai cittadini come usare un canale
+   bidirezionale vale come un tutorial su un sistema di allerta.
+6. **Esito E3.** E3 richiede che **ogni sezione di protezione civile nota** del sito (dal dossier,
+   dalla sitemap, dai risultati di ricerca) sia stata aperta. Se una sezione nota è rimasta chiusa
+   per un limite nostro (robots.txt, 403, sito in JavaScript, tetto di richieste non compensato da
+   un tuo prelievo), l'esito è **E4** e la sezione va in `da_verificare_umano` con l'URL.
+7. **Siti in JavaScript e interfacce interne.** Non interrogare le interfacce interne (API) dei
+   siti: annota il sito in `da_verificare_umano`, lo guarderà una persona.
+8. **Schema.** `fmt_sottotitoli` ammette `n/a` per i materiali che non sono video o audio;
+   `autore` ammette anche `intercomunale` (unioni e servizi associati di comuni, che valgono come
+   comune).
+
 ## Output: un file per comune, scritto APPENA finito quel comune
 
 `pilota/materiali_v03/<Comune>.json`, in UTF-8. **Scrivilo prima di passare al comune successivo.**
 
 ```json
 {
-  "comune": "…", "protocollo": "v0.3", "codificatore": "<modello>", "data": "AAAA-MM-GG",
+  "comune": "…", "protocollo": "v0.3.2", "codificatore": "<modello>", "data": "AAAA-MM-GG",
   "prelievi_aggiuntivi": 0,
   "canali": {"C1_sito": "esplorato|parziale|bloccato", "C2_video": "…", "C4_allertamento": "…",
              "C7_motore": "…", "note": "…"},
   "artefatti": [{
     "url": "…", "provenienza": "…", "canale": "C1|C2|C7", "titolo": "…", "data": "…",
     "tipo": "opuscolo|pagina_web|video|infografica|audio|altro",
-    "autore": "comune|coproduzione_associazione|altro", "destinatario": "cittadinanza|scuole|persone_con_disabilita|altro",
+    "autore": "comune|intercomunale|coproduzione_associazione|associazione|altro_ente", "ente": "…", "delega": "si|non_accertato|n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza|scuole|persone_con_disabilita|altro",
     "sopra_soglia": "si|no", "motivo_soglia": "…", "noto_da_resoconto": false,
     "raggiungibilita": "verificata|bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 1,
     "dichiarazione_accessibilita": "si|no",
     "fmt_lis": "si|no|non_accertato",
-    "fmt_sottotitoli": "impressi|traccia_comune|no|non_accertato", "sottotitoli_traccia": "si|no|n/a",
+    "fmt_sottotitoli": "impressi|traccia_comune|no|non_accertato|n/a", "sottotitoli_traccia": "si|no|n/a",
     "fmt_easy_to_read": "si|no|non_accertato", "fmt_caa": "si|no|non_accertato",
     "fmt_braille_audio": "si|no|non_accertato", "fmt_lingua_straniera": [],
     "testo_estraibile": "si|parziale|no|n/a", "info_solo_visiva": "si|no|non_accertato",
-    "disabilita_nominata": "si|no|non_accertato",
+    "disabilita_nominata": "si|fragilita|no|non_accertato",
     "orientamento": ["assistenziale", "autoprotettivo", "partecipativo"],
     "evidenza": "citazione breve, senza nomi né indirizzi"
   }],
   "sistemi_allerta": [{"nome": "…", "url": "…", "canali": ["sms","voce","app","email","telegram","sirena"],
-    "attenzione_mobilita": "si|no|non_accertato", "attenzione_sensoriale": "si|no|non_accertato",
+    "direzione": "ente_cittadino|bidirezionale", "attenzione_mobilita": "si|no|non_accertato", "attenzione_sensoriale": "si|no|non_accertato",
     "evidenza": "…"}],
   "altri_enti_accessibili": [{"url": "…", "ente": "…", "formato": "…"}],
   "da_verificare_umano": [{"dove": "…", "motivo": "…"}],
