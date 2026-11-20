@@ -1,0 +1,96 @@
+{
+  "comune": "Terni", "protocollo": "v0.3.2", "codificatore": "claude-opus-5-5", "data": "2026-11-20",
+  "prelievi_aggiuntivi": 4,
+  "canali": {"C1_sito": "esplorato", "C2_video": "esplorato", "C4_allertamento": "esplorato", "C7_motore": "esplorato",
+    "note": "Sito AgID (Drupal) leggibile; sitemap 404 ma argomento 'Protezione civile' (6 pagine) e sezione Area Protezione Civile aperte dal dossier. Il vecchio sito old.comune.terni.it non verificabile (robots.txt irraggiungibile), ma la stessa notizia esiste sul sito nuovo. Canale YouTube ufficiale linkato dal sito ('Consiglio Comunale'): solo sedute, nessun video informativo. Le notizie di allerta meteo (vento, 1/4/2026 e 6/2/2026) contengono raccomandazioni ai cittadini: trattate come contenuto di avviso/ordinanza, non come artefatti. Le notizie sull'esercitazione AST del 19/11/2025 attestano la consegna casa per casa di 'un opuscolo informativo e copia delle schede comportamentali' da parte del gruppo comunale Civitas Interamna: verosimilmente coincidono con l'opuscolo Buone pratiche e con le Norme comportamentali PEE, quindi non registrati come artefatti distinti."},
+  "artefatti": [
+    {
+      "url": "https://www.comune.terni.it/system/files/documenti/opuscolo%20informativo.pdf",
+      "provenienza": "https://www.comune.terni.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/buone-pratiche-protezione-civile ; https://www.comune.terni.it/novita/comunicati/protezione-civile-50-mila-depliant-accrescere-la-sicurezza-dei-ternani",
+      "canale": "C1", "titolo": "Opuscolo Buone pratiche protezione civile", "data": "2025-10-31",
+      "tipo": "opuscolo", "autore": "comune", "ente": "Comune di Terni - Area Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "norme comportamentali per terremoto, alluvione, frana, incendio e incendio industriale; distribuito porta a porta (50.000 copie) e pubblicato su pagina del comune", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "no", "info_solo_visiva": "si",
+      "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "Comunicato: 'distribuzione porta a porta di 50.000 opuscoli informativi contenenti le buone pratiche da adottare in caso di emergenza'. PDF di 2 pagine senza testo estraibile (solo immagine): contenuto non leggibile da screen reader e non verificabile da noi."
+    },
+    {
+      "url": "https://www.comune.terni.it/system/files/documenti/NORME%20COMPORTAMENTALI%20PER%20LA%20POPOLAZIONE.pdf",
+      "provenienza": "https://www.comune.terni.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/norme-di-comportamento-la-popolazione-esercitazione-protezione-civile ; https://www.comune.terni.it/novita/comunicati/protezione-civile-il-19-novembre-simulazione-di-un-incidente-ast",
+      "canale": "C1", "titolo": "Piano emergenza esterna stabilimento Arvedi AST - Norme comportamentali per la popolazione", "data": "2025-11-13",
+      "tipo": "opuscolo", "autore": "altro_ente", "ente": "Prefettura di Terni, d'intesa con Comune di Terni - Ufficio Protezione Civile (doppia intestazione)", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "informativa alla popolazione del PEE con misure di autoprotezione; proposta dal comune in una notizia che invita la cittadinanza a prenderne visione e in pagina dedicata", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "'Con il presente documento si intende rendere preliminarmente disponibili alla popolazione che risiede nelle vicinanze dello stabilimento ... g) misure di autoprotezione da adottare.' PDF 8 pagine, testo estraibile; il dossier non rileva termini di disabilita nel testo."
+    },
+    {
+      "url": "https://cfumbria.regione.umbria.it/cosa-fare-in-caso-di-vento",
+      "provenienza": "https://www.comune.terni.it/novita/comunicati/allerta-meteo-il-vento-chiusi-parchi-e-cimiteri",
+      "canale": "C1", "titolo": "Cosa fare in caso di vento - Allerta Umbria", "data": "",
+      "tipo": "pagina_web", "autore": "altro_ente", "ente": "Regione Umbria - Centro Funzionale", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "guida pratica di comportamento linkata dal comune in una sua notizia di allerta ('Per ulteriori informazioni')", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "'Se sei all'aperto allontanati da aree verdi, strade alberate...' Pagina HTML testuale. Letti i primi 2000 dei 2781 caratteri."
+    },
+    {
+      "url": "https://www.comune.terni.it/system/files/documenti/Piano%20comunale%20Protezione%20Civile%202024.pdf",
+      "provenienza": "https://www.comune.terni.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/piano-multirischio-2024",
+      "canale": "C1", "titolo": "Allegato 'Informazione alla popolazione' del Piano comunale multirischio 2024 (volume 5)", "data": "2024",
+      "tipo": "altro", "autore": "comune", "ente": "Comune di Terni", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "compare solo nell'elenco degli allegati del piano", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "Indice del piano: 'ALLEGATI VOLUME 5 DOCUMENTI E TAVOLE RIEPILOGATIVE INFORMAZIONE ALLA POPOLAZIONE DISABILITA LISTA ALLEGATI'."
+    },
+    {
+      "url": "https://www.comune.terni.it/system/files/documenti/ORDINANZA%20INCENDIO%20PRESCRIZIONI%20POPOLAZIONE.pdf",
+      "provenienza": "https://www.comune.terni.it/novita/comunicati/incendio-maratta-tutte-le-limitazioni-nel-raggio-di-tre-chilometri",
+      "canale": "C1", "titolo": "Ordinanza incendio Maratta - prescrizioni per la popolazione", "data": "2026-09-19",
+      "tipo": "altro", "autore": "comune", "ente": "Comune di Terni", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "sintesi di registro tecnico-amministrativo (ordinanza contingibile e urgente), legata a un evento", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "fragilita", "orientamento": [],
+      "evidenza": "Comunicato che la riassume: 'particolare cautela per bambini, anziani, donne in gravidanza e soggetti con patologie respiratorie o cardiovascolari'; 'devono essere chiusi porte e finestre'."
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "IT-alert (sistema nazionale), attivato nell'esercitazione PEE AST", "url": "https://www.comune.terni.it/novita/comunicati/protezione-civile-simulazione-ast-ce-anche-lallert-telefonico", "canali": ["sms"],
+     "direzione": "ente_cittadino", "attenzione_mobilita": "no", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "'I telefonini nel raggio di due chilometri dallo stabilimento saranno raggiunti da un messaggio della protezione civile'. Nessun sistema di allertamento comunale proprio individuato."}
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://ternioggi.it/terni-arriva-il-progetto-sos-sordi-siglato-protocollo-dintesa-con-questura-40149", "ente": "Questura di Terni / Ente Nazionale Sordi", "formato": "canale bidirezionale SOS Sordi (email/app) per richieste di aiuto al 113; trovato solo dal motore di ricerca, non linkato dal comune"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://www.umbria24.it/attualita/ondate-di-calore-e-salute-ecco-il-piano-anti-caldo-del-comune-di-terni/", "motivo": "articolo su un 'piano anti-caldo' del comune: non verificato se il comune pubblichi consigli per le ondate di calore su una sua pagina (la ricerca interna del sito non filtra con il parametro tentato)"},
+    {"dove": "https://www.comune.terni.it/system/files/documenti/opuscolo%20informativo.pdf", "motivo": "opuscolo solo immagine: verificare a vista se nomina disabilita/fragilita e se contiene formati accessibili"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Opuscolo comunale 'Buone pratiche' (distribuito porta a porta e linkato da pagina e notizia del comune) e Norme comportamentali PEE AST proposte attivamente dal comune; inoltre guida regionale sul vento linkata da una notizia comunale. Nessun formato accessibile accertato; l'opuscolo comunale e un PDF senza testo.",
+  "dubbi": [
+    {"caso": "Norme comportamentali PEE AST con doppia intestazione Prefettura e Comune (Ufficio Protezione Civile): codificate altro_ente perche redatte dalla Prefettura d'intesa con il comune", "frase_del_brief_insufficiente": "\"autore\": \"comune|intercomunale|coproduzione_associazione|associazione|altro_ente\" (manca una coproduzione con altro ente)"},
+    {"caso": "Notizie di allerta meteo sul sito con raccomandazioni ai cittadini: trattate come contenuto dell'avviso, non come artefatto", "frase_del_brief_insufficiente": "Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì."}
+  ]
+}

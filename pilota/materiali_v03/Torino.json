@@ -1,0 +1,70 @@
+{
+  "comune": "Torino", "protocollo": "v0.3.2", "codificatore": "claude-opus-5-5", "data": "2026-11-20",
+  "prelievi_aggiuntivi": 2,
+  "canali": {"C1_sito": "bloccato", "C2_video": "parziale", "C4_allertamento": "parziale", "C7_motore": "esplorato",
+    "note": "www.comune.torino.it e il portale dedicato protezionecivile.comune.torino.it escludono il nostro agente in robots.txt (regola '/'): 34 richieste non fatte, incluse home, argomento Protezione civile, Divisione protezione civile e tutte le pagine 'Cosa fare'. Limite nostro, non del comune. Raggiungibili: servizi.comune.torino.it (atti del Consiglio, allegati del Piano 2020), trasparenza.comune.torino.it (rendiconti Covid, non artefatti), decentramento.comune.torino.it (Circoscrizione 5), bct.comune.torino.it (biblioteche: materiali di lettura accessibile non di protezione civile). Unico canale YouTube trovato dal dossier e quello delle Biblioteche civiche, fuori tema; il canale istituzionale della Citta non e stato cercabile perche il sito e bloccato. Il Piano 2020 risulta elaborato con il Disability Manager e prevede 'idonee strategie di informazione' per le persone con disabilita (resoconto di Abili a proteggere, non verificabile sul sito)."},
+  "artefatti": [
+    {
+      "url": "https://decentramento.comune.torino.it/circoscrizione5/media/589/download?attachment",
+      "provenienza": "https://decentramento.comune.torino.it/circoscrizione5/novita/notizia/iscrizione-al-sistema-allertamento-della-protezione-civile-della-citta-torino",
+      "canale": "C1", "titolo": "Manuale utente: registrazione al sistema di allertamento (portale Allerte Italia)", "data": "2026-03-17",
+      "tipo": "infografica", "autore": "comune", "ente": "Citta di Torino - Protezione Civile (pubblicato dalla Circoscrizione 5)", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "tutorial che spiega ai cittadini come iscriversi al sistema di allertamento comunale, proposto in una notizia della circoscrizione", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "no",
+      "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "'Questo manuale guida l'utente nella procedura di registrazione al portale \"Allerte Italia\" e alla successiva iscrizione ai servizi di allertamento della Protezione Civile della Citta di Torino.' PDF 2 pagine con testo estraibile (ordine di lettura disordinato); passaggi includono verifica reCAPTCHA."
+    },
+    {
+      "url": "https://protezionecivile.comune.torino.it/cosa-fare/",
+      "provenienza": "risultati di ricerca (C7) e link del dossier verso il portale protezionecivile.comune.torino.it; pagine non aperte per robots.txt",
+      "canale": "C7", "titolo": "Cosa fare (terremoto, incendi, temporali e fulmini, alluvione) - Protezione Civile Torino", "data": "",
+      "tipo": "pagina_web", "autore": "comune", "ente": "Citta di Torino - Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "pagine 'Cosa fare in caso di...' sul portale di protezione civile del comune: l'etichetta basta a stabilire la funzione (norme di comportamento per i cittadini)", "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "Etichette: 'Cosa fare in caso di terremoto - Protezione Civile Torino', 'Cosa fare in caso di incendi', 'Cosa fare in caso di temporali e fulmini', 'Cosa fare in caso di alluvione' (URL .../cosa-fare/alluvione-planimetrie/). robots_blocco, regola '/'."
+    },
+    {
+      "url": "https://servizi.comune.torino.it/consiglio/prg/intranet/display_testi.php?doc=A-P202002649%3A103111",
+      "provenienza": "allegati della deliberazione di approvazione del Piano comunale di protezione civile 2020 (mecc. 2020 02649/028) sul sistema atti del Consiglio",
+      "canale": "C1", "titolo": "Piano comunale di protezione civile 2020 - Allegato 8: Misure di autoprotezione per la popolazione", "data": "2020",
+      "tipo": "opuscolo", "autore": "comune", "ente": "Citta di Torino - Divisione Ambiente Verde e Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "raggiunto solo come allegato del piano negli atti consiliari; un'eventuale proposta al pubblico dal portale di protezione civile non e verificabile (bloccato da robots.txt)", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si", "orientamento": ["assistenziale"],
+      "evidenza": "Indice: 'MISURE DI ASSISTENZA ALLE PERSONE CON DISABILITA' - PER SOCCORRERE UNA PERSONA CON DISABILITA' MOTORIA ... DELL'UDITO ... DELLA VISTA ... COGNITIVA'; 'rientrano anche le indicazioni per fornire assistenza alle persone con disabilita, con accorgimenti specifici'. PDF 22 pagine."
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Sistema di allertamento della Protezione Civile della Citta di Torino (portale 'Allerte Italia', publicalerts.nowtice.it)", "url": "https://publicalerts.nowtice.it/", "canali": [],
+     "direzione": "ente_cittadino", "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "'Il servizio permette di ricevere comunicazioni tempestive su emergenze e criticita, tra cui rischi meteo, idrogeologici, idraulici, Viabilita, Rischio Industriale Rilevante, Ondate di Calore'. I canali di ricezione non sono specificati nei testi letti; iscrizione con account e indirizzo. Numero verde 800444004 per supporto."}
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://www.spazio50.org/app-1-1-2-per-persone-sorde-la-tecnologia-abbatte-le-barriere-nellemergenza/", "ente": "Regione / ENS / Fondazione Istituto dei sordi di Torino", "formato": "app 1.1.2 Sordi per l'accesso al 112 (canale bidirezionale); trovata solo dal motore di ricerca, non linkata da pagine comunali raggiungibili"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://protezionecivile.comune.torino.it/", "motivo": "portale di protezione civile del comune escluso da robots.txt: verificare le pagine 'Cosa fare', eventuali opuscoli e formati accessibili (LIS, easy to read) previsti dalla strategia disabilita del Piano 2020"},
+    {"dove": "https://www.comune.torino.it/argomenti/polizia-locale-sicurezza/protezione-civile", "motivo": "sezione protezione civile del sito istituzionale bloccata da robots.txt"},
+    {"dove": "https://www.comune.torino.it/amministrazione/divisione-protezione-civile-gestione-emergenze-sicurezza", "motivo": "pagina della Divisione bloccata da robots.txt"},
+    {"dove": "canale YouTube istituzionale della Citta di Torino", "motivo": "non individuabile dal dossier perche il sito e bloccato; verificare video informativi di protezione civile o Covid"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Manuale comunale verificato che spiega come iscriversi al sistema di allertamento (sopra soglia); inoltre le pagine 'Cosa fare' del portale comunale di protezione civile sono attestate ma bloccate da robots.txt. La parte principale del sito resta inesplorata per un limite nostro: il quadro dei formati accessibili e incompleto.",
+  "dubbi": [
+    {"caso": "Pagine 'Cosa fare' del portale comunale note solo da risultati di ricerca, non da una pagina comunale che le linka (il portale e tutto bloccato): registrate come bloccate e sopra soglia", "frase_del_brief_insufficiente": "Se una pagina del comune linka un materiale che noi non possiamo aprire (robots.txt, 403), e l'etichetta o il contesto ne dicono la funzione, trattalo come il materiale noto da resoconto"},
+    {"caso": "Esito E1 con la sezione principale del sito chiusa da robots.txt: la regola E3/E4 sulle sezioni non aperte riguarda solo l'assenza", "frase_del_brief_insufficiente": "E3 richiede che ogni sezione di protezione civile nota del sito ... sia stata aperta."}
+  ]
+}
