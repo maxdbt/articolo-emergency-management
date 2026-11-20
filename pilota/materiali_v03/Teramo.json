@@ -1,0 +1,94 @@
+{
+ "comune": "Teramo",
+ "protocollo": "v0.3.2",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-20",
+ "prelievi_aggiuntivi": 5,
+ "canali": {
+  "C1_sito": "esplorato",
+  "C2_video": "esplorato (canale YouTube comunale: 80 video più recenti letti, tutti fuori tema)",
+  "C4_allertamento": "esplorato (app e sito ComunicaTeramo)",
+  "C7_motore": "esplorato",
+  "note": "Sito Municipium raggiungibile (un 410 sul vecchio glossario, un 500 su 'assistenza agli invalidi'). Le pagine di protezione civile del sito sono notizie (ordinanze antincendio, ricognizione danni, vedette antincendio, Unità di strada) e atti: nessun materiale informativo sul sito istituzionale. Le ordinanze per la prevenzione incendi contengono prescrizioni per proprietari di aree: atti, non artefatti. Il dominio dedicato comunicateramo.it (aperto) mostra solo l'elenco delle comunicazioni di allerta e viabilità per categoria di rischio; le schede di autoprotezione stanno solo nell'app. La notizia 'Emergenza Ucraina, informazioni per l'accoglienza e l'assistenza' (2022) ha corpo vuoto nella copia archiviata. Associazioni di volontariato (C.I.V.E.S., G.S. Teramo) presenti solo su social e video di terzi, delega non accertata."
+ },
+ "artefatti": [
+  {
+   "url": "https://www.comunicateramo.it/",
+   "provenienza": "homepage del sito comunale (riquadro «ComunicaTeramo - Mantieniti aggiornato sui livelli di allerta del tuo comune e su come gestire un'emergenza») e FAQ https://www.comune.teramo.it/it/faq?id=7223&topicId=48",
+   "canale": "C1",
+   "titolo": "Schede di autoprotezione per tipologia di rischio nell'app Comunica Teramo",
+   "data": "2020-",
+   "tipo": "altro",
+   "autore": "comune",
+   "ente": "Comune di Teramo",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "",
+   "noto_da_resoconto": true,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "FAQ comunale: «Il servizio fornisce indicazioni, per ogni tipologia di rischio, circa le misure di auto protezione da adottare»; scheda dello store: «quick access to risk prevention and management information sheets»"
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "Comunica Teramo (app e sito comunicateramo.it)",
+   "url": "https://www.comunicateramo.it/",
+   "canali": [
+    "app"
+   ],
+   "direzione": "ente_cittadino",
+   "attenzione_mobilita": "no",
+   "attenzione_sensoriale": "no",
+   "evidenza": "«receive notifications regarding specific communications»; comunicazioni per rischio sanitario, meteo-idro, sismico, neve, incendio"
+  }
+ ],
+ "altri_enti_accessibili": [
+  {
+   "url": "https://www.emergenzasordi.org/it/news/133653/seminario-app-112-where-are-u-a-teramo-il-18-gennaio-2025",
+   "ente": "Associazione Sordi Italiani - ASI con Emergenza Sordi APS e AREU Lombardia",
+   "formato": "seminario in presenza sull'app 112 Where Are U (Teramo, 18/01/2025); nessun collegamento dal sito comunale"
+  }
+ ],
+ "da_verificare_umano": [
+  {
+   "dove": "app Comunica Teramo (Android/iOS)",
+   "motivo": "le schede di autoprotezione per rischio sono attestate dalla FAQ e dallo store ma visibili solo nell'app: verificarne contenuto, formati e menzione della disabilità"
+  },
+  {
+   "dove": "https://www.comune.teramo.it/it/news/emergenza-ucraina-informazioni-per-l-accoglienza-e-l-assistenza",
+   "motivo": "corpo della notizia vuoto nella copia archiviata: verificare se contiene informazioni per i cittadini"
+  },
+  {
+   "dove": "canale YouTube UCn6Ppo_rhyNf3pXl3Y3laIg",
+   "motivo": "letti solo gli 80 video più recenti: eventuali video del 2020 (Covid, presentazione dell'app) non controllati"
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "motivazione_esito": "Unico materiale: le schede di autoprotezione per rischio dentro l'app comunale Comunica Teramo, promossa dalla homepage e dalla FAQ; non viste direttamente (noto da resoconto). Sul sito istituzionale nessun materiale informativo di protezione civile.",
+ "dubbi": [
+  {
+   "caso": "L'unico artefatto sopra soglia è noto solo dalla descrizione dell'app (FAQ comunale e scheda Google Play): l'esito E1 poggia su un materiale che non abbiamo visto.",
+   "frase_del_brief_insufficiente": "«Schede di autoprotezione consultabili nell'app in ogni momento ... sono un materiale; se non hai visto l'app, registrale con noto_da_resoconto: true»"
+  },
+  {
+   "caso": "Il canale YouTube comunale è stato letto solo per gli 80 video più recenti; non so se ciò basti a dire che i video sono stati cercati.",
+   "frase_del_brief_insufficiente": "«E3 richiede che ogni sezione di protezione civile nota del sito ... sia stata aperta»"
+  }
+ ]
+}
