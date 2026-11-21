@@ -210,20 +210,41 @@ Il registro con le motivazioni è in `pilota/REGISTRO_brief.md` (non leggerlo).
   storymap, descrizioni dei rischi del territorio): **sotto soglia**, con `"motivo_soglia":
   "rischi senza comportamenti"`. La condizione 1 richiede indicazioni su che cosa fare.
 
+**Modifiche v0.3.3 (21/11/2026). Prevalgono su quanto scritto sopra.**
+1. **Comunicazione di crisi.** Dirette, conferenze stampa e videomessaggi del sindaco o del comune
+   alla popolazione **durante un'emergenza in corso** (alluvione, piena, terremoto, incendio, oltre
+   al Covid) sono **sopra soglia**, marcati con `"comunicazione_di_crisi": true` (false negli altri
+   casi). Per il Covid valgono entrambi i campi.
+2. **Esito con soli materiali sotto soglia e una sezione chiusa da noi:** l'esito è **E2**, con la
+   sezione in `da_verificare_umano`. E4 resta riservato ai comuni **senza alcun artefatto**.
+3. **Portali di allerta di un fornitore adottati dal comune** (dichiarati «soluzione adottata»,
+   linkati da pagine o notizie del comune): i loro contenuti sono **proposti attivamente**
+   (`autore: altro_ente`, `ente`: il fornitore). Resta non promosso il modulo standard che compare
+   nel menu senza intervento del comune.
+4. **Coproduzione con un ente:** `"autore": "coproduzione_ente"` per i materiali firmati dal comune
+   insieme a un altro ente (Prefettura, Regione, gestore); `ente`: l'altro firmatario.
+5. **Perimetro:** rientrano anche gli **ordigni bellici** (evacuazioni per disinnesco),
+   l'**inquinamento dell'aria** (consigli durante gli episodi), gli **animali domestici** in
+   emergenza e le **epidemie animali** (es. peste suina africana).
+6. **Orientamento:** si registra anche quando `disabilita_nominata` = `fragilita`.
+7. **Link a una raccolta di un altro ente** (galleria video, sezione di un portale): se il comune la
+   linka da una sua pagina, i materiali che contiene sono **proposti attivamente**, e i loro
+   formati (per esempio una collana in LIS) contano.
+
 ## Output: un file per comune, scritto APPENA finito quel comune
 
 `pilota/materiali_v03/<Comune>.json`, in UTF-8. **Scrivilo prima di passare al comune successivo.**
 
 ```json
 {
-  "comune": "…", "protocollo": "v0.3.2", "codificatore": "<modello>", "data": "AAAA-MM-GG",
+  "comune": "…", "protocollo": "v0.3.3", "codificatore": "<modello>", "data": "AAAA-MM-GG",
   "prelievi_aggiuntivi": 0,
   "canali": {"C1_sito": "esplorato|parziale|bloccato", "C2_video": "…", "C4_allertamento": "…",
              "C7_motore": "…", "note": "…"},
   "artefatti": [{
     "url": "…", "provenienza": "…", "canale": "C1|C2|C7", "titolo": "…", "data": "…",
     "tipo": "opuscolo|pagina_web|video|infografica|audio|altro",
-    "autore": "comune|intercomunale|coproduzione_associazione|associazione|altro_ente", "ente": "…", "delega": "si|non_accertato|n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza|scuole|persone_con_disabilita|altro",
+    "autore": "comune|intercomunale|coproduzione_associazione|coproduzione_ente|associazione|altro_ente", "ente": "…", "delega": "si|non_accertato|n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza|scuole|persone_con_disabilita|altro",
     "sopra_soglia": "si|no", "motivo_soglia": "…", "noto_da_resoconto": false,
     "raggiungibilita": "verificata|bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 1,
     "dichiarazione_accessibilita": "si|no",
