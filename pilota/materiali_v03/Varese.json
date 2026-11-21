@@ -1,0 +1,103 @@
+{
+  "comune": "Varese", "protocollo": "v0.3.2", "codificatore": "claude-opus-5-5", "data": "2026-11-21",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "attestato solo da etichetta di pagina bloccata (ALLERTA LOM)",
+    "C7_motore": "esplorato",
+    "note": "robots.txt di www.comune.varese.it esclude tutto (Disallow: /): nessuna pagina del sito aperta. Non ho aperto varese.halleyegov.it ne' archivio.comune.varese.it, che sembrano alias o sottodomini dello stesso sito comunale (regola: niente alias). Aperti: archivio atti del Piano su hlservizicloud.it (fornitore Halley, host distinto), una scheda di rischio del piano (troncata a 3000 caratteri), articolo Abili a proteggere 2022. Il codificatore precedente non aveva lasciato prelievi propri in archivio (solo quelli del dossier)."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.youtube.com/watch?v=pHtG2fY7Dh0",
+      "provenienza": "canale YouTube 'Comune di Varese' (dossier C2)",
+      "canale": "C2",
+      "titolo": "Torna la spesa a domicilio",
+      "data": "2020-11-02",
+      "tipo": "video",
+      "autore": "comune", "ente": "Comune di Varese", "delega": "n/a", "emergenza_sanitaria": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "video del comune sul proprio canale che informa gli over 65 di un servizio di assistenza (spesa a domicilio) attivato con la Protezione civile durante l'emergenza Covid-19 (v0.3.2 punto 3)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Descrizione: 'L'iniziativa coordinata da Comune e Protezione civile e' rivolta agli over 65'"
+    },
+    {
+      "url": "https://www.comune.varese.it/servizi/ambiente/servizio_108.html",
+      "provenienza": "pagina di servizio del sito comunale, nota dall'elenco ostacoli del dossier",
+      "canale": "C1",
+      "titolo": "ALLERTA LOM Allerta Lombardia",
+      "data": "",
+      "tipo": "pagina_web",
+      "autore": "comune", "ente": "Comune di Varese", "delega": "n/a", "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "pagina bloccata da robots.txt: l'etichetta nomina il sistema regionale di allerta ma non basta a stabilire se spiega ai cittadini come usarlo o cosa fare ai diversi livelli",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Etichetta del link: 'Comune di Varese - ALLERTA LOM Allerta Lombardia' (sezione Servizi > Ambiente)"
+    },
+    {
+      "url": "https://www.hlservizicloud.it/pgt/atti/012133-0",
+      "provenienza": "archivio atti del Piano di Protezione Civile (Halley, dossier C7 q1)",
+      "canale": "C7",
+      "titolo": "Schede introduttive per rischio del Piano di Protezione Civile (Scheda_introduzione_PPC, 15 schede)",
+      "data": "2022-2023",
+      "tipo": "opuscolo",
+      "autore": "comune", "ente": "Comune di Varese", "delega": "n/a", "emergenza_sanitaria": false,
+      "destinatario": "altro",
+      "sopra_soglia": "no", "motivo_soglia": "documenti del piano esposti solo nell'elenco degli elaborati dell'archivio atti; la parte letta della scheda 'temporali e grandine' descrive il fenomeno e la sua frequenza a Varese, comportamenti non visti nel testo letto",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 15,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Scheda 1: 'I temporali a Varese sono mediamente 29 all'anno...'; titoli delle altre schede: siccita', neve, vento, deficit idrico, tecnologico, industriale, chimico, trasporti, incidenti aerei, detriti spaziali, eventi ad elevato impatto locale, nucleare, ambientale, igienico sanitario"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "allertaLOM (Regione Lombardia), richiamato da una pagina di servizio comunale", "url": "https://www.comune.varese.it/servizi/ambiente/servizio_108.html", "canali": ["app"],
+     "direzione": "ente_cittadino", "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "solo l'etichetta della pagina, bloccata da robots.txt"}
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://www.varese7press.it/2026/11/09/varese-sicurezza-e-prevenzione-nelle-scuole-presentato-in-provincia-il-manuale-illustrato-dellinail/", "ente": "Inail / tavolo provinciale (Provincia di Varese)", "formato": "manuale scolastico 'Sicuramente a scuola' con simboli CAA, Braille, audio e sottotitoli (LIS in programma); sicurezza scolastica, comune non nominato come promotore"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.varese.it/servizi/ambiente/servizio_108.html", "motivo": "pagina ALLERTA LOM bloccata da robots.txt: verificare se spiega l'uso del sistema o i comportamenti per livello"},
+    {"dove": "https://www.comune.varese.it/vivere_il_comune/luoghi/luogo_151.html ; https://www.comune.varese.it/amministrazione/uffici/ufficio_252.html ; https://www.comune.varese.it/servizi/ambiente/servizio_109.html ; https://www.comune.varese.it/c012133/zf/index.php/servizi-aggiuntivi/index/index/idtesto/813 ; https://www.comune.varese.it/le-squadre-della-protezione-civile", "motivo": "sezioni di protezione civile del sito comunale, tutte escluse da robots.txt (Disallow: /)"},
+    {"dove": "http://archivio.comune.varese.it/index.php?param=Piano_Protezione_Civile_2022//&sort_file=asc", "motivo": "cartella del piano 2022 su sottodominio comunale, non aperta per la regola sugli alias; verificare se contiene il vademecum per cittadini e scuole annunciato nel 2022"},
+    {"dove": "https://varese.halleyegov.it/EG0/EGSCHTST45.HBL?ARG=28", "motivo": "pagina 'Comune di Varese - Protezione Civile' sull'host del fornitore, probabile alias del sito bloccato: non aperta"},
+    {"dove": "https://www.hlservizicloud.it/pgt/sites/default/files/users/012133/Piano_di_protezione_Civile/Piano_Protezione_Civile_2023/Scheda_introduzione_PPC/", "motivo": "le 15 schede per rischio sono state lette solo in parte (una scheda, troncata): verificare se contengono norme di comportamento per i cittadini"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto sopra soglia dal canale YouTube del comune (servizio Covid di spesa a domicilio). Il sito comunale e' interamente escluso da robots.txt: tutte le sezioni di protezione civile note restano chiuse per un limite nostro, quindi il quadro dei materiali e' certamente incompleto.",
+  "dubbi": [
+    {"caso": "Il video 'Torna la spesa a domicilio' e' un breve servizio informativo su un'iniziativa assistenziale Covid; potrebbe essere letto come notizia su un evento invece che come materiale", "frase_del_brief_insufficiente": "I materiali rientrano, comprese le dirette e le conferenze stampa del sindaco rivolte alla popolazione."},
+    {"caso": "Pagina di servizio 'ALLERTA LOM' bloccata: l'etichetta nomina un sistema di allerta ma non dice se la pagina e' un tutorial; l'ho registrata sotto soglia", "frase_del_brief_insufficiente": "sopra soglia se l'etichetta basta a stabilirne la funzione."},
+    {"caso": "Con il sito interamente bloccato l'esito e' E1 per un solo video; l'esito non segnala che la sezione principale e' rimasta chiusa", "frase_del_brief_insufficiente": "E1_sopra_soglia | almeno un artefatto sopra soglia"},
+    {"caso": "varese.halleyegov.it e archivio.comune.varese.it: non so se siano alias del sito bloccato o host distinti; non li ho aperti", "frase_del_brief_insufficiente": "non cercare altre vie verso quell'host: niente alias"}
+  ],
+  "note": "Articolo Abili a proteggere (fonte Comune, 22/04/2022): il piano 2022 contiene linee guida per l'assistenza a persone con disabilita' motoria, cognitiva e sensoriale e annuncia 'un vero e proprio vademecum rivolto a tutti, cittadini e scuole' sui comportamenti: annuncio di un materiale futuro, non attestato come esistente, quindi non registrato. L'archivio atti del piano ha una dichiarazione di accessibilita' AgID propria (form.agid.gov.it/c_l682/piano_di_protezione_civile/dichiarazione). Video del canale comunale non artefatti: apertura del centro nazionale emergenze (2019), esercitazione al museo (2025), commissione consiliare (2023), concerto di ringraziamento Covid (2020)."
+}

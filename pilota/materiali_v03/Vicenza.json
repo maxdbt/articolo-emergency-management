@@ -1,0 +1,143 @@
+{
+  "comune": "Vicenza", "protocollo": "v0.3.2", "codificatore": "claude-opus-5-5", "data": "2026-11-21",
+  "prelievi_aggiuntivi": 5,
+  "canali": {"C1_sito": "esplorato", "C2_video": "esplorato", "C4_allertamento": "esplorato", "C7_motore": "esplorato",
+    "note": "Sito OpenCity (Bootstrap Italia) leggibile; sezioni Argomenti/Protezione civile, Ufficio PC, Luoghi PC, Risposta alle emergenze, Servizi/SMS di allarme aperte dal dossier. Il vecchio CMS servizi2/uffici/cms/protezionecivile.php e bacchiglione.it/sireneallarme.php reindirizzano al sito nuovo (prelievi). bacchiglione.it e' sito comunale (footer Comune di Vicenza) con link 'Rischio allagamenti - Cosa fare' che porta al sito comunale. comune.vicenza.it/bombaday risponde 410 (fatto del comune). Sei pagine 'Documenti tecnici di supporto' del piano rispondono 410. La pagina Piano Comunale di Protezione Civile e' atterraggio del piano (non artefatto). La diretta streaming del Bacchiglione (RABs9ObpBf0) e' una webcam di monitoraggio, non un materiale. Canale YouTube 'Citta di Vicenza' del comune letto dal dossier (758 video)."},
+  "artefatti": [
+    {
+      "url": "https://www.comune.vicenza.it/Novita/Avvisi/Rischio-allagamenti-cosa-fare", "provenienza": "dossier C1 + archivio", "canale": "C1",
+      "titolo": "Rischio allagamenti - cosa fare", "data": "2026-10-15 (agg. 2026-10-26)", "tipo": "pagina_web",
+      "autore": "comune", "ente": "Comune di Vicenza - Ufficio Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "pagina propria con fasi dell'emergenza, sistemi di allarme, comportamenti (mettere in sicurezza beni, parcheggiare nelle aree sicure), numeri utili; linkata da Argomenti/Protezione civile e da bacchiglione.it",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no", "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«E' opportuno che nelle zone soggette ad allagamenti ed esondazioni vengano messi in sicurezza beni e proprieta' che si trovano in interrati, seminterrati, cantine o al piano terra»"
+    },
+    {
+      "url": "https://www.comune.vicenza.it/Novita/Avvisi/Terremoto-cosa-fare", "provenienza": "dossier C1 + archivio", "canale": "C1",
+      "titolo": "Terremoto - cosa fare", "data": "2023-10-24 (agg. 2023-11-10)", "tipo": "pagina_web",
+      "autore": "comune", "ente": "Comune di Vicenza - Ufficio Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "norme di comportamento durante e dopo il terremoto, pagina propria linkata da Argomenti/Protezione civile",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no", "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«La prima cosa e' garantire la vostra sicurezza, condizione primaria per salvare anche gli altri con precedenza a bambini e anziani»"
+    },
+    {
+      "url": "https://www.comune.vicenza.it/Novita/Avvisi/Incendi-boschivi-cosa-fare", "provenienza": "dossier C1 + archivio", "canale": "C1",
+      "titolo": "Incendi boschivi: cosa fare (con Vademecum contro gli incendi boschivi)", "data": "2025-07-01", "tipo": "pagina_web",
+      "autore": "comune", "ente": "Comune di Vicenza - Ufficio Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "vademecum di comportamento e di segnalazione in pagina propria linkata da Argomenti/Protezione civile",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no", "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«la protezione civile ricorda in un breve vademecum cosa si deve fare in caso di incendio boschivo»"
+    },
+    {
+      "url": "https://www.aulss8.veneto.it/indicazioni-sanitarie-in-caso-di-allagamenti-e-alluvioni", "provenienza": "link dalla pagina comunale Rischio allagamenti - cosa fare (prelievo)", "canale": "C1",
+      "titolo": "Indicazioni sanitarie in caso di allagamenti e alluvioni", "data": "non indicata", "tipo": "pagina_web",
+      "autore": "altro_ente", "ente": "Azienda Ulss 8 Berica", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "materiale di altro ente proposto attivamente: linkato dalla pagina comunale 'Rischio allagamenti - cosa fare' (v0.3.2 n.1)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no", "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«L'Azienda Ulss 8 Berica raccomanda ai cittadini di utilizzare indumenti e mezzi protettivi (guanti, stivali)...»"
+    },
+    {
+      "url": "https://www.comune.vicenza.it/ocmultibinary/download/19860/349346/3/87bd4dac1b22240b50d9de489465f3f7.jpg/file/sms%2Bdi%2Ballarme%2Bnuovo%2Bservizio%2B1.jpg", "provenienza": "foto della conferenza stampa allegata al comunicato 'SMS di Allarme, da oggi online il nuovo servizio' (archivio)", "canale": "C1",
+      "titolo": "Locandina e volantino 'SMS di allarme - Piu' informati... piu' sicuri' (iscrizione con QR code)", "data": "2026 (autunno)", "tipo": "infografica",
+      "autore": "comune", "ente": "Comune di Vicenza", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "materiale cartaceo che spiega ai cittadini come iscriversi al sistema SMS di allarme (QR code); visibile solo nella foto della conferenza stampa, il file non e' online",
+      "noto_da_resoconto": true, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no", "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "non_accertato", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "Nella foto: «Iscriviti al nuovo servizio SMS di allarme del Comune di Vicenza: in caso di emergenze di protezione civile ... riceverai avvisi, aggiornamenti e indicazioni per la popolazione», con QR code"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=iLVqICw4kjA", "provenienza": "dossier C2, canale Citta di Vicenza", "canale": "C2",
+      "titolo": "Bomba Day, come prepararsi all'evacuazione del 2 maggio", "data": "2021-04-21", "tipo": "video",
+      "autore": "comune", "ente": "Comune di Vicenza", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "video informativo (FAQ, comportamenti prima e dopo il disinnesco) sul canale ufficiale del comune",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no", "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "«Come mi comporto prima e dopo le operazioni di disinnesco? In questo video trovi le domande piu' frequenti e tutte le informazioni necessarie»"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=BVTalkw90RQ", "provenienza": "descrizione del video del canale Citta di Vicenza (dossier C2)", "canale": "C2",
+      "titolo": "Lettere e pieghevoli in otto lingue per famiglie e attivita' da evacuare (Bomba Day 2 maggio 2021)", "data": "2021-04-14", "tipo": "opuscolo",
+      "autore": "comune", "ente": "Comune di Vicenza", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "pieghevoli con le istruzioni da seguire per l'evacuazione, distribuiti dal comune ai residenti; noti solo dal resoconto (video di presentazione)",
+      "noto_da_resoconto": true, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no", "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": ["otto lingue (non specificate)"],
+      "testo_estraibile": "non_accertato", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "«In partenza 2000 lettere e pieghevoli in otto lingue per le famiglie e le attivita' da evacuare con le istruzioni da seguire»"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Md12GVXpm-Y", "provenienza": "dossier C2, canale Citta di Vicenza", "canale": "C2",
+      "titolo": "BOMBA DAY - Evacuazione per disinnesco venerdi' 25 aprile 2014 (spot)", "data": "2014-04-16", "tipo": "video",
+      "autore": "comune", "ente": "Comune di Vicenza", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "spot informativo sull'evacuazione sul canale ufficiale del comune",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no", "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "«Spot Bomba Day - Evacuazione per disinnesco venerdi' 25 aprile 2014. Info al link...»"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=zAzF0cmEJj4", "provenienza": "dossier C2, canale Citta di Vicenza", "canale": "C2",
+      "titolo": "Vicenza, i comportamenti da tenere a bordo degli autobus Svt durante l'emergenza Coronavirus", "data": "2020-06-01", "tipo": "video",
+      "autore": "altro_ente", "ente": "Societa' Vicentina Trasporti (Svt)", "delega": "n/a", "emergenza_sanitaria": true, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "video di altro ente sui comportamenti durante l'emergenza Covid, pubblicato dal comune sul proprio canale YouTube (v0.3.2 n.1 e n.3)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no", "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "«Per rendere chiari i comportamenti da tenere a bordo dei propri mezzi Svt ha realizzato questo video»"
+    },
+    {
+      "url": "https://servizi2.comune.vicenza.it/file/196576-Vademecum_rischio_alluvione.pdf", "provenienza": "dossier C1 (seme da motore di ricerca)", "canale": "C1",
+      "titolo": "Vademecum rischio alluvione", "data": "non indicata (cita il vecchio servizio SMS via numero dedicato, dismesso)", "tipo": "opuscolo",
+      "autore": "comune", "ente": "Comune di Vicenza - Protezione civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "PDF divulgativo orfano: raggiungibile per URL ma non linkato da alcuna pagina aperta (il vecchio CMS protezione civile reindirizza alla pagina Argomenti, che non lo linka)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no", "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato", "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«CONDIVIDI con la tua famiglia i comportamenti e le informazioni suggeriti in questo vademecum rischio ALLUVIONE»"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "SMS di allarme (nuovo servizio, iscrizione online per vie di interesse)", "url": "https://www.comune.vicenza.it/Servizi/SMS-di-allarme", "canali": ["sms"], "direzione": "ente_cittadino",
+     "attenzione_mobilita": "no", "attenzione_sensoriale": "no",
+     "evidenza": "«i cittadini iscritti al servizio SMS di allarme ricevono ... messaggi SMS ... con informazioni sull'evoluzione della situazione e indicazioni per la popolazione»; nessuna menzione di persone con disabilita'"},
+    {"nome": "Canale Telegram del Comune", "url": "https://t.me/ComuneVicenza", "canali": ["telegram"], "direzione": "ente_cittadino",
+     "attenzione_mobilita": "no", "attenzione_sensoriale": "no",
+     "evidenza": "«Servizio Telegram t.me/ComuneVicenza: gli iscritti al servizio ricevono messaggi di aggiornamento»"},
+    {"nome": "Sirene fisse (zone periferiche Bacchiglione) e mezzi con sirene e altoparlanti", "url": "https://www.comune.vicenza.it/Novita/Avvisi/Rischio-allagamenti-cosa-fare", "canali": ["sirena", "voce"], "direzione": "ente_cittadino",
+     "attenzione_mobilita": "no", "attenzione_sensoriale": "no",
+     "evidenza": "«gli stati di PREALLARME e ALLARME vengono annunciati con mezzi della Protezione Civile e della Polizia Locale, dotati di sirene ed altoparlante»"}
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://www.sordionline.com/tecnologia/telefono-intelligente/2021/10/prefettura-di-vicenza-attivato-il-portale-in-emergenza-per-le-persone-sorde/", "ente": "Prefettura di Vicenza (servizio 112 Sordi); notizia su sito terzo non aperto (robots non verificabile)", "formato": "canale di emergenza per persone sorde; nessuna pagina comunale aperta lo linka"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.vicenza.it/ocmultibinary/download/19860/349346/3/87bd4dac1b22240b50d9de489465f3f7.jpg/file/sms%2Bdi%2Ballarme%2Bnuovo%2Bservizio%2B1.jpg", "motivo": "locandina/volantino SMS di allarme visibile solo in foto: verificare se esiste un file online o una distribuzione dichiarata"},
+    {"dove": "https://www.comune.vicenza.it/Argomenti/Diritto/Protezione-civile", "motivo": "i blocchi Comunicati/Servizi/Documenti della pagina argomento non compaiono nel testo statico: possibili altri contenuti collegati"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Pagine proprie 'cosa fare' (allagamenti, terremoto, incendi boschivi), pagina Ulss 8 linkata, volantino SMS di allarme, video e pieghevoli Bomba Day, video Covid Svt sul canale del comune. Nessun formato accessibile accertato; unica lingua straniera: pieghevoli Bomba Day 2021 in otto lingue (noti da resoconto).",
+  "dubbi": [
+    {"caso": "Volantino SMS di allarme visibile solo nelle foto della conferenza stampa allegate al comunicato: il testo del comunicato non lo menziona, lo attesta solo la foto. Registrato come noto da resoconto e sopra soglia.", "frase_del_brief_insufficiente": "Se un comunicato del comune attesta un opuscolo che non è online, registralo come artefatto con `noto_da_resoconto: true`"},
+    {"caso": "Bomba Day (evacuazione per disinnesco di ordigni bellici, gestita da protezione civile comunale): considerato nel perimetro; il brief non nomina il rischio da ordigni bellici.", "frase_del_brief_insufficiente": "La funzione dichiarata è informare la popolazione: norme di comportamento, consigli di autoprotezione, schede «cosa fare se»"},
+    {"caso": "Pagina 'Inquinamento atmosferico, consigli utili' nella sezione Avvisi: non registrata, ritenuta fuori dal perimetro di protezione civile.", "frase_del_brief_insufficiente": "Crisi idrica (siccità, razionamenti, regole per il risparmio d'acqua): rientra nel perimetro come rischio di protezione civile."}
+  ]
+}
