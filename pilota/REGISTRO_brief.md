@@ -25,6 +25,7 @@ di regola** (impone di ricodificare i comuni toccati) o un **chiarimento additiv
 | v0.3.3-5 | 21/11/2026 | Perimetro esteso: ordigni bellici, inquinamento dell'aria, animali domestici, epidemie animali | chiarimento additivo (il brief taceva) | Vicenza («Bomba Day», smog escluso dal codificatore), Viterbo, Siena (vademecum cani e gatti), Pistoia (peste suina esclusa). Decisione dell'utente |
 | v0.3.3-6 | 21/11/2026 | Orientamento registrato anche per `fragilita` | **cambio di regola** | Sassari, Reggio Emilia, Viterbo e altri: lista lasciata vuota o compilata a seconda del codificatore |
 | v0.3.3-7 | 21/11/2026 | Link del comune a una raccolta di altro ente = proposta dei materiali che contiene | **cambio di regola** (estende v0.3.2-1) | Reggio nell'Emilia (galleria video regionale con una collana in LIS). Decisione dell'utente: il link basta |
+| — | 21/11/2026 | **Errore del coordinatore corretto** nel brief di revisione: la v0.3.3-1 era stata riassunta come «dirette e messaggi», allargandola ai comunicati scritti | correzione | Segnalato dal revisore di Agrigento, salito da E3 a E1 per un comunicato scritto sulla crisi idrica. Il testo vincolante è quello del brief di codifica (audiovisivi). I comuni già rivisti con il testo errato vanno ricontrollati su questo punto |
 | — | 19/11/2026 | Estrazione del testo dei PDF con pypdf | dichiarazione, nessuna ricodifica | Usata solo per Enna, Fermo, Ferrara il 15/11; vietata dal 16/11. Nessun esito dipende da essa |
 
 ## Verifica umana
