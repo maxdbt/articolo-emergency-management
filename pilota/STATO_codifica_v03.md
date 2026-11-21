@@ -1,9 +1,30 @@
-# Stato della codifica v0.3 — aggiornato al 17/11/2026
+# Stato della codifica v0.3 — aggiornato al 21/11/2026
 
-**Codificati: 72 su 109** in `pilota/materiali_v03/`, da Agrigento a Piacenza in ordine alfabetico
-dei dossier. **Prossimo: Pisa**, poi i successivi in ordine alfabetico dei dossier.
+**Prima passata COMPLETA: 109 su 109** in `pilota/materiali_v03/`. 72 comuni (Agrigento-Perugia
+più Pesaro e Piacenza) con il brief v0.3, 37 (Pescara rifatto escluso; da Pisa a Viterbo) con la
+v0.3.2. Esiti grezzi, non ancora omogenei: E1 88 · E2 8 · E3 4 · E4 9 (v0.3: 54/8/4/6; v0.3.2:
+34/0/0/3). LIS sopra soglia (grezzo): Ascoli Piceno, Cagliari, Genova, Latina, Padova, Ragusa,
+Trento, Viterbo. Easy-to-read: nessuno. CAA: Pisa, Verona (entrambe da materiali di altri enti).
+Attenzione sensoriale dichiarata: Livorno, Monza, Pescara, Prato, Roma, Treviso, Trieste, Viterbo
+(quasi tutti canali bidirezionali).
 
-Esiti finora: E1 54 · E2 8 · E3 4 · E4 6.
+**Prossimi passi:** (1) decidere i dubbi sulla v0.3.2 elencati sotto; (2) rivedere i 72 comuni v0.3
+secondo la v0.3.2; (3) verifica umana dei comuni chiusi da limiti nostri (Roma, Torino, Potenza,
+Treviso, Siena, Vercelli, Vibo Valentia, Varese) e dei video LIS (Ragusa, Viterbo, Roma «Punto
+LIS»); (4) doppia codifica cieca su ~20 comuni; (5) ricongiungimento con le altre sessioni.
+
+## Dubbi aperti sulla v0.3.2 (emersi nei lotti 19-21/11)
+- Covid: video che annunciano solo un servizio (Udine, Varese, Vercelli) danno E1 anche a siti
+  chiusi da robots.txt. Il flag `emergenza_sanitaria` permette l'analisi con e senza Covid.
+- Dirette del sindaco in emergenze non sanitarie: Ravenna sopra, Siena sotto, Pisa non registrate.
+- Treviso E4 con un artefatto sotto soglia (la tabella vuole E4 solo senza artefatti).
+- Link generico a una galleria di altro ente contenente LIS (Reggio nell'Emilia).
+- Portali di fornitori adottati dal comune (InfoALERT365: Taranto, Lecce).
+- Coproduzione con un ente (Terni, Prefettura+Comune): manca il valore nello schema.
+- Perimetro: ordigni bellici (Vicenza, Viterbo), inquinamento atmosferico, animali (Siena), peste
+  suina (Pistoia).
+- Orientamento quando `disabilita_nominata` = `fragilita`.
+- Prato: spot *Io non rischio* sul canale del comune messi sotto soglia (contro v0.3.2-1).
 
 ## Ritmo e costi
 - Un lotto da 3 comuni costa 175.000-300.000 token (60-100.000 a comune), più di quanto stimato
