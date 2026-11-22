@@ -1,0 +1,178 @@
+{
+  "comune": "Caltanissetta", "protocollo": "v0.3.3", "codificatore": "claude-opus-5-5", "data": "2026-11-22",
+  "revisione_di": "v0.3",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Sito Municipium (www.comune.caltanissetta.it), sezione Protezione civile con Livelli d'allerta, Chiamate d'emergenza, Avvisi di criticità, Informazioni, Punti di interesse, Sei preparato?. Il dossier ha raggiunto il tetto di 100 richieste; aperte in aggiunta (prima codifica) la pagina indice 'Sei preparato?', la pagina 'Informazioni' (contiene solo il nome di un'associazione di volontariato) e il comunicato sul piano speditivo Fungirello. Canale YouTube del comune (101 video letti): in tema due video di conferenza stampa sulla crisi idrica del 2024 (ora sopra soglia come comunicazione di crisi, v0.3.3-1), un episodio di educazione stradale della Polizia Locale, un evento culturale dei Vigili del Fuoco e un evento UICI (notizie su eventi). Comunicati scritti sulla crisi idrica (servizio di rifornimento d'acqua a domicilio per persone con disabilità gravi tramite CRI su affidamento del Comune; numeri per l'autobotte) e sul Covid (chiusura uffici, attivazione del COC, proroghe di ordinanze, avviso 'zona rossa' gennaio 2021 in PDF non aperto, reclutamento volontari): notizie e avvisi scritti, non artefatti (v0.3.3-1 lascia i comunicati scritti regolati come prima). C7: nessun risultato esterno attribuibile al comune come materiale informativo. Revisione v0.3.3 senza prelievi: i 3 prelievi sono della prima codifica."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.caltanissetta.it/it/civil-defence-alerts",
+      "provenienza": "dossier C1 (pagina senza segnali) + archivio",
+      "canale": "C1",
+      "titolo": "Allerte di Protezione civile (Livelli d'allerta)",
+      "data": "n/d",
+      "tipo": "pagina_web",
+      "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Pagina dei codici colore che mostra solo lo stato di allerta per rischio e la legenda dei colori (verde/giallo/arancione/rosso), senza alcun comportamento associato ai livelli: 'una pagina che elenca soltanto i colori, senza comportamenti, è sotto soglia'.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Legenda codici colore ... Codice colore GIALLO - Criticità ORDINARIA ... Il livello di allerta per ogni rischio è riferito all'intera zona omogenea»"
+    },
+    {
+      "url": "https://www.comune.caltanissetta.it/it/news/vademecum-delle-azioni-e-delle-buone-pratiche-per-il-risparmio-idrico",
+      "provenienza": "pagina Avvisi del sito comunale (23 luglio 2024), archivio",
+      "canale": "C1",
+      "titolo": "Vademecum delle azioni e delle buone pratiche per il risparmio idrico",
+      "data": "2024-07-23",
+      "tipo": "pagina_web",
+      "autore": "altro_ente", "ente": "Regione Siciliana (Commissario delegato per l'emergenza idrica, Ord. n. 1 del 04.04.2024)", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "v0.3.2-1 e v0.3.2.1: vademecum regionale con consigli di comportamento per la crisi idrica, riprodotto punto per punto dal comune in una sua pagina Avvisi per «sensibilizzare i cittadini»: proposto attivamente.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«la Regione Siciliana ha diffuso il “Vademecum delle azioni e buone pratiche finalizzate al risparmio idrico potabile ed alla riduzione dei consumi” ... Di seguito tutti i consigli punto per punto: 1. Controllare l’efficienza dell’impianto idrico ...» (18 punti in testo HTML)."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=6Y9eQ9S7n7s",
+      "provenienza": "canale YouTube ufficiale 'Comune di Caltanissetta', video incorporato in una pagina del sito (dossier: da pagina)",
+      "canale": "C2",
+      "titolo": "Conferenza Stampa: Chiarimenti e aggiornamenti sulla crisi idrica",
+      "data": "2024-11-11",
+      "tipo": "video",
+      "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "v0.3.3-1 (con v0.3.2.1 sulla crisi idrica): conferenza stampa del sindaco e dell'assessore alla protezione civile durante la crisi idrica in corso, pubblicata dal comune.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Descrizione: «Conferenza stampa sulla crisi idrica a Caltanissetta. Intervengono, per fornire aggiornamenti e chiarimenti: il Sindaco ... l'assessore alla protezione civile»; durata 2h08'; nessuna traccia di sottotitoli."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LN9oxI8fvP8",
+      "provenienza": "canale YouTube ufficiale 'Comune di Caltanissetta', video incorporato in una pagina del sito (dossier: da pagina)",
+      "canale": "C2",
+      "titolo": "Crisi idrica a Caltanissetta: nuovi pozzi e soluzioni per attenuare l'emergenza",
+      "data": "2024-08-20",
+      "tipo": "video",
+      "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "v0.3.3-1 (con v0.3.2.1 sulla crisi idrica): dichiarazioni del sindaco a margine della conferenza stampa del comune durante la crisi idrica in corso, pubblicate dal comune.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Descrizione: «A margine della conferenza stampa indetta dall'amministrazione comunale ... il sindaco ... e direttore Generale di Caltaqua ... hanno fornito importanti aggiornamenti sulla crisi idrica»; durata 7'13''; nessuna traccia di sottotitoli."
+    },
+    {
+      "url": "https://www.comune.caltanissetta.it/it/civil-defence-are-you-prepared",
+      "provenienza": "menu della sezione Protezione civile del sito Municipium; archivio (indice e due schede)",
+      "canale": "C1",
+      "titolo": "Sei preparato? (13 schede di rischio: sismico, vulcanico, meteo, neve e gelo, alluvione, frana, valanga, crisi idrica, ciclone, maremoto, incendio, nucleare, industriale)",
+      "data": "n/d",
+      "tipo": "pagina_web",
+      "autore": "altro_ente", "ente": "Dipartimento della Protezione Civile (modulo della piattaforma Municipium)", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "modulo standard non promosso",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 13,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Sei preparato? a cura del Dipartimento nazionale»; compare solo nel menu della sezione (nessuna notizia o pagina del comune lo richiama nell'archivio); schede non personalizzate (presente il rischio vulcanico e il rischio valanga)."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Messaggi su app IO e social media del comune (procedura del piano speditivo Fungirello)",
+      "url": "https://www.comune.caltanissetta.it/it/news/106518/rottura-del-collettore-fognario-fungirello-di-caltanissetta-con-forti-precipitazioni-pericolo-di-esondazione-e-allagamenti-delle-zone-limitrofe",
+      "canali": ["app"],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "«L'ODV ... avvia l'allertamento alla popolazione attraverso la pubblicazione nella piattaforma \"IO\" dell'avviso meteo»; il sindaco «pubblica sui social media il livello di allerta». Previsti contatti con amministratori condominiali e comitato di quartiere; nessuna misura per persone con disabilità nel testo del comunicato (piano speditivo PDF non aperto)."
+    },
+    {
+      "nome": "Canale WhatsApp del Comune",
+      "url": "https://whatsapp.com/channel/0029Vb39bAPDjiOUdEv1Ls2l",
+      "canali": ["app"],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Linkato nel piè di pagina del sito ('Seguici su ... Whatsapp'); canale di comunicazione istituzionale generale (canale WhatsApp, a senso unico), non dichiarato come sistema di allertamento. Non aperto."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.youtube.com/watch?v=6Y9eQ9S7n7s e https://www.youtube.com/watch?v=LN9oxI8fvP8", "motivo": "Conferenze stampa sulla crisi idrica: verificare interprete LIS o sottotitoli impressi, non rilevabili dall'API."}
+  ],
+  "esito_precedente": "E2_solo_sotto_soglia",
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Sopra soglia: il Vademecum regionale per il risparmio idrico riprodotto dal comune in una sua pagina Avvisi (altro ente proposto attivamente, v0.3.2-1; crisi idrica nel perimetro, v0.3.2.1) e due video di conferenza stampa del sindaco sulla crisi idrica in corso pubblicati dal comune (comunicazione di crisi, v0.3.3-1). Sotto soglia: la pagina dei livelli d'allerta (solo colori) e il modulo standard Municipium 'Sei preparato?' non richiamato dal comune. Nessun formato accessibile accertato. I comunicati con raccomandazioni su ondate di calore e allerte meteo restano avvisi legati a singoli eventi (contenuto del sistema/notizie).",
+  "modifiche_revisione": [
+    {"regola": "v0.3.2-1, v0.3.2.1", "che_cosa": "Vademecum della Regione Siciliana per il risparmio idrico, riprodotto in una pagina Avvisi del comune; prima escluso come materiale di altro ente (in motivazione_esito).", "effetto": "Nuovo artefatto sopra soglia, autore altro_ente; formati visti: HTML, nessun formato accessibile."},
+    {"regola": "v0.3.3-1, v0.3.2.1", "che_cosa": "Due video di conferenza stampa sulla crisi idrica (2024) sul canale del comune, prima considerati senza norme di protezione civile.", "effetto": "Due nuovi artefatti sopra soglia con comunicazione_di_crisi true; formati non_accertato (nessuna traccia)."},
+    {"regola": "v0.3.2-1", "che_cosa": "Modulo 'Sei preparato?' (13 schede DPC della piattaforma Municipium), prima escluso come materiale di altro ente ospitato.", "effetto": "Registrato come artefatto sotto soglia, motivo 'modulo standard non promosso'."},
+    {"regola": "v0.3.2-5", "che_cosa": "Aggiunta la direzione ai due sistemi.", "effetto": "Entrambi ente_cittadino."},
+    {"regola": "v0.3.2-8", "che_cosa": "fmt_sottotitoli della pagina dei livelli d'allerta.", "effetto": "Da no a n/a."},
+    {"regola": "v0.3.2-6, v0.3.3-2", "che_cosa": "Ricalcolo dell'esito.", "effetto": "Da E2 a E1 per i nuovi artefatti sopra soglia."},
+    {"regola": "v0.3.2-3, v0.3.3-1", "che_cosa": "Ricontrollati i materiali Covid nell'archivio.", "effetto": "Solo comunicati e avvisi scritti amministrativi (chiusura uffici, COC, proroghe, zona rossa, volontari): nessuna diretta o conferenza; nessun artefatto aggiunto."}
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {
+      "caso": "Comunicati del comune con elenchi di raccomandazioni alla cittadinanza per singoli eventi (es. 'Ondata di calore prevista per il 15 luglio: le raccomandazioni alla cittadinanza', 14/07/2026, con indicazioni anche 'per i soggetti fragili'; 'Allerta gialla per giovedì 12: le misure da adottare', con 'SI RACCOMANDA ALLA CITTADINANZA ...'). Li ho trattati come avvisi di allerta pubblicati via sito (contenuto del sistema), non come materiali.",
+      "frase_del_brief_insufficiente": "«Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì» / «notizie su eventi ... non sono artefatti»: il brief non dice se un comunicato-stampa che accompagna un'allerta, con norme di autoprotezione, sia un avviso (sistema) o una pagina propria che informa (materiale)."
+    },
+    {
+      "caso": "La pagina 'Livelli d'allerta' è un widget che visualizza lo stato di allerta regionale: potrebbe essere considerata parte del sistema di allertamento anziché un artefatto sotto soglia.",
+      "frase_del_brief_insufficiente": "«una pagina che elenca soltanto i colori, senza comportamenti, è sotto soglia»"
+    },
+    {
+      "caso": "Crisi idrica 2024 trattata come 'emergenza in corso' per le conferenze stampa del sindaco; le conferenze danno aggiornamenti su pozzi e distribuzione, non necessariamente comportamenti.",
+      "frase_del_brief_insufficiente": "v0.3.3-1 «durante un'emergenza in corso (alluvione, piena, terremoto, incendio, oltre al Covid)»: la crisi idrica è nel perimetro (v0.3.2.1) ma non è fra gli esempi di emergenza in corso, ed è un evento lento senza un inizio netto."
+    },
+    {
+      "caso": "Il video del 20/08/2024 sono dichiarazioni del sindaco 'a margine della conferenza stampa' insieme al gestore idrico: l'ho trattato come parte della conferenza (autore comune), non come coproduzione.",
+      "frase_del_brief_insufficiente": "v0.3.3-1 «Dirette, conferenze stampa e videomessaggi del sindaco» e v0.3.3-4 «materiali firmati dal comune insieme a un altro ente»: un'intervista congiunta pubblicata dal comune non è chiaramente nessuna delle due."
+    },
+    {
+      "caso": "Comunicato scritto 'Emergenza idrica: acqua a domicilio per disabili' (servizio della CRI su affidamento del Comune, con numero da chiamare): informazione operativa rivolta alle persone con disabilità durante la crisi, trattata come notizia scritta e non come artefatto.",
+      "frase_del_brief_insufficiente": "v0.3.3-1 «I comunicati scritti restano regolati come prima (notizie su eventi ...)»: non distingue la notizia sull'evento dal comunicato che dice ai cittadini fragili che cosa fare per ricevere aiuto."
+    }
+  ]
+}

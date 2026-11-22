@@ -2,7 +2,7 @@
   "comune": "Agrigento",
   "protocollo": "v0.3.3",
   "codificatore": "claude-opus-5-5",
-  "data": "2026-11-21",
+  "data": "2026-11-22",
   "revisione_di": "v0.3",
   "prelievi_aggiuntivi": 6,
   "canali": {
@@ -10,43 +10,9 @@
     "C2_video": "esplorato",
     "C4_allertamento": "esplorato",
     "C7_motore": "esplorato",
-    "note": "C1: il dossier ha raggiunto il tetto di 100 richieste, quasi tutte su avvisi di allerta (meteo DRPC e incendi/calore). Prelievi aggiuntivi: pagina ufficio Protezione civile (solo competenze, contatti, link alle Funzioni di supporto del piano e alla delibera di approvazione), pagina argomento Protezione civile (elenca solo notizie/avvisi), avviso di preallertamento calore del 14/07/2026, tre ricerche interne al sito (norme di comportamento, vademecum, piano protezione civile): nessun materiale informativo. Pagina ufficio: dichiara 'programmi di sensibilizzazione per i cittadini' ma non linka alcun materiale. Il Regolamento di protezione civile (PDF) e le Funzioni di supporto sono atti, non materiali. La pagina ufficio e il piano (2022, DGC 256/2022) non sono artefatti. C2: nessun canale YouTube del comune trovato; i 34 video sono di emittenti locali o di altri enti (cronaca, esercitazioni). C7: 38 esterni pertinenti, solo notizie e pagine di altri enti; un articolo di stampa (agrigentonotizie, luglio 2026) riporta 'i consigli del Comune' sull'ondata di calore, coerente con l'avviso di preallertamento, quindi contenuto di un avviso. Revisione v0.3.3: nessuna pagina del comune linka materiali di altri enti (il link a protezione civile regionale compare solo dentro gli avvisi DRPC); il comunicato sulla crisi idrica (ottobre 2024), gia' nel dossier, rientra ora nel perimetro (v0.3.2.1) ed e' stato registrato come messaggio del comune durante un'emergenza in corso (v0.3.3-1)."
+    "note": "C1: il dossier ha raggiunto il tetto di 100 richieste, quasi tutte su avvisi di allerta (meteo DRPC e incendi/calore). Prelievi aggiuntivi: pagina ufficio Protezione civile (solo competenze, contatti, link alle Funzioni di supporto del piano e alla delibera di approvazione), pagina argomento Protezione civile (elenca solo notizie/avvisi), avviso di preallertamento calore del 14/07/2026, tre ricerche interne al sito (norme di comportamento, vademecum, piano protezione civile): nessun materiale informativo. Pagina ufficio: dichiara 'programmi di sensibilizzazione per i cittadini' ma non linka alcun materiale. Il Regolamento di protezione civile (PDF) e le Funzioni di supporto sono atti, non materiali. La pagina ufficio e il piano (2022, DGC 256/2022) non sono artefatti. C2: nessun canale YouTube del comune trovato; i 34 video sono di emittenti locali o di altri enti (cronaca, esercitazioni). C7: 38 esterni pertinenti, solo notizie e pagine di altri enti; un articolo di stampa (agrigentonotizie, luglio 2026) riporta 'i consigli del Comune' sull'ondata di calore, coerente con l'avviso di preallertamento, quindi contenuto di un avviso. Revisione v0.3.3: nessuna pagina del comune linka materiali di altri enti (il link a protezione civile regionale compare solo dentro gli avvisi DRPC); il comunicato sulla crisi idrica (ottobre 2024), gia' nel dossier, rientra ora nel perimetro (v0.3.2.1) ma e' un comunicato scritto in un'emergenza non sanitaria: resta una notizia su un evento, non un artefatto (v0.3.3-1 corretta: valgono come comunicazione di crisi solo dirette, conferenze stampa e videomessaggi). Le indicazioni che contiene (numeri del COC per assistenza, priorita' ai soggetti fragili) informano su un servizio attivato, non su comportamenti di autoprotezione."
   },
-  "artefatti": [
-    {
-      "url": "https://comune.agrigento.it/novita/comune-agrigento-e-crisi-idrica-a-disposizione-due-numeri-telefonici-di-assistenza/",
-      "provenienza": "dossier C1 (seme), copia in archivio",
-      "canale": "C1",
-      "titolo": "Comune Agrigento e crisi idrica: a disposizione due numeri telefonici di assistenza",
-      "data": "2024-10-16",
-      "tipo": "pagina_web",
-      "autore": "comune",
-      "ente": "",
-      "delega": "n/a",
-      "emergenza_sanitaria": false,
-      "comunicazione_di_crisi": true,
-      "destinatario": "cittadinanza",
-      "sopra_soglia": "si",
-      "motivo_soglia": "messaggio del sindaco e del comune alla popolazione durante la crisi idrica in corso (perimetro v0.3.2.1, comunicazione di crisi v0.3.3-1), con indicazioni operative: numeri del COC per assistenza, uso solo per necessita' estreme, canale e-mail per informazioni su distribuzione e forniture",
-      "noto_da_resoconto": false,
-      "raggiungibilita": "verificata",
-      "contesto_trasparenza": false,
-      "n_elementi": 1,
-      "dichiarazione_accessibilita": "no",
-      "fmt_lis": "no",
-      "fmt_sottotitoli": "n/a",
-      "sottotitoli_traccia": "n/a",
-      "fmt_easy_to_read": "no",
-      "fmt_caa": "no",
-      "fmt_braille_audio": "no",
-      "fmt_lingua_straniera": [],
-      "testo_estraibile": "n/a",
-      "info_solo_visiva": "no",
-      "disabilita_nominata": "fragilita",
-      "orientamento": ["assistenziale"],
-      "evidenza": "'il Comune ha attivato due numeri di contatto utili per ricevere istanze, segnalazioni e richieste di assistenza ... gestito da personale del Coc' ; 'invita i cittadini ad utilizzare i due numeri telefonici solo per esigenze di estrema necessita'' ; 'riservando priorita' ai soggetti fragili'. Pagina HTML con il pulsante di sito 'Ascolta', non una versione audio dell'artefatto."
-    }
-  ],
+  "artefatti": [],
   "sistemi_allerta": [
     {
       "nome": "Avvisi alla cittadinanza pubblicati sul sito comunale (allerta meteo DRPC, rischio incendi e ondate di calore)",
@@ -66,8 +32,8 @@
     }
   ],
   "esito_precedente": "E3_assenza_documentata",
-  "esito": "E1_sopra_soglia",
-  "motivazione_esito": "Un artefatto sopra soglia: il messaggio del comune alla popolazione durante la crisi idrica del 2024, ora nel perimetro (v0.3.2.1) e sopra soglia come comunicazione di crisi (v0.3.3-1). Per il resto la codifica v0.3 resta: nessun materiale informativo stabile, indicazioni di comportamento solo dentro gli avvisi di allerta (contenuto del sistema).",
+  "esito": "E3_assenza_documentata",
+  "motivazione_esito": "Nessun artefatto. Sito esplorato (dossier + 6 prelievi che hanno aperto la pagina dell'ufficio e la pagina argomento Protezione civile, compensando il tetto di richieste del dossier: requisito v0.3.2-6 soddisfatto), 12 ricerche C7 eseguite, video cercati. Il comunicato del 16/10/2024 sulla crisi idrica (perimetro v0.3.2.1) e' un testo scritto: resta una notizia su un evento, non comunicazione di crisi (v0.3.3-1 corretta). Le sole indicazioni di comportamento stanno dentro avvisi di allerta, contenuto del sistema. Resta da verificare un possibile videomessaggio del sindaco sui social (da_verificare_umano), su un canale che non possiamo aprire.",
   "modifiche_revisione": [
     {
       "regola": "v0.3.2.1 (crisi idrica nel perimetro) + v0.3.3-1 (comunicazione di crisi)",
@@ -83,14 +49,15 @@
       "regola": "v0.3.2-1, v0.3.3-3, v0.3.3-7",
       "che_cosa": "Ricontrollati link a materiali di altri enti da pagine del comune: nessuno trovato (i video Io non rischio e Dipartimento emergono solo da C7/C2, non linkati dal comune).",
       "effetto": "Nessuno."
+    },
+    {
+      "regola": "v0.3.3-1 (correzione)",
+      "che_cosa": "Ricontrollato l'unico artefatto marcato comunicazione_di_crisi: il comunicato scritto del 16/10/2024 sulla crisi idrica (emergenza non sanitaria). Con la regola corretta non e' comunicazione di crisi: tolto dagli artefatti e riportato in canali.note come notizia su un evento, come nella codifica v0.3. La voce di revisione precedente (v0.3.2.1 + v0.3.3-1) e' superata da questa.",
+      "effetto": "Esito da E1 a E3 (come nella codifica v0.3); artefatti sopra soglia da 1 a 0. Il dubbio sul testo scritto, ora deciso dalla regola corretta, e' stato tolto."
     }
   ],
   "errori_segnalati": [],
   "dubbi": [
-    {
-      "caso": "Il comunicato sulla crisi idrica e' un testo scritto, non una diretta o un videomessaggio; contiene un messaggio del sindaco e indicazioni operative (numeri del COC, uso solo per emergenze). L'ho messo sopra soglia come comunicazione di crisi; se la regola copre solo i formati audiovisivi resterebbe una notizia (non artefatto) e l'esito tornerebbe E3.",
-      "frase_del_brief_insufficiente": "\"Dirette, conferenze stampa e videomessaggi del sindaco o del comune alla popolazione durante un'emergenza in corso\" (BRIEF v0.3.3-1) contro \"Dirette e messaggi in altre emergenze in corso: sopra soglia\" (brief di revisione)"
-    },
     {
       "caso": "Gli avvisi di allerta pubblicati sul sito come notizie (con raccomandazioni di comportamento, anche per 'soggetti fragili') non sono SMS/app/sirene: li ho registrati in sistemi_allerta con canali vuoti, perche' l'elenco dei canali non prevede 'web'.",
       "frase_del_brief_insufficiente": "\"canali\": [\"sms\",\"voce\",\"app\",\"email\",\"telegram\",\"sirena\"] / \"Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì.\""

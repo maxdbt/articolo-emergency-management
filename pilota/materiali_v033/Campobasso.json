@@ -1,0 +1,44 @@
+{
+  "comune": "Campobasso", "protocollo": "v0.3.3", "codificatore": "claude-opus-5-5", "data": "2026-11-22",
+  "revisione_di": "v0.3",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Il sito principale www.comune.campobasso.it/sito/ è un'applicazione Kportal (Angular): tutte le pagine archiviate (argomento Protezione civile, Risposta alle emergenze, Servizio Protezione Civile, avvisi Emergenza acqua) restituiscono lo stesso guscio di ~19 KB con il solo titolo. Limite nostro (chiarimento v0.3.1). Ho prelevato il bundle main.js solo per verificare la natura SPA (endpoint kapi/api); non ho ricostruito le chiamate API. Il vecchio portale egov.comune.campobasso.it (Halley) ha una pagina 'Protezione civile' che linka solo il piano e le planimetrie (piano rischio sismico 'in fase di aggiornamento'), tutti bloccati da robots.txt (/*/images/*), e comunque documenti tecnici del piano. Nessun canale YouTube del comune trovato (candidato 'Consiglio Comunale di Campobasso' non è il comune come ente comunicante); i 31 video sono servizi giornalistici o di altri enti (fra cui un servizio di Telenostra sul 'Bomba Day' 2021, ordigno bellico, e servizi TV su 'Io non rischio' a Campobasso): nessuno pubblicato o linkato dal comune, quindi non proposti attivamente (v0.3.2-1). C7: articolo Molise Network 26/01/2026 sull'approvazione del nuovo piano, che 'sarà oggetto di una specifica comunicazione pubblica rivolta alla cittadinanza' (annuncio, non attestazione di un materiale). Revisione v0.3.3 senza prelievi: i 3 prelievi sono della prima codifica."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [
+    {
+      "nome": "Campobasso Informa (canale WhatsApp broadcast del Comune)",
+      "url": "https://www.comune.campobasso.it/sito/notizia/202980-il-17-febbraio-2025-parte-il-servizio-whatsapp-campobasso-informa",
+      "canali": ["app"],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Da articolo Primonumero 05/02/2025: «Emergenze, eventi, appuntamenti, chiusure delle scuole per neve sono solamente alcune delle informazioni che il Comune potrà inviare» agli iscritti; iscrizione con messaggio WhatsApp. Nessun riferimento a persone con disabilità. Pagina comunale non leggibile (SPA)."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.campobasso.it/sito/argomento/202662-protezione-civile", "motivo": "Sito SPA Kportal non leggibile dallo strumento: verificare a browser se la sezione Protezione civile contiene materiali informativi (in particolare la 'comunicazione pubblica rivolta alla cittadinanza' annunciata dopo l'approvazione del piano a gennaio 2026)."},
+    {"dove": "https://www.comune.campobasso.it/sito/avviso/203144-emergenza-acqua-in-citta ; https://www.comune.campobasso.it/sito/avviso/203176-emergenza-acqua ; https://www.comune.campobasso.it/sito/avviso/203182-emergenza-acqua", "motivo": "Avvisi sull'emergenza idrica (perimetro v0.3.2.1) su sito SPA illeggibile: verificare a browser se contengono o linkano consigli di comportamento o materiali di altri enti (es. del gestore) proposti dal comune."}
+  ],
+  "esito_precedente": "E4_non_verificabile",
+  "esito": "E4_non_verificabile",
+  "motivazione_esito": "Sito principale costruito in JavaScript (Kportal), illeggibile per lo strumento; documenti del portale egov bloccati da robots.txt. Ricerca C7 e video eseguiti senza trovare materiali del comune né materiali di altri enti proposti dal comune. Nessun artefatto, nemmeno sotto soglia, e sezioni note chiuse per un limite nostro: E4 (v0.3.2-6, v0.3.3-2).",
+  "modifiche_revisione": [
+    {"regola": "v0.3.2-5", "che_cosa": "Aggiunta la direzione al canale WhatsApp 'Campobasso Informa'.", "effetto": "ente_cittadino (canale broadcast)."},
+    {"regola": "v0.3.2-1", "che_cosa": "Ricontrollati i video 'Io non rischio' e 'Bomba Day' (ordigni, v0.3.3-5).", "effetto": "Pubblicati da emittenti o altri enti, non linkati dal comune: restano non proposti, nessun artefatto aggiunto."},
+    {"regola": "v0.3.2.1, v0.3.2-6", "che_cosa": "Avvisi 'Emergenza acqua' sul sito SPA.", "effetto": "Aggiunti a da_verificare_umano; esito invariato E4."}
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {
+      "caso": "Per verificare la natura SPA la prima codifica ha prelevato il bundle JavaScript del sito, che rivela gli endpoint JSON (kapi/api/sito/...). La v0.3.2-7 ora vieta di interrogare le API: il dubbio è risolto per il futuro; resta da decidere se il prelievo del solo bundle (non delle API) fosse ammesso.",
+      "frase_del_brief_insufficiente": "v0.3.2-7 «Non interrogare le interfacce interne (API) dei siti»: non dice se il prelievo del codice della pagina, senza chiamate alle API, ricada nel divieto."
+    }
+  ]
+}

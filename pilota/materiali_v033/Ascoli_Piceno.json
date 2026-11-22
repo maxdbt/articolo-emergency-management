@@ -2,7 +2,7 @@
   "comune": "Ascoli Piceno",
   "protocollo": "v0.3.3",
   "codificatore": "claude-opus-5-5",
-  "data": "2026-11-21",
+  "data": "2026-11-22",
   "revisione_di": "v0.3",
   "prelievi_aggiuntivi": 9,
   "canali": {
@@ -43,7 +43,9 @@
       "testo_estraibile": "si",
       "info_solo_visiva": "no",
       "disabilita_nominata": "si",
-      "orientamento": ["autoprotettivo"],
+      "orientamento": [
+        "autoprotettivo"
+      ],
       "evidenza": "Pagina: 'Se sei un \"cittadino fragile\" e hai delle disabilita', per le quali hai bisogno di particolari attenzioni, scarica il modulo SAFETY CARD ... Compila il modulo ... e conservalo con cura. In caso di necessita' condividi questo documento con i soccorritori'. Il fac-simile (4 pagine, esempio fittizio) compila per ambito (mobilita', respirazione, relazione, comunicazione...) informazioni e indicazioni per il soccorritore."
     },
     {
@@ -76,7 +78,10 @@
       "testo_estraibile": "n/a",
       "info_solo_visiva": "non_accertato",
       "disabilita_nominata": "si",
-      "orientamento": ["autoprotettivo", "assistenziale"],
+      "orientamento": [
+        "autoprotettivo",
+        "assistenziale"
+      ],
       "evidenza": "'Il servizio ... consente al cittadino, in questo caso sordo, di poter richiedere il sopralluogo ... per le indicazioni sui comportamenti adeguati da adottare in caso di emergenza, per i piani di emergenza familiari personalizzati ... Guarda il videocomunicato in LIS (lingua dei segni italiana)'"
     },
     {
@@ -208,7 +213,9 @@
       "testo_estraibile": "si",
       "info_solo_visiva": "no",
       "disabilita_nominata": "si",
-      "orientamento": ["assistenziale"],
+      "orientamento": [
+        "assistenziale"
+      ],
       "evidenza": "22 pagine, tabelle 'quando / cosa fare' per sismico, maremoto, incendio boschivo, idrogeologico, fulmini, vento, caldo. 'Aiuta gli anziani e le persone con disabilita' che si trovano nell'edificio'; 'Verifica se vi sono persone che necessitano assistenza, in particolar modo bambini, anziani e persone disabili'."
     }
   ],
@@ -216,7 +223,12 @@
     {
       "nome": "MAC - Municipium Alert Center (servizio Alert di Protezione Civile comunale)",
       "url": "https://alert.comune.ap.it/it/page/iscrizione-servizio-alert-di-protezione-civile-comunale",
-      "canali": ["sms", "voce", "app", "email"],
+      "canali": [
+        "sms",
+        "voce",
+        "app",
+        "email"
+      ],
       "direzione": "ente_cittadino",
       "attenzione_mobilita": "si",
       "attenzione_sensoriale": "no",
@@ -242,15 +254,47 @@
   "esito": "E1_sopra_soglia",
   "motivazione_esito": "Quattro artefatti sopra soglia (Safety Card con linee guida per persone con disabilita', videocomunicato LIS 2016 bloccato da noi, opuscolo 2008 sul rischio industriale in collaborazione con Prefettura e VVF, Sintesi divulgativa DPC sul rischio radiologico e nucleare pubblicata dal comune) e due sotto soglia (Allegato 1 del piano con le norme di comportamento, raggiungibile solo dall'elenco degli elaborati; Documento tecnico DPC per i pianificatori). Formato accessibile attestato: LIS nel videocomunicato del 2016 (non verificato). Il sistema di allerta MAC ha attenzione alla mobilita' (profilazione e Safety Card), non un canale sensoriale dichiarato.",
   "modifiche_revisione": [
-    {"regola": "v0.3.2-1", "che_cosa": "Due documenti DPC sul rischio radiologico e nucleare pubblicati su una pagina comunale ('Si rende noto ...'): in prima codifica in nota come materiale di altro ente, non artefatto.", "effetto": "Sintesi divulgativa: nuovo artefatto sopra soglia (altro_ente: DPC), testo estraibile si, nessun formato accessibile. Documento tecnico: nuovo artefatto sotto soglia (materiale per pianificatori)."},
-    {"regola": "v0.3.3-4", "che_cosa": "Opuscolo 2008 sul rischio industriale, del comune 'con la collaborazione di' Prefettura - UTG e Comando VVF.", "effetto": "autore: coproduzione_ente, ente: Prefettura e VVF; resta sopra soglia."},
-    {"regola": "v0.3.2-5", "che_cosa": "Sistema MAC senza direzione.", "effetto": "direzione: ente_cittadino."},
-    {"regola": "v0.3.2-8", "che_cosa": "fmt_sottotitoli 'no' su PDF.", "effetto": "fmt_sottotitoli: n/a per gli artefatti non video."},
-    {"regola": "v0.3.2-3, v0.3.3-1", "che_cosa": "Covid e comunicazione di crisi: nel dossier solo il rendiconto della raccolta fondi Covid e le pagine amministrative post-sisma 2016; nessuna diretta o videomessaggio fra i video del canale elencati.", "effetto": "Campi emergenza_sanitaria e comunicazione_di_crisi false; nessun nuovo artefatto."},
-    {"regola": "v0.3.2-2", "che_cosa": "Sito del gruppo comunale di protezione civile linkato dal comune e mai aperto.", "effetto": "Messo in da_verificare_umano; nessun effetto sulla codifica."}
+    {
+      "regola": "v0.3.2-1",
+      "che_cosa": "Due documenti DPC sul rischio radiologico e nucleare pubblicati su una pagina comunale ('Si rende noto ...'): in prima codifica in nota come materiale di altro ente, non artefatto.",
+      "effetto": "Sintesi divulgativa: nuovo artefatto sopra soglia (altro_ente: DPC), testo estraibile si, nessun formato accessibile. Documento tecnico: nuovo artefatto sotto soglia (materiale per pianificatori)."
+    },
+    {
+      "regola": "v0.3.3-4",
+      "che_cosa": "Opuscolo 2008 sul rischio industriale, del comune 'con la collaborazione di' Prefettura - UTG e Comando VVF.",
+      "effetto": "autore: coproduzione_ente, ente: Prefettura e VVF; resta sopra soglia."
+    },
+    {
+      "regola": "v0.3.2-5",
+      "che_cosa": "Sistema MAC senza direzione.",
+      "effetto": "direzione: ente_cittadino."
+    },
+    {
+      "regola": "v0.3.2-8",
+      "che_cosa": "fmt_sottotitoli 'no' su PDF.",
+      "effetto": "fmt_sottotitoli: n/a per gli artefatti non video."
+    },
+    {
+      "regola": "v0.3.2-3, v0.3.3-1",
+      "che_cosa": "Covid e comunicazione di crisi: nel dossier solo il rendiconto della raccolta fondi Covid e le pagine amministrative post-sisma 2016; nessuna diretta o videomessaggio fra i video del canale elencati.",
+      "effetto": "Campi emergenza_sanitaria e comunicazione_di_crisi false; nessun nuovo artefatto."
+    },
+    {
+      "regola": "v0.3.2-2",
+      "che_cosa": "Sito del gruppo comunale di protezione civile linkato dal comune e mai aperto.",
+      "effetto": "Messo in da_verificare_umano; nessun effetto sulla codifica."
+    },
+    {
+      "regola": "v0.3.3-1 (correzione)",
+      "che_cosa": "Controllo eseguito con la regola corretta (in emergenze non sanitarie valgono come comunicazione di crisi solo dirette, conferenze stampa e videomessaggi; i comunicati scritti restano regolati come prima): nessun artefatto marcato comunicazione_di_crisi o entrato per la regola v0.3.3-1.",
+      "effetto": "Nessuno: esito e artefatti invariati."
+    }
   ],
   "errori_segnalati": [
-    {"dove": "canali.note (prima codifica), link 'Vai al sito della Protezione Civile' su IDPagina 446", "che_cosa": "Il sito gruppocomunale-ascolipiceno.it e' un dominio dedicato alla protezione civile linkato dal comune: il chiarimento v0.3.1 chiedeva gia' di aprirlo, ma ne' il dossier ne' la prima codifica lo hanno aperto. C1 'esplorato' e' quindi ottimistico; l'esito E1 non cambia."}
+    {
+      "dove": "canali.note (prima codifica), link 'Vai al sito della Protezione Civile' su IDPagina 446",
+      "che_cosa": "Il sito gruppocomunale-ascolipiceno.it e' un dominio dedicato alla protezione civile linkato dal comune: il chiarimento v0.3.1 chiedeva gia' di aprirlo, ma ne' il dossier ne' la prima codifica lo hanno aperto. C1 'esplorato' e' quindi ottimistico; l'esito E1 non cambia."
+    }
   ],
   "dubbi": [
     {

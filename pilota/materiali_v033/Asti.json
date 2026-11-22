@@ -2,7 +2,7 @@
   "comune": "Asti",
   "protocollo": "v0.3.3",
   "codificatore": "claude-opus-5-5",
-  "data": "2026-11-21",
+  "data": "2026-11-22",
   "revisione_di": "v0.3",
   "prelievi_aggiuntivi": 4,
   "canali": {
@@ -59,9 +59,26 @@
   "esito": "E1_sopra_soglia",
   "motivazione_esito": "Un artefatto sopra soglia noto solo da resoconto di stampa (sintesi divulgativa del piano alluvione, 2020), con formati non accertati. Il sito comunale e' inaccessibile per robots.txt (limite nostro): l'esplorazione di C1 e C4 non e' stata possibile e l'esito non va letto come misura completa dell'offerta del comune. Le regole v0.3.2-v0.3.3 non cambiano la codifica: nessun materiale di altro ente, Covid, di crisi o di associazione con funzione informativa e' emerso dalle fonti disponibili.",
   "modifiche_revisione": [
-    {"regola": "v0.3.2-8", "che_cosa": "fmt_sottotitoli 'non_accertato' su un opuscolo (non video).", "effetto": "fmt_sottotitoli: n/a."},
-    {"regola": "v0.3.2-2", "che_cosa": "Canale YouTube dell'associazione Volontari Protezione Civile Citta' di Asti (dubbio della prima codifica).", "effetto": "Nessuno: delega non accertabile, e i video non hanno funzione informativa; il dubbio della prima codifica e' superato dalla regola."},
-    {"regola": "v0.3.2-6, v0.3.3-2", "che_cosa": "Esito con sezione chiusa da noi e un artefatto sopra soglia noto da resoconto.", "effetto": "Resta E1: le nuove regole sull'esito riguardano E2/E3/E4."}
+    {
+      "regola": "v0.3.2-8",
+      "che_cosa": "fmt_sottotitoli 'non_accertato' su un opuscolo (non video).",
+      "effetto": "fmt_sottotitoli: n/a."
+    },
+    {
+      "regola": "v0.3.2-2",
+      "che_cosa": "Canale YouTube dell'associazione Volontari Protezione Civile Citta' di Asti (dubbio della prima codifica).",
+      "effetto": "Nessuno: delega non accertabile, e i video non hanno funzione informativa; il dubbio della prima codifica e' superato dalla regola."
+    },
+    {
+      "regola": "v0.3.2-6, v0.3.3-2",
+      "che_cosa": "Esito con sezione chiusa da noi e un artefatto sopra soglia noto da resoconto.",
+      "effetto": "Resta E1: le nuove regole sull'esito riguardano E2/E3/E4."
+    },
+    {
+      "regola": "v0.3.3-1 (correzione)",
+      "che_cosa": "Controllo eseguito con la regola corretta (in emergenze non sanitarie valgono come comunicazione di crisi solo dirette, conferenze stampa e videomessaggi; i comunicati scritti restano regolati come prima): nessun artefatto marcato comunicazione_di_crisi o entrato per la regola v0.3.3-1 (unico artefatto: sintesi del piano alluvione nota da resoconto).",
+      "effetto": "Nessuno: esito e artefatti invariati."
+    }
   ],
   "errori_segnalati": [],
   "dubbi": [

@@ -2,7 +2,7 @@
   "comune": "Arezzo",
   "protocollo": "v0.3.3",
   "codificatore": "claude-opus-5-5",
-  "data": "2026-11-21",
+  "data": "2026-11-22",
   "revisione_di": "v0.3",
   "prelievi_aggiuntivi": 17,
   "canali": {
@@ -43,7 +43,9 @@
       "testo_estraibile": "n/a",
       "info_solo_visiva": "no",
       "disabilita_nominata": "si",
-      "orientamento": ["assistenziale"],
+      "orientamento": [
+        "assistenziale"
+      ],
       "evidenza": "Rischio alluvione: 'Aiuta gli anziani e le persone con disabilita' che si trovano nell'edificio'; 'Se nella tua famiglia ci sono persone che hanno bisogno di particolare assistenza verifica che nel Piano di emergenza comunale siano previste misure specifiche'. Frana: 'Verifica se vi sono persone che necessitano assistenza, in particolar modo bambini, anziani e persone disabili'."
     },
     {
@@ -274,7 +276,9 @@
       "testo_estraibile": "si",
       "info_solo_visiva": "si",
       "disabilita_nominata": "fragilita",
-      "orientamento": ["partecipativo"],
+      "orientamento": [
+        "partecipativo"
+      ],
       "evidenza": "'Anziani e persone fragili, Persone con malattie croniche ... Se ti riconosci in una di queste situazioni, la tua opinione e' importante. Scansiona il QR code e rispondi alle domande' (il link al questionario e' dato solo come QR code)."
     }
   ],
@@ -282,7 +286,9 @@
     {
       "nome": "App 'Cittadino Informato' (ANCI Toscana)",
       "url": "https://www.comune.arezzo.it/cittadino-informato-0",
-      "canali": ["app"],
+      "canali": [
+        "app"
+      ],
       "direzione": "ente_cittadino",
       "attenzione_mobilita": "non_accertato",
       "attenzione_sensoriale": "non_accertato",
@@ -318,16 +324,61 @@
   "esito": "E1_sopra_soglia",
   "motivazione_esito": "Sette artefatti sopra soglia: la serie di 4 pagine di rischio con norme di comportamento (nominano la disabilita' in chiave assistenziale), i contenuti dell'app Cittadino Informato (ANCI Toscana, noti da resoconto), la planimetria dei luoghi di emergenza, l'informativa RIR (gestore), e tre materiali di altri enti proposti dal comune: il sito Io non rischio (DPC), l'opuscolo regionale sugli abbruciamenti e la sezione AIB della Regione Toscana. Uno sotto soglia (volantino HEATSAFE, che nomina le persone fragili). Nessun formato accessibile accertato, ne' del comune ne' dei materiali di altri enti proposti; i video LIS della Provincia non sono linkati dal comune.",
   "modifiche_revisione": [
-    {"regola": "v0.3.2-1, v0.3.3-7", "che_cosa": "Pagina comunale 'Io non rischio' che linka il sito della campagna: in prima codifica in nota come rimando a materiali nazionali.", "effetto": "Nuovo artefatto sopra soglia (altro_ente: DPC), raggiungibilita' bloccata_da_noi (sito in JavaScript), formati non_accertato."},
-    {"regola": "v0.3.2-1", "che_cosa": "Opuscolo regionale 'Norme di prevenzione ... abbruciamenti' allegato a una notizia del comune: in prima codifica in nota come norma regionale non specifica.", "effetto": "Nuovo artefatto sopra soglia (altro_ente: Regione Toscana), testo estraibile si, nessun formato accessibile."},
-    {"regola": "v0.3.3-7", "che_cosa": "Sezione AIB della Regione Toscana linkata dalla stessa notizia: non registrata in prima codifica.", "effetto": "Nuovo artefatto sopra soglia (altro_ente: Regione Toscana), formati non_accertato."},
-    {"regola": "v0.3.2-1, v0.3.3-3", "che_cosa": "App Cittadino Informato con autore 'altro' (valore fuori schema).", "effetto": "autore: altro_ente, ente: ANCI Toscana; resta sopra soglia."},
-    {"regola": "v0.3.2-1", "che_cosa": "Informativa RIR con autore 'altro'.", "effetto": "autore: altro_ente, ente: gestore (presunto); resta sopra soglia."},
-    {"regola": "v0.3.2-4", "che_cosa": "Volantino HEATSAFE: nomina 'Anziani e persone fragili, Persone con malattie croniche', codificato disabilita_nominata 'no'.", "effetto": "disabilita_nominata: fragilita; orientamento: partecipativo (v0.3.3-6). Resta sotto soglia."},
-    {"regola": "v0.3.2-5", "che_cosa": "Sistema Cittadino Informato senza direzione.", "effetto": "direzione: ente_cittadino."},
-    {"regola": "v0.3.2-8", "che_cosa": "fmt_sottotitoli 'no' su pagine web, PDF e mappe.", "effetto": "fmt_sottotitoli: n/a per tutti gli artefatti non video/audio."},
-    {"regola": "v0.3.2-3, v0.3.3-1", "che_cosa": "Covid e comunicazione di crisi: nessun materiale trovato nel dossier (solo ordinanze e rendiconto, atti amministrativi).", "effetto": "Campi emergenza_sanitaria e comunicazione_di_crisi false; canale YouTube con 223 video scartati senza elenco messo in da_verificare_umano."},
-    {"regola": "v0.3.2-1", "che_cosa": "Video LIS della Provincia: verificato che nessuna pagina comunale archiviata li linka.", "effetto": "Restano in altri_enti_accessibili; nessun formato LIS guadagnato."}
+    {
+      "regola": "v0.3.2-1, v0.3.3-7",
+      "che_cosa": "Pagina comunale 'Io non rischio' che linka il sito della campagna: in prima codifica in nota come rimando a materiali nazionali.",
+      "effetto": "Nuovo artefatto sopra soglia (altro_ente: DPC), raggiungibilita' bloccata_da_noi (sito in JavaScript), formati non_accertato."
+    },
+    {
+      "regola": "v0.3.2-1",
+      "che_cosa": "Opuscolo regionale 'Norme di prevenzione ... abbruciamenti' allegato a una notizia del comune: in prima codifica in nota come norma regionale non specifica.",
+      "effetto": "Nuovo artefatto sopra soglia (altro_ente: Regione Toscana), testo estraibile si, nessun formato accessibile."
+    },
+    {
+      "regola": "v0.3.3-7",
+      "che_cosa": "Sezione AIB della Regione Toscana linkata dalla stessa notizia: non registrata in prima codifica.",
+      "effetto": "Nuovo artefatto sopra soglia (altro_ente: Regione Toscana), formati non_accertato."
+    },
+    {
+      "regola": "v0.3.2-1, v0.3.3-3",
+      "che_cosa": "App Cittadino Informato con autore 'altro' (valore fuori schema).",
+      "effetto": "autore: altro_ente, ente: ANCI Toscana; resta sopra soglia."
+    },
+    {
+      "regola": "v0.3.2-1",
+      "che_cosa": "Informativa RIR con autore 'altro'.",
+      "effetto": "autore: altro_ente, ente: gestore (presunto); resta sopra soglia."
+    },
+    {
+      "regola": "v0.3.2-4",
+      "che_cosa": "Volantino HEATSAFE: nomina 'Anziani e persone fragili, Persone con malattie croniche', codificato disabilita_nominata 'no'.",
+      "effetto": "disabilita_nominata: fragilita; orientamento: partecipativo (v0.3.3-6). Resta sotto soglia."
+    },
+    {
+      "regola": "v0.3.2-5",
+      "che_cosa": "Sistema Cittadino Informato senza direzione.",
+      "effetto": "direzione: ente_cittadino."
+    },
+    {
+      "regola": "v0.3.2-8",
+      "che_cosa": "fmt_sottotitoli 'no' su pagine web, PDF e mappe.",
+      "effetto": "fmt_sottotitoli: n/a per tutti gli artefatti non video/audio."
+    },
+    {
+      "regola": "v0.3.2-3, v0.3.3-1",
+      "che_cosa": "Covid e comunicazione di crisi: nessun materiale trovato nel dossier (solo ordinanze e rendiconto, atti amministrativi).",
+      "effetto": "Campi emergenza_sanitaria e comunicazione_di_crisi false; canale YouTube con 223 video scartati senza elenco messo in da_verificare_umano."
+    },
+    {
+      "regola": "v0.3.2-1",
+      "che_cosa": "Video LIS della Provincia: verificato che nessuna pagina comunale archiviata li linka.",
+      "effetto": "Restano in altri_enti_accessibili; nessun formato LIS guadagnato."
+    },
+    {
+      "regola": "v0.3.3-1 (correzione)",
+      "che_cosa": "Controllo eseguito con la regola corretta (in emergenze non sanitarie valgono come comunicazione di crisi solo dirette, conferenze stampa e videomessaggi; i comunicati scritti restano regolati come prima): nessun artefatto marcato comunicazione_di_crisi o entrato per la regola v0.3.3-1 (nessun materiale Covid o di crisi trovato).",
+      "effetto": "Nessuno: esito e artefatti invariati."
+    }
   ],
   "errori_segnalati": [],
   "dubbi": [

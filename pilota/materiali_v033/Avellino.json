@@ -2,7 +2,7 @@
   "comune": "Avellino",
   "protocollo": "v0.3.3",
   "codificatore": "claude-opus-5-5",
-  "data": "2026-11-21",
+  "data": "2026-11-22",
   "revisione_di": "v0.3",
   "prelievi_aggiuntivi": 15,
   "canali": {
@@ -76,7 +76,9 @@
       "testo_estraibile": "n/a",
       "info_solo_visiva": "no",
       "disabilita_nominata": "si",
-      "orientamento": ["autoprotettivo"],
+      "orientamento": [
+        "autoprotettivo"
+      ],
       "evidenza": "'E' disponibile una scheda, realizzata in simboli utilizzati nella Comunicazione Aumentativa e Alternativa (CAA), che presenta i comportamenti da adottare durante e dopo un terremoto ... persone con bisogni comunicativi complessi: disabilita' intellettive, disturbi del linguaggio, persone nello spettro autistico ... Scarica la scheda in PDF' (scheda-caa-terremoto.pdf, non aperta)."
     },
     {
@@ -116,29 +118,83 @@
   "sistemi_allerta": [],
   "altri_enti_accessibili": [],
   "da_verificare_umano": [
-    {"dove": "https://www.pecavellino.it/wp-content/uploads/2024/01/AvelliNOrisk.pdf", "motivo": "PDF senza strato di testo: non ho potuto leggerne il contenuto. info_solo_visiva 'si' perche' tutto cio' che contiene e' solo immagine; i formati restano non_accertato e la menzione della disabilita' e' ignota. Serve una lettura visiva (o OCR) per stabilire contenuto, numeri utili, menzione delle persone con disabilita'."},
-    {"dove": "App AvelliNOrisk (Google Play it.ligeatech.avellino_risk; Apple id6475892373)", "motivo": "App del portale comunale ('Information on the Civil Protection plan of the municipality of Avellino'). Non vista: non so se contenga schede di autoprotezione consultabili, ne' se invii notifiche di allerta. Non registrata ne' come artefatto ne' come sistema di allerta."},
-    {"dove": "https://www.comune.avellino.it/sito/pagina/6329322-protezione-civile", "motivo": "Pagina del sito istituzionale non leggibile dallo strumento (SPA Angular): non so se proponga materiali, anche di altri enti, o rimandi a pecavellino.it."},
-    {"dove": "https://www.protezionecivile.gov.it/static/e8131fdaea1248f821bcb3029623fb1e/scheda-caa-terremoto.pdf", "motivo": "fmt_caa 'si' dichiarato dall'autore (DPC) sulla pagina 'Sei preparato?' del rischio sismico, raggiunta dal portale comunale; scheda non aperta: verificarla."},
-    {"dove": "https://www.pecavellino.it/piano-di-emergenza/rischio-approfondimento/ (02 idrogeologico, 03 incendi boschivi e di interfaccia, 04 vulcanico, 05 industriale)", "motivo": "Solo la pagina 01 (sismico) e' in archivio. Le altre quattro pagine 'Rischio - approfondimento' rimandano, secondo la prima codifica, a contenuti del DPC e di altri enti: verificare se linkano sezioni di rischio con 'Sei preparato?' (ed eventuali schede CAA), che per v0.3.3-7 sarebbero altri artefatti sopra soglia."},
-    {"dove": "https://www.youtube.com/channel/UCmDgWDpdMLE_DEwUxlWOoSg", "motivo": "Il dossier ha scartato tutti i 185 video del canale comunale come fuori tema senza elencarli: verificare se contiene dirette o videomessaggi del sindaco sul Covid o durante emergenze in corso, ora sopra soglia (v0.3.2-3, v0.3.3-1)."}
+    {
+      "dove": "https://www.pecavellino.it/wp-content/uploads/2024/01/AvelliNOrisk.pdf",
+      "motivo": "PDF senza strato di testo: non ho potuto leggerne il contenuto. info_solo_visiva 'si' perche' tutto cio' che contiene e' solo immagine; i formati restano non_accertato e la menzione della disabilita' e' ignota. Serve una lettura visiva (o OCR) per stabilire contenuto, numeri utili, menzione delle persone con disabilita'."
+    },
+    {
+      "dove": "App AvelliNOrisk (Google Play it.ligeatech.avellino_risk; Apple id6475892373)",
+      "motivo": "App del portale comunale ('Information on the Civil Protection plan of the municipality of Avellino'). Non vista: non so se contenga schede di autoprotezione consultabili, ne' se invii notifiche di allerta. Non registrata ne' come artefatto ne' come sistema di allerta."
+    },
+    {
+      "dove": "https://www.comune.avellino.it/sito/pagina/6329322-protezione-civile",
+      "motivo": "Pagina del sito istituzionale non leggibile dallo strumento (SPA Angular): non so se proponga materiali, anche di altri enti, o rimandi a pecavellino.it."
+    },
+    {
+      "dove": "https://www.protezionecivile.gov.it/static/e8131fdaea1248f821bcb3029623fb1e/scheda-caa-terremoto.pdf",
+      "motivo": "fmt_caa 'si' dichiarato dall'autore (DPC) sulla pagina 'Sei preparato?' del rischio sismico, raggiunta dal portale comunale; scheda non aperta: verificarla."
+    },
+    {
+      "dove": "https://www.pecavellino.it/piano-di-emergenza/rischio-approfondimento/ (02 idrogeologico, 03 incendi boschivi e di interfaccia, 04 vulcanico, 05 industriale)",
+      "motivo": "Solo la pagina 01 (sismico) e' in archivio. Le altre quattro pagine 'Rischio - approfondimento' rimandano, secondo la prima codifica, a contenuti del DPC e di altri enti: verificare se linkano sezioni di rischio con 'Sei preparato?' (ed eventuali schede CAA), che per v0.3.3-7 sarebbero altri artefatti sopra soglia."
+    },
+    {
+      "dove": "https://www.youtube.com/channel/UCmDgWDpdMLE_DEwUxlWOoSg",
+      "motivo": "Il dossier ha scartato tutti i 185 video del canale comunale come fuori tema senza elencarli: verificare se contiene dirette o videomessaggi del sindaco sul Covid o durante emergenze in corso, ora sopra soglia (v0.3.2-3, v0.3.3-1)."
+    }
   ],
   "esito_precedente": "E1_sopra_soglia",
   "esito": "E1_sopra_soglia",
   "motivazione_esito": "Tre artefatti sopra soglia: il materiale informativo 'Rischi e Norme Comportamentali' (AvelliNOrisk.pdf, PDF solo immagine, illeggibile da uno screen reader) pubblicato su una pagina propria del portale comunale di protezione civile, e due materiali del DPC proposti dal portale: la pagina 'Rischio sismico. Sei preparato?' (con scheda in CAA dichiarata dall'autore) e il sito Io non rischio. Formato accessibile guadagnato con la revisione: CAA, da materiale di altro ente raggiunto con due passaggi da una pagina comunale. Il sito istituzionale resta inesplorabile per un limite dello strumento.",
   "modifiche_revisione": [
-    {"regola": "v0.3.3-7, v0.3.2-1", "che_cosa": "Pagine 'Rischio - approfondimento' del portale comunale che rimandano al portale rischi del DPC: in prima codifica in nota come rimandi a materiali di altri enti.", "effetto": "Nuovo artefatto sopra soglia (altro_ente: DPC) per la sezione rischio sismico, la cui pagina 'Sei preparato?' offre una scheda in CAA: fmt_caa si, disabilita' nominata, orientamento autoprotettivo. Le altre 4 pagine di approfondimento non sono in archivio: in da_verificare_umano."},
-    {"regola": "v0.3.2-1, v0.3.3-7", "che_cosa": "Link a 'Io non rischio' dalla home del portale: in prima codifica in nota come campagna nazionale.", "effetto": "Nuovo artefatto sopra soglia (altro_ente: DPC), bloccato da noi (sito in JavaScript), formati non_accertato."},
-    {"regola": "v0.3.2-8", "che_cosa": "fmt_sottotitoli 'non_accertato' su un PDF.", "effetto": "fmt_sottotitoli: n/a."},
-    {"regola": "v0.3.2-3, v0.3.3-1", "che_cosa": "Covid e comunicazione di crisi: sito istituzionale illeggibile; canale YouTube con tutti i video scartati senza elenco.", "effetto": "Nessun nuovo artefatto; canale messo in da_verificare_umano."}
+    {
+      "regola": "v0.3.3-7, v0.3.2-1",
+      "che_cosa": "Pagine 'Rischio - approfondimento' del portale comunale che rimandano al portale rischi del DPC: in prima codifica in nota come rimandi a materiali di altri enti.",
+      "effetto": "Nuovo artefatto sopra soglia (altro_ente: DPC) per la sezione rischio sismico, la cui pagina 'Sei preparato?' offre una scheda in CAA: fmt_caa si, disabilita' nominata, orientamento autoprotettivo. Le altre 4 pagine di approfondimento non sono in archivio: in da_verificare_umano."
+    },
+    {
+      "regola": "v0.3.2-1, v0.3.3-7",
+      "che_cosa": "Link a 'Io non rischio' dalla home del portale: in prima codifica in nota come campagna nazionale.",
+      "effetto": "Nuovo artefatto sopra soglia (altro_ente: DPC), bloccato da noi (sito in JavaScript), formati non_accertato."
+    },
+    {
+      "regola": "v0.3.2-8",
+      "che_cosa": "fmt_sottotitoli 'non_accertato' su un PDF.",
+      "effetto": "fmt_sottotitoli: n/a."
+    },
+    {
+      "regola": "v0.3.2-3, v0.3.3-1",
+      "che_cosa": "Covid e comunicazione di crisi: sito istituzionale illeggibile; canale YouTube con tutti i video scartati senza elenco.",
+      "effetto": "Nessun nuovo artefatto; canale messo in da_verificare_umano."
+    },
+    {
+      "regola": "v0.3.3-1 (correzione)",
+      "che_cosa": "Controllo eseguito con la regola corretta (in emergenze non sanitarie valgono come comunicazione di crisi solo dirette, conferenze stampa e videomessaggi; i comunicati scritti restano regolati come prima): nessun artefatto marcato comunicazione_di_crisi o entrato per la regola v0.3.3-1.",
+      "effetto": "Nessuno: esito e artefatti invariati."
+    }
   ],
   "errori_segnalati": [],
   "dubbi": [
-    {"caso": "Il portale pecavellino.it e' un dominio separato, realizzato da societa' esterne, che si dichiara 'portale della Protezione Civile del Comune di Avellino'. Non e' stato possibile verificare se il sito istituzionale lo linki, perche' quel sito e' una SPA.", "frase_del_brief_insufficiente": "«È raggiungibile da un contesto rivolto ai cittadini: una pagina propria, una pagina tematica o di rischio che lo propone al pubblico, o un canale ufficiale del comune»: il brief non dice se un dominio di progetto non linkato (o non verificabilmente linkato) dal sito istituzionale valga come canale ufficiale del comune."},
-    {"caso": "La scheda CAA del DPC e' raggiunta con due passaggi: pagina comunale > sezione 'Rischio sismico' del portale DPC > pagina 'Sei preparato?' > scheda. Il comune non la nomina.", "frase_del_brief_insufficiente": "«Link a una raccolta di un altro ente (galleria video, sezione di un portale): se il comune la linka da una sua pagina, i materiali che contiene sono proposti attivamente»: non e' detto fino a quale profondita' una sezione di portale 'contiene' i materiali; applicata includendo la pagina 'Sei preparato?' della sezione linkata. Con la stessa lettura, qualunque link alla home del DPC renderebbe proposti tutti i suoi materiali."},
-    {"caso": "La home del portale comunale linka www.it-alert.it con l'etichetta 'IT-alert Sistema Nazionale di Allarme Pubblico'. Il sito (in JavaScript, non visto) presumibilmente spiega come funziona IT-alert.", "frase_del_brief_insufficiente": "«Rientra anche un prodotto che spiega ai cittadini come usare un sistema di allerta» e «sopra soglia se l'etichetta basta a stabilirne la funzione»: l'etichetta nomina il sistema, non un tutorial, e il sistema e' nazionale, non del comune; non registrato come artefatto ne' come sistema di allerta comunale."},
-    {"caso": "Il dossier non conteneva di fatto nulla del sito istituzionale: 58 pagine aperte, solo i titoli. La parte utile e' venuta dai prelievi su un dominio che il dossier aveva solo come titolo C7.", "frase_del_brief_insufficiente": "«Il tuo lavoro è giudicare. Lo strumento di rete serve solo per approfondire ciò che il dossier indica e non basta a decidere»: qui il dossier non bastava, e lo strumento non legge le SPA."},
-    {"caso": "info_solo_visiva per un PDF senza testo che non e' stato visto.", "frase_del_brief_insufficiente": "«info_solo_visiva: si se un'informazione essenziale (per esempio i numeri da chiamare) è data solo per immagine ... Si giudica sull'artefatto»: non e' detto se un PDF interamente immagine basti a dare 'si' senza aver visto quali informazioni contenga."}
+    {
+      "caso": "Il portale pecavellino.it e' un dominio separato, realizzato da societa' esterne, che si dichiara 'portale della Protezione Civile del Comune di Avellino'. Non e' stato possibile verificare se il sito istituzionale lo linki, perche' quel sito e' una SPA.",
+      "frase_del_brief_insufficiente": "«È raggiungibile da un contesto rivolto ai cittadini: una pagina propria, una pagina tematica o di rischio che lo propone al pubblico, o un canale ufficiale del comune»: il brief non dice se un dominio di progetto non linkato (o non verificabilmente linkato) dal sito istituzionale valga come canale ufficiale del comune."
+    },
+    {
+      "caso": "La scheda CAA del DPC e' raggiunta con due passaggi: pagina comunale > sezione 'Rischio sismico' del portale DPC > pagina 'Sei preparato?' > scheda. Il comune non la nomina.",
+      "frase_del_brief_insufficiente": "«Link a una raccolta di un altro ente (galleria video, sezione di un portale): se il comune la linka da una sua pagina, i materiali che contiene sono proposti attivamente»: non e' detto fino a quale profondita' una sezione di portale 'contiene' i materiali; applicata includendo la pagina 'Sei preparato?' della sezione linkata. Con la stessa lettura, qualunque link alla home del DPC renderebbe proposti tutti i suoi materiali."
+    },
+    {
+      "caso": "La home del portale comunale linka www.it-alert.it con l'etichetta 'IT-alert Sistema Nazionale di Allarme Pubblico'. Il sito (in JavaScript, non visto) presumibilmente spiega come funziona IT-alert.",
+      "frase_del_brief_insufficiente": "«Rientra anche un prodotto che spiega ai cittadini come usare un sistema di allerta» e «sopra soglia se l'etichetta basta a stabilirne la funzione»: l'etichetta nomina il sistema, non un tutorial, e il sistema e' nazionale, non del comune; non registrato come artefatto ne' come sistema di allerta comunale."
+    },
+    {
+      "caso": "Il dossier non conteneva di fatto nulla del sito istituzionale: 58 pagine aperte, solo i titoli. La parte utile e' venuta dai prelievi su un dominio che il dossier aveva solo come titolo C7.",
+      "frase_del_brief_insufficiente": "«Il tuo lavoro è giudicare. Lo strumento di rete serve solo per approfondire ciò che il dossier indica e non basta a decidere»: qui il dossier non bastava, e lo strumento non legge le SPA."
+    },
+    {
+      "caso": "info_solo_visiva per un PDF senza testo che non e' stato visto.",
+      "frase_del_brief_insufficiente": "«info_solo_visiva: si se un'informazione essenziale (per esempio i numeri da chiamare) è data solo per immagine ... Si giudica sull'artefatto»: non e' detto se un PDF interamente immagine basti a dare 'si' senza aver visto quali informazioni contenga."
+    }
   ],
   "note": "Il portale linka anche i bollettini meteo della Regione Campania (contenuto del sistema di allerta regionale) e le pagine di normativa del DPC (non materiali). Sul sito istituzionale ci sono decine di avvisi di allerta meteo e un avviso di criticita' per ondata di calore (contenuto del sistema di allerta, non materiali; testo non leggibile). Notizie stampa sull'esercitazione 'Avellino Si-Cura' (ottobre 2026) e sull'adesione a 'Io non rischio' (2019): eventi, non artefatti. I seminari sull'app 112 Where Are U (Emergenza Sordi APS, Atripalda) non sono del Comune ne' linkati da sue pagine lette."
 }
