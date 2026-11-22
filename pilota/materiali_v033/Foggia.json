@@ -1,0 +1,128 @@
+{
+  "comune": "Foggia", "protocollo": "v0.3.3", "codificatore": "claude-opus-5-5", "data": "2026-11-22",
+  "revisione_di": "v0.3",
+  "prelievi_aggiuntivi": 8,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito Municipium (www.comune.foggia.it) e sito della Polizia Locale (polizialocale.comune.foggia.it, che ospita la categoria Protezione civile). Il dossier ha raggiunto il tetto di 100 richieste; ho riletto la sitemap (2333 url) e aperto le sezioni Municipium di protezione civile non coperte dal dossier: 'Sei preparato?' (contenuti 'a cura del Dipartimento nazionale'), 'Informazioni' ('Nessuna informazione disponibile'), 'Livelli d'Allerta' (solo codici colore). Il PDF 'PPC Popolazione Foggia - Dicembre 2025' (due URL) non si è potuto aprire: lo strumento risponde 'troppo_grande', limite nostro. Canale YouTube 'Città di Foggia': un solo video, fuori tema. Revisione v0.3.3: un prelievo (portale caldo del Ministero della Salute linkato da due notizie del comune), BLOCCATO da robots.txt, nessuna richiesta inviata."
+  },
+  "artefatti": [
+    {
+      "url": "https://foggia-api.municipiumapp.it/s3/2821/allegati/ppc-per-la-popolazione-foggia-dicembre-2025_cp.pdf",
+      "provenienza": "allegato ai comunicati 'Consultazione pubblica sulla bozza del Piano Comunale di Protezione Civile' (4/12/2025) e 'Piano comunale di Protezione Civile, pubblicata la bozza a disposizione della cittadinanza' (9/12/2025)",
+      "canale": "C1", "titolo": "PPC Popolazione Foggia - Dicembre 2025", "data": "2025-12",
+      "tipo": "altro", "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "non aperto (troppo grande per lo strumento); il titolo ('per la popolazione') farebbe pensare a una versione per i cittadini, ma i comunicati lo presentano come 'la bozza del Piano di Protezione Civile comunale' da sottoporre a osservazioni: l'etichetta non basta a stabilirne una funzione informativa",
+      "noto_da_resoconto": false, "raggiungibilita": "bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'si rende disponibile alla cittadinanza la bozza del Piano di Protezione Civile comunale, affinché chiunque possa prenderne visione e segnalare eventuali integrazioni o osservazioni'"
+    },
+    {
+      "url": "https://www.salute.gov.it/portale/caldo/homeCaldo.jsp",
+      "provenienza": "linkato dalle notizie del comune 'Nuovo avviso del Comune per emergenza caldo' (18/7/2023: 'Per ulteriori informazioni consultare il sito del Ministero della Salute') e 'Rischi del Caldo e Relativi Metodi di Mitigazione' (3/7/2019, link http://www.salute.gov.it/caldo)",
+      "canale": "C1", "titolo": "Portale caldo del Ministero della Salute (consigli per difendersi dal caldo)", "data": "",
+      "tipo": "pagina_web", "autore": "altro_ente", "ente": "Ministero della Salute", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "raccolta di un altro ente linkata da pagine del comune (v0.3.2-1, v0.3.3-7); ondate di calore = rischio ordinario di PC; la funzione (consigli per difendersi dal caldo) è detta dal contesto della notizia",
+      "noto_da_resoconto": false, "raggiungibilita": "bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Per ulteriori informazioni consultare il sito del Ministero della Salute all'indirizzo https://www.salute.gov.it/portale/caldo/...'; prelievo BLOCCATO da robots.txt (regola /portale/caldo/)"
+    },
+    {
+      "url": "https://www.comune.foggia.it/it/news/nuovo-avviso-del-comune-per-emergenza-caldo",
+      "provenienza": "annunciata nella notizia del comune 'Nuovo avviso del Comune per emergenza caldo' (18/7/2023)",
+      "canale": "C1", "titolo": "Locandina del Ministero della Salute con i consigli per difendersi dal caldo, affissa negli uffici comunali", "data": "2023-07",
+      "tipo": "infografica", "autore": "altro_ente", "ente": "Ministero della Salute", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "materiale di altro ente distribuito dal comune (affisso in tutti gli uffici aperti al pubblico) e annunciato in una sua notizia (v0.3.2-1); funzione dichiarata: '10 semplici regole comportamentali'",
+      "noto_da_resoconto": true, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'in tutti gli uffici comunali aperti al pubblico sarà affissa la locandina predisposta dal Ministero con i consigli per difendersi dal caldo. Si tratta di 10 semplici regole comportamentali'"
+    },
+    {
+      "url": "https://www.comune.foggia.it/it/civil-defence-are-you-prepared",
+      "provenienza": "voce 'Sei preparato?' del menu Protezione civile del sito Municipium",
+      "canale": "C1", "titolo": "Sei preparato?", "data": "",
+      "tipo": "pagina_web", "autore": "altro_ente", "ente": "Dipartimento della Protezione Civile (modulo Municipium)", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "modulo standard non promosso",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Sei preparato? a cura del Dipartimento nazionale' seguito dall'elenco standard dei rischi (sismico, vulcanico, ... industriale); nessuna pagina o notizia del comune lo richiama"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=907GB-4QKv8",
+      "provenienza": "C2, ricerca YouTube; canale privato 'Angela Doronzo'",
+      "canale": "C2", "titolo": "\"CORONAVIRUS\" messaggio da parte del sindaco di Foggia Landella del giorno 2 aprile 2020", "data": "2020-04-02",
+      "tipo": "video", "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": true, "comunicazione_di_crisi": true, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "videomessaggio del sindaco sul Covid (nel perimetro per v0.3.2-3), ma caricato su un canale privato trovato solo dalla ricerca: nessun contesto del comune rivolto ai cittadini attestato (condizione 2)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "si", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "descrizione: 'si ringrazia ... per il montaggio e interprete ...'"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Comunicati di allerta meteo della Polizia Locale (sito polizialocale.comune.foggia.it)", "url": "https://polizialocale.comune.foggia.it/pl/category/protezione-civile/", "canali": [],
+     "direzione": "ente_cittadino",
+     "attenzione_mobilita": "no", "attenzione_sensoriale": "no",
+     "evidenza": "avvisi pubblicati sul web a ogni messaggio di allerta regionale, con le norme di autoprotezione tratte dal sito del Dipartimento ('Aiuta gli anziani e le persone con disabilità che si trovano nell'edificio'); canale web, non previsto dallo schema"},
+    {"nome": "Avvisi per le ondate di calore sul sito comunale e della Polizia Locale", "url": "https://www.comune.foggia.it/it/news/ondata-di-calore-27-29-giugno-2022", "canali": [],
+     "direzione": "ente_cittadino",
+     "attenzione_mobilita": "no", "attenzione_sensoriale": "no",
+     "evidenza": "notizie legate al singolo evento (2019, 2022, 2023) con consigli: 'Non lasciare persone non autosufficienti, bambini e anziani ... nella macchina parcheggiata al sole'"},
+    {"nome": "IT-alert (nazionale)", "url": "https://polizialocale.comune.foggia.it/pl/2023/09/08/it-alert-al-via-test-del-nuovo-sistema-di-allarme-pubblico-in-puglia/", "canali": [],
+     "direzione": "ente_cittadino",
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "solo l'annuncio del test regionale con la nota del Dipartimento; non è un sistema comunale"}
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://foggia-api.municipiumapp.it/s3/2821/allegati/ppc-per-la-popolazione-foggia-dicembre-2025_cp.pdf", "motivo": "PDF non aperto (troppo grande per lo strumento): stabilire se è il piano completo in bozza o una versione divulgativa per la popolazione"},
+    {"dove": "https://www.salute.gov.it/portale/caldo/homeCaldo.jsp", "motivo": "portale del Ministero linkato dal comune, bloccato da robots.txt: accertarne i formati (LIS, easy to read, lingue)"},
+    {"dove": "https://www.youtube.com/watch?v=907GB-4QKv8", "motivo": "fmt_lis 'si' da descrizione ('interprete'): verificare la presenza dell'interprete LIS nel video; verificare se il video è stato rilanciato da un canale o da una pagina del comune"}
+  ],
+  "esito_precedente": "E2_solo_sotto_soglia",
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Due artefatti sopra soglia, entrambi di altro ente proposti attivamente dal comune: il portale caldo del Ministero della Salute, linkato da due notizie comunali (2019, 2023), e la locandina ministeriale con le regole per difendersi dal caldo, affissa negli uffici comunali e annunciata in una notizia (2023). Nessun materiale prodotto dal comune sopra soglia: 'Sei preparato?' è il modulo standard Municipium non richiamato; il PDF 'PPC Popolazione' resta non aperto; il videomessaggio Covid del sindaco con interprete è su un canale privato. Le norme di comportamento delle notizie sul caldo restano contenuto degli avvisi.",
+  "modifiche_revisione": [
+    {"regola": "v0.3.2-1, v0.3.3-7", "che_cosa": "portale caldo del Ministero della Salute linkato dalle notizie comunali del 2019 e del 2023 (prima non registrato)", "effetto": "nuovo artefatto sopra soglia, autore altro_ente, bloccato_da_noi (robots.txt), formati non_accertato"},
+    {"regola": "v0.3.2-1", "che_cosa": "locandina del Ministero della Salute sul caldo affissa negli uffici comunali e annunciata in una notizia del comune (prima in note come 'altro ente')", "effetto": "nuovo artefatto sopra soglia, altro_ente, noto_da_resoconto; esito da E2 a E1"},
+    {"regola": "v0.3.2-1", "che_cosa": "'Sei preparato?' di Municipium (prima in note come altro ente)", "effetto": "registrato come artefatto sotto soglia, 'modulo standard non promosso'"},
+    {"regola": "v0.3.2-3, v0.3.3-1", "che_cosa": "videomessaggio Covid del sindaco con interprete (prima in note come 'non di protezione civile')", "effetto": "registrato come artefatto sotto soglia con emergenza_sanitaria e comunicazione_di_crisi true: il perimetro ora lo comprende, ma manca un contesto del comune (canale privato)"},
+    {"regola": "v0.3.2-5", "che_cosa": "direzione dei sistemi", "effetto": "ente_cittadino per tutti e tre"},
+    {"regola": "v0.3.2-8", "che_cosa": "fmt_sottotitoli del PDF 'PPC Popolazione'", "effetto": "da non_accertato a n/a"}
+  ],
+  "errori_segnalati": [],
+  "note": "Non artefatti: comunicati su approvazione e consultazione del Piano; pagina 'Piano Protezione Civile' della Polizia Locale (atterraggio); ordinanze antincendio e moduli per la bruciatura delle stoppie (regolatori); campagna di cultura di PC nelle scuole con le associazioni ('Protezione Civile, persone straordinarie tra la gente comune'), attività senza un materiale attestato; notizie sull'evacuazione per l'ordigno bellico del 2 giugno 2024 (ora nel perimetro per v0.3.3-5, ma restano avvisi scritti legati all'evento, con questionario per i residenti con difficoltà di trasporto e un numero 'per segnalare persone non autosufficienti': attenzione alla mobilità legata a quell'evento, non a un sistema permanente); notizie del 2026 sulla mappatura partecipata 'Sicuri Insieme' (solo stampa, non verificato che sia del comune). Video: seminari di Emergenza Sordi APS su Where Are U, organizzati dai 'Sordi di Foggia' presso la CGIL (associazione senza delega o ruolo nel piano attestati).",
+  "dubbi": [
+    {"caso": "Notizie del comune legate a una singola ondata di calore (2019, 2022, 2023) che danno consigli di comportamento: avviso (contenuto del sistema) o materiale informativo? Codificate come avvisi, quindi non artefatti. Oggi l'esito è E1 comunque, per i materiali del Ministero che quelle stesse notizie propongono.", "frase_del_brief_insufficiente": "I comunicati scritti restano regolati come prima (notizie su eventi; norme negli avvisi = contenuto del sistema)."},
+    {"caso": "La stessa notizia sul caldo è un 'avviso' (contenuto del sistema) ma il materiale di altro ente che annuncia diventa sopra soglia: asimmetria fra il testo del comune e la locandina ministeriale che riporta le stesse 10 regole.", "frase_del_brief_insufficiente": "lo annuncia in una sua notizia, lo distribuisce in una sua campagna"},
+    {"caso": "PDF attestato ma non aperto per un limite dello strumento ('troppo_grande', non robots/403): trattato come 'bloccata_da_noi'. Il titolo suggerisce una versione per la popolazione, il contesto una bozza del Piano.", "frase_del_brief_insufficiente": "Se una pagina del comune linka un materiale che noi non possiamo aprire (robots.txt, 403), e l'etichetta o il contesto ne dicono la funzione, trattalo come il materiale noto da resoconto"},
+    {"caso": "Videomessaggio Covid del sindaco caricato da un privato: il brief rende sopra soglia le dirette del sindaco ma non dice se un video del sindaco su un canale non comunale soddisfi la condizione 2.", "frase_del_brief_insufficiente": "I materiali rientrano, comprese le dirette e le conferenze stampa del sindaco rivolte alla popolazione."}
+  ]
+}
