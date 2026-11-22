@@ -1,0 +1,75 @@
+{
+  "comune": "Como", "protocollo": "v0.3.3", "codificatore": "claude-opus-5-5", "data": "2026-11-22",
+  "revisione_di": "v0.3",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "app LibraRisk promossa dalla pagina di servizio Protezione Civile",
+    "C7_motore": "esplorato",
+    "note": "Prelievi: 4 nella prima codifica, nessuno in revisione. C1: il dossier ha raggiunto il tetto di 100 richieste, ma ha aperto la pagina di servizio Protezione Civile, la pagina del Piano con tutti gli allegati (modelli di intervento, cartografie, relazioni: documenti tecnici del piano, nessun allegato divulgativo nell'elenco), le pagine argomento 'protezione civile' e 'risposta alle emergenze', gli avvisi di allerta meteo. Non aperta solo la Relazione Tecnica Principale (49 MB, troppo grande: documento tecnico). La ricerca interna del sito non restituisce risultati senza JavaScript (3 tentativi). Non sono artefatti: gli avvisi 'Allerta meteo per la giornata di giovedi 28 agosto' (2025) con raccomandazioni puntuali legate all'ordinanza (comunicati scritti, regola invariata); le notizie sul maltempo di settembre 2025 e sul censimento danni; le notizie Covid sui contributi economici (sostegno al reddito, nessun contenuto informativo sull'emergenza); l'allerta sul giocattolo con amianto (sicurezza dei prodotti, fuori perimetro); la pagina di servizio Protezione Civile in se' (descrive il servizio comunale e il volontariato; contiene un paragrafo sul livello del lago con le soglie di preallarme ed esondazione, senza comportamenti). L'app LibraRisk, secondo la pagina di servizio, permette di 'consultare il Piano in modo interattivo' con 'le traduzioni di tutti gli scenari in lingua inglese e tedesca'; non e' attestato che contenga schede di autoprotezione (vedi da_verificare_umano). C2: canale 'Comune di Como' (109 video letti, 1 in tema ma su derattizzazione/zanzare, 2013, non protezione civile). Gli altri video sono di emittenti locali (CiaoComo, Espansione Tv) e del Coordinamento volontari (CCV Como): non del comune; nessuna diretta o videomessaggio del sindaco in emergenza. C7: nessun materiale del comune; l'esercitazione 'Verso una pianificazione di protezione civile inclusiva' (Cernobbio, ottobre 2025) e' del Dipartimento e di un altro comune."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.como.it/export/sites/comune-di-como/.galleries/PLocale-PrCivile/ManualeUsoAPP_LibraRisk.pdf",
+      "provenienza": "allegato della pagina di servizio https://www.comune.como.it/servizi/Protezione-Civile-00001/ (rivolta 'A tutti i cittadini')",
+      "canale": "C1",
+      "titolo": "Manuale Uso APP LibraRisk",
+      "data": "non indicata",
+      "tipo": "opuscolo",
+      "autore": "altro_ente",
+      "ente": "LibraRisk (fornitore della piattaforma di allerta adottata dal comune)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Spiega ai cittadini come installare e usare l'app di allerta adottata dal comune (notifiche push, Centro Avvisi, consultazione del Piano); proposto da una pagina di servizio del comune rivolta a tutti i cittadini. Manuale generico della piattaforma, non redatto per Como: materiale del fornitore di un portale di allerta adottato, proposto attivamente (v0.3.3-3).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "parziale",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "\"Manuale d'uso. Come si usa LibraRisk? Puoi scoprilo qui ... LibraRisk e' una app per tutti!\" (44 pagine di schermate con didascalie; circa 3.000 caratteri di testo estraibile)"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "LibraRisk",
+      "url": "https://www.comune.como.it/servizi/Protezione-Civile-00001/",
+      "canali": ["app"],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "\"Con LibraRisk i cittadini possono consultare il Piano in modo interattivo, ricevere i Bollettini di Criticita' e Vigilanza Meteo ..., visualizzare le notifiche push degli uffici comunali ... e inoltrare tali messaggi via Whatsapp, mail, social network, sms.\" Traduzioni degli scenari in inglese e tedesco; nessun canale dichiarato per persone sorde o cieche, nessun elenco per chiamate mirate."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "app LibraRisk, piano di Como (sezioni 'Consulta il Piano' / 'Rischi')", "motivo": "La pagina comunale dice che gli scenari sono consultabili e tradotti in inglese e tedesco; verificare se la sezione Rischi contiene norme di comportamento consultabili in ogni momento (sarebbe un materiale del portale adottato, proposto attivamente per v0.3.3-3, con fmt_lingua_straniera en/de) o solo scenari senza comportamenti (sotto soglia, v0.3.2.1)."},
+    {"dove": "https://www.comune.como.it/export/sites/comune-di-como/.galleries/PLocale-PrCivile/ManualeUsoAPP_LibraRisk.pdf", "motivo": "Testo estraibile parziale: verificare se informazioni essenziali sono solo nelle schermate (info_solo_visiva)."}
+  ],
+  "esito_precedente": "E1_sopra_soglia",
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto sopra soglia: il manuale d'uso dell'app di allerta LibraRisk, allegato alla pagina di servizio Protezione Civile del comune e rivolto ai cittadini. Il dubbio della prima codifica sull'autore (fornitore della piattaforma) e' risolto dalla regola v0.3.3-3: i contenuti di un portale di allerta di un fornitore adottato e linkato dal comune sono proposti attivamente. Nessun formato accessibile.",
+  "modifiche_revisione": [
+    {"regola": "v0.3.3-3, v0.3.2-1", "che_cosa": "Manuale LibraRisk: autore 'altro' (valore non previsto dallo schema) con dubbio sull'esclusione come materiale di altro soggetto", "effetto": "autore altro_ente, ente LibraRisk; resta sopra soglia, ora per regola esplicita; dubbio rimosso"},
+    {"regola": "v0.3.2-8", "che_cosa": "Manuale LibraRisk (PDF): fmt_sottotitoli 'no'", "effetto": "fmt_sottotitoli n/a"},
+    {"regola": "v0.3.2-5", "che_cosa": "Sistema LibraRisk", "effetto": "aggiunta direzione ente_cittadino"},
+    {"regola": "v0.3.2-2, v0.3.2-3, v0.3.3-1, v0.3.3-5", "che_cosa": "Ricontrollo di associazioni, Covid, comunicazione di crisi, perimetro", "effetto": "nessun nuovo artefatto: i video CCV Como non sono materiali informativi, le notizie Covid riguardano contributi economici, nessun videomessaggio del sindaco in emergenza"}
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {"caso": "Contenuti interni all'app LibraRisk (piano interattivo, scenari tradotti in inglese e tedesco): per v0.3.3-3 sarebbero proposti attivamente, ma non so se contengano comportamenti; non li ho registrati come artefatto.", "frase_del_brief_insufficiente": "Portali di allerta di un fornitore adottati dal comune ...: i loro contenuti sono proposti attivamente (non dice come registrare contenuti del portale attestati solo genericamente, senza sapere se rechino comportamenti)"}
+  ]
+}
