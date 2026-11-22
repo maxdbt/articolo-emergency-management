@@ -1,0 +1,65 @@
+{
+  "comune": "Caserta", "protocollo": "v0.3.3", "codificatore": "claude-opus-5-5", "data": "2026-11-22",
+  "revisione_di": "v0.3",
+  "prelievi_aggiuntivi": 2,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito istituzionale (www.comune.caserta.it): l'argomento 'Protezione civile' contiene solo notizie di allerta meteo regionali e il comunicato di approvazione del nuovo Piano (giugno 2024), che annuncia una futura campagna informativa (gazebo nelle frazioni, scuole) senza attestare materiali prodotti. Gli unici materiali informativi sono nel portale Amministrazione trasparente (procedimento 'Emergenze - prevenzione e comportamenti da adottare', 2013). Canale YouTube ComuneDiCaserta: 15 video letti, tutti fuori tema. Nessun sistema di allertamento comunale individuato. sit.comune.caserta.it: robots.txt non raggiungibile (non aperto). Facebook 'Protezione Civile Città di Caserta' trovato da C7, non aperto per regola. La pagina 'Piano comunale delle Emergenze e piano evacuazione' (trasparenza, 2013) e' la pagina del piano: non artefatto. Ordinanze sindacali per allerta meteo (2023-2025) invitano genericamente ad attenersi alle norme comportamentali: atti, non materiali. Gruppo comunale di protezione civile (= comune, v0.3.2-2): pagine di scheda informativa e domanda di ammissione senza materiali per i cittadini. Covid: solo delibere di giunta (solidarietà alimentare, infrastruttura), nessun materiale né diretta. Video 'Io non rischio' (Caserta ZON, 2017) e altri video in tema: di emittenti, non proposti dal comune. Revisione v0.3.3 senza prelievi: i 2 prelievi sono della prima codifica."
+  },
+  "artefatti": [
+    {
+      "url": "https://trasparenza.comune.caserta.it/download/502137.html",
+      "provenienza": "https://trasparenza.comune.caserta.it/page/101/details/2464/norme-di-comportamento-in-caso-di-terremoto.html (collegata al procedimento 'Emergenze - prevenzione e comportamenti da adottare')",
+      "canale": "C1", "titolo": "Norme di comportamento in caso di terremoto", "data": "2013-12-30 (testo aggiornato al 04/10/2012)",
+      "tipo": "opuscolo",
+      "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Norme di autoprotezione per la popolazione, adattate al territorio ('Caserta lo è!'); raggiungibile solo da Amministrazione trasparente",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": true, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Se vivi in una zona sismica (Caserta lo è!) ... sapere se esiste un piano di protezione civile comunale e prendere visione di ciò che prevede»"
+    },
+    {
+      "url": "https://trasparenza.comune.caserta.it/download/502138.html",
+      "provenienza": "https://trasparenza.comune.caserta.it/page/101/details/2464/norme-di-comportamento-in-caso-di-terremoto.html",
+      "canale": "C1", "titolo": "Terremoto. Che fare? (presentazione Terremotocaserta.ppsx)", "data": "2013-12-30",
+      "tipo": "altro",
+      "autore": "coproduzione_ente", "ente": "Regione Campania - Settore Protezione Civile (progetto 'Educare alla sicurezza')", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Presentazione divulgativa 'Terremoto. Che fare?' presentata da Città di Caserta - Settore Protezione Civile, con © del Settore Protezione Civile della Regione Campania; raggiungibile solo da Amministrazione trasparente",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": true, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "parziale", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Città di Caserta Settore Protezione Civile ... Terremoto. Che fare? Progetto 'Educare alla sicurezza' Settore Protezione Civile – Regione Campania ©» (file PPSX 4,3 MB, ~3.300 caratteri di testo estraibile)"
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://trasparenza.comune.caserta.it/download/502138.html", "motivo": "PPSX con molte immagini: verificare destinatario (progetto 'Educare alla sicurezza', forse scuole), paternità (logo Regione Campania ©: coproduzione o materiale regionale ripubblicato) e se informazioni essenziali sono solo visive; verificare anche se contiene audio o video (fmt_sottotitoli messo a n/a)."}
+  ],
+  "esito_precedente": "E1_sopra_soglia",
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Due materiali informativi sul terremoto (PDF norme di comportamento del comune e presentazione PPSX in coproduzione con la Regione Campania), entrambi del 2013 e raggiungibili soltanto da pagine di Amministrazione trasparente (contesto_trasparenza: true). Se la regola futura escludesse il contesto trasparenza, non resterebbe alcun artefatto: l'esito diverrebbe E3 (o E4, se sit.comune.caserta.it, non aperto per robots.txt irraggiungibile, fosse considerato una sezione di protezione civile). Nessun formato accessibile oltre al testo estraibile del PDF; la disabilità non è nominata nel PDF.",
+  "modifiche_revisione": [
+    {"regola": "v0.3.3-4", "che_cosa": "Presentazione PPSX 'Terremoto. Che fare?' presentata dal Settore Protezione Civile del comune e recante © del Settore Protezione Civile della Regione Campania.", "effetto": "autore da comune a coproduzione_ente, ente Regione Campania; resta sopra soglia, formati invariati."},
+    {"regola": "v0.3.2-8", "che_cosa": "fmt_sottotitoli del PDF (era 'no') e del PPSX (era 'non_accertato').", "effetto": "Entrambi n/a."},
+    {"regola": "v0.3.2-2, v0.3.2-3, v0.3.3-1", "che_cosa": "Aggiunti ente, delega, emergenza_sanitaria, comunicazione_di_crisi; ricontrollati gruppo comunale, Covid e video.", "effetto": "Nessun artefatto aggiunto; esito invariato E1."}
+  ],
+  "errori_segnalati": [
+    {"dove": "motivazione_esito della prima codifica", "che_cosa": "«Se la regola futura escludesse il contesto trasparenza, l'esito diverrebbe E2»: senza i due artefatti di trasparenza non resterebbe alcun artefatto (nemmeno sotto soglia), quindi l'esito sarebbe E3 o E4, non E2. Ho corretto la frase nella motivazione; non cambia l'esito attuale."}
+  ],
+  "dubbi": [
+    {"caso": "La presentazione PPSX è 'presentata' dalla Città di Caserta ma reca '© Settore Protezione Civile – Regione Campania', progetto 'Educare alla sicurezza': l'ho codificata come coproduzione_ente, ma potrebbe essere un materiale regionale ripubblicato dal comune con la sua intestazione (altro_ente).", "frase_del_brief_insufficiente": "v0.3.3-4 «materiali firmati dal comune insieme a un altro ente»: non dice se intestazione del comune più copyright dell'ente bastino come doppia firma."}
+  ]
+}
