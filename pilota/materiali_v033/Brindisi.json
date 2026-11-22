@@ -1,13 +1,13 @@
 {
   "comune": "Brindisi", "protocollo": "v0.3.3", "codificatore": "claude-opus-5-5", "data": "2026-11-22",
   "revisione_di": "v0.3",
-  "prelievi_aggiuntivi": 6,
+  "prelievi_aggiuntivi": 7,
   "canali": {
     "C1_sito": "parziale",
     "C2_video": "esplorato",
     "C4_allertamento": "parziale",
     "C7_motore": "esplorato",
-    "note": "Sito www.comune.brindisi.it esplorato (tetto di 100 richieste raggiunto). L'indirizzo https://comune.brindisi.it/protezionecivile e' BLOCCATO: robots.txt irraggiungibile (HTTP 502), due tentativi (dossier e prelievo): limite nostro, contenuto non visto. Il vecchio portale halleyweb ('La Protezione Civile - Comune di Brindisi') risponde HTTP 500 e il vecchio indirizzo del comune 404. Le notifiche RIR del vecchio sito rispondono 404 (fatto del comune), quelle nuove sono atti tecnici delle aziende. Il vademecum 'Protezione Civile in famiglia' (vademecum_pc_ita.pdf, pagina documento del 9/1/2025) e' la pubblicazione del Dipartimento: altro ente, non artefatto del comune. La 'Tabella delle allerte e delle criticita'' (PDF) riporta la tabella standard scenari/effetti senza comportamenti: non artefatto del comune (tabella del sistema nazionale/regionale). Il servizio SMS per non udenti 'SMS: sicuri e mai soli' e' della Questura con ENS, non del comune. Nessun video informativo sui canali YouTube del comune (solo notizie, covid, tutorial buoni spesa). [Revisione v0.3.3] Registrati come artefatti: il piano digitale TEGIS linkato dalla pagina Protezione Civile come 'PIANO PROTEZIONE CIVILE', con nove schede 'Cosa fare in caso di...' (v0.3.3-3, sopra soglia); il vademecum DPC proposto da una pagina documento del comune (v0.3.2-1, sopra soglia); la tabella delle allerte (altro ente, sotto soglia: colori senza comportamenti); il videomessaggio Covid del sindaco del 3/5/2020 sul canale comunale (v0.3.2-3, sopra soglia). Il servizio SMS della Questura resta fuori: trovato solo da C7, nessuna pagina comunale letta lo linka. Due prelievi della revisione (portale TEGIS di Brindisi, vademecum)."
+    "note": "Sito www.comune.brindisi.it esplorato (tetto di 100 richieste raggiunto). L'indirizzo https://comune.brindisi.it/protezionecivile e' BLOCCATO: robots.txt irraggiungibile (HTTP 502), due tentativi (dossier e prelievo): limite nostro, contenuto non visto. Il vecchio portale halleyweb ('La Protezione Civile - Comune di Brindisi') risponde HTTP 500 e il vecchio indirizzo del comune 404. Le notifiche RIR del vecchio sito rispondono 404 (fatto del comune), quelle nuove sono atti tecnici delle aziende. Il vademecum 'Protezione Civile in famiglia' (vademecum_pc_ita.pdf, pagina documento del 9/1/2025) e' la pubblicazione del Dipartimento: altro ente, non artefatto del comune. La 'Tabella delle allerte e delle criticita'' (PDF) riporta la tabella standard scenari/effetti senza comportamenti: non artefatto del comune (tabella del sistema nazionale/regionale). Il servizio SMS per non udenti 'SMS: sicuri e mai soli' e' della Questura con ENS, non del comune. Nessun video informativo sui canali YouTube del comune (solo notizie, covid, tutorial buoni spesa). [Revisione v0.3.3] Registrati come artefatti: il piano digitale TEGIS linkato dalla pagina Protezione Civile come 'PIANO PROTEZIONE CIVILE', con nove schede 'Cosa fare in caso di...' (v0.3.3-3, sopra soglia); il vademecum DPC proposto da una pagina documento del comune (v0.3.2-1, sopra soglia); la tabella delle allerte (altro ente, sotto soglia: colori senza comportamenti); il videomessaggio Covid del sindaco del 3/5/2020 sul canale comunale (v0.3.2-3, sopra soglia). Il servizio SMS della Questura resta fuori: trovato solo da C7, nessuna pagina comunale letta lo linka. Tre prelievi della revisione (portale TEGIS di Brindisi, vademecum, tabella delle allerte)."
   },
   "artefatti": [
     {
@@ -71,11 +71,11 @@
       "dichiarazione_accessibilita": "no",
       "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
       "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
-      "testo_estraibile": "non_accertato_vedi_evidenza",
+      "testo_estraibile": "si",
       "info_solo_visiva": "non_accertato",
       "disabilita_nominata": "non_accertato",
       "orientamento": [],
-      "evidenza": "Portale: «Premi Informazioni per leggere le informazioni riguardanti il bollettino di criticità, le aree di emergenza del tuo comune e cosa fare in caso di emergenza» e sezione 'COSA FARE IN CASO DI...' con link relativi a nove PDF (./app/doc/rischio_*.pdf), cioe' gli stessi file comuni della piattaforma (tegis.cloud/app/doc/). Le schede non sono state aperte per Brindisi."
+      "evidenza": "Portale: «Premi Informazioni per leggere le informazioni riguardanti il bollettino di criticità, le aree di emergenza del tuo comune e cosa fare in caso di emergenza» e sezione 'COSA FARE IN CASO DI...' con link relativi a nove PDF (./app/doc/rischio_*.pdf), cioe' gli stessi file comuni della piattaforma (tegis.cloud/app/doc/), identici a quelli linkati dal portale di Bari. Ne ho aperta una sola, nella revisione di Bari (rischio_sismico_vulcanico.pdf, stesso URL): 3 pagine con testo estraibile, 'Cosa fare prima / Durante / Dopo'. Le altre otto non sono state aperte."
     },
     {
       "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/01/vademecum_pc_ita.pdf",
@@ -138,10 +138,10 @@
       "dichiarazione_accessibilita": "no",
       "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
       "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
-      "testo_estraibile": "non_accertato_vedi_evidenza", "info_solo_visiva": "non_accertato",
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato",
       "disabilita_nominata": "no",
       "orientamento": [],
-      "evidenza": "Dalla prima codifica (PDF aperto con prelievo l'11/11/2026): 'tabella standard scenari/effetti senza comportamenti'. Il grado di testo estraibile non e' stato annotato allora."
+      "evidenza": "Dalla prima codifica (PDF aperto con prelievo l'11/11/2026): 'tabella standard scenari/effetti senza comportamenti'. Riaperto nella revisione (2 pagine, testo estraibile): «TABELLA DELLE ALLERTE E DELLE CRITICITÀ IDROGEOLOGICHE E IDRAULICHE Allerta Criticità Scenario di evento Effetti e danni ...»."
     }
   ],
   "sistemi_allerta": [
@@ -174,7 +174,7 @@
     {"caso": "Per la Guida 2026 ho codificato info_solo_visiva 'si' dedotto dall'assenza dei contenuti nel livello testo, senza vedere le immagini.", "frase_del_brief_insufficiente": "«info_solo_visiva: si se un'informazione essenziale ... e' data solo per immagine»: non dice se basta dedurlo dal testo estratto o se serve vedere l'artefatto."},
     {"caso": "Il blocco di comune.brindisi.it/protezionecivile non incide sull'esito (E1), ma potrebbe nascondere materiali.", "frase_del_brief_insufficiente": "Il brief tratta il blocco solo per E4 e per l'artefatto attestato ma bloccato; non dice come annotare un'area intera non vista quando l'esito e' comunque E1."},
     {"caso": "Le schede TEGIS sono gli stessi file condivisi da tutti i comuni che adottano la piattaforma (stesso percorso tegis.cloud/app/doc/): proposti dal comune, ma identici fra comuni e privi di personalizzazione.", "frase_del_brief_insufficiente": "v0.3.3-3 «i loro contenuti sono proposti attivamente ... Resta non promosso il modulo standard che compare nel menu senza intervento del comune»: qui il portale e' linkato dal comune (quindi promosso), ma i contenuti sono un modulo standard del fornitore; ho applicato la prima frase."},
-    {"caso": "Per la tabella delle allerte e le schede TEGIS non e' annotato il grado di testo estraibile, e lo schema non ha un valore 'non_accertato' per testo_estraibile.", "frase_del_brief_insufficiente": "Schema: «testo_estraibile: si|parziale|no|n/a»: nessun valore per un PDF di cui non si conosce lo stato; ho scritto 'non_accertato_vedi_evidenza' invece di inventare un valore."}
+    {"caso": "Per le schede TEGIS ho dato testo_estraibile 'si' avendone aperta una sola su nove; lo schema non ha un valore 'non_accertato' per testo_estraibile.", "frase_del_brief_insufficiente": "Schema: «testo_estraibile: si|parziale|no|n/a»: nessun valore per una serie verificata solo in parte."}
   ],
   "modifiche_revisione": [
     {"regola": "v0.3.3-3", "che_cosa": "Aggiunto come artefatto sopra soglia il piano digitale TEGIS (link 'PIANO PROTEZIONE CIVILE' in evidenza sulla pagina comunale), con la sezione 'Cosa fare in caso di...' e nove schede PDF; autore altro_ente, ente TEGIS. Un prelievo sul portale. La prima codifica non lo menziona (era fra i siti collegati del dossier).", "effetto": "Sopra soglia +1 (altro ente)."},
