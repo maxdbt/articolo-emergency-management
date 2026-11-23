@@ -1,0 +1,84 @@
+{
+  "comune": "La Spezia", "protocollo": "v0.3.3", "codificatore": "claude-opus-5-5", "data": "2026-11-23",
+  "revisione_di": "v0.3",
+  "prelievi_aggiuntivi": 8,
+  "canali": {"C1_sito": "esplorato", "C2_video": "esplorato", "C4_allertamento": "esplorato", "C7_motore": "esplorato",
+    "note": "Sito Design Italia su Plone/Volto: la sezione Allegati della notizia sulla brochure è vuota nell'HTML e l'elenco dei figli delle pagine argomento non compare; ricostruiti con la REST API del sito stesso (++api++) tramite pilota_preleva (4 prelievi, nella prima codifica). Sezione Protezione civile completa: Alert System, Affrontare le emergenze (Misure di autoprotezione, Allerta Liguria online, un'immagine mappa_allerta_render.png), Iscrizione gruppo volontari, Piano (maggio 2026), Brochure. Canale YouTube del Comune: 150 video letti, tutti fuori tema. Video sul tema trovati solo su canali di emittenti locali (speziatv 'Maltempo, consigli della Protezione civile' 2012; Tele Liguria Sud 'incontri nei quartieri' 2017; cittadellaspezia 2014, compreso il 'messaggio del sindaco' sul sistema di allertamento) o del fornitore ComunicaItalia ('Il comune di La Spezia attiva il servizio di allerta Alert System', 2015): non canali del comune e non linkati da sue pagine, quindi non proposti attivamente nemmeno alla v0.3.3. La pagina comunale Alert System rimanda solo al modulo Google di iscrizione: nessun portale del fornitore linkato (v0.3.3-3 non si applica). Una sola pagina 404 (vecchia notizia Alert system dopo il rifacimento del sito): fatto del comune. Unico robots_blocco su regione.liguria.it (bando LIS del Consiglio regionale), irrilevante per il comune. Il comunicato 'Allerta Arancione' nomina la disabilità ma è un avviso di allerta/ordinanza scritto, non un materiale. Revisione v0.3.3 senza prelievi."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.laspezia.it/novita/notizie/brochure-protezione-civile-in-famiglia/documenti-allegati/brochure-protezione-civile.pdf/@@download/file",
+      "provenienza": "notizia 'Brochure Protezione Civile in famiglia' (03/06/2026), linkata dalla pagina argomento https://www.comune.laspezia.it/argomenti/protezione-civile",
+      "canale": "C1", "titolo": "Protezione Civile in famiglia. La Protezione Civile siamo tutti noi", "data": "2026-06",
+      "tipo": "opuscolo", "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Opuscolo pubblicato a cura del Comune (Assessorato Protezione Civile) per informare i cittadini sui comportamenti corretti; proposto dalla pagina tematica Protezione civile. Testi tratti da DPC e Regione Valle d'Aosta ma pubblicazione comunale.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "PDF di 49 pagine, testo estraibile dalle prime pagine (letti solo 3000 caratteri): 'Questo opuscolo nasce con l'obiettivo di informare e sensibilizzare tutti noi sui comportamenti corretti da adottare in caso di necessità'. Pubblicazione a cura di: Comune della Spezia."
+    },
+    {
+      "url": "https://www.comune.laspezia.it/argomenti/protezione-civile/affrontare-le-emergenze/misure-di-autoprotezione",
+      "provenienza": "pagina figlia di Argomenti > Protezione civile > Affrontare le emergenze",
+      "canale": "C1", "titolo": "Misure di autoprotezione", "data": "2024-08-07 (ultimo aggiornamento)",
+      "tipo": "pagina_web", "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Pagina propria del comune con norme di comportamento prima/durante/dopo alluvione e terremoto, nella sezione tematica rivolta ai cittadini. Il testo riprende le norme della campagna del Dipartimento: alla v0.3.2-1 sarebbe sopra soglia anche se lo si attribuisse al Dipartimento.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "'Evita l'ascensore: si può bloccare. Aiuta gli anziani e le persone con disabilità che si trovano nell'edificio.' e 'Se nella tua famiglia ci sono persone che hanno bisogno di particolare assistenza verifica che nel Piano di emergenza comunale siano previste misure specifiche.'"
+    },
+    {
+      "url": "https://www.comune.laspezia.it/argomenti/protezione-civile/affrontare-le-emergenze/allerta-liguria-online",
+      "provenienza": "pagina figlia di Affrontare le emergenze",
+      "canale": "C1", "titolo": "Allerta Liguria online", "data": "2024-08-07 (ultimo aggiornamento)",
+      "tipo": "pagina_web", "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "Elenca soltanto i livelli/colori di allerta con la loro definizione e rimanda al sito regionale, senza comportamenti per livello.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'LIVELLI DI ALLERTA MASSIMI PER ZONA VERDE ... GIALLA ... ARANCIONE ... ROSSA Grave pericolo' + link SITO ALLERTA LIGURIA"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Alert System (ComunicaItalia)", "url": "https://www.comune.laspezia.it/argomenti/protezione-civile/alert-system",
+     "canali": ["voce", "sms", "email", "app"],
+     "direzione": "ente_cittadino",
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "Modulo Google di iscrizione: 'per ricevere chiamate vocali, sms ed email newsletter dal comune in caso di: allerta meteo...'; 'Una voce pre-registrata comunicherà il messaggio'; app iOS/Android. Nessun riferimento a persone sorde/cieche o con disabilità nel testo letto."}
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.laspezia.it/novita/notizie/brochure-protezione-civile-in-famiglia/documenti-allegati/brochure-protezione-civile.pdf/@@download/file", "motivo": "Opuscolo di 49 pagine letto solo nei primi 3000 caratteri: verificare se nomina la disabilità o categorie fragili (orientamento), se ha informazioni solo visive e versioni accessibili."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Due artefatti comunali sopra soglia (opuscolo 'Protezione Civile in famiglia' 2026 e pagina 'Misure di autoprotezione'), uno sotto soglia (pagina livelli di allerta). Nessun formato accessibile accertato. Le regole v0.3.2-v0.3.3 non aggiungono artefatti: nessun materiale di altro ente e linkato o pubblicato dal comune, nessun materiale Covid o di comunicazione di crisi audiovisiva nel dossier.",
+  "modifiche_revisione": [
+    {"regola": "v0.3.2-8", "che_cosa": "fmt_sottotitoli dei tre artefatti non audiovisivi.", "effetto": "da 'non_accertato' (opuscolo) e 'no' (due pagine) a 'n/a'."},
+    {"regola": "v0.3.2-5", "che_cosa": "Direzione dell'Alert System.", "effetto": "'ente_cittadino'."},
+    {"regola": "v0.3.2-1", "che_cosa": "Pagina 'Misure di autoprotezione' che riprende le norme del Dipartimento (primo dubbio della prima codifica).", "effetto": "nessun cambio: resta sopra soglia, autore comune; il dubbio non incide piu sulla soglia ed e tolto."},
+    {"regola": "v0.3.2-1, v0.3.3-3", "che_cosa": "Video del fornitore ComunicaItalia e del sindaco (2014) sul sistema di allertamento, su canali terzi.", "effetto": "nessun artefatto: non linkati ne pubblicati dal comune; la pagina comunale non rimanda a un portale del fornitore."},
+    {"regola": "v0.3.2-2, v0.3.2-3, v0.3.3-1", "che_cosa": "Campi delega, emergenza_sanitaria, comunicazione_di_crisi.", "effetto": "aggiunti con 'n/a' e false."}
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {"caso": "Opuscolo letto solo per 3000 caratteri su 49 pagine (limite della tornata): disabilita_nominata e formati restano non_accertato; testo_estraibile 'si' dedotto dall'estrazione delle prime pagine.", "frase_del_brief_insufficiente": "Un formato vale no solo se hai visto l'artefatto (testo aperto, descrizione completa)"},
+    {"caso": "La pagina 'Allerta Liguria online' linka il portale regionale di allertamento (allertaliguria.regione.liguria.it): e un sistema di allerta di altro ente o una 'sezione di un portale' i cui materiali (eventuali norme per livello) diventano proposti attivamente? L'ho trattato come sistema, non come artefatto.", "frase_del_brief_insufficiente": "Link a una raccolta di un altro ente (galleria video, sezione di un portale): se il comune la linka da una sua pagina, i materiali che contiene sono proposti attivamente"}
+  ]
+}

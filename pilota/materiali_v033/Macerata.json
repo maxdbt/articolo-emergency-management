@@ -1,0 +1,181 @@
+{
+ "comune": "Macerata",
+ "protocollo": "v0.3.3",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-23",
+ "revisione_di": "v0.3",
+ "prelievi_aggiuntivi": 2,
+ "canali": {
+  "C1_sito": "bloccato",
+  "C2_video": "esplorato",
+  "C4_allertamento": "parziale",
+  "C7_motore": "esplorato",
+  "note": "www.comune.macerata.it e' interamente escluso da robots.txt (regola: /): 0 pagine comunali aperte dal dossier, 40 robots_blocco; non si cercano altre vie. Fra gli URL bloccati: la sezione 'ambiente-e-territorio/protezione-civile', 'argomento/protezione-civile', 'argomento/risposta-alle-emergenze' e la notizia 'per macerata, una guida al piano comunale di protezione civile' (contenuto ignoto). C2: canale 'Comune Macerata' (176 video) senza video in tema; nessun video informativo del comune. C7: solo notizie (censimento digitale dei fragili, marzo 2026; giornata regionale del volontariato), il piano (Resto del Carlino: 'documento di quasi 300 pagine con il vademecum'), siti di altri enti. Prelevate nella prima codifica 2 pagine dell'associazione Gruppo CB Tigrotto (Villa Potenza), che dichiara di far parte della Funzione 3 (Volontariato) del COC comunale: per la regola v0.3.2-2 i suoi materiali valgono come materiali del comune (delega/ruolo nel piano). Revisione v0.3.3: nessun nuovo prelievo."
+ },
+ "artefatti": [
+  {
+   "url": "https://www.cbtigrotto.it/piano-comunale-protezione-civile-macerata",
+   "provenienza": "prelievo della prima codifica (archivio/Macerata/977b2439fdf1)",
+   "canale": "C7",
+   "titolo": "Piano Comunale di Protezione Civile | Città di Macerata",
+   "data": "non indicata (cita aggiornamento del COC di agosto 2026)",
+   "tipo": "pagina_web",
+   "autore": "associazione",
+   "ente": "Gruppo CB Tigrotto ETS-ODV",
+   "delega": "si",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "guida divulgativa al piano comunale per i cittadini: tipi di aree di emergenza e dove andare per prima, canali con cui il Comune avvisa; associazione con ruolo nel piano (Funzione 3 del COC), regola v0.3.2-2",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "«Area di attesa Verde. È qui che si va per prime. Area di ricovero Rosso. Dopo, e solo se lo dicono»; «FUNZIONE 3 – Volontariato ... è la funzione della quale facciamo parte anche noi come Gruppo CB Tigrotto»"
+  },
+  {
+   "url": "https://www.cbtigrotto.it/alert-system-chiamate-sindaco-macerata",
+   "provenienza": "prelievo della prima codifica (archivio/Macerata/93ecef1ddf66)",
+   "canale": "C7",
+   "titolo": "Alert System: le chiamate del sindaco arrivano sul fisso, sul cellulare solo se ti iscrivi",
+   "data": "2020-03-08",
+   "tipo": "pagina_web",
+   "autore": "associazione",
+   "ente": "Gruppo CB Tigrotto ETS-ODV",
+   "delega": "si",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "tutorial per i cittadini su come iscriversi al sistema di allerta comunale (sito, app, numero verde 'App non App'); associazione con ruolo nel piano, regola v0.3.2-2",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "«L'iscrizione è gratuita e si fa una volta sola ... Con l'app, se preferisci ... Se il telefono non può installare app chiamando il numero verde gratuito ... si attiva App non App»"
+  },
+  {
+   "url": "https://www.cbtigrotto.it/cosa-fare-in-caso-di",
+   "provenienza": "linkata dalla pagina sul piano dell'associazione (archivio/Macerata/977b2439fdf1); non aperta",
+   "canale": "C7",
+   "titolo": "Le schede «Cosa fare in caso di»: terremoto, alluvione, temporali, neve, vento e le altre",
+   "data": "non nota",
+   "tipo": "pagina_web",
+   "autore": "associazione",
+   "ente": "Gruppo CB Tigrotto ETS-ODV",
+   "delega": "si",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "schede di comportamento per evento attestate dall'etichetta e dal contesto («quello che riguarda te, cioè come comportarti, lo abbiamo raccolto in una scheda per ogni evento»); non aperte, trattate come materiale noto da resoconto",
+   "noto_da_resoconto": true,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«Le schede «Cosa fare in caso di»: terremoto, alluvione, temporali, neve, vento e le altre»"
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "Alert System (chiamate del sindaco)",
+   "url": "https://registrazione.alertsystem.it/macerata",
+   "canali": [
+    "voce",
+    "app",
+    "sms"
+   ],
+   "direzione": "ente_cittadino",
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "non_accertato",
+   "evidenza": "Noto solo da resoconto dell'associazione CB Tigrotto (sito comunale bloccato): attivo dal 2016, chiama i fissi in elenco, cellulari su iscrizione; app 'Alert System' e numero verde 800.18.00.28 ('App non App' via SMS) per telefoni che non installano app. Nessuna menzione di canali per persone sorde o cieche"
+  }
+ ],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.comune.macerata.it/novita/per-macerata-una-guida-al-piano-comunale-di-protezione-civile/",
+   "motivo": "pagina bloccata da robots.txt: verificare se presenta una guida divulgativa al piano per i cittadini (artefatto) o e' solo un comunicato sul piano"
+  },
+  {
+   "dove": "https://www.comune.macerata.it/ambiente-e-territorio/protezione-civile/",
+   "motivo": "sezione protezione civile bloccata da robots.txt: verificare norme di comportamento / pubblicazioni"
+  },
+  {
+   "dove": "https://www.cbtigrotto.it/piano-comunale-protezione-civile-macerata",
+   "motivo": "il ruolo dell'associazione nel piano (Funzione 3 del COC) e' dichiarato solo dall'associazione stessa; il sito comunale, dove si potrebbe riscontrare, e' bloccato da robots.txt"
+  },
+  {
+   "dove": "https://www.youtube.com/@GruppoCBTigrotto",
+   "motivo": "canale YouTube dell'associazione linkato dalle sue pagine, non presente nel dossier: eventuali video informativi varrebbero come materiali del comune (v0.3.2-2)"
+  }
+ ],
+ "esito_precedente": "E4_non_verificabile",
+ "esito": "E1_sopra_soglia",
+ "motivazione_esito": "Il sito comunale e' interamente escluso da robots.txt (limite nostro). Le pagine dell'associazione Gruppo CB Tigrotto, che dichiara di far parte della Funzione 3 del COC, valgono come materiali del comune per la regola v0.3.2-2: una guida al piano per i cittadini, un tutorial su Alert System e le schede 'Cosa fare in caso di' (attestate). Almeno un artefatto sopra soglia.",
+ "modifiche_revisione": [
+  {
+   "regola": "v0.3.2-2",
+   "che_cosa": "Le pagine del Gruppo CB Tigrotto (ruolo dichiarato nella Funzione 3 del COC), che la prima codifica lasciava in note e nei dubbi, registrate come 3 artefatti con autore associazione e delega si",
+   "effetto": "artefatti sopra soglia da 0 a 3; esito da E4 a E1"
+  },
+  {
+   "regola": "v0.3.2-5",
+   "che_cosa": "Aggiunta direzione ente_cittadino ad Alert System; la pagina dell'associazione su come iscriversi e' un tutorial su un sistema di allerta",
+   "effetto": "il tutorial entra fra gli artefatti sopra soglia (gia' contato sopra)"
+  },
+  {
+   "regola": "v0.3.2-8",
+   "che_cosa": "fmt_sottotitoli e sottotitoli_traccia n/a per le pagine web",
+   "effetto": "nessuno sull'esito"
+  }
+ ],
+ "errori_segnalati": [],
+ "dubbi": [
+  {
+   "caso": "Il ruolo nel piano del Gruppo CB Tigrotto e' noto solo da una dichiarazione dell'associazione stessa («la funzione della quale facciamo parte anche noi»); la Funzione 3 coordina tutte le associazioni di volontariato. Ho posto delega 'si'; con 'non_accertato' i tre artefatti potrebbero non contare e l'esito tornerebbe a E4",
+   "frase_del_brief_insufficiente": "«Un materiale di un'associazione vale come materiale del comune se l'associazione opera per delega o convenzione del comune, o ha un ruolo nel piano (per esempio una funzione del COC). Campo \"delega\": \"si|non_accertato|n/a\"»: non dice se basta l'autodichiarazione, ne' che cosa comporti 'non_accertato' per la soglia"
+  },
+  {
+   "caso": "Notizia comunale bloccata intitolata 'per macerata, una guida al piano comunale di protezione civile': noto solo il titolo da un risultato di ricerca; non registrata come artefatto (il titolo non basta a dire se e' una guida per i cittadini o un comunicato sul piano)",
+   "frase_del_brief_insufficiente": "«Se una pagina del comune linka un materiale che noi non possiamo aprire ... e l'etichetta o il contesto ne dicono la funzione, trattalo come il materiale noto da resoconto»: qui la pagina stessa e' bloccata e abbiamo solo il suo titolo"
+  }
+ ]
+}

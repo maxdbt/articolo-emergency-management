@@ -1,0 +1,133 @@
+{
+  "comune": "Lecce", "protocollo": "v0.3.3", "codificatore": "claude-opus-5-5", "data": "2026-11-23",
+  "revisione_di": "v0.3",
+  "prelievi_aggiuntivi": 11,
+  "canali": {"C1_sito": "parziale", "C2_video": "esplorato", "C4_allertamento": "esplorato", "C7_motore": "esplorato",
+    "note": "www.comune.lecce.it non raggiungibile per un limite nostro: robots.txt non verificabile nel dossier (timeout, 15 richieste non fatte) e di nuovo BLOCCATO al tentativo della prima codifica (HTTP 502 sul robots.txt); non cercate altre vie. Non visti quindi: pagina Ufficio Protezione Civile, notizia 'Io non rischio 2024', notizia 'Covid-19: servizio di assistenza per persone sorde e mute', piano 2020 e delibere. Aperto invece il portale di protezione civile comunale lecce.infoalert365.it ('Città di Lecce - Settore Polizia Locale e Protezione Civile', piattaforma InfoALERT365 del fornitore 3P LAB, trovato da C7): sezioni Piano di emergenza, Rischi, Autoprotezione, Numeri utili, Installazione WebApp, pagina infoALERT365. Revisione v0.3.3: il video antincendio di Regione Puglia incorporato nella home del portale e l'opuscolo del Ministero della Salute sulle ondate di calore, scaricabile dalla home, prima in nota come materiali di altri enti, sono ora artefatti sopra soglia (v0.3.2-1, v0.3.3-3). Le pagine di allerta quotidiane del portale (stato di allerta + link 'Consulta le norme di autoprotezione') sono contenuto del sistema. Sulla home anche un modulo di autocertificazione DPCM 3/11/2020 (Covid) e un'ordinanza AIB 2026: atti, non materiali informativi. YouTube: canali 'Comune di Lecce' (1000 video letti) e 'Ufficio stampa Comune di Lecce' tutti fuori tema; video sul tema solo di emittenti e del Coordinamento provinciale volontariato (non comune, nessuna delega accertata). Altri risultati C7 (cvpc.lecce.it 'Progetto PIS emergenza freddo', piano Emergenza Caldo 2026 su testate locali) non sono materiali del comune o sono servizi assistenziali."
+  },
+  "artefatti": [
+    {
+      "url": "https://lecce.infoalert365.it/autoprotezione/",
+      "provenienza": "portale di protezione civile comunale InfoALERT365 LECCE, menu 'Autoprotezione'",
+      "canale": "C7", "titolo": "Autoprotezione (schede di norme di comportamento per rischio)", "data": "non indicata",
+      "tipo": "pagina_web", "autore": "altro_ente", "ente": "3P LAB (piattaforma InfoALERT365, adottata dal comune); contenuti da DGR Puglia 1571/2017 e DPC", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Pagine del portale di allerta adottato dal comune con norme di comportamento per rischio (meteo, neve, ondate di calore, vento, nebbia, temporali, idrogeologico, alluvioni, frane, crisi idrica, incendi boschivi e domestici, incidente industriale, terremoto, black out, epidemie). Contenuti dichiaratamente tratti da DGR Puglia 1571/2017 e da pubblicazioni DPC. Sopra soglia già nella prima codifica; con v0.3.3-3 autore = fornitore del portale adottato.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 17,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Le norme o misure di autoprotezione indicano i comportamenti corretti che il singolo cittadino deve tenere per prevenire o ridurre i danni...' Lette per intero solo la pagina indice e in parte la scheda Terremoto."
+    },
+    {
+      "url": "https://lecce.infoalert365.it/autoprotezione/assistenza-ai-disabili/",
+      "provenienza": "portale InfoALERT365 LECCE, Autoprotezione > Assistenza in emergenza a persone disabili (con sottopagine Disabile motorio, sensoriale, cognitivo)",
+      "canale": "C7", "titolo": "Assistenza ai disabili", "data": "non indicata",
+      "tipo": "pagina_web", "autore": "altro_ente", "ente": "3P LAB (piattaforma InfoALERT365, adottata dal comune)", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Schede di comportamento per i cittadini su come prestare assistenza a persone con disabilità in emergenza, nella sezione Autoprotezione del portale adottato dal comune. Registrate a parte perché nominano la disabilità e hanno orientamento proprio. Autore = fornitore per v0.3.3-3.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "'Prestare assistenza ai disabili in situazioni di emergenza richiede alcuni accorgimenti particolari... Se persone disabili vivono con te e la tua famiglia: ... Provvedi ad installare segnali di allarme – acustici, ottici, meccanici, tattili...'; scheda Disabile sensoriale: 'Facilita la lettura labiale...', 'Annuncia la tua presenza e parla con voce distinta.' Lette la pagina principale e la sottopagina sensoriale; motoria e cognitiva non aperte."
+    },
+    {
+      "url": "https://lecce.infoalert365.it/installazione-webapp/",
+      "provenienza": "portale InfoALERT365 LECCE, link 'installazione-webapp' dalla home",
+      "canale": "C7", "titolo": "Installazione della WebApp", "data": "non indicata",
+      "tipo": "pagina_web", "autore": "altro_ente", "ente": "3P LAB (piattaforma InfoALERT365, adottata dal comune)", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Spiega ai cittadini come installare e usare il sistema InfoALERT365 su smartphone e tablet (prodotto che spiega come usare un sistema di allerta). Autore = fornitore per v0.3.3-3.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'È possibile installare la Web App InfoALERT365 LECCE su qualsiasi smartphone o tablet... Cliccare sul pulsante Menu e poi su Aggiungi alla homescreen'"
+    },
+    {
+      "url": "https://lecce.infoalert365.it/wp-content/uploads/2024/06/C_17_opuscoliPoster_544_allegato.pdf",
+      "provenienza": "home del portale InfoALERT365 LECCE, riquadro 'Rischio ondate di calore': 'Scarica l'opuscolo per la popolazione'",
+      "canale": "C7", "titolo": "10 semplici regole per un'estate in sicurezza", "data": "caricato 2024-06",
+      "tipo": "opuscolo", "autore": "altro_ente", "ente": "Ministero della Salute", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Opuscolo di comportamento sulle ondate di calore di un altro ente, proposto attivamente ai cittadini dalla home del portale di protezione civile del comune ('Scarica l'opuscolo per la popolazione') e ospitato sul portale stesso (v0.3.2-1). Prima codifica: in nota come materiale di altro ente.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "no",
+      "disabilita_nominata": "fragilita",
+      "orientamento": ["assistenziale"],
+      "evidenza": "PDF di 4 pagine, testo estratto: '09 Offriamo assistenza a persone a maggiore rischio (come gli anziani che vivono da soli, persone in difficoltà etc.) e segnala ai servizi socio-sanitari...'; numero 1500 nel testo."
+    },
+    {
+      "url": "https://lecce.infoalert365.it/wp-content/uploads/2022/06/antincendio-regione-puglia.mp4",
+      "provenienza": "home del portale InfoALERT365 LECCE, riquadro 'Rischio Incendi Boschivi' (video incorporato accanto al link ai 'corretti comportamenti')",
+      "canale": "C7", "titolo": "Video antincendio Regione Puglia", "data": "caricato 2022-06",
+      "tipo": "video", "autore": "altro_ente", "ente": "Regione Puglia", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Video di un altro ente incorporato dal comune nella home del suo portale di protezione civile, nel riquadro sui comportamenti in caso di incendi boschivi (v0.3.2-1). Prima codifica: in nota come materiale di altro ente. Contenuto non visto: la funzione informativa è desunta dal contesto del riquadro.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Rischio Incendi Boschivi — Clicca per leggere i corretti comportamenti da tenere in caso di [incendi]' seguito dal lettore video con antincendio-regione-puglia.mp4"
+    },
+    {
+      "url": "https://lecce.infoalert365.it/rischi/",
+      "provenienza": "portale InfoALERT365 LECCE, menu 'Rischi'",
+      "canale": "C7", "titolo": "Rischi (scenari di rischio dal piano comunale)", "data": "non indicata",
+      "tipo": "pagina_web", "autore": "comune", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "Estratto degli scenari del piano in registro tecnico (definizioni da Direttiva PCM 27/02/2004, scenari di evento e di rischio, stabilimenti RIR): sintesi tecnico-amministrativa, non norme di comportamento (anche: rischi senza comportamenti, v0.3.2.1).",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Con il termine Scenario di evento si intende l'evoluzione nello spazio e nel tempo del solo evento prefigurato...'"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "infoALERT365 LECCE (web app) + Canale Telegram Polizia Locale Lecce", "url": "https://lecce.infoalert365.it/infoalert365/",
+     "canali": ["app", "telegram"], "direzione": "ente_cittadino",
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "'infoALERT365 è una Web App... pubblica, quotidianamente... Dei Messaggi di Allerta alla popolazione'; 'Il Cittadino può ricevere le informazioni di protezione civile riguardanti i messaggi di allerta... unendosi al Canale Telegram Polizia Locale Lecce Channel.' Nessun riferimento a persone con disabilità sensoriale o motoria nel testo letto."}
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.lecce.it/aree-tematiche/uffici-comunali/ufficio-protezione-civile (e notizie collegate)", "motivo": "Sito comunale non verificabile per robots.txt irraggiungibile (502/timeout): possibili materiali sul sito istituzionale non visti, tra cui la campagna Io non rischio 2024 (ora sopra soglia se proposta dal comune, v0.3.2-1)."},
+    {"dove": "https://www.comune.lecce.it/news/dettaglio/2020/03/21/covid-19-servizio-di-assistenza-per-persone-sorde-e-mute", "motivo": "Notizia bloccata da noi. Dal titolo può trattarsi di un canale bidirezionale per persone sorde durante il Covid (v0.3.2-5: sistema con direzione 'bidirezionale' e attenzione sensoriale dichiarata) o di materiale con emergenza_sanitaria: true. Non registrato perché il titolo non basta a stabilirne la natura."},
+    {"dove": "https://lecce.infoalert365.it/autoprotezione/ (17 schede)", "motivo": "Schede lette solo in minima parte: verificare se nominano la disabilità o categorie fragili (es. nelle schede ondate di calore, terremoto, incendio, black out, epidemie) e se contengono immagini con informazioni essenziali."},
+    {"dove": "https://lecce.infoalert365.it/wp-content/uploads/2022/06/antincendio-regione-puglia.mp4", "motivo": "Video non visto: verificarne contenuto, sottotitoli impressi, LIS."}
+  ],
+  "esito_precedente": "E1_sopra_soglia",
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Sul portale di protezione civile InfoALERT365 LECCE adottato dal comune: schede di autoprotezione per 17 rischi, schede sull'assistenza alle persone con disabilità (4), tutorial di installazione della web app di allerta, più l'opuscolo del Ministero della Salute sulle ondate di calore e il video antincendio di Regione Puglia proposti dalla home: cinque artefatti sopra soglia; sezione Rischi sotto soglia. Il sito istituzionale www.comune.lecce.it resta non verificato per un limite nostro. Nessun formato accessibile trovato; l'opuscolo del Ministero ha testo estraibile.",
+  "modifiche_revisione": [
+    {"regola": "v0.3.2-1", "che_cosa": "Opuscolo 'Dieci semplici regole' del Ministero della Salute (PDF ospitato sul portale, link 'Scarica l'opuscolo per la popolazione' dalla home), prima solo in nota.", "effetto": "Nuovo artefatto sopra soglia, autore altro_ente; 2 prelievi per testo e formati: testo estraibile si, fragilita, orientamento assistenziale."},
+    {"regola": "v0.3.2-1", "che_cosa": "Video antincendio-regione-puglia.mp4 incorporato nella home del portale, prima solo in nota.", "effetto": "Nuovo artefatto sopra soglia, autore altro_ente (Regione Puglia), formati non accertati."},
+    {"regola": "v0.3.3-3", "che_cosa": "Schede di autoprotezione, assistenza ai disabili e tutorial della web app: contenuti del portale InfoALERT365 del fornitore 3P LAB adottato dal comune.", "effetto": "autore da 'comune' ad 'altro_ente' con ente = fornitore; soglia invariata (già sopra). La sezione Rischi resta 'comune' perché è un estratto del piano comunale."},
+    {"regola": "v0.3.2-4, v0.3.3-6", "che_cosa": "Opuscolo del Ministero: nomina solo 'anziani che vivono da soli, persone in difficoltà'.", "effetto": "disabilita_nominata 'fragilita' con orientamento assistenziale."},
+    {"regola": "v0.3.2-5", "che_cosa": "Sistema infoALERT365 + Telegram.", "effetto": "Aggiunta direzione 'ente_cittadino'."},
+    {"regola": "v0.3.2-8", "che_cosa": "fmt_sottotitoli delle pagine web.", "effetto": "Da 'no'/'non_accertato' a 'n/a' per gli artefatti che non sono video."},
+    {"regola": "v0.3.2-2, v0.3.2-3, v0.3.3-1", "che_cosa": "Campi delega, emergenza_sanitaria, comunicazione_di_crisi.", "effetto": "Aggiunti ('n/a', false, false); nessun materiale Covid o di crisi visto (il sito comunale è bloccato; notizia Covid sorde e mute in da_verificare_umano)."}
+  ],
+  "errori_segnalati": [
+    {"dove": "artefatto 'Assistenza ai disabili' (prima codifica)", "che_cosa": "I formati sono codificati 'no' per tutte e quattro le schede, ma l'evidenza dichiara che le sottopagine motoria e cognitiva non sono state aperte e che per esse i formati andrebbero intesi non accertati: per la regola 'no solo se hai visto l'artefatto' la serie andrebbe divisa o codificata non_accertato. Non corretto."},
+    {"dove": "canali.note e prelievi_aggiuntivi (prima codifica)", "che_cosa": "La nota diceva che la pagina Ondate di calore 'rimanda all'opuscolo del Ministero della Salute'; in realtà il link all'opuscolo è nella home del portale (riquadro Rischio ondate di calore) e il PDF è ospitato sul portale stesso. Informazione precisata nella nota, senza effetti su altre voci."}
+  ],
+  "dubbi": [
+    {"caso": "Il portale InfoALERT365 è intestato a 'Città di Lecce - Settore Polizia Locale e Protezione Civile' e la prima codifica ne trattava le schede come materiali del comune. Ho applicato alla lettera v0.3.3-3 (autore = fornitore), ma il portale è personalizzato per il comune e contiene anche estratti del piano comunale: non è chiaro se la regola miri anche ai portali intestati al comune o solo a quelli del fornitore linkati dal sito comunale. La soglia non cambia, cambia la ripartizione per autore.", "frase_del_brief_insufficiente": "Portali di allerta di un fornitore adottati dal comune (dichiarati «soluzione adottata», linkati da pagine o notizie del comune): i loro contenuti sono proposti attivamente (autore: altro_ente, ente: il fornitore)."},
+    {"caso": "Il portale è stato trovato tramite C7 e il sito istituzionale (da cui si potrebbe verificare il link al portale) è bloccato: canale 'C7' per gli artefatti, ma sono pagine di un dominio di protezione civile dedicato al comune.", "frase_del_brief_insufficiente": "\"canale\": \"C1|C2|C7\""}
+  ]
+}
