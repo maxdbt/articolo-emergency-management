@@ -1,0 +1,93 @@
+{
+  "comune": "Potenza",
+  "protocollo": "v0.3.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-24",
+  "prelievi_aggiuntivi": 1,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "non_accertato",
+    "C7_motore": "esplorato",
+    "note": "www.comune.potenza.it/sito/ e' una SPA Angular: tutte le 20 pagine aperte dal dossier restituiscono solo il titolo (guscio JS, 17-122 caratteri). La sitemap archiviata elenca le sezioni 'argomento/protezione-civile', 'argomento/risposta-alle-emergenze', 'struttura-organizzativa/protezione-civile', una notizia 'Persone fragili ed emergenze: esercitazione... 17 aprile 2024', ma il contenuto non e' leggibile. Il vecchio sito archivio.comune.potenza.it (?cat=195, link 'Piano di protezione civile – Comune di Potenza') e' bloccato da robots.txt non raggiungibile (timeout), anche al mio prelievo. Canale YouTube 'Comune Potenza': 261 video letti, nessuno informativo di protezione civile; 'Citta' di Potenza Picena' e' un altro comune. Nessun sistema di allertamento comunale accertato. Su YouTube compaiono servizi di emittenti locali (Basilicata Digital Channel 'I consigli della Protezione civile di Potenza per affrontare il grande caldo', trmh24 'Maltempo: Potenza, il punto della Protezione Civile comunale'): servizi giornalistici di terzi, non canali del comune, non registrati come artefatti. La giornata del 23/01/2026 sul 112 accessibile e l'app Where Are U sono iniziative della Regione Basilicata (Emergenza Sordi APS), non del comune. Revisione v0.3.3: la crisi idrica (v0.3.2.1) rientra nel perimetro; quattro pagine comunali del 2024 sull'emergenza idrica (avviso di una conferenza stampa congiunta del 27 novembre, comunicazioni dell'amministrazione, nota del sindaco, indicazioni della protezione civile per la riparazione della condotta di Acquedotto Lucano) sono note solo dal titolo perché il sito è in JavaScript: messe in verifica umana, non registrate come artefatti."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://emergenzasordi.org/it/news/emergenza-i-diritti-non-hanno-una-sola-voce",
+      "ente": "Emergenza Sordi APS / Regione Basilicata",
+      "formato": "evento a Potenza con interpretariato LIS sull'app 112 Where Are U (non del comune, non linkato da pagine comunali accertate)"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.potenza.it/sito/argomento/17948883-protezione-civile",
+      "motivo": "sezione di protezione civile nota dalla sitemap, sito in JavaScript (SPA Angular): contenuto non leggibile dallo strumento"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/argomento/17948885-risposta-alle-emergenze",
+      "motivo": "sezione nota, SPA: contenuto non leggibile"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/struttura-organizzativa/21815882-protezione-civile",
+      "motivo": "pagina dell'ufficio protezione civile, SPA: contenuto non leggibile"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/notizia/21726573-persone-fragili-ed-emergenze-esercitazione-di-protezione-civile-a-potenza-il-17-aprile-2024",
+      "motivo": "notizia su persone fragili ed emergenze, SPA: potrebbe attestare materiali informativi"
+    },
+    {
+      "dove": "https://archivio.comune.potenza.it/?cat=195",
+      "motivo": "vecchio sito, categoria 'Piano di protezione civile': robots.txt non raggiungibile (timeout), nessuna richiesta inviata"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/avviso/21593466-emergenza-idrica-conferenza-stampa-congiunta-di-sindaco-giunta-e-consiglieri-comunali-il-27-novembre",
+      "motivo": "conferenza stampa del sindaco durante l'emergenza idrica (crisi idrica nel perimetro, v0.3.3 punto 1): verificare se esiste una diretta o una registrazione rivolta alla popolazione, che sarebbe comunicazione di crisi sopra soglia; SPA, titolo soltanto"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/comunicato-stampa/21547726-riparazione-su-condotta-principale-di-acquedotto-lucano-indicazioni-dalla-protezione-civile",
+      "motivo": "comunicato con «indicazioni dalla protezione civile» durante un'interruzione idrica: verificare se contiene norme di comportamento o rinvia a un materiale; SPA, titolo soltanto"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/avviso/21595253-emergenza-idrica-comunicazioni-dellamministrazione-comunale",
+      "motivo": "comunicazioni dell'amministrazione sull'emergenza idrica (anche https://www.comune.potenza.it/sito/comunicato-stampa/21614640-emergenza-idrica-e-impianti-sportivi-nota-del-sindaco): verificare se allegano materiali informativi per i cittadini; SPA, titolo soltanto"
+    }
+  ],
+  "esito": "E4_non_verificabile",
+  "esito_precedente": "E4_non_verificabile",
+  "motivazione_esito": "Nessun artefatto trovato, né prima né dopo la revisione v0.3.3, ma le sezioni di protezione civile note del sito comunale e le pagine sull'emergenza idrica non sono leggibili per un limite nostro (sito in JavaScript) e l'archivio del vecchio sito è bloccato da robots.txt non verificabile. Senza alcun artefatto, l'esito resta E4 (v0.3.2 punto 6, v0.3.3 punto 2).",
+  "dubbi": [
+    {
+      "caso": "Servizio TV di un'emittente locale (Basilicata Digital Channel) in cui il responsabile della protezione civile comunale da' consigli per il grande caldo, con attenzione a fragili e anziani: non e' su un canale del comune e non ho potuto verificare se il comune lo rilanci da una sua pagina (sito SPA). Non registrato come artefatto.",
+      "frase_del_brief_insufficiente": "È raggiungibile da un contesto rivolto ai cittadini: una pagina propria, una pagina tematica o di rischio che lo propone al pubblico, o un canale ufficiale del comune"
+    },
+    {
+      "caso": "Avviso comunale di una conferenza stampa del sindaco sull'emergenza idrica (27/11/2024), noto solo dal titolo: non l'ho registrato come artefatto attestato, perché il titolo non dice se la conferenza sia stata trasmessa o registrata (un audiovisivo rivolto alla popolazione) o solo tenuta davanti ai giornalisti. Registrarla porterebbe l'esito da E4 a E1.",
+      "frase_del_brief_insufficiente": "Dirette, conferenze stampa e videomessaggi del sindaco o del comune alla popolazione durante un'emergenza in corso ... sono sopra soglia"
+    },
+    {
+      "caso": "Servizio trmh24 'Maltempo: Potenza, il punto della Protezione Civile comunale' (3/4/2026): comunicazione della protezione civile comunale durante un evento, ma su un canale di un'emittente; non so se il comune lo rilanci (sito SPA). Non registrato.",
+      "frase_del_brief_insufficiente": "Dirette, conferenze stampa e videomessaggi del sindaco o del comune alla popolazione durante un'emergenza in corso"
+    }
+  ],
+  "revisione_di": "v0.3.2",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.2.1, v0.3.3-1",
+      "che_cosa": "pagine comunali sull'emergenza idrica 2024, ora nel perimetro, compresa la conferenza stampa del sindaco del 27 novembre",
+      "effetto": "nessun artefatto (contenuti non leggibili, SPA); tre voci aggiunte in da_verificare_umano"
+    },
+    {
+      "regola": "v0.3.3-1",
+      "che_cosa": "ricontrollati i video: il canale 'Comune Potenza' (261 video) non ha dirette o messaggi su emergenze in corso; i servizi su emergenza idrica, maltempo e caldo sono di emittenti locali",
+      "effetto": "nessun nuovo artefatto"
+    },
+    {
+      "regola": "v0.3.2-6, v0.3.3-2",
+      "che_cosa": "esito ricontrollato",
+      "effetto": "E4 confermato: nessun artefatto, sezioni chiuse per limite nostro"
+    }
+  ],
+  "errori_segnalati": []
+}

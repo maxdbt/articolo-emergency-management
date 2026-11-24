@@ -1,0 +1,380 @@
+{
+  "comune": "Prato",
+  "protocollo": "v0.3.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-24",
+  "prelievi_aggiuntivi": 5,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "www.comune.prato.it e il sito dedicato protezionecivile.comune.prato.it sono interamente esclusi da robots.txt (regola: /): le sezioni rischi, 'Come rimanere informati', IT-Alert, pianificazione, galleria non sono state aperte. Aperti: emergenze.comune.prato.it e gestione-emergenze.comune.prato.it (pagina emergenze in corso e archivio avvisi di allerta, con norme di comportamento dentro gli avvisi = contenuto del sistema; ordinanze PDF con testo estraibile, atti amministrativi, non artefatti), mappeprotezionecivile.comune.prato.it ('I rischi di casa tua'), servizi.comune.prato.it/tema/122. Prelievi aggiuntivi: pagina Regione Toscana linkata dagli avvisi comunali, articolo Agipress 2015 sull'app ProCiv Pas, tre articoli La Nazione (uno su Toscochimica: incontro pubblico promosso dal Comune con la Prefettura sulle misure di autoprotezione del PEE, evento e non materiale; due risultano riferiti ad altri comuni della provincia, Montemurlo e Poggio a Caiano, e non sono usati). Canale YouTube 'Comune di Prato': 733 video letti, nessun tutorial o video di autoprotezione; riprese di emergenze, puntate 'La Nostra Citta TV' su lavori e piano, spot 'Io non rischio'. Covid: solo video sulla distribuzione di mascherine e sulla continuita amministrativa, non informativi su comportamenti. Revisione v0.3.3: nessun video del canale comunale è un messaggio del sindaco o del comune durante un'emergenza in corso (riprese amatoriali o di ricognizione di allagamenti 2013-2015, drone sull'incendio di Galceti 2024 girato da un'associazione, clip sulla rotta del Bagnolo e puntate di La Nostra Città TV a emergenza conclusa); 'I rischi di casa tua' passa sotto soglia (rischi senza comportamenti)."
+  },
+  "artefatti": [
+    {
+      "url": "https://protezionecivile.comune.prato.it/it/rischi-sul-territorio/pagina3575.html",
+      "provenienza": "link da https://mappeprotezionecivile.comune.prato.it/mappeprocivbinj/ ('Altri link utili'); sottopagine note: alluvione/pagina3590.html, ondata-di-calore/pagina3623.html",
+      "canale": "C1",
+      "titolo": "Schede descrittive dei rischi e comportamenti in caso di ...",
+      "data": "non_accertata",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "Comune di Prato",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "artefatto attestato ma bloccato: etichetta e contesto ne dicono la funzione (schede su rischi e comportamenti proposte ai cittadini dalla pagina 'I rischi di casa tua')",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Sul sito della protezione civile puoi trovare le schede informative sui rischi ed i comportamenti da tenere.»",
+      "comunicazione_di_crisi": false
+    },
+    {
+      "url": "https://protezionecivile.comune.prato.it/it/essere-informati/pagina3689.html",
+      "provenienza": "etichetta raccolta dal dossier (titolo di pagina del sito di protezione civile comunale)",
+      "canale": "C1",
+      "titolo": "Come rimanere informati - Protezione civile Prato",
+      "data": "non_accertata",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "Comune di Prato",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "attestato ma bloccato da robots.txt; il titolo indica una pagina che spiega ai cittadini i canali di informazione e allerta",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "titolo «Come rimanere informati - Protezione civile Prato»",
+      "comunicazione_di_crisi": false
+    },
+    {
+      "url": "https://protezionecivile.comune.prato.it/it/iniziative-e-campagne/it-allert/pagina3856.html",
+      "provenienza": "etichetta raccolta dal dossier, sezione 'iniziative e campagne' del sito di protezione civile comunale",
+      "canale": "C1",
+      "titolo": "IT-Alert - Sistema nazionale di allarme pubblico - Protezione civile Prato",
+      "data": "non_accertata",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "Comune di Prato (sistema del Dipartimento)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "attestato ma bloccato; pagina di campagna che spiega ai cittadini un sistema di allarme",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "titolo «IT-Alert - Sistema nazionale di allarme pubblico - Protezione civile Prato»",
+      "comunicazione_di_crisi": false
+    },
+    {
+      "url": "https://mappeprotezionecivile.comune.prato.it/mappeprocivbinj/",
+      "provenienza": "link 'Rischi di casa tua' da https://servizi.comune.prato.it/tema/122 (Sicurezza e protezione civile)",
+      "canale": "C1",
+      "titolo": "Protezione civile: i rischi di casa tua",
+      "data": "non_accertata",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "Comune di Prato",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "rischi senza comportamenti (v0.3.2.1): ricerca dei rischi per indirizzo; i comportamenti sono nelle schede del sito di protezione civile, registrate a parte",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Indicando via e numero civico puoi conoscere quali rischi ci sono a casa tua o in un altro punto del territorio comunale.»",
+      "comunicazione_di_crisi": false
+    },
+    {
+      "url": "https://www.regione.toscana.it/-/rischio-idrogeologico-idraulico",
+      "provenienza": "linkata dalle pagine di avviso del Comune su emergenze.comune.prato.it (es. archivio44_0_334_2414_6.html)",
+      "canale": "C1",
+      "titolo": "Rischio idrogeologico-idraulico (rischi e norme di comportamento)",
+      "data": "non_accertata",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Regione Toscana",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "materiale di altro ente proposto attivamente dal comune (link nelle sue pagine di avviso: «Indicazioni utili su rischi e norme di comportamento in caso di temporali forti sul sito della Regione Toscana»)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "letti 3000 di 10552 caratteri: descrizione dei rischi idrogeologico, idraulico e da temporali forti; il sito regionale ha una pagina generale 'Accessibilita' del sito, non riferita al materiale",
+      "comunicazione_di_crisi": false
+    },
+    {
+      "url": "https://www.agipress.it/protezione-civile-anche-a-prato-arriva-l-app-per-le-situazioni-di-emergenza/",
+      "provenienza": "resoconto di agenzia di stampa (8/2/2015) sull'app ProCiv Pas del Comune (progetto Anci Toscana)",
+      "canale": "C7",
+      "titolo": "Contenuti informativi dell'app/webGIS ProCiv Pas",
+      "data": "2015-02-08",
+      "tipo": "altro",
+      "autore": "altro_ente",
+      "ente": "Anci Toscana e Anci Innovazione (piattaforma ProCiv Pas adottata dal Comune di Prato, con i contenuti del piano comunale)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "materiale noto da resoconto: sintesi del piano consultabile nell'app in ogni momento, con mappe dei rischi e 'corrette norme comportamentali'; piattaforma di un fornitore adottata dal comune (v0.3.3 punto 3)",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«uno strumento che consenta a tutti di conoscere in anticipo gli elementi di rischio ... e le corrette norme comportamentali da adottare in caso di emergenza»",
+      "comunicazione_di_crisi": false
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-AqbEiIV6D8",
+      "provenienza": "canale YouTube ufficiale 'Comune di Prato' (anche gTuy0VaKTdk 2018, oeILuSBvA5Q 2021, CkeqVqNNX-g 2022, uILBjX4NNEY 'La Nostra Citta TV' 28/10/2022)",
+      "canale": "C2",
+      "titolo": "Io non rischio - Prato: spot del Sindaco, testimonial, servizio La Nostra Citta TV",
+      "data": "2018-2022",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Comune di Prato (campagna nazionale Io non rischio)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "dalle descrizioni sono spot di promozione dell'evento di piazza (date, luoghi, testimonial), non informano su comportamenti",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 5,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Prato infatti partecipa alla campagna di comunicazione nazionale con una piazza fisica ... e con una 'piazza digitale' ... per parlare delle buone pratiche»",
+      "comunicazione_di_crisi": false
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "ProCiv Pas (app e webGIS)",
+      "url": "http://www.procivpas.it",
+      "canali": [
+        "app"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Agipress 2015: «chi scarica l'App riceve un messaggio push ... nel momento in cui scatta un'allerta meteo»; stato attuale non accertato"
+    },
+    {
+      "nome": "Allertamento telefonico della protezione civile",
+      "url": "https://www.youtube.com/watch?v=dRX8qX53lCY",
+      "canali": [
+        "voce"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "solo titolo di servizio TV del 2017: «Prato - Protezione civile, allarme arriva con una telefonata»"
+    },
+    {
+      "nome": "Sala operativa della polizia locale abilitata alle chiamate di persone sorde (Pedius)",
+      "url": "https://www.pedius.org/it/i-servizi-di-emergenza-per-le-persone-sorde-ai-tempi-del-covid-19/",
+      "canali": [
+        "app"
+      ],
+      "direzione": "bidirezionale",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "si",
+      "evidenza": "Pedius: «partendo dai comuni di Trieste, Prato e Andria per cui ha abilitato la sala operativa della polizia locale alla ricezione di chiamate da parte delle persone sorde» (fonte del fornitore, ca. 2020; non confermata da pagina comunale)"
+    },
+    {
+      "nome": "Numero verde per criticita ed emergenze",
+      "url": "https://emergenze.comune.prato.it/mirror_emergenze/it/archivio/archivio44_0_334_2414_6.html",
+      "canali": [
+        "voce"
+      ],
+      "direzione": "bidirezionale",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "«Per criticità ed emergenze è attivo il numero verde 800 30 15 30»; nessuna alternativa dichiarata per persone sorde"
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://www.youtube.com/watch?v=vROj918xwxo",
+      "ente": "ANPAS (Io non rischio)",
+      "formato": "LIS; trovato solo dalla ricerca, non linkato dal comune"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=2znql36jhzo",
+      "ente": "Protezione Civile Varazze ODV (Io non rischio 2020)",
+      "formato": "LIS; trovato solo dalla ricerca"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://protezionecivile.comune.prato.it/",
+      "motivo": "sito di protezione civile comunale escluso da robots.txt: schede rischi e comportamenti, 'Come rimanere informati', IT-Alert, galleria multimediale non aperti"
+    },
+    {
+      "dove": "https://www.comune.prato.it/it/amministrazione/uffici/protezione-civile/archivio61_0_130.html",
+      "motivo": "portale comunale escluso da robots.txt"
+    },
+    {
+      "dove": "https://www.youtube.com/playlist?list=PLrvR8HN005BN-AZW219qX2BLd7N7AF5_6",
+      "motivo": "playlist 'Protezione civile Prato' trovata da C7, titolare e contenuto non verificati (youtube non raggiungibile)"
+    },
+    {
+      "dove": "https://www.pedius.org/it/i-servizi-di-emergenza-per-le-persone-sorde-ai-tempi-del-covid-19/",
+      "motivo": "canale per persone sorde verso la polizia locale attestato solo dal fornitore: verificare se attivo e se dichiarato dal Comune"
+    },
+    {
+      "dove": "https://archiviositi.comune.prato.it/storico-emergenze/",
+      "motivo": "storico emergenze 2007-2021 escluso da robots.txt"
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Pagina regionale di norme di comportamento linkata dagli avvisi comunali (v0.3.2 punto 1); schede rischi e comportamenti e pagine 'Come rimanere informati' e IT-Alert attestate ma bloccate da robots.txt; contenuti dell'app ProCiv Pas noti da resoconto. 'I rischi di casa tua' è ora sotto soglia (v0.3.2.1).",
+  "dubbi": [
+    {
+      "caso": "Pagina della Regione Toscana sulle norme di comportamento linkata dentro gli avvisi di allerta del Comune: materiale di altro ente proposto attivamente, oppure contenuto del sistema di allerta?",
+      "frase_del_brief_insufficiente": "Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì."
+    },
+    {
+      "caso": "Spot 'Io non rischio' sul canale del Comune: promozione dell'evento della campagna nazionale, non so se nel video ci siano consigli (youtube non raggiungibile). Messi sotto soglia.",
+      "frase_del_brief_insufficiente": "lo distribuisce in una sua campagna"
+    },
+    {
+      "caso": "Contenuti dell'app ProCiv Pas noti solo da un'agenzia di stampa del 2015, non da un comunicato del Comune; non so se l'app esista ancora.",
+      "frase_del_brief_insufficiente": "Se un comunicato del comune attesta un opuscolo che non è online, registralo come artefatto con noto_da_resoconto: true"
+    },
+    {
+      "caso": "Pagine 'Come rimanere informati' e 'IT-Alert' note solo dal titolo (bloccate): basta il titolo a stabilirne la funzione informativa?",
+      "frase_del_brief_insufficiente": "sopra soglia se l'etichetta basta a stabilirne la funzione"
+    },
+    {
+      "caso": "ProCiv Pas è una piattaforma Anci Toscana che pubblica i dati del piano comunale: l'ho trattata come portale di un fornitore adottato (autore altro_ente), ma i contenuti sono del comune; potrebbe essere anche coproduzione_ente.",
+      "frase_del_brief_insufficiente": "Portali di allerta di un fornitore adottati dal comune ... (autore: altro_ente, ente: il fornitore)"
+    },
+    {
+      "caso": "Video 'Rottura argine torrente Bagnolo' (11/11/2023) pubblicato dal comune il giorno dopo la seconda rotta, durante l'emergenza: è un filmato descrittivo dell'evento, non un messaggio alla popolazione; non registrato.",
+      "frase_del_brief_insufficiente": "Dirette, conferenze stampa e videomessaggi del sindaco o del comune alla popolazione durante un'emergenza in corso"
+    }
+  ],
+  "revisione_di": "v0.3.2",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.2.1",
+      "che_cosa": "'Protezione civile: i rischi di casa tua' (ricerca dei rischi per indirizzo), prima sopra soglia con un dubbio",
+      "effetto": "sotto soglia, motivo 'rischi senza comportamenti'"
+    },
+    {
+      "regola": "v0.3.3-3",
+      "che_cosa": "app e webGIS ProCiv Pas, progetto Anci Toscana e Anci Innovazione adottato dal comune, prima con autore comune",
+      "effetto": "autore altro_ente, ente il fornitore; resta sopra soglia (noto da resoconto)"
+    },
+    {
+      "regola": "v0.3.3-1",
+      "che_cosa": "ricontrollati i video del canale comunale su emergenze (alluvione 2023, incendio Galceti 2024, allagamenti 2013-2015)",
+      "effetto": "nessun nuovo artefatto: riprese dell'evento o puntate a emergenza conclusa, non messaggi alla popolazione"
+    },
+    {
+      "regola": "v0.3.3 schema",
+      "che_cosa": "campo comunicazione_di_crisi aggiunto agli artefatti",
+      "effetto": "false per tutti"
+    }
+  ],
+  "errori_segnalati": []
+}
