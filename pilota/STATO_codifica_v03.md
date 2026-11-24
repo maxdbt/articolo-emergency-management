@@ -1,5 +1,55 @@
 # Stato della codifica v0.3 — aggiornato al 24/11/2026
 
+## PER RIPARTIRE (sessione sospesa il 24/11/2026 sera: restano circa 5 euro di budget API)
+
+**Dove siamo.**
+- La revisione v0.3.3 è completa: 109 su 109 in `pilota/materiali_v033/`, tutto committato.
+- L'utente ha deciso gli 8 dubbi: v0.3.4-1…9 in `REGISTRO_brief.md`, commit `a63b7cc`.
+- La v0.3.4 **non è ancora applicata** a nessun comune.
+
+**Prossimi passi, in ordine** (l'utente aveva chiesto conferma prima di spendere):
+1. Aggiungere a `pilota/BRIEF_v0.3.md` una sezione «Modifiche v0.3.4», prima dello schema di output,
+   che traduca le righe v0.3.4-1…9 del registro. Lo schema cambia così:
+   - valore `dichiarato` per tutti i campi `fmt_*`;
+   - nuovo campo `fmt_audiodescrizione`.
+2. Scrivere `pilota/BRIEF_revisione_v034.md`, adattando `BRIEF_revisione_v033.md`:
+   - input da `materiali_v033/`, output in `pilota/materiali_v034/`, con `revisione_di: v0.3.3`;
+   - **riaprire** gli audiovisivi con `comunicazione_di_crisi` o `emergenza_sanitaria` true e
+     tenerli solo se danno informazioni utili ad agire (-1, -2);
+   - cercare nel dossier **tutti** i link del comune ad altri enti (-3) e le **ordinanze** con
+     prescrizioni ai cittadini (-7);
+   - Pesaro: la brochure sulle persone scomparse esce. Rieti: West Nile entra. Verona: le ordinanze
+     entrano;
+   - correggere gli errori segnalati: Taranto `ente: Comune di Sondrio`; Roma
+     `sottotitoli_traccia: non_accertato`; Rieti `delega`; il campo `prelievi_revisione` in
+     Savona, Siena, Siracusa, Sondrio e Taranto, da togliere;
+   - Perugia: rileggere il piano calore per `fragilita` contro `si`;
+   - vietare i campi fuori schema.
+3. **Chiedere conferma all'utente**, poi lanciare i revisori Opus, 5 comuni per agente, al massimo 3
+   in parallelo.
+   - Costo misurato il 24/11: 120-235.000 token per lotto da 5.
+   - Sui 109 servono circa 3,3 milioni di token, cioè **più di un giorno di budget** (30 euro al
+     giorno, azzerato a mezzanotte, ora di Roma).
+   - Verificare il JSON e fare un commit **a ogni lotto**, con il perché nel messaggio. Insieme ai
+     JSON vanno committati anche i `pilota/archivio/<Comune>/_index.csv` toccati dai prelievi.
+4. Ricalcolare i risultati: esiti, formati per autore, con e senza Covid, con e senza `dichiarato`.
+   Aggiornare questo file **subito**: dal 21 al 24/11 non era stato aggiornato.
+5. Poi:
+   - verifica umana (lista «Da vedere a mano»; per prima la conferenza di Potenza: se esiste,
+     Potenza passa da E4 a E1);
+   - doppia codifica cieca su circa 20 comuni;
+   - convergenza con le altre sessioni (`consegne/` nella cartella condivisa, §6 di
+     `sessione_analisi_clone.md`).
+
+**Prompt usato per ogni revisore il 24/11, modello opus** (sostituire il brief con quello v0.3.4 e
+la cartella di uscita):
+«Leggi ed esegui alla lettera `C:\Users\07500932\Articolo-analisi\pilota\BRIEF_revisione_v033.md`
+(sei il revisore descritto lì). Cartella di lavoro: `C:\Users\07500932\Articolo-analisi` (NON la
+cartella "Articolo Inclusive Emergency Plans", che non va toccata). I tuoi comuni, in quest'ordine:
+A, B, C, D, E. […] Scrivi `pilota/materiali_v033/<Comune>.json` appena finito ciascun comune, e
+verificane la validità JSON prima di passare al successivo. Non aggiungere campi che lo schema del
+brief non prevede. Niente commit. Tutti gli script Python vanno eseguiti con `python -I`.»
+
 ## Revisione alla v0.3.3: COMPLETA, 109 su 109 (21-24/11)
 
 Brief `pilota/BRIEF_revisione_v033.md`, revisori Opus da 5 comuni, uscita in
