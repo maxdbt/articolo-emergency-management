@@ -1,0 +1,405 @@
+{
+  "comune": "Reggio nell'Emilia",
+  "protocollo": "v0.3.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-24",
+  "revisione_di": "v0.3.2",
+  "prelievi_aggiuntivi": 7,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito Plone (io-Comune): gli elenchi delle cartelle 'Consigli di comportamento e approfondimenti', 'Piani di emergenza' e 'Il sistema di protezione civile' sono caricati in JavaScript ('- - - - - -'); le pagine figlie note (Piu' pronti piu' sicuri, video regionali, IT-alert, Emergenza caldo) sono state aperte, ma non si puo' escludere che ve ne siano altre. La sitemap (sitemap1/2.xml.gz, 1000 URL) e' parziale e non elenca le pagine di argomento. Il Piano comunale e i suoi allegati sono documenti tecnici (non artefatti). Patrocinio del Comune al seminario di Emergenza Sordi APS sull'app 112 Where Are U (2025): evento di un'associazione, non un materiale del comune. Comunicato 2026 sulle convenzioni con le associazioni di volontariato (ANA, Cisom, GGEV, ecc.): nessun materiale informativo associativo rilevato."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/consigli-comportamento/piu-pronti-piu-sicuri-1/documenti-allegati/piu-pronti-piu-sicuri.pdf/@@download/file/Pi%C3%B9%20pronti%20pi%C3%B9%20sicuri%20(1).pdf",
+      "provenienza": "allegato della pagina 'Piu' pronti, piu' sicuri' (Protezione civile > Consigli di comportamento); versione inglese 'The more prepared the safer' sulla stessa pagina",
+      "canale": "C1",
+      "titolo": "Piu' pronti, piu' sicuri. Buone pratiche di protezione civile (opuscolo, con traduzioni)",
+      "data": "2021",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "ente": "Comune di Reggio Emilia - Protezione Civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "opuscolo di comportamento per rischio, proposto dalla pagina di protezione civile e distribuito a tutte le famiglie",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [
+        "en",
+        "ar",
+        "zh",
+        "ru"
+      ],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "PDF 4 pagine con testo (IT ed EN): 'Aiuta gli anziani e le persone con disabilita' che si trovano nell'edificio'. Delibera GC 2021/171: 'opuscoli informativi, tradotti in quattro lingue (inglese, arabo, cinese e russo), distribuiti a tutti i nuclei familiari'. La pagina riporta l'introduzione in inglese, cinese, russo e arabo; solo il PDF inglese e' stato visto tra le traduzioni."
+    },
+    {
+      "url": "https://youtube.com/playlist?list=PLKmOQiyq0S48XzLJtoMmLOXNIyMQCeoYe",
+      "provenienza": "playlist 'Video - consigli di comportamento' linkata dalla pagina 'Piu' pronti, piu' sicuri'; canale YouTube ufficiale ComuneReggioEmilia",
+      "canale": "C2",
+      "titolo": "Piu' pronti, piu' sicuri - video (alluvione, eventi atmosferici, rischio chimico-industriale, rischio sanitario, terremoto)",
+      "data": "2021-04-13",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Comune di Reggio Emilia",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "video del comune su come comportarsi per scenario di rischio, linkati da pagina pubblica",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 5,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "ID wikPminWn4M, pkzf7ne6Jg4, zifJ2Kn10GU, C0Wb5L9f5sM, 5vySlnYLrVs: 'I principali scenari di rischio nel Comune di Reggio Emilia: come comportarsi in caso di...'. Nessuna traccia di sottotitoli caricata. Il video 'Rischio sanitario' (2021) fa parte della serie generale: emergenza_sanitaria lasciato false."
+    },
+    {
+      "url": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/consigli-comportamento/i-video-informativi-della-protezione-civile-regionale-1",
+      "provenienza": "pagina comunale Protezione civile > Consigli di comportamento",
+      "canale": "C1",
+      "titolo": "I video informativi della Protezione Civile regionale (campagna allerte meteo; cosa fare in caso di alluvione, terremoto, incendio boschivo)",
+      "data": "aggiornata 2022-12-02",
+      "tipo": "video",
+      "autore": "altro_ente",
+      "ente": "Regione Emilia-Romagna - Agenzia per la sicurezza territoriale e la protezione civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "video di altro ente proposti e descritti in una pagina del comune (v0.3.2 n.1)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Il video spiega al cittadino che cos'e' un'alluvione e come comportarsi prima, durante e dopo. Una voce narrante racconta quali sono i comportamenti salvavita'. Le descrizioni non dichiarano LIS. La pagina linka anche la galleria regionale ('Consulta tutti i video')."
+    },
+    {
+      "url": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/consigli-comportamento/it-alert",
+      "provenienza": "pagina comunale Protezione civile > Consigli di comportamento",
+      "canale": "C1",
+      "titolo": "IT-alert (Sistema nazionale di allarme pubblico)",
+      "data": "aggiornata 2024-10-24",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "Comune di Reggio Emilia",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "spiega ai cittadini come funziona e come si riceve un sistema di allarme pubblico",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [
+        "en"
+      ],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'Il messaggio IT-alert viene ricevuto da chiunque si trovi nella zona interessata dall'emergenza e abbia un telefono cellulare acceso'; testo ripetuto in inglese."
+    },
+    {
+      "url": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/piani-di-emergenza/emergenza-caldo",
+      "provenienza": "pagina Protezione civile > Piani di emergenza, in evidenza sulla pagina argomento Protezione civile",
+      "canale": "C1",
+      "titolo": "Emergenza caldo - centro di ascolto e consigli utili",
+      "data": "aggiornata 2026-07-31",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "Comune di Reggio Emilia con Azienda USL IRCCS",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "consigli di autoprotezione dal caldo e numero di ascolto, su pagina pubblica",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "fragilita",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "'Consigli utili. Per affrontare il caldo si raccomanda di...'; 'Prestare particolare attenzione a bambini, anziani e a chi soffre di patologie croniche'; piano di supporto 'per gli anziani, soprattutto quelli che vivono soli'."
+    },
+    {
+      "url": "https://allertameteo.regione.emilia-romagna.it/informativa-allerte-e-bollettini",
+      "provenienza": "link 'Il sistema di allertamento' dalla pagina argomento Protezione civile del comune",
+      "canale": "C1",
+      "titolo": "Il sistema di allertamento - informativa su allerte e bollettini (Allerta Meteo Emilia-Romagna)",
+      "data": "n.d.",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Regione Emilia-Romagna / Arpae",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "pagina di altro ente che spiega il sistema di allerta, linkata attivamente dalla pagina comunale (v0.3.2 n.1); vedi dubbi",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Link con etichetta 'Il sistema di allertamento' nella pagina argomento; pagina regionale non aperta (la pagina 'Domande frequenti' del portale)."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=j40oXjnw3I8",
+      "provenienza": "canale YouTube ufficiale ComuneReggioEmilia",
+      "canale": "C2",
+      "titolo": "Dirette 'Aggiornamenti Coronavirus' del Comune (Reggio Emilia nella #Fase2; La strategia sanitaria della Fase2)",
+      "data": "2020-05",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Comune di Reggio Emilia",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "dirette del comune rivolte alla popolazione durante l'emergenza Covid (v0.3.2 n.3; v0.3.3-1: per il Covid valgono entrambi i campi)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "ID j40oXjnw3I8 e 3rXrmcfpchA: 'Aggiornamenti #Coronavirus. Questa sera in collegamento con...' (commissario regionale; assessore regionale alla salute). Nessuna traccia di sottotitoli."
+    },
+    {
+      "url": "https://protezionecivile.regione.emilia-romagna.it/novita/video/cosa-fare-in-caso-di-alluvione-nella-lingua-dei-segni-1",
+      "provenienza": "galleria video regionale (https://protezionecivile.regione.emilia-romagna.it/video -> /novita/video, sezione 'Cosa fare in caso di') linkata con 'Consulta tutti i video' dalla pagina comunale 'I video informativi della Protezione Civile regionale'; il video e' un elemento della galleria (percorso 'Home / Novita' / Video / Alluvione, cosa fare nella lingua dei segni')",
+      "canale": "C1",
+      "titolo": "Collana 'Proteggersi dai rischi nella Lingua dei Segni' (Regione Emilia-Romagna con ENS): 'Alluvione, cosa fare nella lingua dei segni'",
+      "data": "2023-11",
+      "tipo": "video",
+      "autore": "altro_ente",
+      "ente": "Regione Emilia-Romagna - Agenzia per la sicurezza territoriale e la protezione civile, con ENS Emilia-Romagna",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "persone_con_disabilita",
+      "sopra_soglia": "si",
+      "motivo_soglia": "materiale di una raccolta di altro ente linkata da una pagina del comune (v0.3.3-7): video su che cosa fare in caso di alluvione",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "si",
+      "fmt_lis": "si",
+      "fmt_sottotitoli": "impressi",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "si",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "autoprotettivo"
+      ],
+      "evidenza": "Pagina del video (prelievo): «Cosa è utile sapere in caso di alluvione. Per garantire la piena accessibilità, il video è stato provvisto di sottotitoli e audio descrizione, grazie al supporto di ENS». Visto un solo elemento della collana: n_elementi e altri rischi non accertati (la notizia regionale sulla collana risponde 'Non autorizzato'). Sottotitoli e audiodescrizione dichiarati dall'autore, non visti: 'impressi' e fmt_braille_audio = si per la dichiarazione, vedi da_verificare_umano."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Bot Telegram del Comune (@ComuneREbot)",
+      "url": "https://www.comune.reggioemilia.it/servizi/altri-servizi/telegram",
+      "canali": [
+        "telegram"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "'Le notifiche disponibili sono: ... allerte meteo di Protezione Civile: allerte diramate dalla Protezione Civile dell'Emilia Romagna'. Iscrizione anonima, nessun canale dichiarato per persone sorde o cieche."
+    },
+    {
+      "nome": "IT-alert",
+      "url": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/consigli-comportamento/it-alert",
+      "canali": [
+        "cell_broadcast"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "Sistema nazionale, illustrato da pagina comunale; nessuna indicazione per persone sorde o cieche."
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://emergenzasordi.org/it/news/133641/concluso-con-successo-il-seminario-app-112-where-are-u-a-reggio-emilia",
+      "ente": "Emergenza Sordi APS / AREU Lombardia",
+      "formato": "seminario con interprete LIS sull'app 112 Where Are U, con patrocinio del Comune"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/consigli-comportamento",
+      "motivo": "Elenco delle pagine figlie caricato in JavaScript: verificare se oltre a 'Piu' pronti piu' sicuri', video regionali e IT-alert vi sono altri materiali (v0.3.2 n.7)."
+    },
+    {
+      "dove": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/piani-di-emergenza",
+      "motivo": "Elenco in JavaScript: verificare eventuali altre pagine oltre 'Emergenza caldo'."
+    },
+    {
+      "dove": "https://protezionecivile.regione.emilia-romagna.it/novita/video",
+      "motivo": "Galleria regionale linkata dalla pagina comunale, caricata in JavaScript: contare i video della collana in LIS (visto solo 'Alluvione') e verificare la presenza effettiva di LIS, sottotitoli e audiodescrizione dichiarati."
+    },
+    {
+      "dove": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/consigli-comportamento/piu-pronti-piu-sicuri-1",
+      "motivo": "Elenco 'Allegati' caricato in JavaScript: verificare se sono online anche le versioni araba, cinese e russa dell'opuscolo."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Campagna comunale 'Piu' pronti, piu' sicuri' (opuscolo con testo, in 5 lingue, che nomina le persone con disabilita' in chiave assistenziale; 5 video sugli scenari di rischio), pagine su IT-alert ed emergenza caldo, video regionali proposti dal comune, dirette Covid. Dalla galleria video regionale linkata dal comune (v0.3.3-7) entra la collana regionale in LIS con sottotitoli e audiodescrizione dichiarati: primo formato per la disabilita' che conta per il comune, di altro ente. Nei materiali propri del comune formati per la disabilita' non accertati; presenti traduzioni in lingua straniera.",
+  "dubbi": [
+    {
+      "caso": "La pagina comunale dei video regionali linka anche la galleria regionale ('Consulta tutti i video'), che contiene una collana in LIS: il comune la propone attivamente o no? [Revisione v0.3.3: risolto dalla v0.3.3-7; aperto il video 'Alluvione, cosa fare nella lingua dei segni', elemento della galleria, e registrato sopra soglia.]",
+      "frase_del_brief_insufficiente": "«è sopra soglia se il comune lo propone attivamente ai cittadini: lo linka o lo incorpora in una sua pagina» non dice se un link generico a una galleria di altro ente propone anche ogni singolo materiale che la galleria contiene."
+    },
+    {
+      "caso": "Link 'Il sistema di allertamento' a una pagina regionale (domande frequenti su allerte e bollettini): registrato sopra soglia come materiale di altro ente che spiega un sistema di allerta, senza averlo aperto.",
+      "frase_del_brief_insufficiente": "«Rientra anche un prodotto che spiega ai cittadini come usare un sistema di allerta» e v0.3.2 n.1: non è chiaro se una pagina informativa generale di un portale regionale conti come 'prodotto'."
+    },
+    {
+      "caso": "Pagina emergenza caldo: nomina 'anziani' e 'chi soffre di patologie croniche'; codificata fragilita con orientamento vuoto. [Revisione v0.3.3: risolto dalla v0.3.3-6, orientamento = assistenziale.]",
+      "frase_del_brief_insufficiente": "«La lista resta vuota se la disabilità non è nominata» non dice come trattare l'orientamento quando disabilita_nominata=fragilita."
+    },
+    {
+      "caso": "Video regionale in LIS 'provvisto di sottotitoli e audio descrizione': ho messo fmt_sottotitoli = impressi (non e' una traccia YouTube del comune, e lo schema non ha un valore 'dichiarati dall'autore') e fmt_braille_audio = si per l'audiodescrizione, che non e' ne' braille ne' una versione audio del testo.",
+      "frase_del_brief_insufficiente": "fmt_sottotitoli: impressi|traccia_comune|no|non_accertato|n/a; fmt_braille_audio"
+    },
+    {
+      "caso": "La collana LIS e' una serie di cui ho visto un solo elemento: registrata con n_elementi = 1 invece del numero reale, non accertato.",
+      "frase_del_brief_insufficiente": "Una serie ... si registra come un artefatto con n_elementi"
+    },
+    {
+      "caso": "Pagina 'Emergenza caldo': descrive un piano attivato da Azienda USL e Comune insieme; l'ho lasciata autore comune perche' e' una pagina del comune, non un materiale firmato da entrambi.",
+      "frase_del_brief_insufficiente": "«coproduzione_ente» per i materiali firmati dal comune insieme a un altro ente"
+    }
+  ],
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.3-7",
+      "che_cosa": "galleria video regionale linkata ('Consulta tutti i video') dalla pagina comunale dei video regionali: aperto con un prelievo il video 'Alluvione, cosa fare nella lingua dei segni', che ne fa parte; la collana LIS passa da altri_enti_accessibili ad artefatto",
+      "effetto": "+1 artefatto sopra soglia di altro ente; formati guadagnati: fmt_lis = si, sottotitoli e audiodescrizione dichiarati, dichiarazione_accessibilita = si; altri_enti_accessibili da 2 a 1 voce"
+    },
+    {
+      "regola": "v0.3.3-1",
+      "che_cosa": "dirette 'Aggiornamenti Coronavirus' (2020), gia' sopra soglia con emergenza_sanitaria = true",
+      "effetto": "comunicazione_di_crisi = true"
+    },
+    {
+      "regola": "v0.3.3-1 (schema)",
+      "che_cosa": "campo comunicazione_di_crisi aggiunto agli altri artefatti; nessun'altra diretta o videomessaggio in emergenza nel canale del Comune (dati del dossier)",
+      "effetto": "false"
+    },
+    {
+      "regola": "v0.3.3-6",
+      "che_cosa": "pagina Emergenza caldo (fragilita: 'prestare particolare attenzione a bambini, anziani e a chi soffre di patologie croniche')",
+      "effetto": "orientamento da [] a ['assistenziale']"
+    },
+    {
+      "regola": "prelievi",
+      "che_cosa": "2 prelievi: il video LIS regionale (ok) e la notizia regionale sulla collana (risposta 'Non autorizzato', non insistito)",
+      "effetto": "prelievi_aggiuntivi da 5 a 7"
+    },
+    {
+      "regola": "v0.3.3-3, v0.3.3-4, v0.3.3-5",
+      "che_cosa": "ricontrollati: nessun portale di fornitore, nessun materiale cofirmato con un ente (vedi dubbi sulla pagina caldo), nel dossier nessun materiale su ordigni bellici, aria, animali, crisi idrica",
+      "effetto": "nessuna variazione"
+    }
+  ],
+  "errori_segnalati": []
+}

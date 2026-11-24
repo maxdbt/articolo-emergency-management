@@ -1,4 +1,40 @@
-# Stato della codifica v0.3 — aggiornato al 21/11/2026
+# Stato della codifica v0.3 — aggiornato al 24/11/2026
+
+## Revisione alla v0.3.3 (dal 21/11), in corso
+
+Brief `pilota/BRIEF_revisione_v033.md`, revisori Opus da 5 comuni, uscita in
+`pilota/materiali_v033/`, un commit per lotto.
+
+- **21-23/11: 67 comuni rivisti**, da Agrigento a Parma in ordine alfabetico. Il 22/11 il budget
+  si è esaurito a metà giornata (commit `73a5e0d`). Il 23/11 i file da Lodi a Parma sono stati scritti
+  ma non committati, perché la sessione si è interrotta: sono entrati il 24/11 (`98f36c3`).
+- **Il 24/11** sono partiti 3 lotti da Pavia a Rieti, 15 comuni. Restano **da Rimini a Viterbo, 27 comuni**.
+- **Questo file non era stato aggiornato dal 21/11:** il registro della revisione sono stati
+  solo i messaggi di commit.
+- **Esiti cambiati nei primi 67**, quasi tutti verso l'alto per le regole che ammettono i
+  materiali di altri enti proposti dal comune (v0.3.2-1, v0.3.3-7), il Covid e la delega:
+  - E4 → E1: Belluno, Chieti, Macerata;
+  - E2 → E1: Bergamo, Caltanissetta, Enna, Foggia, Imperia;
+  - E3 → E1: Lodi, Nuoro;
+  - E3 → E2: Isernia.
+- **Errore del brief di revisione:** il brief riassumeva male la v0.3.3-1. È stato corretto e i
+  sette comuni rivisti con il testo errato sono stati ricontrollati (`2c151b3`, vedi `REGISTRO_brief.md`).
+
+### Dubbi aperti dalla revisione (lotto Ragusa-Rieti, 24/11)
+- **Quando un'emergenza è «in corso».** A Ravenna il videomessaggio del 12/6/2023 è stato messo
+  sopra soglia, quello del 2/8 sugli indennizzi sotto: il confine l'ha tracciato il revisore.
+- **Messaggio ai volontari** più che alla popolazione: a Rieti è stato messo sopra soglia.
+- **Punto stampa congiunto** con Prefetto, Dipartimento e Regione (Ravenna 2019): registrato con
+  autore comune, ma potrebbe valere `coproduzione_ente`.
+- **Formati dichiarati dall'autore e non visti** (Reggio nell'Emilia, collana LIS regionale):
+  - lo schema non ha un valore per questo caso;
+  - l'audiodescrizione è finita in `fmt_braille_audio`.
+- **West Nile** come epidemia animale: Rieti, escluso. **Animali domestici:** a Ragusa
+  un'ordinanza sul caldo è stata trattata come atto, non come materiale.
+
+*La sezione che segue è lo stato al 21/11, prima della revisione: la si conserva come storia.*
+
+---
 
 **Prima passata COMPLETA: 109 su 109** in `pilota/materiali_v03/`. 72 comuni (Agrigento-Perugia
 più Pesaro e Piacenza) con il brief v0.3, 37 (Pescara rifatto escluso; da Pisa a Viterbo) con la
