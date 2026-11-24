@@ -1,36 +1,104 @@
 # Stato della codifica v0.3 — aggiornato al 24/11/2026
 
-## Revisione alla v0.3.3 (dal 21/11), in corso
+## Revisione alla v0.3.3: COMPLETA, 109 su 109 (21-24/11)
 
 Brief `pilota/BRIEF_revisione_v033.md`, revisori Opus da 5 comuni, uscita in
-`pilota/materiali_v033/`, un commit per lotto.
+`pilota/materiali_v033/`, un commit per lotto. Commit di chiusura `0131bbd`.
 
-- **21-23/11: 67 comuni rivisti**, da Agrigento a Parma in ordine alfabetico. Il 22/11 il budget
-  si è esaurito a metà giornata (commit `73a5e0d`). Il 23/11 i file da Lodi a Parma sono stati scritti
-  ma non committati, perché la sessione si è interrotta: sono entrati il 24/11 (`98f36c3`).
-- **Il 24/11** sono partiti 3 lotti da Pavia a Rieti, 15 comuni. Restano **da Rimini a Viterbo, 27 comuni**.
-- **Questo file non era stato aggiornato dal 21/11:** il registro della revisione sono stati
-  solo i messaggi di commit.
-- **Esiti cambiati nei primi 67**, quasi tutti verso l'alto per le regole che ammettono i
-  materiali di altri enti proposti dal comune (v0.3.2-1, v0.3.3-7), il Covid e la delega:
-  - E4 → E1: Belluno, Chieti, Macerata;
-  - E2 → E1: Bergamo, Caltanissetta, Enna, Foggia, Imperia;
-  - E3 → E1: Lodi, Nuoro;
-  - E3 → E2: Isernia.
+- **Cronologia:**
+  - 21-23/11: 67 comuni rivisti, da Agrigento a Parma;
+  - 22/11: il budget si è esaurito a metà giornata (`73a5e0d`);
+  - 23/11: i file da Lodi a Parma sono stati scritti ma non committati, perché la sessione si è
+    interrotta; sono entrati il 24/11 (`98f36c3`);
+  - 24/11: 42 comuni, da Pavia a Viterbo, in 9 lotti.
+- **Questo file non era stato aggiornato dal 21/11 al 24/11:** in quei giorni il registro della
+  revisione sono stati solo i messaggi di commit.
 - **Errore del brief di revisione:** il brief riassumeva male la v0.3.3-1. È stato corretto e i
   sette comuni rivisti con il testo errato sono stati ricontrollati (`2c151b3`, vedi `REGISTRO_brief.md`).
 
-### Dubbi aperti dalla revisione (lotto Ragusa-Rieti, 24/11)
-- **Quando un'emergenza è «in corso».** A Ravenna il videomessaggio del 12/6/2023 è stato messo
-  sopra soglia, quello del 2/8 sugli indennizzi sotto: il confine l'ha tracciato il revisore.
-- **Messaggio ai volontari** più che alla popolazione: a Rieti è stato messo sopra soglia.
-- **Punto stampa congiunto** con Prefetto, Dipartimento e Regione (Ravenna 2019): registrato con
-  autore comune, ma potrebbe valere `coproduzione_ente`.
-- **Formati dichiarati dall'autore e non visti** (Reggio nell'Emilia, collana LIS regionale):
-  - lo schema non ha un valore per questo caso;
-  - l'audiodescrizione è finita in `fmt_braille_audio`.
-- **West Nile** come epidemia animale: Rieti, escluso. **Animali domestici:** a Ragusa
-  un'ordinanza sul caldo è stata trattata come atto, non come materiale.
+### Risultati (calcolati dai JSON il 24/11)
+- **Esiti:** E1 98 · E2 5 · E3 1 · E4 5 (prima: 88 / 8 / 4 / 9).
+- **12 esiti cambiati**, tutti verso l'alto:
+  - E4 → E1: Belluno, Chieti, Macerata;
+  - E2 → E1: Bergamo, Caltanissetta, Enna, Foggia, Imperia;
+  - E3 → E1: Lodi, Nuoro;
+  - E3 → E2: Isernia;
+  - E4 → E2: Treviso.
+- **Artefatti sopra soglia: 506**, di cui:
+  - del comune: 300;
+  - di altri enti: 178;
+  - in coproduzione con un ente: 10;
+  - intercomunali: 8;
+  - di associazioni: 5;
+  - in coproduzione con un'associazione: 5.
+- **LIS prodotta dal comune, da una coproduzione o da una delega: 13 comuni.**
+  - Ancona, Bologna, L'Aquila, Latina, Oristano e Padova hanno LIS **solo in materiali Covid**.
+  - Senza Covid restano 7 comuni: Ascoli Piceno, Cagliari, Genova, Lecco, Ragusa, Trento,
+    Viterbo.
+- **LIS solo da altri enti** proposti dal comune: Lucca, Massa, Reggio nell'Emilia, Terni.
+- **CAA:** solo da altri enti, a Avellino, Piacenza, Pisa e Verona.
+- **Easy-to-read:** nessun comune.
+- **Braille o audio:** Genova (prodotto dal comune); Reggio nell'Emilia (audiodescrizione di un
+  altro ente, valore discutibile).
+- **E1 che poggiano solo su audiovisivi di crisi o Covid:** Belluno, Latina, Rovigo, Udine, Varese,
+  Vercelli.
+  - È qui che le decisioni sui dubbi 1-2 spostano gli esiti.
+
+### Dubbi da decidere con l'utente, in ordine di peso
+1. **Che cosa è un videomessaggio di crisi (v0.3.3-1).** I revisori hanno deciso caso per caso
+   chi parla, a chi si rivolge e in quale formato:
+   - notiziari video del comune con un servizio sulla crisi: Trento e Rovigo, contati;
+   - punti stampa di dirigenti: Siena, contati;
+   - interviste montate dal comune: Pisa, contate; servizi di emittenti locali: Potenza, non contati;
+   - dichiarazione dell'assessore sull'incendio dell'Hotel Maxim (Verona), contata, mentre i
+     sopralluoghi dell'assessore all'incendio Veritas (Venezia) non lo sono;
+   - un videomessaggio di soli ringraziamenti (Siena) e uno ai volontari (Rieti), contati;
+   - un video ripreso durante l'evacuazione del Bomba day (Vicenza), trattato come cronaca.
+2. **Video Covid che annunciano solo un servizio** (Udine, Varese, Vercelli, Taranto):
+   - la regola del 21/11 li tiene sopra soglia;
+   - il confine «emergenza in corso» non è definito: per Ravenna 12/6 contro 2/8.
+3. **Fin dove arriva un link a una raccolta di altro ente (v0.3.3-7):**
+   - la home di un portale di allerta regionale: Rimini, Savona, Piacenza;
+   - un elenco di home page di una ventina di enti: Pescara;
+   - una sola sezione di *Io non rischio* o tutta la campagna: Trapani, Verbania;
+   - IT-alert linkato per un questionario: Terni, che così guadagna la LIS.
+4. **Inquinamento dell'aria:** consigli durante gli episodi, oppure anche regole per ridurre le
+   emissioni (Pordenone dentro, Pistoia e Vicenza fuori, bot PM10 di Venezia dentro).
+5. **Formati dichiarati dall'autore e non visti** (Reggio nell'Emilia): manca un valore nello
+   schema; l'audiodescrizione non ha un campo proprio.
+6. **Coproduzione senza firma visibile:** Ravenna (punto stampa congiunto), Siracusa (piano di
+   emergenza esterna), Venezia e Pordenone (opuscoli sul caldo con le ASL), Viterbo (Agraria).
+7. **Perimetro:**
+   - casi esclusi: West Nile (Rieti), peste suina come `emergenza_sanitaria` (Pistoia),
+     emergenza Ucraina (Ravenna);
+   - casi messi sopra soglia: persone scomparse con danno cognitivo (Pesaro);
+   - ordinanze con prescrizioni ai cittadini, oggi trattate come atti: Ragusa, Verona.
+8. **Registro tecnico contro proposta attiva:** il documento tecnico del Dipartimento sul nucleare
+   proposto dal comune insieme alla sintesi (Pesaro).
+
+### Errori della prima codifica, segnalati e non ancora corretti
+- **Taranto:** due artefatti con `ente: Comune di Sondrio`, un trascinamento fra due comuni dello
+  stesso lotto. Il controllo trasversale su tutti i 218 JSON non ne trova altri.
+- **Valori fuori schema:**
+  - Roma: `sottotitoli_traccia: non_accertato`;
+  - Rieti: `delega: non_accertato` su un artefatto del comune;
+  - Savona, Siena, Siracusa, Sondrio, Taranto: campo `prelievi_revisione` aggiunto dal revisore.
+- **Perugia:** `fragilita` si basa sulla sola citazione della prima codifica; il PDF del piano
+  calore va riletto.
+- **Artefatti forse mancanti:**
+  - Sassari: brochure note da resoconto;
+  - Viterbo: manuale UNIVERGAS di 2 pagine;
+  - Vicenza: video sulla pagina COapp.
+
+### Da vedere a mano (aggiunte della revisione)
+- Video:
+  - Potenza: conferenza stampa sulla crisi idrica, nota dal titolo; se esiste, Potenza passa da
+    E4 a E1;
+  - Terni: video LIS su IT-alert;
+  - Trento: notiziario del 1/7/2022;
+  - Venezia: sopralluoghi Veritas;
+  - Rovigo: «COMUNichiamo» del 31/07/2026.
+- Canali YouTube di *Io non rischio* (Verbania) e del comune di Torino (dirette di crisi).
 
 *La sezione che segue è lo stato al 21/11, prima della revisione: la si conserva come storia.*
 
