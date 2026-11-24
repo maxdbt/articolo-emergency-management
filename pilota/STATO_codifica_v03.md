@@ -44,7 +44,23 @@ Brief `pilota/BRIEF_revisione_v033.md`, revisori Opus da 5 comuni, uscita in
   Vercelli.
   - È qui che le decisioni sui dubbi 1-2 spostano gli esiti.
 
-### Dubbi da decidere con l'utente, in ordine di peso
+### Decisioni dell'utente del 24/11: v0.3.4
+
+Gli 8 dubbi elencati sotto sono stati decisi dall'utente il 24/11. Le decisioni sono nel registro come v0.3.4-1 … v0.3.4-9.
+
+- **Cambi di regola (impongono una ricodifica):**
+  - comunicazione di crisi decisa per contenuto: deve dare informazioni utili ad agire (-1);
+  - lo stesso criterio vale per il Covid (-2);
+  - ogni link del comune a un altro ente conta (-3);
+  - valore `dichiarato` e campo `fmt_audiodescrizione` (-5);
+  - perimetro: dentro le ordinanze ai cittadini e le arbovirosi, fuori le persone scomparse e l'Ucraina (-7).
+- **Chiarimenti additivi:** aria (-4), coproduzione per attribuzione (-6), documenti tecnici per destinatario (-8), `emergenza_sanitaria` per le sole epidemie umane (-9).
+- **Da fare:**
+  - aggiungere al brief una sezione v0.3.4;
+  - ripassare i comuni toccati: per la -3 e la -7, ordinanze da cercare nei dossier, potenzialmente tutti i 109;
+  - correggere gli errori segnalati.
+
+### Dubbi da decidere con l'utente, in ordine di peso (DECISI il 24/11, vedi sopra)
 1. **Che cosa è un videomessaggio di crisi (v0.3.3-1).** I revisori hanno deciso caso per caso
    chi parla, a chi si rivolge e in quale formato:
    - notiziari video del comune con un servizio sulla crisi: Trento e Rovigo, contati;
