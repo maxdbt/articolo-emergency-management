@@ -1,0 +1,314 @@
+{
+  "comune": "Verona",
+  "protocollo": "v0.3.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-24",
+  "revisione_di": "v0.3.2",
+  "prelievi_aggiuntivi": 5,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito principale (OpenCity) esplorato: pagina Ufficio Protezione Civile, Servizio Alert System, comunicati. I sottodomini polizialocale.comune.verona.it e ufficiostampa.comune.verona.it sono esclusi da robots.txt (regola /): restano chiuse la sezione Protezione Civile della Polizia Locale, la sua pagina Video e la pagina 'Nuovo sistema di alert comunale sui rischi'. La ricerca interna del sito risponde 410; le liste per argomento sono caricate dinamicamente e il prelievo non le mostra. Canali YouTube del comune: Ufficio Stampa e Consiglio comunale (dal sito); nessun video informativo su comportamenti, solo interviste e presentazioni."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.verona.it/Novita/Comunicati/Maltempo-allerta-gialla-della-Protezione-civile-i-comportamenti-da-tenere",
+      "provenienza": "dossier C1, archivio a1c4af0ef8ef",
+      "canale": "C1",
+      "titolo": "Maltempo, allerta gialla della Protezione civile: i comportamenti da tenere",
+      "data": "2026-05-14",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "Comune di Verona - Ufficio Stampa",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "comunicato del comune con titolo e contenuto dichiaratamente dedicati ai comportamenti da tenere durante l'allerta (evitare sottopassi e aree allagate, non sostare sotto gli alberi)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«raccomandano di non abbassare l'attenzione e di evitare, in condizioni di maltempo, i sottopassi e le possibili aree allagate, così come di non sostare all'aperto sotto gli alberi»"
+    },
+    {
+      "url": "https://rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato/",
+      "provenienza": "linkato dal comunicato del 14/05/2026 del Comune di Verona",
+      "canale": "C1",
+      "titolo": "Sei preparato? Rischio meteo-idro",
+      "data": "",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Dipartimento della Protezione Civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "materiale di altro ente proposto attivamente dal comune in un suo comunicato («ci sono tutta una serie di consigli per affrontare un temporale»)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "si",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "«Aiuta gli anziani e le persone con disabilità che si trovano nell'edificio»; link «Scarica la scheda in PDF» (scheda CAA alluvione)"
+    },
+    {
+      "url": "https://www.protezionecivile.gov.it/it/approfondimento/in-caso-di-ondate-di-calore/",
+      "provenienza": "linkato dalla pagina Ufficio Protezione Civile del comune, sezione «Per essere sempre informati»",
+      "canale": "C1",
+      "titolo": "In caso di ondate di calore",
+      "data": "",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Dipartimento della Protezione Civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "materiale di altro ente con norme di comportamento, proposto attivamente da una pagina del comune",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "Fra i soggetti a maggior rischio «persone con ridotta mobilità e/o non autosufficienti»; «Offri aiuto alle persone a maggiore rischio»"
+    },
+    {
+      "url": "https://iononrischio.protezionecivile.it/it/",
+      "provenienza": "linkato dalla pagina Ufficio Protezione Civile del comune, sezione «Per essere sempre informati»",
+      "canale": "C1",
+      "titolo": "Io non rischio - buone pratiche di protezione civile",
+      "data": "",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Dipartimento della Protezione Civile (campagna Io non rischio)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "campagna di altro ente con schede «Cosa fare» e video, proposta attivamente da una pagina del comune",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Homepage: «Cosa fare - Terremoto. Le buone pratiche da seguire fin da subito, durante e dopo un terremoto»; «Pillole di protezione civile, video, Il kit di emergenza»"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ESJSVQUHxaI",
+      "provenienza": "dossier C2, canale YouTube Comune di Verona - Ufficio Stampa; contesto: ordinanza sindacale n. 22 del 01/04/2026 «Incendio Hotel Maxim. Attivazione C.O.C.» (dossier C1)",
+      "canale": "C2",
+      "titolo": "Incendio all'Hotel Maxim - Ass. Stefania Zivelonghi",
+      "data": "2026-04-01",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Comune di Verona - Ufficio Stampa",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "dichiarazione dell'assessore alla Protezione civile pubblicata sul canale del comune il giorno dell'incendio per cui e' stato attivato il COC (emergenza in corso, v0.3.3-1)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "solo titolo, descrizione vuota, 1'59\", nessuna traccia di sottotitoli caricata; stessa data dell'ordinanza di attivazione del COC per l'incendio. Video non visto"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HgojAN-CHsY",
+      "provenienza": "dossier C2, canale YouTube Comune di Verona - Ufficio Stampa",
+      "canale": "C2",
+      "titolo": "Vademecum Estate anziani 2025 (noto dal video di presentazione)",
+      "data": "2025-06-19",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "ente": "Comune di Verona (con CFP Canossiane)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "altro",
+      "sopra_soglia": "no",
+      "motivo_soglia": "noto solo dal titolo del video di presentazione (descrizione vuota): non si accerta che contenga indicazioni sulle ondate di calore né altri contenuti di protezione civile",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Titolo del video: «Presentazione del vademecum Estate anziani 2025 - Ass. Luisa Ceni, Martina Zamboni CFP Canossiane»"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Alert System",
+      "url": "https://www.comune.verona.it/Servizi/Servizio-Alert-System",
+      "canali": [
+        "voce"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "«Il sistema può effettuare chiamate su telefoni fissi e cellulari, utilizzando liste geolocalizzate»; nessun canale dichiarato per persone sorde o cieche. La pagina della Polizia Locale sul sistema è chiusa da robots.txt."
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://www.protezionecivile.gov.it/static/0d085bb16a900fc2606a789b23a742ac/scheda-caa-alluvione-0.pdf",
+      "ente": "Dipartimento della Protezione Civile",
+      "formato": "CAA (scheda alluvione, raggiunta tramite la pagina Sei preparato? linkata dal comune)"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LGBo9a-QZws",
+      "ente": "Comune di Padova",
+      "formato": "LIS (risultato di ricerca, non pertinente a Verona)"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://polizialocale.comune.verona.it/nqcontent.cfm?a_id=92051",
+      "motivo": "sezione Protezione Civile della Polizia Locale chiusa da robots.txt"
+    },
+    {
+      "dove": "https://polizialocale.comune.verona.it/nqcontent.cfm?a_id=53464&tt=pm_agid&page=2",
+      "motivo": "pagina Video della Polizia Locale chiusa da robots.txt: possibili video informativi"
+    },
+    {
+      "dove": "https://polizialocale.comune.verona.it/nqcontent.cfm?a_id=89662",
+      "motivo": "pagina 'Nuovo sistema di alert comunale sui rischi' chiusa da robots.txt: possibili indicazioni su attenzione a persone con disabilità"
+    },
+    {
+      "dove": "https://www.youtube.com/watch?v=HgojAN-CHsY",
+      "motivo": "verificare se il vademecum Estate anziani 2025 contiene consigli sulle ondate di calore e in quali formati è distribuito"
+    },
+    {
+      "dove": "https://www.youtube.com/watch?v=ESJSVQUHxaI",
+      "motivo": "dichiarazione dell'assessore sull'incendio dell'Hotel Maxim (01/04/2026): verificare che sia rivolta alla popolazione durante l'emergenza, e sottotitoli impressi o LIS"
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Un comunicato del comune dedicato ai comportamenti in allerta e tre materiali del Dipartimento (Sei preparato? meteo-idro, Ondate di calore, Io non rischio) proposti attivamente da pagine del comune. Formato accessibile solo indiretto: scheda CAA alluvione del Dipartimento raggiungibile dalla pagina Sei preparato?. Revisione v0.3.3: aggiunta come comunicazione di crisi la dichiarazione video dell'assessore alla Protezione civile sull'incendio dell'Hotel Maxim (COC attivato lo stesso giorno). Esito invariato.",
+  "dubbi": [
+    {
+      "caso": "Comunicato stampa su un'allerta in corso che contiene raccomandazioni di comportamento: l'ho trattato come materiale del comune perché il titolo ne dichiara la funzione, ma potrebbe essere letto come notizia su un evento o come contenuto dell'avviso di allerta.",
+      "frase_del_brief_insufficiente": "Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì."
+    },
+    {
+      "caso": "Pagina Ondate di calore del Dipartimento: nomina «persone con ridotta mobilità e/o non autosufficienti» fra i soggetti a rischio; ho codificato disabilita_nominata 'si' (la ridotta mobilità è una condizione specifica), ma potrebbe valere 'fragilita'.",
+      "frase_del_brief_insufficiente": "`fragilita` quando il materiale nomina solo categorie fragili generiche («non autosufficienti», «persone fragili», «soggetti vulnerabili») senza nominare la disabilità."
+    },
+    {
+      "caso": "Le pagine del comune e del Dipartimento hanno a piè di pagina il link alla dichiarazione di accessibilità AGID dell'intero sito: l'ho considerata non riferita all'artefatto e ho codificato 'no'.",
+      "frase_del_brief_insufficiente": "`dichiarazione_accessibilita`: `si` se l'artefatto o la sua pagina dichiarano conformità a standard di accessibilità"
+    },
+    {
+      "caso": "Video «Incendio all'Hotel Maxim - Ass. Stefania Zivelonghi»: descrizione vuota; l'ho trattato come dichiarazione alla popolazione durante l'emergenza (stessa data dell'attivazione del COC), ma potrebbe essere un'intervista di aggiornamento ai giornalisti, non un messaggio rivolto ai cittadini.",
+      "frase_del_brief_insufficiente": "«Dirette, conferenze stampa e videomessaggi del sindaco o del comune alla popolazione durante un'emergenza in corso»"
+    },
+    {
+      "caso": "Ordinanze sindacali su emergenze sanitarie (Chikungunya, Dengue), limitazione dell'acqua potabile (crisi idrica) e PM10, pubblicate solo in Amministrazione trasparente: sono atti, non materiali; non le ho registrate, anche se alcune contengono prescrizioni per i cittadini.",
+      "frase_del_brief_insufficiente": "«Se l'unico contesto da cui un materiale è raggiungibile è una pagina di Amministrazione trasparente, registralo come se fosse sopra soglia ma aggiungi contesto_trasparenza: true» (non dice se un'ordinanza e' un materiale)"
+    }
+  ],
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.3-1",
+      "che_cosa": "cercate dirette, conferenze e videomessaggi del comune in emergenze in corso; trovata la dichiarazione video dell'assessore alla Protezione civile sull'incendio dell'Hotel Maxim (01/04/2026, COC attivato con ordinanza dello stesso giorno)",
+      "effetto": "+1 artefatto del comune sopra soglia con comunicazione_di_crisi: true (formati non accertati); campo aggiunto, false, agli altri"
+    },
+    {
+      "regola": "v0.3.3-5",
+      "che_cosa": "perimetro: ordinanze su PM10, acqua potabile, arbovirosi e cani nel dossier",
+      "effetto": "nessun artefatto: sono atti in Amministrazione trasparente (vedi dubbi); il servizio Alert System (gia' registrato) e' stato usato anche per l'ordigno di Parona (stampa)"
+    },
+    {
+      "regola": "v0.3.2-1, v0.3.3-3, v0.3.3-7",
+      "che_cosa": "controllati note e altri_enti_accessibili",
+      "effetto": "nessun passaggio: la scheda CAA del Dipartimento e' gia' contata come formato dell'artefatto «Sei preparato?» proposto dal comune; il video LIS di Padova non e' linkato dal comune"
+    },
+    {
+      "regola": "v0.3.2-6, v0.3.3-2",
+      "che_cosa": "esito",
+      "effetto": "invariato E1"
+    }
+  ],
+  "errori_segnalati": []
+}
