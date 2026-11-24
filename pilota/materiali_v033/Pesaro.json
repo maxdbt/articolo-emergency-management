@@ -1,0 +1,317 @@
+{
+  "comune": "Pesaro",
+  "protocollo": "v0.3.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-24",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Area tematica Protezione Civile del sito comunale interamente coperta dal dossier e dalle copie archiviate (Che cos'è, Contatti, Città cardioprotetta, Previsioni e monitoraggio, Piani di emergenza con sottopagina Deposito Fox Petroli, Alluvione, Terremoto, Organizzazione e storia, Persone con danno cognitivo, Notizie, Eventi). Il link 'Consulta il piano' rimanda alla scheda di Amministrazione trasparente (pagina di atterraggio del piano, non artefatto). La pagina 'Alluvione' contiene solo il link al video regionale 'Cosa fare durante un'alluvione' (canale Protezione Civile Regione Marche): pagina che rimanda a materiale di altro ente, non artefatto del comune. La notizia 'Rischio radiologico e nucleare' (16/02/2023) ospita il Documento tecnico e la Sintesi divulgativa del Dipartimento della Protezione Civile: materiali di altra istituzione. La pagina 'Persone con danno cognitivo' ospita una brochure dell'Ufficio del Commissario straordinario del Governo per le persone scomparse (altro ente; PDF senza testo estraibile). Notizie di allerta meteo (es. 20/07/2026) con consigli di prudenza generici: contenuto di avviso, non materiale. Canale YouTube del comune (281 video letti): nessun video informativo di protezione civile; la serie 'Io posso fare qualcosa? Puoi fare tanto' riguarda l'accessibilità urbana, 'Sicuri di essere al sicuro' le truffe. Telegram del comune linkato nel footer come canale social generale, non dichiarato come canale di allerta. sitemap.xml: 404 al prelievo."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.pesaro.pu.it/fileadmin/user_upload/COMUNE_PESARO/AREE_TEMATICHE/PROTEZIONE_CIVILE/Pagine/Fox_Petroli/Informativa_rischio_Fox_Petroli.pdf",
+      "provenienza": "https://www.comune.pesaro.pu.it/protezionecivile/piani-di-emergenza/deposito-fox-petroli/",
+      "canale": "C1",
+      "titolo": "Informazione sui rischi di incidente rilevante per la popolazione (Deposito Fox Petroli)",
+      "data": "2015",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Pieghevole del Comune (Area Manutenzioni e Protezione Civile) con norme di comportamento per riparo al chiuso ed evacuazione in caso di incidente al deposito; proposto ai cittadini dalla pagina tematica ('Consulta ... l'informativa sottostante sui rischi di incidente rilevante per la popolazione').",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "autoprotettivo"
+      ],
+      "evidenza": "«le persone impossibilitate a muoversi dovranno segnalare al Comando di polizia Municipale [...] la loro condizione e chiedere di essere prelevate al domicilio»"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=GSzT_0q3LjE",
+      "provenienza": "https://www.comune.pesaro.pu.it/protezionecivile/alluvione/",
+      "canale": "C1",
+      "titolo": "Cosa fare durante un'alluvione",
+      "data": "2021-03-29",
+      "tipo": "video",
+      "autore": "altro_ente",
+      "ente": "Regione Marche - Servizio Protezione Civile (STREAM PROJECT)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Video di consigli di comportamento ('consigli per essere preparati durante un'alluvione') linkato come unico contenuto dalla pagina 'Alluvione' dell'area tematica Protezione Civile del comune: proposto attivamente (v0.3.2-1).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Pagina comunale: 'LINK AL VIDEO YOUTUBE: Cosa fare durante un'alluvione PROTEZIONE CIVILE REGIONE MARCHE'. Descrizione: 'Ecco alcuni consigli per essere preparati durante un'alluvione'. Nessuna traccia di sottotitoli caricata; interprete LIS non dichiarato."
+    },
+    {
+      "url": "https://www.comune.pesaro.pu.it/fileadmin/user_upload/COMUNE_PESARO/AREE_TEMATICHE/PROTEZIONE_CIVILE/Notizie/2023notizie/nucleare-sintesi.pdf",
+      "provenienza": "https://www.comune.pesaro.pu.it/protezionecivile/dettaglio/news/rischio-radiologico-e-nucleare/",
+      "canale": "C1",
+      "titolo": "Rischio radiologico e nucleare: cosa sapere e cosa fare (Sintesi divulgativa)",
+      "data": "2023-02-16",
+      "tipo": "opuscolo",
+      "autore": "altro_ente",
+      "ente": "Dipartimento della Protezione Civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Sintesi divulgativa 'cosa sapere e cosa fare', prodotta per rendere i contenuti tecnici 'di piu' facile comprensione per la popolazione', scaricabile da una notizia dell'area Protezione Civile del comune: proposta attivamente (v0.3.2-1).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "Notizia comunale: 'e' stata prodotta anche una Sintesi divulgativa denominata \"Rischio radiologico e nucleare: cosa sapere e cosa fare\". I due documenti sono scaricabili si seguito'. PDF 24 pp., testo estraibile; il dossier non rileva la disabilita' nel testo letto (20.407 car.). Formati non giudicati: impaginato non visto."
+    },
+    {
+      "url": "https://www.comune.pesaro.pu.it/fileadmin/user_upload/COMUNE_PESARO/AREE_TEMATICHE/PROTEZIONE_CIVILE/Notizie/2023notizie/nucleare-tecnico.pdf",
+      "provenienza": "https://www.comune.pesaro.pu.it/protezionecivile/dettaglio/news/rischio-radiologico-e-nucleare/",
+      "canale": "C1",
+      "titolo": "Documento tecnico 'L'informazione alla popolazione per gli scenari previsti dal Piano nazionale per la gestione delle emergenze radiologiche e nucleari'",
+      "data": "2023-02-16",
+      "tipo": "opuscolo",
+      "autore": "altro_ente",
+      "ente": "Dipartimento della Protezione Civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "altro",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Documento di registro tecnico (52 pp.) che 'raccoglie le nozioni scientifiche utili per informare i decisori, gli operatori, i soccorritori e la popolazione'; la versione destinata ai cittadini e' la Sintesi divulgativa, registrata a parte.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "Notizia comunale: Documento Tecnico 'che raccoglie le nozioni scientifiche utili per informare i decisori, gli operatori, i soccorritori e la popolazione potenzialmente esposta'. PDF 52 pp., testo estraibile; disabilita' non rilevata dal dossier nel testo letto."
+    },
+    {
+      "url": "https://www.comune.pesaro.pu.it/fileadmin/user_upload/COMUNE_PESARO/AREE_TEMATICHE/PROTEZIONE_CIVILE/Pagine/Persone_scomparse/brochure-persone-con-danno-cognitivo.pdf",
+      "provenienza": "https://www.comune.pesaro.pu.it/protezionecivile/persone-con-danno-cognitivo/",
+      "canale": "C1",
+      "titolo": "Brochure riguardante l'allontanamento delle persone con danno cognitivo",
+      "data": "",
+      "tipo": "opuscolo",
+      "autore": "altro_ente",
+      "ente": "Ufficio del Commissario straordinario del Governo per le persone scomparse",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Indicazioni ai familiari e ai cittadini su come prevenire l'allontanamento e 'sul comportamento da tenere quando si incontra una persona in evidente stato di disorientamento'; proposta da una pagina dedicata dell'area tematica Protezione Civile del comune (v0.3.2-1). Appartenenza al perimetro di protezione civile in dubbio: vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "no",
+      "info_solo_visiva": "si",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "Pagina comunale: 'brochure ... rivolta sia ai familiari della persona a rischio di scomparsa, sia ai cittadini' su persone 'con danno cognitivo (Alzheimer o altro tipo di demenza)'. PDF senza testo estraibile (dalla prima codifica): illeggibile da screen reader."
+    },
+    {
+      "url": "https://www.comune.pesaro.pu.it/fileadmin/user_upload/COMUNE_PESARO/AREE_TEMATICHE/AMBIENTE/Notizie/2026notizie/Immagini/manifesto_acqua_dolcini_1cb1cd1b2b.jpg",
+      "provenienza": "https://www.comune.pesaro.pu.it/protezionecivile/dettaglio/news/risparmio-idrico-e-limitazioni-utilizzo-dellacqua-potabile/ (11/2025) ; https://www.comune.pesaro.pu.it/protezionecivile/dettaglio/news/limitazioni-utilizzo-acqua-potabile-8/ (07/2026)",
+      "canale": "C1",
+      "titolo": "Manifesto risparmio idrico (Dolcini)",
+      "data": "2025-11 / 2026-07",
+      "tipo": "infografica",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Crisi idrica nel perimetro (v0.3.2.1). Manifesto con 'consigli su come risparmiare acqua quotidianamente', allegato come file a due notizie dell'area Protezione Civile del comune durante le ordinanze di siccita'. Il testo delle notizie (divieti e inviti) resta comunicato scritto, non artefatto.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "no",
+      "info_solo_visiva": "si",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Notizia 11/2025: 'Nel file seguente e' possibile trovare consigli su come risparmiare acqua quotidianamente'; immagine JPG con testo alternativo solo 'Manifesto risparmio idrico': i consigli sono dati solo per immagine. Immagine non vista; autore presunto dal contesto."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Altoparlanti automontati (rischio industriale Fox Petroli)",
+      "url": "https://www.comune.pesaro.pu.it/fileadmin/user_upload/COMUNE_PESARO/AREE_TEMATICHE/PROTEZIONE_CIVILE/Pagine/Fox_Petroli/Informativa_rischio_Fox_Petroli.pdf",
+      "canali": [
+        "voce"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "«allertata a mezzo di altoparlanti automontati»; per la mobilità è prevista solo l'autosegnalazione al Comando di Polizia Municipale delle persone impossibilitate a muoversi, non un elenco per chiamate mirate; nessun canale dichiarato per persone sorde"
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "sistemi_allerta / altoparlanti Fox Petroli",
+      "motivo": "attenzione_mobilita codificata 'no': l'informativa prevede solo l'autosegnalazione delle persone impossibilitate a muoversi per essere prelevate (assistenza all'evacuazione), non un'individuazione da parte del sistema; da confermare."
+    },
+    {
+      "dove": "https://www.comune.pesaro.pu.it/fileadmin/user_upload/COMUNE_PESARO/AREE_TEMATICHE/AMBIENTE/Notizie/2026notizie/Immagini/manifesto_acqua_dolcini_1cb1cd1b2b.jpg",
+      "motivo": "Manifesto risparmio idrico non visto: verificare contenuto (consigli), autore (comune o altro) e se i consigli compaiono anche in testo."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Sopra soglia: il pieghevole comunale Fox Petroli, il manifesto sul risparmio idrico e, per la v0.3.2-1, tre materiali di altri enti proposti dalle pagine del comune (video regionale sull'alluvione, sintesi divulgativa DPC sul rischio nucleare, brochure del Commissario per le persone scomparse). Sotto soglia: il Documento tecnico DPC. Nessun formato accessibile accertato; due materiali (brochure, manifesto) sono solo immagine.",
+  "dubbi": [
+    {
+      "caso": "Attenzione alla mobilità del sistema di allerta a voce (altoparlanti) per il rischio Fox Petroli: l'informativa chiede alle persone impossibilitate a muoversi di autosegnalarsi alla Polizia Municipale.",
+      "frase_del_brief_insufficiente": "«attenzione_mobilita: il sistema individua e avvisa le persone con disabilità, per esempio elenchi per chiamate mirate»"
+    },
+    {
+      "caso": "Formati 'no' sul pieghevole Fox Petroli assegnati avendo letto il testo estratto (circa 3000 caratteri su 2 pagine), non l'impaginato grafico.",
+      "frase_del_brief_insufficiente": "«Un formato vale no solo se hai visto l'artefatto (testo aperto, descrizione completa)»"
+    },
+    {
+      "caso": "Brochure del Commissario straordinario per le persone scomparse sull'allontanamento delle persone con danno cognitivo, collocata dal comune nell'area tematica Protezione Civile: registrata sopra soglia, ma la ricerca di persone scomparse non e' nell'elenco del perimetro.",
+      "frase_del_brief_insufficiente": "'Perimetro: rientrano anche gli ordigni bellici ..., l'inquinamento dell'aria ..., gli animali domestici in emergenza e le epidemie animali' (l'elenco non dice se la prevenzione dell'allontanamento e la ricerca di persone scomparse siano protezione civile)."
+    },
+    {
+      "caso": "Documento tecnico DPC sul rischio nucleare, offerto dalla stessa notizia del comune insieme alla sintesi: tenuto sotto soglia perche' di registro tecnico e rivolto anche a decisori e operatori.",
+      "frase_del_brief_insufficiente": "'Un materiale di un altro ente ... e' sopra soglia se il comune lo propone attivamente ai cittadini' (non dice se la proposta attiva prevalga sul criterio del registro tecnico-amministrativo)."
+    }
+  ],
+  "revisione_di": "v0.3",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.2-1",
+      "che_cosa": "Video regionale 'Cosa fare durante un'alluvione', unico contenuto della pagina comunale 'Alluvione', prima in note come 'pagina che rimanda a materiale di altro ente'.",
+      "effetto": "nuovo artefatto sopra soglia (altro_ente, Regione Marche)"
+    },
+    {
+      "regola": "v0.3.2-1",
+      "che_cosa": "Sintesi divulgativa DPC 'Rischio radiologico e nucleare: cosa sapere e cosa fare', scaricabile da una notizia comunale, prima in note.",
+      "effetto": "nuovo artefatto sopra soglia (altro_ente, DPC)"
+    },
+    {
+      "regola": "v0.3.2-1",
+      "che_cosa": "Documento tecnico DPC sul nucleare, nella stessa notizia, prima in note.",
+      "effetto": "nuovo artefatto sotto soglia (registro tecnico)"
+    },
+    {
+      "regola": "v0.3.2-1",
+      "che_cosa": "Brochure del Commissario straordinario per le persone scomparse, ospitata in una pagina dell'area Protezione Civile, prima in note.",
+      "effetto": "nuovo artefatto sopra soglia (altro_ente), con dubbio sul perimetro"
+    },
+    {
+      "regola": "v0.3.2.1",
+      "che_cosa": "Crisi idrica nel perimetro: manifesto con consigli di risparmio idrico allegato a due notizie dell'area Protezione Civile (11/2025, 07/2026), non considerato dalla prima codifica.",
+      "effetto": "nuovo artefatto sopra soglia (comune), solo immagine"
+    },
+    {
+      "regola": "v0.3.3-5",
+      "che_cosa": "Notizia sul presunto ordigno bellico in mare a Baia Flaminia (ordinanza della Capitaneria, invito alla prudenza): nel perimetro ma comunicato scritto su un evento. Notizia sul lupo: animali selvatici, non domestici in emergenza.",
+      "effetto": "nessuno: non artefatti"
+    },
+    {
+      "regola": "v0.3.2-5",
+      "che_cosa": "Altoparlanti automontati Fox Petroli.",
+      "effetto": "direzione 'ente_cittadino' aggiunta"
+    },
+    {
+      "regola": "v0.3.2-8",
+      "che_cosa": "fmt_sottotitoli del pieghevole Fox Petroli (PDF).",
+      "effetto": "da 'no' a 'n/a'"
+    },
+    {
+      "regola": "v0.3.2-3, v0.3.3-1",
+      "che_cosa": "Cercate dirette, conferenze e videomessaggi del sindaco su Covid o emergenze nel canale del comune: nessuno fra i video trattenuti.",
+      "effetto": "nessuno; campi aggiunti a false"
+    },
+    {
+      "regola": "v0.3.2-6, v0.3.3-2",
+      "che_cosa": "Verificato l'esito.",
+      "effetto": "E1 confermato; artefatti sopra soglia da 1 a 5"
+    }
+  ],
+  "errori_segnalati": []
+}
