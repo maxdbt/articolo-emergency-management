@@ -1,0 +1,179 @@
+{
+ "comune": "Trapani",
+ "protocollo": "v0.3.3",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-24",
+ "revisione_di": "v0.3.2",
+ "prelievi_aggiuntivi": 4,
+ "canali": {
+  "C1_sito": "parziale",
+  "C2_video": "esplorato",
+  "C4_allertamento": "esplorato",
+  "C7_motore": "esplorato",
+  "note": "C1: sito Designers Italia (WordPress), 75 pagine aperte dal dossier con tetto di 100 richieste raggiunto; aperte le sezioni Protezione civile (argomento, unita organizzativa, punto di contatto) e Risposta alle emergenze; con 2 prelievi aperte le due notizie recenti dell'argomento Protezione civile non coperte dal dossier (allerta 17/2/2026 e 10/10/2026). C2: due canali YouTube del comune individuati (Comune di Trapani, Comune Trapani), nessun video in tema; i 29 video in tema sono di emittenti o altri enti. C4: nessun sistema di allertamento comunale (SMS, app, Telegram) trovato nel sito. C7: 12 ricerche, nessun materiale del comune con segnali di accessibilita."
+ },
+ "artefatti": [
+  {
+   "url": "https://www.iononrischio.gov.it/it/preparati/terremoto/",
+   "provenienza": "linkato dalla notizia comunale https://comune.trapani.it/novita/io-non-rischio-terremoto/ (Scarica il materiale informativo dal sito governativo)",
+   "canale": "C1",
+   "titolo": "Io non rischio - Terremoto: materiale informativo",
+   "data": "pagina comunale aggiornata il 28/11/2024",
+   "tipo": "pagina_web",
+   "autore": "altro_ente",
+   "ente": "Dipartimento della Protezione Civile / campagna Io non rischio",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "materiale di autoprotezione di altro ente proposto attivamente dal comune in una sua notizia (v0.3.2 n.1)",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "notizia del comune: «Sapere in quale zona sismica si vive [...] permette di affrontare con consapevolezza il terremoto» + link «Scarica il materiale informativo dal sito governativo». Revisione: pagina di destinazione e sottopagina «Cosa fare - Terremoto» aperte con due prelievi: testo HTML con norme prima/durante/dopo («Mettiti nel vano di una porta inserita in un muro portante»), allegato «Sfogliabile multirischio INR», un contenuto di terze parti incorporato (verosimilmente video) non visibile senza consenso ai cookie; nessuna menzione di disabilita o LIS nel testo."
+  },
+  {
+   "url": "https://comune.trapani.it/wp-content/uploads/2024/05/vademecum.pdf",
+   "provenienza": "https://comune.trapani.it/documento_pubblico/vademecum-buone-pratiche-finalizzate-al-risparmio-idrico-ed-alla-riduzione-dei-consumi/ (Documenti e Dati, argomenti Acqua e Comunicazione istituzionale)",
+   "canale": "C1",
+   "titolo": "Vademecum delle azioni e buone pratiche finalizzate al risparmio idrico potabile ed alla riduzione dei consumi",
+   "data": "2024-05-08",
+   "tipo": "opuscolo",
+   "autore": "altro_ente",
+   "ente": "Autorita di Bacino del Distretto Idrografico della Sicilia (Regione Siciliana)",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "crisi idrica (v0.3.2.1); buone pratiche per i cittadini; materiale regionale pubblicato e proposto dal comune su una sua pagina documento con argomento Comunicazione istituzionale (v0.3.2 n.1)",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "«e stato elaborato questo vademecum, contenente suggerimenti e buone pratiche, errori da evitare [...] per ottenere un buon risparmio idrico»; pagina comunale: «diffuso dalla Regione Siciliana». PDF 3 pagine, testo estraibile."
+  },
+  {
+   "url": "https://comune.trapani.it/novita/misure-per-la-prevenzione-degli-incendi-stagione-2025/",
+   "provenienza": "notizie del comune sulle ordinanze antincendio (2022, 2023, 2024, 2025)",
+   "canale": "C1",
+   "titolo": "Misure per la prevenzione degli incendi (notizie annuali sull'ordinanza sindacale)",
+   "data": "2022-2025",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "ente": "Comune di Trapani",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "sintesi di registro tecnico-amministrativo: la notizia riproduce i divieti dell'ordinanza (rivolti anche a gestori, imprese, proprietari), non e un materiale informativo di autoprotezione",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 4,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "2025: «una serie di divieti atti sensibilizzare i cittadini sui rischi e sulle misure di prevenzione [...] E' fatto divieto [...] di: a) accendere fuochi di ogni genere»"
+  }
+ ],
+ "sistemi_allerta": [],
+ "altri_enti_accessibili": [
+  {
+   "url": "https://www.youtube.com/watch?v=fcOAZa_Vcrg",
+   "ente": "Ente Nazionale Sordi (video nazionale, non linkato dal comune)",
+   "formato": "LIS"
+  }
+ ],
+ "da_verificare_umano": [
+  {
+   "dove": "https://comune.trapani.it/ (sitemap: 82 URL pertinenti, tetto di 100 richieste raggiunto)",
+   "motivo": "il dossier potrebbe non aver aperto tutte le notizie di protezione civile; l'esito E1 non dipende da questo"
+  },
+  {
+   "dove": "https://www.iononrischio.gov.it/it/preparati/terremoto/cosa-fare/",
+   "motivo": "contenuto di terze parti incorporato (probabile video) non visibile dallo strumento: verificare LIS o sottotitoli, che conterebbero per v0.3.3-7"
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "esito_precedente": "E1_sopra_soglia",
+ "motivazione_esito": "Due materiali di altri enti proposti attivamente dal comune: il materiale Io non rischio - terremoto linkato da una notizia comunale e il vademecum regionale sul risparmio idrico pubblicato su una pagina comunale. Nessun materiale prodotto dal comune stesso sopra soglia; nessun video in tema sui canali YouTube comunali; nessun sistema di allerta trovato. Revisione v0.3.3: nessun cambiamento di soglia o di esito; precisati i formati della sezione Io non rischio linkata dal comune (nessun formato accessibile visto, video incorporato non accertato).",
+ "dubbi": [
+  {
+   "caso": "Notizie che riproducono ordinanze (antincendio; allerta meteo 17/2/2026 con divieti di accesso a moli e litorali e richiamo alle 'regole di autoprotezione'; allerta 10/10/2026 'si raccomanda alla cittadinanza la massima prudenza'). Le ho trattate come sintesi di registro amministrativo (antincendio, sotto soglia) o come notizie su eventi/avvisi (allerta, non artefatti), ma contengono comportamenti prescritti ai cittadini.",
+   "frase_del_brief_insufficiente": "sintesi di registro tecnico-amministrativo; [...] Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì (qui non esiste un sistema di allerta comunale a cui attribuirle)"
+  },
+  {
+   "caso": "Vademecum regionale sul risparmio idrico: e pubblicato su una scheda 'Documento (tecnico) di supporto' della sezione Documenti e Dati, non in una notizia o in una pagina di rischio. L'ho considerato proposto attivamente (argomento Comunicazione istituzionale), ma la scheda documento e un contesto vicino all'archivio.",
+   "frase_del_brief_insufficiente": "lo linka o lo incorpora in una sua pagina, lo annuncia in una sua notizia"
+  },
+  {
+   "caso": "La notizia comunale «Emergenza Covid-19» (15/01/2022) allega la «Tabella attività consentite» del Governo e le linee guida del Ministero della salute: materiali di altri enti proposti dal comune in emergenza sanitaria, ma di registro normativo (che cosa e consentito), non indicazioni di autoprotezione; lasciati fuori dagli artefatti come nella prima codifica.",
+   "frase_del_brief_insufficiente": "«Emergenze sanitarie (Covid-19 e simili). I materiali rientrano» insieme a «I comunicati scritti restano regolati come prima»"
+  },
+  {
+   "caso": "Il link comunale porta alla sezione Terremoto di Io non rischio, che rimanda a tutte le schede Preparati e allo Sfogliabile multirischio; ho mantenuto un solo artefatto (la sezione terremoto) e non ho esteso la proposta attiva all'intero portale.",
+   "frase_del_brief_insufficiente": "«Link a una raccolta di un altro ente (galleria video, sezione di un portale): se il comune la linka da una sua pagina, i materiali che contiene sono proposti attivamente»"
+  }
+ ],
+ "modifiche_revisione": [
+  {
+   "regola": "v0.3.3-7, v0.3.2-1",
+   "che_cosa": "aperte con due prelievi la sezione Terremoto di Io non rischio linkata dalla notizia comunale e la sua pagina «Cosa fare»",
+   "effetto": "formati precisati: easy_to_read e CAA da non_accertato a no, info_solo_visiva no, disabilita_nominata da non_accertato a no; LIS e audio restano non_accertato (video incorporato non visibile); nessun formato accessibile guadagnato"
+  },
+  {
+   "regola": "v0.3.3-1, v0.3.2-3",
+   "che_cosa": "aggiunto comunicazione_di_crisi; ricontrollate le notizie Covid e allerte (trombe d'aria 9/10/2026)",
+   "effetto": "tutti false: solo ordinanze e comunicati scritti; i canali YouTube comunali (8 video) non hanno dirette o videomessaggi di crisi; i video sulle trombe d'aria sono di testate terze"
+  },
+  {
+   "regola": "v0.3.3-5, v0.3.2.1",
+   "che_cosa": "perimetro (crisi idrica, ordigni, aria, animali)",
+   "effetto": "nessun cambiamento: il vademecum sul risparmio idrico era gia sopra soglia; le notizie su autobotti e divieti d'uso dell'acqua restano notizie su eventi"
+  },
+  {
+   "regola": "v0.3.2-6, v0.3.3-2",
+   "che_cosa": "esito",
+   "effetto": "E1 confermato"
+  }
+ ],
+ "errori_segnalati": [],
+ "note": "Notizie su allerte meteo, ordinanze di chiusura scuole, attivazione COC, emergenza idrica (autobotti, divieto uso acqua), Covid-19 (ordinanze zona arancione, buoni spesa), ristori alluvionali: notizie su eventi o atti, non artefatti. La pagina Piano di protezione civile e la scheda dell'unita organizzativa sono pagine di atterraggio del piano. La notizia sul caldo rimanda a un'ordinanza regionale per i lavoratori (non cittadinanza). Il comune ha introdotto interpreti LIS nel Consiglio comunale (C7, stampa locale): non riguarda la protezione civile."
+}
