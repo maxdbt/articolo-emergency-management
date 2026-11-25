@@ -12,9 +12,9 @@ BASE = pathlib.Path(__file__).resolve().parent.parent / "pilota" / "materiali_v0
 
 RADICE = {"comune", "protocollo", "codificatore", "data", "prelievi_aggiuntivi", "canali",
           "artefatti", "sistemi_allerta", "altri_enti_accessibili", "da_verificare_umano",
-          "esito", "esito_precedente", "motivazione_esito", "dubbi", "note", "revisione_di",
+          "esito", "esito_precedente", "motivazione_esito", "dubbi", "revisione_di",
           "modifiche_revisione", "errori_segnalati"}
-OBBLIGATORI = RADICE - {"note"}
+OBBLIGATORI = set(RADICE)
 
 FMT = {"si", "dichiarato", "no", "non_accertato"}
 ART = {
