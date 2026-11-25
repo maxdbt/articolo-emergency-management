@@ -231,13 +231,72 @@ Il registro con le motivazioni è in `pilota/REGISTRO_brief.md` (non leggerlo).
    linka da una sua pagina, i materiali che contiene sono **proposti attivamente**, e i loro
    formati (per esempio una collana in LIS) contano.
 
+**Modifiche v0.3.4 (24/11/2026). Prevalgono su quanto scritto sopra, comprese le v0.3.3.**
+1. **Comunicazione di crisi: decide il contenuto** (sostituisce v0.3.3-1). È sopra soglia, con
+   `"comunicazione_di_crisi": true`, un audiovisivo in cui un rappresentante del comune (sindaco,
+   giunta, dirigenti, protezione civile) si rivolge ai cittadini durante un'emergenza in corso, in
+   **qualsiasi formato** (diretta, conferenza o punto stampa, videomessaggio, servizio del notiziario
+   del comune, intervista montata e pubblicata dal comune), **solo se dà informazioni utili ad
+   agire**: che cosa fare, dove andare, quali servizi sono attivi, lo stato del pericolo.
+   - **Non sono sopra soglia:** ringraziamenti, cronaca, sopralluoghi senza indicazioni, riprese
+     dell'evento, sedute consiliari, resoconti di delibere, servizi di testate terze. Si registrano
+     sotto soglia con `"motivo_soglia": "crisi senza informazioni utili ad agire"`, se sono sul
+     canale del comune.
+   - Se il contenuto non si può accertare (descrizione vuota, video non visibile), metti
+     `sopra_soglia: "no"` con `"motivo_soglia": "contenuto non accertato"` e una voce in
+     `da_verificare_umano`.
+2. **Covid: stesso criterio** (restringe v0.3.2-3 per gli audiovisivi). Un audiovisivo Covid del
+   comune è sopra soglia solo se dà informazioni utili ad agire; l'annuncio di un servizio attivo
+   (spesa a domicilio, numero di assistenza) conta. `emergenza_sanitaria: true` resta.
+3. **Ogni link conta** (estende v0.3.2-1 e v0.3.3-7). Ogni link del comune a un sito o a una
+   raccolta di un altro ente rende **proposti attivamente** i materiali per i cittadini che contiene,
+   comprese:
+   - le home dei portali di allerta regionali;
+   - gli elenchi di link («Info utili»);
+   - i link fatti per un altro scopo (per esempio un questionario).
+   Registra **un artefatto per ogni sito o raccolta linkati che contengano materiali per i
+   cittadini**, con `autore: altro_ente`, `ente`, `n_elementi` se noto, e i formati che vi trovi
+   (`non_accertato` se non l'hai aperto; in quel caso `"raggiungibilita": "verificata"` solo se il
+   link risponde). Un sito linkato che non contiene materiali per i cittadini (home istituzionale
+   senza sezioni informative note) non si registra. Il **modulo standard di piattaforma** mai
+   richiamato dal comune resta sotto soglia come prima.
+4. **Inquinamento dell'aria** (precisa v0.3.3-5): sopra soglia i consigli sanitari **e** le misure
+   temporanee decise per un episodio (blocchi del traffico, limiti al riscaldamento); i sistemi che
+   le comunicano sono sistemi di allerta. Sotto soglia le buone pratiche generiche non legate a un
+   episodio (`"motivo_soglia": "buone pratiche generiche"`).
+5. **Formati dichiarati e non visti.** Tutti i campi `fmt_*` (tranne `fmt_lingua_straniera`)
+   ammettono `dichiarato`: l'autore afferma il formato, ma non l'hai visto. `si` vale solo per ciò
+   che hai visto, o che il dossier documenta (traccia caricata, testo aperto). **Eccezione
+   invariata:** `fmt_lis` resta `si` quando interprete o LIS sono dichiarati nel titolo o nella
+   descrizione **del video stesso**, con la voce in `da_verificare_umano`; usa `dichiarato` per la LIS
+   affermata altrove (per esempio in una pagina che presenta una collana). Nuovo campo
+   `"fmt_audiodescrizione": "si|dichiarato|no|non_accertato|n/a"` per gli audiovisivi (`n/a` per il
+   resto); l'audiodescrizione **non** va in `fmt_braille_audio`.
+6. **Coproduzione per attribuzione** (precisa v0.3.3-4): `coproduzione_ente` quando il materiale, o
+   la pagina del comune che lo presenta, **attribuisce il contenuto anche a un altro ente** («in
+   collaborazione con», «a cura di», loghi leggibili, più enti che intervengono nello stesso
+   audiovisivo, misure trasmesse dal comune ma decise da un altro ente). Senza alcuna attribuzione
+   l'autore resta `comune`.
+7. **Perimetro.**
+   - **Dentro:** le epidemie umane trasmesse da vettori (West Nile, Chikungunya, Dengue), e le
+     **ordinanze** pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza.
+     L'ordinanza conta come materiale: `tipo: "altro"`, `"motivo_soglia": "ordinanza con
+     prescrizioni"`. Vale anche se si trova solo in Amministrazione trasparente, con
+     `contesto_trasparenza: true`.
+   - **Fuori:** le persone scomparse (non sono un'emergenza collettiva) e l'accoglienza dei profughi.
+8. **Destinatario prima della proposta attiva.** Il link del comune decide l'autore, non la soglia:
+   un materiale scritto per tecnici o amministrazioni (documenti tecnici, piani, relazioni) resta
+   sotto soglia anche se il comune lo linka (`"motivo_soglia": "registro tecnico"`).
+9. **`emergenza_sanitaria: true`** solo per le epidemie umane (Covid, arbovirosi). Le epidemie animali
+   sono nel perimetro, ma con `false`.
+
 ## Output: un file per comune, scritto APPENA finito quel comune
 
 `pilota/materiali_v03/<Comune>.json`, in UTF-8. **Scrivilo prima di passare al comune successivo.**
 
 ```json
 {
-  "comune": "…", "protocollo": "v0.3.3", "codificatore": "<modello>", "data": "AAAA-MM-GG",
+  "comune": "…", "protocollo": "v0.3.4", "codificatore": "<modello>", "data": "AAAA-MM-GG",
   "prelievi_aggiuntivi": 0,
   "canali": {"C1_sito": "esplorato|parziale|bloccato", "C2_video": "…", "C4_allertamento": "…",
              "C7_motore": "…", "note": "…"},
@@ -248,10 +307,10 @@ Il registro con le motivazioni è in `pilota/REGISTRO_brief.md` (non leggerlo).
     "sopra_soglia": "si|no", "motivo_soglia": "…", "noto_da_resoconto": false,
     "raggiungibilita": "verificata|bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 1,
     "dichiarazione_accessibilita": "si|no",
-    "fmt_lis": "si|no|non_accertato",
-    "fmt_sottotitoli": "impressi|traccia_comune|no|non_accertato|n/a", "sottotitoli_traccia": "si|no|n/a",
-    "fmt_easy_to_read": "si|no|non_accertato", "fmt_caa": "si|no|non_accertato",
-    "fmt_braille_audio": "si|no|non_accertato", "fmt_lingua_straniera": [],
+    "fmt_lis": "si|dichiarato|no|non_accertato",
+    "fmt_sottotitoli": "impressi|traccia_comune|dichiarato|no|non_accertato|n/a", "sottotitoli_traccia": "si|no|n/a",
+    "fmt_easy_to_read": "si|dichiarato|no|non_accertato", "fmt_caa": "si|dichiarato|no|non_accertato",
+    "fmt_braille_audio": "si|dichiarato|no|non_accertato", "fmt_audiodescrizione": "si|dichiarato|no|non_accertato|n/a", "fmt_lingua_straniera": [],
     "testo_estraibile": "si|parziale|no|n/a", "info_solo_visiva": "si|no|non_accertato",
     "disabilita_nominata": "si|fragilita|no|non_accertato",
     "orientamento": ["assistenziale", "autoprotettivo", "partecipativo"],
