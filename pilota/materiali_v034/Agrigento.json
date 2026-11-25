@@ -1,0 +1,193 @@
+{
+  "comune": "Agrigento",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-25",
+  "prelievi_aggiuntivi": 11,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "C1: il dossier ha raggiunto il tetto di 100 richieste, quasi tutte su avvisi di allerta (meteo DRPC e incendi/calore). Prelievi aggiuntivi v0.3.3 (6): pagina ufficio Protezione civile (solo competenze, contatti, link alle Funzioni di supporto del piano e alla delibera di approvazione), pagina argomento Protezione civile (elenca solo notizie/avvisi), avviso di preallertamento calore del 14/07/2026, tre ricerche interne al sito (norme di comportamento, vademecum, piano protezione civile): nessun materiale informativo. Pagina ufficio: dichiara 'programmi di sensibilizzazione per i cittadini' ma non linka alcun materiale. Il Regolamento di protezione civile (PDF) e le Funzioni di supporto sono atti, non materiali. La pagina ufficio e il piano (2022, DGC 256/2022) non sono artefatti. C2: nessun canale YouTube del comune trovato; i 34 video sono di emittenti locali o di altri enti (cronaca, esercitazioni): nessun audiovisivo del comune durante un'emergenza in corso. C7: 38 esterni pertinenti, solo notizie e pagine di altri enti; un articolo di stampa (agrigentonotizie, luglio 2026) riporta 'i consigli del Comune' sull'ondata di calore, coerente con l'avviso di preallertamento, quindi contenuto di un avviso. Il comunicato sulla crisi idrica (ottobre 2024) e' un comunicato scritto: resta una notizia su un evento. Revisione v0.3.4: link esterni delle pagine archiviate ricontrollati (v0.3.4-3): l'unico link a un sito di un altro ente pertinente e' il link nel pie' di pagina alla home istituzionale della Regione Siciliana (www.regione.sicilia.it/), senza sezioni informative per i cittadini note dal dossier come linkate: non registrato (vedi dubbi); il link al portale DRPC compare solo dentro i PDF degli avvisi regionali, che sono documenti della Regione. Ordinanze (v0.3.4-7): cercate negli elenchi delle pagine argomento archiviate; 5 prelievi della revisione: pagina e PDF dell'ordinanza n. 69/2026 (divieti per allerta arancione), pagina e PDF dell'ordinanza n. 48/2026 (animali e caldo), PDF dell'ordinanza n. 47/2026 (crisi idrica Maddalusa)."
+  },
+  "artefatti": [
+    {
+      "url": "https://comune.agrigento.it/wp-content/uploads/sites/192/2026/09/Ordinanza-sindacale-nr69-del-19.09.2026-.pdf",
+      "provenienza": "https://comune.agrigento.it/novita/divieti-ed-interdizioni-a-garanzia-della-pubblica-incolumita-a-causa-di-avverse-condizioni-meteo/ (avviso, linkato dalla pagina argomento Protezione civile)",
+      "canale": "C1",
+      "titolo": "Ordinanza sindacale n. 69 del 19.09.2026 - Divieti ed interdizioni a garanzia della pubblica incolumita' a causa di avverse condizioni meteo",
+      "data": "2026-09-19",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "Comune di Agrigento",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "ordinanza con prescrizioni",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "no",
+      "info_solo_visiva": "si",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Pagina dell'avviso: 'Divieti ed interdizioni a garanzia della pubblica incolumita' a causa di avverse condizioni meteo fino alle ore 24:00 del 20/09/2026 - Codice di allerta: ARANCIONE - Fase operativa: PREALLARME'. Il PDF dell'ordinanza (4 pagine) non ha testo estraibile: i divieti sono leggibili solo come immagine."
+    },
+    {
+      "url": "https://comune.agrigento.it/wp-content/uploads/sites/192/2026/07/OrdinanzaSindacale202648_signed.pdf",
+      "provenienza": "https://comune.agrigento.it/novita/misure-urgenti-per-la-tutela-del-benessere-degli-animali-daffezione/ (avviso, elencato nella pagina argomento Accesso all'informazione)",
+      "canale": "C1",
+      "titolo": "Ordinanza sindacale n. 48/2026 - Misure urgenti per la tutela del benessere degli animali d'affezione durante il periodo estivo e per la prevenzione dei rischi derivanti dall'esposizione alle elevate temperature",
+      "data": "2026-07-22",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "Comune di Agrigento",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "ordinanza con prescrizioni",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'Il nostro territorio comunale e' interessato da elevate temperature ed ondate di calore ... ORDINA ... Il divieto di detenzione degli animali d'affezione, dalle ore 09.30 alle ore 19.30, su balconi, terrazze ... esposti al sole. Il divieto di lasciare animali all'interno di veicoli parcheggiati ... I proprietari ... sono tenuti a garantire la costante disponibilita' di acqua fresca e pulita'."
+    },
+    {
+      "url": "https://comune.agrigento.it/wp-content/uploads/sites/192/2026/07/Ordinanza-Sindacale-2026-47.pdf",
+      "provenienza": "https://comune.agrigento.it/novita/attivazione-del-centro-operativo-comunale-coc-al-fine-di-prevenire-linsorgenza-dellemergenza-igienico-sanitaria-nei-confronti-dei-soggetti-fragili-n-contrada-maddalusa/ (avviso, linkato dalla pagina argomento Protezione civile)",
+      "canale": "C1",
+      "titolo": "Ordinanza sindacale n. 47 del 17.07.2026 - Attivazione del centro operativo comunale (COC) al fine di prevenire l'insorgenza dell'emergenza igienico-sanitaria nei confronti dei soggetti fragili in contrada Maddalusa",
+      "data": "2026-07-17",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "Comune di Agrigento",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "ordinanza: dispositivo non letto, prescrizioni ai cittadini non accertate",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "fragilita",
+      "orientamento": ["assistenziale"],
+      "evidenza": "Premesse (testo letto fino a 3500 caratteri): emergenza igienico-sanitaria 'per la mancata fornitura di acqua potabile'; i tavoli in Prefettura hanno convenuto, 'previa attivazione del C.O.C. ... di provvedere, con mezzi comunali' alla fornitura alle 'fasce piu' deboli che non possono fronteggiare la carenza di approvvigionamento idrico'. Il dispositivo non e' stato letto; la pagina dell'avviso indica il numero del COC e il modulo per chiedere la fornitura."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Avvisi alla cittadinanza pubblicati sul sito comunale (allerta meteo DRPC, rischio incendi e ondate di calore)",
+      "url": "https://comune.agrigento.it/argomento/protezione-civile/",
+      "canali": [],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "Avviso di preallertamento 14/07/2026: 'l'Amministrazione invita la cittadinanza a osservare le seguenti raccomandazioni: evitare la permanenza all'aperto ... per i soggetti fragili (anziani, persone con patologie croniche, donne in gravidanza, neonati e allettati), permanere in locali climatizzati'. Gli avvisi DRPC sono ripubblicati anche come immagini JPG/PNG accanto al PDF testuale. Nessun canale dichiarato per persone sorde o cieche."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.reportsicilia.it/agrigento-prima-il-video-e-poi-lordinanza-sodano-trasforma-un-atto-gia-standardizzato-in-uno-spettacolo-social/",
+      "motivo": "Il titolo dell'articolo (C7, solo titolo) attesta un video del sindaco sui social prima di un'ordinanza: potrebbe essere un audiovisivo durante un'emergenza in corso con informazioni utili ad agire (v0.3.4-1), pubblicato su un canale del comune non apribile da noi (presumibilmente Facebook). Non aperto: nessun dato su data, evento, canale e contenuto."
+    },
+    {
+      "dove": "https://comune.agrigento.it/novita/divieti-ed-interdizioni-a-garanzia-della-pubblica-incolumit-a-causa-di-avverse-condizioni-meteo/",
+      "motivo": "Avviso del 09/10/2026 'Divieti ed interdizioni a garanzia della pubblica incolumita' a causa di avverse condizioni meteo - Allerta Arancione', elencato nelle pagine argomento: probabilmente una seconda ordinanza con prescrizioni (v0.3.4-7), come la n. 69/2026. Non aperto per il tetto di 5 prelievi della revisione; non registrato."
+    },
+    {
+      "dove": "https://comune.agrigento.it/wp-content/uploads/sites/192/2026/07/Ordinanza-Sindacale-2026-47.pdf",
+      "motivo": "Ordinanza sulla crisi idrica di Maddalusa: letto solo il testo delle premesse (troncato a 3500 caratteri). Verificare se il dispositivo contiene indicazioni ai cittadini (come chiedere la fornitura): in tal caso sale sopra soglia come ordinanza con prescrizioni."
+    },
+    {
+      "dove": "https://comune.agrigento.it/wp-content/uploads/sites/192/2026/09/Ordinanza-sindacale-nr69-del-19.09.2026-.pdf",
+      "motivo": "PDF senza testo estraibile: verificare a vista il contenuto dei divieti e se nomina disabilita' o fragilita'."
+    }
+  ],
+  "esito_precedente": "E3_assenza_documentata",
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Due ordinanze sindacali con prescrizioni ai cittadini in un'emergenza, pubblicate in avvisi del sito, entrano nel perimetro (v0.3.4-7): la n. 69/2026 (divieti per allerta meteo arancione) e la n. 48/2026 (animali d'affezione e ondate di calore). Almeno un artefatto sopra soglia: E1. L'ordinanza n. 47/2026 (crisi idrica) e' registrata sotto soglia perche' il dispositivo non e' stato letto. Nessun audiovisivo del comune; nessun link del comune a raccolte di altri enti con materiali per i cittadini.",
+  "revisione_di": "v0.3.3",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "Cercate le ordinanze negli elenchi delle pagine argomento archiviate e aperte con 5 prelievi. Registrate come artefatti: ordinanza n. 69/2026 (divieti per allerta meteo arancione, PDF senza testo) e n. 48/2026 (animali d'affezione e caldo) sopra soglia con motivo 'ordinanza con prescrizioni'; n. 47/2026 (crisi idrica Maddalusa) sotto soglia, dispositivo non letto, disabilita_nominata fragilita, orientamento assistenziale. Una seconda ordinanza per allerta arancione (09/10/2026) e' rimasta non aperta: in da_verificare_umano.",
+      "effetto": "Esito da E3 a E1; artefatti sopra soglia da 0 a 2 (0 di altri enti); sotto soglia da 0 a 1."
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "Ricontrollati tutti i link esterni delle pagine archiviate: solo il pie' di pagina verso la home istituzionale della Regione Siciliana, non registrato come home senza sezioni informative note; nessun elenco 'Info utili', nessun link a portali di allerta.",
+      "effetto": "Nessuno."
+    },
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "Nessun audiovisivo di crisi o Covid da riaprire; nessun audiovisivo del comune durante emergenze nel dossier (i video C2 sono di testate terze). La voce di verifica sul video del sindaco sui social e' riformulata con il criterio delle informazioni utili ad agire.",
+      "effetto": "Nessuno."
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "Aggiunto fmt_audiodescrizione (n/a) ai nuovi artefatti.",
+      "effetto": "Nessuno."
+    }
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {
+      "caso": "Gli avvisi di allerta pubblicati sul sito come notizie (con raccomandazioni di comportamento, anche per 'soggetti fragili') non sono SMS/app/sirene: li ho registrati in sistemi_allerta con canali vuoti, perche' l'elenco dei canali non prevede 'web'.",
+      "frase_del_brief_insufficiente": "\"canali\": [\"sms\",\"voce\",\"app\",\"email\",\"telegram\",\"sirena\"] / \"Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì.\""
+    },
+    {
+      "caso": "Ordinanza n. 48/2026 sugli animali: e' motivata da 'elevate temperature ed ondate di calore' ma vale per tutta la stagione estiva fino al 30 settembre, non per un singolo episodio. L'ho trattata come ordinanza in un'emergenza (caldo e animali sono nel perimetro).",
+      "frase_del_brief_insufficiente": "\"le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza\""
+    },
+    {
+      "caso": "Il pie' di pagina di ogni pagina del comune linka la home del portale della Regione Siciliana, che contiene anche il Dipartimento regionale di protezione civile; non l'ho registrata perche' e' una home istituzionale e il dossier non documenta sezioni informative per i cittadini raggiungibili da li'.",
+      "frase_del_brief_insufficiente": "\"Un sito linkato che non contiene materiali per i cittadini (home istituzionale senza sezioni informative note) non si registra.\""
+    },
+    {
+      "caso": "L'ordinanza n. 69/2026 e' un PDF scansionato: ho messo info_solo_visiva 'si' perche' i divieti stanno solo nell'immagine, ma non ho visto l'immagine.",
+      "frase_del_brief_insufficiente": "\"info_solo_visiva: si se un'informazione essenziale ... e' data solo per immagine\""
+    }
+  ]
+}

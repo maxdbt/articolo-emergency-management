@@ -1,0 +1,390 @@
+{
+  "comune": "Andria",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-25",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Sito Municipium (HTML lato server per le pagine; ricerca interna caricata in JavaScript, non utilizzabile). Il dossier ha raggiunto il tetto di 100 richieste ma ha coperto il menu Protezione civile (Livelli d'allerta, Chiamate d'emergenza, Avvisi di criticita, Informazioni, Punti di interesse, Sei preparato?) e l'argomento Protezione civile. La pagina 'Informazioni' riporta 'Nessuna informazione disponibile'. La pagina 'Sei preparato?' e' dichiarata 'a cura del Dipartimento nazionale' (schede rischio del DPC): materiale di altro ente, non artefatto del comune. Prelievi aggiuntivi: pagina argomento Protezione civile (solo notizie, nessun documento) e ricerca interna (risultati caricati in JS, nessun esito). Canale YouTube 'Diretta Citta di Andria': 317 video, tutti fuori tema. I video trovati con la ricerca sono servizi di TV locali su esercitazioni e incontri nelle scuole, non prodotti del comune. Gli avvisi di allerta meteo pubblicati sul sito (es. 'Allerta Meteo ARANCIONE: Il Comune di Andria invita alla massima prudenza', 'Maltempo, ALLERTA METEO della Protezione Civile', 'ALLERTA METEO - AVVISO alla CITTADINANZA') contengono norme di comportamento per alluvione e vento: per il brief sono contenuto del sistema di allerta e non artefatti. Comunicati su Settimana nazionale della PC (seminario, 35 incontri nelle scuole, esercitazione) e sul progetto C.A.R.E.S. sono notizie di eventi, non artefatti. Il vecchio URL 'guida-disabili-strumento-utile' risponde HTTP 410 (fatto del comune: non piu' raggiungibile; contenuto ignoto). Revisione v0.3.3: la pagina 'Sei preparato?' (modulo standard Municipium con schede DPC, raggiungibile solo dal menu della piattaforma) e' ora registrata sotto soglia come 'modulo standard non promosso'; il canale per persone sorde della Polizia Locale (Pedius) e' registrato fra i sistemi come bidirezionale. Le pagine 'Emergenza Coronavirus - Video' e 'Coronavirus, Emergenza Alimentare' del vecchio sito rispondono HTTP 410 (fatto del comune): materiali Covid non piu' raggiungibili, contenuto ignoto. Revisione v0.3.4 (2 prelievi, totale 4): (1) Ordinanze (v0.3.4-7): sei ordinanze contingibili e urgenti per allerta meteo, pubblicate con il loro dispositivo negli avvisi del sito, registrate come una serie sopra soglia; l'ordinanza antincendio n. 193/2026 aperta (PDF con testo) e registrata sopra soglia come coproduzione con la Regione (diffonde il decreto regionale di grave pericolosita'). Non registrati: l'avviso di attivazione del COC del 04/02/2026 (organizzativo), la notizia 'Misure obbligatorie ... Xylella, prevenzione incendi' (misure regionali riferite in una notizia, non un'ordinanza del comune). (2) Link a siti di altri enti (v0.3.4-3): home della Regione Puglia nel pie' di pagina (home istituzionale, vedi dubbi), farmacie di turno ASL, piattaforme amministrative: nessun materiale per i cittadini in emergenza; il link 'Monitoraggio qualita' dell'aria' della home porta a una dashboard Wiseair costruita in JavaScript (aperta con un prelievo: solo il guscio 'IDO'): non valutabile, in da_verificare_umano. (3) Nessun audiovisivo del comune durante emergenze nel dossier (v0.3.4-1/2): i video trovati sono di TV locali; il canale 'Diretta Citta' di Andria' resta da verificare."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.andria.bt.it/it/civil-defence-alerts",
+      "provenienza": "dossier C1, menu Protezione civile > Livelli d'Allerta",
+      "canale": "C1",
+      "titolo": "Allerte di Protezione civile (Livelli d'Allerta)",
+      "data": "n.d.",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Pagina che elenca soltanto i codici colore per rischio (legenda verde/giallo/arancione/rosso) senza indicare comportamenti: per il brief e' sotto soglia.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "Legenda codici colore: VERDE - Criticita ASSENTE ... ROSSO - Criticita ELEVATA"
+    },
+    {
+      "url": "https://comune.andria.bt.it/it/civil-defence-are-you-prepared",
+      "provenienza": "dossier C1, menu Protezione civile della piattaforma Municipium > 'Sei preparato?'",
+      "canale": "C1",
+      "titolo": "Sei preparato? (schede rischio a cura del Dipartimento nazionale)",
+      "data": "n.d.",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Dipartimento della Protezione Civile (modulo della piattaforma Municipium)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "modulo standard non promosso",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Sei preparato? a cura del Dipartimento nazionale' con 13 schede di rischio ('Leggi di piu''); la pagina e' raggiungibile solo dal menu standard della sezione Protezione civile della piattaforma (nessuna notizia o pagina del comune la richiama nelle copie in archivio). Schede non aperte."
+    },
+    {
+      "url": "https://www.comune.andria.bt.it/it/news/al-via-la-stagione-antincendio-2026",
+      "provenienza": "dossier C1, notizie argomento Protezione civile e Avvisi di criticita",
+      "canale": "C1",
+      "titolo": "Al via la stagione antincendio 2026",
+      "data": "2026-06-14",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Comunicato della Polizia Locale che richiama l'ordinanza antincendio: le '5 regole fondamentali' sono in prevalenza divieti e obblighi sanzionabili (registro prescrittivo), in una notizia e non in un materiale informativo dedicato. Caso dubbio: vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "Le 5 regole fondamentali da rispettare: divieto di abbandono rifiuti, divieto assoluto di accensione fuochi ... In caso di avvistamento ... contattare il 112"
+    },
+    {
+      "url": "https://www.comune.andria.bt.it/it/news/emergenza-caldo-attivato-il-servizio-di-prevenzione-e-assistenza-per-la-popolazione-fragile",
+      "provenienza": "dossier C1 (argomento Protezione civile)",
+      "canale": "C1",
+      "titolo": "Emergenza Caldo: Attivato il Servizio di Prevenzione e Assistenza per la Popolazione Fragile",
+      "data": "2025-07-03",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Comunicato di attivazione di un servizio sociale, legato all'ondata di calore, con un breve elenco di 'azioni raccomandate' accessorio: la funzione dichiarata e' annunciare il servizio, assimilabile a un avviso. Caso dubbio: vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "fragilita",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "'rischio significativo, soprattutto per anziani, bambini, persone con fragilita' e patologie croniche' ... 'Prestare attenzione a familiari, vicini e conoscenti in condizioni di fragilita''. La parola disabilita' non compare nel testo (verificato sulla copia in archivio)."
+    },
+    {
+      "url": "https://www.comune.andria.bt.it/it/news/decreto-incendi-boschivi-2025-informazioni-alla-citta",
+      "provenienza": "dossier C1, comunicato del comune",
+      "canale": "C1",
+      "titolo": "Materiale informativo del banchetto 'Prevenzione incendi - Decreto Incendi Boschivi 2025' (Servizio Civile, progetto Monitor-2023)",
+      "data": "2025-07-11",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Noto solo da resoconto: il comunicato attesta 'materiale informativo e chiarimenti in merito alla normativa vigente in materia di prevenzione incendi' (decreto regionale, obblighi e sanzioni). Funzione normativa, non autoprotettiva; autore effettivo del materiale non determinabile (potrebbe essere regionale).",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "allestiranno un banchetto informativo dedicato al tema della Prevenzione Incendi ... fornire ai cittadini materiale informativo e chiarimenti in merito alla normativa vigente"
+    },
+    {
+      "url": "https://www.comune.andria.bt.it/it/news/allerta-meteo-nuova-ordinanza-sindacale-n-41-del-17-02-2026 ; https://www.comune.andria.bt.it/it/news/ordinanza-contingibile-e-urgente-a-seguito-di-messaggio-di-allerta-meteo-per-rischio-vento ; https://www.comune.andria.bt.it/it/news/allerta-meteo-per-rischio-vento-nuova-ordinanza-sindacale-di-chiusura ; https://www.comune.andria.bt.it/it/news/allerta-meteo-arancione-attivato-il-c-o-c-ed-emessa-ordinanza-sindacale-di-chiusura-del-cimitero-parchi-pubblici-e-aree-verdi-comunali ; https://www.comune.andria.bt.it/it/news/prosegue-lallerta-meteo-arancione-prorogata-la-chiusura-del-cimitero-e-dei-parchi-pubblici ; https://www.comune.andria.bt.it/it/news/allerta-gialla-per-vento-e-chiusura-precauzionale-di-cimitero-villa-comunale-e-parchi-cittadini",
+      "provenienza": "dossier C1, avvisi del comune (Novita' > Avvisi) che pubblicano il dispositivo delle ordinanze; testo integrale in PDF allegato per le n. 86 e 88 (non aperti), all'Albo pretorio per le altre",
+      "canale": "C1",
+      "titolo": "Ordinanze sindacali contingibili e urgenti a seguito di allerta meteo (vento, idrogeologico): chiusura di cimitero, parchi e aree verdi, divieti di accesso e sosta (n. 41, 86, 88, 100, 104 del 2026 e ordinanza del 13/04/2026)",
+      "data": "2026-02-17 / 2026-04-13",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "ordinanza con prescrizioni",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 6,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "Ord. n. 41/2026: 'Chiusura di tutti i parchi pubblici e delle aree verdi comunali, con: divieto di accesso, divieto di transito, divieto di sosta e permanenza ... Alla cittadinanza si raccomanda di: limitare gli spostamenti non necessari; non frequentare aree alberate e spazi verdi'. Ord. n. 100/2026: 'con la stessa ordinanza si RACCOMANDA di limitare gli spostamenti non necessari, di non frequentare aree alberate, parchi e percorsi naturalistici'."
+    },
+    {
+      "url": "https://andria-api.municipiumapp.it/s3/234/allegati/ord_00193_06-06-2026.pdf",
+      "provenienza": "https://www.comune.andria.bt.it/it/news/ordinanza-sindacale-in-materia-di-prevenzione-e-contrasto-degli-incendi-boschivi-e-di-interfaccia-sul-territorio-comunale (notizia del comune: 'La cittadinanza e' invitata a prendere visione')",
+      "canale": "C1",
+      "titolo": "Ordinanza sindacale n. 193/2026 in materia di prevenzione e contrasto degli incendi boschivi e di interfaccia - prescrizioni, interventi di ripulitura dei fondi ed aree incolte",
+      "data": "2026-06-06",
+      "tipo": "altro",
+      "autore": "coproduzione_ente",
+      "ente": "Regione Puglia",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "ordinanza con prescrizioni",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Visto il D.P.G.R. Puglia n. 299 del 25 maggio 2026 ... Dichiarazione dello stato di grave pericolosita' per gli incendi boschivi ... i Sindaci ... sono tenuti a diffondere il contenuto del presente Decreto, mediante apposita Ordinanza comunale'. La notizia: 'ordina misure, prescrizioni e interventi necessari in capo ai proprietari ... atti ad evitare e a contenere possibili incendi'. PDF di 16 pagine, letti i primi 3500 caratteri."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Sezione Protezione civile del sito/app Municipium (Livelli d'allerta, Avvisi di criticita) e avvisi pubblicati sul sito",
+      "url": "https://www.comune.andria.bt.it/it/menu/civil-defence",
+      "canali": [
+        "app"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Il livello di allerta per ogni rischio e' riferito all'intera zona omogenea in cui ricade il Comune di Andria; avvisi con norme di comportamento (non scendere in cantine, salire ai piani superiori, evitare l'ascensore). Nessuna attenzione dichiarata per persone sorde o cieche nelle pagine viste."
+    },
+    {
+      "nome": "App IO - servizio Protezione civile del Comune di Andria",
+      "url": "https://io.italia.it/enti/comune-di-andria/",
+      "canali": [
+        "app"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Solo dal risultato di ricerca C7: 'Il servizio ti invia informazioni riguardanti la Protezione civile come emergenze, allerte meteo, campagne di prevenzione'."
+    },
+    {
+      "nome": "Sala operativa della Polizia Locale abilitata a ricevere chiamate di persone sorde (servizio Pedius)",
+      "url": "https://www.pedius.org/it/i-servizi-di-emergenza-per-le-persone-sorde-ai-tempi-del-covid-19/",
+      "canali": [
+        "app"
+      ],
+      "direzione": "bidirezionale",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "si",
+      "evidenza": "Fonte terza (Pedius, periodo Covid): 'partendo dai comuni di Trieste, Prato e Andria per cui ha abilitato la sala operativa della polizia locale alla ricezione di chiamate da parte delle persone sorde'. Nessuna pagina del comune vista lo promuove; attualita' del servizio non accertata."
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://emergenzasordi.org/it/news/133643/app-where-are-u-112-nue-112-puglia-2-aggiornamento",
+      "ente": "Emergenza Sordi APS",
+      "formato": "VideoLIS sull'app Where Are U / NUE 112 Puglia (non prodotto dal comune)"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.pedius.org/it/i-servizi-di-emergenza-per-le-persone-sorde-ai-tempi-del-covid-19/",
+      "motivo": "Articolo Pedius (periodo COVID) secondo cui la sala operativa della Polizia Locale di Andria era abilitata a ricevere chiamate da persone sorde: registrato ora in sistemi_allerta come canale bidirezionale (v0.3.2-5); verificare se il servizio e' ancora attivo e promosso dal comune."
+    },
+    {
+      "dove": "https://www.comune.andria.bt.it/guida-disabili-strumento-utile/",
+      "motivo": "Vecchio URL 'GUIDA DISABILI STRUMENTO UTILE' risponde HTTP 410: contenuto ignoto, potrebbe non riguardare la protezione civile."
+    },
+    {
+      "dove": "https://www.comune.andria.bt.it/emergenza-coronavirus/emergenza-coronavirus-video/",
+      "motivo": "Vecchia pagina 'Emergenza Coronavirus - Video' del comune, ora HTTP 410: con la v0.3.2-3 i materiali Covid (anche dirette del sindaco) rientrerebbero, ma la pagina non e' piu' raggiungibile. Verificare se i video sono ancora pubblicati altrove (canale YouTube o social del comune)."
+    },
+    {
+      "dove": "Canale YouTube 'Diretta Citta' di Andria' (UC1t7jY6g4yptq2uoTUfXh7Q)",
+      "motivo": "317 video scartati dal filtro come fuori tema: il filtro potrebbe non riconoscere dirette o videomessaggi del sindaco durante il Covid o durante emergenze meteo (v0.3.2-3, v0.3.3-1). Verificare i video del 2020-2021 e quelli coincidenti con le allerte con attivazione del COC."
+    },
+    {
+      "dove": "https://widgets.ido.wiseair.vision/municipality/andria",
+      "motivo": "Dashboard della qualita' dell'aria linkata dalla home del comune ('Monitoraggio qualita' dell'aria'): costruita in JavaScript, non leggibile con il nostro strumento. Verificare se da' consigli sanitari o misure per episodi di inquinamento (v0.3.4-4)."
+    },
+    {
+      "dove": "https://andria-api.municipiumapp.it/s3/234/allegati/ord_00086_26-03-2026.pdf ; https://andria-api.municipiumapp.it/s3/234/allegati/copia-con-segnatura-prot-n-0039734-2026.pdf",
+      "motivo": "PDF delle ordinanze per allerta vento n. 86 e 88 non aperti: verificare testo estraibile e se i formati coincidono con quelli delle altre ordinanze della serie (registrate dalle pagine del sito)."
+    }
+  ],
+  "esito_precedente": "E2_solo_sotto_soglia",
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Con la v0.3.4-7 entrano le ordinanze con prescrizioni ai cittadini in un'emergenza: una serie di sei ordinanze contingibili e urgenti per allerta meteo (chiusure e divieti, con raccomandazioni) e l'ordinanza antincendio 2026, coprodotta con la Regione. Almeno un artefatto sopra soglia: E1. Restano sotto soglia la pagina dei livelli d'allerta con soli colori, il modulo standard 'Sei preparato?' del DPC, due comunicati (antincendio, caldo) e il materiale normativo noto da resoconto.",
+  "revisione_di": "v0.3.3",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "Registrate come artefatti le ordinanze con prescrizioni: serie di 6 ordinanze contingibili e urgenti per allerta meteo (n. 41, 86, 88, 100, 104 del 2026 e quella del 13/04/2026), dal dispositivo pubblicato negli avvisi del sito, sopra soglia con 'ordinanza con prescrizioni'; ordinanza antincendio n. 193/2026 (PDF aperto con un prelievo), sopra soglia.",
+      "effetto": "Esito da E2 a E1; artefatti sopra soglia da 0 a 2 (0 di altri enti; una coproduzione con la Regione Puglia)."
+    },
+    {
+      "regola": "v0.3.4-6",
+      "che_cosa": "Ordinanza n. 193/2026: autore coproduzione_ente, ente Regione Puglia, perche' diffonde le misure del decreto regionale di grave pericolosita' per gli incendi (misure trasmesse dal comune ma decise da un altro ente).",
+      "effetto": "Nessuno sull'esito."
+    },
+    {
+      "regola": "v0.3.4-3, v0.3.4-4",
+      "che_cosa": "Ricontrollati i link esterni delle pagine archiviate: nessun sito di altro ente con materiali per i cittadini in emergenza (solo home della Regione Puglia, farmacie di turno, piattaforme amministrative). La dashboard della qualita' dell'aria (Wiseair) e' in JavaScript: aperta con un prelievo, non valutabile, in da_verificare_umano.",
+      "effetto": "Nessuno."
+    },
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "Nessun audiovisivo di crisi o Covid da riaprire; nessun audiovisivo del comune durante emergenze nel dossier.",
+      "effetto": "Nessuno."
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "Aggiunto fmt_audiodescrizione: n/a a tutti gli artefatti (nessun audiovisivo).",
+      "effetto": "Nessuno."
+    }
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {
+      "caso": "Comunicati stagionali o di servizio (antincendio 2026, emergenza caldo) che contengono un elenco di regole o raccomandazioni ai cittadini ma non sono legati a un messaggio di allerta e non sono materiali dedicati.",
+      "frase_del_brief_insufficiente": "«Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì» e «notizie su eventi ... non sono artefatti»: il brief non dice come trattare un comunicato non di allerta con norme di comportamento. Li ho registrati sotto soglia."
+    },
+    {
+      "caso": "Avvisi di allerta del comune con un elenco esteso di norme di autoprotezione (alluvione, vento), ripubblicati come pagine permanenti nella sezione Novita.",
+      "frase_del_brief_insufficiente": "«Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema»: applicata alla lettera, li ho esclusi dagli artefatti anche se restano consultabili in ogni momento."
+    },
+    {
+      "caso": "Avvisi del comune come 'ALLERTA METEO ARANCIONE: Attivato il C.O.C. ed emessa ordinanza ...' e 'Prosegue l'allerta meteo arancione': li ho lasciati nel sistema di allerta, ma con il COC attivo potrebbero essere 'messaggi del comune durante un'emergenza in corso'. Non e' chiaro dove finisca l'allerta e cominci la crisi.",
+      "frase_del_brief_insufficiente": "\"Dirette, conferenze stampa e videomessaggi del sindaco o del comune alla popolazione durante un'emergenza in corso\" / \"Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema\""
+    },
+    {
+      "caso": "Il canale Pedius per persone sorde e' attestato solo da una fonte terza del 2020 e non da una pagina del comune: l'ho registrato fra i sistemi perche' la regola sulla direzione non chiede che il canale sia promosso dal comune, ma la sua esistenza attuale non e' accertata.",
+      "frase_del_brief_insufficiente": "\"bidirezionale: la persona chiede aiuto e riceve risposta (per esempio un canale SOS su Telegram o WhatsApp per persone sorde...)\""
+    },
+    {
+      "caso": "Le ordinanze per allerta meteo sono pubblicate come avvisi che riportano il dispositivo e, in alcuni, anche norme di comportamento: alla v0.3.3 gli stessi avvisi erano contenuto del sistema di allerta. Ho registrato come artefatto le ordinanze (dal dispositivo pubblicato nelle pagine), lasciando le norme di comportamento degli avvisi al sistema.",
+      "frase_del_brief_insufficiente": "\"le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza. L'ordinanza conta come materiale\" / \"Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema\""
+    },
+    {
+      "caso": "Sei ordinanze distinte dello stesso tipo, per eventi diversi, contate come una serie con n_elementi 6; i PDF di due di esse non sono stati aperti, quindi non so se i formati coincidono.",
+      "frase_del_brief_insufficiente": "\"Una serie ... si registra come un artefatto con n_elementi; se i formati differiscono fra gli elementi, si registrano separatamente.\""
+    },
+    {
+      "caso": "L'ordinanza antincendio n. 193/2026 vale per tutta la stagione (15 giugno - 15 settembre) e prescrive la ripulitura dei fondi ai proprietari: l'ho trattata come ordinanza in un'emergenza perche' attua lo 'stato di grave pericolosita'' dichiarato dalla Regione.",
+      "frase_del_brief_insufficiente": "\"le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza\""
+    },
+    {
+      "caso": "Il pie' di pagina di ogni pagina linka la home della Regione Puglia, che contiene anche la protezione civile regionale: non registrata come home istituzionale senza sezioni informative note.",
+      "frase_del_brief_insufficiente": "\"Un sito linkato che non contiene materiali per i cittadini (home istituzionale senza sezioni informative note) non si registra.\""
+    }
+  ]
+}
