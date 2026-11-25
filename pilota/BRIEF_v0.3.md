@@ -316,7 +316,7 @@ Il registro con le motivazioni è in `pilota/REGISTRO_brief.md` (non leggerlo).
     "orientamento": ["assistenziale", "autoprotettivo", "partecipativo"],
     "evidenza": "citazione breve, senza nomi né indirizzi"
   }],
-  "sistemi_allerta": [{"nome": "…", "url": "…", "canali": ["sms","voce","app","email","telegram","sirena"],
+  "sistemi_allerta": [{"nome": "…", "url": "…", "canali": ["sms","voce","app","email","telegram","sirena","web"],
     "direzione": "ente_cittadino|bidirezionale", "attenzione_mobilita": "si|no|non_accertato", "attenzione_sensoriale": "si|no|non_accertato",
     "evidenza": "…"}],
   "altri_enti_accessibili": [{"url": "…", "ente": "…", "formato": "…"}],
