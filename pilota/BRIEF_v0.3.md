@@ -290,6 +290,19 @@ Il registro con le motivazioni è in `pilota/REGISTRO_brief.md` (non leggerlo).
 9. **`emergenza_sanitaria: true`** solo per le epidemie umane (Covid, arbovirosi). Le epidemie animali
    sono nel perimetro, ma con `false`.
 
+**Chiarimenti v0.3.4.2 (26/11/2026), decisi dall'utente.**
+- **Formati di altri enti.** Se un materiale di un altro ente che il comune mette a disposizione
+  (link, allegato, raccolta) è in un formato accessibile, il campo `fmt_*` corrispondente vale `si`
+  (o `dichiarato`), come per i materiali del comune. Il comune non deve produrlo da sé: conta che lo
+  metta a disposizione. Per una raccolta registrata come un solo artefatto basta un elemento nel
+  formato, ad esempio un video in LIS su IT-alert: annota quale elemento in `evidenza`. La
+  distinzione fra il comune che *produce* e quello che *mette a disposizione* resta affidata ad
+  `autore`.
+- **Ordinanze antincendio stagionali.** Le ordinanze di prevenzione degli incendi per il periodo di
+  pericolo dichiarato (divieti di abbruciamento e di fuochi, obblighi di pulizia dei fondi) sono
+  sopra soglia come «ordinanza con prescrizioni» (v0.3.4-7), anche fuori da un incendio in corso.
+  Se si ripetono ogni anno, si registrano come una serie (`n_elementi`).
+
 ## Output: un file per comune, scritto APPENA finito quel comune
 
 `pilota/materiali_v03/<Comune>.json`, in UTF-8. **Scrivilo prima di passare al comune successivo.**
