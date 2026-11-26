@@ -1,0 +1,457 @@
+{
+ "comune": "Brindisi",
+ "protocollo": "v0.3.4",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-26",
+ "prelievi_aggiuntivi": 11,
+ "canali": {
+  "C1_sito": "parziale",
+  "C2_video": "esplorato",
+  "C4_allertamento": "parziale",
+  "C7_motore": "esplorato",
+  "note": "Sito www.comune.brindisi.it esplorato (tetto di 100 richieste raggiunto). L'indirizzo https://comune.brindisi.it/protezionecivile e' BLOCCATO: robots.txt irraggiungibile (HTTP 502), due tentativi (dossier e prelievo): limite nostro, contenuto non visto. Il vecchio portale halleyweb ('La Protezione Civile - Comune di Brindisi') risponde HTTP 500 e il vecchio indirizzo del comune 404. Le notifiche RIR del vecchio sito rispondono 404 (fatto del comune), quelle nuove sono atti tecnici delle aziende. Il vademecum 'Protezione Civile in famiglia' (vademecum_pc_ita.pdf, pagina documento del 9/1/2025) e' la pubblicazione del Dipartimento: altro ente, non artefatto del comune. La 'Tabella delle allerte e delle criticita'' (PDF) riporta la tabella standard scenari/effetti senza comportamenti: non artefatto del comune (tabella del sistema nazionale/regionale). Il servizio SMS per non udenti 'SMS: sicuri e mai soli' e' della Questura con ENS, non del comune. Nessun video informativo sui canali YouTube del comune (solo notizie, covid, tutorial buoni spesa). [Revisione v0.3.3] Registrati come artefatti: il piano digitale TEGIS linkato dalla pagina Protezione Civile come 'PIANO PROTEZIONE CIVILE', con nove schede 'Cosa fare in caso di...' (v0.3.3-3, sopra soglia); il vademecum DPC proposto da una pagina documento del comune (v0.3.2-1, sopra soglia); la tabella delle allerte (altro ente, sotto soglia: colori senza comportamenti); il videomessaggio Covid del sindaco del 3/5/2020 sul canale comunale (v0.3.2-3, sopra soglia). Il servizio SMS della Questura resta fuori: trovato solo da C7, nessuna pagina comunale letta lo linka. Tre prelievi della revisione (portale TEGIS di Brindisi, vademecum, tabella delle allerte). [Revisione v0.3.4] Audiovisivi Covid del canale comunale rivalutati con il contenuto (descrizioni nel dossier .json): il videomessaggio del sindaco resta sopra soglia; il 'video tutorial buoni spesa' (Covid) entra sopra soglia. Video sul maltempo e sul Covid di Antenna Sud e altre emittenti: testate terze, non registrati. Ordinanze (v0.3.4-7): registrate la n. 74/2024 (prescrizioni alla popolazione per il fumo di un incendio) e la n. 82/2026 (chiusure e raccomandazioni per allerta arancione), aperte con quattro prelievi. Non registrate: la n. 75/2024 (revoca della 74, senza prescrizioni), le ordinanze di apertura del COC (n. 83/2026 aperta: solo convocazione delle funzioni di supporto; n. 78/2024 e n. 73/2025 dal titolo), l'ordinanza n. 46/2026 sull'emergenza rifiuti in plastica (fuori dai rischi del perimetro). Le ordinanze n. 13 e 14/2026 (allerta del 1/4/2026, chiusura di scuole, parchi e cimiteri secondo la notizia) non sono state aperte: in da_verificare_umano. Link ad altri enti (v0.3.4-3): oltre al portale TEGIS gia' registrato, solo l'Inventario Seveso dell'ISPRA (banca dati tecnica) e la legge 225/1992 sul sito del Dipartimento (normativa): nessun materiale per i cittadini, non registrati."
+ },
+ "artefatti": [
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/06/GuidaAllaSicurezza_manuale.pdf",
+   "provenienza": "pagina 'Protezione Civile' (unita' organizzativa), sezione 'In evidenza' e 'Allegati'; presentata con comunicati e articoli di stampa nell'ottobre 2026",
+   "canale": "C1",
+   "titolo": "Guida alla Sicurezza - Cosa fare prima, durante e dopo un'emergenza. Manuale per il cittadino, ed. 2026",
+   "data": "2026",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Opuscolo del Comune per i cittadini, a distribuzione gratuita, sui rischi del territorio e i comportamenti; proposto in evidenza sulla pagina della Protezione civile.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "parziale",
+   "info_solo_visiva": "si",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "20 pagine ma solo ~4.900 caratteri estraibili: le schede per rischio (idrogeologico, incendio, industriale, sismico, meteo) hanno solo titoli e poche righe nel livello testo; i 'cosa fare' e il piano familiare risultano solo grafici, e diversi rimandi sono affidati a QR code («inquadra il qr code»)."
+  },
+  {
+   "url": "https://www.comune.brindisi.it/amministrazione/unita_organizzativa/protezione-civile/",
+   "provenienza": "pagina dell'unita' organizzativa Protezione Civile del sito comunale",
+   "canale": "C1",
+   "titolo": "Protezione Civile - Cosa fare (sezioni per rischio e assistenza alle persone disabili)",
+   "data": "non indicata",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Pagina del comune con norme di comportamento per rischio (temporali, alluvione, vento e mareggiate, neve, sisma, incendi, maremoto, industriale, nucleare) rivolta ai cittadini.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "si",
+   "orientamento": [
+    "assistenziale"
+   ],
+   "evidenza": "Sezioni «Per dare assistenza alle persone disabili», «Per soccorrere un disabile motorio / sensoriale / cognitivo»; «Aiuta gli anziani e le persone con disabilita' che si trovano nell'edificio»."
+  },
+  {
+   "url": "https://tegis.cloud/dpec?ptok=2a6ac0d4-d005-11ea-b003-005056920c5e",
+   "provenienza": "link 'PIANO PROTEZIONE CIVILE' dalla pagina comunale https://www.comune.brindisi.it/amministrazione/unita_organizzativa/protezione-civile/ (sezione In evidenza); prelievo del 22/11/2026 (archivio 475c2b1b28dc)",
+   "canale": "C1",
+   "titolo": "Piano digitale TEGIS - sezione 'COSA FARE IN CASO DI...': schede di autoprotezione per rischio (meteo-idrogeologico-idraulico, neve e ghiaccio, maremoto, sismico e vulcanico, incendio, industriale, nucleare, sanitario, ondate di calore)",
+   "data": "non indicata",
+   "tipo": "opuscolo",
+   "autore": "altro_ente",
+   "ente": "TEGIS (fornitore della piattaforma di piano digitale adottata dal Comune)",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Portale di un fornitore adottato dal Comune e linkato in evidenza dalla sua pagina di Protezione civile (v0.3.3-3): contenuti proposti attivamente. Le schede danno norme di comportamento.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 9,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "Portale: «Premi Informazioni per leggere le informazioni riguardanti il bollettino di criticità, le aree di emergenza del tuo comune e cosa fare in caso di emergenza» e sezione 'COSA FARE IN CASO DI...' con link relativi a nove PDF (./app/doc/rischio_*.pdf), cioe' gli stessi file comuni della piattaforma (tegis.cloud/app/doc/), identici a quelli linkati dal portale di Bari. Ne ho aperta una sola, nella revisione di Bari (rischio_sismico_vulcanico.pdf, stesso URL): 3 pagine con testo estraibile, 'Cosa fare prima / Durante / Dopo'. Le altre otto non sono state aperte."
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/01/vademecum_pc_ita.pdf",
+   "provenienza": "pagina documento del comune 'Protezione Civile in famiglia' (pubblicata il 9/1/2025, ufficio responsabile Protezione Civile), con descrizione redatta dal comune",
+   "canale": "C1",
+   "titolo": "Protezione Civile in famiglia (vademecum del Dipartimento della Protezione Civile)",
+   "data": "2005 (pagina del 9/1/2025)",
+   "tipo": "opuscolo",
+   "autore": "altro_ente",
+   "ente": "Dipartimento della Protezione Civile",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Materiale di altro ente proposto attivamente dal comune con una sua pagina documento che ne descrive la funzione ('suggerendo ... i comportamenti'): v0.3.2-1.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "parziale",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "Pagina del comune: «Il vademecum “Protezione Civile in Famiglia” descrive con semplici concetti e numerose illustrazioni i rischi presenti sul territorio italiano, suggeren[do ... i comportamenti]». PDF di 68 pagine, seconda edizione DPC 2005: testo estratto con gli spazi sostituiti da caratteri spuri ('DipartimentowdellawProtezionewCivile'), leggibile solo in parte da uno screen reader. La pubblicazione DPC ha un capitolo 'emergenza e disabilità', ma per Brindisi non l'ho verificato nel testo ne' la pagina del comune lo cita."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=LZgf9oXshaE",
+   "provenienza": "canale YouTube ufficiale 'Comune di Brindisi'",
+   "canale": "C2",
+   "titolo": "FASE 2 EMERGENZA COVID-19 / IL SINDACO RICCARDO ROSSI",
+   "data": "2020-05-03",
+   "tipo": "video",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": true,
+   "comunicazione_di_crisi": true,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Videomessaggio (diretta Facebook ripubblicata) del sindaco alla popolazione durante l'emergenza Covid, sul canale ufficiale del comune; la descrizione dice che informa su che cosa e' consentito fare nella Fase 2: informazioni utili ad agire (v0.3.4-1, v0.3.4-2).",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "Descrizione nel dossier (.json): «Il sindaco di Brindisi Riccardo Rossi aggiorna la cittadinanza su ciò che è consentito fare nella Fase 2 dell'emergenza Covid-19, che comincia il 4 maggio 2020. Il video è la diretta facebook del 3 maggio 2020.» Durata 30'47'', nessuna traccia di sottotitoli."
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/01/tabella_criticita.pdf",
+   "provenienza": "pagina documento del comune 'Tabella delle allerte e delle criticità idrogeologiche e idrauliche', linkata dalla pagina Protezione Civile",
+   "canale": "C1",
+   "titolo": "Tabella delle allerte e delle criticità idrogeologiche e idrauliche",
+   "data": "2025",
+   "tipo": "infografica",
+   "autore": "altro_ente",
+   "ente": "sistema di allertamento nazionale/regionale (tabella standard, ente non dichiarato)",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "Proposta attivamente dal comune (v0.3.2-1), ma elenca solo codici colore, scenari ed effetti, senza comportamenti: sotto soglia come la pagina che elenca soltanto i colori.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "Dalla prima codifica (PDF aperto con prelievo l'11/11/2026): 'tabella standard scenari/effetti senza comportamenti'. Riaperto nella revisione (2 pagine, testo estraibile): «TABELLA DELLE ALLERTE E DELLE CRITICITÀ IDROGEOLOGICHE E IDRAULICHE Allerta Criticità Scenario di evento Effetti e danni ...»."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=dSHdTtuzc54",
+   "provenienza": "canale YouTube ufficiale 'Comune di Brindisi'",
+   "canale": "C2",
+   "titolo": "video tutorial buoni spesa",
+   "data": "2020-05-12",
+   "tipo": "video",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": true,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Audiovisivo Covid del comune che spiega ai cittadini come chiedere i buoni spesa dell'emergenza: annuncio e uso di un servizio attivo, informazione utile ad agire (v0.3.4-2). La v0.3.3 lo aveva lasciato fuori come tutorial amministrativo.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "Descrizione nel dossier (.json): «Video guida per l'invio della domanda per i buoni spesa emergenza COVID-19». Durata 4'11'', nessuna traccia di sottotitoli."
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/12/OrdinanzaSindacale_n_74_del_24112024.pdf",
+   "provenienza": "notizia del comune 'Ordinanza sindacale n. 74 del 24/11/2024 - incendio divampato nella zona industriale in data 22/11/2024. Prescrizioni' (Novità, argomento Protezione civile), allegato",
+   "canale": "C1",
+   "titolo": "Ordinanza sindacale n. 74 del 24/11/2024 - Incendio divampato nella zona industriale. Prescrizioni",
+   "data": "2024-11-24",
+   "tipo": "altro",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "ordinanza con prescrizioni: durante l'incendio di un impianto di rifiuti ordina alla popolazione dei quartieri esposti al fumo comportamenti di autoprotezione (v0.3.4-7). Revocata due giorni dopo dall'ordinanza n. 75.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "«ORDINA ... a tutta la popolazione che si trovi nella Zona Industriale ... e nei rioni Perrino, San Pietro e San Paolo ... uscire di casa, solo se strettamente necessario, utilizzando la suddetta mascherina [FFP2]; porte e finestre ... dovranno restare chiuse; la non utilizzazione dei condizionatori d'aria» (PDF di 2 pagine, un prelievo)."
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/11/OrdinanzaSindacale_Copia_82_2026.pdf",
+   "provenienza": "notizia del comune 'Allerta Meteo Arancione - Chiusura Scuole, Parchi, giardini e ville comunali e del cimitero comunale per il giorno 02/11/2026' (Novità/Avvisi), allegato insieme al messaggio di allerta regionale e all'ordinanza n. 83 (apertura del COC)",
+   "canale": "C1",
+   "titolo": "Ordinanza sindacale n. 82 del 01/11/2026 - Chiusura di scuole, parchi, giardini, ville e cimitero per allerta arancione",
+   "data": "2026-11-01",
+   "tipo": "altro",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "ordinanza con prescrizioni: chiusura al pubblico di parchi e cimiteri durante l'allerta arancione e raccomandazioni di comportamento alla cittadinanza (v0.3.4-7).",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "«RACCOMANDA alla cittadinanza, per tutta la durata dell'allerta, di: limitare gli spostamenti allo stretto necessario; non attraversare ponti, sottopassi o tratti di strada allagati; evitare moli, pontili, banchine e litorali ...» (PDF di 5 pagine, due prelievi). Le cautele sono riprese dal messaggio di allerta regionale, la decisione e' del sindaco."
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "APP24 (app comunale di allerta)",
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/06/GuidaAllaSicurezza_manuale.pdf",
+   "canali": [
+    "app"
+   ],
+   "direzione": "ente_cittadino",
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "non_accertato",
+   "evidenza": "Guida 2026: «Il Comune di Brindisi si e' dotato di un'app che ... puo' inviare messaggi di pubblica utilita' ... e messaggi di allerta in caso di calamita'»; app non vista."
+  },
+  {
+   "nome": "Allerta via SMS e WhatsApp (Meteo City Alert)",
+   "url": "https://www.brindisireport.it/cronaca/protezione-civile-parte-il-meteo-city-alert-tramite-sms-e-whatsapp.html",
+   "canali": [
+    "sms"
+   ],
+   "direzione": "ente_cittadino",
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "non_accertato",
+   "evidenza": "Noto solo dal titolo di un articolo di stampa (C7): «riparte il sistema di allerta tramite Sms e Whatsapp»; non aperto."
+  }
+ ],
+ "altri_enti_accessibili": [
+  {
+   "url": "https://questure.poliziadistato.it/it/Brindisi/articolo/5730de64d472d060964393",
+   "ente": "Questura di Brindisi / ENS",
+   "formato": "servizio SMS di emergenza per persone sorde 'SMS: sicuri e mai soli' (canale bidirezionale della Questura; trovato solo da C7, non linkato da pagine comunali lette)"
+  }
+ ],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.comune.brindisi.it/wp-content/uploads/2026/06/GuidaAllaSicurezza_manuale.pdf",
+   "motivo": "Testo estraibile molto ridotto rispetto alle 20 pagine: verificare a vista se le norme di comportamento e i numeri utili sono solo in immagine e se la disabilita' e' nominata."
+  },
+  {
+   "dove": "https://comune.brindisi.it/protezionecivile",
+   "motivo": "Area protezione civile non raggiungibile per robots.txt irraggiungibile (502): possibile sede di materiali non visti."
+  },
+  {
+   "dove": "https://www.youtube.com/watch?v=LZgf9oXshaE",
+   "motivo": "Videomessaggio Covid del sindaco giudicato dalla descrizione: verificare a vista contenuto, interprete LIS, sottotitoli impressi."
+  },
+  {
+   "dove": "https://www.brindisitime.it/ordigno-ecco-il-piano-di-evacuazione-predisposto-dal-comune-di-brindisi/",
+   "motivo": "Ordigni bellici ora nel perimetro (v0.3.3-5): l'articolo (solo titolo, non aperto) riferisce un piano di evacuazione 'predisposto dal Comune'. Verificare se il Comune ha pubblicato avvisi, opuscoli o video per la popolazione sull'evacuazione (non attestati da pagine comunali nel dossier)."
+  },
+  {
+   "dove": "tegis.cloud/app/doc/rischio_*.pdf e vademecum_pc_ita.pdf",
+   "motivo": "Disabilita' nominata e orientamento non verificati nelle schede TEGIS e nel capitolo 'emergenza e disabilità' del vademecum."
+  },
+  {
+   "dove": "https://www.comune.brindisi.it/novita/allerta-meteo-arancione-1-aprile-2026/",
+   "motivo": "Ordinanze sindacali n. 13 e 14/2026 (allerta arancione del 1/4/2026; la notizia annuncia la chiusura di scuole, parchi, cimiteri e giardini) non aperte per il tetto di prelievi: verificare se contengono prescrizioni o raccomandazioni ai cittadini come la n. 82/2026."
+  },
+  {
+   "dove": "https://www.youtube.com/watch?v=dSHdTtuzc54",
+   "motivo": "Tutorial Covid sui buoni spesa giudicato dalla descrizione: verificare a vista contenuto, sottotitoli impressi, LIS."
+  }
+ ],
+ "esito_precedente": "E1_sopra_soglia",
+ "esito": "E1_sopra_soglia",
+ "motivazione_esito": "Otto artefatti sopra soglia (due di altri enti): la Guida alla Sicurezza 2026, la pagina Protezione Civile con i 'cosa fare' e l'assistenza alle persone con disabilita' (orientamento assistenziale), il piano digitale TEGIS con nove schede 'cosa fare', il vademecum DPC, il videomessaggio Covid del sindaco e, per la v0.3.4, il tutorial Covid sui buoni spesa e due ordinanze con prescrizioni alla popolazione (incendio 2024, allerta arancione 2026). Nessun formato accessibile dichiarato.",
+ "dubbi": [
+  {
+   "caso": "La pagina Protezione Civile riproduce per esteso testi del Dipartimento (Io non rischio, Protezione civile in famiglia: compresi rischio vulcanico/nucleare/maremoto) dentro una pagina propria del comune. L'ho contata come artefatto del comune. [Revisione] Con la v0.3.2-1 e' sopra soglia in ogni caso; resta incerto solo il campo autore.",
+   "frase_del_brief_insufficiente": "v0.3.2-1 «Registralo come artefatto con \"autore\": \"altro_ente\"»: non distingue fra materiale altrui linkato e testo altrui riprodotto in una pagina del comune."
+  },
+  {
+   "caso": "Per la Guida 2026 ho codificato info_solo_visiva 'si' dedotto dall'assenza dei contenuti nel livello testo, senza vedere le immagini.",
+   "frase_del_brief_insufficiente": "«info_solo_visiva: si se un'informazione essenziale ... e' data solo per immagine»: non dice se basta dedurlo dal testo estratto o se serve vedere l'artefatto."
+  },
+  {
+   "caso": "Il blocco di comune.brindisi.it/protezionecivile non incide sull'esito (E1), ma potrebbe nascondere materiali.",
+   "frase_del_brief_insufficiente": "Il brief tratta il blocco solo per E4 e per l'artefatto attestato ma bloccato; non dice come annotare un'area intera non vista quando l'esito e' comunque E1."
+  },
+  {
+   "caso": "Le schede TEGIS sono gli stessi file condivisi da tutti i comuni che adottano la piattaforma (stesso percorso tegis.cloud/app/doc/): proposti dal comune, ma identici fra comuni e privi di personalizzazione.",
+   "frase_del_brief_insufficiente": "v0.3.3-3 «i loro contenuti sono proposti attivamente ... Resta non promosso il modulo standard che compare nel menu senza intervento del comune»: qui il portale e' linkato dal comune (quindi promosso), ma i contenuti sono un modulo standard del fornitore; ho applicato la prima frase."
+  },
+  {
+   "caso": "Per le schede TEGIS ho dato testo_estraibile 'si' avendone aperta una sola su nove; lo schema non ha un valore 'non_accertato' per testo_estraibile.",
+   "frase_del_brief_insufficiente": "Schema: «testo_estraibile: si|parziale|no|n/a»: nessun valore per una serie verificata solo in parte."
+  },
+  {
+   "caso": "Il 'video tutorial buoni spesa' (Covid) e' un audiovisivo del comune con informazioni utili ad agire, ma non risulta che vi parli un rappresentante del comune: l'ho messo sopra soglia con emergenza_sanitaria true e comunicazione_di_crisi false.",
+   "frase_del_brief_insufficiente": "v0.3.4-1 «un audiovisivo in cui un rappresentante del comune ... si rivolge ai cittadini» e v0.3.4-2 «Un audiovisivo Covid del comune è sopra soglia solo se dà informazioni utili ad agire»: la seconda non dice se il campo comunicazione_di_crisi segue la prima definizione."
+  },
+  {
+   "caso": "Le ordinanze n. 74/2024 e n. 82/2026 sono firmate dal sindaco ma nascono da una richiesta dell'ARPA (74) e riprendono le cautele del messaggio di allerta regionale (82): ho lasciato autore 'comune'.",
+   "frase_del_brief_insufficiente": "v0.3.4-6 «misure trasmesse dal comune ma decise da un altro ente»: qui la decisione e' del sindaco, l'impulso o il contenuto delle raccomandazioni di un altro ente."
+  }
+ ],
+ "revisione_di": "v0.3.3",
+ "modifiche_revisione": [
+  {
+   "regola": "v0.3.4-1, v0.3.4-2",
+   "che_cosa": "Riaperto il videomessaggio Covid del sindaco (3/5/2020) attraverso la descrizione nel dossier .json: informa su che cosa e' consentito fare nella Fase 2. Resta sopra soglia; evidenza e motivo aggiornati.",
+   "effetto": "Nessuno sul conteggio."
+  },
+  {
+   "regola": "v0.3.4-2",
+   "che_cosa": "Aggiunto il 'video tutorial buoni spesa' (12/5/2020) del canale comunale: guida alla domanda dei buoni spesa dell'emergenza Covid, servizio attivo. Sopra soglia, emergenza_sanitaria true.",
+   "effetto": "Sopra soglia +1; formati non accertati."
+  },
+  {
+   "regola": "v0.3.4-7",
+   "che_cosa": "Registrate come materiali l'ordinanza n. 74/2024 (incendio nella zona industriale: mascherina FFP2, finestre chiuse, condizionatori spenti) e l'ordinanza n. 82/2026 (allerta arancione: chiusure e raccomandazioni alla cittadinanza). Quattro prelievi (74, 82 due volte per leggere il dispositivo, 83). Le ordinanze di apertura del COC e la revoca n. 75 restano fuori; le n. 13 e 14/2026 in da_verificare_umano.",
+   "effetto": "Sopra soglia +2; PDF con testo estraibile, nessun formato accessibile."
+  },
+  {
+   "regola": "v0.3.4-3",
+   "che_cosa": "Cercati nel dossier e nell'archivio i link del comune ad altri enti: nessun sito con materiali per i cittadini oltre al portale TEGIS gia' registrato; il servizio SMS della Questura resta in altri_enti_accessibili (non linkato dal comune).",
+   "effetto": "Nessuno."
+  },
+  {
+   "regola": "v0.3.4-5",
+   "che_cosa": "Aggiunto fmt_audiodescrizione: 'non_accertato' per i due video, 'n/a' per gli altri artefatti. Nessun formato da riportare a 'dichiarato'.",
+   "effetto": "Nessun formato perso."
+  },
+  {
+   "regola": "v0.3.4-4, v0.3.4-6, v0.3.4-8, v0.3.4-9",
+   "che_cosa": "Nessun materiale sull'aria, nessuna attribuzione a un altro ente negli artefatti del comune, nessun documento tecnico sopra soglia, emergenza_sanitaria gia' true solo per il Covid.",
+   "effetto": "Nessuno."
+  }
+ ],
+ "errori_segnalati": [
+  {
+   "dove": "artefatto https://www.youtube.com/watch?v=LZgf9oXshaE, evidenza",
+   "che_cosa": "La v0.3.3 scriveva «Solo titolo, canale e data dal dossier (nessuna descrizione)», ma il dossier .json riporta una descrizione. Corretta l'evidenza nell'ambito della rivalutazione v0.3.4-1/2."
+  }
+ ]
+}

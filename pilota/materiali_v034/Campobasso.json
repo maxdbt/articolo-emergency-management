@@ -1,0 +1,76 @@
+{
+ "comune": "Campobasso",
+ "protocollo": "v0.3.4",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-26",
+ "prelievi_aggiuntivi": 3,
+ "canali": {
+  "C1_sito": "bloccato",
+  "C2_video": "esplorato",
+  "C4_allertamento": "parziale",
+  "C7_motore": "esplorato",
+  "note": "Il sito principale www.comune.campobasso.it/sito/ è un'applicazione Kportal (Angular): tutte le pagine archiviate (argomento Protezione civile, Risposta alle emergenze, Servizio Protezione Civile, avvisi Emergenza acqua) restituiscono lo stesso guscio di ~19 KB con il solo titolo. Limite nostro (chiarimento v0.3.1). Ho prelevato il bundle main.js solo per verificare la natura SPA (endpoint kapi/api); non ho ricostruito le chiamate API. Il vecchio portale egov.comune.campobasso.it (Halley) ha una pagina 'Protezione civile' che linka solo il piano e le planimetrie (piano rischio sismico 'in fase di aggiornamento'), tutti bloccati da robots.txt (/*/images/*), e comunque documenti tecnici del piano. Nessun canale YouTube del comune trovato (candidato 'Consiglio Comunale di Campobasso' non è il comune come ente comunicante); i 31 video sono servizi giornalistici o di altri enti (fra cui un servizio di Telenostra sul 'Bomba Day' 2021, ordigno bellico, e servizi TV su 'Io non rischio' a Campobasso): nessuno pubblicato o linkato dal comune, quindi non proposti attivamente (v0.3.2-1). C7: articolo Molise Network 26/01/2026 sull'approvazione del nuovo piano, che 'sarà oggetto di una specifica comunicazione pubblica rivolta alla cittadinanza' (annuncio, non attestazione di un materiale). Revisione v0.3.3 senza prelievi: i 3 prelievi sono della prima codifica. [Revisione v0.3.4] Nessun artefatto da rivalutare. Ricontrollati dossier e archivio per le regole nuove: nessun audiovisivo del comune (nessun canale), nessun link leggibile ad altri enti (il sito e' in JavaScript; il portale egov linka solo piano e planimetrie, documenti tecnici bloccati da robots.txt), nessuna ordinanza leggibile. La sitemap archiviata del sito Kportal elenca avvisi sull'emergenza idrica e sulle interruzioni del flusso, una notizia del Settore Ambiente sul contrasto alle zanzare secondo il Piano nazionale arbovirosi e l'argomento 'Covid19': pagine non leggibili dallo strumento (stesso guscio SPA), quindi non aperte con prelievi e messe in da_verificare_umano. Nessun prelievo della revisione."
+ },
+ "artefatti": [],
+ "sistemi_allerta": [
+  {
+   "nome": "Campobasso Informa (canale WhatsApp broadcast del Comune)",
+   "url": "https://www.comune.campobasso.it/sito/notizia/202980-il-17-febbraio-2025-parte-il-servizio-whatsapp-campobasso-informa",
+   "canali": [
+    "app"
+   ],
+   "direzione": "ente_cittadino",
+   "attenzione_mobilita": "no",
+   "attenzione_sensoriale": "non_accertato",
+   "evidenza": "Da articolo Primonumero 05/02/2025: «Emergenze, eventi, appuntamenti, chiusure delle scuole per neve sono solamente alcune delle informazioni che il Comune potrà inviare» agli iscritti; iscrizione con messaggio WhatsApp. Nessun riferimento a persone con disabilità. Pagina comunale non leggibile (SPA)."
+  }
+ ],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.comune.campobasso.it/sito/argomento/202662-protezione-civile",
+   "motivo": "Sito SPA Kportal non leggibile dallo strumento: verificare a browser se la sezione Protezione civile contiene materiali informativi (in particolare la 'comunicazione pubblica rivolta alla cittadinanza' annunciata dopo l'approvazione del piano a gennaio 2026)."
+  },
+  {
+   "dove": "https://www.comune.campobasso.it/sito/avviso/203144-emergenza-acqua-in-citta ; https://www.comune.campobasso.it/sito/avviso/203176-emergenza-acqua ; https://www.comune.campobasso.it/sito/avviso/203182-emergenza-acqua",
+   "motivo": "Avvisi sull'emergenza idrica (perimetro v0.3.2.1) su sito SPA illeggibile: verificare a browser se contengono o linkano consigli di comportamento o materiali di altri enti (es. del gestore) proposti dal comune."
+  },
+  {
+   "dove": "https://www.comune.campobasso.it/sito/notizia/203733-settore-ambiente-comunicazione-attivita-previste-per-il-contrasto-alla-diffusione-delle-zanzare-seconde-le-direttive-del-pna ; https://www.comune.campobasso.it/sito/argomento/202631-covid19",
+   "motivo": "Arbovirosi ora nel perimetro (v0.3.4-7) e Covid: pagine note dalla sitemap del sito SPA, illeggibili dallo strumento. Verificare a browser se contengono consigli ai cittadini o ordinanze con prescrizioni (anche per l'emergenza idrica)."
+  }
+ ],
+ "esito_precedente": "E4_non_verificabile",
+ "esito": "E4_non_verificabile",
+ "motivazione_esito": "Sito principale costruito in JavaScript (Kportal), illeggibile per lo strumento; documenti del portale egov bloccati da robots.txt. Ricerca C7 e video eseguiti senza trovare materiali del comune né materiali di altri enti proposti dal comune; le regole v0.3.4 (link ad altri enti, ordinanze, audiovisivi di crisi) non fanno emergere artefatti dal dossier e dall'archivio. Nessun artefatto, nemmeno sotto soglia, e sezioni note chiuse per un limite nostro: E4 (v0.3.2-6, v0.3.3-2).",
+ "dubbi": [
+  {
+   "caso": "Per verificare la natura SPA la prima codifica ha prelevato il bundle JavaScript del sito, che rivela gli endpoint JSON (kapi/api/sito/...). La v0.3.2-7 ora vieta di interrogare le API: il dubbio è risolto per il futuro; resta da decidere se il prelievo del solo bundle (non delle API) fosse ammesso.",
+   "frase_del_brief_insufficiente": "v0.3.2-7 «Non interrogare le interfacce interne (API) dei siti»: non dice se il prelievo del codice della pagina, senza chiamate alle API, ricada nel divieto."
+  }
+ ],
+ "revisione_di": "v0.3.3",
+ "modifiche_revisione": [
+  {
+   "regola": "v0.3.4-1, v0.3.4-2",
+   "che_cosa": "Cercati audiovisivi del comune durante emergenze in corso o sul Covid: nessun canale del comune; i video del dossier sono di emittenti o altri enti (compreso il servizio sul 'Bomba Day' 2021).",
+   "effetto": "Nessuno."
+  },
+  {
+   "regola": "v0.3.4-3",
+   "che_cosa": "Cercati link del comune ad altri enti: nessuna pagina comunale leggibile ne contiene (sito SPA; il portale egov linka solo documenti del piano).",
+   "effetto": "Nessuno."
+  },
+  {
+   "regola": "v0.3.4-7",
+   "che_cosa": "Cercate ordinanze e materiali su arbovirosi: nessuna ordinanza leggibile; la notizia sulle zanzare (Piano nazionale arbovirosi) e gli avvisi sull'emergenza idrica sono noti solo dalla sitemap del sito SPA. Aggiunta una voce in da_verificare_umano.",
+   "effetto": "Nessuno sul conteggio; esito invariato E4."
+  },
+  {
+   "regola": "v0.3.4-4, v0.3.4-5, v0.3.4-6, v0.3.4-8, v0.3.4-9",
+   "che_cosa": "Nessun artefatto a cui applicare formati, coproduzione, registro tecnico o emergenza_sanitaria.",
+   "effetto": "Nessuno."
+  }
+ ],
+ "errori_segnalati": []
+}
