@@ -1,0 +1,167 @@
+{
+  "comune": "Crotone", "protocollo": "v0.3.4", "codificatore": "claude-opus-5-5", "data": "2026-11-26",
+  "esito_precedente": "E1_sopra_soglia",
+  "revisione_di": "v0.3.3",
+  "prelievi_aggiuntivi": 5,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Prelievi: 4 nella prima codifica, nessuno nella revisione v0.3.3, 1 nella revisione v0.3.4 (home della Protezione Civile Calabria linkata dalla pagina Allerta Meteo: risponde, con le sezioni 'Campagne informative' e 'Rischi'). Sito WordPress (Designers Italia) aperto senza blocchi; tetto di 100 richieste raggiunto dal dossier ma le URL pertinenti delle sitemap risultano tutte aperte (verificato sulle sitemap archiviate: nessuna pagina di protezione civile rimasta fuori). Sezione 'Protezione Civile - Centro Operativo Comunale' con tre pagine: pagina del piano (landing: delibera 2016, relazione, tavole, definizioni di previsione/prevenzione/soccorso: non artefatto), 'Aree di Emergenza', 'Allerta Meteo'. Vecchi URL di protezione civile (ServeBLOB, areetematiche) rispondono 404 dopo il rifacimento: fatto del comune. Vecchio portale crotone.asmenet.it, area 'Protezione civile': vuota. Il PDF 'direttiva_libro_sintesi' linkato dalla pagina Allerta Meteo e' la Direttiva regionale (DGR 535/2017): artefatto di altro ente sotto soglia (registro tecnico, v0.3.4-8). Le notizie 'Provvedimenti di protezione civile' annunciano, per ogni allerta arancione, le ordinanze sindacali di chiusura di scuole, villa comunale, parchi e cimiteri, con raccomandazioni alla cittadinanza: ora registrate come ordinanze (v0.3.4-7; l'ordinanza n. 36 del 07/02/2025 e' allegata e letta, le altre sono note dalle notizie). Registrate anche l'ordinanza di prevenzione incendi 2024 e l'ordinanza Covid del 30/03/2021 sull'accesso agli uffici. Il link al sito della Protezione Civile Calabria nella pagina Allerta Meteo e' ora un artefatto (v0.3.4-3). Non registrati: il link 'Regione Calabria' dell'intestazione (home istituzionale, la protezione civile regionale ha un sito proprio), il link al sito di Sorical nel pie' di pagina (gestore idrico, nessuna sezione informativa per i cittadini nota), Info Cantieri. CLE e microzonazione sismica: documenti tecnici urbanistici. Emergenza idrica 2022-2023: notizie scritte con aggiornamenti, dislocazione delle autobotti e riunioni del COC, senza ordinanze: comunicati su eventi in corso, non artefatti. Covid: notizie scritte sui buoni spesa: non materiali informativi. Canali YouTube del comune (Comune di Crotone, Uff. Comunicazione, Streaming): nessun video di protezione civile ne' dirette, videomessaggi o servizi in emergenza fra quelli elencati dal dossier. Video 'Ma che cos'e' la Protezione Civile?' (2018) su canale 'Prociv Crotone': canale non attestato come comunale ne' come gruppo comunale, contenuto definitorio e non comportamentale: non registrato. 'Crotone Io non rischio' (2019) su canale privato, non linkato dal comune. Progetto 'Noi lo facciamo! E tu?' (Castelsilano) e' di Irifor/UICI Cosenza con la Regione: non del comune. Stampa locale (Cittadini Liberi, ott-nov 2026) chiede conto al comune dell'informazione ai cittadini sul rischio maremoto e del piano fermo al 2016: nessun materiale informativo attestato. calabria.live: URLError (limite nostro, fonte esterna non decisiva)."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.crotone.it/protezione-civile/aree-di-emergenza/",
+      "provenienza": "dossier C1 (pagina archiviata), linkata dalla pagina 'Protezione Civile - Centro Operativo Comunale' e dalla pagina argomento",
+      "canale": "C1", "titolo": "Aree di Emergenza", "data": "aggiornata 02/03/2026",
+      "tipo": "pagina_web", "autore": "comune", "ente": "", "delega": "n/a",
+      "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "pagina tematica rivolta ai cittadini che spiega i tipi di area e da' un'indicazione di comportamento (conoscere la propria area di attesa, dirigersi li' e seguire gli operatori), con istruzioni per trovarla sulla mappa (vedi dubbi)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "si", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«in caso di emergenza o di indicazione della autorità, infatti, dovrai dirigerti verso l'area di attesa indicata e seguire le indicazioni degli operatori»; la posizione delle aree e' data solo da una mappa («Visualizza la mappa»)"
+    },
+    {
+      "url": "https://www.comune.crotone.it/protezione-civile/allerta-meteo/",
+      "provenienza": "dossier C1 (pagina archiviata), sezione Protezione Civile",
+      "canale": "C1", "titolo": "Allerta Meteo", "data": "aggiornata 26/02/2026",
+      "tipo": "pagina_web", "autore": "comune", "ente": "", "delega": "n/a",
+      "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "pagina che elenca i codici colore e le macrozone del sistema regionale senza comportamenti per livello, e rimanda alla direttiva tecnica regionale e al sito della Protezione Civile Calabria",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Per una migliore comprensione degli stati di Allerta Meteo (verde, giallo, arancione, rosso) ... e le 8 macrozone»"
+    },
+    {
+      "url": "https://www.comune.crotone.it/protezione-civile/allerta-meteo/ (link 'DIRETTIVA Sistema di Allertamento regionale per il rischio meteo idrogeologico ed idraulico in Calabria', file direttiva_libro_sintesi)",
+      "provenienza": "PDF linkato dalla pagina 'Allerta Meteo' del comune, che invita la cittadinanza a consultarne la sintesi",
+      "canale": "C1", "titolo": "Direttiva - Sistema di Allertamento regionale per il rischio meteo idrogeologico ed idraulico in Calabria (sintesi)", "data": "2017 (DGR 535/2017)",
+      "tipo": "opuscolo", "autore": "altro_ente", "ente": "Regione Calabria - UOA Protezione Civile", "delega": "n/a",
+      "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "altro",
+      "sopra_soglia": "no", "motivo_soglia": "registro tecnico",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "pagina comunale: «Si invita la cittadinanza a consultare con attenzione una sintesi delle indicazioni sul nuovo sistema di allerta meteo emanato dalla Protezione Civile Regionale»; il testo della direttiva (40 pagine, DGR 535/2017), letto nella prima codifica, e' un documento tecnico senza norme di comportamento"
+    },
+    {
+      "url": "http://www.protezionecivilecalabria.it/index.php/it/",
+      "provenienza": "link 'per ulteriori informazioni ed indicazioni tecniche' della pagina https://www.comune.crotone.it/protezione-civile/allerta-meteo/",
+      "canale": "C1", "titolo": "Protezione Civile Regione Calabria (portale del Dipartimento regionale: Campagne informative, Rischi, A Scuola di Protezione Civile)", "data": "non indicata",
+      "tipo": "pagina_web", "autore": "altro_ente", "ente": "Regione Calabria, Dipartimento di Protezione Civile", "delega": "n/a",
+      "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "portale regionale di protezione civile linkato da una pagina del comune; contiene sezioni informative per i cittadini (campagne informative, rischi): proposto attivamente (v0.3.4-3)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Home (prelievo, 200, redirect a https://www.protezionecivilecalabria.it/it/): link 'Campagne informative' e 'Rischi'. Sezioni non aperte: formati non accertati."
+    },
+    {
+      "url": "https://www.comune.crotone.it/wp-content/uploads/2026/04/GetByteDocumentoProdotto-2.pdf",
+      "provenienza": "allegato della notizia https://www.comune.crotone.it/novita/provvedimenti-di-protezione-civile-8/ (e della notizia gemella provvedimenti-di-protezione-civile-2)",
+      "canale": "C1", "titolo": "Ordinanza n. 36 del 07/02/2025: chiusura di scuole, villa comunale, parchi e cimiteri per allerta arancione dell'08/02/2025", "data": "2025-02-07",
+      "tipo": "altro", "autore": "comune", "ente": "", "delega": "n/a",
+      "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "ordinanza con prescrizioni",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«ORDINANZA N. 36 del 07/02/2025 Oggetto: Chiusura di tutte le scuole di ogni ordine e grado, per le sole attività didattiche, della villa comunale, dei parchi cittadini e dei cimiteri comunali»; notizia: «Si raccomanda alla cittadinanza la massima prudenza e collaborazione e di limitare gli spostamenti» (PDF di 4 pagine, testo estraibile)"
+    },
+    {
+      "url": "https://www.comune.crotone.it/novita/provvedimenti-di-protezione-civile-4/",
+      "provenienza": "notizie 'Provvedimenti di protezione civile' / 'Allerta arancione' del comune: 20/05/2023, 23/11/2023, 15-16 maggio, 19/10/2024, 20/10/2024, 14/01/2025, 27/03/2025, 16/03/2026, 17/03/2026 (alcune con un allegato 'Provvedimenti di Protezione Civile' senza file raggiungibile)",
+      "canale": "C1", "titolo": "Ordinanze sindacali di chiusura di scuole, villa comunale, parchi, cimiteri e strade a rischio per allerta meteo arancione (serie 2023-2026)", "data": "2023-2026",
+      "tipo": "altro", "autore": "comune", "ente": "", "delega": "n/a",
+      "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "ordinanza con prescrizioni",
+      "noto_da_resoconto": true, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 9,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "16/03/2026: «disposta, a scopo precauzionale, la chiusura delle attività didattiche di tutte le scuole ... Disposta la chiusura di via Volturno nel tratto che attraversa il torrente Cacchiavia ... Si raccomanda alla cittadinanza ... di limitare gli spostamenti, di evitare passeggiate e soste nei pressi del mare, dei corsi d'acqua, delle zone alberate»"
+    },
+    {
+      "url": "https://www.comune.crotone.it/novita/prevenzione-incendi-e-decoro-pubblico/",
+      "provenienza": "notizia del comune con allegato 'Prevenzione incendi e decoro pubblico' (file non raggiungibile dalla copia archiviata)",
+      "canale": "C1", "titolo": "Ordinanza sindacale di prevenzione e contrasto degli incendi su aree e terreni privati (15 giugno - 15 ottobre 2024)", "data": "2024",
+      "tipo": "altro", "autore": "comune", "ente": "", "delega": "n/a",
+      "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "ordinanza con prescrizioni",
+      "noto_da_resoconto": true, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«il provvedimento prevede che dal 15 giugno al 15 ottobre 2024 ... proprietari e/o conduttori di aree agricole, terreni incolti ... [mettano] in atto tutte le misure idonee a prevenire l'innesco e il propagarsi di incendi»"
+    },
+    {
+      "url": "https://www.comune.crotone.it/novita/misure-contenimento-emergenza-coronavirus/",
+      "provenienza": "notizia del comune del 30/03/2021 che riassume l'ordinanza sindacale (testo dell'ordinanza non linkato)",
+      "canale": "C1", "titolo": "Ordinanza sindacale con misure urgenti di contenimento del contagio da coronavirus (accesso agli uffici comunali, 30 marzo - 6 aprile 2021)", "data": "2021-03-30",
+      "tipo": "altro", "autore": "comune", "ente": "", "delega": "n/a",
+      "emergenza_sanitaria": true, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "ordinanza con prescrizioni",
+      "noto_da_resoconto": true, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«sono state adottate con ordinanza sindacale misure urgenti di contenimento del contagio ... la chiusura al pubblico degli uffici comunali ... I cittadini possono richiedere le certificazioni online, evitando code e attese»"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Avvisi di allerta e provvedimenti di protezione civile pubblicati sul sito (Novita') e sui canali social del comune (Facebook, canale WhatsApp)", "url": "https://www.comune.crotone.it/novita/provvedimenti-di-protezione-civile/",
+     "canali": [], "direzione": "ente_cittadino", "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "no",
+     "evidenza": "avvisi con chiusure e raccomandazioni: «Si raccomanda alla cittadinanza ... di limitare gli spostamenti, di evitare passeggiate e soste nei pressi del mare, dei corsi d'acqua»; numero emergenze 0962 921700. Nessun servizio SMS/app comunale ne' canale dichiarato per persone sorde o cieche trovato"}
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.crotone.it/protezione-civile/aree-di-emergenza/", "motivo": "verificare se la mappa delle aree di attesa ha un'alternativa testuale (info_solo_visiva codificato 'si' sulla base del testo della pagina)"},
+    {"dove": "canale YouTube 'Prociv Crotone' (video zw09IHKIjyM, 2018)", "motivo": "stabilire se il canale e' del gruppo comunale di protezione civile (varrebbe come comune, v0.3.2-2) o di un'associazione con convenzione; il video resterebbe comunque sotto soglia se solo definitorio."},
+    {"dove": "https://www.protezionecivilecalabria.it/?cat=108 (Campagne informative)", "motivo": "sito regionale linkato dal comune, registrato con formati non accertati: verificare la presenza di LIS, sottotitoli, facile da leggere."},
+    {"dove": "Albo pretorio (servizi.comune.crotone.it) per le ordinanze di chiusura per allerta 2023-2026, l'ordinanza antincendio 2024 e l'ordinanza Covid del 30/03/2021", "motivo": "ordinanze note solo dalle notizie (allegati non raggiungibili): verificarne testo e formati."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Sei artefatti sopra soglia: la pagina 'Aree di Emergenza' (indicazione di raggiungere l'area di attesa); il portale della Protezione Civile Calabria linkato dalla pagina Allerta Meteo (v0.3.4-3); l'ordinanza n. 36/2025 di chiusura per allerta, letta, e la serie delle altre nove ordinanze di chiusura per allerta arancione 2023-2026, note dalle notizie; l'ordinanza antincendio 2024; l'ordinanza Covid del 2021 sull'accesso agli uffici (v0.3.4-7). Sotto soglia la pagina Allerta Meteo (solo codici colore) e la direttiva regionale (registro tecnico). Nessun formato accessibile. L'esito non dipende piu' dalla sola pagina delle aree.",
+  "modifiche_revisione": [
+    {"regola": "v0.3.4-7", "che_cosa": "Ordinanza n. 36 del 07/02/2025 (allegata alla notizia 'Provvedimenti di protezione civile', letta) e altre nove ordinanze di chiusura per allerta arancione 2023-2026 annunciate dalle notizie, prima considerate solo contenuto degli avvisi", "effetto": "due nuovi artefatti sopra soglia (ordinanza letta, con formati 'no'; serie di 9 nota da resoconto, formati non accertati), motivo 'ordinanza con prescrizioni'; il sistema di avvisi resta in sistemi_allerta"},
+    {"regola": "v0.3.4-7", "che_cosa": "Ordinanza di prevenzione incendi 15 giugno - 15 ottobre 2024", "effetto": "nuovo artefatto sopra soglia, noto da resoconto (v. dubbi)"},
+    {"regola": "v0.3.4-7, v0.3.4-9", "che_cosa": "Ordinanza Covid del 30/03/2021 sull'accesso agli uffici comunali, prima esclusa come notizia", "effetto": "nuovo artefatto sopra soglia, emergenza_sanitaria true, noto da resoconto (v. dubbi)"},
+    {"regola": "v0.3.4-3", "che_cosa": "Link della pagina Allerta Meteo alla home della Protezione Civile Calabria, prima solo nei dubbi", "effetto": "nuovo artefatto sopra soglia, autore altro_ente; link verificato con un prelievo"},
+    {"regola": "v0.3.4-8", "che_cosa": "Direttiva regionale sul sistema di allertamento", "effetto": "resta sotto soglia, motivo_soglia riscritto in 'registro tecnico'"},
+    {"regola": "v0.3.4-5", "che_cosa": "Campo fmt_audiodescrizione", "effetto": "aggiunto a tutti gli artefatti con n/a (nessun video o audio registrato); nessun formato dichiarato e non visto"},
+    {"regola": "v0.3.4-1, v0.3.4-2, v0.3.4-4, v0.3.4-6", "che_cosa": "Ricontrollo di audiovisivi di crisi e Covid, aria, coproduzione", "effetto": "nessuna modifica: nessun audiovisivo del comune in emergenza, nessun materiale sull'aria, nessuna attribuzione a un secondo ente"}
+  ],
+  "errori_segnalati": [
+    {"dove": "artefatto 'Direttiva - Sistema di Allertamento regionale' (v0.3.3)", "che_cosa": "il campo url contiene l'URL della pagina seguito da una descrizione fra parentesi, non l'indirizzo del file (che nel dossier e' https://www.comune.crotone.it/wp-content/uploads/2025/07/direttiva_libro_sintesi.pdf); non corretto, perche' non e' fra le correzioni decise ne' un valore fuori schema"}
+  ],
+  "dubbi": [
+    {"caso": "Ordinanze di chiusura per allerta note solo dalle notizie (allegati senza file raggiungibile): registrate come serie con noto_da_resoconto true; l'ordinanza letta e' registrata a parte perche' i formati differiscono.", "frase_del_brief_insufficiente": "L'ordinanza conta come materiale: tipo: \"altro\", \"motivo_soglia\": \"ordinanza con prescrizioni\" (non dice se valga un'ordinanza nota solo da un comunicato, ne' come contare le ordinanze ripetute a ogni allerta)"},
+    {"caso": "Ordinanza antincendio stagionale (prevenzione, non durante un incendio) e ordinanza Covid che regola l'accesso agli uffici comunali: le ho registrate sopra soglia, ma la prima non riguarda un'emergenza in corso e la seconda da' indicazioni amministrative piu' che di autoprotezione.", "frase_del_brief_insufficiente": "le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza"},
+    {"caso": "Pagina 'Aree di Emergenza': descrive le aree del piano e contiene una sola indicazione di comportamento (andare all'area di attesa). Non e' chiaro se una pagina sulle aree di emergenza sia materiale comunicativo o parte della presentazione del piano", "frase_del_brief_insufficiente": "Non sono artefatti affatto: la pagina di atterraggio del piano o la sua scheda in amministrazione trasparente"},
+    {"caso": "Canale YouTube 'Prociv Crotone' (video 2018 'Ma che cos'e' la Protezione Civile?'): non elencato fra i canali ufficiali, titolare non determinabile dai dati del dossier", "frase_del_brief_insufficiente": "Un gruppo comunale di volontariato è il comune (non dice come stabilire se un canale 'Prociv <citta'>' sia del gruppo comunale)"}
+  ]
+}

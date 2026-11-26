@@ -1,0 +1,98 @@
+{
+  "comune": "Cuneo", "protocollo": "v0.3.4", "codificatore": "claude-opus-5-5", "data": "2026-11-26",
+  "esito_precedente": "E1_sopra_soglia",
+  "revisione_di": "v0.3.3",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Prelievi: 1 nella prima codifica, 1 nella revisione v0.3.3, 2 nella revisione v0.3.4 (link al bollettino di allerta di Arpa Piemonte, che ora porta alla home di Arpa con il riquadro allerta e il 'Vademecum Allertamento'; home di Regione Piemonte, che risponde con un guscio senza contenuti leggibili). Portale dedicato protezionecivile.comune.cuneo.it (rifatto, aggiornato 19/11/2025) aperto per intero: pagine Rischi territoriali, Allerta e Fase Operativa (rimando al bollettino Arpa, ora registrato come artefatto di altro ente, v0.3.4-3), Servizio ALERT (canale WhatsApp), Rischio idrogeologico, Pericolo monossido di carbonio, Sistema comunale, Gruppo volontari, Reperibilita' H24. La pagina indice promette 'le buone norme di comportamento' ma la vecchia pagina 'Buone norme di comportamento' risponde 404 dopo il rifacimento (fatto del comune), cosi' come la vecchia pagina 'Il filmato con Elmo e Pluvio ed il gioco interattivo' e il vecchio servizio SMS WebAlert. Ricerca interna 'comportamento' sul portale: nessun risultato pertinente. Link della pagina Protezione Civile non registrati (v0.3.4-3, v0.3.4-8): 'Cartografia geologica' di Regione Piemonte, ARPA e ISPRA (cartografie tecniche, nessun materiale per i cittadini); GeoPortale del piano (GisMaster, cartografia del piano). Il link 'Regione Piemonte' dell'intestazione porta a una home istituzionale senza sezioni informative di protezione civile note (prelievo: guscio senza contenuti): non registrato. Notizia 'Sicurezza idrica ed emergenze: convenzione SIE con ACDA' (15/05/2026): notizia sulla firma di una convenzione, non artefatto; allega una planimetria delle aree di attesa per autobotti (non riportata). Pagine 'Comportamenti di autoprotezione' della Provincia di Cuneo: trovate solo dal motore, nessuna pagina del comune le linka (non proposte attivamente). Corso Protezione Civile/UICI per volontari (2024): formazione dei soccorritori, non materiale per cittadini. Nessuna ordinanza con prescrizioni ai cittadini in emergenza nel dossier o nell'archivio. Canale YouTube 'Comune di Cuneo' (dal sito): 150 video letti, a tema solo i due 'Elmo e Pluvio' (2010); nessuna diretta, videomessaggio o servizio di crisi o Covid del comune."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.youtube.com/watch?v=G1TLyDcZ0ms",
+      "provenienza": "dossier C2, canale ufficiale 'Comune di Cuneo' (collegato dal sito); video PXpo4dvTxgY e G1TLyDcZ0ms",
+      "canale": "C2", "titolo": "Elmo e Pluvio / Elmo e Pluvio 2", "data": "2010-05-19",
+      "tipo": "video", "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "scuole",
+      "sopra_soglia": "si", "motivo_soglia": "video di sensibilizzazione e didattica sul servizio di protezione civile comunale, pubblicati sul canale ufficiale del comune (vedi dubbi: durata 15-19 s, contenuto sul ruolo del servizio piu' che sui comportamenti)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_audiodescrizione": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "descrizione: «Nell'ambito delle attività di sensibilizzazione e didattica sono stati realizzati un filmato ed un gioco interattivo sul ruolo del servizio di protezione civile comunale»"
+    },
+    {
+      "url": "https://protezionecivile.comune.cuneo.it/wp-content/uploads/2025/09/volantino_co_italiano.pdf",
+      "provenienza": "pagina comunale 'Pericolo monossido di carbonio' del portale protezione civile (dossier C1, prof. 1), che linka il volantino in tre lingue; PDF italiano aperto con pilota_preleva (revisione v0.3.3)",
+      "canale": "C1", "titolo": "Monossido di carbonio (CO) ... un assassino silenzioso - volantino rischio monossido di carbonio", "data": "pubblicato 2025-09 (pagina aggiornata 19/11/2025)",
+      "tipo": "opuscolo", "autore": "altro_ente", "ente": "ASL CN1 e Maxiemergenza 118 - Centrale operativa 118 Cuneo", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "volantino di altro ente proposto attivamente dal comune in una pagina del suo portale di protezione civile, sotto 'Rischi territoriali e situazioni di emergenza'; contiene gesti di autoprotezione (verifica impianti, aerazione, divieti) (v0.3.2-1). Vedi dubbi sul perimetro",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": ["rumeno", "arabo"],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«GESTI SEMPLICI PER EVITARE L'INTOSSICAZIONE 1. FAI VERIFICARE IL TUO IMPIANTO ... 2. AERARE I LOCALI ... NON USARE MAI BRACIERI O FORNELLI A GAS PER RISCALDARE LOCALI CHIUSI»; pagina comunale: «l'ASLCN1 ed il Servizio della Maxiemergenza 118 di Cuneo hanno redatto un volantino»"
+    },
+    {
+      "url": "https://protezionecivile.comune.cuneo.it/protezione-civile/rischi-territoriali-e-situazioni-di-emergenza/rischio-idrogeologico/",
+      "provenienza": "dossier C1 (pagina archiviata), portale protezione civile del comune",
+      "canale": "C1", "titolo": "Rischio idrogeologico", "data": "aggiornata 19/11/2025",
+      "tipo": "pagina_web", "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "rischi senza comportamenti: descrizione tecnica del rischio e dei corsi d'acqua del territorio, senza norme di comportamento ne' consigli di autoprotezione",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Le aree a rischio idrogeologico nel Comune di Cuneo ... Fiume Stura di Demonte ... Torrente Gesso ...»"
+    },
+    {
+      "url": "https://www.arpa.piemonte.it/rischi_naturali/snippets_arpa/allerta/index.html",
+      "provenienza": "link 'Consulta il bollettino di allerta meteo idrologica di Arpa Piemonte' della pagina comunale https://protezionecivile.comune.cuneo.it/protezione-civile/rischi-territoriali-e-situazioni-di-emergenza/allerta-e-fase-operativa-comunale/",
+      "canale": "C1", "titolo": "Portale allerta di Arpa Piemonte (bollettino di allerta, livelli e scenari attesi, 'Vademecum Allertamento')", "data": "non indicata",
+      "tipo": "pagina_web", "autore": "altro_ente", "ente": "Arpa Piemonte (Centro Funzionale, con il Settore Protezione Civile della Regione Piemonte)", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "portale di allerta regionale linkato da una pagina del comune; contiene la spiegazione dei livelli di allerta e la scheda 'Vademecum Allertamento': materiali per i cittadini proposti attivamente (v0.3.4-3)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Prelievo (200, ora home di Arpa Piemonte): «Livelli di allerta: VERDE GIALLO ARANCIONE ROSSO ... Tabella scenari attesi ... Bollettino allerta ... Vademecum Allertamento»; link alla scheda https://www.arpa.piemonte.it/scheda-informativa/vademecum-allertamento-per-rischio-idrogeologico-idraulico (non aperta)"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Servizio ALERT Protezione Civile - canale WhatsApp 'Comune Cuneo - Protezione Civile'", "url": "https://protezionecivile.comune.cuneo.it/protezione-civile/rischi-territoriali-e-situazioni-di-emergenza/servizio-alert-protezione-civile/",
+     "canali": ["app"], "direzione": "ente_cittadino", "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "no",
+     "evidenza": "«comunicare in tempo reale agli iscritti possibili eventi calamitosi ... tramite l'invio di messaggi attraverso il nuovo canale WhatsApp»; canale WhatsApp in sola ricezione; oltre 4.000 iscritti (2025); ha sostituito i precedenti servizi (SMS WebAlert). Nessun canale dichiarato per persone sorde o cieche"}
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.youtube.com/watch?v=G1TLyDcZ0ms ; https://www.youtube.com/watch?v=PXpo4dvTxgY", "motivo": "youtube non raggiungibile da qui: verificare contenuto (comportamenti o solo presentazione del servizio), sottotitoli impressi, audiodescrizione e se siano solo anteprime del filmato completo"},
+    {"dove": "https://protezionecivile.comune.cuneo.it/wp-content/uploads/2025/09/volantino_co_rumeno.pdf ; https://protezionecivile.comune.cuneo.it/wp-content/uploads/2025/09/volantino_co_arabo.pdf", "motivo": "versioni tradotte del volantino CO non aperte: le lingue sono dichiarate dalle etichette dei link della pagina comunale"},
+    {"dove": "https://www.arpa.piemonte.it/scheda-informativa/vademecum-allertamento-per-rischio-idrogeologico-idraulico", "motivo": "vademecum del portale di allerta regionale linkato dal comune: verificare se contiene norme di comportamento per livello e formati accessibili; il link del comune al bollettino ora reindirizza alla home di Arpa"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Tre artefatti sopra soglia: i due brevi video didattici 'Elmo e Pluvio' (2010) sul canale ufficiale; il volantino monossido di carbonio di ASL CN1/118 proposto dalla pagina comunale (con traduzioni in rumeno e arabo, testo estraibile); il portale allerta di Arpa Piemonte linkato dalla pagina 'Allerta e Fase Operativa' (v0.3.4-3). La pagina Rischio idrogeologico e' sotto soglia (rischi senza comportamenti). Le norme di comportamento e il filmato del vecchio sito non sono piu' raggiungibili (404 dopo il rifacimento). Nessun formato accessibile per la disabilita'; le uniche versioni in altre lingue sono quelle del volantino CO.",
+  "modifiche_revisione": [
+    {"regola": "v0.3.4-3", "che_cosa": "Link della pagina 'Allerta e Fase Operativa comunale' al bollettino di allerta di Arpa Piemonte, prima solo in note come rimando", "effetto": "nuovo artefatto sopra soglia, autore altro_ente (Arpa Piemonte), formati non accertati; link verificato con un prelievo (porta alla home con il riquadro allerta e il Vademecum Allertamento)"},
+    {"regola": "v0.3.4-3, v0.3.4-8", "che_cosa": "Link alle cartografie geologiche di Regione Piemonte, ARPA e ISPRA, al GeoPortale del piano e alla home di Regione Piemonte", "effetto": "non registrati: cartografie tecniche e home istituzionale senza sezioni informative note (verificata con un prelievo)"},
+    {"regola": "v0.3.4-5", "che_cosa": "Campo fmt_audiodescrizione", "effetto": "aggiunto a tutti gli artefatti: non_accertato per i video Elmo e Pluvio, n/a per gli altri; nessun formato dichiarato e non visto"},
+    {"regola": "v0.3.4-1, v0.3.4-2, v0.3.4-4, v0.3.4-6, v0.3.4-7, v0.3.4-9", "che_cosa": "Ricontrollo di audiovisivi di crisi e Covid, aria, coproduzione, ordinanze, emergenza_sanitaria", "effetto": "nessuna modifica: nessun audiovisivo del comune in emergenza, nessuna ordinanza o materiale sull'aria nel dossier; il volantino CO e' attribuito solo ad ASL CN1 e 118 (resta altro_ente)"}
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {"caso": "Il link del comune al bollettino Arpa ('snippets_arpa/allerta') ora reindirizza alla home di Arpa Piemonte, che contiene il riquadro allerta e il link al Vademecum Allertamento: l'ho registrato come portale di allerta regionale sopra soglia senza aver aperto il vademecum. Non l'ho aggiunto ai sistemi di allerta, dove non era.", "frase_del_brief_insufficiente": "Registra un artefatto per ogni sito o raccolta linkati che contengano materiali per i cittadini ... (non dice se basti la presenza di un link a un vademecum non aperto; il brief di revisione dice che 'Un portale di allerta resta anche in sistemi_allerta', non se vada aggiunto quando non c'era)"},
+    {"caso": "Video 'Elmo e Pluvio' (15-19 secondi, 2010) del canale comunale: dichiarano funzione di 'sensibilizzazione e didattica' sul ruolo del servizio di protezione civile, non su comportamenti; potrebbero essere solo anteprime", "frase_del_brief_insufficiente": "La funzione dichiarata è informare la popolazione: norme di comportamento, consigli di autoprotezione, schede «cosa fare se», guide, video informativi"},
+    {"caso": "Volantino monossido di carbonio (intossicazione domestica, ASL/118): il comune lo colloca fra i 'Rischi territoriali e situazioni di emergenza' del suo portale di protezione civile, ma l'intossicazione da CO non e' fra i rischi elencati nel perimetro. L'ho tenuto sopra soglia perche' e' il comune a inquadrarlo come protezione civile", "frase_del_brief_insufficiente": "Perimetro. Dentro: le epidemie umane trasmesse da vettori ..., e le ordinanze pubblicate ... (v0.3.4-7 non menziona i rischi domestici)"},
+    {"caso": "La pagina 'Servizio ALERT' e la notizia 'Attivato un canale Whatsapp' spiegano come iscriversi al canale (link, 'basta un clic'): non e' chiaro se una pagina di iscrizione sia un 'prodotto che spiega come usare un sistema di allerta' (artefatto) o parte del sistema", "frase_del_brief_insufficiente": "Rientra anche un prodotto che spiega ai cittadini come usare un sistema di allerta, per esempio un tutorial su come iscriversi agli SMS"},
+    {"caso": "Notizia SIE (crisi idrica, nel perimetro): annuncia punti fissi di rifornimento e una 'mappa di punti di distribuzione' allegata; non e' chiaro se l'indicazione di dove rifornirsi in una crisi idrica sia un comportamento (materiale) o una notizia su un accordo", "frase_del_brief_insufficiente": "Crisi idrica (siccità, razionamenti, regole per il risparmio d'acqua): rientra nel perimetro come rischio di protezione civile"}
+  ]
+}
