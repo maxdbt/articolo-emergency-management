@@ -1,0 +1,364 @@
+{
+  "comune": "Bolzano",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-25",
+  "revisione_di": "v0.3.3",
+  "prelievi_aggiuntivi": 2,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "C1: argomento 'Protezione civile' e pagine collegate lette; robots.txt esclude /Classificazioni/ e /Media/ (8 URL di contatti/ruoli non aperti, non rilevanti per i materiali). C2: canale 'Citta di Bolzano - Stadt Bozen' (998 video letti, 4 non scartati: conferenze stampa, evacuazione per disinnesco bomba 2019, progetto Abitare Sicuri 2011 di teleassistenza anziani): nessun video informativo sul rischio. C4: nessun sistema di allerta comunale; sirene e messaggi di allerta sono del sistema provinciale (Agenzia per la Protezione civile, app e radio). Non artefatti, in nota: Giornata della Protezione Civile 2024 (evento; materiale informativo distribuito dalle associazioni, non del comune); comunicati Emergenza freddo e Ondate di calore/Villa Europa (servizi, con bollettino calore in PDF a testo parziale); pagina del Piano PPCC (landing del piano, ma il PDF che vi e linkato e una brochure divulgativa, registrata sotto); Vademecum per la protezione del clima e Vademecum risparmio energetico (ambiente, non protezione civile). Il sito e bilingue: versioni tedesche probabili ma non verificate. [Revisione v0.3.3] Rivalutati i video del canale comunale: la conferenza stampa Covid del 2021 entra sopra soglia (v0.3.2-3), il video sul disinnesco della bomba del 2019 entra nel perimetro (v0.3.3-5) ma sotto soglia; la brochure del PPCC scende sotto soglia (v0.3.2.1, rischi senza comportamenti). La conferenza stampa Covid in LIS della Provincia resta in altri_enti_accessibili: nessuna pagina o canale comunale la rilancia. [Revisione v0.3.4] La conferenza stampa Covid del 2021 scende sotto soglia per contenuto non accertato (v0.3.4-1/2). Link del comune verso altri enti (v0.3.4-3): l'avviso sulle sirene linka la Protezione civile provinciale e la sua sezione 'Allerta e allarme', registrata come artefatto (un prelievo: il portale e' in JavaScript); gli altri link esterni delle pagine comunali (unibz, CasaClima, mobilita', turismo, testi di legge, playlist delle relazioni del convegno sul clima) non portano a materiali per i cittadini di protezione civile. Nessuna ordinanza con prescrizioni ai cittadini nel dossier: in 'Interventi straordinari e di emergenza' ci sono solo determinazioni dirigenziali (trasporto d'acqua a Colle dei Signori, lavori urgenti). Il comunicato 'Incendio ai Piani' (2024, consiglia di tenere chiuse porte e finestre) e' un comunicato scritto: la v0.3.4-1 riguarda gli audiovisivi e non l'ho registrato."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.bolzano.bz.it/Vivere-il-Comune/Guide/Emergenze-meteo-Guida-ai-comportamenti-corretti-in-citta-e-in-montagna",
+      "provenienza": "sezione Vivere il Comune > Guide, linkata dall'argomento Protezione civile",
+      "canale": "C1",
+      "titolo": "Emergenze meteo: Guida ai comportamenti corretti in città e in montagna",
+      "data": "2026",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Guida web di norme di comportamento (vento, piogge intense, grandine, temporali, caldo, escursioni) su pagina propria del comune rivolta ai cittadini.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Questa guida offre indicazioni pratiche e comportamenti corretti da adottare prima e durante situazioni di emergenza»",
+      "fmt_audiodescrizione": "n/a"
+    },
+    {
+      "url": "https://www.comune.bolzano.bz.it/ocmultibinary/download/31728/1553221/6/9288ac87043d78af0d2a9a065d9d7ae2.pdf/file/VBZ_Vademecum_Wetter_IT_Druck%2B%25281%2529.pdf",
+      "provenienza": "pagina 'Vademecum Quando il clima cambia' (Documenti tecnici di supporto), linkata dall'argomento Protezione civile e dalla guida web",
+      "canale": "C1",
+      "titolo": "Vademecum \"Quando il clima cambia – sicurezza tra città e montagna\"",
+      "data": "2026-07-09",
+      "tipo": "opuscolo",
+      "autore": "coproduzione_ente",
+      "ente": "Azienda di Soggiorno e Turismo di Bolzano",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Opuscolo PDF di comportamenti in caso di eventi meteo estremi, «guida pratica per cittadini e ospiti della città», promosso da pagina propria. Stesso contenuto della guida web ma formato diverso: registrato a parte.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«A cura del Comune di Bolzano, Clima e Protezione Civile ed in collaborazione con l'Azienda di Soggiorno e Turismo di Bolzano»",
+      "fmt_audiodescrizione": "n/a"
+    },
+    {
+      "url": "https://www.comune.bolzano.bz.it/Novita/Avvisi/Sirene-della-Protezione-Civile-a-Bolzano",
+      "provenienza": "avviso del comune, argomento Protezione civile",
+      "canale": "C1",
+      "titolo": "Sirene della Protezione Civile a Bolzano",
+      "data": "",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Pagina che spiega ai cittadini il significato del segnale di allarme delle sirene e che cosa fare (chiudere porte e finestre, ascoltare la radio): rientra nei prodotti che spiegano come usare un sistema di allerta. Contenuto molto breve.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Segnale in caso di allarme: un minuto di suono ululante Cosa fare: chiudere immediatamente porte e finestre e ascoltare le prime informazioni alla radio»",
+      "fmt_audiodescrizione": "n/a"
+    },
+    {
+      "url": "https://www.comune.bolzano.bz.it/ocmultibinary/download/9808/243861/7/64b28af68f50815f431bf32c327c3cfb.pdf/file/7a44297f00923ce76dd06b4694fc85c4.pdf",
+      "provenienza": "pagina '5.7 Piano Protezione Civile Comunale di Bolzano (PPCC)' (Documenti tecnici di supporto, argomento Protezione civile)",
+      "canale": "C1",
+      "titolo": "Piano Protezione Civile Comunale di Bolzano (PPCC) 1a edizione (11/2017) - brochure divulgativa",
+      "data": "2017-11",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "rischi senza comportamenti. Brochure di 13 pagine rivolta a «concittadine e concittadini» per tenerli informati: sistema di protezione civile, rischi del territorio, aree di raccolta, numeri di emergenza, ma senza norme di comportamento (chiarimento v0.3.2.1).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Scopo di questa brochure è pertanto quella di continuare ad essere in contatto con le nostre concittadine e concittadini, tenendoli informati»",
+      "fmt_audiodescrizione": "n/a"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=vhVxWCtp8ns",
+      "provenienza": "canale YouTube ufficiale 'Città di Bolzano - Stadt Bozen'",
+      "canale": "C2",
+      "titolo": "Conferenza stampa Emergenza Freddo e Piano Vaccinazione Persone Senza Dimora",
+      "data": "2021-11-09",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "contenuto non accertato. Audiovisivo Covid (v0.3.4-2) del canale comunale: il titolo annuncia un piano di vaccinazione per le persone senza dimora e l'emergenza freddo, ma il dossier non ha descrizione e il video non e' visibile da questa rete: non si puo' accertare se dia informazioni utili ad agire (servizio attivo, dove andare).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Solo titolo e canale dal dossier (nessuna descrizione): «Conferenza stampa Emergenza Freddo e Piano Vaccinazione Persone Senza Dimora», canale 'Città di Bolzano - Stadt Bozen', 9/11/2021, nessuna traccia di sottotitoli.",
+      "fmt_audiodescrizione": "non_accertato"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ebbU5gsKie0",
+      "provenienza": "canale YouTube ufficiale 'Città di Bolzano - Stadt Bozen'",
+      "canale": "C2",
+      "titolo": "Evacuazione e disinnesco bomba piazza Verdi",
+      "data": "2019-10-25",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Ordigni bellici nel perimetro (v0.3.3-5), ma il video e' pubblicato il 25/10/2019, cinque giorni dopo il disinnesco del 20/10/2019 (data del video della Voce di Bolzano): resoconto a posteriori, non comunicazione durante l'emergenza in corso ne' informazione su comportamenti. Giudizio sul solo titolo (vedi dubbi).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Titolo dal dossier, nessuna descrizione: «Evacuazione e disinnesco bomba piazza Verdi», 25/10/2019.",
+      "fmt_audiodescrizione": "non_accertato"
+    },
+    {
+      "url": "https://www.provincia.bz.it/sicurezza-protezione-civile/protezione-civile/default.asp",
+      "provenienza": "link dell'avviso comunale 'Sirene della Protezione Civile a Bolzano': «Protezione civile provinciale» e «Allerta e allarme (sirene)» (/protezione-civile/allerta-e-allarme.asp); reindirizza a protezione-civile.provincia.bz.it",
+      "canale": "C1",
+      "titolo": "Portale della Protezione civile provinciale (Agenzia per la Protezione civile), con la sezione Allerta e allarme (sirene)",
+      "data": "",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Provincia autonoma di Bolzano - Agenzia per la Protezione civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Sito di un altro ente linkato da una pagina del comune (v0.3.4-3): il link 'Allerta e allarme (sirene)' ne dichiara un contenuto per i cittadini sul sistema di allarme. Il link risponde (200, reindirizzamento), ma il portale e' costruito in JavaScript e il contenuto non e' stato letto.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Avviso comunale sulle sirene: link «Protezione civile provinciale» e «Allerta e allarme (sirene)»; il portale provinciale restituisce allo strumento solo «Loading...»"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Sirene di protezione civile (sistema provinciale, spiegato da un avviso del comune)",
+      "url": "https://www.comune.bolzano.bz.it/Novita/Avvisi/Sirene-della-Protezione-Civile-a-Bolzano",
+      "canali": [
+        "sirena"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "La pagina del comune rimanda a radio e TV dopo il segnale acustico, senza canale dichiarato per persone sorde. La Provincia ha testato testi DAB «per le persone sorde e ipoudenti» (sistema provinciale, non del comune)."
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://www.bolzanoquotidiano.it/cronaca/prova-di-allarme-della-protezione-civile-successo-nellesercitazione-in-alto-adige/",
+      "ente": "Provincia autonoma di Bolzano",
+      "formato": "messaggi di allarme con testo/immagini DAB per persone sorde e ipoudenti (in test)"
+    },
+    {
+      "url": "https://www.emergenzasordi.org/it/news/133650/seminario-app-112-where-are-u-a-bolzano-il-23-novembre",
+      "ente": "AREU Lombardia / Emergenza Sordi / associazione genitori",
+      "formato": "App 112 Where Are U accessibile alle persone sorde; video in LIS"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=m0yrjScycOY",
+      "ente": "Provincia autonoma di Bolzano",
+      "formato": "conferenza stampa COVID-19 in LIS e OGS (2020), sul canale VEASYT, non rilanciata dal Comune"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "versioni tedesche della guida, del vademecum e della brochure PPCC",
+      "motivo": "Sito bilingue: verificare se esistono e registrarle in fmt_lingua_straniera."
+    },
+    {
+      "dove": "VBZ_Vademecum_Wetter_IT PDF e brochure PPCC",
+      "motivo": "Verificare se numeri di emergenza o indicazioni essenziali sono dati solo come immagine (info_solo_visiva)."
+    },
+    {
+      "dove": "https://www.youtube.com/watch?v=vhVxWCtp8ns e https://www.youtube.com/watch?v=ebbU5gsKie0",
+      "motivo": "Giudicati sul solo titolo (youtube non raggiungibile, nessuna descrizione): verificare se la conferenza 2021 da' informazioni utili ad agire sul Covid (servizio di vaccinazione attivo, dove andare): in tal caso torna sopra soglia (v0.3.4-2); verificare se il video sul disinnesco contiene istruzioni di evacuazione o e' solo un resoconto; verificare interprete LIS, sottotitoli impressi e audiodescrizione."
+    },
+    {
+      "dove": "https://protezione-civile.provincia.bz.it/it/area-protezione-civile/home (da https://www.provincia.bz.it/sicurezza-protezione-civile/protezione-civile/default.asp e .../allerta-e-allarme.asp)",
+      "motivo": "Portale provinciale in JavaScript (v0.3.2-7): verificare da browser quali materiali per i cittadini contiene (sirene, comportamenti) e i loro formati (LIS, lingua tedesca, testi per persone sorde)."
+    }
+  ],
+  "esito_precedente": "E1_sopra_soglia",
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Guida web e vademecum PDF (2026, il secondo in collaborazione con l'Azienda di Soggiorno) con norme di comportamento per eventi meteo estremi, un avviso su cosa fare al suono delle sirene e, per la v0.3.4-3, il portale della Protezione civile provinciale linkato da quell'avviso (in JavaScript, non letto). La conferenza stampa Covid del 2021 scende sotto soglia per contenuto non accertato; la brochure del piano (2017) resta sotto soglia. Nessun formato accessibile accertato; la disabilita' non e' mai nominata nei materiali letti.",
+  "dubbi": [
+    {
+      "caso": "Brochure divulgativa del piano (13 pagine) rivolta ai cittadini, con rischi, aree di raccolta e numeri di emergenza ma senza norme di comportamento; e linkata dalla landing del piano con il titolo del piano. [Revisione] Risolto dal chiarimento v0.3.2.1: sotto soglia.",
+      "frase_del_brief_insufficiente": "«La funzione dichiarata è informare la popolazione: norme di comportamento, consigli di autoprotezione...» contro «sintesi di registro tecnico-amministrativo» (sotto soglia)."
+    },
+    {
+      "caso": "Guida web e PDF con lo stesso contenuto.",
+      "frase_del_brief_insufficiente": "«se i formati differiscono fra gli elementi, si registrano separatamente» riguarda le serie; l'ho applicato anche a due versioni (HTML e PDF) dello stesso materiale."
+    },
+    {
+      "caso": "Avviso del comune che spiega le sirene, che sono del sistema provinciale.",
+      "frase_del_brief_insufficiente": "La regola sui codici colore dice che la pagina esplicativa è un materiale, ma non dice se conta quando il sistema di allerta non e del comune."
+    },
+    {
+      "caso": "Conferenza stampa del 2021 che unisce l'emergenza freddo (servizi sociali, fuori dal perimetro) e il piano di vaccinazione Covid per le persone senza dimora; non so se intervenga il sindaco ne' se parli alla popolazione o presenti un servizio.",
+      "frase_del_brief_insufficiente": "v0.3.2-3: «comprese le dirette e le conferenze stampa del sindaco rivolte alla popolazione»: non dice come trattare una conferenza a tema misto, ne' una conferenza che presenta un servizio per un gruppo ristretto. L'ho messa sopra soglia."
+    },
+    {
+      "caso": "Video comunale sull'evacuazione e il disinnesco di un ordigno, pubblicato cinque giorni dopo l'operazione.",
+      "frase_del_brief_insufficiente": "v0.3.3-1 «durante un'emergenza in corso» e v0.3.3-5 «rientrano anche gli ordigni bellici (evacuazioni per disinnesco)»: non dicono se un video a posteriori su un'evacuazione rientri come comunicazione di crisi; l'ho messo sotto soglia come resoconto."
+    },
+    {
+      "caso": "Conferenza stampa Covid del 2021 scesa sotto soglia per contenuto non accertato: ho mantenuto comunicazione_di_crisi true perche' e' una conferenza durante l'emergenza.",
+      "frase_del_brief_insufficiente": "v0.3.4-1 «È sopra soglia, con \"comunicazione_di_crisi\": true, un audiovisivo ...»: non dice se il campo resti true quando l'audiovisivo va sotto soglia per contenuto non accertato."
+    },
+    {
+      "caso": "Portale provinciale linkato dall'avviso sulle sirene: lo metto sopra soglia sulla base dell'etichetta del link, senza averne letto il contenuto (sito in JavaScript).",
+      "frase_del_brief_insufficiente": "v0.3.4-3 «i formati che vi trovi (non_accertato se non l'hai aperto ...)» ammette di non aprirlo, ma non dice se basti l'etichetta del link per stabilire che 'contiene materiali per i cittadini'."
+    }
+  ],
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "Riaperta la conferenza stampa 'Emergenza Freddo e Piano Vaccinazione Persone Senza Dimora' (vhVxWCtp8ns, 2021): nessuna descrizione nel dossier, video non visibile. Da sopra a sotto soglia, 'contenuto non accertato', con voce di verifica umana. Riesaminato anche il video sul disinnesco del 2019: resta sotto soglia (pubblicato a operazione conclusa).",
+      "effetto": "Sopra soglia -1; un audiovisivo Covid tolto, nessuno tenuto."
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "Registrato come artefatto sopra soglia il portale della Protezione civile provinciale linkato dall'avviso comunale sulle sirene ('Protezione civile provinciale', 'Allerta e allarme (sirene)'), autore altro_ente; formati non accertati (sito in JavaScript).",
+      "effetto": "Sopra soglia +1 (di altro ente)."
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "Aggiunto fmt_audiodescrizione a tutti gli artefatti (non_accertato per i due video, n/a per il resto). Nessun formato 'dichiarato'.",
+      "effetto": "Nessun formato guadagnato o perso."
+    },
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "Cercate ordinanze con prescrizioni ai cittadini: nel dossier e nell'archivio solo determinazioni dirigenziali.",
+      "effetto": "Nessuna ordinanza aggiunta."
+    }
+  ],
+  "errori_segnalati": [
+    {
+      "dove": "https://sit.comune.bolzano.it/carto_dbt/init?lang=it#pzp/maps/map (linkato dall'argomento Protezione civile)",
+      "che_cosa": "Il 'Piano delle zone di pericolo del Comune di Bolzano' (mappa dei pericoli per i cittadini) non e' registrato: per il chiarimento v0.3.2.1 andrebbe come artefatto sotto soglia ('rischi senza comportamenti'). Non corretto: non rientra fra le correzioni decise e non tocca l'esito."
+    }
+  ]
+}
