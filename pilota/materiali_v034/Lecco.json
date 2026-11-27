@@ -1,0 +1,462 @@
+{
+ "comune": "Lecco",
+ "protocollo": "v0.3.4",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-27",
+ "prelievi_aggiuntivi": 8,
+ "canali": {
+  "C1_sito": "parziale",
+  "C2_video": "esplorato",
+  "C4_allertamento": "esplorato",
+  "C7_motore": "esplorato",
+  "note": "C1: il raccoglitore ha raggiunto il tetto di 100 richieste; robots.txt esclude /Classificazioni/ (una copia della pagina del piano) e /backend/. Le pagine di protezione civile del sito nuovo (OpenCity) risultano tutte aperte. Il vecchio sito contenuti-comune-lecco.it e' ancora online: pagina 'Piano di protezione civile' (piano precedente: solo tavole, scenari, aree di attesa; nessuna norma di comportamento) e scheda ufficio, aperte con prelievo. Le vecchie pagine 'Comportamenti di autoprotezione' (articolo multipagina) rispondono HTTP 410: fatto del comune, non limite nostro. Un articolo di Leccoonline (28/10/2022, non comunicato del comune) riferisce di volantini/flyer e materiali per TikTok/Instagram 'in fase di sviluppo': non attestano un materiale esistente, non registrati. Pagine 'Argomenti/Protezione civile' e 'Risposta alle emergenze' archiviate senza contenuto testuale utile. Video del canale comunale 'Il viaggio della Gratitudine_Protezione civile', 'Centro Coordinamento Radio Soccorso', 'Dimensione Lecco - 2a puntata': presentazioni istituzionali/notizie, non artefatti. Revisione v0.3.3: le pagine di protezione civile del comune non linkano materiali di altri enti (la pagina 'Allerte' rimanda solo al portale e alle mappe AllertaLOM, cioe' al sistema di allerta); il videomessaggio del Sindaco sull'emergenza Coronavirus (canale comunale, 10/03/2020) era entrato sopra soglia per v0.3.2-3/v0.3.3-1; in revisione v0.3.4 scende sotto soglia (contenuto non accertato). Il video 'Servizi integrati per la domiciliarita'' (16/12/2020) racconta a posteriori i servizi attivati in pandemia per le persone fragili: resoconto di servizi, non comunicazione alla popolazione durante l'emergenza; non registrato (vedi dubbi). Revisione v0.3.4: i video del canale comunale del dicembre 2020 sui servizi della pandemia (collana 'Il viaggio della Gratitudine') sono registrati come una serie sotto soglia (crisi senza informazioni utili ad agire). Link a siti di altri enti: portale AllertaLOM (pagina 'Allerte di Protezione Civile'; aperto con 1 prelievo: spiega il sistema e i codici colore senza comportamenti, registrato sotto soglia) e pagina dell'app 112 Where ARE U di AREU Lombardia (dalla vecchia pagina dell'ufficio protezione civile su contenuti-comune-lecco.it; aperta con 1 prelievo, registrata sopra soglia). Non registrati: inventario ISPRA degli stabilimenti a rischio (banca dati tecnica, dal vecchio piano), link 'Regione Lombardia' nell'intestazione (home istituzionale), siti non di protezione civile (trasporti, turismo, Informagiovani)."
+ },
+ "artefatti": [
+  {
+   "url": "https://www.comune.lecco.it/Novita/Avvisi/Comportamenti-di-autoprotezione-Assistenza-alle-persone-disabili",
+   "provenienza": "dossier C1 (seme) + copia archiviata",
+   "canale": "C1",
+   "titolo": "Comportamenti di autoprotezione - Assistenza alle persone disabili",
+   "data": "2021-09-06 (agg. 2024-02-23)",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "pagina propria del comune (Novita/Avvisi, argomento Protezione civile, a cura dell'ufficio Protezione Civile) con indicazioni di comportamento per i cittadini",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "si",
+   "orientamento": [
+    "assistenziale"
+   ],
+   "evidenza": "«E' bene che tutti abbiano almeno le nozioni di base per prestare soccorso alle persone disabili» (testo in larga parte ripreso dalle indicazioni nazionali sul soccorso alle persone disabili, pubblicato come pagina del comune)"
+  },
+  {
+   "url": "https://www.comune.lecco.it/Servizi/Piano-di-Protezione-Civile",
+   "provenienza": "dossier C1: PDF linkati dalla pagina del piano e dalle schede 'Documenti tecnici di supporto'; 2 PDF riaperti con prelievo",
+   "canale": "C1",
+   "titolo": "Norme di comportamento del cittadino in caso di emergenza (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe)",
+   "data": "2025-01-08",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "schede 'cosa fare' rivolte ai cittadini; la pagina del piano le propone esplicitamente al pubblico: «estratto ... per la consultazione dei cittadini ... norme di comportamento che ogni cittadino e' tenuto a conoscere» (vedi dubbi)",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 6,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "si",
+   "orientamento": [
+    "assistenziale"
+   ],
+   "evidenza": "frana: «Verifica se vi sono persone che necessitano assistenza, in particolar modo bambini, anziani e persone disabili»; alluvione: «Se nella tua famiglia ci sono persone che hanno bisogno di particolare assistenza verifica che nel Piano ... siano previste misure specifiche». Disabilita' nominata in 2 schede su 6 (idrogeologico, idraulico); testo di matrice nazionale (Io non rischio) adattato e pubblicato come elaborato del piano comunale."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hOw3H5FDAVQ",
+   "provenienza": "dossier C2 (canale ComunediLecco) e C7 q9",
+   "canale": "C2",
+   "titolo": "VideoLIS - Emergenza Sordi",
+   "data": "2019-12-13",
+   "tipo": "video",
+   "autore": "coproduzione_associazione",
+   "ente": "APS Emergenza Sordi; ENS Lecco",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "persone_con_disabilita",
+   "sopra_soglia": "si",
+   "motivo_soglia": "tutorial sul canale comunale che spiega alle persone sorde come usare un canale SOS via Telegram con la Polizia Locale: canale bidirezionale, e il tutorial su un canale bidirezionale vale come un tutorial su un sistema di allerta (v0.3.2-5). Prima codifica: sotto soglia.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "si",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "si",
+   "orientamento": [
+    "autoprotettivo"
+   ],
+   "evidenza": "«servizio sperimentale per le persone sorde, che permette loro di segnalare direttamente alla Polizia Locale, situazioni di emergenza, tramite Telegram. È necessario prima registrarsi» - in collaborazione con APS Emergenza Sordi ed ENS Lecco"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=aaZToyLTvPs",
+   "provenienza": "dossier C2 (canale ComunediLecco)",
+   "canale": "C2",
+   "titolo": "Il Sindaco di Lecco sull'emergenza Coronavirus",
+   "data": "2020-03-10",
+   "tipo": "video",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": true,
+   "comunicazione_di_crisi": true,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "contenuto non accertato. Videomessaggio del sindaco alla popolazione durante l'emergenza Covid sul canale del comune (v0.3.4-1, -2): la descrizione dice solo «Un caro saluto ai cittadini», non se vi siano informazioni utili ad agire.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "descrizione: «Un caro saluto ai cittadini»; durata 7'08\"; nessuna traccia di sottotitoli caricata"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=K0IwrBTK-Dw",
+   "provenienza": "dossier C2 (canale ComunediLecco)",
+   "canale": "C2",
+   "titolo": "70 anni dall'alluvione- Lecco per il Polesine",
+   "data": "2021-11-17",
+   "tipo": "video",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "diretta commemorativa/storica sull'alluvione, non informa su comportamenti e non e' durante un'emergenza in corso",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«in DIRETTA da Palazzo paure in Lecco»"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rPJuQktrAqo",
+   "provenienza": "dossier C2 (canale ComunediLecco)",
+   "canale": "C2",
+   "titolo": "Il terremoto",
+   "data": "2020-05-27",
+   "tipo": "video",
+   "autore": "altro_ente",
+   "ente": "scuola secondaria di primo grado (elaborato di uno studente pubblicato dal comune)",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "scuole",
+   "sopra_soglia": "no",
+   "motivo_soglia": "elaborato di uno studente pubblicato sul canale del comune; funzione informativa non accertabile dalla descrizione (vedi dubbi)",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«\"Il terremoto\", di [studente] - classe 3^ B della scuola secondaria di primo grado»"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=heJyyLLhQdI",
+   "provenienza": "dossier C2 (canale ComunediLecco): heJyyLLhQdI 'Il viaggio della Gratitudine_Protezione civile' (08/12/2020), tKZRDXLmwB0 'Servizi integrati per la domiciliarità' (16/12/2020), TypS7nj9igU 'Comitato Croce Rossa Italiana Lecco' (10/12/2020), LZfRZ6nfXhY 'City Angels' (19/12/2020), 8aSThv1lrBw 'Servizio Famiglia e territorio' (20/12/2020), QrbpQHpnx2M 'Centro Coordinamento Radio Soccorso' (22/12/2020), 4l8BHn4frak 'Ostello della Solidarietà' (24/12/2020)",
+   "canale": "C2",
+   "titolo": "Collana 'Il viaggio della Gratitudine' (dicembre 2020): uffici, servizi e associazioni durante la pandemia",
+   "data": "2020-12",
+   "tipo": "video",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": true,
+   "comunicazione_di_crisi": true,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "crisi senza informazioni utili ad agire (v0.3.4-1, -2): video del comune durante l'emergenza Covid in corso che raccontano a posteriori servizi e volontari dei mesi di massima emergenza, con intento di ringraziamento; nelle descrizioni nessuna indicazione su che cosa fare o su servizi a cui rivolgersi ora.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 7,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«Oggi conosciamo meglio uno degli uffici del Comune di Lecco che più ha lavorato nei mesi di massima emergenza»; «Durante questi mesi di pandemia il Comune di Lecco ha attivato molte iniziative specifiche rivolte alle persone fragili»; «sono state attivate le consegne a domicilio di medicinali, spesa alimentare e mascherine». Nessuna traccia di sottotitoli."
+  },
+  {
+   "url": "https://www.allertalom.regione.lombardia.it/allertamento",
+   "provenienza": "pagina del comune https://www.comune.lecco.it/Servizi/Allerte-di-Protezione-Civile, link 'AllertaLOM' e 'portale AllertaLom'; aperta con prelievo",
+   "canale": "C1",
+   "data": "non indicata",
+   "tipo": "pagina_web",
+   "autore": "altro_ente",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "titolo": "Portale regionale AllertaLOM (il sistema di allertamento, codici colore, zone omogenee, archivi delle allerte)",
+   "ente": "Regione Lombardia",
+   "sopra_soglia": "no",
+   "motivo_soglia": "Home del portale di allerta regionale linkata dal comune (v0.3.4-3), ma la pagina aperta spiega il sistema e i codici colore senza comportamenti da tenere: sotto soglia come le pagine che elencano solo i colori. Resta anche in sistemi_allerta.",
+   "evidenza": "«Il codice giallo riguarda criticità ordinarie facilmente affrontabili a livello locale. Il codice arancione è emesso in previsioni di fenomeni moderati...»; menu: Archivio Allerte, Archivio Bollettini, Comunicati Meteo, Altre Comunicazioni, Approfondimenti"
+  },
+  {
+   "url": "https://www.areu.lombardia.it/web/home/app-where-are-u",
+   "provenienza": "vecchia pagina dell'Ufficio Protezione Civile del comune ancora online (https://www.contenuti-comune-lecco.it/index.php/altri-contenuti-10/27-amministrazione/uffici-e-servizi/282-ufficio-protezione-civile), link 'Where ARE U'; aperta con prelievo",
+   "canale": "C1",
+   "data": "non indicata",
+   "tipo": "pagina_web",
+   "autore": "altro_ente",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "titolo": "Pagina dell'app 112 Where ARE U di AREU Lombardia ('Informati e scarica la app')",
+   "ente": "AREU - Agenzia Regionale Emergenza Urgenza (Regione Lombardia)",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Sito di un altro ente linkato da una pagina del comune (v0.3.4-3), che spiega ai cittadini come usare l'app per chiamare il NUE 112 (canale di richiesta di aiuto, v0.3.2-5).",
+   "evidenza": "Pagina del comune: «per qualsiasi tipo di emergenza occorre segnalare la medesima al NUE 112 o mediante app Where ARE U»; pagina AREU: «112 Where ARE U - l'App che può salvarti la vita. INFORMATI E SCARICA LA APP». Testo letto solo in parte (pagina in gran parte menu)."
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "Canale Telegram del Comune di Lecco (allerte)",
+   "url": "https://t.me/ComuneLecco",
+   "canali": [
+    "telegram"
+   ],
+   "direzione": "ente_cittadino",
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "non_accertato",
+   "evidenza": "linkato dalle pagine del sito; Leccoonline 28/10/2022: canale Telegram con notifiche 'su eventuali allerte gialle, arancioni e rosse', oltre a widget sul sito e pagina Facebook. Canale non aperto."
+  },
+  {
+   "nome": "AllertaLOM (Regione Lombardia), promosso dalla pagina 'Allerte di Protezione Civile'",
+   "url": "https://www.comune.lecco.it/Servizi/Allerte-di-Protezione-Civile",
+   "canali": [
+    "app"
+   ],
+   "direzione": "ente_cittadino",
+   "attenzione_mobilita": "no",
+   "attenzione_sensoriale": "no",
+   "evidenza": "pagina vista per intero: rimanda a portale e app regionale per le notifiche; nessuna indicazione per persone con disabilita'; non spiega i comportamenti per livello di allerta (dice solo che i livelli sono indicati da codici colore)."
+  },
+  {
+   "nome": "Emergenza Sordi - segnalazione di emergenze alla Polizia Locale via Telegram (servizio sperimentale)",
+   "url": "https://www.youtube.com/watch?v=hOw3H5FDAVQ",
+   "canali": [
+    "telegram"
+   ],
+   "direzione": "bidirezionale",
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "si",
+   "evidenza": "noto dalla descrizione del VideoLIS sul canale comunale (2019): «servizio sperimentale per le persone sorde, che permette loro di segnalare direttamente alla Polizia Locale, situazioni di emergenza, tramite Telegram. È necessario prima registrarsi». Canale dichiarato per persone sorde (v0.3.2-5). Stato attuale del servizio non accertato."
+  }
+ ],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.youtube.com/watch?v=hOw3H5FDAVQ",
+   "motivo": "LIS dichiarata nel titolo (VideoLIS): verificare presenza effettiva dell'interprete e sottotitoli impressi; youtube non raggiungibile da questa rete"
+  },
+  {
+   "dove": "servizio Emergenza Sordi (Telegram, Polizia Locale di Lecco)",
+   "motivo": "servizio sperimentale del 2019 noto solo dalla descrizione del video: verificare se e' ancora attivo"
+  },
+  {
+   "dove": "https://www.youtube.com/watch?v=aaZToyLTvPs",
+   "motivo": "Videomessaggio del Sindaco sul Coronavirus, contenuto non accertato (v0.3.4-1, -2): verificare se da' informazioni utili ad agire (in quel caso torna sopra soglia), LIS e sottotitoli impressi."
+  },
+  {
+   "dove": "PDF 'Norme di comportamento' (es. 12_IDRAULICO_norme_di_comportamento.pdf)",
+   "motivo": "testo estraibile ma con legature perse nell'estrazione (es. 'minu' per 'minuti', 'piche' per 'tipiche'): possibile lettura errata da screen reader; verificare a mano"
+  },
+  {
+   "dove": "Collana 'Il viaggio della Gratitudine' (canale ComunediLecco, dicembre 2020), in particolare tKZRDXLmwB0 e QrbpQHpnx2M",
+   "motivo": "Verificare se i video annunciano servizi ancora attivi a cui rivolgersi (v0.3.4-2: l'annuncio di un servizio attivo conta) o sono solo racconto e ringraziamento."
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "esito_precedente": "E1_sopra_soglia",
+ "motivazione_esito": "Quattro artefatti sopra soglia: la pagina 'Comportamenti di autoprotezione - Assistenza alle persone disabili', la serie di 6 schede 'Norme di comportamento' proposte ai cittadini dalla pagina del piano, il VideoLIS 'Emergenza Sordi' (tutorial su un canale SOS bidirezionale per persone sorde) e la pagina dell'app 112 Where ARE U di AREU linkata dal comune. Il videomessaggio del Sindaco sul Coronavirus scende sotto soglia (contenuto non accertato). Formato accessibile sopra soglia: LIS dichiarata nel VideoLIS (da verificare).",
+ "revisione_di": "v0.3.3",
+ "modifiche_revisione": [
+  {
+   "regola": "v0.3.4-1, v0.3.4-2",
+   "che_cosa": "Videomessaggio del Sindaco sull'emergenza Coronavirus (10/03/2020), descrizione «Un caro saluto ai cittadini».",
+   "effetto": "Da sopra a sotto soglia, motivo 'contenuto non accertato'; voce in da_verificare_umano aggiornata."
+  },
+  {
+   "regola": "v0.3.4-1, v0.3.4-2",
+   "che_cosa": "Sette video del canale comunale del dicembre 2020 sui servizi e i volontari della pandemia (prima non registrati; 'Servizi integrati per la domiciliarità' era nei dubbi).",
+   "effetto": "Nuovo artefatto sotto soglia (serie, n_elementi 7), 'crisi senza informazioni utili ad agire', emergenza_sanitaria e comunicazione_di_crisi true."
+  },
+  {
+   "regola": "v0.3.4-3",
+   "che_cosa": "Link della pagina 'Allerte di Protezione Civile' al portale AllertaLOM (prima solo tra i sistemi); aperto con prelievo.",
+   "effetto": "Nuovo artefatto altro_ente sotto soglia (codici colore senza comportamenti); resta anche in sistemi_allerta."
+  },
+  {
+   "regola": "v0.3.4-3",
+   "che_cosa": "Link della vecchia pagina dell'ufficio protezione civile all'app 112 Where ARE U di AREU; aperto con prelievo.",
+   "effetto": "Nuovo artefatto altro_ente sopra soglia, formati non accertati."
+  },
+  {
+   "regola": "v0.3.4-5",
+   "che_cosa": "Campo fmt_audiodescrizione aggiunto a ogni artefatto.",
+   "effetto": "non_accertato per i video, n/a per gli altri; nessun formato dichiarato. La LIS del VideoLIS resta 'si' (dichiarata nel titolo del video stesso)."
+  },
+  {
+   "regola": "schema",
+   "che_cosa": "Autore 'altro' del video 'Il terremoto' e campo 'ente' mancante in cinque artefatti.",
+   "effetto": "Corretti: vedi errori_segnalati."
+  }
+ ],
+ "errori_segnalati": [
+  {
+   "dove": "artefatto 'Il terremoto' (rPJuQktrAqo), codifica v0.3.3",
+   "che_cosa": "autore 'altro' fuori dalla lista dello schema (segnalato gia' in v0.3.3 e lasciato). Corretto in 'altro_ente', con ente la scuola dello studente: il comune lo pubblica ma non lo produce."
+  },
+  {
+   "dove": "artefatti 'Comportamenti di autoprotezione', 'Norme di comportamento', 'Il Sindaco di Lecco sull'emergenza Coronavirus', '70 anni dall'alluvione', 'Il terremoto', codifica v0.3.3",
+   "che_cosa": "Mancava il campo obbligatorio 'ente'. Aggiunto vuoto per gli artefatti con autore comune."
+  }
+ ],
+ "dubbi": [
+  {
+   "caso": "Schede 'Norme di comportamento' pubblicate fra gli elaborati del piano (pagina Servizi/Piano e schede 'Documenti tecnici di supporto'), ma la pagina del piano le presenta come estratto per i cittadini con etichetta 'Norme di comportamento del cittadino in caso di emergenza'. Codificate sopra soglia.",
+   "frase_del_brief_insufficiente": "un allegato «informazione alla popolazione» che compare solo nell'elenco degli allegati del piano"
+  },
+  {
+   "caso": "Video 'Il terremoto' (studente) sul canale del comune: contenuto non visibile, funzione ignota. Codificato sotto soglia.",
+   "frase_del_brief_insufficiente": "video storici o culturali sul rischio che non informano su comportamenti"
+  },
+  {
+   "caso": "Il footer del sito linka la dichiarazione di accessibilita' del sito: non considerata dichiarazione dell'artefatto.",
+   "frase_del_brief_insufficiente": "dichiarazione_accessibilita: si se l'artefatto o la sua pagina dichiarano conformità a standard di accessibilità"
+  },
+  {
+   "caso": "Video del dicembre 2020 sui servizi attivati in pandemia (domiciliarita', consegne a domicilio di medicinali e spesa): raccontano servizi gia' attivati, in una collana di ringraziamento. Li ho tenuti sotto soglia; non e' chiaro se il racconto di un servizio attivato durante l'emergenza valga come 'annuncio di un servizio attivo'.",
+   "frase_del_brief_insufficiente": "«l'annuncio di un servizio attivo (spesa a domicilio, numero di assistenza) conta» / «Non sono sopra soglia: ringraziamenti, cronaca»"
+  },
+  {
+   "caso": "Audiovisivi di crisi o Covid sotto soglia: ho messo comunicazione_di_crisi true anche per loro (sono comunicazioni del comune durante l'emergenza); la regola non dice se il campo vada solo con il sopra soglia.",
+   "frase_del_brief_insufficiente": "«È sopra soglia, con \"comunicazione_di_crisi\": true, un audiovisivo [...] solo se dà informazioni utili ad agire»"
+  },
+  {
+   "caso": "Portale AllertaLOM: e' una 'home di portale di allerta regionale' linkata dal comune, ma non vi ho visto comportamenti. L'ho registrato come artefatto sotto soglia invece di non registrarlo.",
+   "frase_del_brief_insufficiente": "«comprese: le home dei portali di allerta regionali» / «Un sito linkato che non contiene materiali per i cittadini [...] non si registra»"
+  },
+  {
+   "caso": "Il video 'Il terremoto' e' l'elaborato di uno studente pubblicato dal comune: per correggere il valore fuori schema ho scelto 'altro_ente' (la scuola). Nessuna voce dello schema descrive un privato o uno studente.",
+   "frase_del_brief_insufficiente": "«\"autore\": \"comune|intercomunale|coproduzione_associazione|coproduzione_ente|associazione|altro_ente\"»"
+  }
+ ]
+}
