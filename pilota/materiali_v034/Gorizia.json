@@ -1,0 +1,159 @@
+{
+ "comune": "Gorizia",
+ "protocollo": "v0.3.4",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-27",
+ "revisione_di": "v0.3.3",
+ "prelievi_aggiuntivi": 3,
+ "canali": {
+  "C1_sito": "bloccato",
+  "C2_video": "esplorato",
+  "C4_allertamento": "parziale",
+  "C7_motore": "esplorato",
+  "note": "Sito www.comune.gorizia.it costruito in JavaScript: ogni URL restituisce lo stesso guscio di 21541 byte (in archivio tutte le pagine hanno lo stesso hash 1ead9afc03b2), quindi nessuna pagina di protezione civile e' leggibile (limite nostro, chiarimento v0.3.1). Il vecchio host www3.comune.gorizia.it non risponde a robots.txt (timeout il 03/11 e il 15/11): non interrogato. La sitemap elenca comunque pagine pertinenti che non abbiamo potuto leggere: 'piano-comunale-per-le-emergenze-di-protezione-civile', 'iscrizione-servizio-alert-system-per-la-sicurezza-dei-cittadini', notizia 'alert-system', 'direttiva comunale sul sistema di allertamento', notizia 'allerta meteo 2 e 3 novembre 2023 disposizioni per la popolazione', 'volontari di protezione civile'. Unico PDF del sito letto: opuscolo civico 'A scuola di Comune' (36 pp., per le scuole, sul funzionamento del Comune; nessun segnale di protezione civile nel testo letto dal dossier): non e' materiale di protezione civile. Prelievi aggiuntivi (prima codifica): pagina regionale protezionecivile.fvg.it 'Comune: Gorizia' (scheda anagrafica regionale, nessun materiale), portale regionale piani di emergenza (HTTP 500), articolo Il Meridiano sull'emergenza caldo. YouTube: canali 'Comune Gorizia' con 3 video in tema; il 'Tutorial per la sanificazione e riutilizzo mascherine' e' dichiarato 'realizzato dalla Protezione Civile di Udine' e, pubblicato sul canale del comune, alla v0.3.3 e' artefatto di altro ente proposto attivamente; '30 anni della Protezione Civile di Gorizia' e' celebrativo. Corso 'Primi passi in protezione civile' (2024) = notizia di corso, non artefatto. Disinnesco dell'ordigno bellico del luglio 2023 (ora nel perimetro, v0.3.3-5): noto solo da video e articoli di testate (Il Piccolo, Il Goriziano, Abili a proteggere); nessun materiale comunale visto (sito illeggibile). Nessuna revisione con prelievi: nessuno era utile (sito SPA). Revisione v0.3.4: nessun prelievo (sito SPA: nessun link del comune verso altri enti leggibile, nessuna ordinanza visibile). Nel dossier non ci sono altri audiovisivi del comune durante emergenze: i video sull'ordigno bellico del luglio 2023 sono di testate (Il Piccolo, Il Goriziano), quindi non registrati (v0.3.4-1: servizi di testate terze); 'Gorizia al femminile' e' fuori tema."
+ },
+ "artefatti": [
+  {
+   "url": "https://www.il-meridiano.it/notizie/24538-emergenza-caldo-attivato-dal-comune-di-gorizia-un-numero-di-telefono-dedicato.html",
+   "provenienza": "C7 q11 (resoconto di stampa dell'iniziativa comunale)",
+   "canale": "C7",
+   "titolo": "Depliant informativo 'Emergenza caldo' (assessorato al Welfare)",
+   "data": "2026-07-19",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Il resoconto attesta un depliant del Comune con consigli pratici contro l'afa e numeri da chiamare, distribuito alla cittadinanza (rivolto soprattutto agli anziani). Non trovato online (sito non leggibile da noi). Funzione informativa e destinazione ai cittadini risultano dal resoconto; vedi dubbi su ambito e fonte.",
+   "noto_da_resoconto": true,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«un depliant informativo, disponibile da oggi, concepito come una vera e propria guida di autodifesa contro la canicola»"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=m9-Cy3CLuoE",
+   "provenienza": "canale YouTube 'Comune Gorizia' (UCT6IL0r8R3LMHy9wKsop67g, trovato per ricerca di canale)",
+   "canale": "C2",
+   "titolo": "Tutorial per la sanificazione e riutilizzo mascherine",
+   "data": "2020-04-05",
+   "tipo": "video",
+   "autore": "altro_ente",
+   "ente": "Protezione Civile di Udine",
+   "delega": "n/a",
+   "emergenza_sanitaria": true,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Tutorial Covid con indicazioni utili ad agire (come sanificare e riutilizzare le mascherine), prodotto da altro ente e pubblicato sul canale del comune: proposto attivamente (v0.3.2-1); sopra soglia anche per la v0.3.4-2. Ufficialita' del canale non verificata dal sito (vedi dubbi).",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "Descrizione: 'Video realizzato dalla Protezione Civile di Udine' (2 min 25 s, nessuna traccia di sottotitoli caricata)."
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "Alert System (servizio per la sicurezza dei cittadini)",
+   "url": "https://www.comune.gorizia.it/it/servizi-265177/iscrizione-servizio-alert-system-per-la-sicurezza-dei-cittadini-297082",
+   "canali": [],
+   "direzione": "ente_cittadino",
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "non_accertato",
+   "evidenza": "Noto solo dal titolo della pagina in sitemap; la pagina e' un guscio JavaScript non leggibile. Canali non accertati; direzione desunta dal nome (servizio di avviso a cui ci si iscrive)."
+  }
+ ],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.comune.gorizia.it/it/categories/protezione-civile-15460 e pagine elencate in sitemap",
+   "motivo": "Sito in JavaScript non leggibile dallo strumento: verificare con un browser se esistono materiali di autoprotezione, formati accessibili, canali dell'Alert System, link a siti o raccolte di altri enti (v0.3.4-3) e ordinanze con prescrizioni ai cittadini (v0.3.4-7)."
+  },
+  {
+   "dove": "https://www.comune.gorizia.it/it/novita-265178/notizie-265179/allerta-meteo-2-e-3-novembre-2023-disposizioni-per-la-popolazione-219943",
+   "motivo": "Notizia con 'disposizioni per la popolazione': verificare se riporta un'ordinanza con prescrizioni (allora artefatto, v0.3.4-7) o solo il contenuto di un avviso di allerta (sistema)."
+  },
+  {
+   "dove": "notizie del sito comunale sul disinnesco dell'ordigno bellico (luglio 2023 e agosto 2024)",
+   "motivo": "Ordigni bellici nel perimetro: verificare se il comune ha pubblicato un'ordinanza di evacuazione (v0.3.4-7), vademecum o istruzioni alla popolazione evacuata, oltre ai comunicati."
+  },
+  {
+   "dove": "https://www.youtube.com/channel/UCT6IL0r8R3LMHy9wKsop67g",
+   "motivo": "Verificare che il canale 'Comune Gorizia' che pubblica il tutorial mascherine sia ufficiale."
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "esito_precedente": "E1_sopra_soglia",
+ "motivazione_esito": "Due artefatti sopra soglia: il depliant 'Emergenza caldo' noto da un resoconto di stampa e il tutorial Covid sulle mascherine della Protezione Civile di Udine pubblicato sul canale YouTube del comune (altro ente proposto attivamente, emergenza sanitaria), che per la v0.3.4-2 resta sopra soglia perche' da' indicazioni utili ad agire. Il sito comunale e' una SPA non leggibile da noi: le regole v0.3.4-3 (link ad altri enti) e v0.3.4-7 (ordinanze) non si possono applicare. L'esito resta fragile: il primo artefatto dipende da una testata giornalistica, il secondo dall'ufficialita' di un canale trovato per ricerca.",
+ "modifiche_revisione": [
+  {
+   "regola": "v0.3.4-2",
+   "che_cosa": "Riaperto il 'Tutorial per la sanificazione e riutilizzo mascherine' (emergenza_sanitaria true): da' indicazioni utili ad agire",
+   "effetto": "resta sopra soglia; motivo aggiornato"
+  },
+  {
+   "regola": "v0.3.4-1",
+   "che_cosa": "Cercati audiovisivi del comune durante emergenze in corso (ordigno 2023, Covid): solo servizi di testate terze",
+   "effetto": "nessuno"
+  },
+  {
+   "regola": "v0.3.4-3 / v0.3.4-7",
+   "che_cosa": "Cercati link ad altri enti e ordinanze nel dossier e nell'archivio: il sito e' una SPA, nessuna pagina leggibile",
+   "effetto": "nessuno; voci di verifica umana aggiornate"
+  },
+  {
+   "regola": "v0.3.4-5",
+   "che_cosa": "Aggiunto fmt_audiodescrizione ('n/a' al depliant, 'non_accertato' al tutorial); nessun 'dichiarato'",
+   "effetto": "nessuno su soglia ed esito"
+  }
+ ],
+ "errori_segnalati": [],
+ "dubbi": [
+  {
+   "caso": "L'esito dipende da un depliant sull'ondata di calore del Welfare, attestato da una testata giornalistica e non da un comunicato o da una pagina del comune, e da un video di altro ente su un canale YouTube non verificato dal sito; con un sito SPA non leggibile. E1 o E4?",
+   "frase_del_brief_insufficiente": "«Se un comunicato del comune attesta un opuscolo che non è online, registralo come artefatto con noto_da_resoconto: true ... Può essere sopra soglia se dal resoconto risultano le due condizioni»"
+  },
+  {
+   "caso": "I materiali sulle ondate di calore prodotti dai servizi sociali/sanitari rientrano fra i 'materiali comunicativi di protezione civile'?",
+   "frase_del_brief_insufficiente": "«quali materiali comunicativi di protezione civile il comune rivolge alla popolazione»"
+  },
+  {
+   "caso": "Canali YouTube 'Comune Gorizia' trovati per ricerca e non dal sito (sito illeggibile): non e' verificabile che siano ufficiali, anche se titolo e contenuti lo suggeriscono. Ora ne dipende anche un artefatto sopra soglia.",
+   "frase_del_brief_insufficiente": "«Canali YouTube 'ufficiali': il dossier li prende dai link del sito o dal titolo; verifica dal titolo e dalla descrizione»"
+  },
+  {
+   "caso": "'Protezione Civile di Udine' puo' essere il gruppo comunale di un altro comune o la struttura regionale: in entrambi i casi e' un altro ente rispetto a Gorizia, ma non e' una delle categorie elencate.",
+   "frase_del_brief_insufficiente": "«Un materiale di un altro ente (Dipartimento, Io non rischio, Regione, Ministero, ASL, Prefettura, gestori di impianti)»"
+  }
+ ]
+}
