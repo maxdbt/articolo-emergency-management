@@ -1,0 +1,193 @@
+{
+ "comune": "Belluno",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-02",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_parziale",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "§6.6a: l'informazione e' di indirizzo ('e' opportuno tenere conto', 'deve essere prevista', Test D) e nomina i disabili fra i gruppi di cui tenere conto, con traduzione in altre lingue e materiali illustrati con glossario, ma senza formati accessibili per le persone con disabilita'; sull'altro oggetto (accessibilita' dei contenuti del piano) niente: un oggetto 0 e l'altro >=1 vale 1.",
+   "citazioni": [
+    {
+     "pagina": 158,
+     "testo": "è opportuno tenere conto durante la predisposizione dell’azione informativa, delle caratteristiche di età, livello di istruzione, stato socio-economico della popolazione, così come dei differenti livelli di vulnerabilità che caratterizzano alcuni gruppi di popolazione (anziani, disabili, stranieri)"
+    },
+    {
+     "pagina": 159,
+     "testo": "A seconda della presenza di gruppi di nazionalità diversa tra la popolazione presente a vario titolo, deve essere prevista la traduzione in altre lingue di questi materiali."
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Passa i quattro test: A) persone non autosufficienti e disabili, con patologie a rischio, sono destinatarie nella stessa tabella di funzione; B) F2 Sanita', assistenza sociale e veterinaria (referente Area Politiche sociali ed educative), Prefettura, strutture sanitarie e associazioni di volontariato sanitario; C) catena: F2 coordina strutture sanitarie e volontariato -> verifica la presenza di non autosufficienti e provvede al loro aiuto -> controlla il ricovero e comunica carenze ed esigenze di trasporto alla Prefettura; D) indicativo presente. Nessun termine, indicatore o verifica: non 3. Le procedure per evento stanno nell'Allegato A, non nel corpus.",
+   "citazioni": [
+    {
+     "pagina": 137,
+     "testo": "Coordina l’attività d’intervento delle strutture sanitarie e delle associazioni di volontariato a carattere sanitario; [...] Verifica la presenza di persone non autosufficienti tra la popolazione colpita e provvede al loro aiuto, con particolare riferimento alla presenza di persone con patologie a rischio;"
+    },
+    {
+     "pagina": 137,
+     "testo": "Controlla le possibilità di ricovero della popolazione eventualmente da evacuare, comunicando le eventuali carenze alla Prefettura e specificando anche le esigenze di trasporto, con particolare riguardo ai disabili;"
+    },
+    {
+     "pagina": 127,
+     "testo": "Particolare riguardo deve essere dato alle persone con ridotta autonomia (anziani, disabili, bambini)."
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Test B/D non pieni: la F2 'controlla le possibilita' di ricovero' con particolare riguardo ai disabili e comunica le carenze alla Prefettura (riga di funzione); l'Allegato L segna una sola area di ricovero come 'idonea per persone con specifiche necessita'' ma e' un dato di scheda senza soggetto ne' procedura; il testo sul ricovero e' di indirizzo ('si ritiene opportuno', 'auspicabilmente' convenzioni). Il gruppo e' nominato in relazione al requisito: non 0. Le procedure per evento (Allegato A) mancano dal corpus.",
+   "citazioni": [
+    {
+     "pagina": 137,
+     "testo": "Controlla le possibilità di ricovero della popolazione eventualmente da evacuare, comunicando le eventuali carenze alla Prefettura e specificando anche le esigenze di trasporto, con particolare riguardo ai disabili;"
+    },
+    {
+     "pagina": 127,
+     "testo": "Particolare riguardo deve essere dato alle persone con ridotta autonomia (anziani, disabili, bambini). In seguito all’evacuazione della popolazione dalle proprie abitazioni si ritiene opportuno, dapprima offrire loro accoglienza presso strutture idonee (alberghi, pensioni, bed&breakfast…), se presenti nel territorio comunale e con cui si siano auspicabilmente sottoscritte delle convenzioni"
+    },
+    {
+     "pagina": 7,
+     "testo": "Area idonea per persone con specifiche necessità"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Il gruppo e la questione terapeutica sono nominati (esigenze come la continuita' di alimentazione elettrica per dispositivi medicali elettroassistiti, persone con patologie a rischio) ma come contenuto di un elenco che 'deve contenere' tali indicazioni: nessuna misura di continuita' o ripristino dei protocolli terapeutici (Test C e D). Le procedure per evento (Allegato A) non sono nel corpus.",
+   "citazioni": [
+    {
+     "pagina": 28,
+     "testo": "Questo elenco deve contenere anche indicazioni di massima sulle necessità delle persone non autosufficienti, quali le modalità, di trasporto, la presenza di dispositivi sanitari particolari, l’esistenza di esigenze particolari (ad esempio la continuità di alimentazione elettrica per dispositivi medicali elettroassistiti)."
+    },
+    {
+     "pagina": 137,
+     "testo": "Verifica la presenza di persone non autosufficienti tra la popolazione colpita e provvede al loro aiuto, con particolare riferimento alla presenza di persone con patologie a rischio;"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "§6.6d: nessun coordinamento locale costituito dal Sindaco; la sola funzione F2 (ordinaria, Augustus) ha compiti pertinenti e dichiara un raccordo con ASL, RSA, associazioni di volontariato sanitario, con referente l'Area Politiche sociali (3 componenti su 5); manca l'associazione di rappresentanza delle persone con disabilita' e i MMG, e la descrizione e' deontica ('deve essere il punto di collegamento', 'deve interagire'): Test C/D non superati per l'organismo.",
+   "citazioni": [
+    {
+     "pagina": 137,
+     "testo": "Questa funzione deve essere il punto di collegamento a livello comunale con i servizi sanitari e veterinari territoriali di riferimento, quindi le ASL, le RSA, le Associazioni di Volontariato con compiti sanitari. Deve interagire con le strutture sanitarie per conoscerne disponibilità e pianificazione d’emergenza allo scopo di integrarla con la pianificazione comunale."
+    },
+    {
+     "pagina": 137,
+     "testo": "Verifica la presenza di persone non autosufficienti tra la popolazione colpita e provvede al loro aiuto, con particolare riferimento alla presenza di persone con patologie a rischio;"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Piano letto per le parti pertinenti; nessuna rete di supporto/prossimita' per le persone con specifiche necessita' ('reti di supporto', 'caregiver', 'vicinato' senza riscontri). Le procedure per evento (Allegato A) non sono nel corpus ma non sono nominate come portatrici di questo requisito: minimo dichiarato, confidenza bassa.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Il piano nomina il gruppo con un elenco nominativo tenuto dai servizi sociali e sanitari (reperto non conforme al §2.2 in fase di pianificazione, §6.6c, non riportato nel contenuto) e prevede, con registro futuro ('sara' necessario procedere'), la raccolta speditiva in emergenza con scheda SVEI a cura dei servizi sanitari. Manca la distinzione aggregato/personale e l'auto segnalazione: sulla sola parte conforme (raccolta in emergenza) il Test D non passa.",
+   "citazioni": [
+    {
+     "pagina": 137,
+     "testo": "Conosce e tiene aggiornati gli elenchi delle persone assistite nel territorio e ne conosce le esigenze in termini di assistenza."
+    },
+    {
+     "pagina": 29,
+     "testo": "Quindi sarà necessario procedere attraverso metodi speditivi di raccolta informazioni (scheda SVEI, Direttiva del Presidente del Consiglio dei Ministri del 7 gennaio 2019) a cura dei servizi sanitari impiegati e coordinati durante un’emergenza, a redigere un elenco aggiornato per ottenere una corretta gestione di queste persone."
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": "nr",
+   "motivo": "R11/§6.2: il piano elenca fra gli allegati l'Allegato F 'Mezzi e materiali - Risorse attive', l'Allegato G 'Convenzioni Comune - ditte private' e l'Allegato H 'Associazioni di volontariato', che non sono nel corpus e il cui titolo copre la ricognizione delle risorse (mezzi di trasporto, alloggi convenzionati, terzo settore). Nel corpus restano solo compiti di censimento generici della F2 e della F13 e un solo dato di scheda (area idonea per persone con specifiche necessita').",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 1,
+   "motivo": "Test D non superato: la diffusione del piano e' di indirizzo ('dovra' svolgere', 'e' opportuno') e nomina disabili, anziani e stranieri fra i gruppi di cui tenere conto, con traduzione e materiali illustrati; nessuna forma accessibile della pubblicazione (testo alternativo, sottotitoli, formato accessibile, rintracciabilita' dalla home page).",
+   "citazioni": [
+    {
+     "pagina": 157,
+     "testo": "L’Amministrazione Comunale dovrà quindi svolgere una funzione di diffusione delle direttive ivi contenute attraverso"
+    },
+    {
+     "pagina": 158,
+     "testo": "è opportuno tenere conto durante la predisposizione dell’azione informativa, delle caratteristiche di età, livello di istruzione, stato socio-economico della popolazione, così come dei differenti livelli di vulnerabilità che caratterizzano alcuni gruppi di popolazione (anziani, disabili, stranieri)"
+    }
+   ]
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "Nessun documento specifico di comunicazione per le persone con specifiche necessita'; il capitolo sulla diffusione dell'informazione nomina i disabili fra i gruppi di cui tenere conto in registro di indirizzo ('e' opportuno', 'deve essere prevista') e la F3 Mass media ha compiti generici. Il gruppo e' nominato in relazione al requisito: non 0.",
+   "citazioni": [
+    {
+     "pagina": 158,
+     "testo": "è opportuno tenere conto durante la predisposizione dell’azione informativa, delle caratteristiche di età, livello di istruzione, stato socio-economico della popolazione, così come dei differenti livelli di vulnerabilità che caratterizzano alcuni gruppi di popolazione (anziani, disabili, stranieri)"
+    },
+    {
+     "pagina": 159,
+     "testo": "I contenuti dell’informazione devono essere elaborati in un linguaggio semplice e comprensibile per il destinatario"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Piano letto (§2.7, pp. 154-159): esercitazioni e formazione sono generiche (struttura comunale, volontari, popolazione, scuole) e nessuna nomina le persone con disabilita' ne' prevede formatori dell'associazionismo di rappresentanza; la ricerca di 'disabil*' non cade in quelle pagine. Capacita' generica registrata in misure_generiche.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "SVEI nominata in procedura (non nell'elenco delle norme) per la raccolta speditiva sulle persone non autosufficienti a cura dei servizi sanitari (passo + mezzo), ma al futuro/deontico ('sara' necessario procedere', Test D) con soggetto generico ('i servizi sanitari') e nessun presidio sociosanitario nelle aree di emergenza (§4). La scheda SVEI e' nell'Allegato B, non nel corpus (modulo, non cambia il codice).",
+   "citazioni": [
+    {
+     "pagina": 29,
+     "testo": "Quindi sarà necessario procedere attraverso metodi speditivi di raccolta informazioni (scheda SVEI, Direttiva del Presidente del Consiglio dei Ministri del 7 gennaio 2019) a cura dei servizi sanitari impiegati e coordinati durante un’emergenza, a redigere un elenco aggiornato per ottenere una corretta gestione di queste persone. La scheda SVEI è presente all’interno degli allegati (ALLEGATO B – MODULISTICA)."
+    }
+   ]
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Piano letto; 'caregiver', 'assistenti personali', 'badante' non compaiono e nessun passo prevede qualcosa per i familiari o gli assistenti delle persone con specifiche necessita' (le occorrenze di 'familiari/famigliari' riguardano nuclei evacuati e dati demografici). Le procedure per evento (Allegato A) non sono nel corpus: minimo dichiarato.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 3,
+ "misure_generiche_su_requisiti": 7,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "previsto_futuro",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 0,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 1
+ },
+ "confidenza": "bassa",
+ "da_riaprire": [
+  "req_censimento_risorse",
+  "ob_applicabilita_misure",
+  "ob_sistemazione_alloggiativa",
+  "ob_continuita_terapeutica",
+  "req_valutazione_necessita",
+  "req_caregiver",
+  "req_reti_supporto"
+ ],
+ "ostacoli_tecnici": "Corpus parziale: del Piano (Relazione tecnica, 187 pagine) c'e' il corpo, ma degli allegati elencati nell'indice c'e' solo l'Allegato L (aree di ricovero); mancano A (Procedure per evento), B (Modulistica con la scheda SVEI), D (Elenco referenti), E (Funzioni di supporto), F (Mezzi e materiali), G (Convenzioni), H (Associazioni di volontariato), I (Manifestazioni), M (Cartografia).",
+ "note": "Letti per intero: indice (pp. 3-4), 1.2.8 (pp. 28-29), 2.1 (pp. 126-128), funzioni di supporto F1-F4 e F13 (pp. 136-143), 2.6-2.7 (pp. 154-159); il resto con la ricerca (disabil*, non autosufficien*, ridotta autonomia, specifiche necessit*, svei, caregiver, tipi di disabilita', formati, esercitazion*). Eleggibile 'si' perche' il corpo del piano contiene capitoli, funzioni e modello di intervento; fonte 'piano_parziale' per gli allegati mancanti. Zeri (reti, formazione, caregiver) a confidenza bassa: minimo dichiarato, il modello di intervento per evento sta nell'Allegato A. Reperto: elenco nominativo delle persone non autosufficienti tenuto dai servizi sociali e sanitari 'all'interno della sola copia in uso al Sindaco' (p. 28) e 'elenchi delle persone assistite' della F2 (p. 137): non conforme al §2.2 in pianificazione, non riportato. Nell'Allegato L una sola area di ricovero e' segnata come idonea per persone con specifiche necessita' (indirizzi e coordinate non riportati). fmt_lingua_straniera 'previsto_futuro': 'deve essere prevista la traduzione in altre lingue' e' condizionato alla presenza di gruppi di nazionalita' diversa e deontico. Lessico datato: 'invalidi' compare solo come 'patologie croniche invalidanti' (non datato). Testo di indirizzo regionale/ministeriale diffuso nel capitolo sulla diffusione del piano."
+}

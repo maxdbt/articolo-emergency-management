@@ -1,0 +1,186 @@
+{
+ "comune": "Avellino",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-02",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "§6.6a: il piano nomina le persone con disabilita' come tipo di pubblico per la comunicazione e prevede una campagna dedicata della F2, ma al futuro/deontico ('provvedera'', 'dovranno', Test D) e senza formato o canale accessibile; sul secondo oggetto (accessibilita' dei contenuti del piano) non c'e' nulla (nessun riscontro su 'accessibil*' riferito al documento, ne' su formati): un oggetto 0 e l'altro >=1 vale 1.",
+   "citazioni": [
+    {
+     "pagina": 25,
+     "testo": "II Comune inoltre identifica i propri obiettivi e procede all'individuazione dei tipi di pubblico (cittadini giovani, popolazione anziana, persone con disabilita, stakeholder, giornalisti) per definire le azioni di comunicazione adeguate. suddividendo il pubblico in gruppi omogenei per poi decidere i contenuti da veicolare e gli strumenti di comunicazione da utilizzare"
+    },
+    {
+     "pagina": 26,
+     "testo": "La Funzione r-2 Sanità, Assistenza Sociale e Veterinaria provvederà a una specifica campagna di informazione dedicata alle persone con disabilità e fragilità, per garantire la massima efficienza in caso di emergenza,"
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Passa i quattro test: A) inabili/fragili, non autosufficienti, persone con difficolta' di deambulazione sono destinatari nello stesso passo; B) Funzione F2 del COC (ruolo individuato), volontari F3, strutture sanitarie; C) catena F2 verifica la presenza di inabili/fragili -> provvede ad aiuto o ricovero; F2/F3/F9 coordinano squadre di volontari presso le abitazioni delle persone non autosufficienti; D) indicativo presente. Nessun termine, indicatore o verifica: non 3. I passi piu' deontici (Elaborato B p. 15, RIB p. 10 'devono') non concorrono.",
+   "citazioni": [
+    {
+     "pagina": 25,
+     "testo": "Verifica la presenza di inabili/fragili tra la popolazione colpita e provvede al loro aiuto e/o ricovero in caso di necessità; Allestisce e cura i posti letto dei centri di soccorso nelle aree di protezione civile"
+    },
+    {
+     "pagina": 37,
+     "testo": "Assistenza Sanitaria • II Sindaco/COC: (Funzioni Fl-F2-F3-F7.F9) raccorda l'attività delle diverse componenti sanitarie locali; assicura l'assistenza sanitaria e psicologica agli evacuati; coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti; coordina rassistenza sanitaria presso le aree di attesa e di accoglienza"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Test C/D non superati: la F2 'identifica le risorse (alloggi, mezzi di trasporto speciali, personale specializzato)' e 'verifica il ricovero' con riguardo ai disabili/fragili, ma sono compiti in riga di tabella e il piano stesso dichiara che la capacita' di ricovero coperta per le fasce vulnerabili e' insufficiente e che le strutture 'andranno integrate nel piano'. Il gruppo e' nominato in relazione al requisito: non 0.",
+   "citazioni": [
+    {
+     "pagina": 25,
+     "testo": "Identifica le risorse disponibili sul territorio di competenza (alloggi, mezzi di trasporto specialit personale specializzato) per le necessità della popolazione vulnerabile"
+    },
+    {
+     "pagina": 25,
+     "testo": "Verifica il ricovero della popolazione da evacuare, comunicando eventuali necessità alla Prefettura, con particolare riguardo per i disabili/fragili"
+    },
+    {
+     "pagina": 64,
+     "testo": "Queste strutture risultano necessarie per quelle fasce di popolazione più vulnerabile {con fragilità disabilità, anziani, minori, ecc.} e andranno integrate immediatamente nel piano al fine di potenziare la risposta e far fronte all'esigenza in caso di evento calamitoso. Cosi facendo si potrà adeguare la capacità di ricovero coperta che al momento risulta insufficiente."
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Il gruppo (soggetti non autosufficienti o che necessitano di cure salvavita) e' nominato in relazione al tema, con un compito (verifica delle condizioni, fornitura di medicinali, cure e supporti), ma in elenco di operazioni del Sindaco con registro deontico ('dovra' attivarsi'), un solo passo e nessuna procedura (Test C e D). La farmacia di emergenza della F2 e' generica.",
+   "citazioni": [
+    {
+     "pagina": 12,
+     "testo": "il Sindaco dovrà attivarsi in via prioritaria per le seguenti operazioni da attuare con i responsabili delle funzioni del COC [...] provvedere all'immediata verifica delle condizioni dei soggetti non autosufficienti o che necessitano di cure salvavita, per provvedere alla fornitura di medicinali e cure e i relativi supporti necessari"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "Test D non superato e testo da template regionale: 'va garantita l'assistenza alla popolazione con fragilita' sociale, con disabilita'... va attuata in maniera coordinata dalle funzioni F2, F3 e F9' (deontico). La composizione e' dichiarata (servizi sociali del Comune, servizi sanitari territoriali, associazioni di categoria delle persone con disabilita', volontariato F3: 4 su 5) ma non c'e' un coordinamento locale costituito dal Sindaco ne' chi lo convoca e in quale fase. Test A-B passano.",
+   "citazioni": [
+    {
+     "pagina": 16,
+     "testo": "Inoltre, va garantita l'assistenza alla popolazione con fragilità sociale, con disabilità e la tutela dei minori; questa va attuata in maniera coordinata dalle funzioni F2, F3 e F9 con il supporto dei servizi sociali del comune di Avellino. interagendo con i servizi sanitari territoriali e le associazioni di categoria de le persone con disabilità, anche con il contributo della Regione sulla base della pianific"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Piano letto per intero nelle parti pertinenti; nessuna rete di supporto/prossimita' per le persone con specifiche necessita' (la sonda su 'rete di supporto', 'reti di supporto', 'caregiver' non da' riscontri; le Unita' di Crisi Locale sono ripartizioni territoriali ex circoscrizioni senza compiti verso le persone con necessita'). Nessun documento mancante e' nominato come portatore del requisito.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Il piano dichiara che 'il Comune e' in possesso dei dati sulla popolazione vulnerabile' (autodichiarazione senza prova nel corpus, §6.5) e la F2 'effettua e mantiene aggiornato il censimento delle categorie di popolazione vulnerabile', ma sono compiti in riga di tabella; manca la distinzione aggregato/personale e l'auto segnalazione. Reperto non conforme (§6.6c, non concorre al codice): il piano prevede in tempo di pace 'un elenco dei cittadini che hanno bisogno di un supporto ed il livello di autonomia' (Elaborato B p. 9) e l'aggiornamento di elenchi di persone con patologie inabilitanti che vivono sole (p. 20); non se ne riporta il contenuto.",
+   "citazioni": [
+    {
+     "pagina": 16,
+     "testo": "Per le suddette finalità, nel rispetto della normativa sulla privacy, il Comune è in possesso dei dati sulla popolazione vulnerabile, in mancanza la funzione F2 {che aggiorna i dati periodicamente) richiede tali dati al Servizio Sanitario Regionale e alla Prefettura • Ufficio Territoriale di Governo per le vulnerabilità specifiche"
+    },
+    {
+     "pagina": 25,
+     "testo": "Effettua e mantiene aggiornato il censimento delle categorie di popolazione vulnerabile presenti sul territorio comunale e delle specifiche necessità assistenziali in caso di emergenza, pianifica una campagna di informazione dedicata utile in emergenza"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Test C non superato: la F2 'identifica le risorse disponibili (alloggi, mezzi di trasporto speciali, personale specializzato) per le necessita' della popolazione vulnerabile' e' un compito/obiettivo in riga di tabella; nessuna ricognizione delle tre categorie del §2.3 (strutture sociosanitarie, alloggi senza barriere, mezzi accessibili con ente e capacita') e il piano ammette l'insufficienza delle strutture per le fasce vulnerabili.",
+   "citazioni": [
+    {
+     "pagina": 16,
+     "testo": "identificazione delle risorse disponibili per assicurare le necessità alla popolazione vulnerabile tesi alloggi, mezzi di trasporto speciali. personale specializzato}."
+    },
+    {
+     "pagina": 25,
+     "testo": "Identifica le risorse disponibili sul territorio di competenza (alloggi, mezzi di trasporto specialit personale specializzato) per le necessità della popolazione vulnerabile"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 1,
+   "motivo": "Test D non superato: la divulgazione del PEC e' prescritta con 'dovranno'/'provvedera'' e il piano nomina le persone con disabilita' fra i tipi di pubblico e prevede una campagna F2 dedicata (futuro); nessuna forma accessibile della pubblicazione (testo alternativo, sottotitoli, formato accessibile) ne' segnaletica accessibile.",
+   "citazioni": [
+    {
+     "pagina": 25,
+     "testo": "Risulta, pertanto, di importanza fondamentale il coinvolgimento della cittadinanza sia attraverso un'azione di sensibilizzazione in merito alle diverse problematiche di carattere tecnico operativo. sia attraverso la divulgazione del PEC almeno nella sua parte sostanziale"
+    },
+    {
+     "pagina": 26,
+     "testo": "La Funzione r-2 Sanità, Assistenza Sociale e Veterinaria provvederà a una specifica campagna di informazione dedicata alle persone con disabilità e fragilità"
+    }
+   ]
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "Nessun documento specifico di comunicazione nel corpus; la F2 'pianifica una campagna di informazione dedicata' (COC) e 'provvedera'' a una campagna per le persone con disabilita' e fragilita' (Elaborato B, futuro): il gruppo e' nominato, la misura e' un impegno (Test D). La capacita' generica di comunicazione e' ampia (misure generiche).",
+   "citazioni": [
+    {
+     "pagina": 25,
+     "testo": "Effettua e mantiene aggiornato il censimento delle categorie di popolazione vulnerabile presenti sul territorio comunale e delle specifiche necessità assistenziali in caso di emergenza, pianifica una campagna di informazione dedicata utile in emergenza"
+    },
+    {
+     "pagina": 26,
+     "testo": "La Funzione r-2 Sanità, Assistenza Sociale e Veterinaria provvederà a una specifica campagna di informazione dedicata alle persone con disabilità e fragilità, per garantire la massima efficienza in caso di emergenza,"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Piano letto: formazione ed esercitazioni sono generiche (volontari, personale, UCL, popolazione) e nessuna nomina le persone con disabilita' ne' prevede formatori dell'associazionismo di rappresentanza; la ricerca di 'formazione' in contesto di disabilita'/fragilita' non da' riscontri. Capacita' generica registrata in misure_generiche.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato ('inabili/fragili') con un compito di verifica della presenza e di aiuto/ricovero in riga di tabella F2, ma nessun presidio sociosanitario nelle aree di emergenza per la valutazione sistematica delle priorita' (§4) ne' SVEI (nessun riscontro su 'svei'); in aree di attesa solo un medico che puo' rilasciare prescrizioni, generico (Test C).",
+   "citazioni": [
+    {
+     "pagina": 25,
+     "testo": "Verifica la presenza di inabili/fragili tra la popolazione colpita e provvede al loro aiuto e/o ricovero in caso di necessità"
+    },
+    {
+     "pagina": 25,
+     "testo": "Invia nelle aree di attesa un medico che nelEa prirna fase pub rilasciare prescrizioni mediche alla popolazione"
+    }
+   ]
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Nessuna misura per chi assiste: 'caregiver', 'badante', 'assistente personale' non compaiono. L'unico passo che tocca la famiglia e' un consiglio ai cittadini ('se nella tua famiglia ci sono persone che hanno bisogno di particolare assistenza verifica che nel Piano ... previste misure specifiche'): onere sul nucleo familiare, orientamento autoprotettivo, che vale 0 (§5.3-ter).",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 4,
+ "misure_generiche_su_requisiti": 7,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 1,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 1
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "Testo estratto da scansione con OCR approssimativo (caratteri sostituiti, parole spezzate) ma leggibile nei passi citati; le citazioni riportano l'OCR cosi' com'e'.",
+ "note": "Corpus: Elaborati A (parte generale) e B (lineamenti), volume COC, scenari di rischio (sismico, meteo-idrogeologico, incendi, vulcanico, industriale), Allegati 1, 5, 6, 8 (418 pagine; l'Allegato 8 e' il PEE Seveso, fuori perimetro). Letti per intero: Elaborato B pp. 9, 15-17, 19, 25-26; COC pp. 24-27; RS pp. 11-12; RI p. 37; il resto con la ricerca (disabil*, non autosufficien*, ridotta autonomia, specifiche necessit*, svei, caregiver, handicap, tipi di disabilita', formati, familiar*, UCL, esercitazion*, accessibil*, prossimita'). I capitoli sulla popolazione vulnerabile dell'Elaborato B ricalcano le Linee guida della Regione Campania (stesso testo del template regionale: composizione F2/F3/F9 con servizi sociali, servizi sanitari e associazioni): vale come testo da template (F2) e per questo non supera il Test D. Reperto: il piano prevede in tempo di pace elenchi di cittadini con ridotta autonomia/patologie inabilitanti (non conforme al §2.2, non riportato). Lessico datato: 'inabili', 'soggetti portatori di handicap', 'diversamente abili'. fmt_lingua_straniera 'assente': 'tenendo in considerazione l'eventuale presenza di persone di lingua straniera' e' un riguardo (§6.6e). tipo_motoria 1: i volontari 'devono adoperarsi' per le persone con difficolta' di deambulazione (RIB p. 10), deontico. tipo_sanitaria 1: soggetti che necessitano di cure salvavita (RS p. 12). Il piano ammette (Elaborato A p. 64) che la capacita' di ricovero coperta per le fasce vulnerabili e' insufficiente e che il Gruppo Comunale di volontariato non e' ancora istituito (COC p. 26)."
+}

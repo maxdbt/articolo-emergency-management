@@ -1,0 +1,202 @@
+{
+ "comune": "Bari",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-02",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 0,
+   "motivo": "Piano letto (1379 pagine, un solo PDF): nessun riscontro su formati o canali accessibili, ne' su accessibilita' del documento riferita alle persone con disabilita' (la ricerca di 'persone con disabilita'' non da' riscontri; 'accessibil*' compare in una sola pagina, descrittiva di un edificio). Nessuno dei due oggetti dell'obiettivo ha contenuto per questa popolazione. La guida per i genitori sui minori (pp. 1289-1297) e' informazione di indirizzo per un altro gruppo, non una misura di accessibilita'; e' registrata in req_piano_comunicazione.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Passa i quattro test: A) persone non autosufficienti, disabili e bambini sono destinatari nello stesso passo; B) Funzione Sanita', assistenza sociale e veterinaria, ASL/Servizi Sociali e Associazioni di Volontariato (enti esterni nominati); C) catena: ASL o Servizi Sociali indicano -> la funzione individua le abitazioni a rischio con persone non autosufficienti -> coordina le squadre di volontari presso le abitazioni -> volontari supportano l'allontanamento di disabili e bambini; D) indicativo presente. Nessun termine, indicatore o verifica: non 3.",
+   "citazioni": [
+    {
+     "pagina": 1191,
+     "testo": "Sanità, Assistenza Sociale e Veterinaria Individua tramite indicazioni della A.S.L. o dei Servizi Sociali, le abitazioni a rischio in cui sono presenti persone non autosufficienti, anche col supporto delle Associazioni di Volontariato e procede al loro supporto; Mantiene i contatti con le strutture sanitarie locali; Verifica la disponibilità delle strutture deputate ad accogliere i pazienti"
+    },
+    {
+     "pagina": 1145,
+     "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti; Coordina l’assistenza sanitaria presso le aree di attesa e di accoglienza;"
+    },
+    {
+     "pagina": 1192,
+     "testo": "Supporta le operazioni di allontanamento della popolazione, in particolar modo l’allontanamento dei disabili e dei bambini dalla zona a rischio"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato in relazione al requisito ma non passano i test C e D: 'Assistenza a persone anziane, bambini e soggetti portatori di handicap: troveranno ospitalita' presso l'area di ricovero' e' una formula di scenario che non prevede un'accoglienza adeguata (stessa area per tutti); il Capitolo Protezione Minori e' di indirizzo ('E' importante che venga istituita la figura del Coordinatore', 'Stimolare le Amministrazioni') e il Coordinatore non esiste ancora. Borderline: la procedura sull'alimentazione infantile (pp. 1298-1300, infinitivi di compiti, aree di accoglienza dedicate a lattanti e caregivers) e' piu' operativa; tenuta a 1 per R9 perche' riguarda i minori e non la disabilita'.",
+   "citazioni": [
+    {
+     "pagina": 1250,
+     "testo": "Assistenza a persone anziane, bambini e soggetti portatori di handicap: troveranno ospitalità e prima accoglienza presso l’area di ricovero già precedentemente segnalata alla popolazione anche con iniziative di formazione ed informazione. Il coordinamento dell’operazione è affidato alla funzione di supporto “assistenza alla popolazione”"
+    },
+    {
+     "pagina": 1270,
+     "testo": "Strutturare Spazi dedicati ai minori che siano perni fondamentali e obbligatori nella creazione delle strutture di accoglienza di qualunque tipologia"
+    },
+    {
+     "pagina": 1299,
+     "testo": "2.4 Prevedere un’area di accoglienza per i bambini piccoli >12m e i loro caregivers e, all’interno di questa, un’area per facilitare il sostegno all’alimentazione dei bambini piccoli."
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Il blackout nomina pazienti in terapia con apparecchiature elettromedicali come destinatari di una misura (alimentazione elettrica), ma il soggetto e' la riga 'Protezione Civile' (nome collettivo, Test B) e non c'e' procedura per questi pazienti (un solo passo, Test C). La F2 aggiorna un database di dializzati e persone con dispositivi salva-vita ma senza misura di continuita' terapeutica.",
+   "citazioni": [
+    {
+     "pagina": 1217,
+     "testo": "pubblici, aree mercatali, pazienti in terapia con impiego ad alti flussi di ossigeno che necessita di apparecchiature elettromedicali, pazienti in terapia domiciliare, ecc.); reperisce le risorse necessarie per l'alimentazione elettrica della aree di particolare vulnerabilità"
+    },
+    {
+     "pagina": 987,
+     "testo": "Aggiornamento del Data Base (disabili, dializzati, infermi legati a dispositivi salva-vita)"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "§6.6d: nessun coordinamento locale costituito dal Sindaco ne' composizione, convocazione e fase; la sola funzione 'Sanita', assistenza sociale e veterinaria' ha compiti pertinenti per le persone non autosufficienti e disabili e nomina come parti ASL, Servizi Sociali e Associazioni di Volontariato (3 delle 5 componenti); nessuna associazione di rappresentanza delle persone con disabilita' ne' MMG. Test C non superato per l'organismo.",
+   "citazioni": [
+    {
+     "pagina": 1191,
+     "testo": "Individua tramite indicazioni della A.S.L. o dei Servizi Sociali, le abitazioni a rischio in cui sono presenti persone non autosufficienti, anche col supporto delle Associazioni di Volontariato e procede al loro supporto"
+    },
+    {
+     "pagina": 987,
+     "testo": "Coordinamento delle squadre di volontari da inviare presso le abitazioni degli infermi e/o disabili"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Piano letto; nessuna rete di supporto/prossimita' per le persone con specifiche necessita' ('rete di supporto', 'reti di supporto', 'vicinato', 'volontari civici' senza riscontri). Le squadre di volontari presso le abitazioni sono una misura della F2 in emergenza, non una rete organizzata in quartiere o municipio con il Comune come garante (§2.1.3). Nessun documento mancante e' nominato come portatore del requisito.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Il piano nomina il gruppo con un Data Base (disabili, dializzati, infermi legati a dispositivi salva-vita) aggiornato in tempo ordinario e un censimento in emergenza delle categorie deboli, ma sono righe di funzione senza procedura (Test C), senza distinzione aggregato/personale e senza auto segnalazione. Reperto non conforme (§6.6c): nello scenario ondate di calore si fa riferimento a un elenco nominativo redatto dal servizio affari sociali; non se ne riporta il contenuto.",
+   "citazioni": [
+    {
+     "pagina": 987,
+     "testo": "Funzione 2: Sanità, Assistenza sociale e Veterinaria Ordinario Aggiornamento delle procedureAggiornamento del Data Base (disabili, dializzati, infermi legati a dispositivi salva-vita)"
+    },
+    {
+     "pagina": 1254,
+     "testo": "Provvedere al censimento delle persone appartenenti alle categorie deboli o a particolare rischio, della loro localizzazione e dei loro immediati fabbisogni specifici nella prima fase dell’emergenza;"
+    },
+    {
+     "pagina": 1146,
+     "testo": "L ’intervento di Protezione Civile dovrà essere mirato all’individuazione di situazioni di particolare rischio sui soggetti ultra sessantacinquenni e portatori di handicap di cui all’elenco redatto dal servizio affari sociali del Comune"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Squalificante dell'inventario (§6.3): il piano ha un elenco di strutture strategiche (anche RSA, case di riposo) e la F2 'reperisce i dati' su case di riposo e centri per disabili, ma e' un inventario generico, non la ricognizione delle tre categorie del §2.3 (strutture a elevata intensita' di sostegno, alloggi senza barriere, mezzi accessibili con ente e capacita'). Il gruppo e' nominato.",
+   "citazioni": [
+    {
+     "pagina": 1221,
+     "testo": "Sanità, Assistenza Sociale e Veterinaria Aggiorna i dati relativi alla propria funzione Reperisce i dati in merito a: AA.SS.LL., Aziende ospedaliere; 1. case di cura convenzionate e non, case di riposo, centri per disabili, centri per il recupero 2. tossicodipendenti, ecc.;"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Piano letto: la diffusione del piano e la segnaletica delle aree sono descritte in generale (cartellonistica, sito) senza nominare le persone con specifiche necessita' ne' prevedere formati accessibili della pubblicazione; 'diffusione del piano' non compare. Le azioni di diffusione sui minori riguardano comportamenti, non il piano (registrate in req_piano_comunicazione).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "Nessun documento specifico di comunicazione per le persone con specifiche necessita'. Il gruppo 'minori e loro famiglie' e' nominato in relazione alla comunicazione ma in registro deontico e con soggetto collettivo ('Nel PPC devono essere previste le azioni di diffusione', Test B e D); la guida per i genitori e' inclusa nel piano ma e' un testo esterno (Save the Children). Per le persone con disabilita' nessuna misura.",
+   "citazioni": [
+    {
+     "pagina": 1288,
+     "testo": "Nel PPC devono essere previste le azioni di diffusione delle informazioni relative alle misure minime per la protezione dei minori in emergenza per le famiglie."
+    },
+    {
+     "pagina": 1289,
+     "testo": "GUIDA PRATICA PER I GENITORI Testo tratto da: Tips for Supporting Children in Disasters - for Parents, pubblicato da Save the Children US, 2010"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 1,
+   "motivo": "Per le persone con disabilita' niente (formazione ed esercitazioni sono generiche: tecnici, volontari, personale; 'formazione' non compare in contesto di disabilita'). Per i minori il Comune 'programmera'' incontri formativi con insegnanti, genitori e alunni: gruppo nominato, futuro senza data (Test D), nessuna esercitazione con le persone coinvolte; la formazione AINE dei volontari e' sulla alimentazione infantile.",
+   "citazioni": [
+    {
+     "pagina": 1289,
+     "testo": "In fase preventiva, il Comune programmerà una serie di incontri tra esperti del Sistema e insegnanti, genitori e alunni al fine di informare e costruire insieme percorsi di formazione di buone pratiche in Protezione Civile."
+    },
+    {
+     "pagina": 1298,
+     "testo": "Destinatario della Procedura è il personale di Primo Soccorso e i volontari di Protezione Civile che operano nell’ambito delle emergenze, formati secondo le Linee Guida AINE."
+    }
+   ]
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "La funzione Assistenza alla popolazione censisce le 'categorie deboli o a particolare rischio' e i loro fabbisogni e la F2 pianifica l'assistenza sanitaria nelle aree di attesa, ma non c'e' presidio sociosanitario nelle aree di emergenza per la valutazione sistematica delle priorita' (§4) ne' SVEI (nessun riscontro); 'categorie deboli' e' etichetta larga e il passo e' un compito in lista con 'dovra'' (Test A/C non pieni).",
+   "citazioni": [
+    {
+     "pagina": 1254,
+     "testo": "Assistenza alla Popolazione Il responsabile della funzione, in emergenza, dovrà: Predisporre un quadro delle disponibilità di alloggiamento e coordinarsi con le Autorità preposte all’emanazione degli atti necessari per la messa a disposizione degli immobili o delle aree; Provvedere al censimento delle persone appartenenti alle categorie deboli o a particolare rischio, della loro localizzazione e dei loro immediati fabbisogni specifici nella prima fase dell’emergenza;"
+    },
+    {
+     "pagina": 987,
+     "testo": "Pianificazione dell'assistenza sanitaria nelle aree di attesa e nei centri di assistenza"
+    }
+   ]
+  },
+  "req_caregiver": {
+   "codice": 1,
+   "motivo": "I caregivers sono nominati come destinatari nella procedura sull'alimentazione infantile (lattanti e bambini piccoli 'e chi se ne prende cura': area di accoglienza dedicata, informazioni e sostegno), ma e' una procedura su un solo gruppo (minori) importata da linee guida esterne, senza soggetto responsabile individuato per i caregivers (Gruppo di Coordinamento da istituire) e senza riferimento a persone con disabilita'. Letto cosi' (minori come gruppo, §6.1-bis) vale 1 per R9; il caso e' dichiarato non deciso. Nessuna misura per chi assiste persone con disabilita'.",
+   "citazioni": [
+    {
+     "pagina": 1298,
+     "testo": "Oggetto della Procedura sono lattanti e bambini piccoli al di sotto dei 2 anni di età e chi se ne prende cura."
+    },
+    {
+     "pagina": 1299,
+     "testo": "2.4 Prevedere un’area di accoglienza per i bambini piccoli >12m e i loro caregivers e, all’interno di questa, un’area per facilitare il sostegno all’alimentazione dei bambini piccoli."
+    },
+    {
+     "pagina": 1300,
+     "testo": "5.2 Fornire ai caregivers informazioni e sostegno per la preparazione corretta del latte formulato."
+    }
+   ]
+  }
+ },
+ "componenti_decreto_nominate": 3,
+ "misure_generiche_su_requisiti": 7,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 1,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 1
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "nessuno",
+ "note": "Corpus: un solo PDF di 1379 pagine (piano completo con scenari, schede di strutture, procedure per rischio, Capitolo Protezione Minori). Letti per intero i passi di procedura delle funzioni (pp. 987, 1139, 1145-1146, 1191-1192, 1216-1217, 1221, 1240, 1250, 1254) e il Capitolo Minori (pp. 1270-1274, 1288-1300); il resto con la ricerca (disabil*, non autosufficien*, ridotta autonomia, handicap, caregiver, dializzat*, elettromedical*, tipi di disabilita', formati, rete di supporto, informazione alla popolazione, esercitazion*, formazione). Le schede di strutture (RSA, case di riposo, indirizzi) non sono citate. Il piano nomina le persone con disabilita' quasi solo in righe di funzione (template Augustus); le misure piu' strutturate riguardano i minori (coordinatore, spazi, alimentazione infantile), che il §6.1-bis ammette come gruppo ma che il decreto non mette al centro: per questo ob_sistemazione e req_caregiver sono tenuti a 1 (casi non decisi). fmt_lingua_straniera 'prescritto': la segnaletica per il rischio maremoto e' prescritta con testi anche in inglese ('I testi della segnaletica in italiano sono stati tradotti in inglese', con specifiche di font per l'inglese, p. 1122); l'attuazione sul territorio non e' attestata nel corpus. Lessico datato: 'portatori di handicap', 'infermi'. Reperto sui dati: elenco nominativo dei servizi sociali richiamato per le ondate di calore (p. 1146), non conforme al §2.2, non riportato. La sezione ondate di calore e quelle sull'alimentazione infantile e sui minori ricalcano linee guida regionali e nazionali (testo da template/da fonti esterne)."
+}

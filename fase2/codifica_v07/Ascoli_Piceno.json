@@ -1,0 +1,173 @@
+{
+ "comune": "Ascoli Piceno",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-02",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_parziale",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": "nr",
+   "motivo": "R11/§6.2: l'Allegato 0 rinvia alla Relazione Generale, che non e' nel corpus, per la descrizione dell'accessibilita' del piano e dell'informazione accessibile; il titolo del documento mancante copre l'obiettivo. Nel corpus restano solo impegni futuri (Allegato 0, Allegato 7 mod. 09) e gli 'Avvisi di comportamento' non rivolti specificamente alle persone con disabilita'.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Passa i quattro test: A) persone con disabilita'/non autosufficienti/allettati sono destinatarie; B) Funzione Sanita', assistenza sociale e Veterinaria del COC (ruolo individuato) e Organizzazioni di Volontariato locali (enti esterni); C) catena: verifica disponibilita' OdV per trasporto e assistenza -> coordina evacuazione degli assistiti -> contatta assistiti a domicilio o familiari e supporta l'ordine di evacuazione; D) indicativo presente. Nessun termine/indicatore, quindi non 3.",
+   "citazioni": [
+    {
+     "pagina": 9,
+     "testo": "con tribuisce alla segnalazione delle persone disabili disperse, ai fini delle operazioni di ricerca e salvataggio; ➢ col labora nelle attività di censimento dei feriti, dei dispersi, dei senza tetto e delle eventuali vittime in coordinamento con la Funzione Censimento Danni a persone e cose ed il servizio Anagrafe Comunale; ➢ s upporta l’individuazione dei cittadini coinvolti con particolare riferimento a quel li con disabilità permanenti o temporanee e con specifiche necessità sociosanitarie; ➢ v erifica la disponibilità delle Organizzazioni di Volontariato locali, individuate in fase di pianificazione, per il trasporto e l’assistenza alle persone ricoverate nelle strutture sanitarie o assistiti nelle proprie abitazioni (es malati gravi, allettati, disabili, ecc.)"
+    },
+    {
+     "pagina": 10,
+     "testo": "col labora con le strutture sanitarie per l’assistenza alle persone non autosufficienti; ➢ col labora nel contattare gli assistiti a domicilio, o loro familiari e supporta l’esecuzione dell’eventuale ordine di evacuazione; [...] ➢ coo rdina l’eventuale evacuazione degli assistiti in collaborazione con Organizzazioni di Volontariato locali"
+    },
+    {
+     "pagina": 7,
+     "testo": "v erifica la presenza delle persone vulnerabili nelle aree a rischio e si assicura che vengano messi in sicurezza"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Test C non superato: un solo compito in una riga di tabella di funzione ('concorre ai criteri di scelta per l'idonea destinazione alloggiativa degli assistiti con disabilita' o specifiche necessita''), senza procedura collegata ne' strutture individuate per queste persone. Il gruppo e' nominato in relazione al requisito, quindi non 0.",
+   "citazioni": [
+    {
+     "pagina": 10,
+     "testo": "con corre ai criteri di scelta per l’idonea destinazione alloggiativa degli assistiti con disabilità o specifiche necessità"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Il gruppo e la questione terapeutica sono nominati (Safety Card: farmaci, piano terapeutico, apparecchi elettromedicali, per informare i soccorritori) ma nessuna misura di continuita' o ripristino dei protocolli terapeutici; Test B non superato (e' il Comune a mettere a disposizione la scheda; la piattaforma e' uno strumento). La farmacia di emergenza della Funzione 2 e' generica.",
+   "citazioni": [
+    {
+     "pagina": 2,
+     "testo": "La Safety Card consente alle persone in condizioni di disabilità o altre speciﬁche necessità di raccogliere in maniera spedi6va le principali informazioni ed esigenze che possono risultare determinan6 nella ges6one di una situazione di emergenza. Oltre alle informazioni di base come i contaC di familiari, assisten6 e medici specialis6, le persone possono inserire informazioni rela6ve ai farmaci che assumono (piano terapeu6co), all’u6lizzo di ausili, apparecchi ele0romedicali"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "§6.6d: nessun coordinamento locale costituito ne' composizione dichiarata; la sola funzione 'Sanita', assistenza sociale e Veterinaria' del COC ha compiti pertinenti per le persone con disabilita' (vale 1) e nessuna delle cinque componenti e' nominata come membro, quindi niente procedura di composizione (Test C).",
+   "citazioni": [
+    {
+     "pagina": 10,
+     "testo": "col labora con le strutture sanitarie per l’assistenza alle persone non autosufficienti; ➢ col labora nel contattare gli assistiti a domicilio, o loro familiari e supporta l’esecuzione dell’eventuale ordine di evacuazione"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Piano letto; la sonda su 11 termini non da' riscontri e nessuna rete di supporto/prossimita' per le persone con specifiche necessita' e' prevista (verificati anche 'rete di' e 'vicinato'). Nessun documento mancante e' nominato come portatore del requisito. Confidenza bassa su questo campo per corpus parziale: minimo dichiarato.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": "nr",
+   "motivo": "R11/§6.2: la profilazione volontaria dei cittadini e la scheda personale (auto segnalazione, §2.2) sono rinviate 'per un maggior dettaglio' alla Relazione Generale, non acquisita. Nel corpus c'e' la Safety Card (Allegato 8, compilazione volontaria via app Municipium) ma manca la parte sul trattamento aggregato/personale.",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Test C non superato: l'Allegato 9 nomina fra le risorse che enti e associazioni 'potranno condividere' mezzi per il trasporto di persone con disabilita', ma e' un modello da compilare in futuro, senza ricognizione. Nessuna delle tre categorie del §2.3 e' censita. Gli Allegati 3 e 5 mancanti riguardano tabelle e aree di emergenza, non le categorie del requisito.",
+   "citazioni": [
+    {
+     "pagina": 5,
+     "testo": "A seguito dell’adozione del PPCC saranno stabilite le modalità di coinvolgimento/collaborazione di enti del terzo settore ed altri portatori d’interesse per la condivisione di risorse materiali e immateriali. [...] A titolo esemplificativo enti e associazioni potranno condividere: mezzi per il trasporto delle persone con disabilità; educatori e figure specializzate nell’assistenza/comunicazione con persone con disabilità; organizzazione di eventi informativi accessibili rivolti alla popolazione."
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": "nr",
+   "motivo": "R11/§6.2: la 'divulgazione accessibile dei contenuti del Piano', i protocolli con gli stakeholder e l'accessibilita' del piano sono rinviati dall'Allegato 0 alla Relazione Generale, non acquisita.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "Test B e D non superati: l'Allegato 0 prevede (futuro: 'consentira'', 'terra'') messaggistica multipiattaforma su piattaforma Municipium, mirata in base alla profilazione 'se esiste disabilita''; la piattaforma e' uno strumento, non un soggetto. La Funzione 2 'supporta le attivita' di avviso alla popolazione, con particolare riguardo ai soggetti con fragilita' e alle loro famiglie' e' una riga di tabella. Nessun documento specifico di comunicazione nel corpus.",
+   "citazioni": [
+    {
+     "pagina": 4,
+     "testo": "la piattaforma (MUNICIPIUM di Maggioli) consentirà di dare informazioni alla popolazione (che abbia deciso di profilarsi) con invio mirato a seconda dei dati di profilazione (ad esempio se esiste disabilità o altra vulnerabilità il sistema terrà conto di questo)"
+    },
+    {
+     "pagina": 7,
+     "testo": "s upporta le attività di avviso alla popolazione, con particolare riguardo ai soggetti con fragilità e alle loro famiglie"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 1,
+   "motivo": "Allegato 7: piano di formazione inclusiva con 10 moduli sui tipi di disabilita' e 4 ore di addestramento (max 30 partecipanti), ma Test B non superato (destinatari per categorie, nessun ufficio responsabile, nessun formatore dell'associazionismo di rappresentanza) e Test D non superato per i corsi ('Saranno pianificati', senza data). Nessuna esercitazione con le persone con disabilita'.",
+   "citazioni": [
+    {
+     "pagina": 2,
+     "testo": "A questo scopo il PPC prevede una specifica formazione per la gestione inclusiva di strumenti, procedure, modalità di comunicazione, contenuti informativi, strutture, servizi e relazioni."
+    },
+    {
+     "pagina": 3,
+     "testo": "Saranno pianificati corsi di aggiornamento annuali per le diverse professionalità con la stessa modalità."
+    },
+    {
+     "pagina": 4,
+     "testo": "Il modulo sulla sicurezza prevede 4 ore di attività esperienziale (max 30 partecipanti, replicabile)."
+    }
+   ]
+  },
+  "req_valutazione_necessita": {
+   "codice": 2,
+   "motivo": "Passa i quattro test: A) nella stessa tabella di funzione le persone 'assistite con disabilita' o specifiche necessita'' e la valutazione socio-sanitaria; B) Funzione Sanita', assistenza sociale e Veterinaria; C) passo + mezzo (scheda SVEI nelle aree e centri di assistenza) con sede dotata di psicologi e assistenti sociali; D) indicativo presente. Non 3: nessun termine, indicatore o risorsa quantificata. SVEI e' dentro una procedura, non in un elenco di norme.",
+   "citazioni": [
+    {
+     "pagina": 10,
+     "testo": "con corre ai criteri di scelta per l’idonea destinazione alloggiativa degli assistiti con disabilità o specifiche necessità; ➢ f avorisce, nelle strutture preposte all’accoglienza (aree e centri assistenza), la valutazione socio-sanitaria per le persone assistite attraverso l’utilizzo della scheda per la Valutazione delle esigenze immediate (SVEI); ➢ s upporta la riorganizzazione dell’assistenza sanitaria e dell’assistenza socio- sanitaria di base; ➢ p redispone una sede con psicologi, assistenti sociali, ogni altro tipo di personale idoneo per l’assistenza alla popolazione colpita"
+    }
+   ]
+  },
+  "req_caregiver": {
+   "codice": 1,
+   "motivo": "Test B non superato / onere sul cittadino: l'Allegato 1 istruisce i familiari conviventi di persone disabili (testo nazionale, imperativo, nessun soggetto comunale); la Funzione 2 contatta 'assistiti o loro familiari' e informa 'i soggetti con fragilita' e le loro famiglie' (riga di tabella). I familiari sono nominati come destinatari senza misura propria. Non conta la formazione dei professionisti. La Safety Card elenca fra i contatti familiari e assistenti personali.",
+   "citazioni": [
+    {
+     "pagina": 18,
+     "testo": "Se persone disabili vivono con te e la tua famiglia • Esamina i piani di emergenza - comunali, scolastici, luogo di lavoro - prestando attenzione agli aspetti che possono essere cruciali per il soccorso alle persone d isabili per non avere incertezze nel gestire la tua situazione"
+    },
+    {
+     "pagina": 10,
+     "testo": "col labora nel contattare gli assistiti a domicilio, o loro familiari e supporta l’esecuzione dell’eventuale ordine di evacuazione"
+    }
+   ]
+  }
+ },
+ "componenti_decreto_nominate": 0,
+ "misure_generiche_su_requisiti": 6,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 2,
+  "tipo_uditiva": 1,
+  "tipo_visiva": 1,
+  "tipo_intellettiva": 1,
+  "tipo_sanitaria": 1
+ },
+ "confidenza": "media",
+ "da_riaprire": [
+  "ob_accessibilita_informazioni",
+  "req_dati",
+  "req_informazione_sul_piano"
+ ],
+ "ostacoli_tecnici": "Relazione Generale (documento principale) e Allegati 2, 3, 5 non presenti nel corpus; testo dell'Allegato 8 con caratteri corrotti (font senza mappa) ma leggibile.",
+ "note": "Corpus: elenco allegati, Allegati 0, 1, 4, 6, 7, 8, 9, 10 (103 pagine). Letti per intero gli Allegati 0, 7, 8, 9, 10, le funzioni dell'Allegato 4 (pp. 6-12) e l'Allegato 1 pp. 17-20; il resto con la ricerca (disabil*, fragil*, safety card, profilazion*, sord*, sonor*, elettromedical*, rete di, vicinato, formati). Mancano la Relazione Generale (nominata dall'Allegato 0 come sede della descrizione di disabilita', accessibilita', profilazione e divulgazione accessibile) e gli Allegati 2 (cartellonistica), 3 (tabelle e numeri), 5 (schede censimento aree): da qui i tre nr (R11). Eleggibile 'si' perche' l'Allegato 4 contiene le procedure per funzione. fmt_lingua_straniera 'assente': 'tenendo in considerazione l'eventuale presenza di persone di lingua straniera' e' un riguardo (§6.6e). Allegato 6: schede di accessibilita' delle aree di attesa e ricovero, in bianco: nominano il gruppo, non sono dato (§6.3). Allegato 7: piano di formazione, reperto positivo ma solo programmato. tipo_motoria 2 sul trasporto/evacuazione di allettati e disabili con OdV (Funzione 2); gli altri tipi a 1 perche' nominati solo in moduli formativi e in consigli ai cittadini. Safety Card: citato il testo, non il fac-simile compilato. L'Allegato 9 e' una bozza di decreto con referenti in bianco, ma le funzioni sono ruoli individuati dal piano."
+}
