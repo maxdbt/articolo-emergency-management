@@ -1,27 +1,27 @@
 # Piano di lavoro per chiudere il paper
 
-**Scritto il 27/11/2026, aggiornato lo stesso giorno con i tagli decisi dall'utente** · scadenza del paper completo: **31/01/2027** (RTSA) · budget API 30 € al
+**Scritto il 27/11/2026 · aggiornato il 01/12/2026: A e C fatti, si parte con B il 02/12** · scadenza del paper completo: **31/01/2027** (RTSA) · budget API 30 € al
 giorno, azzerato a mezzanotte (ora di Roma). Con Opus valgono circa 1 milione di token al giorno.
 
 Decisioni dell'utente su cui poggia il piano (26/11/2026):
 - **Fase 1:** vale la versione unica della cartella condivisa (`master`). Non ce ne sono altre.
 - **Fase 2:** **censimento** di tutti i comuni con il piano, non un campione: l'abstract promette
   «all 109, a complete enumeration».
-- **Materiali:** vale l'analisi più recente e completa, cioè quella del clone
-  (`C:\Users\07500932\Articolo-analisi`, ramo `analisi-metodologia`). I campi `materiali_*` della
-  Fase 1 non si riallineano: servono solo da controllo.
+- **Materiali:** vale l'analisi più recente e completa, cioè quella del ramo `analisi-metodologia`,
+  **fusa in `master` il 01/12** (`pilota/`). I campi `materiali_*` della Fase 1 non si
+  riallineano: servono solo da controllo.
 
 ---
 
 ## Dove siamo, parametro per parametro
 
-| parametro dell'abstract | dove | stato al 27/11 |
+| parametro dell'abstract | dove | stato al 01/12 |
 |---|---|---|
 | 1. partecipazione delle persone con disabilità alla redazione | Fase 1, `raccolta/` | ✅ chiuso: 102 zeri su 109 |
 | 2. accessibilità tecnica del piano come documento | Fase 2, `fase2/RISULTATI_accessibilita.md` | ⚠️ misurato il 19/10 su 72 comuni; va rifatto sul corpus attuale (vedi B4) |
 | 3. misure di inclusione in allerta ed evacuazione | Fase 2, `fase2/codifica/` | ❌ **il buco principale**: strumento pronto (v0.7, accordo 0,731), 32 comuni codificati con la v0.6, di cui 6 tutti `nr`; mancano circa 66 comuni |
-| 4. materiali e formati accessibili | clone, `pilota/materiali_v034/` | 🔄 revisione v0.3.4 in corso, 41 su 109 al mattino del 27/11 |
-| doppia codifica cieca | Fase 2 sì (6 comuni); materiali no | ❌ manca sui materiali |
+| 4. materiali e formati accessibili | `pilota/materiali_v034/` | ✅ **chiuso il 01/12**: 109 su 109, risultati in `pilota/RISULTATI_materiali_v034.md`, guida in `consegne/sessione_analisi_clone.md` |
+| doppia codifica cieca | Fase 2 sì (6 comuni); materiali no | tagliata sui materiali il 27/11: si dichiara il codificatore singolo |
 | confronto prima/dopo il decreto | dai dati della Fase 2 | ❌ dipende dalla Fase 2 |
 
 **Sui materiali.** I 109 comuni sono stati codificati tutti già due volte: v0.3 entro il 20/11, poi
@@ -32,7 +32,7 @@ passata metà dei comuni seguirebbe regole diverse dall'altra metà.
 
 ---
 
-## A. Materiali (clone): finire e chiudere (circa 4 giorni di budget)
+## A. Materiali: ✅ FATTO il 01/12/2026 (A4 resta facoltativo, per l'utente)
 
 | | che cosa | costo stimato | chi |
 |---|---|---|---|
@@ -60,17 +60,16 @@ passata metà dei comuni seguirebbe regole diverse dall'altra metà.
 2. **`req_caregiver` resta nella somma**, e nel paper si dichiara la sovrapposizione parziale con
    `req_formazione_esercitazioni`.
 
-## C. Fusione (una sola volta, a fine A)
+## C. Fusione: ✅ FATTA il 01/12/2026, con l'ok dell'utente
 
-1. Nella cartella condivisa: `git remote add analisi /c/Users/07500932/Articolo-analisi`, poi
-   `git fetch analisi` e `git merge analisi/analisi-metodologia`. Il ramo tocca solo `pilota/`,
-   `scripts/pilota_*.py` e `.gitignore`, quindi non entra in conflitto con la Fase 1 e la Fase 2.
-2. Nei record della Fase 1 si correggono solo i sottotitoli di Trento (impressi, validi) e di
-   Cagliari (automatici di YouTube, non validi), come dicono le verifiche a vista dell'utente del
-   31/10. Poi `coerenza.py` (0 errori), `consolida.py` e `statistiche.py`.
-3. Confronto Fase 1 / clone sui materiali, comune per comune: è una prova di validità convergente
-   per il paper, non una riconciliazione dei record.
-4. Push su GitHub solo con l'ok dell'utente. Poi revocare le chiavi Brave e YouTube.
+1. ✅ Il ramo `analisi-metodologia` è fuso in `master` (commit `8b8aaf1`), senza conflitti: tocca
+   solo `pilota/`, `scripts/pilota_*.py` e `.gitignore`. Spinto su GitHub (repository privato).
+2. ✅ Nei record della Fase 1 sono corretti i sottotitoli di Trento (+, impressi) e di Cagliari (−,
+   automatici di YouTube), come dicono le verifiche a vista dell'utente del 31/10. `coerenza.py` dà 0
+   errori; il CSV è rigenerato; il verbale è in `log/arbitraggio.md`.
+3. Facoltativo, non fatto: confronto Fase 1 / `pilota/` sui materiali, comune per comune, come prova
+   di validità convergente per il paper.
+4. Da fare: revocare le chiavi API Brave e YouTube.
 
 ## D. Scrittura (gennaio)
 
