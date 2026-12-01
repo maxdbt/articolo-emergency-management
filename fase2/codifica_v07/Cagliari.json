@@ -1,0 +1,202 @@
+{
+ "comune": "Cagliari",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-02",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_parziale",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Due oggetti (§6.6a). Contenuti del piano: nessun riferimento all'accessibilita' (0). Informazioni alla popolazione: solo nella procedura ondate di calore (C6) i bollettini sono trasmessi a un elenco di persone fragili/anziani e strutture, ma al deontico ('dovra'', Test D non passa) e senza formati accessibili. Il minore dei due e' 0, ma lo 0 e' riservato ad entrambi 0: vale 1. Resta scoperta la meta' accessibilita' dei contenuti del piano.",
+   "citazioni": [
+    {
+     "pagina": 35,
+     "testo": "degli Elenchi (che dovrà tenere costantemente aggiornati) delle persone fragili (es. anziani etc )"
+    },
+    {
+     "pagina": 35,
+     "testo": "Il Servizio innovazione e tecnologie digitali dovrà effettuare la trasmissione automatica dei bollettini ai suddetti centri locali interessati"
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Test A: le persone non autosufficienti sono destinatarie della misura nello stesso passo. Test B: il Dirigente della PC (ruolo individuato) e il responsabile della Funzione F4 (Servizio Politiche sociali e della casa). Test C: passo con mezzo (personale e mezzi) e catena (segnalazione dei servizi sanitari e assistenziali → invio personale e mezzi → squadre di volontari a casa coordinate da F4 → trasferimento presso le strutture). Test D: indicativo/lista compiti. Non 3: nessun termine, periodicita', risorsa quantificata ne' indicatore (modello C4 sismico, C2, C5 maremoto: stessa formula in tutti i modelli).",
+   "citazioni": [
+    {
+     "pagina": 7,
+     "testo": "Il Dirigente della PC o, qualora attivati, i responsabili delle funzioni di supporto, dispongono:"
+    },
+    {
+     "pagina": 7,
+     "testo": "l’invio di personale e mezzi per l’assistenza delle persone non autosufficienti segnalate dai servizi sanitari e assistenziali"
+    },
+    {
+     "pagina": 33,
+     "testo": "Coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti."
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "Solo nel modello maremoto (C5): per la gestione delle aree di attesa il Dirigente della PC o i responsabili delle funzioni dispongono il censimento di chi necessita ospitalita' e il trasferimento della popolazione non autosufficiente presso le strutture di assistenza (Test A: gruppo destinatario; B: Dirigente della PC; C: catena censimento → trasferimento con servizio dedicato; D: presente). 'Strutture di assistenza' sono generiche, senza requisiti di accessibilita'; nel Piano operativo Pirri la ricerca di luoghi di ricovero per gli 'individui fragili' e' al deontico. Valutazione fragile (una sola famiglia di rischio): confidenza media.",
+   "citazioni": [
+    {
+     "pagina": 20,
+     "testo": "l’attivazione del servizio di trasferimento della popolazione non autosufficiente presso le strutture di assistenza"
+    },
+    {
+     "pagina": 20,
+     "testo": "il censimento delle persone evacuate, verificando il numero di persone che necessitano di ospitalità presso le strutture di assistenza"
+    },
+    {
+     "pagina": 7,
+     "testo": "possibili luoghi di ricovero"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Gruppo nominato in relazione all'assistenza sanitaria a domicilio (squadre di volontari presso le abitazioni delle persone non autosufficienti) ma nessun riferimento a terapie, farmaci, apparecchiature o protocolli da proseguire: la misura non e' sulla continuita' terapeutica (Test A non passa). 'allettati con terapie particolari' compare solo come etichetta del gruppo in un elenco, al deontico.",
+   "citazioni": [
+    {
+     "pagina": 14,
+     "testo": "Coordina le squadre di volontari specifici per l’assistenza sanitaria presso le abitazioni delle persone non autosufficienti."
+    },
+    {
+     "pagina": 7,
+     "testo": "d’intesa con l'A.T.S. - Azienda per la tutela della salute, dovrà aver cura di: tenere costantemente aggiornato “l’elenco individui fragili”"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "motivo": "§6.6d: la Funzione F4 'Sanita' e assistenza sociale' ha composizione dichiarata (responsabili della Sanita' locale, ASL, CRI, 118, organizzazioni di volontariato del settore; Servizio Politiche sociali e della casa come settore responsabile), chi la convoca (Dirigente della PC all'apertura del COC), fase (preallarme/allarme) e procedura (raccordo delle componenti sanitarie, squadre di volontari a domicilio per le persone non autosufficienti): passa i quattro test. Componenti del decreto nominate: 3 (servizio sanitario territoriale; servizi sociali del Comune; volontariato socio-sanitario/CRI). Mancano associazioni di rappresentanza delle persone con disabilita' e medici di base. Il 'referente puo' essere' il rappresentante del Servizio Sanitario Locale: il responsabile e' comunque individuato nel settore.",
+   "citazioni": [
+    {
+     "pagina": 15,
+     "testo": "Saranno presenti i responsabili della Sanità locale, le Organizzazioni di volontariato che operano nel settore sanità."
+    },
+    {
+     "pagina": 33,
+     "testo": "Il Responsabile della Funzione F4 SANITA’ E ASSISTENZA SOCIALE (SERVIZIO POLITICHE SOCIALI E DELLA CASA) • Raccorda l’attività delle diverse componenti sanitarie locali."
+    },
+    {
+     "pagina": 33,
+     "testo": "Coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti."
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 1,
+   "motivo": "Nomina il gruppo con misure minime di emergenza (squadre di volontari presso le abitazioni delle persone non autosufficienti, persone non autonome individuate dal monitoraggio delle aree) ma non e' la rete di supporto del §2.1.3: nessun ambito di prossimita' (quartiere, municipio), nessuna verifica preventiva delle condizioni ne' valutazione delle prime necessita', riga in tabella di fase. 'prossimita'' nel testo e' geografica (posizionamento di squadre, stazioni).",
+   "citazioni": [
+    {
+     "pagina": 33,
+     "testo": "Coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti."
+    },
+    {
+     "pagina": 7,
+     "testo": "l’invio di personale e mezzi per l’assistenza delle persone non autosufficienti segnalate dai servizi sanitari e assistenziali"
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 2,
+   "motivo": "§6.6c: sulla parte conforme. La Funzione F3 prevede in pianificazione (attivita' ordinarie) il censimento della popolazione nelle aree a rischio per classi di eta' e persone non autosufficienti (dato aggregato, forma generica), responsabile il Servizio Politiche sociali e della casa; in emergenza la catena censimento aggiornato in tempo reale → persone non autosufficienti segnalate dai servizi sanitari e assistenziali → invio di personale e mezzi (fonte di segnalazione dei servizi). Manca l'auto segnalazione. Reperto: il Piano operativo Pirri e la procedura ondate di calore prevedono elenchi di 'individui fragili' con recapiti per la rintracciabilita' (elenchi nominativi in pianificazione, non conformi §2.2): non concorrono al codice.",
+   "citazioni": [
+    {
+     "pagina": 13,
+     "testo": "Censimento della popolazione residente nelle aree a rischio, suddivisa per classi di età (con particolare riferimento a bambini e anziani) e di persone non autosufficienti che possono richiedere forme di assistenza particolari in caso di evacuazione."
+    },
+    {
+     "pagina": 7,
+     "testo": "l’invio di personale e mezzi per l’assistenza delle persone non autosufficienti segnalate dai servizi sanitari e assistenziali"
+    },
+    {
+     "pagina": 35,
+     "testo": "degli Elenchi (che dovrà tenere costantemente aggiornati) delle persone fragili (es. anziani etc )"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Inventario che non e' la ricognizione prescritta (§6.3 squalificante): censimento del patrimonio abitativo e della ricettivita' turistica senza requisiti di accessibilita', strutture di ricovero generiche, mezzi 'con pedana' del Manuale operativo che sono autocarri per materiali. Il gruppo e' collegato a luoghi di ricovero solo nel Piano operativo Pirri, al deontico ('dovra' aver cura di'). Nessuna struttura per alta intensita' di sostegno ne' mezzi di trasporto accessibili.",
+   "citazioni": [
+    {
+     "pagina": 13,
+     "testo": "Censimento del patrimonio abitativo e della ricettività delle strutture turistiche."
+    },
+    {
+     "pagina": 7,
+     "testo": "possibili luoghi di ricovero"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Nessuna previsione di diffusione del piano ne' di pubblicazione in formato accessibile; il sito istituzionale compare solo per la diffusione di avvisi e comunicazioni in emergenza (F14, procedure di allerta) e senza riferimento alle persone con specifiche necessita'. Misura generica registrata.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "Solo nella procedura ondate di calore (C6): gruppo nominato (persone fragili, anziani) e catena di soggetti individuati (Servizio Politiche sociali: elenchi; Servizio Innovazione: trasmissione automatica dei bollettini; Affari Generali: pubblicazione delle misure di autoprotezione), ma al deontico ('dovra'', Test D non passa) e senza documento specifico ne' formati accessibili. La Funzione F14 e' generica (stampa, sito, numero verde, sportello).",
+   "citazioni": [
+    {
+     "pagina": 35,
+     "testo": "degli Elenchi (che dovrà tenere costantemente aggiornati) delle persone fragili (es. anziani etc )"
+    },
+    {
+     "pagina": 35,
+     "testo": "Il Servizio innovazione e tecnologie digitali dovrà effettuare la trasmissione automatica dei bollettini ai suddetti centri locali interessati"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Le uniche esercitazioni sono quelle congiunte tra volontariato e altre forze (Funzione F12), generiche; 'formazione' riguarda le squadre. Nessun percorso sulla disabilita' ne' sui caregiver. Misura generica registrata.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "Nella gestione delle aree di attesa (modello maremoto) si censisce chi necessita di ospitalita' e si trasferiscono le persone non autosufficienti: gruppo nominato in relazione alla valutazione dei bisogni, ma non e' il presidio sociosanitario del §4 (infermieri ASL, assistenti sociali) per la valutazione sistematica delle priorita'; l'assistenza sanitaria nelle aree di attesa e di accoglienza (F4) e' generica. 'presidio' nel testo e' presidio territoriale.",
+   "citazioni": [
+    {
+     "pagina": 20,
+     "testo": "il censimento delle persone evacuate, verificando il numero di persone che necessitano di ospitalità presso le strutture di assistenza"
+    }
+   ]
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Ricerca su caregiver, familiari, assistenti, badanti: nessun riscontro riferito a chi assiste la persona ('i tuoi familiari' nei consigli al cittadino e 'ricongiungimento delle famiglie' sono generici). Nessuna previsione per chi assiste.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 3,
+ "misure_generiche_su_requisiti": 6,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 0,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 1
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "nessuno",
+ "note": "Corpus: 11 file (408 pagine) della revisione del Piano di protezione civile comunale (emissione novembre 2025, agg. 2026), cioe' la sola 'Fase 3 - Modello di intervento': Manuale operativo (contatti), C1 organizzazione della struttura, C2-C9 modelli per rischio, Piano operativo Pirri. Mancano le fasi conoscitive e di scenario (elaborati 1022_01_01 e 1022_01_02, cartografia di analisi del rischio) che il corpus cita ma che non portano titoli di requisiti: gli zeri sono minimi, confidenza media (§6.2). Letti il dossier e ricerche sul testo completo (non autosufficienti, non autonome, individui fragili, persone fragili, disabilita', allettati, caregiver, familiari, lingua, sirena, pittogrammi, stranieri, sito istituzionale, esercitazioni). Le procedure per le persone non autosufficienti sono identiche in C2, C3, C4, C5, C7, C8 (testo da modello regionale/redattore: F2 non applicata, nessuna misura riferita a un solo comune). Pittogrammi sono quelli dei bollettini meteo, 'sirene' e' allarme generico, 'stranieri' e' il censimento degli evacuati: nessun formato accessibile. Reperti: elenchi di 'individui fragili' con recapiti (Pirri) e di persone fragili (ondate di calore), non conformi al §2.2; consigli al cittadino che chiedono di verificare 'bambini, anziani e persone disabili' (orientamento assistenziale/autoprotettivo). tipo_sanitaria=1: 'allettati con terapie particolari' e 'malati cronici' nominati senza misura; 'persone con disabilita'' e 'non autosufficienti' sono etichette larghe e non popolano gli altri tipi."
+}

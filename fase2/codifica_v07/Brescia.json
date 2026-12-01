@@ -1,0 +1,173 @@
+{
+ "comune": "Brescia",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-02",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Due oggetti (§6.6a). Contenuti del piano: nulla sull'accessibilita' (0). Informazioni alla popolazione: solo la dichiarazione, nella prefazione, di un capitolo del piano dedicato ai bambini sull'autoprotezione, non presente nel corpus (§6.5, dichiarazione senza prova: 1); gruppo 'minori' valido per §6.1-bis. Il minore dei due e' 0, ma lo 0 e' riservato al caso di entrambi 0: vale 1. Manca la meta' sull'accessibilita' dei contenuti del piano.",
+   "citazioni": [
+    {
+     "pagina": 9,
+     "testo": "Un capitolo specifico nell’aggiornamento è dedicato ai più piccoli, che devono conoscere le buone pratiche di autoprotezione quando sono a casa o a scuola"
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 1,
+   "motivo": "Gruppo nominato, misura non operativa: la Funzione 2 ha il compito di censire 'categorie deboli o a particolare rischio' e i loro fabbisogni, riga unica in tabella di funzione (Test C non passa); il blackout e' al deontico/futuro (Test D non passa). Nessuna misura di tutela applicata al gruppo con procedura.",
+   "citazioni": [
+    {
+     "pagina": 23,
+     "testo": "provvedere ad un censimento degli appartenenti alle categorie deboli o a particolare rischio e alla loro rintracciabilità, nonché all’individuazione dei loro immediati fabbisogni specifici nella prima fase dell’emergenza"
+    },
+    {
+     "pagina": 178,
+     "testo": "persone che necessitano per motivi di salute di elettromedicali salvavita"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 0,
+   "motivo": "Piano letto: il quadro delle disponibilita' di alloggiamento e le aree di ricovero sono generici e non nominano le persone con specifiche necessita' in relazione all'alloggio (Test A non passa; §6.1: misura generica non concorre). Nessun gruppo nominato in relazione a questo obiettivo. Misura generica registrata in misure_generiche.",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Gruppo nominato senza misura operativa: persone con elettromedicali salvavita citate al futuro deontico ('sara' necessario individuare', Test D non passa) e campo 'apparecchiature salvavita' nelle schede dei residenti a rischio lasciato in bianco (modulo non compilato, squalificante §6.3).",
+   "citazioni": [
+    {
+     "pagina": 178,
+     "testo": "persone che necessitano per motivi di salute di elettromedicali salvavita"
+    },
+    {
+     "pagina": 147,
+     "testo": "Di cui disabili: (mantenere elenco puntuale per pronta disponibilità) Totale n. … Che necessitano di apparecchiature salvavita n. …."
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "Funzione 2 'Sanita', assistenza sociale e assistenza alla popolazione' con titolare e sostituto nominati (Test B passa) e compito pertinente al gruppo ('categorie deboli', Test A passa); e' la funzione ordinaria Augustus senza composizione dichiarata oltre 112/AST e servizio sociale: Test C non passa, quindi 1 (§6.6d). Componenti del decreto nominate: 2 (servizio sanitario territoriale/118/AST; servizi sociali). Assenti associazioni di rappresentanza, ETS socioassistenziale e medici di base.",
+   "citazioni": [
+    {
+     "pagina": 216,
+     "testo": "Sanità, assistenza sociale e assistenza alla popolazione Responsabile Area Servizi alla persona e istruzione Responsabile Servizio Sociale Territoriale Zona Ovest"
+    },
+    {
+     "pagina": 217,
+     "testo": "Il titolare della funzione concorda gli interventi in emergenza con i referenti del Soccorso sanitario 112 e dell’AST"
+    },
+    {
+     "pagina": 23,
+     "testo": "provvedere ad un censimento degli appartenenti alle categorie deboli o a particolare rischio e alla loro rintracciabilità, nonché all’individuazione dei loro immediati fabbisogni specifici nella prima fase dell’emergenza"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 1,
+   "motivo": "Solo nella scheda ondate di calore: gruppo nominato (anziani, bambini piccoli, malati cronici, 'popolazione fragile') e Area Servizi alla Persona 'puo' richiedere' agli enti fornitori telefonate di cortesia e accessi domiciliari: registro facoltativo (Test D non passa), nessuna rete di quartiere, nessuna procedura. Nominato senza provvedere.",
+   "citazioni": [
+    {
+     "pagina": 179,
+     "testo": "Collabora alla predisposizione dell’anagrafe della fragilità dei soggetti a rischio"
+    },
+    {
+     "pagina": 180,
+     "testo": "può richiedere agli enti fornitori un aumento di frequenza del le telefonate di cortesia e degli accessi domiciliari"
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "§6.6c: l'unico meccanismo e' un censimento delle 'categorie deboli' e della loro rintracciabilita' assegnato alla Funzione 2 (senza distinguere aggregato/personale, senza auto segnalazione) e un campo conteggio dei residenti disabili e con salvavita nelle schede delle aree a rischio, in bianco (modulo non compilato). Reperto: la scheda ondate di calore prevede la segnalazione di nominativi all'ATS; 'mantenere elenco puntuale' indica una lista nominativa a parte, non aperta.",
+   "citazioni": [
+    {
+     "pagina": 23,
+     "testo": "provvedere ad un censimento degli appartenenti alle categorie deboli o a particolare rischio e alla loro rintracciabilità, nonché all’individuazione dei loro immediati fabbisogni specifici nella prima fase dell’emergenza"
+    },
+    {
+     "pagina": 147,
+     "testo": "Di cui disabili: (mantenere elenco puntuale per pronta disponibilità) Totale n. … Che necessitano di apparecchiature salvavita n. …."
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Inventario che non e' la ricognizione prescritta (§6.3 squalificante): elenco di strutture sociosanitarie esistenti (RSA, centri diurni disabili, CSS) con recapiti, senza capacita' di accoglienza per elevata intensita' di sostegno; nessun alloggio senza barriere ne' mezzi di trasporto accessibili. Il quadro delle disponibilita' di alloggiamento e' generico.",
+   "citazioni": [
+    {
+     "pagina": 77,
+     "testo": "VAS26 Centro diurno disabili Italo e Beatrice Gnutti – Fobap"
+    },
+    {
+     "pagina": 23,
+     "testo": "predisporre un quadro delle disponibilità di alloggiamento di immobili e aree"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 1,
+   "motivo": "Dichiarazione senza prova (§6.5): la prefazione dice che il piano ha un capitolo dedicato ai piu' piccoli (prodotto per i minori, forma di §2.4), ma il capitolo non e' nel corpus. Nessuna pubblicazione online, nessun formato accessibile, nessun riferimento alle persone con disabilita'. Diffusione generica (incontri con realta' cittadine e terzo settore) registrata in misure_generiche.",
+   "citazioni": [
+    {
+     "pagina": 9,
+     "testo": "Un capitolo specifico nell’aggiornamento è dedicato ai più piccoli, che devono conoscere le buone pratiche di autoprotezione quando sono a casa o a scuola"
+    }
+   ]
+  },
+  "req_piano_comunicazione": {
+   "codice": 0,
+   "motivo": "Test A non passa: la Funzione 10 'Mass media e informazione' e' generica (divulgazione tramite media, incontri con i giornalisti) e non nomina le persone con specifiche necessita'; nessun documento specifico di comunicazione. Misura generica (§6.1): vale 0.",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Nessuna formazione o esercitazione che nomini la disabilita' o i caregiver: 'esercitazioni' compare una sola volta, nell'elenco degli allegati di un piano ferroviario; la formazione e' generica (volontari, personale dei musei). Il tema disabilita' e' assente: vale 0. Misura generica registrata.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "Compito di identificare i 'fabbisogni specifici' delle categorie deboli nella prima fase dell'emergenza: gruppo nominato e infinito di lista compiti (Test D passa) ma riga unica in tabella di funzione, nessun presidio sociosanitario nelle aree di emergenza ne' SVEI (Test C non passa).",
+   "citazioni": [
+    {
+     "pagina": 23,
+     "testo": "provvedere ad un censimento degli appartenenti alle categorie deboli o a particolare rischio e alla loro rintracciabilità, nonché all’individuazione dei loro immediati fabbisogni specifici nella prima fase dell’emergenza"
+    }
+   ]
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Ricerca su caregiver, familiari, assistenti personali, badanti, accompagnatori: nessun riscontro. Nessuna previsione per chi assiste la persona.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 2,
+ "misure_generiche_su_requisiti": 4,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 0,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 1
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "nessuno",
+ "note": "Corpus: Relazione tecnica del Piano di protezione civile, aggiornamento 2022 (236 pagine, un file); l'indice nomina tavole e allegati cartografici che non sono nel corpus. Letto il dossier e ricerche mirate sul testo completo (categorie deboli, fragile, anziani, bambini, salvavita, caregiver, familiari, formati, esercitazioni, informazione). 'Disabili' compare solo nei nomi di strutture (centri diurni) e nelle schede dei residenti a rischio dei siti Seveso, in bianco; 'sord*' e' un toponimo, 'stranieri' sono dati turistici (non formati). 'Procedura di soccorso alle persone disabili' (p.163) e' un allegato del piano di un gestore ferroviario, non del comune. Nessun documento mancante e' nominato come portatore di un requisito: gli zeri sono minimi con confidenza media. Reperti: nominativi dei soggetti a rischio segnalati all'ATS nella scheda ondate di calore; tipo_* valorizzati solo dove il tipo e' identificabile (sanitaria: elettromedicali salvavita). Il capitolo per i piu' piccoli e' dichiarato, non riscontrato."
+}

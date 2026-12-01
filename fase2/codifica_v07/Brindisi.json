@@ -1,0 +1,128 @@
+{
+ "comune": "Brindisi",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-02",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_parziale",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 0,
+   "motivo": "Entrambi gli oggetti a 0 (§6.6a): nessun riferimento all'accessibilita' dei contenuti del piano; l'informazione alla popolazione (allarme, squadre per diramare i messaggi, addetto stampa) e' generica e non nomina le persone con specifiche necessita' ne' alcun formato. Il punto 11 della metodologia ('Informazione e coinvolgimento della Popolazione') e' solo un elenco di fasi.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Test A: le persone non autosufficienti sono destinatarie della misura nello stesso passo. Test B: Responsabile della Funzione Sanita', assistenza sociale e veterinaria, ruolo individuato. Test C: passo con mezzo (squadre di volontari a casa) e catena (funzione Sanita' → Funzione Volontariato e strutture sanitarie locali, in fase di allarme). Test D: indicativo presente. Non 3: nessun termine, periodicita', risorsa dedicata ne' indicatore. Resta fragile: una sola riga in tabella di fase, ripetuta identica nei tre rischi; una seconda misura (assistenza a popolazione a ridotta mobilita') ha come soggetti Prefettura e strutture operative, senza mezzo.",
+   "citazioni": [
+    {
+     "pagina": 34,
+     "testo": "Coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti. Strutture sanitarie locali Responsabile Funzione Volontariato"
+    },
+    {
+     "pagina": 33,
+     "testo": "Fornisce assistenza alla popolazione a ridotta mobilità"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 0,
+   "motivo": "Letti i tre moduli di rischio: le aree di accoglienza, la verifica della disponibilita' di alloggio e il censimento delle strutture ricettive sono generici e non nominano le persone con specifiche necessita' in relazione all'alloggio (Test A non passa; §6.1). Il gruppo e' nominato in altre righe (census, soccorso a domicilio) ma non in relazione a questo obiettivo. Misura generica registrata.",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 0,
+   "motivo": "Nessun riferimento a terapie, farmaci, apparecchiature o protocolli per le persone con specifiche necessita'. Le righe sanitarie (piani di emergenza ospedaliera, assistenza sanitaria agli evacuati, trasferimento di pazienti) sono generiche e riguardano le strutture sanitarie, non la continuita' terapeutica del gruppo. 'apparecchiature' compare solo nel contesto industriale (Seveso).",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "La Funzione Sanita', assistenza sociale e veterinaria ha un responsabile (Test B passa) ed e' la funzione ordinaria Augustus: la composizione dichiarata e' solo 'strutture sanitarie locali' e 'Funzione Volontariato'; il gruppo (persone non autosufficienti) compare in una sola riga di compito, non come oggetto di un coordinamento (§6.6d: serve composizione + procedura). Componenti del decreto nominate: 2 (servizio sanitario territoriale; volontariato socio-sanitario/protezione civile). Mancano servizi sociali dei Comuni, associazioni di rappresentanza delle persone con disabilita', medici di base.",
+   "citazioni": [
+    {
+     "pagina": 34,
+     "testo": "RESPONSABILE FUNZIONE SANITA’, ASSISTENZA SOCIALE E VETERINARIA o, qualora non attivata, RESPONSABILE del COC Raccorda l’attività delle diverse componenti sanitarie locali."
+    },
+    {
+     "pagina": 33,
+     "testo": "RESPONSABILE del C.O.C. Convoca i responsabili delle Funzioni di Supporto ritenute necessarie."
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 1,
+   "motivo": "Nomina il gruppo con una misura minima: squadre di volontari presso le abitazioni delle persone non autosufficienti, coordinate dal responsabile della funzione Sanita'. Non e' una rete di supporto del §2.1.3: nessun ambito di prossimita' (quartiere, municipio), nessuna verifica delle condizioni ne' valutazione delle prime necessita', una riga in tabella di fase. 'prossimita'' nel testo e' geografica.",
+   "citazioni": [
+    {
+     "pagina": 34,
+     "testo": "Coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti. Strutture sanitarie locali Responsabile Funzione Volontariato"
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Il piano prevede il censimento in tempo reale della popolazione presente nelle aree a rischio 'con particolare riferimento ai soggetti vulnerabili' (gruppo nominato come persone), ma senza distinguere dati aggregati in pianificazione e personali in emergenza, senza auto segnalazione e senza dati disponibili nel corpus; il 'in tempo reale' e' dichiarazione di esistenza senza prova (§6.5). Il censimento 'dei soggetti sensibili presenti nelle strutture sanitarie' e' dello stesso tipo.",
+   "citazioni": [
+    {
+     "pagina": 30,
+     "testo": "Aggiorna in tempo reale il censimento della popolazione presente nelle aree a rischio, con particolare riferimento ai soggetti vulnerabili."
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 0,
+   "motivo": "Solo misure generiche: quadro sinottico delle risorse della struttura comunale, censimento delle principali strutture ricettive 'per accertarne l'effettiva disponibilita'', mezzi comunali per l'evacuazione. Nessuna delle tre categorie del §2.3 e' riferita alle persone con specifiche necessita' (nessuna struttura per alta intensita' di sostegno, nessun alloggio senza barriere, nessun mezzo accessibile). 'case di riposo' compare solo nelle tabelle di danno atteso. Vale 0 (§6.1), misura generica registrata.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Nessuna previsione di diffusione del piano ne' di pubblicazione accessibile; le occorrenze di 'scuole' e 'segnaletica' sono elenchi di elementi vulnerabili e di tabelle di danno. Il punto 11 della metodologia ('Informazione e coinvolgimento della Popolazione') non e' sviluppato nei documenti acquisiti.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 0,
+   "motivo": "Test A non passa: l'addetto stampa, il sistema di allertamento locale e le squadre che diramano i messaggi sono misure generiche rivolte alla 'popolazione'; nessun documento specifico e nessuna menzione delle persone con specifiche necessita' ne' di formati. Misura generica registrata (§6.1).",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "'esercitazioni' non compare; 'formazione/addestramento' riguardano il personale AIB della Regione e la 'formazione' geologica. Nessun percorso formativo ne' esercitazione sui temi della disabilita'.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 0,
+   "motivo": "Nessun presidio sociosanitario nelle aree di emergenza ne' valutazione delle priorita' per le persone con specifiche necessita'. L'assistenza sanitaria e psicologica degli evacuati e quella 'presso le aree di attesa e di accoglienza' sono misure generiche (Test A non passa); 'presidio' e' il presidio territoriale di monitoraggio. Misura generica registrata.",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Ricerca su caregiver, familiari, parenti, assistenti: nessun riscontro. Nessuna previsione per chi assiste la persona.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 2,
+ "misure_generiche_su_requisiti": 3,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 1,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 0
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "testo parzialmente illeggibile (colonne troncate) in alcune pagine del modulo rischio industriale (circa pp. 37-54, descrizione degli stabilimenti Seveso); le tabelle di procedura sono invece leggibili",
+ "note": "Corpus: quattro file, cioe' i moduli di rischio sismico, industriale/trasporto sostanze pericolose e incendi di interfaccia del Piano di emergenza comunale (2023) e la tabella delle allerte idrogeologico/idraulico (164 pagine). Mancano i moduli per gli altri rischi e un'eventuale parte generale, ma nessun documento mancante e' nominato come portatore di un requisito (§6.2): gli zeri sono minimi, confidenza media; la cartografia 'allegata' non e' nel corpus ma non copre i requisiti. Letti il dossier e ricerche mirate sul testo completo (non autosufficienti, ridotta mobilita', soggetti vulnerabili/sensibili, caregiver, familiari, formati, informazione, formazione, strutture ricettive). Le tre tabelle di procedura (fasi di allarme/preallarme) sono identiche tra i tre moduli: le misure per il gruppo compaiono solo li'. 'minori e anziani' (p.17, 30 industriale) sono descrizione del danno atteso, non misura. tipo_motoria=1: 'assistenza alla popolazione a ridotta mobilita'' nominata senza procedura; 'non autosufficienti' e 'soggetti vulnerabili' sono etichette larghe e non popolano tipo_*."
+}
