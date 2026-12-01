@@ -1734,3 +1734,23 @@ gradino che il paper usa. I numeri di Fase 2 sono utilizzabili, **con l'interval
    nominato** — che cade fra la riga che passa e la riga che non passa del Test B — e il
    **testo da modello** condiviso fra comuni, che la scala non distingue dal testo proprio perché
    F2 sta nel §4 e non nel §6.
+
+---
+
+# 01/12/2026 — Sottotitoli di Trento e Cagliari, e la fusione dei materiali
+
+**Decisione dell'utente** (26-27/11): per la domanda 3 valgono i risultati del ramo
+`analisi-metodologia`, fuso oggi in `master` (`pilota/RISULTATI_materiali_v034.md`). I campi
+`materiali_*` della Fase 1 non si riallineano a quella codifica: restano come controllo
+indipendente. Si correggono solo i due record che contraddicono una **verifica a vista
+dell'utente** già registrata (`pilota/VERIFICA_UMANA.md`, 31/10/2026), come proponevano la
+consegna di integrazione (§4) e quella del clone (§4.1).
+
+| comune | prima | dopo | perché |
+|---|---|---|---|
+| Trento | `opuscolo\|video\|lis\|lingua_straniera` | + `sottotitoli` | gli 8 video LIS del piano hanno i sottotitoli **impressi** all'origine, prodotti con il video |
+| Cagliari | `video\|lis\|sottotitoli` | − `sottotitoli` | l'interprete LIS c'è, ma i sottotitoli sono quelli **automatici** di YouTube: l'API non registra nessuna traccia caricata, quindi non sono un formato prodotto dal comune |
+
+Non è un cambio di regola, quindi la versione del codebook resta la stessa: si applica a due record
+la regola esistente, sulla base di ciò che l'utente ha visto. `coerenza.py` dà 0 errori;
+`censimento_fase1.csv` è rigenerato.
