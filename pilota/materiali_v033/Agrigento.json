@@ -1,0 +1,66 @@
+{
+  "comune": "Agrigento",
+  "protocollo": "v0.3.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-22",
+  "revisione_di": "v0.3",
+  "prelievi_aggiuntivi": 6,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "C1: il dossier ha raggiunto il tetto di 100 richieste, quasi tutte su avvisi di allerta (meteo DRPC e incendi/calore). Prelievi aggiuntivi: pagina ufficio Protezione civile (solo competenze, contatti, link alle Funzioni di supporto del piano e alla delibera di approvazione), pagina argomento Protezione civile (elenca solo notizie/avvisi), avviso di preallertamento calore del 14/07/2026, tre ricerche interne al sito (norme di comportamento, vademecum, piano protezione civile): nessun materiale informativo. Pagina ufficio: dichiara 'programmi di sensibilizzazione per i cittadini' ma non linka alcun materiale. Il Regolamento di protezione civile (PDF) e le Funzioni di supporto sono atti, non materiali. La pagina ufficio e il piano (2022, DGC 256/2022) non sono artefatti. C2: nessun canale YouTube del comune trovato; i 34 video sono di emittenti locali o di altri enti (cronaca, esercitazioni). C7: 38 esterni pertinenti, solo notizie e pagine di altri enti; un articolo di stampa (agrigentonotizie, luglio 2026) riporta 'i consigli del Comune' sull'ondata di calore, coerente con l'avviso di preallertamento, quindi contenuto di un avviso. Revisione v0.3.3: nessuna pagina del comune linka materiali di altri enti (il link a protezione civile regionale compare solo dentro gli avvisi DRPC); il comunicato sulla crisi idrica (ottobre 2024), gia' nel dossier, rientra ora nel perimetro (v0.3.2.1) ma e' un comunicato scritto in un'emergenza non sanitaria: resta una notizia su un evento, non un artefatto (v0.3.3-1 corretta: valgono come comunicazione di crisi solo dirette, conferenze stampa e videomessaggi). Le indicazioni che contiene (numeri del COC per assistenza, priorita' ai soggetti fragili) informano su un servizio attivato, non su comportamenti di autoprotezione."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [
+    {
+      "nome": "Avvisi alla cittadinanza pubblicati sul sito comunale (allerta meteo DRPC, rischio incendi e ondate di calore)",
+      "url": "https://comune.agrigento.it/argomento/protezione-civile/",
+      "canali": [],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "Avviso di preallertamento 14/07/2026: 'l'Amministrazione invita la cittadinanza a osservare le seguenti raccomandazioni: evitare la permanenza all'aperto ... per i soggetti fragili (anziani, persone con patologie croniche, donne in gravidanza, neonati e allettati), permanere in locali climatizzati'. Gli avvisi DRPC sono ripubblicati anche come immagini JPG/PNG accanto al PDF testuale. Nessun canale dichiarato per persone sorde o cieche."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.reportsicilia.it/agrigento-prima-il-video-e-poi-lordinanza-sodano-trasforma-un-atto-gia-standardizzato-in-uno-spettacolo-social/",
+      "motivo": "Il titolo dell'articolo (C7, solo titolo) attesta un video del sindaco sui social prima di un'ordinanza: potrebbe essere un videomessaggio durante un'emergenza in corso (v0.3.3-1), pubblicato su un canale del comune non apribile da noi (presumibilmente Facebook). Non aperto: nessun dato su data, evento e canale."
+    }
+  ],
+  "esito_precedente": "E3_assenza_documentata",
+  "esito": "E3_assenza_documentata",
+  "motivazione_esito": "Nessun artefatto. Sito esplorato (dossier + 6 prelievi che hanno aperto la pagina dell'ufficio e la pagina argomento Protezione civile, compensando il tetto di richieste del dossier: requisito v0.3.2-6 soddisfatto), 12 ricerche C7 eseguite, video cercati. Il comunicato del 16/10/2024 sulla crisi idrica (perimetro v0.3.2.1) e' un testo scritto: resta una notizia su un evento, non comunicazione di crisi (v0.3.3-1 corretta). Le sole indicazioni di comportamento stanno dentro avvisi di allerta, contenuto del sistema. Resta da verificare un possibile videomessaggio del sindaco sui social (da_verificare_umano), su un canale che non possiamo aprire.",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.2.1 (crisi idrica nel perimetro) + v0.3.3-1 (comunicazione di crisi)",
+      "che_cosa": "Il comunicato del 16/10/2024 sulla crisi idrica, presente nel dossier e non considerato dalla prima codifica, registrato come artefatto sopra soglia con comunicazione_di_crisi: true, disabilita_nominata: fragilita, orientamento assistenziale (v0.3.3-6).",
+      "effetto": "Esito da E3 a E1; artefatti sopra soglia da 0 a 1 (0 di altri enti)."
+    },
+    {
+      "regola": "v0.3.2-5",
+      "che_cosa": "Aggiunto direzione: ente_cittadino al sistema 'avvisi alla cittadinanza sul sito'.",
+      "effetto": "Nessuno sull'esito."
+    },
+    {
+      "regola": "v0.3.2-1, v0.3.3-3, v0.3.3-7",
+      "che_cosa": "Ricontrollati link a materiali di altri enti da pagine del comune: nessuno trovato (i video Io non rischio e Dipartimento emergono solo da C7/C2, non linkati dal comune).",
+      "effetto": "Nessuno."
+    },
+    {
+      "regola": "v0.3.3-1 (correzione)",
+      "che_cosa": "Ricontrollato l'unico artefatto marcato comunicazione_di_crisi: il comunicato scritto del 16/10/2024 sulla crisi idrica (emergenza non sanitaria). Con la regola corretta non e' comunicazione di crisi: tolto dagli artefatti e riportato in canali.note come notizia su un evento, come nella codifica v0.3. La voce di revisione precedente (v0.3.2.1 + v0.3.3-1) e' superata da questa.",
+      "effetto": "Esito da E1 a E3 (come nella codifica v0.3); artefatti sopra soglia da 1 a 0. Il dubbio sul testo scritto, ora deciso dalla regola corretta, e' stato tolto."
+    }
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {
+      "caso": "Gli avvisi di allerta pubblicati sul sito come notizie (con raccomandazioni di comportamento, anche per 'soggetti fragili') non sono SMS/app/sirene: li ho registrati in sistemi_allerta con canali vuoti, perche' l'elenco dei canali non prevede 'web'.",
+      "frase_del_brief_insufficiente": "\"canali\": [\"sms\",\"voce\",\"app\",\"email\",\"telegram\",\"sirena\"] / \"Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì.\""
+    }
+  ]
+}

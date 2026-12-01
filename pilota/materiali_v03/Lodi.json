@@ -1,0 +1,68 @@
+{
+ "comune": "Lodi",
+ "protocollo": "v0.3",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-16",
+ "prelievi_aggiuntivi": 3,
+ "canali": {
+  "C1_sito": "esplorato",
+  "C2_video": "esplorato",
+  "C4_allertamento": "esplorato",
+  "C7_motore": "esplorato",
+  "note": "C1: il raccoglitore ha raggiunto il tetto di 100 richieste (in gran parte avvisi di allerta e notizie) e la sitemap non ha dato URL pertinenti; nessun blocco robots o 403. Con prelievo ho aperto l'area tematica 'Sicurezza, Polizia Locale, ZTL' e la pagina di sezione: la struttura conferma che l'unica pagina di protezione civile e' /protezionecivile (contatti, compiti del servizio, PDF del Piano 2022 per stralci: Introduzione, idraulico, industriale, trasporti, sismico, altre emergenze) piu' la sintesi divulgativa DPC 'Rischio radiologico e nucleare: cosa sapere e cosa fare' (materiale di altro ente, testo estraibile). La pagina 'Emergenze' ripete numeri utili e stralci del piano. 'Aree a rischio di incidente rilevante' elenca solo gli stabilimenti. Notizie non artefatti: 'Io non rischio' 2017 (volantino dell'evento), 'Percorso partecipativo Piano' (invito a osservazioni via PEC, 2021), 'Presentazione pubblica del nuovo Piano' (2022), 'Prevenzione degli incendi boschivi: le raccomandazioni di Regione Lombardia' (raccomandazioni regionali rilanciate). La pagina 'Coronavirus: numeri utili ... e comportamenti da seguire' e' vuota (solo titolo). Canale YouTube ComunediLodi: 669 video letti, nessuno informativo di protezione civile (sanificazioni, fitness in lockdown, videomessaggi). Il video 'Testimonianza alluvione Lodi 1976' e' di un canale dei volontari Io non rischio 2020, storico. C7: materiali di Provincia (poster 'Allertamento di Protezione Civile. Cosa fare a livello locale') e Prefettura (informative alla popolazione PEE): altri enti. Il sito Civis 'Allarme Lodi' e' un'azienda di vigilanza privata, non pertinente."
+ },
+ "artefatti": [],
+ "sistemi_allerta": [
+  {
+   "nome": "Alert System - Sistema di informazione telefonica in Emergenza (ComunicaItalia)",
+   "url": "https://www.comune.lodi.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/5935",
+   "canali": [
+    "voce"
+   ],
+   "attenzione_mobilita": "no",
+   "attenzione_sensoriale": "no",
+   "evidenza": "pagina vista per intero: «Una voce pre-registrata comunichera' il messaggio direttamente al numero telefonico indicato»; nessun canale dichiarato per persone sorde, nessuna individuazione di persone con disabilita'."
+  },
+  {
+   "nome": "Avvisi 'ALLERTA di PROTEZIONE CIVILE' pubblicati sul sito (bollettini regionali e avvisi locali)",
+   "url": "https://www.comune.lodi.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/6901",
+   "canali": [],
+   "attenzione_mobilita": "no",
+   "attenzione_sensoriale": "no",
+   "evidenza": "avvisi con PDF del bollettino regionale (testo estraibile) e talvolta indicazioni locali («Per necessita' e emergenza chiamare il 112»); nessuna indicazione per persone con disabilita'."
+  },
+  {
+   "nome": "AllertaLOM (Regione Lombardia), linkato dalla home",
+   "url": "https://www.allertalom.regione.lombardia.it",
+   "canali": [
+    "app"
+   ],
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "non_accertato",
+   "evidenza": "solo link dalla home page"
+  }
+ ],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.comune.lodi.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/9805",
+   "motivo": "pagina 'Coronavirus: numeri utili ... e comportamenti da seguire' archiviata vuota: verificare se il contenuto era un'immagine non testuale (sarebbe info solo visiva) o e' stato rimosso"
+  },
+  {
+   "dove": "https://www.comune.lodi.it/protezionecivile (PDF 'Introduzione' del Piano 2022, non aperto)",
+   "motivo": "non aperto perche' PDF tecnico del piano; verificare se contiene un capitolo di norme di comportamento per i cittadini (sarebbe comunque sotto soglia come parte del piano)"
+  }
+ ],
+ "esito": "E3_assenza_documentata",
+ "motivazione_esito": "Sito esplorato (pagina Protezione Civile, Emergenze, area tematica Sicurezza, avvisi di allerta), ricerca eseguita (12 query), canale YouTube del comune letto: nessun materiale comunicativo di protezione civile prodotto o promosso dal comune. Sul sito ci sono solo il piano per stralci, una sintesi divulgativa del DPC (altro ente) e gli avvisi di allerta (contenuto del sistema). Nessun blocco o limite nostro rilevante.",
+ "dubbi": [
+  {
+   "caso": "Il raccoglitore ha esaurito il tetto di 100 richieste su avvisi di allerta e notizie e la sitemap non ha dato URL pertinenti: l'esplorazione del sito non e' esaustiva per costruzione, anche se le pagine di sezione aperte con prelievo non mostrano altri contenuti. Codificato E3, non E4, perche' non c'e' un limite nostro del tipo previsto (robots, 403, SPA).",
+   "frase_del_brief_insufficiente": "E3_assenza_documentata | sito esplorato, ricerca eseguita, video cercati: nessun artefatto"
+  },
+  {
+   "caso": "La sintesi divulgativa DPC sul rischio radiologico e nucleare e' pubblicata nella pagina Protezione Civile del comune accanto al piano: trattata come materiale di altro ente, non artefatto.",
+   "frase_del_brief_insufficiente": "materiali generici di altre istituzioni ospitati o linkati dal comune"
+  }
+ ]
+}

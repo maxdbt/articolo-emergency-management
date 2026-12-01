@@ -1,0 +1,103 @@
+{
+  "comune": "Modena", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-17",
+  "prelievi_aggiuntivi": 2,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito comunale raggiungibile (Plone/io-Comune); sezione Argomenti > Protezione civile con 'Piccolo manuale di protezione civile', 'Dove andare in caso di emergenza', 'Avvisi ai cittadini in caso di emergenza' e il Piano comunale (PDF 116 pp., approvato 18/01/2024: documento tecnico, non artefatto). La pagina di atterraggio 'Protezione civile' non e' un artefatto (contiene numeri di emergenza e un invito generico all'autoprotezione). La notizia 'Protezione civile in famiglia' (2023) risponde 404: fatto del comune, contenuto ignoto. Comunicati stampa d'archivio su incontri informativi ('La Protezione civile sei anche tu', 2021) e sul regolamento: notizie su eventi, non artefatti. Pagina 'Risposta alle emergenze' rimanda a un canale Telegram generale del Comune per aggiornamenti. YouTube: canale 'Comune di Modena' (686 video letti) senza video informativi di protezione civile (la serie 'Meglio saperlo' tratta smog e bicicletta); canale MEMO senza video in tema. Il canale 'MoProC - Protezione Civile Comune Modena' e il sito moproc.com (2 prelievi) sono del Gruppo Comunale Volontari di Protezione Civile ('sito web del Gruppo Comunale Volontari di Protezione Civile di Modena'), cioe' di un'associazione: i video sono racconti di campi scuola e open day, i documenti sono schede di iscrizione e convocazioni interne; nessun materiale per la popolazione. La serie video 'La Protezione Civile inizia da Te' e' della Consulta provinciale del volontariato (altro ente)."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.modena.it/argomenti/protezione-civile/piccolo-manuale-di-protezione-civile",
+      "provenienza": "sezione Argomenti > Protezione civile del sito comunale (anche sotto Servizi > Giustizia e sicurezza pubblica > Protezione civile)",
+      "canale": "C1",
+      "titolo": "Piccolo manuale di protezione civile",
+      "data": "2023-05-11 (ultimo aggiornamento)",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Norme di comportamento prima/durante/dopo per alluvione, terremoto, incendi, incendi boschivi, rischio chimico-industriale; pagina propria nella sezione tematica rivolta ai cittadini.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Come comportarsi in caso di alluvione, terremoto, incendio, evento chimico-industriale»; «Se durante l'ondata di piena ci si trova in casa, è bene cercare di salire ai piani superiori»"
+    },
+    {
+      "url": "https://www.comune.modena.it/argomenti/protezione-civile/avvisi-ai-cittadini-in-caso-di-emergenza",
+      "provenienza": "sezione Argomenti > Protezione civile del sito comunale",
+      "canale": "C1",
+      "titolo": "Avvisi ai cittadini in caso di emergenza",
+      "data": "2025-09-22 (ultimo aggiornamento)",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Spiega ai cittadini come ricevere gli avvisi e come iscriversi al sistema di allerta (fisso, cellulare, App IO, iscrizione di persona con scheda cartacea): prodotto che spiega come usare un sistema di allerta. Vedi dubbi.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Come ricevere gli avvisi di Protezione civile in caso di allerte meteo e altre situazioni di emergenza, telefonicamente e tramite App IO»"
+    },
+    {
+      "url": "https://www.comune.modena.it/argomenti/protezione-civile/dove-andare-in-caso-di-emergenza",
+      "provenienza": "sezione Argomenti > Protezione civile del sito comunale",
+      "canale": "C1",
+      "titolo": "Dove andare in caso di emergenza - Mappa delle aree di emergenza sul territorio comunale",
+      "data": "2023-05-11 (ultimo aggiornamento)",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Pagina propria che informa la popolazione su dove recarsi in emergenza tramite mappa delle aree; funzione informativa per i cittadini. La mappa (caricata via script) non e' presente nella copia archiviata. Vedi dubbi.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Le aree di emergenza individuate sono sufficienti per espletare le proprie funzioni nel caso di emergenze conosciute (ad esempio allagamento conseguente a piene di fiume Secchia e fiume Panaro)»; nel testo nessun elenco delle aree: l'informazione sembra affidata alla sola mappa"
+    },
+    {
+      "url": "https://archiviostampa.comune.modena.it/archivio-comunicati-stampa/2014/6/attivo-il-piano-di-intervento-per-l2019emergenza-caldo",
+      "provenienza": "comunicato stampa del Comune, 12/06/2014",
+      "canale": "C1",
+      "titolo": "Opuscoli e schede informative sulle misure da adottare contro il caldo (piano emergenza caldo 2014)",
+      "data": "2014",
+      "tipo": "opuscolo", "autore": "altro", "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Noto da resoconto: il comunicato attesta la distribuzione a cittadini e collaboratrici familiari di opuscoli e schede con le misure da adottare (funzione informativa, destinatari cittadini). Autore: Comune con Ausl e associazioni. Vedi dubbi sull'ambito.",
+      "noto_da_resoconto": true, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«piani informativi per i cittadini e per le collaboratrici familiari, con la distribuzione di opuscoli e schede informative contenenti le misure da adottare»"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Nowtice / Allerte Italia (avvisi di protezione civile del Comune) e App IO",
+      "url": "https://www.comune.modena.it/argomenti/protezione-civile/avvisi-ai-cittadini-in-caso-di-emergenza",
+      "canali": ["voce", "sms", "email", "app"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "Numeri fissi negli elenchi pubblici iscritti automaticamente; cellulari previa registrazione: «comunicazioni … sull'indirizzo di posta elettronica e, solo in caso di necessità/emergenza, tramite SMS o chiamate personalizzate»; residenti con App IO ricevono automaticamente le allerte; iscrizione anche di persona presso la Polizia Locale con scheda cartacea. Nessun canale dichiarato per persone sorde o cieche; nessuna menzione di elenchi di persone con disabilita' nella pagina."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.modena.it/argomenti/protezione-civile/dove-andare-in-caso-di-emergenza", "motivo": "La mappa delle aree e' caricata via script e non e' nella copia: verificare se esiste un'alternativa testuale (elenco delle aree) o se l'informazione e' solo visiva."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Il Comune pubblica nella sezione Protezione civile il 'Piccolo manuale di protezione civile' (norme di comportamento per cinque rischi), una pagina che spiega come ricevere gli avvisi e una pagina-mappa delle aree di emergenza; nessuno in formato accessibile dichiarato, disabilita' mai nominata.",
+  "dubbi": [
+    {"caso": "La pagina 'Dove andare in caso di emergenza' e' una mappa delle aree, senza norme di comportamento: non so se una mappa delle aree sia un 'materiale comunicativo' o informazione di servizio. L'ho messa sopra soglia per funzione informativa.", "frase_del_brief_insufficiente": "«La funzione dichiarata è informare la popolazione: norme di comportamento, consigli di autoprotezione, schede «cosa fare se», guide, video informativi.»"},
+    {"caso": "La pagina sugli avvisi spiega come iscriversi al sistema, ma e' anche la pagina descrittiva del sistema stesso: il confine fra 'tutorial di iscrizione' (materiale) e 'sistema di allertamento' (non materiale) non e' netto.", "frase_del_brief_insufficiente": "«Rientra anche un prodotto che spiega ai cittadini come usare un sistema di allerta, per esempio un tutorial su come iscriversi agli SMS.» / «I sistemi di allertamento … non sono materiali»"},
+    {"caso": "Gli opuscoli sul caldo del 2014 (noti da comunicato) appartengono al piano socio-sanitario estivo con Ausl, non al servizio di protezione civile: il brief non dice se le ondate di calore rientrano nell'ambito dei materiali di protezione civile.", "frase_del_brief_insufficiente": "«quali materiali comunicativi di protezione civile il comune rivolge alla popolazione»"},
+    {"caso": "Il Gruppo Comunale Volontari (MoProC) e' un'organizzazione di volontariato istituita presso il Comune: l'ho trattato come associazione e non ho trovato suoi materiali per la popolazione, ma se ne producesse non saprei se attribuirli al Comune.", "frase_del_brief_insufficiente": "«verifica dal titolo e dalla descrizione se sono del comune o di un'associazione, di un consiglio, di un altro ente.»"}
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "comune": "Potenza",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-28",
+  "prelievi_aggiuntivi": 1,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "non_accertato",
+    "C7_motore": "esplorato",
+    "note": "www.comune.potenza.it/sito/ e' una SPA Angular: tutte le 20 pagine aperte dal dossier restituiscono solo il titolo (guscio JS, 17-122 caratteri). La sitemap archiviata elenca le sezioni 'argomento/protezione-civile', 'argomento/risposta-alle-emergenze', 'struttura-organizzativa/protezione-civile', una notizia 'Persone fragili ed emergenze: esercitazione... 17 aprile 2024', ma il contenuto non e' leggibile. Il vecchio sito archivio.comune.potenza.it (?cat=195, link 'Piano di protezione civile – Comune di Potenza') e' bloccato da robots.txt non raggiungibile (timeout), anche al mio prelievo. Canale YouTube 'Comune Potenza': 261 video letti, nessuno informativo di protezione civile; 'Citta' di Potenza Picena' e' un altro comune. Nessun sistema di allertamento comunale accertato. Su YouTube compaiono servizi di emittenti locali (Basilicata Digital Channel 'I consigli della Protezione civile di Potenza per affrontare il grande caldo', trmh24 'Maltempo: Potenza, il punto della Protezione Civile comunale'): servizi giornalistici di terzi, non canali del comune, non registrati come artefatti. La giornata del 23/01/2026 sul 112 accessibile e l'app Where Are U sono iniziative della Regione Basilicata (Emergenza Sordi APS), non del comune. Revisione v0.3.3: la crisi idrica (v0.3.2.1) rientra nel perimetro; quattro pagine comunali del 2024 sull'emergenza idrica (avviso di una conferenza stampa congiunta del 27 novembre, comunicazioni dell'amministrazione, nota del sindaco, indicazioni della protezione civile per la riparazione della condotta di Acquedotto Lucano) sono note solo dal titolo perché il sito è in JavaScript: messe in verifica umana, non registrate come artefatti. Revisione v0.3.4: la sitemap elenca le raccolte di ordinanze (tipo-documento 'Ordinanze', 'Ordinanze ambiente', 'Ordinanze servizi alla persona', 'Provvedimenti del sindaco') e le pagine tematiche 'Acqua', 'Aria', 'Covid19', tutte nella SPA e non leggibili: nessuna ordinanza con prescrizioni accertata, voci in verifica umana. Nessun link del comune verso siti di altri enti è leggibile (SPA), quindi nessun artefatto per la v0.3.4-3. I servizi di Basilicata Digital Channel e trmh24 sono servizi di testate terze (v0.3.4-1): non si registrano."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://emergenzasordi.org/it/news/emergenza-i-diritti-non-hanno-una-sola-voce",
+      "ente": "Emergenza Sordi APS / Regione Basilicata",
+      "formato": "evento a Potenza con interpretariato LIS sull'app 112 Where Are U (non del comune, non linkato da pagine comunali accertate)"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.potenza.it/sito/argomento/17948883-protezione-civile",
+      "motivo": "sezione di protezione civile nota dalla sitemap, sito in JavaScript (SPA Angular): contenuto non leggibile dallo strumento"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/argomento/17948885-risposta-alle-emergenze",
+      "motivo": "sezione nota, SPA: contenuto non leggibile"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/struttura-organizzativa/21815882-protezione-civile",
+      "motivo": "pagina dell'ufficio protezione civile, SPA: contenuto non leggibile"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/notizia/21726573-persone-fragili-ed-emergenze-esercitazione-di-protezione-civile-a-potenza-il-17-aprile-2024",
+      "motivo": "notizia su persone fragili ed emergenze, SPA: potrebbe attestare materiali informativi"
+    },
+    {
+      "dove": "https://archivio.comune.potenza.it/?cat=195",
+      "motivo": "vecchio sito, categoria 'Piano di protezione civile': robots.txt non raggiungibile (timeout), nessuna richiesta inviata"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/avviso/21593466-emergenza-idrica-conferenza-stampa-congiunta-di-sindaco-giunta-e-consiglieri-comunali-il-27-novembre",
+      "motivo": "conferenza stampa del sindaco durante l'emergenza idrica (crisi idrica nel perimetro, v0.3.3 punto 1): verificare se esiste una diretta o una registrazione rivolta alla popolazione, che sarebbe comunicazione di crisi sopra soglia; SPA, titolo soltanto"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/comunicato-stampa/21547726-riparazione-su-condotta-principale-di-acquedotto-lucano-indicazioni-dalla-protezione-civile",
+      "motivo": "comunicato con «indicazioni dalla protezione civile» durante un'interruzione idrica: verificare se contiene norme di comportamento o rinvia a un materiale; SPA, titolo soltanto"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/avviso/21595253-emergenza-idrica-comunicazioni-dellamministrazione-comunale",
+      "motivo": "comunicazioni dell'amministrazione sull'emergenza idrica (anche https://www.comune.potenza.it/sito/comunicato-stampa/21614640-emergenza-idrica-e-impianti-sportivi-nota-del-sindaco): verificare se allegano materiali informativi per i cittadini; SPA, titolo soltanto"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/tipo-documento/22392081-ordinanze",
+      "motivo": "raccolta delle ordinanze (anche https://www.comune.potenza.it/sito/tipo-documento/23293659-ordinanze-ambiente, .../23149627-ordinanze-servizi-alla-persona, .../23149593-provvedimenti-del-sindaco): verificare ordinanze con prescrizioni ai cittadini in emergenza (crisi idrica 2024, incendi, caldo, neve), materiali secondo v0.3.4-7; SPA, contenuto non leggibile"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/argomento/17948838-acqua",
+      "motivo": "pagine tematiche 'Acqua', 'Aria' (.../17948841-aria) e 'Covid19' (.../17948852-covid19): verificare materiali o link ad altri enti per i cittadini (v0.3.4-3, -4); SPA, contenuto non leggibile"
+    },
+    {
+      "dove": "https://www.comune.potenza.it/sito/comunicato-stampa/21603184-il-comune-distribuira-bottiglie-dacqua-nelle-scuole-e-il-sindaco-ricevera-i-cittadini-sabato-16-novembre",
+      "motivo": "comunicato durante la crisi idrica 2024 che annuncia un servizio attivo: verificare se contiene indicazioni per i cittadini o un audiovisivo; SPA, titolo soltanto"
+    }
+  ],
+  "esito": "E4_non_verificabile",
+  "esito_precedente": "E4_non_verificabile",
+  "motivazione_esito": "Nessun artefatto (0 sopra soglia, 0 sotto soglia), né prima né dopo la revisione v0.3.4: le sezioni di protezione civile note del sito comunale, le raccolte di ordinanze e le pagine sull'emergenza idrica non sono leggibili per un limite nostro (sito in JavaScript) e l'archivio del vecchio sito è bloccato da robots.txt non verificabile. Senza alcun artefatto, l'esito resta E4 (v0.3.2 punto 6, v0.3.3 punto 2).",
+  "dubbi": [
+    {
+      "caso": "Avviso comunale di una conferenza stampa del sindaco sull'emergenza idrica (27/11/2024), noto solo dal titolo: non l'ho registrato come artefatto attestato, perché il titolo non dice se la conferenza sia stata trasmessa o registrata (un audiovisivo rivolto alla popolazione) o solo tenuta davanti ai giornalisti. Con la v0.3.4-1 anche se ne esistesse la registrazione andrebbe giudicata sul contenuto, che non conosco; se fosse registrata come artefatto «contenuto non accertato» l'esito passerebbe da E4 a E2.",
+      "frase_del_brief_insufficiente": "in qualsiasi formato (diretta, conferenza o punto stampa, videomessaggio, servizio del notiziario del comune, intervista montata e pubblicata dal comune), solo se dà informazioni utili ad agire"
+    }
+  ],
+  "revisione_di": "v0.3.3",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "nessun audiovisivo di crisi o Covid sul canale 'Comune Potenza'; i servizi di emittenti locali (caldo 2026, maltempo 2026, emergenza idrica 2024, Covid 2020) sono servizi di testate terze",
+      "effetto": "nessun artefatto; due dubbi della v0.3.3 sui servizi di emittenti risolti dalla regola («servizi di testate terze») e tolti; il dubbio sulla conferenza stampa del 27/11/2024 riformulato"
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "cercati link del comune a siti di altri enti: nessuno leggibile (SPA); la voce in altri_enti_accessibili non è linkata dal comune",
+      "effetto": "nessun artefatto"
+    },
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "cercate ordinanze con prescrizioni: la sitemap elenca le raccolte di ordinanze, non leggibili (SPA)",
+      "effetto": "nessuna ordinanza registrata; tre voci aggiunte in da_verificare_umano"
+    },
+    {
+      "regola": "v0.3.2-6, v0.3.3-2",
+      "che_cosa": "esito ricalcolato",
+      "effetto": "E4 confermato: nessun artefatto, sezioni chiuse per limite nostro"
+    }
+  ],
+  "errori_segnalati": []
+}

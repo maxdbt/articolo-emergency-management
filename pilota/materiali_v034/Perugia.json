@@ -1,0 +1,264 @@
+{
+  "comune": "Perugia",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-28",
+  "prelievi_aggiuntivi": 5,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "C1: sito WordPress (modello Designers Italia) letto da 25 sitemap; la sezione protezione civile si riduce alla pagina argomento 'Protezione civile', alle pagine dei piani (Piano comunale multirischio, Piano emergenza calore, Piano emergenza neve: pagine di atterraggio dei piani, non artefatti), a regolamenti e modulistica dei volontari 'Perusia', al catasto incendi e al fac-simile 'Piano emergenza famiglia'. Le sitemap (documenti, FAQ, siti tematici) non mostrano altre pagine informative di protezione civile. Ostacoli: 'FAQ - Eventi Emergenziali (terremoti, inondazioni e frane)' risponde 404 (vecchio indirizzo /articoli/ dopo il rifacimento: fatto del comune, materiale non piu raggiungibile); pagine LIS del vecchio sito 404; pagina LIS del sito turismo non verificabile (timeout su robots.txt, fuori tema protezione civile). Il 'Vademecum antincendi per pubblici esercizi' (2026, Assessorato al Turismo con i VVF) riguarda gli obblighi antincendio di bar e ristoranti: non e' protezione civile ne' rivolto alla popolazione. Prelievi aggiuntivi (3): sito tematico 'Portale Ambiente Smart City' (pagina demo vuota), ricerca su PerugiaComunica (restituisce la home, inutile), articolo Tuttoggi 2016 sul piano multirischio (rimanda alle aree di raccolta del piano: non attesta materiali). C2: canale ufficiale COMUNEDIPERUGIA (1000 video letti): due video sul gruppo comunale di volontari Perusia (2017, 2020), racconti senza norme di comportamento. Video LIS trovati sono di associazioni (Basta il Cuore, ENS, Omphalos), non del comune. C4: nessuna pagina comunale su un sistema di allertamento; il comune ha canali WhatsApp e Telegram generici (linkati nel footer), non dichiarati come allerta di protezione civile. C7: prefettura (programma di comunicazione per l'informazione preventiva alla popolazione: altro ente), Regione Umbria (Civilino e i suoi video, IT-Alert: altro ente), stampa; una pagina Facebook 'Protezione Civile Comune di Perugia' non aperta (Facebook escluso). Revisione v0.3.4 (2 prelievi): PDF del Piano emergenza calore (correzione decisa su disabilita_nominata) e notizia sull'ordinanza zanzare 2026. Nelle sitemap del sito le sole ordinanze in perimetro sono le due sulle zanzare (preventive); nessuna ordinanza su caldo, acqua, incendi o aria. Link a siti di altri enti dalle pagine archiviate: solo sismaumbria2016.it (modulistica dei contributi per la ricostruzione, non materiale per l'emergenza) e regione.umbria.it (home istituzionale nel piè di pagina): nessun artefatto per la v0.3.4-3. L'articolo di PerugiaComunica 'istituita la zona rossa' riguarda la sicurezza urbana e incorpora un video sul Next Generation EU: non è protezione civile. Video del canale su temi vicini (ripa di Pretola, PAESC) sono sopralluoghi e incontri, non durante un'emergenza in corso."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.perugia.it/wp-content/uploads/2024/09/ProtezioneCivile-piano-emergenza-famiglia.pdf",
+      "provenienza": "https://www.comune.perugia.it/documento_pubblico/piano-emergenza-famiglia/ ; https://www.comune.perugia.it/argomento/protezione-civile/",
+      "canale": "C1",
+      "titolo": "Protezione Civile - Piano emergenza famiglia (fac-simile del Piano di protezione civile familiare da compilare)",
+      "data": "2024-11-23",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Strumento di autoprotezione per i cittadini ('per essere preparati a calamita'... ed essere organizzati nelle prime fasi di emergenza'), proposto dalla pagina argomento Protezione civile oltre che dalla Modulistica.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "no",
+      "info_solo_visiva": "si",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Fac-simile del \"Piano di protezione civile familiare\" da compilare per essere preparati a calamita' e fasi critiche'. PDF 4 pp. senza testo estraibile (33 caratteri): illeggibile da screen reader; contenuto non visto."
+    },
+    {
+      "url": "https://www.comune.perugia.it/wp-content/uploads/2024/10/PIANO_Gestione-Ondate-Calore.pdf",
+      "provenienza": "https://www.comune.perugia.it/piano-emergenza-calore/",
+      "canale": "C1",
+      "titolo": "Piano Emergenza Calore - Allegato 1 'Linee guida ... (sintesi)': chi rischia di piu', consigli",
+      "data": "",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Consigli di comportamento contenuti come allegato dentro il piano tecnico (33 pp.), non proposti come materiale a se'. Resta sotto soglia anche per la v0.3.4-8 (piano tecnico).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "autoprotettivo"
+      ],
+      "evidenza": "Allegato 1, 'Chi rischia di più': «sono più vulnerabili le persone oltre i 65 anni, i disabili, chi soffre di disturbi mentali»; consigli: «i malati allettati e le persone non autosufficienti devono fare attenzione all'ambiente in cui soggiornano» (prelievo della revisione v0.3.4, archivio 81be83827151_…)."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Nt7DJw_SLiA",
+      "provenienza": "canale YouTube COMUNEDIPERUGIA",
+      "canale": "C2",
+      "titolo": "I quaderni del Perusia. I volontari della Protezione Civile di Perugia si raccontano",
+      "data": "2017-12-17",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Video di presentazione dei 'Quaderni del Perusia', pubblicazione per i volontari, senza norme di comportamento (giudizio v0.3.3 conservato; il video del 2020 è ora un artefatto a parte).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'una pubblicazione redatta dal gruppo di Protezione Civile Comunale Perusia per tutti i volontari'"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=YhvSR35ioNo",
+      "provenienza": "canale YouTube COMUNEDIPERUGIA",
+      "canale": "C2",
+      "titolo": "Il gruppo Perusia di Protezione Civile del Comune di Perugia",
+      "data": "2020-03-18",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "crisi senza informazioni utili ad agire (v0.3.4-1, v0.3.4-2): audiovisivo del gruppo comunale di protezione civile durante l'emergenza Covid in corso, ma la descrizione lo presenta come il racconto di una giornata di lavoro dei volontari, non come indicazioni ai cittadini o annuncio di servizi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Dossier (C2): «Il racconto di una giornata di lavoro del gruppo di Protezione Civile \"Perusia\" del Comune di Perugia impegnati nell'emergenza COVID-19» (7'59\", nessuna traccia di sottotitoli). Video non visto."
+    },
+    {
+      "url": "https://www.comune.perugia.it/novita/ordinanza-sindacale-n-286-del-20-02-2026-misure-preventive-contro-le-zanzare-e-le-malattie-trasmesse-da-vettore-anno-2026/ ; https://www.comune.perugia.it/documento_pubblico/ordinanza-sindacale-n-461-del-24-02-2025-zanzare/",
+      "provenienza": "notizia (2026) e documento pubblico (2025) del sito comunale, dalla sitemap; ordinanza in PDF allegato",
+      "canale": "C1",
+      "titolo": "Ordinanze sindacali sulle misure preventive contro le zanzare e le malattie trasmesse da vettore (n. 461/2025, n. 286/2026)",
+      "data": "2025-02-24; 2026-02-20",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "ordinanza con prescrizioni di prevenzione delle arbovirosi (perimetro v0.3.4-7), ma stagionale e fuori da un'emergenza in corso: il chiarimento v0.3.4.2 porta sopra soglia solo le ordinanze antincendio stagionali. Vedi dubbio. emergenza_sanitaria false: nessuna epidemia in corso.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Notizia 2026: «Ordinanza sindacale sulle misure preventive contro le zanzare (Aedes Albopictus, Culex Pipiens e Anopheles) e le malattie trasmesse da vettore - Anno 2026. Ordinanza in allegato» (prelievo, archivio 35652a538439_…); PDF non aperto."
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.perugia.it/wp-content/uploads/2024/09/ProtezioneCivile-piano-emergenza-famiglia.pdf",
+      "motivo": "PDF solo immagine: verificare a vista contenuto, autore (comune o modello di altro ente), eventuale menzione delle persone con disabilita'."
+    },
+    {
+      "dove": "https://www.comune.perugia.it/articoli/faq-eventi-emergenziali-terremoti-inondazioni-e-fr",
+      "motivo": "FAQ sugli eventi emergenziali del vecchio sito ora 404: verificare se il contenuto e' stato spostato altrove sul nuovo sito."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Unico artefatto sopra soglia: il fac-simile 'Piano emergenza famiglia' proposto dalla pagina argomento Protezione civile, in PDF senza testo estraibile. Sotto soglia: i consigli nell'allegato del Piano calore (che nomina i disabili), il video sui Quaderni del Perusia, il video Covid del gruppo Perusia (crisi senza informazioni utili ad agire) e le ordinanze preventive sulle zanzare. Nessun formato accessibile trovato.",
+  "dubbi": [
+    {
+      "caso": "Il 'Piano emergenza famiglia' sta nella sezione Amministrazione > Documenti e dati > Modulistica, ma compare anche nella pagina argomento 'Protezione civile' rivolta ai cittadini: registrato con contesto_trasparenza false.",
+      "frase_del_brief_insufficiente": "'Se l'unico contesto da cui un materiale e' raggiungibile e' una pagina di Amministrazione trasparente (procedimenti, modulistica, atti)...' (non dice se 'Documenti e dati/Modulistica' del modello AGID equivalga ad Amministrazione trasparente, ne' come pesare una pagina argomento che si limita a elencare il documento)."
+    },
+    {
+      "caso": "FAQ 'Eventi Emergenziali (terremoti, inondazioni e frane)' nota solo dal titolo di un risultato di ricerca, ora 404: non registrata come artefatto.",
+      "frase_del_brief_insufficiente": "'Pagina che risponde 404 dopo un rifacimento del sito: e' un fatto del comune (il materiale non e' piu' raggiungibile)' (non dice se registrarla come artefatto sotto soglia, sopra soglia noto da resoconto, o solo in note)."
+    },
+    {
+      "caso": "Il video del 2020 'Il gruppo Perusia di Protezione Civile del Comune di Perugia' racconta una giornata dei volontari comunali 'impegnati nell'emergenza COVID-19', ma e' registrato in serie con un video del 2017 non legato al Covid; lasciato sotto soglia (racconto, non norme ne' diretta o conferenza) con emergenza_sanitaria false. Risolto nella v0.3.4: il video del 2020 è ora un artefatto a parte (emergenza_sanitaria e comunicazione_di_crisi true, sotto soglia per la v0.3.4-1).",
+      "frase_del_brief_insufficiente": "'I materiali rientrano, comprese le dirette e le conferenze stampa del sindaco rivolte alla popolazione. Aggiungi \"emergenza_sanitaria\": true' (non dice come valorizzare il campo per una serie che mescola un elemento Covid e uno no, ne' se un video-racconto Covid senza norme superi la soglia)."
+    },
+    {
+      "caso": "Allegato 1 del Piano calore: ricodificato disabilita_nominata da 'si' a 'fragilita' sulla base dell'evidenza registrata dalla prima codifica ('malati allettati e persone non autosufficienti'); il testo completo del PDF (33 pp.) non e' stato riletto, quindi non si puo' escludere che nomini la disabilita' altrove. Risolto nella v0.3.4 con il prelievo ammesso: l'Allegato 1 nomina «i disabili», quindi 'si'.",
+      "frase_del_brief_insufficiente": "'fragilita quando il materiale nomina solo categorie fragili generiche (\"non autosufficienti\"...)' (il revisore non puo' riaprire il PDF del comune: i prelievi sono ammessi solo per materiali di altri enti)."
+    },
+    {
+      "caso": "Ordinanze sindacali annuali contro le zanzare e le malattie trasmesse da vettore: prescrizioni ai cittadini nel perimetro delle arbovirosi, ma preventive e stagionali, non in un'emergenza in corso. Registrate sotto soglia.",
+      "frase_del_brief_insufficiente": "'le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza' e 'Le ordinanze di prevenzione degli incendi per il periodo di pericolo dichiarato ... sono sopra soglia ... anche fuori da un incendio in corso'"
+    }
+  ],
+  "revisione_di": "v0.3.3",
+  "modifiche_revisione": [
+    {
+      "regola": "correzione decisa (Perugia), v0.3.2-4",
+      "che_cosa": "Riaperto il PDF del Piano emergenza calore: l'Allegato 1 elenca fra i più vulnerabili «i disabili».",
+      "effetto": "disabilita_nominata da 'fragilita' a 'si' sull'allegato del Piano calore; orientamento 'autoprotettivo' conservato; resta sotto soglia."
+    },
+    {
+      "regola": "v0.3.4-1, v0.3.4-2, v0.3.4-9",
+      "che_cosa": "Il video del 2020 sul gruppo comunale Perusia 'impegnati nell'emergenza COVID-19', prima in serie con un video del 2017, separato e marcato come audiovisivo Covid del comune: è il racconto di una giornata di lavoro, senza informazioni utili ad agire. Nessun altro audiovisivo del comune durante un'emergenza in corso.",
+      "effetto": "+1 artefatto sotto soglia ('crisi senza informazioni utili ad agire'); la serie video passa da 2 a 1 elemento."
+    },
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "Cercate ordinanze in emergenza nelle sitemap e nell'archivio: solo le ordinanze annuali sulle zanzare (2025, 2026), preventive.",
+      "effetto": "+1 artefatto sotto soglia (2 elementi)."
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "Cercati link del comune a siti o raccolte di altri enti nelle pagine archiviate: nessun sito con materiali per i cittadini linkato.",
+      "effetto": "Nessuno."
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "fmt_audiodescrizione aggiunto: 'non_accertato' per i due video, 'n/a' per gli altri artefatti. Nessun formato dichiarato e non visto.",
+      "effetto": "Nessun formato guadagnato o perso."
+    },
+    {
+      "regola": "v0.3.4-4, -6, -8",
+      "che_cosa": "Nessun materiale sull'aria; nessuna attribuzione ad altri enti nei materiali del comune; il Piano calore resta sotto soglia anche come registro tecnico.",
+      "effetto": "Nessuno."
+    },
+    {
+      "regola": "v0.3.2-6, v0.3.3-2",
+      "che_cosa": "Ricalcolato l'esito.",
+      "effetto": "E1 confermato (un artefatto sopra soglia)."
+    }
+  ],
+  "errori_segnalati": []
+}

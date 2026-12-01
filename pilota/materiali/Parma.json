@@ -1,0 +1,214 @@
+{
+ "comune": "Parma",
+ "protocollo": "v0.1",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-10-30",
+ "canali": {
+  "C1_sito": {
+   "stato": "esplorato",
+   "prelievi": 36,
+   "note": "Portale nuovo (www.comune.parma.it/it, Volto/Plone): l'argomento Protezione civile carica i contenuti via JS; esplorato con la mappa HTML /it/sitemap (/sitemap.xml rimanda al SIT) e l'API ++api++ per gli allegati. Il sito tematico vero e' protezionecivile.comune.parma.it, raggiunto per redirect da www.comune.parma.it/protezionecivile (host principale non bloccato, quindi lecito per l'addendum): esplorati menu Cosa fare in caso di... (8 pagine), Informazione alla Popolazione, Allertati e protetti, pagine dei piu piccoli e degli incendi, archivio notizie (prima pagina)."
+  },
+  "C2_video": {
+   "stato": "non_esplorabile_ambiente",
+   "note": "Canale youtube.com/comuneparma non apribile: youtube.com non raggiungibile dall'ambiente (lo stesso blocco di robots non verificabile visto per Genova; per Parma nessun nuovo tentativo). Sul sito PC si linkano soltanto i video della Regione Emilia-Romagna (Cosa fare in caso di terremoto/alluvione), non prodotti dal comune. Archivio notizie: 'Il test per It-Alert spiegato in un videomessaggio dal Sindaco', non verificato."
+  },
+  "C3_social": {
+   "stato": "non_esplorabile_ambiente",
+   "note": "WebSearch non funziona (VPCSC)."
+  },
+  "C4_allertamento": {
+   "stato": "esplorato",
+   "note": "Alert System: app con notifica, messaggio vocale (anche su rete fissa), registrazione web, numero verde con SMS di link per i cellulari senza store; 'Il messaggio e anche visualizzabile con testo scritto'. Nessuna iscrizione o attenzione dedicata a persone con disabilita."
+  },
+  "C5_regionale": {
+   "stato": "esplorato",
+   "note": "Il sito PC comunale rilancia materiali generici della Regione Emilia-Romagna (opuscolo Cosa fare in caso di alluvione, video regionali, opuscolo incendi boschivi con CFS e VVF): non specifici per Parma, quindi non sono artefatti. Il portale regionale non e stato esplorato a parte."
+  },
+  "C6_associazioni": {
+   "stato": "parziale",
+   "note": "Nessuna pagina associativa aperta (senza motore di ricerca). Notizia comunale sulla nuova sede ENS di Parma: nessun contenuto di protezione civile. Nella mappa del sito c'e un seminario 'La gestione di anziani fragili in situazioni di emergenza' per i Vigili del fuoco (Maggio mese del patto sociale): non aperto, rivolto a professionisti."
+  },
+  "C7_motore": {
+   "stato": "non_esplorabile_ambiente",
+   "note": "WebSearch non funziona in questa installazione (errore VPCSC); query non eseguite."
+  }
+ },
+ "query": [],
+ "artefatti": [
+  {
+   "url": "https://protezionecivile.comune.parma.it/Handlers/Document.ashx?id=fc9f467c-b08c-45be-a1c5-0778a6ea4b90&tipo=ord",
+   "pagina_di_provenienza": "https://protezionecivile.comune.parma.it/Informazione-alla-Popolazione.aspx",
+   "canale": "C1",
+   "titolo": "Manuale di Autoprotezione Famigliare (All. 5 al Piano), con versioni in inglese, francese, arabo, cinese",
+   "data": "",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "allegato del Piano ma promosso da una pagina propria rivolta ai cittadini ('Informazione alla Popolazione - Un piccolo manuale per sapere cosa fare quando serve') e da una notizia del 29/10/2026 (vedi dubbi)",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [
+    "francese (aperto: 59 pagine, testo estraibile)",
+    "inglese (elencato, non aperto)",
+    "arabo (elencato, non aperto)",
+    "cinese (elencato, non aperto)"
+   ],
+   "disabilita_nominata": "si",
+   "orientamento": "autoprotettivo",
+   "evidenza": "'IN CASO DI DISABILITA TEMPORANEE/PERMANENTI O SE HAI DIFFICOLTA A MUOVERTI SULLA NEVE ... PREPARA UN PICCOLO RIFORNIMENTO'; 'SE NELLA TUA FAMIGLIA CI SONO PERSONE CHE HANNO BISOGNO DI PARTICOLARE ASSISTENZA SEGNALALO AL SETTORE PROTEZIONE CIVILE'; e anche 'AIUTA GLI ANZIANI E LE PERSONE CON DISABILITA CHE SI TROVANO NELL'EDIFICIO' (assistenziale). PDF di 57 pagine con testo estraibile",
+   "file_archiviato": "pilota/archivio/Parma/8c3725fd3bd5_Handlers-Document.ashx (PDF); pilota/archivio/Parma/2f65522d03a7_Handlers-Document.ashx (versione francese); pilota/archivio/Parma/f8224c4651ea_Informazione-alla-Popolazione.aspx.html"
+  },
+  {
+   "url": "https://protezionecivile.comune.parma.it/news/2026-10-29/IL-MANUALE-DI-AUTOPROTEZIONE-FAMILIARE-DEL-COMUNE-DI-PARMA.aspx",
+   "pagina_di_provenienza": "https://protezionecivile.comune.parma.it/home-protezione-civile.aspx",
+   "canale": "C1",
+   "titolo": "Notizia: Il Manuale di autoprotezione familiare del Comune di Parma",
+   "data": "2026-10-29",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "notizia che promuove il manuale presso i cittadini",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [
+    "rimanda alle versioni in inglese, francese, arabo, cinese"
+   ],
+   "disabilita_nominata": "no",
+   "orientamento": "nessuno",
+   "evidenza": "'disponibile ... anche in inglese, francese, in arabo e cinese, perche pure attraverso la traduzione in lingue diverse si puo rendere sempre piu facilmente fruibile'",
+   "file_archiviato": "pilota/archivio/Parma/94a35c3436ea_MANUALE-DI-AUTOPROTEZIONE-FAMILIARE-DEL-COMUNE-DI-PARMA.aspx.html"
+  },
+  {
+   "url": "https://www.comune.parma.it/it/novita/notizie/i-comportamenti-corretti-in-caso-di-alluvione/documenti-allegati/lalluvione-protezione-civile-comune-di-parma-def_compressed-1.pdf/@@download/file",
+   "pagina_di_provenienza": "https://www.comune.parma.it/it/novita/notizie/i-comportamenti-corretti-in-caso-di-alluvione",
+   "canale": "C1",
+   "titolo": "L'alluvione - Protezione Civile Comune di Parma (presentazione/opuscolo)",
+   "data": "2023-06",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "approfondimento con norme di autoprotezione predisposto dalla S.O. Protezione Civile, allegato alla notizia",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "disabilita_nominata": "no",
+   "orientamento": "nessuno",
+   "evidenza": "sezioni 'COSA SAPERE', 'COSA FARE', 'IL KIT D'EMERGENZA', 'Allertati e protetti con Alert System'; 27 pagine, poco testo estraibile; nessuna menzione di disabilita nel testo estraibile",
+   "file_archiviato": "pilota/archivio/Parma/74cdebcf3ce8_ne-civile-comune-di-parma-def_compressed-1.pdf-download-file.pdf"
+  },
+  {
+   "url": "https://www.comune.parma.it/it/novita/notizie/i-comportamenti-corretti-in-caso-di-alluvione",
+   "pagina_di_provenienza": "https://www.comune.parma.it/it/sitemap",
+   "canale": "C1",
+   "titolo": "I comportamenti corretti in caso di alluvione (notizia)",
+   "data": "2023-06-08",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "pagina con norme di autoprotezione per i cittadini",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "disabilita_nominata": "no",
+   "orientamento": "nessuno",
+   "evidenza": "'Allontanati dalla zona allagata. Stai lontano da argini e ponti. Evita i sottopassi.'",
+   "file_archiviato": "pilota/archivio/Parma/db113c1c9484_novita-notizie-i-comportamenti-corretti-in-caso-di-alluvione.html"
+  },
+  {
+   "url": "https://protezionecivile.comune.parma.it/Neve-e-gelo.aspx",
+   "pagina_di_provenienza": "https://protezionecivile.comune.parma.it/home-protezione-civile.aspx",
+   "canale": "C1",
+   "titolo": "Cosa fare in caso di... Neve e gelo",
+   "data": "",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "pagina del menu 'Cosa fare in caso di...' con norme prima/durante/dopo",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "disabilita_nominata": "no",
+   "orientamento": "nessuno",
+   "evidenza": "'Se ti sposti a piedi scegli con cura le tue scarpe per evitare cadute'; nessuna menzione di disabilita",
+   "file_archiviato": "pilota/archivio/Parma/73eb79efa22f_Neve-e-gelo.aspx.html"
+  },
+  {
+   "url": "https://protezionecivile.comune.parma.it/Handlers/Document.ashx?id=0e28c475-9430-4360-9503-046218ef6150&tipo=ord",
+   "pagina_di_provenienza": "https://protezionecivile.comune.parma.it//Pages/pagina_generica.aspx?ID=9ebb6f5e-4656-4a4d-93be-19505e82f752",
+   "canale": "C1",
+   "titolo": "Conoscere il terremoto - presentazione per le classi 1-3 della primaria",
+   "data": "",
+   "tipo": "altro",
+   "autore": "comune",
+   "destinatario": "scuole",
+   "sopra_soglia": "si",
+   "motivo_soglia": "presentazione con norme di comportamento, proposta in home dalla pagina pubblica 'La Protezione Civile spiegata ai piu piccoli' (vedi dubbi sul destinatario scuole)",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "disabilita_nominata": "no",
+   "orientamento": "nessuno",
+   "evidenza": "'COMUNE DI PARMA STRUTTURA OPERATIVA PROTEZIONE CIVILE'; 'le norme di comportamento da tenere Prima, Durante e Dopo il sisma'; 32 pagine",
+   "file_archiviato": "pilota/archivio/Parma/c4734930eead_Handlers-Document.ashx"
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "Alert System (Allertati e protetti)",
+   "url": "https://protezionecivile.comune.parma.it//Pages/pagina_generica.aspx?ID=eb738810-3bcd-4b79-ab11-acec734ab087",
+   "canali": [
+    "app",
+    "voce",
+    "sms",
+    "notifica_visiva"
+   ],
+   "attenzione_disabilita": "no",
+   "evidenza": "'una notifica sul cellulare ... un messaggio vocale, in caso di eventi di particolare gravita ... Il messaggio e anche visualizzabile con testo scritto'; messaggi vocali anche ai numeri fissi pubblici; numero verde da cui si riceve 'un sms con il link'. Nessuna menzione di persone sorde, cieche o con disabilita; il testo scritto del messaggio vocale e una funzione generale, non dichiarata per loro"
+  }
+ ],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.youtube.com/comuneparma",
+   "motivo": "canale video del comune non raggiungibile dall'ambiente; videomessaggio del Sindaco sul test It-Alert citato nell'archivio notizie"
+  },
+  {
+   "dove": "https://protezionecivile.comune.parma.it/Handlers/Document.ashx?id=983d294f-aac1-43ff-8494-57cda4b9d96a&tipo=ord",
+   "motivo": "opuscolo terremoto solo immagine: verificare l'autore (comune o Regione) e se nomina persone con disabilita"
+  },
+  {
+   "dove": "Versioni inglese, arabo, cinese del Manuale (Document.ashx id aebc98a2..., b845ecbb..., 7d91255c...)",
+   "motivo": "elencate, non aperte: verificare che esistano e siano complete"
+  },
+  {
+   "dove": "Manuale di autoprotezione (versione italiana), pagine solo immagine",
+   "motivo": "molte pagine del manuale sono testo in maiuscolo frammentato o immagini: verificare se c'e una sezione dedicata a persone con disabilita oltre ai passaggi trovati"
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "motivazione_esito": "Artefatti del comune sopra soglia: Manuale di autoprotezione familiare promosso da una pagina propria (con quattro versioni in lingua straniera), opuscolo e pagina sull'alluvione, pagina Neve e gelo, presentazione per le scuole. C7 (motore di ricerca) e C3 non esplorati per un limite dell'ambiente (WebSearch non funzionante); C2 non esplorato (YouTube non raggiungibile).",
+ "note": "Materiali di altri enti ospitati dal sito PC del comune, che non sono artefatti: Io non rischio - Alluvione e Io non rischio - Terremoto (Document.ashx), opuscolo 'Cosa fare in caso di alluvione' dell'Agenzia regionale PC Emilia-Romagna, vademecum 'Protezione civile in famiglia' del Dipartimento (allegato alle pagine Temperature estreme e Black out: contiene la sezione 'emergenza e disabilita'), opuscolo incendi boschivi CFS/Regione/VVF, brochure VVF 'Buone pratiche incendi', video regionali, campagna del Ministero della Salute 'Proteggiamoci dal caldo'. Le pagine Cosa fare in caso di Alluvione, Terremoto, Eventi meteorici intensi, Vento, Black out, Temperature estreme e Incendi boschivi hanno solo poche righe di testo proprio e rimandano a quegli opuscoli esterni. Gli opuscoli di altri enti sono 'ospitati' (Document.ashx sull'host comunale), non solo linkati. L opuscolo Cosa fare in caso di terremoto (pagina Terremoto, PDF solo immagine) non e registrato come artefatto perche l autore non e accertabile: e in da_verificare_umano."
+}

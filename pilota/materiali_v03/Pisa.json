@@ -1,0 +1,114 @@
+{
+  "comune": "Pisa", "protocollo": "v0.3.2", "codificatore": "claude-opus-5-5", "data": "2026-11-19",
+  "prelievi_aggiuntivi": 3,
+  "canali": {"C1_sito": "esplorato", "C2_video": "esplorato", "C4_allertamento": "esplorato", "C7_motore": "esplorato",
+    "note": "Sito OpenCity: la pagina Uffici/Protezione-Civile elenca tutti gli allegati di protezione civile (manuali AlertPisa, Cosa fare, codici colore, volontariato, kit, mappe, UMVT), tutti aperti dal dossier o dall'archivio. Le pagine Argomenti (Protezione civile, Risposta alle emergenze) caricano gli elenchi in JavaScript e risultano vuote, ma i contenuti sono raggiunti per altre vie. Canale YouTube del comune letto (1000 video): solo servizi giornalistici, interviste e dirette di cronaca (piena dell'Arno marzo 2025, terremoto 2026), nessun video informativo su comportamenti. Profilo X @ProCivComunePi non aperto. Comunicati 2022-2024 su 'Io non rischio' annunciano eventi in piazza (notizie, non artefatti) e promuovono l'iscrizione ad AlertPisa."},
+  "artefatti": [
+    {
+      "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Protezione-Civile-Kit-di-emergenza",
+      "provenienza": "dossier C1 + archivio; linkata da Amministrazione/Uffici/Protezione-Civile", "canale": "C1",
+      "titolo": "Protezione Civile-Kit di emergenza", "data": "2024-07-08", "tipo": "pagina_web",
+      "autore": "comune", "ente": "Comune di Pisa - Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "consigli di autoprotezione (cosa mettere nel kit) su pagina del comune proposta dall'ufficio di protezione civile", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«Un kit di emergenza è costituito da alcuni beni che, in caso di evento calamitoso, possono risultare essenziali per la persona e/o la famiglia»"
+    },
+    {
+      "url": "https://www.iononrischio.gov.it/it/video/kit-di-emergenza/",
+      "provenienza": "linkato come documento dalla pagina comunale Protezione-Civile-Kit-di-emergenza; prelievo", "canale": "C1",
+      "titolo": "Il kit di emergenza / 2022 (video Io non rischio)", "data": "2022-10-04", "tipo": "video",
+      "autore": "altro_ente", "ente": "Dipartimento della Protezione Civile - campagna Io non rischio", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "materiale di altro ente proposto attivamente: linkato dalla pagina comunale sul kit (v0.3.2 punto 1)", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "video incorporato da terze parti, non visibile senza cookie: contenuto e formati non accertati"
+    },
+    {
+      "url": "https://rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato/",
+      "provenienza": "linkato come documento dalla pagina comunale Cosa-fare-in-caso-di-emergenza (allegato dell'ufficio Protezione Civile); prelievo", "canale": "C1",
+      "titolo": "Rischio meteo-idro. Sei preparato? (comportamenti prima, durante e dopo)", "data": "n/d", "tipo": "pagina_web",
+      "autore": "altro_ente", "ente": "Dipartimento della Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "norme di comportamento di altro ente proposte attivamente dal comune con una sua pagina 'Cosa fare in caso di emergenza' (v0.3.2 punto 1)", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "si", "fmt_braille_audio": "no", "fmt_lingua_straniera": ["en"],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "si", "orientamento": ["assistenziale", "autoprotettivo"],
+      "evidenza": "«Aiuta gli anziani e le persone con disabilità che si trovano nell'edificio»; «è disponibile una scheda, realizzata in simboli utilizzati nella Comunicazione Aumentativa e Alternativa (CAA)»"
+    },
+    {
+      "url": "https://www.comune.pisa.it/content/download/13459/368530/file/manuale_registrazione_CITTADINI.pdf",
+      "provenienza": "archivio + prelievo; linkato da AlertPisa-Manuale-cittadini-registrazione, da Servizi/AlertPisa e da Uffici/Protezione-Civile", "canale": "C1",
+      "titolo": "AlertPisa - Manuale per il cittadino per la registrazione al servizio", "data": "2021-09-03", "tipo": "opuscolo",
+      "autore": "comune", "ente": "Comune di Pisa - Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "tutorial per i cittadini su come iscriversi al sistema di allerta, proposto dalla scheda servizio AlertPisa", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "no", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "PDF 12 pagine, testo estraibile; guida per schermate («L'immagine seguente mostra la pagina di AlertPisa»); letti solo i primi 3000 caratteri"
+    },
+    {
+      "url": "https://www.comune.pisa.it/Amministrazione/Documenti-e-dati/Documenti-tecnici-di-supporto/Allerta-meteo-i-codici-colore",
+      "provenienza": "dossier C1 + archivio", "canale": "C1",
+      "titolo": "Allerta meteo-i codici colore", "data": "2024-07-08", "tipo": "pagina_web",
+      "autore": "comune", "ente": "Comune di Pisa - Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "descrive i codici colore e i fenomeni senza indicare comportamenti per ciascun livello (regola codici colore)", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«In caso di ALLERTA CODICE ARANCIONE sono previsti fenomeni più intensi del normale pericolosi...»: nessuna indicazione di cosa fare; simboli dei fenomeni in immagine"
+    },
+    {
+      "url": "https://www.comune.pisa.it/content/download/13460/368572/file/manuale_registrazione_ADDETTI_AI_LAVORI.pdf",
+      "provenienza": "dossier C1", "canale": "C1",
+      "titolo": "Guida alla registrazione al servizio di allertamento - addetti ai lavori", "data": "2021-09-03", "tipo": "opuscolo",
+      "autore": "comune", "ente": "Comune di Pisa - Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "altro",
+      "sopra_soglia": "no", "motivo_soglia": "materiale per addetti ai lavori (enti, associazioni, società di servizi), non per i cittadini", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«Guida per addetti ai lavori ... GUIDA ALLA REGISTRAZIONE AL SERVIZIO DI ALLERTAMENTO»"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "AlertPisa (piattaforma Everbridge)", "url": "https://www.comune.pisa.it/Servizi/AlertPisa",
+     "canali": ["sms", "email", "voce", "app"], "direzione": "ente_cittadino",
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "no",
+     "evidenza": "«ricevere avvisi ... attraverso SMS, E-MAIL, TELEFONATA (linea fissa e cellulare) e APP»; app Everbridge con geolocalizzazione anche per non registrati. Nessun canale dichiarato per persone sorde o cieche. Il piano (Vol. B) prevede il «preavviso persone non autosufficienti» a cura della funzione Sanità, senza dire se tramite AlertPisa. La scheda servizio indica «Il servizio online al momento non è disponibile»."}
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://www.youtube.com/watch?v=9u_b3PqUOj8", "ente": "ANPAS - Io non rischio", "formato": "video in LIS «Io non rischio alluvione in LIS» (trovato solo dalla ricerca, non linkato dal comune)"},
+    {"url": "https://www.protezionecivile.gov.it/static/0d085bb16a900fc2606a789b23a742ac/scheda-caa-alluvione-0.pdf", "ente": "Dipartimento della Protezione Civile", "formato": "scheda CAA alluvione, raggiunta al secondo livello dalla pagina DPC linkata dal comune (contata nel fmt_caa dell'artefatto DPC)"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://x.com/procivcomunepi", "motivo": "profilo X della Protezione Civile comunale emerso dalla ricerca, non aperto: possibili infografiche o video informativi"},
+    {"dove": "https://www.comune.pisa.it/Argomenti/Diritto/Protezione-civile", "motivo": "elenchi caricati in JavaScript, vuoti nella copia; i contenuti sembrano coperti dalla pagina Uffici/Protezione-Civile ma non è verificato"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Quattro artefatti sopra soglia: pagina comunale sul kit di emergenza, manuale per i cittadini di registrazione ad AlertPisa, e due materiali del Dipartimento (video Io non rischio sul kit, pagina 'Sei preparato?' con scheda CAA) linkati da pagine comunali.",
+  "dubbi": [
+    {"caso": "La pagina DPC 'Sei preparato?' linkata dal comune contiene a sua volta il link alla scheda CAA alluvione: ho contato fmt_caa 'si' sull'artefatto DPC, ma il comune non linka direttamente la scheda.", "frase_del_brief_insufficiente": "è sopra soglia se il comune lo propone attivamente ai cittadini: lo linka o lo incorpora in una sua pagina"},
+    {"caso": "Messaggio video dell'assessore alla Protezione Civile (1 aprile 2020, periodo Covid) pubblicato sul suo canale YouTube personale, non su quello del comune: non registrato come artefatto.", "frase_del_brief_insufficiente": "I materiali rientrano, comprese le dirette e le conferenze stampa del sindaco rivolte alla popolazione"},
+    {"caso": "Conferenze stampa e aggiornamenti video del sindaco durante la piena dell'Arno (marzo 2025) sul canale del comune: trattati come notizie su eventi, non come materiali; la regola sulle conferenze stampa vale solo per le emergenze sanitarie.", "frase_del_brief_insufficiente": "Non sono artefatti affatto: notizie su eventi, convegni, esercitazioni"},
+    {"caso": "Comunicati sull'adesione alla campagna Io non rischio (2022-2024) con volontari in piazza: annunciano un evento, non un materiale specifico; non registrati.", "frase_del_brief_insufficiente": "lo annuncia in una sua notizia, lo distribuisce in una sua campagna"}
+  ]
+}

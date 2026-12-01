@@ -1,0 +1,189 @@
+{
+ "comune": "Perugia",
+ "protocollo": "v0.3.3",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-24",
+ "prelievi_aggiuntivi": 3,
+ "canali": {
+  "C1_sito": "esplorato",
+  "C2_video": "esplorato",
+  "C4_allertamento": "esplorato",
+  "C7_motore": "esplorato",
+  "note": "C1: sito WordPress (modello Designers Italia) letto da 25 sitemap; la sezione protezione civile si riduce alla pagina argomento 'Protezione civile', alle pagine dei piani (Piano comunale multirischio, Piano emergenza calore, Piano emergenza neve: pagine di atterraggio dei piani, non artefatti), a regolamenti e modulistica dei volontari 'Perusia', al catasto incendi e al fac-simile 'Piano emergenza famiglia'. Le sitemap (documenti, FAQ, siti tematici) non mostrano altre pagine informative di protezione civile. Ostacoli: 'FAQ - Eventi Emergenziali (terremoti, inondazioni e frane)' risponde 404 (vecchio indirizzo /articoli/ dopo il rifacimento: fatto del comune, materiale non piu raggiungibile); pagine LIS del vecchio sito 404; pagina LIS del sito turismo non verificabile (timeout su robots.txt, fuori tema protezione civile). Il 'Vademecum antincendi per pubblici esercizi' (2026, Assessorato al Turismo con i VVF) riguarda gli obblighi antincendio di bar e ristoranti: non e' protezione civile ne' rivolto alla popolazione. Prelievi aggiuntivi (3): sito tematico 'Portale Ambiente Smart City' (pagina demo vuota), ricerca su PerugiaComunica (restituisce la home, inutile), articolo Tuttoggi 2016 sul piano multirischio (rimanda alle aree di raccolta del piano: non attesta materiali). C2: canale ufficiale COMUNEDIPERUGIA (1000 video letti): due video sul gruppo comunale di volontari Perusia (2017, 2020), racconti senza norme di comportamento. Video LIS trovati sono di associazioni (Basta il Cuore, ENS, Omphalos), non del comune. C4: nessuna pagina comunale su un sistema di allertamento; il comune ha canali WhatsApp e Telegram generici (linkati nel footer), non dichiarati come allerta di protezione civile. C7: prefettura (programma di comunicazione per l'informazione preventiva alla popolazione: altro ente), Regione Umbria (Civilino e i suoi video, IT-Alert: altro ente), stampa; una pagina Facebook 'Protezione Civile Comune di Perugia' non aperta (Facebook escluso)."
+ },
+ "artefatti": [
+  {
+   "url": "https://www.comune.perugia.it/wp-content/uploads/2024/09/ProtezioneCivile-piano-emergenza-famiglia.pdf",
+   "provenienza": "https://www.comune.perugia.it/documento_pubblico/piano-emergenza-famiglia/ ; https://www.comune.perugia.it/argomento/protezione-civile/",
+   "canale": "C1",
+   "titolo": "Protezione Civile - Piano emergenza famiglia (fac-simile del Piano di protezione civile familiare da compilare)",
+   "data": "2024-11-23",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Strumento di autoprotezione per i cittadini ('per essere preparati a calamita'... ed essere organizzati nelle prime fasi di emergenza'), proposto dalla pagina argomento Protezione civile oltre che dalla Modulistica.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "no",
+   "info_solo_visiva": "si",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "'Fac-simile del \"Piano di protezione civile familiare\" da compilare per essere preparati a calamita' e fasi critiche'. PDF 4 pp. senza testo estraibile (33 caratteri): illeggibile da screen reader; contenuto non visto."
+  },
+  {
+   "url": "https://www.comune.perugia.it/wp-content/uploads/2024/10/PIANO_Gestione-Ondate-Calore.pdf",
+   "provenienza": "https://www.comune.perugia.it/piano-emergenza-calore/",
+   "canale": "C1",
+   "titolo": "Piano Emergenza Calore - Allegato 1 'Linee guida ... (sintesi)': chi rischia di piu', consigli",
+   "data": "",
+   "tipo": "altro",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "Consigli di comportamento contenuti come allegato dentro il piano tecnico (33 pp.), non proposti come materiale a se'.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "fragilita",
+   "orientamento": [
+    "autoprotettivo"
+   ],
+   "evidenza": "'i malati allettati e le persone non autosufficienti devono fare attenzione all'ambiente in cui soggiornano'"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=YhvSR35ioNo",
+   "provenienza": "canale YouTube COMUNEDIPERUGIA",
+   "canale": "C2",
+   "titolo": "Il gruppo Perusia di Protezione Civile del Comune di Perugia (2020) e 'I quaderni del Perusia. I volontari della Protezione Civile di Perugia si raccontano' (2017, Nt7DJw_SLiA)",
+   "data": "2017-2020",
+   "tipo": "video",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "Video di racconto sull'attivita' dei volontari comunali, senza norme di comportamento; i 'Quaderni del Perusia' sono una pubblicazione per i volontari.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 2,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "'Il racconto di una giornata di lavoro del gruppo di Protezione Civile Perusia ... impegnati nell'emergenza COVID-19'; 'una pubblicazione redatta dal gruppo ... per tutti i volontari'"
+  }
+ ],
+ "sistemi_allerta": [],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.comune.perugia.it/wp-content/uploads/2024/09/ProtezioneCivile-piano-emergenza-famiglia.pdf",
+   "motivo": "PDF solo immagine: verificare a vista contenuto, autore (comune o modello di altro ente), eventuale menzione delle persone con disabilita'."
+  },
+  {
+   "dove": "https://www.comune.perugia.it/articoli/faq-eventi-emergenziali-terremoti-inondazioni-e-fr",
+   "motivo": "FAQ sugli eventi emergenziali del vecchio sito ora 404: verificare se il contenuto e' stato spostato altrove sul nuovo sito."
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "esito_precedente": "E1_sopra_soglia",
+ "motivazione_esito": "Unico artefatto sopra soglia: il fac-simile 'Piano emergenza famiglia' proposto dalla pagina argomento Protezione civile, in PDF senza testo estraibile (inaccessibile agli screen reader). Sotto soglia: i consigli nell'allegato del Piano calore e due video sui volontari. Nessun formato accessibile trovato.",
+ "dubbi": [
+  {
+   "caso": "Il 'Piano emergenza famiglia' sta nella sezione Amministrazione > Documenti e dati > Modulistica, ma compare anche nella pagina argomento 'Protezione civile' rivolta ai cittadini: registrato con contesto_trasparenza false.",
+   "frase_del_brief_insufficiente": "'Se l'unico contesto da cui un materiale e' raggiungibile e' una pagina di Amministrazione trasparente (procedimenti, modulistica, atti)...' (non dice se 'Documenti e dati/Modulistica' del modello AGID equivalga ad Amministrazione trasparente, ne' come pesare una pagina argomento che si limita a elencare il documento)."
+  },
+  {
+   "caso": "FAQ 'Eventi Emergenziali (terremoti, inondazioni e frane)' nota solo dal titolo di un risultato di ricerca, ora 404: non registrata come artefatto.",
+   "frase_del_brief_insufficiente": "'Pagina che risponde 404 dopo un rifacimento del sito: e' un fatto del comune (il materiale non e' piu' raggiungibile)' (non dice se registrarla come artefatto sotto soglia, sopra soglia noto da resoconto, o solo in note)."
+  },
+  {
+   "caso": "Il video del 2020 'Il gruppo Perusia di Protezione Civile del Comune di Perugia' racconta una giornata dei volontari comunali 'impegnati nell'emergenza COVID-19', ma e' registrato in serie con un video del 2017 non legato al Covid; lasciato sotto soglia (racconto, non norme ne' diretta o conferenza) con emergenza_sanitaria false.",
+   "frase_del_brief_insufficiente": "'I materiali rientrano, comprese le dirette e le conferenze stampa del sindaco rivolte alla popolazione. Aggiungi \"emergenza_sanitaria\": true' (non dice come valorizzare il campo per una serie che mescola un elemento Covid e uno no, ne' se un video-racconto Covid senza norme superi la soglia)."
+  },
+  {
+   "caso": "Allegato 1 del Piano calore: ricodificato disabilita_nominata da 'si' a 'fragilita' sulla base dell'evidenza registrata dalla prima codifica ('malati allettati e persone non autosufficienti'); il testo completo del PDF (33 pp.) non e' stato riletto, quindi non si puo' escludere che nomini la disabilita' altrove.",
+   "frase_del_brief_insufficiente": "'fragilita quando il materiale nomina solo categorie fragili generiche (\"non autosufficienti\"...)' (il revisore non puo' riaprire il PDF del comune: i prelievi sono ammessi solo per materiali di altri enti)."
+  }
+ ],
+ "revisione_di": "v0.3",
+ "modifiche_revisione": [
+  {
+   "regola": "v0.3.2-4, v0.3.3-6",
+   "che_cosa": "Allegato 1 del Piano calore: l'evidenza nomina solo 'malati allettati e persone non autosufficienti', categoria fragile generica.",
+   "effetto": "disabilita_nominata da 'si' a 'fragilita'; orientamento 'autoprotettivo' conservato"
+  },
+  {
+   "regola": "v0.3.2-8",
+   "che_cosa": "fmt_sottotitoli dei due PDF (Piano emergenza famiglia, allegato Piano calore) non video.",
+   "effetto": "da 'non_accertato' e 'no' a 'n/a'"
+  },
+  {
+   "regola": "v0.3.2-1, v0.3.3-3, v0.3.3-7",
+   "che_cosa": "Controllati i link della pagina argomento Protezione civile e delle pagine dei piani: nessun materiale di altri enti linkato o incorporato. Civilino (Regione Umbria), programma di comunicazione della Prefettura, IT-Alert regionale e l'app SOS Sordi (protocollo Questura-ENS) sono emersi solo dal motore di ricerca o da siti terzi.",
+   "effetto": "nessuno: non proposti attivamente dal comune"
+  },
+  {
+   "regola": "v0.3.2-2",
+   "che_cosa": "Gruppo comunale Perusia: gia' codificato come comune. Video LIS di associazioni (Basta il Cuore, ENS) senza delega del comune ne' tema di protezione civile.",
+   "effetto": "nessuno; delega 'n/a' su tutti gli artefatti del comune"
+  },
+  {
+   "regola": "v0.3.2-3, v0.3.3-1",
+   "che_cosa": "Cercate dirette, conferenze e videomessaggi del sindaco sul Covid o su altre emergenze nel canale COMUNEDIPERUGIA: nessuno fra i video trattenuti; i video Covid in elenco sono di testate (Corriere, Umbria JournalTV).",
+   "effetto": "nessuno; campi emergenza_sanitaria e comunicazione_di_crisi aggiunti a false"
+  },
+  {
+   "regola": "v0.3.3-5, v0.3.2.1",
+   "che_cosa": "Rivalutato il perimetro (crisi idrica, ordigni, aria, animali): nessun materiale del comune su questi temi nel dossier.",
+   "effetto": "nessuno"
+  },
+  {
+   "regola": "v0.3.2-6, v0.3.3-2",
+   "che_cosa": "Verificato l'esito.",
+   "effetto": "E1 confermato (un artefatto sopra soglia)"
+  }
+ ],
+ "errori_segnalati": []
+}

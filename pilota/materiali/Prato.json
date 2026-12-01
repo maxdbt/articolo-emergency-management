@@ -1,0 +1,39 @@
+{
+  "comune": "Prato",
+  "protocollo": "v0.1",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-10-30",
+  "canali": {
+    "C1_sito": {"stato": "bloccato", "prelievi": 0, "note": "https://www.comune.prato.it/ -> BLOCCATO robots_blocco (regola: /): nessuna richiesta inviata. Per errore mio ho anche sottoposto allo strumento https://protezionecivile.comune.prato.it/ (sottodominio dello stesso ente: avrei dovuto astenermi in base al divieto di alias): anch'esso BLOCCATO robots_blocco (regola: /), nessuna richiesta di pagina inviata. Sito comunale non esplorato."},
+    "C2_video": {"stato": "bloccato", "note": "YouTube: lo strumento risponde BLOCCATO robots_non_verificabile (robots.txt di youtube.com non raggiungibile, URLError) sia per la ricerca sia per il canale. Limite dell'ambiente di esecuzione, non del comune. Nessun video incorporato esaminabile perche C1 bloccato."},
+    "C3_social": {"stato": "nessun_risultato", "note": "Non valutabile: il motore di ricerca (WebSearch) non era disponibile (vedi C7). Stato nessun_risultato da leggere come 'non eseguito', non come assenza."},
+    "C4_allertamento": {"stato": "non_esplorato", "note": "I sistemi di allerta del comune si sarebbero dovuti trovare su C1 (bloccato) o via motore (non disponibile). Nessun sistema verificato."},
+    "C5_regionale": {"stato": "parziale", "note": "Regione Toscana (regione.toscana.it/protezione-civile) e CFR Toscana (cfr.toscana.it) aperti: nessun materiale specifico per Prato; il CFR rimanda a Io Non Rischio (non prodotto dal comune). Visitata anche la Provincia di Prato (pagina Protezione Civile e Piani d'ambito, delibera 30/04/2026): solo contenuti tecnico-amministrativi del piano provinciale/d'ambito, non del comune, nessun materiale per i cittadini."},
+    "C6_associazioni": {"stato": "parziale", "note": "uiciprato.it BLOCCATO robots_blocco; anffasprato.it BLOCCATO robots_non_verificabile (502 sul robots.txt); uicitoscana.it risponde con errore fatale PHP (sito rotto); toscana.ens.it aperto, nessun link su protezione civile o Prato in home, sitemap 404. Nessuna iniziativa con il comune trovata, ma esplorazione molto limitata senza motore di ricerca."},
+    "C7_motore": {"stato": "non_esplorabile", "note": "WebSearch ha restituito per tutte le query (ripetute in due momenti) 'API Error: 400 The requested model does not serve requests restricted by VPCSC': limite del nostro ambiente. Tentati motori alternativi tramite lo strumento: DuckDuckGo html risponde con CAPTCHA (non risolto, come da regole), Bing e Marginalia bloccati da robots.txt (/search). Nessuna delle 12 query eseguita."}
+  },
+  "query": [
+    {"n": 1, "query": "Prato protezione civile opuscolo", "pertinenti": [], "nota": "non eseguita: WebSearch errore 400 VPCSC"},
+    {"n": 2, "query": "Prato protezione civile cosa fare in caso di emergenza", "pertinenti": [], "nota": "non eseguita: WebSearch errore 400 VPCSC"},
+    {"n": 3, "query": "Prato protezione civile video", "pertinenti": [], "nota": "non eseguita: WebSearch errore 400 VPCSC"},
+    {"n": 4, "query": "Prato protezione civile LIS lingua dei segni", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 5, "query": "Prato protezione civile sottotitoli", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 6, "query": "Prato protezione civile facile da leggere OR \"easy to read\"", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 7, "query": "Prato protezione civile CAA comunicazione aumentativa", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 8, "query": "Prato protezione civile braille OR audio OR \"non vedenti\" OR ciechi", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 9, "query": "Prato protezione civile sordi OR \"persone sorde\"", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 10, "query": "Prato protezione civile disabilità emergenza guida", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 11, "query": "Prato piano di emergenza comunale cittadini informazione", "pertinenti": [], "nota": "non eseguita"},
+    {"n": 12, "query": "Prato sistema di allertamento SMS iscrizione protezione civile", "pertinenti": [], "nota": "non eseguita"}
+  ],
+  "artefatti": [],
+  "sistemi_allerta": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.prato.it/ (sezione protezione civile)", "motivo": "Sito comunale escluso dal robots.txt per il nostro agente: esplorazione C1 da fare a mano da un rilevatore umano."},
+    {"dove": "WebSearch / motore di ricerca", "motivo": "Le 12 query C7 vanno rieseguite quando il motore e disponibile."},
+    {"dove": "YouTube (canale del Comune di Prato)", "motivo": "robots.txt di youtube.com non raggiungibile dall'ambiente: sottotitoli e LIS non verificati."}
+  ],
+  "esito": "E4_non_verificabile",
+  "motivazione_esito": "C1 non esplorabile per robots_blocco sull'intero host comunale e C7 non esplorabile per indisponibilita di WebSearch nel nostro ambiente; nessun artefatto trovato negli altri canali (C5, C6 parziali). Limiti nostri, non del comune (R11).",
+  "note": "Materiali non del comune annotati: Io Non Rischio (linkato dal CFR Toscana), norme regionali generiche di allerta meteo. Il piano provinciale e i piani d'ambito della Provincia di Prato sono documenti tecnici di altro ente."
+}

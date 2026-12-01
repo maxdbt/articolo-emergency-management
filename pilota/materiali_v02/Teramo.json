@@ -1,0 +1,49 @@
+{
+  "comune": "Teramo",
+  "protocollo": "v0.2",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-10-31",
+  "prelievi_aggiuntivi": 12,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "parziale",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "C1: il dossier ha letto la sitemap (90 URL pertinenti) e aperto 69 pagine di www.comune.teramo.it (Municipium): notizie su sisma, ordinanze incendi, emergenza abitativa, Ucraina; pagine argomento 'Protezione civile' e 'Risposta alle emergenze', ufficio Protezione Civile. Con prelievi aggiuntivi ho riletto la pagina argomento (solo due avvisi di ricognizione danni e un comunicato), la scheda dell'ufficio (competenze e personale, nessun documento), due notizie su incendi, e il sito comunicateramo.it (home, pagine di rischio, elenco comunicazioni): contiene solo il flusso degli avvisi (meteo, interruzioni di servizi, viabilita'), nessuna scheda di comportamento consultabile sul web. La ricerca interna del portale e' in JavaScript e non restituisce risultati allo strumento. Il glossario 'protezione civile' storico risponde 410. C2: 28 video, nessuno dal canale ufficiale del Comune; il portale linka un canale YouTube del Comune (UCn6Ppo_rhyNf3pXl3Y3laIg) che il dossier non ha elencato (id_da_pagine = 0) e che non posso aprire (youtube.com irraggiungibile): per questo C2 e' 'parziale'. C4: app ComunicaTeramo (dal 2020). C7: 12 query, 55 esterni pertinenti; nessun materiale del comune. L'articolo ekuonews 2020 sulla presentazione di piano e app risponde 410."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [
+    {
+      "nome": "ComunicaTeramo (app e sito del Comune per prevenzione e gestione delle emergenze)",
+      "url": "https://www.comunicateramo.it/",
+      "canali": ["app"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "«Comunica Teramo è l'app del Comune di Teramo per informare sulla prevenzione e la gestione delle emergenze. Il servizio fornisce indicazioni, per ogni tipologia di rischio, circa le misure di auto protezione da adottare». Il sito web mostra solo l'elenco degli avvisi per rischio (sanitario, meteo-idro, sismico, neve, incendio); le indicazioni di autoprotezione stanno nell'app, non vista. Nessuna menzione di persone con disabilita' nelle pagine lette. Linkata dalla homepage del Comune («Mantieniti aggiornato sui livelli di allerta del tuo comune e su come gestire un'emergenza»)."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "Canale YouTube del Comune https://www.youtube.com/channel/UCn6Ppo_rhyNf3pXl3Y3laIg",
+      "motivo": "Linkato dal portale, non elencato dal dossier e non raggiungibile da questa rete: eventuali video informativi di protezione civile del Comune non verificati. L'esito E3 regge solo se il canale non ne contiene."
+    },
+    {
+      "dove": "App ComunicaTeramo (Google Play com.comunicateramo.app)",
+      "motivo": "Dichiara 'indicazioni, per ogni tipologia di rischio, circa le misure di auto protezione': se fossero schede consultabili e non solo testo degli avvisi, potrebbero essere un materiale; formati e menzione della disabilita' non verificabili senza installare l'app."
+    }
+  ],
+  "esito": "E3_assenza_documentata",
+  "motivazione_esito": "Sito esplorato (sitemap e 69 pagine dal dossier, 12 prelievi aggiuntivi), 12 ricerche eseguite, video cercati: nessun materiale comunicativo di protezione civile prodotto dal Comune. Le indicazioni di autoprotezione dichiarate stanno dentro l'app ComunicaTeramo (sistema di allertamento). Riserva: il canale YouTube del Comune non e' stato elencato ne' aperto.",
+  "note": "Non artefatti: ordinanze antincendio 2022-2026 e relative notizie (la notizia 'Incendi: al via un piano di prevenzione' del luglio 2023 elenca quattro comportamenti da evitare per non causare incendi, dentro una comunicazione di allerta caldo: notizia/contenuto di allerta, non materiale); comunicato con i numeri di emergenza per gli incendi (2023); notizie su sisma 2016, ricostruzione, emergenza abitativa, Ucraina (tra cui l'arrivo di profughi sordi, 2022). Altri soggetti: incontro 'Sicuri insieme' di Cittadinanzattiva (10/06/2026) sul Piano con l'Ufficio tecnico comunale e opuscolo nazionale 'OVUNQUE. Sicuri insieme' di Cittadinanzattiva (non del Comune); progetto 'Open Protezione' Regione Abruzzo-Universita' di Teramo (2017); seminario ASI/Emergenza Sordi sull'app 112 Where Are U a Teramo (gennaio 2025), iniziativa di associazioni presso il Parco della Scienza, non del Comune; piano comunale 2013 su Scribd (copia di terzi). Opuscolo Easy-to-Read ANFFAS Pescara sulla protezione civile nei risultati C7: di altro ente, non riferito a Teramo.",
+  "dubbi": [
+    {
+      "caso": "Le app comunali che contengono schede di autoprotezione per rischio (ComunicaTeramo, ma vale anche per App24 di Bari): le ho trattate come contenuto del sistema di allertamento. Il brief colloca nel sistema le norme 'contenute negli avvisi di allerta', non schede permanenti per rischio ospitate nell'app.",
+      "frase_del_brief_insufficiente": "«Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì.»"
+    },
+    {
+      "caso": "E3 con un canale YouTube ufficiale noto ma non ispezionato (non per un blocco del sito del comune, ma perche' youtube.com e' irraggiungibile da questa rete e il dossier non ne ha elencato i video). Non so se questo basti a declassare a E4 o a impedire E3.",
+      "frase_del_brief_insufficiente": "«E3_assenza_documentata: sito esplorato, ricerca eseguita, video cercati: nessun artefatto» e «E4_non_verificabile: sito o ricerca non eseguibili per un limite nostro»"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "comune": "Benevento", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-11",
+  "prelievi_aggiuntivi": 2,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Sito istituzionale WordPress (Design Italia) e portale SIT/Protezione civile sit.comune.benevento.it (piattaforma PAgis di un fornitore, servizigis.it). Il dossier ha raggiunto il tetto di 100 richieste. L'ufficio Protezione Civile sul sito linka solo il Piano comunale (relazione generale, non aperta: PDF tecnico). Il portale SIT espone menu del piano (COC, aree, strutture, stati di allerta), un link ad abiliaproteggere.net ('Protezione civile e disabilita') e una sezione 'Io Non Rischio' con circa 19 schede PDF per rischio ospitate sul dominio del fornitore (services.servizigis.it) e tre cartoni 'Civilino' del canale YouTube CivilinoProCiv: materiali di campagna nazionale / di altri soggetti riproposti dal template del fornitore, non prodotti dal comune (vedi altri_enti_accessibili e dubbi). Prelievo aggiuntivo 1: scheda 'ALLUVIONE - 02 - Cosa fare durante allerta' (1 pagina, nessun testo estratto dallo strumento: probabilmente solo immagine). Prelievo 2: pagina 'Disabili' del SIT (Home.aspx?page=49): restituisce solo il menu, contenuto non visibile senza interazione. Gli avvisi del sindaco per allerta meteo e ondate di calore (molti, 2025-2026) contengono 'regole comportamentali': per il brief sono contenuto del sistema di allerta. Canale YouTube 'Comune di Benevento': 91 video, 90 fuori tema; l'unico in tema e' una tavola rotonda sulla disabilita visiva (evento, non protezione civile). La notizia della Settimana della PC descrive iniziative regionali e 'Io Non Rischio' in altre piazze: notizia di evento. Il PDF 'vademecum-operativo' bloccato da robots.txt riguarda i matrimoni fuori della casa comunale: non pertinente. Il 'Sos Sordi' della Questura (113 per persone sorde) e' un servizio di un altro ente."
+  },
+  "artefatti": [
+    {
+      "url": "https://sit.comune.benevento.it/Home.aspx?page=49",
+      "provenienza": "dossier C1, portale SIT Protezione civile, voce di menu 'Disabili' e testo della home del portale",
+      "canale": "C1", "titolo": "Disabili - Scheda per la valutazione delle esigenze immediate della popolazione con disabilita o specifiche necessita", "data": "n.d.",
+      "tipo": "altro", "autore": "comune", "destinatario": "altro",
+      "sopra_soglia": "no", "motivo_soglia": "Strumento operativo del piano (scheda di valutazione delle esigenze, accanto a mezzi e materiali impiegati nell'assistenza): materiale per soccorritori e operatori, non informazione alla popolazione. Contenuto non visualizzato: la pagina restituisce solo il menu.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "Disabili Scheda per la valutazione delle esigenze immediate della popolazione con disabilita o specifiche necessita"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Notifiche e-mail degli stati di allerta (registrazione al portale SIT Protezione civile)", "url": "https://sit.comune.benevento.it/ClientArea.aspx?Page=2",
+     "canali": ["email"],
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "no",
+     "evidenza": "La registrazione consente di ricevere le notifiche via e-mail relative agli stati di allerta della Protezione Civile. Nessun riferimento a persone sorde o cieche nella pagina di registrazione vista."},
+    {"nome": "Avvisi di criticita del sindaco pubblicati sul sito (allerta meteo, ondate di calore)", "url": "https://comune.benevento.it/novita/ondata-di-calore-nuovo-avviso-del-sindaco-clemente-mastella/",
+     "canali": [],
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "il sindaco ... ha emesso un nuovo avviso di criticita invitando la popolazione ad attenersi all'osservanza delle seguenti regole comportamentali ... ridurre i rischi nelle persone piu' fragili"},
+    {"nome": "App PAGIS (citata nel portale SIT)", "url": "http://services.servizigis.it/help.html#header_app_pagis",
+     "canali": ["app"],
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "Solo voce di menu 'App PAGIS' nella guida del portale; funzione di allerta non verificata."}
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://services.servizigis.it/resources/documenti/IO%20NON%20RISCHIO/", "ente": "Campagna Io Non Rischio (DPC) riproposta dal fornitore della piattaforma PAgis", "formato": "Schede PDF per rischio; la scheda aperta non ha testo estraibile (nessun formato accessibile)"},
+    {"url": "https://youtu.be/eHI_mRrm0f8", "ente": "CivilinoProCiv (cartoni Civilino: alluvione, terremoto, incendio)", "formato": "Video in linguaggio semplice per bambini, senza traccia di sottotitoli caricata"},
+    {"url": "https://www.abiliaproteggere.net/", "ente": "Abili a proteggere", "formato": "Sito su protezione civile e disabilita, linkato dal portale SIT"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://sit.comune.benevento.it/IndexPC.aspx (sezione Io Non Rischio)", "motivo": "Verificare se le schede PDF siano materiale DPC 'Io Non Rischio' o adattamenti del fornitore per il comune, e se il sito istituzionale le promuova da una sua pagina."},
+    {"dove": "https://sit.comune.benevento.it/Home.aspx?page=49", "motivo": "Contenuto della scheda 'Disabili' non visibile: verificare se e' uno strumento operativo o un modulo rivolto ai cittadini."}
+  ],
+  "esito": "E2_solo_sotto_soglia",
+  "motivazione_esito": "Sito istituzionale e portale SIT esplorati, ricerca e video eseguiti. L'unico artefatto del comune individuato e' sotto soglia (scheda operativa sulle esigenze delle persone con disabilita, per operatori). I materiali informativi presenti sul portale SIT sono 'Io Non Rischio' e Civilino, non prodotti dal comune; le norme di comportamento compaiono solo negli avvisi di allerta del sindaco (contenuto del sistema).",
+  "dubbi": [
+    {"caso": "Schede 'Io Non Rischio' esposte sul portale di protezione civile del comune, ospitate sul dominio del fornitore della piattaforma, identiche presumibilmente per tutti i comuni clienti.", "frase_del_brief_insufficiente": "«materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina» (sotto soglia) contro «Io non rischio non prodotto dal comune» (non artefatto): il template qui e' di un fornitore privato, non regionale, ed e' esposto da un portale del comune. Le ho trattate come materiale di altro ente."},
+    {"caso": "Strumento operativo del piano sulla disabilita (scheda di valutazione) di cui si vede solo l'etichetta.", "frase_del_brief_insufficiente": "«materiali per soccorritori o professionisti invece che per i cittadini» (sotto soglia, da registrare): non e' chiaro se uno strumento operativo non comunicativo vada registrato come artefatto o solo in note."}
+  ]
+}

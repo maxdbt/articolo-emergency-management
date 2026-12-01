@@ -1,0 +1,173 @@
+{
+  "comune": "Teramo",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-12-01",
+  "prelievi_aggiuntivi": 6,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato (canale YouTube comunale: 80 video più recenti letti, tutti fuori tema)",
+    "C4_allertamento": "esplorato (app e sito ComunicaTeramo)",
+    "C7_motore": "esplorato",
+    "note": "Sito Municipium raggiungibile (un 410 sul vecchio glossario, un 500 su 'assistenza agli invalidi'). Le pagine di protezione civile del sito sono notizie (ordinanze antincendio, ricognizione danni, vedette antincendio, Unità di strada) e atti: nessun materiale informativo sul sito istituzionale. Le ordinanze per la prevenzione incendi contengono prescrizioni per proprietari di aree: atti, non artefatti. Il dominio dedicato comunicateramo.it (aperto) mostra solo l'elenco delle comunicazioni di allerta e viabilità per categoria di rischio; le schede di autoprotezione stanno solo nell'app. La notizia 'Emergenza Ucraina, informazioni per l'accoglienza e l'assistenza' (2022) ha corpo vuoto nella copia archiviata. Associazioni di volontariato (C.I.V.E.S., G.S. Teramo) presenti solo su social e video di terzi, delega non accertata. Revisione v0.3.4: le ordinanze stagionali per la prevenzione degli incendi (2022-2026), prima trattate come atti, entrano come materiali (v0.3.4-7, chiarimento v0.3.4.2). I link del sito verso altri enti sono solo istituzionali (home della Regione Abruzzo nel piede, servizi online); la notizia sul giocattolo contaminato da amianto linka un avviso del Ministero della Salute, fuori dal perimetro di protezione civile."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comunicateramo.it/",
+      "provenienza": "homepage del sito comunale (riquadro «ComunicaTeramo - Mantieniti aggiornato sui livelli di allerta del tuo comune e su come gestire un'emergenza») e FAQ https://www.comune.teramo.it/it/faq?id=7223&topicId=48",
+      "canale": "C1",
+      "titolo": "Schede di autoprotezione per tipologia di rischio nell'app Comunica Teramo",
+      "data": "2020-",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "Comune di Teramo",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "FAQ comunale: «Il servizio fornisce indicazioni, per ogni tipologia di rischio, circa le misure di auto protezione da adottare»; scheda dello store: «quick access to risk prevention and management information sheets»"
+    },
+    {
+      "url": "https://www.comune.teramo.it/it/news/prevenzione-del-rischio-incendi-il-comune-richiama-privati-ed-enti-al-rispetto-delle-prescrizioni",
+      "provenienza": "notizie del comune (Novita' > Comunicati) che pubblicano ogni anno l'ordinanza, in allegato o nel testo: 2022 (ordinanza-per-la-prevenzione-degli-incendi), 2023 (-1762076), 2024 (-1762292), 2025 (l-ordinanza-2025-per-la-prevenzione-degli-incendi, anche nell'argomento Protezione civile), 2026 (ordinanze n. 128 e n. 141 di proroga)",
+      "canale": "C1",
+      "titolo": "Ordinanze sindacali per la prevenzione del rischio incendi nel periodo di pericolo (serie annuale 2022-2026)",
+      "data": "2022-2026",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "Comune di Teramo",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "ordinanza con prescrizioni",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 5,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "2024, testo nella notizia: 'Fino alla fine del mese di ottobre prossimo, e' disposto il divieto di: a) accendere fuochi... g) fumare, gettare fiammiferi, sigari e sigarette accese'; 2025: 'si invita ciascun cittadino, anche turista o gitante, a collaborare... dando comunicazione immediata di eventuali incendi' con i numeri 115, 112-1515, 800.861.016. Prelievo 01/12 dell'ordinanza n. 128/2026 (PDF di 6 pagine, testo estraibile): 'PREVENZIONE DEL RISCHIO INCENDI - PRESCRIZIONI E DIVIETI DAL 15 GIUGNO AL 15 OTTOBRE 2026'. Letta solo la prima parte: menzione della disabilita' non accertata."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Comunica Teramo (app e sito comunicateramo.it)",
+      "url": "https://www.comunicateramo.it/",
+      "canali": [
+        "app"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "«receive notifications regarding specific communications»; comunicazioni per rischio sanitario, meteo-idro, sismico, neve, incendio"
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://www.emergenzasordi.org/it/news/133653/seminario-app-112-where-are-u-a-teramo-il-18-gennaio-2025",
+      "ente": "Associazione Sordi Italiani - ASI con Emergenza Sordi APS e AREU Lombardia",
+      "formato": "seminario in presenza sull'app 112 Where Are U (Teramo, 18/01/2025); nessun collegamento dal sito comunale"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "app Comunica Teramo (Android/iOS)",
+      "motivo": "le schede di autoprotezione per rischio sono attestate dalla FAQ e dallo store ma visibili solo nell'app: verificarne contenuto, formati e menzione della disabilità"
+    },
+    {
+      "dove": "https://www.comune.teramo.it/it/news/emergenza-ucraina-informazioni-per-l-accoglienza-e-l-assistenza",
+      "motivo": "corpo della notizia vuoto nella copia archiviata: verificare se contiene informazioni per i cittadini"
+    },
+    {
+      "dove": "canale YouTube UCn6Ppo_rhyNf3pXl3Y3laIg",
+      "motivo": "letti solo gli 80 video più recenti: eventuali video del 2020 (Covid, presentazione dell'app) non controllati"
+    },
+    {
+      "dove": "https://teramo-api.municipiumapp.it/s3/7195/allegati/ordinanza_n_128_prop_2026_1973_1-prevenzione-del-rischio-incendi.pdf",
+      "motivo": "Ordinanza antincendio 2026 letta solo nelle prime 3000 battute: verificare se nomina persone con disabilita' o fragili (v0.3.4-7)."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "2 artefatti, entrambi sopra soglia, del comune; nessuno di altri enti. Le schede di autoprotezione dentro l'app Comunica Teramo (note da resoconto) e la serie delle ordinanze antincendio stagionali 2022-2026, pubblicate nelle notizie del comune con divieti e numeri da chiamare (v0.3.4-7). Nessun formato accessibile: le ordinanze sono testi amministrativi con testo estraibile, le schede dell'app non sono state viste.",
+  "dubbi": [
+    {
+      "caso": "L'unico artefatto sopra soglia è noto solo dalla descrizione dell'app (FAQ comunale e scheda Google Play): l'esito E1 poggia su un materiale che non abbiamo visto.",
+      "frase_del_brief_insufficiente": "«Schede di autoprotezione consultabili nell'app in ogni momento ... sono un materiale; se non hai visto l'app, registrale con noto_da_resoconto: true»"
+    },
+    {
+      "caso": "Il canale YouTube comunale è stato letto solo per gli 80 video più recenti; non so se ciò basti a dire che i video sono stati cercati.",
+      "frase_del_brief_insufficiente": "«E3 richiede che ogni sezione di protezione civile nota del sito ... sia stata aperta»"
+    },
+    {
+      "caso": "La notizia 'Incendi: al via un piano di prevenzione' (24/07/2023), durante un'allerta per caldo, ribadisce ai cittadini divieti e obblighi ('e' vietato bruciare residui vegetali agricoli', 'non gettare mozziconi') senza essere un'ordinanza: non l'ho registrata, perche' la v0.3.4 fa entrare le ordinanze e la v0.3.3 l'aveva giudicata una notizia.",
+      "frase_del_brief_insufficiente": "v0.3.4-7 «le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza» e «Non sono artefatti affatto: notizie su eventi»: non dicono come trattare un comunicato che riassume le prescrizioni di un'ordinanza durante un'allerta."
+    }
+  ],
+  "esito_precedente": "E1_sopra_soglia",
+  "revisione_di": "v0.3.3",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-7, chiarimento v0.3.4.2",
+      "che_cosa": "ordinanze stagionali di prevenzione degli incendi pubblicate nelle notizie del comune ogni anno dal 2022 al 2026 (nel 2026 con proroga); 1 prelievo dell'ordinanza n. 128/2026",
+      "effetto": "+1 artefatto sopra soglia (serie, n_elementi = 5), tipo altro, 'ordinanza con prescrizioni'; formati accessibili assenti, testo estraibile"
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "fmt_audiodescrizione aggiunto ai 2 artefatti",
+      "effetto": "n/a (nessun audiovisivo)"
+    },
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "cercati audiovisivi del comune durante emergenze in corso e video Covid: il canale comunale (80 video letti) e' fuori tema, i video sull'app e sul piano (2020) sono di testate terze",
+      "effetto": "nessuna variazione"
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "cercati nel dossier e nell'archivio i link del comune a siti di altri enti: solo home della Regione Abruzzo nel piede, servizi online, modulo di iscrizione a un corso sulle truffe, avviso del Ministero della Salute sul giocattolo con amianto",
+      "effetto": "nessun artefatto aggiunto: nessun sito linkato con materiali di protezione civile per i cittadini; Io non rischio (Regione Abruzzo) resta non linkato"
+    },
+    {
+      "regola": "v0.3.4-4, v0.3.4-8, v0.3.4-9",
+      "che_cosa": "ricontrollati aria, documenti tecnici, emergenza_sanitaria; l'avviso di disinfestazione antilarvale (ottobre 2026) e' un trattamento ordinario, senza prescrizioni ai cittadini; l'accoglienza dei profughi ucraini resta fuori (v0.3.4-7)",
+      "effetto": "nessuna variazione"
+    },
+    {
+      "regola": "prelievi",
+      "che_cosa": "1 prelievo in questa revisione; nessun prelievo del 30/11 nell'archivio del comune",
+      "effetto": "prelievi_aggiuntivi da 5 a 6"
+    }
+  ],
+  "errori_segnalati": []
+}

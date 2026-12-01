@@ -1,0 +1,2370 @@
+{
+ "comune": "Potenza",
+ "host": "www.comune.potenza.it",
+ "data": "2026-11-09T00:50:25",
+ "protocollo": "v0.3",
+ "canali": {
+  "C1": {
+   "sitemap_lette": 2,
+   "url_pertinenti_da_sitemap": 18,
+   "richieste": 22,
+   "tetto_raggiunto": false
+  },
+  "C7": {
+   "query": 12,
+   "risultati": 218,
+   "errori": [],
+   "esterni_pertinenti": 31
+  },
+  "C2": {
+   "id_da_pagine": 0,
+   "video": 38,
+   "errori": [],
+   "canali_ufficiali": [
+    {
+     "rif": "id:UCMHbWRCYdw3jqmQSSlbFcAw",
+     "origine": "ricerca_canale",
+     "id": "UCMHbWRCYdw3jqmQSSlbFcAw",
+     "titolo": "Comune Potenza",
+     "video_caricati_letti": 261,
+     "errore": "",
+     "fuori_tema_scartati": 281
+    },
+    {
+     "rif": "id:UCy3_lRQpZDmiYU921ou-Pdw",
+     "origine": "ricerca_canale",
+     "id": "UCy3_lRQpZDmiYU921ou-Pdw",
+     "titolo": "Città di Potenza Picena",
+     "video_caricati_letti": 24,
+     "errore": "",
+     "fuori_tema_scartati": 281
+    }
+   ],
+   "ricerca_canale": {
+    "esito": "trovato",
+    "candidati": [
+     "Comune Potenza",
+     "Comune Vietri di Potenza",
+     "Comune Di Filiano",
+     "UICI Potenza",
+     "Comune di Picerno",
+     "Comune Sant'Arcangelo Potenza",
+     "Comune di Lauria",
+     "ANCI Associazione Nazionale Comuni Italiani",
+     "DARK A3 PROJECT",
+     "Città di Potenza Picena"
+    ]
+   }
+  }
+ },
+ "host_collegati": [],
+ "pagine": [
+  {
+   "url": "https://www.comune.potenza.it/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 17,
+   "file": "2767ee55aee7_.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/documento/21551755-regolamento-piano-di-protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Regolamento - Piano di Protezione Civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 60,
+   "file": "ebbd64cc7bb1_to-documento-21551755-regolamento-piano-di-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Regolamento - Piano di Protezione Civile",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/?page_id=11631",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 17,
+   "file": "3e0b4589b3c2_.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/argomento/17948883-protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Protezione civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 37,
+   "file": "390570c68b5d_sito-argomento-17948883-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Protezione civile",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/argomento/17948885-risposta-alle-emergenze",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Risposta alle emergenze",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 43,
+   "file": "06a9b1a641d0_sito-argomento-17948885-risposta-alle-emergenze.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Risposta alle emergenze",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/notizia/21666586-giovani-volontari-della-protezione-civile-del-potentino-in-visita-al-comune-di-potenza",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Giovani volontari della Protezione civile del Potentino in visita al Comune di Potenza",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 86,
+   "file": "c2fb4c5cb9d7_otezione-civile-del-potentino-in-visita-al-comune-di-potenza.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Giovani volontari della Protezione civile del Potentino in visita al Comune di Potenza",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/notizia/21726573-persone-fragili-ed-emergenze-esercitazione-di-protezione-civile-a-potenza-il-17-aprile-2024",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Persone fragili ed emergenze: esercitazione di Protezione civile a Potenza il 17 aprile 2024",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 112,
+   "file": "79eac8a6b944_ercitazione-di-protezione-civile-a-potenza-il-17-aprile-2024.html",
+   "accessibilita": [
+    "Comune di Potenza | Persone fragili ed emergenze: esercitazione di Protezione civile a Potenza il 17 aprile 2024"
+   ],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Persone fragili ed emergenze: esercitazione di Protezione civile a Potenza il 17 aprile 2024",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/notizia/21797990-primo-soccorso-in-fase-di-emergenza-i-militari-tengono-un-corso-per-il-personale-di-protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Primo soccorso in fase di emergenza, i militari tengono un corso per il personale di Protezione civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 122,
+   "file": "adc4068d2d2e_itari-tengono-un-corso-per-il-personale-di-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Primo soccorso in fase di emergenza, i militari tengono un corso per il personale di Protezione civile",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/notizia/21846923-la-protezione-civile-di-potenza-ha-consegnato-gli-aiuti-alle-popolazioni-colpite-dallalluvione",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | La Protezione civile di Potenza ha consegnato gli aiuti alle popolazioni colpite dall’alluvione",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 115,
+   "file": "c5e65ff7e45d_consegnato-gli-aiuti-alle-popolazioni-colpite-dallalluvione.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | La Protezione civile di Potenza ha consegnato gli aiuti alle popolazioni colpite dall’alluvione",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/notizia/21850375-edizione-2023-della-parata-dei-turchi-riconoscimenti-per-volontari-di-protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Edizione 2023 della Parata dei Turchi, riconoscimenti per volontari di Protezione civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 108,
+   "file": "2beb5b13edba_dei-turchi-riconoscimenti-per-volontari-di-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Edizione 2023 della Parata dei Turchi, riconoscimenti per volontari di Protezione civile",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/avviso/21555155-avviso-di-consultazione-pubblica-piao-rischi-corruttivi-e-trasparenza",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Avviso di consultazione pubblica: PIAO Rischi corruttivi e trasparenza.",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 91,
+   "file": "11f3ff858292_consultazione-pubblica-piao-rischi-corruttivi-e-trasparenza.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Avviso di consultazione pubblica: PIAO Rischi corruttivi e trasparenza.",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/avviso/21593466-emergenza-idrica-conferenza-stampa-congiunta-di-sindaco-giunta-e-consiglieri-comunali-il-27-novembre",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Emergenza idrica, conferenza stampa congiunta di sindaco, giunta e consiglieri comunali il 27 novembre",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 122,
+   "file": "77d5d4daa0f3_unta-di-sindaco-giunta-e-consiglieri-comunali-il-27-novembre.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Emergenza idrica, conferenza stampa congiunta di sindaco, giunta e consiglieri comunali il 27 novembre",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/avviso/21595253-emergenza-idrica-comunicazioni-dellamministrazione-comunale",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Emergenza idrica, comunicazioni dell’Amministrazione comunale",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 81,
+   "file": "a39fc6e17f3e_emergenza-idrica-comunicazioni-dellamministrazione-comunale.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Emergenza idrica, comunicazioni dell’Amministrazione comunale",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/comunicato-stampa/21547726-riparazione-su-condotta-principale-di-acquedotto-lucano-indicazioni-dalla-protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Riparazione su condotta principale di Acquedotto Lucano, indicazioni dalla Protezione civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 112,
+   "file": "27ada8965cc3_ale-di-acquedotto-lucano-indicazioni-dalla-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Riparazione su condotta principale di Acquedotto Lucano, indicazioni dalla Protezione civile",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/comunicato-stampa/21573922-giuseppe-brindisi-nominato-referente-anci-basilicata-di-protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Giuseppe Brindisi nominato referente Anci Basilicata di Protezione civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 93,
+   "file": "1f27330c5327_disi-nominato-referente-anci-basilicata-di-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Giuseppe Brindisi nominato referente Anci Basilicata di Protezione civile",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/comunicato-stampa/21612075-associazioni-di-protezione-civile-al-lavoro-nelle-giornate-dall1-al-4-novembre",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Associazioni di Protezione civile al lavoro nelle giornate dall’1 al 4 novembre",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 99,
+   "file": "47a297a4c869_otezione-civile-al-lavoro-nelle-giornate-dall1-al-4-novembre.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Associazioni di Protezione civile al lavoro nelle giornate dall’1 al 4 novembre",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/comunicato-stampa/21614640-emergenza-idrica-e-impianti-sportivi-nota-del-sindaco",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Emergenza idrica e impianti sportivi, nota del Sindaco",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 74,
+   "file": "fc2e0ee861c8_614640-emergenza-idrica-e-impianti-sportivi-nota-del-sindaco.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Emergenza idrica e impianti sportivi, nota del Sindaco",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/documento/21551274-regolamento-comunale-gruppo-di-protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Regolamento Comunale Gruppo di Protezione Civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 68,
+   "file": "c4dcad20701e_to-21551274-regolamento-comunale-gruppo-di-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Regolamento Comunale Gruppo di Protezione Civile",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/tipo-documento/23137512-regolamenti-protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Regolamenti Protezione civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 49,
+   "file": "c3f8c9549fb3_sito-tipo-documento-23137512-regolamenti-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Regolamenti Protezione civile",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.potenza.it/sito/struttura-organizzativa/21815882-protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Potenza | Protezione Civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 37,
+   "file": "b44a72a8d109_sito-struttura-organizzativa-21815882-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Potenza | Protezione Civile",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://emergenzasordi.org/it",
+   "da": "C7 esterno q9",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Emergenza Sordi APS",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3598,
+   "file": "15a2a07daeb3_it.html",
+   "accessibilita": [
+    "Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra",
+    "APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Emergenza Sordi APS Notizie Notizie 2 novembre 2026 NUE 112 Campania, è già partita la prima fase: 27 ottobre 2026 con i distretti telefonici 089, 0828, 0974, 0975 Ciao a",
+    "istretti telefonici 089, 0828, 0974, 0975 Ciao a tutti, questo è un VideoLIS di aggiornamento dedicato all'app Where Are U dell'AREU Lombardia, serve a tutti, sordi e udenti, per chiamare il N... Pari opportunità Protezione Civile Salute Sociale Leggi di più 1 novembre 2026 Corso di Manovre Salvavita Pediatriche e BLS",
+    "te Sociale Leggi di più 3 ottobre 2026 Solidarietà e vicinanza a Vincenzo Lucisano ​In questo momento particolare, il Presidente e il Direttivo di Emergenza Sordi APS desiderano esprimere pubblicamente la propria vicinanza, amicizia... Sociale Leggi di più 1 ottobre 2026 Stalettì (CZ) quarto comune della Calabria e t"
+   ],
+   "allerta": [
+    "2026 con i distretti telefonici 089, 0828, 0974, 0975 Ciao a tutti, questo è un VideoLIS di aggiornamento dedicato all'app Where Are U dell'AREU Lombardia, serve a tutti, sordi e udenti, per chiamare il N... Pari opportunità Protezione Civil",
+    "quarto comune della Calabria e terzo comune di Catanzaro ad attivare presto il servizio \"SOS Emergenza Sordi\" tramite l’App Municipium Il Comune di Stalettì compie un passo fondamentale sul fronte dell'inclusione sociale e dell'innovazione tec"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Emergenza Sordi APS Notizie Notizie 2 novembre 2026 NUE 112 Campania, è già partita la prima f",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://emergenzasordi.org/it/news/emergenza-i-diritti-non-hanno-una-sola-voce",
+   "da": "C7 esterno q9",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Emergenza: i diritti non hanno una sola voce - Emergenza Sordi APS",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4544,
+   "file": "7aed5fd5c2fc_it-news-emergenza-i-diritti-non-hanno-una-sola-voce.html",
+   "accessibilita": [
+    "Emergenza: i diritti non hanno una sola voce - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra",
+    "n può comunicare verbalmente. Where Are U: sicurezza per tutte e tutti 112 Where Are U è un’app inclusiva, pensata per essere utilizzata da chiunque: - persone sorde - persone con disabilità - persone in pericolo che non possono parlare - persone sotto shock - ogni cittadina e cittadino L’app consente di richiedere soccorso",
+    "hiedere soccorso in modo rapido e sicuro, garantendo la localizzazione automatica e modalità di comunicazione alternative alla chiamata vocale. Per la comunità sorda rappresenta l’abbattimento di una barriera storica; per l’intera società, un aumento concreto della sicurezza collettiva. Gli interventi Nel corso dell’iniziat",
+    "re la risposta alle emergenze e salvare vite. Accessibilità come diritto Un ringraziamento particolare va ad Anilis per il prezioso servizio di interpretariato LIS, che ha reso l’incontro pienamente accessibile. L’inclusione non toglie nulla a nessuno. Rende il servizio migliore per tutte e tutti. L’accessibilità non è un"
+   ],
+   "allerta": [
+    "e Basilicata, con un focus centrale su \"accessibilità e inclusione nei servizi di emergenza\". Al centro dell’incontro l’app 112 Where Are U dell'AREU Lombardia, strumento fondamentale per garantire l’accesso ai soccorsi anche a chi non può com",
+    "o ai soccorsi anche a chi non può comunicare verbalmente. Where Are U: sicurezza per tutte e tutti 112 Where Are U è un’app inclusiva, pensata per essere utilizzata da chiunque: - persone sorde - persone con disabilità - persone in pericolo ch"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "Emergenza: i diritti non hanno una sola voce - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Emergenza: i diritti non hanno ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  }
+ ],
+ "esterni_c7": [
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/potenza/comunicazioni/piano-provinciale-protezione-civile-provincia-potenza",
+   "titolo": "PIANO PROVINCIALE DI PROTEZIONE CIVILE DELLA PROVINCIA DI POTENZA | Prefettura - Ufficio Territoriale del Governo di Potenza",
+   "descrizione": "Il Prefetto di Potenza e il Dirigente dell&#x27;Ufficio per la Protezione Civile della Regione Basilicata informano che il gruppo di lavoro appositamente costituito ha completato il Piano Provinciale di Protezione Civile della Provincia di Potenza che è pubblicato sul sito della Protezione Civile Regionale https://protezionecivile.regione.basilicata.it/protcivbas/detail.jsp?ot…",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.interno.gov.it/it/notizie/presentato-prefettura-nuovo-piano-protezione-civile-provincia-potenza",
+   "titolo": "Presentato in prefettura il nuovo piano di protezione civile per la provincia di Potenza | Ministero dell‘Interno",
+   "descrizione": "Interessa 100 comuni per complessivi 345.920 abitanti e un territorio di 6.650 metri quadri il nuovo piano di protezione civile della provincia di Potenza, illustrato questa mattina in prefettura dal prefetto del capoluogo lucano Michele Campanaro ...",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.ansa.it/basilicata/notizie/2025/05/07/un-nuovo-piano-di-protezione-civile-per-la-provincia-di-potenza_771b516e-b51b-46fb-970e-2e9163b631be.html",
+   "titolo": "Un nuovo piano di Protezione civile per la provincia di Potenza - Notizie - Ansa.it",
+   "descrizione": "Un volume da 500 pagine, per completare le quali è stato necessario il lavoro congiunto di un anno di tutte le istituzioni coinvolte, che sostituisce quello precedente vetusto di oltre dieci anni, e che ha due direttrici fondamentali: &quot;Rendere consapevoli i cittadini, 350 mila abitanti del Potentino, della loro esposizione a dei rischi ed essere preparati all&#x27;emergenza e a superare sotto tutti i punti di vista i problemi che da tali rischi derivano; preparare le direttive operative che devono essere rispettate da tutte le componenti del sistema di protezione civile ...",
+   "data": "2025-05-07T09:46:01",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/potenza/notizie/presentato-prefettura-nuovo-piano-provinciale-protezione-civile",
+   "titolo": "Presentato in Prefettura il nuovo Piano provinciale di Protezione Civile | Prefettura - Ufficio Territoriale del Governo di Potenza",
+   "descrizione": "PRESENTATO QUESTA MATTINA IN PREFETTURA IL NUOVO PIANO PROVINCIALE DI PROTEZIONE CIVILE Il documento pianificatorio rafforza le strategie operative di Protezione Civile in provincia di Potenza",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://protezionecivile.regione.basilicata.it/protcivbas/section.jsp?sec=107040",
+   "titolo": "Protezione Civile Regione Basilicata - Piano Provincia di Potenza",
+   "descrizione": ".: Protezione Civile - Regione Basilicata :. DIREZIONE INFRASTRUTTURE E MOBILITÁ Corso Garibaldi, 139 - 85100 Potenza",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/potenza/protezione-civile",
+   "titolo": "Protezione Civile | Prefettura - Ufficio Territoriale del Governo di Potenza",
+   "descrizione": "Ai sensi del Codice di Protezione Civile, art. 9, il Prefetto, che in sede provinciale rappresenta il Governo, al sopraggiungere di eventi naturali o connessi con l&#x27;attività dell&#x27;uomo che per loro natura ed estensione comportano l&#x27;intervento coordinato di più enti o amministrazioni, assicura, ...",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.abiliaproteggere.net/2025/02/19/provincia-di-potenza-online/",
+   "titolo": "Abili a proteggere : Il Piano di Protezione Civile della Provincia di Potenza è online",
+   "descrizione": "la bozza del Piano di Protezione Civile della Provincia di Potenza è pubblicata sul sito della Protezione Civile regionale",
+   "data": "2025-02-20T15:00:19",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://comune.sarconi.potenza.it/piano-comunale-di-protezione-civile/",
+   "titolo": "Piano comunale di Protezione civile - Comune di Sarconi",
+   "descrizione": "Il piano di protezione civile recepisce il programma di previsione e prevenzione, ed è lo strumento che consente alle autorità di predisporre e coordinare gli interventi di soccorso a tutela della popolazione e dei beni in un’area a rischio.",
+   "data": "2023-09-30T15:23:08",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://comune.sarconi.potenza.it/",
+   "titolo": "Comune di Sarconi - Portale istituzionale",
+   "descrizione": "Il piano comunale di protezione civile è l’insieme delle procedure operative di intervento per fronteggiare una qualsiasi calamità attesa in un determinato territorio · Opuscolo informativo Piano di Protezione Civile Comunale Esplora argomento",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/watch?v=icvrT2oYZFo",
+   "titolo": "8 MAGGIO 2025 POTENZA PRESENTATO IL NUOVO PIANO PROVINCIALE DI PROTEZIONE CIVILE - YouTube",
+   "descrizione": "8 MAGGIO 2025 POTENZA PRESENTATO IL NUOVO PIANO PROVINCIALE DI PROTEZIONE CIVILE",
+   "data": "2025-05-08T10:32:29",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/watch?v=yjuMBCSlPYw",
+   "titolo": "Potenza. Varato nuovo Piano provinciale di Protezione Civile - YouTube",
+   "descrizione": "TV- Digitale terrestre, canale 16 (Puglia e Basilicata)- Satellite, canale 519 (Sky e tivùsat)Web- http://TRMtv.it- https://www.youtube.com/c/trmh24- https:/",
+   "data": "2025-05-07T11:49:27",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.interno.gov.it/it/basilicata-prefettura-potenza-e-protezione-civile-focus-sulla-gestione-emergenze",
+   "titolo": "Basilicata. Prefettura di Potenza e protezione civile: focus sulla gestione delle emergenze | Ministero dell‘Interno",
+   "descrizione": "Per visualizzare i video provenienti da YouTube devi accettare i cookies · Video a disposizione con licenza CC-BY-NC-SA 3.0 IT",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/watch?v=vprwM6FbciU",
+   "titolo": "Consegnata alla Protezione Civile di Potenza un'idrovora - YouTube",
+   "descrizione": "TV- Digitale terrestre, canale 16 (Puglia e Basilicata)- Satellite, canale 519 (Sky e tivùsat)Web- http://TRMtv.it- https://www.youtube.com/c/trmh24- https:/",
+   "data": "2025-03-10T14:02:11",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/watch?v=NGIIvM02WC4",
+   "titolo": "13 OTTOBRE 2024 POTENZA LA CAMPAGNA DELLA PROTEZIONE CIVILE “IO NON RISCHIO” - YouTube",
+   "descrizione": "ANTENNA SUD Tutte le notizie in tempo reale della Puglia e BasilicataCronaca, Sport, Economia, Attualità, Politica sul canale 14 del nuovo digitale terrestre...",
+   "data": "2024-10-13T11:25:47",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/watch?v=ENpVo9Ltk80",
+   "titolo": "Basilicata. Prefettura di Potenza e protezione civile: focus sulla gestione delle emergenze - YouTube",
+   "descrizione": "Fonte: RAI 3 TGR BASILICATA",
+   "data": "2020-10-15T14:52:59",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://protezionecivile.regione.basilicata.it/protcivbas/section.jsp?sec=106026",
+   "titolo": "Protezione Civile Regione Basilicata - Galleria Video",
+   "descrizione": "Sei in: home &gt; Galleria Video · .: Protezione Civile - Regione Basilicata :. DIREZIONE INFRASTRUTTURE E MOBILITÁ Corso Garibaldi, 139 - 85100 Potenza",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/watch?v=byPSNKFOm1o",
+   "titolo": "Maltempo: Potenza, il punto della Protezione Civile comunale - YouTube",
+   "descrizione": "TV- Digitale terrestre, canale 16 (Puglia e Basilicata)- Satellite, canale 519 (Sky e tivùsat)Web- http://TRMtv.it- https://www.youtube.com/c/trmh24- https:/",
+   "data": "2026-04-03T10:39:08",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.ondanews.it/protezione-civile-vietri-potenza-youtube-video-dellesercitazione-cane-cinofilo-bacco/",
+   "titolo": "Protezione Civile di Vietri di Potenza: su YouTube il video dell’esercitazione del cane cinofilo “Bacco” - Ondanews.it",
+   "descrizione": "La Protezione Civile di Vietri di Potenza, ieri mattina, in concomitanza con il 5° anniversario dalla sua nascita, ha pubblicato on-line il video che riguarda la “Simulazione del ritrovamento di una persona dispersa a seguito della piena del Fiume Melandro, con supporto dell’unità cinofila”.",
+   "data": "2014-05-30T06:44:54",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.trmtv.it/scienza-e-salute/ambiente/2025_03_10/470518.html",
+   "titolo": "Consegnata alla Protezione Civile di Potenza un’idrovora - trmtv",
+   "descrizione": "Aa Aa Aa Home » Ambiente e Territorio » Attualità » Video » Consegnata alla Protezione Civile di Potenza un’idrovora",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.facebook.com/protezionecivilebasilicata/?locale=it_IT",
+   "titolo": "Protezione Civile Regione Basilicata | Potenza",
+   "descrizione": "Protezione Civile Regione Basilicata, Potenza. 5,087 followers · 2 talking about this · 79 were here. Le attività sono la previsione e prevenzione delle varie ipotesi di rischio, il soccorso alla popol",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://protezionecivile.regione.basilicata.it/protcivbas/files/docs/10/70/42/DOCUMENT_FILE_107042.pdf",
+   "titolo": "Piano Provinciale di Protezione Civile - Provincia di Potenza 1",
+   "descrizione": "œ —Procedure di Alertamento del sistema regionale di Protezione · Civile per Rischio Meteorologico, Idrogeologico ed avio Centro Funzionale Decentrato",
+   "data": "2013-02-03T00:00:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://www.regione.basilicata.it/?avvisi-pgr=piano-provinciale-di-protezione-civile-provincia-di-potenza",
+   "titolo": "Piano Provinciale di Protezione Civile - Provincia di Potenza - Regione Basilicata",
+   "descrizione": "Il Prefetto e il Dirigente dell’Ufficio per la Protezione Civile informano che il gruppo di lavoro appositamente costituito ha completato il Piano Provinciale di Protezione Civile della Provincia di Potenza che è pubblicato sul sito della Protezione Civile Regionale www.protezionecivile...",
+   "data": "2025-02-12T15:23:29",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/basilicata/",
+   "titolo": "Basilicata | Dipartimento della Protezione Civile",
+   "descrizione": "L&#x27;elenco dei Comuni (7 Kb) dotati dei piani di emergenza comunale, che la Regione Basilicata ha trasmesso al Dipartimento della Protezione Civile: top · Comuni dotati di piano della Provincia di Potenza Comuni dotati di piano della Provincia di Matera",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://www.paginegialle.it/basilicata/potenza/protezione_civile.html",
+   "titolo": "Protezione Civile a Potenza: trova numero",
+   "descrizione": "Protezione civile - servizi · https://www.paginegialle.it/brienza-pz/provincia/amministrazione-provinciale · Basilicata Piazza delle Regioni, 1 - 85100 · Potenza (PZ) Telefono Sito web · 0971 417488 · 0971 417489 · Protezione civile - servizi · https://www.paginegialle.it/potenza-pz/protezione-civile/vo-la-volontari-regionali-ambiente ·",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://stazioni4.soluzionimeteo.it/pcpotenza/indexMobile.php",
+   "titolo": "Stazione meteo comune di Potenza Protezione Civile",
+   "descrizione": "Stazione meteo comune di Potenza Protezione Civile",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 9,
+   "url": "https://emergenzasordi.org/it",
+   "titolo": "Emergenza Sordi APS",
+   "descrizione": "Si è svolta stamattina a Potenza una giornata informativa di alt... Pari opportunità Protezione Civile Salute Sociale Leggi di più ... Emergenza Sordi APS partecipa alla Giornata formativa per persone con specifiche necessità, organizzata da Regione Basilicata e Protezione Civile Regi...",
+   "data": "",
+   "social": false,
+   "accessibile": true,
+   "apertura": "ok",
+   "testo_estraibile": "",
+   "frammenti": [
+    "Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra",
+    "APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Emergenza Sordi APS Notizie Notizie 2 novembre 2026 NUE 112 Campania, è già partita la prima fase: 27 ottobre 2026 con i distretti telefonici 089, 0828, 0974, 0975 Ciao a",
+    "istretti telefonici 089, 0828, 0974, 0975 Ciao a tutti, questo è un VideoLIS di aggiornamento dedicato all'app Where Are U dell'AREU Lombardia, serve a tutti, sordi e udenti, per chiamare il N... Pari opportunità Protezione Civile Salute Sociale Leggi di più 1 novembre 2026 Corso di Manovre Salvavita Pediatriche e BLS"
+   ]
+  },
+  {
+   "q": 9,
+   "url": "https://www.ansa.it/responsabilmente/notizie/territori_virtuosi/2026/01/21/protezione-civilea-potenza-una-giornata-formativa-dedicata-alle-persone-con_06d5fb5e-017a-42af-ba6c-aaed7cfac9cd.html",
+   "titolo": "Protezione civile,a Potenza una giornata formativa dedicata alle persone con fragilità - Territori Virtuosi - Ansa.it",
+   "descrizione": "Sarà inoltre presentata l&#x27;applicazione &#x27;Where Are U&#x27;, che consente la geolocalizzazione del chiamante e la comunicazione tramite messaggi testuali, una funzione particolarmente utile per le persone con disabilità uditive e non. L&#x27;evento si inserisce nel quadro del Protocollo d&#x27;Intesa recentemente sottoscritto con l&#x27;Associazione &#x27;Emergenza Sordi Aps&#x27;, impegnata nella tutela dei diritti e della sicurezza delle persone sorde e ipoacusiche.",
+   "data": "2026-01-22T02:11:58",
+   "social": false,
+   "accessibile": true,
+   "apertura": "robots_blocco (regola: /)",
+   "testo_estraibile": "",
+   "frammenti": []
+  },
+  {
+   "q": 9,
+   "url": "https://emergenzasordi.org/it/news/emergenza-i-diritti-non-hanno-una-sola-voce",
+   "titolo": "Emergenza: i diritti non hanno una sola voce - Emergenza Sordi APS",
+   "descrizione": "Si è svolta stamattina a Potenza una giornata informativa di alto livello dedicata al Numero Unico Europeo 112, promossa dalla Regione Basilicata e dalla Protezione Civile Regione Basilicata, con un focus centrale su &quot;accessibilità e inclusione ...",
+   "data": "",
+   "social": false,
+   "accessibile": true,
+   "apertura": "ok",
+   "testo_estraibile": "",
+   "frammenti": [
+    "Emergenza: i diritti non hanno una sola voce - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra",
+    "n può comunicare verbalmente. Where Are U: sicurezza per tutte e tutti 112 Where Are U è un’app inclusiva, pensata per essere utilizzata da chiunque: - persone sorde - persone con disabilità - persone in pericolo che non possono parlare - persone sotto shock - ogni cittadina e cittadino L’app consente di richiedere soccorso",
+    "hiedere soccorso in modo rapido e sicuro, garantendo la localizzazione automatica e modalità di comunicazione alternative alla chiamata vocale. Per la comunità sorda rappresenta l’abbattimento di una barriera storica; per l’intera società, un aumento concreto della sicurezza collettiva. Gli interventi Nel corso dell’iniziat"
+   ]
+  },
+  {
+   "q": 9,
+   "url": "https://www.radiolaser.it/giornata-formativa-dedicata-a-persone-con-fragilita/",
+   "titolo": "Giornata formativa dedicata a persone con fragilità - Radio Laser",
+   "descrizione": "L’ufficio Protezione Civile della ... L’incontro si terrà martedì 23 gennaio 2026, dalle ore 10:00 alle 12:30, a Potenza presso la sala Inguscio della Regione Basilicata in via Vincenzo Verrastro....",
+   "data": "2026-01-21T09:41:51",
+   "social": false,
+   "accessibile": true,
+   "apertura": "URLError",
+   "testo_estraibile": "",
+   "frammenti": []
+  },
+  {
+   "q": 11,
+   "url": "https://www.comune.potenza-picena.mc.it/novita/potenza-picena-nuovo-piano-comunale-di-emergenza-di-protezione-civile/",
+   "titolo": "Potenza Picena, nuovo Piano Comunale di emergenza di Protezione Civile – Comune di Potenza Picena",
+   "descrizione": "Approvato nel corso dell’ultimo consiglio comunale, verrà illustrato alla cittadinanza durante l’incontro informativo che si svolgerà lunedì 20 maggio alle ore 21.30 presso la sala del Palazzo Municipale “A. Conestabile della Staffa” di P. Potenza Picena.Approvato […]",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://www.comune.potenza-picena.mc.it/argomento/protezione-civile/",
+   "titolo": "Protezione civile – Comune di Potenza Picena",
+   "descrizione": "Approvato nel corso dell’ultimo consiglio comunale, verrà illustrato alla cittadinanza durante l’incontro informativo che si svolgerà lunedì 20 maggio alle ore 21.30 presso la sala del Palazzo Municipale &quot;A. Conestabile della Staffa&quot; di P.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  }
+ ],
+ "altri_c7": [
+  {
+   "q": 1,
+   "url": "https://www.anffas.net/dld/files/9_%20ANFFAS%20PESCARA%20-%20OPUSCOLO%20ETR.pdf",
+   "titolo": "Opuscolo PROTEZIONE CIVILE ETR",
+   "descrizione": "La protezione civile è un’organizzazione dello Stato",
+   "data": ""
+  },
+  {
+   "q": 1,
+   "url": "https://www.comune.pietramelara.ce.it/OLD/site/attachments/article/188/Opuscolo%20Informativo%20Piano%20Comunale%20di%20Protezione%20Civile%20-%20Edizione%202021.pdf",
+   "titolo": "OPUSCOLO INFORMATIVO DEL PIANO COMUNALE DI PROTEZIONE CIVILE EDIZIONE 2021",
+   "descrizione": "Questo opuscolo informativo è indirizzato non tanto all’individuazione dei rischi individuati sul territorio · comunale e alle procedure operative da mettere in atto in caso di emergenza in quanto essi sono stati · trattati dettagliatamente nel Piano di Protezione Civile consultabile sul ...",
+   "data": "2021-09-07T00:00:00"
+  },
+  {
+   "q": 1,
+   "url": "https://www.protezionecivile.gov.it/it/pagina-base/protezione-temporanea-italia-lopuscolo-informativo-0/",
+   "titolo": "Protezione temporanea in Italia: l’opuscolo informativo | Dipartimento della Protezione Civile",
+   "descrizione": "Sono alcune delle informazioni contenute nell’opuscolo informativo sulla protezione temporanea in Italia rivolto alle persone provenienti dall’Ucraina, realizzato dal Ministero dell&#x27;Interno – Dipartimento di Pubblica Sicurezza, Dipartimento per le Libertà Civili e l&#x27;Immigrazione, Commissione Nazionale per il Diritto di Asilo – con la collaborazione del Dipartimento della Protezione Civile e il supporto dell&#x27;Agenzia Europea per l&#x27;Asilo EUAA.",
+   "data": ""
+  },
+  {
+   "q": 1,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/online-nuovo-opuscolo-informativo-e-faq-con-indicazioni-utili-la-popolazione-ucraina/",
+   "titolo": "Online nuovo opuscolo informativo e Faq con indicazioni utili per la popolazione ucraina | Dipartimento della Protezione Civile",
+   "descrizione": "Per dare risposte a queste domande il Dipartimento della Protezione Civile e diversi Enti e Amministrazioni impegnate nell’emergenza Ucraina (Ministero dell’Interno, Polizia di Stato, Ministero della Salute, Ministero dell’Università e della Ricerca, Ministero dell’Istruzione, Ministero degli Affari Esteri e Unhcr) hanno realizzato un unico documento informativo che contiene le principali informazioni utili alle persone che fuggono dalla guerra. L’opuscolo “Informazioni per la popolazione proveniente dall’Ucraina”, disponibile in italiano, inglese e ucraino, è suddiviso in diversi argomenti: Accoglienza; Protezione temporanea; Assistenza; Assistenza sanitaria; Istruzione; Lavoro e un breve elenco di numeri telefonici utili.",
+   "data": "2022-07-19T00:00:00"
+  },
+  {
+   "q": 1,
+   "url": "https://www.comune.catanzaro.it/wp-content/uploads/2022/10/libretto-opuscolo-protezione-civile-ok-PDF.pdf",
+   "titolo": "libretto-opuscolo-protezione-civile-ok-PDF.pdf",
+   "descrizione": "Civile. Un gruppo di Cittadini che mettono gratuitamente a disposizione del · prossimo il loro tempo libero per supportare l’Amministrazione Comunale ed · anche gli altri Enti a livello nazionale, durante le emergenze che colpiscono · il territorio. Inoltre si adoperano quotidianamente per diffondere la Cultura di · Protezione ...",
+   "data": ""
+  },
+  {
+   "q": 1,
+   "url": "https://www.icsanrocco.edu.it/categoria/le-notizie/2693/opuscolo-sintetico-illustrativo-del-piano-di-emergenza-protezione-civile/",
+   "titolo": "opuscolo sintetico illustrativo del piano di emergenza protezione civile | Le notizie",
+   "descrizione": "Questo sito rilascia cookies tecnici per consentirne il funzionamento, oltre a cookies, anche di terza parte, di &#x27;analytics&#x27; per fare statistiche sul traffico e attivare il miglioramento. Cliccando su &quot;Conferma Scelte&quot;, acconsenti all’uso dei cookies qui sotto proposti o da te selezionati.",
+   "data": ""
+  },
+  {
+   "q": 1,
+   "url": "https://protezionecivile.comune.palermo.it/protezione-civile-documenti.php?tipo=2",
+   "titolo": "Opuscolo Informativo - Protezione Civile Palermo",
+   "descrizione": "La sezione contiene una selezione di materiali utili a tutti coloro che vogliono saperne di più sui temi legati al servizio di Protezione Civile. Categoria · × · Tutte le categorie · Determinazioni Sindacali · Opuscolo Informativo · Pubblicazioni · Deliberazione Giunta Municipale ·",
+   "data": ""
+  },
+  {
+   "q": 1,
+   "url": "https://www.comunecostacciaro.it/comune/servizi-online/ultime-notizie/579-opuscolo-qbuone-pratiche-di-protezione-civileq",
+   "titolo": "Opuscolo \"Buone pratiche di protezione civile\".",
+   "descrizione": "Il Comune di Costacciaro, in collaborazione con il coordinamento regionale di Protezione Civile, ha realizzato l&#x27;opuscolo &quot;Buone pratiche di protezione civile&quot; che verrà distribuito inizialmente ai ragazzi delle scuole di Costacciaro e che ...",
+   "data": ""
+  },
+  {
+   "q": 1,
+   "url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF1170607",
+   "titolo": "Roma Capitale | Sito Istituzionale | Piano di Protezione Civile 2024 | Piano di Protezione Civile | Sicurezza Urbana e Protezione Civile",
+   "descrizione": "Il primo fascicolo fornisce informazioni generali sul Sistema di Protezione Civile di Roma Capitale.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.protezionecivile.gov.it/it/dipartimento/amministrazione-trasparente/interventi-straordinari-e-di-emergenza/",
+   "titolo": "Eventi emergenziali di protezione civile | Dipartimento della Protezione Civile",
+   "descrizione": "In caso di eventi emergenziali che possono manifestarsi con intensità tale da compromettere la vita, l’integrità fisica o beni di primaria importanza, il Presidente del Consiglio dei ministri, su proposta del Capo del Dipartimento della Protezione Civile, su richiesta del Presidente della Regione o Provincia autonoma interessata che attesti il pieno dispiegamento delle risorse territoriali disponibili, dispone la mobilitazione straordinaria del Servizio nazionale a supporto dei sistemi regionali interessati mediante il coinvolgimento coordinato delle colonne mobili delle altre regioni e province autonome e del volontariato organizzato di protezione civile, nonché delle strutture operative nazionali.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://domande-risposte.protezionecivile.gov.it/it/approfondimento/emergenze/",
+   "titolo": "Emergenze | Dipartimento della Protezione Civile",
+   "descrizione": "Se il problema persiste o se non riesci a metterti in contatto con il gestore, segnala la questione al tuo Comune che, eventualmente, potrà anche richiedere l&#x27;intervento della Protezione Civile regionale. Prestare l&#x27;adeguata assistenza alle persone con disabilità, in situazioni di emergenza, richiede alcuni accorgimenti particolari. I suggerimenti interessano tutti, anche se nel proprio nucleo familiare non vivono persone con disabilità: in emergenza, infatti, può capitare di dover aiutare non solo i propri familiari, ma anche amici, colleghi di lavoro, conoscenti, vicini di casa, compagni di scuola, persone incontrate per caso.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://servizio-nazionale.protezionecivile.gov.it/it/attivita/",
+   "titolo": "Attività | Dipartimento della Protezione Civile",
+   "descrizione": "Le attività di prevenzione strutturale ... di interventi per la mitigazione dei rischi; la realizzazione di interventi per la mitigazione dei rischi in caso di emergenza....",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/in-caso-di-terremoto/",
+   "titolo": "In caso di terremoto | Dipartimento della Protezione Civile",
+   "descrizione": "Assicurati dello stato di salute delle persone attorno a te. Così aiuti chi si trova in difficoltà ed agevoli l’opera di soccorso",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://servizio-nazionale.protezionecivile.gov.it/it/attivita/emergenza/",
+   "titolo": "Emergenza | Dipartimento della Protezione Civile",
+   "descrizione": "La mobilitazione straordinaria, coordinata dal Dipartimento, supporta i sistemi regionali attraverso il coinvolgimento delle colonne mobili di altre Regioni e Province Autonome, del volontariato organizzato di protezione civile e delle strutture operative nazionali.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato/",
+   "titolo": "Rischio meteo-idro. Sei preparato? | Dipartimento della Protezione Civile",
+   "descrizione": "Se nella tua famiglia ci sono persone che hanno bisogno di particolare assistenza verifica che nel Piano di protezione civile comunale siano previste misure specifiche. Evita di conservare beni di valore in cantina o al piano seminterrato. Assicurati che in caso di necessità sia agevole raggiungere rapidamente i piani più alti del tuo edificio.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.terredargine.it/wp-content/uploads/2024/11/Manuale-di-Protezione-Civile.pdf",
+   "titolo": "emergenze, cosa fare? MANUALE DI PROTEZIONE CIVILE Conoscere per prevenire",
+   "descrizione": "Stabillisci luoghi di rifugio in caso di emergenza. ... Conosci l’ubicazione degli ospedali e i percorsi migliori per raggiungerli. ... Partecipa alle esercitazioni della Protezione Civile organizzate dalle autorità locali.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/in-caso-di-alluvione/",
+   "titolo": "In caso di alluvione | Dipartimento della Protezione Civile",
+   "descrizione": "- Chiedi al tuo Comune informazioni sul Piano di emergenza per sapere quali sono le aree alluvionabili, le vie di fuga e le aree sicure della tua città: se non c’è, pretendi che sia predisposto, così da sapere come comportarti.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://servizio-nazionale.protezionecivile.gov.it/it/approfondimento/pianificazione-di-protezione-civile/",
+   "titolo": "Pianificazione di protezione civile | Dipartimento della Protezione Civile",
+   "descrizione": "1. Parte generale: raccoglie tutte le informazioni sulle caratteristiche e sulla struttura del territorio; 2. Lineamenti della pianificazione: stabiliscono gli obiettivi da conseguire per dare un’adeguata risposta di protezione civile ad una qualsiasi situazione d’emergenza, e le competenze dei vari operatori; 3. Modello d’intervento: assegna le responsabilità decisionali ai vari livelli di comando e controllo, utilizza le risorse in maniera razionale, definisce un sistema di comunicazione che consente uno scambio costante di informazioni. Obiettivi del piano. Un piano di protezione civile è un documento che: assegna la responsabilità alle organizzazioni e agli individui per fare azioni specifiche, progettate nei tempi e nei luoghi, in un’emergenza che supera la capacità di risposta o la competenza di una singola organizzazione;",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.unidprofessional.com/protezione-civile-attivita/",
+   "titolo": "Protezione Civile: le quattro attività fondamentali - UniD Professional",
+   "descrizione": "Il sistema può intervenire anche rispetto a rischi di origine antropica o tecnologica, come incidenti industriali rilevanti, emergenze chimiche, nucleari o radiologiche, gravi problemi ambientali o sanitari, incidenti nei trasporti e rientri incontrollati di oggetti spaziali. In questi casi la protezione civile coordina le competenze specialistiche già attribuite alle diverse amministrazioni, senza sostituirle nelle attività ordinarie.",
+   "data": "2026-10-15T12:46:47"
+  },
+  {
+   "q": 2,
+   "url": "https://iononrischio.protezionecivile.gov.it/it/preparati/industriale/cosa-fare/",
+   "titolo": "Cosa fare - Industriale di incidente rilevante | Io non rischio",
+   "descrizione": "Verifica se nel tuo Comune sono presenti stabilimenti industriali e se sono inseriti nell&#x27;elenco degli impianti a rischio per i quali è previsto un piano di emergenza esterna in caso di incidente. Consulta il Piano comunale di Protezione Civile e leggi cosa fare in caso di incidente industriale.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.provincia.mb.it/export/sites/monza-brianza/doc/protezione_civile/VADEMECUM-AFFRONTARE-LEMERGENZA-Provincia-di-Monza-e-della-Brianza.pdf",
+   "titolo": "COSA FARE, COSA SAPERE Affrontare l’emergenza Settore Strade e Viabilità",
+   "descrizione": "COSA FARE, COSA SAPERE · Affrontare · l’emergenza · Settore Strade e Viabilità · Servizio Sicurezza sul Lavoro e Protezione Civile · L’ambiente che ci ospita è un ecosistema vivo in costante · mutamento, e l’uomo ha fin da subito dovuto imparare a convivere · con gli eventi naturali ...",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://servizio-nazionale.protezionecivile.gov.it/it/attivita/emergenza/index.html",
+   "titolo": "Emergenza | Dipartimento della Protezione Civile",
+   "descrizione": "Per assicurare l’impiego tempestivo di forze e risorse, anche prima della delibera dello stato di emergenza, il Presidente del Consiglio dei Ministri, su proposta del Capo del Dipartimento della Protezione Civile e su richiesta della Regione o Provincia Autonoma interessata, può decretare lo stato di mobilitazione del Servizio Nazionale. La mobilitazione straordinaria, coordinata dal Dipartimento, supporta i sistemi regionali attraverso il coinvolgimento delle colonne mobili di altre Regioni e Province Autonome, del volontariato organizzato di protezione civile e delle strutture operative nazionali.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.laleggepertutti.it/590404_protezione-civile-cose-e-cosa-fa",
+   "titolo": "Protezione civile: cos’è e cosa fa?",
+   "descrizione": "Il Servizio nazionale di protezione civile non solo deve intervenire nel caso di calamità, ma deve anche cercare di prevenire detti eventi. Sono quindi attività di protezione civile quelle volte alla previsione e prevenzione dei rischi, al soccorso delle popolazioni, al superamento dell’emergenza e alla mitigazione del rischio.",
+   "data": "2022-12-23T16:56:28"
+  },
+  {
+   "q": 2,
+   "url": "https://www.regione.liguria.it/homepage-protezione-civile/come-fare-per/informazioni-emergenza.html",
+   "titolo": "protezione civile - informarsi in caso d'emergenza - Regione Liguria",
+   "descrizione": "è possibile contattare il Settore Protezione civile della Regione Liguria tramite centralino regionale al numero 010 54851 · In caso di allerta Regione Liguria attiva la Sala Operativa Regionale (Sor) di Protezione Civile contattabile ai seguenti numeri di telefono 010 548 5990 010 548 5991",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.protezionecivilegenzano.it/manuale/131-diritto-responsabilita-etica/",
+   "titolo": "Diritto, responsabilità ed etica nelle emergenze — Protezione Civile Genzano di Roma",
+   "descrizione": "La protezione civile esercita, in emergenza, poteri straordinari: può derogare alle leggi ordinarie, requisire, spendere in fretta, ordinare evacuazioni. È un potere necessario, ma proprio per questo va incardinato nel diritto e governato ...",
+   "data": "2026-06-10T11:58:13"
+  },
+  {
+   "q": 2,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/cosa-fare-prima/",
+   "titolo": "Cosa fare prima | Dipartimento della Protezione Civile",
+   "descrizione": "• Tieni in casa una cassetta di pronto soccorso, una torcia elettrica, una radio a pile, e assicurati che ognuno sappia dove sono. • Informati se esiste e cosa prevede il Piano di protezione civile del tuo Comune: se non c’è, pretendi che sia predisposto, così da sapere come comportarti in caso di emergenza.",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.protezionecivile.gov.it/it/foto-e-video/",
+   "titolo": "Foto e video | Dipartimento della Protezione Civile",
+   "descrizione": "Evento di lancio &quot;CapRischio – Strategie di protezione civile per i territori 21-27&quot; Foto · CapRischio streaming evento Acquario Romano 13 luglio 2026 · Video · Il Palacongresso di Rimini ospita ExpoAID dal 25 al 27 giugno 2026 · Foto · Terremoto in Venezuela 2026 ·",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/c/DipartimentoProtezioneCivile/live",
+   "titolo": "Dipartimento della Protezione Civile - YouTube",
+   "descrizione": "AboutPressCopyrightContact usCreatorsAdvertiseDevelopersTermsPrivacyPolicy &amp; SafetyHow YouTube worksTest new featuresNFL Sunday Ticket · © 2026 Google LLC · Dipartimento della Protezione Civile - YouTube",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/channel/UC4fru33Tzpu0UhCIHChiNFA?cbrd=1",
+   "titolo": "Dipartimento della Protezione Civile - YouTube",
+   "descrizione": "Questo è il canale ufficiale del Dipartimento della Protezione Civile della Presidenza del Consiglio dei Ministri. I video sono realizzati dal Dipartimento della Protezione Civile e tutelati dalla licenza Creative Commons Attribuzione 4.0 Internazionale (CC BY 4.0), disponibile al seguente ...",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.protezionecivile.gov.it/it/video/la-protezione-civile-incontra-graziano-graziani/",
+   "titolo": "La Protezione Civile incontra Graziano Graziani | Dipartimento della Protezione Civile",
+   "descrizione": "Dipartimento della Protezione Civile-Presidenza del Consiglio dei Ministri",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://ameve.eu/potenza-nuovo-video-per-rompere-il-silenzio-sulle-violenze-di-genere/",
+   "titolo": "Potenza: nuovo video per rompere il silenzio sulle violenze di genere - AmeVe Blog",
+   "descrizione": "Il Comune di Potenza ha dato ufficialmente il via alla nuova fase del progetto SOSteniamo con la pubblicazione del secondo video di sensibilizzazione dedicato alle donne vittime di violenza. Questa iniziativa si inserisce in una rete territoriale strutturata che mira a prevenire gli abusi, favorire l’emersione dei casi di disagio e garantire protezione immediata.",
+   "data": "2026-10-21T02:57:13"
+  },
+  {
+   "q": 3,
+   "url": "http://www.protezionecivile.gov.it/jcms/it/view_gal.wp?contentId=GAL36689&numelem=7",
+   "titolo": "Dettaglio Galleria | Dipartimento Protezione Civile",
+   "descrizione": "www.protezionecivile.gov.it è il sito istituzionale del Dipartimento della Protezione Civile-Presidenza del Consiglio dei Ministri. Contenuti testuali, multimediali e i dati aggregati su questo sito sono tutelati dalla licenza Creative Commons Attribuzione - Non commerciale - Condividi allo stesso modo 3.0 Unported License.",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.protezionecivile.gov.it/en/video/il-volontariato-di-protezione-civile/",
+   "titolo": "Il volontariato di protezione civile | Dipartimento della Protezione Civile",
+   "descrizione": "Dipartimento della Protezione Civile-Presidenza del Consiglio dei Ministri",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.protezionecivile.gov.it/it/video/stati-generali-della-protezione-civile-2025/",
+   "titolo": "Stati Generali della Protezione Civile 2025 | Dipartimento della Protezione Civile",
+   "descrizione": "Il video racconto della prima edizione degli Stati Generali della Protezione Civile che si sono tenuti a Roma dal 4 al 6 aprile 2025.",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/il-glossario-della-protezione-civile-lis-una-prevenzione-inclusiva/",
+   "titolo": "Il glossario della protezione civile in LIS per una prevenzione inclusiva | Dipartimento della Protezione Civile",
+   "descrizione": "La rubrica prevede la pubblicazione settimanale, sui canali social e sul canale YouTube di Abili a proteggere, di brevi video nei quali un termine del glossario della protezione civile viene tradotto in Lingua dei Segni Italiana (LIS).",
+   "data": "2025-09-30T11:32:50"
+  },
+  {
+   "q": 4,
+   "url": "https://www.redattoresociale.it/article/notiziario/emergenza_coronavirus_gli_aggiornamenti_della_protezione_civile_in_lis",
+   "titolo": "Emergenza Coronavirus: gli aggiornamenti della Protezione civile in Lis - Redattore Sociale",
+   "descrizione": "A partire dal 25 febbraio, le conferenze stampa giornaliere della Protezione Civile sono tradotte in Lingua dei Segni Italiana con sottotitoli attivabili grazie all&#x27;intervento dell&#x27;Ens e dell&#x27;Ufficio per le politiche in favore delle persone ...",
+   "data": "2020-02-26T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.lastampa.it/topnews/primo-piano/2020/03/18/news/traduco-per-i-sordi-il-bollettino-cerco-di-tutelare-i-piu-deboli-1.38605210/",
+   "titolo": "“Traduco per i sordi il bollettino, cerco di tutelare i più deboli” - La Stampa",
+   "descrizione": "E poi, alle 18, c’è lei, la presenza silenziosa che nello scadenzare lento dei giorni senza tempo affianca il commissario Borrelli traducendo i numeri dell’epidemia nella morbida lingua dei segni. Susanna di Pietra, 33 anni, novella signorina Buonasera, è diventata suo malgrado un’icona di questa stagione sospesa, la professionista a cui la Protezione Civile ha affidato il compito d’informare i non udenti ma anche, implicitamente, il volto normale che ci rassicura più dei messaggi chiusi in casa di tanti vip.",
+   "data": "2020-03-17T21:16:45"
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivile.gov.it/en/notizia/civil-protection-glossary-italian-sign-language-inclusive-prevention/index.html",
+   "titolo": "The civil protection glossary in Italian Sign Language for inclusive prevention | Dipartimento della Protezione Civile",
+   "descrizione": "On September 23, in celebration of the International Day of Sign Languages, Abili a proteggere launched a new initiative focused on accessibility and inclusive communication: a civil protection glossary in Italian Sign Language (LIS).",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivilegenzano.it/lis/",
+   "titolo": "Contenuti in Lingua Italiana dei Segni (LIS) — Protezione Civile Genzano di Roma",
+   "descrizione": "La Lingua Italiana dei Segni (LIS) è la lingua delle persone sorde segnanti in Italia.",
+   "data": "2026-05-24T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.abiliaproteggere.net/2020/02/25/conferenze-stampa-lis/",
+   "titolo": "Emergenza Coronavirus: conferenze stampa in LIS - Abili a proteggere",
+   "descrizione": "A partire da oggi 25 febbraio gli appuntamenti con la stampa saranno tradotti in Lingua dei Segni Italiana da un interprete Lis dell&#x27;Ens, Ente Nazionale Sordi, affinché anche i cittadini sordi segnanti possano essere informati riguardo alla ...",
+   "data": "2020-02-25T10:02:28"
+  },
+  {
+   "q": 4,
+   "url": "https://www.linguisticamente.org/non-uno-di-meno-riconoscimento-della-lis-ed-esercizio-dei-diritti-di-cittadinanza/",
+   "titolo": "Non uno di meno! Riconoscimento della LIS ed esercizio dei diritti di cittadinanza - Linguisticamente",
+   "descrizione": "Questa dimensione pubblica, che ... alla lingua dei segni dimostrano di essere molto attive (si pensi agli spazi virtuali divenuti luogo di incontro, condivisione e informazione per migliaia di persone sorde come Vlog 33 e LIS 360º), ha raggiunto la massima evidenza con la pandemia e il primo lockdown. Indubbiamente, infatti, quando dal 25 febbraio 2020 la presenza dell’interprete LIS alle conferenze stampa della Protezione Civile è divenuta ...",
+   "data": "2021-05-14T10:17:28"
+  },
+  {
+   "q": 4,
+   "url": "https://www.donnemagazine.it/susanna-di-pietra-chi-e-linguaggio-dei-segni/",
+   "titolo": "Chi è Susanna Di Pietra, l’interprete del linguaggio dei segni | Donne Magazine",
+   "descrizione": "Chi è Susanna Di Pietra, l’interprete che utilizza il linguaggio dei segni? La vediamo tutti i giorni alle ore 18:00 al fianco di Angelo Borrelli, il capo del Dipartimento della Protezione Civile e durante le conferenze, si occupano di comunicare ...",
+   "data": "2020-04-07T14:35:12"
+  },
+  {
+   "q": 4,
+   "url": "https://www.lissubito.com/",
+   "titolo": "Movimento LIS Subito APS -",
+   "descrizione": "Riepilogo relativo alla situazione dei fondi deliberati in riferimento alla Legge della Regione Lazio n. 6 del 28 maggio 2015, che riguarda il riconoscimento della Lingua dei Segni. Nel video… ... Subito a seguito del DPCM 26/04/2020 Movimento LIS Subito e Emergenza Sordi hanno lavorato con ...",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://documenti.camera.it/_dati/leg16/lavori/stampati/html/testoarticoli/16PDL0005630.html",
+   "titolo": "Camera",
+   "descrizione": "1. L&#x27;utilizzo della LIS è consentito e agevolato nei rapporti con le amministrazioni pubbliche e con gli enti locali, nonché nei procedimenti giudiziari civili e penali. 2. È garantito l&#x27;insegnamento della LIS nelle scuole primaria e secondaria di primo grado nonché l&#x27;utilizzo dell&#x27;interprete ...",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://documenti.camera.it/Leg18/Dossier/Pdf/AS0147.Pdf",
+   "titolo": "Riconoscimento della lingua dei segni italiana e disposizioni",
+   "descrizione": "Viene infatti sancito che, in ... persone sorde e con disabilità uditiva. Il comma 2 aggiunge il principio che la · Repubblica riconosce la lingua dei segni italiana (LIS) come lingua ......",
+   "data": "2020-07-28T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.tusciaup.com/susanna-di-pietra-interprete-lingua-dei-segni-protezione-civile/161389",
+   "titolo": "Susanna Di Pietra, interprete lingua dei segni Protezione Civile | TusciaUp",
+   "descrizione": "Nata da genitori sordi, “bilingue”- come orgogliosamente tiene a precisare – la 32enne romana – balzata alle cronache nazionali per le traduzioni quotidiane nella sede della Protezione Civile – ha accolto con favore ed entusiasmo di incontrare l’associazione del Presidente Alfredo Boldorini. “Da dodici anni lavoro come assistente alla comunicazione e interprete LIS – ricorda Susanna –. Sono iscritta al corso di laurea in Scienze della formazione primaria. Essendo nata da genitori sordi ho subito avuto a che fare con la lingua dei segni, ma con l’aiuto dei miei nonni, tutti udenti, mi sono esposta da subito anche all’italiano.",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.italiasera.it/susanna-di-pietra-chi-e-linterprete-del-linguaggio-dei-segni-scelta-per-le-conferenze-della-protezione-civile/",
+   "titolo": "Susanna Di Pietra, chi è l'interprete del linguaggio dei segni scelta per le conferenze della Protezione Civile",
+   "descrizione": "Nelle ultime ore la Di Pietra ha rilasciato un’intervista al quotidiano La Stampa, ecco chi è l’interprete del linguaggio dei segni che ogni giorno ci accompagna nelle conferenze della Protezione Civile delle 18. Susanna Di Pietra è un’interprete LIS italiana di 33 anni e lavora come Assistente alla Comunicazione.",
+   "data": "2020-03-30T12:16:21"
+  },
+  {
+   "q": 4,
+   "url": "https://www.abiliaproteggere.net/2021/05/20/riconoscimento-lingua-dei-segni-italiana/",
+   "titolo": "La Repubblica riconosce la Lingua dei Segni Italiana - Abili a proteggere",
+   "descrizione": "In attuazione degli articoli 2 ... legge 3 marzo 2009, n. 18, la Repubblica riconosce, promuove e tutela la Lingua dei Segni Italiana (LIS) e la Lingua dei Segni Italiana Tattile (LIST)....",
+   "data": "2021-09-02T08:52:51"
+  },
+  {
+   "q": 4,
+   "url": "https://www.abilitychannel.tv/coronavirus-italia-aggiornamenti-protezione-civile-in-lis/",
+   "titolo": "Coronavirus Italia, aggiornamenti Protezione Civile in LIS",
+   "descrizione": "Coronavirus Italia, per i prossimi giorni la Protezione Civile aggiornerà la popolazione grazie anche a un interprete della Lingua dei Segni. Ecco come.",
+   "data": "2020-03-02T09:58:04"
+  },
+  {
+   "q": 4,
+   "url": "https://tv.fanpage.it/susanna-di-pietra-interprete-linguaggio-dei-segni-protezione-civile-i-miei-genitori-sono-sordi/",
+   "titolo": "Susanna Di Pietra, interprete lingua dei segni Protezione Civile: \"I miei genitori sono sordi\"",
+   "descrizione": "Susanna Di Pietra è l’interprete LIS (Lingua italiana dei segni) a cui l’Ente Nazionale Sordi ha conferito l’incarico di presenziare alla conferenza stampa quotidiana della Protezione Civile per aggiornare i non udenti sull’emergenza ...",
+   "data": "2020-04-07T13:27:26"
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivile.gov.it/static/8ddb0594f61977c6e19c4c682ae972bc/allegato-b-simbologia.pdf",
+   "titolo": "Allegato B - Simbologia",
+   "descrizione": "l’obiettivo di rendere disponibili, secondo un linguaggio universale e facilmente accessibile, una · serie di icone per la rappresentazione cartografica dei principali tematismi contenuti nei piani di ... internazionali e nazionali disponibili, al fine di valutarne l’adattabilità con gli elementi contenuti ... Nazioni Unite quale “scelta grafica” di riferimento ed integrata, per alcuni elementi, con le icone · predisposte dal Dipartimento della protezione civile ...",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.bigodino.it/attualita/chi-e-susanna-di-pietra-linterprete-linguaggio-dei-segni-protezione-civile.html",
+   "titolo": "Chi è Susanna Di Pietra, l'interprete del linguaggio dei segni delle protezione civile",
+   "descrizione": "Susanna Di Pietra è l’interprete che in questi giorni si vede sempre molto spesso accanto al capo della Protezione Civile e che accompagna i suoi discorsi con il linguaggio dei segni, per poter rendere comprensibile il discorso a tutti.",
+   "data": "2020-03-31T12:05:32"
+  },
+  {
+   "q": 4,
+   "url": "https://twitter.com/DPCgov/status/1238511058450604033",
+   "titolo": "Dipartimento Protezione Civile on X: \"🔴 #Coronavirus #13marzo ore 18 Il Capo Dipartimento Borrelli fa il punto sugli ultimi sviluppi dell’emergenza. Anche oggi sarà presente un’interprete LIS per la traduzione in lingua dei segni. Segui la diretta 👇🏻 https://t.co/9529bPpWNG\" / X",
+   "descrizione": "🔴 #Coronavirus #13marzo ore 18 Il Capo Dipartimento Borrelli fa il punto sugli ultimi sviluppi dell’emergenza. Anche oggi sarà presente un’interprete LIS per la traduzione in lingua dei segni. Segui la diretta 👇🏻 https://t.co/9529bPpWNG",
+   "data": "2020-03-13T20:40:06"
+  },
+  {
+   "q": 4,
+   "url": "https://www.comune.trento.it/Vivere-il-comune/Approfondimenti/Il-Piano-di-protezione-civile-comunale-in-Lingua-dei-segni-italiana-Lis",
+   "titolo": "Il Piano di protezione civile comunale in Lingua dei segni italiana (Lis) / Approfondimenti / Vivere il comune / Homepage - Comune di Trento",
+   "descrizione": "I principali concetti di protezione civile comunale comunicati in forma di video con la lingua dei segni. Realizzati in collaborazione con l&#x27;Ente nazionale per la protezione e l&#x27;assistenza dei sordi (Ens) e il Tavolo Graziella Anesi.",
+   "data": "2025-11-19T15:09:18"
+  },
+  {
+   "q": 5,
+   "url": "https://www.protezionecivile.gov.it/it/dipartimento/contact-center/contatti-utili/",
+   "titolo": "Contatti utili | Dipartimento della Protezione Civile",
+   "descrizione": "ln questa sezione sono raccolti, suddivisi per Regione, gli indirizzi web, i numeri di telefono, le email e le Pec delle Protezioni civili delle Regio",
+   "data": ""
+  },
+  {
+   "q": 5,
+   "url": "https://www.protezionecivile.gov.it/static/2d9870aa9d31f154966e3d97de19244e/Fate_presto_-_volume_I.pdf",
+   "titolo": "LE EMERGENZE NELLE PRIME PAGINE",
+   "descrizione": "Loading",
+   "data": ""
+  },
+  {
+   "q": 5,
+   "url": "https://www.protezionecivile.gov.it/static/1d96c7a7b9ee0868112bdd9a05db8c69/volume-pc-ita-14-09-2022-low.pdf",
+   "titolo": "La protezione civile in Italia Testo istituzionale di riferimento",
+   "descrizione": "dagli anni Ottanta, il nostro Paese si è dotato di un sistema di protezione civile",
+   "data": ""
+  },
+  {
+   "q": 5,
+   "url": "https://prefettura.interno.gov.it/sites/default/files/11/2024-09/vademecum_di_protezione_civile_0.pdf",
+   "titolo": "VADEMECUM VADEME DI DI DI PROTEZIONE PROTEZI CIVILE CIVILE CIVI",
+   "descrizione": "Civile. Dura in carica cinque anni. Il Cod. Prot. Civ. distingue: ... I Comuni svolgono le seguenti funzioni (art. 12, commi 2 e 6, Cod. Prot. ... Cos’è un piano di emergenza? (pag. 36) Le domande alle quali occorre rispondere con un piano di ... Il piano di emergenza (pag. 39) La struttura di un piano di protezione civile (pag.",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/formazione/easy-to-read-scuola/",
+   "titolo": "Easy-to-Read per le scuole — Protezione Civile Genzano di Roma",
+   "descrizione": "Questa pagina raccoglie schede semplificate di protezione civile per la scuola. Sono utili quando in classe ci sono: alunni con disabilità intellettiva o disturbi dello spettro autistico; ... Le schede affiancano i kit didattici, le schede ...",
+   "data": "2026-10-23T00:00:00"
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/manuale/01-che-cose-la-protezione-civile/",
+   "titolo": "Che cos'è la protezione civile — Protezione Civile Genzano di Roma",
+   "descrizione": "Definizione, finalità e principi secondo il Codice del 2018: una funzione pubblica esercitata da un sistema, per tutelare vita, beni, animali e ambiente dai disastri.",
+   "data": "2026-06-10T11:12:17"
+  },
+  {
+   "q": 6,
+   "url": "https://libriz.it/manuali/manuali-protezione-civile/",
+   "titolo": "▷ Migliori manuali di protezione civile 2026 - Classifica Manuali",
+   "descrizione": "Ecco una lista di 11 manuali di protezione civile che puoi iniziare a leggere oggi stesso! ... Trama: Difendere cittadini e proprietà da frane, alluvioni, terremoti e altri disastri è un sentimento sp...",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://discrimen.it/wp-content/uploads/AA.VV_.-Protezione-civile_Il-sistema-di-protezione-civile.pdf",
+   "titolo": "Protezione civile e responsabilità collana a cura di",
+   "descrizione": "Seguendo la coerenza del · ... e si radica nel territorio, la modifica del Titolo Quinto · non solo introduce in Costituzione il termine protezione civile, precedentemente...",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivile.gov.it/static/581f1037d4772fd48eac146e38abe867/MAGAZINE14BASSAdefinitivo.pdf",
+   "titolo": "PROTEZIONE CIVILE 2.0",
+   "descrizione": "fosse l’account della Protezione civile nazionale. Sono arrivate così telefonate e messaggi da ogni parte · d’Italia in cui mi chiedevano: “Io che devo fare?”. Ma se un cittadino di Firenze mi chiedeva cosa fare, la responsabilità non era mia… il problema è che – · e la giornata servirà anche a chiarire questo – bisogna imparare a leggere ...",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://www.macrolibrarsi.it/libri/__protezione-civile-libro.php",
+   "titolo": "Protezione Civile — Libro di Mario Moiraghi",
+   "descrizione": "Partendo da queste considerazioni, il testo, aggiornato al 2013, intende fornire una base di conoscenze e di concetti, sulla quale costruire una chiave di lettura per la conoscenza delle tematiche e un metodo per la soluzione dei problemi, nel campo di quella complessa materia denominata Protezione Civile. Scritte solo da chi ha acquistato il prodotto su Macrolibrarsi. ... Scrivi una recensione pertinente e con lunghezza superiore a 120 caratteri sul prodotto che hai acquistato su Macrolibrarsi. La nostra redazione ti premierà con 30 punti + 100 EXTRA che potrai utilizzare per i tuoi prossimi acquisti. Recensioni con meno di 120 caratteri non genereranno punteggio. (Leggi il regolamento) Scrivi una recensione + 130 pt",
+   "data": "2014-01-01T00:00:00"
+  },
+  {
+   "q": 6,
+   "url": "https://www.slideshare.net/slideshow/slide-protezione-civile/68188684",
+   "titolo": "Slide protezione civile | PDF",
+   "descrizione": "La protezione civile in Italia è un sistema complesso volto a tutelare persone, beni e ambiente dai danni di calamità naturali e altre emergenze. Fondata con la legge 225 del 1992, essa coinvolge vari enti e il volontariato, con un forte principio ...",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.protezionecivilegenzano.it/tabelle-comunicazione/",
+   "titolo": "Tabelle di comunicazione (CAA) — Protezione Civile Genzano di Roma",
+   "descrizione": "Sono uno strumento di Comunicazione Aumentativa Alternativa (CAA): aiutano persone con afasia (per esempio dopo un ictus), persone con disabilità cognitive, persone che non parlano italiano, bambini, anziani in difficoltà e chiunque, sotto ...",
+   "data": "2026-10-29T21:28:28"
+  },
+  {
+   "q": 7,
+   "url": "https://www.protezionecivilegenzano.it/formazione/schede-stampabili/tabella-caa-emergenza-primaria/",
+   "titolo": "Scheda stampabile: Comunicare con i simboli in emergenza (CAA) — Scuola Primaria",
+   "descrizione": "La Comunicazione Aumentativa Alternativa (CAA) è un insieme di strumenti — qui una tabella di pittogrammi — che affianca la parola, senza mai sostituire il testo o la voce.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.abiliaproteggere.net/2020/09/19/comunicazione-aumentativa-e-alternativa-che-cose/",
+   "titolo": "Abili a proteggere : Comunicazione Aumentativa e Alternativa: che cos’è?",
+   "descrizione": "La CAA, come detto, non si propone di sostituire il linguaggio verbale, ma, al contrario, proprio perché “aumentativa”, prevede l’intervento simultaneo di un medium o di uno strumento alternativo insieme al linguaggio orale standard, che accompagna il simbolo mediante il rinforzo da parte del partner comunicativo che pronuncia ad alta voce. Il simbolo grafico diventa quindi, nella CAA, un fondamentale strumento di potenziamento dello stimolo verbale orale in entrata, e, qualora sussistano le possibilità, accompagna e non inibisce la produzione verbale in uscita.",
+   "data": "2022-09-19T16:22:23"
+  },
+  {
+   "q": 7,
+   "url": "https://www.risk-pedia.it/schede-caa.html",
+   "titolo": "Schede CAA - risk-pedia",
+   "descrizione": "Schede CAA Protezione Civile",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.abiliaproteggere.net/2022/11/11/in-toscana-una-giornata-io-non-rischio-inclusiva/",
+   "titolo": "Abili a proteggere : Informare sui rischi con la CAA: l’iniziativa dell’associazione Crescere",
+   "descrizione": "Scopo della giornata è stato quello di diffondere le buone pratiche di protezione civile anche ai ragazzi con disabilità, attraverso l&#x27;aiuto dei loro educatori e dei loro familiari, con l&#x27;ausilio di attività interattive quali giochi dimostrativi, l&#x27;utilizzo della lavagna LIM e l&#x27;illustrazione dei piccoli manuali informativi, basati sul materiale messo a disposizione dei volontari di Protezione Civile per la Campagna io non rischio. I manuali sono stati creati, infatti, appositamente con il metodo di scrittura CAA (Comunicazione Aumentativa Alternativa), in modo da rendere le informazioni accessibili alle persone con specifiche disabilità in ambito comunicativo.",
+   "data": "2022-11-11T16:43:49"
+  },
+  {
+   "q": 7,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/il-dipartimento-expoaid-2026/",
+   "titolo": "Il Dipartimento a ExpoAID 2026 | Dipartimento della Protezione Civile",
+   "descrizione": "ExpoAID 2026 sarà anche l’occasione per presentare al pubblico le schede in CAA-Comunicazione Aumentativa Alternativa – promosse dal Dipartimento in collaborazione con Abili a proteggere e realizzate dall’Istituto Leonarda Vaccari – per avvicinare le persone con bisogni comunicativi complessi alle buone pratiche da adottare in caso di terremoto, alluvione e incendi boschivi.",
+   "data": "2026-06-24T00:32:26"
+  },
+  {
+   "q": 7,
+   "url": "https://www.abiliaproteggere.net/2024/10/29/software-per-la-caa-quali-e-come-utilizzarli-casi-di-studio/",
+   "titolo": "Abili a proteggere : Software per la CAA, quali e come utilizzarli: casi di studio",
+   "descrizione": "... I software di Comunicazione Aumentativa e Alternativa (CAA) come Clicker 8, Boardmaker 7 e The Grid 3 sono strumenti cruciali per favorire la comunicazione di persone con difficoltà linguistiche e cognitive, offrendo soluzioni che vanno ...",
+   "data": "2024-10-29T15:51:37"
+  },
+  {
+   "q": 7,
+   "url": "https://bo.cts.istruzioneer.it/caa/cosa-e-la-caa/",
+   "titolo": "Cosa è la CAA – CTS Bologna",
+   "descrizione": "La CAA, come detto, non si propone di sostituire il linguaggio verbale, ma, al contrario, proprio perché “aumentativa”, prevede l’intervento simultaneo di un medium o di uno strumento alternativo insieme al linguaggio orale standard, che accompagna il simbolo mediante il rinforzo da parte del partner comunicativo che pronuncia ad alta voce. Il simbolo grafico diventa quindi, nella CAA, un fondamentale strumento di potenziamento dello stimolo verbale orale in entrata, e, qualora sussistano le possibilità, accompagna e non inibisce la produzione verbale in uscita.",
+   "data": "2022-04-20T10:26:43"
+  },
+  {
+   "q": 7,
+   "url": "https://it.wikipedia.org/wiki/Comunicazione_aumentativa_e_alternativa",
+   "titolo": "Comunicazione aumentativa e alternativa - Wikipedia",
+   "descrizione": "Con Comunicazione Aumentativa e ... italiano CAA) si indica l&#x27;insieme di conoscenze, tecniche, strategie e tecnologie volte a compensare difficoltà gravi e durature nell&#x27;espressione o nella comprensione del linguaggio orale o scritto, sostituendo o integrando i canali comunicativi naturali nelle persone con bisogni comunicativi complessi. Il termine Aumentativa indica che l&#x27;intervento non si limita a sostituire le modalità comunicative compromesse, ma analizza e potenzia le competenze ...",
+   "data": "2026-08-22T14:52:04"
+  },
+  {
+   "q": 7,
+   "url": "https://www.isaacitaly.it/wp-content/uploads/2018/02/PRINCIPI-CAA.pdf",
+   "titolo": "ISAAC Italy PRINCIPI E PRATICHE in CAA",
+   "descrizione": "Il temine “aumentativa” sta ad indicare come tecniche, metodi, strumenti di CAA siano tesi, in prima istanza, non a sostituire modalità di comunicazione già presenti ma ad accrescere la comunicazione naturale attraverso · il potenziamento delle abilità presenti e la valorizzazione delle modalità naturali4 (orali, mimico-gestuali,",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.isaacitaly.com/la-caa/",
+   "titolo": "La CAA – Isaac Italy",
+   "descrizione": "Si tratta di un approccio che tende ... vita. ... 1La Comunicazione Aumentativa e Alternativa è un approccio che, mettendo insieme strumenti e strategie, aumenta le possibilità di comunicare, partecipare e autodeterminarsi....",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.scuola.net/news/393/cos-e-la-comunicazione-aumentativa-alternativa-e-come-implementarla-a-scuola",
+   "titolo": "Comunicazione Aumentativa Alternativa: cos'è, quando e come si utilizza - Scuola.net",
+   "descrizione": "La CAA si utilizza per comunicare con persone con Bisogni Comunicativi Complessi, ossia quegli utenti in età pediatrica e adulta che, per le più svariate condizioni congenite, permanenti o temporanee, presentano una disabilità a livello ...",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://istitutosantachiara.it/la-comunicazione-aumentativa-alternativa-caa-lecce-logopedia/",
+   "titolo": "CAA: Comunicazione Aumentativa Alternativa » Istituto Santa Chiara",
+   "descrizione": "La CAA aiuta bambini e adulti con difficoltà di linguaggio a esprimersi meglio, valorizzando le loro potenzialità comunicative.",
+   "data": "2025-10-29T15:47:14"
+  },
+  {
+   "q": 7,
+   "url": "https://eubiossrl.it/che-cose-la-caa-obiettivi-metodi-ed-efficacia/",
+   "titolo": "Che cos’è la CAA: obiettivi, metodi ed efficacia - Eubios s.r.l.",
+   "descrizione": "Benessere emotivo: riduce frustrazione, isolamento e comportamenti problema. Una meta-analisi della University of Utrecht (2023) ha evidenziato un aumento del 78% delle iniziative comunicative dopo sei mesi di utilizzo della CAA.",
+   "data": "2025-06-18T15:41:46"
+  },
+  {
+   "q": 7,
+   "url": "https://cts.besta.it/cts/comunicazione-aumentativa-alternativa/",
+   "titolo": "Comunicazione Aumentativa Alternativa – CTS Treviso",
+   "descrizione": "Non esiste alcuna evidenza scientifica che l’uso della CAA inibisca o interferisca nello sviluppo o nel recupero del linguaggio verbale. La Comunicazione Aumentativa e Alternativa include diversi sistemi di simboli, sia grafici (immagini, disegni, pittogrammi, parole o lettere) sia gestuali (mimica, gesti o segni manuali) e, nel primo caso, richiede anche l’uso di prodotti di supporto.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://usrfvg.gov.it/archivio/export/sites/default/USRFVG/allegati/archivio_file/materiali/01_Autismo_e_CAA_Sforzina.pdf",
+   "titolo": "La Comunicazione Aumentativa Alternativa nei Disturbi dello Spettro autistico",
+   "descrizione": ",RICEVERE, DARE INFORMAZIONI ATTRAVERSO LA LINGUA DEI SEGNI ,IL SISTEMA BRAILLE, LA CAA · E .ALTRI MEZZI ACCESSIBILI. ART 7 GARANTISCE AI BAMBINI CON DISABILITA IL DIRITTO DI ESPRIMERE LE PROPRIE OPINIONI · LIBERAMENTE IN RAPPORTO ALLA LORO ETA’ E MATURITA, SU BASE DI EGUAGLIANZA CON GLI · ALTRI BAMBINI.. ART.9 CONSENTIRE ALLE PERSONE CON DISABILTA’ DI VIVERE IN MANIERA INDIPENDENTE E · PARTECIPARE PIENAMENTE A TUTTI GLI AMBIENTI DI VITA: ACCESSIBILITA’..ALL’AMBIENTE · FISICO,AI TRASPORTI, ALLA COMUNICAZIONE.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://bambinimagici.it/blog/comunicazione-aumentativa-alternativa/cose-la-comunicazione-aumentativa-alternativa-caa/",
+   "titolo": "Cos’è la CAA Comunicazione Aumentativa Alternativa - Bambini Magici",
+   "descrizione": "La CAA è quindi un approccio che mira ad aumentare (aumentativa) e/o compensare (alternativa) difficoltà di comunicazione e di linguaggio verbale. Essa non si propone di sostituire il linguaggio verbale, ma in quanto aumentativa ha lo scopo ...",
+   "data": "2024-12-12T10:59:53"
+  },
+  {
+   "q": 7,
+   "url": "https://www.logospaf.it/blog/comunicazione-aumentativa-alternativa-caa-che-cose/",
+   "titolo": "Comunicazione aumentativa alternativa (CAA): che cos’è? - Logos PAF",
+   "descrizione": "Si definisce “Aumentativa” perché incrementa le modalità e le abilità comunicative naturali dell’individuo, potenziandole con tecniche, metodi e strumenti CAA specifici.",
+   "data": "2024-12-20T12:23:45"
+  },
+  {
+   "q": 8,
+   "url": "https://punto-service.it/blog/post/stampa-in-rilievo-e-braille.html",
+   "titolo": "Stampa tattile e Braille - Punto Service",
+   "descrizione": "L’installazione riporta la frase del premio Nobel per la pace 2014 Malala Yousafzai “Alzo la voce non perché voglio urlare ma perché tutti quelli che non hanno voce possano essere sentiti”. Ricollegandoci a quest&#x27;ultimo verso della frase, sulla panchina è stata inserita una pellicola trasparente con il messaggio trascritto dalla #BuonaStampa in Braille, voluto dall&#x27;UICI di Potenza, in modo tale che possa essere fruibile anche dalle persone non vedenti ed ipovedenti.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.disabilivisivi.it/ausili-tiflotecnici",
+   "titolo": "AUSILI TIFLOTECNICI - Disabilivisivi.it",
+   "descrizione": "Associazione nazionale per la promozione sociale e culturale dei non vedenti e degli ipovedenti ... Novità nel campo degli ausili tiflotecnici. Tribunale di Roma n. 127/2016 ... Questo numero contiene: 1. Sommario 2. Misuratori di liquidi parlanti 3. La tecnologia invisibile che fa vedere il calcio ai ciechi 4.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.uicipotenza.it/ausili-e-tecnologie/",
+   "titolo": "Ausili e tecnologie - UICI Potenza",
+   "descrizione": "Per svolgere le normali attività della vita quotidiana, i non vedenti devono servirsi di una vasta gamma di strumenti a loro destinati, che variano dal classico bastone bianco ad ausili tecnologicamente avanzati.Un elenco di questa strumentazione è incluso nel cosiddetto Nomenclatore Tariffario delle Protesi e precisamente: tavoletta edattilobraille per scrittura, bastone bianco, orologio tattile o […]",
+   "data": "2023-06-23T11:20:20"
+  },
+  {
+   "q": 8,
+   "url": "https://www.seberg.it/segnaletica-braille-per-non-vedenti/",
+   "titolo": "Segnaletica braille per non vedenti - Seberg Srl",
+   "descrizione": "Mai sottovalutare la potenza di una superficie in rilievo. Oggi parliamo di braille, una di quelle soluzioni silenziose che fanno una differenza enorme per chi ha bisogno di orientarsi in autonomia.",
+   "data": "2025-06-27T09:48:15"
+  },
+  {
+   "q": 8,
+   "url": "https://www.unioneciechi.bz.it/218",
+   "titolo": "Leggere | Unione Italiana dei Ciechi e degli Ipovedenti ETS APS Sezione Territoriale Alto Adige",
+   "descrizione": "Oltre all’utilizzo di un apparecchio di ingrandimento o di lettura i non vedenti e ipovedenti per leggere possono avvalersi di audiolibri. Questi possono essere ordinati in audioteche, di norma gratuitamente. Gli audiolibri su CD vengono spediti per posta senza bisogno di affrancatura. I ciechi che conoscono la scrittura braille possono noleggiare, presso specifiche biblioteche, libri e riviste in scrittura braille.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://protezionecivile.comune.fi.it/?p=8988",
+   "titolo": "Protezione civile a misura di non vedenti e ipovedenti – Protezione Civile",
+   "descrizione": "Sono disponibili e scaricabili i file audio su come prepararsi e quali comportamenti adottare in caso di rischio alluvione, terremoto, neve e ghiaccio e ondate di calore. «La collaborazione tra l’unione italiana ciechi e ipovedenti e la protezione civile – ha ricordato l’assessore Alessia Bettini –",
+   "data": "2017-09-15T22:05:25"
+  },
+  {
+   "q": 8,
+   "url": "https://www.abiliaproteggere.net/2025/01/17/dal-braille-allintelligenza-artificiale-come-plasmare-un-futuro-piu-accessibile/",
+   "titolo": "Abili a proteggere : Dal Braille all’intelligenza artificiale: come plasmare un futuro più accessibile",
+   "descrizione": "Le immagini o le infografiche diventano senza significato senza descrizioni per un utente cieco. Se potessi dare tre consigli per una comunicazione più inclusiva, sarebbero: utilizzare il testo alternativo per tutte le immagini, consentendo ai lettori di schermo di descriverle; aggiungere sottotitoli e descrizioni audio ai video per renderli più accessibili; riassumere i messaggi chiave di qualsiasi contenuto visivo, ad esempio delle infografiche». Ci sono delle idee sbagliate che le persone vedenti potrebbero avere riguardo al Braille?",
+   "data": "2025-01-17T09:15:49"
+  },
+  {
+   "q": 8,
+   "url": "https://www.mobilitaautonoma.org/per-il-committente-menu/la-normativa-italiana-sulle-barriere-percettive-per-i-disabili-visivi",
+   "titolo": "La normativa italiana sulle barriere percettive per i disabili visivi - Mobilitaautonoma.org",
+   "descrizione": "Nota bene: gli “apparecchi fonici”, di cui parla la norma, si identificano attualmente nei messaggi vocali che il non vedente riceve dai TAG RFG incorporati nelle piastre tattili o poste al disotto di esse (codifica LVE). Questi ultimi due commi sono importanti perché si riferiscono alla necessità di installare le mappe a rilievo e le targhe in braille; tali ausili non sarebbero individuabili in alcun modo da chi non vede, se non fossero segnalati mediante specifici indicatori tattili a terra .",
+   "data": "2021-09-27T14:54:17"
+  },
+  {
+   "q": 8,
+   "url": "https://www.abiliaproteggere.net/informazioni-utili/tecnologie-assistive/",
+   "titolo": "Tecnologie assistive - Abili a proteggere",
+   "descrizione": "Biblos: È un software di videoscrittura e stampa in Braille che offre diverse funzionalità avanzate, tra cui la possibilità di creare grafica tattile per le persone cieche o ipovedenti",
+   "data": "2025-09-08T08:23:10"
+  },
+  {
+   "q": 8,
+   "url": "https://www.ipovedentienonvedenti.it/ausili-per-non-vedenti/",
+   "titolo": "Ausili per non vedenti: strumenti e dispositivi per ciechi e ipovedenti | IPOVEDENTI E NON VEDENTI",
+   "descrizione": "Tra questi ausili per non vedenti rientrano anche quelli che facilitano la deambulazione come carrozzine e sedie ergonomiche. ... codice Braille permette la lettura e la scrittura a ciechi e ipovedenti.",
+   "data": "2024-03-21T09:26:55"
+  },
+  {
+   "q": 8,
+   "url": "https://www.uicpiemonte.it/per-vedere-oltre/manuale-per-vedere-oltre/soluzioni-per-la-fruibilita/",
+   "titolo": "Soluzioni per la Fruibilità « Unione Italiana Ciechi e Ipovedenti - Consiglio Regionale del Piemonte",
+   "descrizione": "È un piccolo volume costituito da 21 schede: nella parte alta della pagina, il disegno in rilievo dell’animale, il suo nome scientifico, una descrizione in italiano e la relativa traduzione in francese e infine la sovrascrittura in braille. In allegato si trova il CD, un approfondimento sulle caratteristiche di questi 21 animali e dell’ambiente in cui vivono. Le ultime due tracce del CD, raccontano la storia geologica del parco e per ultimo, la descrizione del percorso allestito per i non vedenti (da percorrere con walkman e cuffie a disposizione presso la sede del parco).",
+   "data": "2024-07-03T05:08:42"
+  },
+  {
+   "q": 8,
+   "url": "https://www.055firenze.it/art/209943/Un-bastone-elettronico-per-non-vedenti-lo-user-la-Protezione-civile-nelle-emergenze",
+   "titolo": "Un bastone elettronico per non vedenti: lo userà la Protezione civile nelle emergenze",
+   "descrizione": "Il secondo dispositivo si chiama LETIsmart VOCE, una sofisticata microelettronica, dal peso di soli 8 grammi, che si nasconde nel manico, fornendo informazioni vocali al non vedente su quello che lo circonda e permettendogli di interagire con l’ambiente urbano.",
+   "data": "2026-10-28T12:25:00"
+  },
+  {
+   "q": 8,
+   "url": "http://www.uiciechi.it/servizi/riviste/TestoRiv.asp?id_art=24541",
+   "titolo": "UIC - Organizzazione",
+   "descrizione": "Quel sentimento, a distanza di quasi un ventennio, è ancora ben vivo, poiché l&#x27;efficacia del Braille risulta pienamente attuale. Quel gruppo di promotori era costituito da diverse Organizzazioni Non Lucrative di Utilità Sociale ed Istituti che da moltissimi anni si occupano di disabilità visiva: l&#x27;Unione Italiana dei Ciechi e degli Ipovedenti, la storica associazione di categoria che nel 2020 ha festeggiato i suoi cento anni di attività e battaglie a tutela delle persone ipo e non vedenti, la Federazione Nazionale delle Istituzioni Pro-ciechi, che raccoglie gli enti preposti all&#x27;istruzion",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.redattoresociale.it/article/notiziario/tecnologia_nemica_per_i_ciechi_anche_radio_e_tv_diventano_off-limits_",
+   "titolo": "Tecnologia nemica, per i ciechi “anche radio e tv diventano off-limits” - Redattore Sociale",
+   "descrizione": "La colpa è della mancanza di guide vocali utili a orientarsi in “software adatti solo a laureati in materia”. Dal neo-presidente dell’Unione ciechi il punto della situazione: “Braille e audio devono andare a braccetto” · ROMA – “Siamo arrivati ad un punto in cui un cieco non riesce più nemmeno ad utilizzare autonomamente la radio o la televisione, apparecchi che spesso rappresentano la vita per un non vedente visto che sono una compagnia fondamentale per alleggerire il peso emotivo della cecità”: ad attaccare la sempre maggiore complessità della tecnologia, con “software per laureati in materia” e “nemmeno l’ombra di una guida vocale” è il neo presidente dell’Unione italiana dei ciechi e ipovedenti, Mario Barbuto, che spiega come l’avanzare della tecnologia non sempre renda la vita più facile a chi ha problemi di vista.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiciechi.it/servizi/riviste/TestoRiv.asp?Id_Art=23423",
+   "titolo": "Unione Italiana dei Ciechi e degli Ipovedenti ETS - APS",
+   "descrizione": "Negli ultimi 10 anni, si è diffuso il sistema NVDA, gratuito, che con comandi simili a quelli di Jaws, consente un buon controllo del PC da parte del non vedente. Il sistema operativo MacOs ha un suo screen reader gratuito, il Voice Over, che ha anche funzioni di ingrandimento per gli ipovedenti, che viene installato con il sistema. Attualmente non ci sono screen reader di prestazioni elevate che funzionino in Linux. - Stampanti Braille Le stampanti Braille consentono la stampa a rilievo, su carta, di un qualsiasi testo in formato elettronico (ASCII).",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiciechi.it/AttivitaInternazionali/inter/uic004.html",
+   "titolo": "braille",
+   "descrizione": "La tavoletta, che potremmo considerare arcaica, è invece ancora la più usata oggi dai ciechi che la collocano facilmente in una borsa. Tra i suoi difetti più gravi ricordiamo che il senso delle lettere in braille è necessariamente invertito tra la scrittura e la lettura in quanto il foglio di carta viene rovesciato e questo rappresenta un ostacolo per l’apprendimento del braille da parte di non vedenti con sviluppo ritardato della malattia.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.abiliaproteggere.net/2015/02/19/ottava-giornata-nazionale-del-braille-tecnologie-ciechi-e-ipovedenti/",
+   "titolo": "Abili a proteggere : Nuove tecnologie per l’inclusione di ciechi e ipovedenti",
+   "descrizione": "L’incontro del 21 febbraio, infatti, sarà anche l’occasione per presentare in anteprima UiciMo, applicazione sperimentale (App) elaborata da Fabio Goldoni, neolaureato all’Università di Modena e Reggio Emilia, che permetterà a tutti, e in primo luogo alle persone cieche e ipovedenti, di restare aggiornati, grazie al proprio smartphone, sulle attività sportive, i corsi di formazione e i servizi in genere “targati UICI”. «Il Centro di Cultura Accessibile che stiamo allestendo – annota dal canto suo Ivan Galiotto, presidente dell’UICI di Modena – avrà l’obiettivo di restituire quel diritto allo studio, alla cultura e all&#x27;inclusione sociale troppo spesso minato da contenuti e sistemi di informazione poco fruibili per un cieco».",
+   "data": "2022-01-31T08:00:59"
+  },
+  {
+   "q": 8,
+   "url": "https://www.regione.toscana.it/-/emergenze-colonna-mobile-protezione-civle-l-aiuto-di-letismart-per-ipovedenti-e-non-vedenti",
+   "titolo": "Emergenze, colonna mobile Protezione civile: l'aiuto di LetiSMART per ipovedenti e non vedenti - Regione Toscana",
+   "descrizione": "E&#x27; questo l&#x27;obiettivo del progetto che nasce dalla collaborazione tra l&#x27;Unione italiana ciechi e ipovedenti della Toscana (UICI) e la Protezione civile regionale, coadiuvati dai volontari di Anpas, Croce Rossa, Misericordie e Vab per la messa a punto dello strumento innovativo LetiSMART. Che Il 24 luglio 2021 diventerà standard nazionale per l’autonomia personale. La Protezione civile regionale sta lavorando ad un modulo della Colonna mobile Regione Toscana specifico per persone fragili, in particolare non vedenti e ipovedenti, da attivare in caso di emergenze di protezione civile, quando viene allestito il campo di assistenza alla popolazione.",
+   "data": "2021-06-15T00:00:00"
+  },
+  {
+   "q": 8,
+   "url": "https://toscana-accessibile.it/-/un-bastone-elettronico-per-non-vedenti.-lo-user%C3%A0-la-protezione-civile-nelle-emergenze",
+   "titolo": "Un bastone elettronico per non vedenti. Lo userà la Protezione civile nelle emergenze - Toscana Accessibile - Toscana Accessibile",
+   "descrizione": "Fuori dalle emergenze, LETIsmart aiuterà ciechi e ipovedenti a gestire i mezzi pubblici, i semafori assistiti, le situazioni di pericolo, i lavori in corso e a raggiungere in sicurezza i negozi e i punti di interesse. Per quanto riguarda la Protezione civile, sono già state fatte delle simulazioni pratiche coi volontari che hanno aiutato le persone non vedenti o ipovedenti ad orientarsi con il nuovo supporto del sistema bastone-radiofaro, così da essere preparati in caso di calamità.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.agendadigitale.eu/cultura-digitale/app-per-ipovedenti-quando-le-tecnologie-cambiano-la-qualita-della-vita/",
+   "titolo": "App per ipovedenti: quando le tecnologie cambiano la qualità della vita - Agenda Digitale",
+   "descrizione": "Permette agli utenti con disabilità visiva di scrivere SMS, mail e post sui social utilizzando il codice Braille. FotoOto è un’applicazione che trasforma le immagini in suoni. Per gli ipovedenti è molto utile quando non riescono a riconoscere un oggetto, infatti, grazie all’audio potrà intuire di cosa si sta parlando. Google Lookout utilizza la visione artificiale per aiutare le persone ipovedenti o non vedenti a svolgere attività in modo facile, semplificando l’acquisizione di informazioni e consentendo di svolgere le attività quotidiane, come smistare la posta, sistemare la spesa e altro ancora, in modo più efficiente.",
+   "data": "2024-05-22T07:58:45"
+  },
+  {
+   "q": 9,
+   "url": "https://www.disabili.com/legge-e-fisco/speciali-legge-a-fisco/invalidita-civile/pensione-per-i-sordomuti",
+   "titolo": "PENSIONE PER I SORDI | Disabili.com",
+   "descrizione": "La pensione per i sordi è una pensione non reversibile che spetta alla persona riconosciuta sorda, ossia con sordità congenita o acquisita durante l’età evolutiva ma non di natura psichica o dipendente da causa di guerra, di lavoro o di servizio, in stato di bisogno economico.",
+   "data": "2010-06-09T14:39:41"
+  },
+  {
+   "q": 9,
+   "url": "https://www.vita.it/storie-e-persone/emergenza-sordi-quando-unapp-ti-salva-la-vita/",
+   "titolo": "\"Emergenza sordi\": quando un'app ti salva la vita - Vita.it",
+   "descrizione": "«Il nostro obiettivo è quello di rendere inclusivi e accessibili l’ambito sanitario e socio-sanitario oltre a quello delle forze dell’ordine e della Protezione civile, permettendo ai non udenti di fruirne in eguaglianza con le altre persone». “Emergenza Sordi” da tempo crea video inclusivi con sottotitoli, voce e lingua dei segni italiana – LIS (la modalità in cui è stata realizzata anche l’intervista: «Attraverso la lingua dei segni italiana formiamo tutti, sordi e udenti, insegnando le manovre salvavita.",
+   "data": "2023-08-07T21:27:35"
+  },
+  {
+   "q": 9,
+   "url": "https://inca.it/tutto-su-salute-e-benessere/2645-prestazioni-per-sordita-civile.html",
+   "titolo": "Patronato INCA CGIL - PRESTAZIONI PER SORDITÀ CIVILE",
+   "descrizione": "L&#x27;Inca (Istituto Nazionale Confederale di Assistenza) difende i diritti dei lavoratori, delle lavoratrici e di tutti i cittadini italiani, anche residenti all&#x27;estero, per realizzare un sistema di protezione basato sui principi di uguaglianza e libertà.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.abiliaproteggere.net/2021/03/24/intervista-luca-rotondi-emergenza-sordi/",
+   "titolo": "Abili a proteggere : Intervista a Luca Rotondi, presidente di Emergenza Sordi",
+   "descrizione": "L&#x27;associazione ha poi stipulato un protocollo d&#x27;intesa con il Corpo Italiano di Soccorso dell&#x27;Ordine di Malta, Gruppo Monza Brianza, e insieme abbiamo creato Emergenza Sordi, ove collaborano persone sorde, una squadra che lavora insieme con un&#x27;unica finalità di vedere un domani proprio all&#x27;interno della squadra della Protezione civile anche persone sorde che possono lavorare non solo per i sordi, ma con i sordi.",
+   "data": "2021-07-02T08:48:23"
+  },
+  {
+   "q": 9,
+   "url": "https://onaresponsabilitamedica.it/invalidita-civile-prestazioni-assistenziali-sordi/",
+   "titolo": "Invalidità civile: le prestazioni assistenziali per i sordi",
+   "descrizione": "L’ONA-Osservatorio Nazionale Amianto e il suo presidente, l’Avvocato Bonanni, assistono tutti i cittadini con invalidità civile, compresi i sordi. Fornisco servizi di assistenza legale e medica gratuita. La pensione ai sordi è una prestazione economica rilasciata, su domanda, alle persone a cui è stata riconosciuta una sordità congenita o acquisita durante l’età evolutiva, cioè fino al compimento di 12 anni.",
+   "data": "2022-06-08T10:01:36"
+  },
+  {
+   "q": 9,
+   "url": "https://www.ens.it/presentazione-del-progetto-numero-unico-emergenza-112-sordi-ens-come-usarlo/",
+   "titolo": "Presentazione del progetto Numero Unico Emergenza “112 Sordi” – ENS – COME USARLO? - Ente Nazionale Sordi ETS-APS",
+   "descrizione": "Il 23 luglio 2021 l’ENS ha stipulato un Protocollo di intesa con il Ministero dell’Interno che ha reso operativo a livello nazionale il servizio 112 Sordi. Il servizio permette agli operatori del 112 e dei numeri di emergenza italiani di ...",
+   "data": "2025-07-09T06:40:28"
+  },
+  {
+   "q": 9,
+   "url": "https://www.sportellosociale-na.fe.it/?page_id=432",
+   "titolo": "Agevolazioni specifiche per persone sorde - Sportello Sociale Non Autosufficienza",
+   "descrizione": "Legge 381, con sordità prelinguale pari all’80%, e anche per gli invalidi civili per sordità bilaterale (ovvero con perdita uditiva bilaterale superiore a 275 hertz sull’orecchio migliore) Spese mediche . detrazione IRPEF 19% su spese sanitarie specialistiche e mezzi d’ausilio, solo sulla parte restante rispetto ai 129,11 euro Esenzione Ticket Sanitario . esclusa la quota fissa Assistenza Personale .",
+   "data": "2026-02-17T10:51:58"
+  },
+  {
+   "q": 9,
+   "url": "https://www.studioaquilani.it/sordit%C3%A0-civile/benefici-i-sordi",
+   "titolo": "Benefici per i sordi | Studio Legale Aquilani",
+   "descrizione": "Pensione non reversibile per sordi di cui all&#x27;art. 1 L. 381/1970 - requisito anagrafico - non spetta dopo il 65° anno d&#x27;età - possibile conversione in assegno sociale.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.emergenzasordi.org/it/news/coreir-ed-emergenza-sordi-insieme-per-lassistenza-alle-persone-sorde-ed-ipoacusiche",
+   "titolo": "Coreir ed Emergenza Sordi insieme per l’assistenza alle persone sorde ed ipoacusiche - Emergenza Sordi APS",
+   "descrizione": "Sottoscritto a Roma il protocollo d’intesa tra il Corpo Regionale di Intervento Rapido (COREIR) e l’Emergenza Sordi APS per lo sviluppo di azioni volte a migliorare la capacità operativa delle #volontarie e dei #volontari di protezione civile per l’assistenza alle persone sorde ed ipoacusiche negli scenari emergenziali nell&#x27;ambito del dispositivo di colonna Mobile della Regione Lazio.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.abiliaproteggere.net/2021/08/02/sistema-112-sordi-comunicazione-in-emergenza-per-le-persone-sorde/",
+   "titolo": "Abili a proteggere : Sistema 112 SORDI: comunicazione in emergenza per le persone sorde",
+   "descrizione": "Presentato in conferenza stampa il sistema 112 Sordi: un servizio gratuito per la comunicazione con le persone sorde in emergenza",
+   "data": "2021-08-03T09:39:39"
+  },
+  {
+   "q": 9,
+   "url": "https://www.risarcimentierimborsi.it/sordita-invalidita-civile-percentuali-benefici-come-fare-domanda/",
+   "titolo": "Sordità e invalidità civile: percentuali, benefici e come fare domanda - Risarcimenti & Rimborsi",
+   "descrizione": "La pensione per sordi per il 2026 ammonta a 340,71 euro mensili per 13 mensilità, con un limite reddituale personale annuo di 20.029,55 euro. La pensione spetta dai 18 ai 67 anni: al compimento dei 67 anni si converte automaticamente in assegno ...",
+   "data": "2026-09-23T13:41:35"
+  },
+  {
+   "q": 9,
+   "url": "https://www.legge104.it/invalidita-civile/sordi-civili",
+   "titolo": "Sordi civili 2026: requisiti, pensione, indennità comunicazione | Legge104.it",
+   "descrizione": "Sordi civili: requisito audiometrico ≥75 dB e prelinguale (entro 12 anni). Indennità di comunicazione €274,17/mese, pensione sordi, agevolazioni e iter.",
+   "data": "2026-07-02T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://www.epasa-itaco.it/servizi/pensione-sordomuti/",
+   "titolo": "Pensione sordi civili - EPASA-ITACO",
+   "descrizione": "La pensione ai sordi civili è una prestazione economica, erogata a domanda, in favore dei soggetti ai quali sia stata riconosciuta una sordità congenita o acquisita durante l’età evolutiva.",
+   "data": "2021-09-29T10:45:57"
+  },
+  {
+   "q": 9,
+   "url": "https://handylex.org/sordo-l-381-1970-e-l-508-1988/",
+   "titolo": "Sordo (L. 381/1970 e L. 508/1988) - Handylex",
+   "descrizione": "Liste speciali di collocamento Le persone con invalidità accertata superiore al 45%, nonchè i sordi possono iscriversi all’Ufficio del lavoro nelle liste speciali riservate agli invalidi civili. Per iscriversi a quelle liste è tuttavia necessario sottoporsi ad una visita di accertamento delle capacità lavorative, ulteriore e diversa rispetto all’accertamento dell’invalidità.",
+   "data": "2023-05-29T12:30:56"
+  },
+  {
+   "q": 9,
+   "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.pensione-ai-sordi.html",
+   "titolo": "Portale Inps - Pensione ai sordi",
+   "descrizione": "La pensione ai sordi è una prestazione economica rilasciata, su domanda, alle persone a cui è stata riconosciuta una sordità congenita o acquisita durante l&#x27;età evolutiva (cioè fino al compimento del dodicesimo anno di età), che abbia compromesso il normale apprendimento del linguaggio parlato.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2025/03/25/disabili-e-emergenze-locatelli-bene-indicazioni-p.civile_38dbce37-711f-4868-8156-c5edcce2ee21.html",
+   "titolo": "Disabili e emergenze, dalla Protezione Civile le indicazioni per gli interventi e l'assistenza - Valori Condivisi - Ansa.it",
+   "descrizione": "&quot;Il Capo Dipartimento della Protezione Civile, Fabio Ciciliano, ha firmato le indicazioni operative per la pianificazione degli interventi di protezione civile a favore delle persone con disabilità e per le specifiche necessità assistenziali. (ANSA)",
+   "data": "2025-03-25T16:25:12"
+  },
+  {
+   "q": 10,
+   "url": "https://www.utsbasilicata.it/index.php?option=com_content&view=article&id=257%3Ail-soccorso-alle-persone-disabili-indicazioni-per-la-gestione-dellemergenza&catid=90&Itemid=238",
+   "titolo": "UTSBasilicata - IL SOCCORSO ALLE PERSONE DISABILI: INDICAZIONI PER LA GESTIONE DELL'EMERGENZA",
+   "descrizione": "L’evenienza di trasportare o semplicemente assistere disabili in caso d’incendio o altro tipo di emergenza è ricorrente e richiede metodiche e comportamenti specifici ed appropriati da parte dei soccorritori. La guida, semplice ed agile, vuole supportare l’azione di chi porta aiuto, mettendolo in guardia sugli errori da evitare e suggerendogli i modi fra i più corretti per intervenire.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/per-soccorrere-un-disabile-sensoriale/",
+   "titolo": "Per soccorrere un disabile sensoriale | Dipartimento della Protezione Civile",
+   "descrizione": "Guida la persona lungo il percorso nel modo che ritiene più idoneo, appoggiata alla tua spalla e leggermente più dietro",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/firmate-le-indicazioni-operative-la-pianificazione-degli-interventi-di-protezione-civile-favore-di-persone-con-specifiche-necessita/",
+   "titolo": "Firmate le “Indicazioni operative per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità” | Dipartimento della Protezione Civile",
+   "descrizione": "Il 10 marzo scorso, il Capo del Dipartimento, Fabio Ciciliano, ha firmato le indicazioni operative sulla pianificazione inclusiva, con l&#x27;obiettivo di fornire criteri chiari per la pianificazione di protezione civile e il coordinamento degli interventi a sostegno delle persone con specifiche necessità assistenziali durante le emergenze.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/static/2ea242ef9eb8c7f7198774ac828934ad/indicazioni-operative-la-pianificazione-degli-interventi-di-protezione-civile-favore-di-persone-con-specifiche-necessita.pdf",
+   "titolo": "indicazioni-operative-la-pianificazione-degli-interventi-di- ...",
+   "descrizione": "Nell’individuazione degli strumenti (da utilizzare sia in ordinario sia in emergenza) è fondamentale · garantire l’accessibilità dei contenuti in particolare alle persone con disabilità sensoriale e intellettiva. Inoltre, nel caso sia prevista l’erogazione di servizi attraverso il sito web istituzionale o applicazioni · mobili, nell’ambito del Piano di protezione civile, è fondamentale garantirne la piena accessibilità e",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/normativa/indicazioni-operative-cd-pianificazione-interventi-pc-favore-di-persone-con-specifiche-necessita/",
+   "titolo": "Indicazioni operative CD pianificazione interventi pc a favore di persone con specifiche necessità | Dipartimento della Protezione Civile",
+   "descrizione": "VISTA la direttiva del Presidente del Consiglio dei ministri 9 novembre 2012, inerente agli “Indirizzi operativi volti ad assicurare l&#x27;unitaria partecipazione delle organizzazioni di volontariato all&#x27;attività di protezione civile”, pubblicata nella Gazzetta Ufficiale della Repubblica Italiana del 1° febbraio 2013, n. 27; VISTE le “Guidelines for Assisting People with Disabilities during Emergencies, Crises and Disasters” dell’European and Mediterranean Major Hazards Agreement (Eur-Opa), 17 gennaio 2014;",
+   "data": "2025-03-10T00:00:00"
+  },
+  {
+   "q": 10,
+   "url": "https://rischi.protezionecivile.gov.it/it/sanitario/sei-preparato/",
+   "titolo": "Rischio sanitario. Sei preparato? | Dipartimento della Protezione Civile",
+   "descrizione": "In questa sezione riportiamo le linee guida sui comportamenti da tenere in caso di ondate di calore e di epidemie, a cui si aggiungono i “Cosa fare” specifici per ogni rischio. Tra le regole di comportamento, rientrano anche le indicazioni per dare assistenza in emergenza a persone con disabilità, con accorgimenti specifici per le diverse disabilità.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/static/581f1037d4772fd48eac146e38abe867/MAGAZINE14BASSAdefinitivo.pdf",
+   "titolo": "PROTEZIONE CIVILE 2.0",
+   "descrizione": "Garfagnana e il responsabile di protezione civile a decidere come comunicare l’emergenza.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://domande-risposte.protezionecivile.gov.it/it/approfondimento/emergenze/",
+   "titolo": "Emergenze | Dipartimento della Protezione Civile",
+   "descrizione": "È quindi opportuno conoscere almeno le nozioni di base per essere in grado di prestare soccorso alle persone disabili. Per maggiori informazioni consulta il sito: abiliaproteggere.net · Durante un&#x27;emergenza, il Dipartimento della Protezione Civile può verificare il quadro di percorribilità della rete viaria nazionale per fornire assistenza nella movimentazione dei soccorsi.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/static/9277e3c98fec89b1c8cc4b3a762a5c42/parte-1-linee-guida-la-pianificazione-dellemergenza-esterna-degli-stabilimenti-industriali-rischio-di-incidente-rilevante.pdf",
+   "titolo": "Linee Guida - Pianificazione dell'emergenza esterna degli ...",
+   "descrizione": "delle “Linee Guida per la predisposizione del Piano di Emergenza Esterna degli stabilimenti industriali · a rischio di incidente rilevante e per la relativa informazione alla popolazione”, coordinato dal · Dipartimento della Protezione Civile, istituito presso il Ministero della Transizione Ecologica",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.regione.marche.it/portals/0/Protezione_Civile/Piani-Comunali/Allegato_2_linee_guida_persone%20con%20disabilit%C3%A0.pdf",
+   "titolo": "1 REGIONE MARCHE Direzione Protezione Civile e Sicurezza del Territorio",
+   "descrizione": "Tutto ciò rende evidente l’esigenza di un protagonismo da parte delle persone con disabilità durante le attività di · pianificazione e gestione dell’emergenza. Esse per prime dovrebbero agevolare le operazioni di soccorso in emergenza · preparandosi e rendendosi facilmente localizzabili sul territorio, in una logica di autodifesa ma anche di supporto attivo · all’intervento del sistema di protezione civile che opera sul territorio.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/per-soccorrere-un-disabile-motorio/",
+   "titolo": "Per soccorrere un disabile motorio | Dipartimento della Protezione Civile",
+   "descrizione": "Prestare assistenza ai disabili in situazioni di emergenza richiede alcuni accorgimenti particolari. I suggerimenti possono e debbono interessare tutt",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivilecalabria.it/?page_id=107",
+   "titolo": "» Piani di Emergenza Comunali",
+   "descrizione": "Attraverso sito, aperto anche alla consultazione dei cittadini, la Protezione civile della regione fornisce criteri, modalità e indicazioni operative per l’aggiornamento periodico dei Piani comunali di emergenza dei Comuni della Calabria. Linee guida per la pianificazione comunale di emergenza di protezione civile (Delibera di Giunta Regionale n.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://protezionecivile.comune.fi.it/pagina/rischio-sanitario",
+   "titolo": "Rischio sanitario | Protezione Civile - Comune di Firenze",
+   "descrizione": "In questa sezione riportiamo le linee guida sui comportamenti da tenere in caso di ondate di calore e di epidemie, a cui si aggiungono i “Cosa fare” specifici per ogni rischio. Tra le regole di comportamento, rientrano anche le indicazioni per dare assistenza in emergenza a persone disabili, con accorgimenti specifici per le diverse forme di disabilità.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.pioistitutodeisordi.org/un-passo-in-avanti-verso-la-protezione-civile-in-unottica-inclusiva/",
+   "titolo": "Un passo in avanti verso la Protezione Civile in un’ottica inclusiva - Pio Istituto dei Sordi",
+   "descrizione": "Qualche mese fa è stato pubblicato un Decreto di fondamentale importanza per la pianificazione e la gestione delle emergenze di Protezione Civile che sappiano considerare il tema dell’inclusione sociale, un provvedimento che rappresenta un passo in avanti verso un approccio inclusivo e accessibile alle tematiche di Protezione Civile, in linea con le indicazioni della Convenzione ONU sui Diritti delle Persone con Disabilità.",
+   "data": "2025-08-26T07:39:15"
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivilegenzano.it/rischi-prevenzione/persone-necessita-specifiche/",
+   "titolo": "Persone con Necessità Specifiche — Protezione Civile Genzano di Roma",
+   "descrizione": "Indicazioni per la sicurezza di anziani, persone con disabilità, bambini e altre persone in condizioni di fragilità durante le emergenze.",
+   "data": "2026-08-11T09:42:30"
+  },
+  {
+   "q": 10,
+   "url": "https://www.resegoneonline.it/formazione-e-disabilita-nelle-emergenze-la-delibera-di-regione-lombardia-con-anci/39519/",
+   "titolo": "Formazione e disabilità nelle emergenze: la delibera di Regione Lombardia con Anci - Resegone online",
+   "descrizione": "Tra le attività previste figurano la definizione di competenze e qualifiche professionali, la realizzazione di linee guida e strumenti operativi, percorsi di formazione specialistica, laboratori ed esercitazioni su scenari di emergenza quali terremoti, alluvioni e frane. Particolare attenzione sarà inoltre dedicata al rafforzamento delle competenze delle figure di supporto sociale, sanitario, scolastico e comunicativo. “Una Protezione civile davvero efficace – ha dichiarato l’assessore Lucchini – deve essere una Protezione civile capace di prendersi cura di tutti, soprattutto delle persone che, in situazioni di emergenza, possono trovarsi in condizioni di maggiore vulnerabilità.",
+   "data": "2026-09-15T10:10:58"
+  },
+  {
+   "q": 11,
+   "url": "https://www1.prefettura.it/FILES/AllegatiPag/1156/piani%20protezione%20civile.pdf",
+   "titolo": "Linee guida per la pianificazione comunale di emergenza • Premesse •",
+   "descrizione": "informazioni antropico-territoriali utili alla gestione dell&#x27;emergenza. Il Piano di Emergenza è dunque il progetto di tutte le attività e delle procedure di protezione civile · necessarie ed utili per fronteggiare qualsiasi evento calamitoso che abbia probabilità di avvenire in · un dato territorio comunale, consentendo l&#x27;impiego razionale e immediato delle risorse.",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://servizio-nazionale.protezionecivile.gov.it/it/approfondimento/pianificazione-di-protezione-civile/",
+   "titolo": "Pianificazione di protezione civile | Dipartimento della Protezione Civile",
+   "descrizione": "Lineamenti della pianificazione: stabiliscono gli obiettivi da conseguire per dare un’adeguata risposta di protezione civile ad una qualsiasi situazione d’emergenza, e le competenze dei vari operatori; 3. Modello d’intervento: assegna le responsabilità decisionali ai vari livelli di comando e controllo, utilizza le risorse in maniera razionale, definisce un sistema di comunicazione che consente uno scambio costante di informazioni.",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://www.regione.toscana.it/emergenza-e-sicurezza/speciali/protezione-civile/piani-di-protezione-civile",
+   "titolo": "Piani di protezione civile - Regione Toscana",
+   "descrizione": "Una volta approvato è importante che il piano di protezione civile sia condiviso con tutti soggetti coinvolti, con il volontariato e sobrattutto con i cittadini. Il piano di protezione civile deve anche essere periodicamente verificato ed eventualmente aggiornato in base alle informazioni disponibili ma anche a seguito dell&#x27;esperienza derivante dalla gestione di eventi reali. I contenuti più importanti di un piano di protezione civile ad ogni livello sono: la previsione dei rischi attraverso l&#x27;analisi delle zone potenzialmente pericolose e dei possibili effetti su persone o cose.",
+   "data": "2026-08-26T00:00:00"
+  },
+  {
+   "q": 11,
+   "url": "https://www.lavoripubblici.it/news/Cos-e-il-Piano-di-Emergenza-Comunale-e-perche-i-cittadini-devono-conoscerlo-18025",
+   "titolo": "Cos’è il Piano di Emergenza Comunale e perché i cittadini devono conoscerlo? | LavoriPubblici",
+   "descrizione": "Ma un aspetto fondamentale del Piano di emergenza comunale è la sua funzione pubblica. Il Piano, cioè, non deve essere un documento riservato agli addetti ai lavori, ma deve essere adeguatamente diffuso e messo a disposizione del normale cittadino, in modo da far conoscere i rischi della realtà locale e diffondere conoscenza anche nel campo della gestione del rischio.",
+   "data": "2020-02-12T08:54:47"
+  },
+  {
+   "q": 11,
+   "url": "https://servizio-nazionale.protezionecivile.gov.it/static/5fc1eb8ec6950246c3860e63e2ba9cee/pianicomunali-21072022-pubblicazione-su-sito-dpc.xlsx",
+   "titolo": "Piani Comunali 21 luglio 2022 (257 Kb)",
+   "descrizione": "Loading",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://www.protezionecivilecalabria.it/?page_id=107",
+   "titolo": "» Piani di Emergenza Comunali",
+   "descrizione": "Organizzare una struttura operativa ... a fronteggiare l’emergenza; Fornire adeguata informazione alla cittadinanza sul grado di esposizione al rischio ed attivare opportuni sistemi di allerta;...",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://protezionecivile.regione.puglia.it/piano-di-emergenza-comunale",
+   "titolo": "Piano di emergenza comunale - Protezione Civile Puglia - Regione Puglia",
+   "descrizione": "Dopo una prima ricognizione sul numero dei Comuni che hanno il piano di emergenza, in una fase immediatamente successiva, tramite le stesse Regioni e Province Autonome, saranno raccolte le informazioni sugli anni di elaborazione e aggiornamento dei piani, sugli scenari di rischio presi in considerazione, sulla rispondenza alle linee guida regionali e sulle modalità di informazione ai cittadini. Elenco dei Comuni Pugliesi dotati di piano suddiviso per Province. L’elenco viene aggiornato periodicamente in base ai dati inviati dalle Amministrazioni Comunali.",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://www.urbismap.it/news/piani-di-protezione-civile/",
+   "titolo": "Piani di Protezione Civile: obblighi e doveri comunali - UrbisMap",
+   "descrizione": "Proprio per la popolazione è fondamentale che il Comune, così come gli altri organi ai quali piani deve far riferimento (Unione di Comuni, Provincia e Regione), renda disponibile e consultabile il Piano di Protezione civile comunale e che venga sempre aggiornato. Una volta entrato in vigore, il Piano dev’essere facilmente reperibile e consultabile dalla cittadinanza, in quanto contiene una serie di informazioni utili alla stessa in caso di calamità, ad esempio i modelli di intervento, in cui si riportano le così dette aree di emergenza.",
+   "data": "2024-03-12T09:05:33"
+  },
+  {
+   "q": 11,
+   "url": "https://www.regione.lombardia.it/sicurezza-e-protezione-civile/pianificazione-allertamento-e-gestione-emergenze/pianificazione/red-piani-protezione-civile-comunali-area-vasta",
+   "titolo": "I Piani di Protezione Civile comunali e di area vasta - Regione Lombardia",
+   "descrizione": "Il nuovo Sistema informatico PPC online è rivolto agli uffici tecnici dei comuni per la redazione e l&#x27;aggiornamento dei piani, o ai professionisti incaricati dalle amministrazioni.",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://www.sicuriperdavvero.it/contributi/piani-di-emergenza-comunale-cosa-chiedere-alla-partecipazione-comunita-preparate-rischio/",
+   "titolo": "Piani di emergenza comunale: cosa chiedere alla partecipazione?",
+   "descrizione": "I cittadini possono rappresentare un’importante risorsa in quanto “nodi” di reti sociali e quindi attori potenzialmente capaci di trasferire alla propria rete di riferimento comportamenti e informazioni corrette; in quanto soggetti che per il proprio radicamento nel territorio possono dare indicazioni utili a conformare il piano allo specifico contesto di riferimento; come “antenne” attive che possono – con strumenti adeguati a disposizione – affiancare e arricchire l’azione di monitoraggio svolta a livello istituzionale.",
+   "data": "2019-07-11T13:11:17"
+  },
+  {
+   "q": 11,
+   "url": "https://www.regione.piemonte.it/web/temi/protezione-civile-difesa-suolo-opere-pubbliche/protezione-civile/programmazione-pianificazione/piani-comunali-protezione-civile",
+   "titolo": "Piani Comunali di Protezione Civile | Regione Piemonte",
+   "descrizione": "Scheda informativa · Rivolto a · Cittadini · Enti pubblici · Con i Piani Comunali si organizza l&#x27;attività di protezione civile in prevenzione e in emergenza ·",
+   "data": "2026-08-19T18:05:01"
+  },
+  {
+   "q": 11,
+   "url": "https://www.anci.it/la-pianificazione-dei-rischi-di-protezione-civile/",
+   "titolo": "La pianificazione dei rischi di Protezione civile – www.anci.it",
+   "descrizione": "Il rapporto con i cittadini e l’informazione rimane in capo al comune sia sulla attività preventiva che durante l’emergenza secondo le disposizioni del prefetto e con il suo supporto. La Parte 3 riguarda gli “Indirizzi per la sperimentazione dei Piani di Emergenza Esterna degli impianti a rischio di incidente rilevante”, esercitazioni per verifica dei risultati, ai fini del miglioramento dei PEE.",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://www.hlservizicloud.it/pgt/sites/default/files/users/013102/PIANO_PROTEZIONE_CIVILE/01_Testo/PPC_Fino_2024.pdf",
+   "titolo": "Piano di Protezione civile comunale Testo",
+   "descrizione": "We cannot provide a description for this page right now",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://www.protezionecivile.fvg.it/it/piano-regionale-delle-emergenze-di-protezione-civile",
+   "titolo": "Piano regionale delle emergenze di Protezione civile | Protezione Civile - Friuli Venezia Giulia",
+   "descrizione": "Attraverso questo sito i sindaci, i coordinatori dei gruppi comunali e le altre figure accreditate al sistema possono accedere in ogni momento, utilizzando la propria password, a tutte le informazioni contenute nel modello di piano comunale di emergenza proposto dalla Protezione civile della Regione. Il portale è aperto anche ai cittadini per le informazioni di utilità generale (aree di attesa da utilizzare in caso di evento sismico, principali edifici strategici, etc.) anche attraverso l&#x27;applicativo MoPiC, scaricabile gratuitamente dagli App store delle due principali piattaforme in uso, Android e iOS.",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://sindar.it/il-piano-di-emergenza-comunale-ed-intercomunale/",
+   "titolo": "Il piano di emergenza comunale ed intercomunale - SINDAR Srl",
+   "descrizione": "334/99 stabilisce che il Comune ove è localizzato lo stabilimento soggetto a notifica porti tempestivamente a conoscenza della popolazione le informazioni fornite dal gestore, informazioni che includeranno almeno quelle riportate nella Scheda Informativa di cui all’Allegato V (mod, dall’art. 21 del D.Lgs. 238/03). Deve essere sottolineato come alcune norme più generali, relative all’attività degli Enti locali (D.M. 28/05/93, art. 1 e D.Lgs. 267/2000) introducono il concetto fondamentale che il servizio protezione civile comunale rientra nel novero dei servizi essenziali erogati al cittadino.",
+   "data": "2007-05-31T14:46:25"
+  },
+  {
+   "q": 11,
+   "url": "https://www.regione.campania.it/aree-tematiche/protezione-civile/piani-comunali-protezione-civile",
+   "titolo": "Piani comunali di Protezione Civile | Regione Campania",
+   "descrizione": "Il piano, inoltre, è lo strumento che fornisce ai cittadini informazioni sugli scenari di rischio e sull&#x27;organizzazione dei servizi di Protezione Civile del proprio territorio, garantendo la loro partecipazione attiva, anche al fine di consentire loro di adottare misure di autoprotezione nelle ...",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/it-alert-il-sistema-nazionale-di-allarme-pubblico/",
+   "titolo": "IT-alert: il sistema nazionale di allarme pubblico | Dipartimento della Protezione Civile",
+   "descrizione": "IT-alert è il sistema nazionale di allarme pubblico per l&#x27;informazione diretta alla popolazione, che dirama ai telefoni cellulari presenti in una dete",
+   "data": "2024-02-16T00:00:00"
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/sistema-di-allarme-pubblico-it-alert-attivita-di-protezione-civile-pubblicata-la-direttiva-di-aggiornamento/",
+   "titolo": "Sistema di allarme pubblico IT-Alert per attività di protezione civile: pubblicata la Direttiva di aggiornamento | Dipartimento della Protezione Civile",
+   "descrizione": "Nel periodo di sperimentazione, per ogni tipologia di rischio saranno predisposte e adottate indicazioni operative, condivise tra le diverse componenti del Servizio nazionale della protezione civile, che contengano, tra l’altro, per ciascuno degli scenari di rischio previsti, obiettivi, modalità di invio, area da allertare e contenuti del messaggio IT-Alert.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/normativa/direttiva-del-presidente-del-consiglio-dei-ministri-materia-di-allertamento-di-protezione-civile-e-sistema-di-allarme-pubblico-it-alert/",
+   "titolo": "Direttiva del Presidente del Consiglio dei ministri in materia di allertamento di protezione civile e sistema di allarme pubblico IT - Alert | Dipartimento della Protezione Civile",
+   "descrizione": "VISTA la nota del Capo del Dipartimento della protezione civile, prot. n. 7117 del 10 febbraio 2016, con Indicazioni operative recanti “Metodi e criteri per l’omogeneizzazione dei messaggi del Sistema di allertamento nazionale per il rischio meteo-idrogeologico e idraulico e della risposta del sistema di protezione civile”;",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.cesena.fc.it/servizio/iscrizione-al-sistema-di-allertamento-della-protezione-civile/",
+   "titolo": "Iscrizione al Sistema di allertamento della Protezione civile - Comune di Cesena",
+   "descrizione": "Il Comune di Cesena ha attivato un Servizio di allertamento tramite messaggistica cellulare (SMS), al quale tutte le famiglie sono invitate ad aderire",
+   "data": "2025-06-25T08:24:47"
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.massa.ms.it/servizi/iscrizione-al-servizio-di-messaggeria-elettronica-di-allerta-alert-system-della-protezione",
+   "titolo": "Comune di Massa - Iscrizione al Servizio di messaggeria elettronica di allerta (Alert System) della Protezione Civile",
+   "descrizione": "Puoi accedere a Iscrizione al Servizio di messaggeria elettronica di allerta (Alert System) della Protezione Civile direttamente online.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.altalex.com/documents/news/2023/09/20/messaggi-it-alert-della-protezione-civile-caratteristiche-impatto-privacy",
+   "titolo": "Messaggi IT Alert della Protezione civile: caratteristiche e impatto privacy | Altalex",
+   "descrizione": "In questi giorni sta arrivando sui telefoni GSM di tutta la popolazione italiana un messaggio dalla Protezione civile (IT-alert). Si tratta di un messaggio di test (simile ad un sms) che vedrà interessate dapprima alcune regioni italiane per poi estendersi progressivamente a tutte le altre. IT-alert è un nuovo sistema di allarme pubblico per l&#x27;informazione diretta alla popolazione, che dirama ai telefoni cellulari presenti in una determinata area geografica messaggi utili in caso di gravi emergenze o catastrofi imminenti o in corso.",
+   "data": "2023-09-20T00:00:00"
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF1296667",
+   "titolo": "Roma Capitale | Sito Istituzionale | Avvisi di Protezione Civile | Protezione civile | Sicurezza Urbana e Protezione Civile",
+   "descrizione": "La Protezione Civile di Roma Capitale mette a disposizione una piattaforma per l’invio di email e SMS massivi, pensata per informare i cittadini su situazioni di emergenza, come un’allerta meteo significativa o un evento in corso. Questo strumento è anche utilizzato per promuovere iniziative culturali legate alla protezione civile e per diffondere indicazioni preventive sui comportamenti di autoprotezione da adottare in caso di calamità naturali. La piattaforma rappresenta un sistema di comunicazione capillare, che si affianca alle informazioni già disponibili sul portale istituzionale di Roma Capitale.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.milano.it/servizi/polizia-locale-e-sicurezza/sistema-di-allerta-della-protezione-civile",
+   "titolo": "Sistema di allerta della Protezione civile - Comune di Milano",
+   "descrizione": "Gli sms sono inviati in caso di: ... App Ogni utente riceve in tempo reale tutte le informazioni sulle allerte di Protezione civile e può ascoltare i messaggi registrati.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivilecorinaldo.it/comunica/iscrizione/",
+   "titolo": "Iscrizione al servizio di allertamento e prevenzione della Protezione Civile – Protezione Civile Corinaldo",
+   "descrizione": "In questa pagina puoi iscriverti e accedere ai servizi dedicati al cittadino per ricevere le allerte più importanti via SMS e altri canali in tempo reale.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/lecce/sistema-allertamento-tempo-reale-gruppi-sms-e-whatsapp-alerting",
+   "titolo": "Sistema di allertamento in tempo reale (Gruppi, sms e WhatsApp alerting) | Prefettura - Ufficio Territoriale del Governo di Lecce",
+   "descrizione": "Attraverso tale &quot;canale di allertamento&quot; tutti Referenti di protezione civile presenti nell&#x27;area di emergenza hanno potuto ricevere sul proprio dispositivo aggiornamenti in tempo reale e le stesse citate schede interattive di segnalazione dell&#x27;emergenza; condividere, prima, durante e dopo l&#x27;esercitazione, strategie operative, documentazione, considerazioni e immagini dello scenario operativo.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.vallemarecchia.it/servizi/protezione-civile/alert-system-richiesta-di-iscrizione-al-servizio-di-allertamento",
+   "titolo": "Alert System, richiesta di iscrizione al servizio di allertamento — Unione di Comuni Valmarecchia",
+   "descrizione": "Per ricevere anche notifiche di allertamento sullo smartphone, scarica dallo store l’app “Alert System”. Una volta aperta l’app seleziona l’ente di tuo interesse, inserisci il tuo numero di cellulare, spunta l’informativa per i dati personali e clicca sul pulsante “Salva”. Riceverai un codice di verifica tramite sms, che devi inserire nello spazio dedicato dell’app per completare la registrazione.",
+   "data": "2025-09-18T00:00:00"
+  },
+  {
+   "q": 12,
+   "url": "https://sportellotelematico.comune.rosignano.livorno.it/action:c_h570:sistema.allerta.telefonico",
+   "titolo": "Iscriversi al sistema di allerta telefonico AlertSystem | Sportello Telematico Unificato",
+   "descrizione": "AlertSystem è un sistema di allerta telefonico per comunicare alla popolazione possibili emergenze di protezione civile o criticità meteo, attraverso messaggi vocali registrati.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.vicenza.it/Novita/Comunicati/SMS-di-Allarme-da-oggi-online-il-nuovo-servizio-per-le-emergenze-di-protezione-civile-nel-Comune-di-Vicenza",
+   "titolo": "SMS di Allarme, da oggi online il nuovo servizio per le emergenze di protezione civile nel Comune di Vicenza / Comunicati / Novità / Homepage - Città di Vicenza",
+   "descrizione": "«Invitiamo tutti i cittadini a iscriversi al nuovo servizio SMS di Allarme – ha raccomandato l’assessore alla protezione civile Matteo Tosetto – In caso di emergenze di protezione civile civile che riguardano il territorio comunale di Vicenza ciò consentirà di ricevere nel proprio cellulare le indicazioni per la popolazione. Durante le calamità il Comune continuerà ad aggiornare il sito, telegram e gli altri social istituzionali, oltre che informare puntualmente i mass media, ma abbiamo ritenuto di aggiornare anche il sistema SMS per raggiungere, in caso di massima allerta, quante più persone possibili, comprese quelle con minori competenze digitali».",
+   "data": "2026-10-26T14:25:57"
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.civitavecchia.rm.it/it/documenti_pubblici/civitavecchia-alert-system",
+   "titolo": "Civitavecchia Alert System - Città di Civitavecchia",
+   "descrizione": "I dati personali sono trattati ... dell’iscrizione. Il servizio consente di ricevere notizie su eventi in atto o su possibili pericoli riguardanti la città, o singole zone, dovuti a: allerte meteo di particolare gravità (ad esempio rischio alluvione, nevicate, temperature estreme); ... Nel caso in cui si verifichi una situazione di pericolo, causato da un evento in atto o che potrebbe accadere, il Sindaco, per mezzo della Protezione Civile, avvisa ...",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://protezionecivile.regione.puglia.it/messaggi-di-allerta",
+   "titolo": "Messaggi di allerta - Protezione Civile Puglia - Regione Puglia",
+   "descrizione": "Il Messaggio di allerta contiene una descrizione sintetica del fenomeno meteorologico atteso, le indicazioni sul livello di allerta dichiarato per zona di allerta e sulla fase operativa assunta dalla Struttura regionale di Protezione Civile, il periodo di validità della fase di allertamento*.All’emissione di un Messaggio di allerta i soggetti e gli enti interessati ricevono un SMS di notifica dell’avvenuta pubblicazione del Messaggio sul sito web.*In ottemperanza alle “Procedure di allertamento del sistema regionale di Protezione Civile per il rischio meteorologico, idrogeologico ed idraulico”, approvate con Delibera di Giunta regionale n.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.imola.bo.it/servizi/giustizia-e-sicurezza-pubblica/alert-system",
+   "titolo": "Alert System - Comune di Imola",
+   "descrizione": "Una voce pre-registrata comunicherà il messaggio direttamente ai numeri compresi nelle liste di allertamento: i numeri fissi presenti in elenchi pubblici sono acquisiti d&#x27;ufficio, ma affinché il servizio sia più efficace è utile ampliare quanto possibile i destinatari delle informazioni. ... Compilando il modulo, è necessario acconsentire ad inviare i propri dati per l&#x27;iscrizione al servizio e poter ricevere chiamate vocali, sms ed email newsletter dal comune in caso di:",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.serramazzoni.mo.it/novita/alert-system-una-app-per-allertare-i-cittadini-in-tempo-reale/",
+   "titolo": "Alert System: una APP per allertare i cittadini in tempo reale – Comune di Serramazzoni",
+   "descrizione": "Il servizio consente di ricevere notizie su eventi in atto o su possibili pericoli dovuti a: • allerte meteo di particolare gravità; • calamità naturali; • emergenze varie; • situazioni, potenzialmente critiche, di ordine pubblico. ... Per iscriversi al sistema &quot;Alert System&quot; indica il tuo numero di telefono e sarai iscritto automaticamente al servizio https://registrazione.alertsystem.it/serramazzoni",
+   "data": "2025-04-11T00:00:00"
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivilesenigallia.it/termini-e-condizioni/",
+   "titolo": "Termini e condizioni – Protezione Civile Senigallia",
+   "descrizione": "Il Servizio online di ricezione di e-mail, SMS e telefonate concernenti avvisi di protezione civile a carattere informativo (d’ora in avanti Servizio) permette agli utenti, ovvero ai soggetti regolarmente iscritti e registrati sul sito internet della Protezione civile dell&#x27;Ente, di ricevere SMS e, ad espressa richiesta, telefonate, notifiche in App ed e-mail contenenti avvisi di carattere meramente informativo concernenti lo stato di allerta relativo al rischio meteorologico, idrogeologico ed idraulico, sismico, etc, nonché altre opportunità di comunicazioni relative al territorio cittadino.",
+   "data": ""
+  }
+ ],
+ "video": [
+  {
+   "id": "s42S38Z9MzY",
+   "da": "ricerca",
+   "canale": "Antenna Sud - canale 14",
+   "data": "2026-10-14",
+   "titolo": "14 OTTOBRE 2026   POTENZA   DETENUTI “CUSTODI DI BENE” CON LA PROTEZIONE CIVILE",
+   "descrizione": "ANTENNA SUD \nTutte le notizie in tempo reale della Puglia e Basilicata\nCronaca, Sport, Economia, Attualità, Politica sul canale 14 del nuovo digitale terrestre, sul nostro sito www.antennasud.com e sui nostri profili social",
+   "durata": "PT1M34S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "yjuMBCSlPYw",
+   "da": "ricerca",
+   "canale": "trmh24",
+   "data": "2025-05-07",
+   "titolo": "Potenza. Varato nuovo Piano provinciale di Protezione Civile",
+   "descrizione": "TV\n- Digitale terrestre, canale 16 (Puglia e Basilicata)\n- Satellite, canale 519 (Sky e tivùsat)\n\nWeb\n- http://TRMtv.it\n- https://www.youtube.com/c/trmh24\n- https://www.facebook.com/trmtv\n- https://twitter.com/trmh24\n- https://www.instagram.com/trm_network/\n\nApp\nhttps://play.google.com/store/apps/details?id=it.datacontact.Trmtv\nhttps://apps.apple.com/it/app/trmtv/id532975347",
+   "durata": "PT2M6S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "5AHWCd8Qx3U",
+   "da": "ricerca",
+   "canale": "Università degli Studi della Basilicata ",
+   "data": "2026-04-01",
+   "titolo": "🛠️ A Potenza è stato presentato un progetto di protezione civile",
+   "descrizione": "🛠️ A Potenza è stato presentato un progetto di protezione civile che punta ad affrontare la carenza di manodopera attraverso corsi di formazione gratuiti rivolti a persone disoccupate.\n\n🌲 L’iniziativa nasce su impulso diretto delle imprese e rappresenta un segnale concreto di collaborazione tra sistema produttivo e politiche attive del lavoro, con l’obiettivo di creare nuove opportunità occupazionali e contribuire al contrasto dei processi di spopolamento.\n\n🎓 Tra i partner c’è anche l’Università degli Studi della Basilicata, che metterà a disposizione i propri laboratori dedicati alle tecnolog",
+   "durata": "PT2M21S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "yTwA-8kdUQk",
+   "da": "ricerca",
+   "canale": "trmh24",
+   "data": "2023-10-09",
+   "titolo": "Al via a Potenza il progetto “La Cultura è… Protezione Civile”",
+   "descrizione": "TV\n- Digitale terrestre, canale 16 (Puglia e Basilicata)\n- Satellite, canale 519 (Sky e tivùsat)\n\nWeb\n- http://TRMtv.it\n- https://www.youtube.com/c/trmh24\n- https://www.facebook.com/trmtv\n- https://twitter.com/trmh24\n- https://www.instagram.com/trm_network/\n\nApp\nhttps://play.google.com/store/apps/details?id=it.datacontact.Trmtv\nhttps://apps.apple.com/it/app/trmtv/id532975347",
+   "durata": "PT2M1S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "qIDNn_3BD8s",
+   "da": "ricerca",
+   "canale": "Basilicata Digital Channel",
+   "data": "2026-10-13",
+   "titolo": "PROTEZIONE CIVILE, AUMENTARE LA RESILIENZA DEL TESSUTO PRODUTTIVO PROTOCOLLO IN CONFINDUSTRIA",
+   "descrizione": "È stato presentato oggi nella sede di Confindustria Basilicata un nuovo protocollo di intesa per garantire la sicurezza delle imprese, che coinvolge protezione civile regionale, Confindustria Basilicata, Api-Bas e il Consorzio industriale della provincia di Matera. \n\nAi nostri microfoni Pasquale Pepe Vice presidente della regione Basilicata e assessore regionale alle Infrastrutture e alla Mobilità :” è un momento di collaborazione tra soggetti di diversa natura e enti istituzionali che hanno prodotto un documento fondamentale, io vedo questo documento come lo strumento attraverso il quale diff",
+   "durata": "PT4M16S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "icvrT2oYZFo",
+   "da": "ricerca",
+   "canale": "TeleRegione Color",
+   "data": "2025-05-08",
+   "titolo": "8 MAGGIO 2025  POTENZA  PRESENTATO IL NUOVO PIANO PROVINCIALE DI PROTEZIONE CIVILE",
+   "descrizione": "8 MAGGIO 2025  POTENZA  PRESENTATO IL NUOVO PIANO PROVINCIALE DI PROTEZIONE CIVILE",
+   "durata": "PT1M36S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "byPSNKFOm1o",
+   "da": "ricerca",
+   "canale": "trmh24",
+   "data": "2026-04-03",
+   "titolo": "Maltempo: Potenza, il punto della Protezione Civile comunale",
+   "descrizione": "TV\n- Digitale terrestre, canale 16 (Puglia e Basilicata)\n- Satellite, canale 519 (Sky e tivùsat)\n\nWeb\n- http://TRMtv.it\n- https://www.youtube.com/c/trmh24\n- https://www.facebook.com/trmtv\n- https://twitter.com/trmh24\n- https://www.instagram.com/trm_network/\n\nApp\nhttps://play.google.com/store/apps/details?id=it.datacontact.Trmtv\nhttps://apps.apple.com/it/app/trmtv/id532975347",
+   "durata": "PT2M4S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "l95uXKMwWTE",
+   "da": "ricerca",
+   "canale": "ProtezioneCivileBalvano",
+   "data": "2021-10-24",
+   "titolo": "Zaino dell'Emergenza - Protezione Civile Balvano",
+   "descrizione": "ZAINO DELL'EMERGENZA\nIn caso di emergenza, in caso di terremoto o di alluvione, bisogna essere pronti ad abbandonare la casa in pochissimo tempo e con attrezzature sufficienti a superare l’impatto delle prime 24 ore di un evento catastrofico. Questo zaino deve essere sempre tenuto in un punto facilmente raggiungibile prima della evacuazione dalla propria abitazione.\n\nQuanti zaini di emergenza devo fare per la mia famiglia?\nGli zaini dovranno essere uno per ogni componente del nucleo familiare. Chiaramente in presenza di bimbi piccoli il materiale dovrà essere diviso fra i genitori, ma se il bi",
+   "durata": "PT1M53S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "YtfJhNtaBXA",
+   "da": "ricerca",
+   "canale": "Basilicata Digital Channel",
+   "data": "2026-06-21",
+   "titolo": "PROTEZIONE CIVILE: UNA GIORNATA CON LE AQUILE LUCANE A PIAZZA DON BOSCO",
+   "descrizione": "Protezione civile: una giornata con il gruppo Aquile Lucane a Potenza, a Piazza Don Bosco, per sensibilizzare la popolazione sul ruolo svolto per la protezione del territorio e delle persone in caso di calamità.\n\n«La sede delle Aquile Lucane è la più formata sul comune di Potenza ed è l’unica sede che abbraccia la protezione civile in tutto il suo essere, dalla natura, alla prevenzione, alla previsione e alle emergenze», ha dichiarato il presidente Nunzio Mecca nel corso dell’evento che si è svolto oggi, 21 giugno, in Piazza Don Bosco a Potenza.\n\n\nL’iniziativa ha rappresentato un’importante oc",
+   "durata": "PT1M47S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "HGX-VOZ5wR0",
+   "da": "ricerca",
+   "canale": "ProtezioneCivileBalvano",
+   "data": "2021-10-24",
+   "titolo": "Intervista Ing. Guido Loperte del Dipartimento Protezione Civile Regione Basilicata - Balvano",
+   "descrizione": "Intervista Ing. Guido Loperte del Dipartimento Protezione Civile Regione Basilicata - Balvano \n\nUn piano di protezione civile è l’insieme delle procedure operative di intervento per fronteggiare una qualsiasi calamità attesa in un determinato territorio. Il piano di protezione civile recepisce il programma di previsione e prevenzione, ed è lo strumento che consente alle autorità di predisporre e coordinare gli interventi di soccorso a tutela della popolazione e dei beni in un’area a rischio.\n\nQuanto è importante averne uno?\nAscoltiamo le parole dell'Ing. Guido Loperte.\n\nUn piano di protezione ",
+   "durata": "PT7M50S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "pvbe6ygwcd8",
+   "da": "ricerca",
+   "canale": "Basilicata Digital Channel",
+   "data": "2025-05-07",
+   "titolo": "PRESENTATO IN PREFETTURA IL NUOVO PIANO PROVINCIALE DI PROTEZIONE CIVILE",
+   "descrizione": "Si è tenuta presso la Sala Italia del Palazzo di Governo, la conferenza stampa di presentazione del nuovo Piano provinciale di Protezione Civile, nato con l’obiettivo di delineare un efficace modello di intervento per la gestione coordinata e tempestiva delle emergenze a livello locale.\n\n Nel corso della conferenza sono stati illustrati i principi ispiratori e finalità del documento di pianificazione- approvato con Deliberazione di Giunta regionale n. 186 del 9 aprile 2025 e pubblicato sul B.U.R. n. 19 del 16 aprile 2025 .\n\nIl Piano provinciale si inquadra nella più ampia cornice del Codice di",
+   "durata": "PT4M13S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "bHRVSFRdbtM",
+   "da": "ricerca",
+   "canale": "trmh24",
+   "data": "2022-11-01",
+   "titolo": "Ponte di Ognissanti, a Potenza la Protezione Civile in prima linea",
+   "descrizione": "TV\n- Digitale terrestre, canale 16 (Puglia e Basilicata)\n- Satellite, canale 519 (Sky e tivùsat)\n\nWeb\n- http://TRMtv.it\n- https://www.youtube.com/c/trmh24\n- https://www.facebook.com/trmtv\n- https://twitter.com/trmh24\n- https://www.instagram.com/trm_network/\n\nApp\nhttps://play.google.com/store/apps/details?id=it.datacontact.Trmtv\nhttps://apps.apple.com/it/app/trmtv/id532975347",
+   "durata": "PT3M12S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "AmdIpqWL8VM",
+   "da": "ricerca",
+   "canale": "Basilicata Digital Channel",
+   "data": "2024-09-13",
+   "titolo": "POTENZA, PROTEZIONE CIVILE MOBILITATA PER L’EMERGENZA IDRICA",
+   "descrizione": "La protezione civile del Comune di Potenza mobilitata per aiutare la cittadinanza ad affrontare l’emergenza idrica.\n\n\nDa ieri sera fino al 18 settembre sono previste interruzioni programmate dell’erogazione idrica in dipendenza della crisi dello schema Basento-Camastra.\n\nGli uomini e le donne della Protezione Civile Comunale sono pronti ad intervenire con la consegna di sacche di acqua dalle 19 alle 23 anche con consegna a domicilio in caso di persone fragili.",
+   "durata": "PT1M14S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "lBYoFy8M_VA",
+   "da": "ricerca",
+   "canale": "Basilicata Digital Channel",
+   "data": "2026-07-20",
+   "titolo": "I CONSIGLI DELLA PROTEZIONE CIVILE DI POTENZA PER AFFRONTARE IL GRANDE CALDO ",
+   "descrizione": "Il grande caldo delle ultime settimane ha messo a dura prova la resistenza di tutti, ma soprattutto di fragili e anziani a cui è dedicata particolare cura e attenzione, come spiega il responsabile della Protezione civile di Potenza, Pino Brindisi.",
+   "durata": "PT3M6S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "js_N05XJEEA",
+   "da": "ricerca",
+   "canale": "trmh24",
+   "data": "2024-11-23",
+   "titolo": "Emergenza idrica. Potenza, distribuzione sacche d’acqua dalla Protezione Civile",
+   "descrizione": "Al Mobility Center di Potenza in corso le operazioni di rifornimento, in capo alla Protezione Civile comunale, delle buste d’acqua da 5 litri ai cittadini rimasti senza acqua. Nelle ultime ore si è aggravata la crisi idrica nei 29 comuni serviti dallo schema Basento - Camastra, compreso il capoluogo lucano. Nuove restrizioni comunicate da Acquedotto Lucano. Il punto sulle operazioni con il responsabile della Protezione civile comunale, Pino Brindisi.\n\nTV\n- Digitale terrestre, canale 16 (Puglia e Basilicata)\n- Satellite, canale 519 (Sky e tivùsat)\n\nWeb\n- http://TRMtv.it\n- https://www.youtube.co",
+   "durata": "PT1M48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "PAaY7yA1WII",
+   "da": "ricerca",
+   "canale": "trmh24",
+   "data": "2016-09-22",
+   "titolo": "Comune Potenza.  Quattro volontari coinvolti in progetto protezione civile",
+   "descrizione": "Presso il Palazzo di Città, presentati i risultati del progetto annuale di Servizio Civile “Una ‘Potenza’ Solidale”.\n\nTRM h24 - Su Sky al canale 519; Digitale Terrestre: Puglia 16 e Basilicata 111\n\nOn-demand sul canale http://www.youtube.com/trmh24\n\nFACEBOOK: http://www.facebook.com/trmtv\nTWITTER: http://www.twitter.com/trmh24",
+   "durata": "PT1M9S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "lbBISIW5s7Q",
+   "da": "ricerca",
+   "canale": "trmh24",
+   "data": "2021-10-09",
+   "titolo": "Emergenza sanitaria. Basilicata, tributo a gruppi volontari Protezione Civile",
+   "descrizione": "Gestione e comunicazione dell'emergenza sanitaria al centro di un incontro tenutosi a Tito (PZ) e promosso dalla Protezione Civile Basilicata. Tributato il lavoro dei gruppi di volontari durante il periodo Covid.\n\nTRM h24 - Su Sky al canale 519; Digitale Terrestre: Puglia e Basilicata canale 16\r\n\r\nOn-demand sul canale http://www.youtube.com/trmh24\r\n\r\nFACEBOOK: http://www.facebook.com/trmtv\r\nTWITTER: http://www.twitter.com/trmh24\r\nINSTAGRAM: http://www.instagram.com/trm_network",
+   "durata": "PT2M7S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Vl3U8S6MOWQ",
+   "da": "ricerca",
+   "canale": "trmh24",
+   "data": "2020-06-16",
+   "titolo": "Covid-19. Potenza, l'esperienza del centro operativo Protezione Civile",
+   "descrizione": "E' impossibile dimenticare i mesi in prima linea, nel ricordo delle persone scomparse. Così Pino Brindisi, responsabile del Centro Operativo Comunale di Potenza, nel tracciare un bilancio dell'emergenza Covid-19. Tra i gruppi di volontari operante nel capoluogo ed in altri presidi lucani, il Corpo Soccorso Emergency .\n\nTRM h24 - Su Sky al canale 519; Digitale Terrestre: Puglia e Basilicata canale 16\r\n\r\nOn-demand sul canale http://www.youtube.com/trmh24\r\n\r\nFACEBOOK: http://www.facebook.com/trmtv\r\nTWITTER: http://www.twitter.com/trmh24\r\nINSTAGRAM: http://www.instagram.com/trm_network",
+   "durata": "PT2M30S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "JTw689kuagY",
+   "da": "ricerca",
+   "canale": "trmh24",
+   "data": "2020-12-25",
+   "titolo": "Natale in prima linea. Potenza, interventi della Protezione Civile comunale",
+   "descrizione": "Non si ferma anche nel giorno di Natale e durante tutto il periodo festivo il lavoro dei volontari di Protezione Civile a Potenza. Interventi anche alle persone in quarantena a causa del Covid-19. Abbiamo intervistato il responsabile del centro operativo comunale, Pino Brindisi.\n\nTRM h24 - Su Sky al canale 519; Digitale Terrestre: Puglia e Basilicata canale 16\r\n\r\nOn-demand sul canale http://www.youtube.com/trmh24\r\n\r\nFACEBOOK: http://www.facebook.com/trmtv\r\nTWITTER: http://www.twitter.com/trmh24\r\nINSTAGRAM: http://www.instagram.com/trm_network",
+   "durata": "PT2M24S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "bHfqhte0OQg",
+   "da": "ricerca",
+   "canale": "italia due",
+   "data": "2025-05-08",
+   "titolo": "SICUREZZA. NUOVO PIANO PROVINCIALE DI PROTEZIONE CIVILE A POTENZA",
+   "descrizione": "SICUREZZA. NUOVO PIANO PROVINCIALE DI PROTEZIONE CIVILE A POTENZA",
+   "durata": "PT1M18S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "elZBpUW1pcE",
+   "da": "ricerca",
+   "canale": "ProtezioneCivileBalvano",
+   "data": "2024-10-12",
+   "titolo": "Intervista Giornalista Mario Trufelli su Terremoto 1980 a Balvano - Protezione Civile Balvano",
+   "descrizione": "Nel 2020, sempre durante la campagna \"io non rischio\", abbiamo avuto l'onore di intervistare il Giornalista Mario Trufelli, responsabile della redazione lucana della RAI dal 1969 al 1994 e conduttore della trasmissione nazionale Check-Up, ha svolto un'intensa attività giornalistica per la quale ha meritato il \"premio Saint-Vincent\". È stato inoltre per anni la colonna portante dell'APT Basilicata. Il 23 novembre 1980 come giornalista si recò a Balvano, dove il crollo della Chiesa Santa Maria Assunta fece una strage di fedeli. Giunto sul posto si trovò di fronte ad uno scenario apocalittico, co",
+   "durata": "PT17M5S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "JrEi12L2zg0",
+   "da": "ricerca",
+   "canale": "Antenna Sud - canale 14",
+   "data": "2022-10-13",
+   "titolo": "13 ottobre 2022 - Potenza, convegno della Protezione Civile",
+   "descrizione": "ANTENNA SUD \nTutte le notizie in tempo reale della Puglia e Basilicata\nCronaca, Sport, Economia, Attualità, Politica sul canale 14 del nuovo digitale terrestre, sul nostro sito www.antennasud.com e sui nostri profili social",
+   "durata": "PT1M45S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "HumrxCmqMdw",
+   "da": "ricerca",
+   "canale": "ProtezioneCivileBalvano",
+   "data": "2021-05-10",
+   "titolo": "5X1000_2021 - Protezione Civile Balvano",
+   "descrizione": "Gentili Signori e Signore,\nSe ci conoscete o siete entrati in contatto con noi, sapete bene che cerchiamo di esserci sempre, per tutti e per chiunque. Adesso però siamo noi ad aver bisogno del vostro aiuto! \n\nDonare il 5x1000 è gratuito?\nVero! Il 5x1000 è una frazione dell’IRPEF. Non è assolutamente una spesa aggiuntiva. Se si decide di non destinare a nessuno il 5x1000, quella parte di IRPEF, sarà comunque versato allo Stato.\n\nCome funziona?\nIl contribuente, al momento della compilazione della dichiarazione dei redditi (CUD, modello 730, modello Unico) troverà un apposito spazio dedicato al 5",
+   "durata": "PT1M21S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "3YXmbEGFRVA",
+   "da": "ricerca",
+   "canale": "Claudio Buono",
+   "data": "2011-08-28",
+   "titolo": "Incendio a Baragiano (PZ) - Protezione Civile Vietri di Potenza in azione - 28/08/2011",
+   "descrizione": "Incendio a Baragiano (PZ) nei pressi della zona industriale vicino la Strada Statale N.° 7 - Protezione Civile di Vietri di Potenza in azione - 28/08/2011",
+   "durata": "PT32S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "QDgjUlpQvCM",
+   "da": "ricerca",
+   "canale": "Basilicata Digital Channel",
+   "data": "2024-05-18",
+   "titolo": "La Protezione civile si aggiorna",
+   "descrizione": "La Protezione civile di Basilicata acquista da una società danese, dopo una regolare gara di appalto, barriere modulari anti-esondazione. Un ingegnere della Danimarca è a Potenza per spiegare l’utilizzo delle attrezzature",
+   "durata": "PT3M24S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "4-E9vs-j3zI",
+   "da": "ricerca",
+   "canale": "Roma Capitale",
+   "data": "2016-03-25",
+   "titolo": "Punto Lis Protezione Civile del 27 marzo 2016",
+   "descrizione": "",
+   "durata": "PT31S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "KSXOlj3cYTE",
+   "da": "ricerca",
+   "canale": "ZV Notizie Celebrità",
+   "data": "2020-03-30",
+   "titolo": "Chi è Susanna Di Pietra, l’interprete Lis scelta dalla Protezione Civile. La sua storia",
+   "descrizione": "Chi è Susanna Di Pietra, l’interprete Lis scelta dalla Protezione Civile. La sua storia\r\nDa circa 3 settimane a questa parte ogni giorno, alle ore 18, gli italiani seguono la conferenza stampa in diretta dalla sala della Protezione Civile sugli aggiornamenti del coronavirus in Italia. A quell’ora il capo del Dipartimento della Protezione Civile Angelo Borrelli, tornato da poco operativo dopo un paio di giorni di stop perché influenzato, comunica il numero aggiornato delle vittime, quello dei ricoverati con sintomi, in terapia intensiva e in isolamento domiciliare, dei guariti e il totale dei p",
+   "durata": "PT5M26S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "8KpynjHWMEU",
+   "da": "ricerca",
+   "canale": "Vincenzo Mosca",
+   "data": "2013-07-02",
+   "titolo": "Il 7 luglio 2013  partiro ore 7.00 mattina gita lagonegro pz)",
+   "descrizione": "",
+   "durata": "PT45S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "4TAg5tDsqek",
+   "da": "ricerca",
+   "canale": "CGSI Sicilia",
+   "data": "2014-11-28",
+   "titolo": "Workshop e 4° Assemblea Regionale CGSI Sicilia - 21 dicembre 2014",
+   "descrizione": "",
+   "durata": "PT3M2S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "d4nCuEPkIMw",
+   "da": "ricerca",
+   "canale": "TG2000",
+   "data": "2016-10-18",
+   "titolo": "Terremoto:addio alle tendopoli ad Amatrice. Ad Arquata del Tronto arrivano i fondi per ricostruire",
+   "descrizione": "Con l'arrivo dei moduli prefabbricati è iniziato ad Amatrice l'abbandono delle tendopoli. Ad Arquata del Tronto invece arrivano e continuano ad arrivare fondi per la ricostruzione.\nServizio di Daniele Morini",
+   "durata": "PT1M48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "0oNovWo8k2E",
+   "da": "ricerca",
+   "canale": "Beneinst - Onde Letterarie e Audiolibri",
+   "data": "2026-11-08",
+   "titolo": "Jane Eyre di Charlotte Brontë – Audiolibro in italiano | Parte 1 di 3",
+   "descrizione": "📚 Amore, indipendenza, dignità e libertà interiore si intrecciano in Jane Eyre, uno dei romanzi più celebri della letteratura inglese dell'Ottocento. Con una narrazione intensa e profondamente personale, Charlotte Brontë ci accompagna nella vita di una giovane donna che, fin dall'infanzia, è costretta ad affrontare ingiustizie, solitudine e difficoltà, senza rinunciare alla propria identità e al desiderio di costruirsi un futuro.\n\nJane cresce in un ambiente ostile, segnato dall'indifferenza e dalla durezza delle persone che dovrebbero proteggerla. L'esperienza dell'infanzia e gli anni trascors",
+   "durata": "PT5H35M18S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "yPxlrWNGBu8",
+   "da": "ricerca",
+   "canale": "Comune di Montalto di Castro",
+   "data": "2022-07-30",
+   "titolo": "Live streaming Consiglio Comunale del 30 Luglio 2022",
+   "descrizione": "",
+   "durata": "PT41M6S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "GSruNwYfjcw",
+   "da": "ricerca",
+   "canale": "Alfred writes books",
+   "data": "2026-11-08",
+   "titolo": "The Arithmetic of Mercy – 8,600 Colonists, 20 Days, One Missing Ledger Line | Full Audiobook",
+   "descrizione": "An alien empire that files everything has just filed an ultimatum: fourteen domes, 8,600 people, twenty days. The only officer who knows why is forbidden to say.\n\nWarrant Cartographer Abeni Okafor is twenty days into the secret that runs the Accord of Settled Systems: starships do not travel. They are exchanged, mass for mass, across a universe that keeps books to the gram. On her first solo watch aboard the ANS Datum, the weekly mail brings a docket from the Kethrani Imperium. The colony of Perpetua, forborne for 141 years, is to be surrendered. Any approach will be answered as an act of war.",
+   "durata": "PT8H47M15S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "dqmFbDjVgPY",
+   "da": "ricerca",
+   "canale": "恋恋古装剧场",
+   "data": "2026-11-07",
+   "titolo": "廢柴小伙身負救世天命，輪迴重啟再遇清冷俠女，從互相提防到生死同行！💕#穿越 #古装 #权谋 #爽剧 #短剧 #全集 #一口气看完 #Chinese Drama",
+   "descrizione": "💕歡迎來到【恋恋古装剧场】頻道！ 💕\n\n👉👉全集请点击：\nhttps://www.youtube.com/playlist?list=PLejGlkN8bmEU\n\n在這裡，我們為您精心呈現每一部引人入勝的古裝劇，每一部劇集都帶您穿越時空，感受千年江山的風雲變幻。感謝您的關注與支持，歡迎在留言區分享您最喜愛的古裝劇！\n\n🎉本頻道的主要內容包括：\n✔ 古裝劇 / 愛情 —— 講述王爺與王妃，將軍與公主之間錯綜複雜的愛情故事，展現忠誠、責任與犧牲\n✔ 仙俠劇 / 三生三世 —— 天界、地獄界、魔界、人界、妖界、仙界，六界為了家族、師門與愛情所經歷的艱難修煉與生死考驗，展現超凡脫俗的智慧與力量。\n✔ 宮廷劇 / 權謀 —— 聚焦皇權爭鬥與宮廷紛爭，揭示愛恨情仇與權力之間的博弈\n\n📅 每天準時更新，精彩內容不容錯過！\n\n💬 互動 & 訂閱 | Support & Subscribe\n喜歡古裝甜寵與權謀愛情？快點讚、留言分享你最愛的名場面！ 🔔別忘了訂閱頻道，第一時間獲得精彩內容！\n\n© 版權聲明 / Copyright Notice\n本頻道所分享內容均獲正規授權或來自公開法律版權素材，版權歸原權利方所有。未經授權，禁止私自轉載、二次剪輯或用於商業用途，違者將依法追究責任。",
+   "durata": "PT11H8M55S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "tg0Tekx_iO0",
+   "da": "canale",
+   "canale": "Comune Potenza",
+   "data": "2026-09-15",
+   "titolo": "“SOSteniamo  Video 2 All'inizio non sembra",
+   "descrizione": "Secondo video della campagna di comunicazione “SOSteniamo”, contro la violenza sulle donne\nIl progetto vede il Comune di Potenza quale soggetto capofila e coordinatore istituzionale, insieme a Telefono Donna, Edaifp, Forma Mentis e altri soggetti della rete territoriale, dai servizi sociali e sanitari al Centro Antiviolenza.\n\nIl Comune di Potenza, il Ministero dell'interno e l'ANCI, in continuità con le precedenti\nprogettualità LgNetEA ed LGNET 2, realizza il progetto LGNet3 \"Rete dei Comuni per una rapida\nrisposta e servizi per l'inclusione di emergenza in aree urbane svantaggiate\"\n\nPrevenire",
+   "durata": "PT1M56S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "VIC8lWKEbCo",
+   "da": "canale",
+   "canale": "Comune Potenza",
+   "data": "2026-09-15",
+   "titolo": "“SOSteniamo Video 1 La gelosia",
+   "descrizione": "Primo video della campagna di comunicazione “SOSteniamo”, contro la violenza sulle donne\nIl progetto vede il Comune di Potenza quale soggetto capofila e coordinatore istituzionale, insieme a Telefono Donna, Edaifp, Forma Mentis e altri soggetti della rete territoriale, dai servizi sociali e sanitari al Centro Antiviolenza.\n\nIl Comune di Potenza, il Ministero dell'interno e l'ANCI, in continuità con le precedenti\nprogettualità LgNetEA ed LGNET 2, realizza il progetto LGNet3 \"Rete dei Comuni per una rapida\nrisposta e servizi per l'inclusione di emergenza in aree urbane svantaggiate\"\n\nPrevenire l",
+   "durata": "PT1M28S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "OfrTGqnuJl4",
+   "da": "canale",
+   "canale": "Comune Potenza",
+   "data": "2026-05-18",
+   "titolo": "Laboratorio di narrazione interculturale - sottolitoli in inglese",
+   "descrizione": "Laboratorio di narrazione interculturale nell’ambito del progetto LGNet3: Iniziative di Civic Engagement e interventi ricreativi e culturali rivolti a cittadini migranti\nSottotitoli in Inglese\n\nProtagonisti\nLamin Touray\nSphora Agossa\nZoukouhi Marina Boughie\nGolzar Hasain Mia\nMoammed Amadid\n\nUAMIN Unione Associazioni marocchine Italia Meridionale",
+   "durata": "PT17M45S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "jRPqmU7mSv8",
+   "da": "canale",
+   "canale": "Comune Potenza",
+   "data": "2026-05-18",
+   "titolo": "Laboratorio di narrazione interculturale - Sottotitoli in Italiano",
+   "descrizione": "Laboratorio di narrazione interculturale nell’ambito del progetto LGNet3: Iniziative di Civic Engagement e interventi ricreativi e culturali rivolti a cittadini migranti\nSottotitoli in Italiano\n\nProtagonisti\nLamin Touray\nSphora Agossa\nZoukouhi Marina Boughie\nGolzar Hasain Mia\nMoammed Amadid\n\nUAMIN Unione Associazioni marocchine Italia Meridionale",
+   "durata": "PT17M45S",
+   "sottotitoli_traccia": false
+  }
+ ],
+ "ostacoli": [
+  {
+   "url": "https://www.comune.potenza.it/sitemap.xml",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": ""
+  },
+  {
+   "url": "https://archivio.comune.potenza.it/?cat=195",
+   "esito": "robots_non_verificabile (robots.txt non raggiungibile (TimeoutError))",
+   "etichetta": "Piano di protezione civile – Comune di Potenza"
+  },
+  {
+   "url": "https://www.ansa.it/responsabilmente/notizie/territori_virtuosi/2026/01/21/protezione-civilea-potenza-una-giornata-formativa-dedicata-alle-persone-con_06d5fb5e-017a-42af-ba6c-aaed7cfac9cd.html",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": ""
+  },
+  {
+   "url": "https://www.radiolaser.it/giornata-formativa-dedicata-a-persone-con-fragilita/",
+   "esito": "URLError",
+   "http": 0,
+   "etichetta": ""
+  }
+ ],
+ "secondi": 124
+}

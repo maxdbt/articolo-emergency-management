@@ -1,0 +1,110 @@
+{
+  "comune": "Firenze", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-15",
+  "prelievi_aggiuntivi": 5,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Il dossier ha esplorato il sito tematico protezionecivile.comune.fi.it (tetto di 100 richieste raggiunto); pagine lette dalle copie in archivio. Tre canali YouTube collegati dal sito: 'Protezione Civile Comune Di Firenze' e 'Città di Firenze' (del comune), 'Portale Giovani' (portale comunale per i giovani, nessun video sul tema). 403 su www.comune.fi.it/firenzealert e su due comunicati (lezione di LIS alla polizia municipale, rinnovo di Firenze Alert): limite nostro, non incide sull'esito. 5 prelievi aggiuntivi (uno sprecato: stesso PDF prelevato due volte)."
+  },
+  "artefatti": [
+    {
+      "url": "https://protezionecivile.comune.fi.it/pagina/rischio-sanitario",
+      "provenienza": "sito tematico PC, pagine di rischio (sanitario, calore, freddo, idraulico, sismico, temporale, vento, neve, incendi domestici, incendi boschivi, industriale, trasporti, radiologico)",
+      "canale": "C1", "titolo": "Pagine di rischio con norme di comportamento", "data": "2022-2025",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "pagine tematiche del sito comunale con sezioni 'Norme di comportamento'/'Cosa fare' rivolte ai cittadini; parte dei testi è dichiarata 'tratto dal sito del Dipartimento' ma è integrata con mappe e dati locali",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 13,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": ["assistenziale", "autoprotettivo"],
+      "evidenza": "Rischio sanitario: 'Per dare assistenza alle persone disabili ... Per soccorrere un disabile cognitivo/motorio/sensoriale'; Rischio freddo: 'le persone anziane e/o sole e le persone disabili potrebbero fare preventivamente scorte alimentari'"
+    },
+    {
+      "url": "https://protezionecivile.comune.fi.it/system/files/2022-10/quattroante_rischio_alluvione.pdf",
+      "provenienza": "allegati delle pagine Rischio idraulico, calore, sismico, neve, tutela animali",
+      "canale": "C1", "titolo": "Schede 'Norme di comportamento per i cittadini' (alluvione, ondata di calore, sismico, neve e ghiaccio, tutela animali)", "data": "2022-10 (caricamento)",
+      "tipo": "opuscolo", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "pieghevoli del Servizio PC comunale con norme prima/durante/dopo, linkati come 'Norme di comportamento per i cittadini' dalle pagine di rischio; distribuiti anche nelle scuole (2800 volantini secondo il blog)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 5,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": ["en"],
+      "testo_estraibile": "si", "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "Rischio alluvione: 'NEL MOMENTO del pericolo e del bisogno aiuta i disabili, gli anziani e gli abitanti dei piani bassi'; versioni inglesi per sismico e neve ('Earthquake risk', 'Risks of snow and ice')"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=2MrTDzA5vRs",
+      "provenienza": "incorporati nelle pagine node/98, node/99, node/100 del sito PC; duplicati sul canale 'Città di Firenze' (mRyrOvNHknY, edgkPwKm2U4)",
+      "canale": "C2", "titolo": "Rischio alluvione / Norme di comportamento in caso di ondate di calore / Rischio neve ghiaccio", "data": "2017",
+      "tipo": "video", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "video informativi sui comportamenti, sul canale ufficiale e incorporati in pagine del sito PC",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 3,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "descrizione sul canale Città di Firenze: 'Comportamenti da adottare in caso di rischio alluvione'; circa 2 minuti ciascuno"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=2fmwRISb66Q",
+      "provenienza": "canale YouTube 'Protezione Civile Comune Di Firenze'",
+      "canale": "C2", "titolo": "Quanto ne sai dell'allerta meteo?", "data": "2018-08-10",
+      "tipo": "video", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "dal titolo, video che spiega ai cittadini l'allerta meteo, sul canale ufficiale; descrizione vuota (esiste anche una versione di 1h04 caricata lo stesso giorno, probabilmente la registrazione di un incontro)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "titolo 'Quanto ne sai dell'allerta meteo?', 3 min 7 s, descrizione assente"
+    },
+    {
+      "url": "https://protezionecivile.comune.fi.it/node/213",
+      "provenienza": "galleria collegata alla pagina blog/firenze-alert",
+      "canale": "C1", "titolo": "Informati e preparati con Firenze Alert (4 grafiche)", "data": "2023-05",
+      "tipo": "infografica", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "grafiche promozionali del sistema di allerta ('Iscriviti su firenzealert.it'): promuovono l'iscrizione ma non spiegano come usare il sistema né i comportamenti",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "no", "info_solo_visiva": "si",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "JPG con alt vuoto; l'indirizzo per iscriversi 'firenzealert.it' è solo nell'immagine (vista una delle quattro)"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Firenze Alert", "url": "https://registrazione.alertsystem.it/firenze/", "canali": ["voce", "email", "app"],
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "no",
+     "evidenza": "telefonate su fisso o mobile per chi si registra, email facoltativa, codice fiscale per App IO; nessun canale dichiarato per persone sorde o cieche nella pagina e nel modulo"},
+    {"nome": "Canali WhatsApp e Telegram della Protezione Civile", "url": "https://protezionecivile.comune.fi.it/blog/nuovo-canale-whatsapp-ufficiale-della-protezione-civile-del-comune-di-firenze", "canali": ["app", "telegram"],
+     "attenzione_mobilita": "no", "attenzione_sensoriale": "no",
+     "evidenza": "canale broadcast unidirezionale 'dove una volta iscritti potrete ricevere le informazioni riguardanti le emergenze'"}
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.youtube.com/watch?v=2fmwRISb66Q", "motivo": "verificare che il video spieghi davvero l'allerta meteo (descrizione vuota) e se abbia sottotitoli impressi o LIS"},
+    {"dove": "video 2MrTDzA5vRs, PFnrJPyspBI, Hjx26Wtdz70", "motivo": "nessuna traccia di sottotitoli caricata: verificare sottotitoli impressi o testo a schermo"},
+    {"dove": "Segn@la (app del Comune con ENS per comunicare con le persone sorde)", "motivo": "nota solo dallo snippet C7 (abiliaproteggere.net HTTP 522, ansa.it robots): verificare se è un canale di emergenza o di allerta per persone sorde collegato alla protezione civile"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Il sito tematico di PC del comune propone pagine di rischio con norme di comportamento, schede PDF di norme per i cittadini (con versioni inglesi) e video informativi sul canale YouTube ufficiale. Nessun formato accessibile specifico (LIS, easy-to-read, CAA, audio) rilevato sui materiali di PC; i PDF hanno testo estraibile.",
+  "note": "Non artefatti: pagina del Piano e allegati in trasparenza; Carta dei servizi; notizie su Io non rischio, esercitazioni, anniversario dell'alluvione; video Io Non Rischio di associazioni e video-evento. Materiali di altri enti linkati: locandine Regione Toscana su caldo e freddo, locandina Ministero della Salute 2026, brochure ANCI-VVF sugli incendi d'interfaccia, video Regione Toscana sull'autoprotezione dagli incendi (incorporato in node/489), link a Io non rischio e al Dipartimento. Il canale 'Città di Firenze' ha video in LIS (sportello, bandi, regolamenti) ma nessuno di protezione civile. La pagina 'Disabilità e Protezione Civile' è della Città Metropolitana, altro ente. Le etichette dei PDF sismici sono invertite (ITA porta al file inglese e viceversa).",
+  "dubbi": [
+    {"caso": "Pagine di rischio del sito comunale il cui testo è in parte dichiarato 'tratto dal sito del Dipartimento di Protezione Civile' (compresa la sezione sull'assistenza alle persone disabili), ma pubblicato come pagina propria del comune con mappe locali. Codificato come artefatto del comune.", "frase_del_brief_insufficiente": "materiali generici di altre istituzioni ospitati o linkati dal comune (Vademecum del Dipartimento, ...)"},
+    {"caso": "Le pagine del sito PC rimandano a una dichiarazione di accessibilità AGID del sito: valutata 'no' perché è una dichiarazione del sito, non dell'artefatto, e non attesta conformità.", "frase_del_brief_insufficiente": "dichiarazione_accessibilita: si se l'artefatto o la sua pagina dichiarano conformità a standard di accessibilità"},
+    {"caso": "Grafiche promozionali di Firenze Alert ('Iscriviti su firenzealert.it'): promuovere l'iscrizione equivale a 'spiegare come usare un sistema di allerta'? Codificate sotto soglia.", "frase_del_brief_insufficiente": "Rientra anche un prodotto che spiega ai cittadini come usare un sistema di allerta, per esempio un tutorial su come iscriversi agli SMS."}
+  ]
+}

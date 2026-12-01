@@ -1,0 +1,149 @@
+{
+  "comune": "Vercelli",
+  "protocollo": "v0.3.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-24",
+  "revisione_di": "v0.3.2",
+  "prelievi_aggiuntivi": 5,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Tutto l'host www.comune.vercelli.it (e trasparenza.comune.vercelli.it) e' escluso da robots.txt con regola '/': sitemap, home, pagina 'Schede informative', notizia 'Meteo: piano operativo del Comune per la sicurezza della citta'' e regolamento di protezione civile non aperti (16 robots_blocco nel dossier). C2: due canali YouTube del comune ('Citta' di Vercelli', 245 video letti; 'Comune Vercelli', 6); dei video in tema solo un 'Punto sul Comune' sul Covid e' rivolto alla popolazione. C4: canale Telegram 'Protezione Civile Citta' di Vercelli' aperto in anteprima pubblica (t.me/s/); widget del livello di allerta ARPA in home page noto solo da articolo di stampa. Prelievi: 2 articoli La Sesia, TG Vercelli, Corriere eusebiano, anteprima Telegram."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.youtube.com/watch?v=dJzwP9xy-Fo",
+      "provenienza": "dossier C2, canale YouTube ufficiale 'Citta' di Vercelli'",
+      "canale": "C2",
+      "titolo": "Punto sul Comune - 12 Marzo 2021",
+      "data": "2021-03-12",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Comune di Vercelli",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "intervento del sindaco rivolto alla popolazione sull'emergenza Covid-19, pubblicato sul canale ufficiale del comune (v0.3.2 punto 3); videomessaggio del sindaco alla popolazione durante l'emergenza Covid in corso (v0.3.3-1: valgono entrambi i campi)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Descrizione: 'Questa settimana il Sindaco illustra la situazione cittadina dell'emergenza #Covid19 ed espone alcune delle misure che l'Amministrazione Comunale mettera' in campo'. Durata 4'40\", nessuna traccia di sottotitoli caricata. Video non visto (youtube non raggiungibile)."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Canale Telegram 'Protezione Civile Citta' di Vercelli'",
+      "url": "https://t.me/protezionecivilevc",
+      "canali": [
+        "telegram"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "Nato nel novembre 2022 (La Sesia, 18/11/2022): 'permettera' di avvisare immediatamente i cittadini ... saranno informati su tutti gli accadimenti ed i comportamenti da tenersi'. Anteprima pubblica: 131 iscritti, avvisi di allerta (caldo, piogge, temporali) con raccomandazioni ('prestare particolare attenzione ad anziani, bambini e persone fragili'). Nessuna dichiarazione per persone sorde o cieche."
+    },
+    {
+      "nome": "Widget del livello di allerta meteo in home page",
+      "url": "https://www.comune.vercelli.it/",
+      "canali": [
+        "altro: widget web"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Noto solo da La Sesia 18/11/2022: 'widget che consente di comunicare lo specifico livello di allerta meteorologica quotidianamente emesso da Arpa'. Sito bloccato da robots.txt: non visto."
+    },
+    {
+      "nome": "Altoparlante della Polizia locale durante il lockdown Covid-19",
+      "url": "https://www.youtube.com/watch?v=FcZO7PvjSAA",
+      "canali": [
+        "voce"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "Video La Stampa 24/03/2020: 'una pattuglia della polizia locale di Vercelli percorre le strade con un altoparlante che diffonde il messaggio di stare a casa e il numero di telefono per richiesta assistenza ed informazioni destinato alla popolazione'. Emergenza sanitaria."
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://provincia-di-vercelli-api.municipiumapp.it/s3/8142/allegati/guida-a4-ipovedenti_disabilita-1.pdf",
+      "ente": "Provincia di Vercelli",
+      "formato": "Guida 'Informazioni utili per la persona con disabilita' e i suoi familiari' in versione per ipovedenti e ciechi; distribuita ai volontari durante il corso UICI del 29/06/2024 nella sede della Protezione civile comunale (VercelliOggi, Abili a proteggere). Non risulta proposta ai cittadini da pagine del comune; contenuto non aperto."
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.vercelli.it/schede-informative",
+      "motivo": "Pagina 'Schede informative' del sito comunale, esclusa da robots.txt: potrebbe contenere schede di autoprotezione."
+    },
+    {
+      "dove": "https://www.comune.vercelli.it/novita/notizie/meteo-piano-operativo-comune-per-sicurezza-della-citta",
+      "motivo": "Notizia 'Meteo: piano operativo del Comune per la sicurezza della citta'', esclusa da robots.txt: possibili norme di comportamento."
+    },
+    {
+      "dove": "https://www.comune.vercelli.it/",
+      "motivo": "Intero sito escluso da robots.txt (regola '/'): sezione 'Protezione Civile Vercelli' raggiungibile dalla barra rossa in home (La Sesia 2022) mai aperta; verificare materiali e widget di allerta."
+    },
+    {
+      "dove": "https://www.youtube.com/watch?v=dJzwP9xy-Fo",
+      "motivo": "Verificare se il video del sindaco sul Covid contiene indicazioni di comportamento, sottotitoli impressi o LIS."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto sopra soglia: il video 'Punto sul Comune' del 12/03/2021 in cui il sindaco illustra alla popolazione l'emergenza Covid-19, sul canale YouTube ufficiale (sopra soglia per v0.3.2 punto 3). Il sito comunale e' interamente bloccato da robots.txt (limite nostro): l'esito non documenta un'assenza di altri materiali, e le sezioni note restano in da_verificare_umano. Revisione v0.3.3: il video e' ora sopra soglia anche come comunicazione di crisi (v0.3.3-1), indipendentemente dai comportamenti; esito invariato.",
+  "dubbi": [
+    {
+      "caso": "Il video del sindaco sul Covid ha descrizione che parla di situazione e di misure dell'Amministrazione, non di comportamenti; non e' chiaro se la regola sulle dirette del sindaco prescinda dalla condizione 1 (funzione di informare su che cosa fare). Se non vi prescinde, l'esito scenderebbe a E4.",
+      "frase_del_brief_insufficiente": "I materiali rientrano, comprese le dirette e le conferenze stampa del sindaco rivolte alla popolazione."
+    },
+    {
+      "caso": "Annunci con altoparlante della Polizia locale durante il lockdown (noti da un video di La Stampa): registrati come sistema di allerta 'voce', ma il brief elenca le sirene e non gli annunci mobili; potrebbero essere considerati materiale noto da resoconto.",
+      "frase_del_brief_insufficiente": "I sistemi di allertamento (SMS, app, chiamate automatiche, sirene, Telegram) non sono materiali"
+    },
+    {
+      "caso": "Esito E1 con sito interamente bloccato: la regola E3/E4 sulle sezioni non aperte non dice come trattare un E1 ottenuto solo da un canale secondario quando il sito e' del tutto inaccessibile.",
+      "frase_del_brief_insufficiente": "E1_sopra_soglia | almeno un artefatto sopra soglia"
+    },
+    {
+      "caso": "«Punto sul Comune - 2 Luglio 2021»: fra i temi «Aggiornamenti sull'incendio alla Basilica di Sant'Andrea». Non l'ho aggiunto: l'incendio di un monumento, a giorni di distanza, non mi pare un'emergenza in corso rivolta alla popolazione, e il video tratta anche altri temi.",
+      "frase_del_brief_insufficiente": "«Dirette, conferenze stampa e videomessaggi del sindaco o del comune alla popolazione durante un'emergenza in corso (alluvione, piena, terremoto, incendio, oltre al Covid)»"
+    }
+  ],
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.3-1",
+      "che_cosa": "il «Punto sul Comune» del 12/03/2021 e' un videomessaggio del sindaco durante l'emergenza Covid",
+      "effetto": "comunicazione_di_crisi: true accanto a emergenza_sanitaria: true; il primo dubbio della prima codifica (se la regola sulle dirette prescinda dai comportamenti) e' risolto dalla v0.3.3-1: resta sopra soglia. Esaminati gli altri «Punto sul Comune»: nessun altro su un'emergenza in corso (incendio della Basilica in dubbi)"
+    },
+    {
+      "regola": "v0.3.2-1, v0.3.3-3",
+      "che_cosa": "altri_enti_accessibili: guida della Provincia per persone con disabilita' visiva",
+      "effetto": "resta li': distribuita ai volontari a un corso, non proposta ai cittadini da pagine del comune (e il sito comunale e' bloccato da robots.txt)"
+    },
+    {
+      "regola": "v0.3.2-6, v0.3.3-2",
+      "che_cosa": "esito",
+      "effetto": "invariato E1; le sezioni del sito bloccate restano in da_verificare_umano"
+    }
+  ],
+  "errori_segnalati": []
+}

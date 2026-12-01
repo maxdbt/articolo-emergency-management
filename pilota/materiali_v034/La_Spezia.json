@@ -1,0 +1,286 @@
+{
+  "comune": "La Spezia",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-26",
+  "revisione_di": "v0.3.3",
+  "prelievi_aggiuntivi": 9,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito Design Italia su Plone/Volto: la sezione Allegati della notizia sulla brochure è vuota nell'HTML e l'elenco dei figli delle pagine argomento non compare; ricostruiti con la REST API del sito stesso (++api++) tramite pilota_preleva (4 prelievi, nella prima codifica). Sezione Protezione civile completa: Alert System, Affrontare le emergenze (Misure di autoprotezione, Allerta Liguria online, un'immagine mappa_allerta_render.png), Iscrizione gruppo volontari, Piano (maggio 2026), Brochure. Canale YouTube del Comune: 150 video letti, tutti fuori tema. Video sul tema trovati solo su canali di emittenti locali (speziatv 'Maltempo, consigli della Protezione civile' 2012; Tele Liguria Sud 'incontri nei quartieri' 2017; cittadellaspezia 2014, compreso il 'messaggio del sindaco' sul sistema di allertamento) o del fornitore ComunicaItalia ('Il comune di La Spezia attiva il servizio di allerta Alert System', 2015): non canali del comune e non linkati da sue pagine, quindi non proposti attivamente nemmeno alla v0.3.3. La pagina comunale Alert System rimanda solo al modulo Google di iscrizione: nessun portale del fornitore linkato (v0.3.3-3 non si applica). Una sola pagina 404 (vecchia notizia Alert system dopo il rifacimento del sito): fatto del comune. Unico robots_blocco su regione.liguria.it (bando LIS del Consiglio regionale), irrilevante per il comune. Il comunicato 'Allerta Arancione' (16/10/2024) riporta il dispositivo di un'ordinanza sindacale con prescrizioni ai cittadini: alla v0.3.4-7 e' registrato come ordinanza. Revisione v0.3.3 senza prelievi. Revisione v0.3.4 (1 prelievo, home di AllertaLiguria): il link 'SITO ALLERTA LIGURIA' della pagina tematica diventa artefatto di altro ente (v0.3.4-3) e il portale resta anche fra i sistemi; nessun audiovisivo del comune durante emergenze in corso (canale del comune fuori tema; i servizi su maltempo e allerte sono di emittenti locali); opuscolo e pagina 'Misure di autoprotezione' attribuiscono i testi ad altri enti (coproduzione_ente, v0.3.4-6)."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.laspezia.it/novita/notizie/brochure-protezione-civile-in-famiglia/documenti-allegati/brochure-protezione-civile.pdf/@@download/file",
+      "provenienza": "notizia 'Brochure Protezione Civile in famiglia' (03/06/2026), linkata dalla pagina argomento https://www.comune.laspezia.it/argomenti/protezione-civile",
+      "canale": "C1",
+      "titolo": "Protezione Civile in famiglia. La Protezione Civile siamo tutti noi",
+      "data": "2026-06",
+      "tipo": "opuscolo",
+      "autore": "coproduzione_ente",
+      "ente": "Dipartimento della Protezione civile e Regione Valle d'Aosta (fonti dichiarate dei testi)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Opuscolo pubblicato a cura del Comune (Assessorato Protezione Civile) per informare i cittadini sui comportamenti corretti; proposto dalla pagina tematica Protezione civile. I testi sono dichiarati tratti da DPC e Regione Valle d'Aosta: attribuzione del contenuto anche ad altri enti, quindi coproduzione_ente (v0.3.4-6).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "PDF di 49 pagine, testo estraibile dalle prime pagine (letti solo 3000 caratteri): 'Questo opuscolo nasce con l'obiettivo di informare e sensibilizzare tutti noi sui comportamenti corretti da adottare in caso di necessità'. Pubblicazione a cura di: Comune della Spezia."
+    },
+    {
+      "url": "https://www.comune.laspezia.it/argomenti/protezione-civile/affrontare-le-emergenze/misure-di-autoprotezione",
+      "provenienza": "pagina figlia di Argomenti > Protezione civile > Affrontare le emergenze",
+      "canale": "C1",
+      "titolo": "Misure di autoprotezione",
+      "data": "2024-08-07 (ultimo aggiornamento)",
+      "tipo": "pagina_web",
+      "autore": "coproduzione_ente",
+      "ente": "Dipartimento della Protezione civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Pagina propria del comune con norme di comportamento prima/durante/dopo alluvione e terremoto, nella sezione tematica rivolta ai cittadini. La pagina attribuisce le regole alle campagne del Dipartimento ('il Dipartimento è impegnato in campagne di sensibilizzazione ... In questa sezione riportiamo i comportamenti corretti'): coproduzione_ente (v0.3.4-6).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "'Evita l'ascensore: si può bloccare. Aiuta gli anziani e le persone con disabilità che si trovano nell'edificio.' e 'Se nella tua famiglia ci sono persone che hanno bisogno di particolare assistenza verifica che nel Piano di emergenza comunale siano previste misure specifiche.' Introduzione: 'il Dipartimento è impegnato in campagne di sensibilizzazione per diffondere alcune semplici regole ... In questa sezione riportiamo i comportamenti corretti'."
+    },
+    {
+      "url": "https://www.comune.laspezia.it/argomenti/protezione-civile/affrontare-le-emergenze/allerta-liguria-online",
+      "provenienza": "pagina figlia di Affrontare le emergenze",
+      "canale": "C1",
+      "titolo": "Allerta Liguria online",
+      "data": "2024-08-07 (ultimo aggiornamento)",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Elenca soltanto i livelli/colori di allerta con la loro definizione e rimanda al sito regionale, senza comportamenti per livello.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'LIVELLI DI ALLERTA MASSIMI PER ZONA VERDE ... GIALLA ... ARANCIONE ... ROSSA Grave pericolo' + link SITO ALLERTA LIGURIA"
+    },
+    {
+      "url": "https://allertaliguria.regione.liguria.it/",
+      "provenienza": "https://www.comune.laspezia.it/argomenti/protezione-civile/affrontare-le-emergenze/allerta-liguria-online (link SITO ALLERTA LIGURIA)",
+      "canale": "C1",
+      "titolo": "AllertaLiguria, portale regionale di allerta (sezioni 'Guida all'allerta' e 'Misure di autoprotezione')",
+      "data": "",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Regione Liguria e ARPAL",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Home di un portale di allerta regionale linkata da una pagina tematica del comune (v0.3.4-3), con sezioni di autoprotezione per i cittadini: i materiali che contiene sono proposti attivamente.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Pagina comunale 'Allerta Liguria online': livelli di allerta e link 'SITO ALLERTA LIGURIA'; home del portale (prelievo): menu 'Guida all'allerta', 'Livelli di Allerta e altri rischi', 'Misure di autoprotezione'. Sezioni interne non aperte."
+    },
+    {
+      "url": "https://www.comune.laspezia.it/novita/comunicati/allerta-arancione-3",
+      "provenienza": "Comunicato del comune del 16/10/2024 (Novità > Comunicati)",
+      "canale": "C1",
+      "titolo": "Ordinanza sindacale per l'allerta arancione del 17/10/2024 (sospensione attività didattiche, chiusure, interdizione di parchi, giardini e cimiteri), con richiamo alle misure di autoprotezione",
+      "data": "2024-10-16",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "ordinanza con prescrizioni",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si",
+      "orientamento": [],
+      "evidenza": "'il Sindaco ... ha firmato oggi un'ordinanza che dispone ...: l'interdizione a persone o mezzi nei parchi, nei giardini pubblici, ... nelle aree giochi e nei cimiteri; ... la chiusura ... del centro socio educativo disabili'; 'In caso di forti piogge si raccomanda di limitare al massimo gli spostamenti in auto'. Il testo dell'ordinanza non e' allegato: dispositivo noto dal comunicato."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Alert System (ComunicaItalia)",
+      "url": "https://www.comune.laspezia.it/argomenti/protezione-civile/alert-system",
+      "canali": [
+        "voce",
+        "sms",
+        "email",
+        "app"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Modulo Google di iscrizione: 'per ricevere chiamate vocali, sms ed email newsletter dal comune in caso di: allerta meteo...'; 'Una voce pre-registrata comunicherà il messaggio'; app iOS/Android. Nessun riferimento a persone sorde/cieche o con disabilità nel testo letto."
+    },
+    {
+      "nome": "AllertaLiguria (Regione Liguria e ARPAL)",
+      "url": "https://allertaliguria.regione.liguria.it/",
+      "canali": [
+        "web"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Linkato dalla pagina comunale 'Allerta Liguria online' ('SITO ALLERTA LIGURIA'); home con messaggi di allerta e livelli per zona."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.laspezia.it/novita/notizie/brochure-protezione-civile-in-famiglia/documenti-allegati/brochure-protezione-civile.pdf/@@download/file",
+      "motivo": "Opuscolo di 49 pagine letto solo nei primi 3000 caratteri: verificare se nomina la disabilità o categorie fragili (orientamento), se ha informazioni solo visive e versioni accessibili."
+    },
+    {
+      "dove": "https://www.comune.laspezia.it/novita/comunicati/allerta-arancione-3",
+      "motivo": "Ordinanza del 16/10/2024 nota solo dal comunicato: verificarne il testo (albo pretorio) e il formato."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Quattro artefatti sopra soglia: opuscolo 'Protezione Civile in famiglia' (2026) e pagina 'Misure di autoprotezione', entrambi del comune con testi attribuiti al Dipartimento (e alla Regione Valle d'Aosta per l'opuscolo); portale AllertaLiguria linkato dalla pagina tematica; ordinanza per l'allerta arancione del 16/10/2024 con prescrizioni ai cittadini. Uno sotto soglia (pagina livelli di allerta senza comportamenti). Nessun formato accessibile accertato.",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "Link 'SITO ALLERTA LIGURIA' dalla pagina 'Allerta Liguria online' (prima trattato solo come sistema, secondo dubbio della v0.3.3).",
+      "effetto": "Nuovo artefatto sopra soglia, altro_ente (Regione Liguria e ARPAL); portale aggiunto anche fra i sistemi di allerta; dubbio risolto e tolto."
+    },
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "Comunicato 'Allerta Arancione' del 16/10/2024 con il dispositivo dell'ordinanza sindacale (interdizione di parchi, giardini, cimiteri; chiusure) e richiami di autoprotezione; prima escluso come avviso scritto.",
+      "effetto": "Nuovo artefatto sopra soglia, 'ordinanza con prescrizioni', noto dal comunicato."
+    },
+    {
+      "regola": "v0.3.4-6",
+      "che_cosa": "Opuscolo 'Protezione Civile in famiglia': testi dichiarati tratti da DPC e Regione Valle d'Aosta.",
+      "effetto": "Autore da comune a coproduzione_ente."
+    },
+    {
+      "regola": "v0.3.4-6",
+      "che_cosa": "Pagina 'Misure di autoprotezione': regole attribuite alle campagne del Dipartimento.",
+      "effetto": "Autore da comune a coproduzione_ente."
+    },
+    {
+      "regola": "v0.3.4-1",
+      "che_cosa": "Ricerca di audiovisivi del comune durante emergenze in corso.",
+      "effetto": "Nessuno sul canale del comune; i servizi su maltempo e allerte sono di emittenti locali."
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "Campo fmt_audiodescrizione aggiunto.",
+      "effetto": "n/a ovunque (nessun audiovisivo)."
+    },
+    {
+      "regola": "v0.3.2-6, v0.3.3-2",
+      "che_cosa": "Esito ricalcolato.",
+      "effetto": "Resta E1."
+    }
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {
+      "caso": "Opuscolo letto solo per 3000 caratteri su 49 pagine (limite della tornata): disabilita_nominata e formati restano non_accertato; testo_estraibile 'si' dedotto dall'estrazione delle prime pagine.",
+      "frase_del_brief_insufficiente": "Un formato vale no solo se hai visto l'artefatto (testo aperto, descrizione completa)"
+    },
+    {
+      "caso": "Ordinanza per l'allerta arancione nota dal comunicato che ne riporta il dispositivo (il testo dell'atto non e' allegato): l'ho registrata come ordinanza noto_da_resoconto. Contiene soprattutto chiusure e interdizioni di luoghi, piu' raccomandazioni di autoprotezione.",
+      "frase_del_brief_insufficiente": "«le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza»"
+    },
+    {
+      "caso": "L'ordinanza nomina la disabilita' solo per la chiusura del centro socio educativo disabili: disabilita_nominata 'si' ma nessun orientamento si adatta (non e' aiuto, ne' indicazione alla persona, ne' partecipazione).",
+      "frase_del_brief_insufficiente": "«La lista resta vuota se la disabilità non è nominata.»"
+    },
+    {
+      "caso": "Opuscolo e pagina di autoprotezione pubblicati dal comune con testi dichiarati di altri enti: 'testi tratti da' e un richiamo alle campagne del Dipartimento li ho letti come attribuzione del contenuto (coproduzione_ente), non come semplice fonte.",
+      "frase_del_brief_insufficiente": "«coproduzione_ente quando il materiale, o la pagina del comune che lo presenta, attribuisce il contenuto anche a un altro ente («in collaborazione con», «a cura di», loghi leggibili ...)»"
+    }
+  ]
+}

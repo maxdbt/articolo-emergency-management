@@ -1,0 +1,163 @@
+{
+  "comune": "Verbania",
+  "protocollo": "v0.3.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-24",
+  "revisione_di": "v0.3.2",
+  "prelievi_aggiuntivi": 16,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "pagina di servizio che rimanda al bollettino ARPA Piemonte; nessun sistema di avviso comunale attestato",
+    "C7_motore": "esplorato",
+    "note": "Sito OpenCity. Pagina argomento Protezione civile, Risposta alle emergenze e Covid-19 vuote (elenchi probabilmente caricati in JavaScript); l'Ufficio Protezione Civile dichiara fra le competenze l'informazione alla popolazione sui comportamenti, ma non linka materiali. Ho scorso tutte le 10 pagine dell'elenco Comunicati (filtro per parole chiave sui titoli e sommari) e la prima di Notizie: un solo comunicato pertinente (Io non rischio 2022). Old.comune.verbania.it risponde 403; diverse pagine del vecchio sito rispondono 410 (fatto del comune). Il sito iononrischio.protezionecivile.it e' in JavaScript (solo 'Loading...'). Altre note della prima codifica (gia' nel campo radice 'note'): Canale YouTube 'Comune Verbania Streaming': 114 video, tutti fuori tema (sedute). Canale Telegram del comune t.me/VerbaniaMinforma linkato nell'intestazione del sito: canale informativo generale, non dichiarato come sistema di allerta, non aperto. Avviso 'Verbania sostiene i fragili' riguarda misure sociali, fuori perimetro. Notizia VCONews 09/11/2026 su volontari della protezione civile del VCO formati per assistere persone con disabilita' visiva: formazione di operatori, non materiale per cittadini, ente provinciale. Piano di protezione civile 2016 su verbania.maggiolicloud.it: documento tecnico, non aperto."
+  },
+  "artefatti": [
+    {
+      "url": "https://iononrischio.protezionecivile.it/",
+      "provenienza": "comunicato del comune 30/09/2022 https://www.comune.verbania.it/Novita/Comunicati/Io-non-rischio-campagna-protezione-civile, che linka il sito e il canale YouTube della campagna; il comunicato linka anche il canale YouTube https://www.youtube.com/channel/UCaCHbmjnu-1w_3SRZxX_PpQ (raccolta di altro ente, v0.3.3-7)",
+      "canale": "C1",
+      "titolo": "Io non rischio - campagna nazionale per le buone pratiche di protezione civile (rischio alluvione)",
+      "data": "2022 (anche edizione 2015)",
+      "tipo": "altro",
+      "autore": "altro_ente",
+      "ente": "Dipartimento della Protezione Civile con ANPAS, INGV, ReLUIS, Fondazione CIMA, ANCI e altri",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "materiale di altro ente proposto attivamente dal comune: annunciato in un comunicato comunale con link al sito della campagna; nel 2015 il Gruppo comunale di protezione civile distribuiva in piazza il materiale informativo della campagna (v0.3.2 punto 1)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Comunicato 2022: 'Per scoprire cosa ciascuno di noi puo' fare per ridurre il rischio di alluvione gli appuntamenti sono il 15 ottobre in Piazza Ranzoni'; articolo Verbania Milleventi 2015: il Gruppo comunale 'aderisce ... per incontrare la cittadinanza, distribuire materiale informativo'; i video del canale della campagna linkato dal comunicato sono proposti attivamente (v0.3.3-7), ma youtube.com non e' raggiungibile e il dossier non li elenca: formati non accertati"
+    },
+    {
+      "url": "https://www.comune.verbania.it/Servizi/Bollettino-allerta-meteo-idrogeologica",
+      "provenienza": "scheda servizio del sito comunale (dossier C1), linkata dalla pagina dell'Ufficio Protezione Civile",
+      "canale": "C1",
+      "titolo": "Bollettino allerta meteo-idrogeologica",
+      "data": "aggiornata 25/02/2025",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "Comune di Verbania",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "rimanda al bollettino di Arpa Piemonte senza spiegare livelli ne' comportamenti",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'Servizio di consultazione del bollettino allerta meteo-idrogeologica per verificare lo stato e avere informazioni a riguardo offerto da Arpa Piemonte'"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Bollettino di allerta meteoidrologica e idraulica di Arpa Piemonte (consultazione web), proposto da una scheda servizio comunale",
+      "url": "https://www.arpa.piemonte.it/bollettino/allerta-meteoidrologica-idraulica",
+      "canali": [],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "bollettino da consultare sul sito ARPA; nessun canale di invio ne' attenzione dichiarata per persone con disabilita' nella scheda comunale"
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://iononrischio.protezionecivile.it/",
+      "motivo": "sito della campagna in JavaScript: verificare i formati (LIS, sottotitoli, lingue) dei materiali sul rischio alluvione che il comune propone"
+    },
+    {
+      "dove": "https://www.comune.verbania.it/Argomenti/Diritto/Protezione-civile",
+      "motivo": "pagina argomento senza contenuti nel testo statico: verificare se carica elenchi in JavaScript"
+    },
+    {
+      "dove": "http://old.comune.verbania.it/Servizi-al-cittadino/Associazioni/Protezione-Civile",
+      "motivo": "vecchio sito, risposta 403: non aperto"
+    },
+    {
+      "dove": "https://www.comune.verbania.it/Novita/Notizie/(offset)/24 ... (offset)/216",
+      "motivo": "elenco Notizie scorso solo nella prima pagina per il tetto di prelievi"
+    },
+    {
+      "dove": "https://www.youtube.com/channel/UCaCHbmjnu-1w_3SRZxX_PpQ",
+      "motivo": "canale YouTube della campagna Io non rischio linkato dal comunicato comunale 2022: i suoi video contano come proposti dal comune (v0.3.3-7); verificare LIS e sottotitoli"
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto sopra soglia: i materiali della campagna Io non rischio (altro ente) proposti attivamente dal comune con un comunicato che linka la campagna, e distribuiti in piazza dal Gruppo comunale nel 2015. Il sito non ha materiali di autoprotezione propri; la scheda sul bollettino ARPA e' sotto soglia. Revisione v0.3.3: nessun nuovo artefatto; esito invariato.",
+  "dubbi": [
+    {
+      "caso": "Io non rischio: il comunicato annuncia un evento in piazza (che di per se' sarebbe una notizia su un evento) e linka la campagna; l'ho trattato come proposta attiva del materiale della campagna. Non so se l'artefatto sia il sito della campagna, il materiale distribuito in piazza (non visto) o entrambi",
+      "frase_del_brief_insufficiente": "lo linka o lo incorpora in una sua pagina, lo annuncia in una sua notizia, lo distribuisce in una sua campagna"
+    },
+    {
+      "caso": "Pagina del vecchio sito 'Coronavirus: i servizi del Comune di Verbania per i cittadini, a partire dagli over 65 (novembre 2020)' oggi in 410: materiale Covid probabilmente sopra soglia ma non piu' raggiungibile; non registrato come artefatto",
+      "frase_del_brief_insufficiente": "Pagina che risponde 404 dopo un rifacimento del sito: e' un fatto del comune (il materiale non e' piu' raggiungibile), non un limite nostro."
+    }
+  ],
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.3-1",
+      "che_cosa": "aggiunto comunicazione_di_crisi agli artefatti; cercate dirette e videomessaggi di emergenze in corso",
+      "effetto": "nessuno: il canale comunale ha solo sedute; i video su Covid ed emergenze sono di testate (La Stampa, vcoazzurra TV)"
+    },
+    {
+      "regola": "v0.3.3-7",
+      "che_cosa": "il comunicato su Io non rischio linka anche il canale YouTube della campagna",
+      "effetto": "i video del canale sono inclusi nell'artefatto Io non rischio gia' sopra soglia; formati non accertati, canale in da_verificare_umano"
+    },
+    {
+      "regola": "v0.3.2-1, v0.3.3-3",
+      "che_cosa": "controllate note e altri_enti_accessibili",
+      "effetto": "nessun passaggio: nessun altro materiale di altri enti proposto da pagine del comune"
+    },
+    {
+      "regola": "v0.3.3-5",
+      "che_cosa": "perimetro (crisi idrica, ordigni, aria, animali)",
+      "effetto": "nessun materiale nel dossier"
+    },
+    {
+      "regola": "v0.3.2-6, v0.3.3-2",
+      "che_cosa": "esito",
+      "effetto": "invariato E1"
+    }
+  ],
+  "errori_segnalati": [
+    {
+      "dove": "radice del JSON",
+      "che_cosa": "la prima codifica aveva un campo 'note' a livello radice, non previsto dallo schema: il testo e' stato spostato in coda a canali.note, senza modifiche"
+    }
+  ]
+}

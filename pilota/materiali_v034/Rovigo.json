@@ -1,0 +1,156 @@
+{
+  "comune": "Rovigo",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-30",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "non accertato",
+    "C7_motore": "esplorato",
+    "note": "Il sito principale www.comune.rovigo.it e' MyPortal (Regione Veneto) costruito in JavaScript: home, sitemap.xml, /servizi/protezione-civile e /uffici_servizi/protezione_civile/protezionecivile_servizi_documenti restituiscono lo stesso guscio (sha256 identico). Aperto solo lo Sportello Telematico (sportellotelematico.comune.rovigo.it): pagine di iscrizione/cancellazione al gruppo comunale volontari, argomenti 'protezione civile' e 'risposta alle emergenze', senza materiali informativi. Pagina 'Settore sicurezza, polizia locale e protezione civile' dello Sportello: 404 (fatto del comune). Canale YouTube ComuneRovigo (dal sito): 4 video in tema su 479. I 3 prelievi aggiuntivi (articoli polesine24 dai risultati C7) riguardano Adria, Calto e Porto Viro, non Rovigo. Il COMUNichiamo del 31/07/2026 (video) contiene il servizio 'Emergenza idrica in Veneto - scatta l'allerta della Regione': nella revisione v0.3.3 registrato come artefatto (comunicazione di crisi audiovisiva). Un articolo di Rovigo.News (29/06/2026) riporta un'interrogazione consiliare secondo cui sul sito istituzionale non compare alcun avviso sul caldo estremo: dichiarazione di parte, non verificabile da noi. Revisione v0.3.4: nessun prelievo. Sui 4 video in tema del canale ComuneRovigo, solo i due già registrati riguardano un'emergenza in corso; il COMUNichiamo del 06/11/2026 non tratta emergenze. Link esterni delle 14 pagine aperte (home MyPortal e Sportello Telematico): servizi online, albo pretorio e trasparenza su piattaforma esterna, normativa; nessun sito o raccolta di altri enti con materiali per i cittadini. Nessuna ordinanza nel dossier o nell'archivio."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.youtube.com/watch?v=hKm3sAaO94g",
+      "provenienza": "canale YouTube ufficiale ComuneRovigo (collegato dal sito)",
+      "canale": "C2",
+      "titolo": "Emergenza Coronavirus - \"State a casa, ce la faremo\"",
+      "data": "2020-03-27",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Comune di Rovigo",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "messaggio del sindaco alla cittadinanza durante l'emergenza Covid-19 sul canale ufficiale; il titolo dà un'indicazione su che cosa fare ('State a casa'): informazione utile ad agire (v0.3.4-1, v0.3.4-2); vedi dubbi",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "descrizione: 'Messaggio del Sindaco ... alla cittadinanza'; durata 5'41\"; nessuna traccia di sottotitoli caricata"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=OTqntq8Wv0I",
+      "provenienza": "canale YouTube ufficiale ComuneRovigo (collegato dal sito), settimanale video 'COMUNichiamo'; dati dal dossier (dossier/Rovigo.json)",
+      "canale": "C2",
+      "titolo": "COMUNichiamo - 31/07/2026, servizio 'Emergenza idrica in Veneto. Scatta l'allerta della Regione'",
+      "data": "2026-07-31",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Comune di Rovigo",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "contenuto non accertato",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "descrizione: «COMUNichiamo il settimanale online dell'amministrazione comunale … AMBIENTE Emergenza idrica in Veneto Scatta l'allerta della Regione»; nessuna traccia di sottotitoli caricata; contenuto del servizio non visto; v0.3.4-1: dalla descrizione si sa solo il titolo del servizio, non se dia indicazioni su che cosa fare (risparmio idrico) o solo la notizia dell'allerta regionale"
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.rovigo.it/servizi/protezione-civile",
+      "motivo": "sezione protezione civile del sito MyPortal in JavaScript: non leggibile dallo strumento (guscio identico per ogni URL)"
+    },
+    {
+      "dove": "https://www.comune.rovigo.it/uffici_servizi/protezione_civile/protezionecivile_servizi_documenti",
+      "motivo": "pagina 'documenti' della protezione civile sul sito MyPortal in JavaScript: possibile sede di materiali informativi e di un eventuale sistema di allerta"
+    },
+    {
+      "dove": "https://www.youtube.com/watch?v=OTqntq8Wv0I",
+      "motivo": "COMUNichiamo del 31/07/2026, servizio 'Emergenza idrica in Veneto. Scatta l'allerta della Regione': verificare se dà informazioni utili ad agire (che cosa fare, servizi attivi, stato del pericolo); se sì torna sopra soglia (v0.3.4-1)"
+    },
+    {
+      "dove": "https://rovigo.trasparenza-valutazione-merito.it/web/trasparenza/albo-pretorio",
+      "motivo": "albo pretorio del comune su piattaforma esterna, non esplorato: cercare ordinanze con prescrizioni ai cittadini in emergenza (caldo, crisi idrica, incendi, arbovirosi) (v0.3.4-7)"
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto sopra soglia: il messaggio del sindaco sul Covid-19 ('State a casa, ce la faremo') sul canale YouTube ufficiale, che dà un'indicazione su che cosa fare. Il servizio del settimanale COMUNichiamo sull'emergenza idrica del luglio 2026 passa sotto soglia come contenuto non accertato (v0.3.4-1), con voce di verifica umana. La sezione protezione civile del sito principale (JavaScript) resta non esplorata per un limite nostro: l'inventario è certamente incompleto e i sistemi di allerta non sono accertati.",
+  "dubbi": [
+    {
+      "caso": "L'unico artefatto sopra soglia è un audiovisivo Covid del sindaco; il sito principale è illeggibile. L'esito E1 è formalmente corretto ma poggia interamente su quel video, mentre per i materiali preventivi ordinari la situazione sarebbe E4.",
+      "frase_del_brief_insufficiente": "E1_sopra_soglia | almeno un artefatto sopra soglia"
+    },
+    {
+      "caso": "Video del sindaco sul Covid con descrizione minima ('Messaggio del Sindaco alla cittadinanza'): l'unica informazione utile ad agire è nel titolo ('State a casa'). L'ho tenuto sopra soglia; se il titolo non bastasse sarebbe 'contenuto non accertato' e l'esito diventerebbe E2.",
+      "frase_del_brief_insufficiente": "«solo se dà informazioni utili ad agire: che cosa fare, dove andare…» e «Se il contenuto non si può accertare (descrizione vuota, video non visibile)…»"
+    }
+  ],
+  "revisione_di": "v0.3.3",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "messaggio Covid del sindaco 'State a casa, ce la faremo' (27/3/2020), riaperto attraverso titolo e descrizione del dossier",
+      "effetto": "resta sopra soglia (il titolo indica che cosa fare); dubbio aggiornato"
+    },
+    {
+      "regola": "v0.3.4-1",
+      "che_cosa": "COMUNichiamo del 31/07/2026, servizio sull'emergenza idrica: contenuto del servizio non visibile",
+      "effetto": "da sopra a sotto soglia ('contenuto non accertato'), voce in da_verificare_umano; il dubbio v0.3.3 sul formato notiziario è risolto dalla regola"
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "link esterni delle 14 pagine comunali aperte",
+      "effetto": "nessun artefatto"
+    },
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "ordinanze nel dossier e nell'archivio",
+      "effetto": "nessuna; albo pretorio esterno in da_verificare_umano"
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "fmt_audiodescrizione aggiunto ai 2 video",
+      "effetto": "non_accertato"
+    },
+    {
+      "regola": "v0.3.4-4, v0.3.4-6, v0.3.4-8, v0.3.4-9",
+      "che_cosa": "ricontrollati",
+      "effetto": "nessuna variazione"
+    },
+    {
+      "regola": "esito",
+      "che_cosa": "artefatti sopra soglia da 2 a 1",
+      "effetto": "esito invariato E1"
+    }
+  ],
+  "errori_segnalati": []
+}

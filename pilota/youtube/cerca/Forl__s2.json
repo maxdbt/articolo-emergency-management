@@ -1,0 +1,95 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "lk4ZyG0Rqpjq_76Dq56-C4hBK6g",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 2,
+  "resultsPerPage": 2
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "LO4Q9p2IPW54I0-Lf69l96wcrJg",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "IT0KnfsXT9U"
+   },
+   "snippet": {
+    "publishedAt": "2011-05-15T17:13:42Z",
+    "channelId": "UCCZBfCeDIVy5yG1Z-8j-d7w",
+    "title": "TG3 Emilia-Romagna (15/05/2011)",
+    "description": "Estratto dal TG3 Regionale su campo dimostrativo di Protezione Civile all'Istituto per Geometri \"Guarini\" di Modena.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/IT0KnfsXT9U/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/IT0KnfsXT9U/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/IT0KnfsXT9U/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/IT0KnfsXT9U/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Roberto Ferrari",
+    "liveBroadcastContent": "none",
+    "publishTime": "2011-05-15T17:13:42Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "9S6u519WTdDJ2mUzI4VBo5Epl7U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "C8Gjgn5Rnc0"
+   },
+   "snippet": {
+    "publishedAt": "2024-08-07T01:00:06Z",
+    "channelId": "UCOps5_6IGFNcC4nY6t_2AoQ",
+    "title": "🏠 A House to Let by Dickens, Collins, Gaskell &amp; Procter | Classic Mystery Audiobook",
+    "description": "Welcome to Storytime Haven! Step inside the mystery of A House to Let, a fascinating classic tale written by Charles Dickens, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/C8Gjgn5Rnc0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/C8Gjgn5Rnc0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/C8Gjgn5Rnc0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/C8Gjgn5Rnc0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/C8Gjgn5Rnc0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Storytime Haven",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-08-07T01:00:06Z"
+   }
+  }
+ ],
+ "query": "Forlì protezione civile LIS lingua dei segni"
+}

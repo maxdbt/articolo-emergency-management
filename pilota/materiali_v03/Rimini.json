@@ -1,0 +1,132 @@
+{
+  "comune": "Rimini", "protocollo": "v0.3.2", "codificatore": "claude-opus-5-5", "data": "2026-11-19",
+  "prelievi_aggiuntivi": 8,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato: Alert System (SMS, voce, app), WhatsUrp (WhatsApp broadcast), canale Telegram del comune",
+    "C7_motore": "esplorato",
+    "note": "Nel dossier C1 risulta a 0 richieste: il robots.txt di www.comune.rimini.it rispondeva 502 al momento della raccolta (limite nostro). Oggi il robots.txt è raggiungibile: ho aperto con pilota_preleva la pagina argomento Protezione civile, 'Cosa fare in caso di...', il servizio Alert System, 'Allerte Meteo', il servizio WhatsUrp, la notizia di attivazione di Alert System, il PDF 'Protezione civile in famiglia'. Altre pagine della sezione (schede 'Come comportarsi', Ufficio PC, U.O. PC, Piano, Sintesi del piano, notizie) erano già in pilota/archivio/Rimini da raccolte precedenti del 9/11 e le ho lette da lì. Resta chiuso il vecchio sito archivio.comune.rimini.it (robots.txt non raggiungibile, BLOCCATO). Canale YouTube 'Comune di Rimini' letto dal raccoglitore (510 video)."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.rimini.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/protezione-civile-cosa-fare-caso-di",
+      "provenienza": "pagina indice 'Protezione Civile: Cosa fare in caso di...' (prelievo) e schede per rischio (copie archiviate: terremoto, alluvione, frane, incendio, incendio boschivo)", "canale": "C1",
+      "titolo": "Protezione Civile: Cosa fare in caso di... (serie di schede 'Come comportarsi in caso di …')", "data": "2025-08-29 (ultimo aggiornamento della pagina indice)",
+      "tipo": "pagina_web", "autore": "comune", "ente": "Comune di Rimini, U.O. Protezione civile e pubblica incolumità", "delega": "n/a", "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "serie di schede di comportamento per 13 rischi (alluvioni, temporali, frane, neve, vento, temperature estreme, valanghe, terremoto, mareggiate, maremoto, incendio, incendio boschivo, pioggia che gela), argomento Protezione civile, linkata dalle pagine Ufficio PC, Allerte Meteo e Sintesi del piano",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 13,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "si", "orientamento": ["assistenziale"],
+      "evidenza": "alluvione: «aiuta gli anziani e le persone con disabilità che si trovano nell'edificio»; frane: «verifica se vi sono persone che necessitano assistenza, in particolar modo bambini, anziani e persone disabili» (formati giudicati su 5 schede lette su 13)"
+    },
+    {
+      "url": "https://www.comune.rimini.it/sites/default/files/2023-11/vademecum_pc_ita_12.pdf",
+      "provenienza": "linkato dalla pagina 'Cosa fare in caso di...', dalle schede di rischio e da una pagina propria 'Protezione Civile in famiglia' (prelievo del PDF)", "canale": "C1",
+      "titolo": "Protezione civile in famiglia", "data": "2005 (seconda edizione), caricato 2023-11",
+      "tipo": "opuscolo", "autore": "altro_ente", "ente": "Dipartimento della Protezione Civile con Regione Autonoma Valle d'Aosta", "delega": "n/a", "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "guida per le famiglie su come prepararsi e reagire alle emergenze, proposta attivamente dal comune in più pagine di protezione civile (v0.3.2 n.1)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "parziale", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "PDF di 68 pagine; il testo estratto ha gli spazi sostituiti da caratteri spuri («Lawpubblicazionewèwscaricabile…», «Seéseiéconsapevole…»): uno screen reader lo leggerebbe alterato"
+    },
+    {
+      "url": "https://www.comune.rimini.it/amministrazione/documenti-e-dati/atto-normativo/sintesi-del-nuovo-piano-comunale-di-protezione",
+      "provenienza": "copia archiviata; linkata da Ufficio PC, U.O. PC, Piano e 'Cosa fare'", "canale": "C1",
+      "titolo": "Sintesi del nuovo Piano comunale di protezione civile", "data": "2025",
+      "tipo": "pagina_web", "autore": "comune", "ente": "Comune di Rimini", "delega": "n/a", "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "versione semplificata del piano dichiaratamente rivolta a tutti i cittadini: rischi del territorio, codici colore, canali di informazione, come iscriversi ad Alert System, aree di emergenza",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "si", "orientamento": ["assistenziale"],
+      "evidenza": "«qui viene proposto in una versione semplificata per permettere a tutti i cittadini di conoscere i punti principali»; «strutture logistiche attrezzate per fornire supporto … con particolare attenzione a persone fragili, con disabilità o minori»"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=GClW4bhF600",
+      "provenienza": "dossier C2, canale ufficiale Comune di Rimini; incorporato nella pagina del servizio Alert System", "canale": "C2",
+      "titolo": "Alert System a #Rimini: cittadini sempre informati su allerte meteo ed emergenze", "data": "2026-02-05",
+      "tipo": "video", "autore": "comune", "ente": "Comune di Rimini", "delega": "n/a", "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "video che spiega ai cittadini come iscriversi al sistema di allerta (tutorial), sul canale del comune e nella pagina del servizio",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "«Basta 1 minuto per iscriversi! … si può attivare iscrivendosi al sito web … oppure scaricando gratuitamente l'applicazione Alert System»"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=1lkLhJwb3CE",
+      "provenienza": "dossier C2, canale ufficiale Comune di Rimini", "canale": "C2",
+      "titolo": "COVID19 - Il videomessaggio del Sindaco Andrea Gnassi del 9 marzo", "data": "2020-03-09",
+      "tipo": "video", "autore": "comune", "ente": "Comune di Rimini", "delega": "n/a", "emergenza_sanitaria": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "videomessaggio del sindaco alla popolazione con indicazioni di comportamento durante l'emergenza Covid (v0.3.2 n.3)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "fragilita", "orientamento": [],
+      "evidenza": "«E' indispensabile stare a casa, rallentare i contatti … Dobbiamo essere responsabili nei confronti dei più fragili, degli anziani, degli ammalati»"
+    },
+    {
+      "url": "https://www.comune.rimini.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/allerte-meteo",
+      "provenienza": "prelievo; linkata da Ufficio PC e U.O. PC", "canale": "C1",
+      "titolo": "Allerte Meteo", "data": "2025",
+      "tipo": "pagina_web", "autore": "comune", "ente": "Comune di Rimini", "delega": "n/a", "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "spiega i codici colore dell'allerta senza comportamenti per livello; per i comportamenti rimanda alle schede 'Cosa fare in caso di' (già registrate)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«VERDE = nessuna allerta / GIALLO = possibilità di fenomeni localizzati … In calce è possibile scoprire cosa fare nel caso di qualsiasi tipologia di allerta»"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Alert System®", "url": "https://www.comune.rimini.it/servizi/giustizia-e-sicurezza-pubblica/iscriversi-alla-app-del-sistema-di-allerta-comunale-alert",
+     "canali": ["sms", "voce", "app"], "direzione": "ente_cittadino",
+     "attenzione_mobilita": "no", "attenzione_sensoriale": "no",
+     "evidenza": "«servizio gratuito di comunicazione tra le Amministrazioni ed i propri cittadini via cellulare, App o telefono fisso … oppure collegandosi all'APP NON APP ottenibile chiamando il numero verde»; messaggi geolocalizzati per indirizzo; nessuna menzione di persone con disabilità o di canali per persone sorde o cieche"},
+    {"nome": "WhatsUrp (WhatsApp del Comune, sezione #EMERGENZE)", "url": "https://www.comune.rimini.it/servizi/cultura-e-tempo-libero/servizio-di-messaggistica-istantanea-whatsurp",
+     "canali": ["whatsapp"], "direzione": "ente_cittadino",
+     "attenzione_mobilita": "no", "attenzione_sensoriale": "no",
+     "evidenza": "«#EMERGENZE per tutte le notizie a carattere di allerta meteorologica … I messaggi saranno inviati in modalità broadcast». Permette anche richieste e segnalazioni all'URP in orario d'ufficio, non come canale di soccorso e non dichiarato per persone sorde"},
+    {"nome": "Canale Telegram del Comune", "url": "https://telegram.me/comunedirimininews",
+     "canali": ["telegram"], "direzione": "ente_cittadino",
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "la Sintesi del piano cita «canali Telegram e WhatsApp dedicati alle allerte»; canale non aperto"}
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://www.protezionecivile.gov.it/it/notizia/il-dipartimento-expoaid-2026/", "ente": "Dipartimento della Protezione Civile (schede CAA presentate a ExpoAID, Rimini)", "formato": "CAA; non linkato dal comune, solo ambientato a Rimini"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://archivio.comune.rimini.it/trasparenza-e-servizi/servizi/protezione-civile", "motivo": "vecchio sito comunale con sezione Protezione civile (anche 'piano-delle-emergenze'): robots.txt non raggiungibile, BLOCCATO da noi"},
+    {"dove": "https://www.comune.rimini.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/protezione-civile-cosa-fare-caso-di", "motivo": "lette 5 schede di rischio su 13 (/node/77060 … /node/77757): verificare le restanti per formati e menzioni di disabilità"},
+    {"dove": "https://www.comune.rimini.it/sites/default/files/2023-11/vademecum_pc_ita_12.pdf", "motivo": "letti solo i primi 2000 caratteri: verificare se la guida nomina la disabilità"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Cinque artefatti sopra soglia: la serie comunale di 13 schede 'Come comportarsi in caso di…' (nomina la disabilità in chiave assistenziale), la guida del Dipartimento 'Protezione civile in famiglia' proposta dal comune, la Sintesi del piano rivolta ai cittadini, il video tutorial su Alert System, il videomessaggio Covid del sindaco. Uno sotto soglia (pagina Allerte Meteo con soli codici colore). Nessun formato accessibile accertato; il PDF ha testo estraibile solo in parte. Il dossier era insufficiente: C1 bloccato in raccolta per errore 502 sul robots.txt, compensato con prelievi e copie archiviate.",
+  "dubbi": [
+    {"caso": "Sintesi del nuovo Piano: è una sintesi del piano, ma dichiarata 'versione semplificata per tutti i cittadini' e contiene istruzioni per iscriversi ad Alert System; non contiene norme di comportamento. L'ho registrata sopra soglia.", "frase_del_brief_insufficiente": "«Sotto soglia: sintesi di registro tecnico-amministrativo» (non dice come trattare una sintesi del piano scritta per i cittadini)"},
+    {"caso": "Le schede 'Come comportarsi' e la Sintesi stanno nella sezione 'Documenti e dati' del sito (tipo 'Documento tecnico di supporto' / 'Atto normativo'), non in Amministrazione trasparente: non ho messo contesto_trasparenza.", "frase_del_brief_insufficiente": "«Se l'unico contesto da cui un materiale è raggiungibile è una pagina di Amministrazione trasparente (procedimenti, modulistica, atti)…»"}
+  ],
+  "note": "Non registrati come artefatti: pagine Piano comunale (documenti tecnici; fra gli allegati 'Norme comportamentali'), Ufficio e U.O. Protezione civile, notizie sugli incontri di quartiere di presentazione del piano, avvisi di allerta meteo pubblicati fra le notizie (contenuto del sistema), notizie su rischio incendi con divieti. La pagina 'Cosa fare' linka anche il portale Allerta Meteo ER e Io non rischio (siti di altri enti, non singoli materiali). Video 'Campagna informativa Pallinari' fuori tema. Le pagine del sito offrono 'Scarica/Stampa' generici del tema."
+}

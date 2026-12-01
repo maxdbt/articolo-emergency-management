@@ -1,0 +1,173 @@
+{
+  "comune": "Trento", "protocollo": "v0.3.2", "codificatore": "claude-opus-5-5", "data": "2026-11-20",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "C1: sito OpenCity (comune.trento.it) esplorato dal dossier (argomento Protezione civile, Risposta alle emergenze, approfondimenti video, documenti tecnici, Amministrazione trasparente, cartografie GIS). Elenco notizie dell'argomento caricato dinamicamente (vuoto nella copia). robots.txt esclude /content/search, /Classificazioni/, /Media/, /backend/: bloccate fra l'altro la scheda servizio 'Accoglienza e cura in situazioni di emergenza' e la ricerca interna (mio prelievo: BLOCCATO, nessuna richiesta inviata). Il comunicato 'La Settimana della protezione civile a 60 anni dall'alluvione' risponde 410 (fatto del comune). Pagine legacy di protezione civile sopravvivono sul sottodominio spazicomuni.comune.trento.it (portale prenotazione sale), mentre la corrispondente pagina sul sito principale risponde 410. Prelievi: ricerca interna (bloccata), Comunicati offset 24 e 48 (nessuna notizia sugli opuscoli). C2: canale ufficiale @comunediTrentoTn, 176 video letti. C4: nessun sistema comunale di SMS/app; allerte rimandate al sistema provinciale."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.trento.it/Vivere-il-Comune/Approfondimenti/Il-Piano-di-protezione-civile-comunale-in-Lingua-dei-segni-italiana-Lis",
+      "provenienza": "pagina Approfondimenti del comune, linkata dall'argomento Protezione civile ('La protezione civile comunale raccontata in video'); video sul canale YouTube del comune (j8zI_vkHYwk, EGKoBEU98RQ, UgLnYqCISWk, TPNHtb996Ws, BUZds6WtctM, o_cI1jZ_Fjs, kCXB0ADamU0, 0VoJpPOe6Vk)",
+      "canale": "C2", "titolo": "Il Piano di protezione civile comunale in Lingua dei segni italiana (Lis)", "data": "2025-11-19",
+      "tipo": "video",
+      "autore": "coproduzione_associazione", "ente": "Comune di Trento con Ente nazionale sordi (Ens) e Tavolo Graziella Anesi", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "persone_con_disabilita",
+      "sopra_soglia": "si", "motivo_soglia": "serie di video informativi del comune su pagina tematica e canale ufficiale; comprende 'Quali sono i compiti dei cittadini?' e 'Come comportarsi in caso di esondazione del fiume Adige?'", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 8,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "si", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "«I principali concetti di protezione civile comunale comunicati in forma di video con la lingua dei segni. Realizzati in collaborazione con l'Ente nazionale per la protezione e l'assistenza dei sordi (Ens)»; durate 24 s - 1 min 19 s; nessuna traccia di sottotitoli caricata."
+    },
+    {
+      "url": "https://www.agenziagiornalisticaopinione.it/opinionews-tn-aa/comune-trento-settimana-della-protezione-civile-e-se-ladige-esondasse-i-nuovi-opuscoli-per-affrontare-lemergenza/",
+      "provenienza": "nota stampa del Comune (riprodotta integralmente dall'agenzia); servizio 'E se l'Adige esondasse? I nuovi opuscoli per affrontare l'emergenza' nel notiziario comunale Trento informa del 16/10/2026 (hm6hcyV4SCI); il comunicato sul sito comunale risponde 410",
+      "canale": "C7", "titolo": "E se l'Adige esondasse? Pieghevole sul rischio alluvionale e Piano di emergenza Adige; mappa pop art; volantino del Piano di protezione civile", "data": "2026-10-12",
+      "tipo": "opuscolo",
+      "autore": "comune", "ente": "Comune di Trento (Gestione strade, Gabinetto e comunicazione; grafica Apt)", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "materiale noto da resoconto del comune: funzione informativa sui comportamenti, distribuito ai cittadini alla Cittadella delle Albere", "noto_da_resoconto": true,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 3,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": ["inglese"],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "«nuovi materiali divulgativi [...] Cartografie e informazioni per conoscere i comportamenti da adottare e da evitare»; «il servizio Gabinetto e comunicazione ha curato i testi e la traduzione in inglese degli elaborati»; «saranno illustrati e distribuiti agli interessati al parco delle Albere». Non trovati online."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=UT03fIBlV0Q",
+      "provenienza": "canale YouTube del comune, notiziario Trento informa del 29/07/2022",
+      "canale": "C2", "titolo": "Trento informa del 29 luglio 2022 - Vigili del fuoco volontari, indicazioni per evitare gli incendi boschivi", "data": "2022-07-27",
+      "tipo": "video",
+      "autore": "comune", "ente": "Comune di Trento (con il Corpo dei vigili del fuoco volontari di Romagnano)", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "segmento video sul canale ufficiale con indicazioni ai cittadini per evitare gli incendi boschivi", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "traccia_comune", "sottotitoli_traccia": "si",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "descrizione: «Vigili del fuoco volontari, indicazioni per evitare gli incendi boschivi. Sono intervenuti [...] nel corso della consueta conferenza stampa post Giunta [...] comandante dei Vigili del fuoco volontari»; traccia sottotitoli caricata."
+    },
+    {
+      "url": "https://www.comune.trento.it/Vivere-il-Comune/Approfondimenti/La-citta-e-il-fiume.-Il-fiume-Adige-e-il-rischio-alluvionale",
+      "provenienza": "pagina Approfondimenti linkata dall'argomento Protezione civile; video sul canale YouTube del comune",
+      "canale": "C2", "titolo": "La città e il fiume. Il fiume Adige e il rischio alluvionale", "data": "2025-11-19",
+      "tipo": "video",
+      "autore": "comune", "ente": "Comune di Trento con un gruppo di studentesse delle Scuole Artigianelli", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "video storici sul rischio che non informano su comportamenti (titoli: Il ponte di San Lorenzo, L'alluvione 1966, Idrometro..., La protezione dalle alluvioni)", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 7,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "«Video sul rischio alluvionale della città realizzati da un gruppo di studentesse delle Scuole Artigianelli»; sezione 'Storia del fiume Adige'."
+    },
+    {
+      "url": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Piano-emergenza-inondazione-fiume-Adige/Comportamento-della-popolazione-in-caso-di-esondazione-del-fiume-Adige",
+      "provenienza": "pagine legacy su spazicomuni.comune.trento.it (con sottopagine Scorte di emergenza e Zaino di emergenza); la corrispondente area del sito principale risponde 410 e le pagine attuali dell'argomento Protezione civile non le linkano",
+      "canale": "C1", "titolo": "Comportamento della popolazione in caso di esondazione del fiume Adige; Scorte di emergenza; Zaino di emergenza", "data": "2015-2022",
+      "tipo": "pagina_web",
+      "autore": "comune", "ente": "Comune di Trento", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "orfano: pagine divulgative raggiungibili per URL su un sottodominio legacy, non piu linkate dal sito comunale attuale (la sezione originale risponde 410)", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 3,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "no", "orientamento": [],
+      "evidenza": "«quando viene dato l'allarme dalla Protezione civile [...] allontanarsi autonomamente con i propri autoveicoli dalla zona di inondazione»; Scorte: «per ogni patologia cronica avere a disposizione una scorta per almeno 3 giorni dei farmaci»."
+    },
+    {
+      "url": "https://www.protezionecivile.gov.it/it/pubblicazione/protezione-civile-famiglia",
+      "provenienza": "linkato da https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Protezione-civile-in-famiglia (pagina legacy; la versione sul sito principale risponde 410)",
+      "canale": "C1", "titolo": "Vademecum Protezione Civile in Famiglia", "data": "pagina comunale 2015, ultima modifica 27/10/2022",
+      "tipo": "opuscolo",
+      "autore": "altro_ente", "ente": "Dipartimento della Protezione Civile", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "orfano: proposto dal comune solo da una pagina legacy non piu linkata dal sito attuale (la pagina del sito principale risponde 410)", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si", "orientamento": ["autoprotettivo"],
+      "evidenza": "pagina comunale: «Conoscere i rischi, sapersi informare, organizzarsi in famiglia, saper chiedere aiuto, emergenza e disabilità sono i cinque temi fondamentali in cui è suddivisa la guida» (orientamento dedotto dal titolo del capitolo, testo del vademecum non aperto)."
+    },
+    {
+      "url": "http://www.iononrischio.it/",
+      "provenienza": "linkato da https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Documenti-e-iniziative/Io-non-rischio (pagina legacy)",
+      "canale": "C1", "titolo": "Io non rischio (campagna)", "data": "2015",
+      "tipo": "pagina_web",
+      "autore": "altro_ente", "ente": "Dipartimento della Protezione Civile, Anpas, Ingv, ReLuis", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "orfano: pagina legacy non piu linkata dal sito attuale; inoltre la pagina comunale descrive la campagna senza comportamenti", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato", "orientamento": [],
+      "evidenza": "«Una campagna volta a promuovere una cultura della prevenzione [...] avviare un processo che porti il cittadino ad acquisire un ruolo attivo nella riduzione dei rischi»."
+    },
+    {
+      "url": "https://gis.comune.trento.it/it/#map=group-maps-8",
+      "provenienza": "argomento Protezione civile, sezione Cartografia (PPCC 01-05)",
+      "canale": "C1", "titolo": "Cartografia del Piano di protezione civile comunale (5 gruppi, incl. Emergenza Adige)", "data": "2025",
+      "tipo": "altro",
+      "autore": "comune", "ente": "Comune di Trento", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "rischi senza comportamenti (mappe interattive del piano)", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 5,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "si",
+      "disabilita_nominata": "fragilita", "orientamento": [],
+      "evidenza": "«mappe sui luoghi sensibili, sulle persone non autosufficienti (a consultazione riservata)»; «aree esondabili, il piano di evacuazione, i punti di raccolta»."
+    },
+    {
+      "url": "https://www.comune.trento.it/ocmultibinary/download/6544/144055/5/15b2a635ca1df09b5428f0f8f52fd696.pdf/file/Presentazione%2Bpiano%2Bprotezione%2Bcivile%2Bsintesi.pdf",
+      "provenienza": "Amministrazione Trasparente > Atti generali > Piani > Piano di protezione civile",
+      "canale": "C1", "titolo": "Presentazione del PPCC (sintesi)", "data": "2020-2023",
+      "tipo": "opuscolo",
+      "autore": "comune", "ente": "Comune di Trento", "delega": "n/a", "emergenza_sanitaria": false, "destinatario": "altro",
+      "sopra_soglia": "no", "motivo_soglia": "sintesi di registro tecnico-amministrativo del piano", "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": true, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si", "orientamento": ["assistenziale"],
+      "evidenza": "«Censimento delle persone non autosufficienti – è una cartografia interrogabile, a cui può accedere solo il personale autorizzato, in cui sono inseriti i residenti invalidi»."
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Allarme inondazione fiume Adige (piano di emergenza)", "url": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile/Piano-emergenza-inondazione-fiume-Adige/Comportamento-della-popolazione-in-caso-di-esondazione-del-fiume-Adige",
+     "canali": ["sirena", "voce"], "direzione": "ente_cittadino", "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "no",
+     "evidenza": "«allarme dalla Protezione civile (diffuso da mass media, social network, operatori di Protezione civile a mezzo megafoni, sirene ecc...)»; nessun canale dichiarato per persone sorde o cieche. Il PPCC prevede schede su 'Gestione degli elenchi di cittadini non autosufficienti' ma non risulta come avviso mirato."}
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://www.protezionecivile.gov.it/it/notizia/il-glossario-della-protezione-civile-lis-una-prevenzione-inclusiva", "ente": "Dipartimento della Protezione Civile (non linkato dal comune)", "formato": "LIS"},
+    {"url": "https://www.youtube.com/watch?v=m0yrjScycOY", "ente": "Provincia autonoma di Bolzano (non linkato dal comune)", "formato": "LIS"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.trento.it/Vivere-il-Comune/Approfondimenti/Il-Piano-di-protezione-civile-comunale-in-Lingua-dei-segni-italiana-Lis", "motivo": "fmt_lis = si dichiarato dall'autore: verificare la presenza dell'interprete/segnante nei video e se ci sono sottotitoli impressi"},
+    {"dove": "https://www.comune.trento.it/Classificazioni/Cosa-puoi-richiedere/Accoglienza-e-cura-in-situazioni-di-emergenza", "motivo": "scheda servizio esclusa da robots.txt (/Classificazioni/): non aperta"},
+    {"dove": "https://spazicomuni.comune.trento.it/Aree-tematiche/Protezione-civile", "motivo": "verificare se le pagine legacy di protezione civile (comportamenti esondazione Adige, zaino, scorte, Protezione civile in famiglia) siano ancora linkate da qualche pagina comunale: se si, passano sopra soglia"},
+    {"dove": "https://www.youtube.com/watch?v=Pr6bP1uLi7I", "motivo": "Trento informa 1/7/2022, 'emergenza idrica a Trento' (dichiarazioni del sindaco e di Novareti): verificare se contiene indicazioni ai cittadini sul risparmio d'acqua"},
+    {"dove": "opuscoli 'E se l'Adige esondasse?' (ottobre 2026)", "motivo": "non trovati online: verificare se il comune li ha pubblicati e in che formato"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Serie di 8 video in LIS del comune (con Ens) sul piano di protezione civile, linkata dall'argomento Protezione civile e pubblicata sul canale YouTube comunale, con video su compiti dei cittadini e comportamenti in caso di esondazione; nuovi opuscoli comunali sul rischio Adige (2026) noti da resoconto del comune; segmento del notiziario comunale con indicazioni anti-incendio.",
+  "dubbi": [
+    {"caso": "Video in LIS rivolti a persone sorde: il titolo e la descrizione non nominano la disabilità, ma la pagina nomina l'Ente nazionale per la protezione e l'assistenza dei sordi e la destinataria diretta è la persona sorda. Ho messo disabilita_nominata non_accertato e orientamento vuoto.", "frase_del_brief_insufficiente": "La lista resta vuota se la disabilità non è nominata."},
+    {"caso": "Pagine legacy su spazicomuni.comune.trento.it (comportamenti in caso di esondazione dell'Adige, zaino, scorte, Protezione civile in famiglia, Io non rischio): si linkano fra loro ma l'indice dell'area mostra solo il login e la sezione corrispondente del sito principale risponde 410. Le ho trattate come orfane.", "frase_del_brief_insufficiente": "un PDF divulgativo raggiungibile per URL ma non più linkato da nessuna pagina (orfano)"},
+    {"caso": "Segmento di un notiziario video del comune (Trento informa) con 'indicazioni per evitare gli incendi boschivi': l'ho messo sopra soglia, ma il prodotto è un notiziario che riferisce una conferenza stampa.", "frase_del_brief_insufficiente": "Non sono artefatti affatto: [...] notizie su eventi, convegni, esercitazioni"},
+    {"caso": "Opuscoli 2026 attestati dalla nota stampa del comune riprodotta da un'agenzia e dal notiziario comunale, mentre il comunicato sul sito comunale risponde 410. Lo schema non prevede un valore di raggiungibilita per i materiali noti solo da resoconto; ho usato 'verificata'.", "frase_del_brief_insufficiente": "Se un comunicato del comune attesta un opuscolo che non è online, registralo come artefatto con noto_da_resoconto: true"}
+  ],
+  "note": "Il Piano di protezione civile e il Piano di emergenza Adige (documenti tecnici, Amministrazione trasparente) sono pagine di atterraggio del piano. Seminari della Settimana della protezione civile (PAT, Psicologi per i Popoli) su persone fragili: eventi, non artefatti. Spazicomuni 'Allerte' rimanda al sito provinciale protezionecivile.tn.it (sistema di allerta provinciale, non comunale). Il comune segnala che 'Altri materiali sul rischio alluvionale e sulla protezione civile sono consultabili sul sito comunale, in formato video e nella lingua dei segni (Lis)'."
+}

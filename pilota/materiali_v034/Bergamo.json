@@ -1,0 +1,336 @@
+{
+  "comune": "Bergamo",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-25",
+  "esito_precedente": "E1_sopra_soglia",
+  "revisione_di": "v0.3.3",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Sito Sportello Telematico Polifunzionale (Drupal). Il dossier ha aperto 88 pagine senza raggiungere il tetto; robots.txt esclude /document:* e /api/* (16 blocchi, quasi tutti modulistica sismica non pertinente, piu' il 'Piano di gestione dell'emergenza e di evacuazione' dello Sportello, che riguarda locali sotterranei). Il link 'Allerte di Protezione Civile' della homepage punta a pagamentipa.comune.bergamo.it/it/civil-defence-alerts, non aperto perche' robots.txt risponde HTTP 500 (limite nostro): sembra un modulo di protezione civile di tipo Municipium che potrebbe contenere schede (vedi da_verificare_umano). La pagina 'Servizio pronto intervento e protezione civile' risponde 404 (fatto del comune). L'argomento Protezione civile, la U.O. Protezione civile e la Direzione polizia locale e protezione civile non linkano materiali informativi: solo il Piano (relazione PDF tecnica, non aperta), l'iscrizione al gruppo volontari e le notizie. La notizia 'Incendi boschivi: stato di alto rischio in tutta la Lombardia - Divieti e comportamenti da adottare' (14 agosto 2026) propone ai cittadini i comportamenti indicati da Regione Lombardia: con v0.3.2-1 e' un artefatto. Gli avvisi di allerta meteo allegano i documenti di allerta regionali. Canale YouTube 'Comune di Bergamo': 1000 video letti, 20 in tema largo; nessun video informativo di protezione civile ordinaria, ma tre videomessaggi del sindaco e della giunta sul coronavirus (marzo 2020) che con v0.3.2-3 rientrano. Video trovati con la ricerca: Provincia, TV locali, ENS (COVID): non del comune. Prelievi: articolo Abili a proteggere sull'Alert System (2020); ricerca interna del sito (risultati caricati in JS, nessun esito). [Revisione v0.3.3: nessun prelievo aggiuntivo.] [Revisione v0.3.4: 1 prelievo (link del Comune a www.protezionecivile.gov.it/jcms/it/rischio_sismico.wp: HTTP 404). Non registrati: il link della notizia sugli incendi alla scheda metadati 'Rischio Incendio Boschivo' del Geoportale lombardo e la 'Mappa sismica' regionale linkata dallo sportello per le opere in zona sismica, documenti tecnici senza materiali per i cittadini; i PDF di allerta regionali allegati alle notizie, contenuto del sistema di allerta. Le chiusure dei parchi per allerta meteo (20 agosto, 9 settembre 2026, luglio 2025) sono 'disposte dal Comune' senza che le notizie citino un'ordinanza ne' diano indicazioni di comportamento oltre la chiusura: non registrate (vedi dubbi).] Note che nella v0.3.3 erano a livello radice, riportate qui: Non artefatti: il programma 'Rinascimento' per le imprese (2020, destinatari imprese); il video 'Vite Dedicate' sulle infiltrazioni mafiose; la notizia sui contributi per l'incendio dell'istituto Donadoni (avviso di sostegno economico); la notizia di E-Distribuzione sull'ondata di calore (intervento sulla rete). Le 14 Unita' territoriali per l'emergenza sociale Covid-19 sono note da una testata (BergamoNews), non da un materiale del Comune."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.bergamo.it/notizie/ (notizia 'Incendi boschivi: stato di alto rischio in tutta la Lombardia', 14 agosto 2026)",
+      "provenienza": "Notizia del Comune, a cura della Direzione polizia locale e protezione civile, archiviata dal dossier",
+      "canale": "C1",
+      "titolo": "Incendi boschivi: stato di alto rischio in tutta la Lombardia - Divieti e comportamenti da adottare",
+      "data": "2026-08-14",
+      "tipo": "pagina_web",
+      "autore": "coproduzione_ente",
+      "ente": "Regione Lombardia (stato di alto rischio e comportamenti raccomandati)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Notizia del Comune che trasmette lo stato di alto rischio e i comportamenti decisi e raccomandati da Regione Lombardia: coproduzione per attribuzione (v0.3.4-6). Elenco di cose da non fare, manutenzione delle aree intorno alle abitazioni, chiamare il 112. Vedi dubbi sul confine con il contenuto del sistema di allerta.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'I comportamenti da adottare ... Regione Lombardia invita cittadini, escursionisti, turisti ... a non accendere fuochi di qualsiasi tipo ... In caso di incendio chiamare il 112'. Testo HTML."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=K5jvp9NArfo ; https://www.youtube.com/watch?v=YdGX2tjWTdY",
+      "provenienza": "Canale YouTube ufficiale 'Comune di Bergamo'",
+      "canale": "C2",
+      "titolo": "La situazione del #coronavirus peggiora, l'appello del Sindaco Gori (8/3/2020); #Coronavirus: le misure per i bambini messe in campo dal Comune di Bergamo (4/3/2020)",
+      "data": "2020-03-04 / 2020-03-08",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Videomessaggi del sindaco e di un'assessora durante l'emergenza Covid-19, sul canale del Comune, con informazioni utili ad agire: 'cosa dobbiamo fare' (8/3) e servizi attivi, cellulare Linea Mamma e materiali per le famiglie (4/3) (v0.3.4-1, -2).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Cari concittadini, sento il bisogno di rivolgervi un messaggio, per spiegarvi cosa sta succedendo e cosa dobbiamo fare. La situazione è molto SERIA'; 'Sempre attivo il cellulare di LINEA MAMMA ...'. Nessuna traccia di sottotitoli caricata; video non visti."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=5rYOVpIhs20",
+      "provenienza": "Canale YouTube ufficiale 'Comune di Bergamo'",
+      "canale": "C2",
+      "titolo": "Nuove misure per gli anziani",
+      "data": "2020-03-02",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Videomessaggio del sindaco durante l'emergenza Covid-19 che annuncia un servizio attivo: numero di telefono per anziani e fragili, con orari (v0.3.4-2).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "fragilita",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "Descrizione: 'Il Sindaco ... illustra le misure predisposte in questi giorni a favore delle persone più anziane e fragili, come il numero di telefono attivo da oggi ... con un coordinatore formato in grado di fornire informazioni, accogliere e ...'. Giudizio sulla sola descrizione."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7zNjbrFgeRc",
+      "provenienza": "Canale YouTube ufficiale 'Comune di Bergamo'",
+      "canale": "C2",
+      "titolo": "Giorgio Gori racconta a BergamoTV il documento 'Bergamo 2020, strategia di rilancio e adattamento'",
+      "data": "2020-05-12",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "crisi senza informazioni utili ad agire: intervista a BergamoTV, pubblicata dal Comune, sulla strategia di rilancio della citta' (pedonalizzazioni, suolo pubblico) (v0.3.4-1, -2).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Quanto durerà la fase di convivenza con il #coronavirus? ... Pedonalizzare aree della città, pensare soluzioni per l'occupazione del suolo pubblico ...'"
+    },
+    {
+      "url": "https://www.comune.bergamo.it/sites/default/files/allegatinews/Vademecum%20r03.pdf",
+      "provenienza": "dossier C1 (URL di partenza, cartella 'allegatinews'); nessuna pagina che lo linki individuata",
+      "canale": "C1",
+      "titolo": "Bergamo aiuta - Emergenza Coronavirus. Informazioni e servizi (vademecum)",
+      "data": "2020",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Guida del comune ai servizi durante l'emergenza COVID-19 (2020), con la raccomandazione di restare a casa: con v0.3.2-3 rientra nel perimetro, ma e' raggiungibile solo per URL (allegato di una notizia non individuata, probabilmente orfano).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "Attivazione della Linea Diretta a favore delle persone disabili e delle loro famiglie in carico ai servizi alla disabilita ... in grado di fornire informazioni, ascolto e orientamento"
+    },
+    {
+      "url": "http://www.protezionecivile.gov.it/jcms/it/rischio_sismico.wp",
+      "provenienza": "Pagina dello Sportello telematico del Comune sulle costruzioni in zona sismica (www.comune.bergamo.it/action:r_lombar:lavori.zona.sismica), link 'sito della Protezione civile'",
+      "canale": "C1",
+      "titolo": "Pagina del Dipartimento della Protezione Civile sul rischio sismico",
+      "data": "non indicata",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Dipartimento della Protezione Civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Link del Comune a una raccolta di un altro ente, fatto per un altro scopo (v0.3.4-3), ma l'indirizzo risponde HTTP 404: fatto del Comune (v0.3.1), il materiale non e' raggiungibile dal link.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Dossier, 'Siti collegati': link 'sito della Protezione civile' dalla pagina sulle opere in zona sismica. Prelievo del 25/11/2026: HTTP 404 (vecchio indirizzo jcms del Dipartimento)."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Alert System (chiamate vocali registrate, Comunica Italia), attivato nel marzo 2020 per l'emergenza COVID",
+      "url": "https://www.abiliaproteggere.net/2020/04/09/comune-di-bergamo-alert-system/",
+      "canali": [
+        "voce"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "La telefonata raggiunge tutti i numeri della citta' presenti sull'elenco Pagine Bianche, ma e' possibile segnalare il proprio numero. Nessun canale dichiarato per persone sorde nel resoconto; non sappiamo se il servizio sia ancora attivo."
+    },
+    {
+      "nome": "Pagina 'Allerte di Protezione Civile' collegata dalla homepage",
+      "url": "https://pagamentipa.comune.bergamo.it/it/civil-defence-alerts",
+      "canali": [],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Non aperta: robots.txt dell'host risponde HTTP 500 (robots_non_verificabile)."
+    },
+    {
+      "nome": "Avvisi di allerta pubblicati come notizie, con i documenti di allerta di Regione Lombardia allegati",
+      "url": "https://www.comune.bergamo.it/argomento-di-ricerca/protezione-civile",
+      "canali": [],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Allerta meteo: criticita gialla per temporali su Bergamo ... documento n. 2026.46"
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://www.emergenzasordi.org/it/news/133653/grande-affluenza-dei-presenti-al-seminario-app-112-where-are-u-e-lombardialis-a-bergamo",
+      "ente": "Emergenza Sordi APS / AREU Lombardia (servizio LombardiaLIS)",
+      "formato": "Video-interpretariato LIS per il 112; seminario a Bergamo, non del comune"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://pagamentipa.comune.bergamo.it/it/civil-defence-alerts",
+      "motivo": "Modulo di protezione civile collegato dalla homepage, non aperto per robots.txt non verificabile: potrebbe contenere schede di autoprotezione o una sezione 'Sei preparato?'."
+    },
+    {
+      "dove": "https://www.comune.bergamo.it/sites/default/files/allegatinews/Vademecum%20r03.pdf",
+      "motivo": "Verificare se il vademecum COVID e' ancora linkato da una notizia del sito (orfano o no): se linkato, va sopra soglia con emergenza_sanitaria."
+    },
+    {
+      "dove": "Video Comune di Bergamo K5jvp9NArfo, YdGX2tjWTdY, 5rYOVpIhs20 (2020)",
+      "motivo": "Videomessaggi Covid sopra soglia: verificare sottotitoli impressi, LIS, audiodescrizione e menzione di disabilita'."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Tre artefatti sopra soglia, come nella v0.3.3: la notizia sui comportamenti per lo stato di alto rischio incendi boschivi (ora coproduzione con Regione Lombardia, v0.3.4-6) e i videomessaggi Covid del marzo 2020 sul canale del Comune, tenuti perche' danno informazioni utili ad agire o annunciano servizi attivi (v0.3.4-1, -2; il messaggio per anziani e fragili ha disabilita_nominata 'fragilita'). Nessun formato accessibile accertato. Sotto soglia il vademecum Covid (probabilmente orfano), l'intervista sulla strategia di rilancio e il link del Comune alla pagina del Dipartimento sul rischio sismico, in 404. Il modulo 'Allerte di Protezione Civile' della homepage resta non aperto (limite nostro) e in da_verificare_umano.",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "Riaperti i tre videomessaggi Covid sopra soglia attraverso le descrizioni del dossier: 'cosa dobbiamo fare' (8/3), Linea Mamma e materiali per le famiglie (4/3), numero per anziani e fragili (2/3).",
+      "effetto": "Restano sopra soglia; motivo riscritto sul contenuto."
+    },
+    {
+      "regola": "v0.3.4-1",
+      "che_cosa": "Intervista a BergamoTV sulla strategia 'Bergamo 2020': motivo portato alla formula 'crisi senza informazioni utili ad agire'.",
+      "effetto": "Resta sotto soglia."
+    },
+    {
+      "regola": "v0.3.4-6",
+      "che_cosa": "Notizia sugli incendi boschivi: autore da altro_ente a coproduzione_ente (Regione Lombardia), perche' il Comune trasmette misure e comportamenti decisi dalla Regione.",
+      "effetto": "Resta sopra soglia; cambia l'attribuzione (risolve il secondo dubbio della v0.3.3)."
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "Registrato come artefatto il link dello Sportello telematico alla pagina del Dipartimento sul rischio sismico (link fatto per un altro scopo).",
+      "effetto": "Nuovo artefatto sotto soglia: il link risponde 404."
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "Aggiunto fmt_audiodescrizione a ogni artefatto (non_accertato per i video, n/a per gli altri).",
+      "effetto": "Nessun formato guadagnato o perso; nessun 'dichiarato'."
+    },
+    {
+      "regola": "v0.3.4-4, v0.3.4-7",
+      "che_cosa": "Cercati nel dossier e nell'archivio ordinanze con prescrizioni e misure temporanee per l'aria: nessuna (le chiusure dei parchi non citano ordinanze ne' comportamenti).",
+      "effetto": "Nessuno."
+    }
+  ],
+  "errori_segnalati": [
+    {
+      "dove": "radice del JSON v0.3.3",
+      "che_cosa": "Campo 'note' a livello radice, fuori schema: tolto, il testo e' spostato in canali.note."
+    },
+    {
+      "dove": "artefatto 'Incendi boschivi: stato di alto rischio'",
+      "che_cosa": "L'url indicava la sola sezione notizie ('https://www.comune.bergamo.it/notizie/ (notizia ...)'); il dossier ne riporta l'indirizzo esatto. (www.comune.bergamo.it/notizie/incendi-boschivi-stato-di-alto-rischio-in-tutta-la-lombardia). Non corretto: non e' fra i casi ammessi."
+    }
+  ],
+  "dubbi": [
+    {
+      "caso": "La notizia sugli incendi boschivi e' legata a una dichiarazione regionale di stato di alto rischio (e in coda riporta un'allerta allegata); l'ho trattata come materiale informativo e non come avviso del sistema di allerta, perche' e' un articolo esplicativo valido fino a revoca.",
+      "frase_del_brief_insufficiente": "«Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì» contro «lo annuncia in una sua notizia» (v0.3.2-1): il brief non dice se uno stato di rischio stagionale sia un avviso di allerta."
+    },
+    {
+      "caso": "Le chiusure dei parchi per allerta meteo sono 'disposte dal Comune' (probabilmente con ordinanza, non citata) e non danno altre indicazioni di comportamento; non le ho registrate, mentre a Benevento chiusure analoghe accompagnate da norme di comportamento lo sono.",
+      "frase_del_brief_insufficiente": "«le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza»: non e' detto se la sola chiusura di un luogo sia un'indicazione di comportamento, ne' se valga una disposizione di cui la notizia non cita l'atto."
+    },
+    {
+      "caso": "Sezione di protezione civile collegata dalla homepage, su un host il cui robots.txt e' irraggiungibile.",
+      "frase_del_brief_insufficiente": "«Esito con soli materiali sotto soglia e una sezione chiusa da noi: l'esito è E2»: ora l'esito e' E1, ma la sezione chiusa resta non valutata e potrebbe contenere formati accessibili."
+    }
+  ]
+}

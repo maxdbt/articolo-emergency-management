@@ -1,0 +1,288 @@
+{
+  "comune": "Salerno",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-30",
+  "prelievi_aggiuntivi": 10,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Sito comunale (Drupal, modello AgID) letto: pagine Protezione civile, Risposta alle emergenze, Servizio Protezione Civile, Richiesta assistenza per emergenze, notizie su incendi, caldo, allerta meteo, esercitazione 'Salerno non trema'. Sei notizie di protezione civile rispondono 403 (tra cui quella che presenta il portale Città Sicura); un secondo tentativo su quella del portale ha dato di nuovo 403, le altre non sono state ritentate. Il vecchio sito website.comune.salerno.it e test-www non sono verificabili (robots.txt risponde 502). Portale dedicato Città Sicura (cittasicura.comune.salerno.it) aperto: home con numeri utili, simboli di evento oggi/domani per rischio, invito a installarlo come app, link a 8 schede 'Preparati' di Io non rischio; 'Tutti gli eventi' (/news) richiede login (SPID/CIE). Canale YouTube CittadiSalerno (dal sito): 36 video, nessuno in tema. Non sono artefatti: il PEE della ditta Sol Gas Primari (piano tecnico della Prefettura in consultazione), la notizia dell'esercitazione con locandina e ordinanza di traffico, il bando sull'emergenza abitativa. Le due notizie del 2025 sugli avvisi di suscettività agli incendi riprendono il bollettino regionale (contenuto del sistema di allerta regionale) e ripetono la lista delle attività a rischio: annotate qui, non contate. Prelievo su infocilento.it: BLOCCATO da robots.txt (nessuna richiesta inviata). Revisione v0.3.4: le ordinanze di chiusura per allerta meteo (1072/2025, 974 e 976/2026) sono ora un artefatto (v0.3.4-7). Contati i 2 prelievi del 28/11 di un revisore interrotto (ord. 1072/2025 e 976/2026) più 1 prelievo del 30/11 (ord. 1072/2025, per leggerne il dispositivo). Canale CittadiSalerno: nessun audiovisivo di crisi o Covid. Link esterni delle 35 pagine comunali archiviate (sito e Città Sicura): home istituzionali di Regione, Provincia, forze dell'ordine e Guardia costiera, società partecipate, portali europei; l'unico sito di altro ente con materiali per i cittadini è Io non rischio, già registrato."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.salerno.it/sites/default/files/notizia/Senza%2520titolo%25202.jpeg",
+      "provenienza": "galleria immagini della notizia https://www.comune.salerno.it/novita/servizio-emergenza-caldo (30/06/2025)",
+      "canale": "C1",
+      "titolo": "Vademecum contro il caldo - 10 piccole regole per difendersi dal caldo (Servizio Pronto Intervento Emergenza Caldo)",
+      "data": "2025-06-30",
+      "tipo": "infografica",
+      "autore": "comune",
+      "ente": "Comune di Salerno - Assessorato Politiche Sociali e Giovanili",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "consigli di autoprotezione per le ondate di calore, proposti ai cittadini in una notizia del comune",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "no",
+      "info_solo_visiva": "si",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "immagine JPEG con testo alternativo 'Vademecum'; numero verde e 10 regole solo nell'immagine; 'Evitare di uscire di casa nelle ore più calde'"
+    },
+    {
+      "url": "https://www.comune.salerno.it/novita/rischio-incendi-le-norme-comportamentali-da-rispettare",
+      "provenienza": "notizia del comune, argomento Protezione civile",
+      "canale": "C1",
+      "titolo": "Rischio incendi, le norme comportamentali da rispettare",
+      "data": "2026-06-22",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "Comune di Salerno",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "pagina del comune con norme di comportamento per ridurre il rischio di incendio boschivo",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'l'adozione di comportamenti corretti e il buon senso sono la prima azione per ridurre la probabilità di innesco'; elenco in HTML delle attività a rischio; funzione 'Ascolta' del sito"
+    },
+    {
+      "url": "https://www.comune.salerno.it/sites/default/files/2026-06/NORME%20COMPORTAMENTALI.pdf",
+      "provenienza": "allegato della notizia 'Rischio incendi, le norme comportamentali da rispettare'",
+      "canale": "C1",
+      "titolo": "Norme comportamentali (rischio incendi boschivi)",
+      "data": "2026-06-22",
+      "tipo": "opuscolo",
+      "autore": "altro_ente",
+      "ente": "Regione Campania - Direzione Generale Protezione Civile (SORU)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "materiale regionale con norme di comportamento, proposto attivamente dal comune in una sua notizia (v0.3.2 punto 1)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "PDF di 2 pagine (pag. 3 di 4 del bollettino regionale): livelli di rischio e 'NORME COMPORTAMENTALI'; l'elenco delle attività non compare nel testo estratto, forse è grafico"
+    },
+    {
+      "url": "https://cittasicura.comune.salerno.it/",
+      "provenienza": "portale comunale di protezione civile Città Sicura (linkato dalla home del sito comunale): icone dei rischi che rimandano a iononrischio.gov.it/it/preparati/...",
+      "canale": "C1",
+      "titolo": "Io non rischio - schede 'Preparati' (alluvione, grandi dighe, incendi boschivi, industriale, maremoto, nucleare, terremoto, vulcani)",
+      "data": "",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Dipartimento della Protezione Civile - campagna Io non rischio",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "schede 'cosa sapere/cosa fare' di un altro ente, linkate dal portale di protezione civile Città Sicura adottato dal comune (linkato dalla home del sito comunale e annunciato da una notizia comunale intitolata, secondo l'URL, 'Città Sicura, il portale di protezione civile del Comune di Salerno', non apribile per 403) in una sezione grafica dedicata (v0.3.2 punto 1; v0.3.3 punti 3 e 7)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 8,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [
+        "en"
+      ],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "sul portale: 'Essere informati è il primo passo per la gestione corretta e consapevole delle emergenze', logo Io non rischio e 8 icone di rischio; aperta solo la scheda Alluvione (versioni ITA/ENG, nessun link LIS visto)"
+    },
+    {
+      "url": "https://www.comune.salerno.it/sites/default/files/2025-12/ord_01072_24-11-2025.stamped-1.pdf",
+      "provenienza": "allegati delle notizie comunali 'Allerta meteo 25 novembre: chiudono parchi, giardini, cimitero e impianti sportivi' (ord. 1072/2025) e 'Allerta meteo, chiuse scuole, asili, cimitero e giardini' (ord. 974/2026 e 976/2026); dossier C1 (testo letto dal raccoglitore) e prelievi del 28/11 (revisore interrotto: ord. 1072 e 976) e del 30/11 (ord. 1072)",
+      "canale": "C1",
+      "titolo": "Ordinanze sindacali contingibili e urgenti per allerta meteo arancione (n. 1072 del 24/11/2025; n. 974 e n. 976 del 20/10/2026)",
+      "data": "2025-11-24 / 2026-10-20",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "Comune di Salerno",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "ordinanza con prescrizioni",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 3,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "ord. 1072/2025: «O R D I N A a tutela della cittadinanza […] la chiusura dei Parchi e Giardini pubblici […] delle aree cimiteriali e di tutti gli impianti sportivi»; «I N V I T A la popolazione tutta ad attenersi alle norme comportamentali di prudenza […] non accedere alle spiagge pubbliche; […] Osservare particolare prudenza negli spostamenti». Le ordinanze 974 e 976/2026 dispongono le chiusure (parchi, cimitero; scuole) per l'allerta del 21/10/2026; testo estraibile per tutte e tre secondo il dossier"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Città Sicura Salerno (portale/app installabile)",
+      "url": "https://cittasicura.comune.salerno.it/",
+      "canali": [
+        "app"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "home con 'Eventi oggi / Eventi domani' per allagamento, frana, incendio, meteo, sanitario; invito 'Vuoi aggiungere Città Sicura Salerno alle tue applicazioni? Installa'; area eventi dietro login SPID/CIE non vista"
+    },
+    {
+      "nome": "Richiesta assistenza per emergenze (email del Servizio Protezione Civile)",
+      "url": "https://www.comune.salerno.it/servizi/richiesta-assistenza-emergenze",
+      "canali": [
+        "email"
+      ],
+      "direzione": "bidirezionale",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "'Per ogni evenienza, richieste di aiuto e segnalazioni di emergenza è possibile contattare il Servizio di Protezione Civile tramite email'; nessun riferimento a persone sorde o cieche"
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://questure.poliziadistato.it/it/Salerno/articolo/99059f7583910080661002410",
+      "ente": "Questura di Salerno / ENS sezione provinciale",
+      "formato": "app SOS Sordi: accesso ai servizi di emergenza per persone sorde (non linkata dal comune, trovata da C7)"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.salerno.it/novita/citta-sicura-il-portale-di-protezione-civile-del-comune-di-salerno",
+      "motivo": "HTTP 403 due volte: è la notizia che presenta il portale, può descriverne funzioni di allerta e materiali"
+    },
+    {
+      "dove": "https://www.comune.salerno.it/novita/protezione-civile-comune-di-salerno ; /novita/ordinanza-di-protezione-civile ; /novita/ammissione-al-gruppo-comunale-di-protezione-civile ; /novita/protezione-civile-dal-comune-di-salerno-un-piano-costantemente-aggiornato ; /novita/un-nuovo-piano-di-protezione-civile",
+      "motivo": "HTTP 403 al raccoglitore: notizie di protezione civile non lette"
+    },
+    {
+      "dove": "https://cittasicura.comune.salerno.it/news",
+      "motivo": "eventi e area riservata dietro login SPID/CIE: verificare se il portale manda notifiche di allerta e con quali canali"
+    },
+    {
+      "dove": "http://website.comune.salerno.it/client/scheda.aspx?scheda=5070",
+      "motivo": "vecchia scheda 'Protezione Civile', robots.txt irraggiungibile (502)"
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Cinque artefatti sopra soglia: tre del comune (vademecum caldo in immagine, pagina sulle norme anti-incendio, serie di 3 ordinanze per allerta meteo arancione con chiusure e inviti alla prudenza) e due di altri enti proposti attivamente (norme regionali allegate alla notizia; schede Io non rischio linkate dal portale Città Sicura). Nessun formato accessibile accertato. Alcune notizie di protezione civile restano chiuse per 403.",
+  "dubbi": [
+    {
+      "caso": "Il vademecum caldo viene dall'Assessorato alle Politiche Sociali, non dalla protezione civile: l'ho contato perché il brief tratta il caldo come rischio ordinario di protezione civile.",
+      "frase_del_brief_insufficiente": "Le ondate di calore non sono «emergenza sanitaria» ai fini di questo campo: sono un rischio di protezione civile ordinario."
+    },
+    {
+      "caso": "NORME COMPORTAMENTALI.pdf: per il dossier il testo è estraibile ('si'), ma nel testo estratto l'elenco delle attività manca, forse perché è un'immagine. Ho lasciato 'si' come dice il dossier.",
+      "frase_del_brief_insufficiente": "testo_estraibile per PDF e immagini: è riportato nel dossier (si, parziale, no)."
+    },
+    {
+      "caso": "Le tre ordinanze per allerta meteo (2025 e 2026) riguardano due eventi diversi ma hanno lo stesso tipo, autore e formato: le ho registrate come una serie (n_elementi 3). Per le 974 e 976/2026 ho visto solo l'inizio del testo nel dossier, non il dispositivo.",
+      "frase_del_brief_insufficiente": "«Una serie (otto video della stessa collana, sette guide della stessa campagna) si registra come un artefatto con n_elementi»"
+    }
+  ],
+  "revisione_di": "v0.3.3",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "ordinanze sindacali di chiusura per allerta meteo arancione (1072/2025; 974 e 976/2026), allegate a notizie del comune, prima escluse in canali.note; la 1072 invita la popolazione a norme di comportamento",
+      "effetto": "+1 artefatto sopra soglia ('ordinanza con prescrizioni'), n_elementi 3"
+    },
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "audiovisivi di crisi o Covid del comune",
+      "effetto": "nessuno nel dossier (canale CittadiSalerno senza video in tema)"
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "link esterni delle 35 pagine comunali archiviate",
+      "effetto": "nessun nuovo artefatto: Io non rischio già registrato; gli altri link sono home istituzionali senza sezioni informative note"
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "fmt_audiodescrizione aggiunto a tutti gli artefatti",
+      "effetto": "n/a per tutti e 5 (nessun audiovisivo)"
+    },
+    {
+      "regola": "v0.3.4-4, v0.3.4-6, v0.3.4-8, v0.3.4-9",
+      "che_cosa": "ricontrollati (la pagina anti-incendio non attribuisce il suo elenco alla Regione; il PEE Sol Gas resta fuori come piano tecnico)",
+      "effetto": "nessuna variazione"
+    },
+    {
+      "regola": "rete",
+      "che_cosa": "2 prelievi del 28/11 (revisore interrotto) + 1 del 30/11",
+      "effetto": "prelievi_aggiuntivi da 7 a 10"
+    }
+  ],
+  "errori_segnalati": []
+}

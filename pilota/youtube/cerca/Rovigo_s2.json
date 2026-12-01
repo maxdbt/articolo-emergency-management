@@ -1,0 +1,85 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "CYLfndlRJQqo2DzxkFw0hwqR8Zw",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 2,
+  "resultsPerPage": 2
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "vkUEfo3fgWExFxZNMcf9wmRT6dM",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "YCoecYSF4UY"
+   },
+   "snippet": {
+    "publishedAt": "2019-12-30T18:22:05Z",
+    "channelId": "UC01v_BPG1unu-vbHt-xtKCw",
+    "title": "L&#39;annuncio: arrivano all&#39;Ulss 5, al pronto soccorso, 15 nuovi medici",
+    "description": "Iscriviti al nostro canale per vedere i video delle principali notizie che accadono nel nostro Polesine ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/YCoecYSF4UY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/YCoecYSF4UY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/YCoecYSF4UY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/YCoecYSF4UY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "La Voce di Rovigo",
+    "liveBroadcastContent": "none",
+    "publishTime": "2019-12-30T18:22:05Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CH8YpKk1dOhQDqbmFjgKgWndtcs",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ptw8qYgprNQ"
+   },
+   "snippet": {
+    "publishedAt": "2014-11-06T12:38:25Z",
+    "channelId": "UCSIJrne1y1erAkIkKAHzCYw",
+    "title": "Lentini - Allerta meteo? Tutto normale: scuole aperte e mercato settimanale del giovedì operativo",
+    "description": "Nessun comunicato del comune nel sito istituzionale. La protezione civile comunale si limita a divulgare 2 righi in una comune ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ptw8qYgprNQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ptw8qYgprNQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ptw8qYgprNQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "lanotizia.tv",
+    "liveBroadcastContent": "none",
+    "publishTime": "2014-11-06T12:38:25Z"
+   }
+  }
+ ],
+ "query": "Rovigo protezione civile LIS lingua dei segni"
+}

@@ -1,0 +1,270 @@
+{
+  "comune": "Nuoro",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-27",
+  "prelievi_aggiuntivi": 13,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito www.comune.nuoro.it esplorato dal dossier (86 pagine, tetto di 100 richieste raggiunto); testo letto dalle copie in pilota/archivio/Nuoro. La pagina 'Alert System' (canali tematici), presente nella sitemap ma non aperta dal dossier, l'ho aperta io. Prelievi della prima codifica: pagina Alert System; indice 'Canali tematici' (nessun altro canale di protezione civile); registrazione.alertsystem.it/nuoro (BLOCCATO da robots.txt, nessuna richiesta); web.nuoroapp.it 'Contatti di emergenza' (elenco di numeri utili; proprieta' dell'app non accertata, non e' materiale di protezione civile); old.comune.nuoro.it pagina Protezione civile (BLOCCATO: robots.txt non verificabile, HTTP 502); articolo di stampa shmag.it sulla presentazione di Alert System. Prelievi della revisione (4): i due PDF regionali 'Misure di autoprotezione in caso di alluvione' e '... di frana' linkati dalla notizia comunale di allerta del 16/01/2025 (il primo due volte, la seconda per leggerne il testo intero), e il comunicato Abbanoa sulla siccita' allegato alla notizia comunale del 09/01/2025. Ostacoli: vecchio portale old.comune.nuoro.it non raggiungibile per robots (limite nostro); l'articolo del vecchio new-portal 'RAS - Misure di autoprotezione in caso di alluvione' risponde 404 (fatto del comune). Non artefatti: pagine e allegati del Piano di emergenza 2024 e del Piano Monte Ortobene (procedure, relazioni, tavole, modelli di ordinanza), allegati 'Cartelli delle aree di emergenza' e 'Cartelli cancelli' (grafica della segnaletica allegata al piano, plurilingue IT/FR/DE/EN; vedi dubbi), avvisi di allerta con norme di comportamento (contenuto del sistema), notizia IT-alert 2023 (annuncio del test regionale, con link a una pagina regionale sulla sperimentazione: notizia su un evento), pagina Radon (comunicazione dell'Assessorato regionale con indirizzi sulla qualita' dell'aria indoor: rischio radon, non episodio di inquinamento dell'aria ne' rischio di protezione civile), ordinanze di chiusura scuole/parchi, evento 'Truffe? No grazie' (non protezione civile). Crisi idrica (ora nel perimetro, v0.3.2.1): la notizia comunale 'Emergenza siccita': piano di razionamento' e il comunicato stampa Abbanoa allegato annunciano il calendario di erogazione a giorni alterni senza indicazioni di comportamento per i cittadini: comunicati scritti su un evento, non artefatti (le notizie 'Indennizzi per emergenza idrica 2024' sono atti amministrativi). C2: nessun canale YouTube del comune (il dossier esclude correttamente i candidati: Consiglio comunale, ATP, Europe Direct...); i video sul tema sono servizi di emittenti locali (Telesardegna, Cronache Nuoresi) e un servizio TV ricaricato dal fornitore 'Alert System ComunicaItalia'; nessuna diretta o videomessaggio del sindaco o del comune fra i video. C7: esiste una pagina Facebook 'Protezione Civile - Comune di Nuoro' (non apribile per protocollo). [Revisione v0.3.4, 3 prelievi: le due ordinanze di chiusura per allerta rossa (PDF 50/2026 e 3/2025) e la pagina regionale IT-alert linkata dalla notizia comunale del 27/06/2023. Le ordinanze contengono un invito ai cittadini a limitare gli spostamenti: ora artefatti ('ordinanza con prescrizioni', v0.3.4-7), registrate come una serie. La pagina regionale IT-alert raccoglie i materiali della campagna (spot, locandina, versioni sottotitolate in lingua straniera): artefatto altro_ente (v0.3.4-3). Restano fuori: avviso regionale ACR_308_2026 linkato dall'avviso di ordinanza (bollettino di allerta, contenuto del sistema); link al sito Abbanoa nella notizia sul razionamento (avviso di servizio sul calendario di erogazione, senza materiali di comportamento noti: vedi dubbi); link fisso all'home istituzionale regione.sardegna.it nell'intestazione di ogni pagina (home senza sezioni informative note); NuoroApp 'Contatti utili' (proprieta' non accertata). Video: nessun audiovisivo del Comune durante un'emergenza; i servizi sul tema sono di testate terze (v0.3.4-1).]"
+  },
+  "artefatti": [
+    {
+      "url": "https://www.sardegnaambiente.it/documenti/20_467_20190227151334.pdf",
+      "provenienza": "linkato nel testo della notizia comunale 'Avviso di condizioni meteorologiche avverse per rischio idrogeologico codice arancione' (https://www.comune.nuoro.it/it/novita/page/avviso-di-condizioni-meteorologiche-avverse-per-rischio-idrogeologico-codice-arancione-criticita-moderata): «Le norme di comportamento da adottare prima, durante e dopo fenomeni meteo-idrogeologici e idraulici sono consultabili al seguente indirizzo web»",
+      "canale": "C1",
+      "titolo": "Misure di autoprotezione in caso di alluvione",
+      "data": "2019",
+      "tipo": "opuscolo",
+      "autore": "altro_ente",
+      "ente": "Regione Autonoma della Sardegna - Sistema della protezione civile regionale",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "materiale regionale di autoprotezione proposto attivamente dal comune in una sua notizia (v0.3.2-1)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "PDF di 5 pagine, testo estraibile: «Evita l'ascensore: si può bloccare. Aiuta gli anziani e le persone con disabilità che si trovano nell'edificio»; numeri d'emergenza in testo.",
+      "fmt_audiodescrizione": "n/a"
+    },
+    {
+      "url": "https://www.sardegnaambiente.it/documenti/20_539_20190819112835.pdf",
+      "provenienza": "linkato nella stessa notizia comunale di allerta del 16/01/2025, subito dopo il precedente",
+      "canale": "C1",
+      "titolo": "Misure di autoprotezione in caso di frana",
+      "data": "2019",
+      "tipo": "opuscolo",
+      "autore": "altro_ente",
+      "ente": "Regione Autonoma della Sardegna - Sistema della protezione civile regionale",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "materiale regionale di autoprotezione proposto attivamente dal comune in una sua notizia (v0.3.2-1)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "PDF di 2 pagine, testo estraibile: «Misure di autoprotezione in caso di frana. Le frane sono fenomeni diffusi...»; nessuna menzione di disabilità o fragilità. Registrato separatamente dal precedente perché differisce per disabilità nominata.",
+      "fmt_audiodescrizione": "n/a"
+    },
+    {
+      "url": "https://www.comune.nuoro.it/download/2ed32a2028474ed49cbbb3a8646683ed/OrdinanzaSindacale_Copia_50_2026.pdf?176eab588aef6997654388cc89bf6fc6",
+      "provenienza": "allegata alla scheda documento linkata dall'avviso comunale 'Ordinanza del Sindaco: chiusura di tutte le scuole ... 05 Novembre 2026' (https://www.comune.nuoro.it/it/novita/page/ordinanza-del-sindaco-chiusura-di-tutte-le-scuole-di-ogni-ordine-e-grado-per-il-giorno-05-novembre-2026-a-seguito-di-allerta-meteo-per-condizioni-avverse); seconda ordinanza (Commissario straordinario n. 3/2025, 18/01/2025, https://www.comune.nuoro.it/download/01d11e347877441daf5cd59bb40ea7ee/ORDINANZADELCOMMISSARIOSTRAORDINARIO_Copia_3_2025.pdf) linkata dalla notizia comunale 'Chiusura di tutte le scuole cittadine ... a seguito di allerta meteo'",
+      "canale": "C1",
+      "titolo": "Ordinanze di chiusura di scuole, parchi e cimitero per allerta meteo rossa, con invito ai cittadini a limitare gli spostamenti",
+      "data": "2025-01-17 / 2026-11-04",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "Comune di Nuoro",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "ordinanza con prescrizioni",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "Ord. 50/2026: «INVITA Le cittadine e i cittadini alla massima prudenza ... limitando allo stretto indispensabile gli spostamenti e a mantenersi costantemente aggiornati»; obblighi di messa in sicurezza per cantieri e dehors. Ord. 3/2025: «INVITA Le cittadine e i cittadini a evitare al massimo gli spostamenti ... e a tenere libere le strade di accesso ai presidi ospedalieri». Testo estratto da entrambi i PDF (2 prelievi); nessuna menzione di disabilita' o fragilita' nel testo letto."
+    },
+    {
+      "url": "https://www.sardegnaambiente.it/index.php?xsl=2282&s=449741&v=2&c=12428&t=1",
+      "provenienza": "link nella notizia comunale 'IT-alert: il sistema di allarme pubblico il 30 giugno in sperimentazione in Sardegna' (https://www.comune.nuoro.it/it/novita/page/it-alert-il-sistema-di-allarme-pubblico-il-30-giugno-in-sperimentazione-in-sardegna), sezione Link utili",
+      "canale": "C1",
+      "titolo": "IT-alert: il sistema di allarme pubblico il 30 giugno in sperimentazione in Sardegna (pagina regionale con i materiali della campagna IT-alert)",
+      "data": "2023-06",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Regione Autonoma della Sardegna - Direzione generale della Protezione civile (materiali della campagna del Dipartimento della Protezione civile)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "raccolta di un altro ente linkata da una notizia del comune, con materiali per i cittadini su un sistema di allerta (v0.3.4-3)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "Pagina aperta (1 prelievo): spiega il test IT-alert ai cittadini e raccoglie «I materiali ufficiali della Campagna»: locandina digitale e da stampare, Spot ufficiale IT-alert (video YouTube), spot «Sottotitolata in inglese ... in francese ... in tedesco», link al sito ufficiale e alle FAQ di IT-alert. Video e locandina non aperti: formati non accertati; le versioni sottotitolate in lingua straniera sono dichiarate dalla pagina. Nessuna menzione di disabilita' nel testo della pagina."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Alert System (ComunicaItalia) – messaggi vocali preregistrati su fisso/mobile e app",
+      "url": "https://www.comune.nuoro.it/it/sezione/canali-tematici/page/alert-system",
+      "canali": [
+        "voce",
+        "app"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "«Una voce pre-registrata comunicherà il messaggio direttamente al numero telefonico indicato ... Per iscrizioni al servizio: registrazione.alertsystem.it/nuoro ... Per la App ...»; liste geolocalizzabili per vie/quartieri (stampa), nessun canale dichiarato per persone sorde o cieche; il modulo di iscrizione non e' stato visto (robots.txt)."
+    },
+    {
+      "nome": "Avvisi di allerta pubblicati come notizie sul sito, con norme di comportamento e rinvio alle norme regionali",
+      "url": "https://www.comune.nuoro.it/it/novita/page/avviso-di-condizioni-meteorologiche-avverse-per-rischio-idrogeologico-codice-arancione-criticita-moderata",
+      "canali": [],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "«In presenza di fenomeni temporaleschi è consigliabile restare nelle proprie abitazioni ... Le norme di comportamento da adottare prima, durante e dopo fenomeni meteo-idrogeologici e idraulici sono consultabili al seguente...» (link a sardegnaambiente.it, ora registrati come artefatti)"
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://www.emergenzasordi.org/it/news/133641/videolis-app-where-are-u-3-aggiornamento-sardegna",
+      "ente": "Emergenza Sordi APS (associazione)",
+      "formato": "VideoLIS sull'app Where Are U per chiamare il NUE 112, attivata anche nel distretto 0784 (Nuoro); trovato solo dal motore di ricerca, nessuna pagina del comune lo linka: resta qui (v0.3.2-1)"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.facebook.com/protezionecivilenuoro/",
+      "motivo": "Pagina Facebook della Protezione civile del Comune (non apribile per protocollo): possibile sede di materiali informativi e di videomessaggi in emergenza."
+    },
+    {
+      "dove": "https://old.comune.nuoro.it/index.php/ente/struttura/PROCIV",
+      "motivo": "Vecchio portale con pagina Protezione civile non raggiungibile (robots.txt non verificabile): verificare se ospita ancora materiali e se e' linkato dal sito attuale."
+    },
+    {
+      "dove": "App Alert System / https://registrazione.alertsystem.it/nuoro / http://www.alertsystem.it/qr",
+      "motivo": "Modulo di iscrizione e app del fornitore adottato dal comune non visti (robots.txt): verificare se raccolgono dati su disabilita' (attenzione_mobilita), offrono canali per persone sorde, e se l'app contiene schede di autoprotezione (che per la v0.3.3-3 sarebbero proposte attivamente)."
+    },
+    {
+      "dove": "https://www.youtube.com/watch?v=9dvkEuQ9Bkg e locandina IT-alert (https://www.sardegnaambiente.it/documenti/20_997_20230621152430.zip)",
+      "motivo": "Materiali della campagna IT-alert raccolti nella pagina regionale linkata dal Comune: verificare se lo spot ha sottotitoli in italiano, LIS o audiodescrizione (formati ora non accertati)."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Quattro artefatti sopra soglia: i due opuscoli regionali di autoprotezione (alluvione, frana) linkati da una notizia di allerta del Comune, la serie di due ordinanze comunali di chiusura per allerta rossa con invito ai cittadini a limitare gli spostamenti (v0.3.4-7) e la pagina regionale con i materiali della campagna IT-alert linkata da una notizia del Comune (v0.3.4-3). Tre su quattro sono di altri enti. E1 invariato.",
+  "dubbi": [
+    {
+      "caso": "La pagina comunale 'Alert System' presenta il servizio e spiega in due righe come iscriversi (modulo e app). L'ho trattata come pagina del sistema, non come artefatto (giudizio della prima codifica conservato); ora non cambierebbe l'esito, gia' E1.",
+      "frase_del_brief_insufficiente": "Rientra anche un prodotto che spiega ai cittadini come usare un sistema di allerta, per esempio un tutorial su come iscriversi agli SMS."
+    },
+    {
+      "caso": "Gli opuscoli regionali sono linkati non da una pagina tematica ma dal testo di un avviso di allerta pubblicato come notizia, cioe' dentro un contenuto che la regola tratta come contenuto del sistema. Li ho considerati proposti attivamente perche' sono materiali autonomi linkati da una notizia del comune.",
+      "frase_del_brief_insufficiente": "lo linka o lo incorpora in una sua pagina, lo annuncia in una sua notizia ... Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì."
+    },
+    {
+      "caso": "Allegati del piano 'Cartelli delle aree di emergenza' (segnaletica plurilingue): non registrati come artefatti perche' sono grafica della segnaletica, non materiali informativi; potrebbero essere letti come allegati di informazione alla popolazione (sotto soglia).",
+      "frase_del_brief_insufficiente": "un allegato «informazione alla popolazione» che compare solo nell'elenco degli allegati del piano"
+    },
+    {
+      "caso": "La notizia comunale sul razionamento idrico linka l'avviso di Abbanoa sul calendario di erogazione. Non l'ho registrato come artefatto: e' un avviso di servizio senza indicazioni di comportamento note, e del sito del gestore il dossier non documenta sezioni per i cittadini; ma il criterio 'quali servizi sono attivi' (scritto per gli audiovisivi di crisi) potrebbe estendersi.",
+      "frase_del_brief_insufficiente": "Registra un artefatto per ogni sito o raccolta linkati che contengano materiali per i cittadini ... Un sito linkato che non contiene materiali per i cittadini (home istituzionale senza sezioni informative note) non si registra."
+    },
+    {
+      "caso": "Le ordinanze di chiusura per allerta meteo sono soprattutto chiusure di servizi; le ho tenute sopra soglia perche' contengono un invito esplicito ai cittadini a limitare gli spostamenti. Un'ordinanza di sola chiusura, senza quell'invito, non sarebbe stata decidibile.",
+      "frase_del_brief_insufficiente": "le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza"
+    }
+  ],
+  "revisione_di": "v0.3.3",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "riesaminati gli audiovisivi del dossier su emergenze in corso (alluvione di Bitti, incendio 2021, ospedale da campo Covid, allerta rossa 2026): sono tutti servizi di testate terze o di altri soggetti; il Comune non ha un canale",
+      "effetto": "nessun artefatto aggiunto o tolto"
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "censiti tutti i link esterni delle pagine comunali archiviate; la notizia IT-alert del 27/06/2023 linka la pagina regionale con i materiali della campagna IT-alert (aperta con 1 prelievo)",
+      "effetto": "+1 artefatto altro_ente sopra soglia (fmt_lingua_straniera en, fr, de dichiarate per gli spot)"
+    },
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "le ordinanze di chiusura per allerta meteo, prima escluse come 'ordinanze di chiusura scuole/parchi', aperte (2 prelievi): entrambe invitano i cittadini a limitare gli spostamenti",
+      "effetto": "+1 artefatto (serie di 2 ordinanze) sopra soglia, 'ordinanza con prescrizioni'"
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "aggiunto fmt_audiodescrizione a tutti gli artefatti",
+      "effetto": "n/a per tutti (nessun audiovisivo)"
+    },
+    {
+      "regola": "v0.3.4-4, -6, -8, -9",
+      "che_cosa": "verificati aria (la pagina radon resta fuori: non e' un episodio di inquinamento), coproduzione, registro tecnico (allegati del piano restano non artefatti), emergenza_sanitaria",
+      "effetto": "nessun effetto"
+    },
+    {
+      "regola": "esito",
+      "che_cosa": "esito ricalcolato",
+      "effetto": "E1 invariato; sopra soglia da 2 a 4 (3 di altri enti)"
+    }
+  ],
+  "errori_segnalati": [
+    {
+      "dove": "radice, campo prelievi_revisione",
+      "che_cosa": "campo fuori schema nella codifica v0.3.3 (4 prelievi della revisione precedente): tolto e sommato in prelievi_aggiuntivi (6 + 4 + 3 di questa revisione = 13)"
+    }
+  ]
+}

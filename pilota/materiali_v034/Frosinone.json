@@ -1,0 +1,198 @@
+{
+ "comune": "Frosinone",
+ "protocollo": "v0.3.4",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-26",
+ "revisione_di": "v0.3.3",
+ "esito_precedente": "E2_solo_sotto_soglia",
+ "prelievi_aggiuntivi": 4,
+ "canali": {
+  "C1_sito": "esplorato",
+  "C2_video": "esplorato",
+  "C4_allertamento": "esplorato",
+  "C7_motore": "esplorato",
+  "note": "Sito comunale (WordPress, tema Designers Italia) letto da 25 sitemap; pagina Servizio di Protezione Civile e pagina servizio Piano di Emergenza Comunale senza materiali informativi per i cittadini (la pagina del piano elenca solo fascicoli e tavole tecniche). Tre ricerche interne aggiuntive (\"norme di comportamento\", \"cosa fare in caso\", \"opuscolo protezione civile\") senza materiali pertinenti. Il sottodominio web.comune.frosinone.it/meteo/fr/ intitolato 'Protezione Civile Frosinone' e' solo una stazione meteo (2014). Due canali YouTube: 'Comune di Frosinone' (402 video, nessuno in tema) e 'Protezione Civile Comune di Frosinone' (solo video della nevicata 2012). Gli avvisi di allerta pubblicati come notizie contengono 'consigli utili e norme di comportamento': contenuto del sistema di allerta. Revisione v0.3.3: nessun prelievo; ricontrollati sul dossier materiali di altri enti linkati, Covid, comunicazioni di crisi, nuovi perimetri (ordigni, aria, animali, crisi idrica): nulla di nuovo. Il canale 'Protezione Civile Comune di Frosinone', se del gruppo comunale, vale comunque come comune (v0.3.2-2). Revisione v0.3.4: nessun prelievo; rilette dall'archivio le tre notizie 'Frosinone, prevenzione rischio incendi: l'ordinanza' (2024, 2025, 2026). Nessun link del comune a siti o raccolte di altri enti con materiali per i cittadini (nei link esterni solo portali istituzionali e servizi). Non registrate: l'ordinanza 613/2026 di sospensione delle lezioni in un plesso dopo un principio d'incendio (atto rivolto alla scuola, nessuna prescrizione ai cittadini), l'ordinanza sul favismo e la notizia sulla qualita' dell'aria (dati ISTAT, nessuna misura di episodio). Nessun audiovisivo del comune durante emergenze in corso: i video della nevicata 2012 sono stati pubblicati nel 2014."
+ },
+ "artefatti": [
+  {
+   "url": "https://comune.frosinone.it/wp-content/uploads/2026/07/Volantino_Progetto-Emergenza-Caldo-2026.pdf",
+   "provenienza": "allegato del comunicato https://comune.frosinone.it/novita/frosinone-servizio-emergenza-caldo-assistenza-gratuita-per-anziani-e-persone-fragili-2/",
+   "canale": "C1",
+   "titolo": "Progetto Emergenza Caldo 2026 - Un aiuto gratuito per persone in condizione di fragilita' (volantino)",
+   "data": "2026-07-09",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "Volantino che promuove un servizio di assistenza sociale (Pronto Intervento Sociale) per l'ondata di calore: elenca le prestazioni del servizio, fra cui 'informazioni sui comportamenti da adottare', ma non contiene esso stesso norme di comportamento o consigli di autoprotezione. Raggiungibile solo come allegato di un comunicato.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "fragilita",
+   "orientamento": [
+    "assistenziale"
+   ],
+   "evidenza": "COSA OFFRE IL SERVIZIO: ascolto e valutazione del bisogno; informazioni sui comportamenti da adottare durante le ondate di calore; ..."
+  },
+  {
+   "url": "https://www.youtube.com/channel/UCrieOZ-EGGslftYNsepxV4g",
+   "provenienza": "canale YouTube 'Protezione Civile Comune di Frosinone' (trovato da ricerca, dossier C2)",
+   "canale": "C2",
+   "titolo": "Video sulla nevicata del 3 febbraio 2012 (4D0nFMDZk2E, 9K8JhpEqKSM, A329g5VPdTE, 3tu1d38cHCI)",
+   "data": "2014-03-14",
+   "tipo": "video",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "Video storici/documentari sulla nevicata del 2012: non informano su comportamenti.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 4,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "Titoli: 'Frosinone sommersa dalla neve 3 Febbraio 2012', 'La grande nevicata su Frosinone 3 Febbraio 2012'"
+  },
+  {
+   "url": "https://servizi.comune.frosinone.it/openweb/albo/albo_dettagli.php?id=75507",
+   "provenienza": "notizie del comune https://comune.frosinone.it/novita/frosinone-prevenzione-rischio-incendi-lordinanza/ (2024), .../frosinone-prevenzione-rischio-incendi-lordinanza-2/ (2025), .../frosinone-prevenzione-rischio-incendi-lordinanza-3/ (2026)",
+   "canale": "C1",
+   "titolo": "Ordinanze del Sindaco per la prevenzione del rischio di incendi boschivi nel periodo di massima pericolosita' (2024, 2025, 2026)",
+   "data": "2024-06-11/2026-06-22",
+   "tipo": "altro",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "ordinanza con prescrizioni",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 3,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "notizia 2026: «Fino al 15 ottobre 2026, dunque, è vietato, nelle aree a rischio di incendio boschivo ...: accendere fuochi di ogni genere; ... gettare o porre a terra qualsiasi materiale acceso»; testo delle ordinanze sull'albo online non aperto"
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "Avvisi di allerta meteo pubblicati come notizie sul sito, con consigli utili e norme di comportamento",
+   "url": "https://comune.frosinone.it/novita/allerta-meteo/",
+   "canali": [],
+   "direzione": "ente_cittadino",
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "no",
+   "evidenza": "Si informa la cittadinanza che e' stata emessa un'Allerta Meteo di colore ARANCIONE ... CONSIGLI UTILI E NORME DI COMPORTAMENTO - Viabilita' ... Sosta all'aperto ... Sicurezza domestica"
+  },
+  {
+   "nome": "Canali WhatsApp e Telegram del Comune (generalisti) e numero verde protezione civile 800 689868",
+   "url": "https://t.me/cittadifrosinone",
+   "canali": [
+    "telegram"
+   ],
+   "direzione": "ente_cittadino",
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "non_accertato",
+   "evidenza": "Linkati dalla pagina Servizio di Protezione Civile (WhatsApp channel e t.me/cittadifrosinone); non aperti, non e' dichiarato che servano per l'allertamento."
+  }
+ ],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.youtube.com/channel/UCrieOZ-EGGslftYNsepxV4g",
+   "motivo": "Verificare se il canale 'Protezione Civile Comune di Frosinone' e' del Comune o del Gruppo comunale di volontari (dossier: origine 'ricerca')."
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "motivazione_esito": "Sito esplorato, ricerca e video eseguiti. Sopra soglia la serie delle ordinanze antincendio stagionali del Sindaco (2024-2026), pubblicate con le prescrizioni in notizie rivolte ai cittadini (v0.3.4-7 e chiarimento v0.3.4.2). Restano sotto soglia il volantino del servizio sociale per l'emergenza caldo e i video storici sulla nevicata 2012. Nessun altro opuscolo o pagina di norme di comportamento fuori dagli avvisi di allerta.",
+ "modifiche_revisione": [
+  {
+   "regola": "v0.3.4-7 (chiarimento v0.3.4.2)",
+   "che_cosa": "ordinanze antincendio stagionali del Sindaco 2024, 2025, 2026 (divieti di fuochi, abbruciamenti, transito in aree boscate), presentate in tre notizie del comune",
+   "effetto": "nuovo artefatto sopra soglia, tipo altro, serie di 3, motivo 'ordinanza con prescrizioni'; formati non_accertato (testi sull'albo non aperti)"
+  },
+  {
+   "regola": "v0.3.4-5",
+   "che_cosa": "campo fmt_audiodescrizione",
+   "effetto": "aggiunto: n/a per il volantino e per le ordinanze, non_accertato per i video della nevicata"
+  },
+  {
+   "regola": "v0.3.4-1, v0.3.4-3",
+   "che_cosa": "ricerca di audiovisivi di crisi e di link ad altri enti",
+   "effetto": "nessuna modifica"
+  },
+  {
+   "regola": "v0.3.2-6, v0.3.3-2",
+   "che_cosa": "esito",
+   "effetto": "da E2 a E1: un artefatto sopra soglia"
+  }
+ ],
+ "errori_segnalati": [],
+ "dubbi": [
+  {
+   "caso": "Volantino che pubblicizza un servizio di assistenza per l'ondata di calore, che tra le prestazioni offre 'informazioni sui comportamenti da adottare' (non le contiene).",
+   "frase_del_brief_insufficiente": "La funzione dichiarata e' informare la popolazione: norme di comportamento, consigli di autoprotezione, schede «cosa fare se», guide, video informativi."
+  },
+  {
+   "caso": "Il volantino sta solo come allegato di un comunicato (notizia): il brief esclude i comunicati come artefatti ma non dice se un allegato di un comunicato sia raggiungibile 'da un contesto rivolto ai cittadini'.",
+   "frase_del_brief_insufficiente": "È raggiungibile da un contesto rivolto ai cittadini: una pagina propria, una pagina tematica o di rischio che lo propone al pubblico, o un canale ufficiale del comune"
+  },
+  {
+   "caso": "Il volantino è del progetto del Consorzio Parsifal nell'ambito del Pronto Intervento Sociale del distretto, avviato dal Comune: se fosse firmato dal consorzio, varrebbe 'associazione' con delega. Lasciato 'comune' come nella prima codifica; non incide sulla soglia.",
+   "frase_del_brief_insufficiente": "Un materiale di un'associazione vale come materiale del comune se l'associazione opera per delega o convenzione del comune"
+  },
+  {
+   "caso": "Le ordinanze antincendio sono note dalle notizie del comune, che ne riportano i divieti; il testo sull'albo online non e' stato aperto. Registrate come un artefatto (serie), con l'URL dell'albo 2026 e formati non_accertato.",
+   "frase_del_brief_insufficiente": "«Se si ripetono ogni anno, si registrano come una serie (n_elementi)»"
+  },
+  {
+   "caso": "Ordinanza 613/2026 di chiusura per un giorno di una scuola primaria dopo un principio d'incendio: rivolta alla scuola, non registrata come ordinanza con prescrizioni ai cittadini.",
+   "frase_del_brief_insufficiente": "«le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza»"
+  }
+ ]
+}

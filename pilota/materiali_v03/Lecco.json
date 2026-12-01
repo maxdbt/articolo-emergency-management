@@ -1,0 +1,220 @@
+{
+ "comune": "Lecco",
+ "protocollo": "v0.3",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-16",
+ "prelievi_aggiuntivi": 6,
+ "canali": {
+  "C1_sito": "parziale",
+  "C2_video": "esplorato",
+  "C4_allertamento": "esplorato",
+  "C7_motore": "esplorato",
+  "note": "C1: il raccoglitore ha raggiunto il tetto di 100 richieste; robots.txt esclude /Classificazioni/ (una copia della pagina del piano) e /backend/. Le pagine di protezione civile del sito nuovo (OpenCity) risultano tutte aperte. Il vecchio sito contenuti-comune-lecco.it e' ancora online: pagina 'Piano di protezione civile' (piano precedente: solo tavole, scenari, aree di attesa; nessuna norma di comportamento) e scheda ufficio, aperte con prelievo. Le vecchie pagine 'Comportamenti di autoprotezione' (articolo multipagina) rispondono HTTP 410: fatto del comune, non limite nostro. Un articolo di Leccoonline (28/10/2022, non comunicato del comune) riferisce di volantini/flyer e materiali per TikTok/Instagram 'in fase di sviluppo': non attestano un materiale esistente, non registrati. Pagine 'Argomenti/Protezione civile' e 'Risposta alle emergenze' archiviate senza contenuto testuale utile. Video del canale comunale 'Il viaggio della Gratitudine_Protezione civile', 'Centro Coordinamento Radio Soccorso', 'Dimensione Lecco - 2a puntata': presentazioni istituzionali/notizie, non artefatti."
+ },
+ "artefatti": [
+  {
+   "url": "https://www.comune.lecco.it/Novita/Avvisi/Comportamenti-di-autoprotezione-Assistenza-alle-persone-disabili",
+   "provenienza": "dossier C1 (seme) + copia archiviata",
+   "canale": "C1",
+   "titolo": "Comportamenti di autoprotezione - Assistenza alle persone disabili",
+   "data": "2021-09-06 (agg. 2024-02-23)",
+   "tipo": "pagina_web",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "pagina propria del comune (Novita/Avvisi, argomento Protezione civile, a cura dell'ufficio Protezione Civile) con indicazioni di comportamento per i cittadini",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "si",
+   "orientamento": [
+    "assistenziale"
+   ],
+   "evidenza": "«E' bene che tutti abbiano almeno le nozioni di base per prestare soccorso alle persone disabili» (testo in larga parte ripreso dalle indicazioni nazionali sul soccorso alle persone disabili, pubblicato come pagina del comune)"
+  },
+  {
+   "url": "https://www.comune.lecco.it/Servizi/Piano-di-Protezione-Civile",
+   "provenienza": "dossier C1: PDF linkati dalla pagina del piano e dalle schede 'Documenti tecnici di supporto'; 2 PDF riaperti con prelievo",
+   "canale": "C1",
+   "titolo": "Norme di comportamento del cittadino in caso di emergenza (frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe)",
+   "data": "2025-01-08",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "schede 'cosa fare' rivolte ai cittadini; la pagina del piano le propone esplicitamente al pubblico: «estratto ... per la consultazione dei cittadini ... norme di comportamento che ogni cittadino e' tenuto a conoscere» (vedi dubbi)",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 6,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "no",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "si",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "si",
+   "orientamento": [
+    "assistenziale"
+   ],
+   "evidenza": "frana: «Verifica se vi sono persone che necessitano assistenza, in particolar modo bambini, anziani e persone disabili»; alluvione: «Se nella tua famiglia ci sono persone che hanno bisogno di particolare assistenza verifica che nel Piano ... siano previste misure specifiche». Disabilita' nominata in 2 schede su 6 (idrogeologico, idraulico); testo di matrice nazionale (Io non rischio) adattato e pubblicato come elaborato del piano comunale."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=hOw3H5FDAVQ",
+   "provenienza": "dossier C2 (canale ComunediLecco) e C7 q9",
+   "canale": "C2",
+   "titolo": "VideoLIS - Emergenza Sordi",
+   "data": "2019-12-13",
+   "tipo": "video",
+   "autore": "coproduzione_associazione",
+   "destinatario": "persone_con_disabilita",
+   "sopra_soglia": "no",
+   "motivo_soglia": "spiega un servizio sperimentale con cui le persone sorde segnalano emergenze alla Polizia Locale via Telegram: non e' un sistema di allerta di protezione civile ne' un materiale di autoprotezione (vedi dubbi)",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "si",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "si",
+   "orientamento": [
+    "autoprotettivo"
+   ],
+   "evidenza": "«servizio sperimentale per le persone sorde, che permette loro di segnalare direttamente alla Polizia Locale, situazioni di emergenza, tramite Telegram» - in collaborazione con APS Emergenza Sordi ed ENS Lecco"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=K0IwrBTK-Dw",
+   "provenienza": "dossier C2 (canale ComunediLecco)",
+   "canale": "C2",
+   "titolo": "70 anni dall'alluvione- Lecco per il Polesine",
+   "data": "2021-11-17",
+   "tipo": "video",
+   "autore": "comune",
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "diretta commemorativa/storica sull'alluvione, non informa su comportamenti",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«in DIRETTA da Palazzo paure in Lecco»"
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=rPJuQktrAqo",
+   "provenienza": "dossier C2 (canale ComunediLecco)",
+   "canale": "C2",
+   "titolo": "Il terremoto",
+   "data": "2020-05-27",
+   "tipo": "video",
+   "autore": "altro",
+   "destinatario": "scuole",
+   "sopra_soglia": "no",
+   "motivo_soglia": "elaborato di uno studente pubblicato sul canale del comune; funzione informativa non accertabile dalla descrizione (vedi dubbi)",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«\"Il terremoto\", di [studente] - classe 3^ B della scuola secondaria di primo grado»"
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "Canale Telegram del Comune di Lecco (allerte)",
+   "url": "https://t.me/ComuneLecco",
+   "canali": [
+    "telegram"
+   ],
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "non_accertato",
+   "evidenza": "linkato dalle pagine del sito; Leccoonline 28/10/2022: canale Telegram con notifiche 'su eventuali allerte gialle, arancioni e rosse', oltre a widget sul sito e pagina Facebook. Canale non aperto."
+  },
+  {
+   "nome": "AllertaLOM (Regione Lombardia), promosso dalla pagina 'Allerte di Protezione Civile'",
+   "url": "https://www.comune.lecco.it/Servizi/Allerte-di-Protezione-Civile",
+   "canali": [
+    "app"
+   ],
+   "attenzione_mobilita": "no",
+   "attenzione_sensoriale": "no",
+   "evidenza": "pagina vista per intero: rimanda a portale e app regionale per le notifiche; nessuna indicazione per persone con disabilita'; non spiega i comportamenti per livello di allerta (dice solo che i livelli sono indicati da codici colore)."
+  }
+ ],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.youtube.com/watch?v=hOw3H5FDAVQ",
+   "motivo": "LIS dichiarata nel titolo (VideoLIS): verificare presenza effettiva dell'interprete e sottotitoli impressi; youtube non raggiungibile da questa rete"
+  },
+  {
+   "dove": "PDF 'Norme di comportamento' (es. 12_IDRAULICO_norme_di_comportamento.pdf)",
+   "motivo": "testo estraibile ma con legature perse nell'estrazione (es. 'minu' per 'minuti', 'piche' per 'tipiche'): possibile lettura errata da screen reader; verificare a mano"
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "motivazione_esito": "Due artefatti sopra soglia del comune: la pagina 'Comportamenti di autoprotezione - Assistenza alle persone disabili' e la serie di 6 schede 'Norme di comportamento' proposte ai cittadini dalla pagina del piano. Nessun formato accessibile per i materiali sopra soglia; l'unico prodotto in LIS (VideoLIS Emergenza Sordi) e' registrato sotto soglia perche' riguarda la segnalazione alla Polizia Locale.",
+ "dubbi": [
+  {
+   "caso": "Schede 'Norme di comportamento' pubblicate fra gli elaborati del piano (pagina Servizi/Piano e schede 'Documenti tecnici di supporto'), ma la pagina del piano le presenta come estratto per i cittadini con etichetta 'Norme di comportamento del cittadino in caso di emergenza'. Codificate sopra soglia.",
+   "frase_del_brief_insufficiente": "un allegato «informazione alla popolazione» che compare solo nell'elenco degli allegati del piano"
+  },
+  {
+   "caso": "VideoLIS - Emergenza Sordi: tutorial in LIS su un canale Telegram per segnalare emergenze alla Polizia Locale. Non e' un sistema di allerta (direzione cittadino->ente) ne' materiale di autoprotezione; codificato sotto soglia, ma se lo si considerasse 'prodotto che spiega come usare un sistema' diventerebbe sopra soglia con fmt_lis si.",
+   "frase_del_brief_insufficiente": "Rientra anche un prodotto che spiega ai cittadini come usare un sistema di allerta, per esempio un tutorial su come iscriversi agli SMS."
+  },
+  {
+   "caso": "Video 'Il terremoto' (studente) sul canale del comune: contenuto non visibile, funzione ignota. Codificato sotto soglia.",
+   "frase_del_brief_insufficiente": "video storici o culturali sul rischio che non informano su comportamenti"
+  },
+  {
+   "caso": "Per artefatti non video (pagine, PDF) lo schema non prevede n/a per fmt_sottotitoli; usato 'no'. Il footer del sito linka la dichiarazione di accessibilita' del sito: non considerata dichiarazione dell'artefatto.",
+   "frase_del_brief_insufficiente": "\"fmt_sottotitoli\": \"impressi|traccia_comune|no|non_accertato\""
+  }
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "Jx3eHuqkteuWB_Sc86C8dVli6Pg",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 3,
+  "resultsPerPage": 3
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "DsMO3xTgnaxvOQKhDLX_NqyClwY",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "guITuSNmbMo"
+   },
+   "snippet": {
+    "publishedAt": "2009-01-27T21:38:55Z",
+    "channelId": "UCszvwqbz04iulT9divgrNHw",
+    "title": "CGSI di Messina - Seminario Giro per il mondo",
+    "description": "CGSI di Messina - Seminario Giro per il mondo.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/guITuSNmbMo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/guITuSNmbMo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/guITuSNmbMo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "CGSI Nazionale",
+    "liveBroadcastContent": "none",
+    "publishTime": "2009-01-27T21:38:55Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "JuDNvwxfc4F9ii0IaOIR1ldjWOk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "-EjNiQTxmpo"
+   },
+   "snippet": {
+    "publishedAt": "2014-03-03T10:27:28Z",
+    "channelId": "UCL0r6onVTO32mmDKGMBlFSQ",
+    "title": "Storia dell&#39;Ens e dei Sordi",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/-EjNiQTxmpo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/-EjNiQTxmpo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/-EjNiQTxmpo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/-EjNiQTxmpo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Palermo Cgsi",
+    "liveBroadcastContent": "none",
+    "publishTime": "2014-03-03T10:27:28Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Ad9Z7IM_gJmYRo2EGmoU3xJUHQU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "_0PZd_FTYek"
+   },
+   "snippet": {
+    "publishedAt": "2012-03-06T10:18:39Z",
+    "channelId": "UCszvwqbz04iulT9divgrNHw",
+    "title": "Riflessione del CGSI Nazionale e Posticipo scadenza VSB e VSR 2012",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/_0PZd_FTYek/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/_0PZd_FTYek/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/_0PZd_FTYek/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/_0PZd_FTYek/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "CGSI Nazionale",
+    "liveBroadcastContent": "none",
+    "publishTime": "2012-03-06T10:18:39Z"
+   }
+  }
+ ],
+ "query": "Reggio nell'Emilia protezione civile LIS lingua dei segni"
+}

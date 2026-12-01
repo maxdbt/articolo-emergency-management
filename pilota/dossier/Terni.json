@@ -1,0 +1,2491 @@
+{
+ "comune": "Terni",
+ "host": "www.comune.terni.it",
+ "data": "2026-11-09T15:45:11",
+ "protocollo": "v0.3",
+ "canali": {
+  "C1": {
+   "sitemap_lette": 1,
+   "url_pertinenti_da_sitemap": 0,
+   "richieste": 42,
+   "tetto_raggiunto": false
+  },
+  "C7": {
+   "query": 12,
+   "risultati": 219,
+   "errori": [],
+   "esterni_pertinenti": 47
+  },
+  "C2": {
+   "id_da_pagine": 0,
+   "video": 31,
+   "errori": [],
+   "canali_ufficiali": [
+    {
+     "rif": "id:UCqA700aMqN-3_GP6u1kDCBQ",
+     "origine": "sito",
+     "id": "UCqA700aMqN-3_GP6u1kDCBQ",
+     "titolo": "Consiglio Comunale",
+     "video_caricati_letti": 441,
+     "errore": "",
+     "fuori_tema_scartati": 439
+    }
+   ]
+  }
+ },
+ "host_collegati": [
+  {
+   "url": "https://api.whatsapp.com/send?text=https://www.comune.terni.it/novita/comunicati/protezione-civile-il-19-novembre-simulazione-di-un-incidente-ast",
+   "testo": "Whatsapp",
+   "da": "https://www.comune.terni.it/novita/comunicati/protezione-civile-il-19-novembre-simulazione-di-un-incidente-ast"
+  },
+  {
+   "url": "https://www.it-alert.it/it/",
+   "testo": "https://www.it-alert.it/it/",
+   "da": "https://www.comune.terni.it/novita/comunicati/protezione-civile-simulazione-ast-ce-anche-lallert-telefonico"
+  },
+  {
+   "url": "https://cfumbria.regione.umbria.it/cosa-fare-in-caso-di-vento",
+   "testo": "Cosa fare in caso di vento - Allerta Umbria",
+   "da": "https://www.comune.terni.it/novita/comunicati/allerta-meteo-il-vento-chiusi-parchi-e-cimiteri"
+  }
+ ],
+ "pagine": [
+  {
+   "url": "https://www.comune.terni.it/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Home | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 9617,
+   "file": "2a4352fc939d_.html",
+   "accessibilita": [],
+   "allerta": [
+    "io In evidenza Albo Pretorio Amministrazione Trasparente Whistleblowing Bandi e avvisi di gara Avvisi non di gara Notifiche per pubblici proclami Focus Presidente per Asm Per la presentazione dei curricula c'è tempo fino al 20 settembre Leg"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Home | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi Vivere il Comune PNRR Turismo Tutti gli ar",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/novita/comunicati/protezione-civile-il-19-novembre-simulazione-di-un-incidente-ast",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Protezione civile, il 19 novembre simulazione di un incidente Ast | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6009,
+   "file": "14700b01ac47_ezione-civile-il-19-novembre-simulazione-di-un-incidente-ast.html",
+   "accessibilita": [],
+   "allerta": [
+    "fuoco, Asl e Arpa Data di pubblicazione: 13 Nov 2025 17:19 Tempo di lettura: 2 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Descrizione A cura di Descrizione (uff",
+    "In via sperimentale, durante l’esercitazione, verrà attivato il sistema IT ALERT, che consente l’invio di un messaggio SMS di avviso a tutte le persone presenti in un raggio di 2 km dal punto dell’incidente, per informarli tempestivamente del"
+   ],
+   "materiali": [
+    "T. Gli interessati saranno raggiunti nel pomeriggio di lunedì dai volontari del gruppo Civitas Interamna che consegneranno casa per casa un opuscolo informativo e copia delle schede comportamentali. Mercoledì pomeriggio, in queste aree, l’accesso sarà momentaneamente interdetto, salvo gr"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "Protezione civile, il 19 novembre simulazione di un incidente Ast | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazi",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/norme-di-comportamento-la-popolazione-esercitazione-protezione-civile",
+   "da": "https://www.comune.terni.it/novita/comunicati/protezione-civile-il-19-novembre-simulazione-di-un-incidente-ast",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Norme di comportamento per la popolazione esercitazione protezione civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3404,
+   "file": "4ff70f780248_comportamento-la-popolazione-esercitazione-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "ttagli del documento pubblico Norme comportamentali esercitazione protezione civile Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Documento principale Ufficio responsab"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Norme di comportamento per la popolazione esercitazione protezione civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Ammi",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.terni.it/system/files/documenti/NORME%20COMPORTAMENTALI%20PER%20LA%20POPOLAZIONE.pdf",
+     "testo": "Norme di comportamento per la popolazione esercitazione protezione civile"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/system/files/documenti/NORME%20COMPORTAMENTALI%20PER%20LA%20POPOLAZIONE.pdf",
+   "da": "https://www.comune.terni.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/norme-di-comportamento-la-popolazione-esercitazione-protezione-civile",
+   "profondita": 2,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 8,
+   "testo_estraibile": "si",
+   "caratteri": 11079,
+   "file": "8d2a6fdb105d_cumenti-NORME-20COMPORTAMENTALI-20PER-20LA-20POPOLAZIONE.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "na migliore comprensione dei rischi, sono riportati i contenuti delle sezioni informative A1, D, F, H, L del Modulo di notifica e di informazione sui rischi di incidente rilevante per i cittadini e i lavoratori (All. 5 del D.lgs. 105/2015) rigua",
+    "Terni, il 118. - i Vigili del Fuoco inviano mezzi e personale per il soccorso tecnico urgente; verificano l’avvenuto allertamento della Prefettura; richiedono (se necessario) a ENEL e ASM la disalimentazione delle linee elettriche, a TreniItalia l’"
+   ],
+   "materiali": [
+    "azione sui piani di emergenza esterna, ai sensi dell'articolo 21 del decreto legislativo 26 giugno 2015, n. 105\", tenuto conto delle linee guida per l’informazione alla popolazione di cui alla Direttiva 07 dicembre 2022. Per una migliore comprensione dei rischi, sono riportati i cont"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "Prefettura di Terni UFFICIO TERRITORIALE DEL GOVERNO Area V: Protezione civile, difesa civile e coordinamento del soccorso pubblico COMUNE DI TERNI Direzione Governo del Territorio Ufficio Protezione Civile 1 PIANO EMERGENZA ESTERNA STABILIMENTO ARVEDI AST S.p.A. V.le B. Brin, 128 - TERNI NORME COMPORTAMENTALI PER LA POPOLAZIONE Premessa La Prefett",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/argomenti/protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Protezione civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4419,
+   "file": "f33c12840937_argomenti-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Protezione civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi Vivere il Comune PNRR Turismo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/novita/comunicati/protezione-civile-simulazione-ast-ce-anche-lallert-telefonico",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Protezione civile, simulazione Ast, c'è anche l'allert telefonico | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7027,
+   "file": "e24686ba6d9c_rotezione-civile-simulazione-ast-ce-anche-lallert-telefonico.html",
+   "accessibilita": [],
+   "allerta": [
+    "Protezione civile, simulazione Ast, c'è anche l'allert telefonico | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Tern",
+    "su Instagram Visita il nostro canale YouTube Home /Novità /Comunicati /Protezione civile, simulazione Ast, c'è anche l'allert telefonico Protezione civile, simulazione Ast, c'è anche l'allert telefonico Dettagli della notizia Oggi pomeriggio tes"
+   ],
+   "materiali": [
+    "ssati sono stati raggiunti nel pomeriggio di lunedì scorso dai volontari del gruppo Civitas Interamna che hanno consegnato casa per casa un opuscolo informativo e copia delle schede comportamentali. In queste aree, l’accesso sarà momentaneamente interdetto, salvo gravi motivi che ne gius"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "Protezione civile, simulazione Ast, c'è anche l'allert telefonico | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazi",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/amministrazione/aree-amministrative/area-protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Area Protezione Civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5066,
+   "file": "9b402132650b_amministrazione-aree-amministrative-area-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "ne Civile per la tutela della pubblica e privata incolumità Tempo di lettura: 2 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Cosa fa Tipo di organizzazione Respons"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Area Protezione Civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi Vivere il Comune PNRR Tu",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/argomenti/sicurezza/videosorveglianza",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Videosorveglianza | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4294,
+   "file": "d038b2f8c26d_argomenti-sicurezza-videosorveglianza.html",
+   "accessibilita": [],
+   "allerta": [
+    "ato un sistema di videosorveglianza del territorio comunale Tempo di lettura: 1 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Sicurezza Videosorveglianza INDICE DELLA PAGINA Descrizione Mappa videosorgeglianza Do"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Videosorveglianza | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi Vivere il Comune PNRR Turismo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/novita/comunicati/incendio-maratta-revocato-il-divieto-di-jogging",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Incendio a Maratta, revocato il divieto di jogging | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3636,
+   "file": "35990f455e46_a-comunicati-incendio-maratta-revocato-il-divieto-di-jogging.html",
+   "accessibilita": [],
+   "allerta": [
+    "icazione della Usl Data di pubblicazione: 19 Set 2026 20:37 Tempo di lettura: 1 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Descrizione A cura di Allegati Descriz"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Incendio a Maratta, revocato il divieto di jogging | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Serv",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.terni.it/system/files/documenti/nuiova%20ordinanza.pdf",
+     "testo": "Nuova ordinanza"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/novita/comunicati/incendio-maratta-tutte-le-limitazioni-nel-raggio-di-tre-chilometri",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Incendio a Maratta, tutte le limitazioni nel raggio di tre chilometri | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7621,
+   "file": "b2691b10312f_io-maratta-tutte-le-limitazioni-nel-raggio-di-tre-chilometri.html",
+   "accessibilita": [],
+   "allerta": [
+    "anza e alla ditta Data di pubblicazione: 19 Set 2026 12:47 Tempo di lettura: 3 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Comunicazione istituzionale Protezione civile INDICE DELLA PAGINA Descrizion"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Incendio a Maratta, tutte le limitazioni nel raggio di tre chilometri | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amminist",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.terni.it/system/files/documenti/ORDINANZA%20INCENDIO%20PRESCRIZIONI%20PILERI.pdf",
+     "testo": "ORDINANZA INCENDIO PRESCRIZIONI PILERI"
+    },
+    {
+     "url": "https://www.comune.terni.it/system/files/documenti/ORDINANZA%20INCENDIO%20PRESCRIZIONI%20POPOLAZIONE.pdf",
+     "testo": "ordinanza per la popolazione"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/novita/comunicati/le-emergenze-oltre-40-interventi-della-polizia-locale-e-della-protezione-civile",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "“Per le emergenze oltre 40 interventi della Polizia Locale e della Protezione Civile” | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5715,
+   "file": "52e2ad2234e4_40-interventi-della-polizia-locale-e-della-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "doppia emergenza” Data di pubblicazione: 03 Ago 2026 12:47 Tempo di lettura: 2 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Descrizione A cura di Descrizione (uff",
+    "eti, come tutti gli incidenti del genere, è stato evento improvviso. Per quanto riguarda il maltempo non c’era nessuna allerta. Ripeto non c’era nessuna allerta da parte della protezione civile regionale, evidentemente il fenomeno meteo non era p"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "“Per le emergenze oltre 40 interventi della Polizia Locale e della Protezione Civile” | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune d",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/argomenti/protezione-civile?page=0",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Protezione civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4419,
+   "file": "13a881c06f92_argomenti-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Protezione civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi Vivere il Comune PNRR Turismo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/argomenti/protezione-civile?page=1",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Protezione civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3945,
+   "file": "fc84d17bcc76_argomenti-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "Il sindaco Bandecchi: \"Mi interessano le persone che stanno soffrendo non le luci della ribalta\" Comunicati31 Mar 2026 Allerta meteo per il vento: chiusi parchi e cimiteri Allarme di media entità, arancione, per la giornata del 1° aprile Comunica"
+   ],
+   "materiali": [
+    "Pagina 3 Pagina 4 Pagina 5 Pagina 6 Pagina successiva Documenti Documento (tecnico) di supporto Buone pratiche protezione civile Opuscolo informativo Regolamenti Regolamento reperibilità Nucleo operativo Protezione civile Approvato con Delibera di giunta comunale n. 9 del 16/"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "Protezione civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi Vivere il Comune PNRR Turismo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/buone-pratiche-protezione-civile",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile?page=1",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Buone pratiche protezione civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3214,
+   "file": "3b93597fa2df_cumento-tecnico-di-supporto-buone-pratiche-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "one pratiche protezione civile Dettagli del documento pubblico Opuscolo informativo Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Documento principale Ufficio responsab"
+   ],
+   "materiali": [
+    "e dati /Documento (tecnico) di supporto /Buone pratiche protezione civile Buone pratiche protezione civile Dettagli del documento pubblico Opuscolo informativo Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA D",
+    "DICE DELLA PAGINA Documento principale Ufficio responsabile del documento Formati disponibili Licenza di distribuzione Documento principale Opuscolo Buone pratiche protezione civile File: pdf (3.29 MB) Ufficio responsabile del documento Area Protezione Civile Piazza Ridolfi, 1 05100 Form"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "Buone pratiche protezione civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi Vivere il Comu",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.terni.it/system/files/documenti/opuscolo%20informativo.pdf",
+     "testo": "Opuscolo Buone pratiche protezione civile"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/system/files/documenti/opuscolo%20informativo.pdf",
+   "da": "https://www.comune.terni.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/buone-pratiche-protezione-civile",
+   "profondita": 3,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 2,
+   "testo_estraibile": "no",
+   "caratteri": 1,
+   "file": "d4988666180e_system-files-documenti-opuscolo-20informativo.pdf",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/argomenti/protezione-civile?page=2",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Protezione civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3775,
+   "file": "609fadb70043_argomenti-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "ato il test su una ipotetica fuoriuscita di acidi Comunicati19 Nov 2025 Protezione civile, simulazione Ast, c'è anche l'allert telefonico Oggi pomeriggio test per uno scenario di incidente chimico. Nel raggio di 2 km allerta anche via sms Pagina"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Protezione civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi Vivere il Comune PNRR Turismo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/argomenti/protezione-civile?page=3",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Protezione civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3536,
+   "file": "ff4d4261192f_argomenti-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "ore Schenardi: \"Cosa fare in caso di terremoti, frane, alluvioni, incendi e disastri industriali\" Comunicati09 Set 2025 Allerta meteo arancione per la giornata del 10 settembre Attivazione del Coc per rischio temporali per mercoledì sino alla mezz"
+   ],
+   "materiali": [
+    "are il piano di emergenza esterna. In campo la prefettura, i vigili del fuoco, Asl e Arpa Comunicati31 Ott 2025 \"Protezione civile, 50 mila depliant per accrescere la sicurezza dei Ternani\" L'assessore Schenardi: \"Cosa fare in caso di terremoti, frane, alluvioni, incendi e disastri indus"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "Protezione civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi Vivere il Comune PNRR Turismo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/argomenti/protezione-civile?page=4",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Protezione civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3410,
+   "file": "c2d3f1741c01_argomenti-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Protezione civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi Vivere il Comune PNRR Turismo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/argomenti/protezione-civile?page=5",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Protezione civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3148,
+   "file": "d6f8954d9887_argomenti-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "gomento è gestito da: Area Protezione Civile Piazza Ridolfi, 1 05100 Novità Notizie03 Ott 2024 Venerdì scuole aperte L’allerta mal tempo è rientrata Comunicati02 Ott 2024 Scuole chiuse Per allerta meteo sospensione dell'attività didattica di ogni"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Protezione civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi Vivere il Comune PNRR Turismo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/amministrazione/uffici/governo-della-protezione-civile-benessere-animale-gestione-canili-municipali-e-rapporti-con-le",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Governo della protezione civile, benessere animale, gestione canili municipali e rapporti con le associazioni | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4195,
+   "file": "aa6cefaa81cd_nessere-animale-gestione-canili-municipali-e-rapporti-con-le.html",
+   "accessibilita": [],
+   "allerta": [
+    "azione. Gestisce canili rifugio, sanitario e convenzionati. Tempo di lettura: 1 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Animale domestico Associazioni e partecipazione Protezione civile INDICE DEL"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Governo della protezione civile, benessere animale, gestione canili municipali e rapporti con le associazioni | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canal",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/piano-comunale-multirischio-protezione-civile",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Piano comunale multirischio protezione civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3282,
+   "file": "52c81ddecb3e_co-di-supporto-piano-comunale-multirischio-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "ivile Dettagli del documento pubblico Piano comunale multirischio protezione civile Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Documento principale Ufficio responsab"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Piano comunale multirischio protezione civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi V",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.terni.it/system/files/documenti/Piano%20comunale%20Protezione%20Civile%202024_0.pdf",
+     "testo": "Piano comunale multirischio protezione civile"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/novita/comunicati/allerta-meteo-il-vento-chiusi-parchi-e-cimiteri",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile?page=1",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Allerta meteo per il vento: chiusi parchi e cimiteri | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5384,
+   "file": "9d03b6b1e015_a-comunicati-allerta-meteo-il-vento-chiusi-parchi-e-cimiteri.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta meteo per il vento: chiusi parchi e cimiteri | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi",
+    "nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Home /Novità /Comunicati /Allerta meteo per il vento: chiusi parchi e cimiteri Allerta meteo per il vento: chiusi parchi e cimiteri Dettagli della notizi"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta meteo per il vento: chiusi parchi e cimiteri | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Se",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.terni.it/system/files/documenti/prot_n_0051039_2026_ordinanza%20art.%2054_allerta%20arancione%20vento%201.4.2026%20%281%29.pdf",
+     "testo": "ordinanza allerta meteo"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/novita/comunicati/protezione-civile-allerta-gialla-il-vento",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile?page=1",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Protezione civile, allerta gialla per il vento | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5122,
+   "file": "64629f286a67_novita-comunicati-protezione-civile-allerta-gialla-il-vento.html",
+   "accessibilita": [],
+   "allerta": [
+    "Protezione civile, allerta gialla per il vento | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comun",
+    "ook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Home /Novità /Comunicati /Protezione civile, allerta gialla per il vento Protezione civile, allerta gialla per il vento Dettagli della notizia Per tutta la giornata di vene"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Protezione civile, allerta gialla per il vento | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi ",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.terni.it/system/files/documenti/ordinanza%20art.%2054_allerta%20gialla%20vento%206.2.2026.pdf",
+     "testo": "Ordinanza meteo vento per 6.2.2026"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/amministrazione/documenti-e-dati/atti-normativi/regolamento-reperibilita-nucleo-operativo-protezione-civile",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile?page=1",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Regolamento reperibilità Nucleo operativo Protezione civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3389,
+   "file": "4539c71917b7_regolamento-reperibilita-nucleo-operativo-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "el documento pubblico Approvato con Delibera di giunta comunale n. 9 del 16/01/2025 Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Documento principale Ufficio responsab"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Regolamento reperibilità Nucleo operativo Protezione civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione No",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.terni.it/system/files/documenti/Regolamento%20NCPC.pdf",
+     "testo": "Regolamento operativo per il funzionamento e la reperibilità del Nucleo operativo Protezione civile"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/novita/comunicati/protezione-civile-simulazione-ast-conclusa-senza-criticita",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile?page=2",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Protezione civile, simulazione Ast conclusa senza criticità | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4519,
+   "file": "43bda876e5a5_i-protezione-civile-simulazione-ast-conclusa-senza-criticita.html",
+   "accessibilita": [],
+   "allerta": [
+    "oriuscita di acidi Data di pubblicazione: 19 Nov 2025 19:24 Tempo di lettura: 1 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Descrizione A cura di Descrizione (uff",
+    "igliaia di utenze telefoniche presenti nel raggio di due Km dalla simulazione dell'incidente sono state raggiunte da un allert sms che ha fornito la notizia della simulazione in corso per un grave incidente in Ast con fuoriuscita di sostanze toss"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Protezione civile, simulazione Ast conclusa senza criticità | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione No",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/amministrazione/documenti-e-dati/atti-normativi/regolamento-gruppo-comunale-di-volontari-di-protezione-civile",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile?page=2",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Regolamento Gruppo comunale di volontari di protezione civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3318,
+   "file": "4f14379767ba_egolamento-gruppo-comunale-di-volontari-di-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "di protezione civile Dettagli del documento pubblico Regolamento Civitas Interamna Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Documento principale Ufficio responsab"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Regolamento Gruppo comunale di volontari di protezione civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione ",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.terni.it/system/files/documenti/Regolamento_Protezione_Civile.pdf",
+     "testo": "Gruppo comunale di volontari di protezione civile"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/amministrazione/documenti-e-dati/documento-tecnico-di-supporto/piano-multirischio-2024",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile?page=2",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Piano Multirischio 2024 | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 3207,
+   "file": "99406ef2fc78_e-dati-documento-tecnico-di-supporto-piano-multirischio-2024.html",
+   "accessibilita": [],
+   "allerta": [
+    "i del documento pubblico Piano comunale di Protezione Civile Multirischio anno 2024 Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Documento principale Ufficio responsab"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Piano Multirischio 2024 | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi Vivere il Comune PNRR T",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.terni.it/system/files/documenti/Piano%20comunale%20Protezione%20Civile%202024.pdf",
+     "testo": "Piano Multirischio 2024"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/novita/comunicati/protezione-civile-50-mila-depliant-accrescere-la-sicurezza-dei-ternani",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile?page=3",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "\"Protezione civile, 50 mila depliant per accrescere la sicurezza dei Ternani\" | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4493,
+   "file": "d78424660417_civile-50-mila-depliant-accrescere-la-sicurezza-dei-ternani.html",
+   "accessibilita": [],
+   "allerta": [
+    "astri industriali\" Data di pubblicazione: 31 Ott 2025 12:21 Tempo di lettura: 1 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Descrizione A cura di Descrizione (uff"
+   ],
+   "materiali": [
+    "\"Protezione civile, 50 mila depliant per accrescere la sicurezza dei Ternani\" | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comu",
+    "agina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Home /Novità /Comunicati /\"Protezione civile, 50 mila depliant per accrescere la sicurezza dei Ternani\" \"Protezione civile, 50 mila depliant per accrescere la sicurezza dei Ternani\" Dettagli della notiz",
+    "ta dal Comune, in collaborazione con i volontari dei vari gruppi di Protezione Civile, procederà alla distribuzione porta a porta di 50.000 opuscoli informativi contenenti le buone pratiche da adottare in caso di emergenza sul territorio. Si tratta di norme comportamentali da seguire in"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "\"Protezione civile, 50 mila depliant per accrescere la sicurezza dei Ternani\" | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni ",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.terni.it/system/files/documenti/opuscolo%20informativo.pdf",
+     "testo": "50.000 opuscoli"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/novita/comunicati/allerta-meteo-arancione-la-giornata-del-10-settembre",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile?page=3",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Allerta meteo arancione per la giornata del 10 settembre | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5249,
+   "file": "7b5325e64dfe_unicati-allerta-meteo-arancione-la-giornata-del-10-settembre.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta meteo arancione per la giornata del 10 settembre | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Ac",
+    "nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Home /Novità /Comunicati /Allerta meteo arancione per la giornata del 10 settembre Allerta meteo arancione per la giornata del 10 settembre Dettagli dell"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta meteo arancione per la giornata del 10 settembre | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novit",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/novita/notizie/settembre-parte-il-corso-volontari-di-protezione-civile",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile?page=4",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "A settembre parte il corso per volontari di Protezione civile | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4389,
+   "file": "eac56d1a65aa_izie-settembre-parte-il-corso-volontari-di-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "za del territorio Data di pubblicazione: 25 Giu 2025 13:43 Tempo di lettura: 1 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Descrizione A cura di Descrizione (uff",
+    "nteramna\" di Terni. Il corso, di 8 lezioni, è aperto a tutti i cittadini aspiranti volontari, è gratuito ed è possibile iscriversi fino al 6 settembre. Le lezioni, che si svolgeranno in presenza il martedì ed il venerdì dalle ore 21 alle ore 23, si t"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "A settembre parte il corso per volontari di Protezione civile | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/novita/notizie/quasi-300-volontari-la-protezione-civile-comunale",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile?page=4",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Quasi 300 volontari per la protezione civile comunale | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5483,
+   "file": "c1c42f0d4870_ta-notizie-quasi-300-volontari-la-protezione-civile-comunale.html",
+   "accessibilita": [],
+   "allerta": [
+    "iazioni registrate Data di pubblicazione: 04 Nov 2024 13:15 Tempo di lettura: 2 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Descrizione A cura di Descrizione L'am"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Quasi 300 volontari per la protezione civile comunale | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità S",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/novita/notizie/piano-di-emergenza-ast-la-partecipazione",
+   "da": "https://www.comune.terni.it/argomenti/protezione-civile?page=4",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Piano di emergenza Ast: la partecipazione | Comune di Terni",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4647,
+   "file": "4468455fb223_novita-notizie-piano-di-emergenza-ast-la-partecipazione.html",
+   "accessibilita": [],
+   "allerta": [
+    "tro il 30 dicembre Data di pubblicazione: 04 Nov 2024 12:45 Tempo di lettura: 1 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Imprese Protezione civile INDICE DELLA PAGINA Descrizione A cura di Descrizi"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Piano di emergenza Ast: la partecipazione | Comune di Terni Vai ai contenuti Vai al footer Regione Umbria Accedi all'area personale Comune di Terni Sito istituzionale del Comune Seguici su: Visita la nostra pagina Facebook Segui il nostro profilo su Instagram Visita il nostro canale YouTube Cerca Comune di Terni Amministrazione Novità Servizi Viver",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/system/files/documenti/Piano%20comunale%20Protezione%20Civile%202024.pdf",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 281,
+   "testo_estraibile": "si",
+   "caratteri": 25925,
+   "file": "52091840b1f4_documenti-Piano-20comunale-20Protezione-20Civile-202024.pdf",
+   "accessibilita": [
+    "TRASPORTO MERCI PERICOLOSE pag. 3 pag. 65 pag. 77 pag. 83 pag. 86 ALLEGATI VOLUME 5 DOCUMENTI E TAVOLE RIEPILOGATIVE INFORMAZIONE ALLA POPOLAZIONE DISABILITÀ LISTA ALLEGATI SCHEDE ISTITUZIONI SCOLASTICHE DEL TERRITORIO ELENCO STRUTTURE RESIDENZIALI PER ANZIANI STRUTTURA SAI E MINORI AUTORIZZATI SHEDE ELENCO M"
+   ],
+   "allerta": [
+    "isciplina del Sistema Regionale di Protezione Civile REGIONE Regionale 2023 13.12 D.D. n. 13372 Sistema regionale di allertamento per rischio meteo-idrogeologico ed idraulico di Protezione Civile (D.G.R. 1055/2021): modalità di comunica-zione del",
+    "protezione civile • STATO • REGIONI COMUNI Rischio incendi boschivi 2021 29.10 DGR n. 1055 Sistema regionale di allertamento per rischio meteo-idrogeologico ed idraulico di Protezione Civile REGIONE Rischio meteo- idrogeologico e idraulico"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "COMUNE DI TERNI ANNO 2024 COMUNE DI TERNI INDICE ORIENTARSI VOLUME 1 CHIAVE DI LETTURA E INQUADRAMENTO NORMATIVO CHIAVE DI LETTURA DEL PIANO COMUNALE INQUADRAMENTO NORMATIVO COMPITI DEL SINDACO REVISIONE E AGGIORNAMENTO DEL PIANO pag. 1 pag. 2 pag. 8 pag. 17 CONOSCERE VOLUME 2 INQUADRAMENTO GENERALE DEL COMUNE SCHEDA INQUADRAMENTO GENERALE LE AREE ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/system/files/documenti/nuiova%20ordinanza.pdf",
+   "da": "https://www.comune.terni.it/novita/comunicati/incendio-maratta-revocato-il-divieto-di-jogging",
+   "profondita": 2,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 6,
+   "testo_estraibile": "si",
+   "caratteri": 18192,
+   "file": "cd5e8e7e4ecf_system-files-documenti-nuiova-20ordinanza.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "icabile di copertura del materiale combusto, facendo salvi tutti gli ulteriori obblighi e termini già decorrenti dalla notificazione dell’ordinanza originaria; visti l’articolo 32 della Costituzione e l’articolo 32, terzo comma, della legge 23 d",
+    "mento, dopo il punto 1 del dispositivo, del seguente punto 1 -bis: «Entr o cinque giorni naturali e consecutivi dalla notificazione del presente provvedimento integrativo, la società Pileri e C. s.r.l. deve provvedere, a propria cura e spese, a"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI TERNI Direzione GOVERNO DEL TERRITORIO: DECORO - MANUTENZIONE- PATRIMONIO - VIABILITA' - MOBILITA' - PROTEZIONE CIVILE - IGIENE E BENESSERE ANIMALE Unità Operativa 2: GOVERNO DELLA SALUTE E DELL’IGIENE PUBBLICA Corso del Popolo 30- 05100 T erni T el. +39 0744.549.570 Il Dirigente: Federico Nannurelli dottore in Ingegneria Civile federico.",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/system/files/documenti/ORDINANZA%20INCENDIO%20PRESCRIZIONI%20PILERI.pdf",
+   "da": "https://www.comune.terni.it/novita/comunicati/incendio-maratta-tutte-le-limitazioni-nel-raggio-di-tre-chilometri",
+   "profondita": 2,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 6,
+   "testo_estraibile": "si",
+   "caratteri": 17225,
+   "file": "3b05724f8cdc_s-documenti-ORDINANZA-20INCENDIO-20PRESCRIZIONI-20PILERI.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "ompiere le sole attività necessarie alla messa in sicurezza, caratterizzazione e rimozione; 4. entro dodi ci ore dalla notificazione, comunicare al Comune di Terni, ad ARPA Umbria e a USL Umbria 2 i nominativi e i recapiti del responsabile azien",
+    "to e dell’impresa autorizzata individuata per la gestione e il trasporto dei rifiuti; 5. entro ventiquattro ore dalla notificazione, trasmettere ai medesimi enti: planimetria dell’area interessata; stima e tipologia dei materiali coinvolti; cod"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI TERNI Direzione GOVERNO DEL TERRITORIO: DECORO - MANUTENZIONE- PATRIMONIO - VIABILITA' - MOBILITA' - PROTEZIONE CIVILE - IGIENE E BENESSERE ANIMALE Unità Operativa 2: GOVERNO DELLA SALUTE E DELL’IGIENE PUBBLICA Corso del Popolo 30- 05100 T erni T el. +39 0744.549.570 Il Dirigente: Federico Nannurelli dottore in Ingegneria Civile federico.",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/system/files/documenti/ORDINANZA%20INCENDIO%20PRESCRIZIONI%20POPOLAZIONE.pdf",
+   "da": "https://www.comune.terni.it/novita/comunicati/incendio-maratta-tutte-le-limitazioni-nel-raggio-di-tre-chilometri",
+   "profondita": 2,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 4,
+   "testo_estraibile": "si",
+   "caratteri": 11712,
+   "file": "19fbba2a5d2c_umenti-ORDINANZA-20INCENDIO-20PRESCRIZIONI-20POPOLAZIONE.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "anza è ammesso ricorso al Tribunale amministrat ivo regionale per l’Umbria entro sessanta giorni dalla pubblicazione o notificazione, ovvero ricorso straordinario al Presidente della Repubblica entro centoventi giorni, nei termini e secondo le m"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI TERNI Direzione GOVERNO DEL TERRITORIO: DECORO - MANUTENZIONE- PATRIMONIO - VIABILITA' - MOBILITA' - PROTEZIONE CIVILE - IGIENE E BENESSERE ANIMALE Unità Operativa 2: GOVERNO DELLA SALUTE E DELL’IGIENE PUBBLICA Corso del Popolo 30- 05100 T erni T el. +39 0744.549.570 Il Dirigente: Federico Nannurelli dottore in Ingegneria Civile federico.",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/system/files/documenti/prot_n_0051039_2026_ordinanza%20art.%2054_allerta%20arancione%20vento%201.4.2026%20%281%29.pdf",
+   "da": "https://www.comune.terni.it/novita/comunicati/allerta-meteo-il-vento-chiusi-parchi-e-cimiteri",
+   "profondita": 3,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 3,
+   "testo_estraibile": "si",
+   "caratteri": 6785,
+   "file": "d60f26ba955e_t.-2054_allerta-20arancione-20vento-201.4.2026-20-281-29.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "o territoriale di protezione civile; - Considerato che le Linee guida ANCI sul rischio ven to raccomandano, in fase di allerta, l’adozione di specifiche misure di prevenzione volte a: - ridurre la frequentazione di parchi, giardini e aree alber",
+    "vietato l’utilizzo di cortili, giardini, campi sp ortivi e spazi esterni scoperti durante il periodo di validità dell’allerta; - è raccomandata la massima prudenza negli spostamenti da e verso gli edifici scolastici, anche per il personale e g"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI TERNI Piazza Ridolfi, 1 - 05100 T erni T el. +39 0744.5491 Il Sindaco C\u0003\u0004u\u0006e di Ter\u0006i – P\u000e\u000f\u000fa Rid\u0003\u0012fi\u0014 1 – 05100 Ter\u0006i Tel. 0744.5491 – www.comune.terni.it –comune.terni@postacert.umbria.it – P .IVA 00175660554 ORDINANZA CONTINGIBILE ED URGENTE A TUTELA DELLA PUBBLICA INCOLUMITA ’ art\u0004 54 c a 4 de D\u0004\u000fgs\u0004 267\u00152000 \u0018isure di preve\u0006\u000fi\u0003\u0006e e s",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/system/files/documenti/ordinanza%20art.%2054_allerta%20gialla%20vento%206.2.2026.pdf",
+   "da": "https://www.comune.terni.it/novita/comunicati/protezione-civile-allerta-gialla-il-vento",
+   "profondita": 3,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 3,
+   "testo_estraibile": "si",
+   "caratteri": 6624,
+   "file": "d7254ea4124b_rdinanza-20art.-2054_allerta-20gialla-20vento-206.2.2026.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "o territoriale di protezione civile; - Considerato che le Linee guida ANCI sul rischio vento ra ccomandano, in fase di allerta, l’adozione di specifiche misure di prevenzione volte a: - ridurre la frequentazione di parchi, giardini e aree alber",
+    "è vietato l’utilizzo di cortili, giardini, campi sportivi e spazi esterni scoperti durante il periodo di validità dell’allerta; - è raccomandata la massima prudenza negli spostamenti da e verso gli edifici scolastici, anche per il personale e g"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI TERNI Piazza Ridolfi, 1 - 05100 T erni T el. +39 0744.5491 Il Sindaco Comune di Terni – P .zza Ridolfi, 1 – 05100 Terni Tel. 0744.5491 – www.comune.terni.it –comune.terni@postacert.umbria.it – P .IVA 00175660554 ORDINANZA CONTINGIBILE ED URGENTE A TUTELA DELLA PUBBLICA INCOLUMITA ’ art. 54 comma 4 del D.Lgs. 267/2000 Misure di prevenzione",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/system/files/documenti/Regolamento%20NCPC.pdf",
+   "da": "https://www.comune.terni.it/amministrazione/documenti-e-dati/atti-normativi/regolamento-reperibilita-nucleo-operativo-protezione-civile",
+   "profondita": 3,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 9,
+   "testo_estraibile": "si",
+   "caratteri": 27561,
+   "file": "c9169dc957e1_system-files-documenti-Regolamento-20NCPC.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "nsata per garantire interventi nel corso dell'intera giornata, implica l'assistenza di una sala operativa in grado di allertare, in ogni momento, le Squadre del NCPC, la sala operativa della Polizia Locale assicura l’ assistenza necessaria al NCP"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "1 COMUNE DI TERNI DIREZIONE Governo del Territorio : Decoro – Patrimonio – Viabilità – Mobilità – Protezione Civile – Igiene e Benessere Animale Cod. Fisc./Part.IVA 00175660554 Misure attuative del Piano comunale di Protezione Civile REGOLAMENTO OPERATIVO PER IL FUNZIONAMENTO DEL SERVIZIO DI REPERIBILITA’ DEL NUCLEO COMUNALE DI PROTEZIONE CIVILE (N",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.terni.it/system/files/documenti/Regolamento_Protezione_Civile.pdf",
+   "da": "https://www.comune.terni.it/amministrazione/documenti-e-dati/atti-normativi/regolamento-gruppo-comunale-di-volontari-di-protezione-civile",
+   "profondita": 3,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 12,
+   "testo_estraibile": "si",
+   "caratteri": 28533,
+   "file": "0db11d8043df_system-files-documenti-Regolamento_Protezione_Civile.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "Art. 1 Oggetto pag. 3 Art. 2 Requisiti per l’iscrizione pag. 3 Art. 3 Procedura per l’iscrizione pag. 3 Art. 4 Attività del Gruppo pag. 3 Art. 5 Tesserino e divisa del volo",
+    "ne di protezione della popolazione e comunque in tutte le attività di Protezione Civile. ARTICOLO 2 (Requisiti per l’iscrizione) Possono iscriversi gratuitamente, al Gruppo Comunale Volontari di Protezione Civile , denominato “Civitas Interamna"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "COMUNE DI TERNI DIREZIONE AMBIENTE – MOBILIT À E TRASPORTI UFFICIO PROTEZIONE CIVILE REGOLAMENTO GRUPPO COMUNALE DI VOLONTARI DI PROTEZIONE CIVILE “Civitas Interamna” 2 INDICE Art. 1 Oggetto pag. 3 Art. 2 Requisiti per l’iscrizione pag. 3 Art. 3 Procedura per l’iscrizione pag. 3 Art. 4 Attività del Gruppo pag. 3 Art. 5 Tesserino e divisa del volont",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.umbriajournal.com/istituzioni/terni-celebra-la-settimana-della-protezione-civile-con-convegno-571935/",
+   "da": "C7 esterno q5",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Terni celebra la Settimana della Protezione Civile con convegno",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 17428,
+   "file": "54f6a92d2b5b_ra-la-settimana-della-protezione-civile-con-convegno-571935.html",
+   "accessibilita": [],
+   "allerta": [
+    "oma, su delega della locale Procura della Repubblica di Roma – Direzione Distrettuale Antimafia, stanno procedendo alla notifica dell’avviso di conclusione delle indagini preliminari – relative a un articolato contesto investigativo sviluppatosi n",
+    "eekend 9 Novembre 2026 Furgone rubato e targa alterata, fermato 42enne a Colombella 9 Novembre 2026 Chiede aiuto su WhatsApp, marito in cella per maltrattamenti 9 Novembre 2026 Al Gherlinda le premiazioni del Concorso ‘Lo sport che unisce’: v"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Terni celebra la Settimana della Protezione Civile con convegno Ricerca per: Cronaca Calendario Cultura Economia Trasporti Eventi Politica Religioni Sanità Sport Contatti Privacy Cookie Policy (UE) Termini e condizioni Redazione Prompt AreaRiservata TV 9 Novembre 2026 Terni celebra la Settimana della Protezione Civile con convegno Illustrazione del",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.abiliaproteggere.net/2014/10/27/sos-sordi-lapp-per-laccesso-ai-servizi-di-emergenza/",
+   "da": "C7 esterno q9",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Abili a proteggere : Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 8231,
+   "file": "2e8b4ba460be_4-10-27-sos-sordi-lapp-per-laccesso-ai-servizi-di-emergenza.html",
+   "accessibilita": [
+    "Abili a proteggere : Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens abili a proteggere [email protected] Home Chi siamo Progetto Attività News Focus Mappa del",
+    "i siamo Progetto Attività News Focus Mappa del sito Abili a proteggere > News > Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens Prosegue la rassegna sulle App che agevolano l’autonomia e l’inclusione delle persone con disabilità nell",
+    "mia e l’inclusione delle persone con disabilità nella società e che superano le barriere della comunicazione, per una maggiore inclusione delle persone sorde e ipoudenti. Una realtà che interessa circa il 7% della popolazione, secondo stime dell'Organizzazione Mondiale della Sanità L’applicazione Sos sordi nasce dalla collabor",
+    "e pari opportunità di accesso ai servizi di emergenza. È stata sviluppata per l’ENS dall’azienda NDPLANET s.r.l. ed è utilizzabile con smartphone e tablet. SOS sordi consente di richiedere l’intervento della Polizia di Stato e dell’ACI per il soccorso stradale (quest’ultima grazie all'adesione di ACI GLOBAL al progetto), at"
+   ],
+   "allerta": [
+    "Abili a proteggere : Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens abili a proteggere [email protected] Home Chi siamo Progetto At",
+    "cted] Home Chi siamo Progetto Attività News Focus Mappa del sito Abili a proteggere > News > Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens Prosegu"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "Abili a proteggere : Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens abili a proteggere [email protected] Home Chi siamo Progetto Attività News Focus Mappa del sito Abili a proteggere > News > Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens Prosegue la r",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://ternioggi.it/terni-arriva-il-progetto-sos-sordi-siglato-protocollo-dintesa-con-questura-40149",
+   "da": "C7 esterno q9",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Terni, arriva il progetto SOS Sordi: siglato protocollo d'intesa con questura",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 2618,
+   "file": "fd02c899573d_etto-sos-sordi-siglato-protocollo-dintesa-con-questura-40149.html",
+   "accessibilita": [
+    "Terni, arriva il progetto SOS Sordi: siglato protocollo d'intesa con questura Vai al contenuto Home Cronaca Politica Economia Università Ternana Sport Musica e spettacoli Cerca Cronaca Terni, arr",
+    "progetto SOS Sordi: siglato protocollo d’intesa con questura Terni Oggi 21 Maggio 2014 – ore 15:54 Condividi su FacebookCondividi su XWhatsApp Il progetto SOS Sordi è sbarcato anche a Terni. Ieri pomeriggio infatti, la questura di Terni rappresentata dal questore Carmine Belfiore e la sezione provinciale Ente Nazionale Sor",
+    "appresentato dal presidente Fabrizio Paluzzi, hanno siglato il protocollo d’intesa. Il progetto è stato elaborato dal Ministero dell’Interno con Ente Nazionale Sordi ed ha come obiettivo la creazione di un servizio di emergenza accessibile per la richiesta di soccorso per le persone sorde. Per rendere operativo tale progett",
+    "getto in questo centro è stata realizzata una casella di posta elettronica dedicata avente il seguente indirizzo: [email protected] tramite la quale le persone sorde potranno inviare richieste di aiuto alla Sala Operativa 113 della Polizia di Stato. Stampa Altri articoli Cronaca Terni, Al Cesi Casagrande il seminario UGCI"
+   ],
+   "allerta": [
+    "ordi: siglato protocollo d’intesa con questura Terni Oggi 21 Maggio 2014 – ore 15:54 Condividi su FacebookCondividi su XWhatsApp Il progetto SOS Sordi è sbarcato anche a Terni. Ieri pomeriggio infatti, la questura di Terni rappresentata dal questor"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "Terni, arriva il progetto SOS Sordi: siglato protocollo d'intesa con questura Vai al contenuto Home Cronaca Politica Economia Università Ternana Sport Musica e spettacoli Cerca Cronaca Terni, arriva il progetto SOS Sordi: siglato protocollo d’intesa con questura Terni Oggi 21 Maggio 2014 – ore 15:54 Condividi su FacebookCondividi su XWhatsApp Il pr",
+   "documenti_linkati": [],
+   "video_linkati": []
+  }
+ ],
+ "esterni_c7": [
+  {
+   "q": 1,
+   "url": "https://www.provincia.terni.it/portal/documents/35268/70903/2873pianorischioidra.pdf/fc05cd5b-df09-451e-5e60-e83d2603872f?t=1654686053649",
+   "titolo": "Con la collaborazione Prefettura di Terni Ufficio Territoriale del Governo",
+   "descrizione": "Prefettura di Terni · Ufficio Territoriale del Governo · R I S C H I O I D R A U L I C O · D I E M E R G E N Z A · P R O V I N C I A L E · P I A N O · UFFICIO PROTEZIONE CIVILE · PROVINCIA DI TERNI · ASSESSORATO ALLA PROTEZIONE CIVILE · Approvato con Delibera di Consiglio Provinciale ·",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www1.prefettura.it/terni/contenuti/Protezione_civile-71197.htm",
+   "titolo": "Protezione Civile - Prefettura - Ufficio Territoriale del Governo di Terni",
+   "descrizione": "Piani di protezione civile per le emergenze derivanti da eventi naturali ed industriali · Data pubblicazione il 13/12/2013 · Ultima modifica il 12/04/2022 alle 12:31:49 · PEE Impianti di stoccaggio e trattamento rifiuti · Rischio radiologico ...",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.provincia.terni.it/portal/documents/35268/70903/2872Pianoemergenzari.pdf/5e364478-77d2-c03b-5c48-95e00afd665c?t=1654686095955",
+   "titolo": "ASSESSORATO ALLA PROTEZIONE CIVILE PROVINCIA DI TERNI UFFICIO PROTEZIONE CIVILE",
+   "descrizione": "Salvatore Rapisarda (Comune di Terni), Massimo Barbaresi (Ass. Ferriera), Ivan Pontremoli (Prociv dell’Orvietano) ... Il presente elaborato, in attuazione delle competenze attribuite alla Provincia, costituisce lo stralcio · del piano provinciale di protezione civile per quanto riguarda ...",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.radiogalileo.it/attualita/2024/11/04/195481-protezione-civile-terni-comune-approva-protocollo-operativo-9-associazioni-registrate-quasi-300-i-volontari",
+   "titolo": "Protezione Civile Terni: Comune approva protocollo operativo, 9 associazioni registrate, quasi 300 i volontari - Radio Galileo",
+   "descrizione": "L’amministrazione comunale di Terni ha approvao il protocollo operativo per la gestione del servizio comunale di Protezoione civile. Le ssociazioni inserite nel centro di via Casale sono 9 e contano il seguente personale: 1. CISOM 75 2. ALPINI 21 3. CIVITAS INTERAMNA 40 4. ANPAS 6 5. CIVES 15 6. ARI 28 7. PROCIV Collescipoli 35 8. ROSA dell’UMBRIA 60 9. EMERGENZA ITALIA 13 · Il totoale è di 293 volontari operativi. Il nuovo codice della protezione civile fa obbligo ai comuni di dotarsi di un’adeguata struttura operativa che, in presenza d’eventi calamitosi, riesca a prestare i primi interventi di soccorso.",
+   "data": "2024-11-05T17:32:45",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.provincia.terni.it/portal/protezione-civile",
+   "titolo": "Protezione civile - Portale - Provincia di Terni",
+   "descrizione": "Provincia di Terni · modificato 11 Mesi fa. Servizio Protezione civile · Approvato con Delibera di C.P. n° 127 del 18.07.2005 (Rischio Idraulico) Approvato con Delibera di C.P. n° 89 del 18.09.2006 (Rischio Frana) Modifiche al Modello di Intervento approvate con Delibera di G.P.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/terni/protezione-civile",
+   "titolo": "Protezione Civile | Prefettura - Ufficio Territoriale del Governo di Terni",
+   "descrizione": "Prefettura - Ufficio Territoriale del Governo di Terni · Area: V – Protezione Civile · Dirigente: Dott. Luca Iervolino – Viceprefetto Aggiunto · Nome ufficio: Protezione Civile · Addetti: Assistente amministrativo: Valentina Zitti · Assistente amministrativo: Renato Di Spirito ·",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.umbriaon.it/cives-comune-di-terni-firmato-il-procollo-dintesa-di-protezione-civile/",
+   "titolo": "Cives-Comune di Terni: firmato il procollo d'intesa di Protezione civile - UmbriaON",
+   "descrizione": "Nel pomeriggio di martedì, nella sala del Comando operativo comunale del Comune di Terni, si è tenuto l’atto di firma del protocollo di intesta di Protezione civile tra CIVES ed il Comune, in presenza dell’",
+   "data": "2024-10-30T11:13:27",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.radiogalileo.it/politica/2024/12/03/197012-terni-il-consiglio-comunale-dice-si-al-nuovo-piano-di-protezione-civile",
+   "titolo": "Terni, il consiglio comunale dice sì al nuovo piano di Protezione Civile - Radio Galileo",
+   "descrizione": "Il piano è l’insieme coordinato delle misure da adottarsi in caso di eventi naturali e umani che comportino rischi per la pubblica incolumità e definisce i ruoli delle strutture comunali preposte alla Protezione Civile per azioni di soccorso.",
+   "data": "2024-12-04T06:03:26",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "http://cms.provincia.terni.it/on-line/Home/Areetematiche/Protezionecivile/Struttura.html",
+   "titolo": "Struttura - Provincia di Terni",
+   "descrizione": "U.O. Protezione Civile · Via Plinio il Giovane 21 05100 TERNI 0744 - 405938 protciv@provincia.terni.it",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.regione.umbria.it/protezione-civile?p_p_id=101&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&_101_struts_action=%2Fasset_publisher%2Fview_content&_101_assetEntryId=25908699&_101_type=content&_101_urlTitle=cot-c-o-terni-centrale-operativa-territoriale&inheritRedirect=false&redirect=https%3A%2F%2Fwww.regione.umbria.it%2Fprotezione-civile%3Fp_p_id%3D101&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&_101_struts_action=%2Fasset_publisher%2Fview",
+   "titolo": "COT C O TERNI CENTRALE OPERATIVA TERRITORIALE - Protezione civile - Regione Umbria",
+   "descrizione": "In particular, for the Terni District, the decision has been made to place the Territorial Operational Center (COT) in Terni, in the building located at Viale Trieste (Spoke Module 1, with an area of 99.86 sqm; Spoke Module 2, with an area of 88.98 sqm), which is already included in the investment plan of the PNRR for the establishment of the &quot;Community House.&quot;",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.facebook.com/civitasinteramnaterni/",
+   "titolo": "Gruppo Comunale Volontari Protezione Civile Terni",
+   "descrizione": "Civitas Interamna - Gruppo Comunale Volontari Protezione Civile Terni, Terni. 1,313 likes · 2 talking about this · 2 were here. Pagina Ufficiale del Gruppo Comunale Volontari di Protezione Civile di...",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/terni/segnalazione-emergenze-protezione-civile",
+   "titolo": "Segnalazione Emergenze Protezione Civile | Prefettura - Ufficio Territoriale del Governo di Terni",
+   "descrizione": "Prefettura - Ufficio Territoriale del Governo di Terni · Si porta a conoscenza della popolazione che è attiva la casella P.E.C. emergenzaprotciv.preftr@pec.interno.it · dedicata alla ricezione delle emergenze di protezione civile. Data · 27 Giugno 2024 ·",
+   "data": "2024-06-27T00:00:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/terni/notizie/esercitazione-protezione-civile-ast-2025",
+   "titolo": "Esercitazione protezione civile. AST 2025 | Prefettura - Ufficio Territoriale del Governo di Terni",
+   "descrizione": "Oltre alla gestione dell’incidente in sé, questa esercitazione ha come obiettivo anche la sensibilizzazione della cittadinanza sui comportamenti di autoprotezione da adottare in caso di emergenza. La partecipazione attiva dei cittadini contribuirà a migliorare la consapevolezza dei rischi e delle azioni da intraprendere, come meglio indicato nella scheda informativa che sarà pubblicata sui siti web del Comune di Terni(www.comune.terni.it) e della Prefettura (https://prefettura.interno.gov.it/it/prefetture/terni).",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/terni/notizie/esercitazione-protezione-civile",
+   "titolo": "Esercitazione di Protezione civile | Prefettura - Ufficio Territoriale del Governo di Terni",
+   "descrizione": "A seguito dell’allarme, scattato alle 16.58, sono stati attuati gli interventi di soccorso da parte dei Vigili del Fuoco e del 118 e la rilevazione delle matrici ambientali da parte di ARPA Umbria, con il supporto dei tecnici dell&#x27;ASL Umbria 2. Contestualmente, è stato attivato il piano sanitario dell’Ospedale Santa Maria di Terni, costituito un Centro di Coordinamento Comunale e, presso la Prefettura, è stato attivato il Centro di Coordinamento Soccorsi. Le Forze di Polizia e la Polizia Locale hanno provveduto alla delimitazione dell’area critica garantendo il mantenimento dell’ordi",
+   "data": "2025-11-19T00:00:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.ternitomorrow.it/2026/10/28/protezione-civile-a-terni-160-studenti-a-confronto-sulla-gestione-delle-emergenze/",
+   "titolo": "Protezione civile a Terni, 160 studenti a confronto sulla gestione delle emergenze - Terni Tomorrow",
+   "descrizione": "Il seminario si è inserito così nelle attività di sensibilizzazione promosse durante la Settimana Nazionale della Protezione Civile, con un programma rivolto agli studenti ternani e dedicato alla conoscenza dei rischi, all’organizzazione dei soccorsi e alla preparazione individuale nelle situazioni di emergenza.",
+   "data": "2026-10-28T15:41:32",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.ilmessaggero.it/umbria/terni_esercitazione_di_protezione_civile_ast_un_incidente_rilevante_sara_attivato_sistema_it_alert-9187316.html",
+   "titolo": "Terni, esercitazione di protezione civile all'Ast per un \"incidente rilevante\": sarà attivato il sistema It alert",
+   "descrizione": "Verrà attivato anche il piano sanitario dell’ospedale di Terni e sarà costituito un Centro di coordinamento comunale. A palazzo del Governo sarà attivato il Centro di coordinamento soccorsi e le forze di polizia e la polizia locale provvederanno alla delimitazione dell’area critica. «Oltre alla gestione dell’incidente questa esercitazione punta a sensibilizzare la cittadinanza sui comportamenti di autoprotezione da adottare in caso di emergenza.",
+   "data": "2025-11-14T07:22:42",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://terninrete.it/notizie-di-terni-terni-protezione-civile-in-piazza-per-le-buone-pratiche-nei-casi-di-eventuali-calamita/",
+   "titolo": "Terni. Protezione Civile in piazza per le \"buone pratiche\" nei casi di eventuali calamità - Terni in Rete",
+   "descrizione": "Cosa fare quando sviluppa un incendio boschivo. E poi cosa mettere nello zainetto d’emergenza (safety bag) che deve essere sempre pronto e a portata di mano (acqua, cibo a lunga conservazione, una torcia, un accendino, una coperta termica…). La campagna di comunicazione “Io non rischio” si rivolge a tutta la popolazione al fine di renderla più preparata difronte alle calamità. ... Terni in Rete nasce nel Gennaio 2007, come portale cittadino di informazione e di servizi.",
+   "data": "2024-10-13T10:54:10",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.umbriaon.it/comune-terni-emergenze-e-protezione-civile-novita-per-il-coc-ridefinita-larticolazione-centro-operativo-comunale-bandecchi-sindaco/",
+   "titolo": "Terni, emergenze e protezione civile: novità per il Coc, c'è la ridefinizione - UmbriaON",
+   "descrizione": "In primis sono inseriti formalmente Bandecchi, il vice Riccardo Corridore e l’assessore alla protezione civile Marco Schenardi; a livello tecnico ci sono in prima battuta lo stesso Bedini, l’architetto Walter Giammari, il dirigente Cataldo Renato Bernocco e le dipendenti Luana Crocioni, Carla Scaccia e Tiziana Manni. Le funzioni di supporto sono un bel po’ (nello schema a sinistra, ci sono anche l’avvocatura comunale e la parte contabile con la dirigente Grazia Marcucci e Roberta Pesaresi). ... Il Coc si attiva in caso di emergenze come indicato il decreto legislativo 1 del gennaio 2018 e l’allertamento – anche in forma parziale – può essere disposto anche tramite WhatsApp.",
+   "data": "2024-03-25T13:38:24",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.ternitoday.it/attualita/seminario-dietro-emergenza-protezione-civile-terni-2026.html",
+   "titolo": "Terni, 160 studenti al seminario ‘Dietro l’emergenza. Viaggio nel sistema di protezione civile’: “Percorso condiviso”",
+   "descrizione": "Viaggio nel sistema di protezione civile’ è stato organizzato a Palazzo Primavera – dalla Prefettura e dal comando dei vigili del fuoco - nel corso della giornata di mercoledì 28 ottobre, nell’ambito della settimana nazionale della protezione civile. Hanno partecipato la Regione Umbria ed il Comune di Terni. L’incontro si è aperto con un videoclip del sottosegretario di Stato Emanuele Prisco, seguito dai saluti istituzionali del Prefetto Antonietta Orlando, del Consigliere regionale Francesco Filipponi, dell’assessore Sergio Anibaldi e del comandante dei vigili del fuoco Daniele Mercuri, che hanno sottolineato l’importanza della preparazione, della collaborazione interistituzionale e del coordinamento tra tutte le strutture coinvolte per garantire risposte tempestive ed efficaci in situazioni di rischio.",
+   "data": "2026-10-28T16:09:31",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/watch?v=iibTGOAnoeM",
+   "titolo": "Terni, la Protezione Civile in piazza per illustrare le buone pratiche della sicurezza - YouTube",
+   "descrizione": "AboutPressCopyrightContact usCreatorsAdvertiseDevelopersTermsPrivacyPolicy &amp; SafetyHow YouTube worksTest new features · © 2024 Google LLC",
+   "data": "2024-10-13T10:24:41",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.ternilife.com/2026/11/01/seminario-dietro-lemergenza-viaggio-nel-sistema-di-protezione-civile/",
+   "titolo": "Seminario “Dietro l’emergenza. Viaggio nel sistema di protezione civile” | Terni Life",
+   "descrizione": "Viaggio nel sistema di protezione civile”, congiuntamente organizzato nell’ambito della Settimana Nazionale della Protezione Civile dalla Prefettura e dal Comando dei Vigili del Fuoco di Terni, con la partecipazione della Regione Umbria e del Comune di Terni. L’incontro si è aperto con un videoclip del Sottosegretario di Stato On.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/watch?v=MGh1jy3ZWHg",
+   "titolo": "Per i \"Rambo\" della Protezione Civile di Padula il Brevetto di Soccorso in Acque Mosse - YouTube",
+   "descrizione": "Per i &quot;Rambo&quot; della Protezione Civile di Padula il tostissimo Brevetto di Soccorso in Acque Mosse a Terni: VIDEO",
+   "data": "2019-09-18T09:12:54",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/watch?v=ItzDNp44ado",
+   "titolo": "Esercitazione di protezione civile a Terni per un ipotetico, grave incidente in AST - YouTube",
+   "descrizione": "Enjoy the videos and music you love, upload original content, and share it all with friends, family, and the world on YouTube.",
+   "data": "2025-11-19T18:45:04",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.facebook.com/AMTerniTelevision/videos/valnerina-piano-intercomunale-di-protezione-civile-per-14-comuni/1626510701856510/",
+   "titolo": "Valnerina, piano intercomunale di Protezione Civile per 14 ...",
+   "descrizione": "AM Terni Television, Terni. 43,841 followers · 13,780 talking about this. AM Terni Television, la nuova emittente televisiva dell’Umbria",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.rainews.it/tgr/umbria/video/2023/03/a-terni-inaugurata-la-nuova-sede-della-protezione-civile-cb0d53f2-d7ab-475d-b3c9-2e8717878399.html",
+   "titolo": "A Terni inaugurata la nuova sede della Protezione Civile",
+   "descrizione": "Inaugurata a Terni, nella zona industriale di Maratta, la nuova sede della Protezione civile. Struttura universitaria in abbandono, messa a disposizione dal Comune, viene utilizzata da 5 anni dal mondo del volontariato.",
+   "data": "2023-03-27T15:16:37",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.umbriaon.it/terni-dietro-lemergenza-viaggio-nel-sistema-di-protezione-civile-a-palazzo-primavera/",
+   "titolo": "Terni: ‘Dietro l'emergenza. Viaggio nel sistema di protezione civile’ a palazzo Primavera - UmbriaON",
+   "descrizione": "‘Dietro l’emergenza. Viaggio nel sistema di protezione civile’. Questa l’iniziativa che si è sviluppata mercoledì mattina a palazzo Primavera con organizzazione di prefettura e comando dei vigili del fuoco di Terni.",
+   "data": "2026-10-28T10:31:39",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "http://cms.provincia.terni.it/on-line/Home/Areetematiche/Protezionecivile.html",
+   "titolo": "Protezione civile - Provincia di Terni",
+   "descrizione": "Home  Aree tematiche  Protezione civile · Progetto Laboratorio Emergenza · Affari Generali » · Ambiente » · Cultura » · Finanziario » · Istruzione » · Università » · Assetto del territorio » · Protezione civile » · Viabilità » · Servizio Prevenzione e Protezione » ·",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.umbriaon.it/terni-esercitazione-di-protezione-civile-per-testare-un-contesto-alluvionale/",
+   "titolo": "Terni: esercitazione di protezione civile per 'testare' un contesto alluvionale - UmbriaON",
+   "descrizione": "Sì è tenuta domenica 7 settembre un’esercitazione congiunta di protezione civile. L’organizzazione della giornata è stata curata dalla Pro.Civ. Collescipoli ODV e ha visto coinvolti i gruppi comunali di Narni e San Gemini, oltre alle associazioni ‘Rocca di Poggio’ di Otricoli e gruppo Alpini ‘Valle Umbra’. L’esercitazione si è svolta a Terni, lungo le sponde del fiume Nera.",
+   "data": "2025-09-07T19:06:17",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.regione.umbria.it/home?p_p_id=101&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&_101_struts_action=%2Fasset_publisher%2Fview_content&_101_assetEntryId=25890392&_101_type=content&_101_urlTitle=protezione-civile-volontari-di-terni-collescipoli-e-narni-a-lezione-di-autogestione-per-la-sicurezza-fluviale&inheritRedirect=false",
+   "titolo": "protezione civile: volontari di Terni, Collescipoli e Narni a lezione di autogestione per la sicurezza fluviale - Home - Regione Umbria",
+   "descrizione": "protezione civile: volontari di Terni, Collescipoli e Narni a lezione di autogestione per la sicurezza fluviale",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://www.umbriajournal.com/istituzioni/terni-celebra-la-settimana-della-protezione-civile-con-convegno-571935/",
+   "titolo": "Terni celebra la Settimana della Protezione Civile con convegno",
+   "descrizione": "L’evento di oggi a Terni ha sottolineato l’impegno della Prefettura e delle istituzioni locali nella pianificazione e nell’organizzazione di interventi volti a tutelare i cittadini. Si prevede che simili incontri continuino in futuro, per garantire un costante aggiornamento sulle strategie di intervento e per formare tutti gli operatori coinvolti nelle operazioni di emergenza. ... Nuovo fondo regionale per Protezione civile per terremoti e alluvioni Sottotitolo: “Legge in Arrivo per Potenziare le Capacità di Intervento e Prevenzione: Una Svolta per [Leggi ancora]",
+   "data": "2024-10-18T10:35:13",
+   "social": false,
+   "accessibile": true,
+   "apertura": "ok",
+   "testo_estraibile": "",
+   "frammenti": []
+  },
+  {
+   "q": 5,
+   "url": "https://www.regione.umbria.it/protezione-civile?p_p_id=101&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&_101_struts_action=/asset_publisher/view_content&_101_assetEntryId=25809589&_101_type=content&_101_urlTitle=variante-sud-ovest-terni-tr-&inheritRedirect=false&redirect=https://www.regione.umbria.it/protezione-civile?p_p_id%3D101&p_p_lifecycle=0&p_p_state=maximized&p_p_mode=view&_101_struts_action=/asset_publisher/view",
+   "titolo": "Variante Sud Ovest Terni (TR) - Protezione civile - Regione Umbria",
+   "descrizione": "Variante Sud Ovest Terni (TR) Variante Sud Ovest Terni (Tr) CUP: I41B21003793005. Il...",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "http://cms.provincia.terni.it/on-line/Home/Areetematiche/Protezionecivile/Competenze/articolo4292.html",
+   "titolo": "Provincia di Terni",
+   "descrizione": "Art. 1. 1. Il decreto-legge 7 settembre 2001, n. 343, recante disposizioni urgenti per assicurare il coordinamento operativo delle strutture preposte alle attività di protezione civile, è convertito in legge con le modificazioni riportate in allegato alla presente legge.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://www.paginebianche.it/umbria/terni/protezione-civile.html",
+   "titolo": "Protezione Civile della zona di Terni",
+   "descrizione": "Protezione civile - servizi · Strada delle Grazie - 05100 Terni (TR) Telefono · 0744 1981305 · Protezione civile - servizi · Via Liutprando, 28/G - 05100 Terni (TR) Telefono · 0744 483565 · 0744 4831 Sito web · (1) Manutenzione stabili · Via Romea Vecchia, 107 - 48125 Ravenna (RA) La ditta si occupa di verniciatura, carpenteria e rivestimenti di vario genere.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://www.anciumbriaprociv.it/pianificazione",
+   "titolo": "Attività di Pianificazione - Anci Umbria Prociv",
+   "descrizione": "Regione Umbria, Servizio Organizzazione e Sviluppo del Sistema di Protezione Civile, Prefettura di Perugia/Terni, Provincia di Perugia/Terni, Strutture Operative del territorio comunale, Volontariato locale, Comuni limitrofi, altri enti e/o associazioni operanti sul territorio.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 6,
+   "url": "https://www.ansa.it/umbria/notizie/2023/03/27/una-nuova-sede-per-la-protezione-civile-a-terni_997eee64-5af3-4778-bc3a-aab52d9071f0.html",
+   "titolo": "Una nuova sede per la Protezione civile a Terni - Umbria - ANSA.it",
+   "descrizione": "Il servizio di assistenza clienti è attivo dal lunedì al venerdì dalle ore 09.00 alle ore 18:30, il sabato dalle ore 09:00 alle ore 14:00. ... (ANSA) - TERNI, 27 MAR - &quot;Una nuova sede della Protezione civile del Comune di Terni, ampia, funzionale, in grado di rispondere a tutte le esigenze di servizio sia nelle situazioni ordinarie che in quelle straordinarie, collocata in una posizione strategica rispetto alle principali vie di comunicazione e all&#x27;aviosuperficie&quot;: così è stato presentato dai tecnici il plesso realizzato in via Casale nei locali in precedenza occupati dall&#x27;Università di Perugia e poi inutilizzati per molti anni.",
+   "data": "2023-03-27T13:58:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 9,
+   "url": "https://www.abiliaproteggere.net/2014/10/27/sos-sordi-lapp-per-laccesso-ai-servizi-di-emergenza/",
+   "titolo": "Abili a proteggere : Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens",
+   "descrizione": "Salerno, Questura di Salerno, Rinnovato il progetto SOS Sordi per garantire alle persone sorde l&#x27;accesso ai servizi di emergenza, 30/10/2017. Terni, Questura di Terni, Rinnovato il Protocollo d’Intesa tra la Polizia di Stato e l’Ente Nazionale Sordi, 23/11/2017.",
+   "data": "2022-01-24T08:19:54",
+   "social": false,
+   "accessibile": true,
+   "apertura": "ok",
+   "testo_estraibile": "",
+   "frammenti": [
+    "Abili a proteggere : Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens abili a proteggere [email protected] Home Chi siamo Progetto Attività News Focus Mappa del",
+    "i siamo Progetto Attività News Focus Mappa del sito Abili a proteggere > News > Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens Sos Sordi, l’app per l’accesso ai servizi di emergenza dell’Ens Prosegue la rassegna sulle App che agevolano l’autonomia e l’inclusione delle persone con disabilità nell",
+    "mia e l’inclusione delle persone con disabilità nella società e che superano le barriere della comunicazione, per una maggiore inclusione delle persone sorde e ipoudenti. Una realtà che interessa circa il 7% della popolazione, secondo stime dell'Organizzazione Mondiale della Sanità L’applicazione Sos sordi nasce dalla collabor"
+   ]
+  },
+  {
+   "q": 9,
+   "url": "https://ternioggi.it/terni-arriva-il-progetto-sos-sordi-siglato-protocollo-dintesa-con-questura-40149",
+   "titolo": "Terni, arriva il progetto SOS Sordi: siglato protocollo d'intesa con questura",
+   "descrizione": "Ieri pomeriggio infatti, la questura di Terni rappresentata dal questore Carmine Belfiore e la sezione provinciale Ente Nazionale Sordi rappresentato dal presidente Fabrizio Paluzzi, hanno siglato il protocollo d’intesa. Il progetto è stato elaborato dal Ministero dell’Interno con Ente Nazionale Sordi ed ha come obiettivo la creazione di un servizio di emergenza accessibile per la richiesta di soccorso per le persone sorde.",
+   "data": "2014-05-21T13:54:09",
+   "social": false,
+   "accessibile": true,
+   "apertura": "ok",
+   "testo_estraibile": "",
+   "frammenti": [
+    "Terni, arriva il progetto SOS Sordi: siglato protocollo d'intesa con questura Vai al contenuto Home Cronaca Politica Economia Università Ternana Sport Musica e spettacoli Cerca Cronaca Terni, arr",
+    "progetto SOS Sordi: siglato protocollo d’intesa con questura Terni Oggi 21 Maggio 2014 – ore 15:54 Condividi su FacebookCondividi su XWhatsApp Il progetto SOS Sordi è sbarcato anche a Terni. Ieri pomeriggio infatti, la questura di Terni rappresentata dal questore Carmine Belfiore e la sezione provinciale Ente Nazionale Sor",
+    "appresentato dal presidente Fabrizio Paluzzi, hanno siglato il protocollo d’intesa. Il progetto è stato elaborato dal Ministero dell’Interno con Ente Nazionale Sordi ed ha come obiettivo la creazione di un servizio di emergenza accessibile per la richiesta di soccorso per le persone sorde. Per rendere operativo tale progett"
+   ]
+  },
+  {
+   "q": 9,
+   "url": "https://www.umbriaoggi.news/rinnovato-servizio-sos-sordi-alla-questura-terni/",
+   "titolo": "Sicurezza, rinnovato il servizio 'Sos sordi' alla questura Terni - Umbriaoggi.news",
+   "descrizione": "TERNI – Rendere le persone sorde autonome nell’affrontare situazioni di emergenza, attraverso l’utilizzo delle nuove tecnologie: con questo obiettivo è stato rinnovato a Terni, per i prossimi tre anni, il protocollo d’intesa ‘Sos sordi’ tra la polizia e l’Ente nazionale sordi.",
+   "data": "2017-11-23T15:23:38",
+   "social": false,
+   "accessibile": true,
+   "apertura": "HTTP 404",
+   "testo_estraibile": "",
+   "frammenti": []
+  },
+  {
+   "q": 10,
+   "url": "https://www.provincia.terni.it/portal/-/-provincia-di-terni-notizie-protezione-civile-la-provincia-primo-ente-italiano-a-redigere-mappe-di-resilienza-per-la-pianificazione-nei-disastri-presentato-l-evento-finale-del-progetto-comunitario-links",
+   "titolo": "(provincia di terni notizie) Protezione civile, la Provincia primo ente italiano a redigere mappe di resilienza per la pianificazione nei disastri; presentato l’evento finale del progetto comunitario Links - Portale",
+   "descrizione": "La Presidente ha sottolineato l’importanza della Provincia nell’ambito di un sistema efficace e moderno di protezione civile in caso di emergenza ed ha ringraziato gli uffici e tutti coloro che hanno partecipato alla riuscita dell’importante progetto calato nel contesto europeo.",
+   "data": "2023-11-29T00:00:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://www.umbriaon.it/terni-mercoledi-si-simula-un-incidente-in-ast-test-del-piano-di-emergenza-con-la-popolazione/",
+   "titolo": "Terni: mercoledì si simula un incidente in Ast. Test del piano di emergenza con la popolazione - UmbriaON",
+   "descrizione": "I cittadini saranno chiamati a ... in situazioni di pericolo. Le informazioni dettagliate e le indicazioni operative saranno pubblicate nei prossimi giorni sui siti del Comune e della Prefettura....",
+   "data": "2025-11-13T16:17:46",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/terni/comunicati-stampa/piano-emergenza-esterna-impianti-stoccaggio-e-lavorazione-rifiuti",
+   "titolo": "Piano di emergenza esterna impianti di stoccaggio e lavorazione rifiuti | Prefettura - Ufficio Territoriale del Governo di Terni",
+   "descrizione": "È stato approvato dal Prefetto di Terni, ai sensi della vigente normativa, il “Piano di Emergenza Esterna e per la relativa informazione della popolazione per gli impianti di stoccaggio e trattamento dei rifiuti siti nel territorio della provincia di Terni”.",
+   "data": "2024-11-21T00:00:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://www.umbria24.it/attualita/ondate-di-calore-e-salute-ecco-il-piano-anti-caldo-del-comune-di-terni/",
+   "titolo": "Ondate di calore e salute, ecco il piano \"anti-caldo\" del Comune di Terni - Umbria 24",
+   "descrizione": "Nel piano dell’Ente si legge che «adeguare i propri comportamenti, sia da parte dei soggetti maggiormente esposti sia da parte di coloro che sono chiamati a garantire il soccorso nelle fasi di emergenza, rappresenta un ottimo strumento di prevenzione al fine di mitigare gli effetti dell’evento calamitoso; risulta pertanto fondamentale rivolgersi al proprio medico di base al fine di ottenere informazioni personalizzate di carattere sanitario ed adottare comunque le norme comportamentali generali indicate nel sito del Ministero della Salute». L’amministrazione comunale, per fronteggiare i rischi dovuti alle ondate di calore, ha quindi definito il piano di intervento per «promuovere e sostenere azioni di aiuto rivolte ai cittadini, in particolare alle fasce più a rischio come gli anziani.",
+   "data": "2026-07-20T13:43:15",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://www.provincia.terni.it/portal/-/-provincia-di-terni-notizie-ambiente-la-prefettura-approva-il-piano-di-emergenza-per-stoccaggio-e-trattamento-rifiuti",
+   "titolo": "(provincia di terni notizie) Ambiente, la Prefettura approva il piano di emergenza per stoccaggio e trattamento rifiuti - Portale",
+   "descrizione": "/ TERNI – 21 novembre – È stato approvato dal Prefetto di Terni, ai sensi della vigente normativa, il “Piano di Emergenza Esterna e per la relativa informazione della popolazione per gli impianti di stoccaggio e trattamento dei rifiuti siti nel territorio della provincia di Terni”.",
+   "data": "2024-11-21T08:52:30",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/terni/evidenza/comunicati-stampa",
+   "titolo": "Comunicati stampa | Prefettura - Ufficio Territoriale del Governo di Terni",
+   "descrizione": "Salta al contenuto principale · Ricerca · Comunicati stampa · Prefettura - Ufficio Territoriale del Governo di Terni · Piano di emergenza neve 2024-2025 · Approvato il Piano di emergenza neve 2024-2025 · 4 Dicembre 2024 · Leggi tutto · Attività di controllo dei cantieri",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://www.ternitoday.it/attualita/proposta-piano-straordinario-salvaguardia-borgi-terni.html",
+   "titolo": "Emergenza borghi a Terni, la proposta: un piano straordinario di salvaguardia",
+   "descrizione": "“Il patrimonio storico delle nostre antiche municipalità sta crollando sotto il peso dell’abbandono istituzionale e di una gestione amministrativa che definire lacunosa è un eufemismo”. Con queste parole, il consigliere comunale Guido Verdecchia annuncia il deposito di due atti di indirizzo che verranno discussi nella seduta consiliare di domani, 13 aprile.",
+   "data": "2026-04-12T08:16:57",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 12,
+   "url": "https://www.regione.umbria.it/notizie/-/asset_publisher/54m7RxsCDsHr/content/nuovo-sistema-di-allarme-it-alert-della-protezione-civile-diretto-alla-popolazione?read_more=true",
+   "titolo": "nuovo sistema di allarme “IT-Alert” della Protezione civile diretto alla popolazione - Notizie - Regione Umbria",
+   "descrizione": "023 - Questa mattina, al Centro Regionale di Protezione Civile di Foligno, alla presenza dell’assessore regionale alla Protezione Civile, Enrico Melasecche, si è tenuta una riunione tecnica organizzata dal Dipartimento Nazionale della Protezione Civile, alla quale hanno preso parte le Prefetture di Perugia e Terni ed i rappresentanti delle Strutture Operative del Sistema regionale di Protezione Civile, volta all’illustrazione del nuovo Sistema di allarme della Protezione Civile denominato “IT-alert”. IT-alert è il sistema di allarme pubblico finalizzato all’informazione diretta all",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 12,
+   "url": "https://umbria.tag24.it/terni-test-it-alert-esercitazione-arvedi-ast-sicurezza-industriale",
+   "titolo": "Terni testa il sistema IT Alert: esercitazione alla Arvedi AST e avviso via SMS entro 2 km",
+   "descrizione": "La simulazione di un incidente alla acciaieria Arvedi AST di Terni diventa banco di prova per il sistema IT Alert, che mercoledì 19 novembre, in via sperimentale, invierà un SMS di allerta a tutte le persone presenti entro un raggio di 2 km ...",
+   "data": "2025-11-14T12:57:18",
+   "social": false,
+   "accessibile": false
+  }
+ ],
+ "altri_c7": [
+  {
+   "q": 1,
+   "url": "https://secolo-trentino.com/2026/10/12/trento-settimana-della-protezione-civile-e-se-ladige-esondasse-i-nuovi-opuscoli-per-affrontare-lemergenza/",
+   "titolo": "Trento. Settimana della protezione civile: \"E se l'Adige esondasse?\" I nuovi opuscoli per affrontare l'emergenza | Secolo Trentino",
+   "descrizione": "A seguito della revisione decennale del Piano di protezione civile conclusa nel 2025, il Comune ha ideato e realizzato nuovi materiali divulgativi. Il primo è un pieghevole dedicato proprio al rischio alluvionale e al Piano di emergenza in ...",
+   "data": "2026-10-12T12:42:49"
+  },
+  {
+   "q": 1,
+   "url": "https://www.anffas.net/dld/files/9_%20ANFFAS%20PESCARA%20-%20OPUSCOLO%20ETR.pdf",
+   "titolo": "Opuscolo PROTEZIONE CIVILE ETR",
+   "descrizione": "La protezione civile informa i cittadini su cosa bisogna fare in caso di emergenza.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.protezionecivile.gov.it/it/dipartimento/amministrazione-trasparente/interventi-straordinari-e-di-emergenza/",
+   "titolo": "Eventi emergenziali di protezione civile | Dipartimento della Protezione Civile",
+   "descrizione": "In caso di eventi emergenziali che possono manifestarsi con intensità tale da compromettere la vita, l’integrità fisica o beni di primaria importanza, il Presidente del Consiglio dei ministri, su proposta del Capo del Dipartimento della Protezione Civile, su richiesta del Presidente della Regione o Provincia autonoma interessata che attesti il pieno dispiegamento delle risorse territoriali disponibili, dispone la mobilitazione straordinaria del Servizio nazionale a supporto dei sistemi regionali interessati mediante il coinvolgimento coordinato delle colonne mobili delle altre regioni e province autonome e del volontariato organizzato di protezione civile, nonché delle strutture operative nazionali.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://domande-risposte.protezionecivile.it/it/approfondimento/emergenze/",
+   "titolo": "Emergenze | Dipartimento della Protezione Civile",
+   "descrizione": "Pertanto, sulla base delle allerte meteo o a seguito di incendi o terremoti, il Sindaco può disporre la chiusura delle scuole e attivare tutte le misure di salvaguardia della popolazione previste nel Piano di protezione civile.",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://cfumbria.regione.umbria.it/",
+   "titolo": "Home - Allerta Umbria",
+   "descrizione": "Vedi tutti i video · Centro Regionale di Protezione Civile - Regione Umbria · Visita la pagina · Previsioni Meteo · Dati in tempo reale · Radar meteo · Documento di allerta 262/2026 valido dalle 13:38 del 18-09-2026: temporali · 18 settembre 2026 - 13.38 ·",
+   "data": "2026-10-07T22:18:55"
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/il-glossario-della-protezione-civile-lis-una-prevenzione-inclusiva/",
+   "titolo": "Il glossario della protezione civile in LIS per una prevenzione inclusiva | Dipartimento della Protezione Civile",
+   "descrizione": "La rubrica prevede la pubblicazione settimanale, sui canali social e sul canale YouTube di Abili a proteggere, di brevi video nei quali un termine del glossario della protezione civile viene tradotto in Lingua dei Segni Italiana (LIS).",
+   "data": "2025-09-30T11:32:50"
+  },
+  {
+   "q": 4,
+   "url": "https://corsidia.com/corsi-lis-lingua-italiana-dei-segni-terni",
+   "titolo": "Migliori Corsi di LIS Lingua Italiana dei Segni a Terni | Corsidia",
+   "descrizione": "CORSO ONLINE + ESAME + CERTIFICAZIONE + CONSULENZA di CARRIERA finalizzata all&#x27;inserimento lavorativo vicino a Terni. Il corso è rivolto a coloro che vogliono imparare ad utilizzare il framework in modo efficace.",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.ens.it/lingua-dei-segni/corsi-lis/",
+   "titolo": "Corsi LIS - Ente Nazionale Sordi ETS ...",
+   "descrizione": "Sito web: terni.ens.it Email: terni@ens.it Pec: terni@pec.ens.it Presidente: Paluzzi Fabrizio Vice Presidente: Bonifazi Massimo Consigliere Anziano: Capiato Stefano",
+   "data": "2022-11-21T10:50:57"
+  },
+  {
+   "q": 4,
+   "url": "https://listube.it/corso-lis-terni/",
+   "titolo": "Corso LIS Terni 2024 GRATUITO - LISTube",
+   "descrizione": "Con chi segnerai nella LIS a Terni? Ci sono altri corsisti lì? Come riceverai le correzioni necessarie? Non preoccuparti, siamo un grande Team!💪 Tutte le informazioni le riceverai durante il corso gratuito, abbiamo iscritti in tutta Italia, anche a Terni! Questo Corso di lingua dei segni ha ricevuto l’onore di una intervista su Radio 24, che ha chiesto a Teresa come e perché è nato il corso online:",
+   "data": "2020-11-08T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivile.gov.it/en/notizia/civil-protection-glossary-italian-sign-language-inclusive-prevention/index.html",
+   "titolo": "The civil protection glossary in Italian Sign Language for inclusive prevention | Dipartimento della Protezione Civile",
+   "descrizione": "The program involves the weekly publication of short videos on social media channels and the YouTube channel of Abili a proteggere, in which a term from the civil protection glossary is translated into Italian Sign Language (LIS).",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.umbriaon.it/terni-in-bct-incontro-per-parlare-di-centri-estivi-e-lingua-italiana-dei-segni-lis/",
+   "titolo": "Terni: in Bct incontro per parlare di centri estivi e lingua italiana dei segni - UmbriaON",
+   "descrizione": "Spazio anche alla condivisione degli esiti del percorso informativo Lis – Lingua italiana dei segni – che ha coinvolto una ventina di dipendenti comunali per « facilitare la comunicazione fra udenti e non e la risposta ai bisogni dei cittadini da parte dell’amministrazione comunale di Terni». Motivo?",
+   "data": "2024-07-08T08:20:04"
+  },
+  {
+   "q": 4,
+   "url": "https://www.redattoresociale.it/article/notiziario/emergenza_coronavirus_gli_aggiornamenti_della_protezione_civile_in_lis",
+   "titolo": "Emergenza Coronavirus: gli aggiornamenti della Protezione civile in Lis - Redattore Sociale",
+   "descrizione": "A partire dal 25 febbraio, le conferenze stampa giornaliere della Protezione Civile sono tradotte in Lingua dei Segni Italiana con sottotitoli attivabili grazie all&#x27;intervento dell&#x27;Ens e dell&#x27;Ufficio per le politiche in favore delle persone ...",
+   "data": "2020-02-26T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.comune.trento.it/Vivere-il-comune/Approfondimenti/Il-Piano-di-protezione-civile-comunale-in-Lingua-dei-segni-italiana-Lis",
+   "titolo": "Il Piano di protezione civile comunale in Lingua dei segni italiana (Lis) / Approfondimenti / Vivere il comune / Homepage - Comune di Trento",
+   "descrizione": "I principali concetti di protezione civile comunale comunicati in forma di video con la lingua dei segni. Realizzati in collaborazione con l&#x27;Ente nazionale per la protezione e l&#x27;assistenza dei sordi (Ens) e il Tavolo Graziella Anesi.",
+   "data": "2025-11-19T15:09:18"
+  },
+  {
+   "q": 4,
+   "url": "https://www.tusciaup.com/susanna-di-pietra-interprete-lingua-dei-segni-protezione-civile/161389",
+   "titolo": "Susanna Di Pietra, interprete lingua dei segni Protezione Civile | TusciaUp",
+   "descrizione": "Nata da genitori sordi, “bilingue”- come orgogliosamente tiene a precisare – la 32enne romana – balzata alle cronache nazionali per le traduzioni quotidiane nella sede della Protezione Civile – ha accolto con favore ed entusiasmo di incontrare l’associazione del Presidente Alfredo Boldorini. “Da dodici anni lavoro come assistente alla comunicazione e interprete LIS – ricorda Susanna –. Sono iscritta al corso di laurea in Scienze della formazione primaria. Essendo nata da genitori sordi ho subito avuto a che fare con la lingua dei segni, ma con l’aiuto dei miei nonni, tutti udenti, mi sono esposta da subito anche all’italiano.",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.abiliaproteggere.net/2020/02/25/conferenze-stampa-lis/",
+   "titolo": "Emergenza Coronavirus: conferenze stampa in LIS - Abili a proteggere",
+   "descrizione": "25 febbraio, ore 12: conferenza stampa del Capo del Dipartimento Borrelli. Da oggi un interprete LIS tradurrà in Lingua dei Segni gli aggiornamenti",
+   "data": "2020-02-25T10:02:28"
+  },
+  {
+   "q": 4,
+   "url": "https://tv.fanpage.it/susanna-di-pietra-interprete-linguaggio-dei-segni-protezione-civile-i-miei-genitori-sono-sordi/",
+   "titolo": "Susanna Di Pietra, interprete lingua dei segni Protezione Civile: \"I miei genitori sono sordi\"",
+   "descrizione": "Susanna Di Pietra è l’interprete LIS (Lingua italiana dei segni) a cui l’Ente Nazionale Sordi ha conferito l’incarico di presenziare alla conferenza stampa quotidiana della Protezione Civile per aggiornare i non udenti sull’emergenza ...",
+   "data": "2020-04-07T13:27:26"
+  },
+  {
+   "q": 4,
+   "url": "https://www.linguisticamente.org/non-uno-di-meno-riconoscimento-della-lis-ed-esercizio-dei-diritti-di-cittadinanza/",
+   "titolo": "Non uno di meno! Riconoscimento della LIS ed esercizio dei diritti di cittadinanza - Linguisticamente",
+   "descrizione": "Questa dimensione pubblica, che ... alla lingua dei segni dimostrano di essere molto attive (si pensi agli spazi virtuali divenuti luogo di incontro, condivisione e informazione per migliaia di persone sorde come Vlog 33 e LIS 360º), ha raggiunto la massima evidenza con la pandemia e il primo lockdown. Indubbiamente, infatti, quando dal 25 febbraio 2020 la presenza dell’interprete LIS alle conferenze stampa della Protezione Civile è divenuta ...",
+   "data": "2021-05-14T10:17:28"
+  },
+  {
+   "q": 4,
+   "url": "https://old.romagnafaentina.it/I-servizi/Protezione-civile/In-evidenza/Proteggersi-dai-rischi-nel-linguaggio-dei-segni",
+   "titolo": "Proteggersi dai rischi, nel linguaggio dei segni",
+   "descrizione": "La nuova collana di video prodotti dalla Protezione civile regionale in collaborazione con ENS Emilia-Romagna. La prevenzione riguarda tutti e deve essere accessibile a tutti. E&#x27; ora disponibile una nuova collezione di video sui rischi e le norme di autoprotezione realizzata per le persone con disabilità sensoriali, nel linguaggio dei segni LIS .",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://documenti.camera.it/_dati/leg16/lavori/stampati/html/testoarticoli/16PDL0011880.html",
+   "titolo": "Camera",
+   "descrizione": "1. L&#x27;utilizzo della LIS è consentito e agevolato nei rapporti con le amministrazioni pubbliche e in quelli con gli enti locali, nonché nei procedimenti giudiziari civili e penali. 2. Sono garantiti l&#x27;insegnamento della LIS nella scuola del primo ciclo dell&#x27;istruzione e l&#x27;utilizzo dell&#x27;interprete ...",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivilegenzano.it/lis/",
+   "titolo": "Contenuti in Lingua Italiana dei Segni (LIS) — Protezione Civile Genzano di Roma",
+   "descrizione": "Progetto della Cooperativa Sociale Europe Consulting sul rapporto disabilità e protezione civile. Serie &#x27;Glossario in LIS — Lingua dei Segni&#x27; che traduce i termini chiave della PC.",
+   "data": "2026-05-24T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.lissubito.com/",
+   "titolo": "Movimento LIS Subito APS -",
+   "descrizione": "Riepilogo relativo alla situazione dei fondi deliberati in riferimento alla Legge della Regione Lazio n. 6 del 28 maggio 2015, che riguarda il riconoscimento della Lingua dei Segni.",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivile.bo.it/percorso-formativo-sulla-lingua-dei-segni/",
+   "titolo": "Percorso formativo sulla Lingua dei Segni – Consulta di Bologna",
+   "descrizione": "Questo corso, non previsto nel documento generale regionale sulla formazione del Volontariato, è promosso direttamente dalla Consulta e auto finanziato. Un momento di profonda inclusione verso disabilità ad oggi lasciate ai margini della formazione del Volontariato della Protezione Civile. 2023-206-2023-09-01-progetto-formativo-LIS-allegato",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://www.anffas.net/dld/files/9_%20ANFFAS%20PESCARA%20-%20OPUSCOLO%20ETR.pdf",
+   "titolo": "Questo documento parla della protezione civile",
+   "descrizione": "Questo documento è scritto in linguaggio facile da leggere e da capire. La protezione civile è un’organizzazione dello Stato",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/formazione/easy-to-read-scuola/",
+   "titolo": "Easy-to-Read per le scuole — Protezione Civile Genzano di Roma",
+   "descrizione": "Questa pagina raccoglie schede semplificate di protezione civile per la scuola. Sono utili quando in classe ci sono: alunni con disabilità intellettiva o disturbi dello spettro autistico; ... Le schede affiancano i kit didattici, le schede ...",
+   "data": "2026-10-23T00:00:00"
+  },
+  {
+   "q": 6,
+   "url": "https://www.anffas.net/it/linguaggio-facile-da-leggere/documenti-facili-da-leggere/",
+   "titolo": "Documenti facili da leggere - Anffas",
+   "descrizione": "Le buone pratiche di Protezione Civile, opuscolo realizzato da Fondazione Anffas Pescara &quot;La Gabbianella&quot; e Val Pescara - Protezione Civile ODV: puoi leggerla cliccando qui",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/formazione/esperimenti/",
+   "titolo": "Esperimenti e attività di protezione civile — Protezione Civile Genzano di Roma",
+   "descrizione": "Esperimenti scientifici e giochi semplici, con materiali facili da trovare, per spiegare a bambini e ragazzi i rischi naturali e come ci si protegge.",
+   "data": "2026-05-29T18:07:16"
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/manuale/",
+   "titolo": "Manuale di Protezione Civile — Protezione Civile Genzano di Roma",
+   "descrizione": "Questo è un manuale di protezione civile concepito come testo di studio: spiega la materia dai fondamenti scientifici e giuridici fino alla gestione operativa delle emergenze, con il rigore e l’apparato di fonti di un manuale universitario.",
+   "data": "2026-08-17T00:00:00"
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/formazione/",
+   "titolo": "Formazione e scuole — Protezione Civile Genzano di Roma",
+   "descrizione": "Facile da leggere — istruzioni essenziali con frasi brevi. Abili a proteggere — attività educative accessibili ispirate al programma nazionale del Dipartimento della Protezione Civile.",
+   "data": "2026-06-10T00:00:00"
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/glossario/",
+   "titolo": "Glossario di protezione civile — Protezione Civile Genzano di Roma",
+   "descrizione": "Sigle e termini tecnici spiegati in parole semplici: COC, DPC, IT-alert, NUE 112, PAI, AeDES, AIB e altri concetti utili.",
+   "data": "2026-11-05T00:00:00"
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/manuale/02-storia-della-protezione-civile-in-italia/",
+   "titolo": "Storia della protezione civile in Italia — Protezione Civile Genzano di Roma",
+   "descrizione": "Da quell’esperienza, nel 1982, nacque il Dipartimento della Protezione Civile presso la Presidenza del Consiglio dei ministri, con Zamberletti primo ministro per il coordinamento. È in questi anni che prendono forma il volontariato organizzato e la rete radio di emergenza. Il salto definitivo è la legge 225 del 24 febbraio 1992, prima legge organica della materia: istituisce il Servizio nazionale della protezione civile.",
+   "data": "2026-06-10T11:12:17"
+  },
+  {
+   "q": 7,
+   "url": "https://www.risk-pedia.it/schede-caa.html",
+   "titolo": "Schede CAA - risk-pedia",
+   "descrizione": "Schede CAA Protezione Civile",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/il-dipartimento-expoaid-2026/",
+   "titolo": "Il Dipartimento a ExpoAID 2026 | Dipartimento della Protezione Civile",
+   "descrizione": "ExpoAID 2026 sarà anche l’occasione per presentare al pubblico le schede in CAA-Comunicazione Aumentativa Alternativa – promosse dal Dipartimento in collaborazione con Abili a proteggere e realizzate dall’Istituto Leonarda Vaccari – ...",
+   "data": "2026-06-24T00:32:26"
+  },
+  {
+   "q": 7,
+   "url": "https://it.wikipedia.org/wiki/Comunicazione_aumentativa_e_alternativa",
+   "titolo": "Comunicazione aumentativa e alternativa - Wikipedia",
+   "descrizione": "Con Comunicazione Aumentativa e Alternativa (in lingua inglese Augmentative and Alternative Communication, da cui l&#x27;acronimo internazionale AAC; in italiano CAA) si indica l&#x27;insieme di conoscenze, tecniche, strategie e tecnologie volte a compensare difficoltà gravi e durature nell&#x27;espressione ...",
+   "data": "2026-08-22T14:52:04"
+  },
+  {
+   "q": 7,
+   "url": "https://www.abiliaproteggere.net/2020/09/19/comunicazione-aumentativa-e-alternativa-che-cose/",
+   "titolo": "Abili a proteggere : Comunicazione Aumentativa e Alternativa: che cos’è?",
+   "descrizione": "Con l’espressione Comunicazione Aumentativa e Alternativa, da cui l’acronimo CAA, si indica un insieme di strategie, tecniche e tecnologie utilizzate per semplificare e favorire la comunicazione nelle persone che evidenziano difficoltà ad utilizzare i più comuni canali comunicativi, in particolare la scrittura e il linguaggio orale.",
+   "data": "2022-09-19T16:22:23"
+  },
+  {
+   "q": 7,
+   "url": "https://www.protezionecivilegenzano.it/comunicazioni/2026-06-26-protezione-civile-expoaid-2026-schede-caa/",
+   "titolo": "Il Dipartimento della Protezione Civile a ExpoAID 2026: le schede CAA per le emergenze — Protezione Civile Genzano di Roma",
+   "descrizione": "Dal 25 al 27 giugno 2026 si è tenuta a Rimini ExpoAID 2026, tre giorni dedicati alla disabilità e all’inclusione. Tra i protagonisti c’era il Dipartimento della Protezione Civile, che ha presentato un materiale prezioso: le schede in Comunicazione Aumentativa Alternativa (CAA) per le emergenze.",
+   "data": "2026-06-26T20:21:08"
+  },
+  {
+   "q": 7,
+   "url": "https://www.isaacitaly.com/la-caa/",
+   "titolo": "La CAA – Isaac Italy",
+   "descrizione": "Si tratta di un approccio che tende ... vita. ... 1La Comunicazione Aumentativa e Alternativa è un approccio che, mettendo insieme strumenti e strategie, aumenta le possibilità di comunicare, partecipare e autodeterminarsi....",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.protezionecivilegenzano.it/formazione/schede-stampabili/tabella-caa-emergenza-primaria/",
+   "titolo": "Scheda stampabile: Comunicare con i simboli in emergenza (CAA) — Scuola Primaria",
+   "descrizione": "Questa è una tabella di Comunicazione Aumentativa Alternativa (CAA): una griglia di simboli con la parola scritta sotto. Chi non riesce a parlare la usa così: indica il simbolo di quello che vuole dire, e chi lo aiuta lo legge ad alta voce. Funziona anche al contrario: un adulto può indicare ...",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.igeacps.it/prodotto/corso-online-la-caa-comunicazione-aumentativa-alternativa-nella-pratica-quotidiana/",
+   "titolo": "CORSO ONLINE: La CAA-COMUNICAZIONE AUMENTATIVA ALTERNATIVA NELLA PRATICA QUOTIDIANA | Corsi Online Gratuiti e Riconosciuti. Master Online, Sicurezza Lavoro, Corsi Universitari",
+   "descrizione": "La CAA – Comunicazione Alternativa Aumentativa permette la comunicazione anche a chi non riesce a esprimersi attraverso i canali classici (verbali e orali), perché si serve di strumenti ad hoc (come tabelle di comunicazione, libri personalizzati, VOCA’s) per ogni tipo di disabilità.",
+   "data": "2024-04-30T13:33:40"
+  },
+  {
+   "q": 7,
+   "url": "https://www.centroarcoiris.it/modelli-di-intervento/caa-comunicazione-aumentativa-alternativa/",
+   "titolo": "CAA (Comunicazione Aumentativa Alternativa) | Studio Arcoiris",
+   "descrizione": "Non esistono prerequisiti per iniziare un percorso di CAA ma bisogna considerare i punti di forza e le barriere all’accessibilità e alle opportunità di comunicazione. In particolare la Comunicazione Aumentativa Alternativa si utilizza:",
+   "data": "2019-02-23T14:19:28"
+  },
+  {
+   "q": 7,
+   "url": "https://infopoint.forall.anffas.net/it/il-progetto-info-point/caa-comunicazione-aumentativa-e-alternativa/",
+   "titolo": "CAA – Comunicazione Aumentativa e Alternativa - Info Point For All - Anffas Nazionale",
+   "descrizione": "Aumentativa: sottolinea l’intento di voler incrementare le effettive possibilità di comunicazione della persona.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://bambinimagici.it/blog/comunicazione-aumentativa-alternativa/cose-la-comunicazione-aumentativa-alternativa-caa/",
+   "titolo": "Cos’è la CAA Comunicazione Aumentativa Alternativa - Bambini Magici",
+   "descrizione": "Essa non si propone di sostituire il linguaggio verbale, ma in quanto aumentativa ha lo scopo di potenziarlo. La CAA in passato era rivolta solo ad alcuni bambini, oggi si rivolge a tutte le persone con difficoltà comunicative momentanee o ...",
+   "data": "2024-12-12T10:59:53"
+  },
+  {
+   "q": 7,
+   "url": "https://www.equipeinternamente.it/la-comunicazione-aumentativa-alternativa-caa/",
+   "titolo": "La comunicazione aumentativa alternativa CAA - Equipe InternaMente",
+   "descrizione": "Un intervento di CAA può aiutare l’individuo a partecipare a tutte le attività della vita quotidiana e a relazionarsi al contesto in cui vive, andando a contrastare i fattori di rischio derivanti da un grave disturbo della comunicazione. È importante, quando possibile, attivarsi per un intervento di CAA già in età precoce, coinvolgendo quanto più possibile contesto e diverse figure di riferimento dell’individuo. Coinvolgere l’intero contesto dell’individuo è forse l’unico prerequisito per la messa a punto di un intervento di CAA. Il primo obbiettivo è, senza dubbio, quello di aumentare le competenze comunicative dell’individuo e dei suoi partner comunicativi, la cui abilità nel saper cogliere e rispondere in maniera adeguata ai segnali comunicativi degli individui con BCC rappresenta il miglior rinforzo.",
+   "data": "2022-12-29T14:03:55"
+  },
+  {
+   "q": 7,
+   "url": "https://bo.cts.istruzioneer.it/caa/cosa-e-la-caa/",
+   "titolo": "Cosa è la CAA – CTS Bologna",
+   "descrizione": "In quel contesto alcuni riabilitatori iniziarono a suggerire modi aumentativi per favorire la comunicazione e iniziarono a diffondere i risultati di queste esperienze. A Jowa City, dal 1964 al 1974, venne condotto un primo programma di CAA rivolto a bambini con Paralisi Cerebrale Infantile.",
+   "data": "2022-04-20T10:26:43"
+  },
+  {
+   "q": 7,
+   "url": "https://www.scuolacaa.com/",
+   "titolo": "Scuola CAA – Scuola in Comunicazione Aumentativa e Alternativa (CAA) e Tecnologie Assistive (TA)",
+   "descrizione": "La Scuola ha l’obiettivo di facilitare l’apprendimento graduale di coloro che si avvicinano per la prima volta a questa disciplina, tanto quanto l’aggiornamento professionale di coloro che intraprendono un percorso di tipo specialistico, al fine di creare un contesto permanente per la formazione in CAA e TA secondo i diversi gradi di intervento a cui potranno accedere i partecipanti. La Scuola intende rispondere al crescente bisogno di interventi di CAA e di TA da parte delle persone con bisogni comunicativi complessi (BCC) e dei loro care-giver contribuendo alla diffusione di una nuova cultura interdisciplinare dell’inclusione.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.centromedicoriabilitativo.it/blog/la-comunicazione-aumentativa-alternativa/",
+   "titolo": "La comunicazione aumentativa alternativa - CMR",
+   "descrizione": "La Comunicazione Aumentativa Alternativa è utile quando una persona ha difficoltà significative nel linguaggio verbale, come nei casi di autismo, paralisi cerebrale, sindrome di Down, o dopo lesioni cerebrali.",
+   "data": "2025-03-12T21:21:03"
+  },
+  {
+   "q": 8,
+   "url": "https://www.disabilivisivi.it/ausili-tiflotecnici",
+   "titolo": "AUSILI TIFLOTECNICI - Disabilivisivi.it",
+   "descrizione": "Questo numero contiene: 1. Sommario ... tiflotecnici numero 6 del 2026 ... Etichettatrice semplicissima da usare che permette ai ciechi di scrivere etichette braille su nastro dymo trasparente....",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiciechi.it/serviziocivile/bando2026/PROG_SIGHT-FIRST.pdf",
+   "titolo": "UNIONE ITALIANA DEI CIECHI E DEGLI IPOVEDENTI Progetto: SIGHT FIRST",
+   "descrizione": "occupandosi della registrazione audio di testi, della trascrizione in Braille, della stampa in Large Print",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.abiliaproteggere.net/informazioni-utili/tecnologie-assistive/",
+   "titolo": "Tecnologie assistive - Abili a proteggere",
+   "descrizione": "Biblos: È un software di videoscrittura e stampa in Braille che offre diverse funzionalità avanzate, tra cui la possibilità di creare grafica tattile per le persone cieche o ipovedenti",
+   "data": "2025-09-08T08:23:10"
+  },
+  {
+   "q": 8,
+   "url": "https://www.ipovedentienonvedenti.it/ausili-per-non-vedenti/",
+   "titolo": "Ausili per non vedenti: strumenti e dispositivi per ciechi e ipovedenti | IPOVEDENTI E NON VEDENTI",
+   "descrizione": "Tra questi ausili per non vedenti rientrano anche quelli che facilitano la deambulazione come carrozzine e sedie ergonomiche. ... codice Braille permette la lettura e la scrittura a ciechi e ipovedenti.",
+   "data": "2024-03-21T09:26:55"
+  },
+  {
+   "q": 8,
+   "url": "https://www.hi-storia.it/edu/courses/educazione-civica-accessibilita-audioguide-non-vedenti/lezioni/pubblico-cieco/",
+   "titolo": "Educazione civica e accessibilità: realizzare audioguide per non vedenti - Hi-Storia edu",
+   "descrizione": "Ma non tutti lo conoscono: solo una piccola percentuale (7–10% in UK/USA) lo usa regolarmente, e resta inaccessibile ai vedenti. Per questo nel corso approfondiremo, in una lezione dedicata, la storia e i limiti del Braille, e il motivo per cui il progetto Hi-Storia ha scelto una strada diversa: una tecnologia semplice e relazionale, dove i contenuti audio possono essere fruiti insieme da ciechi e vedenti, creando esperienze comuni e dialogiche.",
+   "data": "2025-09-02T17:50:39"
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiciechi.it/serviziocivile/bando2026/PROG_MEDIA.pdf",
+   "titolo": "UNIONE ITALIANA DEI CIECHI E DEGLI IPOVEDENTI Progetto: MEDIA MEDIA Allegato A",
+   "descrizione": "Supportano inoltre i dirigenti non vedenti nella ... ⎯ Accesso all’informazione e cultura: I volontari curano la registrazione audio di testi non disponibili · in cataloghi specializzati, effettuano ricerche web mirate e si occupano della stampa in Braille o Large",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://protezionecivile.comune.fi.it/?p=8988",
+   "titolo": "Protezione civile a misura di non vedenti e ipovedenti – Protezione Civile",
+   "descrizione": "Sono disponibili e scaricabili i file audio su come prepararsi e quali comportamenti adottare in caso di rischio alluvione, terremoto, neve e ghiaccio e ondate di calore. «La collaborazione tra l’unione italiana ciechi e ipovedenti e la protezione civile – ha ricordato l’assessore Alessia ...",
+   "data": "2017-09-15T22:05:25"
+  },
+  {
+   "q": 8,
+   "url": "https://www.mobilitaautonoma.org/documenti/Linee%20Guida%20LVE%20(Ed.%2020%20-%202023%2003%2006%20-%20Ita).pdf",
+   "titolo": "Unione Italiana dei Ciechi e degli Ipovedenti APS-ETS",
+   "descrizione": "residuo visivo e/o un campo visivo estremamente ristretto. I termini &quot;non vedente&quot; e &quot;cieco&quot; sono",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.unioneciechi.bz.it/218",
+   "titolo": "Leggere | Unione Italiana dei Ciechi e degli Ipovedenti ETS APS Sezione Territoriale Alto Adige",
+   "descrizione": "Questi possono essere ordinati in audioteche, di norma gratuitamente. Gli audiolibri su CD vengono spediti per posta senza bisogno di affrancatura. I ciechi che conoscono la scrittura braille possono noleggiare, presso specifiche biblioteche, libri e riviste in scrittura braille.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiciechi.it/serviziocivile/bando2023/SINTESI_PROG_1.pdf",
+   "titolo": "UNIONE ITALIANA DEI CIECHI E DEGLI IPOVEDENTI - ONLUS APS",
+   "descrizione": "Enti e Centri collegati all’Unione Italiana dei Ciechi e degli Ipovedenti · MODULO Nr. 6.A ... MODULO Nr. 1.B ... MODULO Nr. 2.B ... MODULO Nr. 3.B ... MODULO Nr. 4.B · La produzione e stampa di libri in braille e a caratteri ingranditi · MODULO Nr. 6.B · L&#x27;importanza della prevenzione e l&#x27;impatto epidemiologico sulla popolazione ... MODULO Nr. 1.C ... MODULO Nr. 2.C ... MODULO Nr. 4.C · Tecniche di realizzazione libri tattili per persone non vedenti ...",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiciechi.it/servizi/riviste/TestoRiv.asp?Id_Art=23423",
+   "titolo": "Unione Italiana dei Ciechi e degli Ipovedenti ETS - APS",
+   "descrizione": "Trasformano l&#x27;immagine di questi caratteri in un documento elettronico che potrà essere memorizzato su disco, stampato (in nero o in Braille), letto con la barra Braille o la sintesi vocale. Sia scanner che OCR sono prodotti di uso generale. Esistono però dei programmi OCR progettati espressamente per l&#x27;uso da parte di persone non vedenti.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.abiliaproteggere.net/2025/01/17/dal-braille-allintelligenza-artificiale-come-plasmare-un-futuro-piu-accessibile/",
+   "titolo": "Abili a proteggere : Dal Braille all’intelligenza artificiale: come plasmare un futuro più accessibile",
+   "descrizione": "Le immagini o le infografiche diventano senza significato senza descrizioni per un utente cieco. Se potessi dare tre consigli per una comunicazione più inclusiva, sarebbero: utilizzare il testo alternativo per tutte le immagini, consentendo ai lettori di schermo di descriverle; aggiungere sottotitoli e descrizioni audio ai video per renderli più accessibili; riassumere i messaggi chiave di qualsiasi contenuto visivo, ad esempio delle infografiche». Ci sono delle idee sbagliate che le persone vedenti potrebbero avere riguardo al Braille?",
+   "data": "2025-01-17T09:15:49"
+  },
+  {
+   "q": 8,
+   "url": "https://www.ipovedentienonvedenti.it/tecnologie-assistive-per-non-vedenti-e-ipovedenti/",
+   "titolo": "Tecnologie assistive per non vedenti e ipovedenti | IPOVEDENTI E NON VEDENTI",
+   "descrizione": "Le tecnologie assistive per non vedenti e ipovedenti sono strumenti innovativi progettati per migliorare l’autonomia e la qualità della vita delle persone con disabilità visive: tali strumenti permettono di abbattere le barriere legate al deficit della vista. Tra le principali tecnologie assistive digitali troviamo gli screen reader, che trasformano il testo in audio, e i display braille, che consentono di leggere il contenuto digitale in braille.",
+   "data": "2024-08-27T13:22:24"
+  },
+  {
+   "q": 8,
+   "url": "https://www.bibliotecaciechi.it/wp-content/uploads/2022/03/Codice_Braille.pdf",
+   "titolo": "1 BIBLIOTECA ITALIANA PER I CIECHI «REGINA MARGHERITA» - ONLUS",
+   "descrizione": "Ciechi e i Centri di produzione di testi in sistema braille.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.uicpiemonte.it/per-vedere-oltre/manuale-per-vedere-oltre/soluzioni-per-la-fruibilita/",
+   "titolo": "Soluzioni per la Fruibilità « Unione Italiana Ciechi e Ipovedenti - Consiglio Regionale del Piemonte",
+   "descrizione": "È un piccolo volume costituito da 21 schede: nella parte alta della pagina, il disegno in rilievo dell’animale, il suo nome scientifico, una descrizione in italiano e la relativa traduzione in francese e infine la sovrascrittura in braille. In allegato si trova il CD, un approfondimento sulle caratteristiche di questi 21 animali e dell’ambiente in cui vivono. Le ultime due tracce del CD, raccontano la storia geologica del parco e per ultimo, la descrizione del percorso allestito per i non vedenti (da percorrere con walkman e cuffie a disposizione presso la sede del parco).",
+   "data": "2024-07-03T05:08:42"
+  },
+  {
+   "q": 8,
+   "url": "https://toscana-accessibile.it/-/un-bastone-elettronico-per-non-vedenti.-lo-user%C3%A0-la-protezione-civile-nelle-emergenze",
+   "titolo": "Un bastone elettronico per non vedenti. Lo userà la Protezione civile nelle emergenze - Toscana Accessibile - Toscana Accessibile",
+   "descrizione": "Fuori dalle emergenze, LETIsmart aiuterà ciechi e ipovedenti a gestire i mezzi pubblici, i semafori assistiti, le situazioni di pericolo, i lavori in corso e a raggiungere in sicurezza i negozi e i punti di interesse. Per quanto riguarda la Protezione civile, sono già state fatte delle simulazioni pratiche coi volontari che hanno aiutato le persone non vedenti o ipovedenti ad orientarsi con il nuovo supporto del sistema bastone-radiofaro, così da essere preparati in caso di calamità.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.uicpiemonte.it/per-vedere-oltre/manuale-per-vedere-oltre/gli-ausili/",
+   "titolo": "Gli Ausili « Unione Italiana Ciechi e Ipovedenti - Consiglio Regionale del Piemonte",
+   "descrizione": "Questi dispositivi sono dotati di software di traduzione in braille e sono vocalizzati per essere utilizzabili anche da utenti non vedenti.",
+   "data": "2024-07-03T05:04:48"
+  },
+  {
+   "q": 8,
+   "url": "https://www.055firenze.it/art/209943/Un-bastone-elettronico-per-non-vedenti-lo-user-la-Protezione-civile-nelle-emergenze",
+   "titolo": "Un bastone elettronico per non vedenti: lo userà la Protezione civile nelle emergenze",
+   "descrizione": "Il secondo dispositivo si chiama LETIsmart VOCE, una sofisticata microelettronica, dal peso di soli 8 grammi, che si nasconde nel manico, fornendo informazioni vocali al non vedente su quello che lo circonda e permettendogli di interagire con ...",
+   "data": "2026-10-28T12:25:00"
+  },
+  {
+   "q": 8,
+   "url": "https://www.subvedenti.it/?page_id=1602",
+   "titolo": "Robobraille - Associazione Nazionale Subvedenti",
+   "descrizione": "Robobraille In pochi minuti, dal testo digitale al file audio! RoboBraille è un servizio di posta elettronica e basato sul web in grado di trasformare automaticamente documenti digitali non accessibili in una varietà di formati alternativi ...",
+   "data": "2019-05-06T10:56:47"
+  },
+  {
+   "q": 8,
+   "url": "https://www.ipovedentienonvedenti.it/telefoni-per-non-vedenti-soluzioni-e-modalita-di-utilizzo/",
+   "titolo": "Telefoni per non vedenti: soluzioni e modalità di utilizzo",
+   "descrizione": "Alcuni telefoni per non vedenti sono dotati di tasti fisici di facile accesso e riconoscimento tattile per funzioni chiave come rispondere/terminare chiamate, regolare il volume e accedere a funzioni specifiche. ... Alcuni telefoni per ciechi integrano una tastiera braille virtuale sullo schermo touchscreen, consentendo agli utenti di digitare testo in braille per comporre messaggi o inserire informazioni.",
+   "data": "2024-01-04T15:23:40"
+  },
+  {
+   "q": 9,
+   "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit-di-comunicazione-ai-sordi.html",
+   "titolo": "Portale Inps - Indennità di comunicazione ai sordi",
+   "descrizione": "L’indennità viene corrisposta per 12 mensilità a decorrere dal primo giorno del mese successivo alla presentazione della domanda. L’importo per il 2026 è di 272,13 euro mensili. Hanno diritto all’indennità di comunicazione le persone ...",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.abiliaproteggere.net/2021/03/24/intervista-luca-rotondi-emergenza-sordi/",
+   "titolo": "Abili a proteggere : Intervista a Luca Rotondi, presidente di Emergenza Sordi",
+   "descrizione": "L&#x27;associazione ha poi stipulato un protocollo d&#x27;intesa con il Corpo Italiano di Soccorso dell&#x27;Ordine di Malta, Gruppo Monza Brianza, e insieme abbiamo creato Emergenza Sordi, ove collaborano persone sorde, una squadra che lavora insieme con un&#x27;unica finalità di vedere un domani proprio all&#x27;interno della squadra della Protezione civile anche persone sorde che possono lavorare non solo per i sordi, ma con i sordi.",
+   "data": "2021-07-02T08:48:23"
+  },
+  {
+   "q": 9,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/contact-center-del-dipartimento--da-oggi-disponibile-un-servizio-dedicato-alle-persone-sorde/",
+   "titolo": "Contact Center del Dipartimento: da oggi disponibile un servizio dedicato alle persone sorde | Dipartimento della Protezione Civile",
+   "descrizione": "Da Ottobre 2020, il Contact Center del Dipartimento della protezione civile, che risponde al numero verde 800 840 840, può essere contattato senza intermediari anche dalle persone sorde attraverso l’App Mobile Pedius, l’applicazione che ...",
+   "data": "2020-10-26T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://www.ens.it/",
+   "titolo": "Home - Ente Nazionale Sordi ETS-APS",
+   "descrizione": "L’Ente Nazionale per la protezione e l’assistenza dei Sordi ETS APS (ENS) esercita le funzioni di rappresentanza e di tutela degli interessi morali, civili, culturali ed economici dei sordi italiani.",
+   "data": "2026-09-14T14:36:43"
+  },
+  {
+   "q": 9,
+   "url": "https://www.disabili.com/legge-e-fisco/speciali-legge-a-fisco/invalidita-civile/pensione-per-i-sordomuti",
+   "titolo": "PENSIONE PER I SORDI | Disabili.com",
+   "descrizione": "La pensione per i sordi è una pensione non reversibile che spetta alla persona riconosciuta sorda, ossia con sordità congenita o acquisita durante l’età evolutiva ma non di natura psichica o dipendente da causa di guerra, di lavoro o di servizio, in stato di bisogno economico.",
+   "data": "2010-06-09T14:39:41"
+  },
+  {
+   "q": 9,
+   "url": "https://www.forumterzosettore.it/organizzazioni/soci/ens-ente-nazionale-per-la-protezione-e-lassistenza-dei-sordi-onlus/",
+   "titolo": "ENS APS - Forum Terzo Settore",
+   "descrizione": "La mission dell’ENS è l’inclusione delle persone sorde nella società, la promozione della loro crescita, autonomia e piena realizzazione umana.",
+   "data": "2023-09-04T13:14:58"
+  },
+  {
+   "q": 9,
+   "url": "https://www.vita.it/storie-e-persone/emergenza-sordi-quando-unapp-ti-salva-la-vita/",
+   "titolo": "\"Emergenza sordi\": quando un'app ti salva la vita - Vita.it",
+   "descrizione": "«Il nostro obiettivo è quello di rendere inclusivi e accessibili l’ambito sanitario e socio-sanitario oltre a quello delle forze dell’ordine e della Protezione civile, permettendo ai non udenti di fruirne in eguaglianza con le altre persone». “Emergenza Sordi” da tempo crea video inclusivi con sottotitoli, voce e lingua dei segni italiana – LIS (la modalità in cui è stata realizzata anche l’intervista: «Attraverso la lingua dei segni italiana formiamo tutti, sordi e udenti, insegnando le manovre salvavita.",
+   "data": "2023-08-07T21:27:35"
+  },
+  {
+   "q": 9,
+   "url": "https://onaresponsabilitamedica.it/invalidita-civile-prestazioni-assistenziali-sordi/",
+   "titolo": "Invalidità civile: le prestazioni assistenziali per i sordi",
+   "descrizione": "Una volta effettuata la visita presso la competente Commissione medico-legale, l’iter di riconoscimento si conclude con l’invio da parte dell’INPS del verbale di invalidità civile tramite raccomandata A/R o indirizzo PEC. L’indennità di comunicazione è una prestazione economica rilasciata su richiesta a chi è stata riconosciuta una sordità congenita o acquisita durante l’età evolutiva.",
+   "data": "2022-06-08T10:01:36"
+  },
+  {
+   "q": 9,
+   "url": "https://www.pioistitutodeisordi.org/un-passo-in-avanti-verso-la-protezione-civile-in-unottica-inclusiva/",
+   "titolo": "Un passo in avanti verso la Protezione Civile in un’ottica inclusiva - Pio Istituto dei Sordi",
+   "descrizione": "Notizie dal mondo della sordità · di Stefano Zanut* Qualche mese fa è stato pubblicato un Decreto di fondamentale importanza per la pianificazione e la gestione delle emergenze di Protezione Civile che sappiano considerare il tema dell’inclusione sociale, un provvedimento che rappresenta un passo in avanti verso un approccio inclusivo e accessibile alle tematiche di Protezione Civile, in linea con le indicazioni della Convenzione ONU sui Diritti delle Persone con Disabilità.",
+   "data": "2025-08-26T07:39:15"
+  },
+  {
+   "q": 9,
+   "url": "https://emergenzasordi.org/it",
+   "titolo": "Emergenza Sordi APS",
+   "descrizione": "Pari opportunità Protezione Civile Salute Sociale Leggi di più ... Emergenza Sordi APS partecipa alla Giornata formativa per persone con specifiche necessità, organizzata da Regione Basilicata e Protezione Civile Regi...",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.sportellosociale-na.fe.it/?page_id=432",
+   "titolo": "Agevolazioni specifiche per persone sorde - Sportello Sociale Non Autosufficienza",
+   "descrizione": "Le persone sorde, sordocieche o con disabilità uditiva, oltre alle altre agevolazioni e contributi già previsti in caso di possesso della certificazione di legge 104/92 in condizione di gravità, possono accedere ad agevolazioni specifiche quali: Le seguenti agevolazioni sono relative a sordi civili ex.",
+   "data": "2026-02-17T10:51:58"
+  },
+  {
+   "q": 9,
+   "url": "https://inca.it/tutto-su-salute-e-benessere/2645-prestazioni-per-sordita-civile.html",
+   "titolo": "Patronato INCA CGIL - PRESTAZIONI PER SORDITÀ CIVILE",
+   "descrizione": "I cittadini italiani, i cittadini dell’Unione Europea residenti in Italia e i cittadini extracomunitari con permesso di soggiorno di almeno un anno, affetti da sordità congenita o acquisita durante l’età evolutiva che abbia impedito il normale apprendimento del linguaggio parlato, possono accedere alle prestazioni economiche previste dalla legge per i sordi. La domanda segue le stesse modalità previste per invalidi civili e ciechi civili.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.legge104.it/invalidita-civile/sordi-civili",
+   "titolo": "Sordi civili 2026: requisiti, pensione, indennità comunicazione | Legge104.it",
+   "descrizione": "Sordi civili: requisito audiometrico ≥75 dB e prelinguale (entro 12 anni). Indennità di comunicazione €274,17/mese, pensione sordi, agevolazioni e iter.",
+   "data": "2026-07-02T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://www.ens.it/presentazione-del-progetto-numero-unico-emergenza-112-sordi-ens-come-usarlo/",
+   "titolo": "Presentazione del progetto Numero Unico Emergenza “112 Sordi” – ENS – COME USARLO? - Ente Nazionale Sordi ETS-APS",
+   "descrizione": "Numero Unico per le Emergenze dedicato alle persone Sorde “112 Sordi” Breve introduzione del progetto 112 Sordi – NUE Il 23 luglio 2021 l’ENS ha stipulato un Protocollo di intesa con il Ministero dell’Interno che ha reso operativo ...",
+   "data": "2025-07-09T06:40:28"
+  },
+  {
+   "q": 9,
+   "url": "https://www.ticonsiglio.com/categorie-protette-chi-sono/",
+   "titolo": "Categorie protette: quali sono, requisiti, vantaggi, incentivi, lavoro e novità 2026",
+   "descrizione": "4) persone sorde (o sordomute), ossia coloro che sono colpiti da sordità dalla nascita o prima dell’apprendimento della lingua parlata. 5) gli invalidi di guerra, invalidi civili di guerra, invalidi per servizio con minorazioni ascritte dalla prima alla ottava categoria.",
+   "data": "2026-06-30T08:19:33"
+  },
+  {
+   "q": 9,
+   "url": "https://it.wikipedia.org/wiki/Ente_nazionale_sordi",
+   "titolo": "Ente nazionale sordi - Wikipedia",
+   "descrizione": "La missione dell&#x27;ENS è l&#x27;integrazione nella società, la promozione dell&#x27;identità, autonomia e piena realizzazione umana delle persone sorde. L&#x27;Ente nazionale per la protezione e l&#x27;assistenza dei sordi ETS APS (ENS) è l&#x27;ente nazionale preposto alla protezione e l&#x27;assistenza dei sordi.",
+   "data": "2026-09-28T10:03:55"
+  },
+  {
+   "q": 9,
+   "url": "https://www.epasa-itaco.it/servizi/pensione-sordomuti/",
+   "titolo": "Pensione sordi civili - EPASA-ITACO",
+   "descrizione": "La pensione ai sordi civili è una prestazione economica, erogata a domanda, in favore dei soggetti ai quali sia stata riconosciuta una sordità congenita o acquisita durante l’età evolutiva.",
+   "data": "2021-09-29T10:45:57"
+  },
+  {
+   "q": 10,
+   "url": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2025/03/25/disabili-e-emergenze-locatelli-bene-indicazioni-p.civile_38dbce37-711f-4868-8156-c5edcce2ee21.html",
+   "titolo": "Disabili e emergenze, dalla Protezione Civile le indicazioni per gli interventi e l'assistenza - Valori Condivisi - Ansa.it",
+   "descrizione": "&quot;Il Capo Dipartimento della Protezione Civile, Fabio Ciciliano, ha firmato le indicazioni operative per la pianificazione degli interventi di protezione civile a favore delle persone con disabilità e per le specifiche necessità assistenziali. (ANSA)",
+   "data": "2025-03-25T16:25:12"
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/static/2ea242ef9eb8c7f7198774ac828934ad/indicazioni-operative-la-pianificazione-degli-interventi-di-protezione-civile-favore-di-persone-con-specifiche-necessita.pdf",
+   "titolo": "indicazioni-operative-la-pianificazione-degli-interventi-di- ...",
+   "descrizione": "Nell’individuazione degli strumenti (da utilizzare sia in ordinario sia in emergenza) è fondamentale · garantire l’accessibilità dei contenuti in particolare alle persone con disabilità sensoriale e intellettiva. Inoltre, nel caso sia prevista l’erogazione di servizi attraverso il sito web istituzionale o applicazioni · mobili, nell’ambito del Piano di protezione civile, è fondamentale garantirne la piena accessibilità e",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/per-soccorrere-un-disabile-sensoriale/",
+   "titolo": "Per soccorrere un disabile sensoriale | Dipartimento della Protezione Civile",
+   "descrizione": "Guida la persona lungo il percorso nel modo che ritiene più idoneo, appoggiata alla tua spalla e leggermente più dietro",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/static/9277e3c98fec89b1c8cc4b3a762a5c42/parte-1-linee-guida-la-pianificazione-dellemergenza-esterna-degli-stabilimenti-industriali-rischio-di-incidente-rilevante.pdf",
+   "titolo": "Linee Guida - Pianificazione dell'emergenza esterna degli ...",
+   "descrizione": "ALLEGATO 9 - GRUPPO DI LAVORO DI CUI AI DECRETI DEL CAPO DEL DIPARTIMENTO DELLA PROTEZIONE CIVILE N. 691 DEL 16/02/2018 E · N.2495 DEL 19/07/2019 ............................................................................................................................................... 117 ... Le presenti Linee Guida, Parte 1, costituiscono l’aggiornamento, ai sensi dell’art. 21 commi 7 e 8 del · D. Lgs. 105/2015, delle “Linee Guida per la predisposizione del piano d&#x27;emergenza esterna previste",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/normativa/indicazioni-operative-cd-pianificazione-interventi-pc-favore-di-persone-con-specifiche-necessita/",
+   "titolo": "Indicazioni operative CD pianificazione interventi pc a favore di persone con specifiche necessità | Dipartimento della Protezione Civile",
+   "descrizione": "VISTA la direttiva del Presidente del Consiglio dei ministri 9 novembre 2012, inerente agli “Indirizzi operativi volti ad assicurare l&#x27;unitaria partecipazione delle organizzazioni di volontariato all&#x27;attività di protezione civile”, pubblicata nella Gazzetta Ufficiale della Repubblica Italiana del 1° febbraio 2013, n. 27; VISTE le “Guidelines for Assisting People with Disabilities during Emergencies, Crises and Disasters” dell’European and Mediterranean Major Hazards Agreement (Eur-Opa), 17 gennaio 2014;",
+   "data": "2025-03-10T00:00:00"
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/per-soccorrere-un-disabile-motorio/",
+   "titolo": "Per soccorrere un disabile motorio | Dipartimento della Protezione Civile",
+   "descrizione": "Prestare assistenza ai disabili in situazioni di emergenza richiede alcuni accorgimenti particolari. I suggerimenti possono e debbono interessare tutt",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.icmazzarronelicodiaeubea.it/wp-content/uploads/2022/12/Opuscolo_-SOCCORSO-disabili2.pdf",
+   "titolo": "il soccorso alle persone disabili - icmazzarronelicodiaeubea.it",
+   "descrizione": "Famiglie, le linee guida allegate alla presente circolare.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivilecalabria.it/?page_id=107",
+   "titolo": "» Piani di Emergenza Comunali",
+   "descrizione": "Attraverso sito, aperto anche alla consultazione dei cittadini, la Protezione civile della regione fornisce criteri, modalità e indicazioni operative per l’aggiornamento periodico dei Piani comunali di emergenza dei Comuni della Calabria. Linee guida per la pianificazione comunale di emergenza di protezione civile (Delibera di Giunta Regionale n.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/it-alert-il-sistema-nazionale-di-allarme-pubblico/",
+   "titolo": "IT-alert: il sistema nazionale di allarme pubblico | Dipartimento della Protezione Civile",
+   "descrizione": "IT-alert è il sistema nazionale di allarme pubblico per l&#x27;informazione diretta alla popolazione, che dirama ai telefoni cellulari presenti in una dete",
+   "data": "2024-02-16T00:00:00"
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/sistema-di-allarme-pubblico-it-alert-attivita-di-protezione-civile-pubblicata-la-direttiva-di-aggiornamento/",
+   "titolo": "Sistema di allarme pubblico IT-Alert per attività di protezione civile: pubblicata la Direttiva di aggiornamento | Dipartimento della Protezione Civile",
+   "descrizione": "Nel periodo di sperimentazione, per ogni tipologia di rischio saranno predisposte e adottate indicazioni operative, condivise tra le diverse componenti del Servizio nazionale della protezione civile, che contengano, tra l’altro, per ciascuno degli scenari di rischio previsti, obiettivi, modalità di invio, area da allertare e contenuti del messaggio IT-Alert.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.esg360.it/risk-management/cose-it-alert-lapplicazione-che-permette-di-ricevere-messaggi-dalla-protezione-civile/",
+   "titolo": "IT-Alert, l’app per ricevere i messaggi dalla Protezione Civile",
+   "descrizione": "IT-alert dirama messaggi ai cellulari presenti nell’area interessata da una grave emergenza o da un evento catastrofico imminente o in corso",
+   "data": "2024-08-24T06:23:11"
+  },
+  {
+   "q": 12,
+   "url": "https://protezionecivile.regione.puglia.it/messaggi-di-allerta",
+   "titolo": "Messaggi di allerta - Protezione Civile Puglia - Regione Puglia",
+   "descrizione": "Il Messaggio di allerta contiene ... di Protezione Civile, il periodo di validità della fase di allertamento*.All’emissione di un Messaggio di allerta i soggetti e gli enti interessati ricevono un SMS di notifica dell’avvenuta pubblicazione del Messaggio sul sito web.*In ottemperanza alle “Procedure di allertamento del sistema regionale ...",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/normativa/direttiva-del-presidente-del-consiglio-dei-ministri-materia-di-allertamento-di-protezione-civile-e-sistema-di-allarme-pubblico-it-alert/",
+   "titolo": "Direttiva del Presidente del Consiglio dei ministri in materia di allertamento di protezione civile e sistema di allarme pubblico IT - Alert | Dipartimento della Protezione Civile",
+   "descrizione": "VISTA la nota del Capo del Dipartimento della protezione civile, prot. n. 7117 del 10 febbraio 2016, con Indicazioni operative recanti “Metodi e criteri per l’omogeneizzazione dei messaggi del Sistema di allertamento nazionale per il rischio meteo-idrogeologico e idraulico e della risposta del sistema di protezione civile”;",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivilesenigallia.it/comunica/iscrizione/",
+   "titolo": "Iscrizione al servizio di allertamento e prevenzione della Protezione Civile – Protezione Civile Senigallia",
+   "descrizione": "In questa pagina puoi iscriverti e accedere ai servizi dedicati al cittadino per ricevere le allerte più importanti via SMS e altri canali in tempo reale.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.labassaromagna.it/Novita/Comunicati/I-sistemi-di-allerta-della-Protezione-civile-quali-sono-e-come-utilizzarli",
+   "titolo": "I sistemi di allerta della Protezione civile, quali sono e come utilizzarli / Comunicati / Novità / Homepage - Unione dei Comuni della Bassa Romagna",
+   "descrizione": "Anzitutto, è possibile iscriversi all’allertamento telefonico Alert System, già attivo da tempo e utilizzato esclusivamente per eventi di rilevante criticità: i cittadini ricevono una chiamata proveniente dal numero 0545 38300, per essere ...",
+   "data": "2026-01-28T12:37:47"
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.massa.ms.it/servizi/iscrizione-al-servizio-di-messaggeria-elettronica-di-allerta-alert-system-della-protezione",
+   "titolo": "Comune di Massa - Iscrizione al Servizio di messaggeria elettronica di allerta (Alert System) della Protezione Civile",
+   "descrizione": "Puoi accedere a Iscrizione al Servizio di messaggeria elettronica di allerta (Alert System) della Protezione Civile direttamente online.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://sportellotelematico.comune.rosignano.livorno.it/action:c_h570:sistema.allerta.telefonico",
+   "titolo": "Iscriversi al sistema di allerta telefonico AlertSystem | Sportello Telematico Unificato",
+   "descrizione": "Gli iscritti al servizio riceveranno un messaggio vocale telefonico dal proprio Comune in presenza di una emergenza di protezione civile o di una criticità come un avviso meteo dalla Regione Toscana per allerta rossa o arancione o la chiusura delle scuole.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.cesena.fc.it/servizio/iscrizione-al-sistema-di-allertamento-della-protezione-civile/",
+   "titolo": "Iscrizione al Sistema di allertamento della Protezione civile - Comune di Cesena",
+   "descrizione": "Il Comune di Cesena ha attivato un Servizio di allertamento tramite messaggistica cellulare (SMS), al quale tutte le famiglie sono invitate ad aderire",
+   "data": "2025-06-25T08:24:47"
+  }
+ ],
+ "video": [
+  {
+   "id": "AOgprEJCIW8",
+   "da": "ricerca",
+   "canale": "News Terni e Provincia",
+   "data": "2025-06-26",
+   "titolo": "Al via il Corso per Volontari di Protezione Civile a Terni",
+   "descrizione": "-26 Giugno 2025- Al via il Corso per Volontari di Protezione Civile a Terni: un’opportunità per chi vuole fare la differenza",
+   "durata": "PT59S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "AISN5xH4fkI",
+   "da": "ricerca",
+   "canale": "Corriere dell'Umbria",
+   "data": "2025-11-19",
+   "titolo": "Terni, esercitazione di protezione civile per testare il piano di emergenza esterna alle Acciaierie",
+   "descrizione": "Oggi, mercoledì 19 novembre, dalle 16.30 alle 20.30, in occasione dell’esercitazione di protezione civile finalizzata a verificare le procedure previste nella versione aggiornata del piano di emergenza esterna dell’impianto siderurgico Arvedi Ast, sono stati attivati blocchi del traffico con l’invio di pattuglie.",
+   "durata": "PT1M35S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "9X7dTahmEbs",
+   "da": "ricerca",
+   "canale": "UmbriaOn",
+   "data": "2016-10-30",
+   "titolo": "Terni, terremoto parla la Protezione civile",
+   "descrizione": "http://www.umbriaon.it Si organizza il piano operativo, parla Pierpaolo Pollini",
+   "durata": "PT1M10S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ItzDNp44ado",
+   "da": "ricerca",
+   "canale": "Terninrete",
+   "data": "2025-11-19",
+   "titolo": "Esercitazione di protezione civile  a Terni per un ipotetico, grave incidente in AST",
+   "descrizione": "",
+   "durata": "PT3M",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "AsZzNlp6o-o",
+   "da": "ricerca",
+   "canale": "Retesole TV Umbria",
+   "data": "2025-10-11",
+   "titolo": "L'infermiere di Protezione Civile: convegno a Terni",
+   "descrizione": "La Sala Arpa di Terni ha ospitato il convegno intitolato \"L'infermiere di Protezione Civile e il sistema di Emergenza-Urgenza\". Diversi i punti trattati dai relatori nel corso dei lavori.\n\nServizio di Alessandro Basile.",
+   "durata": "PT1M49S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "aVQIdv6Qdok",
+   "da": "ricerca",
+   "canale": "Terninrete",
+   "data": "2013-06-23",
+   "titolo": "TERNI : INTERVISTA ALBERTO PIETRANGELI  SERVIZIO PROTEZIONE CIVILE DEL COMUNE",
+   "descrizione": "",
+   "durata": "PT3M27S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "toXStJGzx3I",
+   "da": "ricerca",
+   "canale": "Terninrete",
+   "data": "2021-08-29",
+   "titolo": "Terni, emergenza bomba, il centro di accoglienza di Borgo Bovio della Protezione Civile",
+   "descrizione": "",
+   "durata": "PT2M53S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Q_K9EDf9tBk",
+   "da": "ricerca",
+   "canale": "UmbriaOn",
+   "data": "2018-11-04",
+   "titolo": "Terni, evacuazione per la bomba: parla una volontaria",
+   "descrizione": "http://www.umbriaon.it - Al via le operazioni. Daniela Antonietti del gruppo comunale di protezione civile di Narni: «Massimo impegno»",
+   "durata": "PT41S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Jh7WK5AaGHY",
+   "da": "ricerca",
+   "canale": "Corriere dell'Umbria",
+   "data": "2026-08-26",
+   "titolo": "Terni, crolla il pavimento ed emerge un rifugio della Seconda Guerra Mondiale: evacuate tre famiglie",
+   "descrizione": "Un'abitazione è stata evacuata a causa del crollo improvviso del pavimento. È successo oggi, mercoledì 26 agosto, intorno alle 13, in un appartamento al piano terra di un palazzo in via Fratini 50, nel pieno centro storico di Terni. Ad accorgersi dell'accaduto è stata la proprietaria al suo rientro a casa. Fortunatamente l'immobile in quel momento non era abitato e non ci sono stati feriti. Il cedimento ha colpito il soggiorno, dove si è aperta una vera e propria voragine sprofondata in un sottostante rifugio antiaereo della Seconda Guerra Mondiale.\n\nTra le cause principali del crollo si ipoti",
+   "durata": "PT10S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "zwj0ZGqz7m4",
+   "da": "ricerca",
+   "canale": "UmbriaOn",
+   "data": "2026-03-26",
+   "titolo": "Terni, caduta materiale all'ex chiesa del Carmine: scatta l'intervento",
+   "descrizione": "http://www.umbriaon.it Il problema si è verificato nella prima mattinata di giovedì. Polizia locale e protezione civile in azione",
+   "durata": "PT39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "SWntFEDdp4A",
+   "da": "ricerca",
+   "canale": "UmbriaOn",
+   "data": "2018-07-29",
+   "titolo": "Bomba a Terni: scatta l'evacuazione di oltre 11 mila persone",
+   "descrizione": "http://www.umbriaon.it - Protezione civile in campo per ricordare ai cittadini che dalle ore 6 di domenica mattina devono lasciare le proprie abitazioni",
+   "durata": "PT22S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "9dH0u4UcLOs",
+   "da": "ricerca",
+   "canale": "Tag Umbria+",
+   "data": "2026-10-28",
+   "titolo": "Terni, educazione alla prevenzione: gli studenti incontrano le istituzioni impegnate nei soccorsi",
+   "descrizione": "Una mattinata dedicata alla prevenzione e alla gestione delle emergenze. A Palazzo Primavera, a Terni, gli studenti hanno incontrato le istituzioni e i Vigili del fuoco per conoscere i rischi del territorio e il funzionamento della Protezione civile.",
+   "durata": "PT2M",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "liCP3kMrd8A",
+   "da": "ricerca",
+   "canale": "News Terni e Provincia",
+   "data": "2025-03-15",
+   "titolo": "I volontari della protezione civile Umbria in aiuto alla Toscana",
+   "descrizione": "-15 Marzo 2025- I volontari della protezione civile Umbria in aiuto alla Toscana",
+   "durata": "PT1M14S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "iibTGOAnoeM",
+   "da": "ricerca",
+   "canale": "Terninrete",
+   "data": "2024-10-13",
+   "titolo": "Terni, la Protezione Civile in piazza per illustrare le buone pratiche della sicurezza",
+   "descrizione": "",
+   "durata": "PT1M53S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "WiIeqDp33lw",
+   "da": "ricerca",
+   "canale": "Terninrete",
+   "data": "2016-11-22",
+   "titolo": "PROVE DI EVACUAZIONE ALLA OBERDAN DI TERNI",
+   "descrizione": "Intervista all’assessore comunale Tiziana Deangelis e a Walter Giammari della Protezione Civile",
+   "durata": "PT3M52S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "rCdbYmZxtl8",
+   "da": "ricerca",
+   "canale": "Rossano Pastura",
+   "data": "2021-07-03",
+   "titolo": "Protezione Civile Acquasparta: 20ennale",
+   "descrizione": "Festeggiati i 20 anni dall'istituzione del gruppo comunale di Acquasparta di Protezione Civile",
+   "durata": "PT2M46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Jw8tWU6Eksk",
+   "da": "ricerca",
+   "canale": "RadioIncontro Terni",
+   "data": "2020-10-30",
+   "titolo": "NUOVA STRUTTURA COPERTA PER L’ESECUZIONE DEI TAMPONI",
+   "descrizione": "A Radio Incontro Terni, Alessandro Camilli , parla della nuova struttura coperta, montata dal gruppo Protezione  Civile Ambulife associata Anpas , per l’esecuzione dei tamponi",
+   "durata": "PT2M57S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Qy7I1WoX8AE",
+   "da": "ricerca",
+   "canale": "UmbriaOn",
+   "data": "2019-12-21",
+   "titolo": "Terni, maltempo: il torrente Serra è in piena",
+   "descrizione": "http://www.umbriaon.it - Pioggia e forte vento nel weekend prenatalizio. Allerta arancione della protezione civile. Il corso d'acqua non si vedeva così da tempo",
+   "durata": "PT55S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "2f963MB2f_U",
+   "da": "ricerca",
+   "canale": "Terninrete",
+   "data": "2014-07-30",
+   "titolo": "TERNI, CROLLO GRU : in 50 fuori casa - appartamenti sorvegliati",
+   "descrizione": "TERNI, CROLLO GRU: in 50 fuori casa - appartamenti sorvegliati",
+   "durata": "PT2M46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ZVpo7CdV7FI",
+   "da": "ricerca",
+   "canale": "Terninrete",
+   "data": "2016-10-30",
+   "titolo": "TERREMOTO: A TERNI POCHISSIMI DANNI",
+   "descrizione": "Scuole chiuse lunedì 31 ottobre ..  Attivato il centro operativo della protezione civile. Il sindaco Di Girolamo.\" pazienti di Cascia  a Terni\"",
+   "durata": "PT3M16S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "qaU34h5P44A",
+   "da": "ricerca",
+   "canale": "TELEORVIETOWEB UNO (ITALIAINRETE)",
+   "data": "2012-11-13",
+   "titolo": "EMERGENZA ALLUVIONE: AGGIORNAMENTO DI SITUAZIONE DALL'UNITA' DI CRISI",
+   "descrizione": "A cura di Antonello Romano - Ripresa televisiva e regia di Camilla Ballarin",
+   "durata": "PT7M7S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "lipul1joOSo",
+   "da": "ricerca",
+   "canale": "Terninrete",
+   "data": "2018-12-05",
+   "titolo": "TERNI: UNIFICATE PROCEDURE DI INTERVENTO TRA 115 E 118",
+   "descrizione": "Un protocollo tra soccorso sanitario e soccorso tecnico urgente per aumentare la sicurezza di cittadini ed operatori",
+   "durata": "PT1M19S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Lsu0ioreyic",
+   "da": "ricerca",
+   "canale": "UmbriaOn",
+   "data": "2018-07-29",
+   "titolo": "Bomba a Terni, parla la volontaria della Prociv di Orvieto",
+   "descrizione": "http://www.umbriaon.it - La signora Mirella in servizio al palatennistavolo commenta le prime ore post-evacuazione",
+   "durata": "PT40S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "czo940Gg5tE",
+   "da": "ricerca",
+   "canale": "Radio Tele Galileo",
+   "data": "2018-07-25",
+   "titolo": "Terni: Serata di ansia per i residenti nell'area ritrovamento bomba seconda guerra mondiale",
+   "descrizione": "http://www.radiogalileo.it/cronaca/2018/07/25/50674-rinvenimento-bomba-daereo-a-terni-avvio-procedure-di-bonifica",
+   "durata": "PT1M1S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "VUrGpRRR9mY",
+   "da": "ricerca",
+   "canale": "TELEORVIETOWEB UNO (ITALIAINRETE)",
+   "data": "2012-12-13",
+   "titolo": "POST ALLUVIONE:IN FUNZIONE IL C.O.I. E INTERVENTO DEI NUCLEI S.A.F. E DEL G.O.S. DEI VVFF DI TERNI",
+   "descrizione": "Servizio di Antonello Romano - Riprese televisive e regia di Camilla Ballarin -  Da questa mattina le Squadre dei Nuclei Speciali dei  Vigili del Fuoco di Terni, hanno dato il via ai lavoro di messa in sicurezza delle zone maggiormente danneggiate dall'alluvione che ha colpito il territorio orvietano il 12 novembre scorso. I primi interventi hanno riguardato la zona fluviale del Paglia sottostante il Ponte dell'Adunata: gli uomini del Nucleo Speleologico Alpino Fluviale appesi alle balaustre del ponte hanno verificato attentamente la stabilità dei piloni del ponte, mentre lungo il letto del fi",
+   "durata": "PT4M49S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "wIYspBhaE8E",
+   "da": "ricerca",
+   "canale": "Alberto Bellelli",
+   "data": "2020-03-31",
+   "titolo": "Omaggio all'Ospedale di Carpi",
+   "descrizione": "Omaggio agli infermieri, medici, Oss, ed a tutto il personale del nostro Ospedale. Con Polizia Locale, Carabinieri, Polizia di Stato, Guardia di Finanza e CRI.\n#teniamoBotta #UnitiVinciamo",
+   "durata": "PT2M47S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "nUyewFwTz2w",
+   "da": "ricerca",
+   "canale": "Filippo Minolfi",
+   "data": "2014-10-31",
+   "titolo": "Vigili polizia municipale 2 livello x amore LIS.",
+   "descrizione": "",
+   "durata": "PT3M35S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "L1yNOYa7xNI",
+   "da": "ricerca",
+   "canale": "Omphalos LGBTI",
+   "data": "2015-06-24",
+   "titolo": "Clarissa Bartolini per Perugia Pride Village 2015",
+   "descrizione": "Clarissa Bartolini, Presidente ENS Provinciale Perugia e Responabile Gruppo Omphalos Sordi, segna in LIS l'invito a partecipare al Perugia Pride Village​ 2015 il 26-27-28 Giugno a Perugia, Giardini del Frontone!\nUn evento di inclusione, diritti, gioia, liberazione e orgoglio! \nPerugia Pride Village 2015 - Diritti all'Amore\nwww.perugiapride.it",
+   "durata": "PT33S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Xbz0ClsA49k",
+   "da": "ricerca",
+   "canale": "CINEDEAF",
+   "data": "2014-12-22",
+   "titolo": "CINEDEAF Concorso Scuole",
+   "descrizione": "Ciao a tutti! Stiamo organizzando la 3° edizione del Cinedeaf e invitiamo tutti gli studenti delle scuole medie e superiori a partecipare al Concorso CINEDEAF - Sezione Scuole per presentare opere video realizzate da soli o insieme ai compagni di classe.   \nVisto?! \nPer partecipare al concorso:\n1. LEGGI IL REGOLAMENTO\n2. COMPILA LA SCHEDA DI ISCRIZIONE\n3. INVIA DUE COPIE DEL TUO VIDEO\nATTENZIONE! Il cosncorso scade il 27 Marzo 2015!!     \n\nLe opere selezionate saranno proiettate durante il  CINEDEAF - Festival Internazionale del Cinema Sordo di Roma che si terrà al Teatro Palladium (Garbatella",
+   "durata": "PT2M1S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "7SR7xaz6ueY",
+   "da": "canale",
+   "canale": "Consiglio Comunale",
+   "data": "2025-03-20",
+   "titolo": "Question time 20 marzo 2025",
+   "descrizione": "All'ordine del giorno la macchina tappabuchi , campo da golf e disabilità",
+   "durata": "PT1H41M46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "t3SXBqnhpb0",
+   "da": "canale",
+   "canale": "Consiglio Comunale",
+   "data": "2022-04-15",
+   "titolo": "24 marzo 20221 - Terza commissione",
+   "descrizione": "All’ordine del giorno una petizione relativa allo stato di forte degrado dell’Ex Scuola per l’Infanzia di Via Trevi e la Proposta apertura di un conto corrente per emergenza Ucraina.",
+   "durata": "PT1H18M52S",
+   "sottotitoli_traccia": false
+  }
+ ],
+ "ostacoli": [
+  {
+   "url": "https://www.comune.terni.it/sitemap.xml",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": ""
+  },
+  {
+   "url": "https://old.comune.terni.it/news/piano-di-emergenza-ast-la-partecipazione",
+   "esito": "robots_non_verificabile (robots.txt non raggiungibile (URLError))",
+   "etichetta": "Piano di emergenza Ast: la partecipazione | Portale Istituzionale del Comune di Terni"
+  },
+  {
+   "url": "https://www.umbriaoggi.news/rinnovato-servizio-sos-sordi-alla-questura-terni/",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": ""
+  }
+ ],
+ "secondi": 119
+}

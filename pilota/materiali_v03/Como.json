@@ -1,0 +1,61 @@
+{
+  "comune": "Como", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-15",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "app LibraRisk promossa dalla pagina di servizio Protezione Civile",
+    "C7_motore": "esplorato",
+    "note": "C1: il dossier ha raggiunto il tetto di 100 richieste, ma ha aperto la pagina di servizio Protezione Civile, la pagina del Piano con tutti gli allegati (modelli di intervento, cartografie, relazioni: documenti tecnici del piano, nessun allegato divulgativo nell'elenco), le pagine argomento 'protezione civile' e 'risposta alle emergenze', gli avvisi di allerta meteo. Non aperta solo la Relazione Tecnica Principale (49 MB, troppo grande: documento tecnico). La ricerca interna del sito non restituisce risultati senza JavaScript (3 tentativi). Non sono artefatti: gli avvisi 'Allerta meteo per la giornata di giovedi 28 agosto' (2025) con raccomandazioni puntuali legate all'ordinanza; le notizie sul maltempo di settembre 2025 e sul censimento danni; la pagina di servizio Protezione Civile in se' (descrive il servizio comunale e il volontariato; contiene un paragrafo sul livello del lago con le soglie di preallarme ed esondazione, senza comportamenti). L'app LibraRisk, secondo la pagina di servizio, permette di 'consultare il Piano in modo interattivo' con 'le traduzioni di tutti gli scenari in lingua inglese e tedesca'; non e' attestato che contenga schede di autoprotezione (vedi da_verificare_umano). C2: canale 'Comune di Como' (109 video letti, 1 in tema ma su derattizzazione/zanzare, 2013, non protezione civile). Gli altri video sono di emittenti locali (CiaoComo, Espansione Tv) e del Coordinamento volontari (CCV Como): non del comune. C7: nessun materiale del comune; l'esercitazione 'Verso una pianificazione di protezione civile inclusiva' (Cernobbio, ottobre 2025) e' del Dipartimento e di un altro comune."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.como.it/export/sites/comune-di-como/.galleries/PLocale-PrCivile/ManualeUsoAPP_LibraRisk.pdf",
+      "provenienza": "allegato della pagina di servizio https://www.comune.como.it/servizi/Protezione-Civile-00001/ (rivolta 'A tutti i cittadini')",
+      "canale": "C1",
+      "titolo": "Manuale Uso APP LibraRisk",
+      "data": "non indicata",
+      "tipo": "opuscolo",
+      "autore": "altro",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Spiega ai cittadini come installare e usare l'app di allerta adottata dal comune (notifiche push, Centro Avvisi, consultazione del Piano); proposto da una pagina di servizio del comune rivolta a tutti i cittadini. Il manuale e' pero' generico della piattaforma (passo 'Cerca un Comune'), non redatto per Como: vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "parziale",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "\"Manuale d'uso. Come si usa LibraRisk? Puoi scoprilo qui ... LibraRisk e' una app per tutti!\" (44 pagine di schermate con didascalie; circa 3.000 caratteri di testo estraibile)"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "LibraRisk",
+      "url": "https://www.comune.como.it/servizi/Protezione-Civile-00001/",
+      "canali": ["app"],
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "\"Con LibraRisk i cittadini possono consultare il Piano in modo interattivo, ricevere i Bollettini di Criticita' e Vigilanza Meteo ..., visualizzare le notifiche push degli uffici comunali ... e inoltrare tali messaggi via Whatsapp, mail, social network, sms.\" Traduzioni degli scenari in inglese e tedesco; nessun canale dichiarato per persone sorde o cieche, nessun elenco per chiamate mirate."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "app LibraRisk, piano di Como (sezioni 'Consulta il Piano' / 'Rischi')", "motivo": "La pagina comunale dice che gli scenari sono consultabili e tradotti in inglese e tedesco; verificare se la sezione Rischi contiene norme di comportamento consultabili in ogni momento (sarebbe un materiale dentro un'app comunale, con fmt_lingua_straniera en/de)."},
+    {"dove": "https://www.comune.como.it/export/sites/comune-di-como/.galleries/PLocale-PrCivile/ManualeUsoAPP_LibraRisk.pdf", "motivo": "Testo estraibile parziale: verificare se informazioni essenziali sono solo nelle schermate (info_solo_visiva)."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto sopra soglia: il manuale d'uso dell'app di allerta LibraRisk, allegato alla pagina di servizio Protezione Civile del comune e rivolto ai cittadini. L'esito dipende interamente da questo artefatto, il cui autore e' il fornitore della piattaforma e non il comune (vedi dubbi): se i manuali generici del fornitore fossero esclusi come materiali di altri enti, l'esito sarebbe E3_assenza_documentata.",
+  "dubbi": [
+    {"caso": "Manuale d'uso generico della piattaforma LibraRisk (fornitore privato, non istituzione), ospitato sul sito e proposto dalla pagina di servizio del comune. Non e' un 'template regionale' ne' un materiale di un'altra istituzione pubblica, e non e' redatto per Como.", "frase_del_brief_insufficiente": "Non sono artefatti affatto: materiali generici di altre istituzioni ospitati o linkati dal comune (Vademecum del Dipartimento, Io non rischio non prodotto dal comune ...) / materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina (non dice come trattare il manuale generico del fornitore di un sistema di allerta adottato e promosso dal comune)"}
+  ]
+}

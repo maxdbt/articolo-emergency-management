@@ -1,0 +1,99 @@
+{
+  "comune": "Caserta",
+  "protocollo": "v0.2",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-10-31",
+  "prelievi_aggiuntivi": 9,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Sito istituzionale (Designers Italia): l'argomento 'Protezione civile' contiene solo notizie di allerta meteo regionali; nessuna pagina informativa propria. I materiali stanno nel portale Amministrazione trasparente, come allegati ('Modulistica per il procedimento') della scheda di procedimento 'Emergenze - prevenzione e comportamenti da adottare' (pubblicata 30/12/2013, aggiornata 10/12/2024). Ostacoli del dossier: 34 InvalidURL sono URL di ordinanze con spazi non codificati (limite dello strumento, non del comune; sono ordinanze, non materiali); sit.comune.caserta.it con robots.txt non raggiungibile (contiene il PUC, non pertinente). Nessun video pertinente prodotto dal comune: i 27 video sono cronaca di emittenti locali o di altri comuni (San Nicola La Strada, Cesa); 'IO NON RISCHIO' di Caserta ZON e' una campagna nazionale non prodotta dal comune. Il 'grafico piano evacuazione emergenza.pdf' (1 pagina, senza testo) e il piano (130 pagine, senza testo) sono elaborati del piano, non artefatti; non scaricati come cartografia. Contesto da resoconto: CasertaNews 29/09/2023 riporta la critica di un consigliere secondo cui il piano 'nel 2013 doveva essere diffuso tra la cittadinanza' e non risulta divulgato. Facebook 'Protezione Civile Citta' di Caserta' non aperto per regola."
+  },
+  "artefatti": [
+    {
+      "url": "https://trasparenza.comune.caserta.it/download/502137.html",
+      "provenienza": "allegato della scheda https://trasparenza.comune.caserta.it/page/101/details/2464/norme-di-comportamento-in-caso-di-terremoto.html, collegata dalla scheda 'Emergenze - prevenzione e comportamenti da adottare' (page/98/details/2811)",
+      "canale": "C1",
+      "titolo": "Norme di comportamento in caso di terremoto",
+      "data": "ultimo aggiornamento 04/10/2012; pubblicato 30/12/2013",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Funzione dichiarata informativa (norme di comportamento, piano familiare), adattato al territorio ('Caserta lo e'!'); proposto al pubblico da una scheda tematica 'Emergenze - prevenzione e comportamenti da adottare'. Riserva: la scheda sta in Amministrazione trasparente e non nel sito istituzionale (vedi dubbi).",
+      "noto_da_resoconto": false,
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Se vivi in una zona sismica (Caserta lo e'!) ... sapere se esiste un piano di protezione civile comunale e prendere visione di cio' che prevede». Testo estraibile ma frammentato (parole spezzate, livelli di testo duplicati)."
+    },
+    {
+      "url": "https://trasparenza.comune.caserta.it/download/502138.html",
+      "provenienza": "allegato della stessa scheda 'Norme di comportamento in caso di terremoto' (Amministrazione trasparente)",
+      "canale": "C1",
+      "titolo": "Terremoto. Che fare? (Terremotocaserta.ppsx) - Citta' di Caserta, Settore Protezione Civile",
+      "data": "pubblicato 30/12/2013",
+      "tipo": "altro",
+      "autore": "comune",
+      "destinatario": "scuole",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Presentazione divulgativa (22 diapositive) con norme prima/durante/dopo il terremoto, in un locale pubblico e a scuola; firmata 'Citta' di Caserta Settore Protezione Civile' all'interno del progetto 'Educare alla sicurezza' (Settore Protezione Civile - Regione Campania). Stessa riserva di contesto del PDF.",
+      "noto_da_resoconto": false,
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "Diapositiva 18: «Se e' il caso, recatevi nelle aree indicate nel Piano di emergenza: accompagnate li' persone in difficolta'.» Il file contiene 36 elementi multimediali non esaminati (immagini/animazioni, forse audio)."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Notizie di allerta meteo sul sito istituzionale (argomento 'Protezione civile')",
+      "url": "https://www.comune.caserta.it/area_areaTematica/10767/pagsistema.html",
+      "canali": [],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Le notizie riportano l'avviso regionale (zone, fenomeni attesi) senza norme di comportamento e senza indicare canali di notifica. Nessun servizio SMS/app/telefonata comunale individuato nel dossier."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://trasparenza.comune.caserta.it/download/502138.html (ppsx)",
+      "motivo": "pilota_preleva.py non estrae testo dai .ppsx: il testo delle diapositive l'ho letto con zipfile dalla copia archiviata (nessun prelievo in piu'). I 36 elementi multimediali (eventuali audio o testo in immagine) non sono stati esaminati."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Due materiali del Settore Protezione Civile del comune (scheda PDF 'Norme di comportamento in caso di terremoto' e presentazione 'Terremoto. Che fare?') hanno funzione informativa e sono proposti da una scheda tematica 'Emergenze - prevenzione e comportamenti da adottare'. Sono datati 2012-2013 e stanno solo in Amministrazione trasparente: se quel portale non vale come contesto rivolto ai cittadini, l'esito diventa E2. Nessun formato accessibile; disabilita' non nominata.",
+  "dubbi": [
+    {
+      "caso": "I due materiali sono raggiungibili solo da schede di 'procedimento' del portale Amministrazione trasparente (elencati come 'Modulistica'), non da pagine del sito istituzionale. Li ho messi sopra soglia perche' la scheda ha un titolo tematico rivolto al pubblico.",
+      "frase_del_brief_insufficiente": "«È raggiungibile da un contesto rivolto ai cittadini: una pagina propria, una pagina tematica o di rischio che lo propone al pubblico» insieme a «la pagina di atterraggio del piano o la sua scheda in amministrazione trasparente» (non artefatti): il brief non dice se una scheda di Amministrazione trasparente non relativa al piano sia un contesto rivolto ai cittadini."
+    },
+    {
+      "caso": "La presentazione dice di accompagnare all'area di attesa le 'persone in difficolta''. Ho codificato disabilita_nominata = no e orientamento vuoto, ma potrebbe essere letta come un riferimento assistenziale implicito.",
+      "frase_del_brief_insufficiente": "«La lista resta vuota se la disabilita' non e' nominata.»"
+    },
+    {
+      "caso": "Presentazione su template del progetto regionale 'Educare alla sicurezza' ma firmata dal Settore Protezione Civile della Citta' di Caserta: l'ho attribuita al comune.",
+      "frase_del_brief_insufficiente": "«materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina»"
+    }
+  ]
+}

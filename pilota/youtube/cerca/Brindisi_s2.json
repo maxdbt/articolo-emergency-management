@@ -1,0 +1,100 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "1KhrlGOJVKiCfFoOZA_w_7mIZCA",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 2,
+  "resultsPerPage": 2
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "sKy_jIDg3L2WWRrMfNsdj0ZMBl0",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "b6Bixu7hQSk"
+   },
+   "snippet": {
+    "publishedAt": "2014-11-10T14:58:28Z",
+    "channelId": "UCZhhrYLJabA4WERoXQjALaQ",
+    "title": "CRP Tg LIS n. 26 - ottobre 2014",
+    "description": "IN QUESTO NUMERO Sopralluogo alla Protezione civile Monitoraggio sulle spese dei gruppi Osservatorio sull'usura Corecom, ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/b6Bixu7hQSk/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/b6Bixu7hQSk/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/b6Bixu7hQSk/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/b6Bixu7hQSk/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/b6Bixu7hQSk/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Consiglio regionale del Piemonte",
+    "liveBroadcastContent": "none",
+    "publishTime": "2014-11-10T14:58:28Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "TxhiR6Lbf4-QhwUrH-K8IMIL5Xk",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "wOAE242UobA"
+   },
+   "snippet": {
+    "publishedAt": "2020-06-29T13:57:32Z",
+    "channelId": "UCqYrLE1EpCBnfWuoxRHh1mg",
+    "title": "Sanificazione locali ENS di Bologna",
+    "description": "Dimostrazione dei lavori di igiene e santificazione presso l'ENS di Bologna.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/wOAE242UobA/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/wOAE242UobA/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/wOAE242UobA/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/wOAE242UobA/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/wOAE242UobA/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "SP ENS BOLOGNA",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-06-29T13:57:32Z"
+   }
+  }
+ ],
+ "query": "Brindisi protezione civile LIS lingua dei segni"
+}

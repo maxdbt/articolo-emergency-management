@@ -1,0 +1,45 @@
+{
+  "comune": "Vibo Valentia",
+  "protocollo": "v0.3.2",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-21",
+  "prelievi_aggiuntivi": 13,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Sito io-comune (Volto): le pagine sono rese lato server ma gli elenchi sono caricati in JavaScript. La pagina 'Argomenti / Protezione civile' (aperta nel dossier) mostra i blocchi Novita', Uffici, Servizi, Documenti vuoti; anche gli elenchi di 'Regolamenti' e 'Documenti tecnici di supporto' risultano vuoti. Compensato in parte con la Mappa del sito (/sitemap, resa lato server: 1303 URL, completa per notizie/avvisi/comunicati ma ferma al terzo livello per documenti e servizi). Dalle notizie: avvisi di allerta meteo con chiusure e obblighi (contenuto del sistema di allerta), avvisi di carenza o sospensione idrica di servizio (Sorical) senza regole di risparmio, ordinanza di non potabilita' 2025, avviso sul Piano di emergenza esterna Meridionale Petroli 2026 con allegato solo in ZIP (non aperto: archivio e documento tecnico), questionario del progetto PRIN 'Refocusing' sulla percezione del rischio (partecipativo, non informativo), notizia di chiusura del progetto. Cartografia del Piano comunale di emergenza 2023 in 'Regolamenti': tavole tecniche, non artefatti. C2: canale YouTube 'Comune di Vibo Valentia', 46 video, tutti fuori tema; i video su Io non rischio a Vibo (2017) sono di testate e la campagna risulta delle associazioni di volontariato (Augustus), non del comune. C7: articolo ANSA sull'attivazione del COC per l'emergenza idrica (maggio 2026) bloccato da robots.txt."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [
+    {
+      "nome": "Avvisi di allerta meteo pubblicati sul sito e sui canali ufficiali Telegram e WhatsApp del Comune",
+      "url": "https://www.comune.vibovalentia.vv.it/novita/notizie/allerta-meteo-per-venerdi-6-febbraio-chiusura-per-scuole-parchi-e-cimiteri",
+      "canali": ["telegram", "altro: whatsapp, sito web"],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "Notizia 05/02/2026: allerta ARANCIONE, chiusura scuole, parchi e cimiteri, 'Obbligo per i cittadini di mettere in sicurezza oggetti esposti all'esterno ... Si invita la popolazione alla massima prudenza e a seguire gli aggiornamenti ufficiali del Comune'. Nel footer i link al 'Canale Telegram ufficiale' e al 'Canale WhatsApp ufficiale' del Comune (canali generici, non di protezione civile; non aperti). Nessuna dichiarazione per persone sorde o cieche."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.vibovalentia.vv.it/argomenti/protezione-civile", "motivo": "Sezione di protezione civile del sito: i blocchi Novita', Servizi e Documenti sono caricati in JavaScript e risultano vuoti nella copia lato server; verificare se elencano materiali informativi."},
+    {"dove": "https://www.comune.vibovalentia.vv.it/amministrazione/documenti-e-dati/atti-normativi/regolamenti", "motivo": "Elenco dei documenti caricato in JavaScript (vuoto per lo strumento): verificare se oltre alla cartografia del Piano 2023 ci sono documenti per la popolazione."},
+    {"dove": "https://www.ansa.it/calabria/notizie/2026/05/15/emergenza-idrica-a-vibo-valentia-attivato-il-centro-operativo-comunale_4c8243bf-a00d-4954-9340-449b7e93bb66.html", "motivo": "Emergenza idrica con COC attivato (maggio 2026), notizia bloccata da robots.txt: verificare se il comune ha diffuso regole per il risparmio d'acqua o indicazioni alla popolazione (nel sito non trovate)."},
+    {"dove": "https://www.comune.vibovalentia.vv.it/novita/avvisi/piano-di-emergenza-esterna-meridionale-petroli-s-r-l-via-amerigo-vespucci-n-65-vibo-valentia-frazione-marina-vv-codice-univoco-dt004-edizione-2026/documenti-allegati", "motivo": "Allegato ALLEGATIALPEE.zip non aperto (archivio): verificare se contiene una scheda di informazione alla popolazione proposta dal comune."}
+  ],
+  "esito": "E4_non_verificabile",
+  "motivazione_esito": "Nessun artefatto trovato. La sezione nota 'Argomenti / Protezione civile' e gli elenchi dei documenti sono resi in JavaScript e restano illeggibili per lo strumento (limite nostro): la Mappa del sito compensa per notizie, avvisi e comunicati (nessun materiale informativo trovato), non per servizi e documenti. Per v0.3.2 punto 6 l'esito e' E4, non E3.",
+  "dubbi": [
+    {
+      "caso": "La Mappa del sito resa lato server ha permesso di vedere tutte le notizie e gli avvisi, ma non i servizi e i documenti collegati all'argomento: non e' chiaro se la compensazione parziale di una sezione in JavaScript basti per E3. Ho scelto E4.",
+      "frase_del_brief_insufficiente": "Se una sezione nota è rimasta chiusa per un limite nostro (robots.txt, 403, sito in JavaScript, tetto di richieste non compensato da un tuo prelievo), l'esito è E4"
+    },
+    {
+      "caso": "Avvisi di allerta meteo pubblicati come notizie sul sito, con obblighi di comportamento (mettere in sicurezza oggetti esposti): li ho trattati come contenuto del sistema di allerta e non come materiale, perche' legati al singolo avviso.",
+      "frase_del_brief_insufficiente": "Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì."
+    }
+  ]
+}

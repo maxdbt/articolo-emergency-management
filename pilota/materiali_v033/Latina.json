@@ -1,0 +1,82 @@
+{
+  "comune": "Latina", "protocollo": "v0.3.3", "codificatore": "claude-opus-5-5", "data": "2026-11-23",
+  "revisione_di": "v0.3",
+  "prelievi_aggiuntivi": 7,
+  "canali": {"C1_sito": "esplorato", "C2_video": "esplorato", "C4_allertamento": "esplorato", "C7_motore": "esplorato",
+    "note": "Sito Magnolia (Design Italia), sitemap 404 ma 34 URL pertinenti e 75 richieste nel dossier. Argomento 'Protezione civile' (048) contiene solo comunicati di allerta/COC, l'ufficio, il piano, la pagina del Gruppo comunale. La sezione 'Protezione civile informa' della pagina Gruppo Comunale è una definizione generica delle attività di protezione civile (previsione, prevenzione, gestione, superamento) senza norme di comportamento: non registrata come artefatto. Ricerca interna del sito (5 prelievi, prima codifica: autoprotezione, opuscolo protezione civile, cosa fare terremoto, allertamento, rischio idrogeologico comportamenti): nessuna pagina di autoprotezione, nessun opuscolo; solo PEE Lanxess (piano della Prefettura in consultazione, annunciato da una notizia del comune: alla v0.3.3 l'autore non lo esclude piu, ma resta un piano tecnico e non un materiale divulgativo; PDF non aperto, troppo grande), notizie di allerta e pagina del Gruppo. Elenco siti tematici: nessun dominio di protezione civile. I comunicati di allerta (es. 'Allerta gialla per vento', 2 novembre 2026; 'Emergenza meteo... Avviso alla cittadinanza', 9 ottobre 2026) contengono raccomandazioni ('Si raccomanda di mettere in sicurezza vasi...') ma sono avvisi scritti: contenuto dell'avviso, non materiale. Restano comunicati scritti, non artefatti, anche i casi ora nel perimetro: incendio dello stabilimento Farla (2024, ordinanze a tutela della salute pubblica, inquinamento dell'aria) e ordinanza 'Ondate di calore e tutela degli animali' (2026). Piano comunale 2021 (allegati A-H) in pagina documenti: non artefatto; Allegato D 'Piano della formazione' è rivolto a Polizia locale, tecnici e volontari. YouTube: 3 canali comunali; sul tema la serie 'Emergenza Covid-19, il punto del Sindaco' (2020-2021) e il video 'DECRETO CURA ITALIA' (2020) sul Canale ufficiale; il LIVE 'Le cose in Comune - 9 aprile 2021' (dialogo moderato fra i sindaci di Latina e Milano sulla pandemia, con LIS) e trattato come evento, non come comunicazione di crisi; nessun video di autoprotezione. Pagina Facebook 'Gruppo Protezione Civile - Comune di Latina' trovata da C7: non aperta (vincolo). Nessun sistema di allertamento alla popolazione (SMS/app/telefonate) trovato sul sito né in C7. Revisione v0.3.3 senza prelievi."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.youtube.com/channel/UC_ZYEwE_n009Lunz0rVnC1A",
+      "provenienza": "Canale YouTube 'Comune di Latina Canale ufficiale' (dati del dossier, C2); es. video MtbB3sRCx5I, KP9Pt4F145A, zXlJEDbTZvE",
+      "canale": "C2", "titolo": "Emergenza Covid-19, il punto del Sindaco (serie, versioni con interprete LIS dichiarato)", "data": "2020-10-23 / 2021-05-29",
+      "tipo": "video", "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": true, "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Aggiornamenti in diretta del Sindaco alla popolazione sull'emergenza Covid-19 sul canale ufficiale del Comune: sopra soglia per v0.3.2-3 e v0.3.3-1.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 27,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "si", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Descrizioni: 'Aggiornamento in diretta del Sindaco ... sull'emergenza Covid-19 ... Interprete LIS: [nome interprete]' (27 video su 31 della serie)."
+    },
+    {
+      "url": "https://www.youtube.com/channel/UC_ZYEwE_n009Lunz0rVnC1A",
+      "provenienza": "Canale YouTube 'Comune di Latina Canale ufficiale' (dati del dossier, C2); video -taaXFUNs-8, E2vuFW6kAf4, _Fhm821jTKo, avf4m3LVm_0",
+      "canale": "C2", "titolo": "Emergenza Covid-19, il punto del Sindaco (serie, versioni senza LIS dichiarato in descrizione)", "data": "2020-11-04 / 2021-05-22",
+      "tipo": "video", "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": true, "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Stessa serie dell'artefatto precedente, registrata separatamente perché il formato LIS non è dichiarato nella descrizione; sopra soglia per v0.3.2-3 e v0.3.3-1.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Aggiornamento in diretta del Sindaco ... su emergenza epidemiologica e vaccino anti-Covid19. Con la partecipazione...' (descrizione troncata nel dossier, nessuna menzione LIS nel testo disponibile)."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=IM3YCaF4kH4",
+      "provenienza": "Canale YouTube 'Comune di Latina Canale ufficiale' (dati del dossier, C2)",
+      "canale": "C2", "titolo": "DECRETO CURA ITALIA", "data": "2020-03-20",
+      "tipo": "video", "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": true, "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Video del comune alla popolazione durante l'emergenza Covid sulle misure di sostegno, sul canale ufficiale (v0.3.2-3, v0.3.3-1). Contenuto economico e non di autoprotezione: vedi dubbi.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Descrizione: 'Emergenza coronavirus: misure a sostegno di imprese, lavoratori e famiglie.' (2 min 55 s, nessuna traccia di sottotitoli)."
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "Canale YouTube UC_ZYEwE_n009Lunz0rVnC1A, serie 'Emergenza Covid-19, il punto del Sindaco'", "motivo": "fmt_lis 'si' da descrizione dell'autore ('Interprete LIS: ...'): verificare la presenza effettiva dell'interprete in video; verificare anche i 4 video senza menzione e se i video sono ancora pubblici."},
+    {"dove": "https://www.youtube.com/watch?v=IM3YCaF4kH4", "motivo": "Verificare chi parla (sindaco, assessore, voce fuori campo), se c'e un interprete LIS o sottotitoli impressi."},
+    {"dove": "https://www.facebook.com/protezionecivilecomunelatina/", "motivo": "Pagina Facebook del Gruppo comunale di protezione civile, non apribile per vincolo: possibili materiali divulgativi non visti."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "L'esito E1 poggia sulla serie di dirette Covid-19 del Sindaco (2020-2021, 31 video, 27 con interprete LIS dichiarato) e sul video 'Decreto Cura Italia': alla v0.3.3 sono sopra soglia per regola esplicita (v0.3.2-3, v0.3.3-1), e il dubbio della prima codifica e risolto. Nessun materiale di autoprotezione, opuscolo o pagina di norme di comportamento prodotto dal comune fuori dall'emergenza Covid.",
+  "modifiche_revisione": [
+    {"regola": "v0.3.2-3, v0.3.3-1", "che_cosa": "Serie 'Emergenza Covid-19, il punto del Sindaco' (due artefatti), gia sopra soglia per lettura letterale con dubbio.", "effetto": "soglia confermata per regola; emergenza_sanitaria e comunicazione_di_crisi true. Risolve il primo dubbio della prima codifica; l'alternativa E3 non e piu in gioco."},
+    {"regola": "v0.3.2-3, v0.3.3-1", "che_cosa": "Video 'DECRETO CURA ITALIA' (20/03/2020) sul canale ufficiale, prima non registrato.", "effetto": "nuovo artefatto sopra soglia, emergenza_sanitaria e comunicazione_di_crisi true; formati non_accertato."},
+    {"regola": "v0.3.2-1", "che_cosa": "PEE Lanxess della Prefettura annunciato da una notizia del comune.", "effetto": "nessun artefatto: e un piano tecnico in consultazione, non un materiale divulgativo (motivazione aggiornata in note)."},
+    {"regola": "v0.3.3-5", "che_cosa": "Incendio Farla (inquinamento dell'aria) e ordinanza su caldo e animali, ora nel perimetro.", "effetto": "nessun artefatto: comunicati e ordinanze scritti, regolati come prima."},
+    {"regola": "v0.3.2-2", "che_cosa": "Campo delega.", "effetto": "'n/a' su tutti gli artefatti."}
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {"caso": "Video 'Decreto Cura Italia': comunicazione del comune ai cittadini durante il Covid, ma sulle misure economiche, non su comportamenti. Rientra fra i materiali dell'emergenza sanitaria o resta fuori per la condizione 1?", "frase_del_brief_insufficiente": "I materiali rientrano, comprese le dirette e le conferenze stampa del sindaco rivolte alla popolazione."},
+    {"caso": "LIVE 'Le cose in Comune - 9 aprile 2021': dialogo moderato fra due sindaci sulla gestione della pandemia, con interprete LIS, sul canale ufficiale. L'ho trattato come evento (non artefatto); potrebbe essere letto come diretta del sindaco alla popolazione durante il Covid.", "frase_del_brief_insufficiente": "comprese le dirette e le conferenze stampa del sindaco rivolte alla popolazione / notizie su eventi, convegni, esercitazioni"},
+    {"caso": "PEE Lanxess della Prefettura in consultazione pubblica, annunciato da una notizia del comune: proposto attivamente, ma e un piano. Se contiene una sezione di informazione alla popolazione, conta?", "frase_del_brief_insufficiente": "Un materiale di un altro ente ... è sopra soglia se il comune lo propone attivamente ai cittadini: lo linka o lo incorpora in una sua pagina, lo annuncia in una sua notizia"},
+    {"caso": "Comunicati di allerta pubblicati sul sito con raccomandazioni di comportamento: non c'è un 'sistema' di allertamento (SMS/app) a cui attribuirle; li ho lasciati in nota, senza voce in sistemi_allerta.", "frase_del_brief_insufficiente": "Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì."}
+  ]
+}

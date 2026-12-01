@@ -1,0 +1,407 @@
+{
+  "comune": "Chieti",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-26",
+  "revisione_di": "v0.3.3",
+  "prelievi_aggiuntivi": 8,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "nessun sistema di allertamento comunale trovato",
+    "C7_motore": "esplorato",
+    "note": "Prelievi: 6 nella prima codifica, 1 in revisione (homepage del portale Io non rischio linkato dal comune). C1: pagine HTML del sito WordPress esplorate per intero (argomenti 'protezione civile' e 'risposta alle emergenze', documenti pubblici, notizie, sitemap; 4 ricerche interne: allerta, norme di comportamento, opuscolo, consigli). Tutti i PDF del sito sono esclusi da robots.txt (regola /*.pdf): 17 PDF non aperti, fra cui il piano di emergenza, 'Il Piano in sintesi' (piano pluriennale contro il dissesto, presentato in una notizia: per contesto e' un documento di programmazione degli interventi, non di comportamenti), il 'quaderno incendi' e il 'vademecum aca per la cittadinanza' (ora artefatti bloccati, v. sotto). Il vecchio sito comune.chieti.gov.it (pagina 'Direzione Protezione Civile' trovata in C7) non e' raggiungibile: robots.txt non verificabile (URLError), nessuna richiesta inviata. Non sono artefatti: la notizia 'Incendio a Filippone, avviso alla cittadinanza' (07/08/2026) con precauzioni puntuali durante l'evento (comunicato scritto su evento in corso, regola invariata in v0.3.3); le ordinanze (fra cui l'ordinanza antincendio e l'ordinanza 'animali di affezione' sulle ondate di calore, ora nel perimetro ma atti e non materiali); le schede di censimento per volontariato e mezzi; il regolamento. La notizia del 23/06/2026 su 'Io non rischio' riporta poche norme di comportamento antincendio nel testo, linka il sito nazionale della campagna e allega il 'quaderno incendi'. La notizia sull'ordinanza antincendio annuncia che sul sito 'verranno diffusi i materiali della campagna nazionale Io non rischio e il Vademecum ... realizzato da Anci e dal Corpo nazionale dei Vigili del fuoco' e linka anch'essa il sito della campagna; il Vademecum Anci/VVF non risulta linkato da nessuna pagina aperta. C2: canale 'Comune Chieti' (15 video letti, 2 in tema: videomessaggi del sindaco 2021 su emergenza caldo e contagi, ora sopra soglia per le regole v0.3.2-3 e v0.3.3-1; nessuna descrizione). Gli altri video sono di associazioni, emittenti e privati. Revisione v0.3.4: un prelievo sulla pagina comunale dell'ordinanza contingibile per la sospensione dell'erogazione idrica (09/04/2026), linkata dalla notizia sull'interruzione idrica: contiene le ordinanze n. 330 e 331/2026 (divieto di uso potabile), le revoche e un'ordinanza successiva di divieto di uso potabile senza bollitura in alcune vie. Le ordinanze sull'acqua, sulla prevenzione degli incendi estivi (n. 1/2026) e sugli animali d'affezione durante le ondate di calore (n. 4/2026) diventano materiali (v0.3.4-7). L''Ordinanza protezione civile' allegata alla notizia sullo stato di emergenza per il maltempo di marzo-aprile 2026 (PDF escluso da robots.txt) non ha un'etichetta che ne dica il contenuto: messa in da_verificare_umano. I due videomessaggi del sindaco del 2021, senza descrizione, passano a 'contenuto non accertato' (v0.3.4-1/2)."
+  },
+  "artefatti": [
+    {
+      "url": "https://iononrischio.protezionecivile.it/it/",
+      "provenienza": "linkato da https://comune.chieti.it/novita/io-non-rischio-la-campagna-nazionale-di-protezione-civile-per-la-prevenzione-degli-incendi-boschivi/ ('Sito nazionale campagna Io non rischio') e dalla notizia sull'ordinanza antincendio del 23/06/2026 ('leggi la campagna di prevenzione')",
+      "canale": "C1",
+      "titolo": "Io non rischio - Buone pratiche di Protezione Civile (portale della campagna)",
+      "data": "2026-06-23",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Dipartimento della Protezione Civile (campagna Io non rischio)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "raccolta di altro ente linkata da due notizie del comune che invitano i cittadini a informarsi (v0.3.2-1, v0.3.3-7): schede 'cosa fare' per rischio, video, sfogliabile",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [
+        "en"
+      ],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "notizia del comune: 'Nel link la campagna nazionale, clicca e conosci temi e info'; homepage del portale: sezioni 'Preparati' per otto rischi, 'Cosa fare - Terremoto', versione ENG. Solo la homepage e' stata aperta."
+    },
+    {
+      "url": "https://comune.chieti.it/wp-content/uploads/2026/06/381aae3e-f76e-4acb-b56e-a2cd56f329fb.pdf",
+      "provenienza": "allegato e link nella notizia https://comune.chieti.it/novita/io-non-rischio-la-campagna-nazionale-di-protezione-civile-per-la-prevenzione-degli-incendi-boschivi/",
+      "canale": "C1",
+      "titolo": "quaderno incendi / 'Clicca per leggere i quaderni della prevenzione'",
+      "data": "2026-06-23",
+      "tipo": "opuscolo",
+      "autore": "altro_ente",
+      "ente": "non accertato (allegato a una notizia sulla campagna nazionale Io non rischio; PDF non apribile)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "materiale proposto attivamente in una notizia del comune; l'etichetta ('quaderni della prevenzione', rischio incendi) ne stabilisce la funzione; sopra soglia qualunque sia l'autore (v0.3.2-1)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'In allegato e nel link che segue i quaderni della prevenzione. Clicca per leggerlo' - PDF escluso da robots.txt (regola /*.pdf)"
+    },
+    {
+      "url": "https://comune.chieti.it/wp-content/uploads/2026/04/90c3e8bd-9414-4925-8aa1-c7333e8cf784.pdf",
+      "provenienza": "allegato alla notizia https://comune.chieti.it/novita/sospensione-idrica-ecco-cosa-c-da-sapere-su-regole-tempi-e-rifornimenti-in-citt/",
+      "canale": "C1",
+      "titolo": "vademecum aca per la cittadinanza",
+      "data": "2026-04-12",
+      "tipo": "opuscolo",
+      "autore": "altro_ente",
+      "ente": "ACA (gestore del servizio idrico)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "materiale di altro ente allegato a una notizia del comune durante una sospensione idrica gestita con il COC attivo (crisi idrica nel perimetro, v0.3.2.1; proposto attivamente, v0.3.2-1); l'etichetta 'vademecum per la cittadinanza' basta a stabilirne la funzione",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "notizia: 'Invito i cittadini a rispettare con scrupolo le prescrizioni e i consigli diffusi dagli enti competenti'; 'Allegati vademecum aca per la cittadinanza' - PDF escluso da robots.txt"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=DaGWiHZF7aw",
+      "provenienza": "canale YouTube 'Comune Chieti' (UCOeDY9AM_pAkZ0TFys2ZyHQ), dal dossier",
+      "canale": "C2",
+      "titolo": "Il sindaco Diego Ferrara fa il punto sulla situazione contagi.",
+      "data": "2021-07-05",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "contenuto non accertato (v0.3.4-2): videomessaggio del sindaco durante l'emergenza Covid, senza descrizione e non visionabile da questa rete: non si può stabilire se dà informazioni utili ad agire. In v0.3.3 sopra soglia per il formato.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "titolo del video; nessuna descrizione; nessuna traccia di sottotitoli caricata; video non visionabile da questa rete"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Wp0OF5BK9aM",
+      "provenienza": "canale YouTube 'Comune Chieti' (UCOeDY9AM_pAkZ0TFys2ZyHQ), dal dossier",
+      "canale": "C2",
+      "titolo": "Il sindaco Diego Ferrara sull'emergenza caldo",
+      "data": "2021-07-26",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "contenuto non accertato (v0.3.4-1): videomessaggio del sindaco 'sull'emergenza caldo', senza descrizione e non visionabile da questa rete: non si può stabilire se dà informazioni utili ad agire. In v0.3.3 sopra soglia per il formato.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "titolo del video; nessuna descrizione; nessuna traccia di sottotitoli caricata; video non visionabile da questa rete"
+    },
+    {
+      "url": "https://comune.chieti.it/novita/ordinanza-contingibile-ed-urgente-per-la-sospensione-dellerogazione-idrica-e-misure-conseguenti-comune-di-chieti/",
+      "provenienza": "pagina comunale dell'ordinanza (09/04/2026, aperta con un prelievo), linkata dalla notizia 'Interruzione idrica, ecco cosa c'è da sapere' (12/04/2026): PDF 'LEGGI L'ORDINANZA' sul sito (escluso da robots.txt), Ordinanza n. 330 su gazzettaamministrativa.it, revoche (n. 333 e precisazioni) e 'Ordinanza del Sindaco Legnini per il temporaneo divieto di uso potabile ... senza previa bollitura'",
+      "canale": "C1",
+      "titolo": "Ordinanze contingibili e urgenti per la sospensione dell'erogazione idrica e il divieto di uso potabile dell'acqua (n. 330 e 331/2026, ordinanza successiva di divieto senza bollitura), con le revoche",
+      "data": "2026-04-09 / 2026",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "ordinanza con prescrizioni (v0.3.4-7, acqua potabile): divieto di uso potabile e alimentare dell'acqua di rete fino alla certificazione ASL, con la pagina comunale che ne riporta le prescrizioni, i punti di rifornimento e il numero del COC.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 3,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "fragilita",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "«l'acqua distribuita dalla rete idrica non dovrà essere impiegata per: uso potabile; preparazione di alimenti e bevande ... igiene orale e lavaggio del viso»; «RIFORNIMENTO ACQUA POTABILE SOGGETTI FRAGILI. Per i soggetti impossibilitati a recarsi presso i punti di rifornimento è disponibile un servizio a domicilio»; testi delle ordinanze (PDF) non aperti."
+    },
+    {
+      "url": "https://comune.chieti.it/novita/prevenzione-incendi-estivi-ordinanza-del-sindaco-giovanni-legnini-a-tutela-del-territorio-e-della-pubblica-incolumit-atto-necessario-nelle-more-dei-provvedimenti-regionali/",
+      "provenienza": "notizia del comune (23/06/2026) con link 'leggi l'ordinanza' all'albo su gazzettaamministrativa.it (ordinanza_n._1.pdf, non aperta)",
+      "canale": "C1",
+      "titolo": "Ordinanza sindacale n. 1/2026: disposizioni per la prevenzione degli incendi durante la stagione estiva 2026",
+      "data": "2026-06-23",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "ordinanza con prescrizioni (v0.3.4-7, incendi): divieti e obblighi per la stagione estiva, emessa 'a causa delle elevate temperature di questi giorni', con la notizia che ne riporta i contenuti; vedi dubbi sul requisito 'in un'emergenza'.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Notizia: «è vietato accendere fuochi all'aperto, bruciare stoppie, residui vegetali ... abbandonare mozziconi di sigaretta ... I proprietari ... sono tenuti a provvedere alla pulizia della vegetazione secca»; PDF dell'ordinanza non aperto."
+    },
+    {
+      "url": "https://comune.chieti.it/wp-content/uploads/2026/07/07e0abf4-7f3b-4f3d-bd70-eabfffb2b815.pdf",
+      "provenienza": "allegato 'Ordinanza animali di affezione' alla notizia https://comune.chieti.it/novita/ondate-di-calore-e-benessere-animale-il-sindaco-legnini-firma-lordinanza-per-proteggere-i-cani-e-gli-animali-daffezione-dal-caldo-estivo-lassessore-stella-tutela-necessaria/ (24/07/2026)",
+      "canale": "C1",
+      "titolo": "Ordinanza sindacale n. 4 del 24 luglio 2026: tutela degli animali d'affezione durante le ondate di calore",
+      "data": "2026-07-24",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "ordinanza con prescrizioni (v0.3.4-7, caldo e animali domestici): prescrizioni ai detentori di animali per le ondate di calore, riportate nella notizia del comune; PDF escluso da robots.txt.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Notizia: «Gli animali tenuti all'esterno devono disporre costantemente di acqua fresca e pulita ... È fatto assoluto divieto di detenere ... animali su balconi, terrazze o spazi esterni esposti direttamente ai raggi solari»; PDF bloccato (regola /*.pdf)."
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://questure.poliziadistato.it/it/Chieti/articolo/106259b27b96cb983516219822",
+      "ente": "Questura di Chieti / ENS",
+      "formato": "progetto S.O.S. Sordi: richiesta di emergenza al 113 via e-mail per persone sorde (canale bidirezionale di emergenza, non del comune e non linkato da pagine del comune; trovato solo dal motore di ricerca)"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://comune.chieti.it/wp-content/uploads/2026/06/381aae3e-f76e-4acb-b56e-a2cd56f329fb.pdf (linkato da https://comune.chieti.it/novita/io-non-rischio-la-campagna-nazionale-di-protezione-civile-per-la-prevenzione-degli-incendi-boschivi/)",
+      "motivo": "PDF 'quaderno incendi' / 'quaderni della prevenzione' bloccato da robots.txt: verificare autore (comune, campagna nazionale o altro ente), contenuto e formati."
+    },
+    {
+      "dove": "https://comune.chieti.it/wp-content/uploads/2026/04/90c3e8bd-9414-4925-8aa1-c7333e8cf784.pdf (allegato alla notizia sulla sospensione idrica del 12/04/2026)",
+      "motivo": "'vademecum aca per la cittadinanza' bloccato da robots.txt: verificare contenuto (comportamenti durante la sospensione e la fase di non potabilita') e formati."
+    },
+    {
+      "dove": "https://comune.chieti.it/wp-content/uploads/2026/10/e56c7a36-14b3-48bf-9759-71d4bb819750.pdf",
+      "motivo": "'Il Piano in sintesi' bloccato da robots.txt: verificare che sia solo sintesi tecnica del piano contro il dissesto e non contenga una parte divulgativa con comportamenti."
+    },
+    {
+      "dove": "video YouTube Wp0OF5BK9aM e DaGWiHZF7aw (canale Comune Chieti, 2021)",
+      "motivo": "videomessaggi del sindaco senza descrizione, non visionabili da questa rete: verificare contenuto, sottotitoli impressi, interprete LIS."
+    },
+    {
+      "dove": "http://www.comune.chieti.gov.it/index.php/direzione-protezione-civile.html",
+      "motivo": "vecchio sito con pagina 'Direzione Protezione Civile': robots.txt non verificabile (URLError), sezione nota rimasta chiusa per un limite nostro."
+    },
+    {
+      "dove": "https://comune.chieti.it/wp-content/uploads/2026/05/f826f63f-80ce-4bf7-b58e-a1457fbbf1b8.pdf (allegato alla notizia sullo stato di emergenza per gli eventi meteorologici di marzo e aprile 2026)",
+      "motivo": "v0.3.4-7: 'Ordinanza protezione civile' esclusa da robots.txt, etichetta senza contenuto: verificare se dà prescrizioni ai cittadini (allora artefatto sopra soglia) o riguarda solo danni e procedure."
+    },
+    {
+      "dove": "https://comune.chieti.it/wp-content/uploads/2026/04/e66b5af5-0f51-4a33-a4e0-8484a561342d.pdf ; https://ww2.gazzettaamministrativa.it/opencms/opencms/_gazzetta_amministrativa/albo_pretorio/_abruzzo/_comuni/_chieti/ordinanze/2026/Pratica_1782213501113/ordinanza_n._1.pdf",
+      "motivo": "v0.3.4-7: testi delle ordinanze sull'acqua e sugli incendi non aperti (robots.txt, albo esterno): verificare formato e testo estraibile."
+    }
+  ],
+  "esito_precedente": "E1_sopra_soglia",
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Sei artefatti sopra soglia (prima cinque): il portale Io non rischio e il 'quaderno incendi' proposti attivamente da notizie del comune, il vademecum ACA allegato alla notizia sulla sospensione idrica, e con la v0.3.4-7 le ordinanze comunali sull'acqua non potabile (aprile 2026), sulla prevenzione degli incendi estivi e sugli animali d'affezione durante il caldo. I due videomessaggi del sindaco del 2021 (Covid e caldo) passano sotto soglia per contenuto non accertato (v0.3.4-1/2). Tre artefatti sopra soglia sono bloccati da robots.txt; nessun formato accessibile accertato.",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-2",
+      "che_cosa": "Videomessaggio del sindaco 'fa il punto sulla situazione contagi' (2021), senza descrizione.",
+      "effetto": "Da sopra a sotto soglia, 'contenuto non accertato'; emergenza_sanitaria resta true; voce di verifica umana già presente."
+    },
+    {
+      "regola": "v0.3.4-1",
+      "che_cosa": "Videomessaggio del sindaco 'sull'emergenza caldo' (2021), senza descrizione.",
+      "effetto": "Da sopra a sotto soglia, 'contenuto non accertato'; voce di verifica umana già presente."
+    },
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "Ordinanze sulla sospensione idrica e il divieto di uso potabile (n. 330 e 331/2026, divieto senza bollitura, revoche), prima non registrate; pagina dell'ordinanza aperta con un prelievo.",
+      "effetto": "Nuovo artefatto sopra soglia (serie di 3), formati dei testi non accertati, fragilità nominata in chiave assistenziale (servizio a domicilio per i soggetti fragili)."
+    },
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "Ordinanza antincendio n. 1/2026 e ordinanza 'animali di affezione' n. 4/2026, in v0.3.3 'atti e non materiali'.",
+      "effetto": "Due nuovi artefatti sopra soglia (il secondo bloccato da robots.txt), formati non accertati."
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "Aggiunto fmt_audiodescrizione a tutti gli artefatti.",
+      "effetto": "non_accertato sui due video, n/a sugli altri; nessun dichiarato."
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "Cercati altri link del comune a siti di altri enti.",
+      "effetto": "Solo Io non rischio (già artefatto) e l'albo su gazzettaamministrativa.it (atti, non materiali): nessun artefatto nuovo."
+    },
+    {
+      "regola": "v0.3.4-4/6/8/9",
+      "che_cosa": "Aria, coproduzione, registro tecnico, emergenza_sanitaria.",
+      "effetto": "Nessun materiale sull'aria; vademecum ACA resta altro_ente (nessuna attribuzione al comune); 'Il Piano in sintesi' resta non registrato (programmazione degli interventi); emergenza_sanitaria true solo sul video Covid."
+    }
+  ],
+  "errori_segnalati": [
+    {
+      "dove": "artefatti 'quaderno incendi' e 'vademecum aca per la cittadinanza'",
+      "che_cosa": "testo_estraibile 'non_accertato' è fuori dalla lista dello schema (si|parziale|no|n/a): corretto in 'n/a' (PDF non aperto per robots.txt), come già segnalato nei dubbi della v0.3.3."
+    }
+  ],
+  "dubbi": [
+    {
+      "caso": "Videomessaggio del sindaco 'sull'emergenza caldo' (luglio 2021): codificato come comunicazione di crisi. Le ondate di calore sono rischio di protezione civile ordinario, e l'elenco della regola non le nomina.",
+      "frase_del_brief_insufficiente": "Dirette, conferenze stampa e videomessaggi del sindaco o del comune alla popolazione durante un'emergenza in corso (alluvione, piena, terremoto, incendio, oltre al Covid) (non dice se un'ondata di calore chiamata 'emergenza' dal titolo sia un'emergenza in corso)"
+    },
+    {
+      "caso": "Vademecum ACA: sospensione idrica programmata per lavori sulla rete, gestita con COC attivo, autobotti e divieto di uso potabile. L'ho trattata come crisi idrica.",
+      "frase_del_brief_insufficiente": "Crisi idrica (siccita', razionamenti, regole per il risparmio d'acqua): rientra nel perimetro (non dice se un'interruzione programmata del servizio con COC attivo sia crisi idrica)"
+    },
+    {
+      "caso": "'quaderno incendi' bloccato: autore ignoto, l'ho codificato altro_ente perche' allegato a una notizia sulla campagna nazionale; potrebbe essere del comune.",
+      "frase_del_brief_insufficiente": "autore: comune|intercomunale|coproduzione_associazione|coproduzione_ente|associazione|altro_ente (lo schema non ammette un autore non accertato)"
+    },
+    {
+      "caso": "Per i due PDF bloccati da robots.txt testo_estraibile è ora 'n/a' (correzione di un valore fuori schema), ma nessuno dei valori ammessi è vero per un PDF non aperto.",
+      "frase_del_brief_insufficiente": "testo_estraibile: si|parziale|no|n/a"
+    },
+    {
+      "caso": "La notizia comunale 'Io Non Rischio' del 23/06/2026 contiene nel testo norme di comportamento antincendio (non gettare mozziconi, segnalare focolai, cercare una via di fuga). La prima codifica non l'ha considerata artefatto; ho conservato il giudizio perche' le regole nuove non lo toccano.",
+      "frase_del_brief_insufficiente": "Non sono artefatti affatto: ... notizie su eventi, convegni, esercitazioni (non dice se una notizia di campagna, non su un evento, che contiene norme di comportamento sia un artefatto)"
+    },
+    {
+      "caso": "L'ordinanza antincendio n. 1/2026 è preventiva per la stagione estiva, anche se motivata dalle temperature elevate di quei giorni: l'ho registrata sopra soglia perché il brief di revisione elenca gli incendi fra le emergenze da cercare.",
+      "frase_del_brief_insufficiente": "«le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza»: non dice se un'ordinanza stagionale di prevenzione sia 'in un'emergenza'."
+    },
+    {
+      "caso": "Per le tre ordinanze nuove il testo dell'atto non è stato aperto (robots.txt o albo esterno), ma le notizie del comune ne riportano le prescrizioni: le ho registrate come artefatti visti nel contenuto e non nei formati, senza noto_da_resoconto.",
+      "frase_del_brief_insufficiente": "v0.3.4-7 «L'ordinanza conta come materiale»: non dice se il materiale sia l'atto o la pagina del comune che ne divulga le prescrizioni, né quali formati giudicare."
+    }
+  ]
+}

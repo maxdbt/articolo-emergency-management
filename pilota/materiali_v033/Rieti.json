@@ -1,0 +1,261 @@
+{
+  "comune": "Rieti",
+  "protocollo": "v0.3.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-24",
+  "revisione_di": "v0.3.2",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "nessun sistema di allertamento comunale trovato",
+    "C7_motore": "esplorato",
+    "note": "Sito WordPress con tema Designers Italia. Il raccoglitore ha raggiunto il tetto di 100 richieste; ho confrontato le sitemap archiviate con le pagine aperte: nessuna pagina di protezione civile o di rischio rimasta chiusa (le corrispondenze residue sono notizie su eventi e lavori). Il sito non ha una sezione di protezione civile con materiali: la pagina argomento elenca solo notizie e l'Ufficio Protezione Civile; la categoria servizi 'Giustizia e sicurezza pubblica' restituisce 0 servizi. Le vecchie pagine di protezione civile (sito precedente) rispondono 404. La pagina dell'Ufficio Protezione Civile linka una cartella Google Drive con i documenti del Piano di emergenza (Relazione_e_Allegati, Tavole, Elenco materiali): documenti tecnici del piano, aperto solo l'indice. Canale YouTube del comune 'Comune di Rieti - Comunicazione' letto dal raccoglitore (329 video)."
+  },
+  "artefatti": [
+    {
+      "url": "https://comune.rieti.it/novita/allerta-arancione-per-vento-i-comportamenti-da-adottare-per-ridurre-i-rischi/",
+      "provenienza": "dossier C1, copia archiviata letta per intero",
+      "canale": "C1",
+      "titolo": "Allerta arancione per vento: i comportamenti da adottare per ridurre i rischi",
+      "data": "2026-02-19",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "Comune di Rieti",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "pagina del comune, argomento Protezione civile, con elenco di comportamenti di autoprotezione per il rischio vento",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Per prevenire i rischi associati al forte vento sono fondamentali i corretti comportamenti di autoprotezione da adottare: - evitare, se possibile, di sostare all'aperto…»"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=o-A1lNsIfsM",
+      "provenienza": "dossier C2, canale ufficiale Comune di Rieti - Comunicazione",
+      "canale": "C2",
+      "titolo": "Covid19: info utili a cura del C.O.C. - Centro Operativo Comunale - del Comune di Rieti.",
+      "data": "2020-12-11",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Comune di Rieti (COC); realizzato dai volontari delle associazioni di protezione civile",
+      "delega": "non_accertato",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "video del comune (COC) con indicazioni per la popolazione durante l'emergenza Covid in corso, sul canale ufficiale (v0.3.2 n.3; v0.3.3-1: per il Covid valgono entrambi i campi)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«i volontari delle associazioni di Protezione civile hanno realizzato un video con indicazioni utili nella battaglia quotidiana contro il Coronavirus-COVID19»"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Z0yZNvaOZ_Y",
+      "provenienza": "dossier C2, canale ufficiale Comune di Rieti - Comunicazione",
+      "canale": "C2",
+      "titolo": "Piano Ondate di Calore 2022 della Asl di Rieti",
+      "data": "2022-06-30",
+      "tipo": "video",
+      "autore": "altro_ente",
+      "ente": "ASL Rieti",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "video informativo della ASL sulle ondate di calore, pubblicato dal comune sul suo canale ufficiale (proposto attivamente, v0.3.2 n.1)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "fragilita",
+      "orientamento": [
+        "autoprotettivo"
+      ],
+      "evidenza": "«un video della ASL di Rieti per il Piano Ondate di calore 2022, rivolto in particolare alle fasce più fragili della popolazione»"
+    },
+    {
+      "url": "http://www.comune.rieti.it/article/15/12/noi-la-protezione-civile-un-opuscolo-informativo-rivolto-tutti-i-cittadini",
+      "provenienza": "dossier, sezione ostacoli: comunicato del vecchio sito noto dall'etichetta del link, oggi HTTP 404",
+      "canale": "C1",
+      "titolo": "NOI LA PROTEZIONE CIVILE: un opuscolo informativo rivolto a tutti i cittadini",
+      "data": "2015-12 (dall'URL)",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "ente": "Comune di Rieti",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "opuscolo informativo attestato da un comunicato del comune come rivolto a tutti i cittadini; il comunicato oggi risponde 404 (fatto del comune) e l'opuscolo non è online",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "etichetta del link: «NOI LA PROTEZIONE CIVILE: un opuscolo informativo rivolto a tutti i cittadini | Comune di Rieti»"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=tuhIYo0YleA",
+      "provenienza": "dossier C2 (trovato dalla ricerca), canale ufficiale Comune di Rieti - Comunicazione",
+      "canale": "C2",
+      "titolo": "Protezione Civile: il ringraziamento dell'assessore Domeniconi ai volontari in campo per il maltempo",
+      "data": "2021-01-09",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Comune di Rieti - Assessorato alla Protezione Civile (dal COC)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "videomessaggio del comune dal COC durante un'allerta maltempo in corso (v0.3.3-1); vedi dubbi",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Descrizione: «Proseguono i bollettini di allerta per il maltempo che da giorni interessa anche il territorio reatino. Dal Centro Operativo Comunale di Rieti le dichiarazioni e il ringraziamento ai volontari in campo, da parte dell'assessore alla Protezione Civile». Durata 30 s; nessuna traccia di sottotitoli."
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://www.youtube.com/watch?v=JA4rl94AE9E",
+      "ente": "Abili a Proteggere (Glossario di protezione civile in LIS, termine Dicomac)",
+      "formato": "LIS; trovato solo dalla ricerca, non linkato dal comune"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://drive.google.com/drive/folders/1QKfRQWLCZSfyusQJ85HbePIsX1aqSkBh",
+      "motivo": "cartella del Piano di emergenza linkata dalla pagina Ufficio Protezione Civile; Relazione_e_Allegati e Tavole non aperti: verificare se fra gli allegati c'è un materiale per la popolazione (resterebbe sotto soglia se solo allegato del piano)"
+    },
+    {
+      "dove": "https://comune.rieti.it/servizi-categoria/giustizia-e-sicurezza-pubblica/",
+      "motivo": "la categoria dichiara 'Polizia municipale, tribunale e Protezione civile' ma restituisce '0 servizi trovati': lista forse caricata in JavaScript"
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Cinque artefatti sopra soglia: una pagina-notizia del comune con norme di autoprotezione per il vento (2026), un video Covid del COC sul canale del comune, un video ASL sulle ondate di calore pubblicato dal comune sul suo canale, un videomessaggio dell'assessore dal COC durante l'allerta maltempo del gennaio 2021 (comunicazione di crisi), un opuscolo del 2015 noto solo dal titolo di un comunicato oggi 404. Nessun formato accessibile accertato. Il sito non ha una sezione di protezione civile con materiali; nessun sistema di allertamento comunale trovato.",
+  "dubbi": [
+    {
+      "caso": "La pagina 'Allerta arancione per vento: i comportamenti da adottare' è una notizia legata a un'allerta specifica, ma è una pagina del sito comunale (non un avviso inviato da un sistema) con un elenco di comportamenti di autoprotezione. L'ho registrata come materiale sopra soglia.",
+      "frase_del_brief_insufficiente": "«Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì.» e «Non sono artefatti affatto: … notizie su eventi»"
+    },
+    {
+      "caso": "Opuscolo 'NOI LA PROTEZIONE CIVILE' del 2015: lo conosco solo dall'etichetta del link al comunicato, che oggi risponde 404. Registrato come noto da resoconto e sopra soglia; il campo raggiungibilita ammette solo verificata|bloccata_da_noi, ho messo 'verificata' perché il 404 è un fatto del comune.",
+      "frase_del_brief_insufficiente": "«Se un comunicato del comune attesta un opuscolo che non è online, registralo come artefatto con noto_da_resoconto: true» (non dice se basta il solo titolo del comunicato, né come trattare un comunicato oggi 404)"
+    },
+    {
+      "caso": "Videomessaggio di 30 secondi dell'assessore alla Protezione civile dal COC durante l'allerta maltempo (gennaio 2021): sono 'dichiarazioni' e un ringraziamento ai volontari, non e' chiaro quanto sia rivolto alla popolazione. Registrato sopra soglia come comunicazione di crisi.",
+      "frase_del_brief_insufficiente": "Dirette, conferenze stampa e videomessaggi del sindaco o del comune alla popolazione durante un'emergenza in corso"
+    },
+    {
+      "caso": "Video ASL sulle ondate di calore 'rivolto in particolare alle fasce più fragili della popolazione': orientamento autoprotettivo, perche' i fragili sono i destinatari diretti, non oggetto dell'aiuto altrui.",
+      "frase_del_brief_insufficiente": "Orientamento: si registra anche quando disabilita_nominata = fragilita."
+    },
+    {
+      "caso": "Notizia sul virus West Nile (2025, 'nessuna situazione emergenziale', misure di prevenzione): lasciata fuori come nella prima codifica. Il West Nile circola fra uccelli e zanzare ma colpisce le persone: non so se rientri fra le 'epidemie animali'.",
+      "frase_del_brief_insufficiente": "rientrano anche ... le epidemie animali (es. peste suina africana)"
+    }
+  ],
+  "note": "Non registrati come artefatti: notizia West Nile (2025) con misure di prevenzione sanitaria (argomento igiene pubblica, non protezione civile); schede dei progetti di Servizio civile 'Senza rischi la consapevolezza in azione' e 'Protezione civile strumento di assistenza e sostegno' (documenti amministrativi; il primo prevede la futura produzione di brochure e info-point); notizie su COC, piano, esercitazioni, 'Sicuri insieme' di Cittadinanzattiva. Il comune ha un canale Telegram generale (t.me/comunerieti) non dichiarato come sistema di allertamento. La pagina dell'Ufficio Protezione Civile pubblica i numeri del COC. Le pagine del sito hanno un pulsante 'Ascolta' generico del tema, non un formato del materiale.",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.3-1",
+      "che_cosa": "video Covid 'info utili a cura del C.O.C.' (2020), gia' sopra soglia con emergenza_sanitaria = true",
+      "effetto": "comunicazione_di_crisi = true"
+    },
+    {
+      "regola": "v0.3.3-1",
+      "che_cosa": "aggiunto dal canale del Comune (dati del dossier) il videomessaggio dell'assessore dal COC durante l'allerta maltempo del 9/1/2021",
+      "effetto": "+1 artefatto sopra soglia (comunicazione_di_crisi = true)"
+    },
+    {
+      "regola": "v0.3.3-1 (schema)",
+      "che_cosa": "campo comunicazione_di_crisi aggiunto agli altri artefatti; la pagina 'Allerta arancione per vento' e' un comunicato scritto, regolato come prima",
+      "effetto": "false"
+    },
+    {
+      "regola": "v0.3.3-6",
+      "che_cosa": "video ASL Piano ondate di calore (fragilita: 'rivolto in particolare alle fasce più fragili')",
+      "effetto": "orientamento da [] a ['autoprotettivo']"
+    },
+    {
+      "regola": "v0.3.2-2, v0.3.3-3, v0.3.3-4, v0.3.3-5, v0.3.3-7",
+      "che_cosa": "ricontrollati: il video Covid e' del COC (gia' autore comune); nessun portale di fornitore, nessun materiale cofirmato, nessuna raccolta di altro ente linkata (il glossario LIS resta trovato solo dalla ricerca); perimetro: nessun materiale su ordigni, aria, animali, crisi idrica; West Nile lasciato fuori (vedi dubbi)",
+      "effetto": "nessuna variazione"
+    }
+  ],
+  "errori_segnalati": [
+    {
+      "dove": "artefatti[1] (video Covid del COC), campo delega",
+      "che_cosa": "delega = non_accertato su un artefatto con autore = comune: per lo schema delega serve alle associazioni; qui il video e' 'su iniziativa del C.O.C.' e varrebbe n/a. Non corretto, segnalato."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "comune": "Milano", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-17",
+  "prelievi_aggiuntivi": 0,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "www.comune.milano.it, www2.comune.milano.it, servizicrm.comune.milano.it (FAQ del centro di supporto) e partecipazione.comune.milano.it rispondono HTTP 403 a ogni richiesta, home e sitemap comprese (28 ostacoli nel dossier, confermati in due raccolte del 31/10 e del 10/11): limite nostro. Per la regola 3 non ho cercato altre vie: in particolare non ho aperto il risultato C7 'Protezione civile - Comune di Milano' su milanoabitare.org, che ha la struttura di URL del portale comunale e sarebbe un alias/copia. Raggiungibili solo allertaprotezionecivile.comune.milano.it (modulo di iscrizione al sistema di allerta) e volontariato.comune.milano.it (nessun segnale). Il PDF sslcommil.comune.milano.it 'Piano per Emergenze' e' il piano di gestione delle emergenze sui luoghi di lavoro del Comune (art. 43 D.Lgs. 81/08), rivolto al datore di lavoro e ai dipendenti: non e' un artefatto. Canale YouTube 'Ufficio stampa Comune di Milano' letto (897 video): nessun video informativo di protezione civile; i 25 in tema sono notizie (emergenza freddo, piano anti-caldo 2015, hub profughi, Covid). C7: i risultati sono di Citta' metropolitana, Prefettura, Regione, associazioni di volontariato e testate; nessun materiale del Comune. Il manuale 'La persona sorda e l'emergenza' e' del Pio Istituto dei Sordi, rivolto agli operatori: non e' del Comune; dalle notizie risulta che il responsabile della Protezione civile comunale ha partecipato alla presentazione e ha citato esercitazioni con persone con disabilita' (notizia, non artefatto)."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.milano.it/aree-tematiche/polizia-locale-e-sicurezza/sistema-di-allerta-della-protezione-civile-cos-e-come-funziona",
+      "provenienza": "linkata dal modulo di iscrizione allertaprotezionecivile.comune.milano.it ('Accetto le condizioni del servizio. Vedi ...') e trovata in C7; HTTP 403",
+      "canale": "C1",
+      "titolo": "Sistema di allerta della Protezione civile: cos'e', come funziona",
+      "data": "non_accertata",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Artefatto attestato ma bloccato: l'etichetta dichiara una pagina che spiega ai cittadini come funziona il sistema di allerta comunale (prodotto che spiega come usare un sistema di allerta); contesto rivolto ai cittadini (pagina tematica, linkata dal modulo di iscrizione). Contenuto non visto: vedi dubbi.",
+      "noto_da_resoconto": false, "raggiungibilita": "bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Etichetta del link: «Sistema di allerta della Protezione civile: cos'è, come funziona - Comune di Milano» (HTTP 403)"
+    },
+    {
+      "url": "https://servizicrm.comune.milano.it/centro-supporto/KA-01840/Sistema-di-Allerta-della-Protezione-Civile-come-funziona",
+      "provenienza": "risultati C7; centro di supporto (FAQ) del Comune; HTTP 403. Serie: KA-01840, KA-00829, KA-04086, KA-00684, KA-00826",
+      "canale": "C7",
+      "titolo": "FAQ del centro di supporto sul Sistema di allerta della Protezione civile (come funziona, registrazione mobile e fissa, app, chi riceve le chiamate automatiche)",
+      "data": "non_accertata",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Artefatto attestato ma bloccato: le etichette indicano schede che spiegano ai cittadini come funziona il sistema di allerta e come registrarsi (assimilabili al tutorial di iscrizione); centro di supporto rivolto al pubblico. Non visto il contenuto.",
+      "noto_da_resoconto": false, "raggiungibilita": "bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 5,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Etichette: «Come funziona il Sistema di Allerta della Protezione civile per i cittadini del Comune di…»; «Qual è la procedura di registrazione al sistema di allerta della Protezione Civile per i t…»; «Dove posso scaricare l'app del Sistema di allerta…»"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Sistema di Allerta della Protezione Civile di Milano",
+      "url": "https://allertaprotezionecivile.comune.milano.it/",
+      "canali": ["voce", "email", "app"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "«Iscriviti al sistema per essere informato in caso di allerta di Protezione Civile o rischio di esondazione dei fiumi Lambro e Seveso»; registrazione con telefono fisso/cellulare ed e-mail, «Riceverai una telefonata»; app citata da pagine bloccate («scarica l'app») e chiamate automatiche («Chi riceve automaticamente le chiamate…», 403). Il modulo offre un captcha audio, ma nessun canale e' dichiarato per persone sorde o cieche nelle parti visibili."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "www.comune.milano.it e servizicrm.comune.milano.it (403)", "motivo": "Intero portale comunale irraggiungibile da questa rete: le pagine di protezione civile, del sistema di allerta e le FAQ vanno viste da una rete che non sia bloccata, per accertare contenuto, formati e se esistono altri materiali (es. norme di comportamento per rischio idraulico Seveso/Lambro)."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Il sito comunale e' bloccato per noi (403), ma pagine del Comune che spiegano ai cittadini il sistema di allerta sono attestate da un link della piattaforma comunale di iscrizione e dai risultati C7: registrate come 'bloccata_da_noi' sopra soglia per etichetta, come prescrive il brief. Nessun artefatto visto direttamente; senza queste due voci l'esito sarebbe E4 (non E3).",
+  "dubbi": [
+    {"caso": "Le due voci sopra soglia sono pagine di servizio sul sistema di allerta (cos'e', come iscriversi, app), non viste. Non so se spieghino comportamenti o solo la procedura amministrativa di iscrizione; l'esito E1 dipende interamente da etichette di pagine bloccate.", "frase_del_brief_insufficiente": "«trattalo come il materiale noto da resoconto: registralo con raggiungibilita: \"bloccata_da_noi\", formati non_accertato, sopra soglia se l'etichetta basta a stabilirne la funzione.»"},
+    {"caso": "La serie di FAQ del centro di supporto e' nota solo da risultati del motore (C7), non da un link visto su una pagina del Comune; la regola dell'artefatto bloccato parla di 'una pagina del comune linka'.", "frase_del_brief_insufficiente": "«Se una pagina del comune linka un materiale che noi non possiamo aprire (robots.txt, 403)…»"},
+    {"caso": "Quando l'intero host comunale e' 403, l'esito oscilla fra E1 (per etichette) ed E4: il brief non dice se un E1 fondato solo su artefatti bloccati vada distinto.", "frase_del_brief_insufficiente": "«E4_non_verificabile: sito o ricerca non eseguibili per un limite nostro … e nessun artefatto»"}
+  ]
+}

@@ -1,0 +1,95 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "xu0HAxF2Brrv7UvxQ5ZQOpHmE-k",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 2,
+  "resultsPerPage": 2
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "WUN5WLFnOOo8O9hUN193kONsYiE",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "L24YdLa9BcY"
+   },
+   "snippet": {
+    "publishedAt": "2013-09-16T09:02:44Z",
+    "channelId": "UCz93l5VatnTtaLLObGZRyoQ",
+    "title": "Isiviù Messina - Spettacoli tradotti in LIS - Intervista Moni ovadia Ente Nazionale Sordi",
+    "description": "Isiviù Messina - Moni Ovadia- Accessibilità culturale- Barbara Marsala.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/L24YdLa9BcY/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/L24YdLa9BcY/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/L24YdLa9BcY/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/L24YdLa9BcY/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "Barbara Marsala",
+    "liveBroadcastContent": "none",
+    "publishTime": "2013-09-16T09:02:44Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "DJkHkP8vhIV0xxJzjrcFp8f8e3Q",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "WlNx7bW2d3k"
+   },
+   "snippet": {
+    "publishedAt": "2017-06-14T21:25:46Z",
+    "channelId": "UCIR7EmRDdq76r--1FTL-CnA",
+    "title": "GMS 2017 e 85.mo anniversario ENS",
+    "description": "Videopresentazione in LIS e sottotitoli del referente regionale E-R ed i 9 (nove) provinciali per l'evento che si terrà a Padova il ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/WlNx7bW2d3k/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/WlNx7bW2d3k/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/WlNx7bW2d3k/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/WlNx7bW2d3k/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/WlNx7bW2d3k/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "CR ENS Emilia-Romagna - Area Multimedia",
+    "liveBroadcastContent": "none",
+    "publishTime": "2017-06-14T21:25:46Z"
+   }
+  }
+ ],
+ "query": "Mantova protezione civile LIS lingua dei segni"
+}

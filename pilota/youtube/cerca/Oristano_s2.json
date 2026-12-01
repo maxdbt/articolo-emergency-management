@@ -1,0 +1,139 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "NJCo7T-BAkZL47jfZ3Id98l1tRE",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 3,
+  "resultsPerPage": 3
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "lcRtCYF2JQ8HMzvEhqU-MN0WZEo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "dDHYCAhSfao"
+   },
+   "snippet": {
+    "publishedAt": "2020-10-10T13:51:59Z",
+    "channelId": "UCvPlMg2-4oss7DLDjZBCGIA",
+    "title": "IO NON RISCHIO 2020 Listube",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/dDHYCAhSfao/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/dDHYCAhSfao/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/dDHYCAhSfao/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/dDHYCAhSfao/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     }
+    },
+    "channelTitle": "teresa armiento",
+    "liveBroadcastContent": "none",
+    "publishTime": "2020-10-10T13:51:59Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "Q1q2V01x7zeiijOdMPnpF19RH2U",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "Ye36HqNrGv0"
+   },
+   "snippet": {
+    "publishedAt": "2016-10-15T12:11:09Z",
+    "channelId": "UCTfP4qMy3S50DWJ69qERqXw",
+    "title": "“Io non rischio”: campagna nazionale per le buone pratiche di protezione civile",
+    "description": "Ariano Irpino, 15 ottobre 2016 // 15 e 16 ottobre i volontari della (Associazione Vita ANPAS) Ariano Irpino in Piazza a Plebliscito ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/Ye36HqNrGv0/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/Ye36HqNrGv0/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/Ye36HqNrGv0/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/Ye36HqNrGv0/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/Ye36HqNrGv0/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Città di Ariano",
+    "liveBroadcastContent": "none",
+    "publishTime": "2016-10-15T12:11:09Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "sXnatufN7Xp9_DYvKqdS4O72hHU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "QOR8SBMXVrc"
+   },
+   "snippet": {
+    "publishedAt": "2015-10-19T07:19:01Z",
+    "channelId": "UC-9sSSXD1J9QHFws3RUf5qg",
+    "title": "Io non rischio 2015, le piazze Anpas",
+    "description": "Dalla Valle d'Aosta a Enna, da Bolzano a Pula: le piazze Anpas di tutta Italia #iononrischio Musica: Si va.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Anpasnazionale",
+    "liveBroadcastContent": "none",
+    "publishTime": "2015-10-19T07:19:01Z"
+   }
+  }
+ ],
+ "query": "Oristano protezione civile LIS lingua dei segni"
+}

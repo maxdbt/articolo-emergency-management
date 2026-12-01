@@ -1,0 +1,565 @@
+{
+  "comune": "Reggio nell'Emilia",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-12-01",
+  "prelievi_aggiuntivi": 11,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito Plone (io-Comune): gli elenchi delle cartelle 'Consigli di comportamento e approfondimenti', 'Piani di emergenza' e 'Il sistema di protezione civile' sono caricati in JavaScript ('- - - - - -'); le pagine figlie note (Piu' pronti piu' sicuri, video regionali, IT-alert, Emergenza caldo) sono state aperte, ma non si puo' escludere che ve ne siano altre. La sitemap (sitemap1/2.xml.gz, 1000 URL) e' parziale e non elenca le pagine di argomento. Il Piano comunale e i suoi allegati sono documenti tecnici (non artefatti). Patrocinio del Comune al seminario di Emergenza Sordi APS sull'app 112 Where Are U (2025): evento di un'associazione, non un materiale del comune. Comunicato 2026 sulle convenzioni con le associazioni di volontariato (ANA, Cisom, GGEV, ecc.): nessun materiale informativo associativo rilevato. Revisione v0.3.4: la pagina 'Ordinanze' (Amministrazione > Documenti e dati > Atti normativi, a cui rimanda Amministrazione trasparente > Interventi straordinari di emergenza > Ordinanze sindacali) carica l'elenco 'Le ordinanze del sindaco piu' importanti' in JavaScript: nessuna ordinanza visibile (vedi da_verificare_umano)."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/consigli-comportamento/piu-pronti-piu-sicuri-1/documenti-allegati/piu-pronti-piu-sicuri.pdf/@@download/file/Pi%C3%B9%20pronti%20pi%C3%B9%20sicuri%20(1).pdf",
+      "provenienza": "allegato della pagina 'Piu' pronti, piu' sicuri' (Protezione civile > Consigli di comportamento); versione inglese 'The more prepared the safer' sulla stessa pagina",
+      "canale": "C1",
+      "titolo": "Piu' pronti, piu' sicuri. Buone pratiche di protezione civile (opuscolo, con traduzioni)",
+      "data": "2021",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "ente": "Comune di Reggio Emilia - Protezione Civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "opuscolo di comportamento per rischio, proposto dalla pagina di protezione civile e distribuito a tutte le famiglie",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [
+        "en",
+        "ar",
+        "zh",
+        "ru"
+      ],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "PDF 4 pagine con testo (IT ed EN): 'Aiuta gli anziani e le persone con disabilita' che si trovano nell'edificio'. Delibera GC 2021/171: 'opuscoli informativi, tradotti in quattro lingue (inglese, arabo, cinese e russo), distribuiti a tutti i nuclei familiari'. La pagina riporta l'introduzione in inglese, cinese, russo e arabo; solo il PDF inglese e' stato visto tra le traduzioni."
+    },
+    {
+      "url": "https://youtube.com/playlist?list=PLKmOQiyq0S48XzLJtoMmLOXNIyMQCeoYe",
+      "provenienza": "playlist 'Video - consigli di comportamento' linkata dalla pagina 'Piu' pronti, piu' sicuri'; canale YouTube ufficiale ComuneReggioEmilia",
+      "canale": "C2",
+      "titolo": "Piu' pronti, piu' sicuri - video (alluvione, eventi atmosferici, rischio chimico-industriale, rischio sanitario, terremoto)",
+      "data": "2021-04-13",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Comune di Reggio Emilia",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "video del comune su come comportarsi per scenario di rischio, linkati da pagina pubblica",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 5,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "ID wikPminWn4M, pkzf7ne6Jg4, zifJ2Kn10GU, C0Wb5L9f5sM, 5vySlnYLrVs: 'I principali scenari di rischio nel Comune di Reggio Emilia: come comportarsi in caso di...'. Nessuna traccia di sottotitoli caricata. Il video 'Rischio sanitario' (2021) fa parte della serie generale: emergenza_sanitaria lasciato false."
+    },
+    {
+      "url": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/consigli-comportamento/i-video-informativi-della-protezione-civile-regionale-1",
+      "provenienza": "pagina comunale Protezione civile > Consigli di comportamento",
+      "canale": "C1",
+      "titolo": "I video informativi della Protezione Civile regionale (campagna allerte meteo; cosa fare in caso di alluvione, terremoto, incendio boschivo)",
+      "data": "aggiornata 2022-12-02",
+      "tipo": "video",
+      "autore": "altro_ente",
+      "ente": "Regione Emilia-Romagna - Agenzia per la sicurezza territoriale e la protezione civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "video di altro ente proposti e descritti in una pagina del comune (v0.3.2 n.1)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Il video spiega al cittadino che cos'e' un'alluvione e come comportarsi prima, durante e dopo. Una voce narrante racconta quali sono i comportamenti salvavita'. Le descrizioni non dichiarano LIS. La pagina linka anche la galleria regionale ('Consulta tutti i video')."
+    },
+    {
+      "url": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/consigli-comportamento/it-alert",
+      "provenienza": "pagina comunale Protezione civile > Consigli di comportamento",
+      "canale": "C1",
+      "titolo": "IT-alert (Sistema nazionale di allarme pubblico)",
+      "data": "aggiornata 2024-10-24",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "Comune di Reggio Emilia",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "spiega ai cittadini come funziona e come si riceve un sistema di allarme pubblico",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [
+        "en"
+      ],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'Il messaggio IT-alert viene ricevuto da chiunque si trovi nella zona interessata dall'emergenza e abbia un telefono cellulare acceso'; testo ripetuto in inglese."
+    },
+    {
+      "url": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/piani-di-emergenza/emergenza-caldo",
+      "provenienza": "pagina Protezione civile > Piani di emergenza, in evidenza sulla pagina argomento Protezione civile",
+      "canale": "C1",
+      "titolo": "Emergenza caldo - centro di ascolto e consigli utili",
+      "data": "aggiornata 2026-07-31",
+      "tipo": "pagina_web",
+      "autore": "coproduzione_ente",
+      "ente": "Azienda USL IRCCS di Reggio Emilia",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "consigli di autoprotezione dal caldo e numero di ascolto, su pagina pubblica",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "fragilita",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "'Consigli utili. Per affrontare il caldo si raccomanda di...'; 'Prestare particolare attenzione a bambini, anziani e a chi soffre di patologie croniche'; piano di supporto 'per gli anziani, soprattutto quelli che vivono soli'. Attribuzione: 'l'Azienda USL IRCCS e il Comune di Reggio Emilia, insieme ad Auser, Croce Verde e Croce Rossa, hanno attivato un piano di supporto' (v0.3.4-6)."
+    },
+    {
+      "url": "https://allertameteo.regione.emilia-romagna.it/informativa-allerte-e-bollettini",
+      "provenienza": "link 'Il sistema di allertamento' dalla pagina argomento Protezione civile del comune; lo stesso portale e' linkato anche come 'Allerte e Bollettini' nell'elenco 'Informazioni e link utili' della pagina Emergenza caldo",
+      "canale": "C1",
+      "titolo": "Portale Allerta Meteo Emilia-Romagna: informativa su allerte e bollettini (e pagina 'Allerte e Bollettini')",
+      "data": "n.d.",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Regione Emilia-Romagna / Arpae",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "portale di allerta regionale linkato da due pagine del comune: i materiali per i cittadini che contiene sono proposti attivamente (v0.3.4-3); un solo artefatto per il sito",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Link con etichetta 'Il sistema di allertamento' nella pagina argomento e 'Allerte e Bollettini' fra i link utili della pagina caldo; portale non aperto, formati non accertati. Il portale e' registrato anche in sistemi_allerta."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=j40oXjnw3I8",
+      "provenienza": "canale YouTube ufficiale ComuneReggioEmilia",
+      "canale": "C2",
+      "titolo": "Dirette 'Aggiornamenti Coronavirus' del Comune (Reggio Emilia nella #Fase2; La strategia sanitaria della Fase2)",
+      "data": "2020-05",
+      "tipo": "video",
+      "autore": "coproduzione_ente",
+      "ente": "Regione Emilia-Romagna (Commissario ad acta per l'emergenza Coronavirus; Assessore alle politiche per la salute)",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "contenuto non accertato",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "ID j40oXjnw3I8 e 3rXrmcfpchA, 31 e 34 minuti. Descrizioni: 'Aggiornamenti #Coronavirus. Questa sera in collegamento con Sergio Venturi, Commissario ad acta...' e '...con Raffaele Donini, Assessore alle politiche per la salute della Regione', seguite solo dall'invito a donare al Fondo di Mutuo Soccorso: nessuna indicazione su che cosa fare, servizi attivi o regole. Contenuto da verificare (v0.3.4-2). Due enti intervengono: coproduzione_ente (v0.3.4-6). Nessuna traccia di sottotitoli."
+    },
+    {
+      "url": "https://protezionecivile.regione.emilia-romagna.it/video",
+      "provenienza": "galleria video regionale (https://protezionecivile.regione.emilia-romagna.it/video -> /novita/video) linkata con 'Consulta tutti i video' dalla pagina comunale 'I video informativi della Protezione Civile regionale'; elemento accessibile: https://protezionecivile.regione.emilia-romagna.it/novita/video/cosa-fare-in-caso-di-alluvione-nella-lingua-dei-segni-1",
+      "canale": "C1",
+      "titolo": "Galleria video della Protezione civile Emilia-Romagna, con la collana 'Proteggersi dai rischi nella Lingua dei Segni' (Regione con ENS)",
+      "data": "2021-2026",
+      "tipo": "video",
+      "autore": "altro_ente",
+      "ente": "Regione Emilia-Romagna - Agenzia per la sicurezza territoriale e la protezione civile (collana LIS con ENS Emilia-Romagna)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "raccolta di altro ente linkata da una pagina del comune: un artefatto per la raccolta (v0.3.3-7, v0.3.4-3)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 10,
+      "dichiarazione_accessibilita": "si",
+      "fmt_lis": "si",
+      "fmt_sottotitoli": "dichiarato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "dichiarato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "autoprotettivo"
+      ],
+      "evidenza": "Copia archiviata della galleria (/novita/video, 19/11): 50 video in tutto, 22 titoli leggibili; 10 informano i cittadini su che cosa fare: 'Cosa fare in caso di alluvione', '...di incendio di bosco?', '...di terremoto?', 'I pericoli del fiume in emergenza', 'Lo spot sui test IT Alert', 'Un progetto per insegnare ai bambini le misure di prevenzione del Coronavirus' e la collana LIS di 4 video ('Alluvione', 'Incendi di bosco', 'Terremoto, cosa fare nella lingua dei segni', 'Allertameteo ER spiegato nella lingua dei segni'). Formati dall'elemento 'Alluvione, cosa fare nella lingua dei segni' (LIS nel titolo del video): 'il video e' stato provvisto di sottotitoli e audio descrizione, grazie al supporto di ENS' (dichiarati, non visti). Alcuni video coincidono con quelli incorporati nella pagina comunale (artefatto distinto)."
+    },
+    {
+      "url": "https://www.it-alert.it/",
+      "provenienza": "link 'www.it-alert.it' dalla pagina comunale 'IT-alert (Sistema nazionale di allarme pubblico)'",
+      "canale": "C1",
+      "titolo": "Sito IT-alert: informazioni ai cittadini sul sistema nazionale di allarme pubblico",
+      "data": "n.d.",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Dipartimento della Protezione Civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "sito di altro ente linkato da una pagina del comune, con materiali che spiegano ai cittadini un sistema di allarme (v0.3.4-3)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Prelievo 01/12: http://www.it-alert.it risponde (200, rinvio a https://www.it-alert.it/) ma la pagina e' costruita in JavaScript ('Loading...'): contenuti e formati non visti."
+    },
+    {
+      "url": "https://www.arpae.it/it/temi-ambientali/rischio-calore/previsioni/previsione-del-disagio-bioclimatico-a-reggio-emilia",
+      "provenienza": "elenco 'Informazioni e link utili' della pagina comunale Emergenza caldo (Protezione civile > Piani di emergenza)",
+      "canale": "C1",
+      "titolo": "Arpae - Rischio calore: previsione del disagio bioclimatico a Reggio Emilia, nella sezione con 'Cosa fare, a chi rivolgersi' e 'Informazioni sanitarie'",
+      "data": "n.d.",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Arpae Emilia-Romagna",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "sezione di altro ente linkata dalla pagina comunale sul caldo, con materiali per i cittadini su che cosa fare (v0.3.4-3)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Prelievo 01/12: 'Previsione del disagio bioclimatico estivo per la provincia di Reggio Emilia, basato sull'indice di Thom, per oggi, domani e dopodomani'; menu della sezione 'Rischio calore': 'Previsioni', 'Cosa fare, a chi rivolgersi', 'Informazioni sanitarie'. Le pagine 'Cosa fare' non sono state aperte: formati non accertati."
+    },
+    {
+      "url": "https://www.ausl.re.it/",
+      "provenienza": "elenco 'Informazioni e link utili' della pagina comunale Emergenza caldo",
+      "canale": "C1",
+      "titolo": "Sito dell'Azienda USL IRCCS di Reggio Emilia (informazioni ai cittadini, piano caldo)",
+      "data": "n.d.",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Azienda USL IRCCS di Reggio Emilia",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "sito di altro ente linkato in un elenco di link utili del comune, con materiali per i cittadini sul caldo (v0.3.4-3); vedi dubbi",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Prelievo 01/12 della home: menu 'Servizi al cittadino', 'L'Azienda informa', notizia sulla campagna vaccinale. Sezione sul caldo nota dal motore di ricerca ('Emergenza caldo, il piano di intervento di Ausl e Comune di Reggio Emilia', ausl.re.it), non aperta: formati non accertati."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Bot Telegram del Comune (@ComuneREbot)",
+      "url": "https://www.comune.reggioemilia.it/servizi/altri-servizi/telegram",
+      "canali": [
+        "telegram"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "'Le notifiche disponibili sono: ... allerte meteo di Protezione Civile: allerte diramate dalla Protezione Civile dell'Emilia Romagna'. Iscrizione anonima, nessun canale dichiarato per persone sorde o cieche."
+    },
+    {
+      "nome": "IT-alert",
+      "url": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/consigli-comportamento/it-alert",
+      "canali": [
+        "sms"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "Sistema nazionale, illustrato da pagina comunale; nessuna indicazione per persone sorde o cieche."
+    },
+    {
+      "nome": "Portale Allerta Meteo Emilia-Romagna",
+      "url": "https://allertameteo.regione.emilia-romagna.it/allerte-e-bollettini",
+      "canali": [
+        "web"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Portale regionale di allerta linkato dalla pagina argomento ('Il sistema di allertamento') e dalla pagina caldo ('Allerte e Bollettini'); registrato anche come artefatto (v0.3.4-3). Non aperto."
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://emergenzasordi.org/it/news/133641/concluso-con-successo-il-seminario-app-112-where-are-u-a-reggio-emilia",
+      "ente": "Emergenza Sordi APS / AREU Lombardia",
+      "formato": "seminario con interprete LIS sull'app 112 Where Are U, con patrocinio del Comune"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/consigli-comportamento",
+      "motivo": "Elenco delle pagine figlie caricato in JavaScript: verificare se oltre a 'Piu' pronti piu' sicuri', video regionali e IT-alert vi sono altri materiali (v0.3.2 n.7)."
+    },
+    {
+      "dove": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/piani-di-emergenza",
+      "motivo": "Elenco in JavaScript: verificare eventuali altre pagine oltre 'Emergenza caldo'."
+    },
+    {
+      "dove": "https://protezionecivile.regione.emilia-romagna.it/novita/video",
+      "motivo": "Galleria regionale linkata dalla pagina comunale: la copia archiviata mostra 22 dei 50 titoli; contare i video informativi non visibili e verificare la presenza effettiva di LIS, sottotitoli e audiodescrizione dichiarati nella collana LIS (4 video visti per titolo)."
+    },
+    {
+      "dove": "https://www.comune.reggioemilia.it/argomenti/protezione-civile/consigli-comportamento/piu-pronti-piu-sicuri-1",
+      "motivo": "Elenco 'Allegati' caricato in JavaScript: verificare se sono online anche le versioni araba, cinese e russa dell'opuscolo."
+    },
+    {
+      "dove": "https://www.youtube.com/watch?v=j40oXjnw3I8 ; https://www.youtube.com/watch?v=3rXrmcfpchA",
+      "motivo": "Dirette 'Aggiornamenti Coronavirus' (2020): verificare se danno informazioni utili ad agire (regole, servizi attivi); portate sotto soglia come 'contenuto non accertato' (v0.3.4-2)."
+    },
+    {
+      "dove": "https://www.it-alert.it/",
+      "motivo": "Sito in JavaScript linkato dalla pagina comunale IT-alert: verificare materiali e formati (per esempio video in LIS)."
+    },
+    {
+      "dove": "https://www.comune.reggioemilia.it/amministrazione/documenti-e-dati/atti-normativi/ordinanze",
+      "motivo": "Elenco 'Le ordinanze del sindaco piu' importanti' caricato in JavaScript: verificare se vi sono ordinanze con prescrizioni ai cittadini in un'emergenza (v0.3.4-7)."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "11 artefatti, 10 sopra soglia, di cui 6 di altri enti. Materiali propri: campagna comunale 'Piu' pronti, piu' sicuri' (opuscolo con testo in 5 lingue che nomina le persone con disabilita' in chiave assistenziale; 5 video), pagina IT-alert, pagina Emergenza caldo (coprodotta con l'Azienda USL). Di altri enti, proposti dai link del comune: video regionali incorporati, galleria video regionale con la collana in LIS (sottotitoli e audiodescrizione dichiarati), portale Allerta Meteo, sito IT-alert, sezione Rischio calore di Arpae, sito dell'Azienda USL. Le dirette Covid passano sotto soglia (contenuto non accertato). Nei materiali propri del comune formati per la disabilita' non accertati.",
+  "dubbi": [
+    {
+      "caso": "La pagina comunale dei video regionali linka anche la galleria regionale ('Consulta tutti i video'), che contiene una collana in LIS: il comune la propone attivamente o no? [Revisione v0.3.3: risolto dalla v0.3.3-7; aperto il video 'Alluvione, cosa fare nella lingua dei segni', elemento della galleria, e registrato sopra soglia.]",
+      "frase_del_brief_insufficiente": "«è sopra soglia se il comune lo propone attivamente ai cittadini: lo linka o lo incorpora in una sua pagina» non dice se un link generico a una galleria di altro ente propone anche ogni singolo materiale che la galleria contiene."
+    },
+    {
+      "caso": "Link 'Il sistema di allertamento' a una pagina regionale (domande frequenti su allerte e bollettini): registrato sopra soglia come materiale di altro ente che spiega un sistema di allerta, senza averlo aperto. [Revisione v0.3.4: risolto dalla v0.3.4-3, ogni link del comune a un portale di allerta regionale conta; il portale e' ora anche in sistemi_allerta.]",
+      "frase_del_brief_insufficiente": "«Rientra anche un prodotto che spiega ai cittadini come usare un sistema di allerta» e v0.3.2 n.1: non è chiaro se una pagina informativa generale di un portale regionale conti come 'prodotto'."
+    },
+    {
+      "caso": "Pagina emergenza caldo: nomina 'anziani' e 'chi soffre di patologie croniche'; codificata fragilita con orientamento vuoto. [Revisione v0.3.3: risolto dalla v0.3.3-6, orientamento = assistenziale.]",
+      "frase_del_brief_insufficiente": "«La lista resta vuota se la disabilità non è nominata» non dice come trattare l'orientamento quando disabilita_nominata=fragilita."
+    },
+    {
+      "caso": "Video regionale in LIS 'provvisto di sottotitoli e audio descrizione': ho messo fmt_sottotitoli = impressi (non e' una traccia YouTube del comune, e lo schema non ha un valore 'dichiarati dall'autore') e fmt_braille_audio = si per l'audiodescrizione, che non e' ne' braille ne' una versione audio del testo. [Revisione v0.3.4: risolto dalla v0.3.4-5, fmt_sottotitoli = dichiarato, fmt_audiodescrizione = dichiarato, fmt_braille_audio = non_accertato.]",
+      "frase_del_brief_insufficiente": "fmt_sottotitoli: impressi|traccia_comune|no|non_accertato|n/a; fmt_braille_audio"
+    },
+    {
+      "caso": "La collana LIS e' una serie di cui ho visto un solo elemento: registrata con n_elementi = 1 invece del numero reale, non accertato. [Revisione v0.3.4: la copia archiviata della galleria mostra 4 video LIS; l'artefatto e' ora la galleria (v0.3.4-3), con n_elementi = 10 video informativi leggibili.]",
+      "frase_del_brief_insufficiente": "Una serie ... si registra come un artefatto con n_elementi"
+    },
+    {
+      "caso": "Pagina 'Emergenza caldo': descrive un piano attivato da Azienda USL e Comune insieme; l'ho lasciata autore comune perche' e' una pagina del comune, non un materiale firmato da entrambi. [Revisione v0.3.4: risolto dalla v0.3.4-6, la pagina attribuisce il piano anche all'Azienda USL: coproduzione_ente.]",
+      "frase_del_brief_insufficiente": "«coproduzione_ente» per i materiali firmati dal comune insieme a un altro ente"
+    },
+    {
+      "caso": "Il sito dell'Azienda USL e' linkato come semplice home ('www.ausl.re.it') fra i link utili della pagina caldo; la home non mostra sezioni sul caldo, che conosco solo dal motore di ricerca. L'ho registrato come sito con materiali per i cittadini.",
+      "frase_del_brief_insufficiente": "«Un sito linkato che non contiene materiali per i cittadini (home istituzionale senza sezioni informative note) non si registra.» non dice se una sezione nota solo dal motore di ricerca basta a renderla 'nota'."
+    },
+    {
+      "caso": "L'opuscolo 'Piu' pronti, piu' sicuri' cita come fonti i siti della Protezione civile regionale, di Allerta Meteo e del Dipartimento, e invita a consultare allertameteo: non ho trattato le fonti citate in un PDF come link del comune, ne' come attribuzione del contenuto (autore resta comune).",
+      "frase_del_brief_insufficiente": "v0.3.4-3 «Ogni link del comune a un sito o a una raccolta di un altro ente» e v0.3.4-6 «attribuisce il contenuto anche a un altro ente»: non dicono se valgono le fonti citate in un opuscolo."
+    },
+    {
+      "caso": "IT-alert in sistemi_allerta aveva il canale 'cell_broadcast', fuori dalla lista; l'ho riportato a 'sms', il valore piu' vicino, ma il cell broadcast non e' un SMS.",
+      "frase_del_brief_insufficiente": "«\"canali\": [\"sms\",\"voce\",\"app\",\"email\",\"telegram\",\"sirena\",\"web\"]»"
+    }
+  ],
+  "esito_precedente": "E1_sopra_soglia",
+  "revisione_di": "v0.3.3",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-2",
+      "che_cosa": "dirette 'Aggiornamenti Coronavirus' (2 video): le descrizioni annunciano solo il collegamento con Commissario e Assessore regionali e chiedono donazioni",
+      "effetto": "da sopra a sotto soglia, 'contenuto non accertato', con voce in da_verificare_umano; emergenza_sanitaria e comunicazione_di_crisi restano true"
+    },
+    {
+      "regola": "v0.3.4-6",
+      "che_cosa": "dirette Covid con interventi della Regione; pagina Emergenza caldo che attribuisce il piano anche all'Azienda USL",
+      "effetto": "2 artefatti da autore comune a coproduzione_ente"
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "link del comune a siti di altri enti: www.it-alert.it (pagina IT-alert), Arpae 'Previsione del disagio bioclimatico' e www.ausl.re.it (link utili della pagina caldo); 3 prelievi per verificarne la risposta e il contenuto",
+      "effetto": "+3 artefatti sopra soglia di altro ente, formati non accertati"
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "portale Allerta Meteo linkato anche come 'Allerte e Bollettini' dalla pagina caldo; galleria video regionale riletta come raccolta (copia archiviata: 50 video, 10 informativi leggibili, 4 in LIS)",
+      "effetto": "artefatto del portale esteso alle due pagine e portale aggiunto a sistemi_allerta; artefatto della collana LIS diventa la galleria (n_elementi da 1 a 10, destinatario cittadinanza)"
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "formati della galleria regionale: sottotitoli e audiodescrizione dichiarati nella pagina del video LIS ma non visti; fmt_audiodescrizione aggiunto a tutti gli 11 artefatti",
+      "effetto": "fmt_sottotitoli da impressi a dichiarato; fmt_braille_audio da si a non_accertato; fmt_audiodescrizione dichiarato (1), non_accertato (3 audiovisivi), n/a (7)"
+    },
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "ricerca di ordinanze nel dossier e nell'archivio; 1 prelievo della pagina 'Ordinanze sindacali' di Amministrazione trasparente (rinvio a Atti normativi > Ordinanze, elenco in JavaScript)",
+      "effetto": "nessuna ordinanza registrata; voce in da_verificare_umano"
+    },
+    {
+      "regola": "v0.3.4-1, v0.3.4-4, v0.3.4-8, v0.3.4-9",
+      "che_cosa": "ricontrollati: nessun altro audiovisivo del comune durante un'emergenza in corso nel canale (solo testate terze); nessun materiale sull'aria; piano e allegati restano fuori dagli artefatti; emergenza_sanitaria gia' coerente",
+      "effetto": "nessuna variazione"
+    },
+    {
+      "regola": "prelievi",
+      "che_cosa": "4 prelievi in questa revisione (ordinanze, it-alert.it, Arpae, AUSL); nessun prelievo del 30/11 nell'archivio del comune",
+      "effetto": "prelievi_aggiuntivi da 7 a 11"
+    }
+  ],
+  "errori_segnalati": [
+    {
+      "dove": "sistemi_allerta, IT-alert",
+      "che_cosa": "canale 'cell_broadcast' fuori dalla lista dello schema: corretto in 'sms' (vedi dubbi)"
+    }
+  ]
+}

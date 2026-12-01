@@ -1,0 +1,46 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "uFvSnXcXfAdckdtnyMUEoR8sLu4",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 1,
+  "resultsPerPage": 1
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CH8YpKk1dOhQDqbmFjgKgWndtcs",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "ptw8qYgprNQ"
+   },
+   "snippet": {
+    "publishedAt": "2014-11-06T12:38:25Z",
+    "channelId": "UCSIJrne1y1erAkIkKAHzCYw",
+    "title": "Lentini - Allerta meteo? Tutto normale: scuole aperte e mercato settimanale del giovedì operativo",
+    "description": "Nessun comunicato del comune nel sito istituzionale. La protezione civile comunale si limita a divulgare 2 righi in una comune ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/ptw8qYgprNQ/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/ptw8qYgprNQ/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/ptw8qYgprNQ/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "lanotizia.tv",
+    "liveBroadcastContent": "none",
+    "publishTime": "2014-11-06T12:38:25Z"
+   }
+  }
+ ],
+ "query": "Savona protezione civile LIS lingua dei segni"
+}

@@ -1,0 +1,56 @@
+{
+  "comune": "Crotone", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-15",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito WordPress (Designers Italia) aperto senza blocchi; tetto di 100 richieste raggiunto dal dossier ma le URL pertinenti delle sitemap risultano tutte aperte (verificato sulle sitemap archiviate: nessuna pagina di protezione civile rimasta fuori). Sezione 'Protezione Civile - Centro Operativo Comunale' con tre pagine: pagina del piano (landing: delibera 2016, relazione, tavole, definizioni di previsione/prevenzione/soccorso: non artefatto), 'Aree di Emergenza', 'Allerta Meteo'. Vecchi URL di protezione civile (ServeBLOB, areetematiche) rispondono 404 dopo il rifacimento: fatto del comune. Vecchio portale crotone.asmenet.it, area 'Protezione civile': vuota. Il PDF 'direttiva_libro_sintesi' linkato dalla pagina Allerta Meteo e' la Direttiva regionale (DGR 535/2017, UOA Protezione Civile Regione Calabria): documento tecnico regionale, non artefatto del comune, nessuna norma di comportamento nel testo. CLE e microzonazione sismica: documenti tecnici urbanistici. Canali YouTube del comune (Comune di Crotone, Uff. Comunicazione, Streaming): nessun video di protezione civile. Video 'Ma che cos'e' la Protezione Civile?' (2018) su canale 'Prociv Crotone': canale non attestato come comunale, contenuto definitorio e non comportamentale: non registrato. 'Crotone Io non rischio' (2019) su canale privato: campagna nazionale. Progetto 'Noi lo facciamo! E tu?' (Castelsilano) e' di Irifor/UICI Cosenza con la Regione: non del comune. Stampa locale (Cittadini Liberi, ott-nov 2026) chiede conto al comune dell'informazione ai cittadini sul rischio maremoto e del piano fermo al 2016: nessun materiale informativo attestato. calabria.live: URLError (limite nostro, fonte esterna non decisiva)."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.crotone.it/protezione-civile/aree-di-emergenza/",
+      "provenienza": "dossier C1 (pagina archiviata), linkata dalla pagina 'Protezione Civile - Centro Operativo Comunale' e dalla pagina argomento",
+      "canale": "C1", "titolo": "Aree di Emergenza", "data": "aggiornata 02/03/2026",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "pagina tematica rivolta ai cittadini che spiega i tipi di area e da' un'indicazione di comportamento (conoscere la propria area di attesa, dirigersi li' e seguire gli operatori), con istruzioni per trovarla sulla mappa (vedi dubbi)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "si", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«in caso di emergenza o di indicazione della autorità, infatti, dovrai dirigerti verso l'area di attesa indicata e seguire le indicazioni degli operatori»; la posizione delle aree e' data solo da una mappa («Visualizza la mappa»)"
+    },
+    {
+      "url": "https://www.comune.crotone.it/protezione-civile/allerta-meteo/",
+      "provenienza": "dossier C1 (pagina archiviata), sezione Protezione Civile",
+      "canale": "C1", "titolo": "Allerta Meteo", "data": "aggiornata 26/02/2026",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "pagina che elenca i codici colore e le macrozone del sistema regionale senza comportamenti per livello, e rimanda alla direttiva tecnica regionale e al sito della Protezione Civile Calabria",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Per una migliore comprensione degli stati di Allerta Meteo (verde, giallo, arancione, rosso) ... e le 8 macrozone»"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Avvisi di allerta e provvedimenti di protezione civile pubblicati sul sito (Novita') e sui canali social del comune (Facebook, canale WhatsApp)", "url": "https://www.comune.crotone.it/novita/provvedimenti-di-protezione-civile/",
+     "canali": [], "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "no",
+     "evidenza": "avvisi con chiusure e raccomandazioni: «Si raccomanda alla cittadinanza ... di limitare gli spostamenti, di evitare passeggiate e soste nei pressi del mare, dei corsi d'acqua»; numero emergenze 0962 921700. Nessun servizio SMS/app comunale ne' canale dichiarato per persone sorde o cieche trovato"}
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.crotone.it/protezione-civile/aree-di-emergenza/", "motivo": "verificare se la mappa delle aree di attesa ha un'alternativa testuale (info_solo_visiva codificato 'si' sulla base del testo della pagina)"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Un solo artefatto sopra soglia, e al limite: la pagina 'Aree di Emergenza' con l'indicazione di raggiungere l'area di attesa; la pagina 'Allerta Meteo' e' sotto soglia (solo codici colore). Nessun opuscolo, guida o video del comune; nessun formato accessibile. Se la pagina delle aree non fosse considerata materiale, l'esito sarebbe E2.",
+  "dubbi": [
+    {"caso": "Pagina 'Aree di Emergenza': descrive le aree del piano e contiene una sola indicazione di comportamento (andare all'area di attesa). Non e' chiaro se una pagina sulle aree di emergenza sia materiale comunicativo o parte della presentazione del piano", "frase_del_brief_insufficiente": "Non sono artefatti affatto: la pagina di atterraggio del piano o la sua scheda in amministrazione trasparente"},
+    {"caso": "Canale YouTube 'Prociv Crotone' (video 2018 'Ma che cos'e' la Protezione Civile?'): non elencato fra i canali ufficiali, titolare non determinabile dai dati del dossier", "frase_del_brief_insufficiente": "verifica dal titolo e dalla descrizione se sono del comune o di un'associazione, di un consiglio, di un altro ente"}
+  ]
+}

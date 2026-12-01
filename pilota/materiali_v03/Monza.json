@@ -1,0 +1,156 @@
+{
+  "comune": "Monza", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-17",
+  "prelievi_aggiuntivi": 1,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito su piattaforma Municipium (Maggioli), raggiungibile; il raccoglitore ha toccato il tetto di 100 richieste (110 URL pertinenti in sitemap), ma le pagine chiave di protezione civile sono nel dossier e nell'archivio. Struttura: pagina d'ufficio 'Protezione Civile' (page/protezione-civile: compiti, link alla guida regionale 'Sistema di allertamento in Lombardia', linee guida caldo ATS, servizio Alert System, volontariato) e modulo di piattaforma 'Protezione civile' (menu/civil-defence: Livelli d'allerta, Avvisi di criticita', Informazioni, Punti di interesse, Sei preparato?). La sezione 'Informazioni' del modulo riporta 'Nessuna informazione disponibile': il modulo e' un template del fornitore non personalizzato. Non artefatti: pagina di atterraggio; avvisi di allerta con ordinanze di chiusura parchi/cimiteri (contenuto del sistema); comunicati su Io non rischio (2021, con interprete LIS dell'ENS in piazza: accessibilita' di un evento, non di un materiale), corsi per volontari, esercitazioni, convegno 2026. L'opuscolo 'Campagna 2025' allegato alla notizia 'Emergenza caldo' (1 prelievo) e' del Ministero della Salute ('Segui per maggiori informazioni www.salute.gov.it'): materiale di altro ente. La guida 'Sistema di allertamento in Lombardia' e' di Regione Lombardia. YouTube: canale 'Comune di Monza' (512 video letti); il canale 'Protezione Civile Monza' (volontariato, live di un seminario) non risulta del Comune. C7: Provincia, Prefettura, associazioni, testate; 'Comunica con tutti' (VideoLIS, schede a pittogrammi) e' un progetto di associazioni (Ancora Casa, Emergenza Sordi, CISOM) in ambito sanitario, non del Comune."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.youtube.com/watch?v=cvPP6rdVASQ",
+      "provenienza": "canale YouTube ufficiale 'Comune di Monza'; serie di 3 video del 14/10/2022 (cvPP6rdVASQ, bZJObOcuJ8k, 7KnQ9Sf-aAA)",
+      "canale": "C2",
+      "titolo": "Sul Ponte ... la Protezione Civile ricorda... (serie di 3 video sui ponti del Lambro, campagna Io non rischio)",
+      "data": "2022-10-14",
+      "tipo": "video", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Video informativi prodotti dal Comune (Protezione civile comunale con FAI) nell'ambito della campagna sulle buone pratiche, pubblicati sul canale ufficiale; dal titolo, richiami della Protezione civile sul rischio fluviale ai ponti. Contenuto non visto: vedi dubbi.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 3,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Progetto realizzato in collaborazione con il FAI Delegazione di Monza in occasione della campagna di comunicazione nazionale sulle buone pratiche di protezione civile \"Io NON Rischio\"»"
+    },
+    {
+      "url": "https://www.comune.monza.it/it/page/in-caso-di-neve",
+      "provenienza": "sito comunale, argomento 'Risposta alle emergenze'",
+      "canale": "C1",
+      "titolo": "In caso di neve - Piano per lo sgombero della neve dalle strade",
+      "data": "2024-06-07 (ultimo aggiornamento)",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Pagina propria che spiega ai cittadini che cosa devono fare in caso di neve e gelo (obblighi e 'Piccoli consigli' di comportamento). Vedi dubbi sull'ambito.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Poche e semplici indicazioni per conoscere cosa viene fatto e cosa ognuno deve fare in caso di neve»; «non parcheggiare sulle strade principali … usare scarpe con suole antiscivolo»"
+    },
+    {
+      "url": "https://www.comune.monza.it/it/civil-defence-are-you-prepared",
+      "provenienza": "modulo 'Protezione civile' della piattaforma Municipium nel sito comunale (menu/civil-defence > Sei preparato?); pagine viste: /0 sismico, /1 vulcanico, /2 meteo, /9 maremoto, /10 incendio",
+      "canale": "C1",
+      "titolo": "Sei preparato? (schede per rischio: sismico, vulcanico, meteo, maremoto, incendio, ...)",
+      "data": "non_accertata",
+      "tipo": "pagina_web", "autore": "altro", "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Schede generate dal template del fornitore della piattaforma con testi generici nazionali (comprese schede su rischio vulcanico e maremoto, estranei al territorio); il modulo non e' personalizzato ('Informazioni: Nessuna informazione disponibile') e la pagina d'ufficio della Protezione civile non lo promuove. Assimilato al 'template regionale non promosso'. Vedi dubbi.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 5,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Sei preparato? > Rischio vulcanico Cosa fare in caso di colate di lava»; «Sei preparato? > Rischio maremoto Cosa fare prima di un maremoto»"
+    },
+    {
+      "url": "https://www.comune.monza.it/it/civil-defence-alerts",
+      "provenienza": "modulo 'Protezione civile' della piattaforma (Livelli d'allerta)",
+      "canale": "C1",
+      "titolo": "Allerte di Protezione civile - Livelli d'allerta",
+      "data": "aggiornamento automatico",
+      "tipo": "pagina_web", "autore": "altro", "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Elenca i codici colore e le allerte regionali in corso senza comportamenti da adottare: sotto soglia per la regola sui codici colore; inoltre template di piattaforma.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Legenda codici colore … Codice colore ROSSO - Criticità ELEVATA»"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=A812guxvRio",
+      "provenienza": "canale YouTube ufficiale 'Comune di Monza'; serie di 3 video del 14/10/2022 (A812guxvRio, qumenG_khlI, rs0iLFHei2A)",
+      "canale": "C2",
+      "titolo": "Il Fai racconta il Ponte ... (serie di 3 video)",
+      "data": "2022-10-14",
+      "tipo": "video", "autore": "coproduzione_associazione", "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Video storico-culturali sui ponti, abbinati alla campagna Io non rischio, che dal titolo e dalla descrizione non informano su comportamenti.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 3,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Progetto realizzato in collaborazione con la Protezione Civile di Monza in occasione della campagna … \"Io NON Rischio\"»"
+    },
+    {
+      "url": "https://www.comune.monza.it/it/news/un-cartoncino-per-comunicare-con-i-non-udenti",
+      "provenienza": "comunicato del Comune, 28/05/2021",
+      "canale": "C1",
+      "titolo": "Cartoncini informativi della Polizia Locale per comunicare con i cittadini sordi in emergenza",
+      "data": "2021-05-28",
+      "tipo": "altro", "autore": "altro", "destinatario": "altro",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Noto da resoconto: strumento in dotazione agli agenti della Polizia Locale (materiale per operatori, non per i cittadini), realizzato e consegnato dall'associazione Emergenza Sordi APS.",
+      "noto_da_resoconto": true, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "«Cartoncini» informativi in dotazione della Polizia Locale per favorire la comunicazione con i cittadini non udenti in caso di situazioni di emergenza … attraverso il linguaggio delle immagini"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Alert System (ComunicaItalia) - messaggi vocali preregistrati",
+      "url": "https://www.comune.monza.it/it/page/protezione-civile",
+      "canali": ["voce"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "«Una voce pre-registrata comunicherà il messaggio direttamente al numero telefonico indicato dall'utente»; fissi da elenchi pubblici, iscrizione con modulo per cellulari. Solo voce: nessun canale per persone sorde dichiarato."
+    },
+    {
+      "nome": "Monza SMS",
+      "url": "https://www.comune.monza.it/it/page/monza-sms-142761",
+      "canali": ["sms"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "«servizio gratuito di messaggistica via cellulare … aggiornamenti su notizie di rilievo, viabilità e trasporti, eventi in città o emergenze»; nessuna destinazione dichiarata per persone con disabilita' sensoriale."
+    },
+    {
+      "nome": "SOS Polizia Locale su Telegram per persone sorde (protocollo con Emergenza Sordi APS, 2019)",
+      "url": "https://www.youtube.com/watch?v=zGnhEHzTeRw",
+      "canali": ["telegram"],
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "si",
+      "evidenza": "Video del Comune «A Monza apre un canale di informazione inclusiva per i non udenti»: «I non udenti possano lanciare un SOS in caso di emergenza attraverso la piattaforma Telegram … preso in carico dalla Polizia Locale». Canale dichiarato per persone sorde, ma e' una richiesta di soccorso dal cittadino all'ente, non un avviso dall'ente: vedi dubbi."
+    }
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://emergenzasordi.org/it/page/comunica-con-tutti", "ente": "Ancora Casa / Emergenza Sordi APS / CISOM Monza Brianza", "formato": "schede a pittogrammi stampabili e VideoLIS (anche versione per ipovedenti), ambito sanitario"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://www.youtube.com/watch?v=cvPP6rdVASQ (e bZJObOcuJ8k, 7KnQ9Sf-aAA)", "motivo": "Verificare che i video diano davvero norme di comportamento sul rischio fluviale e se hanno sottotitoli impressi."},
+    {"dove": "https://www.comune.monza.it/it/civil-defence-are-you-prepared", "motivo": "Contare le schede del modulo 'Sei preparato?' (viste 5) e confermare che siano testo di template non curato dal Comune."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Sopra soglia: una serie di 3 video del Comune sul canale ufficiale (campagna buone pratiche, rischio fluviale ai ponti) e la pagina 'In caso di neve' con consigli ai cittadini. Le schede di autoprotezione per rischio esistono solo come template di piattaforma non personalizzato (sotto soglia). Nessun formato accessibile nei materiali del Comune; l'unica misura per persone sorde e' il canale SOS su Telegram, che non e' un materiale.",
+  "dubbi": [
+    {"caso": "Il modulo 'Sei preparato?' e' un template del fornitore della piattaforma (non regionale) inserito nel menu Protezione civile del sito comunale: non so se l'essere nel menu del sito equivalga a 'promuoverlo da una sua pagina'. Se valesse, sarebbe sopra soglia e diventerebbe il materiale principale del Comune.", "frase_del_brief_insufficiente": "«materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina»"},
+    {"caso": "I 3 video 'la Protezione Civile ricorda...' sono abbinati a Io non rischio ma prodotti dal Comune con il FAI; li ho messi sopra soglia dal titolo, senza vederne il contenuto.", "frase_del_brief_insufficiente": "«Io non rischio non prodotto dal comune» / «video storici o culturali sul rischio che non informano su comportamenti»"},
+    {"caso": "La pagina 'In caso di neve' e' in parte la descrizione del servizio di sgombero e in parte consigli ai cittadini; il brief non dice se neve e gelo rientrano nei materiali di protezione civile.", "frase_del_brief_insufficiente": "«quali materiali comunicativi di protezione civile il comune rivolge alla popolazione»"},
+    {"caso": "Il canale Telegram SOS per persone sorde e' un canale di richiesta di soccorso verso la Polizia Locale, non di ricezione di avvisi; l'ho messo fra i sistemi con attenzione_sensoriale 'si', ma potrebbe non essere un sistema di allertamento.", "frase_del_brief_insufficiente": "«attenzione_sensoriale: offre un canale che una persona sorda o cieca può ricevere, ed è dichiarato per loro»"}
+  ]
+}

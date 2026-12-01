@@ -1,0 +1,68 @@
+{
+  "comune": "Isernia", "protocollo": "v0.3.3", "codificatore": "claude-opus-5-5", "data": "2026-11-22",
+  "revisione_di": "v0.3",
+  "prelievi_aggiuntivi": 7,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Il nuovo sito WordPress comune.isernia.it (655 URL nelle sitemap archiviate) non ha alcuna pagina di protezione civile: nessuna unita organizzativa, nessun argomento, nessun servizio; la ricerca interna 'protezione civile' restituisce solo Servizio Civile Universale e Settore III Tecnico, 'allerta' zero risultati. Il link «Piano comunale di Protezione Civile» verso www.comune.isernia.it/it/page/... risponde 404 (fatto del comune, rifacimento del sito). La stessa pagina sopravvive sul vecchio portale Municipium all'host pagamenti.comune.isernia.it (host che la home del nuovo sito linka per pagamenti e luoghi, ma non per questa pagina): e la pagina di atterraggio del piano (6 allegati del 04-04-2025: parti A/B/C, procedure, aree di attesa e loro caratteristiche) con il numero di reperibilita comunale e il link 'Portale Protezione Civile Regione Molise'; la pagina non e un artefatto e gli allegati sono tecnici/cartografici (non scaricati). In revisione il portale regionale linkato e' registrato come artefatto di altro ente (v0.3.3-7), sotto soglia perche il solo contesto comunale che lo propone non e raggiungibile dalla navigazione del sito attuale (2 prelievi: home del portale, con 'Consigli in caso di Allerte Maltempo' e 'Io non rischio' fra gli articoli, e pagina 'Rischio sismico', descrittiva). C7: i risultati su sordita ed emergenza riguardano un seminario sull'app 112 Where Are U tenuto a Isernia da Emergenza Sordi APS con patrocinio della Regione Molise (non del comune; formazione degli operatori NUE 112 e incontro pubblico con interprete LIS); il Vademecum di protezione civile e della Prefettura e nessuna pagina del comune lo linka; 'Cosa fare in caso di...' (terremoto, alluvione, crisi idrica, epidemia, frana, incendio, ondate di calore, neve) e su procivisernia.it, sito dell'associazione ANVVFC Isernia Odv: riaperto in revisione (1 prelievo) per v0.3.2-2, non dichiara convenzione o delega del comune e nessuna pagina del comune lo linka, quindi non conta. Nessun contenuto Covid o di comunicazione di crisi del comune nel dossier. C2: canale YouTube del comune con 247 video, tutti fuori tema; gli altri video sono di TV locali e associazioni (servizi su settimane della protezione civile, esercitazioni della Prefettura)."
+  },
+  "artefatti": [
+    {
+      "url": "https://protezionecivile.molise.it/",
+      "provenienza": "Link 'Portale Protezione Civile Regione Molise' dalla pagina 'Piano comunale di Protezione Civile' del vecchio portale comunale (https://pagamenti.comune.isernia.it/it/page/piano-comunale-di-protezione-civile); dal sito attuale la pagina risponde 404",
+      "canale": "C1",
+      "titolo": "Portale della Protezione civile della Regione Molise (sezioni Rischi, 'Consigli in caso di Allerte Maltempo', 'Io non rischio')",
+      "data": "",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Regione Molise - Protezione civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Raccolta di altro ente linkata da una pagina del comune (v0.3.3-7) che contiene almeno un materiale di comportamento ('Consigli in caso di Allerte Maltempo'), ma la pagina comunale che la propone sopravvive solo sul vecchio portale e il link dal sito attuale risponde 404: contesto non piu raggiungibile dalla navigazione, trattato come orfano. Vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Pagina comunale: «SERVIZIO REPERIBILITA' COMUNALE DI PROTEZIONE CIVILE [...] Link: Portale Protezione Civile Regione Molise». Portale: menu Rischi (sismico, neve e ghiaccio, meteo-idrogeologico, ondate di calore, incendi...), articolo «Consigli in caso di Allerte Maltempo»; la pagina 'Rischio sismico' aperta e' solo descrittiva. Singoli materiali non aperti."
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [
+    {"url": "https://www.emergenzasordi.org/it/news/133650/seminario-su-app-112-where-are-u-ad-isernia-regione-molise-il-16-maggio-2026", "ente": "Emergenza Sordi APS (patrocinio Regione Molise)", "formato": "Seminario pubblico a Isernia con interprete LIS sull'app 112 Where Are U; video di presentazione sul canale dell'associazione (traccia di sottotitoli assente). Evento, non materiale del comune."}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://pagamenti.comune.isernia.it/it/page/piano-comunale-di-protezione-civile", "motivo": "Verificare se la pagina del piano (con il link al portale regionale) e raggiungibile navigando il vecchio portale, linkato dalla home del sito attuale per pagamenti e luoghi: se lo e, il portale regionale passerebbe sopra soglia e l'esito a E1."}
+  ],
+  "esito": "E2_solo_sotto_soglia",
+  "esito_precedente": "E3_assenza_documentata",
+  "motivazione_esito": "Sito esplorato (sitemap del nuovo sito, ricerca interna, vecchio portale Municipium), ricerca su motore eseguita, canale YouTube del comune letto: nessun materiale informativo di protezione civile del comune e nessun sistema di allertamento comunale. Unico artefatto: il portale della Protezione civile regionale, linkato dalla pagina del piano sopravvissuta sul vecchio portale, sotto soglia perche quel contesto non e raggiungibile dal sito attuale (link 404). Con un artefatto registrato l'esito non puo essere E3.",
+  "modifiche_revisione": [
+    {"regola": "v0.3.3-7", "che_cosa": "Link 'Portale Protezione Civile Regione Molise' dalla pagina del piano (prima non considerato); aperti la home del portale e la pagina 'Rischio sismico' (2 prelievi).", "effetto": "Nuovo artefatto di altro ente, sotto soglia per contesto orfano; esito da E3 a E2."},
+    {"regola": "v0.3.2-2", "che_cosa": "Pagine 'Cosa fare in caso di...' dell'associazione ANVVFC Isernia Odv (procivisernia.it) riaperte per cercare delega o convenzione (1 prelievo).", "effetto": "Nessuna delega o convenzione dichiarata, nessun link dal comune: resta fuori, nessun effetto."},
+    {"regola": "v0.3.2-6, v0.3.3-2", "che_cosa": "Esito ricalcolato.", "effetto": "Da E3 a E2."}
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {"caso": "La pagina del piano non e piu raggiungibile dal sito attuale (404) ma esiste ancora su un host secondario del vecchio portale (pagamenti.comune.isernia.it), che la home attuale linka per altri servizi. Ho trattato il suo link al portale regionale come proposto da un contesto orfano (sotto soglia); se la pagina conta come raggiungibile, il portale va sopra soglia e l'esito diventa E1.", "frase_del_brief_insufficiente": "«un PDF divulgativo raggiungibile per URL ma non più linkato da nessuna pagina (orfano)» / «Pagina che risponde 404 dopo un rifacimento del sito: è un fatto del comune»"},
+    {"caso": "Il link e' alla home di un intero portale regionale di protezione civile, non a una galleria o a una sezione di materiali: non so se un link generico al portale dell'ente basti a rendere 'proposti attivamente' tutti i materiali che contiene.", "frase_del_brief_insufficiente": "«Link a una raccolta di un altro ente (galleria video, sezione di un portale): se il comune la linka da una sua pagina, i materiali che contiene sono proposti attivamente»"},
+    {"caso": "Associazione ANVVFC Isernia con pagine 'Cosa fare in caso di...' complete: nessuna delega o convenzione dichiarata sul suo sito, ma un ruolo nel piano comunale e accertabile solo dagli allegati tecnici del piano, che il brief non consente di scaricare.", "frase_del_brief_insufficiente": "«Un materiale di un'associazione vale come materiale del comune se l'associazione opera per delega o convenzione del comune, o ha un ruolo nel piano»"}
+  ]
+}

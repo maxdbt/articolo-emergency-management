@@ -1,0 +1,99 @@
+{
+  "comune": "Caserta", "protocollo": "v0.3.4", "codificatore": "claude-opus-5-5", "data": "2026-11-26",
+  "revisione_di": "v0.3.3",
+  "prelievi_aggiuntivi": 2,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito istituzionale (www.comune.caserta.it): l'argomento 'Protezione civile' contiene solo notizie di allerta meteo regionali e il comunicato di approvazione del nuovo Piano (giugno 2024), che annuncia una futura campagna informativa (gazebo nelle frazioni, scuole) senza attestare materiali prodotti. Gli unici materiali informativi sono nel portale Amministrazione trasparente (procedimento 'Emergenze - prevenzione e comportamenti da adottare', 2013). Canale YouTube ComuneDiCaserta: 15 video letti, tutti fuori tema. Nessun sistema di allertamento comunale individuato. sit.comune.caserta.it: robots.txt non raggiungibile (non aperto). Facebook 'Protezione Civile Città di Caserta' trovato da C7, non aperto per regola. La pagina 'Piano comunale delle Emergenze e piano evacuazione' (trasparenza, 2013) e' la pagina del piano: non artefatto. Ordinanze sindacali per allerta meteo (2023-2025) invitano genericamente ad attenersi alle norme comportamentali: atti, non materiali. Gruppo comunale di protezione civile (= comune, v0.3.2-2): pagine di scheda informativa e domanda di ammissione senza materiali per i cittadini. Covid: solo delibere di giunta (solidarietà alimentare, infrastruttura), nessun materiale né diretta. Video 'Io non rischio' (Caserta ZON, 2017) e altri video in tema: di emittenti, non proposti dal comune. Revisione v0.3.3 senza prelievi: i 2 prelievi sono della prima codifica. Revisione v0.3.4 senza prelievi: le ordinanze per allerta meteo (n. 60/2023, n. 1, 2, 4/2025, n. 28/2026) e quella sulla prevenzione incendi nel periodo di grave pericolosità (n. 19/2026), pubblicate in Amministrazione trasparente ('Interventi straordinari e di emergenza') e all'albo, diventano materiali (v0.3.4-7). Restano fuori, perché non legate a un'emergenza o senza prescrizioni ai cittadini: le chiusure di scuole e uffici per sospensioni programmate della fornitura idrica (n. 38/2025, n. 12/2026, vedi dubbi), la manutenzione del verde lungo le ferrovie (2022-2024), la regimentazione delle acque superficiali (n. 35/2023), le ordinanze su vetro e alcolici, amianto, sgomberi e igiene di singoli immobili. Le notizie di allerta meteo del sito non linkano siti di altri enti: nessun artefatto da v0.3.4-3."
+  },
+  "artefatti": [
+    {
+      "url": "https://trasparenza.comune.caserta.it/download/502137.html",
+      "provenienza": "https://trasparenza.comune.caserta.it/page/101/details/2464/norme-di-comportamento-in-caso-di-terremoto.html (collegata al procedimento 'Emergenze - prevenzione e comportamenti da adottare')",
+      "canale": "C1", "titolo": "Norme di comportamento in caso di terremoto", "data": "2013-12-30 (testo aggiornato al 04/10/2012)",
+      "tipo": "opuscolo",
+      "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Norme di autoprotezione per la popolazione, adattate al territorio ('Caserta lo è!'); raggiungibile solo da Amministrazione trasparente",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": true, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Se vivi in una zona sismica (Caserta lo è!) ... sapere se esiste un piano di protezione civile comunale e prendere visione di ciò che prevede»"
+    },
+    {
+      "url": "https://trasparenza.comune.caserta.it/download/502138.html",
+      "provenienza": "https://trasparenza.comune.caserta.it/page/101/details/2464/norme-di-comportamento-in-caso-di-terremoto.html",
+      "canale": "C1", "titolo": "Terremoto. Che fare? (presentazione Terremotocaserta.ppsx)", "data": "2013-12-30",
+      "tipo": "altro",
+      "autore": "coproduzione_ente", "ente": "Regione Campania - Settore Protezione Civile (progetto 'Educare alla sicurezza')", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Presentazione divulgativa 'Terremoto. Che fare?' presentata da Città di Caserta - Settore Protezione Civile, con © del Settore Protezione Civile della Regione Campania; raggiungibile solo da Amministrazione trasparente",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": true, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "parziale", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Città di Caserta Settore Protezione Civile ... Terremoto. Che fare? Progetto 'Educare alla sicurezza' Settore Protezione Civile – Regione Campania ©» (file PPSX 4,3 MB, ~3.300 caratteri di testo estraibile)"
+    },
+    {
+      "url": "https://trasparenza.comune.caserta.it/page/187/interventi-straordinari-e-di-emergenza.html",
+      "provenienza": "Amministrazione trasparente, 'Interventi straordinari e di emergenza' (dossier C1): Ordinanza sindacale n. 60 del 02/11/2023, n. 1 del 12/01/2025, n. 2 del 13/01/2025, n. 4 del 16/01/2025 (PDF aperti dal dossier); Ordinanza della Commissione straordinaria n. 28 del 20/10/2026 (albo pretorio, https://albopretorio.comune.caserta.it/act/details/533035/..., PDF non aperto)",
+      "canale": "C1", "titolo": "Ordinanze contingibili e urgenti per avverse condizioni meteorologiche (prescrizioni alla popolazione, chiusura di scuole, cimiteri, parchi, ville e sottopassi, attivazione del COC)", "data": "2023-11 / 2026-10",
+      "tipo": "altro",
+      "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "ordinanza con prescrizioni (v0.3.4-7): ordinanze emesse durante allerte meteo regionali, con prescrizioni e disposizioni per tutto il territorio e invito alla popolazione ad attenersi alle norme di comportamento; raggiungibili solo da Amministrazione trasparente e albo pretorio",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": true, "n_elementi": 5,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "Ord. n. 1/2025 (PDF, testo estraibile): «INVITA la popolazione ad attenersi alle norme comportamentali di prudenza e cautela previste in caso di avviso di allerta meteo ... in particolare per il fenomeno rilevante di forte vento»; Ord. n. 60/2023: «Chiusura di tutte le attività scolastiche e didattiche» per allerta arancione; n. 28/2026 (non aperta): «Chiusura delle scuole, dei cimiteri comunali, dei parchi e delle ville pubbliche e dei sottopassaggi ... in conseguenza dell'allerta meteo arancione»."
+    },
+    {
+      "url": "https://trasparenza.comune.caserta.it/media/caserta/file_archive/archivio_file/trasparenza/Interventi%20straordinari%20e%20di%20emergenza/2026/ord.%20n.%2019.pdf",
+      "provenienza": "Amministrazione trasparente, 'Interventi straordinari e di emergenza' (dossier C1)",
+      "canale": "C1", "titolo": "Ordinanza commissariale n. 19 del 03/07/2026: applicazione delle misure di prevenzione rischio incendi boschivi nel periodo di grave pericolosità per gli incendi, anno 2026", "data": "2026-07-03",
+      "tipo": "altro",
+      "autore": "comune", "ente": "", "delega": "n/a", "emergenza_sanitaria": false, "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "ordinanza con prescrizioni (v0.3.4-7, incendi): misure per il periodo dichiarato di grave pericolosità per gli incendi; raggiungibile solo da Amministrazione trasparente; vedi dubbi sul requisito 'in un'emergenza'",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": true, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_audiodescrizione": "n/a", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "PDF 5 pp., testo estraibile: «ORDINANZA COMMISSARIALE N. 19 DEL 03/07/2026 OGGETTO: APPLICAZIONE DELLE MISURE DI PREVENZIONE RISCHIO INCENDI BOSCHIVI NEL PERIODO DI GRAVE PERICOLOSITÀ PER GLI INCENDI – ANNO 2026»; disabilità non nominata nel testo letto."
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://trasparenza.comune.caserta.it/download/502138.html", "motivo": "PPSX con molte immagini: verificare destinatario (progetto 'Educare alla sicurezza', forse scuole), paternità (logo Regione Campania ©: coproduzione o materiale regionale ripubblicato) e se informazioni essenziali sono solo visive; verificare anche se contiene audio o video (fmt_sottotitoli messo a n/a)."},
+    {"dove": "https://albopretorio.comune.caserta.it/download/2697340.html", "motivo": "v0.3.4-7: Ordinanza della Commissione straordinaria n. 28/2026 (chiusure per allerta arancione del 21/10/2026, attivazione COC) vista solo nella scheda dell'albo: verificare testo e testo estraibile del PDF."}
+  ],
+  "esito_precedente": "E1_sopra_soglia",
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Quattro artefatti sopra soglia, tutti raggiungibili soltanto da Amministrazione trasparente o albo (contesto_trasparenza: true): i due materiali sul terremoto del 2013 (PDF di norme di comportamento del comune e presentazione PPSX in coproduzione con la Regione Campania) e, con la v0.3.4-7, le ordinanze contingibili per allerta meteo (5, 2023-2026) e l'ordinanza di prevenzione incendi nel periodo di grave pericolosità (2026). Se la regola futura escludesse il contesto trasparenza, non resterebbe alcun artefatto: l'esito diverrebbe E3 (o E4, se sit.comune.caserta.it, non aperto per robots.txt irraggiungibile, fosse considerato una sezione di protezione civile). Nessun formato accessibile oltre al testo estraibile dei PDF; la disabilità non è nominata. Nessun audiovisivo del comune in tema; nessun link a siti di altri enti.",
+  "modifiche_revisione": [
+    {"regola": "v0.3.4-7", "che_cosa": "Ordinanze contingibili per avverse condizioni meteo (n. 60/2023, n. 1, 2, 4/2025, n. 28/2026), prima in nota come 'atti, non materiali'.", "effetto": "Nuovo artefatto sopra soglia (serie di 5), tipo altro, contesto_trasparenza true; PDF con testo estraibile (n. 28/2026 non aperto)."},
+    {"regola": "v0.3.4-7", "che_cosa": "Ordinanza commissariale n. 19/2026 sulle misure di prevenzione incendi boschivi nel periodo di grave pericolosità.", "effetto": "Nuovo artefatto sopra soglia, contesto_trasparenza true, con dubbio sul requisito dell'emergenza."},
+    {"regola": "v0.3.4-5", "che_cosa": "Aggiunto fmt_audiodescrizione a tutti gli artefatti.", "effetto": "n/a ovunque (nessun audiovisivo); nessun dichiarato."},
+    {"regola": "v0.3.4-6", "che_cosa": "Presentazione PPSX con intestazione del comune e © della Regione Campania.", "effetto": "Il logo/copyright leggibile è ora attribuzione esplicita: coproduzione_ente confermato; il dubbio della v0.3.3 su questo punto è risolto dalla regola."},
+    {"regola": "v0.3.4-1/2/3/4/8/9", "che_cosa": "Ricontrollati audiovisivi di crisi e Covid (tutti di emittenti o altri canali), link ad altri enti (nessuno nelle notizie di allerta), aria, registro tecnico, emergenza_sanitaria.", "effetto": "Nessuna modifica."}
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {"caso": "L'ordinanza n. 19/2026 applica misure di prevenzione incendi per il periodo di grave pericolosità dichiarato dalla Regione, non per un incendio in corso: l'ho registrata sopra soglia perché il brief di revisione elenca gli incendi fra le emergenze da cercare.", "frase_del_brief_insufficiente": "«le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza»: non dice se il periodo stagionale di grave pericolosità sia un'emergenza."},
+    {"caso": "Le ordinanze n. 38/2025 e n. 12/2026 chiudono scuole e uffici comunali per sospensioni della fornitura idrica (lavori programmati): non le ho registrate, perché non danno indicazioni di comportamento e non riguardano un'emergenza di potabilità.", "frase_del_brief_insufficiente": "Brief di revisione: «ordinanze con prescrizioni ai cittadini in un'emergenza (caldo, acqua potabile, ...)»: non dice se un'interruzione idrica programmata, con chiusura di edifici pubblici, sia un'emergenza 'acqua potabile'."}
+  ]
+}

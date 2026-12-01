@@ -1,0 +1,78 @@
+{
+  "comune": "Pesaro",
+  "protocollo": "v0.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-17",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Area tematica Protezione Civile del sito comunale interamente coperta dal dossier e dalle copie archiviate (Che cos'è, Contatti, Città cardioprotetta, Previsioni e monitoraggio, Piani di emergenza con sottopagina Deposito Fox Petroli, Alluvione, Terremoto, Organizzazione e storia, Persone con danno cognitivo, Notizie, Eventi). Il link 'Consulta il piano' rimanda alla scheda di Amministrazione trasparente (pagina di atterraggio del piano, non artefatto). La pagina 'Alluvione' contiene solo il link al video regionale 'Cosa fare durante un'alluvione' (canale Protezione Civile Regione Marche): pagina che rimanda a materiale di altro ente, non artefatto del comune. La notizia 'Rischio radiologico e nucleare' (16/02/2023) ospita il Documento tecnico e la Sintesi divulgativa del Dipartimento della Protezione Civile: materiali di altra istituzione. La pagina 'Persone con danno cognitivo' ospita una brochure dell'Ufficio del Commissario straordinario del Governo per le persone scomparse (altro ente; PDF senza testo estraibile). Notizie di allerta meteo (es. 20/07/2026) con consigli di prudenza generici: contenuto di avviso, non materiale. Canale YouTube del comune (281 video letti): nessun video informativo di protezione civile; la serie 'Io posso fare qualcosa? Puoi fare tanto' riguarda l'accessibilità urbana, 'Sicuri di essere al sicuro' le truffe. Telegram del comune linkato nel footer come canale social generale, non dichiarato come canale di allerta. sitemap.xml: 404 al prelievo."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.pesaro.pu.it/fileadmin/user_upload/COMUNE_PESARO/AREE_TEMATICHE/PROTEZIONE_CIVILE/Pagine/Fox_Petroli/Informativa_rischio_Fox_Petroli.pdf",
+      "provenienza": "https://www.comune.pesaro.pu.it/protezionecivile/piani-di-emergenza/deposito-fox-petroli/",
+      "canale": "C1",
+      "titolo": "Informazione sui rischi di incidente rilevante per la popolazione (Deposito Fox Petroli)",
+      "data": "2015",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Pieghevole del Comune (Area Manutenzioni e Protezione Civile) con norme di comportamento per riparo al chiuso ed evacuazione in caso di incidente al deposito; proposto ai cittadini dalla pagina tematica ('Consulta ... l'informativa sottostante sui rischi di incidente rilevante per la popolazione').",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "autoprotettivo"
+      ],
+      "evidenza": "«le persone impossibilitate a muoversi dovranno segnalare al Comando di polizia Municipale [...] la loro condizione e chiedere di essere prelevate al domicilio»"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Altoparlanti automontati (rischio industriale Fox Petroli)",
+      "url": "https://www.comune.pesaro.pu.it/fileadmin/user_upload/COMUNE_PESARO/AREE_TEMATICHE/PROTEZIONE_CIVILE/Pagine/Fox_Petroli/Informativa_rischio_Fox_Petroli.pdf",
+      "canali": [
+        "voce"
+      ],
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "«allertata a mezzo di altoparlanti automontati»; per la mobilità è prevista solo l'autosegnalazione al Comando di Polizia Municipale delle persone impossibilitate a muoversi, non un elenco per chiamate mirate; nessun canale dichiarato per persone sorde"
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "sistemi_allerta / altoparlanti Fox Petroli",
+      "motivo": "attenzione_mobilita codificata 'no': l'informativa prevede solo l'autosegnalazione delle persone impossibilitate a muoversi per essere prelevate (assistenza all'evacuazione), non un'individuazione da parte del sistema; da confermare."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto del comune sopra soglia (pieghevole informativo sul rischio di incidente rilevante, con norme di comportamento, proposto dalla pagina tematica). Gli altri materiali presenti sul sito sono di altri enti (DPC, Regione Marche, Commissario straordinario persone scomparse).",
+  "dubbi": [
+    {
+      "caso": "Attenzione alla mobilità del sistema di allerta a voce (altoparlanti) per il rischio Fox Petroli: l'informativa chiede alle persone impossibilitate a muoversi di autosegnalarsi alla Polizia Municipale.",
+      "frase_del_brief_insufficiente": "«attenzione_mobilita: il sistema individua e avvisa le persone con disabilità, per esempio elenchi per chiamate mirate»"
+    },
+    {
+      "caso": "Formati 'no' sul pieghevole Fox Petroli assegnati avendo letto il testo estratto (circa 3000 caratteri su 2 pagine), non l'impaginato grafico.",
+      "frase_del_brief_insufficiente": "«Un formato vale no solo se hai visto l'artefatto (testo aperto, descrizione completa)»"
+    }
+  ]
+}

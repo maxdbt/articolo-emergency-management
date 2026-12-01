@@ -1,0 +1,3033 @@
+{
+ "comune": "Barletta",
+ "host": "www.comune.barletta.bt.it",
+ "data": "2026-11-01T23:04:20",
+ "protocollo": "v0.3",
+ "canali": {
+  "C1": {
+   "sitemap_lette": 2,
+   "url_pertinenti_da_sitemap": 10,
+   "richieste": 100,
+   "tetto_raggiunto": true
+  },
+  "C7": {
+   "query": 12,
+   "risultati": 216,
+   "errori": [],
+   "esterni_pertinenti": 35
+  },
+  "C2": {
+   "id_da_pagine": 20,
+   "video": 52,
+   "errori": [],
+   "canali_ufficiali": [
+    {
+     "rif": "id:UClHnX88BRzM--FUi58jDtYQ",
+     "origine": "ricerca_canale",
+     "id": "UClHnX88BRzM--FUi58jDtYQ",
+     "titolo": "Comune di Barletta - CED",
+     "video_caricati_letti": 0,
+     "errore": "HTTP 404",
+     "fuori_tema_scartati": 0
+    }
+   ],
+   "ricerca_canale": {
+    "esito": "trovato",
+    "candidati": [
+     "Comune di Barletta - CED",
+     "LA BUONA POLITICA BARLETTA",
+     "Gianfranco Pastore",
+     "Bar.S.A. Barletta Servizi Ambientali",
+     "Gabetti Agenzia di Barletta",
+     "Aggiustiamoci",
+     "Associazione Barletta Ricettiva",
+     "Amica9tv",
+     "Carmela Peschechera",
+     "Salute & Nutrizione - Podcast"
+    ]
+   }
+  }
+ },
+ "host_collegati": [],
+ "pagine": [
+  {
+   "url": "https://www.comune.barletta.bt.it/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 18,
+   "file": "dfe6c359c923_.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.barletta.bt.it/sito/pagina/210515-piano-di-protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta | Piano di Protezione Civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 47,
+   "file": "e055b60620be_sito-pagina-210515-piano-di-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta | Piano di Protezione Civile",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/vigili/comunicati.htm",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta - Polizia Locale",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 13068,
+   "file": "e6ff1aeb18ec_retecivica-vigili-comunicati.htm.html",
+   "accessibilita": [],
+   "allerta": [
+    "Utili Ambiente A cura del Servizio Sistemi, Reti e Infrastrutture Tecnologiche COMUNICATI Anno 2018 01/02/18 Allerta Meteo Protezione Civile 20/01/18 Allerta Meteo Protezione Civile 16/01/18 Allerta Idro Protezione Civile 1",
+    "otezione Civile 16/01/18 Allerta Idro Protezione Civile 11/01/18 Allerta Idro Protezione Civile 09/01/18 Allerta Idro Protezione Civile 03/01/18 Allerta Idro Protezione Civile 01/01/18 Allerta Idro Protezione Civile Anno"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta - Polizia Locale POLIZIA LOCALE Home Page Presentazione Numeri Utili Comunicati Piano Protezione Civile Infortunistica e violazioni Commercio Edilizia Educazione Stradale Educazione alla Legalit� La P.L. Risponde Link Utili Ambiente A cura del Servizio Sistemi, Reti e Infrastrutture Tecnologiche COMUNICATI Anno 2018 01/02/18 Alle",
+   "documenti_linkati": [
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180201_messaggio_allerta_meteo.pdf",
+     "testo": "Allerta Meteo Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180120_messaggio_allerta_meteo.pdf",
+     "testo": "Allerta Meteo Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180116_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180111_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180109_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180103_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180101_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171228_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171227_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171226_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171214_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171208_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171202_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171129_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171126_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171116_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171115_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171113_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171110_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171105_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171024_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171024_messaggio_allerta_meteo.pdf",
+     "testo": "Allerta Meteo Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171022_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171022_messaggio_allerta_meteo.pdf",
+     "testo": "Allerta Meteo Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171007_messaggio_allerta_meteo.pdf",
+     "testo": "Allerta Meteo Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171006_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171005_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171005_messaggio_allerta_meteo.pdf",
+     "testo": "Allerta Meteo Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170928_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    },
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170926_messaggio_allerta_idro.pdf",
+     "testo": "Allerta Idro Protezione Civile"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/istituzioni/vigilanza.htm",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Istituzioni e Organizzazione - Comune di Barletta - La Città della Disfida",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 1123,
+   "file": "43b3a05d20d3_retecivica-istituzioni-vigilanza.htm.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Istituzioni e Organizzazione - Comune di Barletta - La Città della Disfida AREE, SETTORI, SERVIZI E PROGETTI SETTORE POLIZIA LOCALE E PROTEZIONE CIVILE Struttura organizzativa Organigramma settore Dirigente: dott. col. Savino Filannino E-Mail: comandantevigili@comune.barletta.bt.it Pagine Web: Polizia Locale e Protezione Civile Il Settore Polizia L",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.barletta.bt.it/archivio13_strutture_0_13348.html",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune di Barletta - 1.1.0 - Settore Polizia Locale e Protezione Civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 16527,
+   "file": "d9ab506a7dbf_archivio13_strutture_0_13348.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune di Barletta - 1.1.0 - Settore Polizia Locale e Protezione Civile Portale Trasparenza Comune di Barletta - 1.1.0 - Settore Polizia Locale e Protezione Civile Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ri",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/archivio_video.html",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Archivio Video - Comune di Barletta - La Città della Disfida - Portale Istituzionale",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7481,
+   "file": "e5cc987a0c1e_retecivica-archivio_video.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Archivio Video - Comune di Barletta - La Città della Disfida - Portale Istituzionale Vai ai Contenuti Vai alla Navigazione Principale e al Login HOME SETTORI E SERVIZI Ambiente Home Serv. Aut. Contenzioso e Legalità Home Beni e Servizi Culturali Home Biblioteca S. Loffredo Teatro G. Curci Edilizia Pubblica e Privata Home Sportello Unico per l'Edili",
+   "documenti_linkati": [],
+   "video_linkati": [
+    "yUMgQHzY4tc",
+    "QHNpdrWRCVc",
+    "jQiPr3hBPqk",
+    "Oau25bmbjMM",
+    "JmGOB4nESl8",
+    "BgJJpOdLkEU",
+    "JQmU8KouQqg",
+    "videoseries",
+    "videoseries",
+    "L71L15KAimA",
+    "PbT5-NWFRD8",
+    "gtqHeRiNWHs",
+    "9fxTAd7o254",
+    "xhzOqLUh38c",
+    "YcBNzpSSF04",
+    "nO1YMPDz8oo",
+    "6eW_eA4W5vs",
+    "qSi_NEK52XY",
+    "lwxeaEtJjFA",
+    "X3W5CnQTlKI",
+    "yIMLY7Ml_2Q"
+   ]
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/vigili/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta - Polizia Locale",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 1853,
+   "file": "82a33e1a91bc_retecivica-vigili.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta - Polizia Locale POLIZIA LOCALE Home Page Presentazione Numeri Utili Comunicati Piano Protezione Civile Infortunistica e violazioni Commercio Edilizia Educazione Stradale Educazione alla Legalit� La P.L. Risponde Link Utili Ambiente A cura del Servizio Sistemi, Reti e Infrastrutture Tecnologiche Benvenuti nelle pagine dedicate al",
+   "documenti_linkati": [
+    {
+     "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi21/210819_pee_inf_popolazione.pdf",
+     "testo": "Ai sensi dell'art. 21 del decreto legislativo n. 105/2015, viene pubblicata la SCHEDA DI INFORMAZION"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.barletta.bt.it/sito/pagina/215719-servizi-al-cittadino",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta | Servizi al cittadino",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 41,
+   "file": "e0cfa0f4f70a_sito-pagina-215719-servizi-al-cittadino.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta | Servizi al cittadino",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.barletta.bt.it/sito/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Portale istituzionale",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 21,
+   "file": "b1968dc0f691_sito.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale istituzionale",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/ammtrasp/19.pian_gov_terr.html",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Amministrazione Trasparente - Comune di Barletta - La Città della Disfida - Portale Istituzionale",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4971,
+   "file": "a752f77df0db_retecivica-ammtrasp-19.pian_gov_terr.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Amministrazione Trasparente - Comune di Barletta - La Città della Disfida - Portale Istituzionale Vai ai Contenuti Vai alla Navigazione Principale e al Login HOME SETTORI E SERVIZI Ambiente Home Serv. Aut. Contenzioso e Legalità Home Beni e Servizi Culturali Home Biblioteca S. Loffredo Teatro G. Curci Edilizia Pubblica e Privata Home Sportello Unic",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.barletta.bt.it/sito/argomento/202188-protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta | Protezione civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 38,
+   "file": "6884f4af7867_sito-argomento-202188-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta | Protezione civile",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.barletta.bt.it/sito/argomento/202190-risposta-alle-emergenze",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta | Risposta alle emergenze",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 44,
+   "file": "a2a8ee546a54_sito-argomento-202190-risposta-alle-emergenze.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta | Risposta alle emergenze",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.barletta.bt.it/sito/notizia/206077-cittadinanza-onoraria-allarma-dei-carabinieri-domani-la-consegna-alla-presenza-del-sottosegretario-alla-difesa-isabella-rauti",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta | Cittadinanza onoraria all'arma dei carabinieri. Domani la consegna alla presenza del sottosegretario alla difesa Isabella Rauti",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 148,
+   "file": "5f2606859ce3_alla-presenza-del-sottosegretario-alla-difesa-isabella-rauti.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta | Cittadinanza onoraria all'arma dei carabinieri. Domani la consegna alla presenza del sottosegretario alla difesa Isabella Rauti",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.barletta.bt.it/sito/avviso/206067-contributi-economici-emergenza-ucraina",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta | Contributi economici - Emergenza Ucraina",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 61,
+   "file": "f1c701f06fc5_sito-avviso-206067-contributi-economici-emergenza-ucraina.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta | Contributi economici - Emergenza Ucraina",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.barletta.bt.it/sito/comunicato-stampa/209670-settimana-nazionale-della-protezione-civile-domenica-manifestazione-a-barletta",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta | “Settimana nazionale della Protezione Civile”. Domenica manifestazione a Barletta",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 102,
+   "file": "ecbea158d7dd_e-della-protezione-civile-domenica-manifestazione-a-barletta.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta | “Settimana nazionale della Protezione Civile”. Domenica manifestazione a Barletta",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.barletta.bt.it/sito/documento/210516-revisione-del-piano-di-protezione-civile",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta | Revisione del Piano di Protezione Civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 61,
+   "file": "43ae890784ae_to-documento-210516-revisione-del-piano-di-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta | Revisione del Piano di Protezione Civile",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.barletta.bt.it/sito/documento/210519-carta-delle-aree-di-emergenza-e-degli-edifici-strategici-pdf",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta | Carta delle aree di emergenza e degli edifici strategici [pdf]",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 83,
+   "file": "d9075e610d15_carta-delle-aree-di-emergenza-e-degli-edifici-strategici-pdf.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta | Carta delle aree di emergenza e degli edifici strategici [pdf]",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.barletta.bt.it/sito/documento/210527-carta-incendio-pdf",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta | Carta incendio [pdf]",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 41,
+   "file": "d5dcbfc343cd_sito-documento-210527-carta-incendio-pdf.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta | Carta incendio [pdf]",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.barletta.bt.it/sito/documento/210584-carta-delle-aree-di-emergenza-e-degli-edifici-strategici-p7m",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta | Carta delle aree di emergenza e degli edifici strategici [p7m]",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 83,
+   "file": "48bfed969c22_carta-delle-aree-di-emergenza-e-degli-edifici-strategici-p7m.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta | Carta delle aree di emergenza e degli edifici strategici [p7m]",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.barletta.bt.it/sito/documento/210605-carta-incendio-p7m",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Barletta | Carta incendio [p7m]",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 41,
+   "file": "19e6c7de3298_sito-documento-210605-carta-incendio-p7m.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta | Carta incendio [p7m]",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/vigili/progetti/ppcrev24/",
+   "da": "https://www3.comune.barletta.bt.it/retecivica/vigili/comunicati.htm",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Comune di Barletta",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 18,
+   "file": "b7e930b49f61_retecivica-vigili-progetti-ppcrev24.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Barletta",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.barletta.bt.it/contenuto27373_procedure-di-somma-urgenza-e-di-protezione-civile_566.html",
+   "da": "https://trasparenza.comune.barletta.bt.it/archivio13_strutture_0_13348.html",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune di Barletta - Procedure di somma urgenza e di protezione civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 9590,
+   "file": "ff0501d97c02_3_procedure-di-somma-urgenza-e-di-protezione-civile_566.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune di Barletta - Procedure di somma urgenza e di protezione civile Portale Trasparenza Comune di Barletta - Bandi di gara e contratti Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca Comune di Barletta a",
+   "documenti_linkati": [
+    {
+     "url": "https://trasparenza.comune.barletta.bt.it//../archiviofile/barletta/utente2632/Bandi%20di%20Gara/Delibera%20di%20G.C.%20n.%20180%20del%2027%20giugno%202024.pdf",
+     "testo": "Delibera di G.C. n. 180 del 27 giugno 2024"
+    },
+    {
+     "url": "https://trasparenza.comune.barletta.bt.it//../archiviofile/barletta/utente2632/Bandi%20di%20Gara/Delibera%20di%20G.C.%20%20n.%20307%20del%20%2022%20ottobre%202025.pdf",
+     "testo": "Delibera di G.C. n. 307 del 22 ottobre 2025"
+    },
+    {
+     "url": "https://trasparenza.comune.barletta.bt.it//../archiviofile/barletta/utente2632/Bandi%20di%20Gara/VERBALE%20LAVORI%20SOMMA%20URGENZA.pdf",
+     "testo": "Verbale di Somma Urgenza"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.barletta.bt.it/pagina745_interventi-straordinari-e-di-emergenza.html",
+   "da": "https://trasparenza.comune.barletta.bt.it/archivio13_strutture_0_13348.html",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune di Barletta - Interventi straordinari e di emergenza",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 8797,
+   "file": "b9d03cb8ad6f_pagina745_interventi-straordinari-e-di-emergenza.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune di Barletta - Interventi straordinari e di emergenza Portale Trasparenza Comune di Barletta - Interventi straordinari e di emergenza Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca Comune di Barletta",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.barletta.bt.it/contenuto14824_rendiconto-raccolta-fondi-emergenza-epidemiologica-da-covid-19_745.html",
+   "da": "https://trasparenza.comune.barletta.bt.it/archivio13_strutture_0_13348.html",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune di Barletta - RENDICONTO RACCOLTA FONDI EMERGENZA EPIDEMIOLOGICA DA COVID-19",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 9164,
+   "file": "107a6a8e52f3_raccolta-fondi-emergenza-epidemiologica-da-covid-19_745.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune di Barletta - RENDICONTO RACCOLTA FONDI EMERGENZA EPIDEMIOLOGICA DA COVID-19 Portale Trasparenza Comune di Barletta - Interventi straordinari e di emergenza Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ri",
+   "documenti_linkati": [
+    {
+     "url": "https://trasparenza.comune.barletta.bt.it//../archiviofile/barletta/22.0%20Interventi%20straordinari/ModRendiconto.29.07.20_Barletta.pdf",
+     "testo": "RENDICONTO DELLA RACCOLTA FONDI A SOSTEGNO DEL CONTRASTO ALL’EMERGENZA EPIDEMIOLOGICA DA COVID-19"
+    },
+    {
+     "url": "https://trasparenza.comune.barletta.bt.it//../archiviofile/barletta/22.0%20Interventi%20straordinari/ModRendiconto.29.07.20_Barletta-signed.pdf",
+     "testo": "RENDICONTO DELLA RACCOLTA FONDI A SOSTEGNO DEL CONTRASTO ALL’EMERGENZA EPIDEMIOLOGICA DA COVID-19 fi"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.barletta.bt.it/index.php?id_oggetto=13&id_cat=0&id_doc=13385",
+   "da": "https://trasparenza.comune.barletta.bt.it/archivio13_strutture_0_13348.html",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune di Barletta - 1.1.3 - Servizio Protezione Civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 9686,
+   "file": "7f1ca2e939b0_index.php.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune di Barletta - 1.1.3 - Servizio Protezione Civile Portale Trasparenza Comune di Barletta - 1.1.3 - Servizio Protezione Civile Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ricerca Comune di Barletta apparti",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/ammtrasp/21.interventi_emerg.html",
+   "da": "https://www3.comune.barletta.bt.it/retecivica/ammtrasp/19.pian_gov_terr.html",
+   "profondita": 1,
+   "tipo": "html",
+   "titolo": "Amministrazione Trasparente - Comune di Barletta - La Città della Disfida - Portale Istituzionale",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 18041,
+   "file": "cbf57a655839_retecivica-ammtrasp-21.interventi_emerg.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Amministrazione Trasparente - Comune di Barletta - La Città della Disfida - Portale Istituzionale Vai ai Contenuti Vai alla Navigazione Principale e al Login HOME SETTORI E SERVIZI Ambiente Home Serv. Aut. Contenzioso e Legalità Home Beni e Servizi Culturali Home Biblioteca S. Loffredo Teatro G. Curci Edilizia Pubblica e Privata Home Sportello Unic",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://trasparenza.comune.barletta.bt.it/index.php?id_oggetto=13&id_cat=0&id_doc=13348",
+   "da": "https://trasparenza.comune.barletta.bt.it/index.php?id_oggetto=13&id_cat=0&id_doc=13385",
+   "profondita": 2,
+   "tipo": "html",
+   "titolo": "Portale Trasparenza Comune di Barletta - 1.1.0 - Settore Polizia Locale e Protezione Civile",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 16527,
+   "file": "3c708a12364a_index.php.html",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Portale Trasparenza Comune di Barletta - 1.1.0 - Settore Polizia Locale e Protezione Civile Portale Trasparenza Comune di Barletta - 1.1.0 - Settore Polizia Locale e Protezione Civile Il portale della Trasparenza conforme al D.Lgs. 33/2013 - \"Amministrazione Trasparente\" [C] Vai al corpo della pagina [H] Vai alla Home page [R] Vai alla pagina di ri",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://dns.comune.barletta.bt.it/retecivica/vigili/protciv/piano_protezione_civile_barletta_A.pdf",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 221,
+   "testo_estraibile": "si",
+   "caratteri": 30209,
+   "file": "a41ce99910fc_civica-vigili-protciv-piano_protezione_civile_barletta_A.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "------- pag. 73 SEZIONE 4 - Modelli di intervento 1 Procedure di Intervento ------------------ pag. 76 2 Livelli di Allerta ------------------ pag. 78 - Fase di Attenzione ------------------ pag. 78 - Fase di Preallarme ------------------ pa",
+    "rovvisi (Sinkholes) ------------------ pag. 109 SEZIONE 5 – Norme di comportamento per la popolazione 1 Sistemi di allertamento della popolazione ------------------ pag. 111 2 Norme di comportamento generali per la popolazione -----------------"
+   ],
+   "materiali": [
+    "; ¾ cartografie. Sulla base delle linee guida nazionali e regionali pe r la pianificazione di emergenza in materia di protezione civile (Manuale Operativo per la predisposizione del Piano comunale di Protezione Civile, emanato nel mese di ottobre 2007 dalla Presidenza del Consiglio",
+    "o volontariato di vigilanza ecologica” (BUR Puglia n. 87 del 28.7.2003). Normativa sui rischi • Legge quadro 21.11.2000, n.353. Linee Guida per i piani regionali di previsione, prevenzione e lotta attiva contro gli incendi boschivi; • D. Lgs.17.08.1999, n.334 “Attuazione della dir"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "Settore Vigilanza - Polizia Municipale – Protezione Civile - - 0 - C om une di Ba rletta Ci ttà dell a D i sfida M e dag lia d Oro a l V alor M il i ta re e al M eri t o Civile Comune di Barletta Provincia Barletta – Andria- Trani PIANO COMUNALE DI PROTEZIONE CIVILE Comune di Barletta Gruppo di Lavoro Commissario Straordinario S. E. Prefetto dott.s",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/vigili/protciv/presentazione_piano13.pdf",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 65,
+   "testo_estraibile": "parziale",
+   "caratteri": 4931,
+   "file": "d04b3fa8b5cf_retecivica-vigili-protciv-presentazione_piano13.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "to • Risorse mezzi e materiali di emergenza SEZIONE 4 - Modelli di intervento • Procedure di Intervento • Livelli di Allerta • Modello di intervento e Procedure operative per il rischio Idrogeologicorischio Idrogeologico • Modello di interven"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "• NUOVO PIANO DI PROTEZIONE CIVILE DEL COMUNE DI BARLETTACOMUNE DI BARLETTA PIANIFICAZIONE PIANIFICAZIONE TRE LIVELLI DI PIANIFICAZIONE: TRE LIVELLI DI PIANIFICAZIONE: NAZIONALE PROVINCIALEPROVINCIALE MUNICIPALE Piani provinciali Piani provinciali Piani comunali Piani nazionali Piani comunali Piani nazionali Piano comunale di Protezione Civile Fino",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/ammtrasp/file/pp_2015/All_A_Piano_delle_performance_2015_2017.pdf",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 29,
+   "testo_estraibile": "si",
+   "caratteri": 25797,
+   "file": "1faf7fbecf15_asp-file-pp_2015-All_A_Piano_delle_performance_2015_2017.pdf",
+   "accessibilita": [
+    "E DEGLIA ANZIANI E DELL'INFANZIA 1.01.03.01 1.02 CASA DELL'ACCOGLIEN- ZA 1.03 CENTRI RIABILITATIVI 1.04 MINORI 1.05 AUTISMO 1.06 DISABILITA' 1.07 IMMIGRATI 1.08 CASA DI RIPOSO 1.09 BILANCIO DI GENERE 1.10 ORTI SOLIDALI 1.10.01 FAVORIRE LA SOCIALIZZAZIONE E LE PRATICHE D"
+   ],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "1 Il Piano della Performance del Comune di Barletta 2015 - 2017 \u0001\u0002 2 Con il supporto del Segretario Generale Anna Maria Guglielmi e Maria Grazia Gammarota Esperto Giuridico Amministrativo Nicola Mitolo Specialista Sistemi Informatici \u0003\u0004 3 Indice 1.Presentazione ........................................................................................",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://emergenzasordi.org/it/news/133641/concluso-il-seminario-112-where-are-u-e-118sordi-puglia-a-barletta",
+   "da": "C7 esterno q9",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Concluso il seminario 112 Where Are U e 118Sordi Puglia a Barletta - Emergenza Sordi APS",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 2705,
+   "file": "695aae8e7bec_so-il-seminario-112-where-are-u-e-118sordi-puglia-a-barletta.html",
+   "accessibilita": [
+    "Concluso il seminario 112 Where Are U e 118Sordi Puglia a Barletta - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra",
+    "o 112 Where Are U e 118Sordi Puglia a Barletta Concluso il seminario 112 Where Are U e 118Sordi Puglia a Barletta Pubblicato il 3 dicembre 2023 • Emergenza Sordi , Pari opportunità , Protezione Civile , Salute , Sociale In occasione della Giornata internazionale delle persone con disabilità, ieri sera abbiamo co",
+    "rletta - presso la bellissima Sala Rossa dello storico Castello Svevo, sul funzionamento dell’App “Where Are U” dell’AREU Lombardia adattato anche alle persone sorde per chiamare il NUE 112 in caso di emergenza quando sarà attivo il servizio NUE 112 in Puglia e dell’App “118Sordi Puglia” per emergenza sanitaria, già attiva",
+    "già attiva in Puglia dal 2018. Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Emergenza Sordi al Meeting Giovani ANPAS Emilia-Romagna: il valore del passaggio del testimone 5x1000: un gesto semplice per abbattere le barriere nelle emergenze Oggi, sett"
+   ],
+   "allerta": [
+    "atrocinio del Comune di Barletta - presso la bellissima Sala Rossa dello storico Castello Svevo, sul funzionamento dell’App “Where Are U” dell’AREU Lombardia adattato anche alle persone sorde per chiamare il NUE 112 in caso di emergenza quando",
+    "ia e dell’App “118Sordi Puglia” per emergenza sanitaria, già attiva in Puglia dal 2018. Condividi: Facebook Twitter Whatsapp Telegram LinkedIn Vedi azioni Invia Stampa Ascolta Notizie correlate Emergenza Sordi al Meeting Giovani ANPAS E"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "Concluso il seminario 112 Where Are U e 118Sordi Puglia a Barletta - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Trasparenza Privacy Sistema Qualità Collaborazioni Richiesta di Patrocinio Contatti Seguici su Home > Notizie> Salute > ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.barlettaviva.it/notizie/protezione-civile-e-disabili-mennea-uguali-anche-nelle-emergenze/",
+   "da": "C7 esterno q10",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Barletta: Protezione civile e disabili, Mennea: «Uguali anche nelle emergenze»",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7981,
+   "file": "d6ea29539b77_zione-civile-e-disabili-mennea-uguali-anche-nelle-emergenze.html",
+   "accessibilita": [
+    "ered by \"Con questo incontro abbiamo voluto accendere i riflettori su un aspetto che sta nell'angolo dei piani di protezione civile, quello delle persone con disabilità. Perché la protezione civile deve essere uguale per tutti. E laddove possiamo fare uno sforzo per mettere tutti i cittadini nella condizione di essere uguali",
+    "otezione civile pugliese, a conclusione del convegno su \"Idee per la Puglia in cammino – Il sistema di Protezione civile regionale a sostegno delle persone con disabilità\", svoltosi nella sala rossa del Castello di Barletta. All'incontro hanno partecipato il vicepresidente della Regione Puglia e assessore alla Protezione civile",
+    "di aspetti economici, anziché di difficoltà delle persone. Penso ad esempio ai 'dopo di noi', che non sono contemplati in alcun regolamento regionale. Ecco, la disabilità non è una parte negativa della società, ma un valore sociale da tutelare. Facciamo in modo che lo sia con i fatti, non solo con le parole. Noi cominciamo dall"
+   ],
+   "allerta": [
+    "le emergenze» BarlettaViva 68.713 FANPAGE barlettaviva.it 11.5°C nubi sparse Domani Min11.5°Max18° a Barletta APP Notizie da BarlettaDirettore Antonio Quinto Menu 11.5°C nubi sparse Domani Min11.5°Max18° a Barletta HOME NOTI",
+    "regionale Ruggiero Mennea «Indispensabile procedere con l'espletamento dei concorsi prima delle elezioni regionali» Iscriviti alla Newsletter Iscriviti Iscrivendoti accetti i termini e la privacy policy Ricevi aggiornamenti e contenuti da"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "Barletta: Protezione civile e disabili, Mennea: «Uguali anche nelle emergenze» BarlettaViva 68.713 FANPAGE barlettaviva.it 11.5°C nubi sparse Domani Min11.5°Max18° a Barletta APP Notizie da BarlettaDirettore Antonio Quinto Menu 11.5°C nubi sparse Domani Min11.5°Max18° a Barletta HOME NOTIZIE Religioni La città Cronaca Politica Istituzionale Territo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  }
+ ],
+ "esterni_c7": [
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/barletta-andria-trani/protezione-civile",
+   "titolo": "Protezione Civile | Prefettura - Ufficio Territoriale del Governo di Barletta Andria Trani",
+   "descrizione": "Secondo il principio della leale collaborazione e considerato che gli interventi di protezione civile richiedono l&#x27;apporto di diverse componenti, di livello statale, regionale, provinciale, comunale ed anche dei privati, il Prefetto svolge un fondamentale &quot; ruolo di cerniera &quot;, con funzioni di impulso e di garanzia della presenza dello Stato sul territorio.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/barletta-andria-trani/uffici/aree-e-servizi/area-5-protezione-civile-difesa-civile-e-coordinamento-soccorso-pubblico",
+   "titolo": "Area 5 - Protezione civile, difesa civile e coordinamento del soccorso pubblico | Prefettura - Ufficio Territoriale del Governo di Barletta Andria Trani",
+   "descrizione": "Area 5 - Protezione civile, difesa civile e coordinamento del soccorso pubblico Incarico: Dirigente Dell&#x27;AreaDirigente: Dott. Davide Piancone Qualifica: Viceprefetto Aggiunto Ubicazione dell&#x27;Ufficio: Via Cialdini, 60 - Barletta",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/barletta-andria-trani/evidenza/comunicati-stampa",
+   "titolo": "Comunicati stampa | Prefettura - Ufficio Territoriale del Governo di Barletta Andria Trani",
+   "descrizione": "Area 4 - Tutela dei Diritti Civili, Cittadinanza e Immigrazione · Area 5 - Protezione Civile, Difesa Civile e Coordinamento del Soccorso Pubblico",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/barletta-andria-trani/evidenza/altre-schede",
+   "titolo": "Altre schede | Prefettura - Ufficio Territoriale del Governo di Barletta Andria Trani",
+   "descrizione": "Area 4 - Tutela dei Diritti Civili, Cittadinanza e Immigrazione · Area 5 - Protezione Civile, Difesa Civile e Coordinamento del Soccorso Pubblico",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://infoalert365-barletta.sf1.3plab.it/author/protezione-civile-comunale/",
+   "titolo": "Protezione Civile Barletta, Autore presso InfoALERT365 BARLETTA",
+   "descrizione": "Unisciti al Canale Telegram infoALERT365 BARLETTA per ricevere quotidianamente le Previsioni Meteo, i Messaggi di Allerta e le Informazioni di pubblica utilità dal Servizio Comunale di Protezione Civile.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.interno.gov.it/it/notizie/convegno-barletta-sul-codice-protezione-civile-e-ruolo-prefetture",
+   "titolo": "Convegno a Barletta sul Codice di protezione civile e ruolo delle prefetture | Ministero dell‘Interno",
+   "descrizione": "Al convegno sono intervenuti anche i vertici del dipartimento nazionale della Protezione civile - il capo dipartimento Angelo Borrelli, l&#x27;ex capo Fabrizio Curcio e il direttore dell&#x27;ufficio Volontariato e risorse del Servizio nazionale&quot; Roberto Giarola - il presidente della provincia Nicola Giorgino e il sindaco di Barletta Pasquale Cascella.",
+   "data": "2018-04-19T00:00:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/barletta-andria-trani/evidenza/ordinanze",
+   "titolo": "Ordinanze | Prefettura - Ufficio Territoriale del Governo di Barletta Andria Trani",
+   "descrizione": "Area 4 - Tutela dei Diritti Civili, Cittadinanza e Immigrazione · Area 5 - Protezione Civile, Difesa Civile e Coordinamento del Soccorso Pubblico",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.barlettalive.it/news/Cronaca/244874/news.aspx",
+   "titolo": "Barletta: Sala Operativa Provinciale di Protezione civile, attiva entro fine anno in Prefettura",
+   "descrizione": "«Dopo la fase di aggiudicazione, ... l’Assessore Roccotelli -. La Sala Operativa Provinciale di Protezione Civile sarà attivata presso la sede della Prefettura, in Via Cialdini a Barletta, e consentirà attraverso le 14 ...",
+   "data": "2013-10-09T21:22:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.widenews.it/2026/10/15/protezione-civile-studenti-barletta-prefettura-cultura-prevenzione/",
+   "titolo": "Barletta, la cultura della prevenzione entra in Prefettura: lezione di Protezione Civile per i giovani",
+   "descrizione": "Gli studenti di Barletta a lezione di Protezione Civile in Prefettura: sensibilizzazione, simulazioni pratiche e promozione dei corretti comportamenti.",
+   "data": "2026-10-15T18:20:50",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://barlettaweb24.it/studenti-a-scuola-di-protezione-civile-in-prefettura-bat/",
+   "titolo": "Studenti a scuola di Protezione Civile in Prefettura Bat - BarlettaWeb24",
+   "descrizione": "“La protezione civile non può essere solo demandata alle Istituzioni, a chi indossa una divisa o siede in una sala operativa, ma è qualcosa che deve riguardare tutti i cittadini – ha spiegato, nel corso del suo intervento, il Prefetto di Barletta Andria Trani Flavia Anania – Iniziative come quella odierna sono infatti necessarie proprio per conoscere quali siano i rischi di un territorio, come affrontarli e quali comportamenti adottare in casi di emergenza.",
+   "data": "2026-10-16T06:58:55",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://barletta.infoalert365.it/rischi/rischio-industriale/",
+   "titolo": "Rischio industriale di incidente rilevante - InfoALERT365 BARLETTA",
+   "descrizione": "Relativamente ai Depositi di combustibili/oli minerali A.P.I, in attesa di definire con le Autorità competenti le procedure operative rivenienti dal Piano di Emergenza Esterno (P.E.E.), relative all’intero Bacino portuale, nel caso di incidente rilevante, il Settore Protezione Civile Comunale, in concorso con le Forze dell’Ordine dovrà:",
+   "data": "2018-01-18T12:01:45",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.antennasud.com/barletta-la-funzione-della-protezione-civile-spiegata-ai-piu-giovani/",
+   "titolo": "Barletta, la funzione della Protezione Civile spiegata ai più giovani",
+   "descrizione": "L’appuntamento di sensibilizzazione in Prefettura con gli studenti dei vari licei ed istituti professionali di Barletta si inserisce nella settimana nazionale della Protezione Civile, un organo quotidianamente invisibile ma fondamentale nel momento dell’emergenza. L’ultima estate, nella BAT e dintorni, ha presentato vari momenti di criticità, in particolare durante gli incendi boschivi sull’alta Murgia e sul vicino Gargano. Di fronte a un’emergenza, sapere come comportarsi può fare la differenza, per tutti e non soltanto per i soccorritori.",
+   "data": "2026-10-15T13:35:49",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.quotidianodipuglia.it/lecce/temporali_vento_forte_allerta_arancione_puglia_lecce_scuole_chiuse_maltempo-9862677.html",
+   "titolo": "Temporali e vento forte: allerta arancione in Puglia. Scuole chiuse a Lecce e Brindisi, anche il cimitero",
+   "descrizione": "Scuole chiuse a Barletta, Alberobello e Locorotondo. La Regione invita i cittadini ad adottare comportamenti prudenti durante tutta la fase di maltempo. In particolare, si raccomanda di non attraversare ponti o sottopassi allagati, raggiungere i piani superiori degli edifici in caso di necessità, limitare gli spostamenti, evitare parchi, giardini, aree alberate e cimiteri durante i temporali, non sostare in prossimità di pali, tralicci e alberi, evitare spiagge, moli e litorali esposti alle mareggiate, prestare attenzione a impalcature, gru e cartelloni pubblicitari.",
+   "data": "2026-11-01T20:58:26",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.coratoviva.it/video/terremoto-a-barletta-le-dichiarazioni-del-responsabile-di-protezione-civile-puglia/",
+   "titolo": "Video: Terremoto a Barletta, le dichiarazioni del responsabile di Protezione Civile Puglia",
+   "descrizione": "Terremoto, Protezione Civile: «Situazione sotto controllo ma non possiamo prevedere eventuali nuove scosse» Le dichiarazioni del responsabile della sala operativa della protezione civile pugliese",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.traniviva.it/video/terremoto-a-barletta-le-dichiarazioni-del-responsabile-di-protezione-civile-puglia/",
+   "titolo": "Video: Terremoto a Barletta, le dichiarazioni del responsabile di Protezione Civile Puglia",
+   "descrizione": "Terremoto, Protezione Civile: «Situazione sotto controllo ma non possiamo prevedere eventuali nuove scosse» Le dichiarazioni del responsabile della sala operativa della protezione civile pugliese",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.barlettaviva.it/video/pennetti-lab-tutte-le-sedi/",
+   "titolo": "Video: Pennetti Lab: tutte le sedi",
+   "descrizione": "16 ottobre 2026 «Grazie alla Protezione Civile e alla Croce Rossa»: la testimonianza di un cittadino di Barletta",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://barlettaviva.it/video/caso-incredibile-al-sottovia-madonna-dello-sterpeto",
+   "titolo": "Video: Caso incredibile al sottovia Madonna dello Sterpeto",
+   "descrizione": "16 ottobre 2026 Studenti a scuola di protezione civile in Prefettura · 16 ottobre 2026 Aggressione all’avvocata Patrizia Alboreo, la solidarietà dell’Associazione Avvocati Barletta",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://barlettaweb24.it/torna-nella-bat-la-settimana-nazionale-della-protezione-civile/",
+   "titolo": "Torna nella Bat la Settimana nazionale della Protezione Civile - BarlettaWeb24",
+   "descrizione": "L’iniziativa, cui parteciperanno rappresentanti di Prefettura, Protezione Civile della Regione Puglia, Provincia, Comune di Barletta, Vigili del Fuoco e Coordinamento Provinciale delle Associazioni di Volontariato di Protezione Civile, punta proprio ad avvicinare i giovani alla conoscenza del sistema di protezione civile, favorendo una maggior consapevolezza dei rischi presenti sul territorio, dei comportamenti da adottare in situazioni di emergenza e del ruolo svolto dalle diverse componenti e strutture operative, chiamate ad operare nelle attività di previsione, prevenzione, gestione e superamento delle emergenze.",
+   "data": "2026-10-13T15:07:36",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.videoandria.com/allerta-meteo-a-barletta-scuole-chiuse-lunedi-2-novembre-2026/",
+   "titolo": "Allerta meteo, a Barletta scuole chiuse lunedì 2 novembre 2026",
+   "descrizione": "Andria Barletta Trani News – Notizie e Video sulla BAT, Cultura, Cronaca, Eventi ... METEO Puglia ▷ Previsioni del tempo per Foggia, Andria, Barletta, Trani, Bari, Brindisi, Lecce e Taranto ... «Domani, lunedì 2 novembre 2026, tutte le scuole di Barletta resteranno chiuse». Lo comunica online il Sindaco, Mino Cannito. «La Protezione Civile regionale ha diramato un’allerta arancione dalle ore 6:00 e per le successive 18 ore, per rischio idrogeologico, temporali e vento.",
+   "data": "2026-11-01T19:50:03",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.barlettaviva.it/notizie/studenti-a-scuola-di-protezione-civile-in-prefettura/",
+   "titolo": "Barletta: Studenti a scuola di protezione civile in Prefettura",
+   "descrizione": "Tutto questo può davvero fare la differenza e salvare vite umane». A rendere l&#x27;incontro più interattivo e coinvolgente per i giovani in sala ci ha pensato l&#x27;influencer barlettano Giovanni Solenne, che - con la sua comicità realista e il suo modo irriverente di raccontare fatti di cronaca quotidiana - ha realizzato dei contenuti social con l&#x27;intento di spiegare in maniera semplice e pratica il lavoro che l&#x27;ente della Protezione Civile svolge nel nostro territorio e non solo.",
+   "data": "2026-10-16T12:49:14",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.barlettaviva.it/notizie/settimana-nazionale-della-protezione-civile-anche-barletta-scende-in-campo/",
+   "titolo": "Settimana nazionale della Protezione civile, Barletta scende in campo",
+   "descrizione": "mercoledì 13 maggio Barletta, topi e condizioni igieniche precarie in via Mameli - IL VIDEO",
+   "data": "2019-10-18T00:00:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.barlettaviva.it/notizie/formazione-sulle-emergenze-l-impegno-dei-cittadini-e-in-particolare-dei-giovani-e-necessario/",
+   "titolo": "Barletta: Formazione sulle emergenze, «l’impegno dei cittadini, e in particolare dei giovani, è necessario»",
+   "descrizione": "L&#x27;impegno dei cittadini, e in ... e per fare esperienze di valore&quot;. L&#x27;intero evento è visibile sul canale youtube della &quot;Prefettura di Barletta Andria Trani&quot;, al seguente link: www.youtube.com/@PrefetturadiBarlettaA...",
+   "data": "2024-10-11T16:02:44",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://barletta.news24.city/2026/10/16/giovani-studenti-a-scuola-di-protezione-civile-in-prefettura/",
+   "titolo": "Giovani studenti a scuola di protezione civile in Prefettura - Barletta news24city",
+   "descrizione": "Particolarmente coinvolgente il momento in cui l’influencer barlettano Giovanni Solenne ha interagito con gli studenti attraverso contenuti social realizzati per l’occasione, sottoponendoli ad un test motivazionale con quesiti sugli scenari di emergenza di protezione civile.",
+   "data": "2026-10-16T07:50:15",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.puglialive.net/barletta-giovani-studenti-a-scuola-di-protezione-civile-in-prefettura/",
+   "titolo": "Barletta – Giovani studenti a scuola di protezione civile in Prefettura – PugliaLive – Quotidiano di informazione on line",
+   "descrizione": "Particolarmente coinvolgente il momento in cui l’influencer barlettano Giovanni Solenne ha interagito con gli studenti attraverso contenuti social realizzati per l’occasione, sottoponendoli ad un test motivazionale con quesiti sugli scenari di emergenza di protezione civile.",
+   "data": "2026-10-15T17:44:25",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/barletta-andria-trani/notizie/settimana-nazionale-protezione-civile-2025",
+   "titolo": "Settimana Nazionale della Protezione Civile 2025 | Prefettura - Ufficio Territoriale del Governo di Barletta Andria Trani",
+   "descrizione": "Tra le varie iniziative, nella mattina dell’11 ottobre 2025, presso Piazza della Costituzione a San Ferdinando di Puglia, sarà allestito un gazebo informativo sul tema “La Protezione Civile siamo tutti noi”, organizzato dal Settore protezione Civile del Comune e dall’associazione “VSF3”. Il 12 ottobre in Corso Vittorio Emanuele II a Barletta, invece, verrà riproposto l’evento cittadino già organizzato durante la precedente edizione, che vedrà l’allestimento di postazioni dedicate alla divulgazione sul tema con esposizione dei mezzi utilizzati dagli attori coinvolti a vario titolo nella Protezione Civile, rinnovando, tra l’altro, l’attenzione al Piano comunale di Protezione Civile.",
+   "data": "2025-10-04T08:50:04",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://barlettalive.it/2026/10/16/studenti-a-scuola-di-protezione-civile-in-prefettura-bat/",
+   "titolo": "Studenti a scuola di Protezione civile in Prefettura Bat | BarlettaLive.it",
+   "descrizione": "L’iniziativa, cui hanno partecipato rappresentanti di Prefettura, Protezione Civile della Regione Puglia, Provincia, Comune di Barletta, Vigili del Fuoco e Coordinamento Provinciale delle Associazioni di Volontariato di Protezione Civile, ha avuto come obiettivo principale proprio quello di avvicinare i ragazzi alla conoscenza del sistema di protezione civile, favorendo una maggior consapevolezza dei rischi presenti sul territorio, dei comportamenti da adottare in situazioni di emergenza e del ruolo svolto dalle diverse componenti e strutture operative, chiamate ad operare nelle attività di previsione, prevenzione, gestione e superamento delle emergenze.",
+   "data": "2026-10-16T07:03:05",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://www.barlettalive.it/news/attualita/878838/io-non-rischio-campagna-nazionale-per-le-buone-pratiche-di-protezione-civile-anche-a-barletta",
+   "titolo": "“Io non rischio”: campagna nazionale per le buone pratiche di Protezione civile anche a Barletta – BarlettaLive.it",
+   "descrizione": "L’edizione 2019 coinvolge oltre ... volontariato, gruppi comunali e associazioni locali di tutte le regioni d’Italia. “Io non rischio” – campagna nata nel 2011 per sensibilizzare la popolazione sul rischio sismico – ...",
+   "data": "2019-10-08T04:30:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/barletta-andria-trani/notizie/settimana-protezione-civile-programma-eventi-nella-bat",
+   "titolo": "SETTIMANA DELLA PROTEZIONE CIVILE, IL PROGRAMMA DEGLI EVENTI NELLA BAT | Prefettura - Ufficio Territoriale del Governo di Barletta Andria Trani",
+   "descrizione": "A seguito delle intese assunte al tavolo tenutosi lo scorso 13 settembre in Prefettura, i Comuni della provincia hanno organizzato numerose iniziative per accrescere nella popolazione la cultura della Protezione Civile, con l’importante contributo della Provincia, del Comando Provinciale dei Vigili del Fuoco, delle Associazioni di Volontariato, della Sezione Protezione Civile della Regione Puglia e degli istituti scolastici del territorio. Tra i vari eventi, si evidenzia che il 13 ottobre 2024 in Corso Vittorio Emanuele II a Barletta saranno allestite delle postazioni dedicate con esposizion",
+   "data": "2024-10-04T00:00:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://www.barlettaviva.it/notizie/microzonazione-sismica-l-avviso-della-protezione-civile-rivolto-ai-professionisti/",
+   "titolo": "Barletta: Microzonazione sismica, l'avviso della Protezione civile rivolto ai professionisti",
+   "descrizione": "Barletta - giovedì 25 giugno 2020 Comunicato Stampa ... La Protezione Civile della Regione Puglia, al fine di avviare gli studi di Microzonazione Sismica in 84 comuni delle province di Foggia, BAT e Bari, ha pubblicato l&#x27;avviso per la costituzione di un elenco di professionisti (",
+   "data": "2020-06-25T00:00:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 9,
+   "url": "https://emergenzasordi.org/it/news/133641/concluso-il-seminario-112-where-are-u-e-118sordi-puglia-a-barletta",
+   "titolo": "Concluso il seminario 112 Where Are U e 118Sordi Puglia a Barletta - Emergenza Sordi APS",
+   "descrizione": "Pubblicato il 3 dicembre 2023 • ... “Where Are U” dell’AREU Lombardia adattato anche alle persone sorde per chiamare il NUE 112 in caso di emergenza quando sarà attivo il servizio NUE 112 in Puglia e dell’App “118Sordi ...",
+   "data": "",
+   "social": false,
+   "accessibile": true,
+   "apertura": "ok",
+   "testo_estraibile": "",
+   "frammenti": [
+    "Concluso il seminario 112 Where Are U e 118Sordi Puglia a Barletta - Emergenza Sordi APS Salta al contenuto principale Regione Lazio Emergenza Sordi APS Seguici su Cerca Emergenza Sordi APS Home Chi siamo Progetti Come sostenerci Tra",
+    "o 112 Where Are U e 118Sordi Puglia a Barletta Concluso il seminario 112 Where Are U e 118Sordi Puglia a Barletta Pubblicato il 3 dicembre 2023 • Emergenza Sordi , Pari opportunità , Protezione Civile , Salute , Sociale In occasione della Giornata internazionale delle persone con disabilità, ieri sera abbiamo co",
+    "rletta - presso la bellissima Sala Rossa dello storico Castello Svevo, sul funzionamento dell’App “Where Are U” dell’AREU Lombardia adattato anche alle persone sorde per chiamare il NUE 112 in caso di emergenza quando sarà attivo il servizio NUE 112 in Puglia e dell’App “118Sordi Puglia” per emergenza sanitaria, già attiva"
+   ]
+  },
+  {
+   "q": 10,
+   "url": "https://www.barlettaviva.it/notizie/protezione-civile-e-disabili-mennea-uguali-anche-nelle-emergenze/",
+   "titolo": "Barletta: Protezione civile e disabili, Mennea: «Uguali anche nelle emergenze»",
+   "descrizione": "Ecco, la disabilità non è una parte negativa della società, ma un valore sociale da tutelare. Facciamo in modo che lo sia con i fatti, non solo con le parole. Noi cominciamo dalla Protezione civile, perché nelle emergenze – ha concluso - siamo tutti uguali&quot;. ... Scuola e Lavoro Mennea: «La città di Barletta è pronta ad ospitare l&#x27;Ufficio Scolastico provinciale» Il commento del consigliere Mennea dopo la visita del ministro Bianchi a Barletta",
+   "data": "2020-02-07T19:24:55",
+   "social": false,
+   "accessibile": true,
+   "apertura": "ok",
+   "testo_estraibile": "",
+   "frammenti": [
+    "ered by \"Con questo incontro abbiamo voluto accendere i riflettori su un aspetto che sta nell'angolo dei piani di protezione civile, quello delle persone con disabilità. Perché la protezione civile deve essere uguale per tutti. E laddove possiamo fare uno sforzo per mettere tutti i cittadini nella condizione di essere uguali",
+    "otezione civile pugliese, a conclusione del convegno su \"Idee per la Puglia in cammino – Il sistema di Protezione civile regionale a sostegno delle persone con disabilità\", svoltosi nella sala rossa del Castello di Barletta. All'incontro hanno partecipato il vicepresidente della Regione Puglia e assessore alla Protezione civile",
+    "di aspetti economici, anziché di difficoltà delle persone. Penso ad esempio ai 'dopo di noi', che non sono contemplati in alcun regolamento regionale. Ecco, la disabilità non è una parte negativa della società, ma un valore sociale da tutelare. Facciamo in modo che lo sia con i fatti, non solo con le parole. Noi cominciamo dall"
+   ]
+  },
+  {
+   "q": 11,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/barletta-andria-trani/documenti-valutazione-dei-rischi-e-piani-emergenza",
+   "titolo": "Documenti di valutazione dei rischi e piani di emergenza | Prefettura - Ufficio Territoriale del Governo di Barletta Andria Trani",
+   "descrizione": "Salta al contenuto principale · Ricerca · Prefettura - Ufficio Territoriale del Governo di Barletta Andria Trani · Documenti di valutazione dei rischi e piani di emergenza · Allegati · Ultimo aggiornamento · Giovedì 4 Luglio 2024, ore 18:22 · Via Cialdini, 60",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://www1.prefettura.it/barlettaandriatrani/contenuti/Documenti_di_valutazione_dei_rischi_e_piani_di_emergenza-9178606.htm",
+   "titolo": "Documenti di valutazione dei rischi e piani di emergenza - Prefettura - Ufficio Territoriale del Governo di Barletta Andria Trani",
+   "descrizione": "DOCUMENTO DI VALUTAZIONE DEI RISCHI IN OTTEMPERANZA DEL DECRETO LEGISLATIVO 9 APRILE 2008, N° 81 E SUCCESSIVE INTEGRAZIONI E MODIFICAZIONI - PREFETTURA  U.T.G DI BARLETTA-ANDRIA - TRANI",
+   "data": "2021-05-12T12:25:15",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://corriereofanto.it/cronaca/settimana-nazionale-protezione-civile-bat",
+   "titolo": "“Settimana Nazionale della Protezione Civile”: fitto programma di eventi in tutta la provincia",
+   "descrizione": "Tra le proposte dedicate ai bambini e ai ragazzi sino ai 12 anni, si segnala l’iniziativa del Comune di Barletta, che ha ideato un programma di divulgazione del “Piano di Emergenza Familiare” agli istituti scolastici, finalizzato anche a creare un ponte con le famiglie e diffondere nella cittadinanza le informazioni fondamentali sui rischi e sulle buone pratiche da adottare in caso di emergenze di protezione civile.",
+   "data": "2024-10-04T22:52:29",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://www.lagazzettadelmezzogiorno.it/news/bat/2182926/barletta-emergenza-abitativa-nasce-lagenzia-per-laffitto.html",
+   "titolo": "Barletta, emergenza abitativa: nasce l’Agenzia per l’affitto - Gazzetta del Mezzogiorno",
+   "descrizione": "Al finanziamento regionale di 61.842 euro, il Comune stanzia ulteriori 20mila euro di risorse proprie. L’obiettivo: favorire l’incontro tra domanda e offerta di case",
+   "data": "2026-10-24T12:12:25",
+   "social": false,
+   "accessibile": false
+  }
+ ],
+ "altri_c7": [
+  {
+   "q": 1,
+   "url": "https://www.icsanrocco.edu.it/categoria/le-notizie/2693/opuscolo-sintetico-illustrativo-del-piano-di-emergenza-protezione-civile/",
+   "titolo": "opuscolo sintetico illustrativo del piano di emergenza protezione civile | Le notizie",
+   "descrizione": "Questo sito rilascia cookies tecnici per consentirne il funzionamento, oltre a cookies, anche di terza parte, di &#x27;analytics&#x27; per fare statistiche sul traffico e attivare il miglioramento. Cliccando su &quot;Conferma Scelte&quot;, acconsenti all’uso dei cookies qui sotto proposti o da te selezionati.",
+   "data": ""
+  },
+  {
+   "q": 1,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/online-nuovo-opuscolo-informativo-e-faq-con-indicazioni-utili-la-popolazione-ucraina/",
+   "titolo": "Online nuovo opuscolo informativo e Faq con indicazioni utili per la popolazione ucraina | Dipartimento della Protezione Civile",
+   "descrizione": "Per dare risposte a queste domande il Dipartimento della Protezione Civile e diversi Enti e Amministrazioni impegnate nell’emergenza Ucraina (Ministero dell’Interno, Polizia di Stato, Ministero della Salute, Ministero dell’Università e della Ricerca, Ministero dell’Istruzione, Ministero degli Affari Esteri e Unhcr) hanno realizzato un unico documento informativo che contiene le principali informazioni utili alle persone che fuggono dalla guerra. L’opuscolo “Informazioni per la popolazione proveniente dall’Ucraina”, disponibile in italiano, inglese e ucraino, è suddiviso in diversi argomenti: Accoglienza; Protezione temporanea; Assistenza; Assistenza sanitaria; Istruzione; Lavoro e un breve elenco di numeri telefonici utili.",
+   "data": "2022-07-19T00:00:00"
+  },
+  {
+   "q": 2,
+   "url": "https://www.protezionecivile.gov.it/it/dipartimento/amministrazione-trasparente/interventi-straordinari-e-di-emergenza/",
+   "titolo": "Eventi emergenziali di protezione civile | Dipartimento della Protezione Civile",
+   "descrizione": "In caso di eventi emergenziali che possono manifestarsi con intensità tale da compromettere la vita, l’integrità fisica o beni di primaria importanza, il Presidente del Consiglio dei ministri, su proposta del Capo del Dipartimento della Protezione Civile, su richiesta del Presidente della Regione o Provincia autonoma interessata che attesti il pieno dispiegamento delle risorse territoriali disponibili, dispone la mobilitazione straordinaria del Servizio nazionale a supporto dei sistemi regionali interessati mediante il coinvolgimento coordinato delle colonne mobili delle altre regioni e province autonome e del volontariato organizzato di protezione civile, nonché delle strutture operative nazionali.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://domande-risposte.protezionecivile.gov.it/it/approfondimento/emergenze/",
+   "titolo": "Emergenze | Dipartimento della Protezione Civile",
+   "descrizione": "Pertanto, sulla base delle allerte meteo o a seguito di incendi o terremoti, il Sindaco può disporre la chiusura delle scuole e attivare tutte le misure di salvaguardia della popolazione previste nel Piano di protezione civile.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/in-caso-di-terremoto/",
+   "titolo": "In caso di terremoto | Dipartimento della Protezione Civile",
+   "descrizione": "Se sei all’aperto, allontanati da costruzioni e linee elettriche.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/in-caso-di-alluvione/",
+   "titolo": "In caso di alluvione | Dipartimento della Protezione Civile",
+   "descrizione": "- Chiedi al tuo Comune informazioni sul Piano di emergenza per sapere quali sono le aree alluvionabili, le vie di fuga e le aree sicure della tua città: se non c’è, pretendi che sia predisposto, così da sapere come comportarti.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://rischi.protezionecivile.gov.it/it/industriale/sei-preparato/",
+   "titolo": "Rischio industriale di incidente rilevante. Sei preparato? | Dipartimento della Protezione Civile",
+   "descrizione": "- Verifica se nel tuo Comune sono presenti stabilimenti industriali e se sono inseriti nell&#x27;elenco degli impianti a rischio per i quali è previsto un piano di emergenza esterna in caso di incidente. - Consulta il Piano comunale di protezione civile e leggi cosa fare in caso di incidente industriale.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://iononrischio.protezionecivile.gov.it/it/preparati/industriale/cosa-fare/",
+   "titolo": "Cosa fare - Industriale di incidente rilevante | Io non rischio",
+   "descrizione": "Verifica se nel tuo Comune sono presenti stabilimenti industriali e se sono inseriti nell&#x27;elenco degli impianti a rischio per i quali è previsto un piano di emergenza esterna in caso di incidente. Consulta il Piano comunale di Protezione Civile e leggi cosa fare in caso di incidente industriale.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.regione.lombardia.it/wps/portal/istituzionale/HP/DettaglioRedazionale/servizi-e-informazioni/cittadini/Sicurezza-e-protezione-civile/protezione-civile/allerte-come-fare-se/allerte-come-fare-se",
+   "titolo": "Cosa fare in caso di emergenza",
+   "descrizione": "Durante e dopo gli eventi, adottare dei comportamenti corretti e seguire le indicazioni delle Autorità può ridurre le conseguenze negative. Il Comune, in particolare, rappresenta la prima struttura di Protezione civile di riferimento per il cittadino in caso di emergenza.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/cosa-fare-prima/",
+   "titolo": "Cosa fare prima | Dipartimento della Protezione Civile",
+   "descrizione": "• Tieni in casa una cassetta di pronto soccorso, una torcia elettrica, una radio a pile, e assicurati che ognuno sappia dove sono. • Informati se esiste e cosa prevede il Piano di protezione civile del tuo Comune: se non c’è, pretendi ...",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.regione.vda.it/protezione_civile/cosa_fare_emergenza/default_i.aspx",
+   "titolo": "Cosa fare in caso di evento emergenziale - Regione Autonoma Valle d'Aosta",
+   "descrizione": "Se sei consapevole dei possibili rischi presenti sul territorio dove vivi, se sai come e dove informarti, se sai come organizzarti per affrontare eventuali momenti di crisi, tu vivi molto più sicuro e la Protezione Civile può funzionare al meglio delle sue capacità.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.regione.liguria.it/homepage-protezione-civile/come-fare-per/informazioni-emergenza.html",
+   "titolo": "protezione civile - informarsi in caso d'emergenza - Regione Liguria",
+   "descrizione": "In caso di allerta Regione Liguria attiva la Sala Operativa Regionale (Sor) di Protezione Civile contattabile ai seguenti numeri di telefono 010 548 5990 010 548 5991",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://rischi.protezionecivile.gov.it/it/meteo-idro/sei-preparato/",
+   "titolo": "Rischio meteo-idro. Sei preparato? | Dipartimento della Protezione Civile",
+   "descrizione": "Se nella tua famiglia ci sono persone che hanno bisogno di particolare assistenza verifica che nel Piano di protezione civile comunale siano previste misure specifiche. Evita di conservare beni di valore in cantina o al piano seminterrato. Assicurati che in caso di necessità sia agevole raggiungere rapidamente i piani più alti del tuo edificio.",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.interno.gov.it/it/presentato-barletta-piano-difesa-civile-territorio",
+   "titolo": "Presentato a Barletta il piano di difesa civile del territorio | Ministero dell‘Interno",
+   "descrizione": "Per visualizzare i video provenienti da YouTube devi accettare i cookies · Video a disposizione con licenza CC-BY-NC-SA 3.0 IT",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.barlettaviva.it/video/barletta-e-zona-protetta-le-immagini-del-primo-giorno/",
+   "titolo": "Barletta è \"zona protetta\": le immagini del primo giorno",
+   "descrizione": "Social Video 2 minuti Il saluto del Tenente di Vascello Annarita Porcelluzzi a Barletta a bordo della “Natale De Grazia”",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.redattoresociale.it/article/notiziario/emergenza_coronavirus_gli_aggiornamenti_della_protezione_civile_in_lis",
+   "titolo": "Emergenza Coronavirus: gli aggiornamenti della Protezione civile in Lis - Redattore Sociale",
+   "descrizione": "A partire dal 25 febbraio, le conferenze stampa giornaliere della Protezione Civile sono tradotte in Lingua dei Segni Italiana con sottotitoli attivabili grazie all&#x27;intervento dell&#x27;Ens e dell&#x27;Ufficio per le politiche in favore delle persone ...",
+   "data": "2020-02-26T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.tusciaup.com/susanna-di-pietra-interprete-lingua-dei-segni-protezione-civile/161389",
+   "titolo": "Susanna Di Pietra, interprete lingua dei segni Protezione Civile | TusciaUp",
+   "descrizione": "“Da dodici anni lavoro come assistente alla comunicazione e interprete LIS – ricorda Susanna –. Sono iscritta al corso di laurea in Scienze della formazione primaria. Essendo nata da genitori sordi ho subito avuto a che fare con la lingua ...",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.lastampa.it/topnews/primo-piano/2020/03/18/news/traduco-per-i-sordi-il-bollettino-cerco-di-tutelare-i-piu-deboli-1.38605210/",
+   "titolo": "“Traduco per i sordi il bollettino, cerco di tutelare i più deboli” - La Stampa",
+   "descrizione": "Ma vivo il mio ruolo con rigore, attraverso l’Ente nazionale sordi sono stata chiamata dalla Protezione Civile a tradurre il bollettino giornaliero del Covid-19 per le persone non udenti ed è una grande responsabilità, ce ne sono circa 70 mila in Italia, molti sono anziani». Come mai ha studiato lingua dei segni fino a farne una professione?",
+   "data": "2020-03-17T21:16:45"
+  },
+  {
+   "q": 4,
+   "url": "https://www.italiasera.it/susanna-di-pietra-chi-e-linterprete-del-linguaggio-dei-segni-scelta-per-le-conferenze-della-protezione-civile/",
+   "titolo": "Susanna Di Pietra, chi è l'interprete del linguaggio dei segni scelta per le conferenze della Protezione Civile",
+   "descrizione": "Nelle ultime ore la Di Pietra ha rilasciato un’intervista al quotidiano La Stampa, ecco chi è l’interprete del linguaggio dei segni che ogni giorno ci accompagna nelle conferenze della Protezione Civile delle 18. Susanna Di Pietra è ...",
+   "data": "2020-03-30T12:16:21"
+  },
+  {
+   "q": 4,
+   "url": "http://disabilita.governo.it/it/notizie/coronavirus-aggiornamenti-protezione-civile-con-interprete-lis/",
+   "titolo": "Ufficio per le politiche in favore delle persone con disabilità - Coronavirus: Aggiornamenti Protezione Civile con interprete Lis",
+   "descrizione": "Da oggi ci sarà anche un interprete ... sui dati del contagio del Coronavirus in Italia, previsti ogni giorno alle 12 e alle 18 nella sede della Protezione Civile....",
+   "data": "2020-02-27T11:45:39"
+  },
+  {
+   "q": 4,
+   "url": "https://www.bigodino.it/attualita/chi-e-susanna-di-pietra-linterprete-linguaggio-dei-segni-protezione-civile.html",
+   "titolo": "Chi è Susanna Di Pietra, l'interprete del linguaggio dei segni delle protezione civile",
+   "descrizione": "Susanna Di Pietra è l’interprete che in questi giorni si vede sempre molto spesso accanto al capo della Protezione Civile e che accompagna i suoi discorsi con il linguaggio dei segni, per poter rendere comprensibile il discorso a tutti.",
+   "data": "2020-03-31T12:05:32"
+  },
+  {
+   "q": 4,
+   "url": "https://www.abiliaproteggere.net/2020/02/25/conferenze-stampa-lis/",
+   "titolo": "Emergenza Coronavirus: conferenze stampa in LIS - Abili a proteggere",
+   "descrizione": "A partire da oggi 25 febbraio gli appuntamenti con la stampa saranno tradotti in Lingua dei Segni Italiana da un interprete Lis dell&#x27;Ens, Ente Nazionale Sordi, affinché anche i cittadini sordi segnanti possano essere informati riguardo alla ...",
+   "data": "2020-02-25T10:02:28"
+  },
+  {
+   "q": 4,
+   "url": "https://tv.fanpage.it/susanna-di-pietra-interprete-linguaggio-dei-segni-protezione-civile-i-miei-genitori-sono-sordi/",
+   "titolo": "Susanna Di Pietra, interprete lingua dei segni Protezione Civile: \"I miei genitori sono sordi\"",
+   "descrizione": "Susanna Di Pietra è l’interprete LIS (Lingua italiana dei segni) a cui l’Ente Nazionale Sordi ha conferito l’incarico di presenziare alla conferenza stampa quotidiana della Protezione Civile per aggiornare i non udenti sull’emergenza ...",
+   "data": "2020-04-07T13:27:26"
+  },
+  {
+   "q": 4,
+   "url": "https://www.abilitychannel.tv/coronavirus-italia-aggiornamenti-protezione-civile-in-lis/",
+   "titolo": "Coronavirus Italia, aggiornamenti Protezione Civile in LIS",
+   "descrizione": "Coronavirus Italia, dal 25 febbraio 2020 i due aggiornamenti quotidiani della Protezione Civile saranno dati anche in LIS (lingua dei segni italiana). L’annuncio arriva dal premier Giuseppe Conte.",
+   "data": "2020-03-02T09:58:04"
+  },
+  {
+   "q": 4,
+   "url": "https://documenti.camera.it/Leg18/Dossier/Pdf/AS0147.Pdf",
+   "titolo": "Riconoscimento della lingua dei segni italiana e disposizioni",
+   "descrizione": "Viene infatti sancito che, in ... persone sorde e con disabilità uditiva. Il comma 2 aggiunge il principio che la · Repubblica riconosce la lingua dei segni italiana (LIS) come lingua ......",
+   "data": "2020-07-28T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.donnemagazine.it/susanna-di-pietra-chi-e-linguaggio-dei-segni/",
+   "titolo": "Chi è Susanna Di Pietra, l’interprete del linguaggio dei segni | Donne Magazine",
+   "descrizione": "Chi è Susanna Di Pietra, l’interprete che utilizza il linguaggio dei segni? La vediamo tutti i giorni alle ore 18:00 al fianco di Angelo Borrelli, il capo del Dipartimento della Protezione Civile e durante le conferenze, si occupano di comunicare ...",
+   "data": "2020-04-07T14:35:12"
+  },
+  {
+   "q": 4,
+   "url": "https://www.comune.trento.it/Vivere-il-comune/Approfondimenti/Il-Piano-di-protezione-civile-comunale-in-Lingua-dei-segni-italiana-Lis",
+   "titolo": "Il Piano di protezione civile comunale in Lingua dei segni italiana (Lis) / Approfondimenti / Vivere il comune / Homepage - Comune di Trento",
+   "descrizione": "I principali concetti di protezione civile comunale comunicati in forma di video con la lingua dei segni. Realizzati in collaborazione con l&#x27;Ente nazionale per la protezione e l&#x27;assistenza dei sordi (Ens) e il Tavolo Graziella Anesi.",
+   "data": "2025-11-19T15:09:18"
+  },
+  {
+   "q": 4,
+   "url": "https://www.romapertutti.it/2020/02/27/coronavirus-i-bollettini-della-protezione-civile-in-lis/",
+   "titolo": "Coronavirus: I bollettini della Protezione Civile in Lis - Roma per tutti",
+   "descrizione": "A partire dal 25 febbraio le conferenze stampe giornaliere della Protezione Civile, una alle 12, una alle 18, sono tradotte in Lingua dei Segni Italiana con sottotitoli, grazie all’Ens e l’Ufficio per le politiche in favore delle persone ...",
+   "data": "2020-02-27T09:19:50"
+  },
+  {
+   "q": 4,
+   "url": "https://documenti.camera.it/_dati/leg16/lavori/stampati/html/testoarticoli/16PDL0005630.html",
+   "titolo": "Camera",
+   "descrizione": "1. L&#x27;utilizzo della LIS è consentito e agevolato nei rapporti con le amministrazioni pubbliche e con gli enti locali, nonché nei procedimenti giudiziari civili e penali. 2. È garantito l&#x27;insegnamento della LIS nelle scuole primaria e secondaria di primo grado nonché l&#x27;utilizzo dell&#x27;interprete ...",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://twitter.com/DPCgov/status/1238511058450604033",
+   "titolo": "Dipartimento Protezione Civile on X: \"🔴 #Coronavirus #13marzo ore 18 Il Capo Dipartimento Borrelli fa il punto sugli ultimi sviluppi dell’emergenza. Anche oggi sarà presente un’interprete LIS per la traduzione in lingua dei segni. Segui la diretta 👇🏻 https://t.co/9529bPpWNG\" / X",
+   "descrizione": "🔴 #Coronavirus #13marzo ore 18 Il Capo Dipartimento Borrelli fa il punto sugli ultimi sviluppi dell’emergenza. Anche oggi sarà presente un’interprete LIS per la traduzione in lingua dei segni. Segui la diretta 👇🏻 https://t.co/9529bPpWNG",
+   "data": "2020-03-13T20:40:06"
+  },
+  {
+   "q": 4,
+   "url": "https://www.lissubito.com/",
+   "titolo": "Movimento LIS Subito APS -",
+   "descrizione": "Il 25 maggio ricorre l’anniversario del Movimento LIS Subito. Undici anni fa, il 25 maggio 2011, la grande manifestazione in Piazza SS. Apostoli, a difesa della Lingua dei Segni Italiana,…",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.linguisticamente.org/non-uno-di-meno-riconoscimento-della-lis-ed-esercizio-dei-diritti-di-cittadinanza/",
+   "titolo": "Non uno di meno! Riconoscimento della LIS ed esercizio dei diritti di cittadinanza - Linguisticamente",
+   "descrizione": "Questa dimensione pubblica, che ... alla lingua dei segni dimostrano di essere molto attive (si pensi agli spazi virtuali divenuti luogo di incontro, condivisione e informazione per migliaia di persone sorde come Vlog 33 e LIS 360º), ha raggiunto la massima evidenza con la pandemia e il primo lockdown. Indubbiamente, infatti, quando dal 25 febbraio 2020 la presenza dell’interprete LIS alle conferenze stampa della Protezione Civile è divenuta ...",
+   "data": "2021-05-14T10:17:28"
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivile.bo.it/percorso-formativo-sulla-lingua-dei-segni/",
+   "titolo": "Percorso formativo sulla Lingua dei Segni – Consulta di Bologna",
+   "descrizione": "Questo corso, non previsto nel documento generale regionale sulla formazione del Volontariato, è promosso direttamente dalla Consulta e auto finanziato. Un momento di profonda inclusione verso disabilità ad oggi lasciate ai margini della formazione del Volontariato della Protezione Civile. 2023-206-2023-09-01-progetto-formativo-LIS-allegato",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/formazione/easy-to-read-scuola/",
+   "titolo": "Easy-to-Read per le scuole — Protezione Civile Genzano di Roma",
+   "descrizione": "Schede di protezione civile in linguaggio facile e pittogrammi ARASAAC per alunni con disabilità cognitive, BES, DSA, italiano L2 e bambini piccoli.",
+   "data": "2026-05-01T00:00:00"
+  },
+  {
+   "q": 6,
+   "url": "https://www.anffas.net/it/linguaggio-facile-da-leggere/documenti-facili-da-leggere/",
+   "titolo": "Documenti facili da leggere - Anffas",
+   "descrizione": "Le buone pratiche di Protezione Civile, opuscolo realizzato da Fondazione Anffas Pescara &quot;La Gabbianella&quot; e Val Pescara - Protezione Civile ODV: puoi leggerla cliccando qui",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://www.anffas.net/dld/files/9_%20ANFFAS%20PESCARA%20-%20OPUSCOLO%20ETR.pdf",
+   "titolo": "Questo documento parla della protezione civile",
+   "descrizione": "Questo documento è scritto in linguaggio facile da leggere e da capire. La protezione civile è un’organizzazione dello Stato",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://libriz.it/manuali/manuali-protezione-civile/",
+   "titolo": "▷ Migliori manuali di protezione civile 2026 - Classifica Manuali",
+   "descrizione": "Trama: testo contenente il nuovo codice della protezione civile.aggiornato alla data del 26/02/2020, ovvero... ... Trama: Chi avrà la curiosità di iniziare a leggere questo volume comincerà a porsi delle domande semplic...",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/manuale/01-che-cose-la-protezione-civile/",
+   "titolo": "Che cos'è la protezione civile — Protezione Civile Genzano di Roma",
+   "descrizione": "Il riferimento è il Codice della protezione civile, il decreto legislativo 2 gennaio 2018, n. 1, in vigore dal 6 febbraio 2018. Il suo articolo 1 apre con una definizione che conviene leggere per intero:",
+   "data": "2026-06-10T11:12:17"
+  },
+  {
+   "q": 6,
+   "url": "https://www.chiaragarbin.it/2026/02/14/%F0%9F%93%84-documenti-ufficiali-sulla-protezione-civile-da-leggere-con-attenzione/",
+   "titolo": "📄 Documenti ufficiali sulla Protezione Civile – da leggere con attenzione – ChiaraGarbin.it",
+   "descrizione": "Ho ritenuto utile condividere alcuni documenti istituzionali aggiornati che riguardano l’uso dei segni distintivi, il nuovo logo e le disposizioni operative per il volontariato di Protezione Civile · Si tratta di atti ufficiali che chiariscono regole, responsabilità e modalità di utilizzo ...",
+   "data": "2026-02-14T00:00:00"
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/formazione/schede-stampabili/",
+   "titolo": "Schede stampabili — Protezione Civile Genzano di Roma",
+   "descrizione": "schede fotocopiabili pronte per la stampa: dall&#x27;infanzia al quinto anno secondaria, con schede da colorare per i più piccoli e tutte le discipline curriculari coperte (italiano, matematica, scienze, geografia, storia, ed. civica, giornalismo, diritto, economia, inglese) a tema Protezione Civile.",
+   "data": "2026-09-12T00:00:00"
+  },
+  {
+   "q": 6,
+   "url": "https://www.marcopolofilicudi.com/protezione-civile-divise-migliori/",
+   "titolo": "Protezione civile divise | Il migliore del 2026 - Recensioni & Classifica - Marco Polofilicudi.com",
+   "descrizione": "Protezione civile divise Le migliori marche Nella seguente lista troverete diverse varianti di Luglio 2026 (lavoro,pantaloni,abbigliamento) e commenti lasciati dalle utenti ... ... Read more",
+   "data": "2026-05-01T18:16:08"
+  },
+  {
+   "q": 6,
+   "url": "https://www.amazon.it/Codice-della-Protezione-Civile-comprende/dp/B09JJKGVHS",
+   "titolo": "Amazon.it: Il Codice della Protezione Civile - Dlgs n° 1 del 02/01/2018, agg. al dlgs del 6/2/2020 n 4. del 2/1/2018.: comprende DL 8 settembre 2021 n. 120 ... e altre misure urgenti di Protezione Civile. - Ferraro, Giuseppe - Libri",
+   "descrizione": "Il testo comprende il Codice della Protezione Civile - Dlgs n° 1 del 02/01/2018, agg. al dlgs del 6/2/2020 n 4. del 2/1/2018. Vi è inclusivo del DECRETO-LEGGE 8 settembre 2021, n.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.barlettaviva.it/notizie/una-giornata-di-sensibilizzazione-sull-autismo-la-presentazione-del-progetto-comunicare-per-includere/",
+   "titolo": "A Barletta la presentazione del progetto \"Comunicare per includere\": al centro l'autismo",
+   "descrizione": "Il progetto, dedicato alla diffusione della Comunicazione Aumentativa e Alternativa (CAA), rappresenta uno strumento fondamentale per favorire l&#x27;inclusione delle persone con disturbi dello spettro autistico, le cui difficoltà sul piano comunicativo ...",
+   "data": "2026-04-17T15:48:17"
+  },
+  {
+   "q": 7,
+   "url": "https://barlettalive.it/2026/04/17/autismo-progetto-caandiamo-comunicare-per-includere-a-palazzo-di-citta/",
+   "titolo": "Autismo, progetto “CAAndiamo Comunicare per includere” a Palazzo di Città | BarlettaLive.it",
+   "descrizione": "Un momento di sensibilizzazione sul tema autismo oggi 17 aprile a Palazzo di Città, dove è stato presentato al Sindaco Cosimo Cannito il progetto “CAAndiamo Comunicare per includere”, promosso dagli istituti scolastici “Rita Levi Montalcini” ed “Ettore Fieramosca” di Barletta. All’incontro erano presenti, con il primo cittadino, gli assessori Magdala Spinazzola e Pier Paolo Grimaldi; i dirigenti scolastici Francesca Maria Capuano e Francesco Saverio Messinese. Il progetto, dedicato alla diffusione della Comunicazione Aumentativa e Alternativa (CAA), rappresenta uno strumento fondamentale per favorire l’inclusione delle persone con disturbi dello spettro autistico, le cui difficoltà sul piano comunicativo incidono sulla piena partecipazione alle attività scolastiche.",
+   "data": "2026-04-17T14:58:41"
+  },
+  {
+   "q": 7,
+   "url": "https://www.abiliaproteggere.net/2020/09/19/comunicazione-aumentativa-e-alternativa-che-cose/",
+   "titolo": "Abili a proteggere : Comunicazione Aumentativa e Alternativa: che cos’è?",
+   "descrizione": "Con l’espressione Comunicazione Aumentativa e Alternativa, da cui l’acronimo CAA, si indica un insieme di strategie, tecniche e tecnologie utilizzate per semplificare e favorire la comunicazione nelle persone che evidenziano difficoltà ad utilizzare i più comuni canali comunicativi, in particolare la scrittura e il linguaggio orale.",
+   "data": "2022-09-19T16:22:23"
+  },
+  {
+   "q": 7,
+   "url": "https://www.protezionecivilegenzano.it/formazione/schede-stampabili/tabella-caa-emergenza-primaria/",
+   "titolo": "Scheda stampabile: Comunicare con i simboli in emergenza (CAA) — Scuola Primaria",
+   "descrizione": "La Comunicazione Aumentativa Alternativa (CAA) è un insieme di strumenti — qui una tabella di pittogrammi — che affianca la parola, senza mai sostituire il testo o la voce.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://it.wikipedia.org/wiki/Comunicazione_aumentativa_e_alternativa",
+   "titolo": "Comunicazione aumentativa e alternativa - Wikipedia",
+   "descrizione": "Con Comunicazione Aumentativa e Alternativa (in lingua inglese Augmentative and Alternative Communication, da cui l&#x27;acronimo internazionale AAC; in italiano CAA) si indica l&#x27;insieme di conoscenze, tecniche, strategie e tecnologie volte a compensare difficoltà gravi e durature nell&#x27;espressione ...",
+   "data": "2026-08-22T14:52:04"
+  },
+  {
+   "q": 7,
+   "url": "https://www.abiliaproteggere.net/2022/11/11/in-toscana-una-giornata-io-non-rischio-inclusiva/",
+   "titolo": "Abili a proteggere : Informare sui rischi con la CAA: l’iniziativa dell’associazione Crescere",
+   "descrizione": "Scopo della giornata è stato quello di diffondere le buone pratiche di protezione civile anche ai ragazzi con disabilità, attraverso l&#x27;aiuto dei loro educatori e dei loro familiari, con l&#x27;ausilio di attività interattive quali giochi dimostrativi, l&#x27;utilizzo della lavagna LIM e l&#x27;illustrazione dei piccoli manuali informativi, basati sul materiale messo a disposizione dei volontari di Protezione Civile per la Campagna io non rischio. I manuali sono stati creati, infatti, appositamente con il metodo di scrittura CAA (Comunicazione Aumentativa Alternativa), in modo da rendere le informazioni accessibili alle persone con specifiche disabilità in ambito comunicativo.",
+   "data": "2022-11-11T16:43:49"
+  },
+  {
+   "q": 7,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/il-dipartimento-expoaid-2026/",
+   "titolo": "Il Dipartimento a ExpoAID 2026 | Dipartimento della Protezione Civile",
+   "descrizione": "ExpoAID 2026 sarà anche l’occasione per presentare al pubblico le schede in CAA-Comunicazione Aumentativa Alternativa – promosse dal Dipartimento in collaborazione con Abili a proteggere e realizzate dall’Istituto Leonarda Vaccari – per avvicinare le persone con bisogni comunicativi complessi alle buone pratiche da adottare in caso di terremoto, alluvione e incendi boschivi.",
+   "data": "2026-06-24T00:32:26"
+  },
+  {
+   "q": 7,
+   "url": "https://www.protezionecivilegenzano.it/comunicazioni/2026-06-26-protezione-civile-expoaid-2026-schede-caa/",
+   "titolo": "Il Dipartimento della Protezione Civile a ExpoAID 2026: le schede CAA per le emergenze — Protezione Civile Genzano di Roma",
+   "descrizione": "Le schede in Comunicazione Aumentativa Alternativa per terremoto, alluvione e incendio, presentate dal Dipartimento a ExpoAID 2026. Scaricale qui.",
+   "data": "2026-06-26T20:21:08"
+  },
+  {
+   "q": 7,
+   "url": "https://www.abiliaproteggere.net/2024/10/29/software-per-la-caa-quali-e-come-utilizzarli-casi-di-studio/",
+   "titolo": "Abili a proteggere : Software per la CAA, quali e come utilizzarli: casi di studio",
+   "descrizione": "... I software di Comunicazione Aumentativa e Alternativa (CAA) come Clicker 8, Boardmaker 7 e The Grid 3 sono strumenti cruciali per favorire la comunicazione di persone con difficoltà linguistiche e cognitive, offrendo soluzioni che vanno ...",
+   "data": "2024-10-29T15:51:37"
+  },
+  {
+   "q": 7,
+   "url": "https://www.isaacitaly.it/la-c-a-a/",
+   "titolo": "LA CAA - ISAAC ITALY - ETS",
+   "descrizione": "Si definisce aumentativa perché non sostituisce ma incrementa le possibilità comunicative naturali della persona.Si definisce alternativa perché utilizza modalità di comunicazione alternative e diverse da quelle tradizionali. Si tratta di un approccio che tende a creare opportunità di ...",
+   "data": "2023-10-30T20:32:17"
+  },
+  {
+   "q": 7,
+   "url": "https://anci.lombardia.it/dettaglio-news/20224111247-ulteriori-tavole-comunicazione-aumentativa-alternativa-(caa)/anci.lombardia.it",
+   "titolo": "Ulteriori TAVOLE COMUNICAZIONE AUMENTATIVA ALTERNATIVA (CAA) | Anci Lombardia",
+   "descrizione": "con la presente si trasmettono in allegato ulteriori Tavole in Comunicazione Aumentativa Alternativa (CAA) prodotte dal tavolo di lavoro psico sociale di ANCI Lombardia Salute.",
+   "data": "2022-11-04T00:00:00"
+  },
+  {
+   "q": 7,
+   "url": "https://partecipa.gov.it/processes/verso-una-piena-inclusione-persone-con-disabilita/f/48/proposals/1111?component_id=48&locale=it&participatory_process_slug=verso-una-piena-inclusione-persone-con-disabilita",
+   "titolo": "Abbattimento delle barriere comunicative con la CAA - Proposte - Verso una piena inclusione delle persone con disabilità - ParteciPa",
+   "descrizione": "Ad es. in un ristorante un menù \\&quot;aumentato\\&quot; in CAA può semplicemente essere un menù con le foto/immagini dei piatti. Questo esempio può essere trasportato in diversi campi. La persona sceglie/comunica indicando l&#x27;immagine.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.logospaf.it/blog/comunicazione-aumentativa-alternativa-caa-che-cose/",
+   "titolo": "Comunicazione aumentativa alternativa (CAA): che cos’è? - Logos PAF",
+   "descrizione": "Solo negli anni ‘70, si hanno i primi e significativi progressi nello sviluppo della CAA. È il 1971, quando Shirley McNaughton avviò a Toronto un progetto di ricerca basato sull’utilizzo dei Blissymbolics, insieme di simboli grafici basati sul significato e non sulla fonetica. L’obiettivo del progetto di ricerca era utilizzare questo linguaggio universale per permettere, a chi non riusciva ad acquisire il codice alfabetico, di esprimere concetti complessi. La storia della Comunicazione Aumentativa Alternativa è un viaggio affascinante attraverso l’evoluzione dei mezzi e delle modalità di comunicazione interpersonale e sociale.",
+   "data": "2024-12-20T12:23:45"
+  },
+  {
+   "q": 7,
+   "url": "https://bo.cts.istruzioneer.it/caa/cosa-e-la-caa/",
+   "titolo": "Cosa è la CAA – CTS Bologna",
+   "descrizione": "Con l’espressione Comunicazione Aumentativa e Alternativa, da cui l’acronimo CAA, si indica un insieme di strategie, tecniche e tecnologie utilizzate per semplificare e favorire la comunicazione nelle persone che evidenziano difficoltà ad utilizzare i più comuni canali comunicativi, in particolare la scrittura e il linguaggio orale.",
+   "data": "2022-04-20T10:26:43"
+  },
+  {
+   "q": 7,
+   "url": "https://static.erickson.it/prod/files/ItemVariant/itemvariant_sfoglialibro/199916_9788859003212_z949_manuale-di-comunicazione-aumentativa-e-alternativa.pdf",
+   "titolo": "G U I D E N E U R O S V I L U P P O Manuale di Comunicazione Aumentativa",
+   "descrizione": "static.erickson.it · C:/www/cvomod/files/tmp/162909 · 2021-06-24T09:25:43.000Z · &quot;4715dbc3e0972f6333bc893354cf94ca&quot; · 273075 · STANDARD · C:/www/cvomod/files/tmp/162910 · 2021-06-24T09:26:33.000Z · &quot;862fa592d61c0559b8cc911f0f437ca1&quot; · 214305",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.auxilia.it/it-it/tablet-caa-comunicazione",
+   "titolo": "Tablet per la CAA e comunicatori dinamici | Auxilia",
+   "descrizione": "I kit includono app preinstallate, esempi di tavole modificabili, guscio protettivo con tracolla e pellicola di protezione del monitor. ... Un tablet per la CAA è un ausilio per la comunicazione che usa un display dinamico: la persona seleziona celle, simboli o testi sullo schermo e il dispositivo produce un messaggio con voce sintetica.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.scuolacaa.com/",
+   "titolo": "Scuola CAA – Scuola in Comunicazione Aumentativa e Alternativa (CAA) e Tecnologie Assistive (TA)",
+   "descrizione": "Master di I Livello in CAA e TA – A.A. 2026-2027 · La Scuola in Comunicazione Aumentativa e Alternativa (CAA) e Tecnologie Assistive (TA) istituita dal Consorzio Universitario Humanitas intende rispondere al bisogno formativo largamente diffuso sulla CAA, strutturando un percorso di crescente ...",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://barlettalive.it/2016/06/28/menu-in-braille-per-ciechi-e-ipovedenti-non-solo-a-barletta-ecco-tutte-le-citta/",
+   "titolo": "Menù in Braille per ciechi e ipovedenti non solo a Barletta: ecco tutte le città – BarlettaLive.it",
+   "descrizione": "Mi preme rivolgere un invito ai ciechi e agli ipovedenti che usufruiranno dei menù accessibili affinché ne valutino l’impostazione, frutto della collaborazione con l’Unione Italiana Ciechi e Ipovedenti della provincia Barletta-Andria-Trani, e non esitino a contattarci per darci consigli utili a perfezionare il servizio&quot;. La diffusione di menù accessibili da parte dei Club Rotaract cittadini Barletta, Trani, Bisceglie, Canosa di Puglia, Molfetta/Giovinazzo e Lecce è stata accompagnata dalla realizzazione di guide cittadine informativo-descrittive, in braille per non vedenti e a caratteri ingranditi per ipovedenti, effettuate per conto di donazioni del Distretto Rotaract 2120 Puglia e Basilicata a fronte Service Distrettuali MPsense e DFP.",
+   "data": "2016-06-28T13:29:00"
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiciechi.it/serviziocivile/bando2026/PROG_GUARDARE-AVANTI.pdf",
+   "titolo": "UNIONE ITALIANA DEI CIECHI E DEGLI IPOVEDENTI Progetto: GUARDARE AVANTI",
+   "descrizione": "Supportano inoltre i dirigenti non vedenti nella ... ⎯ Accesso all’informazione e alla cultura: Gli operatori curano la produzione di materiali accessibili, occupandosi della registrazione audio di testi non disponibili nei cataloghi specializzati, della · trascrizione in Braille e della stampa in Large Print di documenti digitali per favorire un accesso",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://protezionecivile.comune.fi.it/?p=8988",
+   "titolo": "Protezione civile a misura di non vedenti e ipovedenti – Protezione Civile",
+   "descrizione": "Sono disponibili e scaricabili i file audio su come prepararsi e quali comportamenti adottare in caso di rischio alluvione, terremoto, neve e ghiaccio e ondate di calore. «La collaborazione tra l’unione italiana ciechi e ipovedenti e la protezione civile – ha ricordato l’assessore Alessia ...",
+   "data": "2017-09-15T22:05:25"
+  },
+  {
+   "q": 8,
+   "url": "https://www.disabilivisivi.it/ausili-tiflotecnici",
+   "titolo": "AUSILI TIFLOTECNICI - Disabilivisivi.it",
+   "descrizione": "Questo numero contiene: 1. Sommario ... tiflotecnici numero 6 del 2026 ... Etichettatrice semplicissima da usare che permette ai ciechi di scrivere etichette braille su nastro dymo trasparente....",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.barlettaviva.it/notizie/giornata-nazionale-del-braille-autentica-rivoluzione-sociale",
+   "titolo": "Barletta: Giornata Nazionale del Braille. Autentica rivoluzione sociale",
+   "descrizione": "«Louis Braille – sottolinea Mario Barbuto, presidente dell&#x27;UICI (Unione Italiana dei Ciechi e degli Ipovedenti) – è stato autore di un&#x27;autentica rivoluzione sociale che ha avuto benèfici e incalcolabili effetti su milioni di persone non vedenti in tutto il mondo, consentendo, non a singole personalità di ciechi, ma a tutti i privi di vista, di avviare il faticoso processo di riscatto morale, civile, sociale e culturale.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.unioneciechi.bz.it/218",
+   "titolo": "Leggere | Unione Italiana dei Ciechi e degli Ipovedenti ETS APS Sezione Territoriale Alto Adige",
+   "descrizione": "Questi possono essere ordinati in audioteche, di norma gratuitamente. Gli audiolibri su CD vengono spediti per posta senza bisogno di affrancatura. I ciechi che conoscono la scrittura braille possono noleggiare, presso specifiche biblioteche, libri e riviste in scrittura braille.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://toscana-accessibile.it/-/un-bastone-elettronico-per-non-vedenti.-lo-user%C3%A0-la-protezione-civile-nelle-emergenze",
+   "titolo": "Un bastone elettronico per non vedenti. Lo userà la Protezione civile nelle emergenze - Toscana Accessibile - Toscana Accessibile",
+   "descrizione": "Fuori dalle emergenze, LETIsmart aiuterà ciechi e ipovedenti a gestire i mezzi pubblici, i semafori assistiti, le situazioni di pericolo, i lavori in corso e a raggiungere in sicurezza i negozi e i punti di interesse. Per quanto riguarda la Protezione civile, sono già state fatte delle simulazioni pratiche coi volontari che hanno aiutato le persone non vedenti o ipovedenti ad orientarsi con il nuovo supporto del sistema bastone-radiofaro, così da essere preparati in caso di calamità.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.ipovedentienonvedenti.it/ausili-per-non-vedenti/",
+   "titolo": "Ausili per non vedenti: strumenti e dispositivi per ciechi e ipovedenti | IPOVEDENTI E NON VEDENTI",
+   "descrizione": "Tra questi ausili per non vedenti rientrano anche quelli che facilitano la deambulazione come carrozzine e sedie ergonomiche. ... codice Braille permette la lettura e la scrittura a ciechi e ipovedenti.",
+   "data": "2024-03-21T09:26:55"
+  },
+  {
+   "q": 8,
+   "url": "https://www.barlettaviva.it/notizie/progetto-menu-in-braille-per-una-citta-accessibile-e-accogliente/",
+   "titolo": "Barletta: Progetto \"Menù in braille\", per una città accessibile e accogliente",
+   "descrizione": "Franco Giangualano, e di Pino Ricatti, presidente U.N.I.Vo.C. (Unione Nazionale Italiana Volontari pro Ciechi), sezione provinciale Barletta – Andria – Trani. In tale occasione verranno mostrati i prototipi dei menù accessibili ed il sito web www.inbraille.it che, oltre a diffondere e promuovere notizie inerenti la disabilità visiva, prevede una sezione dedicata agli esercizi pubblici che, aderendo al progetto MENÙ in BRAILLE, mettono a disposizione il menù in braille per i clienti non vedenti ed il menù a caratteri ingranditi per quelli ipovedenti.",
+   "data": "2015-05-18T00:00:00"
+  },
+  {
+   "q": 8,
+   "url": "https://www.mobilitaautonoma.org/per-il-committente-menu/la-normativa-italiana-sulle-barriere-percettive-per-i-disabili-visivi",
+   "titolo": "La normativa italiana sulle barriere percettive per i disabili visivi - Mobilitaautonoma.org",
+   "descrizione": "Nota bene: gli “apparecchi fonici”, di cui parla la norma, si identificano attualmente nei messaggi vocali che il non vedente riceve dai TAG RFG incorporati nelle piastre tattili o poste al disotto di esse (codifica LVE). Questi ultimi due commi sono importanti perché si riferiscono alla necessità di installare le mappe a rilievo e le targhe in braille; tali ausili non sarebbero individuabili in alcun modo da chi non vede, se non fossero segnalati mediante specifici indicatori tattili a terra .",
+   "data": "2021-09-27T14:54:17"
+  },
+  {
+   "q": 8,
+   "url": "https://www.055firenze.it/art/209943/Un-bastone-elettronico-per-non-vedenti-lo-user-la-Protezione-civile-nelle-emergenze",
+   "titolo": "Un bastone elettronico per non vedenti: lo userà la Protezione civile nelle emergenze",
+   "descrizione": "Il secondo dispositivo si chiama LETIsmart VOCE, una sofisticata microelettronica, dal peso di soli 8 grammi, che si nasconde nel manico, fornendo informazioni vocali al non vedente su quello che lo circonda e permettendogli di interagire con ...",
+   "data": "2026-10-28T12:25:00"
+  },
+  {
+   "q": 8,
+   "url": "http://www.ausilivisivi.it/lettura-e-scrittura/scrittura-braille.html",
+   "titolo": "Scrittura Braille Ausili per ciechi e ipovedenti",
+   "descrizione": "Centro di Promozione Tiflotecnica U.I.C.I.: ausili per l&#x27;autonomia e mobilità di non vedenti ed ipovedenti. Tel. 0692936905 ... Guarda il video La ArithmeticBraille a 4 punti è una macchina dattilo che consente la scrittura in colonne e l&#x27;esecuzione delle operazioni aritmetiche senza l&#x27;uso ...",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.uicpiemonte.it/per-vedere-oltre/manuale-per-vedere-oltre/soluzioni-per-la-fruibilita/",
+   "titolo": "Soluzioni per la Fruibilità « Unione Italiana Ciechi e Ipovedenti - Consiglio Regionale del Piemonte",
+   "descrizione": "È un piccolo volume costituito da 21 schede: nella parte alta della pagina, il disegno in rilievo dell’animale, il suo nome scientifico, una descrizione in italiano e la relativa traduzione in francese e infine la sovrascrittura in braille. In allegato si trova il CD, un approfondimento sulle caratteristiche di questi 21 animali e dell’ambiente in cui vivono. Le ultime due tracce del CD, raccontano la storia geologica del parco e per ultimo, la descrizione del percorso allestito per i non vedenti (da percorrere con walkman e cuffie a disposizione presso la sede del parco).",
+   "data": "2024-07-03T05:08:42"
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiciechi.it/servizi/riviste/TestoRiv.asp?Id_Art=23423",
+   "titolo": "Unione Italiana dei Ciechi e degli Ipovedenti ETS - APS",
+   "descrizione": "Negli ultimi 10 anni, si è diffuso il sistema NVDA, gratuito, che con comandi simili a quelli di Jaws, consente un buon controllo del PC da parte del non vedente. Il sistema operativo MacOs ha un suo screen reader gratuito, il Voice Over, che ha anche funzioni di ingrandimento per gli ipovedenti, che viene installato con il sistema. Attualmente non ci sono screen reader di prestazioni elevate che funzionino in Linux. - Stampanti Braille Le stampanti Braille consentono la stampa a rilievo, su carta, di un qualsiasi testo in formato elettronico (ASCII).",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.seberg.it/segnaletica-braille-per-non-vedenti/",
+   "titolo": "Segnaletica braille per non vedenti - Seberg Srl",
+   "descrizione": "ai sottovalutare la potenza di una superficie in rilievo.Oggi parliamo di braille, una di quelle soluzioni silenziose che fanno una differenza enorme per chi ha bisogno di orientarsi in autonomia.Progettare una segnaletica davvero accessibile non significa solo aggiungere un pittogramma o ingrandire un font.Significa mettersi nei panni di chi legge con le dita.",
+   "data": "2025-06-27T09:48:15"
+  },
+  {
+   "q": 8,
+   "url": "http://www.uiciechi.it/servizi/riviste/TestoRiv.asp?id_art=24541",
+   "titolo": "UIC - Organizzazione",
+   "descrizione": "Quel sentimento, a distanza di quasi un ventennio, è ancora ben vivo, poiché l&#x27;efficacia del Braille risulta pienamente attuale. Quel gruppo di promotori era costituito da diverse Organizzazioni Non Lucrative di Utilità Sociale ed Istituti che da moltissimi anni si occupano di disabilità visiva: l&#x27;Unione Italiana dei Ciechi e degli Ipovedenti, la storica associazione di categoria che nel 2020 ha festeggiato i suoi cento anni di attività e battaglie a tutela delle persone ipo e non vedenti, la Federazione Nazionale delle Istituzioni Pro-ciechi, che raccoglie gli enti preposti all&#x27;istruzion",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.bibliotecaciechi.it/wp-content/uploads/2022/03/Codice_Braille.pdf",
+   "titolo": "1 BIBLIOTECA ITALIANA PER I CIECHI «REGINA MARGHERITA» - ONLUS",
+   "descrizione": "Ciechi e i Centri di produzione di testi in sistema braille.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.regione.toscana.it/-/emergenze-colonna-mobile-protezione-civle-l-aiuto-di-letismart-per-ipovedenti-e-non-vedenti",
+   "titolo": "Emergenze, colonna mobile Protezione civile: l'aiuto di LetiSMART per ipovedenti e non vedenti - Regione Toscana",
+   "descrizione": "La Protezione civile regionale sta lavorando ad un modulo della Colonna mobile Regione Toscana specifico per persone fragili, in particolare non vedenti e ipovedenti, da attivare in caso di emergenze di protezione civile, quando viene allestito il campo di assistenza alla popolazione.",
+   "data": "2021-06-15T00:00:00"
+  },
+  {
+   "q": 8,
+   "url": "https://www.gema.it/blog/amministrazione-del-personale-e-diritto-del-lavoro/sicurezza-lavoro-braille/",
+   "titolo": "Le norme sulla sicurezza e sulla salute sul lavoro in braille",
+   "descrizione": "Grazie alla collaborazione di enti come l’Istituto dei ciechi di Milano, l’associazione Ambiente e lavoro, il Club italiano del Braille e l’Unione italiana dei ciechi e degli ipovedenti, anche le persone affette da cecità o da gravi problemi alla vista potranno leggere e quindi conoscere le norme che regolamentano la sicurezza del lavoro in Italia, senza il bisogno che qualcuno le legga per loro. In pratica il Testo unico sulla sicurezza, decreto legislativo 81/2008, è stato tradotto nel linguaggio braille e quindi presenta tutte le informazioni su: la prevenzione, la sicurezza, la protezione, i rischi, le sanzioni, l’emergenze, i diritti e gli obblighi inerenti il mondo del lavoro.",
+   "data": "2022-09-02T13:36:00"
+  },
+  {
+   "q": 8,
+   "url": "https://www.intoscana.it/it/dettaglio-video/un-bastone-elettronico-per-non-vedenti-lo-usera-la-protezione-civile-nelle-emergenze/",
+   "titolo": "Un bastone elettronico per non vedenti. Lo userà la Protezione civile nelle emergenze - intoscana",
+   "descrizione": "Sono i bastoni LetiSMART che l’Unione italiana ciechi e ipovedenti della Toscana (Uici) ha donato alla Protezione civile regionale per agevolare le persone fragili, in questo caso i non vedenti, durante le emergenze, quando ad esempio vengono ...",
+   "data": "2021-11-25T17:04:59"
+  },
+  {
+   "q": 9,
+   "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit-di-comunicazione-ai-sordi.html",
+   "titolo": "Portale Inps - Indennità di comunicazione ai sordi",
+   "descrizione": "L’indennità viene corrisposta per 12 mensilità a decorrere dal primo giorno del mese successivo alla presentazione della domanda. L’importo per il 2026 è di 272,13 euro mensili. Hanno diritto all’indennità di comunicazione le persone ...",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.vita.it/storie-e-persone/emergenza-sordi-quando-unapp-ti-salva-la-vita/",
+   "titolo": "\"Emergenza sordi\": quando un'app ti salva la vita - Vita.it",
+   "descrizione": "«Il nostro obiettivo è quello di rendere inclusivi e accessibili l’ambito sanitario e socio-sanitario oltre a quello delle forze dell’ordine e della Protezione civile, permettendo ai non udenti di fruirne in eguaglianza con le altre persone». “Emergenza Sordi” da tempo crea video inclusivi con sottotitoli, voce e lingua dei segni italiana – LIS (la modalità in cui è stata realizzata anche l’intervista: «Attraverso la lingua dei segni italiana formiamo tutti, sordi e udenti, insegnando le manovre salvavita.",
+   "data": "2023-08-07T21:27:35"
+  },
+  {
+   "q": 9,
+   "url": "https://www.sportellosociale-na.fe.it/?page_id=432",
+   "titolo": "Agevolazioni specifiche per persone sorde - Sportello Sociale Non Autosufficienza",
+   "descrizione": "Le persone sorde, sordocieche o con disabilità uditiva, oltre alle altre agevolazioni e contributi già previsti in caso di possesso della certificazione di legge 104/92 in condizione di gravità, possono accedere ad agevolazioni specifiche quali: Le seguenti agevolazioni sono relative a sordi civili ex.",
+   "data": "2026-02-17T10:51:58"
+  },
+  {
+   "q": 9,
+   "url": "https://www.abiliaproteggere.net/2021/03/24/intervista-luca-rotondi-emergenza-sordi/",
+   "titolo": "Abili a proteggere : Intervista a Luca Rotondi, presidente di Emergenza Sordi",
+   "descrizione": "L&#x27;associazione ha poi stipulato un protocollo d&#x27;intesa con il Corpo Italiano di Soccorso dell&#x27;Ordine di Malta, Gruppo Monza Brianza, e insieme abbiamo creato Emergenza Sordi, ove collaborano persone sorde, una squadra che lavora insieme con un&#x27;unica finalità di vedere un domani proprio all&#x27;interno della squadra della Protezione civile anche persone sorde che possono lavorare non solo per i sordi, ma con i sordi.",
+   "data": "2021-07-02T08:48:23"
+  },
+  {
+   "q": 9,
+   "url": "https://protezionecivile.regione.emilia-romagna.it/novita/notizie/2025/luglio/numero-unico-emergenza-112-regione-emilia-romagna-ed-ente-nazionale-sordi-insieme-per-soccorsi-piu-rapidi-e-inclusivi-1",
+   "titolo": "Numero Unico Emergenza 112: Regione Emilia-Romagna ed Ente Nazionale Sordi insieme per soccorsi più rapidi e inclusivi - Agenzia per la sicurezza territoriale e la protezione civile",
+   "descrizione": "Dal 1^ aprile 2025 la Regione Emilia-Romagna ha avviato su tutto il territorio regionale il Numero Unico per le Emergenze (NUE) 112 che integra al suo interno il servizio 112 Sordi, già operativo dal 2021, rendendo più inclusivo l’accesso ai soccorsi per le persone con disabilità uditiva.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/contact-center-del-dipartimento--da-oggi-disponibile-un-servizio-dedicato-alle-persone-sorde/",
+   "titolo": "Contact Center del Dipartimento: da oggi disponibile un servizio dedicato alle persone sorde | Dipartimento della Protezione Civile",
+   "descrizione": "Da Ottobre 2020, il Contact Center del Dipartimento della protezione civile, che risponde al numero verde 800 840 840, può essere contattato senza intermediari anche dalle persone sorde attraverso l’App Mobile Pedius, l’applicazione che ...",
+   "data": "2020-10-26T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://www.ens.it/",
+   "titolo": "Home - Ente Nazionale Sordi ETS-APS",
+   "descrizione": "L’Ente Nazionale per la protezione e l’assistenza dei Sordi ETS APS (ENS) esercita le funzioni di rappresentanza e di tutela degli interessi morali, civili, culturali ed economici dei sordi italiani.",
+   "data": "2026-09-14T14:36:43"
+  },
+  {
+   "q": 9,
+   "url": "https://protezionecivile.regione.emilia-romagna.it/novita/notizie/2023/maggio/alluvione-sordi-servizio-assistenza",
+   "titolo": "Un servizio attivo 24 ore su 24 per le persone sorde colpite dall’emergenza alluvione - Agenzia per la sicurezza territoriale e la protezione civile",
+   "descrizione": "Aprendo l’APP del Comunic@ENS sul proprio cellulare le persone sorde in difficoltà o che devono segnalare una situazione di pericolo potranno cliccare su “URGENZE” e mettersi in contatto in via prioritaria con un operatore, esperto in Lingua dei Segni Italiana, a qualsiasi ora.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.disabili.com/legge-e-fisco/speciali-legge-a-fisco/invalidita-civile/pensione-per-i-sordomuti",
+   "titolo": "PENSIONE PER I SORDI | Disabili.com",
+   "descrizione": "La pensione per i sordi è una pensione non reversibile che spetta alla persona riconosciuta sorda, ossia con sordità congenita o acquisita durante l’età evolutiva ma non di natura psichica o dipendente da causa di guerra, di lavoro o di servizio, in stato di bisogno economico.",
+   "data": "2010-06-09T14:39:41"
+  },
+  {
+   "q": 9,
+   "url": "https://www.studioaquilani.it/sordit%C3%A0-civile/benefici-i-sordi",
+   "titolo": "Benefici per i sordi | Studio Legale Aquilani",
+   "descrizione": "Pensione non reversibile per sordi di cui all&#x27;art. 1 L. 381/1970 - requisito anagrafico - non spetta dopo il 65° anno d&#x27;età - possibile conversione in assegno sociale.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.legge104.it/invalidita-civile/sordi-civili",
+   "titolo": "Sordi civili 2026: requisiti, pensione, indennità comunicazione | Legge104.it",
+   "descrizione": "Definizione — ipoacusia ≥ 75 ... €274,17/mese × 12 nel 2026 · Pensione sordi — €340,71/mese × 13 nel 2026 (annuo €4.429,23), limite di reddito personale €20.029,55...",
+   "data": "2026-07-02T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://emergenzasordi.org/it/news-category/133647",
+   "titolo": "News - Emergenza Sordi APS",
+   "descrizione": "Ben 300 persone hanno risposto al questionario anonimo sull&#x27;accessibilità degli ascensori (pubblicato il 15 settembre 2022), le loro risposte ottenute... Edilizia Emergenza Sordi Pari opportunità Sociale Leggi di più · Ambiente (1) Commercio (1) Cultura (6) Edilizia (1) Emergenza Sordi (84) Giovani (31) Pari opportunità (228) Protezione Civile (120) Salute (253) Sociale (275) Sport (1) Turismo (1) Viabilità (2)",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.emergenzasordi.org/it/news/133643/coreir-ed-emergenza-sordi-insieme-per-lassistenza-alle-persone-sorde-ed-ipoacusiche",
+   "titolo": "Coreir ed Emergenza Sordi insieme per l’assistenza alle persone sorde ed ipoacusiche - Emergenza Sordi APS",
+   "descrizione": "Sottoscritto a Roma il protocollo d’intesa tra il Corpo Regionale di Intervento Rapido (COREIR) e l’Emergenza Sordi APS per lo sviluppo di azioni volte a migliorare la capacità operativa delle #volontarie e dei #volontari di protezione civile per l’assistenza alle persone sorde ed ipoacusiche negli scenari emergenziali nell&#x27;ambito del dispositivo di colonna Mobile della Regione Lazio.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.inas.it/sordi-pensione-indennita/",
+   "titolo": "Sordi: pensione e indennità | Come chiedere il riconoscimento",
+   "descrizione": "Sono sordi i soggetti affetti da sordità congenita, o acquisita durante l’età evolutiva, che abbia compromesso il normale apprendi­mento del linguaggio parlato, purché la sordità non sia di natura esclusivamente psichica o dipendente da causa di lavoro, di guerra o di servizio.",
+   "data": "2023-10-06T12:31:20"
+  },
+  {
+   "q": 9,
+   "url": "https://emergenzasordi.org/it",
+   "titolo": "Emergenza Sordi APS",
+   "descrizione": "Pari opportunità Protezione Civile Salute Sociale Leggi di più ... Emergenza Sordi APS partecipa alla Giornata formativa per persone con specifiche necessità, organizzata da Regione Basilicata e Protezione Civile Regi...",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.pedius.org/it/i-servizi-di-emergenza-per-le-persone-sorde-ai-tempi-del-covid-19/",
+   "titolo": "I servizi di emergenza per le persone sorde ai tempi del COVID-19 - Pedius",
+   "descrizione": "I video registrati non hanno i ... di trascrizione in tempo reale; e i numeri verdi sono -per loro natura- inaccessibili a una categoria di persone spesso dimenticata: i sordi....",
+   "data": "2020-04-06T11:12:14"
+  },
+  {
+   "q": 9,
+   "url": "https://disabilita.governo.it/it/notizie/piu-facile-accedere-al-soccorso-per-le-persone-sorde-con-il-sistema-112-sordi/",
+   "titolo": "Più facile accedere al soccorso per le persone sorde con il \"Sistema 112 sordi\"",
+   "descrizione": "Grazie al protocollo firmato dal ... Sempreviva, in qualità di presidente della commissione consultiva per l’attuazione del NUE 112, e dal presidente dell’Ens Giuseppe Petrucci, è stato messo a punto un sistema di chiamata ...",
+   "data": "2024-12-05T15:11:52"
+  },
+  {
+   "q": 9,
+   "url": "https://www.abiliaproteggere.net/2021/08/02/sistema-112-sordi-comunicazione-in-emergenza-per-le-persone-sorde/",
+   "titolo": "Abili a proteggere : Sistema 112 SORDI: comunicazione in emergenza per le persone sorde",
+   "descrizione": "Presentato in conferenza stampa il sistema 112 Sordi: un servizio gratuito per la comunicazione con le persone sorde in emergenza",
+   "data": "2021-08-03T09:39:39"
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/per-soccorrere-un-disabile-motorio/",
+   "titolo": "Per soccorrere un disabile motorio | Dipartimento della Protezione Civile",
+   "descrizione": "Prestare assistenza ai disabili in situazioni di emergenza richiede alcuni accorgimenti particolari. I suggerimenti possono e debbono interessare tutt",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/per-soccorrere-un-disabile-sensoriale/",
+   "titolo": "Per soccorrere un disabile sensoriale | Dipartimento della Protezione Civile",
+   "descrizione": "Guida la persona lungo il percorso nel modo che ritiene più idoneo, appoggiata alla tua spalla e leggermente più dietro",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.ansa.it/responsabilmente/notizie/valori_condivisi/2025/03/25/disabili-e-emergenze-locatelli-bene-indicazioni-p.civile_38dbce37-711f-4868-8156-c5edcce2ee21.html",
+   "titolo": "Disabili e emergenze, dalla Protezione Civile le indicazioni per gli interventi e l'assistenza - Valori Condivisi - Ansa.it",
+   "descrizione": "&quot;Per l&#x27;Italia la sicurezza di ogni persona è una priorità, e quanto previsto è in linea con la Carta di Solfagnano e il pledge della Croce Rossa italiana, che supportiamo a livello internazionale - conclude Locatelli -. Serve promuovere buone pratiche condivise, servono piani e programmi di soccorso in emergenza e urgenza specifici e mirati per le persone con disabilità, e promuovere la formazione del personale e dei volontari&quot;.",
+   "data": "2025-03-25T16:25:12"
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/static/2ea242ef9eb8c7f7198774ac828934ad/indicazioni-operative-la-pianificazione-degli-interventi-di-protezione-civile-favore-di-persone-con-specifiche-necessita.pdf",
+   "titolo": "indicazioni-operative-la-pianificazione-degli-interventi-di- ...",
+   "descrizione": "Nell’individuazione degli strumenti (da utilizzare sia in ordinario sia in emergenza) è fondamentale · garantire l’accessibilità dei contenuti in particolare alle persone con disabilità sensoriale e intellettiva. Inoltre, nel caso sia prevista l’erogazione di servizi attraverso il sito web istituzionale o applicazioni · mobili, nell’ambito del Piano di protezione civile, è fondamentale garantirne la piena accessibilità e",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/normativa/indicazioni-operative-cd-pianificazione-interventi-pc-favore-di-persone-con-specifiche-necessita/",
+   "titolo": "Indicazioni operative CD pianificazione interventi pc a favore di persone con specifiche necessità | Dipartimento della Protezione Civile",
+   "descrizione": "VISTA la direttiva del Presidente del Consiglio dei ministri 9 novembre 2012, inerente agli “Indirizzi operativi volti ad assicurare l&#x27;unitaria partecipazione delle organizzazioni di volontariato all&#x27;attività di protezione civile”, pubblicata nella Gazzetta Ufficiale della Repubblica Italiana del 1° febbraio 2013, n. 27; VISTE le “Guidelines for Assisting People with Disabilities during Emergencies, Crises and Disasters” dell’European and Mediterranean Major Hazards Agreement (Eur-Opa), 17 gennaio 2014;",
+   "data": "2025-03-10T00:00:00"
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/firmate-le-indicazioni-operative-la-pianificazione-degli-interventi-di-protezione-civile-favore-di-persone-con-specifiche-necessita/",
+   "titolo": "Firmate le “Indicazioni operative per la pianificazione degli interventi di protezione civile a favore di persone con specifiche necessità” | Dipartimento della Protezione Civile",
+   "descrizione": "Il 10 marzo scorso, il Capo del Dipartimento, Fabio Ciciliano, ha firmato le indicazioni operative sulla pianificazione inclusiva, con l&#x27;obiettivo di fornire criteri chiari per la pianificazione di protezione civile e il coordinamento degli interventi a sostegno delle persone con specifiche necessità assistenziali durante le emergenze.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivilecalabria.it/?page_id=107",
+   "titolo": "» Piani di Emergenza Comunali",
+   "descrizione": "Attraverso sito, aperto anche alla consultazione dei cittadini, la Protezione civile della regione fornisce criteri, modalità e indicazioni operative per l’aggiornamento periodico dei Piani comunali di emergenza dei Comuni della Calabria. Linee guida per la pianificazione comunale di emergenza di protezione civile (Delibera di Giunta Regionale n.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/pubblicazione/protezione-civile-famiglia/",
+   "titolo": "Protezione Civile in famiglia | Dipartimento della Protezione Civile",
+   "descrizione": "Il vademecum “Protezione Civile in Famiglia” descrive con semplici concetti e numerose illustrazioni i rischi presenti sul territorio italiano, suggerendo al lettore i comportamenti da adottare di fronte alle piccole o grandi emergenze. Conoscere i rischi, sapersi informare, organizzarsi in famiglia, saper chiedere aiuto, emergenza e disabilità sono i cinque temi fondamentali in cui è suddivisa la guida.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.regione.marche.it/portals/0/Protezione_Civile/Piani-Comunali/Allegato_2_linee_guida_persone%20con%20disabilit%C3%A0.pdf",
+   "titolo": "1 REGIONE MARCHE Direzione Protezione Civile e Sicurezza del Territorio",
+   "descrizione": "Tutto ciò rende evidente l’esigenza di un protagonismo da parte delle persone con disabilità durante le attività di · pianificazione e gestione dell’emergenza. Esse per prime dovrebbero agevolare le operazioni di soccorso in emergenza · preparandosi e rendendosi facilmente localizzabili sul territorio, in una logica di autodifesa ma anche di supporto attivo · all’intervento del sistema di protezione civile che opera sul territorio.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.uniroma1.it/sites/default/files/Prove%20di%20Evacuazione%20personale%20diversamente%20abile.pdf",
+   "titolo": "MINISTERO DELL’INTERNO Dipartimento dei Vigili del Fuoco",
+   "descrizione": "Misure riferite alla disabilità motoria pag.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.regione.calabria.it/wp-content/uploads/2025/05/allegato-LINEE-GUIDA-PER-LA-REDAZIONE-DEL-PIANO-DI-PROTEZIONE-CIVILE-COMUNALE.pdf",
+   "titolo": "Linee Guida per la redazione del Piano di Protezione Civile Comunale 1",
+   "descrizione": "Il Piano dovrà essere redatto secondo le presenti Linee Guida e i suoi contenuti dovranno essere · informatizzati coerentemente con le specifiche tecniche riportate nel documento “Specifiche tecniche · finalizzate al popolamento della piattaforma regionale PC2 con i dati dei piani di protezione civile",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.utsbasilicata.it/index.php?option=com_content&view=article&id=257%3Ail-soccorso-alle-persone-disabili-indicazioni-per-la-gestione-dellemergenza&catid=90&Itemid=238",
+   "titolo": "UTSBasilicata - IL SOCCORSO ALLE PERSONE DISABILI: INDICAZIONI PER LA GESTIONE DELL'EMERGENZA",
+   "descrizione": "L’evenienza di trasportare o semplicemente assistere disabili in caso d’incendio o altro tipo di emergenza è ricorrente e richiede metodiche e comportamenti specifici ed appropriati da parte dei soccorritori. La guida, semplice ed agile, vuole supportare l’azione di chi porta aiuto, mettendolo in guardia sugli errori da evitare e suggerendogli i modi fra i più corretti per intervenire.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/giornata-internazionale-delle-persone-con-disabilita-protezione-civile-e-inclusione/",
+   "titolo": "Giornata Internazionale delle persone con disabilità: protezione civile e inclusione | Dipartimento della Protezione Civile",
+   "descrizione": "Il lavoro si sviluppa lungo diverse direttrici: la consapevolezza del rischio, l’informazione accessibile, la formazione, la pianificazione e le esercitazioni di protezione civile, il monitoraggio della normativa e delle iniziative sui territori.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://scuolabellizzi.edu.it/wp-content/uploads/2025/03/soccorso_disabili.pdf",
+   "titolo": "il soccorso alle persone disabili: indicazioni per la gestione ...",
+   "descrizione": "IL SOCCORSO ALLE PERSONE DISABILI: INDICAZIONI PER LA GESTIONE DELL’EMERGENZA",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.regione.vda.it/protezione_civile/cosa_fare_emergenza/disabilita_i.aspx",
+   "titolo": "Emergenza e disabilità - Regione Autonoma Valle d'Aosta",
+   "descrizione": "guida la persona lungo il percorso nel modo che ritiene più idoneo, appoggiata alla tua spalla e leggermente più in dietro;",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://protezionecivile.comune.fi.it/pagina/rischio-sanitario",
+   "titolo": "Rischio sanitario | Protezione Civile - Comune di Firenze",
+   "descrizione": "Provvedi ad installare segnali di allarme - acustici, ottici, meccanici, tattili ecc. - che possano essere compresi dalla persona disabile perché le sia possibile reagire anche autonomamente, nei limiti delle sue capacità, all’emergenza",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://www.barlettaviva.it/notizie/al-via-il-nuovo-servizio-di-pronto-intervento-sociale/",
+   "titolo": "Barletta: Al via il nuovo Servizio di Pronto Intervento Sociale",
+   "descrizione": "Il servizio garantisce una risposta ... disagio sociale o richiedere un intervento urgente, i nuovi recapiti sono: · Numero Verde (H24): 800 661 578 · E-mail: pis.barletta@libero.it ·...",
+   "data": "2026-04-30T21:44:32"
+  },
+  {
+   "q": 11,
+   "url": "https://www.lavoripubblici.it/news/Cos-e-il-Piano-di-Emergenza-Comunale-e-perche-i-cittadini-devono-conoscerlo-18025",
+   "titolo": "Cos’è il Piano di Emergenza Comunale e perché i cittadini devono conoscerlo? | LavoriPubblici",
+   "descrizione": "Ma un aspetto fondamentale del Piano di emergenza comunale è la sua funzione pubblica. Il Piano, cioè, non deve essere un documento riservato agli addetti ai lavori, ma deve essere adeguatamente diffuso e messo a disposizione del normale cittadino, in modo da far conoscere i rischi della realtà locale e diffondere conoscenza anche nel campo della gestione del rischio.",
+   "data": "2020-02-12T08:54:47"
+  },
+  {
+   "q": 11,
+   "url": "https://www.regione.toscana.it/emergenza-e-sicurezza/speciali/protezione-civile/piani-di-protezione-civile",
+   "titolo": "Piani di protezione civile - Regione Toscana",
+   "descrizione": "In caso di emergenza di protezione civile il primo livello chiamato in causa è quello comunale: il Sindaco è la prima autorità di protezione civile che ha la responsabilità di vigilare e affrontare, con i mezzi di cui dispone, i primi momenti di difficoltà in cui si possono trovare i suoi cittadini. Per questo motivo il piano di protezione civile comunale è particolarmente importante. Mantieniti informato, consulta il piano di protezione civile del tuo Comune!",
+   "data": "2026-08-26T00:00:00"
+  },
+  {
+   "q": 11,
+   "url": "https://www.protezionecivilecalabria.it/?page_id=107",
+   "titolo": "» Piani di Emergenza Comunali",
+   "descrizione": "Organizzare una struttura operativa ... a fronteggiare l’emergenza; Fornire adeguata informazione alla cittadinanza sul grado di esposizione al rischio ed attivare opportuni sistemi di allerta;...",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://protezionecivile.regione.puglia.it/piano-di-emergenza-comunale",
+   "titolo": "Piano di emergenza comunale - Protezione Civile Puglia - Regione Puglia",
+   "descrizione": "Dopo una prima ricognizione sul numero dei Comuni che hanno il piano di emergenza, in una fase immediatamente successiva, tramite le stesse Regioni e Province Autonome, saranno raccolte le informazioni sugli anni di elaborazione e aggiornamento dei piani, sugli scenari di rischio presi in considerazione, sulla rispondenza alle linee guida regionali e sulle modalità di informazione ai cittadini. Elenco dei Comuni Pugliesi dotati di piano suddiviso per Province. L’elenco viene aggiornato periodicamente in base ai dati inviati dalle Amministrazioni Comunali.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/it-alert-il-sistema-nazionale-di-allarme-pubblico/",
+   "titolo": "IT-alert: il sistema nazionale di allarme pubblico | Dipartimento della Protezione Civile",
+   "descrizione": "Ma IT-alert da solo non basta. Presuppone, infatti, una consapevolezza dei rischi da parte di chi riceve il messaggio, che passa attraverso la conoscenza del territorio, della pianificazione di protezione civile e dei comportamenti da adottare ...",
+   "data": "2024-02-16T00:00:00"
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/sistema-di-allarme-pubblico-it-alert-attivita-di-protezione-civile-pubblicata-la-direttiva-di-aggiornamento/",
+   "titolo": "Sistema di allarme pubblico IT-Alert per attività di protezione civile: pubblicata la Direttiva di aggiornamento | Dipartimento della Protezione Civile",
+   "descrizione": "Nel periodo di sperimentazione, per ogni tipologia di rischio saranno predisposte e adottate indicazioni operative, condivise tra le diverse componenti del Servizio nazionale della protezione civile, che contengano, tra l’altro, per ciascuno degli scenari di rischio previsti, obiettivi, modalità di invio, area da allertare e contenuti del messaggio IT-Alert.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.it-alert.it/it/come-funziona/",
+   "titolo": "Come funziona | IT Alert",
+   "descrizione": "Il sistema è unidirezionale (dall’operatore telefonico al dispositivo) e non consente di ricevere alcun tipo di dato di ritorno o feedback dai cellulari raggiunti. Ciò significa che nessun dato personale di chi riceve il messaggio viene trattato in alcun modo dal Dipartimento della Protezione Civile e dall’operatore telefonico di riferimento.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/pagina-base/il-messaggio-it-alert/",
+   "titolo": "Il messaggio IT-alert | Dipartimento della Protezione Civile",
+   "descrizione": "L&#x27;11 ottobre viene testato l’invio ai cittadini del messaggio IT-alert (il sistema nazionale di allarme pubblico, operativo dal 13 febbraio 2024). Il",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.esg360.it/risk-management/cose-it-alert-lapplicazione-che-permette-di-ricevere-messaggi-dalla-protezione-civile/",
+   "titolo": "IT-Alert, l’app per ricevere i messaggi dalla Protezione Civile",
+   "descrizione": "Una delle attività principali in tempo di pace del sistema di protezione civile è la previsione di eventi potenzialmente dannosi per la popolazione, nonché l’attivazione del sistema di protezione civile attraverso la comunicazione di allerte ai canali istituzionali e direttamente ai cittadini.",
+   "data": "2024-08-24T06:23:11"
+  },
+  {
+   "q": 12,
+   "url": "https://protezionecivile.regione.puglia.it/messaggi-di-allerta",
+   "titolo": "Messaggi di allerta - Protezione Civile Puglia - Regione Puglia",
+   "descrizione": "Il Messaggio di allerta contiene una descrizione sintetica del fenomeno meteorologico atteso, le indicazioni sul livello di allerta dichiarato per zona di allerta e sulla fase operativa assunta dalla Struttura regionale di Protezione Civile, il periodo di validità della fase di allertamento*.All’emissione di un Messaggio di allerta i soggetti e gli enti interessati ricevono un SMS di notifica dell’avvenuta pubblicazione del Messaggio sul sito web.*In ottemperanza alle “Procedure di allertamento del sistema regionale di Protezione Civile per il rischio meteorologico, idrogeologico ed idraulico”, approvate con Delibera di Giunta regionale n.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/",
+   "titolo": "Dipartimento della Protezione Civile",
+   "descrizione": "Loading",
+   "data": "2026-10-27T13:29:25"
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/normativa/direttiva-del-presidente-del-consiglio-dei-ministri-materia-di-allertamento-di-protezione-civile-e-sistema-di-allarme-pubblico-it-alert/",
+   "titolo": "Direttiva del Presidente del Consiglio dei ministri in materia di allertamento di protezione civile e sistema di allarme pubblico IT - Alert | Dipartimento della Protezione Civile",
+   "descrizione": "VISTA la nota del Capo del Dipartimento della protezione civile, prot. n. 7117 del 10 febbraio 2016, con Indicazioni operative recanti “Metodi e criteri per l’omogeneizzazione dei messaggi del Sistema di allertamento nazionale per il rischio meteo-idrogeologico e idraulico e della risposta del sistema di protezione civile”;",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.labassaromagna.it/Novita/Comunicati/I-sistemi-di-allerta-della-Protezione-civile-quali-sono-e-come-utilizzarli",
+   "titolo": "I sistemi di allerta della Protezione civile, quali sono e come utilizzarli / Comunicati / Novità / Homepage - Unione dei Comuni della Bassa Romagna",
+   "descrizione": "Anzitutto, è possibile iscriversi all’allertamento telefonico Alert System, già attivo da tempo e utilizzato esclusivamente per eventi di rilevante criticità: i cittadini ricevono una chiamata proveniente dal numero 0545 38300, per essere ...",
+   "data": "2026-01-28T12:37:47"
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.massa.ms.it/servizi/iscrizione-al-servizio-di-messaggeria-elettronica-di-allerta-alert-system-della-protezione",
+   "titolo": "Comune di Massa - Iscrizione al Servizio di messaggeria elettronica di allerta (Alert System) della Protezione Civile",
+   "descrizione": "Puoi accedere a Iscrizione al Servizio di messaggeria elettronica di allerta (Alert System) della Protezione Civile direttamente online.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.regione.lombardia.it/sicurezza-e-protezione-civile/pianificazione-allertamento-e-gestione-emergenze/monitoraggio-e-allertamento/it-alert-sistema-nazionale-allarme-pubblico",
+   "titolo": "IT-alert: il sistema nazionale di allarme pubblico - Regione Lombardia",
+   "descrizione": "In questa fase iniziale l’invio dei messaggi è effettuato dal Dipartimento della Protezione Civile; in prospettiva, secondo la Direttiva del Ministro per la Protezione Civile e le politiche del mare del 7 febbraio 2023, tutte le componenti del Servizio Nazionale di Protezione Civile potranno utilizzarlo direttamente.",
+   "data": "2026-10-13T00:00:00"
+  },
+  {
+   "q": 12,
+   "url": "https://protezionecivile.regione.emilia-romagna.it/allerte-avvisi-protezione-civile",
+   "titolo": "Sistema di allertamento - Agenzia per la sicurezza territoriale e la protezione civile",
+   "descrizione": "Per tutti gli eventi associati ... organizzativa e funzionale del sistema regionale di allertamento per il rischio meteo idrogeologico, idraulico, costiero ed il rischio valanghe, ai fini di protezione civile” DGR 1761/2020....",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.regione.lombardia.it/wps/portal/istituzionale/HP/DettaglioRedazionale/servizi-e-informazioni/Enti-e-Operatori/protezione-civile/allertamento-di-protezione-civile/come-funziona-allertamento-protezione-civile/come-funziona-allertamento-protezione-civile",
+   "titolo": "Homepage - Regione Lombardia",
+   "descrizione": "Il Portale presenta l&#x27;istituzione, le sue attività, i servizi e le opportunità per cittadini, imprese ed enti e le caratteristiche del territorio",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://protezione-civile.provincia.bz.it/it/it-alert",
+   "titolo": "IT-Alert",
+   "descrizione": "IT-alert integrerà le modalità di allertamento, allarme ed informazione della popolazione già utilizzate in Provincia: non sostituisce quindi gli altri strumenti di informazione d’emergenza, ma vi si affianca per favorire una migliore ...",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://sportellotelematico.comune.rosignano.livorno.it/action:c_h570:sistema.allerta.telefonico",
+   "titolo": "Iscriversi al sistema di allerta telefonico AlertSystem | Sportello Telematico Unificato",
+   "descrizione": "Gli iscritti al servizio riceveranno un messaggio vocale telefonico dal proprio Comune in presenza di una emergenza di protezione civile o di una criticità come un avviso meteo dalla Regione Toscana per allerta rossa o arancione o la chiusura delle scuole.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.cesena.fc.it/servizio/iscrizione-al-sistema-di-allertamento-della-protezione-civile/",
+   "titolo": "Iscrizione al Sistema di allertamento della Protezione civile - Comune di Cesena",
+   "descrizione": "E’ possibile aderire al Servizio di SMS nei seguenti modi: ... inserire le generalità richieste (nome, cognome, data di nascita, codice fiscale, e-mail facoltativa). Iscrizione al Sistema di allertamento della Protezione civile",
+   "data": "2025-06-25T08:24:47"
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF1296667",
+   "titolo": "Roma Capitale | Sito Istituzionale | Avvisi di Protezione Civile | Protezione civile | Sicurezza Urbana e Protezione Civile",
+   "descrizione": "La Protezione Civile di Roma Capitale mette a disposizione una piattaforma per l’invio di email e SMS massivi, pensata per informare i cittadini su situazioni di emergenza, come un’alle",
+   "data": ""
+  }
+ ],
+ "video": [
+  {
+   "id": "yUMgQHzY4tc",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2021-06-16",
+   "titolo": "Spot - L'apparenza inganna - truffe anziani",
+   "descrizione": "Spot - L'apparenza inganna - truffe anziani",
+   "durata": "PT59S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "QHNpdrWRCVc",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2021-05-25",
+   "titolo": "INSIEME PER SCONFIGGERE LA VIOLENZA 2021",
+   "descrizione": "INSIEME PER SCONFIGGERE LA VIOLENZA 2021",
+   "durata": "PT48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "jQiPr3hBPqk",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2021-05-04",
+   "titolo": "Dichiarazione del Sindaco dopo parere Avvocatura comunale questione supermercato Lidl - 04-05-2021",
+   "descrizione": "Dichiarazione del Sindaco dopo parere Avvocatura comunale su questione supermercato Lidl - 04-05-2021",
+   "durata": "PT1M33S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Oau25bmbjMM",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2021-04-15",
+   "titolo": "Vaccinazioni, appello del sindaco di Barletta Cannito  - 15-04-2021",
+   "descrizione": "Vaccinazioni, appello del sindaco di Barletta Cannito  - 15-04-2021",
+   "durata": "PT39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "JmGOB4nESl8",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2021-03-31",
+   "titolo": "31-03-2021 Meeting Progetto Themis",
+   "descrizione": "31-03-2021 Meeting Progetto Themis",
+   "durata": "PT1H20M2S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "BgJJpOdLkEU",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2021-03-21",
+   "titolo": "Civiche Benemerenze Città di Barletta 2021 - 21-03-2021",
+   "descrizione": "Civiche Benemerenze Città di Barletta 2021 - 21-03-2021",
+   "durata": "PT1H4M9S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "JQmU8KouQqg",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2021-03-02",
+   "titolo": "SPECIALE 518° anniversario de La Disfida di Barletta",
+   "descrizione": "SPECIALE 518° anniversario de La Disfida di Barletta",
+   "durata": "PT30M12S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "L71L15KAimA",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2020-11-23",
+   "titolo": "Campagna contro la violenza sulle donne - 25 novembre 2020",
+   "descrizione": "Campagna contro la violenza sulle donne in previsione del 25 novembre, Giornata internazionale contro la violenza e il femminicidio",
+   "durata": "PT39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "PbT5-NWFRD8",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2020-04-15",
+   "titolo": "La città dall'alto con le immagini del nucleo droni APR della Polizia locale",
+   "descrizione": "La città dall'alto con le immagini del nucleo droni APR della Polizia locale",
+   "durata": "PT1M7S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "gtqHeRiNWHs",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2019-12-05",
+   "titolo": "Boldini. L’incantesimo della pittura",
+   "descrizione": "Boldini. L’incantesimo della pittura\nCapolavori dal Museo Boldini di Ferrara\nBarletta, Pinacoteca De Nittis\n7 dicembre 2019 – 3 maggio 2020",
+   "durata": "PT31S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "9fxTAd7o254",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2019-11-25",
+   "titolo": "La violenza non è amore",
+   "descrizione": "La violenza non è amore, insegniamolo ai nostri figli.\nÈ questo il messaggio dell'Amministrazione comunale di Barletta, assessorato alle Pari Opportunità.",
+   "durata": "PT58S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "xhzOqLUh38c",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2019-01-31",
+   "titolo": "“Noi credevamo. Barletta nel turbine del Risorgimento” - Barletta, 2 dic 2018 al 26 mag 2019",
+   "descrizione": "“Noi credevamo. Barletta nel turbine del Risorgimento” - Castello di Barletta, Museo Civico dal 2 dicembre 2018 al 26 maggio 2019",
+   "durata": "PT3M35S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "YcBNzpSSF04",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2018-09-27",
+   "titolo": "La Disfida di Barletta - 7/8/9 Settembre 2018",
+   "descrizione": "",
+   "durata": "PT1M36S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "nO1YMPDz8oo",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2018-02-13",
+   "titolo": "La Disfida di Barletta - 1/10 settembre 2017",
+   "descrizione": "",
+   "durata": "PT6M16S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "6eW_eA4W5vs",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2019-06-05",
+   "titolo": "Parrocchia Santuario Santa Lucia - Barletta",
+   "descrizione": "Parrocchia Santuario Santa Lucia - Barletta",
+   "durata": "PT5M49S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "qSi_NEK52XY",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2018-12-06",
+   "titolo": "La Cattedrale di Barletta - Santa Maria Maggiore",
+   "descrizione": "La Cattedrale di Barletta - Santa Maria Maggiore",
+   "durata": "PT6M54S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "lwxeaEtJjFA",
+   "da": "pagina",
+   "canale": "Comune di Barletta - CED",
+   "data": "2019-03-01",
+   "titolo": "Basilica Santo Sepolcro - Barletta",
+   "descrizione": "Basilica Santo Sepolcro - Barletta",
+   "durata": "PT4M29S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "X3W5CnQTlKI",
+   "da": "pagina",
+   "canale": "Tele Sveva",
+   "data": "2015-10-09",
+   "titolo": "SPECIALE DISFIDA DI BARLETTA 2015",
+   "descrizione": "Giovedi 8 ottobre 2015",
+   "durata": "PT39M2S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "yIMLY7Ml_2Q",
+   "da": "pagina",
+   "canale": "Francesco Di Cataldo",
+   "data": "2013-12-20",
+   "titolo": "Per questo mi chiamo Francesco - Francesco Di Cataldo",
+   "descrizione": "Francesco DI Cataldo, Maresciallo Maggiore del Corpo degli Agenti di Custodia di San Vittore, fu assassinato dalle Brigate Rosse il 20 aprile 1978 mentre si recava in servizio.\nI terroristi rivendicarono l'omicidio definendolo un \"torturatore di detenuti\", ma questa affermazione risulta discordante con la realtà.\nIl filmato è strutturato su una ricerca personale tramite notizie dell'epoca ed interviste ad ex agenti di custodia per scoprire come lavorava Di Cataldo e quali sono le vere motivazioni che hanno portato i brigasti a questo vile agguato.",
+   "durata": "PT12M4S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "GNpRQ5pIm-4",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2017-08-04",
+   "titolo": "Barletta | L'attività della Protezione civile in Puglia e Sismic Bat 2017",
+   "descrizione": "Barletta | L'attività della Protezione civile in Puglia e Sismic Bat 2017\nLink video: https://youtu.be/GNpRQ5pIm-4\nSeguici sulla nostra pagina Facebook! https://www.facebook.com/Amica9tv Guarda tutte le videonews e gli approfondimenti all'indirizzo\nwww.barlettanews24.it - Il portale di informazione dedicato alla città di Barletta",
+   "durata": "PT3M",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "-SJP5XVSZo4",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2020-07-18",
+   "titolo": "Bat • La Protezione Civile nell’orto botanico a Barletta",
+   "descrizione": "#Bat • Inaugurato nell’orto botanico di Barletta la sede provinciale della Protezione Civile Regione Puglia. Saranno ubicati anche gli uffici amministrativi dei vigili del fuoco in attesa della nuova caserma in via Andria.\n\nSeguici sulla nostra pagina Facebook! https://www.facebook.com/Amica9tv\r\n\r\nGuarda le videonews e gli approfondimenti alle notizie sul sito www.barlettanews24.it - il portale di informazione della Città di Barletta.",
+   "durata": "PT3M10S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "C19gOLugdBU",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2026-10-15",
+   "titolo": "BARLETTA - PROTEZIONE CIVILE, NELLA BAT LA PREVENZIONE PARLA AI GIOVANI",
+   "descrizione": "Sostieni l'informazione locale, abbonati ad Amica9 Tv:\nhttps://www.youtube.com/channel/UClNHmlTW9rZHdU5kLrcEg2A/join\n\nSeguici sulla nostra pagina Facebook! https://www.facebook.com/Amica9tv\n\nGuarda le videonews e gli approfondimenti alle notizie sul sito www.barlettanews24.it - il portale di informazione della Città di Barletta.",
+   "durata": "PT3M27S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "GdFkyZ1K9Xo",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2015-11-06",
+   "titolo": "BARLETTA | La Protezione Civile si racconta a scuola",
+   "descrizione": "BARLETTA | La Protezione Civile si racconta a scuola\nhttps://www.youtube.com/watch?v=GdFkyZ1K9Xo&feature=youtu.be\nSeguici sulla nostra pagina Facebook! https://www.facebook.com/Amica9tv Guarda tutte le videonews e gli approfondimenti all'indirizzo\nwww.barlettanews24.it - Il portale di informazione dedicato alla città di Barletta",
+   "durata": "PT2M34S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "itYZO9lmf8Y",
+   "da": "ricerca",
+   "canale": "Antenna Sud - canale 14",
+   "data": "2026-10-15",
+   "titolo": "15 OTTOBRE 2026 - BARLETTA: LA PROTEZIONE CIVILE SPIEGATA AI PIÙ GIOVANI",
+   "descrizione": "ANTENNA SUD \nTutte le notizie in tempo reale della Puglia e Basilicata\nCronaca, Sport, Economia, Attualità, Politica sul canale 14 del nuovo digitale terrestre, sul nostro sito www.antennasud.com e sui nostri profili social",
+   "durata": "PT1M52S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "j6rgFOjBQg4",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2026-08-24",
+   "titolo": "Canne della Battaglia - Protezione Civile, 21 ragazzi protagonisti del campo scuola",
+   "descrizione": "Sostieni l'informazione locale, abbonati ad Amica9 Tv:\nhttps://www.youtube.com/channel/UClNHmlTW9rZHdU5kLrcEg2A/join\n\nSeguici sulla nostra pagina Facebook! https://www.facebook.com/Amica9tv\n\nGuarda le videonews e gli approfondimenti alle notizie sul sito www.barlettanews24.it - il portale di informazione della Città di Barletta.",
+   "durata": "PT1M12S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "w-zCEeQqzOM",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2016-05-24",
+   "titolo": "Barletta  | Alternanza scuola - lavoro, a lezione con la Protezione Civile",
+   "descrizione": "Barletta  | Alternanza scuola - lavoro, a lezione con la Protezione Civile\nLink video: https://youtu.be/w-zCEeQqzOM\nSeguici sulla nostra pagina Facebook! https://www.facebook.com/Amica9tv Guarda tutte le videonews e gli approfondimenti all'indirizzo\nwww.barlettanews24.it - Il portale di informazione dedicato alla città di Barletta",
+   "durata": "PT3M13S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "10Jp5vOxsZo",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2013-06-07",
+   "titolo": "Barletta | Piano di Protezione Civile",
+   "descrizione": "Barletta | Piano di Protezione Civile Guarda tutte le videonews e gli approfondimenti all'indirizzo\nwww.barlettanews24.it - Il portale di informazione dedicato alla città di Barletta",
+   "durata": "PT1M43S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "h5Lmvc2Bxc8",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2018-12-15",
+   "titolo": "BARLETTA - CONVEGNO REGIONALE \"SMART STRATEGY\" PROTEZIONE CIVILE",
+   "descrizione": "#BARLETTA - SMART STRATEGY PROTEZIONE CIVILE PUGLIA: in diretta da  Palazzo della Marra il convegno regionale  promosso dal consigliere Ruggiero Mennea con il capo dipartimento nazionale Angelo Borrelli \n#smart #protezionecivile #puglia",
+   "durata": "PT2H10M49S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Bkaa91eLdsc",
+   "da": "ricerca",
+   "canale": "Tele Sveva",
+   "data": "2014-06-05",
+   "titolo": "Barletta: inaugurata la sala operativa integrata della Protezione Civile",
+   "descrizione": "Un modello di strategia per affrontare le calamità naturali da esportare in tutta Italia. È la sala operativa della Protezione Civile, inaugurata ieri nella Prefettura di Barletta, con il capo della Protezione Civile, Carlo Gabrielli.   ",
+   "durata": "PT3M",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "9pie-FL3bHw",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2025-05-17",
+   "titolo": "Barletta – Rischio maremoto, diportisti a lezione di protezione civile",
+   "descrizione": "#Barletta – Rischio maremoto, diportisti a lezione di protezione civile\n\nSostieni l'informazione locale, abbonati ad Amica9 Tv:\nhttps://www.youtube.com/channel/UClNHmlTW9rZHdU5kLrcEg2A/join\n\nSeguici sulla nostra pagina Facebook! https://www.facebook.com/Amica9tv\n\nGuarda le videonews e gli approfondimenti alle notizie sul sito www.barlettanews24.it - il portale di informazione della Città di Barletta.",
+   "durata": "PT1M58S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "z2x4nYla1ok",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2016-04-21",
+   "titolo": "Barletta |  Protezione civile: formazione al Cafiero",
+   "descrizione": "Barletta |  Protezione civile: formazione al Cafiero\nLink video: https://youtu.be/z2x4nYla1ok\nSeguici sulla nostra pagina Facebook! https://www.facebook.com/Amica9tv Guarda tutte le videonews e gli approfondimenti all'indirizzo\nwww.barlettanews24.it - Il portale di informazione dedicato alla città di Barletta",
+   "durata": "PT2M47S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "gcGrltzHxX0",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2018-12-15",
+   "titolo": "BARLETTA -  CONVEGNO SMART STRATEGY PROTEZIONE CIVILE",
+   "descrizione": "Seguici sulla nostra pagina Facebook! https://www.facebook.com/Amica9tv\n\nGuarda le videonews e gli approfondimenti alle notizie sul sito www.barlettanews24.it - il portale di informazione della Città di Barletta.",
+   "durata": "PT3M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "iY51iid0-Wc",
+   "da": "ricerca",
+   "canale": "trmh24",
+   "data": "2017-10-04",
+   "titolo": "Rischio sismico. Sabato a Barletta esercitazione di protezione civile",
+   "descrizione": "A Barletta, giornata informativa dedicata alla gestione dell'emergenza nell'ambito dell'esercitazione di Protezione Civile “Seismic BAT 2017”, importante iniziativa che consente di testare le positività del sistema di protezione civile regionale pugliese, con una simulazione di una scossa di terremoto di magnitudo 6.5\n\nTRM h24 - Su Sky al canale 519; Digitale Terrestre: Puglia e Basilicata canale 16\n\nOn-demand sul canale http://www.youtube.com/trmh24\n\nFACEBOOK: http://www.facebook.com/trmtv\nTWITTER: http://www.twitter.com/trmh24",
+   "durata": "PT2M15S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "zY3qifXOxE0",
+   "da": "ricerca",
+   "canale": "Tele Dehon",
+   "data": "2020-07-18",
+   "titolo": "BARLETTA: INAUGURATO IL DISTACCAMENTO PROVINCIALE DELLA PROTEZIONE CIVILE",
+   "descrizione": "Tele Dehon Notizie",
+   "durata": "PT2M37S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "9DpEvepulHs",
+   "da": "ricerca",
+   "canale": "AVS Trinitapoli",
+   "data": "2020-07-20",
+   "titolo": "Barletta, inaugurata nuova sede della Protezione Civile",
+   "descrizione": "Barletta, inaugurata nuova sede della Protezione Civile. Presente anche AVS Trinitapoli",
+   "durata": "PT1M28S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "XyRB4Sr0-IE",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2019-12-12",
+   "titolo": "BARLETTA ~ PROTEZIONE CIVILE, SECONDO CONVEGNO REGIONALE SU SMART STRATEGY",
+   "descrizione": "Seguici sulla nostra pagina Facebook! https://www.facebook.com/Amica9tv\n\nGuarda le videonews e gli approfondimenti alle notizie sul sito www.barlettanews24.it - il portale di informazione della Città di Barletta.",
+   "durata": "PT4M27S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "yCavpViRF3Y",
+   "da": "ricerca",
+   "canale": "Giuseppe Tulipani",
+   "data": "2020-02-19",
+   "titolo": "Barletta La Protezione Civile a sostegno dei disabili  Teleregione",
+   "descrizione": "La protezione civile deve essere uguale per tutti, bisogna mettere i cittadini nella condizione di essere uguali anche nelle emergenze”. E’ quanto emerso da un incontro promosso dalla protezione civile regionale , ospitato dal Castello di Barletta e focalizzato proprio sulla promozione di attività a supporto delle persone con disabilità in situazioni di emergenza.\n\nLa strada che la Puglia intende tracciare con l’evoluzione e la revisione dei piani comunali di protezione civile da dotare di interventi specifici per i disabili è già presente nelle linee guida nazionali.\nFondamentale nell’elabora",
+   "durata": "PT2M57S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ecI7cHYAp4E",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2013-10-04",
+   "titolo": "Barletta | 3 Ottobre 2011, le attività della protezione civile",
+   "descrizione": "Barletta | 3 Ottobre 2011, le attività della protezione civile\nhttp://www.youtube.com/watch?v=ecI7cHYAp4E&feature=youtu.be Guarda tutte le videonews e gli approfondimenti all'indirizzo\nwww.barlettanews24.it - Il portale di informazione dedicato alla città di Barletta",
+   "durata": "PT2M17S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "TDX7iRQH1Qg",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2017-10-13",
+   "titolo": "In Video Veritas |  Seismic Bat, esercitazione di Protezione Civile",
+   "descrizione": "In Video Veritas |  Seismic Bat, esercitazione di Protezione Civile\nSeguici sulla nostra pagina Facebook! https://www.facebook.com/Amica9tv Guarda tutte le videonews e gli approfondimenti all'indirizzo\nwww.barlettanews24.it - Il portale di informazione dedicato alla città di Barletta",
+   "durata": "PT29M6S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "0DbSmAOGehE",
+   "da": "ricerca",
+   "canale": "Giuseppe Tulipani",
+   "data": "2020-02-19",
+   "titolo": "BARLETTA ~ PROTEZIONE CIVILE E DISABILI, IDEE PER LA PUGLIA IN CAMMINO AMICA9TV",
+   "descrizione": "",
+   "durata": "PT3M6S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "BQO4lxdKFC4",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2019-10-19",
+   "titolo": "BARLETTA   SETTIMANA NAZIONALE DELLA PROTEZIONE CIVILE",
+   "descrizione": "Seguici sulla nostra pagina Facebook! https://www.facebook.com/Amica9tv\n\nGuarda le videonews e gli approfondimenti alle notizie sul sito www.barlettanews24.it - il portale di informazione della Città di Barletta.",
+   "durata": "PT3M8S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "uUMMlXsX_YA",
+   "da": "ricerca",
+   "canale": "Tele Dehon",
+   "data": "2019-12-12",
+   "titolo": "BARLETTA: LA PROTEZIONE CIVILE, ECCELLENZA PUGLIESE",
+   "descrizione": "Tele Dehon Notizie",
+   "durata": "PT3M42S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "X-HznaHStYA",
+   "da": "ricerca",
+   "canale": "Amica9tv",
+   "data": "2014-06-05",
+   "titolo": "BAT | A Barletta la sala di Protezione Civile",
+   "descrizione": "BAT | A Barletta la sala di Protezione Civile\n\n\n\n\nhttp://youtu.be/X-HznaHStYA Guarda tutte le videonews e gli approfondimenti all'indirizzo\nwww.barlettanews24.it - Il portale di informazione dedicato alla città di Barletta",
+   "durata": "PT2M40S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "AADFYCWY4Ko",
+   "da": "ricerca",
+   "canale": "TELEREGIONE COLOR",
+   "data": "2020-07-20",
+   "titolo": "BARLETTA Inaugurato il distaccamento della Protezione Civile",
+   "descrizione": "",
+   "durata": "PT3M5S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "van7fqkIryM",
+   "da": "ricerca",
+   "canale": "Tiburno Nord-est di Roma",
+   "data": "2014-04-01",
+   "titolo": "Tiburno.tv - A Monterotondo la lingua dei segni in musica",
+   "descrizione": "Domenica 30 marzo alle ore 21, dopo il grande successo ottenuto lo scorso gennaio, Edoardo Vianello torna  a grande richiesta sul palco del teatro \"Gesù Operaio\" di Monterotondo con la replica del concerto di beneficenza  interamente tradotto nella \"LIS\" ( la lingua italiana dei segni)  per persone sorde. Lo spettacolo è come sempre organizzato e  dall' Associazione di promozione sociale   della dott.ssa Debora Simonetti \"Sotto un unico cielo\", di cui ne è la presidente, in collaborazione con l'Associazione  di promozione sociale \"Sotto i raggi del Sol\" diretta da Edoardo Vianello e Alessandro",
+   "durata": "PT7M17S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Xbz0ClsA49k",
+   "da": "ricerca",
+   "canale": "CINEDEAF",
+   "data": "2014-12-22",
+   "titolo": "CINEDEAF Concorso Scuole",
+   "descrizione": "Ciao a tutti! Stiamo organizzando la 3° edizione del Cinedeaf e invitiamo tutti gli studenti delle scuole medie e superiori a partecipare al Concorso CINEDEAF - Sezione Scuole per presentare opere video realizzate da soli o insieme ai compagni di classe.   \nVisto?! \nPer partecipare al concorso:\n1. LEGGI IL REGOLAMENTO\n2. COMPILA LA SCHEDA DI ISCRIZIONE\n3. INVIA DUE COPIE DEL TUO VIDEO\nATTENZIONE! Il cosncorso scade il 27 Marzo 2015!!     \n\nLe opere selezionate saranno proiettate durante il  CINEDEAF - Festival Internazionale del Cinema Sordo di Roma che si terrà al Teatro Palladium (Garbatella",
+   "durata": "PT2M1S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "CaZFxy28rq0",
+   "da": "ricerca",
+   "canale": "leocardcom",
+   "data": "2010-12-01",
+   "titolo": "Ragazze istituto sordomuti ai lavatoi",
+   "descrizione": "Questo video è stato caricato da un cellulare Android.",
+   "durata": "PT20S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "E1z0Dl5pSsI",
+   "da": "ricerca",
+   "canale": "Multimediale SP ENS Siracusa",
+   "data": "2012-10-10",
+   "titolo": "Card sos in aiuto dei Sordi al pronto soccorso",
+   "descrizione": "CARD SOS IN AIUTO DEI SORDI AL PRONTO SOCCORSO\n\nDall'idea del Dott. Giuseppe Reale, responsabile del Lions Club International, in collaborazione con la Sezione Provinciale ENS di Siracusa e dell'Azienda Sanitaria Provinciale, sarà presto attivata la Card SOS. \nDi tale card potranno usufruire i sordi in caso di accesso al Pronto Soccorso. Nella card saranno indicate informazioni sanitarie, dati anagrafici e il recapito di un Interprete autorizzato LIS che sarà chiamato al momento dell'arrivo al pronto soccorso dell'Ospedale Umberto I di Siracusa e che sarà ponte comunicativo tra il degente sord",
+   "durata": "PT1M46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "2HjXaH3qevM",
+   "da": "ricerca",
+   "canale": "Antonio Bottari",
+   "data": "2009-04-14",
+   "titolo": "1 Maggio 2009 -  Istituto Sordomuti di Messina",
+   "descrizione": "",
+   "durata": "PT2M16S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "A3FTJpMP3F4",
+   "da": "ricerca",
+   "canale": "banmoon83",
+   "data": "2013-10-30",
+   "titolo": "Raduno nazionale culturale dei sordi a Modena",
+   "descrizione": "http://www.vlog-sordi.com Raduno nazionale culturale dei sordi a Modena",
+   "durata": "PT2M53S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "2oAYRjKLCXI",
+   "da": "ricerca",
+   "canale": "QuotidianoNazionale",
+   "data": "2009-12-11",
+   "titolo": "TG LIS La Nazione",
+   "descrizione": "11 dicembre 2009",
+   "durata": "PT3M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Tv9wliYxjBI",
+   "da": "ricerca",
+   "canale": "Anpasnazionale",
+   "data": "2021-09-29",
+   "titolo": "29 settembre - la Giornata del cuore dei giovani Anpas",
+   "descrizione": "Soccorso, prevenzione, sensibilizzazione: il messaggio dei giovani Anpas per la giornata Mondiale del Cuore.",
+   "durata": "PT1M1S",
+   "sottotitoli_traccia": false
+  }
+ ],
+ "ostacoli": [
+  {
+   "url": "https://www.comune.barletta.bt.it/sitemap.xml",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": ""
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi15/151028_allerta_meteo_protezione_civile.html",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta meteo per i giorni 29 e 30 ottobre 2015"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi15/151021_allerta_meteo_protezione_civile.html",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta meteo per il giorno 22 ottobre 2015"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi15/151009_allerta_meteo_protezione_civile.html",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta meteo della Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi15/150208_ord_sindaco_cascella_chius_scuole.html",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta meteo. Una Ordinanza del Sindaco Cascella"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi15/150205_allerta_meteo_protezione_civile.html",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi13/protciv_fatto13.html",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Presentato il nuovo Piano Comunale di Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi13/ord_antincendio13.html",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Emanata l'ordinanza antincendio 2013"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi11/antincendio11.html",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Il Sindaco Maffei firma ordinanza antincendio"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi10/eserc_protez_bil.html",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Esercitazione di protezione civile 'Puglia 2010'"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180201_messaggio_allerta_meteo.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180120_messaggio_allerta_meteo.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180116_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180111_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180109_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180103_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi18/180101_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171228_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171227_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171226_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171214_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171208_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171202_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171129_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171126_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171116_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171115_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171113_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171110_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171105_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171024_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171024_messaggio_allerta_meteo.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171022_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171022_messaggio_allerta_meteo.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171007_messaggio_allerta_meteo.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171006_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171005_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/171005_messaggio_allerta_meteo.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170928_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170926_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170924_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170920_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170920_messaggio_allerta_meteo.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170910_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170615_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170524_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170520_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170520_messaggio_allerta_meteo.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170509_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170428_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170427_messaggio_allerta_meteo.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170419_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170419_messaggio_allerta_meteo.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170405_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170404_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170402_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170401_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170326_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170309_messaggio_allerta_meteo.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170308_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170307_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170306_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170306_messaggio_allerta_meteo.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170208_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170208_messaggio_allerta_meteo.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Meteo Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170124_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  },
+  {
+   "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi17/170123_messaggio_allerta_idro.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Allerta Idro Protezione Civile"
+  }
+ ],
+ "secondi": 155
+}

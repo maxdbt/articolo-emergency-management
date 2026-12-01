@@ -1,0 +1,70 @@
+{
+  "comune": "Caltanissetta", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-15",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Sito Municipium (www.comune.caltanissetta.it), sezione Protezione civile con Livelli d'allerta, Chiamate d'emergenza, Avvisi di criticità, Informazioni, Punti di interesse, Sei preparato?. Il dossier ha raggiunto il tetto di 100 richieste; aperte in aggiunta la pagina indice 'Sei preparato?', la pagina 'Informazioni' (contiene solo il nome di un'associazione di volontariato) e il comunicato sul piano speditivo Fungirello. Canale YouTube del comune (101 video letti): i 5 in tema sono conferenze stampa sulla crisi idrica, un episodio di educazione stradale della Polizia Locale, un evento culturale dei Vigili del Fuoco e un evento UICI; nessuno dà norme di protezione civile. C7: nessun risultato esterno attribuibile al comune come materiale informativo."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.caltanissetta.it/it/civil-defence-alerts",
+      "provenienza": "dossier C1 (pagina senza segnali) + archivio",
+      "canale": "C1",
+      "titolo": "Allerte di Protezione civile (Livelli d'allerta)",
+      "data": "n/d",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Pagina dei codici colore che mostra solo lo stato di allerta per rischio e la legenda dei colori (verde/giallo/arancione/rosso), senza alcun comportamento associato ai livelli: 'una pagina che elenca soltanto i colori, senza comportamenti, è sotto soglia'.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Legenda codici colore ... Codice colore GIALLO - Criticità ORDINARIA ... Il livello di allerta per ogni rischio è riferito all'intera zona omogenea»"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Messaggi su app IO e social media del comune (procedura del piano speditivo Fungirello)",
+      "url": "https://www.comune.caltanissetta.it/it/news/106518/rottura-del-collettore-fognario-fungirello-di-caltanissetta-con-forti-precipitazioni-pericolo-di-esondazione-e-allagamenti-delle-zone-limitrofe",
+      "canali": ["app"],
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "«L'ODV ... avvia l'allertamento alla popolazione attraverso la pubblicazione nella piattaforma \"IO\" dell'avviso meteo»; il sindaco «pubblica sui social media il livello di allerta». Previsti contatti con amministratori condominiali e comitato di quartiere; nessuna misura per persone con disabilità nel testo del comunicato (piano speditivo PDF non aperto)."
+    },
+    {
+      "nome": "Canale WhatsApp del Comune",
+      "url": "https://whatsapp.com/channel/0029Vb39bAPDjiOUdEv1Ls2l",
+      "canali": ["app"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Linkato nel piè di pagina del sito ('Seguici su ... Whatsapp'); canale di comunicazione istituzionale generale, non dichiarato come sistema di allertamento. Non aperto."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [],
+  "esito": "E2_solo_sotto_soglia",
+  "motivazione_esito": "Unico artefatto del comune è la pagina dei livelli d'allerta, che riporta solo i colori (sotto soglia). Le pagine 'Sei preparato?' (13 rischi, norme prima/durante/dopo) sono dichiarate «a cura del Dipartimento nazionale» e incluse di default nella piattaforma Municipium (c'è anche il rischio vulcanico): materiale generico di altro ente ospitato, non artefatto. Il Vademecum per il risparmio idrico è della Regione Siciliana (riportato in una pagina Avvisi): altro ente. I comunicati con raccomandazioni su ondate di calore e allerte meteo sono avvisi legati a singoli eventi/allerte (contenuto del sistema/notizie). Nessun video informativo sul canale YouTube del comune.",
+  "dubbi": [
+    {
+      "caso": "Comunicati del comune con elenchi di raccomandazioni alla cittadinanza per singoli eventi (es. 'Ondata di calore prevista per il 15 luglio: le raccomandazioni alla cittadinanza', 14/07/2026, con indicazioni anche 'per i soggetti fragili'; 'Allerta gialla per giovedì 12: le misure da adottare', con 'SI RACCOMANDA ALLA CITTADINANZA ...'). Li ho trattati come avvisi di allerta pubblicati via sito (contenuto del sistema), non come materiali.",
+      "frase_del_brief_insufficiente": "«Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì» / «notizie su eventi ... non sono artefatti»: il brief non dice se un comunicato-stampa che accompagna un'allerta, con norme di autoprotezione, sia un avviso (sistema) o una pagina propria che informa (materiale)."
+    },
+    {
+      "caso": "Sezione 'Sei preparato?' presente nella sezione Protezione civile del sito comunale (menu proprio), contenuti «a cura del Dipartimento nazionale» forniti dal template Municipium. Classificata come materiale di altro ente, non artefatto.",
+      "frase_del_brief_insufficiente": "«materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina» (sotto soglia) vs «materiali generici di altre istituzioni ospitati o linkati dal comune» (non artefatti): il caso di un template del fornitore della piattaforma, con testi DPC, esposto nel menu di protezione civile del comune, sta fra le due regole."
+    },
+    {
+      "caso": "La pagina 'Livelli d'allerta' è un widget che visualizza lo stato di allerta regionale: potrebbe essere considerata parte del sistema di allertamento anziché un artefatto sotto soglia; da essa dipende la differenza fra E2 ed E3.",
+      "frase_del_brief_insufficiente": "«una pagina che elenca soltanto i colori, senza comportamenti, è sotto soglia»"
+    }
+  ]
+}

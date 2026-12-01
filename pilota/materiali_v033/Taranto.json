@@ -1,0 +1,328 @@
+{
+  "comune": "Taranto",
+  "protocollo": "v0.3.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-24",
+  "revisione_di": "v0.3.2",
+  "prelievi_aggiuntivi": 5,
+  "prelievi_revisione": 0,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato (3 canali dal sito: due 'Comune di Taranto' senza video sul tema, 'Ecosistema Taranto' con video Covid della Giunta)",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Sito Municipium; il raccoglitore ha raggiunto il tetto di 100 richieste (non aperta la voce 'Punti di interesse', cartografia delle aree: irrilevante per i materiali). C7 ha rivelato il portale dedicato taranto.infoalert365.it (Protezione Civile Comunale), che ho aperto: è lì il grosso dei materiali. Le notizie di allerta (es. 18/01/2025, incendio Tamburi 28/06/2025, allerta arancione 01/11/2026) contengono raccomandazioni di comportamento ma sono avvisi di allerta: trattate come contenuto dei sistemi. 'Emergenza freddo' è un resoconto di servizi sociali; 'Trasmissione dati emergenza caldo' è un modulo per enti. Regolamenti di protezione civile: atti, non artefatti. Canale YouTube ERA Protezione Civile Taranto Magna Grecia (associazione, delega non accertata): video senza funzione informativa, non registrati. [Revisione v0.3.3] Riletto dall'archivio il comunicato 'Allarme emissioni odorigene in citta'' (06/11/2025, inquinamento dell'aria ora nel perimetro, v0.3.3-5): raccomanda di 'mantenere chiuse le finestre'; e' un comunicato scritto con norme durante l'episodio, trattato come le notizie di allerta (contenuto dei sistemi), non registrato come artefatto. Ricontrollati i video Covid del canale Ecosistema Taranto: sopralluoghi e saluto ai sanitari non sono comunicazioni alla popolazione sull'emergenza, non registrati."
+  },
+  "artefatti": [
+    {
+      "url": "https://taranto.infoalert365.it/autoprotezione/",
+      "provenienza": "portale InfoALERT365 della Protezione Civile Comunale di Taranto, linkato dalla notizia comunale https://www.comune.taranto.it/it/news/allerta-meteo-arancione-18-gennaio-2025 («Rischio meteo idro»)",
+      "canale": "C1",
+      "titolo": "Norme di autoprotezione (rischio industriale, meteorologico, idrogeologico, crisi idrica, incendi, terremoto, black out, epidemie)",
+      "data": "consultato 2026-11-20",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "3P Lab (piattaforma InfoALERT365), portale dichiarato 'soluzione adottata dal Comune di Taranto' - Servizio Protezione Civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "contenuti di un portale di allerta di un fornitore adottato dal comune e linkato da una sua notizia: proposti attivamente (v0.3.3-3)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 18,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "«è la soluzione adottata dal Comune di Taranto ... è pubblicato anche un estratto delle sezioni riguardanti ... Norme di Autoprotezione»; sezione «Assistenza ai disabili»",
+      "comunicazione_di_crisi": false
+    },
+    {
+      "url": "https://taranto.infoalert365.it/autoprotezione/assistenza-ai-disabili/",
+      "provenienza": "portale InfoALERT365 Taranto, menu Autoprotezione",
+      "canale": "C1",
+      "titolo": "Assistenza ai disabili (disabile motorio, sensoriale, cognitivo)",
+      "data": "consultato 2026-11-20",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "3P Lab (piattaforma InfoALERT365), portale adottato dal Comune di Taranto",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "contenuti di un portale di allerta di un fornitore adottato dal comune (v0.3.3-3)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "«Prestare assistenza ai disabili in situazioni di emergenza richiede alcuni accorgimenti particolari»; «Persone con disabilità dell'udito: Facilita la lettura labiale»",
+      "comunicazione_di_crisi": false
+    },
+    {
+      "url": "https://www.comune.taranto.it/it/civil-defence-are-you-prepared",
+      "provenienza": "menu Protezione civile del sito comunale (Municipium), voce «Sei preparato?»",
+      "canale": "C1",
+      "titolo": "Sei preparato? (schede rischio sismico, crisi idrica e altre)",
+      "data": "consultato 2026-11-09",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "schede standard della piattaforma Municipium (contenuti di fonte Dipartimento della Protezione Civile)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "modulo standard non promosso",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Cosa fare prima di un terremoto»; «Cosa fare per risparmiare acqua» (testi standard del modulo, nessun richiamo da pagine o notizie comunali trovato)",
+      "comunicazione_di_crisi": false
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=7V5Ggv2kN1k",
+      "provenienza": "canale YouTube «Ecosistema Taranto», linkato dal sito comunale (video della Giunta e del sindaco)",
+      "canale": "C2",
+      "titolo": "Videomessaggi del sindaco sull'emergenza Covid-19 (messaggio dopo il Dpcm; «a Pasqua restate a casa» con il Questore; misure di sostegno; buoni spesa: come ottenerli)",
+      "data": "2020-03-11 / 2020-04-10",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Comune di Sondrio",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "videomessaggi del sindaco alla popolazione durante l'emergenza Covid (v0.3.2-3, v0.3.3-1)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«invitare i cittadini a rispettare tutte le prescrizioni del Dpcm e soprattutto limitare le uscite al minimo indispensabile» (7V5Ggv2kN1k; altri: znK4wg4U_2A, XBnHR23LroI, ZYN2MDeRhBM)",
+      "comunicazione_di_crisi": true
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=mpV-fMCKtRg",
+      "provenienza": "canale YouTube «Ecosistema Taranto»",
+      "canale": "C2",
+      "titolo": "L'amministrazione per la «fase 2», quasi 8 milioni per la ripartenza (e «Buoni spesa, il punto del sindaco»)",
+      "data": "2020-05-12",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Comune di Sondrio",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "video del comune e 'punto del sindaco' alla popolazione durante l'emergenza Covid in corso (aprile-maggio 2020): v0.3.3-1 include i videomessaggi senza condizioni di contenuto",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«pacchetto di misure locali ... volte a favorire la ripartenza del sistema socio-economico»",
+      "comunicazione_di_crisi": true
+    },
+    {
+      "url": "https://taranto-api.municipiumapp.it/s3/7152/allegati/consultazione-popolazione-aprile-2025.pdf",
+      "provenienza": "notizia comunale https://www.comune.taranto.it/it/news/aggiornamento-del-piano-di-emergenza-esterna-raffineria-eni-s-p-a-procedure-di-consultazione-della-popolazione e pagina InfoALERT365 sul PEE ENI",
+      "canale": "C1",
+      "titolo": "Piano di emergenza esterna Raffineria ENI - Informazione alla popolazione ai fini della consultazione",
+      "data": "2025-04",
+      "tipo": "opuscolo",
+      "autore": "altro_ente",
+      "ente": "Prefettura di Taranto / Eni S.p.A.",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "documento di 56 pagine di registro tecnico (inquadramento, sostanze, scenari) per la consultazione sul piano; non ho visto una sezione di comportamenti nelle parti lette",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«PIANO DI EMERGENZA ESTERNA - Informazione alla popolazione ai fini della consultazione»; indice: geomorfologia, sismicità, condizioni meteorologiche...",
+      "comunicazione_di_crisi": false
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Municipium Alert Center - sistema integrato di comunicazione e protezione civile",
+      "url": "https://sportellotelematico.comune.taranto.it/procedure:s_italia:accesso.servizio.crm",
+      "canali": [
+        "sms",
+        "voce",
+        "app",
+        "email"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "«SMS prioritari, chiamate vocali su numeri fissi e mobili, notifiche di allerta su smartphone tramite l'APP Municipium, e-mail e social network»"
+    },
+    {
+      "nome": "InfoALERT365 Taranto (web app) e canale Telegram Polizia Locale e Protezione Civile Taranto",
+      "url": "https://taranto.infoalert365.it/infoalert365/",
+      "canali": [
+        "telegram",
+        "app"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "«Il Cittadino può ricevere quotidianamente le informazioni di protezione civile ... unendosi al Canale Telegram»"
+    },
+    {
+      "nome": "Canale WhatsApp del Comune",
+      "url": "https://www.whatsapp.com/channel/0029Vac3R6G9RZATHTJYAz1T",
+      "canali": [
+        "whatsapp"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "linkato dalla pagina dell'ufficio Protezione civile e dalle notizie di allerta; non aperto"
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://taranto.infoalert365.it/autoprotezione/",
+      "motivo": "verificare se le norme di autoprotezione sono testo predisposto dal fornitore (3P Lab) uguale per tutti i comuni clienti o personalizzato dal Comune; ho aperto solo indice, Assistenza ai disabili e Disabile sensoriale"
+    },
+    {
+      "dove": "https://www.comune.taranto.it/it/civil-defence-maps",
+      "motivo": "voce 'Punti di interesse' del menu Protezione civile non aperta (tetto del raccoglitore)"
+    }
+  ],
+  "esito_precedente": "E1_sopra_soglia",
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Il portale InfoALERT365 del fornitore 3P Lab, dichiarato soluzione adottata dal Comune e richiamato da una notizia comunale, pubblica norme di autoprotezione per rischio e una sezione sull'assistenza alle persone con disabilita' (ora autore altro_ente, v0.3.3-3); video Covid del sindaco e del comune sul canale della Giunta (comunicazione di crisi).",
+  "dubbi": [
+    {
+      "caso": "InfoALERT365 è una piattaforma di un fornitore (3P Lab) con contenuti di autoprotezione forse uguali per tutti i comuni clienti; l'ho trattata come materiale del Comune perché dichiarata 'soluzione adottata dal Comune' e linkata da una sua notizia, a differenza del modulo Municipium 'Sei preparato?' che ho messo sotto soglia. [Revisione v0.3.3: risolto da v0.3.3-3; i contenuti restano sopra soglia, con autore altro_ente ed ente il fornitore.]",
+      "frase_del_brief_insufficiente": "«Modulo standard di una piattaforma ... non è proposto attivamente, salvo che il comune lo richiami da una sua pagina o notizia o lo abbia personalizzato» / «materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina»"
+    },
+    {
+      "caso": "Notizie di allerta pubblicate sul sito con elenchi di comportamenti (allerta 18/01/2025; incendio Tamburi: tenere chiuse porte e finestre): trattate come contenuto dei sistemi di allerta, non come materiali.",
+      "frase_del_brief_insufficiente": "«Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì»"
+    },
+    {
+      "caso": "Canale 'Ecosistema Taranto': trovato dal raccoglitore come linkato dal sito, contiene video istituzionali della Giunta 2020; considerato canale ufficiale del Comune.",
+      "frase_del_brief_insufficiente": "«verifica dal titolo e dalla descrizione se sono del comune o di un'associazione»"
+    },
+    {
+      "caso": "Video 'fase 2' (resoconto di una delibera della Giunta) e 'Buoni spesa, il punto del sindaco' (aggiornamento sulle pratiche): passati sopra soglia come comunicazioni del comune durante il Covid, ma il primo e' piu' un resoconto amministrativo che un videomessaggio alla popolazione.",
+      "frase_del_brief_insufficiente": "Dirette, conferenze stampa e videomessaggi del sindaco o del comune alla popolazione durante un'emergenza in corso [...] sono sopra soglia"
+    },
+    {
+      "caso": "Comunicato sulle emissioni odorigene (06/11/2025) con il consiglio di tenere chiuse le finestre: l'inquinamento dell'aria ora rientra, ma il materiale e' un comunicato scritto durante l'episodio, che la regola lascia 'come prima'; non registrato.",
+      "frase_del_brief_insufficiente": "l'inquinamento dell'aria (consigli durante gli episodi) / I comunicati scritti restano regolati come prima"
+    }
+  ],
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.3-3",
+      "che_cosa": "Norme di autoprotezione e 'Assistenza ai disabili' del portale InfoALERT365 (fornitore 3P Lab, soluzione adottata dal comune)",
+      "effetto": "autore da comune ad altro_ente, ente il fornitore; restano sopra soglia, formati invariati"
+    },
+    {
+      "regola": "v0.3.3-1",
+      "che_cosa": "Video 'fase 2' e 'Buoni spesa, il punto del sindaco' (Covid, 2020)",
+      "effetto": "da sotto a sopra soglia, comunicazione_di_crisi true"
+    },
+    {
+      "regola": "v0.3.3-1",
+      "che_cosa": "Videomessaggi Covid del sindaco",
+      "effetto": "comunicazione_di_crisi true accanto a emergenza_sanitaria true"
+    },
+    {
+      "regola": "v0.3.3-5",
+      "che_cosa": "Comunicato sulle emissioni odorigene (inquinamento dell'aria)",
+      "effetto": "esaminato, non registrato: comunicato scritto con norme, trattato come le notizie di allerta"
+    },
+    {
+      "regola": "v0.3.3-2",
+      "che_cosa": "Esito ricontrollato",
+      "effetto": "resta E1"
+    }
+  ],
+  "errori_segnalati": [
+    {
+      "dove": "artefatti[3] (videomessaggi Covid, 7V5Ggv2kN1k e altri) e artefatti[4] (mpV-fMCKtRg, kXZqO2WcD2s): campo 'ente'",
+      "che_cosa": "vale 'Comune di Sondrio', evidente refuso per 'Comune di Taranto' (canale Ecosistema Taranto, sindaco di Taranto). Lasciato com'era, da correggere dal coordinatore."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "comune": "Cosenza", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-15",
+  "prelievi_aggiuntivi": 2,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "nessun sistema di allertamento comunale trovato",
+    "C7_motore": "esplorato",
+    "note": "C1: il dossier ha raggiunto il tetto di 100 richieste su 396 URL pertinenti della sitemap, quasi tutti notizie; i titoli non esplorati della sitemap non suggeriscono materiali (controllo per parole chiave: guida, opuscolo, vademecum, comportamento, cosa fare, allerta, calore). Aperte la pagina tematica 'Protezione Civile' (canali tematici), la pagina della struttura Protezione Civile, le notizie su piano, allerte, IT-alert. Ho aperto io i due PDF della pagina tematica: 'Guida Protezione Civile' e 'Relazione Protezione Civile' puntano allo stesso file (stesso hash, nome 'Relazione rischio sismico.pdf'), 4 pagine A4 impaginate con InDesign nel 2012, senza testo estraibile (testo convertito in tracciati vettoriali, nessun font). Robots.txt esclude /docs/ (solo immagini delle notizie, fra cui la schermata del messaggio di test IT-alert: non rilevante). Non sono artefatti: le notizie di allerta meteo arancione (avvisi con chiusura scuole); la notizia su IT-alert (sistema nazionale, non comunale); la notizia 'Verso la digitalizzazione del Piano' (ottobre 2025: finanziamento, non ancora un prodotto); le notizie su 'Comportiamoci sicuro!' (2018) e '500 alunni alla citta' dei ragazzi' (eventi per le scuole); l'incontro di protezione civile per persone sorde (marzo 2025, tradotto in LIS) organizzato dall'associazione Soccorso Senza Barriere con l'ENS, non dal comune (evento, fonte CSV). La pagina tematica rimanda per il resto ai siti della Protezione civile regionale e nazionale. C2: canale 'Comune di Cosenza' (896 video letti, 2 in tema: commemorazione dei defunti 2016 e dichiarazione del sindaco su campo rom 2015; nessun materiale informativo). Gli altri video sono di emittenti, UICI Cosenza, CSV e altri comuni."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.cosenza.it/download/5dc2b34e63c74aa9929c4c2330bab857/Relazione%20rischio%20sismico.pdf?e6eb1a7e277293c66ad0b4ddf7144117",
+      "provenienza": "allegato della pagina tematica https://www.comune.cosenza.it/it/sezione/canali-tematici/page/protezione-civile, con etichetta 'Guida Protezione Civile' (lo stesso file e' linkato anche come 'Relazione Protezione Civile')",
+      "canale": "C1",
+      "titolo": "Guida Protezione Civile (file: Relazione rischio sismico.pdf)",
+      "data": "2012 (metadati del PDF)",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Etichetta 'Guida' su una pagina tematica rivolta ai cittadini che dichiara di contenere 'le misure preventive e le indicazioni da adottare in caso di necessita''; formato breve (4 pagine impaginate) da opuscolo, non da relazione tecnica. Contenuto non leggibile (nessun testo estraibile): la funzione e' desunta da etichetta e contesto, come per un artefatto attestato ma non visibile. L'autore non e' verificabile: vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "no",
+      "info_solo_visiva": "si",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Pagina tematica: \"In quest'area tutte le informazioni relative alla pianificazione delle attivita' di protezione civile in ambito comunale, i piani di emergenza, le misure preventive e le indicazioni da adottare in caso di necessita'\". PDF: 4 pagine, Adobe InDesign CS4, 2012, nessun font: il testo e' disegnato come grafica e uno screen reader non lo legge."
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [
+    {"url": "https://csvcosenza.it/emergenza-sismica-incontro-di-protezione-civile-per-persone-sorde/", "ente": "associazione Soccorso Senza Barriere con ENS Cosenza (notizia CSV Cosenza)", "formato": "incontro formativo di protezione civile per persone sorde interamente tradotto in LIS (evento, non materiale; non del comune)"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.cosenza.it/download/5dc2b34e63c74aa9929c4c2330bab857/Relazione%20rischio%20sismico.pdf?e6eb1a7e277293c66ad0b4ddf7144117", "motivo": "PDF senza testo estraibile: guardarlo per stabilire contenuto (norme di comportamento sul rischio sismico?), autore (comune o altro ente: Regione, Dipartimento), presenza di formati accessibili e menzione della disabilita'. Da questo dipende l'esito E1."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto sopra soglia, codificato da etichetta e contesto: la 'Guida Protezione Civile' allegata alla pagina tematica del comune. Il file e' raggiungibile ma illeggibile per noi e per uno screen reader (testo convertito in grafica). Se la verifica umana mostrasse che e' una relazione tecnica o un materiale di altro ente, l'esito diventerebbe E3_assenza_documentata.",
+  "dubbi": [
+    {"caso": "PDF raggiungibile ma senza testo estraibile, quindi contenuto e autore non accertabili da noi, linkato con l'etichetta 'Guida Protezione Civile' ma con nome file 'Relazione rischio sismico' (e lo stesso file e' linkato anche come 'Relazione Protezione Civile'). Il brief consente di decidere dall'etichetta solo per i materiali bloccati o noti da resoconto; qui il materiale e' raggiungibile ma non leggibile, e le due etichette si contraddicono.", "frase_del_brief_insufficiente": "Se una pagina del comune linka un materiale che noi non possiamo aprire (robots.txt, 403), e l'etichetta o il contesto ne dicono la funzione, trattalo come il materiale noto da resoconto (non copre il PDF che si apre ma non ha testo, ne' il caso di due etichette discordi sullo stesso file)"},
+    {"caso": "Stesso PDF senza testo: e' 'visto' o no? Ho messo i formati fmt_* a non_accertato e info_solo_visiva a si.", "frase_del_brief_insufficiente": "Un formato vale no solo se hai visto l'artefatto (testo aperto, descrizione completa) e il formato non c'e'; altrimenti vale non_accertato."}
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "comune": "Alessandria",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-25",
+  "prelievi_aggiuntivi": 1,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "C1: robots.txt di www.comune.alessandria.it esclude l'intero sito (regola: /) per il nostro agente; il dossier non ha aperto alcuna pagina (14 robots_blocco, sitemap compresa). Ho confermato con un solo prelievo: BLOCCATO, nessuna richiesta inviata. Non ho cercato altre vie. Dai titoli dei risultati di ricerca sull'host del comune (riportati negli ostacoli) risultano: una sezione 'Protezione civile > Schede informative', le pagine 'Scheda informativa in caso di terremoto', 'Scheda informativa in caso di alluvione', 'Piano Comunale di Protezione Civile' (pagina del piano: non artefatto), 'Servizio di Protezione Civile', 'Collegati con la protezione civile' (probabile pagina sui canali di allerta, etichetta generica), due media (/media/841 'Città di Alessandria Servizio Protezione Civile', /media/777 'Servizio di prevenzione e protezione', quest'ultimo verosimilmente sicurezza sul lavoro) di funzione non determinabile. C2: canale ufficiale 'Comune di Alessandria' trovato, 685 video letti, nessuno sul tema protezione civile (l'unico in tabella e' fuori tema); gli altri video sono di emittenti, Provincia e Coordinamento del volontariato. C7: 46 esterni pertinenti, soprattutto Provincia e Prefettura (altri enti). Stampa agosto 2026: mozione approvata all'unanimita' per un piano di accessibilita' comunicativa (LIS negli uffici) entro 180 giorni: non e' un materiale di protezione civile. Revisione v0.3.3: nessuna pagina del comune e' stata aperta (robots.txt), quindi nessun materiale di altro ente risulta proposto attivamente dal comune; i video del Coordinamento Territoriale del Volontariato (es. 'Pillole di Protezione Civile') e della Provincia emergono solo da C2/C7, senza link dal comune e senza evidenza di delega o ruolo nel piano: non registrati. Revisione v0.3.4: nessuna pagina del comune apribile, quindi nessun link a siti di altri enti (v0.3.4-3) e nessuna ordinanza (v0.3.4-7) accertabili dal sito; nei risultati C7 non compaiono ordinanze del comune ne' audiovisivi del comune durante emergenze (v0.3.4-1/2): il canale YouTube ufficiale non ha video sul tema."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.alessandria.it/schede-informative/scheda-informativa-caso-terremoto ; https://www.comune.alessandria.it/schede-informative/scheda-informativa-caso-alluvione",
+      "provenienza": "titoli di risultati del motore di ricerca sull'host del comune, registrati come ostacoli robots_blocco nel dossier; sezione https://comune.alessandria.it/argomenti/protezione-civile/schede-informative",
+      "canale": "C7",
+      "titolo": "Scheda informativa in caso di terremoto / Scheda informativa in caso di alluvione",
+      "data": "non_accertato",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Artefatto attestato ma bloccato: l'etichetta 'Scheda informativa in caso di <rischio>' dentro la sezione 'Protezione civile > Schede informative' del portale indica una scheda 'cosa fare se' rivolta al pubblico. Non aperta per robots.txt (limite nostro).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Titoli: 'Scheda informativa in caso di terremoto | Città di Alessandria'; 'Scheda informativa in caso di alluvione | Città di Alessandria'."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Servizio Protezione civile del Comune di Alessandria sull'app IO",
+      "url": "https://io.italia.it/enti/comune-di-alessandria/",
+      "canali": [
+        "app"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Descrizione nel risultato di ricerca: 'Il servizio ti invia informazioni riguardanti la Protezione civile come emergenze, allerte meteo, campagne di prevenzione, donazioni e volontariato.'"
+    },
+    {
+      "nome": "Pagina 'Collegati con la protezione civile' (contenuto non visto)",
+      "url": "https://www.comune.alessandria.it/servizi/polizia-urbana-e-sicurezza/protezione-civile/collegati-con-la-protezione-civile",
+      "canali": [],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Solo URL e etichetta generica; bloccata da robots.txt."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://comune.alessandria.it/argomenti/protezione-civile/schede-informative (e le due schede terremoto/alluvione)",
+      "motivo": "Sito interamente escluso da robots.txt: verificare a mano contenuto, formati accessibili e se nominano la disabilita'; verificare anche se la sezione contiene altre schede oltre alle due attestate e che cosa siano /media/841 e la pagina 'Collegati con la protezione civile'. Verificare anche, nel sito, eventuali link a portali di altri enti (v0.3.4-3) e ordinanze con prescrizioni ai cittadini (v0.3.4-7), non accertabili da noi."
+    }
+  ],
+  "esito_precedente": "E1_sopra_soglia",
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto (serie di 2 schede informative per rischio) attestato sul portale comunale e sopra soglia per etichetta, ma non aperto per robots.txt: esito E1 fondato solo su attestazione, formati tutti non_accertato. Invariato alla v0.3.4.",
+  "revisione_di": "v0.3.3",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "Aggiunto fmt_audiodescrizione: n/a alla serie di schede informative (pagine web).",
+      "effetto": "Nessuno."
+    },
+    {
+      "regola": "v0.3.4-3, v0.3.4-7",
+      "che_cosa": "Cercati nel dossier link del comune a siti di altri enti e ordinanze con prescrizioni: nessuno accertabile (sito interamente escluso da robots.txt; i risultati C7 non attestano ordinanze del comune). Aggiunta la verifica alla voce di da_verificare_umano.",
+      "effetto": "Nessuno."
+    },
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "Nessun audiovisivo di crisi o Covid da riaprire; il canale ufficiale non ha video del comune durante emergenze.",
+      "effetto": "Nessuno."
+    }
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {
+      "caso": "Le due schede sono attestate non da una pagina del comune che le linka (nessuna pagina comunale e' stata aperta), ma dai titoli di risultati del motore di ricerca che puntano all'host comunale. Le ho trattate come 'attestate ma bloccate'.",
+      "frase_del_brief_insufficiente": "\"Se una pagina del comune linka un materiale che noi non possiamo aprire (robots.txt, 403), e l'etichetta o il contesto ne dicono la funzione, trattalo come il materiale noto da resoconto\""
+    },
+    {
+      "caso": "Le due schede (terremoto, alluvione) le ho contate come una serie con n_elementi 2, senza sapere se i formati coincidono: non avendole viste, non posso sapere se andrebbero separate.",
+      "frase_del_brief_insufficiente": "\"se i formati differiscono fra gli elementi, si registrano separatamente\""
+    },
+    {
+      "caso": "Esito E1 basato esclusivamente su artefatti bloccati da noi: il brief lo consente, ma l'esito convive con un sito interamente non verificabile (che senza attestazione sarebbe E4).",
+      "frase_del_brief_insufficiente": "\"E1_sopra_soglia | almeno un artefatto sopra soglia\""
+    }
+  ]
+}

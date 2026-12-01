@@ -1,0 +1,232 @@
+{
+  "comune": "Belluno",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-25",
+  "esito_precedente": "E1_sopra_soglia",
+  "revisione_di": "v0.3.3",
+  "prelievi_aggiuntivi": 7,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Il sito www.comune.belluno.it e' su MyPortal (Regione Veneto), un'applicazione Angular: qualsiasi URL (home, sitemap.xml, 'Ufficio protezione civile', la notizia 'Piano comunale di protezione civile') restituisce lo stesso guscio HTML di 13.285 byte, con un testo generico su MyPortal e nessun contenuto ne' link. Il dossier ha letto 9 risorse, di cui solo tre PDF scaricati dall'API: un avviso per il gruppo comunale dei volontari, il regolamento sulla videosorveglianza e il piano triennale per l'informatica. Nessuno e' un materiale comunicativo. Il C1 non e' eseguibile con il nostro strumento: e' un limite nostro, non del Comune. ildolomiti.it, che riporta la presentazione del piano ai cittadini, e' BLOCCATO (robots_blocco). Facebook 'Protezione Civile Belluno' non si apre per regola. Canale YouTube 'Comune di Belluno': 169 video letti, 8 tenuti dal filtro; nessuno con norme di protezione civile ordinarie, ma cinque videomessaggi del sindaco sul coronavirus (febbraio-aprile 2020) che con v0.3.2-3 rientrano. [Revisione v0.3.3: nessun prelievo aggiuntivo.] [Revisione v0.3.4: nessun prelievo; descrizioni dei video lette dal dossier .json.] Note che nella v0.3.3 erano a livello radice, riportate qui: Non sono artefatti del Comune: l'app KeepCalm Belluno (2014, di una startup privata, Larin, che riprendeva il piano di emergenza; non risulta promossa dal Comune nelle fonti viste); il progetto 'Sicuramente abili' (2018: video, cartone animato e tavole illustrate sulla sicurezza per persone con disabilita' motoria e intellettiva), prodotto dal CSV di Belluno con associazioni e Vigili del Fuoco, non risulta proposto da pagine del Comune leggibili; il convegno 'Emergenza e autismo: ti aiuto a soccorrermi' (2019), organizzato dal Gruppo Autismo Belluno con la collaborazione del Comune. L'app SOS Sordi (2014) e' della Questura e dell'ENS. Secondo Abili a proteggere (fonte: Comune) il piano del 28 novembre 2025 prevede l'elenco delle persone non autosufficienti, custodito dai servizi sociali e sanitari. Il Comune ha organizzato tre incontri pubblici di presentazione del piano (20 febbraio, 26 marzo, 23 aprile 2026): eventi, non artefatti. La relazione generale del piano e' ospitata da abiliaproteggere.net: documento di piano, non materiale comunicativo. Il video 'COndiVIDere' (tavola rotonda del 2020 sul lockdown) e' un evento culturale a posteriori, non comunicazione durante l'emergenza."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.youtube.com/watch?v=eOXX0fF50wE ; https://www.youtube.com/watch?v=kSWPBMEf2tY",
+      "provenienza": "Canale YouTube ufficiale 'Comune di Belluno' (UCyaZC269HjiXaSDf_0X8GBg)",
+      "canale": "C2",
+      "titolo": "Aggiornamenti Coronavirus del Sindaco sulle nuove disposizioni (DPCM 10 marzo 2020; ordinanza regionale 42, 25 aprile 2020)",
+      "data": "2020-03-10 / 2020-04-25",
+      "tipo": "video",
+      "autore": "coproduzione_ente",
+      "ente": "Presidenza del Consiglio dei ministri (DPCM 10/3/2020); Regione Veneto (ordinanza 42/2020)",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Videomessaggi del sindaco durante l'emergenza Covid che illustrano le disposizioni in vigore (che cosa si puo' fare): informazioni utili ad agire (v0.3.4-1, -2). Misure trasmesse dal Comune ma decise da altri enti: coproduzione per attribuzione (v0.3.4-6).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Descrizioni: 'Nuovo duro decreto (DPCM 10 marzo 2020) firmato nella notte ... #IORESTOACASA' (4'16\"); 'la Regione Veneto ha pubblicato una nuova ordinanza ... Nel video, l'aggiornamento a cura del Sindaco ... per analizzare le disposizioni' (4'15\"). Nessuna traccia di sottotitoli caricata; video non visti."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=NwT-D7OPUXQ",
+      "provenienza": "Canale YouTube ufficiale 'Comune di Belluno' (UCyaZC269HjiXaSDf_0X8GBg)",
+      "canale": "C2",
+      "titolo": "Aggiornamento #coronavirus, a cura del Sindaco Jacopo Massaro sui buoni spesa - 1 aprile 2020",
+      "data": "2020-04-01",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Videomessaggio del sindaco durante l'emergenza Covid che annuncia un servizio attivo (avviso per i buoni spesa alle famiglie in stato di bisogno): conta come informazione utile ad agire (v0.3.4-2).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Descrizione: 'E' stato pubblicato l'avviso per sostenere le persone e le famiglie, residenti nel Comune di Belluno, che si trovino in stato di bisogno ... nel persistere dell'emergenza da Covid19' (4'18\"). Nessuna traccia di sottotitoli caricata; video non visto."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Pkh3aaTRJmk",
+      "provenienza": "Canale YouTube ufficiale 'Comune di Belluno'",
+      "canale": "C2",
+      "titolo": "Video Massaro Padrin 9 marzo 2020",
+      "data": "2020-03-09",
+      "tipo": "video",
+      "autore": "coproduzione_ente",
+      "ente": "Provincia di Belluno (Presidente della Provincia)",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "contenuto non accertato",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Descrizione: 'il Presidente della Provincia di Belluno ... e io vi chiediamo di prendere molto sul serio la minaccia da Coronavirus ... Niente panico, ma assoluta RESPONSABILITÀ' (5'38\"). La descrizione da' solo un appello generico alla responsabilita', senza indicazioni su che cosa fare; il resto del video non e' visibile. Nessuna traccia di sottotitoli caricata."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=HpqbcvQ8bm4",
+      "provenienza": "Canale YouTube ufficiale 'Comune di Belluno'",
+      "canale": "C2",
+      "titolo": "Massaro - Appello ANCI economia Coronavirus",
+      "data": "2020-02-26",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": false,
+      "destinatario": "altro",
+      "sopra_soglia": "no",
+      "motivo_soglia": "crisi senza informazioni utili ad agire: dichiarazione politica sui rischi per l'economia e il turismo, non un'informazione alla popolazione su che cosa fare (v0.3.4-1, -2).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Descrizione: 'Non c'è solo l'allerta sanitaria nei pensieri del Sindaco ...: il primo cittadino denuncia i rischi per l'economia e il turismo provinciale'."
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.belluno.it/home/dettaglio/amministrazione-info/ufficio-protezione-civile",
+      "motivo": "Pagina dell'ufficio di protezione civile non leggibile dallo strumento (SPA MyPortal). Serve una lettura con un browser per sapere se offre norme di comportamento, opuscoli o un sistema di allerta."
+    },
+    {
+      "dove": "https://www.comune.belluno.it/home/dettaglio/news/piano-comunale-di-protezione-civile",
+      "motivo": "Notizia del Comune sul nuovo piano (approvato il 28 novembre 2025, presentato in tre serate pubbliche da febbraio ad aprile 2026). Non leggibile; potrebbe linkare materiali per i cittadini."
+    },
+    {
+      "dove": "Video Comune di Belluno eOXX0fF50wE, kSWPBMEf2tY, NwT-D7OPUXQ (2020)",
+      "motivo": "Videomessaggi Covid sopra soglia: verificare sottotitoli impressi, LIS, audiodescrizione e se nominano persone con disabilita' o fragili."
+    },
+    {
+      "dove": "https://www.youtube.com/watch?v=Pkh3aaTRJmk",
+      "motivo": "Videomessaggio Massaro-Padrin del 9 marzo 2020: contenuto non accertato (v0.3.4-1, -2). Verificare se, oltre all'appello alla responsabilita', da' indicazioni su che cosa fare (allora sopra soglia)."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Due artefatti sopra soglia, entrambi videomessaggi Covid del sindaco sul canale ufficiale del Comune (2020) che danno informazioni utili ad agire (v0.3.4-1, -2): gli aggiornamenti sulle disposizioni del DPCM 10 marzo e dell'ordinanza regionale 42 (coproduzione per attribuzione, v0.3.4-6) e l'annuncio dei buoni spesa. Il videomessaggio congiunto con il presidente della Provincia passa sotto soglia come contenuto non accertato. Formati tutti non accertati. Il sito resta illeggibile (SPA MyPortal) e le sue sezioni di protezione civile sono in da_verificare_umano; nessun materiale di protezione civile ordinaria trovato.",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "Riaperti i quattro videomessaggi Covid sopra soglia attraverso le descrizioni del dossier. Tenuti: aggiornamenti sulle disposizioni del 10/3 e del 25/4 (che cosa si puo' fare) e annuncio dei buoni spesa del 1/4 (servizio attivo).",
+      "effetto": "Restano sopra soglia."
+    },
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "Videomessaggio Massaro-Padrin del 9/3/2020: la descrizione da' solo un appello alla responsabilita'.",
+      "effetto": "Da sopra a sotto soglia, motivo 'contenuto non accertato', con voce di verifica umana."
+    },
+    {
+      "regola": "v0.3.4-6",
+      "che_cosa": "La serie di tre aggiornamenti e' divisa: i due che trasmettono misure decise dal Governo (DPCM) e dalla Regione Veneto (ordinanza 42) diventano coproduzione_ente; quello sui buoni spesa resta del Comune.",
+      "effetto": "Sopra soglia da 2 artefatti (4 video) a 2 artefatti (3 video); cambia l'attribuzione."
+    },
+    {
+      "regola": "v0.3.4-1",
+      "che_cosa": "Appello sull'economia del 26/2/2020: motivo portato alla formula 'crisi senza informazioni utili ad agire'.",
+      "effetto": "Resta sotto soglia."
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "Aggiunto fmt_audiodescrizione (non_accertato) a tutti gli audiovisivi.",
+      "effetto": "Nessun formato guadagnato o perso; nessun 'dichiarato'."
+    },
+    {
+      "regola": "v0.3.4-3, v0.3.4-7",
+      "che_cosa": "Cercati nel dossier link del Comune a siti di altri enti e ordinanze con prescrizioni: nessuno (sito illeggibile, SPA).",
+      "effetto": "Nessuno."
+    }
+  ],
+  "errori_segnalati": [
+    {
+      "dove": "radice del JSON v0.3.3",
+      "che_cosa": "Campo 'note' a livello radice, fuori schema: tolto, il testo e' spostato in canali.note."
+    }
+  ],
+  "dubbi": [
+    {
+      "caso": "Ho considerato il video Massaro-Padrin una coproduzione con la Provincia, perche' parlano a nome di entrambi gli enti; ma il video e' pubblicato solo dal Comune e non risulta 'firmato' formalmente.",
+      "frase_del_brief_insufficiente": "«Coproduzione con un ente: \"autore\": \"coproduzione_ente\" per i materiali firmati dal comune insieme a un altro ente»: non e' detto se un videomessaggio congiunto di due autorita' valga come firma congiunta."
+    },
+    {
+      "caso": "Il videomessaggio Massaro-Padrin (5'38\") ha una descrizione che riporta solo l'appello iniziale a 'prendere sul serio la minaccia'; l'ho messo sotto soglia come contenuto non accertato e non come 'crisi senza informazioni utili ad agire'.",
+      "frase_del_brief_insufficiente": "«Se il contenuto non si può accertare (descrizione vuota, video non visibile)»: non dice come trattare una descrizione presente ma parziale, che riporta solo l'inizio del discorso."
+    },
+    {
+      "caso": "Il sito istituzionale e' illeggibile per lo strumento (SPA); con l'esito ora E1 grazie ai soli video Covid, il comune risulta 'con materiali' senza che si sappia nulla dei materiali di protezione civile ordinaria.",
+      "frase_del_brief_insufficiente": "«E1_sopra_soglia: almeno un artefatto sopra soglia»: l'esito non distingue materiali di crisi sanitaria da materiali di protezione civile ordinaria."
+    },
+    {
+      "caso": "Ho diviso la serie di aggiornamenti perche' due video trasmettono misure decise da altri enti (coproduzione_ente) e uno no: l'autore non puo' essere misto in un artefatto.",
+      "frase_del_brief_insufficiente": "«Una serie ... si registra come un artefatto con n_elementi; se i formati differiscono fra gli elementi, si registrano separatamente»: il criterio di separazione e' solo il formato, non l'autore."
+    }
+  ]
+}

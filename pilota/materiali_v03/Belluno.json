@@ -1,0 +1,27 @@
+{
+  "comune": "Belluno", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-10",
+  "prelievi_aggiuntivi": 7,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Il sito www.comune.belluno.it e' su MyPortal (Regione Veneto), un'applicazione Angular: qualsiasi URL (home, sitemap.xml, 'Ufficio protezione civile', la notizia 'Piano comunale di protezione civile') restituisce lo stesso guscio HTML di 13.285 byte, con un testo generico su MyPortal e nessun contenuto ne' link. Il dossier ha letto 9 risorse, di cui solo tre PDF scaricati dall'API: un avviso per il gruppo comunale dei volontari, il regolamento sulla videosorveglianza e il piano triennale per l'informatica. Nessuno e' un materiale comunicativo. Il C1 non e' eseguibile con il nostro strumento: e' un limite nostro, non del Comune. ildolomiti.it, che riporta la presentazione del piano ai cittadini, e' BLOCCATO (robots_blocco). Facebook 'Protezione Civile Belluno' non si apre per regola. Canale YouTube 'Comune di Belluno': 169 video letti, 8 tenuti dal filtro, nessuno con norme di comportamento (contributi per i DPI, aggiornamenti del sindaco sul coronavirus nel 2020)."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.belluno.it/home/dettaglio/amministrazione-info/ufficio-protezione-civile", "motivo": "Pagina dell'ufficio di protezione civile non leggibile dallo strumento (SPA MyPortal). Serve una lettura con un browser per sapere se offre norme di comportamento, opuscoli o un sistema di allerta."},
+    {"dove": "https://www.comune.belluno.it/home/dettaglio/news/piano-comunale-di-protezione-civile", "motivo": "Notizia del Comune sul nuovo piano (approvato il 28 novembre 2025, presentato in tre serate pubbliche da febbraio ad aprile 2026). Non leggibile; potrebbe linkare materiali per i cittadini."},
+    {"dove": "Video Comune di Belluno kSWPBMEf2tY, NwT-D7OPUXQ, eOXX0fF50wE (2020)", "motivo": "Aggiornamenti del sindaco sul coronavirus e sulle disposizioni regionali: li ho considerati comunicazioni istituzionali e non materiali di protezione civile. Da confermare."}
+  ],
+  "esito": "E4_non_verificabile",
+  "motivazione_esito": "Il sito comunale non e' esplorabile con il nostro strumento (SPA MyPortal: ogni URL restituisce lo stesso guscio senza contenuto), e non ho trovato alcun artefatto. Ricerca e video sono stati eseguiti: nessun materiale del Comune. Ma l'assenza sul sito non e' documentabile, quindi non posso dare E3.",
+  "dubbi": [
+    {"caso": "Ricerca e video eseguiti senza artefatti, ma il sito istituzionale e' illeggibile per lo strumento (SPA), non per robots.txt o 403. Ho dato E4.", "frase_del_brief_insufficiente": "«E4_non_verificabile: sito o ricerca non eseguibili per un limite nostro (robots.txt, 403, errore di rete)»: l'elenco non comprende il sito che risponde 200 ma il cui contenuto si genera solo via JavaScript."},
+    {"caso": "Il canale YouTube del Comune contiene video del sindaco del 2020 sulle disposizioni anti-COVID (ordinanze regionali, buoni spesa). Non li ho registrati come artefatti.", "frase_del_brief_insufficiente": "«La funzione dichiarata è informare la popolazione: norme di comportamento...»: il brief non dice se gli aggiornamenti sull'emergenza sanitaria, che riferiscono disposizioni in vigore, siano materiali di protezione civile o comunicazioni istituzionali."},
+    {"caso": "Il dossier era insufficiente: per Belluno il C1 si e' fermato a 9 richieste, tutte con lo stesso guscio SPA, e nemmeno la sitemap e' stata letta (restituisce l'HTML della SPA).", "frase_del_brief_insufficiente": "«Lo strumento di rete serve solo per approfondire ciò che il dossier indica»: lo strumento ha lo stesso limite del dossier sulle SPA, quindi non c'e' modo di rimediare."}
+  ],
+  "note": "Non sono artefatti del Comune: l'app KeepCalm Belluno (2014, di una startup privata, Larin, che riprendeva il piano di emergenza; non risulta promossa dal Comune nelle fonti viste); il progetto 'Sicuramente abili' (2018: video, cartone animato e tavole illustrate sulla sicurezza per persone con disabilita' motoria e intellettiva), prodotto dal CSV di Belluno con associazioni e Vigili del Fuoco; il convegno 'Emergenza e autismo: ti aiuto a soccorrermi' (2019), organizzato dal Gruppo Autismo Belluno con la collaborazione del Comune. L'app SOS Sordi (2014) e' della Questura e dell'ENS. Secondo Abili a proteggere (fonte: Comune) il piano del 28 novembre 2025 prevede l'elenco delle persone non autosufficienti, custodito dai servizi sociali e sanitari. Il Comune ha organizzato tre incontri pubblici di presentazione del piano (20 febbraio, 26 marzo, 23 aprile 2026): eventi, non artefatti. La relazione generale del piano e' ospitata da abiliaproteggere.net: documento di piano, non materiale comunicativo."
+}

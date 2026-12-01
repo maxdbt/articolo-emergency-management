@@ -1,0 +1,48 @@
+{
+  "comune": "Rovigo", "protocollo": "v0.3.2", "codificatore": "claude-opus-5-5", "data": "2026-11-19",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "non accertato",
+    "C7_motore": "esplorato",
+    "note": "Il sito principale www.comune.rovigo.it e' MyPortal (Regione Veneto) costruito in JavaScript: home, sitemap.xml, /servizi/protezione-civile e /uffici_servizi/protezione_civile/protezionecivile_servizi_documenti restituiscono lo stesso guscio (sha256 identico). Aperto solo lo Sportello Telematico (sportellotelematico.comune.rovigo.it): pagine di iscrizione/cancellazione al gruppo comunale volontari, argomenti 'protezione civile' e 'risposta alle emergenze', senza materiali informativi. Pagina 'Settore sicurezza, polizia locale e protezione civile' dello Sportello: 404 (fatto del comune). Canale YouTube ComuneRovigo (dal sito): 4 video in tema su 479. I 3 prelievi aggiuntivi (articoli polesine24 dai risultati C7) riguardano Adria, Calto e Porto Viro, non Rovigo. Il COMUNichiamo del 31/07/2026 cita 'Emergenza idrica in Veneto - scatta l'allerta della Regione' come notizia: non e' un artefatto. Un articolo di Rovigo.News (29/06/2026) riporta un'interrogazione consiliare secondo cui sul sito istituzionale non compare alcun avviso sul caldo estremo: dichiarazione di parte, non verificabile da noi."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.youtube.com/watch?v=hKm3sAaO94g",
+      "provenienza": "canale YouTube ufficiale ComuneRovigo (collegato dal sito)",
+      "canale": "C2",
+      "titolo": "Emergenza Coronavirus - \"State a casa, ce la faremo\"",
+      "data": "2020-03-27",
+      "tipo": "video",
+      "autore": "comune", "ente": "Comune di Rovigo", "delega": "n/a", "emergenza_sanitaria": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "messaggio del sindaco alla cittadinanza durante l'emergenza Covid-19, su canale ufficiale del comune (v0.3.2 punto 3)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "descrizione: 'Messaggio del Sindaco ... alla cittadinanza'; durata 5'41\"; nessuna traccia di sottotitoli caricata"
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.rovigo.it/servizi/protezione-civile", "motivo": "sezione protezione civile del sito MyPortal in JavaScript: non leggibile dallo strumento (guscio identico per ogni URL)"},
+    {"dove": "https://www.comune.rovigo.it/uffici_servizi/protezione_civile/protezionecivile_servizi_documenti", "motivo": "pagina 'documenti' della protezione civile sul sito MyPortal in JavaScript: possibile sede di materiali informativi e di un eventuale sistema di allerta"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto sopra soglia: il messaggio video del sindaco alla cittadinanza sull'emergenza Covid-19 sul canale YouTube ufficiale. La sezione protezione civile del sito principale (JavaScript) resta non esplorata per un limite nostro: l'inventario e' quindi certamente incompleto e i sistemi di allerta non sono accertati.",
+  "dubbi": [
+    {"caso": "L'unico artefatto sopra soglia e' un messaggio del sindaco sul Covid; il sito principale e' illeggibile. L'esito E1 e' formalmente corretto ma poggia interamente sulla regola v0.3.2 n. 3, mentre per i rischi di protezione civile ordinari la situazione sarebbe E4.", "frase_del_brief_insufficiente": "E1_sopra_soglia | almeno un artefatto sopra soglia"},
+    {"caso": "Video del sindaco senza descrizione dei contenuti: non so se contenga norme di comportamento o solo un appello generico; l'ho considerato sopra soglia in quanto messaggio alla popolazione.", "frase_del_brief_insufficiente": "I materiali rientrano, comprese le dirette e le conferenze stampa del sindaco rivolte alla popolazione."}
+  ]
+}

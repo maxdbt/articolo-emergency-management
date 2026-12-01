@@ -1,0 +1,171 @@
+{
+  "comune": "Oristano",
+  "protocollo": "v0.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-17",
+  "prelievi_aggiuntivi": 3,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "C1: il raccoglitore ha raggiunto il tetto di 100 richieste su 926 URL pertinenti da sitemap; ho filtrato la sitemap archiviata (11.797 URL) per parole chiave: oltre alle pagine aperte emergono quasi solo avvisi di allerta pubblicati come notizie, convocazioni e notizie Covid. Le pagine elenco del nuovo e del vecchio sito (argomento Protezione civile, Documenti tecnici di supporto > Protezione civile) caricano i contenuti in JavaScript e risultano vuote; le singole schede documento sono comunque leggibili. La pagina tematica del vecchio sito 'tematiche/protezione-civile' e la sottopagina rischio-industriale rispondono 404 (fatto del comune, rifacimento del sito). C2: tre canali YouTube dal sito (Comune Oristano, CSCUNLAOristano, Archivio Storico del Comune): nessun video informativo di protezione civile; il video 'Io Non Rischio - La campagna della Protezione civile il 14 ottobre a Oristano' (2017, canale del comune) annuncia un evento; i 12 video in LIS dell'Archivio storico riguardano la storia cittadina. C4: nessun sistema comunale di allertamento (SMS, app, Telegram) trovato; gli avvisi del Centro funzionale regionale sono ripubblicati come notizie sul sito. Note su materiali di altri enti linkati: la scheda documento 'Pioggia e alluvione' (Documenti e dati) rimanda solo ai due PDF regionali 'Misure di autoprotezione in caso di alluvione' e 'in caso di temporali e fulmini' (sardegnaambiente.it), linkati anche dagli avvisi di allerta: non sono materiali del comune. La notizia del 2024 sul piano provinciale maremoto (vecchio sito) allega il pieghevole 'Io non rischio - Maremoto, cosa sapere e cosa fare', del DPC: non è un materiale del comune. Pagine dei piani (rischio incendio, idraulico, meteo-idrogeologico, PEE IVI Petrolifera e Higas) e comunicati di approvazione non sono artefatti; la notizia del 19/03/2026 sul nuovo PEE Higas dice che il piano 'fornisce indicazioni puntuali sulle misure di autoprotezione', ma sono contenute nel piano (PDF tecnico, non scaricato), non in un materiale distinto."
+  },
+  "artefatti": [
+    {
+      "url": "http://download.comune.oristano.it/protezionecivile/doc-tematiche-rischio-industriale/Rischio_Industriale_-_Informativa_sulle_misure_di_sicurezza.pdf",
+      "provenienza": "https://comune.oristano.it/it/amministrazione/documenti-dati/documento-pubblico/Rischio-industriale/",
+      "canale": "C1",
+      "titolo": "Rischio industriale - Informativa sulle misure di sicurezza e protezione da adottarsi per ridurre le conseguenze in caso di incidente rilevante (stabilimento Ultragas Tirrena), con le schede 'Segnaletica di sicurezza per le ditte ricadenti nella zona a rischio'",
+      "data": "2012-03-14 (pubblicazione della scheda documento); testo riferito a revisione 2010",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Funzione dichiarata informativa ('indirizzata alla popolazione residente o fluttuante per ragioni di lavoro nelle tre zone a rischio ... comportamenti da assumere in caso di emergenza'); raggiungibile da una scheda documento del sito comunale (Documenti e dati > Documenti tecnici di supporto), non da Amministrazione trasparente. Le schede di segnaletica (E.1 'Provvedimenti di autoprotezione in caso di allarme generale' ecc.) sono dichiarate parte integrante dell'informativa e hanno lo stesso formato: contate come un artefatto con 2 elementi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'La presente informativa, indirizzata alla popolazione residente o fluttuante per ragioni di lavoro nelle tre zone a rischio ... ha lo scopo di mettere in condizione di conoscere il rischio ... i segnali d'allarme ... ed i comportamenti da assumere in caso di emergenza'. Dossier: 5 pp. e 6 pp., testo estraibile si, disabilità non nominata nel testo letto."
+    },
+    {
+      "url": "https://comune.oristano.it/it/novita/notizia/Piano-di-emergenza-Ultragas/",
+      "provenienza": "https://comune.oristano.it/it/novita/notizia/Piano-di-emergenza-Ultragas/ (galleria immagini della notizia)",
+      "canale": "C1",
+      "titolo": "Schede 'Provvedimenti di autoprotezione' (allarme generale, rilascio tossico, incendio o esplosione, ordine di evacuazione) pubblicate come immagini nella notizia 'Piano di emergenza Ultragas'",
+      "data": "2021-11-26",
+      "tipo": "infografica",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Le immagini hanno nomi file 'Provvedimenti di autoprotezione' e 'Ordine di evacuazione': funzione di autoprotezione per chi si trova nelle zone a rischio; proposte al pubblico in una notizia del sito comunale. Il testo della notizia è invece una sintesi tecnica del PEE (zone, cancelli, fasi, flussi fra enti) e non è contato come artefatto.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "no",
+      "info_solo_visiva": "si",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Tutte le immagini della galleria hanno lo stesso testo alternativo generico 'Piano di emergenza Ultragas'; le norme di autoprotezione per scenario non compaiono nel testo della pagina (che dice solo 'riparo al chiuso' e rinvia alle 'precauzioni preventivamente pubblicizzate, a cura del Comune'). Le immagini non sono state aperte."
+    },
+    {
+      "url": "https://comune.oristano.it/it/novita/notizia/Ondate-di-calore-cosa-fare/",
+      "provenienza": "sezione Novità > Notizie del sito comunale",
+      "canale": "C1",
+      "titolo": "Ondate di calore: cosa fare",
+      "data": "2023-06-21",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Pagina di consigli e norme di comportamento ('Dalla Protezione civile i consigli e le regole di comportamento per i cittadini'), non legata a un singolo avviso di allerta; pubblicata nel sito comunale. Vedi dubbio sulla forma di notizia.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'non uscire nelle ore più calde, dalle 12 alle 18, soprattutto ad anziani, bambini molto piccoli, persone non autosufficienti o convalescenti'. Testo pressoché identico negli avvisi di caldo del 2020, che restano contenuto del sistema di allerta."
+    },
+    {
+      "url": "http://download.comune.oristano.it/protezionecivile/doc-tematiche-rischio-industriale/Scheda_di_informazione_sui_rischi_di_incidente_rilevante_per_i_cittadini_ed_i_lavoratori.pdf",
+      "provenienza": "https://comune.oristano.it/it/amministrazione/documenti-dati/documento-pubblico/Rischio-industriale/",
+      "canale": "C1",
+      "titolo": "Scheda di informazione sui rischi di incidente rilevante per i cittadini ed i lavoratori (Allegato V D.Lgs. 334/1999) - stabilimento di via Parigi",
+      "data": "non indicata (revisione citata gennaio 2010)",
+      "tipo": "opuscolo",
+      "autore": "altro",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Modulo normativo compilato dal gestore dello stabilimento (notifica, rapporto di sicurezza, enti destinatari, sistemi impiantistici): registro tecnico-amministrativo, benché intitolato 'per i cittadini'.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'La Società ha presentato la notifica prescritta dall'articolo 6 del D.Lgs. ...; ... il Rapporto di Sicurezza prescritto dall'art. 8'. Dossier: 11 pp., testo estraibile si."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Allarme alla popolazione del PEE Ultragas: sirena dello stabilimento e automezzi del Comune con altoparlanti",
+      "url": "https://comune.oristano.it/it/novita/notizia/Piano-di-emergenza-Ultragas/",
+      "canali": ["sirena", "voce"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "'Immediatamente: avviamento di una sirena situata all'interno dello stabilimento; Non appena possibile: avviso alla popolazione per mezzo di automezzi del Comune di Oristano muniti di altoparlanti'. Canali solo acustici; nessun canale dichiarato per persone sorde nella descrizione della pagina."
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://www.emergenzasordi.org/it/news/133641/videolis-app-where-are-u-3-aggiornamento-sardegna",
+      "ente": "Emergenza Sordi APS (non linkato dal comune; trovato con C7)",
+      "formato": "videoLIS sull'app Where Are U per chiamare il 112, attiva anche nel distretto 0783 (Oristano)"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://comune.oristano.it/.galleries/.galleries_old/img-avvisi/Rilascio-tossico-Provvedimenti-di-autoprotezione-.jpg (e le altre 3 immagini della notizia Piano di emergenza Ultragas)",
+      "motivo": "Confermare che sono schede di comportamento per la popolazione (e se riproducono le schede della 'Segnaletica di sicurezza' in PDF) e verificare se riportano numeri o istruzioni essenziali solo in immagine."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Tre artefatti del comune sopra soglia: l'informativa sul rischio industriale Ultragas con le schede di autoprotezione (PDF, testo estraibile), le schede di autoprotezione in immagine nella notizia sul PEE Ultragas, la pagina 'Ondate di calore: cosa fare'. Nessuno in formato accessibile (LIS, easy-to-read, CAA, audio, traduzioni) e nessuno nomina la disabilità.",
+  "dubbi": [
+    {
+      "caso": "'Ondate di calore: cosa fare' è pubblicata come notizia (sezione Novità), con le stesse norme che il comune ripete negli avvisi di caldo; l'ho contata come materiale perché non è legata a un avviso. Nomina le 'persone non autosufficienti' tra i soggetti a rischio: l'ho codificata disabilita_nominata 'no'.",
+      "frase_del_brief_insufficiente": "'Non sono artefatti affatto: ... notizie su eventi, convegni, esercitazioni' e 'Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema' (non dicono come trattare una notizia di consigli generali non legata a un avviso); per la disabilità: 'La lista resta vuota se la disabilità non è nominata' (non dice se 'non autosufficienti' vale come nomina)."
+    },
+    {
+      "caso": "Le schede documento del rischio industriale stanno in 'Amministrazione > Documenti e dati > Documenti tecnici di supporto' del sito AgID: non è Amministrazione trasparente, ma è un contesto amministrativo, e le pagine elenco tematiche (argomento Protezione civile) sono caricate in JavaScript, quindi non ho potuto verificare se il PDF è proposto anche da una pagina rivolta ai cittadini. Ho messo contesto_trasparenza false.",
+      "frase_del_brief_insufficiente": "'Se l'unico contesto da cui un materiale è raggiungibile è una pagina di Amministrazione trasparente (procedimenti, modulistica, atti)...'"
+    },
+    {
+      "caso": "Notizia 'Piano di emergenza Ultragas': il testo è una sintesi tecnica del PEE (comunicato di pubblicazione del piano), ma la galleria contiene schede di autoprotezione in immagine. Ho escluso il testo e contato solo le schede.",
+      "frase_del_brief_insufficiente": "'Non sono artefatti affatto: ... il comunicato sull'approvazione del piano'"
+    }
+  ]
+}

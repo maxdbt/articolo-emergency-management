@@ -1,0 +1,134 @@
+{
+ "comune": "Treviso",
+ "protocollo": "v0.3.3",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-24",
+ "prelievi_aggiuntivi": 2,
+ "canali": {
+  "C1_sito": "bloccato",
+  "C2_video": "esplorato",
+  "C4_allertamento": "parziale",
+  "C7_motore": "esplorato",
+  "note": "C1: il sito comunale www.comune.treviso.it e il portale della Polizia locale (myportal-cl407polizialoc.regione.veneto.it) sono MyPortal (SPA in JavaScript): ogni URL restituisce lo stesso guscio; la sezione Protezione civile (/amministrazione/uffici/protezionecivile), la pagina sede protezione civile, il comunicato sull'approvazione del piano e la pagina 'progetto-emergenza-sordi' non sono leggibili (URLError o guscio vuoto). Sitemap: 0 URL pertinenti. Il vecchio dominio www2.comune.treviso.it reindirizza a MyPortal (mio prelievo); la sua sitemap risponde 404 (mio prelievo); le pagine www2 /easy-to-read/ e un allegato rispondono 404 (fatto del comune). /delibere escluso da robots.txt. Nessuna interfaccia interna interrogata (v0.3.2 n.7). C2: canale 'Comune Treviso' (238 video letti, 5 in tema ma fuori perimetro: tutorial sanitari e incontro sul rischio suicidario); nessun video di protezione civile. C4: SOS Telegram della Polizia locale noto solo da stampa locale. C7: 12 ricerche eseguite."
+ },
+ "artefatti": [
+  {
+   "url": "https://www2.comune.treviso.it/wp-content/uploads/2020/09/4499_PianoGestioneEmergenze_AreeMercatali-complessivo.pdf",
+   "provenienza": "citato nel Piano organizzativo di gestione della sicurezza e delle emergenze delle aree mercatali (rev. 30/12/2019), PDF sul vecchio dominio comunale",
+   "canale": "C1",
+   "titolo": "Volantino per i visitatori del mercato: numeri utili e comportamenti in caso di emergenza",
+   "data": "2019",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "ente": "Comune di Treviso",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "attestato solo dentro un piano tecnico ('verrà distribuito'): equivale all'allegato di informazione alla popolazione che compare solo nel piano; non trovato online",
+   "noto_da_resoconto": true,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«ai visitatori verrà distribuito un volantino (scaricabile dal sito del comune) che contiene i numeri utili e i comportamenti da adottare in caso di emergenza»"
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "SOS Telegram (Polizia locale con Emergenza Sordi APS)",
+   "url": "https://myportal-cl407polizialoc.regione.veneto.it/dettaglio/news/sos-telegram",
+   "canali": [
+    "telegram"
+   ],
+   "direzione": "bidirezionale",
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "si",
+   "evidenza": "stampa locale (13 e 20/4/2022): «canale sulla nota App di messaggistica Telegram sarà possibile alle persone con disabilità uditiva di lanciare un 'SOS' in caso di emergenza [...] attivo 24 ore su 24 [...] Centrale Operativa della Polizia Locale»; iscrizione con modulo privacy dal sito del comune. Pagina della Polizia locale in JavaScript: vista solo la descrizione del motore di ricerca («Nasce una nuova collaborazione tra la Polizia Locale del Comune di Treviso e l'Associazione Emergenza Sordi APS»)."
+  }
+ ],
+ "altri_enti_accessibili": [
+  {
+   "url": "https://www.youtube.com/watch?v=CD6pxdEaVDU",
+   "ente": "Emergenza Sordi APS (VideoLIS del seminario 'Accessibilità in emergenza' a Treviso, patrocinio del Comune)",
+   "formato": "LIS, traccia sottotitoli"
+  },
+  {
+   "url": "https://www.trevisotoday.it/attualita/sordi-suem-118-messaggio-2021.html",
+   "ente": "ENS Treviso e SUEM 118 (messaggistica per chiedere soccorso)",
+   "formato": "canale testuale per persone sorde"
+  }
+ ],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.comune.treviso.it/myportal/C_L407//amministrazione/uffici/protezionecivile",
+   "motivo": "sezione Protezione civile del sito comunale in MyPortal (JavaScript): non leggibile con i nostri strumenti"
+  },
+  {
+   "dove": "https://www.comune.treviso.it/myportal/C_L407/dettaglio/contenuto/progetto-emergenza-sordi",
+   "motivo": "pagina comunale del progetto Emergenza Sordi / SOS Telegram (JavaScript): verificare se spiega ai cittadini come iscriversi e usare il canale (tutorial di un canale bidirezionale, sarebbe sopra soglia)"
+  },
+  {
+   "dove": "https://www.youtube.com/watch?v=exeiEW3trzI",
+   "motivo": "video linkato dalla notizia su SOS Telegram ('Guarda il video'): verificare autore (comune o associazione) e se è un tutorial, se ha LIS o sottotitoli"
+  },
+  {
+   "dove": "https://myportal-cl407polizialoc.regione.veneto.it/dettaglio/news/sos-telegram",
+   "motivo": "notizia della Polizia locale in JavaScript: leggere il testo e gli allegati"
+  },
+  {
+   "dove": "https://www.comune.treviso.it/myportal/C_L407//amministrazione-info/comunicato-approvazione-piano-pc",
+   "motivo": "comunicato sull'approvazione del piano (2021): verificare se rimanda a materiali per i cittadini (incontri nei quartieri, opuscoli)"
+  },
+  {
+   "dove": "https://www2.comune.treviso.it/easy-to-read/",
+   "motivo": "pagina 'EASY TO READ - comune.treviso.it' risponde 404: verificare se il contenuto è stato spostato nel nuovo portale"
+  }
+ ],
+ "esito": "E2_solo_sotto_soglia",
+ "esito_precedente": "E4_non_verificabile",
+ "motivazione_esito": "Il sito comunale e il portale della Polizia locale sono in MyPortal (JavaScript): la sezione Protezione civile e le pagine sul canale SOS Telegram non sono leggibili per un limite nostro (in da_verificare_umano). Ricerca e video eseguiti: nessun materiale sopra soglia trovato fuori dal sito; l'unico artefatto e un volantino attestato solo dentro un piano tecnico (sotto soglia). Revisione v0.3.3 n.2: soli artefatti sotto soglia e una sezione chiusa da noi = E2 (E4 e riservato ai comuni senza alcun artefatto).",
+ "dubbi": [
+  {
+   "caso": "SOS Telegram è un servizio della Polizia locale per segnalazioni di ogni tipo (viabilità, furti, incidenti), non specificamente di protezione civile. L'ho registrato come canale bidirezionale perché il brief cita proprio questo esempio.",
+   "frase_del_brief_insufficiente": "bidirezionale: la persona chiede aiuto e riceve risposta (per esempio un canale SOS su Telegram o WhatsApp per persone sorde"
+  }
+ ],
+ "note": "Non artefatti: comunicato del comune sull'approvazione del piano (2021, ripreso da Abili a proteggere: 'prevista la mappatura delle persone con disabilità'); incontri nei quartieri per illustrare il piano (qdpnews, 2022; eventi); seminario 'Accessibilità in emergenza' di Emergenza Sordi con patrocinio comunale (evento); cartoncini illustrati di Emergenza Sordi in dotazione agli agenti (materiale per operatori, non per i cittadini); guida Covid di TrevisoToday (testata, non comune); video-interpretariato LIS allo sportello (Veasyt, non protezione civile). Il gruppo comunale di volontariato di protezione civile ha una pagina sul portale della Polizia locale (JavaScript).",
+ "revisione_di": "v0.3.2",
+ "modifiche_revisione": [
+  {
+   "regola": "v0.3.2-6, v0.3.3-2",
+   "che_cosa": "esito da E4 a E2: un artefatto sotto soglia (volantino delle aree mercatali) e la sezione Protezione civile chiusa per un limite nostro (MyPortal), gia in da_verificare_umano; tolto il dubbio sull'esito, risolto dalla regola",
+   "effetto": "E4 -> E2"
+  },
+  {
+   "regola": "v0.3.3-1",
+   "che_cosa": "aggiunto comunicazione_di_crisi false all'unico artefatto; nessuna diretta o videomessaggio del comune nel dossier (i video Covid sono di testate e altri enti)",
+   "effetto": "nessuno"
+  },
+  {
+   "regola": "v0.3.2-1, v0.3.3-3, v0.3.3-7",
+   "che_cosa": "ricontrollati i materiali di altri enti: il video exeiEW3trzI e incorporato da una testata (trevisoperte.it), il VideoLIS del seminario e su canali dell'associazione; la notizia comunale che li linkerebbe e in JavaScript e non letta. Restano in altri_enti_accessibili e da_verificare_umano",
+   "effetto": "nessuno"
+  },
+  {
+   "regola": "v0.3.2-5",
+   "che_cosa": "SOS Telegram gia registrato come bidirezionale con attenzione_sensoriale si; la pagina comunale che potrebbe contenere il tutorial resta da verificare",
+   "effetto": "nessuno"
+  }
+ ],
+ "errori_segnalati": []
+}

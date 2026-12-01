@@ -1,0 +1,67 @@
+{
+  "comune": "Catania", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-15",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Pagina argomento 'Protezione civile' (comune.catania.it) con decine di schede in Amministrazione > Documenti e dati (sezione documentale del sito istituzionale, non Amministrazione trasparente): allegati del Piano comunale 2024 (modelli di intervento per rischio), cartografie, normativa e materiali sulle ondate di calore. Questi ultimi sono quasi tutti di altri enti: opuscoli 'Come vincere il caldo / Estate sicura' del Ministero della Salute - CCM (popolazione, badanti, medici, strutture per anziani) e opuscolo 2006 del Dipartimento Regionale di Protezione Civile Sicilia: non artefatti del comune. 'Sant'Agata Sicura' e' una scheda di servizio (piano operativo dell'evento), non un materiale. Gli avvisi di allerta con ordinanza sindacale (es. 16 marzo 2026) contengono misure di sicurezza: contenuto di atti e avvisi, non materiali. Canale YouTube 'Comune di Catania': 606 video letti, tutti fuori tema. Telegram t.me/comunect: canale social generale del comune, non dichiarato come sistema di allerta. Iniziativa in piazza 'La Protezione Civile a Catania' (18/10/2026): evento, nessun materiale attestato. Sitemap 404; tetto di 100 richieste raggiunto dal raccoglitore."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.catania.it/contents/2025/7/9/22/Scheda-di-comportamento-popolazione.pdf",
+      "provenienza": "https://www.comune.catania.it/amministrazione/documenti-e-dati/rischio-industriale-scheda-di-comportamento.aspx (dalla pagina argomento Protezione civile)",
+      "canale": "C1", "titolo": "Scheda di comportamento della popolazione (rischio industriale, ditta D.M. Servizi S.p.A.)", "data": "caricata 2025-07",
+      "tipo": "opuscolo", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Norme di comportamento per la popolazione in caso di allarme industriale, intestata Comune di Catania - Servizio Protezione Civile, proposta da pagina pubblica dell'argomento Protezione civile",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "no", "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "«Se possibile cercate rifugio al chiuso assistendo, se si è in grado, i soggetti diversamente abili.» Il segnale di allarme è solo sonoro («un suono continuo e modulato, emesso da una potente sirena»)."
+    },
+    {
+      "url": "https://www.comune.catania.it/contents/2025/7/9/22/Scheda-di-informazione-femar-da-1-a-7.pdf",
+      "provenienza": "https://www.comune.catania.it/amministrazione/documenti-e-dati/ (scheda 'Rischio Industriale - Scheda informazioni Femar')",
+      "canale": "C1", "titolo": "Scheda di informazione sui rischi di incidente rilevante per i cittadini e i lavoratori - FEMAR S.p.A.", "data": "n.d.",
+      "tipo": "opuscolo", "autore": "altro", "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "Scheda d'obbligo (normativa Seveso) redatta dal gestore dello stabilimento, non dal comune; il comune la ripubblica",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Scheda di informazione sui rischi di incidente rilevante per i cittadini e i lavoratori SEZIONE 1 Nome della Società FEMAR S.p.A.»"
+    },
+    {
+      "url": "https://www.comune.catania.it/contents/2025/7/9/22/Scheda-liquigas.pdf",
+      "provenienza": "https://www.comune.catania.it/amministrazione/documenti-e-dati/ (schede 'Rischio Industriale': Azienda DM Servizi, Liquigas, Petrolchimica, Ultragas C.M., Wyeth)",
+      "canale": "C1", "titolo": "Schede di informazione dei gestori di stabilimenti a rischio di incidente rilevante (serie di 5 PDF scansionati)", "data": "n.d.",
+      "tipo": "opuscolo", "autore": "altro", "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "Schede d'obbligo redatte dai gestori, non dal comune; la funzione per i cittadini non e' verificabile sul testo perche' i PDF sono senza testo",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 5,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "no", "info_solo_visiva": "si", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Dossier: Azienda-dm-servizi.pdf 24 pp., Scheda-liquigas.pdf 20 pp., Scheda-petrolchimica.pdf 14 pp., Scheda-ultragas.pdf 8 pp., Wyeth.pdf 15 pp.: tutti «testo estraibile: no»"
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.catania.it/contents/2025/7/9/18/Pevenzione-info-per-la-popolazione.pdf", "motivo": "FAQ 'Prevenzione caldo: informazioni per la popolazione' (10 pp.) senza intestazione nell'incipit: sembra il testo del Ministero della Salute (rimanda al 'piano di prevenzione nazionale'); se fosse del comune sarebbe un artefatto sopra soglia (nomina le persone non autosufficienti). L'ho trattata come materiale di altro ente."},
+    {"dove": "https://www.comune.catania.it/contents/2025/7/9/22/Scheda-di-comportamento-popolazione.pdf", "motivo": "La scheda ha pittogrammi accanto al testo: verificare che nessuna informazione essenziale sia solo visiva"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Una scheda di comportamento della popolazione per il rischio industriale, intestata al Servizio Protezione Civile del Comune e proposta dalla pagina argomento Protezione civile. Nomina i 'soggetti diversamente abili' solo come destinatari dell'aiuto altrui; nessun formato accessibile. Gli altri materiali per la popolazione presenti sul sito sono di altri enti (Ministero della Salute, DRPC Sicilia) o dei gestori degli stabilimenti.",
+  "dubbi": [
+    {"caso": "Schede Seveso di informazione alla popolazione redatte dai gestori degli stabilimenti, specifiche del territorio e ripubblicate dal comune su pagina pubblica: le ho messe sotto soglia per autore non comunale, ma non sono 'materiali generici' ne' 'norme regionali'.", "frase_del_brief_insufficiente": "materiali generici di altre istituzioni ospitati o linkati dal comune (Vademecum del Dipartimento, Io non rischio non prodotto dal comune, norme regionali non specifiche per quel territorio)"},
+    {"caso": "Le pagine 'Amministrazione > Documenti e dati' del modello Designers Italia sono sezione documentale, non Amministrazione trasparente: non ho marcato contesto_trasparenza, ma il confine non e' definito dal brief.", "frase_del_brief_insufficiente": "Se l'unico contesto da cui un materiale è raggiungibile è una pagina di Amministrazione trasparente (procedimenti, modulistica, atti)"}
+  ]
+}

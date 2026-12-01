@@ -1,0 +1,360 @@
+{
+  "comune": "Barletta",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-25",
+  "esito_precedente": "E1_sopra_soglia",
+  "revisione_di": "v0.3.3",
+  "prelievi_aggiuntivi": 10,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "parziale",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Il nuovo sito www.comune.barletta.bt.it e' una SPA (Kportal): le pagine 'Piano di Protezione Civile', 'Protezione civile' e 'Risposta alle emergenze' restituiscono solo il titolo. Il vecchio sito www3 della Polizia Locale e' leggibile: la voce 'Piano Protezione Civile' rimanda alla pagina SPA, e un banner laterale porta a InfoALERT365 BARLETTA (barletta.infoalert365.it, 'Protezione Civile Comunale di Barletta', servizio realizzato da 3P LAB). Il dossier aveva InfoALERT365 solo come titolo C7: l'ho esplorato con i prelievi aggiuntivi. I 67 ostacoli del dossier sono tutti 404 del vecchio sito (avvisi di allerta 2010-2018), cioe' pagine rimosse dal Comune. Il canale YouTube 'Comune di Barletta - CED' risulta HTTP 404 all'API, quindi i video caricati non sono stati letti. Dei 17 video del CED linkati dall'Archivio Video del sito, uno (appello del sindaco sulle vaccinazioni Covid, 2021) rientra nel perimetro v0.3.2-3; gli altri sono fuori tema (cultura, violenza di genere, truffe). [Revisione v0.3.3: nessun prelievo aggiuntivo.] [Revisione v0.3.4: 2 prelievi; www.protezionecivile.puglia.it BLOCCATO (robots.txt non verificabile, HTTP 502), www.protezionecivile.gov.it risponde 200 ma e' un guscio JavaScript.] Note che nella v0.3.3 erano a livello radice, riportate qui: La presentazione del piano 2013 (slide) e le carte delle aree di emergenza sono documenti di piano, non artefatti. Notizie stampa su incontri nelle scuole, Settimana della protezione civile, 'Io non rischio' (campagna nazionale, notizia di testata locale) e convegno regionale 'Protezione civile e disabili' (2020): eventi, non artefatti. Il seminario 112 Where Are U / 118Sordi (2023, patrocinio del Comune) e' di Emergenza Sordi APS, notizia sul sito dell'associazione. La pagina di trasparenza sulla raccolta fondi Covid e' un rendiconto, non un materiale."
+  },
+  "artefatti": [
+    {
+      "url": "https://barletta.infoalert365.it/autoprotezione/",
+      "provenienza": "InfoALERT365 BARLETTA, sezione 'Autoprotezione', linkato dal banner della pagina della Polizia Locale e Protezione Civile del sito comunale (www3.comune.barletta.bt.it/retecivica/vigili/)",
+      "canale": "C1",
+      "titolo": "Autoprotezione: norme di comportamento per rischio, compresa 'Assistenza ai disabili' (motorio, sensoriale, cognitivo)",
+      "data": "non indicata",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "3P LAB (fornitore della piattaforma InfoALERT365), contenuti da DGR Puglia 1571/2017 e Dipartimento della Protezione Civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Portale di allerta di un fornitore adottato dal Comune e linkato da una sua pagina (v0.3.3-3): contenuti proposti attivamente. Pagine di norme di autoprotezione rivolte al 'singolo cittadino'.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 22,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "'Prestare assistenza ai disabili in situazioni di emergenza richiede alcuni accorgimenti particolari... È bene che tutti abbiano almeno le nozioni di base per prestare soccorso alle persone disabili'; 'Disabile sensoriale: Facilita la lettura labiale...'. Pagine HTML con testo; c'e' un widget di accessibilita' (ingrandimento, contrasto), non una dichiarazione di conformita'.",
+      "fmt_audiodescrizione": "n/a"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Oau25bmbjMM",
+      "provenienza": "Canale YouTube 'Comune di Barletta - CED', video linkato dalla pagina 'Archivio Video' del sito comunale (www3.comune.barletta.bt.it/retecivica/archivio_video.html)",
+      "canale": "C2",
+      "titolo": "Vaccinazioni, appello del sindaco di Barletta Cannito - 15-04-2021",
+      "data": "2021-04-15",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": true,
+      "comunicazione_di_crisi": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "contenuto non accertato",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Dal dossier: titolo e descrizione coincidono ('Vaccinazioni, appello del sindaco di Barletta Cannito - 15-04-2021'), durata 39 secondi, nessuna traccia di sottotitoli caricata. Video non visto (youtube.com non raggiungibile): non si sa se dia informazioni utili ad agire (dove e come vaccinarsi) o sia solo un appello generico (v0.3.4-1, -2).",
+      "fmt_audiodescrizione": "non_accertato"
+    },
+    {
+      "url": "https://dns.comune.barletta.bt.it/retecivica/vigili/protciv/piano_protezione_civile_barletta_A.pdf",
+      "provenienza": "Piano comunale di protezione civile 2013, Sezione 5 'Norme di comportamento per la popolazione' (pp. 111 ss.)",
+      "canale": "C1",
+      "titolo": "Piano comunale di protezione civile - Sezione 5: Norme di comportamento per la popolazione",
+      "data": "2013",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Le norme per la popolazione sono una sezione interna del PDF tecnico del piano (221 pagine), non un prodotto proposto ai cittadini da una pagina propria. Registro tecnico (v0.3.4-8).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Indice: 'SEZIONE 5 – Norme di comportamento per la popolazione 1 Sistemi di allertamento della popolazione ... pag. 111 2 Norme di comportamento generali per la popolazione'",
+      "fmt_audiodescrizione": "n/a"
+    },
+    {
+      "url": "non riportato (link della pagina www3.comune.barletta.bt.it/retecivica/vigili/, risponde HTTP 404)",
+      "provenienza": "Pagina della Polizia Locale e Protezione Civile del sito comunale, che linka la scheda",
+      "canale": "C1",
+      "titolo": "Scheda di informazione alla popolazione sui rischi di incidente rilevante (depositi costieri di idrocarburi nel porto, 2021)",
+      "data": "2021",
+      "tipo": "opuscolo",
+      "autore": "altro_ente",
+      "ente": "Prefettura BAT / gestore (Piano di emergenza esterno, D.Lgs. 105/2015)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Proposta attivamente dal Comune (v0.3.2-1), ma il link risponde 404: fatto del Comune (v0.3.1), il materiale non e' piu' raggiungibile dai cittadini. Vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Dalla prima codifica: la scheda, linkata dalla pagina della Polizia Locale, risponde HTTP 404.",
+      "fmt_audiodescrizione": "n/a"
+    },
+    {
+      "url": "https://www.protezionecivile.puglia.it/",
+      "provenienza": "Riquadro 'Link utili' (logo) della home di InfoALERT365 BARLETTA, portale adottato dal Comune e linkato dalla pagina della Polizia Locale e Protezione Civile",
+      "canale": "C1",
+      "titolo": "Portale della Protezione civile della Regione Puglia (home: bollettini e avvisi di allerta)",
+      "data": "non indicata",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Regione Puglia - Protezione civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Home di un portale di allerta regionale linkata dal portale adottato dal Comune (v0.3.4-3, v0.3.3-3): materiali per i cittadini proposti attivamente.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Link con logo verso https://www.protezionecivile.puglia.it/ nel riquadro 'Link utili' della home di InfoALERT365. Prelievo: BLOCCATO, robots.txt non verificabile (HTTP 502). Numero di materiali non noto."
+    },
+    {
+      "url": "https://www.protezionecivile.gov.it",
+      "provenienza": "Riquadro 'Link utili' (logo 'pc nazionale') della home di InfoALERT365 BARLETTA, portale adottato dal Comune",
+      "canale": "C1",
+      "titolo": "Sito del Dipartimento della Protezione Civile (home, con le sezioni sui rischi e i comportamenti)",
+      "data": "non indicata",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Dipartimento della Protezione Civile",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Sito di un altro ente con materiali per i cittadini, linkato dal portale adottato dal Comune (v0.3.4-3).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Link con logo del Dipartimento nella home di InfoALERT365. Prelievo: HTTP 200, ma la pagina e' un guscio JavaScript ('Loading...'): materiali non aperti, numero non noto, formati non_accertato."
+    },
+    {
+      "url": "https://www3.comune.barletta.bt.it/retecivica/avvisi13/ord_antincendio13.html",
+      "provenienza": "Pagina 'Comunicati' della Polizia Locale (www3.comune.barletta.bt.it/retecivica/vigili/comunicati.htm): link 'Emanata l'ordinanza antincendio 2013' e 'Il Sindaco Maffei firma ordinanza antincendio' (2011)",
+      "canale": "C1",
+      "titolo": "Ordinanze sindacali antincendio 2011 e 2013 (comunicati)",
+      "data": "2011, 2013",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "ordinanza con prescrizioni (v0.3.4-7), ma entrambi i link rispondono HTTP 404: fatto del Comune (v0.3.1), materiale non piu' raggiungibile; trattata come la scheda prefettizia in 404.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Dossier, ostacoli: avvisi13/ord_antincendio13.html e avvisi11/antincendio11.html, HTTP 404. Contenuto non visto."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "InfoALERT365 BARLETTA",
+      "url": "https://barletta.infoalert365.it/",
+      "canali": [
+        "app",
+        "telegram"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Web app installabile sullo smartphone ('Installazione della Web App') e canale Telegram t.me/infoalert365_barletta. La home mostra lo stato di allerta per rischio con colori e rimanda alle norme di autoprotezione per ciascun rischio. Nelle pagine viste non c'e' menzione di canali per persone sorde o cieche ne' di avvisi mirati alle persone con disabilita'."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.barletta.bt.it/sito/pagina/210515-piano-di-protezione-civile",
+      "motivo": "Pagina del sito istituzionale non leggibile dallo strumento (SPA): non so se proponga materiali propri o linki InfoALERT365."
+    },
+    {
+      "dove": "Canale YouTube UClHnX88BRzM--FUi58jDtYQ (Comune di Barletta - CED)",
+      "motivo": "L'API ha risposto HTTP 404: i video caricati non sono stati letti. Non e' accertato se ci siano altri video di protezione civile o di comunicazione di crisi (Covid)."
+    },
+    {
+      "dove": "https://www.youtube.com/watch?v=Oau25bmbjMM",
+      "motivo": "Appello del sindaco sulle vaccinazioni Covid: contenuto non accertato (v0.3.4-1, -2). Verificare se da' informazioni utili ad agire (allora sopra soglia) e sottotitoli impressi, LIS, audiodescrizione."
+    },
+    {
+      "dove": "https://www.protezionecivile.puglia.it/",
+      "motivo": "Portale regionale linkato da InfoALERT365, robots.txt non verificabile: verificare materiali e formati."
+    },
+    {
+      "dove": "https://www.comune.barletta.bt.it/retecivica/avvisi20/coronavirus/index.html",
+      "motivo": "Pagina comunale 'Emergenza Coronavirus' linkata dalla home di InfoALERT365, mai aperta: verificare se contiene materiali Covid del Comune."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Tre artefatti sopra soglia: la sezione 'Autoprotezione' del portale InfoALERT365 adottato dal Comune (22 pagine, tre sull'assistenza alle persone con disabilita', in chiave assistenziale) e, per v0.3.4-3, i due siti linkati dai 'Link utili' dello stesso portale (Protezione civile Regione Puglia, bloccato da noi; Dipartimento, formati non accertati). L'appello video del sindaco sulle vaccinazioni Covid passa sotto soglia come contenuto non accertato (v0.3.4-1, -2). Sotto soglia anche le norme del piano 2013, la scheda prefettizia in 404 e le ordinanze antincendio 2011-2013 in 404. Nessun formato accessibile accertato.",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "Video 'Vaccinazioni, appello del sindaco' (Covid, 39 s): descrizione uguale al titolo e video non visibile, non si accerta se dia informazioni utili ad agire.",
+      "effetto": "Da sopra a sotto soglia, motivo 'contenuto non accertato', voce di verifica umana aggiornata; emergenza_sanitaria e comunicazione_di_crisi restano true."
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "Registrati come artefatti altro_ente i due siti del riquadro 'Link utili' della home di InfoALERT365: portale Protezione civile Regione Puglia e sito del Dipartimento.",
+      "effetto": "Due nuovi artefatti sopra soglia (uno bloccato da noi, uno con formati non accertati)."
+    },
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "Registrate come materiale le ordinanze antincendio 2011 e 2013, linkate dalla pagina Comunicati della Polizia Locale.",
+      "effetto": "Nuovo artefatto sotto soglia: i link rispondono 404 (fatto del Comune)."
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "Aggiunto fmt_audiodescrizione a ogni artefatto (non_accertato per il video, n/a per gli altri).",
+      "effetto": "Nessun formato guadagnato o perso; nessun 'dichiarato'."
+    },
+    {
+      "regola": "v0.3.4-8",
+      "che_cosa": "Precisato il motivo delle norme del piano 2013: registro tecnico.",
+      "effetto": "Resta sotto soglia."
+    }
+  ],
+  "errori_segnalati": [
+    {
+      "dove": "radice del JSON v0.3.3",
+      "che_cosa": "Campo 'note' a livello radice, fuori schema: tolto, il testo e' spostato in canali.note."
+    },
+    {
+      "dove": "artefatto 'Scheda di informazione alla popolazione sui rischi di incidente rilevante'",
+      "che_cosa": "L'url e' scritto 'non riportato', ma il dossier lo riporta (www3.comune.barletta.bt.it/retecivica/avvisi21/210819_pee_inf_popolazione.pdf, HTTP 404 nell'archivio del 10/11). Non corretto: non e' fra i casi ammessi."
+    },
+    {
+      "dove": "home di InfoALERT365 BARLETTA",
+      "che_cosa": "Il riquadro 'Emergenza Coronavirus' del portale (numero verde regionale, 1500, modulo di autodichiarazione, link alla pagina comunale sul coronavirus) non e' registrato come materiale nella v0.3.3, benche' nel perimetro gia' dalla v0.3.2-3. Non aggiunto: errore non legato alle regole nuove; segnalato anche in da_verificare_umano."
+    }
+  ],
+  "dubbi": [
+    {
+      "caso": "La scheda di informazione sul rischio di incidente rilevante e' linkata dalla pagina del Comune (proposta attivamente) ma risponde 404. L'ho messa sotto soglia.",
+      "frase_del_brief_insufficiente": "«Pagina che risponde 404 dopo un rifacimento del sito: è un fatto del comune (il materiale non è più raggiungibile)» e «Artefatto attestato ma bloccato ... robots.txt, 403»: il brief non dice se un materiale proposto dal comune ma in 404 sia sopra o sotto soglia."
+    },
+    {
+      "caso": "L'appello del sindaco sulle vaccinazioni (39 s) invita presumibilmente a vaccinarsi: e' un'indicazione su che cosa fare, ma senza vedere il video non so se dica dove e come. L'ho messo sotto soglia come contenuto non accertato.",
+      "frase_del_brief_insufficiente": "«Se il contenuto non si può accertare (descrizione vuota, video non visibile), metti sopra_soglia: \"no\"»: la descrizione non e' vuota ma ripete il titolo, e il titolo da solo ('appello... vaccinazioni') suggerisce un invito ad agire."
+    },
+    {
+      "caso": "La serie 'Autoprotezione' contiene sia norme generali sia tre pagine dedicate alla disabilita'. L'ho registrata come un solo artefatto con n_elementi 22, ma per l'analisi di inclusivita' le pagine sulla disabilita' potrebbero meritare un artefatto a parte.",
+      "frase_del_brief_insufficiente": "«Una serie ... si registra come un artefatto con n_elementi; se i formati differiscono fra gli elementi, si registrano separatamente»: il criterio e' solo il formato, non il contenuto."
+    },
+    {
+      "caso": "I due siti dei 'Link utili' sono linkati dal portale del fornitore adottato dal Comune, non da una pagina del sito comunale. Li ho trattati come link del Comune.",
+      "frase_del_brief_insufficiente": "«Ogni link del comune a un sito o a una raccolta di un altro ente rende proposti attivamente i materiali»: non e' detto se valgano anche i link dentro un portale di fornitore adottato (v0.3.3-3)."
+    },
+    {
+      "caso": "Il portale regionale linkato e' bloccato da noi: l'ho messo sopra soglia come artefatto attestato ma bloccato, perche' la home di un portale di allerta regionale e' nominata espressamente in v0.3.4-3.",
+      "frase_del_brief_insufficiente": "«i formati che vi trovi (non_accertato se non l'hai aperto; in quel caso \"raggiungibilita\": \"verificata\" solo se il link risponde)»: non e' detto se un sito che non abbiamo potuto aprire sia comunque sopra soglia."
+    }
+  ]
+}

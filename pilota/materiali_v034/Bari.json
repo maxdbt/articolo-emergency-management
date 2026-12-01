@@ -1,0 +1,410 @@
+{
+  "comune": "Bari",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-25",
+  "esito_precedente": "E1_sopra_soglia",
+  "revisione_di": "v0.3.3",
+  "prelievi_aggiuntivi": 13,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "prelievi_aggiuntivi: 9 della prima codifica + 2 della revisione v0.3.3 + 2 della revisione v0.3.4 (pagina del Ministero della Salute sulle ondate di calore: pagina di validazione anti-bot, non aggirata; voce 'Cosa fare in caso di' del sito della Polizia Locale: pratiche amministrative, non protezione civile). Un secondo tentativo, sul vecchio host protezionecivile.puglia.it, e' stato bloccato prima dell'invio (robots.txt irraggiungibile). Revisione v0.3.4: link esterni delle pagine comunali archiviate ricontrollati; registrati come artefatti il portale di allerta della Regione Puglia (pagina 'Allerta meteo') e la raccolta del Ministero della Salute sulle ondate di calore (notizia 'Ondate di calore'), e come registro tecnico i documenti della Prefettura sul PEE Apulia Logistics. Non registrati: la carta dei servizi su trasparenza.strategicpa.it, i questionari, l'Indice PA. Ordinanze: registrata l'ordinanza sindacale sugli incendi boschivi 2026 (nel dossier e nell'archivio); nessun'altra ordinanza con prescrizioni ai cittadini nelle pagine archiviate (le pagine 'Piano caldo 2026' ed 'Emergenza caldo' annunciano servizi sociali, 'Emergenza carburanti' e' una dichiarazione del sindaco su una crisi di approvvigionamento, testo scritto). Nessun audiovisivo del comune su emergenze in corso o Covid. Note della codifica v0.3.3: Il portale comunale e' stato rifatto: tutte le vecchie pagine della sezione /web/sicurezza (piano, servizio di protezione civile, prevenzione, Bariallerta, allerta meteo) rispondono 404, cosi' come i vecchi comunicati sull'accordo con la ASL per le fasce fragili. Sono 404 del sito del comune, non limiti nostri. Nelle pagine attuali di protezione civile (argomento 'Protezione civile', 'Risposta alle emergenze', 'Introduzione sezione Servizio Protezione Civile') non ho trovato norme di comportamento ne' materiali scaricabili; restano i comunicati. Il canale YouTube ufficiale 'Comune Di Bari' e' stato trovato: 40 video letti, l'unico tenuto e' una visita al Teatro Piccinni con LIS (2019), che non riguarda la protezione civile. Il sito della Polizia Locale (poliziamunicipalebari.it), che potrebbe ospitare materiali, e' BLOCCATO: robots.txt non raggiungibile. Anche telebari.it e' BLOCCATO (robots_blocco). La ricerca interna del portale non filtra per pertinenza: tre interrogazioni senza risultati utili. [Revisione v0.3.3] La pagina comunale 'Piano Protezione Civile' (/-/piano-protezione-civile, archiviata il 30/10/2026, HTTP 200) rimanda alla 'versione semplificata del Piano' sul portale TEGIS (tegis.cloud/dpec), che contiene la sezione 'COSA FARE IN CASO DI...' con nove schede PDF per rischio: ora artefatto sopra soglia (v0.3.3-3). Due prelievi della revisione, entrambi sulla scheda rischio sismico e vulcanico di TEGIS. Nota fuori schema della v0.3.3, qui riportata: Non sono artefatti: la pagina 'Introduzione sezione Servizio Protezione Civile' (2016, aggiornata 2025), che descrive il servizio ed elenca numeri utili senza norme di comportamento; i comunicati sulla presentazione e l'approvazione del piano; le notizie su esercitazioni, incontri, ordinanze antincendio. L'ordine del giorno del Consiglio comunale di adesione alla LIS (2020) non e' un materiale di protezione civile. Il video del canale comunale sul Teatro Piccinni con LIS e' culturale e fuori tema. I video Io non rischio in LIS con audiodescrizione (D3SLHWmR8J4) sono del Dipartimento, non del Comune, e nessuna pagina comunale li linka (restano fuori anche con la v0.3.2-1). [Revisione] La notizia comunale 'Ondate di calore' (2016, agg. 2025) descrive il rischio e linka la pagina del Ministero della Salute sul sistema nazionale di previsione e allarme (bollettini): rischio senza comportamenti e link a un sistema di allerta di altro ente, non registrato come artefatto. La notizia 'Stabilimenti a rischio d'incidente rilevante' descrive il rischio senza comportamenti. Le pagine 'Emergenza caldo: attivo H24 il Pronto Intervento Sociale' e 'Piano caldo 2026' sono comunicati scritti su servizi sociali: invariati."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.bari.it/-/la-protezione-civile-spiega-ai-bambini-il-nuovo-piano-comunale-tour-nelle-scuole-con-opuscolo-e-colonna-mobile",
+      "provenienza": "comunicato stampa del Comune, 30 gennaio 2025",
+      "canale": "C1",
+      "titolo": "Opuscolo per i bambini delle scuole primarie sul Piano di protezione civile (Polizia Locale di Bari)",
+      "data": "2025",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "scuole",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Dal resoconto risultano entrambe le condizioni: la funzione informativa ('consigli utili su come comportarsi in situazioni di rischio o allarme') e la destinazione ai cittadini (distribuito a ciascun bambino delle primarie).",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'sarà distribuito a ciascun bambino un opuscolo realizzato dalla Polizia Locale di Bari che, attraverso disegni, fumetti e spiegazioni semplici, fornisce consigli utili su come comportarsi in situazioni di rischio o allarme'"
+    },
+    {
+      "url": "https://www.comune.bari.it/-/novita/comunicati-stampa/bari-non-rischia-domani-iniziativa-promossa-da-protezione-civile-al-waterfront-san-girolamo",
+      "provenienza": "comunicati stampa del Comune del 19 e 22 giugno e del 21 luglio 2026 ('Bari non rischia', spiagge di Pane e Pomodoro e San Girolamo)",
+      "canale": "C1",
+      "titolo": "Opuscolo informativo 'Bari non rischia' sulle buone norme di protezione civile, con QR code per l'APP24",
+      "data": "2026",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Dal resoconto risultano la funzione informativa ('buone norme di protezione civile', 'corrette norme di comportamento') e la destinazione ai cittadini (distribuito ai bagnanti). Contiene il QR code dell'app comunale, quindi e' personalizzato dal Comune anche se l'iniziativa e' detta parte della campagna nazionale Io non rischio. Con la v0.3.2-1 resterebbe sopra soglia anche se fosse il materiale nazionale distribuito dal Comune.",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'sarà distribuito ai bagnanti un opuscolo informativo dedicato alle buone norme di protezione civile. Al suo interno sarà presente anche un QR code che consentirà di scaricare ... l'APP24 della protezione civile'"
+    },
+    {
+      "url": "https://tegis.cloud/dpec?ptok=23809d36-c1fd-11ea-bcb9-005056920c5e",
+      "provenienza": "pagina comunale 'Piano Protezione Civile' (https://www.comune.bari.it/-/piano-protezione-civile), che la presenta come 'versione semplificata del Piano'; archivio pilota/archivio/Bari/2a52b3331d10 e 0ccf3a62a1db",
+      "canale": "C1",
+      "titolo": "Piano digitale TEGIS - sezione 'COSA FARE IN CASO DI...': schede di autoprotezione per rischio (meteo-idrogeologico-idraulico, neve e ghiaccio, maremoto, sismico e vulcanico, incendio, industriale, nucleare, sanitario, ondate di calore)",
+      "data": "non indicata",
+      "tipo": "opuscolo",
+      "autore": "altro_ente",
+      "ente": "TEGIS (fornitore della piattaforma di piano digitale e allerta adottata dal Comune)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Portale di un fornitore adottato dal Comune e linkato da una sua pagina come versione semplificata del Piano (v0.3.3-3): contenuti proposti attivamente. Le schede danno norme di comportamento 'prima, durante, dopo'.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 9,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Portale: 'COSA FARE IN CASO DI... Alcuni consigli e norme di comportamento da tenere a mente e a portata di mano per essere preparati in possibili situazioni di emergenza'. Scheda sismica (aperta, 3 pagine, testo estraibile): 'Rischio sismico - Sei preparato? ... Cosa fare prima ... Durante un terremoto ... Dopo un terremoto'; nomina solo 'persone anziane e bambini' e malati respiratori per le ceneri vulcaniche, nessuna disabilita'. Le altre otto schede non sono state aperte. Il comunicato del 13/03/2026 sull'App24 dice che l'app offre anche 'indicazioni sui comportamenti da adottare in caso di rischio' (presumibilmente gli stessi contenuti: non registrati a parte)."
+    },
+    {
+      "url": "https://www.comune.bari.it/documents/40500/5827073/05-06-2026+Ordinanza+sindacale+incendi+boschivi+2026.pdf/1c75f365-8edc-bbdb-bbb0-1205dbd52158?t=1780928126611",
+      "provenienza": "avviso comunale 'Prevenzione incendi boschivi: pubblicata l'ordinanza sindacale per l'estate 2026' (argomenti Protezione civile, Tutela ambientale)",
+      "canale": "C1",
+      "titolo": "Ordinanza sindacale contro la pericolosita' degli incendi boschivi per l'anno 2026 (n. 2026/02729, 05/06/2026)",
+      "data": "2026-06-05",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "ordinanza con prescrizioni (v0.3.4-7): obblighi di pulizia dei fondi e fasce protettive, divieto di bruciare stoppie, accendere fuochi, usare articoli pirotecnici nel periodo di grave pericolosita' per gli incendi; pubblicata con un avviso del comune che ne riassume i comportamenti richiesti.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "Dossier: PDF di 18 pagine, testo estraibile si, disabilita' non nominata nel testo letto. Avviso: 'Per tutto il periodo di grave pericolosita' e' vietata la bruciatura di stoppie, paglie, residui vegetali ... Sono inoltre vietati tutti i comportamenti che possano determinare l'innesco o la propagazione di incendi, tra cui l'accensione di fuochi, l'abbandono di rifiuti, l'uso di fuochi d'artificio'."
+    },
+    {
+      "url": "http://www.protezionecivile.puglia.it/allerta-corrente",
+      "provenienza": "pagina comunale 'Allerta meteo' (argomenti Protezione civile, Risposta alle emergenze), link 'messaggi di allerta' della Protezione civile della Regione Puglia",
+      "canale": "C1",
+      "titolo": "Protezione Civile Puglia: messaggi di allerta in corso e portale regionale (sezioni 'Rischi' meteo-idro, sismico, incendi boschivi; 'Io non rischio')",
+      "data": "non indicata",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Regione Puglia (Sezione Protezione Civile)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Portale di allerta regionale linkato da una pagina del comune (v0.3.4-3). Il link punta al vecchio host, il cui robots.txt non risponde (limite nostro); il portale attuale, aperto nella prima codifica (archivio 4284dd73677b, a763eeb67265), ha le sezioni 'Rischi' e 'Io non rischio' rivolte ai cittadini.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Pagina comunale: 'La Protezione civile della regione Puglia pubblica sul suo sito messaggi di allerta ...'. Prelievo del link: BLOCCATO (robots.txt del vecchio host irraggiungibile, nessuna richiesta inviata). Home del portale attuale: menu 'Rischi: Rischio meteo-idro, Rischio sismico, Rischio incendi boschivi; Comunicazione: Io non rischio'."
+    },
+    {
+      "url": "https://www.salute.gov.it/new/it/tema/ondate-di-calore/sistema-nazionale-di-previsione-allarme/",
+      "provenienza": "notizia comunale 'Ondate di calore' (2016, agg. 2025), link 'bollettini sulle ondate di calore' e 'Sistema operativo nazionale di previsione e prevenzione degli effetti del caldo sulla salute'",
+      "canale": "C1",
+      "titolo": "Ministero della Salute - Ondate di calore: bollettini e sistema nazionale di previsione e prevenzione",
+      "data": "non indicata",
+      "tipo": "pagina_web",
+      "autore": "altro_ente",
+      "ente": "Ministero della Salute",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Raccolta di un altro ente linkata da una pagina del comune (v0.3.4-3), equivalente a un portale di allerta (bollettini per citta' e prevenzione degli effetti del caldo). Bloccata da noi: il sito risponde con una pagina di validazione anti-bot, non aggirata. Vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Notizia comunale con i due link al Ministero. Prelievo: 'www.salute.gov.it is using security service for protection against online attacks' (pagina Gcore di validazione del browser)."
+    },
+    {
+      "url": "https://polizialocale.comune.bari.it/protezione-civile",
+      "provenienza": "pagina 'Protezione civile' del sito della Polizia Locale sul dominio comunale (archivio d0fab81fa408), sezione 'Documenti'",
+      "canale": "C1",
+      "titolo": "Piano di emergenza esterna dello stabilimento Apulia Logistics: stralcio e dati per la consultazione della popolazione (documentazione inviata dalla Prefettura di Bari)",
+      "data": "non indicata",
+      "tipo": "opuscolo",
+      "autore": "altro_ente",
+      "ente": "Prefettura di Bari (con il gestore dello stabilimento)",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "registro tecnico (v0.3.4-8): stralcio del piano di emergenza esterna messo in consultazione dalla Prefettura, linkato dal comune; i due PDF non sono stati aperti (link resi in JavaScript). Vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Pagina: 'la Prefettura di Bari ha inviato al Comune, per la consultazione dei cittadini in fase di aggiornamento del Piano di emergenza esterna, la documentazione dello stabilimento ... Lo stralcio del piano ... e' pubblicato in allegato ... L'obiettivo prioritario dell'informazione e' quello di ... rendere noti i comportamenti di autoprotezione'. Documenti: 'Apulia logistics dati disponibili consultazione popolazione', 'Apulia logistics SrL consultazione popolazione'."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Bariallerta",
+      "url": "https://telegram.me/bariallerta",
+      "canali": [
+        "sms",
+        "telegram",
+        "app",
+        "email"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Il link al canale Telegram e' nel pie' di pagina di tutte le pagine del portale. La vecchia pagina comunale /bariallerta risponde 404; la descrizione citata da Abili a proteggere (fonte: Citta' di Bari) elenca SMS, Telegram, social, notifiche push su BARInforma, portale ed e-mail, senza menzione di persone sorde o cieche. Nato nel 2018 (BariToday), allora anche via WhatsApp."
+    },
+    {
+      "nome": "APP24 della Protezione civile",
+      "url": "https://www.comune.bari.it/-/emergenze-e-allerte-in-tempo-reale-presentata-a-palazzo-della-citt%C3%A0-l-app-della-protezione-civile",
+      "canali": [
+        "app"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Presentata a marzo 2026 (Antenna Sud, TeleRegione Color): 'ricevere allerte, informazioni operative e comunicazioni di pubblica utilità in tempo reale'. [Revisione] Il comunicato comunale del 13/03/2026 e' nell'archivio (a49d45417f0d) e la presenta: allerte meteo, messaggi di pubblica utilita', piano nativo digitale, nessuna menzione di persone sorde o cieche."
+    },
+    {
+      "nome": "Messaggi di allerta della Protezione Civile della Regione Puglia",
+      "url": "http://www.protezionecivile.puglia.it/allerta-corrente",
+      "canali": [],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Linkato dalla pagina comunale 'Allerta meteo'; portale web con i messaggi di allerta per zona (nessun canale push fra quelli dello schema). Registrato anche come artefatto (v0.3.4-3)."
+    },
+    {
+      "nome": "Bollettini sulle ondate di calore del Ministero della Salute",
+      "url": "https://www.salute.gov.it/new/it/tema/ondate-di-calore/bollettini-sulle-ondate-di-calore-0/",
+      "canali": [],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Linkato dalla notizia comunale 'Ondate di calore'; sistema nazionale di bollettini per citta'. Sito bloccato da una validazione anti-bot. Registrato anche come artefatto (v0.3.4-3)."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "Opuscolo per le scuole (Polizia Locale, 2025) e opuscolo 'Bari non rischia' (2026)",
+      "motivo": "Noti solo da comunicati stampa; non sono online sul portale. Non so se esistano in formati accessibili ne' se nominino le persone con disabilita'."
+    },
+    {
+      "dove": "https://www.poliziamunicipalebari.it/home-page/protezione-civile/",
+      "motivo": "Pagina di protezione civile del sito della Polizia Locale non aperta: robots.txt non raggiungibile (limite nostro). Potrebbe ospitare gli opuscoli o norme di comportamento."
+    },
+    {
+      "dove": "Piano 2023 (documents/115119/52785211/Piano+Protezione+Civile+2023...)",
+      "motivo": "Secondo Abili a proteggere il piano prevede un database delle persone con disabilita' per la Funzione 2 e visite a domicilio in emergenza; non risulta collegato al sistema di allerta, per cui attenzione_mobilita resta non_accertato. Non ho aperto il PDF tecnico."
+    },
+    {
+      "dove": "https://tegis.cloud/app/doc/ (otto schede non aperte: rischio_meteo_idro_idraulico, neve_ghiaccio, maremoto, incendio, industriale, nucleare, sanitario, ondate_di_calore)",
+      "motivo": "Formati e menzione della disabilita' accertati su una sola scheda su nove; la scheda 'rischio sanitario' e quella sulle ondate di calore potrebbero nominare categorie fragili o la disabilita'."
+    },
+    {
+      "dove": "https://polizialocale.comune.bari.it/protezione-civile (archivio d0fab81fa408, HTTP 200)",
+      "motivo": "Pagina di protezione civile della Polizia Locale sul dominio comunale: i due PDF della Prefettura sul piano di emergenza esterna Apulia Logistics, ora registrati sotto soglia come registro tecnico, non sono stati aperti (link in JavaScript): verificare se danno comportamenti di autoprotezione per i cittadini (in tal caso sopra soglia). La voce di menu 'Cosa fare in caso di', aperta in questa revisione, raccoglie pratiche amministrative (decurtazione punti, incidente stradale, rimozione veicolo), non protezione civile."
+    },
+    {
+      "dove": "https://www.salute.gov.it/new/it/tema/ondate-di-calore/",
+      "motivo": "Sito bloccato da una validazione anti-bot (limite nostro, non aggirato): verificare i consigli per la popolazione e i loro formati, che contano come proposti dal comune."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Sei artefatti sopra soglia: i due opuscoli noti solo da resoconto (Polizia Locale per le scuole primarie, 2025; 'Bari non rischia', 2026), le nove schede 'Cosa fare in caso di...' del piano digitale TEGIS linkato dalla pagina comunale del Piano, l'ordinanza sindacale sugli incendi boschivi 2026, il portale di allerta della Regione Puglia e la raccolta del Ministero della Salute sulle ondate di calore (entrambi bloccati da noi). Uno sotto soglia: i documenti della Prefettura sul PEE di uno stabilimento RIR. Testo estraibile accertato su una scheda TEGIS e sull'ordinanza; nessun altro formato accessibile accertato o dichiarato.",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "Ordinanza sindacale contro la pericolosita' degli incendi boschivi 2026, pubblicata con un avviso del comune: nella v0.3.3 citata in nota fra le notizie su ordinanze antincendio, non registrata.",
+      "effetto": "Nuovo artefatto sopra soglia (comune, ordinanza con prescrizioni), testo estraibile si, disabilita' non nominata."
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "Link della pagina comunale 'Allerta meteo' ai messaggi di allerta della Protezione civile regionale: non registrato nella v0.3.3.",
+      "effetto": "Nuovo artefatto sopra soglia (altro_ente: Regione Puglia), bloccato da noi; aggiunto a sistemi_allerta."
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "Link della notizia 'Ondate di calore' alle pagine del Ministero della Salute: nella v0.3.3 in nota come link a un sistema di allerta di altro ente, non registrato.",
+      "effetto": "Nuovo artefatto sopra soglia (altro_ente: Ministero della Salute), bloccato da noi (validazione anti-bot); aggiunto a sistemi_allerta."
+    },
+    {
+      "regola": "v0.3.4-3, v0.3.4-8",
+      "che_cosa": "Documenti della Prefettura sul PEE Apulia Logistics pubblicati dalla pagina di protezione civile della Polizia Locale: nella v0.3.3 in da_verificare_umano senza codifica.",
+      "effetto": "Nuovo artefatto sotto soglia (registro tecnico), con dubbio; la voce di verifica resta."
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "Campo fmt_audiodescrizione assente.",
+      "effetto": "Aggiunto a ogni artefatto: n/a (nessun audiovisivo). Nessun formato 'dichiarato': nessuna affermazione di formati accessibili nei resoconti o nelle pagine."
+    },
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "Ricontrollo degli audiovisivi di crisi e Covid: nessuno del comune nel dossier (i video sull'APP24 sono di emittenti locali).",
+      "effetto": "Nessuno."
+    }
+  ],
+  "errori_segnalati": [
+    {
+      "dove": "canali.note e artefatti (prima codifica)",
+      "che_cosa": "La prima codifica dichiara che nelle pagine attuali di protezione civile non ci sono materiali, ma la pagina comunale /-/piano-protezione-civile (HTTP 200, archiviata il 30/10/2026) linka il piano semplificato TEGIS con nove schede 'cosa fare'. Con la v0.3 avrebbero dovuto almeno comparire in note come materiale di altro ente; non sono menzionate."
+    },
+    {
+      "dove": "da_verificare_umano (prima codifica), sito della Polizia Locale",
+      "che_cosa": "La prima codifica cita solo il dominio bloccato poliziamunicipalebari.it, ma la sezione di protezione civile della Polizia Locale e' raggiungibile sul dominio comunale polizialocale.comune.bari.it (archivio d0fab81fa408), con due PDF di consultazione della popolazione sul Piano di emergenza esterna di uno stabilimento RIR. Non valutata: l'ho messa in da_verificare_umano senza ricodificarla."
+    },
+    {
+      "dove": "campo 'note' al primo livello (v0.3.3)",
+      "che_cosa": "Campo fuori schema: lo schema prevede le note solo in canali.note. Corretto: il testo e' stato spostato in canali.note e il campo tolto."
+    },
+    {
+      "dove": "pagina comunale 'Allerta meteo' (archivio f338a7660c8b), allegato 'Scenari di evento - Codice colore, criticita', effetti e danni' (archivio e91b899ac646)",
+      "che_cosa": "Documento caricato dal comune e mai registrato nelle codifiche precedenti. Dal titolo e dalla pagina elenca colori, scenari ed effetti, senza comportamenti: con le regole gia' vigenti sarebbe un artefatto sotto soglia (codici colore senza comportamenti). Non corretto: non e' fra i casi di correzione ammessi e non dipende dalle regole v0.3.4."
+    }
+  ],
+  "dubbi": [
+    {
+      "caso": "L'opuscolo 'Bari non rischia' e' distribuito 'nell'ambito della campagna nazionale Io Non Rischio' ma contiene il QR code dell'app comunale. Non so se sia un prodotto del Comune o il materiale nazionale con un'aggiunta. [Revisione] Con la v0.3.2-1 resta sopra soglia in entrambi i casi; resta indeciso solo il campo autore (comune o altro_ente).",
+      "frase_del_brief_insufficiente": "v0.3.2-1: «Registralo come artefatto con \"autore\": \"altro_ente\"»: non dice quale autore dare a un materiale nazionale personalizzato dal Comune (QR code proprio) e noto solo da resoconto."
+    },
+    {
+      "caso": "Tutti i materiali del Comune sono noti solo da resoconto: online non c'e' nulla di consultabile. L'esito E1 non distingue questo caso da quello di un comune che pubblica opuscoli scaricabili. [Revisione] Oggi l'unico materiale consultabile online e' di un fornitore (TEGIS).",
+      "frase_del_brief_insufficiente": "«Può essere sopra soglia se dal resoconto risultano le due condizioni»: e' applicabile, ma lascia uguali nell'esito un comune con materiali consultabili e uno con soli materiali distribuiti a mano."
+    },
+    {
+      "caso": "Le vecchie pagine di protezione civile (piano, Bariallerta, prevenzione) rispondono 404 dopo il rifacimento del portale. Le considero un fatto del comune (pagine rimosse) e non un limite nostro. [Revisione] Risolto dal chiarimento v0.3.1 sul 404.",
+      "frase_del_brief_insufficiente": "«Un blocco di robots.txt o un 403 sono un limite nostro, non del comune»: il brief non nomina il 404 di pagine linkate da terzi o da vecchi indici."
+    },
+    {
+      "caso": "App24 (gestita dal disaster manager che la presenta) e il piano digitale TEGIS sembrano componenti della stessa piattaforma (notizia di marzo 2026 'adottate nuove componenti della piattaforma TEGIS'), ma non ne ho la prova. Ho registrato le schede una volta sola, sul portale web, e non come contenuto d'app distinto.",
+      "frase_del_brief_insufficiente": "«Schede di autoprotezione consultabili nell'app in ogni momento ... sono un materiale; se non hai visto l'app, registrale con noto_da_resoconto: true»: non dice se registrarle a parte quando presumibilmente coincidono con schede gia' viste sul portale web dello stesso fornitore."
+    },
+    {
+      "caso": "Documenti della Prefettura sul piano di emergenza esterna di uno stabilimento RIR, che la pagina comunale presenta come informazione per 'rendere noti i comportamenti di autoprotezione', ma che sono uno stralcio del piano messo in consultazione.",
+      "frase_del_brief_insufficiente": "'un materiale scritto per tecnici o amministrazioni (documenti tecnici, piani, relazioni) resta sotto soglia anche se il comune lo linka': non dice come trattare lo stralcio di un piano pubblicato per la consultazione dei cittadini; registrato sotto soglia senza averlo aperto."
+    },
+    {
+      "caso": "Pagine del Ministero della Salute su bollettini e sistema di previsione del caldo, linkate dal comune, bloccate da una validazione anti-bot.",
+      "frase_del_brief_insufficiente": "'sopra soglia se l'etichetta basta a stabilirne la funzione' (artefatto attestato ma bloccato): le etichette nominano i bollettini e la 'prevenzione degli effetti del caldo', non consigli di comportamento; registrato sopra soglia per analogia con le home dei portali di allerta regionali."
+    },
+    {
+      "caso": "Ordinanza sugli incendi boschivi adottata 'in attuazione del Decreto del Presidente della Giunta Regionale' che dichiara il periodo di grave pericolosita'.",
+      "frase_del_brief_insufficiente": "'coproduzione_ente quando ... misure trasmesse dal comune ma decise da un altro ente': la Regione decide il periodo, il comune le misure; registrato autore comune."
+    }
+  ]
+}

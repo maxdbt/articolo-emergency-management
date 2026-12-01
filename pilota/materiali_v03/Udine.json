@@ -1,0 +1,73 @@
+{
+  "comune": "Udine", "protocollo": "v0.3.2", "codificatore": "claude-opus-5-5", "data": "2026-11-21",
+  "prelievi_aggiuntivi": 2,
+  "canali": {
+    "C1_sito": "parziale",
+    "C2_video": "esplorato",
+    "C4_allertamento": "nessun sistema comunale attestato",
+    "C7_motore": "esplorato",
+    "note": "Sito OpenCity. La pagina argomento Protezione civile elenca solo ufficio, sede, regolamento del gruppo volontari e due comunicati (piano 2026, nuova sede). Gli elenchi dei Servizi (categoria 'Giustizia e sicurezza pubblica', che dichiara di comprendere la Protezione civile) sono caricati in JavaScript e non leggibili; /Cerca risponde 410, /content/search escluso da robots.txt. Un codificatore precedente aveva gia' prelevato (20/11) Avvisi (5 pagine), Notizie (2), Comunicati (1) e l'articolo FriuliOggi sul tavolo SONAR-CITIES: letti dall'archivio, nessun materiale. Miei prelievi: pagina argomento Covid-19 (vuota) e elenco Servizi Giustizia e sicurezza pubblica (guscio JS)."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.youtube.com/watch?v=JNnbmdePGKY",
+      "provenienza": "canale YouTube ufficiale 'Comune Udine' (dossier C2)",
+      "canale": "C2",
+      "titolo": "Comunicazione Emergenza COVID-19 dei Servizi Sociali del Comune di Udine",
+      "data": "2020-04-23",
+      "tipo": "video",
+      "autore": "comune", "ente": "Comune di Udine", "delega": "n/a", "emergenza_sanitaria": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "video del comune sul proprio canale che informa la popolazione su come accedere ai servizi sociali durante l'emergenza Covid-19 (v0.3.2 punto 3)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Descrizione: 'Il Servizio Sociale non ha chiuso. Nel video: modalita' organizzative del servizio durante l'emergenza del Covid-19'"
+    },
+    {
+      "url": "https://www.comune.udine.it/Amministrazione-Trasparente/Interventi-straordinari-di-emergenza",
+      "provenienza": "Amministrazione Trasparente, sezione Interventi straordinari di emergenza (dossier C1)",
+      "canale": "C1",
+      "titolo": "Ordinanze sindacali contingibili e urgenti Covid-19 (2020)",
+      "data": "2020",
+      "tipo": "altro",
+      "autore": "comune", "ente": "Comune di Udine", "delega": "n/a", "emergenza_sanitaria": true,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "atti amministrativi (ordinanze) di registro tecnico-amministrativo, non materiali informativi; raggiungibili solo da Amministrazione Trasparente",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata", "contesto_trasparenza": true, "n_elementi": 9,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no",
+      "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "parziale", "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "Due ordinanze offerte anche come .doc: 'Scarica l'ordinanza in formato testo' (file 'ordinanzaSindacale3-accessibile.doc'); la n. 16 ha testo estratto in parte illeggibile (scansione)"
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [
+    {"url": "https://www.youtube.com/watch?v=ZCHq2vJwbN0", "ente": "ARLeF (Agenzia regionale per la lingua friulana), con l'Assessorato alla Protezione Civile", "formato": "videotutorial Covid in lingua friulana (sanificazione mascherine), ideato dai #volontaridivalore di Udine; trovato solo dalla ricerca, nessuna pagina del comune lo linka nel materiale visto"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.udine.it/Servizi/(view)/Giustizia+e+sicurezza+pubblica", "motivo": "categoria di servizi che dichiara di comprendere la Protezione civile; l'elenco dei servizi e' caricato in JavaScript e non e' leggibile con lo strumento (regola v0.3.2 n.7)"},
+    {"dove": "https://www.comune.udine.it/Argomenti/Diritto/Protezione-civile", "motivo": "verificare che la pagina argomento non carichi altri contenuti in JavaScript oltre a quelli letti (ufficio, sede, regolamento, due comunicati)"},
+    {"dove": "https://pianiemergenza.protezionecivile.fvg.it/municipalities/30129/sections/a_parte_generale", "motivo": "piano comunale sulla piattaforma regionale FVG (template): verificare se contiene una sezione di informazione alla popolazione e se il comune la promuove da una sua pagina; non aperta (fuori dal sito comunale, nessun link dal comune visto)"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Un solo artefatto sopra soglia: il video Covid-19 dei Servizi Sociali sul canale YouTube del comune. Il sito non offre materiali di autoprotezione propri; la pagina argomento Protezione civile contiene solo atti e comunicati istituzionali (piano 2026, nuova sede), che non sono artefatti. Una sezione (elenco Servizi) resta chiusa per JavaScript.",
+  "dubbi": [
+    {"caso": "Il video Covid dei Servizi Sociali informa sulle modalita' di accesso ai servizi durante l'emergenza, non su comportamenti di autoprotezione; l'ho messo sopra soglia per analogia con le conferenze del sindaco", "frase_del_brief_insufficiente": "I materiali rientrano, comprese le dirette e le conferenze stampa del sindaco rivolte alla popolazione."},
+    {"caso": "Ordinanze Covid con versione .doc dichiarata 'accessibile': atti, non materiali; non so se un atto che impone comportamenti alla popolazione vada registrato come artefatto sotto soglia o lasciato in note", "frase_del_brief_insufficiente": "sintesi di registro tecnico-amministrativo"}
+  ],
+  "note": "Non artefatti: comunicato 19/05/2026 sull'approvazione del Piano comunale di emergenza (annuncia esercitazioni con i cittadini, cartografie anche in pdf e cartaceo); comunicato sulla nuova sede della Protezione Civile; regolamento del Gruppo comunale volontari; notizia FriuliOggi 09/12/2025 sul tavolo di co-progettazione SONAR-CITIES (Universita' di Udine, Comune tra i partecipanti, con associazioni di persone cieche e disabili) che punta a 'strumenti di comunicazione inclusivi e accessibili' e 'sistemi di allerta accessibili': progetto in corso, nessun prodotto visto. Video 'NOALLASOLITUDINE' del canale comunale: servizi sociali per anziani, fuori dal perimetro di protezione civile."
+}

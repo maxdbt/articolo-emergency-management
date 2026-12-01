@@ -1,0 +1,22 @@
+{
+  "comune": "Isernia", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-16",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "Il nuovo sito WordPress comune.isernia.it (655 URL nelle sitemap archiviate) non ha alcuna pagina di protezione civile: nessuna unita organizzativa, nessun argomento, nessun servizio; la ricerca interna 'protezione civile' restituisce solo Servizio Civile Universale e Settore III Tecnico, 'allerta' zero risultati. Il link «Piano comunale di Protezione Civile» verso www.comune.isernia.it/it/page/... risponde 404 (fatto del comune, rifacimento del sito). La stessa pagina sopravvive sul vecchio portale Municipium all'host pagamenti.comune.isernia.it: e la pagina di atterraggio del piano (6 allegati del 04-04-2025: parti A/B/C, procedure, aree di attesa e loro caratteristiche) con il numero di reperibilita comunale e il link al portale regionale; non e un artefatto e gli allegati sono tecnici/cartografici (non scaricati). C7: i risultati su sordita ed emergenza riguardano un seminario sull'app 112 Where Are U tenuto a Isernia da Emergenza Sordi APS con patrocinio della Regione Molise (non del comune; formazione degli operatori NUE 112 e incontro pubblico con interprete LIS); il Vademecum di protezione civile e della Prefettura; 'Cosa fare in caso di... Terremoto' e su procivisernia.it, sito dell'associazione ANVVFC Isernia Odv, non del comune. C2: canale YouTube del comune con 247 video, tutti fuori tema; gli altri video sono di TV locali e associazioni (servizi su settimane della protezione civile, esercitazioni della Prefettura)."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [
+    {"url": "https://www.emergenzasordi.org/it/news/133650/seminario-su-app-112-where-are-u-ad-isernia-regione-molise-il-16-maggio-2026", "ente": "Emergenza Sordi APS (patrocinio Regione Molise)", "formato": "Seminario pubblico a Isernia con interprete LIS sull'app 112 Where Are U; video di presentazione sul canale dell'associazione (traccia di sottotitoli assente). Evento, non materiale del comune."}
+  ],
+  "da_verificare_umano": [],
+  "esito": "E3_assenza_documentata",
+  "motivazione_esito": "Sito esplorato (sitemap del nuovo sito, ricerca interna, vecchio portale Municipium), ricerca su motore eseguita, canale YouTube del comune letto: nessun materiale informativo di protezione civile del comune e nessun sistema di allertamento comunale. L'unico contenuto di protezione civile e la pagina di atterraggio del piano, che non e un artefatto, e dal nuovo sito vi si arriva solo con un link rotto (404).",
+  "dubbi": [
+    {"caso": "La pagina del piano non e piu raggiungibile dal sito attuale (404) ma esiste ancora su un host secondario del vecchio portale (pagamenti.comune.isernia.it). Non incide sull'esito perche non e un artefatto, ma il brief non dice come trattare un contenuto sopravvissuto su un host legacy non piu linkato.", "frase_del_brief_insufficiente": "Pagina che risponde 404 dopo un rifacimento del sito: e un fatto del comune (il materiale non e piu raggiungibile), non un limite nostro."}
+  ]
+}

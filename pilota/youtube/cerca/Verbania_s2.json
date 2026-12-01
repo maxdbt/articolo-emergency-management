@@ -1,0 +1,56 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "L4P1O4a2IdDHoKh44YcKtx8nUDk",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 1,
+  "resultsPerPage": 1
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "CoHacYIaGZDIV3TH1wXyL9-agqA",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "2prukd2PiQ4"
+   },
+   "snippet": {
+    "publishedAt": "2022-04-03T09:22:25Z",
+    "channelId": "UCA97hGD0SHQNIvXK8aEpxrw",
+    "title": "Ucraina, la polizia aiuta un gruppo di profughi sordomuti in A21",
+    "description": "Ucraina, la polizia aiuta un gruppo di profughi sordomuti in A21 Avevano difficoltà a contattare i parenti residenti in Italia (Milano).",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/2prukd2PiQ4/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/2prukd2PiQ4/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/2prukd2PiQ4/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/2prukd2PiQ4/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/2prukd2PiQ4/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "alanews",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-04-03T09:22:25Z"
+   }
+  }
+ ],
+ "query": "Verbania protezione civile LIS lingua dei segni"
+}

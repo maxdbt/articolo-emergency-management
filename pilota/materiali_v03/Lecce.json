@@ -1,0 +1,86 @@
+{
+  "comune": "Lecce", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-16",
+  "prelievi_aggiuntivi": 9,
+  "canali": {"C1_sito": "parziale", "C2_video": "esplorato", "C4_allertamento": "esplorato", "C7_motore": "esplorato",
+    "note": "www.comune.lecce.it non raggiungibile per un limite nostro: robots.txt non verificabile nel dossier (timeout, 15 richieste non fatte) e di nuovo BLOCCATO al mio tentativo (HTTP 502 sul robots.txt); non cercate altre vie. Non visti quindi: pagina Ufficio Protezione Civile, notizia 'Io non rischio 2024', notizia 'Covid-19: servizio di assistenza per persone sorde e mute', piano 2020 e delibere. Aperto invece il portale di protezione civile comunale lecce.infoalert365.it ('Città di Lecce - Settore Polizia Locale e Protezione Civile', trovato da C7, chiarimento v0.3.1): sezioni Piano di emergenza, Rischi, Autoprotezione, Numeri utili, Installazione WebApp, pagina infoALERT365. Sulla home un video antincendio (antincendio-regione-puglia.mp4) di Regione Puglia, e la pagina Ondate di calore rimanda all'opuscolo del Ministero della Salute: materiali di altri enti, non artefatti del comune. Le pagine di allerta quotidiane del portale (stato di allerta + link 'Consulta le norme di autoprotezione') sono contenuto del sistema. YouTube: canali 'Comune di Lecce' (1000 video letti) e 'Ufficio stampa Comune di Lecce' tutti fuori tema; video sul tema solo di emittenti e del Coordinamento provinciale volontariato (non comune). Altri risultati C7 (cvpc.lecce.it 'Progetto PIS emergenza freddo', piano Emergenza Caldo 2026 su testate locali) non sono materiali del comune o sono servizi assistenziali."
+  },
+  "artefatti": [
+    {
+      "url": "https://lecce.infoalert365.it/autoprotezione/",
+      "provenienza": "portale di protezione civile comunale InfoALERT365 LECCE, menu 'Autoprotezione'",
+      "canale": "C7", "titolo": "Autoprotezione (schede di norme di comportamento per rischio)", "data": "non indicata",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Pagine del portale comunale di protezione civile con norme di comportamento per rischio (meteo, neve, ondate di calore, vento, nebbia, temporali, idrogeologico, alluvioni, frane, crisi idrica, incendi boschivi e domestici, incidente industriale, terremoto, black out, epidemie). Contenuti dichiaratamente tratti da DGR Puglia 1571/2017 e da pubblicazioni DPC, ma riorganizzati e pubblicati dal comune nel proprio portale.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 17,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Le norme o misure di autoprotezione indicano i comportamenti corretti che il singolo cittadino deve tenere per prevenire o ridurre i danni...' Lette per intero solo la pagina indice e in parte la scheda Terremoto."
+    },
+    {
+      "url": "https://lecce.infoalert365.it/autoprotezione/assistenza-ai-disabili/",
+      "provenienza": "portale InfoALERT365 LECCE, Autoprotezione > Assistenza in emergenza a persone disabili (con sottopagine Disabile motorio, sensoriale, cognitivo)",
+      "canale": "C7", "titolo": "Assistenza ai disabili", "data": "non indicata",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Schede di comportamento per i cittadini su come prestare assistenza a persone con disabilità in emergenza, nella sezione Autoprotezione del portale comunale. Registrate a parte perché nominano la disabilità e hanno orientamento proprio.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "'Prestare assistenza ai disabili in situazioni di emergenza richiede alcuni accorgimenti particolari... Se persone disabili vivono con te e la tua famiglia: ... Provvedi ad installare segnali di allarme – acustici, ottici, meccanici, tattili...'; scheda Disabile sensoriale: 'Facilita la lettura labiale...', 'Annuncia la tua presenza e parla con voce distinta.' Lette la pagina principale e la sottopagina sensoriale; motoria e cognitiva non aperte (formati per queste da intendere non accertati)."
+    },
+    {
+      "url": "https://lecce.infoalert365.it/installazione-webapp/",
+      "provenienza": "portale InfoALERT365 LECCE, link 'installazione-webapp' dalla home",
+      "canale": "C7", "titolo": "Installazione della WebApp", "data": "non indicata",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Spiega ai cittadini come installare e usare il sistema InfoALERT365 su smartphone e tablet (prodotto che spiega come usare un sistema di allerta).",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'È possibile installare la Web App InfoALERT365 LECCE su qualsiasi smartphone o tablet... Cliccare sul pulsante Menu e poi su Aggiungi alla homescreen'"
+    },
+    {
+      "url": "https://lecce.infoalert365.it/rischi/",
+      "provenienza": "portale InfoALERT365 LECCE, menu 'Rischi'",
+      "canale": "C7", "titolo": "Rischi (scenari di rischio dal piano comunale)", "data": "non indicata",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "Estratto degli scenari del piano in registro tecnico (definizioni da Direttiva PCM 27/02/2004, scenari di evento e di rischio, stabilimenti RIR): sintesi tecnico-amministrativa, non norme di comportamento.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Con il termine Scenario di evento si intende l'evoluzione nello spazio e nel tempo del solo evento prefigurato...'"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "infoALERT365 LECCE (web app) + Canale Telegram Polizia Locale Lecce", "url": "https://lecce.infoalert365.it/infoalert365/",
+     "canali": ["app", "telegram"],
+     "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "'infoALERT365 è una Web App... pubblica, quotidianamente... Dei Messaggi di Allerta alla popolazione'; 'Il Cittadino può ricevere le informazioni di protezione civile riguardanti i messaggi di allerta... unendosi al Canale Telegram Polizia Locale Lecce Channel.' Nessun riferimento a persone con disabilità sensoriale o motoria nel testo letto."}
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.lecce.it/aree-tematiche/uffici-comunali/ufficio-protezione-civile (e notizie collegate)", "motivo": "Sito comunale non verificabile per robots.txt irraggiungibile (502/timeout): possibili materiali sul sito istituzionale non visti, tra cui la notizia 'Covid-19: servizio di assistenza per persone sorde e mute' e la campagna Io non rischio 2024."},
+    {"dove": "https://lecce.infoalert365.it/autoprotezione/ (17 schede)", "motivo": "Schede lette solo in minima parte: verificare se nominano la disabilità (es. nelle schede terremoto, incendio, black out) e se contengono immagini con informazioni essenziali."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Sul portale comunale di protezione civile InfoALERT365 LECCE: schede di autoprotezione per 17 rischi, schede sull'assistenza alle persone con disabilità (4) e tutorial di installazione della web app di allerta, tutti sopra soglia; sezione Rischi sotto soglia. Il sito istituzionale www.comune.lecce.it resta non verificato per un limite nostro. Nessun formato accessibile trovato.",
+  "dubbi": [
+    {"caso": "Il portale InfoALERT365 è una piattaforma di un fornitore (3P LAB) intestata a 'Città di Lecce - Settore Polizia Locale e Protezione Civile', con contenuti di autoprotezione tratti da DGR regionale e DPC. L'ho trattato come contesto proprio del comune e le schede come artefatti del comune, non come template regionale o materiale DPC ospitato.", "frase_del_brief_insufficiente": "materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina"},
+    {"caso": "Il portale è stato trovato tramite C7 e il sito istituzionale (da cui si potrebbe verificare il link al portale) è bloccato: ho indicato canale 'C7' per gli artefatti, ma sono pagine di un dominio comunale dedicato.", "frase_del_brief_insufficiente": "\"canale\": \"C1|C2|C7\""}
+  ]
+}

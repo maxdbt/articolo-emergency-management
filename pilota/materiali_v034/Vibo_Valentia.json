@@ -1,0 +1,253 @@
+{
+ "comune": "Vibo Valentia",
+ "protocollo": "v0.3.4",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-12-01",
+ "prelievi_aggiuntivi": 18,
+ "canali": {
+  "C1_sito": "parziale",
+  "C2_video": "esplorato",
+  "C4_allertamento": "parziale",
+  "C7_motore": "esplorato",
+  "note": "Sito io-comune (Volto): le pagine sono rese lato server ma gli elenchi sono caricati in JavaScript. La pagina 'Argomenti / Protezione civile' (aperta nel dossier) mostra i blocchi Novita', Uffici, Servizi, Documenti vuoti; anche gli elenchi di 'Regolamenti' e 'Documenti tecnici di supporto' risultano vuoti. Compensato in parte con la Mappa del sito (/sitemap, resa lato server: 1303 URL, completa per notizie/avvisi/comunicati ma ferma al terzo livello per documenti e servizi). Dalle notizie: avvisi di allerta meteo con chiusure e obblighi (contenuto del sistema di allerta), avvisi di carenza o sospensione idrica di servizio (Sorical) senza regole di risparmio, ordinanza di non potabilita' 2025, avviso sul Piano di emergenza esterna Meridionale Petroli 2026 con allegato solo in ZIP (non aperto: archivio e documento tecnico), questionario del progetto PRIN 'Refocusing' sulla percezione del rischio (partecipativo, non informativo), notizia di chiusura del progetto. Cartografia del Piano comunale di emergenza 2023 in 'Regolamenti': tavole tecniche, non artefatti. C2: canale YouTube 'Comune di Vibo Valentia', 46 video, tutti fuori tema; i video su Io non rischio a Vibo (2017) sono di testate e la campagna risulta delle associazioni di volontariato (Augustus), non del comune. C7: articolo ANSA sull'attivazione del COC per l'emergenza idrica (maggio 2026) bloccato da robots.txt. Revisione v0.3.4: dalla Mappa del sito gia' archiviata individuate decine di ordinanze pubblicate fra Notizie, Comunicati e Avvisi; 5 prelievi su pagine di ordinanze (ordigno bellico 2026, n. 42/2024 petardi, n. 53/2025 evacuazione, chiusura di una scuola per disinfestazione, n. 5/2025 chiusura scuole per maltempo). Le pagine mostrano solo il testo riassuntivo; gli allegati non sono visibili nella copia lato server."
+ },
+ "artefatti": [
+  {
+   "url": "https://www.comune.vibovalentia.vv.it/novita/comunicati/ordinanza-sindacale-acqua",
+   "provenienza": "Novita' > Comunicati (archivio del dossier)",
+   "canale": "C1",
+   "titolo": "Ordinanza del Sindaco n. 4 del 17/01/2025: divieto di utilizzo dell'acqua per scopi potabili e per il consumo umano (Vibo Centro)",
+   "data": "2025-01-17",
+   "tipo": "altro",
+   "autore": "comune",
+   "ente": "Comune di Vibo Valentia",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "ordinanza con prescrizioni",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "no",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "no",
+   "fmt_caa": "no",
+   "fmt_braille_audio": "no",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "no",
+   "disabilita_nominata": "no",
+   "orientamento": [],
+   "evidenza": "«l'acqua non può essere utilizzata per: uso alimentare, l'igiene della persona, igiene orale, lavaggio oggetti per l'infanzia ... l'acqua può essere usata per la pulizia della casa»"
+  },
+  {
+   "url": "https://www.comune.vibovalentia.vv.it/novita/notizie/allerta-meteo-per-venerdi-6-febbraio-chiusura-per-scuole-parchi-e-cimiteri",
+   "provenienza": "Novita' > Notizie; le altre due dalla Mappa del sito (non aperte)",
+   "canale": "C1",
+   "titolo": "Ordinanze sindacali per allerta meteo con chiusura di scuole, parchi e cimiteri e obblighi per i cittadini (6 febbraio 2026; 21 gennaio e 16 marzo, dai titoli)",
+   "data": "2026",
+   "tipo": "altro",
+   "autore": "comune",
+   "ente": "Comune di Vibo Valentia",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "ordinanza con prescrizioni",
+   "noto_da_resoconto": true,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 3,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "notizia 05/02/2026: «il sindaco ha firmato l'ordinanza ... Divieto di accesso a parchi e giardini non recintati ... Obbligo per i cittadini di mettere in sicurezza oggetti esposti all'esterno»; ordinanze note dalle notizie, testi non visti"
+  },
+  {
+   "url": "https://www.comune.vibovalentia.vv.it/novita/notizie/ordinanza-del-sindaco-n-53-del-09-07-2025-di-evacuazione-temporanea-via-cordopatri",
+   "provenienza": "Novita' > Notizie; prelievo v0.3.4 (la revoca n. 54 dalla Mappa del sito)",
+   "canale": "C1",
+   "titolo": "Ordinanza del Sindaco n. 53 del 09/07/2025 di evacuazione temporanea di via Cordopatri per la rottura di una condotta del gas, e revoca n. 54 del 10/07/2025",
+   "data": "2025-07-09",
+   "tipo": "altro",
+   "autore": "comune",
+   "ente": "Comune di Vibo Valentia",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "ordinanza con prescrizioni",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 2,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«Evacuazione temporanea di Via Cordopatri a seguito della rottura accidentale di una condotta del gas – Misure urgenti per la tutela della pubblica incolumità»; dispositivo non visibile nella pagina"
+  },
+  {
+   "url": "https://www.comune.vibovalentia.vv.it/novita/notizie/ordinanza-contingibile-ed-urgente-per-operazioni-di-bonifica-di-ordigno-bellico-rinvenuto-nel-comune-di-vibo-valentia-frazione-marina",
+   "provenienza": "Novita' > Notizie; prelievo v0.3.4",
+   "canale": "C1",
+   "titolo": "Ordinanza contingibile ed urgente per operazioni di bonifica di ordigno bellico rinvenuto a Vibo Marina",
+   "data": "2026-07-21",
+   "tipo": "altro",
+   "autore": "comune",
+   "ente": "Comune di Vibo Valentia",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "ordinanza con prescrizioni",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_audiodescrizione": "n/a",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "pagina con il solo titolo dell'ordinanza; prescrizioni (evacuazione, divieti) non visibili nella copia lato server"
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "Avvisi di allerta meteo pubblicati sul sito e sui canali ufficiali Telegram e WhatsApp del Comune",
+   "url": "https://www.comune.vibovalentia.vv.it/novita/notizie/allerta-meteo-per-venerdi-6-febbraio-chiusura-per-scuole-parchi-e-cimiteri",
+   "canali": [
+    "telegram",
+    "app",
+    "web"
+   ],
+   "direzione": "ente_cittadino",
+   "attenzione_mobilita": "no",
+   "attenzione_sensoriale": "no",
+   "evidenza": "Notizia 05/02/2026: allerta ARANCIONE, chiusura scuole, parchi e cimiteri, 'Obbligo per i cittadini di mettere in sicurezza oggetti esposti all'esterno ... Si invita la popolazione alla massima prudenza e a seguire gli aggiornamenti ufficiali del Comune'. Nel footer i link al 'Canale Telegram ufficiale' e al 'Canale WhatsApp ufficiale' del Comune (canali generici, non di protezione civile; non aperti). Nessuna dichiarazione per persone sorde o cieche. Il canale WhatsApp ufficiale e' codificato come 'app'."
+  }
+ ],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.comune.vibovalentia.vv.it/argomenti/protezione-civile",
+   "motivo": "Sezione di protezione civile del sito: i blocchi Novita', Servizi e Documenti sono caricati in JavaScript e risultano vuoti nella copia lato server; verificare se elencano materiali informativi."
+  },
+  {
+   "dove": "https://www.comune.vibovalentia.vv.it/amministrazione/documenti-e-dati/atti-normativi/regolamenti",
+   "motivo": "Elenco dei documenti caricato in JavaScript (vuoto per lo strumento): verificare se oltre alla cartografia del Piano 2023 ci sono documenti per la popolazione."
+  },
+  {
+   "dove": "https://www.ansa.it/calabria/notizie/2026/05/15/emergenza-idrica-a-vibo-valentia-attivato-il-centro-operativo-comunale_4c8243bf-a00d-4954-9340-449b7e93bb66.html",
+   "motivo": "Emergenza idrica con COC attivato (maggio 2026), notizia bloccata da robots.txt: verificare se il comune ha diffuso regole per il risparmio d'acqua o indicazioni alla popolazione (nel sito non trovate)."
+  },
+  {
+   "dove": "https://www.comune.vibovalentia.vv.it/novita/avvisi/piano-di-emergenza-esterna-meridionale-petroli-s-r-l-via-amerigo-vespucci-n-65-vibo-valentia-frazione-marina-vv-codice-univoco-dt004-edizione-2026/documenti-allegati",
+   "motivo": "Allegato ALLEGATIALPEE.zip non aperto (archivio): verificare se contiene una scheda di informazione alla popolazione proposta dal comune."
+  },
+  {
+   "dove": "https://www.comune.vibovalentia.vv.it/novita/notizie/ordinanza-contingibile-ed-urgente-per-operazioni-di-bonifica-di-ordigno-bellico-rinvenuto-nel-comune-di-vibo-valentia-frazione-marina ; https://www.comune.vibovalentia.vv.it/novita/notizie/ordinanza-del-sindaco-n-53-del-09-07-2025-di-evacuazione-temporanea-via-cordopatri",
+   "motivo": "ordinanze per ordigno bellico ed evacuazione registrate dal titolo: verificare nell'allegato le prescrizioni ai cittadini e i formati"
+  },
+  {
+   "dove": "https://www.comune.vibovalentia.vv.it/sitemap",
+   "motivo": "ordinanze pubblicate con titolo solo numerico, non aperte per il tetto di prelievi (n. 17, 19, 20/2025; n. 22, 26, 28, 37, 43, 44/2024; n. 40 e 85/2025; ordinanza contingibile ed urgente-1; ordinanza sindacale-1; comunicato «Acqua, migliorano i parametri»): verificare se riguardano emergenze del perimetro (acqua potabile, incendi, maltempo)"
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "esito_precedente": "E4_non_verificabile",
+ "motivazione_esito": "4 artefatti sopra soglia, tutti ordinanze del comune con prescrizioni ai cittadini pubblicate fra Notizie e Comunicati (v0.3.4-7): divieto di uso potabile dell'acqua (n. 4/2025), tre ordinanze per allerta meteo con chiusura di parchi e obblighi, evacuazione di via Cordopatri (con revoca), bonifica di un ordigno bellico. Nessun materiale informativo o di autoprotezione; formati accessibili non presenti o non accertati. La sezione Protezione civile e gli elenchi dei documenti restano in JavaScript (limite nostro, in da_verificare_umano).",
+ "dubbi": [
+  {
+   "caso": "Notizie sugli avvisi di allerta meteo che riportano l'ordinanza del sindaco con divieti e obblighi per i cittadini: nella v0.3.3 erano contenuto del sistema di allerta; ora le ho registrate come ordinanze con prescrizioni note dalle notizie (noto_da_resoconto), lasciando anche il sistema",
+   "frase_del_brief_insufficiente": "le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza"
+  },
+  {
+   "caso": "Ordinanze che chiudono solo le scuole per maltempo (n. 5/2025, 16 maggio, «Ordinanza sindacale - Scuole»): non le ho registrate, perche' dispongono una chiusura senza indicazioni di comportamento ai cittadini; quelle che chiudono anche parchi e cimiteri si'",
+   "frase_del_brief_insufficiente": "le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza"
+  },
+  {
+   "caso": "Ordinanza per la bonifica di un ordigno bellico: la pagina ne mostra solo il titolo; l'ho registrata sopra soglia perche' gli ordigni sono nel perimetro e un'ordinanza di bonifica dispone di norma evacuazioni, ma le prescrizioni non le ho viste",
+   "frase_del_brief_insufficiente": "Cerca nel dossier e nell'archivio le ordinanze con prescrizioni ai cittadini in un'emergenza (caldo, acqua potabile, incendi, aria, arbovirosi, animali, ordigni)"
+  },
+  {
+   "caso": "Evacuazione di una via per la rottura di una condotta del gas: emergenza locale non elencata fra quelle del perimetro; l'ho registrata come ordinanza con prescrizioni",
+   "frase_del_brief_insufficiente": "Cerca nel dossier e nell'archivio le ordinanze con prescrizioni ai cittadini in un'emergenza (caldo, acqua potabile, incendi, aria, arbovirosi, animali, ordigni)"
+  },
+  {
+   "caso": "Questionario del progetto PRIN Refocusing linkato da una notizia comunale: il link porta a un modulo di indagine, non a un sito con materiali per i cittadini; non l'ho registrato",
+   "frase_del_brief_insufficiente": "i link fatti per un altro scopo (per esempio un questionario)."
+  }
+ ],
+ "revisione_di": "v0.3.3",
+ "modifiche_revisione": [
+  {
+   "regola": "v0.3.4-1, v0.3.4-2",
+   "che_cosa": "nessun audiovisivo con comunicazione_di_crisi o emergenza_sanitaria; il canale comunale non ha video in tema e quelli sulle emergenze sono di testate",
+   "effetto": "nessuno"
+  },
+  {
+   "regola": "v0.3.4-3",
+   "che_cosa": "cercati i link del comune verso siti di altri enti: solo la home della Regione Calabria nell'intestazione (istituzionale) e il questionario del progetto Refocusing (modulo d'indagine, vedi dubbi)",
+   "effetto": "nessun artefatto aggiunto"
+  },
+  {
+   "regola": "v0.3.4-7",
+   "che_cosa": "cercate nella Mappa del sito e nell'archivio le ordinanze con prescrizioni ai cittadini in un'emergenza: registrate la n. 4/2025 di non potabilita' dell'acqua, tre ordinanze per allerta meteo con chiusura di parchi e obblighi, l'evacuazione di via Cordopatri (n. 53 e revoca n. 54/2025) e la bonifica di un ordigno bellico (2026). Escluse quelle su petardi, balneazione, disinfestazione di una scuola e chiusure delle sole scuole; quelle con oggetto non leggibile in da_verificare_umano",
+   "effetto": "+4 artefatti sopra soglia (7 ordinanze); 5 prelievi"
+  },
+  {
+   "regola": "v0.3.4-4, v0.3.4-5, v0.3.4-6, v0.3.4-8, v0.3.4-9",
+   "che_cosa": "nessun materiale sull'aria; fmt_audiodescrizione n/a sui nuovi artefatti (nessun audiovisivo); nessun formato dichiarato; nessuna attribuzione ad altri enti; nessuna emergenza sanitaria umana",
+   "effetto": "nessun formato accessibile guadagnato"
+  },
+  {
+   "regola": "v0.3.2-6, v0.3.3-2",
+   "che_cosa": "esito ricalcolato: 4 artefatti sopra soglia",
+   "effetto": "da E4 a E1"
+  }
+ ],
+ "errori_segnalati": [
+  {
+   "dove": "sistemi_allerta, 'Avvisi di allerta meteo ...'",
+   "che_cosa": "canali conteneva 'altro: whatsapp, sito web', valore fuori dalla lista dello schema: riportato a ['telegram','app','web'] (WhatsApp come app)"
+  }
+ ]
+}

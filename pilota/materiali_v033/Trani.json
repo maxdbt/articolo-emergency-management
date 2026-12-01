@@ -1,0 +1,183 @@
+{
+ "comune": "Trani",
+ "protocollo": "v0.3.3",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-24",
+ "revisione_di": "v0.3.2",
+ "prelievi_aggiuntivi": 3,
+ "canali": {
+  "C1_sito": "parziale",
+  "C2_video": "esplorato",
+  "C4_allertamento": "esplorato",
+  "C7_motore": "esplorato",
+  "note": "Sito Municipium leggibile: argomenti 'Protezione civile' e 'Risposta alle emergenze', Ufficio Protezione Civile, pagina del Piano 2022 aperti; contengono solo l'ordinanza antincendio, i servizi di iscrizione/cancellazione volontari e il piano. La ricerca interna del sito carica i risultati in JavaScript (non interrogata). Due pagine rispondono HTTP 410 (notizia 'Io non rischio: anche a Trani buone pratiche di protezione civile' e vecchia pagina Ufficio Protezione Civile): fatto del comune, materiale non piu raggiungibile; la notizia riguardava comunque un evento di piazza. Canale YouTube ufficiale 'Citta di Trani': 231 video, nessuno sul tema. La notizia comunale sul piano emergenza freddo cita 'materiale informativo' in possesso dei medici di base per segnalare casi: destinato a professionisti, non registrato. Il Piano 2022 (PDF su S3 Municipium) non e stato aperto: e il piano, non un materiale."
+ },
+ "artefatti": [
+  {
+   "url": "",
+   "provenienza": "comunicato del Comune di Trani riportato da https://www.traniviva.it/notizie/il-piano-di-protezione-civile-della-citta-di-trani-ora-e-digitalizzato/ (12/12/2024)",
+   "canale": "C7",
+   "titolo": "Piano di protezione civile digitalizzato consultabile da smartphone tramite QR code (piattaforma TEGIS): sezione 'Cosa fare a seconda del tipo di rischio'",
+   "data": "2024-12-12",
+   "tipo": "altro",
+   "autore": "comune",
+   "ente": "Comune di Trani - Comando di Polizia Locale (piattaforma TEGIS)",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "dal resoconto: consultazione per i cittadini con indicazioni su cosa fare per tipo di rischio, QR code distribuito in scuole, uffici comunali e punti di ritrovo",
+   "noto_da_resoconto": true,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "'ogni cittadino con il proprio smartphone, inquadrando il QRcode (disponibile in allegato e che sara in distribuzione nelle scuole, negli uffici comunali ed in altri punti di ritrovo) puo prendere visione del piano ... Cosa fare a seconda del tipo di rischio'. URL della piattaforma non individuato."
+  },
+  {
+   "url": "https://www.comune.trani.bt.it/it/news/piano-emergenza-caldo-2026-trani-e-bisceglie-subito-in-campo",
+   "provenienza": "notizia del Comune di Trani (Ufficio di Piano - PON Inclusione), 25/06/2026",
+   "canale": "C1",
+   "titolo": "Materiale informativo del Piano Emergenza Caldo 2026 distribuito nei presidi straordinari (gazebo)",
+   "data": "2026-06-25",
+   "tipo": "altro",
+   "autore": "intercomunale",
+   "ente": "Ambito territoriale Trani-Bisceglie - Pronto Intervento Sociale (gestito da RTI di cooperative)",
+   "delega": "si",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "dal resoconto: materiale per 'sensibilizzare, prevenire e informare le fasce piu vulnerabili' sui rischi del caldo, distribuito ai cittadini in presidi pubblici",
+   "noto_da_resoconto": true,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "'Non mancheranno i presidi straordinari nei luoghi piu frequenti e sensibili di ogni Comune. Qui, attraverso l'utilizzo di gazebo e materiale informativo, cercheremo di sensibilizzare, prevenire e informare le fasce piu vulnerabili nel mese di luglio'. La notizia nomina 'anziani ... non autosufficienti' e 'fragilita estrema', ma il materiale non e visto."
+  },
+  {
+   "url": "https://trani-api.municipiumapp.it/s3/7382/allegati/ord_00013_03-06-2026.pdf",
+   "provenienza": "https://www.comune.trani.bt.it/it/news/prevenzione-incendi-firmata-l-annuale-ordinanza",
+   "canale": "C1",
+   "titolo": "Ordinanza prevenzione incendi 2026",
+   "data": "2026-06-03",
+   "tipo": "altro",
+   "autore": "comune",
+   "ente": "Comune di Trani",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "sintesi di registro tecnico-amministrativo (ordinanza: obblighi di pulizia dei terreni incolti)",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "Notizia: 'Prevenzione incendi, firmata l'annuale ordinanza - Intervento su terreni incolti entro il 15 giugno'. PDF non aperto (testo_estraibile non rilevato, posto n/a)."
+  }
+ ],
+ "sistemi_allerta": [],
+ "altri_enti_accessibili": [
+  {
+   "url": "https://www.youtube.com/watch?v=vROj918xwxo",
+   "ente": "ANPAS (campagna Io non rischio)",
+   "formato": "video 'Io non rischio alluvione in LIS'; trovato solo dalla ricerca video, non linkato dal comune"
+  }
+ ],
+ "da_verificare_umano": [
+  {
+   "dove": "piattaforma TEGIS del piano digitalizzato (URL dietro QR code, non individuato)",
+   "motivo": "verificare la sezione 'Cosa fare' per rischio, se nomina disabilita e se offre formati accessibili"
+  },
+  {
+   "dove": "https://www.comune.trani.bt.it/it/search?q=protezione+civile",
+   "motivo": "la ricerca interna carica i risultati in JavaScript: non interrogata (regola v0.3.2 n. 7); verificare notizie comunali su piano digitale, Io non rischio, ondate di calore"
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "esito_precedente": "E1_sopra_soglia",
+ "motivazione_esito": "Due materiali sopra soglia noti da resoconto del comune: il piano digitalizzato con sezione 'Cosa fare a seconda del tipo di rischio', distribuito tramite QR code, e il materiale informativo sul caldo distribuito dal Pronto Intervento Sociale d'ambito. Nessun materiale sopra soglia visto direttamente; nessun sistema di allertamento comunale individuato. Revisione v0.3.3: nessun cambiamento; nessun materiale di altro ente linkato da pagine comunali raggiungibili (la notizia su Io non rischio risponde 410), nessuna comunicazione audiovisiva di crisi del comune, nessun materiale comunale su crisi idrica, ordigni, aria o animali nel dossier.",
+ "dubbi": [
+  {
+   "caso": "La notizia comunale 'Io non rischio: anche a Trani buone pratiche' risponde 410: non registrata come proposta attiva di un materiale di altro ente, perche la notizia non c'e piu e riguardava un evento",
+   "frase_del_brief_insufficiente": "Pagina che risponde 404 dopo un rifacimento del sito: è un fatto del comune (il materiale non è più raggiungibile), non un limite nostro."
+  },
+  {
+   "caso": "Materiale sul caldo del Pronto Intervento Sociale (servizio sociale d'ambito affidato a cooperative): codificato intercomunale con delega 'si'; non e chiaro se un servizio sociale rientri nel perimetro di protezione civile",
+   "frase_del_brief_insufficiente": "Le ondate di calore non sono «emergenza sanitaria» ai fini di questo campo: sono un rischio di protezione civile ordinario."
+  },
+  {
+   "caso": "Il piano digitalizzato TEGIS contiene anche il bollettino delle criticita e le aree di attesa: registrato come artefatto e non come sistema di allertamento, perche si consulta e non invia avvisi",
+   "frase_del_brief_insufficiente": "I sistemi di allertamento (SMS, app, chiamate automatiche, sirene, Telegram) non sono materiali"
+  },
+  {
+   "caso": "Il piano digitalizzato su piattaforma TEGIS (fornitore) contiene anche il bollettino delle criticita: lasciato autore comune perche la sezione 'Cosa fare' fa parte del piano del comune, ma se TEGIS fosse letto come portale di allerta di un fornitore adottato l'autore diventerebbe altro_ente (ente: TEGIS). Esito e soglia non cambiano.",
+   "frase_del_brief_insufficiente": "«Portali di allerta di un fornitore adottati dal comune ...: i loro contenuti sono proposti attivamente (autore: altro_ente, ente: il fornitore)»"
+  }
+ ],
+ "modifiche_revisione": [
+  {
+   "regola": "v0.3.3-1",
+   "che_cosa": "aggiunto comunicazione_di_crisi a tutti gli artefatti",
+   "effetto": "tutti false: il canale YouTube comunale (231 video) non ha video sul tema; nessuna diretta o videomessaggio del comune nel dossier"
+  },
+  {
+   "regola": "v0.3.2-1, v0.3.3-7",
+   "che_cosa": "ricontrollati materiali di altri enti (video ANPAS Io non rischio in LIS, pagine del Dipartimento)",
+   "effetto": "nessun cambiamento: emersi solo da ricerca, non linkati da pagine comunali; la notizia comunale su Io non rischio risponde 410"
+  },
+  {
+   "regola": "v0.3.3-3",
+   "che_cosa": "valutata la piattaforma TEGIS del piano digitalizzato",
+   "effetto": "lasciato autore comune, con dubbio"
+  },
+  {
+   "regola": "v0.3.2-4, v0.3.3-6",
+   "che_cosa": "materiale sul caldo rivolto alle fasce fragili",
+   "effetto": "nessun cambiamento: il materiale non e visto, disabilita_nominata resta non_accertato (la fragilita e nominata dalla notizia, non dal materiale)"
+  },
+  {
+   "regola": "v0.3.2-6, v0.3.3-2",
+   "che_cosa": "esito",
+   "effetto": "E1 confermato"
+  }
+ ],
+ "errori_segnalati": []
+}

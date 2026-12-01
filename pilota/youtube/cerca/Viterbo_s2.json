@@ -1,0 +1,100 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "b_G_SxI3kXtT9yMqv-PUDyDxwM8",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 2,
+  "resultsPerPage": 2
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "5u1l_nqyNuSSp3ncmaUFu1z1a20",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "4-E9vs-j3zI"
+   },
+   "snippet": {
+    "publishedAt": "2016-03-25T13:27:13Z",
+    "channelId": "UCCQygqTutREYU9AbTHfHhTw",
+    "title": "Punto Lis Protezione Civile del 27 marzo 2016",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/4-E9vs-j3zI/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/4-E9vs-j3zI/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/4-E9vs-j3zI/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/4-E9vs-j3zI/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/4-E9vs-j3zI/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Roma Capitale",
+    "liveBroadcastContent": "none",
+    "publishTime": "2016-03-25T13:27:13Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "j7T6KoMFwGxIn19TZIrHFtHFzzI",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "yPxlrWNGBu8"
+   },
+   "snippet": {
+    "publishedAt": "2022-07-30T20:06:51Z",
+    "channelId": "UCoTyFHIUmKwKuETAtbpwqrQ",
+    "title": "Live streaming Consiglio Comunale del 30 Luglio 2022",
+    "description": "",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/yPxlrWNGBu8/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/yPxlrWNGBu8/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/yPxlrWNGBu8/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/yPxlrWNGBu8/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/yPxlrWNGBu8/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Comune di Montalto di Castro",
+    "liveBroadcastContent": "none",
+    "publishTime": "2022-07-30T20:06:51Z"
+   }
+  }
+ ],
+ "query": "Viterbo protezione civile LIS lingua dei segni"
+}

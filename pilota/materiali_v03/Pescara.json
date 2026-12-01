@@ -1,0 +1,123 @@
+{
+  "comune": "Pescara", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-17",
+  "prelievi_aggiuntivi": 2,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "C1: 100 richieste (tetto raggiunto), ma tutte le pagine della sezione Approfondimenti > Protezione Civile e le novità del Servizio protezione civile risultano aperte e archiviate; lette dalle copie in archivio. Tre 404 su poliziamunicipale.comune.pescara.it (fatto del comune). C2: canale ufficiale 'Comune di Pescara' letto (1000 video, 998 fuori tema; i 2 rimasti riguardano il servizio di interpretariato LIS generale del comune, non la protezione civile). La pagina Rescue Net incorpora 7 video YouTube (UUOK7RCHO_Q, U_cAYDwVffk, XkjI_kbyJrE, efl8peDXmOc, fD_M7SmRUek, ryaQMsX-GaQ, xlflale1EyA) che NON compaiono nel dossier: metadati non disponibili, youtube non raggiungibile. C4: nessuna pagina di iscrizione a un sistema di allerta comunale trovata; la sintesi del piano cita SMS, mail e messaggi vocali; gli avvisi meteo e di ondata di calore sono pubblicati come novità sul sito. C7: 12 query eseguite. Prelievi: 2 (opuscolo ETR ANFFAS e PESCARA PROTOCOLS - FLOODS); le copie del codificatore precedente erano in archivio ma i PDF si possono leggere solo tramite lo strumento. La pagina 'Info Utili' rimanda solo a siti di altri enti (DPC, IT-alert, Io non rischio, INGV, Regione): non è un artefatto. Le pagine 'Protezione Civile in Italia - in Abruzzo', 'Il Gruppo Comunale', 'Piano Comunale Contesto Normativo', la pagina del Piano (allegati tecnici) e i comunicati su approvazione del piano ed esercitazioni non sono artefatti. I protocolli Kapakli (comune partner turco) ospitati sulla pagina Rescue Net non sono del comune. Il servizio SOS Sordi (app Municipium/Telegram della Polizia Locale) riguarda incidenti, buche e furti, non la protezione civile."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.pescara.it/approfondimenti/protezione-civile/il-piano-emergenziale/indicazioni-allerta-meteo/",
+      "provenienza": "dossier C1 (pagina senza segnali); testo letto dalla copia in archivio",
+      "canale": "C1", "titolo": "Indicazioni Allerta Meteo", "data": "2026-01-29",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "pagina della sezione Protezione Civile che indica, per ciascun codice colore (verde, giallo, arancione, rosso), come comportarsi; linkata anche dagli avvisi di allerta",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«IN CASO DI ALLERTA METEO SEGUIRE QUESTE INDICAZIONI: Codice Allerta / Come comportarsi ... ARANCIONE ... Non sostare in seminterrati e cantine»"
+    },
+    {
+      "url": "https://www.comune.pescara.it/novita/il-rischio-meteorologico/",
+      "provenienza": "dossier C1 (pagina senza segnali); testo letto dalla copia in archivio",
+      "canale": "C1", "titolo": "Il rischio meteorologico", "data": "scadenza 2026-12-31",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "pagina del Servizio protezione civile con schede 'cosa fare in caso di temporali e fulmini' e 'rovesci di pioggia e grandine' (prima, durante, all'aperto, in casa, in ambiente urbano); il testo appare ripreso dalle schede del Dipartimento (vedi dubbi)",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«COSA FARE IN CASO DI TEMPORALI E FULMINI ... All'aperto nessun luogo è sicuro, quindi la prima cosa da fare è raggiungere rapidamente un luogo chiuso»"
+    },
+    {
+      "url": "https://www.comune.pescara.it/approfondimenti/protezione-civile/il-piano-emergenziale/sintesi-piano-emergenziale/",
+      "provenienza": "dossier C1 (pagina senza segnali); testo letto dalla copia in archivio",
+      "canale": "C1", "titolo": "Sintesi Piano Emergenziale", "data": "2026-01-29",
+      "tipo": "pagina_web", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "sintesi di registro tecnico-amministrativo del piano 2020 (dati demografici, scenari, funzioni del COC, elenco aree); nessuna norma di comportamento, rinvia ai 'messaggi-tipo' del piano",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "no", "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "«Questa sintesi presenta in modo schematico ma esauriente il Piano Comunale di Protezione Civile ... analisi dei rischi, gestione delle allerte, modello di intervento e aree di emergenza»"
+    },
+    {
+      "url": "https://www.comune.pescara.it/approfondimenti/progetti-europei/rescue-net/",
+      "provenienza": "dossier C1 (pagina Rescue Net); video incorporati individuati nella copia in archivio, assenti dal dossier",
+      "canale": "C1", "titolo": "RESCUE NET – video di formazione (Introduction, Emergency risk, Heatwave, Floods, Earthquake, Floods Kapakli, Evaluation)", "data": "2026",
+      "tipo": "video", "autore": "coproduzione_associazione", "destinatario": "altro",
+      "sopra_soglia": "no", "motivo_soglia": "materiali per volontari e operatori di protezione civile: la pagina li chiama 'RESCUE NET training videos' e li affianca ai protocolli di attivazione dei volontari; prodotti con il partner Social Enterprise Puzzle (Grecia)",
+      "noto_da_resoconto": false, "raggiungibilita": "bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 7,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "«RESCUE NET developed inclusive emergency communication protocols, accessible training materials, sign language videos ...» · «if you have watched the RESCUE NET training videos, we kindly ask you to complete this short questionnaire»"
+    },
+    {
+      "url": "https://www.comune.pescara.it/app/uploads/2026/06/PESCARA-PROTOCOLS-FLOODS.pdf",
+      "provenienza": "linkato dalla pagina Rescue Net (insieme a PESCARA-PROTOCOLS-Heat.pdf); prelievo",
+      "canale": "C1", "titolo": "Pescara Protocols – Floods / Heat (Activation handbook for civil protection volunteers)", "data": "2026-06",
+      "tipo": "opuscolo", "autore": "comune", "destinatario": "altro",
+      "sopra_soglia": "no", "motivo_soglia": "manuale di attivazione per i volontari del Gruppo Comunale (fasi, livelli operativi, compiti); materiale per soccorritori, in inglese",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no", "fmt_sottotitoli": "no", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no", "fmt_caa": "no", "fmt_braille_audio": "no", "fmt_lingua_straniera": ["en"],
+      "testo_estraibile": "si", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«ACTIVATION HANDBOOK FOR CIVIL PROTECTION VOLUNTEERS FOR RISKS REPORTED IN CRITICALITY BULLETINS» (aperto solo il protocollo Floods, prime 3000 battute; il protocollo Heat non è stato aperto)"
+    },
+    {
+      "url": "https://www.ladolcevita.tv/pescara-attiva-piano-caldo",
+      "provenienza": "dossier C7 (q11): resoconti di stampa sul Piano Caldo 2026 (anche abruzzopopolare.com)",
+      "canale": "C7", "titolo": "Volantini del Piano Emergenza Caldo 2026 (distribuiti in studi medici, farmacie, supermercati)", "data": "2026-06",
+      "tipo": "altro", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "no", "motivo_soglia": "noto solo da resoconto; dal resoconto la funzione è far conoscere il servizio socio-assistenziale del Piano Caldo (numeri e prestazioni), non norme di comportamento o autoprotezione; vedi dubbi",
+      "noto_da_resoconto": true, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato", "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«il Comune distribuirà volantini negli studi medici, nelle farmacie e nei supermercati» (resoconto); la notizia comunale sul Piano Caldo non cita i volantini"
+    }
+  ],
+  "sistemi_allerta": [
+    {"nome": "Allertamento previsto dal piano comunale (SMS, mail, messaggi vocali) e pubblicazione degli avvisi sul sito", "url": "https://www.comune.pescara.it/approfondimenti/protezione-civile/il-piano-emergenziale/sintesi-piano-emergenziale/",
+     "canali": ["sms", "email", "voce"], "attenzione_mobilita": "non_accertato", "attenzione_sensoriale": "non_accertato",
+     "evidenza": "«Il Piano prevede strumenti e messaggi-tipo per comunicare allerte e comportamenti corretti ... integrando canali come SMS, mail e messaggi vocali». Gli avvisi pubblicati sul sito (allerta meteo/vento, bollettini di criticità, ondate di calore con i consigli del Ministero della Salute) contengono norme di comportamento: contenuto del sistema, non materiali. Nessuna pagina di iscrizione trovata."},
+    {"nome": "Numero WhatsApp per videochiamate delle persone sorde verso il COC", "url": "https://www.youtube.com/watch?v=TgZPDomCa_8",
+     "canali": ["app"], "attenzione_mobilita": "no", "attenzione_sensoriale": "si",
+     "evidenza": "Noto solo dal titolo e dalla descrizione di un video (ottobre 2024, canale non identificato): «Il comune attiva un numero per videochiamate WhatsApp dedicato alle persone sorde che vogliono contattare il COC». Canale in entrata verso il COC, non di avviso: vedi dubbi."}
+  ],
+  "altri_enti_accessibili": [
+    {"url": "https://www.anffas.net/dld/files/9_%20ANFFAS%20PESCARA%20-%20OPUSCOLO%20ETR.pdf", "ente": "ANFFAS Pescara", "formato": "easy-to-read (linguaggio facile da leggere): opuscolo sulla protezione civile con consigli per il terremoto ecc., cita Pescara come zona sismica 3; non linkato dal sito comunale nel dossier, coinvolgimento del comune non accertato"},
+    {"url": "https://www.youtube.com/watch?v=z16w2yYm-8Y", "ente": "Io non rischio (campagna nazionale)", "formato": "video in LIS: invito alla piazza di Pescara 2018 (non informa su comportamenti)"},
+    {"url": "https://www.youtube.com/watch?v=Uf2fQK54gGU", "ente": "Emergenza Sordi APS", "formato": "tutorial (e q6BPOnl4QeI per Telegram) sul servizio SOS Sordi della Polizia Locale di Pescara via app Municipium/Telegram; servizio di polizia locale, non di protezione civile"}
+  ],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.pescara.it/approfondimenti/progetti-europei/rescue-net/ (7 video YouTube incorporati)", "motivo": "il progetto dichiara 'sign language videos' (Lingua dei Segni Internazionale, non LIS); verificare se i video Heatwave/Floods sono rivolti anche ai cittadini sordi o solo ai volontari, e se hanno interprete o sottotitoli"},
+    {"dove": "https://www.anffas.net/dld/files/9_%20ANFFAS%20PESCARA%20-%20OPUSCOLO%20ETR.pdf", "motivo": "opuscolo easy-to-read specifico per Pescara: verificare se è coprodotto con il comune o promosso da una sua pagina (nel dossier non risulta)"},
+    {"dove": "https://www.youtube.com/watch?v=TgZPDomCa_8", "motivo": "verificare l'esistenza e la pagina comunale del numero WhatsApp per videochiamate delle persone sorde al COC"}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Due pagine del Servizio protezione civile sul sito comunale informano i cittadini sui comportamenti: 'Indicazioni Allerta Meteo' (cosa fare per ciascun codice colore) e 'Il rischio meteorologico' (schede cosa fare per temporali, fulmini, pioggia, grandine). Nessuna è in formato accessibile. I materiali Rescue Net (protocolli e video, anche in lingua dei segni internazionale secondo il progetto) sono rivolti ai volontari: sotto soglia.",
+  "dubbi": [
+    {"caso": "'Il rischio meteorologico' è una pagina del comune (gestita dal Servizio protezione civile), ma il testo sembra ripreso dalle schede del Dipartimento della Protezione Civile. L'ho contata come artefatto del comune sopra soglia.", "frase_del_brief_insufficiente": "«materiali generici di altre istituzioni ospitati o linkati dal comune (Vademecum del Dipartimento, ...)»: non dice se un testo di un'altra istituzione ripubblicato come pagina propria del comune sia 'ospitato' (quindi non artefatto) o sia un artefatto del comune."},
+    {"caso": "Volantini del Piano Caldo noti solo da resoconto: informano su un servizio di assistenza per i fragili durante le ondate di calore, non su comportamenti. Li ho messi sotto soglia.", "frase_del_brief_insufficiente": "«La funzione dichiarata è informare la popolazione: norme di comportamento, consigli di autoprotezione, schede «cosa fare se», guide»: non chiarisce se un volantino che pubblicizza un servizio di assistenza in emergenza rientri nella funzione informativa."},
+    {"caso": "Numero WhatsApp per videochiamate dei sordi verso il COC: è un canale di richiesta d'aiuto, non di avviso. L'ho messo in sistemi_allerta con attenzione_sensoriale 'si'.", "frase_del_brief_insufficiente": "«attenzione_sensoriale: offre un canale che una persona sorda o cieca può ricevere, ed è dichiarato per loro»: presuppone un canale che riceve gli avvisi; il brief non dice dove vadano i canali di contatto in entrata dedicati ai sordi."},
+    {"caso": "Ondate di calore: le novità comunali pubblicano il bollettino del Ministero della Salute con un elenco di consigli di comportamento. Le ho trattate come contenuto del sistema di allerta, non come artefatto.", "frase_del_brief_insufficiente": "«Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì.»: non dice se un bollettino sanitario sulle ondate di calore, ripubblicato dal comune, sia un 'avviso di allerta'."}
+  ]
+}

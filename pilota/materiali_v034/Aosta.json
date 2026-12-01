@@ -1,0 +1,147 @@
+{
+  "comune": "Aosta",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-25",
+  "prelievi_aggiuntivi": 12,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "C1: sitemap di 2330 URL riletta con filtri su protezione/emergenza/rischio/neve/allerta/piano: nessuna pagina del piano comunale di protezione civile, nessuna pagina di rischio. La pagina argomento 'Protezione civile' contiene solo due notizie, l'unita' organizzativa della Polizia locale e un regolamento Covid. Due URL della sitemap ('civil-defence-alerts', 'civil-defence-critical-alerts', template Municipium) rispondono 404. L'unico materiale divulgativo trovato e' il 'Vademecum neve 2025/2026' linkato dalla home page. C2: canale YouTube ufficiale 'Comune di Aosta' (283 video letti, 1 a tema): 'Campagna Aosta SiCura' e' una campagna di sicurezza stradale sulle sostanze alteranti alla guida, non di protezione civile: non registrata come artefatto. C4: nessun sistema di allertamento comunale (SMS, app, chiamate) trovato sul sito; la home linka un canale Telegram del comune (t.me/ComAO) che e' un canale di comunicazione generale, non dichiarato come canale di allerta: non registrato in sistemi_allerta. C7: i risultati sono quasi tutti della Regione VdA (pagine 'Cosa fare in caso di...', pagina 'Emergenza e disabilita''), di testate o dell'app nazionale '1.1.2 Sordi' (ENS/Ministero, presentata a Pollein): materiali di altri enti, non del comune. Ostacoli del dossier: 3 articoli di stampa bloccati da robots.txt o non verificabili, nessuno del sito comunale (HTTP 410 sulla vecchia pagina processionaria). Revisione v0.3.3: nessuna pagina del comune linka materiali di altri enti (le pagine regionali 'Cosa fare in caso di...' ed 'Emergenza e disabilita'' e l'app 1.1.2 Sordi emergono solo da C7 e da testate: non proposte attivamente, restano fuori). Il regolamento Covid sul servizio spesa e' un atto normativo, non un materiale. 'Emergenza processionaria' (HTTP 410) non rientra nel perimetro ampliato (non e' un'epidemia animale ne' un rischio di protezione civile). Nessun canale bidirezionale del comune per persone sorde. Revisione v0.3.4 (5 prelievi, totale 12): (1) Ordinanze (v0.3.4-7): la sitemap gia' archiviata elenca sei notizie sull'acqua potabile (2026), non aperte dal dossier; aperte le due notizie che annunciano le ordinanze di bollitura e i tre PDF delle ordinanze (n. 354, 358, 389 del 2026), registrati come serie sopra soglia. Non registrate le notizie di aggiornamento e le revoche (non danno prescrizioni). Nessun'altra ordinanza di emergenza (caldo, aria, incendi) nel dossier o nella sitemap filtrata. (2) Link a siti di altri enti (v0.3.4-3): solo la home della Regione VdA nel pie' di pagina (home istituzionale, vedi dubbi), orari autobus e servizi regionali amministrativi; la pagina regionale sulla processionaria e' linkata dalla vecchia pagina 'Emergenza processionaria', fuori perimetro. (3) Nessun audiovisivo del comune durante emergenze (v0.3.4-1/2)."
+  },
+  "artefatti": [
+    {
+      "url": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/266/allegati/viabilit/vademecum-neve-2024.pdf",
+      "provenienza": "home page del comune (https://www.comune.aosta.it/it), link 'Vademecum neve 2025/2026'",
+      "canale": "C1",
+      "titolo": "Vademecum neve 2025/2026",
+      "data": "2025",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Funzione dichiarata informativa ('spiegare cosa fa il Comune ... e chiedere la collaborazione di tutti nel rispetto di alcune semplici raccomandazioni'), con regole di comportamento per automobilisti e popolazione in caso di neve e ghiaccio; linkato dalla home page del comune. Rischio neve gestito dal servizio viabilita' con richiamo alla protezione civile: vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "fragilita",
+      "orientamento": [
+        "assistenziale"
+      ],
+      "evidenza": "'Alcune semplici regole in caso di nevicate o presenza di ghiaccio. Per gli automobilisti ... Per la popolazione ...'; numeri utili riportati come testo. Cita 'servizi di urgenza per persone anziane e malati' e 'aiutare le persone in difficolta'', senza nominare la disabilita'."
+    },
+    {
+      "url": "https://www.comune.aosta.it/s3/266/allegati/amministrazione/consiglio/2020-2025/sindaco/ordinanze/ord_00354_30-07-2026.pdf ; https://www.comune.aosta.it/s3/266/allegati/amministrazione/consiglio/2020-2025/sindaco/ordinanze/ord_00358_31-07-2026.pdf ; https://www.comune.aosta.it/s3/266/allegati/ord_00389_27-08-2026.pdf",
+      "provenienza": "notizie del comune 'Provvedimento cautelativo: obbligo di bollitura precauzionale dell'acqua' (https://www.comune.aosta.it/it/news/provvedimento-cautelativo-obbligo-di-bollitura-precauzionale-dellacqua) e 'Acqua potabile: ordinanza di bollitura precauzionale in alcune zone della citta'' (https://www.comune.aosta.it/it/news/acqua-potabile-ordinanza-di-bollitura-precauzionale-in-alcune-zone-della-citta), trovate nella sitemap del sito; ordinanze in PDF allegate",
+      "canale": "C1",
+      "titolo": "Ordinanze contingibili e urgenti di bollitura dell'acqua destinata al consumo umano (n. 354 e 358 del 30-31/07/2026, n. 389 del 27/08/2026)",
+      "data": "2026-07-30 / 2026-08-27",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "ordinanza con prescrizioni",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 3,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Ord. n. 389/2026: 'PROVVEDIMENTO CAUTELATIVO DI LIMITAZIONE DELL'UTILIZZO DELL'ACQUA DESTINATA AL CONSUMO UMANO - DISPOSIZIONE DI BOLLITURA'. Notizia del comune: 'l'acqua del rubinetto dovra' essere bollita prima di essere utilizzata per: bere e preparare bevande ... preparare alimenti e biberon per neonati' e 'Si raccomanda particolare attenzione nel caso di neonati, anziani, persone immunodepresse o affette da patologie croniche'. PDF con testo, letti solo i primi caratteri di ciascuno."
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/266/allegati/viabilit/vademecum-neve-2024.pdf",
+      "motivo": "E' un vademecum del servizio viabilita' sul rischio neve. Verificare se il rischio neve rientra nel perimetro dei 'materiali comunicativi di protezione civile' voluto dalla ricerca (dalla v0.3.4 l'esito E1 non dipende piu' solo da questo artefatto)."
+    },
+    {
+      "dove": "https://www.comune.aosta.it/it/news/acqua-potabile-revoca-parziale-dell-ordinanza-di-bollitura-dell-acqua-proseguono-i-controlli ; https://www.comune.aosta.it/it/news/acqua-potabile-aggiornamento-sugli-interventi-e-sui-primi-esiti-dei-controlli",
+      "motivo": "Notizie sulla crisi dell'acqua potabile non aperte (tetto di 5 prelievi della revisione): verificare se contengono ulteriori ordinanze con prescrizioni oltre alle tre registrate, e se le ordinanze nominano disabilita' o fragilita' nel dispositivo."
+    }
+  ],
+  "esito_precedente": "E1_sopra_soglia",
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Due artefatti sopra soglia: il Vademecum neve (PDF del comune con norme di comportamento, linkato dalla home page) e la serie di tre ordinanze di bollitura dell'acqua potabile dell'estate 2026 (v0.3.4-7). Nessun altro materiale di protezione civile del comune: niente piano divulgativo, niente pagine di rischio, nessun video a tema sul canale ufficiale. Con le ordinanze l'esito resta E1 anche se il rischio neve fosse escluso dal perimetro.",
+  "revisione_di": "v0.3.3",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-7",
+      "che_cosa": "Cercate le ordinanze: la sitemap archiviata elenca notizie sulla crisi dell'acqua potabile del 2026. Con 5 prelievi aperte le notizie e i PDF delle ordinanze di bollitura n. 354, 358 e 389 del 2026, registrate come una serie sopra soglia ('ordinanza con prescrizioni'), autore comune.",
+      "effetto": "Artefatti sopra soglia da 1 a 2 (0 di altri enti); l'esito E1 non dipende piu' solo dal Vademecum neve."
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "Ricontrollati i link esterni delle pagine archiviate: nessun sito di altro ente con materiali per i cittadini in emergenza (solo home della Regione VdA, servizi amministrativi e trasporti).",
+      "effetto": "Nessuno."
+    },
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "Nessun audiovisivo di crisi o Covid da riaprire; nessun audiovisivo del comune durante emergenze nel dossier.",
+      "effetto": "Nessuno."
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "Aggiunto fmt_audiodescrizione: n/a agli artefatti (nessun audiovisivo).",
+      "effetto": "Nessuno."
+    }
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {
+      "caso": "Vademecum neve: opuscolo comunale con norme di comportamento per neve e ghiaccio, prodotto dal servizio viabilita' (servizio neve), che cita la protezione civile solo per le nevicate eccezionali.",
+      "frase_del_brief_insufficiente": "'quali materiali comunicativi di protezione civile il comune rivolge alla popolazione' e 'norme di comportamento, consigli di autoprotezione': il brief non dice se un rischio meteo gestito come servizio ordinario (viabilita' invernale) rientra nella protezione civile."
+    },
+    {
+      "caso": "Pagine regionali 'Emergenza e disabilita'' e 'Cosa fare in caso di...' della Regione VdA, testo HTML con consigli anche per persone con disabilita' sensoriale: non sono del comune e non sono in un formato accessibile specifico, quindi non le ho messe in altri_enti_accessibili.",
+      "frase_del_brief_insufficiente": "'Se sono in un formato accessibile, annotalo in note': non e' detto se una pagina che parla di disabilita' (contenuto) senza essere in un formato accessibile vada annotata."
+    },
+    {
+      "caso": "Vademecum neve: 'persone anziane e malati' e 'persone in difficolta'' le ho lette come categorie fragili generiche (fragilita). Se 'persone in difficolta'' e' troppo vago per una categoria fragile, il valore torna 'no' e l'orientamento si svuota.",
+      "frase_del_brief_insufficiente": "\"fragilita quando il materiale nomina solo categorie fragili generiche («non autosufficienti», «persone fragili», «soggetti vulnerabili»)\""
+    },
+    {
+      "caso": "Il pie' di pagina di ogni pagina linka la home della Regione Valle d'Aosta, che contiene anche le pagine regionali 'Cosa fare in caso di...' ed 'Emergenza e disabilita'' emerse da C7: non l'ho registrata, perche' e' una home istituzionale e il dossier non mostra un percorso dal link del comune a quelle pagine. Se 'sezioni informative note' comprende quelle trovate da C7, andrebbe registrata come artefatto di altro ente.",
+      "frase_del_brief_insufficiente": "\"Un sito linkato che non contiene materiali per i cittadini (home istituzionale senza sezioni informative note) non si registra.\""
+    },
+    {
+      "caso": "Le ordinanze di bollitura sono state trovate solo nella sitemap (notizie non aperte dal dossier): le ho aperte con prelievi della revisione. Le notizie di revoca e di aggiornamento non le ho registrate perche' non danno prescrizioni.",
+      "frase_del_brief_insufficiente": "\"le ordinanze pubblicate che danno ai cittadini indicazioni di comportamento in un'emergenza\""
+    }
+  ]
+}

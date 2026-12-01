@@ -1,0 +1,317 @@
+{
+ "comune": "Grosseto",
+ "protocollo": "v0.3.3",
+ "codificatore": "claude-opus-5-5",
+ "data": "2026-11-22",
+ "revisione_di": "v0.3",
+ "prelievi_aggiuntivi": 3,
+ "canali": {
+  "C1_sito": "esplorato",
+  "C2_video": "esplorato",
+  "C4_allertamento": "esplorato",
+  "C7_motore": "esplorato",
+  "note": "Dossier ampio (tetto di 100 richieste, 17 sitemap). Lette dall'archivio anche le copie dei prelievi del 15/11 (pagina argomento Protezione civile, censimento della popolazione, SIT cloud.ldpgis.it, articolo CMAG). 2 prelievi aggiuntivi nella prima codifica: comunicato '#FiumeOmbrone, nuova campagna di sensibilizzazione' sul sito attuale (trovato in sitemap: il vecchio host new.comune.grosseto.it e' bloccato per robots.txt in errore 502) e modello vuoto del censimento della popolazione. 1 prelievo in revisione (v0.3.3): pagina 'AIB Antincendi boschivi' della Regione Toscana linkata da una notizia del comune. Non sono artefatti: pagine del Piano e allegati tecnici (procedure, aree di emergenza, 'Numeri utili' elaborato M.4.1 del piano), SIT cartografico (elaborati del piano), avviso di consultazione del PEE Liquigas, notizie di allerta meteo (contenuto del sistema), 'Weekend della Protezione civile' (evento), brochure sul Fratino (tutela ambientale, non protezione civile), articolo CMAG sulla guida familiare (testata tecnologica, non del comune). Le notizie 'Io non rischio' (12/10/2023) e '#IoNonRischioScuole' (30/05/2023), nella prima codifica in nota, attestano materiali del Dipartimento distribuiti in iniziative organizzate o annunciate dal comune: in revisione sono artefatti di altro ente sopra soglia (v0.3.2-1). Atti Covid in 'Documenti e dati' (ordinanze regionali n. 65/2020 e schede tecniche, ordinanza del Ministro della Salute 16/08/2020): atti amministrativi di altri enti, non materiali informativi. Il modulo 'Aiutaci a proteggerti: censimento della popolazione' (11/11/2026) e' raccolta dati per la pianificazione, non materiale informativo: vedi sistemi_allerta. Canale YouTube del comune: 'io non rischio 2023' (3'37'', senza descrizione) e la diretta del Consiglio comunale; nessun video informativo accertato. Video di ToscanaTV ('Il sindaco invita 2000 persone a lasciare le case', 17/11/2019): servizio di un'emittente su un suo canale, non videomessaggio pubblicato dal comune."
+ },
+ "artefatti": [
+  {
+   "url": "https://www.comune.grosseto.it/notizia/fiumeombrone-nuova-campagna-di-sensibilizzazione/",
+   "provenienza": "https://www.comune.grosseto.it/notizia/fiumeombrone-nuova-campagna-di-sensibilizzazione/ (comunicato del comune, argomento Protezione civile)",
+   "canale": "C1",
+   "titolo": "Opuscolo/volantino '#FiumeOmbrone' sul rischio di esondazione dell'Ombrone (cartaceo e web)",
+   "data": "2023-05-27",
+   "tipo": "opuscolo",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Il comunicato del comune attesta un opuscolo realizzato dalla Protezione civile comunale per informare la cittadinanza (scenario di rottura arginale, codici di allerta, indicazioni di comportamento nelle sei fasi del servizio di piena, cartografia della zona rossa, contatti e app di allerta), diffuso sui social del comune. L'allegato della pagina risulta 'File non trovato': non piu' online (fatto del comune).",
+   "noto_da_resoconto": true,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«poche e semplici indicazioni di comportamento che la popolazione deve seguire nelle sei fasi in funzione del \"Servizio di piena\"»; allegato «(File non trovato)»"
+  },
+  {
+   "url": "https://www.comune.grosseto.it/notizia/io-non-rischio-con-la-protezione-civile/",
+   "provenienza": "Comunicato del comune del 12/10/2023 (argomento Protezione civile) sulla piazza 'Io non rischio' organizzata da Provincia e Comune",
+   "canale": "C1",
+   "titolo": "Materiale informativo della campagna 'Io non rischio' distribuito ai gazebo in piazza Dante (alluvione, terremoto, maremoto)",
+   "data": "2023-10-14",
+   "tipo": "opuscolo",
+   "autore": "altro_ente",
+   "ente": "Dipartimento della Protezione civile (campagna Io non rischio), con Regione Toscana",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Materiale di altro ente distribuito in una campagna che il comune organizza sul territorio e annuncia in una sua notizia (v0.3.2-1); funzione: comportamenti in caso di alluvione, terremoto, maremoto. Noto solo dal comunicato.",
+   "noto_da_resoconto": true,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«Ai gazebo sarà disponibile anche del materiale informativo da portare a casa»; «sul territorio è organizzato da Provincia e Comune di Grosseto»"
+  },
+  {
+   "url": "https://www.comune.grosseto.it/notizia/la-protezione-civile-incontra-gli-studenti/",
+   "provenienza": "Comunicato del comune del 30/05/2023 (argomento Protezione civile) '#IoNonRischioScuole'",
+   "canale": "C1",
+   "titolo": "Kit informativo #IoNonRischioScuole (20 schede operative, poster per la classe, pieghevole) consegnato agli alunni della scuola Manzi in zona rossa",
+   "data": "2023-05-30",
+   "tipo": "opuscolo",
+   "autore": "altro_ente",
+   "ente": "Dipartimento della Protezione civile (#IoNonRischioScuole), finanziato dalla Regione Toscana",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "scuole",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Materiale di altro ente annunciato in una notizia del comune e distribuito nell'iniziativa svolta a Grosseto (v0.3.2-1); funzione: comportamenti in caso di alluvione, terremoto, incendio. Noto solo dal comunicato.",
+   "noto_da_resoconto": true,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«hanno, inoltre, ricevuto uno speciale kit informativo composto da 20 schede operative, un poster per la classe e un pieghevole»"
+  },
+  {
+   "url": "https://www.regione.toscana.it/emergenza-e-sicurezza/speciali/aib-antincendi-boschivi",
+   "provenienza": "Linkata dalla notizia del comune 'Rischio incendi boschivi - prorogato il divieto di abbruciamento fino al 13 settembre 2026' (27/08/2026, argomento Protezione civile)",
+   "canale": "C1",
+   "titolo": "Speciale 'AIB Antincendi boschivi' della Regione Toscana (sezioni Autoprotezione - spazio difensivo, Firewise, norme di prevenzione per le attività agricole)",
+   "data": "2026",
+   "tipo": "pagina_web",
+   "autore": "altro_ente",
+   "ente": "Regione Toscana",
+   "delega": "n/a",
+   "emergenza_sanitaria": false,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Raccolta di un altro ente linkata da una pagina del comune (v0.3.3-7): contiene materiali di autoprotezione per i cittadini ('Gestire i propri spazi verdi per difendersi da un eventuale incendio boschivo', norme di prevenzione).",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "Indice: «Autoprotezione - Spazio difensivo», «Autoprotezione. Gestire i propri spazi verdi per difendersi da un eventuale incendio boschivo», «Multimedia». Aperta solo la pagina indice, non i singoli materiali: formati non accertati (una voce compare anche in francese: «Éteindre un incendie, c'est éclairer l'avenir»)."
+  },
+  {
+   "url": "https://www.youtube.com/watch?v=Teza-P1LdQE",
+   "provenienza": "Dossier C2 (ricerca), canale YouTube 'Antonfrancesco Vivarelli Colonna' (sindaco)",
+   "canale": "C2",
+   "titolo": "COVID19 conferenza stampa (Protezione civile, gestione del Covid-19 a Grosseto, 'Rendiconto alla città')",
+   "data": "2020-04-10",
+   "tipo": "video",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": true,
+   "comunicazione_di_crisi": true,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "si",
+   "motivo_soglia": "Conferenza stampa del sindaco alla popolazione durante l'emergenza Covid (v0.3.2-3, v0.3.3-1). Pubblicata sul canale personale del sindaco, non su quello del comune: vedi dubbi.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "non_accertato",
+   "sottotitoli_traccia": "no",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "Descrizione: «Conferenza stampa di Protezione Civile sulla gestione del COVID19 a Grosseto. Rendiconto alla città. 10 aprile 2020.» Durata 20'34'', nessuna traccia di sottotitoli."
+  },
+  {
+   "url": "https://www.comune.grosseto.it/documento_pubblico/misure-in-materia-di-contenimento-e-gestione-dellemergenza-epidemiologica-da-covid-19-disciplinare-sui-comportamenti-e-le-misure-da-adottare-su-arenili-liberi-del-demanio-marittimo-del-litor/",
+   "provenienza": "Sezione 'Documenti e dati' del sito comunale (argomento Covid-19), tipo 'Documento Albo Pretorio, Ordinanza del Sindaco'",
+   "canale": "C1",
+   "titolo": "Ordinanza del Sindaco n. 163 del 25/05/2020: disciplinare sui comportamenti e le misure da adottare sugli arenili liberi (Covid-19)",
+   "data": "2020-05-25",
+   "tipo": "altro",
+   "autore": "comune",
+   "ente": "",
+   "delega": "n/a",
+   "emergenza_sanitaria": true,
+   "comunicazione_di_crisi": false,
+   "destinatario": "cittadinanza",
+   "sopra_soglia": "no",
+   "motivo_soglia": "Atto amministrativo (ordinanza all'albo pretorio), registro tecnico-amministrativo: rientra nel perimetro per v0.3.2-3 ma non e' un materiale informativo.",
+   "noto_da_resoconto": false,
+   "raggiungibilita": "verificata",
+   "contesto_trasparenza": false,
+   "n_elementi": 1,
+   "dichiarazione_accessibilita": "no",
+   "fmt_lis": "non_accertato",
+   "fmt_sottotitoli": "n/a",
+   "sottotitoli_traccia": "n/a",
+   "fmt_easy_to_read": "non_accertato",
+   "fmt_caa": "non_accertato",
+   "fmt_braille_audio": "non_accertato",
+   "fmt_lingua_straniera": [],
+   "testo_estraibile": "n/a",
+   "info_solo_visiva": "non_accertato",
+   "disabilita_nominata": "non_accertato",
+   "orientamento": [],
+   "evidenza": "«Tipo documento Documento Albo Pretorio, Ordinanza del Sindaco»; PDF OR_2020_163 non aperto."
+  }
+ ],
+ "sistemi_allerta": [
+  {
+   "nome": "Canale WhatsApp 'Protezione Civile Comune di Grosseto'",
+   "url": "https://www.comune.grosseto.it/notizia/attivato-il-nuovo-canale-whatsapp-della-protezione-civile-del-comune-di-grosseto/",
+   "canali": [
+    "app"
+   ],
+   "direzione": "ente_cittadino",
+   "attenzione_mobilita": "no",
+   "attenzione_sensoriale": "no",
+   "evidenza": "Canale di diffusione (allerte, emergenze, «indicazioni di comportamento e norme di autoprotezione»); nessun riferimento a persone con disabilita' nella notizia di attivazione."
+  },
+  {
+   "nome": "Informabene / Cittadino informato (app e registrazione online) con censimento della popolazione ai fini di protezione civile",
+   "url": "https://www.comune.grosseto.it/documento_pubblico/aiutaci-a-proteggerti-partecipa-al-censimento-della-popolazione/",
+   "canali": [
+    "app"
+   ],
+   "direzione": "ente_cittadino",
+   "attenzione_mobilita": "non_accertato",
+   "attenzione_sensoriale": "non_accertato",
+   "evidenza": "Il modello di censimento chiede di segnalare «eventuali difficoltà negli spostamenti o necessità di assistenza» per organizzare «il supporto alle persone con particolari necessità»; la compilazione online passa da registrazione.informabene.it/grosseto. Non e' dichiarato che il dato serva ad avvisi mirati."
+  }
+ ],
+ "altri_enti_accessibili": [],
+ "da_verificare_umano": [
+  {
+   "dove": "https://www.youtube.com/watch?v=lCS2gxnNOUc (canale Comune Di Grosseto, 'io non rischio 2023')",
+   "motivo": "Video senza descrizione: verificare se e' un resoconto della piazza (non artefatto) o un video informativo del comune; sottotitoli impressi o LIS non accertabili."
+  },
+  {
+   "dove": "Canali social del comune (Facebook) dove il comunicato dice pubblicato l'opuscolo #FiumeOmbrone",
+   "motivo": "Facebook non si apre per vincolo: verificare se l'opuscolo vi e' ancora consultabile e in quale formato (immagine senza testo alternativo?)."
+  },
+  {
+   "dove": "https://www.facebook.com/iononrischiogrosseto (linkata dal comunicato 'Io non rischio' del 12/10/2023)",
+   "motivo": "Pagina Facebook della piazza Io non rischio di Grosseto, con contenuti della campagna: non apribile per vincolo."
+  }
+ ],
+ "esito": "E1_sopra_soglia",
+ "esito_precedente": "E1_sopra_soglia",
+ "motivazione_esito": "Cinque artefatti sopra soglia: l'opuscolo '#FiumeOmbrone' del comune (2023, noto da comunicato, oggi non piu' scaricabile); i materiali Io non rischio distribuiti nella piazza organizzata dal comune e il kit #IoNonRischioScuole annunciato in una notizia del comune (altro ente, noti da comunicato); lo speciale AIB della Regione Toscana linkato da una notizia del comune; la conferenza stampa Covid del sindaco (canale personale del sindaco, vedi dubbi). Nessun materiale informativo del comune visto direttamente; nessun formato accessibile accertato.",
+ "modifiche_revisione": [
+  {
+   "regola": "v0.3.2-1",
+   "che_cosa": "Materiali Io non rischio distribuiti ai gazebo della piazza 2023 organizzata da Provincia e Comune (prima in nota come campagna del Dipartimento).",
+   "effetto": "Nuovo artefatto sopra soglia, altro_ente, noto da resoconto, formati non accertati."
+  },
+  {
+   "regola": "v0.3.2-1",
+   "che_cosa": "Kit #IoNonRischioScuole (20 schede, poster, pieghevole) annunciato nella notizia del comune del 30/05/2023 (prima in nota come materiale DPC).",
+   "effetto": "Nuovo artefatto sopra soglia, altro_ente, destinatario scuole, noto da resoconto."
+  },
+  {
+   "regola": "v0.3.3-7",
+   "che_cosa": "Speciale AIB della Regione Toscana linkato dalla notizia del 27/08/2026 sul divieto di abbruciamento; aperto con 1 prelievo, contiene sezioni di autoprotezione.",
+   "effetto": "Nuovo artefatto sopra soglia, altro_ente Regione Toscana, formati non accertati."
+  },
+  {
+   "regola": "v0.3.2-3, v0.3.3-1",
+   "che_cosa": "Conferenza stampa Covid del sindaco del 10/04/2020 (YouTube, canale del sindaco), gia' nel dossier.",
+   "effetto": "Nuovo artefatto sopra soglia con emergenza_sanitaria e comunicazione_di_crisi true; nessuna traccia di sottotitoli (non_accertato)."
+  },
+  {
+   "regola": "v0.3.2-3",
+   "che_cosa": "Ordinanza del Sindaco n. 163/2020 sui comportamenti negli arenili (Covid), gia' nel dossier.",
+   "effetto": "Nuovo artefatto sotto soglia (atto amministrativo), emergenza_sanitaria true."
+  },
+  {
+   "regola": "v0.3.2-5",
+   "che_cosa": "Campo direzione per i due sistemi.",
+   "effetto": "Entrambi ente_cittadino; nessun canale bidirezionale del comune trovato."
+  },
+  {
+   "regola": "v0.3.2-8",
+   "che_cosa": "fmt_sottotitoli dell'opuscolo #FiumeOmbrone da non_accertato a n/a.",
+   "effetto": "Nessun effetto sui formati accessibili."
+  }
+ ],
+ "errori_segnalati": [],
+ "dubbi": [
+  {
+   "caso": "Opuscolo attestato da un comunicato sul sito attuale, il cui allegato risulta 'File non trovato': noto da resoconto (online assente) o materiale non piu' raggiungibile per fatto del comune? L'ho registrato come noto da resoconto sopra soglia.",
+   "frase_del_brief_insufficiente": "«Se un comunicato del comune attesta un opuscolo che non è online, registralo come artefatto con noto_da_resoconto: true» / «Pagina che risponde 404 dopo un rifacimento del sito: è un fatto del comune (il materiale non è più raggiungibile)»"
+  },
+  {
+   "caso": "Censimento della popolazione legato a Informabene che raccoglie difficolta' di spostamento: basta a dire che il sistema 'individua' le persone con disabilita', se non e' dichiarato che le avvisa in modo mirato?",
+   "frase_del_brief_insufficiente": "«attenzione_mobilita: il sistema individua e avvisa le persone con disabilità, per esempio elenchi per chiamate mirate»"
+  },
+  {
+   "caso": "Conferenza stampa Covid del sindaco pubblicata sul suo canale YouTube personale, non sul canale del comune, e trovata solo dal motore di ricerca. Le regole nuove includono le conferenze del sindaco, ma la condizione 2 chiede un canale ufficiale del comune. L'ho registrata sopra soglia; l'esito non cambia comunque.",
+   "frase_del_brief_insufficiente": "«Dirette, conferenze stampa e videomessaggi del sindaco o del comune alla popolazione durante un'emergenza in corso […] sono sopra soglia» / «un canale ufficiale del comune (per esempio il suo canale YouTube)»"
+  },
+  {
+   "caso": "Materiali di altro ente distribuiti in un'iniziativa del comune ma noti solo dal comunicato (Io non rischio in piazza, kit #IoNonRischioScuole): li ho registrati come noti da resoconto. Non e' detto se un materiale di altro ente 'proposto' solo in forma cartacea durante un evento valga quanto uno linkato.",
+   "frase_del_brief_insufficiente": "«lo linka o lo incorpora in una sua pagina, lo annuncia in una sua notizia, lo distribuisce in una sua campagna»"
+  },
+  {
+   "caso": "Notizia del comune del 27/08/2026 sulla proroga del divieto di abbruciamento con raccomandazioni di comportamento e istruzioni in caso di avvistamento di un incendio: comunicato scritto su un provvedimento regionale, lasciato fuori dagli artefatti come nella prima codifica.",
+   "frase_del_brief_insufficiente": "«I comunicati scritti restano regolati come prima (notizie su eventi; norme negli avvisi = contenuto del sistema)»"
+  }
+ ]
+}

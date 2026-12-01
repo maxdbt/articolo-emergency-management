@@ -1,0 +1,86 @@
+{
+  "comune": "Asti",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-25",
+  "esito_precedente": "E1_sopra_soglia",
+  "revisione_di": "v0.3.3",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "bloccato",
+    "C7_motore": "esplorato",
+    "note": "prelievi_aggiuntivi: 4 della prima codifica, nessuno nelle revisioni v0.3.3 e v0.3.4. Revisione v0.3.4: le regole nuove non trovano appigli nelle fonti disponibili. Ogni link (v0.3.4-3) e ordinanze (v0.3.4-7): le pagine del comune sono bloccate da robots.txt, quindi non si sa quali siti di altri enti il comune linki ne' quali ordinanze pubblichi; le pagine della Provincia ('Sei preparato?', 'Allerte') e della Prefettura trovate in C7 non risultano linkate dal comune. Audiovisivi di crisi (v0.3.4-1): il comune non ha un canale YouTube trovato; i video su emergenze in corso del dossier sono di testate terze (GRPtelevision 'Asti, aggiornamento sul maltempo', 2011) o dell'associazione di volontariato (flash mob e ringraziamenti 2020): nessuno pubblicato dal comune. Note della codifica v0.3.3: C1: il sito istituzionale www.comune.asti.it esclude il nostro agente con robots.txt (regola '/'): home, pagina 'Ufficio Protezione Civile', comunicati e sitemap non aperti dal dossier; la prima codifica ha riverificato la pagina dell'ufficio: BLOCCATO, nessuna richiesta inviata. Nessuna via alternativa tentata verso quell'host. Gli unici host comunali aperti dal dossier sono il portale servizi net.comune.asti.it (lista servizi della Polizia municipale, nulla di pertinente) e il portale trasparenza (PIAO 2024-2026, non pertinente). Limite nostro, non del comune: per lo stesso motivo non si puo' sapere se il comune propone materiali di altri enti (v0.3.2-1), ne' se esistono materiali Covid o di crisi. C2: nessun canale YouTube del comune trovato; il canale 'Volontari Protezione Civile Citta' di Asti' indicato dal dossier come ufficiale e' di un'associazione di volontariato (OdV Anpas), non del comune; delega o ruolo nel piano non accertabili (sito bloccato), ma i suoi video (es. 'Intervento del 24 ottobre 2020 presso il Parco Tanaro') non sono materiali informativi, quindi la regola v0.3.2-2 non cambia nulla. Altri video: testate locali su esercitazioni e maltempo. C4: impossibile verificare sistemi di allerta comunali (sito bloccato); in C7 compare solo il servizio SMS della Provincia di Asti (scheda AgID) e pagine 'Allerte' e 'Sei preparato?' della Provincia, non attestate come proposte dal comune. C7: stampa locale su esercitazioni e sui 30 anni dell'associazione di volontariato; un articolo del 17/02/2020 (Giornale La Voce) attesta che il comune ha pubblicato sul sito la sintesi divulgativa del piano per il rischio alluvione."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.giornalelavoce.it/news/asti/371203/asti-e-online-il-piano-di-protezione-civile.html",
+      "provenienza": "C7, articolo di stampa del 17/02/2020 che riferisce la pubblicazione sul sito istituzionale (non apribile: robots.txt)",
+      "canale": "C7",
+      "titolo": "Sintesi del piano di protezione civile in caso di alluvione",
+      "data": "2020-02",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "ente": "",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Dal resoconto risultano entrambe le condizioni: documento di sintesi 'semplice per chiunque lo legga' con 'consigli e azioni operative utili alla popolazione in caso di rischio idraulico', pubblicato in primo piano sul portale del comune. Non visto: sito del comune bloccato da robots.txt; non e' possibile sapere se e' ancora online.",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Il Comune di Asti ha pubblicato sul sito web istituzionale la sintesi del piano di protezione civile in caso di alluvione, \"per raggiungere tutta la popolazione astigiana con un documento semplice per chiunque lo legga\"... Il piano contiene consigli e azioni operative utili alla popolazioni in caso di rischi idraulico.'"
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.asti.it/amministrazione/ufficio-protezione-civile",
+      "motivo": "Sito bloccato al nostro agente da robots.txt: verificare a mano se la sintesi del piano alluvione del 2020 e' ancora online e linkata, se esistono altri materiali (anche di altri enti proposti dal comune, Covid o comunicazione di crisi), sistemi di allerta comunali con la loro direzione, e formati accessibili. Per la v0.3.4: verificare anche i link a siti di altri enti (portale allerta della Regione Piemonte, Io non rischio, Dipartimento, IT-alert) e le ordinanze con prescrizioni ai cittadini in un'emergenza."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto sopra soglia noto solo da resoconto di stampa (sintesi divulgativa del piano alluvione, 2020), con formati non accertati. Il sito comunale e' inaccessibile per robots.txt (limite nostro): l'esplorazione di C1 e C4 non e' stata possibile e l'esito non va letto come misura completa dell'offerta del comune. Le regole v0.3.4 (link ad altri enti, ordinanze, audiovisivi di crisi) non sono applicabili senza accesso al sito: nessun nuovo artefatto.",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "Campo fmt_audiodescrizione assente.",
+      "effetto": "Aggiunto all'unico artefatto: n/a (opuscolo). Nessun formato 'dichiarato': il resoconto non afferma formati accessibili."
+    },
+    {
+      "regola": "v0.3.4-3, v0.3.4-7",
+      "che_cosa": "Ricerca di link del comune ad altri enti e di ordinanze con prescrizioni: impossibile, sito del comune bloccato da robots.txt.",
+      "effetto": "Nessun nuovo artefatto; la voce in da_verificare_umano ora chiede anche dei link ad altri enti e delle ordinanze."
+    },
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "Ricontrollo degli audiovisivi di crisi e Covid nel dossier: nessuno pubblicato dal comune.",
+      "effetto": "Nessuno."
+    }
+  ],
+  "errori_segnalati": [],
+  "dubbi": [
+    {
+      "caso": "Esito con sito comunale bloccato da robots.txt: l'unico artefatto viene da un articolo del 2020 e non sappiamo se il materiale e' ancora pubblicato.",
+      "frase_del_brief_insufficiente": "'E4 resta riservato ai comuni senza alcun artefatto' e 'Materiale noto solo da un resoconto ... Può essere sopra soglia': il brief non prevede un esito che segnali insieme 'sopra soglia' e 'sito non esplorato', ne' dice se un resoconto vecchio di sei anni basti ad attestare un materiale attuale."
+    }
+  ]
+}

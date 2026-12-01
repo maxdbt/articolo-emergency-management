@@ -1,0 +1,3019 @@
+{
+ "comune": "Brindisi",
+ "host": "www.comune.brindisi.it",
+ "data": "2026-11-03T19:54:31",
+ "protocollo": "v0.3",
+ "canali": {
+  "C1": {
+   "sitemap_lette": 23,
+   "url_pertinenti_da_sitemap": 40,
+   "richieste": 100,
+   "tetto_raggiunto": true
+  },
+  "C7": {
+   "query": 12,
+   "risultati": 214,
+   "errori": [],
+   "esterni_pertinenti": 45
+  },
+  "C2": {
+   "id_da_pagine": 1,
+   "video": 30,
+   "errori": [],
+   "canali_ufficiali": [
+    {
+     "rif": "id:UCA7-sfFfZ3DxRWiku0zejsw",
+     "origine": "ricerca_canale",
+     "id": "UCA7-sfFfZ3DxRWiku0zejsw",
+     "titolo": "Comune di Brindisi",
+     "video_caricati_letti": 29,
+     "errore": "",
+     "fuori_tema_scartati": 42
+    },
+    {
+     "rif": "id:UCbnzso9uR0khgV9NZgBbZhg",
+     "origine": "ricerca_canale",
+     "id": "UCbnzso9uR0khgV9NZgBbZhg",
+     "titolo": "Sportello Informagiovani Comune di Brindisi",
+     "video_caricati_letti": 15,
+     "errore": "",
+     "fuori_tema_scartati": 42
+    }
+   ],
+   "ricerca_canale": {
+    "esito": "trovato",
+    "candidati": [
+     "Comune di Brindisi",
+     "Sportello Informagiovani Comune di Brindisi",
+     "Brindisi Medioevale",
+     "Comune di Basiglio",
+     "Brindisi WebGIS",
+     "AreaPromozione del Volontariato CSV Brindisi Lecce",
+     "ProLoco Brindisi Montagna",
+     "Pasion Sportiva",
+     "Ugo Poli",
+     "DOPOLAVORO BRINDISI"
+    ]
+   }
+  }
+ },
+ "host_collegati": [
+  {
+   "url": "https://api.whatsapp.com/send?text=https://www.comune.brindisi.it/documento_pubblico/rischio-idrogeologico/",
+   "testo": "Whatsapp",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-idrogeologico/"
+  },
+  {
+   "url": "https://www.rischioindustriale.isprambiente.gov.it/seveso-query-105/AccessoPubblico.php",
+   "testo": "Inventario Seveso D.Lgs. 105/2015 (isprambiente.gov.it)",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/"
+  },
+  {
+   "url": "https://tegis.cloud/dpec?ptok=2a6ac0d4-d005-11ea-b003-005056920c5e",
+   "testo": "PIANO PROTEZIONE CIVILE",
+   "da": "https://www.comune.brindisi.it/amministrazione/unita_organizzativa/protezione-civile/"
+  },
+  {
+   "url": "http://www.protezionecivile.gov.it/jcms/it/view_prov.wp?contentId=LEG1602",
+   "testo": "legge n. 225 del 1992",
+   "da": "https://www.comune.brindisi.it/amministrazione/unita_organizzativa/protezione-civile/"
+  }
+ ],
+ "pagine": [
+  {
+   "url": "https://www.comune.brindisi.it/documento_pubblico/rischio-idrogeologico/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Rischio idrogeologico – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5226,
+   "file": "c37aeb0ecbc5_documento_pubblico-rischio-idrogeologico.html",
+   "accessibilita": [],
+   "allerta": [
+    "bblico DELIBERAZIONI ORIGINALI DEL CONSIGLIO COMUNALE Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile Indice della pagina Descrizione Documenti"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Rischio idrogeologico – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Ammi",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/01/delib-consiliare-77-del-09072020.pdf",
+     "testo": "delib consiliare 77 del 09072020"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/documento_pubblico/rischio-sismico/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Rischio Sismico – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5144,
+   "file": "8c65fd13320d_documento_pubblico-rischio-sismico.html",
+   "accessibilita": [],
+   "allerta": [
+    "mico Dettagli del documento pubblico RISCHIO SISMICO Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile Indice della pagina Descrizione Documenti"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Rischio Sismico – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Amministra",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/01/RelazioneRischio_SISMICO_REV01.pdf",
+     "testo": "RelazioneRischio_SISMICO_REV01"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/documento_pubblico/rischio-industriale/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Rischio Industriale – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5168,
+   "file": "80a065cfaf69_documento_pubblico-rischio-industriale.html",
+   "accessibilita": [],
+   "allerta": [
+    "Dettagli del documento pubblico RISCHIO INDUSTRIALE Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile Indice della pagina Descrizione Documenti"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Rischio Industriale – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Ammini",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/01/RelazioneRischio_INDUSTRIALE_REV01.pdf",
+     "testo": "RelazioneRischio_INDUSTRIALE_REV01"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/documento_pubblico/rischio-incendi-di-interfaccia/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Rischio incendi di interfaccia – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5231,
+   "file": "3b78b1c3c339_documento_pubblico-rischio-incendi-di-interfaccia.html",
+   "accessibilita": [],
+   "allerta": [
+    "del documento pubblico RISCHIO INCENDI DI INTERFACCIA Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile Indice della pagina Descrizione Documenti"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Rischio incendi di interfaccia – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin H",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/01/RelazioneRischio_INCENDI_INTERFACCIA_REV01.pdf",
+     "testo": "RelazioneRischio_INCENDI_INTERFACCIA_REV01"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Rischio di incidenti rilevanti e notifiche – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 12816,
+   "file": "a51bc9940520_cumento_pubblico-rischio-di-incidenti-rilevanti-e-notifiche.html",
+   "accessibilita": [],
+   "allerta": [
+    "Rischio di incidenti rilevanti e notifiche – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Faceboo",
+    "Linkedin Home /Amministrazione /Documenti e dati /Documento (tecnico) di supporto /Rischio di incidenti rilevanti e notifiche Rischio di incidenti rilevanti e notifiche Dettagli del documento pubblico Descrizione degli incidenti rilevanti"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Rischio di incidenti rilevanti e notifiche – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagra",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/det26-2.pdf",
+     "testo": "Determinazione Dirigenziale Settore Ambiente ed Igiene Urbana n. 26 del 19/02/2019"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Basell_notificaPubblica.pdf",
+     "testo": "Basell Poliolefine Italia s.r.l."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Chemgas_notificaPubblica.pdf",
+     "testo": "CHEMGAS SRL"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Chemgas_notificaPubblica.pdf",
+     "testo": "Enel Produzione S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Euroapi_notificaPubblica.pdf",
+     "testo": "EUROAPI ITALY S.r.l."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Notifica-3729-sanofi-euroapi.pdf",
+     "testo": "EUROAPI ITALY S.r.l."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Estratto-Rapporto-di-sicurezza-edizione-giugno-2022.pdf",
+     "testo": "Estratto Rapporto di sicurezza edizione giugno 2022"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Schede-Pubbliche-Notifica-Versalis_3610_23.11.2021.pdf",
+     "testo": "Versalis S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Ipem_notificaPubblica.pdf",
+     "testo": "IPEM"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Notifica-4344-prot.-70956-del-23.06.2023.pdf",
+     "testo": "EUROAPI ITALY"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Notifica-4398.pdf",
+     "testo": "BASELL"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Notifica4274.pdf",
+     "testo": "CHEMGAS"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Notifica-4818.pdf",
+     "testo": "Versalis S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/24208V-Notifica_SezE.pdf",
+     "testo": "Versalis S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/24208V-Notifica_SezE.pdf",
+     "testo": "Versalis S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Notifica-4855.pdf.p7m_1_.pdf",
+     "testo": "EUROAPI S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/OP24000PLN-E.pdf.p7m.pdf",
+     "testo": "EUROAPI S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/IDVIA_1013_EuroAPI_NotaAvvioConsultaz_signed_s.pdf",
+     "testo": "Nota Regione Puglia"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/04/Notifica-5535_23_04_26_signed_Marcato.pdf",
+     "testo": "Brundisium S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/01/RelazioneRischio_INDUSTRIALE_REV01.pdf",
+     "testo": "Scarica il documento"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Rischio di incidenti rilevanti e notifiche – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 12199,
+   "file": "c40b8b636b52_novita-rischio-di-incidenti-rilevanti-e-notifiche.html",
+   "accessibilita": [],
+   "allerta": [
+    "Rischio di incidenti rilevanti e notifiche – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Faceboo",
+    "ti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Novità /Notizie /Rischio di incidenti rilevanti e notifiche Rischio di incidenti rilevanti e notifiche Dettagli della notizia Rischio di incidenti Data pubblicazione: 01"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Rischio di incidenti rilevanti e notifiche – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagra",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Basell_notificaPubblica.pdf",
+     "testo": "Basell Poliolefine Italia s.r.l."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Chemgas_notificaPubblica.pdf",
+     "testo": "CHEMGAS SRL"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Enel_notificaPubblica.pdf",
+     "testo": "Enel Produzione S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Euroapi_notificaPubblica.pdf",
+     "testo": "EUROAPI ITALY S.r.l."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/_Notifica-3729%20sanofi%20euroapi.pdf",
+     "testo": "EUROAPI ITALY S.r.l."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/Estratto%20Rapporto%20di%20sicurezza%20edizione%20giugno%202022.pdf",
+     "testo": "Estratto Rapporto di sicurezza edizione giugno 2022"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/Schede%20Pubbliche%20Notifica%20Versalis_3610_23.11.2021.pdf",
+     "testo": "Versalis S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Ipem_notificaPubblica.pdf",
+     "testo": "IPEM"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Notifica-4344%20prot.%2070956%20del%2023.06.2023.pdf",
+     "testo": "EUROAPI ITALY"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/Notifica-4398.pdf",
+     "testo": "BASELL"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Notifica4274.pdf",
+     "testo": "CHEMGAS"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/Notifica-4818.pdf",
+     "testo": "Versalis S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/24208V-Notifica_SezE.pdf",
+     "testo": "Versalis S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Notifica-4850%20versalis%20prot.%20n.%2095051%20del%2023_09_2024.pdf",
+     "testo": "Versalis S.p.A"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/Notifica-4855.pdf.p7m_1_.pdf",
+     "testo": "EUROAPI S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/OP24000PLN-E.pdf.p7m.pdf",
+     "testo": "EUROAPI S.p.A."
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/12/IDVIA_1013_EuroAPI_NotaAvvioConsultaz_signed_s.pdf",
+     "testo": "IDVIA_1013_EuroAPI_NotaAvvioConsultaz_signed_s"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/12/Avviso-al-pubblico-carta-intestata-Euroapi-firmato.pdf",
+     "testo": "Avviso al pubblico carta intestata Euroapi (firmato)"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/01/delib-consiliare-77-del-09072020.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-idrogeologico/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 5,
+   "testo_estraibile": "si",
+   "caratteri": 10069,
+   "file": "684b1f989369_content-uploads-2025-01-delib-consiliare-77-del-09072020.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "lasso dello sbarram ento, prevedendo nel piano di em ergenza com unale, una sezione dedicata alle specifiche m isure di allertam ento, diram azione dell'allarm e, inform azione, prim o soccorso e assistenza alla popolazione esposta al pericolo deri"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "N ° 77 del R egistro C O M U N E D I B R I N D I S I V E R B A L E D E L L E D E L IB E R A Z IO N I O R IG IN A L I D E L C O N SIG L IO C O M U N A L E C O N SIG L IE R I A SSE G N A T I A L C O M U N E N . 32 C O N SIG L IE R I IN C A R IC A N . 32 C O N SIG L IE R I PR E SE N T I N ° 16 SO N O IN T E R V E N U T I I C O N SIG L IE R I: M O T O ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Basell_notificaPubblica.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 15,
+   "testo_estraibile": "si",
+   "caratteri": 24514,
+   "file": "c435f2d1b547_wp-content-uploads-2025-03-Basell_notificaPubblica.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "store Gianpiero MANCA Portavoce Stampato il 08/12/2021 - 14:03:20 Codice univoco stabilimento: NR065 Codice notifica: 3014 Pag. 1 di 15 SEZIONE D - INFORMAZIONI GENERALI SU AUTORIZZAZIONI/CERTIFICAZIONI E STATO DEI CONTROLLI A CUI E' S",
+    "Ambientale Rischio Industriale Via Vitaliano Brancati 48 00144 - Roma (RM) protocollo.ispra@ispra.legalmail.it gestionenotificheseveso@isprambiente.it PREFETTURA Ministero dell'Interno Prefettura - UTG - BRINDISI Palazzo Viminale 72100 - Brindis"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SEZIONE A1 - INFORMAZIONI GENERALI (pubblico) 1. RAGIONE SOCIALE E UBICAZIONE DELLO STABILIMENTO Nome della societa' Basell Poliolefine Italia s.r.l. Denominazione Basell Poliolefine Italia s.r.l. dello stabilimento Regione PUGLIA Provincia Brindisi Comune Brindisi Indirizzo Viale E. Fermi 50 CAP 72100 Telefono 0831 541222 Fax 0831 541213 Indirizzo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Chemgas_notificaPubblica.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 12,
+   "testo_estraibile": "si",
+   "caratteri": 15421,
+   "file": "71ac6bd01722_wp-content-uploads-2025-03-Chemgas_notificaPubblica.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "Serafin Portavoce Daniela Corso Stampato il 08/12/2021 - 13:59:00 Codice univoco stabilimento: DR005 Codice notifica: 3136 Pag. 1 di 12 SEZIONE D - INFORMAZIONI GENERALI SU AUTORIZZAZIONI/CERTIFICAZIONI E STATO DEI CONTROLLI A CUI E' S",
+    "le Servizio Rischio Industriale Via Vitaliano Brancati 48 00144 - Roma (RM) protocollo.ispra@ispra.legalmail.it gestionenotificheseveso@isprambiente.it PREFETTURA Ministero dell'Interno Prefettura - UTG - BRINDISI Palazzo Viminale 72100 - Brindis"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SEZIONE A1 - INFORMAZIONI GENERALI (pubblico) 1. RAGIONE SOCIALE E UBICAZIONE DELLO STABILIMENTO Nome della societa' CHEMGAS SRL Denominazione CHEMGAS SRL dello stabilimento Regione PUGLIA Provincia Brindisi Comune Brindisi Indirizzo Viale E. Fermi 4 CAP 72100 Telefono 0831 570607 Fax 0831 546111 Indirizzo PEC chemgas@pec.it SEDE LEGALE Regione PUG",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Euroapi_notificaPubblica.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 14,
+   "testo_estraibile": "si",
+   "caratteri": 18221,
+   "file": "5ff88bd75762_wp-content-uploads-2025-03-Euroapi_notificaPubblica.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "re Maria Rita Maresca Portavoce Stampato il 08/12/2021 - 14:03:15 Codice univoco stabilimento: NR042 Codice notifica: 3503 Pag. 1 di 14 SEZIONE D - INFORMAZIONI GENERALI SU AUTORIZZAZIONI/CERTIFICAZIONI E STATO DEI CONTROLLI A CUI E' S",
+    "Ambientale Rischio Industriale Via Vitaliano Brancati 48 00144 - Roma (RM) protocollo.ispra@ispra.legalmail.it gestionenotificheseveso@isprambiente.it VIGILI DEL FUOCO Ministero dell'Interno Dipartimento dei Vigili del Fuoco - DIREZIONE REGIONAL"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SEZIONE A1 - INFORMAZIONI GENERALI (pubblico) 1. RAGIONE SOCIALE E UBICAZIONE DELLO STABILIMENTO Nome della societa' EUROAPI ITALY SRL Denominazione Stabilimento EUROAPI di Brindisi dello stabilimento Regione PUGLIA Provincia Brindisi Comune Brindisi Indirizzo Via Angelo Titi, n° 22/26 CAP 72100 Telefono 08315781 Fax 0831578210 Indirizzo PEC euroap",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Notifica-3729-sanofi-euroapi.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 49,
+   "testo_estraibile": "si",
+   "caratteri": 26393,
+   "file": "45cb6700d2df_wp-content-uploads-2025-03-Notifica-3729-sanofi-euroapi.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "re Maria Rita Maresca Portavoce Stampato il 15/03/2022 - 17:14:23 Codice univoco stabilimento: NR042 Codice notifica: 3729 Pag. 1 di 49 SEZIONE A2 - INFORMAZIONI GENERALI 1. INFORMAZIONI SUL GESTORE Codice Fiscale MRSMRT76E45L120T Indi",
+    ". NOME E FUNZIONE DEL PORTAVOCE Stampato il 15/03/2022 - 17:14:23 Codice univoco stabilimento: NR042 Codice notifica: 3729 Pag. 2 di 49 4. MOTIVAZIONI DELLA NOTIFICA Se lo stabilimento e' gia' soggetto alla normativa Seveso indicare il"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SEZIONE A1 - INFORMAZIONI GENERALI (pubblico) 1. RAGIONE SOCIALE E UBICAZIONE DELLO STABILIMENTO Nome della societa' EUROAPI ITALY SRL Denominazione Stabilimento EUROAPI di Brindisi dello stabilimento Regione PUGLIA Provincia Brindisi Comune Brindisi Indirizzo Via Angelo Titi, n° 22/26 CAP 72100 Telefono 08315781 Fax 0831578210 Indirizzo PEC euroap",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Estratto-Rapporto-di-sicurezza-edizione-giugno-2022.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 466,
+   "testo_estraibile": "si",
+   "caratteri": 27351,
+   "file": "5a952a37fd4d_5-03-Estratto-Rapporto-di-sicurezza-edizione-giugno-2022.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "ISI DI RISCHIO NATECH (Natural hazard triggering Technological disasters) INDICE ALLEGATI - VOLUME II Allegato I.1 Notifica e Allegato 5 Allegato I.2 Schede di sicurezza Allegato I.3 Documento di Politica SGSxPIR Allegato I.4 Elenco sosta",
+    "ha conseguentemente provveduto, in data 21/03/2022 e successivo aggiornamento del 9/ 05/2022, alla presentazione della Notifica di Stabilimento di cui all’Art. 13 del D. Lgs. 105/15, come Stabilimento di Soglia Superiore. Il presente Rappor"
+   ],
+   "materiali": [
+    "iti (Intermedi e materie prime farmacologicamente attive) Lo Stabilimento occupa una superficie complessiva pari a circa 150.500 m2 così distribuita: - AREA - Impianto di produzione chimica - Fermentazione / Filtrazione/Utilities - Chemistry and Biochemistry Development - Contro"
+   ],
+   "disabilita_nominata": false,
+   "inizio": "EUROAPI ITALY Srl Stabilimento di Brindisi DOC. N° OP21050RDS- ESTRATTO-estratto VARIAZIONE DI ASSOGGETTABILITÀ DELLO STABILIMENTO DA SOGLIA INFERIORE A SOGLIA SUPERIORE COME ALTRO STABILIMENTO PER CAMBIO CLASSIFICAZIONE ACE 1 / ACE 2 RAPPORTO DI SICUREZZA DI STABILIMENTO REVISIONE 06 DATA Giugno 2022 PAGINA 2 di 466 Documento redatto da Evolution ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Schede-Pubbliche-Notifica-Versalis_3610_23.11.2021.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 22,
+   "testo_estraibile": "si",
+   "caratteri": 31553,
+   "file": "25d7c722af14_25-03-Schede-Pubbliche-Notifica-Versalis_3610_23.11.2021.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "om Gestore LUCA PILUDU Portavoce Stampato il 23/11/2021 - 16:27:38 Codice univoco stabilimento: NR030 Codice notifica: 3610 Pag. 1 di 114 SEZIONE D - INFORMAZIONI GENERALI SU AUTORIZZAZIONI/CERTIFICAZIONI E STATO DEI CONTROLLI A CUI E'",
+    "Ambientale Rischio Industriale Via Vitaliano Brancati 48 00144 - Roma (RM) protocollo.ispra@ispra.legalmail.it gestionenotificheseveso@isprambiente.it VIGILI DEL FUOCO Ministero dell'Interno Dipartimento dei Vigili del Fuoco - DIREZIONE REGIONALE"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SEZIONE A1 - INFORMAZIONI GENERALI (pubblico) 1. RAGIONE SOCIALE E UBICAZIONE DELLO STABILIMENTO Nome della societa' Versalis S.p.A. Denominazione Stabilimento versalis di Brindisi dello stabilimento Regione PUGLIA Provincia Brindisi Comune Brindisi - Brindisi Indirizzo via E. Fermi 4 CAP 72100 Telefono 083157011 Fax 0831570812 Indirizzo PEC direzi",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Ipem_notificaPubblica.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 12,
+   "testo_estraibile": "si",
+   "caratteri": 12968,
+   "file": "29c024ed8150_wp-content-uploads-2025-03-Ipem_notificaPubblica.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "CTIS Portavoce WALTER DE SANCTIS Stampato il 08/12/2021 - 14:02:50 Codice univoco stabilimento: NR011 Codice notifica: 2735 Pag. 1 di 12 SEZIONE D - INFORMAZIONI GENERALI SU AUTORIZZAZIONI/CERTIFICAZIONI E STATO DEI CONTROLLI A CUI E' S",
+    "Ambientale Rischio Industriale Via Vitaliano Brancati 48 00144 - Roma (RM) protocollo.ispra@ispra.legalmail.it gestionenotificheseveso@isprambiente.it COMUNE Comune di Brindisi Comune di Brindisi piazza Matteotti, 1 72100 - Brindisi (BR) ufficio"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SEZIONE A1 - INFORMAZIONI GENERALI (pubblico) 1. RAGIONE SOCIALE E UBICAZIONE DELLO STABILIMENTO Nome della societa' IPEM SpA Denominazione IPEM SpA dello stabilimento Regione PUGLIA Provincia Brindisi Comune Brindisi - Brindisi Zona industriale Indirizzo Via Archimede 2 CAP 72100 Telefono 0831-546320 Fax 0831-546359 Indirizzo PEC ipemspa@legalmail",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Notifica-4344-prot.-70956-del-23.06.2023.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 46,
+   "testo_estraibile": "si",
+   "caratteri": 24947,
+   "file": "33bdca59f98e_uploads-2025-03-Notifica-4344-prot.-70956-del-23.06.2023.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "re Maria Rita Maresca Portavoce Stampato il 22/06/2023 - 09:54:45 Codice univoco stabilimento: NR042 Codice notifica: 4344 Pag. 1 di 46 SEZIONE A2 - INFORMAZIONI GENERALI 1. INFORMAZIONI SUL GESTORE Codice Fiscale MRSMRT76E45L120T Indi",
+    ". NOME E FUNZIONE DEL PORTAVOCE Stampato il 22/06/2023 - 09:54:45 Codice univoco stabilimento: NR042 Codice notifica: 4344 Pag. 2 di 46 4. MOTIVAZIONI DELLA NOTIFICA Se lo stabilimento e' gia' soggetto alla normativa Seveso indicare il"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SEZIONE A1 - INFORMAZIONI GENERALI (pubblico) 1. RAGIONE SOCIALE E UBICAZIONE DELLO STABILIMENTO Nome della societa' EUROAPI ITALY SRL Denominazione Stabilimento EUROAPI di Brindisi dello stabilimento Regione PUGLIA Provincia Brindisi Comune Brindisi Indirizzo Via Angelo Titi, n° 22/26 CAP 72100 Telefono 08315781 Fax 0831578210 Indirizzo PEC euroap",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Notifica-4398.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 59,
+   "testo_estraibile": "si",
+   "caratteri": 23517,
+   "file": "4c60f697d86f_wp-content-uploads-2025-03-Notifica-4398.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "iorgia Paola BISIGHIN Portavoce Stampato il 06/07/2023 - 18:59:35 Codice univoco stabilimento: NR065 Codice notifica: 4398 Pag. 1 di 59 SEZIONE A2 - INFORMAZIONI GENERALI 1. INFORMAZIONI SUL GESTORE Codice Fiscale BSGGGP70M42E512G Indi",
+    ". NOME E FUNZIONE DEL PORTAVOCE Stampato il 06/07/2023 - 18:59:35 Codice univoco stabilimento: NR065 Codice notifica: 4398 Pag. 2 di 59 4. MOTIVAZIONI DELLA NOTIFICA Se lo stabilimento e' gia' soggetto alla normativa Seveso indicare il"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SEZIONE A1 - INFORMAZIONI GENERALI (pubblico) 1. RAGIONE SOCIALE E UBICAZIONE DELLO STABILIMENTO Nome della societa' Basell Poliolefine Italia s.r.l. Denominazione Basell Poliolefine Italia s.r.l. dello stabilimento Regione PUGLIA Provincia Brindisi Comune Brindisi Indirizzo Viale E. Fermi 50 CAP 72100 Telefono 0831 541222 Fax 0831 541213 Indirizzo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Notifica4274.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 38,
+   "testo_estraibile": "si",
+   "caratteri": 25581,
+   "file": "e95a15297ebb_wp-content-uploads-2025-03-Notifica4274.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "Gestore Marco Serafin Portavoce Stampato il 11/07/2023 - 09:57:43 Codice univoco stabilimento: DR005 Codice notifica: 4274 Pag. 1 di 37 SEZIONE A2 - INFORMAZIONI GENERALI 1. INFORMAZIONI SUL GESTORE Codice Fiscale SRFMRC65P18L736X Indi",
+    "si (Brindisi) Nazionalita Italia Stampato il 11/07/2023 - 09:57:43 Codice univoco stabilimento: DR005 Codice notifica: 4274 Pag. 2 di 37 4. MOTIVAZIONI DELLA NOTIFICA Se lo stabilimento e' gia' soggetto alla normativa Seveso indicare il"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SEZIONE A1 - INFORMAZIONI GENERALI (pubblico) 1. RAGIONE SOCIALE E UBICAZIONE DELLO STABILIMENTO Nome della societa' CHEMGAS SRL Denominazione CHEMGAS SRL dello stabilimento Regione PUGLIA Provincia Brindisi Comune Brindisi Indirizzo Viale E. Fermi 4 CAP 72100 Telefono 0831 570607 Fax 0831 546111 Indirizzo PEC chemgas@pec.it SEDE LEGALE Regione PUG",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Notifica-4818.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 114,
+   "testo_estraibile": "si",
+   "caratteri": 26894,
+   "file": "6e82e461bcff_wp-content-uploads-2025-03-Notifica-4818.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "estore Vincenzo Maida Portavoce Stampato il 11/08/2024 - 16:49:54 Codice univoco stabilimento: NR030 Codice notifica: 4818 Pag. 1 di 114 SEZIONE A2 - INFORMAZIONI GENERALI 1. INFORMAZIONI SUL GESTORE Codice Fiscale MDAVCN76C23G273T Ind",
+    ". NOME E FUNZIONE DEL PORTAVOCE Stampato il 11/08/2024 - 16:49:54 Codice univoco stabilimento: NR030 Codice notifica: 4818 Pag. 2 di 114 4. MOTIVAZIONI DELLA NOTIFICA Se lo stabilimento e' gia' soggetto alla normativa Seveso indicare i"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SEZIONE A1 - INFORMAZIONI GENERALI (pubblico) 1. RAGIONE SOCIALE E UBICAZIONE DELLO STABILIMENTO Nome della societa' Versalis S.p.A. Denominazione Stabilimento versalis di Brindisi dello stabilimento Regione PUGLIA Provincia Brindisi Comune Brindisi - Brindisi Indirizzo via E. Fermi 4 CAP 72100 Telefono 083157011 Fax 0831570812 Indirizzo PEC direzi",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/24208V-Notifica_SezE.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 1,
+   "testo_estraibile": "parziale",
+   "caratteri": 242,
+   "file": "2974f467cd20_wp-content-uploads-2025-03-24208V-Notifica_SezE.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "-CR2 P30/B3 PGSI4 Scala 1 : 10.000 PGSI-Pontile/Pensiline di carico 5 STMS6 SAU7 Confine Versalis Confine Petrolchimico Notifica - Sezione E Stabilimento di Brindisi Agosto 2024"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SS/2 S 2 4 7 7 7 7 7 5 7 7 5 2 1 7 6 3 0 200 PE 1 /2 LEGENDA 1 P1-CR2 P30/B3 PGSI4 Scala 1 : 10.000 PGSI-Pontile/Pensiline di carico 5 STMS6 SAU7 Confine Versalis Confine Petrolchimico Notifica - Sezione E Stabilimento di Brindisi Agosto 2024",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/Notifica-4855.pdf.p7m_1_.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 46,
+   "testo_estraibile": "si",
+   "caratteri": 25241,
+   "file": "2377d097705c_wp-content-uploads-2025-03-Notifica-4855.pdf.p7m_1_.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "ore Francesca Colella Portavoce Stampato il 01/10/2024 - 15:33:19 Codice univoco stabilimento: NR042 Codice notifica: 4855 Pag. 1 di 46 SEZIONE A2 - INFORMAZIONI GENERALI 1. INFORMAZIONI SUL GESTORE Codice Fiscale CLLFNC68S42F839J Indi",
+    ". NOME E FUNZIONE DEL PORTAVOCE Stampato il 01/10/2024 - 15:33:19 Codice univoco stabilimento: NR042 Codice notifica: 4855 Pag. 2 di 46 4. MOTIVAZIONI DELLA NOTIFICA Se lo stabilimento e' gia' soggetto alla normativa Seveso indicare il"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SEZIONE A1 - INFORMAZIONI GENERALI (pubblico) 1. RAGIONE SOCIALE E UBICAZIONE DELLO STABILIMENTO Nome della societa' EUROAPI ITALY SRL Denominazione Stabilimento EUROAPI di Brindisi dello stabilimento Regione PUGLIA Provincia Brindisi Comune Brindisi Indirizzo Via Angelo Titi, n° 22/26 CAP 72100 Telefono 08315781 Fax 0831578210 Indirizzo PEC euroap",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/OP24000PLN-E.pdf.p7m.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 0,
+   "testo_estraibile": "no",
+   "caratteri": 38,
+   "file": "f32dea9da17c_wp-content-uploads-2025-03-OP24000PLN-E.pdf.p7m.pdf",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "[pdf non leggibile: LimitReachedError]",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/03/IDVIA_1013_EuroAPI_NotaAvvioConsultaz_signed_s.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 5,
+   "testo_estraibile": "si",
+   "caratteri": 12953,
+   "file": "b55d0fcbb063_s-2025-03-IDVIA_1013_EuroAPI_NotaAvvioConsultaz_signed_s.pdf",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "DIPARTIMENTO AMBIENTE, PAESAGGIO e QUALITÀ URBANA SEZIONE AUTORIZZAZIONI AMBIENTALI www.regione.puglia.it Sezione Autorizzazioni Ambientali 1/5 Via Gentile, 52 70126 - Bari - Tel: 080 540 4396 pec: sezioneautorizzazioniambientali@pec.rupar.puglia.it EUROAPI Italy S.r.l. euroapi@pec.it Comune Di Brindisi ufficioprotocollo@pec.comune.brindisi.it Prov",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/04/Notifica-5535_23_04_26_signed_Marcato.pdf",
+   "da": "https://www.comune.brindisi.it/documento_pubblico/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 46,
+   "testo_estraibile": "si",
+   "caratteri": 23546,
+   "file": "19bd85fddeba_nt-uploads-2026-04-Notifica-5535_23_04_26_signed_Marcato.pdf",
+   "accessibilita": [],
+   "allerta": [
+    "tore Stefano Miccolis Portavoce Stampato il 23/04/2026 - 09:46:57 Codice univoco stabilimento: NR097 Codice notifica: 5535 Pag. 1 di 46 SEZIONE A2 - INFORMAZIONI GENERALI 1. INFORMAZIONI SUL GESTORE Codice Fiscale MCCSFN47R03C134K Indi",
+    ". NOME E FUNZIONE DEL PORTAVOCE Stampato il 23/04/2026 - 09:46:57 Codice univoco stabilimento: NR097 Codice notifica: 5535 Pag. 2 di 46 4. MOTIVAZIONI DELLA NOTIFICA Se lo stabilimento e' gia' soggetto alla normativa Seveso indicare il"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "SEZIONE A1 - INFORMAZIONI GENERALI (pubblico) 1. RAGIONE SOCIALE E UBICAZIONE DELLO STABILIMENTO Nome della societa' Brundisium S.p.A. Denominazione Brundisium S.p.A. dello stabilimento Regione PUGLIA Provincia Brindisi Comune Brindisi Indirizzo Via E. Majorana 6/A Brindisi (BR) CAP 72100 Telefono 0831 548209 Fax 0831 548209 Indirizzo PEC brundisiu",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/12/Avviso-al-pubblico-carta-intestata-Euroapi-firmato.pdf",
+   "da": "https://www.comune.brindisi.it/novita/rischio-di-incidenti-rilevanti-e-notifiche/",
+   "profondita": 1,
+   "tipo": "pdf",
+   "titolo": "",
+   "pagine_pdf": 1,
+   "testo_estraibile": "no",
+   "caratteri": 0,
+   "file": "4243bddff5e4_24-12-Avviso-al-pubblico-carta-intestata-Euroapi-firmato.pdf",
+   "accessibilita": [],
+   "allerta": [],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 8464,
+   "file": "e2911789f3be_.html",
+   "accessibilita": [],
+   "allerta": [
+    "i utenti Maggiori informazioni in merito al servizio di mensa scolastica. Vai alla pagina Comunicati 02 Nov 26 Allerta meteo, aperto il sottopassaggio di via Appia Apertura del sottopassaggio di via Appia per la giornata di oggi, lunedì",
+    "Meteo Arancione - Chiusura Scuole, Parchi, giardini e ville comunali e del cimitero comunale per il giorno 02/11/2026 Allerta meteo arancione per rischio idrogeologico. Vai alla pagina Comunicati 01 Nov 26 Commemorazione Defunti, cimiteri"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Comune di Brindisi Contenuti in ev",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/11/20261102_Messaggio-di-Allerta_2.pdf",
+     "testo": "Dettagli"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/amministrazione/unita_organizzativa/protezione-civile/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Protezione Civile – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 100462,
+   "file": "2ff4fbbca7b2_amministrazione-unita_organizzativa-protezione-civile.html",
+   "accessibilita": [
+    "ile. - Se ti trovi in un locale seminterrato o al piano terra, sali ai piani superiori. Evita l’ascensore: si può bloccare. Aiuta gli anziani e le persone con disabilità che si trovano nell’edificio. - Chiudi il gas e disattiva l’impianto elettrico. Non toccare impianti e apparecchi elettrici con mani o piedi bagnati. Non ber",
+    "ità e quantità dei beni esposti).L’Italia ha una pericolosità sismica medio-alta (per frequenza e intensità dei fenomeni), una vulnerabilità molto elevata (per fragilità del patrimonio edilizio, infrastrutturale, industriale, produttivo e dei servizi) e un’esposizione altissima (per densità abitativa e presenza di un patrimo",
+    "enza richiede alcuni accorgimenti particolari. I suggerimenti possono e debbono interessare tutti, anche se nel nostro nucleo familiare non vivono persone con disabilità: in emergenza può capitare di soccorrere non solo i propri familiari, ma anche amici, colleghi di lavoro, conoscenti, vicini di casa, compagni di scuola, pers",
+    "ne che hanno bisogno di aiuto incontrate per caso. È bene che tutti abbiano almeno le nozioni di base per prestare soccorso alle persone disabili. Persone con disabilità motorie Se la persona può allontanarsi mediante l’uso di una sedia a rotelle, assicurati che il percorso sia libero da eventuali barriere architettoniche. I"
+   ],
+   "allerta": [
+    "me calamità naturali, garantendo sicurezza e assistenza alla popolazione. Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Competenze Tipologia d",
+    "in alcuni casi è difficile stabilire con precisione dove e quando si verificheranno le alluvioni e potresti non essere allertato in tempo - l’acqua può salire improvvisamente, anche di uno o due metri in pochi minuti - alcuni luoghi si allagano p"
+   ],
+   "materiali": [
+    "ipologia di organizzazione Area riferimento Persone Sede principale Contatti Allegati Ulteriori informazioni Competenze In evidenza: Guida alla Sicurezza - Cosa fare prima, durante e dopo un'emergenza PIANO PROTEZIONE CIVILE La “protezione civile” è l’insieme delle attività mes",
+    "erte e delle criticità idrogeologiche e idrauliche TABELLA DELLE ALLERTE E DELLE CRITICITÀ IDROGEOLOGICHE E IDRAULICHE Allerta Criticità Guida alla Sicurezza Guida alla sicurezza - manuale per il cittadino. Ed. 2026 Ulteriori informazioni Piano Protezione Civile Pagina aggiornata"
+   ],
+   "disabilita_nominata": true,
+   "inizio": "Protezione Civile – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Amminist",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/06/GuidaAllaSicurezza_manuale.pdf",
+     "testo": "Guida alla Sicurezza - Cosa fare prima, durante e dopo un'emergenza"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/punto_contatto/centro-polifunzionale-di-protezione-civile/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Centro Polifunzionale di Protezione Civile – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4691,
+   "file": "30579e2437b6_punto_contatto-centro-polifunzionale-di-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "Centro Polifunzionale di Protezione Civile Dettagli del punto di contatto Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia INDICE DELLA PAGINA Contatti Contatti indirizzo: Via della Torretta n. 44,"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Centro Polifunzionale di Protezione Civile – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagra",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/vivere-il-comune/luoghi/centro-polifunzionale-di-protezione-civile/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Centro Polifunzionale di Protezione Civile – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5296,
+   "file": "f71822b0674e_il-comune-luoghi-centro-polifunzionale-di-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "ome calamità naturali, garantendo sicurezza e assistenza alla popolazione. Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Modalità di accesso In"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Centro Polifunzionale di Protezione Civile – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagra",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/documento_pubblico/scenario-di-criticita/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Scenario di criticità – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5289,
+   "file": "626f7440896f_documento_pubblico-scenario-di-criticita.html",
+   "accessibilita": [],
+   "allerta": [
+    "to (tecnico) di supporto /Scenario di criticità Scenario di criticità Dettagli del documento pubblico Tabella delle allerte e delle criticità meteorologiche, idrogeologiche e idrauliche Tempo di lettura: Condividi Facebook Twitter Lin",
+    "umento (tecnico) di supporto. Numero e data n. del Data di pubblicazione 10 Gennaio 2025 Oggetto Tabella delle allerte e delle criticità meteorologiche, idrogeologiche e idrauliche Formati .pdf Licenze licenza aperta Documenti SCE"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Scenario di criticità – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Ammi",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/amministrazione/unita_organizzativa/polizia-municipale/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Settore 9: Polizia Locale e Sicurezza Urbana – Protezione Civile – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 23654,
+   "file": "b6421da75d27_amministrazione-unita_organizzativa-polizia-municipale.html",
+   "accessibilita": [],
+   "allerta": [
+    "zia stradale, polizia edilizia, ambientale e annonaria. Protezione Civile Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Polizia INDICE DELLA PAGINA Competenze Tipologia di organizz"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Settore 9: Polizia Locale e Sicurezza Urbana – Protezione Civile – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/09/Richiesta_accesso_atti_sinistri.pdf",
+     "testo": "scarica il modello"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/11/guida_utente_portale_incidentistradali.pdf",
+     "testo": "Guida utente al portale incidentistradali.com"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/09/Richiesta_accesso_atti_relazione_di_servizio.pdf",
+     "testo": "scarica il modello"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/brindisi/images/polizialocale/cv_Orefice_082020.pdf",
+     "testo": "Curriculum vitae"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/documento_pubblico/informativa-videosorveglianza/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Informativa videosorveglianza – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5285,
+   "file": "2844a4427f27_documento_pubblico-informativa-videosorveglianza.html",
+   "accessibilita": [],
+   "allerta": [
+    "nformativa privacy per i sistemi di video sorveglianza Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Accesso all'informazione Indice della pagina Descrizione Doc"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Informativa videosorveglianza – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Ho",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/documento_pubblico/protezione-civile-in-famiglia/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Protezione Civile in famiglia – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6492,
+   "file": "c20faad38cbd_documento_pubblico-protezione-civile-in-famiglia.html",
+   "accessibilita": [
+    "enti da adottare di fronte alle piccole o grandi emergenze. Conoscere i rischi, sapersi informare, organizzarsi in famiglia, saper chiedere aiuto, emergenza e disabilità sono i cinque temi fondamentali in cui è suddivisa la guida. Un modo pratico ed efficace per costruire il proprio \"Piano familiare di Protezione Civile\". Dat"
+   ],
+   "allerta": [
+    "del documento pubblico Protezione Civile in famiglia Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile Indice della pagina Descrizione Documenti"
+   ],
+   "materiali": [
+    "te, questo sistema deve godere prima di tutto della fiducia dei cittadini, che devono sentirsi soggetti attivi della Protezione Civile. Il vademecum “Protezione Civile in Famiglia” descrive con semplici concetti e numerose illustrazioni i rischi presenti sul territorio italiano, suggeren",
+    "del Data di pubblicazione 9 Gennaio 2025 Oggetto Protezione Civile in famiglia Formati .pdf Licenze licenza aperta Documenti vademecum_pc_ita Ufficio responsabile Protezione Civile La Protezione Civile è il sistema nazionale che coordina risorse e interventi per preveni"
+   ],
+   "disabilita_nominata": true,
+   "inizio": "Protezione Civile in famiglia – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Ho",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/01/vademecum_pc_ita.pdf",
+     "testo": "vademecum_pc_ita"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/documento_pubblico/tabella-delle-allerte-e-delle-criticita-idrogeologiche-e-idrauliche/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Tabella delle allerte e delle criticità idrogeologiche e idrauliche – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5430,
+   "file": "5f27202d8692_delle-allerte-e-delle-criticita-idrogeologiche-e-idrauliche.html",
+   "accessibilita": [],
+   "allerta": [
+    "Tabella delle allerte e delle criticità idrogeologiche e idrauliche – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi",
+    "acebook Instagram Linkedin Home /Amministrazione /Documenti e dati /Documento (tecnico) di supporto /Tabella delle allerte e delle criticità idrogeologiche e idrauliche Tabella delle allerte e delle criticità idrogeologiche e idrauliche De"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Tabella delle allerte e delle criticità idrogeologiche e idrauliche – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Segu",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/01/tabella_criticita.pdf",
+     "testo": "tabella_criticita"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/avviso-pubblico-per-manifestazione-dinteresse-per-lammissione-nel-gruppo-comunale-dei-volontari-di-protezione-civile-del-comune-di-brindisi/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Avviso pubblico per manifestazione d’interesse per l’ammissione nel gruppo comunale dei volontari di protezione civile del comune di brindisi – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6962,
+   "file": "9f74c29ecda3_e-dei-volontari-di-protezione-civile-del-comune-di-brindisi.html",
+   "accessibilita": [],
+   "allerta": [
+    "otezione civile Data pubblicazione: 25 Ottobre 2024 Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Descrizione Allegati"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso pubblico per manifestazione d’interesse per l’ammissione nel gruppo comunale dei volontari di protezione civile del comune di brindisi – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/12/GCVPC-regolamento.pdf",
+     "testo": "GCVPC regolamento"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/12/12156_DeliberadiConsiglio_Copia_54__1723113443.pdf",
+     "testo": "12156_DeliberadiConsiglio_Copia_54__1723113443"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/12/20011_DeterminaSoloParereTecnico_Copia_12024-1.pdf",
+     "testo": "20011_DeterminaSoloParereTecnico_Copia_12024 (1)"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/12/All.-2-Informativa-privacy.pdf",
+     "testo": "All. 2 - Informativa privacy"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/12/All.-1-Domanda-di-ammissione.docx",
+     "testo": "All. 1 - Domanda di ammissione"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/12/Avviso-pubblico-per-manifestazione-di-interesse.pdf",
+     "testo": "Avviso pubblico per manifestazione di interesse"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/ordinanza-sindacale-n-74-del-24-11-2024-incendio-divampato-nella-zona-industriale-in-data-22-11-2024-prescrizioni/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Ordinanza sindacale n. 74 del 24/11/2024 – incendio divampato nella zona industriale in data 22/11/2024. Prescrizioni – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 8352,
+   "file": "6eccc00d80f0_pato-nella-zona-industriale-in-data-22-11-2024-prescrizioni.html",
+   "accessibilita": [],
+   "allerta": [
+    ". PRESCRIZIONI Data pubblicazione: 24 Novembre 2024 Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Descrizione Allegati"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Ordinanza sindacale n. 74 del 24/11/2024 – incendio divampato nella zona industriale in data 22/11/2024. Prescrizioni – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turism",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/12/OrdinanzaSindacale_n_74_del_24112024.pdf",
+     "testo": "OrdinanzaSindacale_n_74_del_24112024"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/ordinanza-sindacale-n-75-del-26-11-2024-incendio-divampato-nella-zona-industriale-in-data-22-11-2024-revoca-ordinanza-sindacale-contingibile-ed-urgente-n-74-del-24-11-2024/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Ordinanza sindacale n. 75 del 26/11/2024 – incendio divampato nella zona industriale in data 22/11/2024. Revoca ordinanza sindacale contingibile ed urgente n. 74 del 24/11/2024 – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 8650,
+   "file": "5bd018e68ee1_nanza-sindacale-contingibile-ed-urgente-n-74-del-24-11-2024.html",
+   "accessibilita": [],
+   "allerta": [
+    "del 24/11/2024 Data pubblicazione: 26 Novembre 2024 Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Protezione civile INDICE DELLA PAGINA Descrizione Allegati"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Ordinanza sindacale n. 75 del 26/11/2024 – incendio divampato nella zona industriale in data 22/11/2024. Revoca ordinanza sindacale contingibile ed urgente n. 74 del 24/11/2024 – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brin",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/12/OrdinanzaSindacale_Originale_75_2024.pdf",
+     "testo": "OrdinanzaSindacale_Originale_75_2024"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/ordinanza-sindacale-n-78-del-04-12-2024-allerta-meteo-arancione-apertura-centro-operativo-comunale-c-o-c/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Ordinanza Sindacale n. 78 del 04/12/2024 – “Allerta Meteo Arancione – Apertura Centro Operativo Comunale (C.O.C.).” – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5482,
+   "file": "d73c778f80ae_ta-meteo-arancione-apertura-centro-operativo-comunale-c-o-c.html",
+   "accessibilita": [],
+   "allerta": [
+    "Ordinanza Sindacale n. 78 del 04/12/2024 – “Allerta Meteo Arancione – Apertura Centro Operativo Comunale (C.O.C.).” – Comune di Brindisi Regione Puglia Area personale",
+    "ti Seguici su: Facebook Instagram Linkedin Home /Novità /Comunicati /Ordinanza Sindacale n. 78 del 04/12/2024 – “Allerta Meteo Arancione – Apertura Centro Operativo Comunale (C.O.C.).” Ordinanza Sindacale n. 78 del 04/12/2024 – “Allerta M"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Ordinanza Sindacale n. 78 del 04/12/2024 – “Allerta Meteo Arancione – Apertura Centro Operativo Comunale (C.O.C.).” – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo ",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2024/12/OrdinanzaSindacale_Originale_78_2024-1.pdf",
+     "testo": "OrdinanzaSindacale_Originale_78_2024"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/lavori-urgenti-di-messa-in-sicurezza-delle-facciate-e-di-adeguamento-alla-normativa-antincendio-della-scuola-mameli-sita-in-via-della-torretta-al-q-re-paradiso-cup-j82b23001240006/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Lavori urgenti di messa in sicurezza delle facciate e di adeguamento alla normativa antincendio della scuola mameli sita in via della torretta al q.Re paradiso – cup j82b23001240006 – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6069,
+   "file": "021f2f8847dc_in-via-della-torretta-al-q-re-paradiso-cup-j82b23001240006.html",
+   "accessibilita": [],
+   "allerta": [
+    "Q.re Paradiso Data pubblicazione: 18 Dicembre 2024 Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Sviluppo sostenibile INDICE DELLA PAGINA Descrizione A cura"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Lavori urgenti di messa in sicurezza delle facciate e di adeguamento alla normativa antincendio della scuola mameli sita in via della torretta al q.Re paradiso – cup j82b23001240006 – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/allerta-meteo-chiusura-preventiva-di-parchi-e-cimiteri/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Allerta Meteo – Chiusura Preventiva di Parchi e Cimiteri – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5612,
+   "file": "88a3bbcadccd_vita-allerta-meteo-chiusura-preventiva-di-parchi-e-cimiteri.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta Meteo – Chiusura Preventiva di Parchi e Cimiteri – Comune di Brindisi Regione Puglia Area personale Comune di Brind",
+    "mo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Novità /Comunicati /Allerta Meteo – Chiusura Preventiva di Parchi e Cimiteri Allerta Meteo – Chiusura Preventiva di Parchi e Cimiteri Dettagli d"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta Meteo – Chiusura Preventiva di Parchi e Cimiteri – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Fac",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/avviso-pubblico-di-indagine-di-mercato-affidamento-servizio-di-verifica-della-vulnerabilita-sismica/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Avviso Pubblico di indagine di mercato – Affidamento servizio di verifica della vulnerabilità sismica – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6639,
+   "file": "8effa7cc8409_ffidamento-servizio-di-verifica-della-vulnerabilita-sismica.html",
+   "accessibilita": [],
+   "allerta": [
+    "gio Tommaseo”. Data pubblicazione: 03 Novembre 2025 Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Comunicazione istituzionale INDICE DELLA PAGINA Descrizione"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Avviso Pubblico di indagine di mercato – Affidamento servizio di verifica della vulnerabilità sismica – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero I",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/11/Avviso-pubblico-indagine-di-mercato-signed.pdf",
+     "testo": "Avviso pubblico indagine di mercato-signed"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/graduatoria-per-lassegnazione-di-alloggi-di-proprieta-pubblica-per-emergenza-abitativa/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Graduatoria per l’assegnazione di alloggi di proprietà pubblica per emergenza abitativa – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6295,
+   "file": "6cbef645d58a_ne-di-alloggi-di-proprieta-pubblica-per-emergenza-abitativa.html",
+   "accessibilita": [],
+   "allerta": [
+    "nza abitativa. Data pubblicazione: 03 Dicembre 2025 Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Assistenza sociale Comunicazione istituzionale INDICE DELLA"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Graduatoria per l’assegnazione di alloggi di proprietà pubblica per emergenza abitativa – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutt",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/12/Allegato_A_graduatoria.pdf",
+     "testo": "Allegato_A_graduatoria"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/12/Allegato_B_domande_escluse.pdf",
+     "testo": "Allegato_B_domande_escluse"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/12/Determina_appr_graduatoria_1826_2025.pdf",
+     "testo": "Determina_appr_graduatoria_1826_2025"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/allerta-meteo-arancione-apertura-centro-operativo-comunale-2/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Allerta Meteo Arancione – Apertura Centro Operativo Comunale – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6811,
+   "file": "b355c74399f6_llerta-meteo-arancione-apertura-centro-operativo-comunale-2.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta Meteo Arancione – Apertura Centro Operativo Comunale – Comune di Brindisi Regione Puglia Area personale Comune di B",
+    "urismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Novità /Avvisi /Allerta Meteo Arancione – Apertura Centro Operativo Comunale Allerta Meteo Arancione – Apertura Centro Operativo Comunale De"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta Meteo Arancione – Apertura Centro Operativo Comunale – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su:",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/12/OrdinanzaSindacale_Originale_73_2025.pdf",
+     "testo": "OrdinanzaSindacale_Originale_73_2025"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2025/12/20251203_0000_MessaggioAllerta_1-2-3-4.pdf",
+     "testo": "20251203_0000_MessaggioAllerta_1-2-3-4"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/allerta-meteo-chiusura-dei-cimiteri-di-brindisi-e-tuturano/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Allerta meteo, chiusura dei cimiteri di Brindisi e Tuturano – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5304,
+   "file": "1a8a1d5cc844_allerta-meteo-chiusura-dei-cimiteri-di-brindisi-e-tuturano.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta meteo, chiusura dei cimiteri di Brindisi e Tuturano – Comune di Brindisi Regione Puglia Area personale Comune di Br",
+    "rismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Novità /Notizie /Allerta meteo, chiusura dei cimiteri di Brindisi e Tuturano Allerta meteo, chiusura dei cimiteri di Brindisi e Tuturano Dett"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta meteo, chiusura dei cimiteri di Brindisi e Tuturano – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/tassa-di-soggiorno-la-delibera-di-giunta-non-prevede-alcun-aumento-ingiustificate-le-notizie-allarmistiche/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Tassa di soggiorno – La delibera di Giunta non prevede alcun aumento. Ingiustificate le notizie allarmistiche – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5880,
+   "file": "dbb6277b54a7_evede-alcun-aumento-ingiustificate-le-notizie-allarmistiche.html",
+   "accessibilita": [],
+   "allerta": [
+    "di soggiorno. Data pubblicazione: 12 Dicembre 2025 Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Comunicazione istituzionale Comunicazione politica INDICE DE"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Tassa di soggiorno – La delibera di Giunta non prevede alcun aumento. Ingiustificate le notizie allarmistiche – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/adeguamento-alle-norme-antincendio-ammessi-a-finanziamento-pnrr-gli-interventi-nelle-scuole-marzabotto-e-kennedy/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Adeguamento alle norme antincendio, ammessi a finanziamento PNRR gli interventi nelle scuole “Marzabotto” e Kennedy” – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6532,
+   "file": "f034828d1db7_mento-pnrr-gli-interventi-nelle-scuole-marzabotto-e-kennedy.html",
+   "accessibilita": [],
+   "allerta": [
+    "euro (Kennedy). Data pubblicazione: 03 Gennaio 2026 Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Comunicazione istituzionale Comunicazione politica INDICE DE"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Adeguamento alle norme antincendio, ammessi a finanziamento PNRR gli interventi nelle scuole “Marzabotto” e Kennedy” – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/immobile-incendiato-assessora-miglietta/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Immobile per lavoratori migranti incendiato a Brindisi, sopralluogo dell’assessora Miglietta: “Massima attenzione della Regione per l’attuazione del progetto. Presto un protocollo d’intesa con la Procura per rafforzare il contrasto al caporalato” – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 8247,
+   "file": "41b5696af609_novita-immobile-incendiato-assessora-miglietta.html",
+   "accessibilita": [],
+   "allerta": [
+    "atori migranti. Data pubblicazione: 20 Gennaio 2026 Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Comunicazione istituzionale INDICE DELLA PAGINA Descrizione"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Immobile per lavoratori migranti incendiato a Brindisi, sopralluogo dell’assessora Miglietta: “Massima attenzione della Regione per l’attuazione del progetto. Presto un protocollo d’intesa con la Procura per rafforzare il contrasto al caporalato” – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Fa",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/allerta-meteo-chiusura-di-parchi-e-cimiteri/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Allerta Meteo – Chiusura di Parchi e Cimiteri – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5495,
+   "file": "611160e59f26_novita-allerta-meteo-chiusura-di-parchi-e-cimiteri.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta Meteo – Chiusura di Parchi e Cimiteri – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito",
+    "rismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Novità /Notizie /Allerta Meteo – Chiusura di Parchi e Cimiteri Allerta Meteo – Chiusura di Parchi e Cimiteri Dettagli della notizia Informaz"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta Meteo – Chiusura di Parchi e Cimiteri – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Insta",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/lavori-di-mitigazione-del-rischio-idrogeologico-disposta-la-chiusura-della-via-strada-per-patri-da-lunedi-23-febbraio-2026/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Lavori di mitigazione del rischio idrogeologico, disposta la chiusura della via “Strada per Patri” da lunedì 23 febbraio 2026 – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7005,
+   "file": "be1af480f99c_usura-della-via-strada-per-patri-da-lunedi-23-febbraio-2026.html",
+   "accessibilita": [],
+   "allerta": [
+    "lla viabilità. Data pubblicazione: 19 Febbraio 2026 Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Comunicazione istituzionale INDICE DELLA PAGINA Descrizione"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Lavori di mitigazione del rischio idrogeologico, disposta la chiusura della via “Strada per Patri” da lunedì 23 febbraio 2026 – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comun",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/allerta-meteo-arancione-1-aprile-2026/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Allerta Meteo Arancione – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6008,
+   "file": "15303fc74ad8_novita-allerta-meteo-arancione-1-aprile-2026.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta Meteo Arancione – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguic",
+    "urismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Novità /Avvisi /Allerta Meteo Arancione Allerta Meteo Arancione Dettagli della notizia Chiusura delle Scuole, Parchi, Cimiteri e Giardini c"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta Meteo Arancione – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /No",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/03/OrdinanzaSindacale_Originale_13_2026.pdf",
+     "testo": "OrdinanzaSindacale_Originale_13_2026"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/03/OrdinanzaSindacale_Originale_14_2026.pdf",
+     "testo": "OrdinanzaSindacale_Originale_14_2026"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/allerta-meteo-chiusura-di-parchi-e-cimiteri-2/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Allerta Meteo – Chiusura di Parchi e Cimiteri – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5494,
+   "file": "e7fac4a11e3c_novita-allerta-meteo-chiusura-di-parchi-e-cimiteri-2.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta Meteo – Chiusura di Parchi e Cimiteri – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito",
+    "mo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Novità /Comunicati /Allerta Meteo – Chiusura di Parchi e Cimiteri Allerta Meteo – Chiusura di Parchi e Cimiteri Dettagli della notizia Maggiori"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta Meteo – Chiusura di Parchi e Cimiteri – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Insta",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/emergenza-sospensione-conferimento-plastica/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Emergenza rifiuti imballaggi di plastica, ordinanza di sospensione dal conferimento da oggi e sino al 3 agosto prossimo – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 7546,
+   "file": "69f86c7674ea_novita-emergenza-sospensione-conferimento-plastica.html",
+   "accessibilita": [],
+   "allerta": [
+    "ibile e urgente. Data pubblicazione: 30 Luglio 2026 Tempo di lettura: Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Comunicazione istituzionale Gestione rifiuti Igiene pubblica"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Emergenza rifiuti imballaggi di plastica, ordinanza di sospensione dal conferimento da oggi e sino al 3 agosto prossimo – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turi",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/07/OrdinanzaSindacale_Originale_46_2026.pdf",
+     "testo": "OrdinanzaSindacale_Originale_46_2026"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/allerta-giocattolo-contenente-amianto/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "ALLERTA GIOCATTOLO CONTENENTE AMIANTO – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6164,
+   "file": "67721fd30875_novita-allerta-giocattolo-contenente-amianto.html",
+   "accessibilita": [],
+   "allerta": [
+    "ALLERTA GIOCATTOLO CONTENENTE AMIANTO – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzi",
+    "urismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Novità /Avvisi /ALLERTA GIOCATTOLO CONTENENTE AMIANTO ALLERTA GIOCATTOLO CONTENENTE AMIANTO Dettagli della notizia Allerta per giocattolo c"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "ALLERTA GIOCATTOLO CONTENENTE AMIANTO – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Lin",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/08/Circolare-Ministero-giocattolo-amianto-1.pdf",
+     "testo": "Circolare Ministero giocattolo amianto"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/allerta-meteo-arancione/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Allerta Meteo Arancione – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5801,
+   "file": "646c51adeab2_novita-allerta-meteo-arancione.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta Meteo Arancione – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguic",
+    "urismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Novità /Avvisi /Allerta Meteo Arancione Allerta Meteo Arancione Dettagli della notizia Allerta meteo arancione per rischio idrogeologico"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta Meteo Arancione – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /No",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/10/20261009_Messaggio_di_Allerta_1.pdf",
+     "testo": "20261009_Messaggio_di_Allerta_1"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/allerta-meteo-arancione-2/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Allerta Meteo Arancione – Chiusura Scuole, Parchi, giardini e ville comunali e del cimitero comunale per il giorno 02/11/2026 – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 6578,
+   "file": "bb7ffe5034f2_novita-allerta-meteo-arancione-2.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta Meteo Arancione – Chiusura Scuole, Parchi, giardini e ville comunali e del cimitero comunale per il giorno 02/11/2026 –",
+    "urismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Novità /Avvisi /Allerta Meteo Arancione – Chiusura Scuole, Parchi, giardini e ville comunali e del cimitero comunale per il giorno 02/11/2026"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta Meteo Arancione – Chiusura Scuole, Parchi, giardini e ville comunali e del cimitero comunale per il giorno 02/11/2026 – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comun",
+   "documenti_linkati": [
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/11/20261101_Messaggio_di_Allerta_2.pdf",
+     "testo": "20261101_Messaggio_di_Allerta_2"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/11/OrdinanzaSindacale_Copia_82_2026.pdf",
+     "testo": "OrdinanzaSindacale_Copia_82_2026"
+    },
+    {
+     "url": "https://www.comune.brindisi.it/wp-content/uploads/2026/11/OrdinanzaSindacale_Copia_83_2026.pdf",
+     "testo": "OrdinanzaSindacale_Copia_83_2026"
+    }
+   ],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/novita/allerta-meteo-sottopassaggio-appia/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Allerta meteo, aperto il sottopassaggio di via Appia – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5442,
+   "file": "0d2da8fd1f87_novita-allerta-meteo-sottopassaggio-appia.html",
+   "accessibilita": [],
+   "allerta": [
+    "Allerta meteo, aperto il sottopassaggio di via Appia – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi",
+    "mo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Home /Novità /Comunicati /Allerta meteo, aperto il sottopassaggio di via Appia Allerta meteo, aperto il sottopassaggio di via Appia Dettagli della not"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Allerta meteo, aperto il sottopassaggio di via Appia – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Faceboo",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/incarico/funzionario-amministrativo-del-settore-di-protezione-civile/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Funzionario Amministrativo del Settore di Protezione Civile – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 5003,
+   "file": "da8573f393a9_funzionario-amministrativo-del-settore-di-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "rio Amministrativo del Settore di Protezione Civile Dettagli dell'incarico Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia INDICE DELLA PAGINA Tipo incarico Persona Unità organizzativa Data inizi"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Funzionario Amministrativo del Settore di Protezione Civile – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/incarico/dirigente-settore-protezione-civile/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Dirigente – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4555,
+   "file": "b52ae2e7423f_incarico-dirigente-settore-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "ici su: Facebook Instagram Linkedin Dirigente Dettagli dell'incarico Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia INDICE DELLA PAGINA Tipo incarico Data inizio incarico Tipo incarico ammi"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Dirigente – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Dirigente Dettagli del",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/incarico/coordinatore-unita-operativa-di-protezione-civile/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Coordinatore Unità Operativa di Protezione Civile – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4711,
+   "file": "fa131121bccd_incarico-coordinatore-unita-operativa-di-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "Coordinatore Unità Operativa di Protezione Civile Dettagli dell'incarico Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia INDICE DELLA PAGINA Tipo incarico Persona Data inizio incarico Tipo incar"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Coordinatore Unità Operativa di Protezione Civile – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook I",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://www.comune.brindisi.it/punto_contatto/protezione-civile/",
+   "da": "seme",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Protezione Civile – Comune di Brindisi",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4501,
+   "file": "01ada5c6d97c_punto_contatto-protezione-civile.html",
+   "accessibilita": [],
+   "allerta": [
+    "k Instagram Linkedin Protezione Civile Dettagli del punto di contatto Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia INDICE DELLA PAGINA Contatti Contatti telefono: 0831229563 telefono: 08312"
+   ],
+   "materiali": [],
+   "disabilita_nominata": false,
+   "inizio": "Protezione Civile – Comune di Brindisi Regione Puglia Area personale Comune di Brindisi Sito Istituzionale Seguici su: Facebook Instagram Linkedin Cerca Nascondi la navigazione Comune di Brindisi Amministrazione Novità Servizi Vivere il Comune Turismo Tempo libero Istruzione Tutti gli argomenti Seguici su: Facebook Instagram Linkedin Protezione Civ",
+   "documenti_linkati": [],
+   "video_linkati": []
+  },
+  {
+   "url": "https://questure.poliziadistato.it/it/Brindisi/articolo/5730de64d472d060964393",
+   "da": "C7 esterno q9",
+   "profondita": 0,
+   "tipo": "html",
+   "titolo": "Servizio di emergenza e pronto intervento per i non udenti. - Questura di Brindisi | Polizia di Stato",
+   "pagine_pdf": null,
+   "testo_estraibile": "",
+   "caratteri": 4443,
+   "file": "bb149cd97ebe_it-Brindisi-articolo-5730de64d472d060964393.html",
+   "accessibilita": [
+    "Servizio di emergenza e pronto intervento per i non udenti. - Questura di Brindisi | Polizia di Stato Navigazione Ministero dell'Interno Italia.gov Doppiavela Poliziamoderna Commissariato PS Online PON Legalità 112NU",
+    "ve siamo) telefono: 0831543111 centralino email: dipps115.00F0@pecps.poliziadistato.it Brindisi Iniziative Servizio di emergenza e pronto intervento per i non udenti. CONDIVIDI S.M.S.: sicuri e mai soli. Iniziativa della Questura di Brindisi in collaborazione con l'Ente Nazionale Sordi. E' attivo il servizio \"SMS: SICURI",
+    "l'Ente Nazionale Sordi. E' attivo il servizio \"SMS: SICURI E MAI SOLI\", realizzato dalla Questura di Brindisi in stretta collaborazione con l'Ente Nazionale Sordi - Sezione Provinciale di Brindisi, un servizio di emergenza e pronto intervento a sostegno delle persone non udenti. Il servizio permette ai cittadini che h",
+    "gio, con l'indicazione del tipo di intervento richiesto, sarà ricevuto direttamente dalla Sala Operativa della Questura, che invierà subito il soccorso. I non udenti che intendono usufruire del servizio, devono comunicare i propri dati alla Questura di Brindisi con il modulo di censimento disponibile sia presso l'Ufficio"
+   ],
+   "allerta": [
+    "tampa Iniziative Poliziamoderna MULTIMEDIA La polizia su YouTube La polizia su Facebook La polizia su X La polizia su Telegram La polizia su Instagram Tecnologica e comunicazione I Calendari della Polizia di Stato Gallerie fotografiche La musica",
+    "e mai soli. Iniziativa della Questura di Brindisi in collaborazione con l'Ente Nazionale Sordi. E' attivo il servizio \"SMS: SICURI E MAI SOLI\", realizzato dalla Questura di Brindisi in stretta collaborazione con l'Ente Nazionale Sordi - Sezi"
+   ],
+   "materiali": [],
+   "disabilita_nominata": true,
+   "inizio": "Servizio di emergenza e pronto intervento per i non udenti. - Questura di Brindisi | Polizia di Stato Navigazione Ministero dell'Interno Italia.gov Doppiavela Poliziamoderna Commissariato PS Online PON Legalità 112NUE Persone Scomparse Cerca nel sito Navigazione CHI SIAMO Il capo della Polizia I precedenti capi della Polizia Il nostro lavoro La nos",
+   "documenti_linkati": [
+    {
+     "url": "https://questure.poliziadistato.it/statics/29/legenda-codici.pdf?lang=it",
+     "testo": "legenda codici"
+    },
+    {
+     "url": "https://questure.poliziadistato.it/statics/32/codici.pdf?lang=it",
+     "testo": "codici"
+    },
+    {
+     "url": "https://questure.poliziadistato.it/statics/30/modulo-di-adesione.pdf?lang=it",
+     "testo": "modulo"
+    }
+   ],
+   "video_linkati": [
+    "BLnKr2loGW8"
+   ]
+  }
+ ],
+ "esterni_c7": [
+  {
+   "q": 1,
+   "url": "https://www.brindisisera.it/dettaglio.asp?id_dett=50603&id_rub=265",
+   "titolo": "BrindisiSera.it - Comune di Brindisi: il nuovo piano di protezione civile comunale.",
+   "descrizione": "&gt;consegnate a mano direttamente all’Ufficio Protocollo del Comune di Brindisi, Piazza Matteotti 1, nei giorni di apertura al pubblico (da lunedì a venerdì dalle ore 09:00 alle ore 12:00 – giovedì 15:45- 17:45). Le Osservazioni al Piano dovranno essere presentate entro e non oltre il 20 ottobre 2023. Il Nuovo Piano di Protezione Civile Comunale ed il modello per la presentazione delle osservazioni sono disponibili al seguente link:",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/brindisi/protezione-civile",
+   "titolo": "Protezione Civile | Prefettura - Ufficio Territoriale del Governo di Brindisi",
+   "descrizione": "Prefettura - Ufficio Territoriale del Governo di Brindisi · Il Prefetto opera in prima linea per tutelare l&#x27;integrità della vita, dei beni, degli insediamenti e dell&#x27;ambiente. Insieme alle componenti del Servizio Nazionale e in raccordo con il Dipartimento della Protezione Civile, coordina la risposta dello Stato ai danni derivanti da calamità naturali.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.provincia.brindisi.it/dmdocuments/operazionetrasparenza/scheda_procedimenti_protezione_civile2013.pdf",
+   "titolo": "scheda procedimenti protezione civile def",
+   "descrizione": "Banner: quadro allegorico rappresentante la Provincia di Brindisi e i suoi comuni di Mario Prayer, 1949 · Convocazione Consiglio Provinciale, in via ordinaria d’urgenza, in seduta di 1^ convocazione, per il giorno, venerdì 30 ottobre 2026, alle ore 12,30, ed in seduta di 2^ convocazione, ...",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "http://www.protezionecivilebrindisi.it/",
+   "titolo": "Ass.ne Ricetrasmissioni C.B.Brindisi",
+   "descrizione": "Le attività di Protezione Civile vengono definite come: “Tutelare l’integrità della vita, i beni, gli insediamenti e l’ambiente dai danni o dal pericolo di danni derivanti da catastrofi e da altri eventi calamitosi e diretta a superare l’emergenza”. Scarica lo statuto",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.provincia.brindisi.it/dmdocuments/operazionetrasparenza/Carta_Servizi_protezione_civile2013.pdf",
+   "titolo": "Carta dei Servizi settore protezione civile",
+   "descrizione": "potenziamento delle attività di protezione civile attraverso una costante azione di sostegno agli Enti",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.provincia.brindisi.it/dmdocuments/bandi/bando250512-4_capitol_TENDE.pdf",
+   "titolo": "Fornitura di tende per attività di pro",
+   "descrizione": "Protezione Civile della Provincia di Brindisi sito in Brindisi",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.idearadionelmondo.it/2026/10/12/brindisi-presentazione-guida-alla-sicurezza-protezione-civile-13-ottobre-2026/",
+   "titolo": "Brindisi: Presentazione della nuova Guida alla Sicurezza - Idea Radio nel Mondo",
+   "descrizione": "Brindisi presentazione Guida alla Sicurezza Protezione Civile: il 13 ottobre 2026 a Palazzo di Città il manuale per i rischi del territorio.",
+   "data": "2026-10-12T10:25:36",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/puglia/",
+   "titolo": "Puglia | Dipartimento della Protezione Civile",
+   "descrizione": "L&#x27;elenco dei Comuni (12 Kb) dotati dei piani di emergenza comunale, che la Regione Puglia ha trasmesso al Dipartimento della Protezione Civile: Top · Comuni dotati di piano della Provincia di Bari Comuni dotati di piano della Provincia di Barletta-Andria-Trani Comuni dotati di piano della Provincia di Brindisi Comuni dotati di piano della Provincia di Foggia Comuni dotati di piano della Provincia di Lecce Comuni dotati di piano della Provincia di Taranto",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.interno.gov.it/it/notizie/brindisi-interventi-piu-efficaci-fronteggiare-eventi-meteorologici",
+   "titolo": "Brindisi, interventi più efficaci per fronteggiare gli eventi meteorologici | Ministero dell‘Interno",
+   "descrizione": "Con un protocollo operativo migliorato il coordinamento delle diverse componenti della protezione civile · Un&#x27;efficace attività di prevenzione si concretizza anche nella pianificazione di emergenza. Per questo, è stato approvato dal prefetto di Brindisi, Carolina Bellantoni, il documento che stabilisce le procedure operative di protezione civile per il rischio idraulico ed idrogeologico ed eventi meteo avversi.",
+   "data": "2021-02-24T00:00:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "http://www.fiammeblu.it/index.php?cat=1574",
+   "titolo": "Inizio > Protezione Civile > Gruppi Locali/Comunali/Provinciali di Protezione Civile > 13-PC-Puglia > 1303-PC-Provincia di Brindisi - Foto Album Fiamme Blu",
+   "descrizione": "1 file, l&#x27;ultimo inserito il 27 Giu 2019 Album visto 0 volte · 1 file, l&#x27;ultimo inserito il 21 Apr 2011 Album visto 15 volte",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.ilgrandesalento.it/brindisi-smart-city-port-protezione-civile-sempre-piu-digitale-e-integrata/",
+   "titolo": "Brindisi Smart City Port, Protezione Civile sempre più digitale e integrata - Il Grande Salento",
+   "descrizione": "Brindisi compie un passo decisivo verso una Protezione Civile sempre più digitale e integrata. Con l’adozione della piattaforma TEGIS, il Comune di Brindisi entra nella rete dei 25 Comuni pugliesi che hanno scelto il primo sistema certificato ACN per la gestione integrata delle emergenze.",
+   "data": "2025-12-22T11:13:06",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/brindisi/uffici/aree-e-servizi/area-5-protezione-civile-difesa-civile-e-coordinamento-soccorso-pubblico",
+   "titolo": "Area 5 - Protezione civile, difesa civile e coordinamento del soccorso pubblico | Prefettura - Ufficio Territoriale del Governo di Brindisi",
+   "descrizione": "ChiaraProtopapaViceprefetto Aggiunto · Nome ufficioProtezione Civile, Difesa Civile e Coordinamento del Soccorso PubblicoAddettiGiuseppe Motolese, Laura Consales, Stefano CorbascioTelefoniLaura Consales0831576491 Stefano Corbascio 0831576492 Giuseppe Motolese0831576490 RicevimentoOrarioOr...",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/brindisi/emergenze-protezione-civile",
+   "titolo": "Emergenze Protezione Civile | Prefettura - Ufficio Territoriale del Governo di Brindisi",
+   "descrizione": "Quando la situazione è più complessa e richiede interventi coordinati delle diverse componenti del sistema di protezione civile, a livello provinciale viene attivato, presso la Prefettura-U.T.G., un &quot;Centro di coordinamento dei soccorsi&quot; (CCS), quale struttura provvisoria per il tempo dell&#x27;emergenza, con funzioni di raccordo ed armonizzazione delle misure che fanno capo ad amministrazioni ed enti diversi.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://brindisiin.it/brindisi-guida-alla-sicurezza-2026_content_15595_1.htm",
+   "titolo": "BRINDISI : \"GUIDA ALLA SICUREZZA 2026\"",
+   "descrizione": "Nella mattinata di ieri, lunedì 6 luglio, presso la Sala della Giunta del Comune di Brindisi, il Sindaco di Brindisi, Giuseppe Marchionna, e il Dirigente Polizia Locale e Sicurezza Urbana - Protezione Civile, Antonio Orefice, hanno presentato alla stampa l’edizione 2026 della “Guida alla Sicurezza. Cosa fare prima, durante e dopo un’emergenza”. Poche e chiare comunicazioni, per essere costantemente informati a partire da una app e, nel caso, anche per interagire con il sistema di Protezione civile, restando sempre aggiornati e costantemente preparati su cosa fare e cosa non fare nei casi di emergenza.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.brundisium.net/index.php/presentata-ledizione-2026-della-a-guida-alla-sicurezza-cosa-fare-prima-durante-e-dopo-unemergenza/",
+   "titolo": "Presentata l’edizione 2026 della a “Guida alla Sicurezza – Cosa fare prima, durante e dopo un’emergenza” | Brindisi – Brundisium.net",
+   "descrizione": "Nella mattinata di ieri, lunedì 6 luglio, presso la Sala della Giunta del Comune di Brindisi, il Sindaco di Brindisi, Giuseppe Marchionna, e il Dirigente Polizia Locale e Sicurezza Urbana – Protezione Civile, Antonio Orefice, hanno presentato alla stampa l’edizione 2026 della “Guida alla Sicurezza. Cosa fare prima, durante e dopo un’emergenza”. Poche e chiare comunicazioni, per essere costantemente informati a partire da una app e, nel caso, anche per interagire con il sistema di Protezione civile, restando sempre aggiornati e costantemente preparati su cosa fare e cosa non fare nei casi di emergenza.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.brindisisera.it/dettaglio.asp?id_dett=62835&id_rub=2",
+   "titolo": "BrindisiSera.it - Politica, Brindisi presenta la Guida alla Sicurezza 2026: un vademecum per affrontare le emergenze",
+   "descrizione": "L&#x27;obiettivo della pubblicazione è fornire ai cittadini indicazioni semplici e immediate su come comportarsi prima, durante e dopo un&#x27;emergenza, attraverso informazioni essenziali, il supporto di un&#x27;app dedicata e strumenti per interagire con il sistema comunale di Protezione civile.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.brindisireport.it/attualita/brindisi-riduzione-rischio-disastri-naturali-presentata-guida-sicurezza.html",
+   "titolo": "Riduzione del rischio da disastri naturali: presentata la \"Guida alla Sicurezza\"",
+   "descrizione": "Riferendo i recenti dati riguardanti la Provincia di Brindisi, il presidente del Coordinamento Provinciale di Protezione Civile, Giannicola D&#x27;Amico, ha confermato come i volontari siano sempre “in campo nel momento in cui un&#x27;emergenza insorge, ma si cerca di prevenirle - ha aggiunto - E la Guida serve soprattutto a questo, presentata per giunta nel corso della Giornata mondiale per la riduzione dei disastri. Quest&#x27;anno ha un titolo emblematico: la resilienza inizia da casa.",
+   "data": "2026-10-13T19:49:31",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.brundisium.net/index.php/presentata-la-guida-alla-sicurezza-del-comune-di-brindisi/",
+   "titolo": "Presentata la “Guida alla Sicurezza” del Comune di Brindisi | Brindisi – Brundisium.net",
+   "descrizione": "Riferendo i recenti dati riguardanti la Provincia di Brindisi, il Presidente del Coordinamento Provinciale di Protezione Civile, Giannicola D’Amico, ha confermato come i volontari siano sempre “in campo nel momento in cui un’emergenza insorge, ma si cerca di prevenirle – ha aggiunto -. E la Guida serve soprattutto a questo, presentata per giunta nel corso della Giornata mondiale per la riduzione dei disastri. Quest’anno ha un titolo emblematico: la resilienza inizia da casa.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "http://www.halleyweb.com/brindisi/zf/index.php/servizi-aggiuntivi/index/index/idtesto/39",
+   "titolo": "La Protezione Civile - Comune di Brindisi",
+   "descrizione": "Il Sindaco, prima autorità di protezione civile sul territorio, è supportato da una Struttura Comunale di Protezione Civile, attiva sia in fase di normalità che in fase di emergenza e di post-emergenza. Quando però l’evento non può essere fronteggiato con i mezzi a disposizione del comune, si mobilitano i livelli superiori attraverso un’azione integrata e coordinata: la Provincia, la Prefettura, la Regione, fino al coinvolgimento dello Stato in caso di emergenza nazionale.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.antennasud.com/brindisi-una-guida-alla-sicurezza/",
+   "titolo": "A Brindisi una guida alla sicurezza in emergenza",
+   "descrizione": "Presentata a Brindisi una guida alla sicurezza nelle situazioni di emergenza promossa dalla protezione civile e dall’amministrazione comunale",
+   "data": "2026-07-06T13:53:55",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.brindisireport.it/video/sicurezza-cittadini-novita-protezione-civile-brindisi.html",
+   "titolo": "Brindisi: droni, Intelligenza artificiale e una nuova App per la Protezione Civile",
+   "descrizione": "BRINDISI – Una Protezione Civile sempre più &quot;smart&quot;, tecnologica e proattiva. È questo il volto del sistema di sicurezza urbana presentato durante una conferenza stampa dal comandante della Polizia Locale e responsabile della Protezione Civile comunale, Antonio Orefice. All&#x27;incontro hanno preso parte anche l’assessora Daniela Maglie, il disaster manager Francesco Maria Ermani e, collegata in videoconferenza...",
+   "data": "2025-12-19T11:29:52",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/watch?v=YwTN5Qdd_xg",
+   "titolo": "03 MARZO 2025 - BRINDISI - CORSO PER 100 VOLONTARI PROTEZIONE CIVILE - YouTube",
+   "descrizione": "ANTENNA SUD Tutte le notizie in tempo reale della Puglia e BasilicataCronaca, Sport, Economia, Attualità, Politica sul canale 14 del nuovo digitale terrestre...",
+   "data": "2025-03-03T05:55:22",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.brindisireport.it/video/emergenza-idrica-acqua-potabile-interviste-brindisi.html",
+   "titolo": "L'emergenza idrica non ferma la solidarietà: il volto della “cittadinanza attiva” in centro",
+   "descrizione": "Nelle strade del centro di Brindisi colpite dall’emergenza idrica, mentre i tecnici lavorano per ripristinare la normalità, sono i cittadini i veri protagonisti della gestione quotidiana del disagio. Da quando l&#x27;ordinanza sindacale ha interrotto l&#x27;uso potabile dell&#x27;acqua, la vita di ottanta nuclei familiari è cambiata, ma non si è fermata. Accanto all’autobotte della Protezione Civile...",
+   "data": "2026-06-12T13:17:22",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.pugliain.net/264234-brindisi-protezione-civile-digitale/",
+   "titolo": "Brindisi punta sull’innovazione digitale per una Protezione Civile più efficiente",
+   "descrizione": "La piattaforma, insieme al progetto “Brindisi Smart City Port” – avviato dal Comune di Brindisi in partnership con l’Università del Salento – è stata al centro della conferenza stampa ospitata stamane presso il Centro Polifunzionale della Protezione Civile di Brindisi.",
+   "data": "2025-12-19T16:05:02",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.paginegialle.it/brindisi-br/protezione-civile/protezione-civile-provincia-di-brindisi",
+   "titolo": "» Protezione Civile Provincia di Brindisi a Brindisi (BR)",
+   "descrizione": "Protezione Civile Provincia di Brindisi a Brindisi (BR): Trova Numero di Telefono, ✓ Recensioni, Mappa, Indirizzo e Orari di Apertura su Pagine Gialle.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.facebook.com/cvpcbrindisi/",
+   "titolo": "CVPC Brindisi | Facebook",
+   "descrizione": "CVPC Brindisi. 875 likes · 1 talking about this. Coordinamento delle Associazioni di Volontariato di Protezione Civile Provincia di BRINDISI",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.facebook.com/people/Ricetrasmissioni-CB-Brindisi-Unit%C3%A0-Ausiliaria-di-Protezione-Civile/100057376992754/",
+   "titolo": "Ricetrasmissioni C.B. Brindisi Unità Ausiliaria di Protezione Civile | Brindisi",
+   "descrizione": "Ricetrasmissioni C.B. Brindisi Unità Ausiliaria di Protezione Civile, Brindisi, Italy. 466 likes · 7 were here. Si occupa di assistenza alla popolazione. Nata nel 1985 da un gruppo di amici legati...",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "http://www.halleyweb.com/brindisi/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20",
+   "titolo": "Protezione civile - Brindisi",
+   "descrizione": "Norme di comportamento Piano della Protezione Civile - Dicembre 2023",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/brindisi/comunicati-stampa/individuazione-ato-ottimali-protezione-civile",
+   "titolo": "Individuazione degli A.T.O. Ottimali di Protezione Civile | Prefettura - Ufficio Territoriale del Governo di Brindisi",
+   "descrizione": "Il Prefetto ha espresso massimo apprezzamento per il lavoro avviato dalla Regione e per il prezioso supporto fornito dal Dipartimento Nazionale auspicando che la prossima realizzazione degli Ambiti possa consentire un&#x27;ottimizzazione della risposta della protezione civile per potenziare le attività di prevenzione dei rischi e di gestione dell&#x27;emergenza in modo coordinato tra tutte le amministrazioni coinvolte.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 6,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/brindisi",
+   "titolo": "Prefettura - Ufficio Territoriale del Governo di Brindisi",
+   "descrizione": "Leggi tutto · Altro · Eventi istituzionali · Enti Locali · Protezione civile · Ordine pubblico e sicurezza · Elezioni · Circolazione stradale · PNRR · Accesso agli atti · Certificazione antimafia · Agente di P.S. Protezione Civile · Appalti G.A.P.",
+   "data": "2026-09-17T00:00:00",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 6,
+   "url": "https://www.difesacivilenonviolenta.org/altradifesapossibile-a-brindisi/",
+   "titolo": "#AltraDifesaPossibile a Brindisi - Un'altra difesa è possibile!",
+   "descrizione": "Nel concreto, la proposta di legge che i cittadini hanno sottoscritto chiede l’istituzione e il fnanziamento del Dipartimento per la Difesa civile non armata e nonviolenta che comprenda i Corpi civili di pace e l’Istituto di ricerche sulla Pace e il Disarmo e che abbia forme di interazione e collaborazione con il Dipartimento della Protezione civile, il Dipartimento dei Vigili del Fuoco ed il Dipartimento della Gioventù e del Servizio Civile Nazionale.",
+   "data": "2016-09-15T15:23:19",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 7,
+   "url": "https://askanews.it/2025/12/23/brindisi-punta-su-innovazione-digitale-per-protezione-civile-piu-efficiente/",
+   "titolo": "Brindisi punta su innovazione digitale per Protezione Civile più efficiente",
+   "descrizione": "Nel corso del 2025, il Comune di Brindisi si è dotato di due componenti della piattaforma TEGIS, strettamente connessi al Piano comunale di Protezione Civile nativo digitale: un innovativo sistema di gestione delle calamità, di cui sono dotati il Servizio comunale di P.C e il Centro operativo Comunale (C.O.C), e un nuovo sistema di allertamento della popolazione certificato dall’Autorità per la Cybersicurezza Nazionale.",
+   "data": "2025-12-23T08:36:06",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 7,
+   "url": "https://www.romadailynews.it/attualita/brindisi-punta-sullinnovazione-digitale-per-una-protezione-civile-piu-efficiente-0905672",
+   "titolo": "Brindisi punta sull’innovazione digitale per una Protezione Civile più efficiente - RomaDailyNews",
+   "descrizione": "Nel corso del 2025, il Comune di Brindisi si è dotato di due componenti della piattaforma TEGIS, strettamente connessi al Piano comunale di Protezione Civile nativo digitale: un innovativo sistema di gestione delle calamità, di cui sono dotati il Servizio comunale di P.C e il Centro operativo Comunale (C.O.C), e un nuovo sistema di allertamento della popolazione certificato dall’Autorità per la Cybersicurezza Nazionale.",
+   "data": "2025-12-19T15:41:17",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 7,
+   "url": "https://lavoromagazine.it/brindisi-punta-sullinnovazione-digitale-per-una-protezione-civile-piu-efficiente/",
+   "titolo": "Brindisi punta sull’innovazione digitale per una Protezione Civile più efficiente | Lavoro Magazine",
+   "descrizione": "Già 25 Comuni pugliesi utilizzano Tegis, il primo sistema certificato ACN per la gestione integrata delle emergenze. La piattaforma e il progetto Brindisi Smart City Port disegnano un ecosistema digitale avanzato per il monitoraggio del territorio e la gestione dei rischi Brindisi compie un passo decisivo verso una Protezione Civile sempre più digitale e integrata.",
+   "data": "2025-12-21T23:03:52",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 7,
+   "url": "http://www.protezionecivilebrindisi.it/storia.html",
+   "titolo": "Ass.ne Ricetrasmissioni C.B.Brindisi - Storia",
+   "descrizione": "Questo è lo spirito con cui è nata la Protezione Civile, pienamente recepito nella legge 225/92 che ha riconosciuto e favorito la partecipazione di volontari singoli o associati nelle principali azioni di prevenzione e soccorso, tra cui spicca per il vitale contributo logistico, quella della comunicazione effettuata tramite apparati di ricetrasmissioni.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 9,
+   "url": "https://questure.poliziadistato.it/it/Brindisi/articolo/5730de64d472d060964393",
+   "titolo": "Servizio di emergenza e pronto intervento per i non udenti. - Questura di Brindisi | Polizia di Stato",
+   "descrizione": "E&#x27; attivo il servizio &quot;SMS: SICURI E MAI SOLI&quot;, realizzato dalla Questura di Brindisi in stretta collaborazione con l&#x27;Ente Nazionale Sordi - Sezione Provinciale di Brindisi, un servizio di emergenza e pronto intervento a sostegno delle persone non udenti.",
+   "data": "2012-11-13T00:00:00",
+   "social": false,
+   "accessibile": true,
+   "apertura": "ok",
+   "testo_estraibile": "",
+   "frammenti": [
+    "Servizio di emergenza e pronto intervento per i non udenti. - Questura di Brindisi | Polizia di Stato Navigazione Ministero dell'Interno Italia.gov Doppiavela Poliziamoderna Commissariato PS Online PON Legalità 112NU",
+    "ve siamo) telefono: 0831543111 centralino email: dipps115.00F0@pecps.poliziadistato.it Brindisi Iniziative Servizio di emergenza e pronto intervento per i non udenti. CONDIVIDI S.M.S.: sicuri e mai soli. Iniziativa della Questura di Brindisi in collaborazione con l'Ente Nazionale Sordi. E' attivo il servizio \"SMS: SICURI",
+    "l'Ente Nazionale Sordi. E' attivo il servizio \"SMS: SICURI E MAI SOLI\", realizzato dalla Questura di Brindisi in stretta collaborazione con l'Ente Nazionale Sordi - Sezione Provinciale di Brindisi, un servizio di emergenza e pronto intervento a sostegno delle persone non udenti. Il servizio permette ai cittadini che h"
+   ]
+  },
+  {
+   "q": 10,
+   "url": "https://ameve.eu/brindisi-nasce-la-guida-alla-sicurezza-contro-i-disastri-naturali/",
+   "titolo": "Brindisi: nasce la Guida alla Sicurezza contro i disastri naturali - AmeVe Blog",
+   "descrizione": "Iniziativa inserita nella VIII settimana nazionale della Protezione Civile. Obiettivo riduzione vulnerabilità per sfide climatiche e geologiche del territorio. Diffusione prevista capillare in quartieri, scuole e abitazioni private. Nella mattinata di oggi, presso la Sala Mario Marino Guadalupi di Palazzo di Città a Brindisi, è stata presentata ufficialmente la nuova Guida alla Sicurezza per la riduzione del rischio da disastri naturali.",
+   "data": "2026-10-13T22:57:08",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 10,
+   "url": "https://www.brundisium.net/index.php/giornata-internazionale-per-la-riduzione-del-rischio-da-disastri-naturali-a-brindisi-si-presenta-la-guida-alla-sicurezza/",
+   "titolo": "Giornata Internazionale per la riduzione del rischio da disastri naturali: a Brindisi si presenta la “Guida alla Sicurezza” | Brindisi – Brundisium.net",
+   "descrizione": "Martedì 13 ottobre prossimo, in occasione della “Giornata Internazionale per la riduzione del rischio da disastri naturali”, annoverata nell’ambito della VIII Settimana Nazionale della Protezione civile, nella Sala Mario Marino Guadalupi a Palazzo di Città di Brindisi, alle ore 10:00 è prevista la presentazione della “Guida alla Sicurezza”, per informare dei principali rischi del territorio di Brindisi, offrendo consigli essenziali per affrontare le emergenze.",
+   "data": "2026-10-12T00:08:16",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 10,
+   "url": "https://www.brindisitime.it/presentata-la-guida-alla-sicurezza/",
+   "titolo": "Presentata la \"Guida alla Sicurezza\"",
+   "descrizione": "Presso la Sala “Mario Marino Guadalupi” del Comune di Brindisi si è tenuta una conferenza stampa per la presentazione della “Guida alla Sicurezza”, in occasione della Giornata Internazionale per la riduzione del rischio da disastri naturali, nell’ambito della VIII Settimana Nazionale della Protezione Civile.",
+   "data": "2026-10-13T10:58:53",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://prefettura.interno.gov.it/sites/default/files/23/2024-07/piano_emergenza_esterna_impianti_rifiuti-aggiornamento_definitivo.pdf",
+   "titolo": "1 Prefettura di Brindisi Ufficio territoriale del Governo",
+   "descrizione": "3. IL PIANO DI EMERGENZA ESTERNA ..................................................................................... 8 · B) PARTE GENERALE ...................................................................................................................... 12 · 1. INFORMAZIONI SUGLI IMPIANTI DI STOCCAGGIO E TRATTAMENTO DEI RIFIUTI",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://www.brindisitime.it/ordigno-ecco-il-piano-di-evacuazione-predisposto-dal-comune-di-brindisi/",
+   "titolo": "ORDIGNO - ECCO IL PIANO DI EVACUAZIONE PREDISPOSTO DAL COMUNE DI BRINDISI",
+   "descrizione": "Nelle aree di accoglienza saranno ... sviluppi e sul termine delle operazioni di disinnesco. Centro Operativo Comunale Protezione Civile – Comune di Brindisi 19 8....",
+   "data": "2019-12-06T22:09:58",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://www.brundisium.net/index.php/brindisi-area-ad-alto-rischio-di-crisi-ambientale-ma-senza-rir-una-citta-lasciata-al-buio-sul-rischio-industriale-futuro-nazionale-presenta-interrogazione-al-sindaco-marchionna/",
+   "titolo": "Brindisi area ad alto rischio di crisi ambientale ma senza RIR: una città lasciata al buio sul rischio industriale. Futuro Nazionale presenta interrogazione al Sindaco Marchionna | Brindisi – Brundisium.net",
+   "descrizione": "A Brindisi non esiste una campagna informativa strutturata, non esistono esercitazioni e sistemi di allarme noti alla popolazione. In caso di incidente, i cittadini non saprebbero se chiudersi in casa, sigillare le finestre o evacuare.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 12,
+   "url": "https://www.brindisireport.it/attualita/protezione-civile-aggiornato-sistema-allertamento-radar-monitoraggio-meteo-brindisi.html",
+   "titolo": "Protezione civile: aggiornato sistema allertamento e acquisita area con attrezzatura radar per monitoraggio meteo",
+   "descrizione": "Al fine di rendere più chiara, ... delle criticità. Per una maggiore diffusione dei Messaggi di Allerta si è deciso di non utilizzare più il sistema degli Sms ma un apposito canale Telegram....",
+   "data": "2026-05-20T17:35:09",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 12,
+   "url": "https://www.brindisireport.it/cronaca/protezione-civile-parte-il-meteo-city-alert-tramite-sms-e-whatsapp.html",
+   "titolo": "Protezione civile: riparte il sistema di allerta tramite Sms e Whatsapp",
+   "descrizione": "Per avere le notifiche tramite il social network, bisognerà aggiungere alla lista dei contatti del proprio cellulare il numero 3667517923, per poi inviare un messaggio watsapp con il testo ALLERTOK.",
+   "data": "2017-09-10T16:23:05",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 12,
+   "url": "https://www.vincenzogalasso.eu/protezione-civile-aggiornato-sistema-allertamento-anche-nuovo-radar-per-monitoraggio-meteo/",
+   "titolo": "Protezione civile: aggiornato sistema di allertamento meteo-idrogeologico - vincenzogalasso.eu",
+   "descrizione": "Fonte articolo: BrindisiReport.it Si aggiorna il Sistema di Allertamento Regionale di Protezione Civile, approvato con Dgr n. 1571/2017, con una nuova classificazione dei livelli di criticità per il vento, una nuova veste grafica dei documenti di allertamento e con l’introduzione della lingua inglese e dell’uso di Telegram.",
+   "data": "2026-05-24T21:34:45",
+   "social": false,
+   "accessibile": false
+  }
+ ],
+ "altri_c7": [
+  {
+   "q": 1,
+   "url": "https://www.comune.latiano.br.it/dam/jcr:5a50d683-91a3-4c27-91dc-67e4c9d1f5f5/protezione_civile.pdf",
+   "titolo": "Regolamento Comunale di Protezione Civile",
+   "descrizione": "E’ favorita la partecipazione all’attività di Protezione civile delle Associazioni di · volontariato riconosciute ai sensi delle vigenti disposizioni nazionali e regionali ed il · loro inserimento nel Sevizio comunale di Protezione Civile.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.comune.latiano.br.it/dam/jcr:5a50d683-91a3-4c27-91dc-67e4c9d1f5f5/protezione_civile.pdf",
+   "titolo": "Regolamento Comunale di Protezione Civile",
+   "descrizione": "• coadiuvare il Sindaco quale autorità Comunale di Protezione civile nelle diverse · attività legate alla prevenzione, previsione e gestione dell’emergenza",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.brindisireport.it/video/protezione-civile-comune-presenta-guida-pratica-affrontare-emergenze.html",
+   "titolo": "Video Brindisi",
+   "descrizione": "Canale multimedia di Brindisi",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.rainews.it/tgr/puglia/video/2025/03/brindisi-telecamere-videosorveglianza-c612bb4f-4cf5-40f8-9c59-21d55c846029.html",
+   "titolo": "A Brindisi 25 nuove telecamere di videosorveglianza",
+   "descrizione": "Le prime 25 telecamere saranno gli occhi sulla città di Brindisi. Entro aprile funzioneranno nei principali luoghi di aggregazione come il piazzale della stazione ferroviaria, piazza Mercato e il parcheggio dell’ospedale Perrino, ma anche ...",
+   "data": "2025-03-03T12:54:07"
+  },
+  {
+   "q": 3,
+   "url": "https://www.brindisireport.it/video/pag/191/",
+   "titolo": "Video Brindisi - pagina 191",
+   "descrizione": "Canale multimedia di Brindisi",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/il-glossario-della-protezione-civile-lis-una-prevenzione-inclusiva/",
+   "titolo": "Il glossario della protezione civile in LIS per una prevenzione inclusiva | Dipartimento della Protezione Civile",
+   "descrizione": "La rubrica prevede la pubblicazione settimanale, sui canali social e sul canale YouTube di Abili a proteggere, di brevi video nei quali un termine del glossario della protezione civile viene tradotto in Lingua dei Segni Italiana (LIS).",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.redattoresociale.it/article/notiziario/emergenza_coronavirus_gli_aggiornamenti_della_protezione_civile_in_lis",
+   "titolo": "Emergenza Coronavirus: gli aggiornamenti della Protezione civile in Lis - Redattore Sociale",
+   "descrizione": "A partire dal 25 febbraio, le conferenze stampa giornaliere della Protezione Civile sono tradotte in Lingua dei Segni Italiana con sottotitoli attivabili grazie all&#x27;intervento dell&#x27;Ens e dell&#x27;Ufficio per le politiche in favore delle persone ...",
+   "data": "2020-02-26T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.brindisireport.it/attualita/brindisi-corso-gratuito-lingua-segni-italiana-farmacisti-medici-insegnanti.html",
+   "titolo": "Un corso base di lingua dei segni italiana per farmacisti, medici e insegnanti",
+   "descrizione": "Partirà dal novembre prossimo e terminerà nel marzo 2027. Si tratta di un “percorso pratico ed emozionale per sviluppare competenze comunicative immediate, eliminando ogni esitazione nella relazione con la persona sorda”. Il corso è gratuito.",
+   "data": "2026-10-22T05:12:04"
+  },
+  {
+   "q": 4,
+   "url": "https://www.farmacista33.it/aggiornamento-professionale/33858/linguaggio-dei-segni-a-brindisi-corso-per-farmacisti-comunicare-con-le-persone-sorde.html",
+   "titolo": "Linguaggio dei segni, a Brindisi corso per farmacisti: comunicare con le persone sorde | Farmacista33",
+   "descrizione": "Agifar Brindisi promuove un corso di lingua dei segni italiana (Lis) per farmacisti, medici e insegnanti del territorio per migliorare la comunicazione con le persone sorde e acquisire competenze da utilizzare nella relazione quotidiana con ...",
+   "data": "2026-10-23T01:20:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.tusciaup.com/susanna-di-pietra-interprete-lingua-dei-segni-protezione-civile/161389",
+   "titolo": "Susanna Di Pietra, interprete lingua dei segni Protezione Civile | TusciaUp",
+   "descrizione": "Nata da genitori sordi, “bilingue”- ... della Protezione Civile – ha accolto con favore ed entusiasmo di incontrare l’associazione del Presidente Alfredo Boldorini. “Da dodici anni lavoro come assistente alla comunicazione e interprete LIS – ricorda Susanna –. Sono iscritta al corso di laurea in Scienze della formazione primaria. Essendo nata da genitori sordi ho subito avuto a che fare con la lingua dei segni, ma con l’aiuto ...",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.italiasera.it/susanna-di-pietra-chi-e-linterprete-del-linguaggio-dei-segni-scelta-per-le-conferenze-della-protezione-civile/",
+   "titolo": "Susanna Di Pietra, chi è l'interprete del linguaggio dei segni scelta per le conferenze della Protezione Civile",
+   "descrizione": "Nelle ultime ore la Di Pietra ha rilasciato un’intervista al quotidiano La Stampa, ecco chi è l’interprete del linguaggio dei segni che ogni giorno ci accompagna nelle conferenze della Protezione Civile delle 18. Susanna Di Pietra è ...",
+   "data": "2020-03-30T12:16:21"
+  },
+  {
+   "q": 4,
+   "url": "https://corso.listube.it/corso-lis-brindisi/",
+   "titolo": "Corso LIS Brindisi - Corso lingua dei segni GRATUITO",
+   "descrizione": "Listube realizza un corso di lingua dei segni a Brindisi, infatti il nostro corso Gratuito LIS è disponibile online e potrai oggi stesso iscriverti.",
+   "data": "2022-11-14T23:08:13"
+  },
+  {
+   "q": 4,
+   "url": "https://www.abiliaproteggere.net/2020/02/25/conferenze-stampa-lis/",
+   "titolo": "Emergenza Coronavirus: conferenze stampa in LIS - Abili a proteggere",
+   "descrizione": "A partire da oggi 25 febbraio gli appuntamenti con la stampa saranno tradotti in Lingua dei Segni Italiana da un interprete Lis dell&#x27;Ens, Ente Nazionale Sordi, affinché anche i cittadini sordi segnanti possano essere informati riguardo alla ...",
+   "data": "2020-02-25T10:02:28"
+  },
+  {
+   "q": 4,
+   "url": "https://tv.fanpage.it/susanna-di-pietra-interprete-linguaggio-dei-segni-protezione-civile-i-miei-genitori-sono-sordi/",
+   "titolo": "Susanna Di Pietra, interprete lingua dei segni Protezione Civile: \"I miei genitori sono sordi\"",
+   "descrizione": "Susanna Di Pietra è l’interprete LIS (Lingua italiana dei segni) a cui l’Ente Nazionale Sordi ha conferito l’incarico di presenziare alla conferenza stampa quotidiana della Protezione Civile per aggiornare i non udenti sull’emergenza ...",
+   "data": "2020-04-07T13:27:26"
+  },
+  {
+   "q": 4,
+   "url": "https://www.csvbrindisilecce.it/2024/12/19/lingua-italiana-segni-nel-salento-cresce-la-rete-di-formazione-inclusiva-con-lesercito-di-farfalle-della-lis/",
+   "titolo": "Lingua Italiana Segni: nel Salento cresce la rete di formazione inclusiva con “l’esercito di farfalle della LIS” – CSV Brindisi Lecce",
+   "descrizione": "Attualmente i corsi LIS sono attivi nei Comuni di Campi Salentina, Collepasso, Copertino Galatina, Melendugno, Ruffano e Trepuzzi. Nuovi corsi stanno per partire a Galatina, Guagnano e Racale.",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://twitter.com/DPCgov/status/1238511058450604033",
+   "titolo": "Dipartimento Protezione Civile on X: \"🔴 #Coronavirus #13marzo ore 18 Il Capo Dipartimento Borrelli fa il punto sugli ultimi sviluppi dell’emergenza. Anche oggi sarà presente un’interprete LIS per la traduzione in lingua dei segni. Segui la diretta 👇🏻 https://t.co/9529bPpWNG\" / X",
+   "descrizione": "🔴 #Coronavirus #13marzo ore 18 Il Capo Dipartimento Borrelli fa il punto sugli ultimi sviluppi dell’emergenza. Anche oggi sarà presente un’interprete LIS per la traduzione in lingua dei segni. Segui la diretta 👇🏻 https://t.co/9529bPpWNG",
+   "data": "2020-03-13T20:40:06"
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivilegenzano.it/lis/",
+   "titolo": "Contenuti in Lingua Italiana dei Segni (LIS) — Protezione Civile Genzano di Roma",
+   "descrizione": "Canale ufficiale del Dipartimento della Protezione Civile della Presidenza del Consiglio dei Ministri. Pubblica conferenze stampa, eventi istituzionali, materiali su esercitazioni nazionali e supporto a emergenze in atto. Non ha playlist LIS dedicata, ma occasionalmente i video istituzionali hanno interprete LIS. Monitorato settimanalmente dal workflow `check-video-lis.yml`. ... Campagna nazionale di comunicazione sulle buone pratiche di protezione civile promossa dal Dipartimento della Protezione Civile in collaborazione con ANPAS, INGV, RELUIS e CIMA.",
+   "data": "2026-05-24T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.comune.trento.it/Vivere-il-comune/Approfondimenti/Il-Piano-di-protezione-civile-comunale-in-Lingua-dei-segni-italiana-Lis",
+   "titolo": "Il Piano di protezione civile comunale in Lingua dei segni italiana (Lis) / Approfondimenti / Vivere il comune / Homepage - Comune di Trento",
+   "descrizione": "I principali concetti di protezione civile comunale comunicati in forma di video con la lingua dei segni. Realizzati in collaborazione con l&#x27;Ente nazionale per la protezione e l&#x27;assistenza dei sordi (Ens) e il Tavolo Graziella Anesi.",
+   "data": "2025-11-19T15:09:18"
+  },
+  {
+   "q": 4,
+   "url": "https://documenti.camera.it/_dati/leg16/lavori/stampati/html/testoarticoli/16PDL0011880.html",
+   "titolo": "Camera",
+   "descrizione": "1. La Repubblica riconosce la lingua italiana dei segni (LIS) come lingua non territoriale propria della comunità dei sordi, in applicazione degli articoli 3 e 6 della Costituzione, ai sensi della Carta europea delle lingue regionali o minoritarie, fatta a Strasburgo il 5 novembre 1992, e ...",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.lissubito.com/",
+   "titolo": "Movimento LIS Subito APS -",
+   "descrizione": "Il 25 maggio ricorre l’anniversario del Movimento LIS Subito. Undici anni fa, il 25 maggio 2011, la grande manifestazione in Piazza SS. Apostoli, a difesa della Lingua dei Segni Italiana,…",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivile.bo.it/percorso-formativo-sulla-lingua-dei-segni/",
+   "titolo": "Percorso formativo sulla Lingua dei Segni – Consulta di Bologna",
+   "descrizione": "Questo corso, non previsto nel documento generale regionale sulla formazione del Volontariato, è promosso direttamente dalla Consulta e auto finanziato. Un momento di profonda inclusione verso disabilità ad oggi lasciate ai margini della formazione del Volontariato della Protezione Civile. 2023-206-2023-09-01-progetto-formativo-LIS-allegato",
+   "data": ""
+  },
+  {
+   "q": 5,
+   "url": "https://www.comune.latiano.br.it/dam/jcr:5a50d683-91a3-4c27-91dc-67e4c9d1f5f5/protezione_civile.pdf",
+   "titolo": "Regolamento Comunale di Protezione Civile",
+   "descrizione": "Art 2. Obiettivi del Servizio Comunale di Protezione civile.",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/formazione/easy-to-read-scuola/",
+   "titolo": "Easy-to-Read per le scuole — Protezione Civile Genzano di Roma",
+   "descrizione": "Schede di protezione civile in linguaggio facile e pittogrammi ARASAAC per alunni con disabilità cognitive, BES, DSA, italiano L2 e bambini piccoli.",
+   "data": "2026-05-01T00:00:00"
+  },
+  {
+   "q": 7,
+   "url": "https://www.brindisireport.it/attualita/comune-brindisi-nostra-famiglia-avviano-progetto-pilota-comunicazione-aumentativa.html",
+   "titolo": "Comune di Brindisi e “La Nostra Famiglia” avviano progetto pilota sulla Comunicazione aumentativa",
+   "descrizione": "BRINDISI - Nella mattinata di oggi, mercoledì 25 marzo, tre rappresentanti istituzionali del Comune di Brindisi — l’assessore all’Istruzione Lucia Vantaggiato, l’assessore ai Servizi Sociali Ercole Saponaro e la Garante per la tutela dei diritti delle persone con disabilità Giuseppina Scarano — hanno incontrato le dirigenti de “La Nostra Famiglia” di Brindisi, Maria Rosaria Martina e Ines Sanarica per avviare una proficua collaborazione su più ambiti partendo dal progetto relativo alla Comunicazione aumentativa alternativa (Caa) basata sull’uso di immagini.",
+   "data": "2026-03-25T17:45:58"
+  },
+  {
+   "q": 7,
+   "url": "https://www.abiliaproteggere.net/2020/09/19/comunicazione-aumentativa-e-alternativa-che-cose/",
+   "titolo": "Abili a proteggere : Comunicazione Aumentativa e Alternativa: che cos’è?",
+   "descrizione": "Con l’espressione Comunicazione Aumentativa e Alternativa, da cui l’acronimo CAA, si indica un insieme di strategie, tecniche e tecnologie utilizzate per semplificare e favorire la comunicazione nelle persone che evidenziano difficoltà ad utilizzare i più comuni canali comunicativi, in particolare la scrittura e il linguaggio orale.",
+   "data": "2022-09-19T16:22:23"
+  },
+  {
+   "q": 7,
+   "url": "https://www.abiliaproteggere.net/2022/11/11/in-toscana-una-giornata-io-non-rischio-inclusiva/",
+   "titolo": "Abili a proteggere : Informare sui rischi con la CAA: l’iniziativa dell’associazione Crescere",
+   "descrizione": "Scopo della giornata è stato quello di diffondere le buone pratiche di protezione civile anche ai ragazzi con disabilità, attraverso l&#x27;aiuto dei loro educatori e dei loro familiari, con l&#x27;ausilio di attività interattive quali giochi dimostrativi, l&#x27;utilizzo della lavagna LIM e l&#x27;illustrazione dei piccoli manuali informativi, basati sul materiale messo a disposizione dei volontari di Protezione Civile per la Campagna io non rischio. I manuali sono stati creati, infatti, appositamente con il metodo di scrittura CAA (Comunicazione Aumentativa Alternativa), in modo da rendere le informazioni accessibili alle persone con specifiche disabilità in ambito comunicativo.",
+   "data": "2022-11-11T16:43:49"
+  },
+  {
+   "q": 7,
+   "url": "https://www.regione.lazio.it/sites/default/files/documentazione/SCU-FOR-DD-GR5204-000005-31-08-2021-All1-Linee-indirizzo-CAA-Comunicazione-aumentativa-alternativa-2021-2022-DEF.pdf",
+   "titolo": "Linee di indirizzo CAA 2021/2022 ( ...",
+   "descrizione": "congiunta e negoziata tra persone con lo scopo di stabilire atti comunicativi (1). La comunicazione umana è · per sua natura cooperativa e multimodale a seconda degli scopi comunicativi e dei contesti. “Aumentativa” perché tende ad accrescere la comunicazione naturale attraverso il potenziamento e la",
+   "data": "2021-08-31T00:00:00"
+  },
+  {
+   "q": 7,
+   "url": "https://www.protezionecivilegenzano.it/formazione/schede-stampabili/tabella-caa-emergenza-primaria/",
+   "titolo": "Scheda stampabile: Comunicare con i simboli in emergenza (CAA) — Scuola Primaria",
+   "descrizione": "Scheda fotocopiabile per la Scuola Primaria. Tabella di Comunicazione Aumentativa Alternativa con 12 pittogrammi ARASAAC da indicare quando in emergenza non si riesce a parlare.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.agendabrindisi.it/collaborazione-tra-la-nostra-famiglia-e-comune-di-brindisi/",
+   "titolo": "Collaborazione tra «La Nostra Famiglia» e Comune di Brindisi – Agenda Brindisi",
+   "descrizione": "Mercoledì 25 marzo, tre rappresentanti istituzionali del Comune di Brindisi – l’assessore alla pubblica istruzione Lucia Vantaggiato, l’assessore ai servizi sociali Ercole Saponaro e la Garante per la Tutela dei Diritti delle Persone con Disabilità Giuseppina Scarano – hanno incontrato le dirigenti de «La Nostra Famiglia» di Brindisi, Maria Rosaria Martina eInes Sanarica al fine di avviare una proficua collaborazione su più ambiti, partendo dal progetto relativo alla Comunicazione Aumentativa Alternativa (CAA), basata sull’uso di immagini.",
+   "data": "2026-03-26T07:51:47"
+  },
+  {
+   "q": 7,
+   "url": "https://caa-cia.it/provincia/Brindisi",
+   "titolo": "Caa-cia",
+   "descrizione": "We cannot provide a description for this page right now",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "http://uicibrindisi.nbit.it/",
+   "titolo": "Home - Unione Italiana Ciechi ed Ipovedenti - Sezione Provinciale Brindisi",
+   "descrizione": "Abbatti i confini, ridisegna nuovi orizzonti per raggiungere insieme a noi nuovi traguardi di inclusione e civiltà. AVVISO PUBBLICO DEL 19-03-2021 – LEGGE REGIONALE 14-2011 ART. 10 “INTERVENTI PER ALUNNI NON VEDENTI” · L’Unione Italiana dei Ciechi e degli Ipovedenti della Puglia, ...",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "http://www.uicibrindisi.it/notizie/comunicato-138-2020.html",
+   "titolo": "Comunicato 138/2020 - Unione Italiana Ciechi ed Ipovedenti - Sezione Provinciale Brindisi",
+   "descrizione": "In particolare siamo consapevoli della necessità che siano osservate le norme relative al distanziamento fisico, ma vogliamo richiamare l’attenzione sul comma 2 dell’articolo 9 del DPCM 17 Maggio 2020 che consente a tutti gli operatori di assistenza di derogare a tali norme, quando necessario e con gli opportuni presidi di protezione della salute propria e degli altri. Per gli alunni ciechi, ipovedenti e con disabilità aggiuntive, infatti, il contatto fisico è a volte necessario alla didattica e allo svolgimento delle attività di insegnamento quali l’apprendimento della scrittura e lettura Braille, l’esplorazione degli ambienti, la didattica degli strumenti musicali ecc.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiciechi.it/serviziocivile/bando2026/PROG_GUARDARE-AVANTI.pdf",
+   "titolo": "UNIONE ITALIANA DEI CIECHI E DEGLI IPOVEDENTI Progetto: GUARDARE AVANTI",
+   "descrizione": "Supportano inoltre i dirigenti non vedenti nella ... ⎯ Accesso all’informazione e alla cultura: Gli operatori curano la produzione di materiali accessibili, occupandosi della registrazione audio di testi non disponibili nei cataloghi specializzati, della · trascrizione in Braille e della stampa in Large Print di documenti digitali per favorire un accesso",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://uicpuglia.it/news-territoriali/",
+   "titolo": "News Territoriali – Unione Italiana dei Ciechi e degli Ipovedenti Puglia",
+   "descrizione": "Il 21 febbraio si celebra la Giornata Nazionale del Braille, ricorrenza istituita con la legge n.126 del 3 agosto 2007, quale momento di sensibilizzazione dell’opinione pubblica nei confronti delle persone non vedenti, in coincidenza con la ...",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://protezionecivile.comune.fi.it/?p=8988",
+   "titolo": "Protezione civile a misura di non vedenti e ipovedenti – Protezione Civile",
+   "descrizione": "Sono disponibili e scaricabili i file audio su come prepararsi e quali comportamenti adottare in caso di rischio alluvione, terremoto, neve e ghiaccio e ondate di calore. «La collaborazione tra l’unione italiana ciechi e ipovedenti e la protezione civile – ha ricordato l’assessore Alessia ...",
+   "data": "2017-09-15T22:05:25"
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiciechi.it/serviziocivile/bando2023/SINTESI_PROG_5.pdf",
+   "titolo": "UNIONE ITALIANA DEI CIECHI E DEGLI IPOVEDENTI - ONLUS APS",
+   "descrizione": "Enti e Centri collegati all’Unione Italiana dei Ciechi e degli Ipovedenti · MODULO Nr. 7.A ... MODULO Nr. 1.B ... MODULO Nr. 2.B ... MODULO Nr. 3.B ... MODULO Nr. 5.B ... MODULO Nr. 6.B · L&#x27;importanza della prevenzione e l&#x27;impatto epidemiologico sulla popolazione · MODULO Nr. 7.B ... MODULO Nr. 1.C ... MODULO Nr. 2.C ... MODULO Nr. 5.C · Il sistema di lettura e scrittura braille e ausili tifloinformatici applicati",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.disabilivisivi.it/ausili-tiflotecnici",
+   "titolo": "AUSILI TIFLOTECNICI - Disabilivisivi.it",
+   "descrizione": "Questo numero contiene: 1. Sommario ... tiflotecnici numero 6 del 2026 ... Etichettatrice semplicissima da usare che permette ai ciechi di scrivere etichette braille su nastro dymo trasparente....",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.brindisireport.it/attualita/aeroporti-bari-brindisi-app-accessibilita-persone-cieche.html",
+   "titolo": "Gli aeroporti di Brindisi e Bari più accessibili per le persone cieche e ipovedenti",
+   "descrizione": "BRINDISI - Presso gli aeroporti di Brindisi e Bari, le persone cieche, ipovedenti e con difficoltà di orientamento potranno accedere, tramite smartphone, a contenuti audio e testuali attivabili in punti strategici e predefiniti.",
+   "data": "2026-06-22T12:40:43"
+  },
+  {
+   "q": 8,
+   "url": "https://www.mobilitaautonoma.org/per-il-committente-menu/la-normativa-italiana-sulle-barriere-percettive-per-i-disabili-visivi",
+   "titolo": "La normativa italiana sulle barriere percettive per i disabili visivi - Mobilitaautonoma.org",
+   "descrizione": "Nota bene: gli “apparecchi fonici”, di cui parla la norma, si identificano attualmente nei messaggi vocali che il non vedente riceve dai TAG RFG incorporati nelle piastre tattili o poste al disotto di esse (codifica LVE). Questi ultimi due commi sono importanti perché si riferiscono alla necessità di installare le mappe a rilievo e le targhe in braille; tali ausili non sarebbero individuabili in alcun modo da chi non vede, se non fossero segnalati mediante specifici indicatori tattili a terra .",
+   "data": "2021-09-27T14:54:17"
+  },
+  {
+   "q": 8,
+   "url": "https://www.unioneciechi.bz.it/218",
+   "titolo": "Leggere | Unione Italiana dei Ciechi e degli Ipovedenti ETS APS Sezione Territoriale Alto Adige",
+   "descrizione": "Questi possono essere ordinati in audioteche, di norma gratuitamente. Gli audiolibri su CD vengono spediti per posta senza bisogno di affrancatura. I ciechi che conoscono la scrittura braille possono noleggiare, presso specifiche biblioteche, libri e riviste in scrittura braille.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.brindisilibera.it/2026/10/bando-di-servizio-civile-digitale-2026/",
+   "titolo": "Bando di Servizio Civile Digitale 2026 – Brindisi Libera",
+   "descrizione": "Area di intervento: 01 – Disabili. Il progetto sostiene le persone non vedenti e ipovedenti tra 36 e 74 anni e i loro familiari nell’utilizzo autonomo e sicuro delle tecnologie e dei servizi online, con attenzione alle esigenze lavorative, sanitarie, previdenziali, fiscali e amministrative.",
+   "data": "2026-10-07T10:57:39"
+  },
+  {
+   "q": 8,
+   "url": "http://www.uiciechi.it/servizi/riviste/TestoRiv.asp?id_art=24541",
+   "titolo": "UIC - Organizzazione",
+   "descrizione": "Quel sentimento, a distanza di quasi un ventennio, è ancora ben vivo, poiché l&#x27;efficacia del Braille risulta pienamente attuale. Quel gruppo di promotori era costituito da diverse Organizzazioni Non Lucrative di Utilità Sociale ed Istituti che da moltissimi anni si occupano di disabilità visiva: l&#x27;Unione Italiana dei Ciechi e degli Ipovedenti, la storica associazione di categoria che nel 2020 ha festeggiato i suoi cento anni di attività e battaglie a tutela delle persone ipo e non vedenti, la Federazione Nazionale delle Istituzioni Pro-ciechi, che raccoglie gli enti preposti all&#x27;istruzion",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.brindisireport.it/attualita/brindisi-servizio-civile-digitale-2026-bando-aperto-due-posti-uici.html",
+   "titolo": "Servizio civile digitale 2026: bando aperto per due posti presso l'Uici",
+   "descrizione": "Opportunità per due giovani tra i 18 e i 28 anni di supportare l&#x27;autonomia digitale di persone non vedenti e ipovedenti a Brindisi. Domande fino al 6 novembre 2026",
+   "data": "2026-10-07T10:48:31"
+  },
+  {
+   "q": 8,
+   "url": "https://www.ipovedentienonvedenti.it/ausili-per-non-vedenti/",
+   "titolo": "Ausili per non vedenti: strumenti e dispositivi per ciechi e ipovedenti | IPOVEDENTI E NON VEDENTI",
+   "descrizione": "Tra questi ausili per non vedenti rientrano anche quelli che facilitano la deambulazione come carrozzine e sedie ergonomiche. ... codice Braille permette la lettura e la scrittura a ciechi e ipovedenti.",
+   "data": "2024-03-21T09:26:55"
+  },
+  {
+   "q": 8,
+   "url": "https://www.uicpiemonte.it/per-vedere-oltre/manuale-per-vedere-oltre/soluzioni-per-la-fruibilita/",
+   "titolo": "Soluzioni per la Fruibilità « Unione Italiana Ciechi e Ipovedenti - Consiglio Regionale del Piemonte",
+   "descrizione": "È un piccolo volume costituito da 21 schede: nella parte alta della pagina, il disegno in rilievo dell’animale, il suo nome scientifico, una descrizione in italiano e la relativa traduzione in francese e infine la sovrascrittura in braille. In allegato si trova il CD, un approfondimento sulle caratteristiche di questi 21 animali e dell’ambiente in cui vivono. Le ultime due tracce del CD, raccontano la storia geologica del parco e per ultimo, la descrizione del percorso allestito per i non vedenti (da percorrere con walkman e cuffie a disposizione presso la sede del parco).",
+   "data": "2024-07-03T05:08:42"
+  },
+  {
+   "q": 8,
+   "url": "https://www.uiciechi.it/",
+   "titolo": "Unione Italiana dei Ciechi e degli Ipovedenti - ETS-APS - Pagina iniziale",
+   "descrizione": "I.V.A. 00989551007 - ENGLISH | ESPAÑOL La Presidenza Nazionale osserva i seguenti orari: lunedì, martedì, mercoledì e giovedì 08:00 - 13:30 -- 14:00 - 17:30 venerdì 08:00 - 14:00 Coordinate bancarie: IBAN IT38X0306905020100000062318 - c/c postale n. 279018 Unione Italiana dei Ciechi e degli Ipovedenti ETS-APS Roma",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.uicibrindisi.it/?start=36",
+   "titolo": "Unione Italiana dei Ciechi e degli Ipovedenti ONLUS – APS Sezione Territoriale Brindisi – Unione Italiana dei Ciechi e degli Ipovedenti ONLUS – APS Sezione Territoriale Brindisi",
+   "descrizione": "L’ Unione Italiana dei ciechi ... specifica in determinate esigenze quotidiane. La nostra sede è a Brindisi in Via Dalmazia n°37...",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.055firenze.it/art/209943/Un-bastone-elettronico-per-non-vedenti-lo-user-la-Protezione-civile-nelle-emergenze",
+   "titolo": "Un bastone elettronico per non vedenti: lo userà la Protezione civile nelle emergenze",
+   "descrizione": "Fuori dalle emergenze, LETIsmart aiuterà ciechi e ipovedenti a gestire i mezzi pubblici, i semafori assistiti, le situazioni di pericolo, i lavori in corso e a raggiungere in sicurezza i negozi e i punti di interesse. Per quanto riguarda la Protezione civile, sono già state fatte delle simulazioni pratiche coi volontari che hanno aiutato le persone non vedenti o ipovedenti ad orientarsi con il nuovo supporto del sistema bastone-radiofaro, così da essere preparati in caso di calamità.",
+   "data": "2026-10-28T12:25:00"
+  },
+  {
+   "q": 8,
+   "url": "https://www.cbmitalia.org/partecipa/coltiviamo-linclusione/spunti-e-materiali-didattici/giornata-del-braille/",
+   "titolo": "Punti come lettere, l'alfabeto Braille",
+   "descrizione": "Il nostro sito è temporaneamente offline per alcuni interventi di aggiornamento · Stiamo lavorando per tornare online al più presto e continuare, insieme a te, a costruire un mondo più inclusivo",
+   "data": "2023-01-11T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/contact-center-del-dipartimento--da-oggi-disponibile-un-servizio-dedicato-alle-persone-sorde/",
+   "titolo": "Contact Center del Dipartimento: da oggi disponibile un servizio dedicato alle persone sorde | Dipartimento della Protezione Civile",
+   "descrizione": "Da Ottobre 2020, il Contact Center del Dipartimento della protezione civile, che risponde al numero verde 800 840 840, può essere contattato senza intermediari anche dalle persone sorde attraverso l’App Mobile Pedius, l’applicazione che ...",
+   "data": "2020-10-26T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://www.sportellosociale-na.fe.it/?page_id=432",
+   "titolo": "Agevolazioni specifiche per persone sorde - Sportello Sociale Non Autosufficienza",
+   "descrizione": "Le persone sorde, sordocieche o con disabilità uditiva, oltre alle altre agevolazioni e contributi già previsti in caso di possesso della certificazione di legge 104/92 in condizione di gravità, possono accedere ad agevolazioni specifiche quali: Le seguenti agevolazioni sono relative a sordi civili ex.",
+   "data": "2026-02-17T10:51:58"
+  },
+  {
+   "q": 9,
+   "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit-di-comunicazione-ai-sordi.html",
+   "titolo": "Portale Inps - Indennità di comunicazione ai sordi",
+   "descrizione": "L’indennità viene corrisposta per 12 mensilità a decorrere dal primo giorno del mese successivo alla presentazione della domanda. L’importo per il 2026 è di 272,13 euro mensili. Hanno diritto all’indennità di comunicazione le persone ...",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.disabili.com/legge-e-fisco/speciali-legge-a-fisco/invalidita-civile/pensione-per-i-sordomuti",
+   "titolo": "PENSIONE PER I SORDI | Disabili.com",
+   "descrizione": "La pensione per i sordi è una pensione non reversibile che spetta alla persona riconosciuta sorda, ossia con sordità congenita o acquisita durante l’età evolutiva ma non di natura psichica o dipendente da causa di guerra, di lavoro o di servizio, in stato di bisogno economico.",
+   "data": "2010-06-09T14:39:41"
+  },
+  {
+   "q": 9,
+   "url": "https://www.emergenzasordi.org/it/news/coreir-ed-emergenza-sordi-insieme-per-lassistenza-alle-persone-sorde-ed-ipoacusiche",
+   "titolo": "Coreir ed Emergenza Sordi insieme per l’assistenza alle persone sorde ed ipoacusiche - Emergenza Sordi APS",
+   "descrizione": "Altro punto è il coinvolgimento delle persone sorde alle attività di protezione civile per una migliore integrazione dei soggetti diversamente abili.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://csvcosenza.it/emergenza-sismica-incontro-di-protezione-civile-per-persone-sorde/",
+   "titolo": "Emergenza sismica. Incontro di protezione civile per persone sorde - CSV Cosenza",
+   "descrizione": "L’incontro, interamente tradotto in LIS, ha visto la collaborazione dell’Ente Nazionale Sordi di Cosenza e del Consiglio regionale ENS Calabria, e ha avuto come obiettivo principale quello di fornire un percorso formativo specifico per le persone sorde sui comportamenti da adottare in caso di emergenza sismica. Hanno partecipato Fabio Scarciglia dell’Università della Calabria, Francesco Gervasi della Protezione Civile della Regione Calabria, Giulio Iovine dell’ordine dei Geologi della Calabria, Piero Del Gaudio dell’Istituto Nazionale di Geofisica e Vulcanologia (INGV) e Aida Mongiardi della Fish Calabria.",
+   "data": "2025-03-27T11:55:40"
+  },
+  {
+   "q": 9,
+   "url": "https://www.interno.gov.it/it/notizie/piu-facile-accedere-soccorso-persone-sorde-sistema-112-sordi",
+   "titolo": "Più facile accedere al soccorso per le persone sorde con il Sistema 112 sordi | Ministero dell‘Interno",
+   "descrizione": "Grazie al protocollo firmato dal ... Sempreviva, in qualità di presidente della commissione consultiva per l’attuazione del NUE 112, e dal presidente dell’Ens Giuseppe Petrucci, è stato messo a punto un sistema di chiamata ...",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.fiaddaemiliaromagna.org/approfondimenti/i-nostri-diritti/cose-la-sordita-civile/",
+   "titolo": "Cos'è la sordità civile ? - Associazione per i Diritti delle Persone Sorde e Famiglie | Fiadda Emilia Romagna",
+   "descrizione": "È un’invalidità riconosciuta con la legge 381/70 (integrata dalla legge 95/2006) che considera “sordo” chi ha una riduzione dell’udito dalla nascita o acquisita durante l’età evolutiva, che gli abbia compromesso il normale apprendimento del linguaggio parlato; “civile” perché la causa non deve essere né di lavoro, né psichica, né di guerra.",
+   "data": "2021-02-11T10:22:46"
+  },
+  {
+   "q": 9,
+   "url": "https://www.emergenzasordi.org/it/news/133653/concluso-seminario-all-interno-delle-giornate-di-polizia-locale-di-sicurezza-urbana",
+   "titolo": "Concluso seminario all'interno delle Giornate di Polizia Locale di Sicurezza Urbana - Emergenza Sordi APS",
+   "descrizione": "In occasione della Settimana Internazionale delle Persone Sorde, è appena concluso un importante seminario, all’interno delle “Giornate di Polizia Locale di Sicurezza Urbana, 21-23 settembre”, per gli appartenenti alla Polizi...",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.pioistitutodeisordi.org/un-passo-in-avanti-verso-la-protezione-civile-in-unottica-inclusiva/",
+   "titolo": "Un passo in avanti verso la Protezione Civile in un’ottica inclusiva - Pio Istituto dei Sordi",
+   "descrizione": "Qui le “persone con specifiche necessità” sono identificate come «persone le cui necessità si possono presentare in maniera molto diversificata in considerazione delle condizioni individuali, dell’età o di specifici momenti della vita di ciascuno. Per tali persone le misure di soccorso e assistenza previste dalla pianificazione di protezione civile per la popolazione generale non sono adeguate o sufficienti».",
+   "data": "2025-08-26T07:39:15"
+  },
+  {
+   "q": 9,
+   "url": "https://it.wikipedia.org/wiki/Ente_nazionale_sordi",
+   "titolo": "Ente nazionale sordi - Wikipedia",
+   "descrizione": "La missione dell&#x27;ENS è l&#x27;integrazione nella società, la promozione dell&#x27;identità, autonomia e piena realizzazione umana delle persone sorde. L&#x27;Ente nazionale per la protezione e l&#x27;assistenza dei sordi ETS APS (ENS) è l&#x27;ente nazionale preposto alla protezione e l&#x27;assistenza dei sordi.",
+   "data": "2026-09-28T10:03:55"
+  },
+  {
+   "q": 9,
+   "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.pensione-ai-sordi.html",
+   "titolo": "Portale Inps - Pensione ai sordi",
+   "descrizione": "La pensione ai sordi è una prestazione economica rilasciata, su domanda, alle persone a cui è stata riconosciuta una sordità congenita o acquisita durante l&#x27;età evolutiva (cioè fino al compimento del dodicesimo anno di età), che abbia ...",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.emergenzasordi.org/it/news/133643/formazione-e-accessibilita-insieme-per-una-protezione-civile-friuliana-piu-inclusiva",
+   "titolo": "Formazione e accessibilità: insieme per una Protezione Civile Friuliana più inclusiva - Emergenza Sordi APS",
+   "descrizione": "In questo contesto, l’iniziativa ha rappresentato un importante momento di formazione, confronto e sensibilizzazione sui temi dell’accessibilità e della sicurezza delle persone sorde, coinvolgendo attivamente i volontari della Protezione Civile e i partecipanti presenti.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.facebook.com/asvlog33/posts/verofalso-i-muti-sono-le-persone-sorde-che-non-parlano-a-voce-ma-usano-solo-la-l/1121914363308930/",
+   "titolo": "I muti sono le persone sorde che non parlano a voce ma ...",
+   "descrizione": "Vlog33. 8,934 likes · 11 talking about this. Vlog33 vuole realizzare tutte le attività che favoriscono la conoscenza del mondo dei sordi",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.pioistitutodeisordi.org/progetto-sos-sordi-i-disabili-possono-lanciare-lallarme-alla-centrale-del-113/",
+   "titolo": "Progetto \"SOS sordi\". I disabili possono lanciare l'allarme alla centrale del 113 - Pio Istituto dei Sordi",
+   "descrizione": "Si chiama “Sos Sordi”, ed è lo strumento con cui le persone con disabilità uditiva in provincia di Ferrara potranno contattare il centralino del 113 della Polizia, per le emergenze. Nei giorni scorsi il protocollo del progetto è stato rinnovato, per la durata di tre anni, e a suggellare ...",
+   "data": "2026-01-26T14:05:42"
+  },
+  {
+   "q": 9,
+   "url": "https://www.redacon.it/2026/11/02/nazionale-sordi-al-pala-guidetti-abbraccio-con-i-giovani/",
+   "titolo": "Nazionale sordi al Pala Guidetti: abbraccio con i giovani - Redacon",
+   "descrizione": "Si è concluso questa mattina al Pala Guidetti il nuovo raduno della Nazionale femminile Pallavolo Sorde.",
+   "data": "2026-11-02T12:22:10"
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/per-soccorrere-un-disabile-sensoriale/",
+   "titolo": "Per soccorrere un disabile sensoriale | Dipartimento della Protezione Civile",
+   "descrizione": "Guida la persona lungo il percorso nel modo che ritiene più idoneo, appoggiata alla tua spalla e leggermente più dietro",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/per-soccorrere-un-disabile-motorio/",
+   "titolo": "Per soccorrere un disabile motorio | Dipartimento della Protezione Civile",
+   "descrizione": "Prestare assistenza ai disabili in situazioni di emergenza richiede alcuni accorgimenti particolari. I suggerimenti possono e debbono interessare tutt",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivilecalabria.it/?page_id=107",
+   "titolo": "» Piani di Emergenza Comunali",
+   "descrizione": "Ogni Sindaco ha il dovere di dotarsi di una struttura operativa in grado di assisterlo nelle fasi preventive ed organizzative del sistema comunale di protezione civile nonché nelle fasi operative volte al superamento dell’emergenza.",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://ambiente.provincia.brindisi.it/allegati/ECOFASO-PD-69-2014/10%20-%20Piano%20Emergenza%20Esterna%20Impianti%20Rifiuti%20definitivo-1.pdf_Marcato.pdf",
+   "titolo": "1 Prefettura Ufficio territoriale del Governo di Brindisi",
+   "descrizione": "Provinciale dei Vigili dei Fuoco, dell’ARPA Puglia e della Provincia di Brindisi. Alle riunioni hanno partecipato, in base all’argomento all’ordine del giorno, anche · rappresentanti dei Comuni sul cui territorio sono presenti gli impianti di stoccaggio e · trattamento dei rifiuti, nonché i referenti delle componenti e delle strutture operative del piano ... Esso si basa sulle informazioni fornite dai gestori e trasmesse al Prefetto ai sensi dell’art.",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://prefettura.interno.gov.it/sites/default/files/23/2024-12/piano-neve-2024-2025.pdf",
+   "titolo": "Prefettura di Brindisi Ufficio territoriale del Governo 1",
+   "descrizione": "COORDINAMENTO PROVINCIALE VOLONTARIATO DI P.C. BRINDISI",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://www.comune.latiano.br.it/dam/jcr:5a50d683-91a3-4c27-91dc-67e4c9d1f5f5/protezione_civile.pdf",
+   "titolo": "Regolamento Comunale di Protezione Civile",
+   "descrizione": "del C.O.C., i Servizi comunali, Enti pubblici o privati necessari per la gestione · dell’emergenza; a coordinare la segreteria é il responsabile U.C.P.C. Il Centro sarà ubicato in un’area sicura e di facile accesso e sarà posto in un edificio · non vulnerabile ed idoneo all’attività da svolgere; sarà dotato di: • piano comunale di Protezione civile, nonché dei Piani provinciali e regionali di",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://protezionecivile.regione.puglia.it/messaggi-di-allerta",
+   "titolo": "Messaggi di allerta - Protezione Civile Puglia - Regione Puglia",
+   "descrizione": "Il Messaggio di allerta contiene una descrizione sintetica del fenomeno meteorologico atteso, le indicazioni sul livello di allerta dichiarato per zona di allerta e sulla fase operativa assunta dalla Struttura regionale di Protezione Civile, il periodo di validità della fase di allertamento*.All’emissione di un Messaggio di allerta i soggetti e gli enti interessati ricevono un SMS di notifica dell’avvenuta pubblicazione del Messaggio sul sito web.*In ottemperanza alle “Procedure di allertamento del sistema regionale di Protezione Civile per il rischio meteorologico, idrogeologico ed idraulico”, approvate con Delibera di Giunta regionale n.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/it-alert-il-sistema-nazionale-di-allarme-pubblico/",
+   "titolo": "IT-alert: il sistema nazionale di allarme pubblico | Dipartimento della Protezione Civile",
+   "descrizione": "Ma IT-alert da solo non basta. Presuppone, infatti, una consapevolezza dei rischi da parte di chi riceve il messaggio, che passa attraverso la conoscenza del territorio, della pianificazione di protezione civile e dei comportamenti da adottare ...",
+   "data": "2024-02-16T00:00:00"
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/sistema-di-allarme-pubblico-it-alert-attivita-di-protezione-civile-pubblicata-la-direttiva-di-aggiornamento/",
+   "titolo": "Sistema di allarme pubblico IT-Alert per attività di protezione civile: pubblicata la Direttiva di aggiornamento | Dipartimento della Protezione Civile",
+   "descrizione": "È stata pubblicata in Gazzetta Ufficiale la Direttiva del Ministro per la protezione civile e le politiche del mare del 7 febbraio 2023 “Allertamento di protezione civile e sistema di allarme pubblico IT-Alert”. Il testo aggiorna la precedente Direttiva del Presidente del Consiglio dei Ministri del 23 ottobre 2020 per allinearla alle modifiche introdotte al Codice delle comunicazioni elettroniche dal decreto legislativo 8 novembre 2021, n.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/",
+   "titolo": "Dipartimento della Protezione Civile",
+   "descrizione": "Loading",
+   "data": "2026-10-27T13:29:25"
+  },
+  {
+   "q": 12,
+   "url": "https://protezione-civile.provincia.bz.it/it/it-alert",
+   "titolo": "IT-Alert",
+   "descrizione": "IT-alert integrerà le modalità di allertamento, allarme ed informazione della popolazione già utilizzate in Provincia: non sostituisce quindi gli altri strumenti di informazione d’emergenza, ma vi si affianca per favorire una migliore ...",
+   "data": ""
+  }
+ ],
+ "video": [
+  {
+   "id": "BLnKr2loGW8",
+   "da": "pagina",
+   "canale": "poliziadistato",
+   "data": "2026-10-24",
+   "titolo": "Il Capo della Polizia a SkyTG24: nelle proteste “non siamo controparte dei giovani”",
+   "descrizione": "Il Capo della Polizia a SkyTG24: nelle proteste “non siamo controparte dei giovani”",
+   "durata": "PT13M45S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "oIQ4LMR8sQs",
+   "da": "ricerca",
+   "canale": "IdeaRadioNelMondo",
+   "data": "2026-10-16",
+   "titolo": "Brindisi - Presentazione Guida alla Sicurezza Protezione Civile 16 Ottobre 2026",
+   "descrizione": "Intervista\nGiuseppe Marchionna Sindaco Città di Brindisi\nAntonio Orefice Comandante Polizia Locale Brindisi \nGiannicola D'Amico Presidente Coordinamento Provinciale Protezione Civile\nNicola Lopane  Direttore Dipartimento Protezione Civile e Gestione Emergenze in Puglia",
+   "durata": "PT6M41S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "3IU7x2zMk1I",
+   "da": "ricerca",
+   "canale": "Usertv Web",
+   "data": "2015-12-30",
+   "titolo": "Brindisi di fine anno con il nucleo di protezione civile",
+   "descrizione": "Cervinara. Il sindaco Tangredi e altri rappresentanti della maggioranza non hanno fatto mancare la loro presenza durante il brindisi di fine anno del nucleo di Protezione Civile.",
+   "durata": "PT1M23S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "NMEVYPA4cKI",
+   "da": "ricerca",
+   "canale": "Antenna Sud Extra - canale 92",
+   "data": "2020-03-14",
+   "titolo": "14 Marzo 2020   Brindisi   Le auto della protezione civile avvisano di restare in casa",
+   "descrizione": "",
+   "durata": "PT1M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "N6j7zCgUhCU",
+   "da": "ricerca",
+   "canale": "Antenna Sud - canale 14",
+   "data": "2026-10-09",
+   "titolo": "09 OTTOBRE 2026   BRINDISI   MALTEMPO, PROTEZIONE CIVILE AL LAVORO 'SITUAZIONE SOTTO CONTROLLO'",
+   "descrizione": "ANTENNA SUD \nTutte le notizie in tempo reale della Puglia e Basilicata\nCronaca, Sport, Economia, Attualità, Politica sul canale 14 del nuovo digitale terrestre, sul nostro sito www.antennasud.com e sui nostri profili social",
+   "durata": "PT1M49S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "P-Ne-fy-bOs",
+   "da": "ricerca",
+   "canale": "telebrindisitv",
+   "data": "2011-07-28",
+   "titolo": "Brindisi, Inaugurata la Sede Comunale della Protezione Civile",
+   "descrizione": "Brindisi, Inaugurata la Sede Comunale della Protezione Civile",
+   "durata": "PT1M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Fi2v1U_lP_k",
+   "da": "ricerca",
+   "canale": "Ufficio Stampa Basilicata",
+   "data": "2020-03-08",
+   "titolo": "Emergenza coronavirus: intervista a Pino Brindisi, responsabile Protezione Civile PZ",
+   "descrizione": "Potenza, domenica 8 marzo 2020 - Intervista a Pino Brindisi, responsabile Protezione Civile di Potenza, su azione di contenimento e censimento arrivi cittadini da \"zone rosse\" come disposto dalle ordinanze odierne. \n\n👉 ORDINANZA REGIONALE \nhttps://www.ufficiostampabasilicata.it/attualita/emergenza-coronavirus-obbligo-di-quarantena-per-chi-proviene-dalle-zone-rosse/\n\n👉 ORDINANZA COMUNALE\nhttps://www.ufficiostampabasilicata.it/attualita/coronavirus-ordinanza-del-sindaco-di-potenza-in-quarantena-chi-rientra-dalle-zone-rosse/",
+   "durata": "PT1M46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "YwTN5Qdd_xg",
+   "da": "ricerca",
+   "canale": "Antenna Sud - canale 14",
+   "data": "2025-03-03",
+   "titolo": "03 MARZO 2025 - BRINDISI - CORSO PER 100 VOLONTARI PROTEZIONE CIVILE",
+   "descrizione": "ANTENNA SUD \nTutte le notizie in tempo reale della Puglia e Basilicata\nCronaca, Sport, Economia, Attualità, Politica sul canale 14 del nuovo digitale terrestre, sul nostro sito www.antennasud.com e sui nostri profili social",
+   "durata": "PT48S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "_OYqUe0oheY",
+   "da": "ricerca",
+   "canale": "Antenna Sud - canale 14",
+   "data": "2024-03-19",
+   "titolo": "19 MARZO 2024   BRINDISI   PROTEZIONE CIVILE, AL VIA PERCORSI FORMATIVI PER ENTI LOCALI",
+   "descrizione": "ANTENNA SUD \nTutte le notizie in tempo reale della Puglia e Basilicata\nCronaca, Sport, Economia, Attualità, Politica sul canale 14 del nuovo digitale terrestre, sul nostro sito www.antennasud.com e sui nostri profili social",
+   "durata": "PT1M40S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "6qwh423c8EM",
+   "da": "ricerca",
+   "canale": "telebrindisitv",
+   "data": "2012-06-19",
+   "titolo": "Protezione Civile - Al via la Campagna Antincendio Boschivo in provincia di Brindisi",
+   "descrizione": " ",
+   "durata": "PT2M20S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "NVPoOmTVYQ4",
+   "da": "ricerca",
+   "canale": "Bandana & Balboa",
+   "data": "2020-06-17",
+   "titolo": "Intervista a Pino Brindisi, Responsabile sala operativa della Protezione Civile di Potenza",
+   "descrizione": "Dopo le spiacevoli settimane primaverili segnate dall'avvento e dallo sviluppo del Covid-19, abbiamo intervistato il capo della Protezione Civile del capoluogo lucano, per capire fino in fondo cosa ha comportato la pandemia e per fare chiarezza sulle fondamentali funzioni che l'organo succitato ha svolto e continua a svolgere.\n\nRegia a cura di Ettore Rinaldi",
+   "durata": "PT15M5S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ds_DQ7tLK5U",
+   "da": "ricerca",
+   "canale": "lucania tv",
+   "data": "2022-05-05",
+   "titolo": "PROTEZIONE CIVILE PINO BRINDISI",
+   "descrizione": "«Presto una benemerenza per tutti i volontari»\nLa Protezione Civile e le anime del volontariato:\n«Una realtà che risponde sempre». Il punto con Pino Brindisi, che abbiamo incontrato presso le tende “del Qatar”",
+   "durata": "PT17M7S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "PSf8UIQGYXE",
+   "da": "ricerca",
+   "canale": "Enzo Mastrolonardo",
+   "data": "2016-10-28",
+   "titolo": "Protezione Civile corso di guida 4x4",
+   "descrizione": "CORSO DI GUIDA 4X4 PER MODULI ANTINCENDIO E NON\nE.R.A. Sezione Provinciale di Taranto Protezione Civile IQ7ET www.erataranto.it\nCreato da: Mastrolonardo Enzo Iz7oJL\nhttps://www.facebook.com/enzo.mastrolonardo.50",
+   "durata": "PT2M3S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "M1ecWkOKa_c",
+   "da": "ricerca",
+   "canale": "trmh24",
+   "data": "2021-08-28",
+   "titolo": "A Montalbano il nuovo SOT di Brindisi della Protezione Civile",
+   "descrizione": "TRM h24 - Su Sky al canale 519; Digitale Terrestre: Puglia e Basilicata canale 16\r\n\r\nOn-demand sul canale http://www.youtube.com/trmh24\r\n\r\nFACEBOOK: http://www.facebook.com/trmtv\r\nTWITTER: http://www.twitter.com/trmh24\r\nINSTAGRAM: http://www.instagram.com/trm_network",
+   "durata": "PT1M46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "I77u8eZnoTs",
+   "da": "ricerca",
+   "canale": "TeleRamaNews",
+   "data": "2023-09-22",
+   "titolo": "LA PROTEZIONE CIVILE ITALIANA IN RADUNO NEL BRINDISINO",
+   "descrizione": "LA PROTEZIONE CIVILE ITALIANA IN RADUNO NEL BRINDISINO",
+   "durata": "PT2M36S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "5DkghTCvBHo",
+   "da": "ricerca",
+   "canale": "TeleRamaNews",
+   "data": "2025-01-30",
+   "titolo": "Protezione civile, 34 volontari dopo il bando comunale",
+   "descrizione": "Protezione civile, dopo l'avviso pubblicato dall'amministrazione comunale di Brindisi, per la ricerca di volontari, si è svolto il primo incontro di formazione per i 34 cittadini ritenuti idonei al profilo di volontario.",
+   "durata": "PT1M50S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "lWB4LWH1res",
+   "da": "ricerca",
+   "canale": "Puglia Pugliain",
+   "data": "2023-12-19",
+   "titolo": "Nicola Lopane direttore dipartimento protezione civile su It alert a Brindisi",
+   "descrizione": "Nicola Lopane direttore dipartimento protezione civile su It alert a Brindisi",
+   "durata": "PT49S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "gRZdvoF0yKY",
+   "da": "ricerca",
+   "canale": "Uomini di Mondo",
+   "data": "2013-02-19",
+   "titolo": "Quad 150cc Protezione civile E.R.A Brindisi",
+   "descrizione": "Ordinaria manutensione e prova...Protezione civile sezione radioamatori E.R.A. Brindisi\nSede di Ostuni\nModello:\nQUAD ATV Motortek 175H\n\n\nuominidimondo.blogspot.com\nPagina Facebook ERA BRindisi: http://www.facebook.com/EraBrindisi?ref=ts&fref=ts",
+   "durata": "PT19S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "DP09W0iPKIw",
+   "da": "ricerca",
+   "canale": "Uomini di Mondo",
+   "data": "2013-06-02",
+   "titolo": "Prot.Civile ERA Brindisi in SIRENA bitonale",
+   "descrizione": "Era Prov. Brindisi( sezione in Ostuni)\n\"ESERCITAZIONE DI PROTEZIONE CIVILE\"\nsu: Land Rover Defender\nPagina Facebook: https://www.facebook.com/EraBrindisi?fref=ts",
+   "durata": "PT12S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "lBYoFy8M_VA",
+   "da": "ricerca",
+   "canale": "Basilicata Digital Channel",
+   "data": "2026-07-20",
+   "titolo": "I CONSIGLI DELLA PROTEZIONE CIVILE DI POTENZA PER AFFRONTARE IL GRANDE CALDO ",
+   "descrizione": "Il grande caldo delle ultime settimane ha messo a dura prova la resistenza di tutti, ma soprattutto di fragili e anziani a cui è dedicata particolare cura e attenzione, come spiega il responsabile della Protezione civile di Potenza, Pino Brindisi.",
+   "durata": "PT3M6S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "xlNoDFSPhWg",
+   "da": "ricerca",
+   "canale": "Basilicata Digital Channel",
+   "data": "2024-11-23",
+   "titolo": "CRISI IDRICA, LA MACCHINA DELLA PROTEZIONE CIVILE A PIENO REGIME",
+   "descrizione": "“La macchina della protezione civile sta lavorando a pieno regime in tutti e 29 i comuni colpiti dalla crisi idrica”.\n\nLo ha assicurato Pino Brindisi, responsabile della Protezione civile comunale, durante la distribuzione delle sacche da 5 litri.\n\nL’afflusso dei cittadini e cominciato questa mattina presto perché l’acqua in centro storico e arrivata con ritardo rispetto agli orari indicati.\n\n“Cerchiamo di assicurare un minimo di 15-20 litri a tutti - ha spiegato Brindisi- nel frattempo stanno montando i tre serbatoi da 3mila litri a via Nazario Sauro via Roma e via Verrastro e cercheremo di s",
+   "durata": "PT2M28S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "p_R_Z00JRec",
+   "da": "ricerca",
+   "canale": "telebrindisitv",
+   "data": "2016-08-25",
+   "titolo": "Brindisi, aiuti alimentari e non terremoto Amatrice. Protezione Civile ''evitare iniziative private\"",
+   "descrizione": "Telebrindisi webtv. La prima televisione web di Brindisi e Provincia\n\nMusic:\nTrancer - Youtube audio library",
+   "durata": "PT2M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "ezKGx8wBlF4",
+   "da": "ricerca",
+   "canale": "Associazione Pancrazio Gennaro",
+   "data": "2023-05-24",
+   "titolo": "Dott. Antonio Orefice, dirigente Polizia Locale e Protezione Civile Comune di Brindisi",
+   "descrizione": "",
+   "durata": "PT1M26S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "7xXCSgA_Isw",
+   "da": "ricerca",
+   "canale": "Uomini di Mondo",
+   "data": "2015-01-01",
+   "titolo": "Emergenza NEVE Ostuni - Protezione civile (31 dicembre 2014)",
+   "descrizione": "Operazioni di Protezione civile dell' associazione di volontariato  E.R.A. Brindisi di Ostuni durante le intense nevicate che hanno messo in ginocchio la città.\nMolti i salvataggi effettuati al fianco dei Vigili dal Fuoco dai quali era stata richiesta la loro presenza data la necessità di mezzi fuoristrada all' altezza della situazione\nwww.uominidimondo.blogspot.com",
+   "durata": "PT4M46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "vXgiNGbVKkI",
+   "da": "ricerca",
+   "canale": "Ultima TV Canale 87",
+   "data": "2017-01-07",
+   "titolo": "Giovanni Spampinato della Protezione civile",
+   "descrizione": "di Simona Zappalà",
+   "durata": "PT2M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "rBPTNWgVEjs",
+   "da": "ricerca",
+   "canale": "Basilicata Digital Channel",
+   "data": "2026-05-25",
+   "titolo": "IL GRANDE LAVORO DIETRO LA PARATA DEI TURCHI: LA PROTEZIONE CIVILE ",
+   "descrizione": "Intervista al responsabile della Protezione civile di Potenza, Pino Brindisi. Postazioni, servizi e una grande macchina organizzativa.",
+   "durata": "PT10M20S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "b6Bixu7hQSk",
+   "da": "ricerca",
+   "canale": "Consiglio regionale del Piemonte",
+   "data": "2014-11-10",
+   "titolo": "CRP Tg LIS n. 26 - ottobre 2014",
+   "descrizione": "IN QUESTO NUMERO\n\nSopralluogo alla Protezione civile\nMonitoraggio sulle spese dei gruppi\nOsservatorio sull’usura\nCorecom, conciliazioni anche via web\n\nSETTE GIORNI IN CONSIGLIO\nAttività settimanale delle Commissioni: la Bilancio per il disegno di legge sulla Società di Committenza regionale Scr. Audizioni in 2a, Trasporti, con Sadem e Agenzia metropolitana sui collegamenti con l’aeroporto di Caselle, e in 3a, Attività Produttive, sui Confidi. La 4a, Sanità, ha esaminato i bilanci delle Asl mentre la Commissione Ambiente ha svolto un sopralluogo nella sede della Protezione Civile. Dimensionamen",
+   "durata": "PT3M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "wOAE242UobA",
+   "da": "ricerca",
+   "canale": "SP ENS BOLOGNA",
+   "data": "2020-06-29",
+   "titolo": "Sanificazione locali ENS di Bologna",
+   "descrizione": "Dimostrazione dei lavori di igiene e santificazione presso l'ENS di Bologna",
+   "durata": "PT8M28S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "dSHdTtuzc54",
+   "da": "canale",
+   "canale": "Comune di Brindisi",
+   "data": "2020-05-12",
+   "titolo": "video tutorial buoni spesa",
+   "descrizione": "Video guida per l'invio della domanda per i buoni spesa emergenza COVID-19",
+   "durata": "PT4M11S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "LZgf9oXshaE",
+   "da": "canale",
+   "canale": "Comune di Brindisi",
+   "data": "2020-05-03",
+   "titolo": "FASE 2 EMERGENZA COVID-19 | IL SINDACO RICCARDO ROSSI",
+   "descrizione": "Il sindaco di Brindisi Riccardo Rossi aggiorna la cittadinanza su ciò che è consentito fare nella Fase 2 dell'emergenza Covid-19, che comincia il 4 maggio 2020.\nIl video è la diretta facebook del  3 maggio 2020.",
+   "durata": "PT30M47S",
+   "sottotitoli_traccia": false
+  }
+ ],
+ "ostacoli": [
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Basell_notificaPubblica.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Basell Poliolefine Italia s.r.l."
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Chemgas_notificaPubblica.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "CHEMGAS SRL"
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Enel_notificaPubblica.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Enel Produzione S.p.A."
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Euroapi_notificaPubblica.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "EUROAPI ITALY S.r.l."
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/_Notifica-3729%20sanofi%20euroapi.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "EUROAPI ITALY S.r.l."
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/Estratto%20Rapporto%20di%20sicurezza%20edizione%20giugno%202022.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Estratto Rapporto di sicurezza edizione giugno 2022"
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/Schede%20Pubbliche%20Notifica%20Versalis_3610_23.11.2021.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Versalis S.p.A."
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Ipem_notificaPubblica.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "IPEM"
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Notifica-4344%20prot.%2070956%20del%2023.06.2023.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "EUROAPI ITALY"
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/Notifica-4398.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "BASELL"
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Notifica4274.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "CHEMGAS"
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/Notifica-4818.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Versalis S.p.A."
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/24208V-Notifica_SezE.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Versalis S.p.A."
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/studipreliminari/Notifica-4850%20versalis%20prot.%20n.%2095051%20del%2023_09_2024.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Versalis S.p.A"
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/Notifica-4855.pdf.p7m_1_.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "EUROAPI S.p.A."
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/images/servizi_aggiuntivi/ambiente/OP24000PLN-E.pdf.p7m.pdf",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "EUROAPI S.p.A."
+  },
+  {
+   "url": "https://comune.brindisi.it/protezionecivile",
+   "esito": "robots_non_verificabile (HTTP 502 sul robots.txt: irraggiungibile, divieto)",
+   "etichetta": "Comune di Brindisi"
+  },
+  {
+   "url": "https://www.comune.brindisi.it/brindisi/zf/index.php/servizi-aggiuntivi/index/index/idtesto/21",
+   "esito": "HTTP 404",
+   "http": 404,
+   "etichetta": "Comune di Brindisi"
+  }
+ ],
+ "secondi": 169
+}

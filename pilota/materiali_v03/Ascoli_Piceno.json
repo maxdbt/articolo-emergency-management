@@ -1,0 +1,173 @@
+{
+  "comune": "Ascoli Piceno",
+  "protocollo": "v0.3",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-10",
+  "prelievi_aggiuntivi": 9,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "esplorato",
+    "C7_motore": "esplorato",
+    "note": "C1: il dossier ha raggiunto il tetto di 100 richieste; ho riletto le pagine chiave (in archivio e con 9 prelievi). Struttura: pagina servizio 'Protezione Civile' (Settore 7, testo normativo); pagina 'Piano di Protezione Civile Comunale' (approvato con DCC 18/2025, testo normativo: pagina di atterraggio, non artefatto); 'Elaborati del Piano' con relazione, 10 allegati e tavole (fra cui Allegato 1 'Avvisi di comportamento alla popolazione', Allegato 2 'Cartellonistica delle aree di emergenza' che prevede cartelli con testo braille e QR/NFC verso pagine accessibili, Allegato 7 formazione per la gestione inclusiva, Allegato 8 Safety Card); pagine del sistema MAC (Municipium Alert Center) e sottosito alert.comune.ap.it (28 URL in sitemap: solo la pagina di iscrizione, nessuna sezione 'Sei preparato?'); vecchia pagina 'Uffici comunali - Protezione Civile' (IDPagina 446) con regolamento, piano AIB 2012 e l'opuscolo 2008 sul rischio industriale; 'Ufficio Terremoto on line' (pratiche post-sisma 2016, non materiale comunicativo); pagina 'Gestione delle emergenze radiologiche e nucleari' che ospita due documenti del DPC (materiale di altro ente, non artefatto); notizie e comunicato 2016 'Progetto disabilita'' in emergenza'. C2: canale ufficiale 'Comune di Ascoli Piceno' (196 video letti): a tema solo la registrazione del convegno 'Presentazione del nuovo Piano di Protezione Civile Comunale' (evento, non artefatto) e una giornata sui diritti delle persone con disabilita' (non di protezione civile). Il videocomunicato LIS del 2016 e' su Vimeo, bloccato da robots.txt. C4: sistema MAC (SMS, voce, app Municipium, e-mail) con profilazione dedicata alle persone con disabilita' e Safety Card. C7: soprattutto stampa sulla presentazione del piano 2024 e Prefettura; la Provincia di Ascoli Piceno ha pagine 'Allerte' e 'Rischio incendio' sul proprio sito. Ostacoli del dossier: 4 tavole del piano 2014 troppo grandi (non necessarie)."
+  },
+  "artefatti": [
+    {
+      "url": "https://ascoli-piceno-api.municipiumapp.it/s3/373/allegati/safety-card-fac-simile-linee-guida-alla-compilazione.pdf",
+      "provenienza": "https://alert.comune.ap.it/it/page/iscrizione-servizio-alert-di-protezione-civile-comunale (raggiunta dalla pagina MAC del sito comunale); anche Allegato 8 del Piano",
+      "canale": "C1",
+      "titolo": "Safety Card - FAC SIMILE Linee guida alla compilazione (con modulo da compilare in .docx)",
+      "data": "2024-12-01",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "destinatario": "persone_con_disabilita",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Guida rivolta ai cittadini con disabilita' per compilare e conservare una scheda personale da condividere con i soccorritori, proposta dalla pagina di iscrizione al servizio di allerta comunale: strumento di autoprotezione che spiega anche come usare il sistema di allerta. Vedi dubbi (modulo o materiale).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 2,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": ["autoprotettivo"],
+      "evidenza": "Pagina: 'Se sei un \"cittadino fragile\" e hai delle disabilita', per le quali hai bisogno di particolari attenzioni, scarica il modulo SAFETY CARD ... Compila il modulo ... e conservalo con cura. In caso di necessita' condividi questo documento con i soccorritori'. Il fac-simile (4 pagine, esempio fittizio) compila per ambito (mobilita', respirazione, relazione, comunicazione...) informazioni e indicazioni per il soccorritore."
+    },
+    {
+      "url": "https://vimeo.com/190710252",
+      "provenienza": "https://www.comune.ap.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/11204 (Comunicati stampa, novembre 2016)",
+      "canale": "C2",
+      "titolo": "Progetto disabilita' in emergenza - videocomunicato in LIS",
+      "data": "2016-11",
+      "tipo": "video",
+      "autore": "comune",
+      "destinatario": "persone_con_disabilita",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Video in LIS che informa le persone sorde su come richiedere il sopralluogo del servizio 'Disabilita' in emergenza' (indicazioni sui comportamenti da adottare in emergenza, piani di emergenza familiari personalizzati); linkato da un comunicato del comune. Non visto: Vimeo bloccato da robots.txt. Vedi dubbi (comunicato o materiale).",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "si",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si",
+      "orientamento": ["autoprotettivo", "assistenziale"],
+      "evidenza": "'Il servizio ... consente al cittadino, in questo caso sordo, di poter richiedere il sopralluogo ... per le indicazioni sui comportamenti adeguati da adottare in caso di emergenza, per i piani di emergenza familiari personalizzati ... Guarda il videocomunicato in LIS (lingua dei segni italiana)'"
+    },
+    {
+      "url": "https://www.comune.ap.it/flex/cm/pages/ServeAttachment.php/L/IT/D/D.75b7603a0c496cb86ef0/P/BLOB%3AID%3D446/E/pdf?mode=download",
+      "provenienza": "https://www.comune.ap.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/446 (Uffici comunali - Protezione Civile)",
+      "canale": "C1",
+      "titolo": "La gestione del rischio industriale - Informazioni ai cittadini (prima edizione, giugno 2008)",
+      "data": "2008-06",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Opuscolo del comune per l'informazione della popolazione sul rischio industriale, con sistemi di allarme e norme di autoprotezione, linkato dalla pagina dell'ufficio comunale di protezione civile. Il link e' etichettato come 'Piano di Emergenza Esterna (PEE), redatto dall'UTG': vedi dubbi.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "no",
+      "orientamento": [],
+      "evidenza": "'Il Comune di Ascoli Piceno con questo opuscolo, in attesa dell'emanazione da parte della Regione Marche della specifica modulistica, intende fornire le informazioni previste'; 'I SISTEMI DI ALLARME: Il Comune di Ascoli Piceno ha previsto un sistema di allertamento acustico della popolazione per il rischio industriale'."
+    },
+    {
+      "url": "https://www.comune.ap.it/flex/cm/pages/ServeAttachment.php/L/IT/D/1%252Ff%252Fb%252FD.6eafeeb957c4e5c38f30/P/BLOB%3AID%3D25083/E/pdf?mode=download",
+      "provenienza": "https://www.comune.ap.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/25083 (Elaborati del Piano)",
+      "canale": "C1",
+      "titolo": "Piano di Protezione Civile Comunale 2024 - Allegato 1 - Avvisi di comportamento della popolazione",
+      "data": "2024",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "Allegato di informazione alla popolazione che compare solo nell'elenco degli elaborati del piano; tabelle tratte dal sito nazionale rischi.protezionecivile.it.",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "no",
+      "fmt_sottotitoli": "no",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "no",
+      "fmt_caa": "no",
+      "fmt_braille_audio": "no",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "si",
+      "info_solo_visiva": "no",
+      "disabilita_nominata": "si",
+      "orientamento": ["assistenziale"],
+      "evidenza": "22 pagine, tabelle 'quando / cosa fare' per sismico, maremoto, incendio boschivo, idrogeologico, fulmini, vento, caldo. 'Aiuta gli anziani e le persone con disabilita' che si trovano nell'edificio'; 'Verifica se vi sono persone che necessitano assistenza, in particolar modo bambini, anziani e persone disabili'."
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "MAC - Municipium Alert Center (servizio Alert di Protezione Civile comunale)",
+      "url": "https://alert.comune.ap.it/it/page/iscrizione-servizio-alert-di-protezione-civile-comunale",
+      "canali": ["sms", "voce", "app", "email"],
+      "attenzione_mobilita": "si",
+      "attenzione_sensoriale": "no",
+      "evidenza": "Iscrizione con SPID in tre blocchi, il terzo e' 'La profilazione dedicata alle persone con disabilita' e particolari esigenze'; Safety Card per i bisogni logistici e sanitari. Canali: notifiche app, 'allarme vocale multilingua (Italiano - Inglese - Arabo - Cinese)', e-mail, SMS, messaggi registrati su cellulare e fisso. Nessun canale dichiarato per persone sorde o cieche: la capacita' multicanale non e' presentata come rivolta a loro."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {
+      "dove": "https://vimeo.com/190710252",
+      "motivo": "fmt_lis 'si' dichiarato dall'autore nel testo del link ('videocomunicato in LIS'); video non visto (Vimeo bloccato da robots.txt): verificare presenza dell'interprete, sottotitoli e se il video e' ancora online."
+    },
+    {
+      "dove": "https://www.comune.ap.it/flex/cm/pages/ServeAttachment.php/L/IT/D/1%252Fe%252Ff%252FD.7be617be17bedacf93a8/P/BLOB%3AID%3D25083/E/pdf?mode=download",
+      "motivo": "Allegato 2 del Piano (cartellonistica delle aree di emergenza): prevede cartelli con testo braille e QR/NFC verso 'pagine web dedicate ove trovare informazioni accessibili'. Verificare se cartelli e pagine esistono: se esistessero sarebbero un materiale accessibile del comune."
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Tre artefatti sopra soglia (Safety Card con linee guida per persone con disabilita', videocomunicato LIS 2016 bloccato da noi, opuscolo 2008 sul rischio industriale) e uno sotto soglia (Allegato 1 del piano con le norme di comportamento, raggiungibile solo dall'elenco degli elaborati). Formato accessibile attestato: LIS nel videocomunicato del 2016 (non verificato). Il sistema di allerta MAC ha attenzione alla mobilita' (profilazione e Safety Card), non un canale sensoriale dichiarato.",
+  "dubbi": [
+    {
+      "caso": "Safety Card: modulo personale con fac-simile di compilazione, proposto ai cittadini con disabilita' dalla pagina del sistema di allerta e allegato al piano.",
+      "frase_del_brief_insufficiente": "'norme di comportamento, consigli di autoprotezione, schede \"cosa fare se\", guide' e 'I sistemi di allertamento ... non sono materiali': non e' chiaro se un modulo di autoprotezione legato all'iscrizione al sistema di allerta sia un materiale, un elemento del sistema o nessuno dei due."
+    },
+    {
+      "caso": "Videocomunicato in LIS (2016) di un comunicato stampa che presenta un servizio di sopralluoghi per persone con disabilita'.",
+      "frase_del_brief_insufficiente": "'Non sono artefatti affatto: notizie su eventi ...' contro 'un prodotto che spiega ai cittadini come usare un sistema': un comunicato in video LIS che spiega come accedere a un servizio di preparazione non e' ne' una notizia su un evento ne' un tutorial su un sistema di allerta."
+    },
+    {
+      "caso": "Opuscolo 2008 sul rischio industriale linkato con l'etichetta errata 'Piano di Emergenza Esterna (PEE), redatto dall'UTG' su una vecchia pagina d'ufficio.",
+      "frase_del_brief_insufficiente": "'È raggiungibile da un contesto rivolto ai cittadini': non dice se basta il link, quando l'etichetta non permette al cittadino di riconoscere che si tratta di un opuscolo informativo."
+    },
+    {
+      "caso": "Allegato 1 del piano 2024 con norme di comportamento, mentre la pagina MAC presenta il piano come 'totalmente accessibile'.",
+      "frase_del_brief_insufficiente": "'un allegato \"informazione alla popolazione\" che compare solo nell'elenco degli allegati del piano': applicata alla lettera (sotto soglia), anche se l'elenco degli elaborati e' su una pagina pubblica del sito."
+    }
+  ]
+}

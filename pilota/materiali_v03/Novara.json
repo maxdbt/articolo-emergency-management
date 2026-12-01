@@ -1,0 +1,22 @@
+{
+  "comune": "Novara", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-17",
+  "prelievi_aggiuntivi": 1,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "bloccato",
+    "C7_motore": "esplorato",
+    "note": "robots.txt di www.comune.novara.it esclude l'intero sito (regola '/'): 19 URL del comune non aperti dal dossier (fra cui la pagina Protezione civile, due articoli 'Io non rischio', la sitemap); l'albo pretorio ha robots.txt non verificabile (HTTP 502). Il mio unico prelievo, sulla pagina /amministrazione/protezione-civile, ha confermato BLOCCATO senza richiesta. Nessuna pagina del comune letta: limite nostro. C2: il canale 'Città di Novara' indicato dal dossier come ufficiale (trovato 'da ricerca') e' in realta' il blog/testata privata cittadinovara.com (descrizioni 'www.cittadinovara.com', 'Blog Città di Novara', servizi di un giornalista, cronaca e rugby): non e' del comune; nessun canale YouTube del comune trovato. I suoi video sul tema sono reportage (es. servizio spesa over 65 in pandemia), non materiali del comune. C7: solo siti di Prefettura, Provincia, coordinamento del volontariato, associazioni (Gruppo Scorpion) e stampa locale; notizie di giornali su 'Io non rischio' in piazza a Novara (campagna DPC, non artefatto del comune). Nessun dominio dedicato alla protezione civile del comune fra i risultati."
+  },
+  "artefatti": [],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "https://www.comune.novara.it/amministrazione/protezione-civile", "motivo": "Sito comunale interamente escluso da robots.txt: la presenza di materiali comunicativi e sistemi di allerta del comune non e' verificabile con il nostro protocollo."}
+  ],
+  "esito": "E4_non_verificabile",
+  "motivazione_esito": "Il sito del comune e' interamente escluso da robots.txt (limite nostro, non del comune); la ricerca esterna e i video non hanno fatto emergere alcun artefatto del comune; il canale YouTube segnalato come ufficiale non e' del comune.",
+  "dubbi": [
+    {"caso": "Il dossier attribuisce al comune il canale YouTube 'Città di Novara', che dalle descrizioni risulta il blog privato cittadinovara.com. Non e' un'assenza di canale ma un falso positivo del dossier; nessun canale del comune e' stato trovato, ma col sito bloccato non posso vedere se il sito ne linka uno.", "frase_del_brief_insufficiente": "Se il dossier dice che nessun canale è stato trovato ma tu ne vedi uno linkato dal sito, scrivilo in dubbi: non è un'assenza."}
+  ]
+}

@@ -1,0 +1,1656 @@
+{
+ "comune": "Pavia",
+ "host": "www.comune.pavia.it",
+ "data": "2026-11-09T00:15:13",
+ "protocollo": "v0.3",
+ "canali": {
+  "C1": {
+   "sitemap_lette": 1,
+   "url_pertinenti_da_sitemap": 0,
+   "richieste": 0,
+   "tetto_raggiunto": false
+  },
+  "C7": {
+   "query": 12,
+   "risultati": 224,
+   "errori": [],
+   "esterni_pertinenti": 41
+  },
+  "C2": {
+   "id_da_pagine": 0,
+   "video": 50,
+   "errori": [],
+   "canali_ufficiali": [
+    {
+     "rif": "id:UCvt-Hn62yVgPyCJurHokIPA",
+     "origine": "ricerca_canale",
+     "id": "UCvt-Hn62yVgPyCJurHokIPA",
+     "titolo": "Comune di Pavia",
+     "video_caricati_letti": 1000,
+     "errore": "",
+     "fuori_tema_scartati": 981
+    },
+    {
+     "rif": "id:UCjpSxcYaJpvoXG6_lG3toVw",
+     "origine": "ricerca_canale",
+     "id": "UCjpSxcYaJpvoXG6_lG3toVw",
+     "titolo": "Comune di Pavia Servizi",
+     "video_caricati_letti": 2,
+     "errore": "",
+     "fuori_tema_scartati": 981
+    }
+   ],
+   "ricerca_canale": {
+    "esito": "trovato",
+    "candidati": [
+     "Consiglio Comunale Pavia",
+     "Comune di Pavia",
+     "Convivio Pavia",
+     "Comune di Pavia Servizi",
+     "Epoché - Pavia",
+     "PariOpportunita ComunePavia",
+     "UfficioEuropa ComunePavia",
+     "PROGETTO COMUNE - PAVIA DI UDINE",
+     "Scuola di Cittadinanza e Partecipazione Pavia",
+     "Activators Pavia"
+    ]
+   }
+  }
+ },
+ "host_collegati": [],
+ "pagine": [],
+ "esterni_c7": [
+  {
+   "q": 1,
+   "url": "https://provincia-di-pavia-api.municipiumapp.it/s3/8140/allegati/piano-di-protezione-civile-provinciale-pv-2021.pdf",
+   "titolo": "Piano di Protezione Civile Provinciale",
+   "descrizione": "We cannot provide a description for this page right now",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/pavia/circolari-protezione-civile",
+   "titolo": "Circolari - Protezione civile | Prefettura - Ufficio Territoriale del Governo di Pavia",
+   "descrizione": "Salta al contenuto principale · Ricerca · Prefettura - Ufficio Territoriale del Governo di Pavia · Circolari - Protezione civile · Ultimo aggiornamento · Lunedì 18 Marzo 2024, ore 14:13 · Piazza Guicciardi, 1 · Provincia: · Pavia",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.provincia.pv.it/it/page/piano-di-protezione-civile-4",
+   "titolo": "Piano di Protezione Civile - Provincia di Pavia",
+   "descrizione": "La Provincia di Pavia, con delibera di Consiglio n.48/2021, ha approvato il nuovo Piano di Protezione Civile provinciale. Il Piano è uno strumento fondamentale e necessario con cui affrontare il complesso “mondo” delle emergenze di...",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.provincia.pv.it/it/page/protezione-civile-ed7795fa-f19e-44a7-b114-25de22bcb62f",
+   "titolo": "Protezione Civile - Provincia di Pavia",
+   "descrizione": "La Provincia assicura la copertura logistica a supporto di chi agisce sul campo, provvede al monitoraggio del territorio, mettendo la cartografia del rischio a disposizione della Regione e del Dipartimento per la Protezione Civile, cura l&#x27;elenco delle Associazioni di volontariato, provvede al censimento del materiale, segnala al Sindaco l&#x27;Associazione cui rivolgersi e lo informa dove è disponibile il materiale necessario, partecipa ai tavoli delle unità di crisi, con la Prefettura, i Comuni e tutti i soggetti che fronteggiano le emergenze, fornisce orientamento ai Comuni per l&#x27;elaborazione del Piano d&#x27;Emergenza.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/pavia/protezione-civile",
+   "titolo": "Protezione Civile | Prefettura - Ufficio Territoriale del Governo di Pavia",
+   "descrizione": "Prefettura - Ufficio Territoriale del Governo di Pavia · Consultare le Pagine Correlate · Ultimo aggiornamento · Lunedì 3 Febbraio 2025, ore 09:41 · Pagine correlate · Emergenze Protezione Civile · Schede di Informazione alla Popolazione ·",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://pavia.provincia-online.it/web/home/protezione-civile",
+   "titolo": "Protezione Civile",
+   "descrizione": "In questa sezione dedicata al servizio di Protezione Civile, è raccolta la modulistica per richiedere la concessione temporanea delle attrezzature in dotazione alla protezione civile; al prestito temporaneo o l&#x27;utilizzo diretto, di mezzi e attrezzature in dotazione alla protezione civile; ...",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.facebook.com/protezionecivilepv/?locale=it_IT",
+   "titolo": "Protezione Civile Provincia di Pavia",
+   "descrizione": "Protezione Civile Provincia di Pavia, Pavia. 2,913 followers · 1 talking about this · 3 were here. Benvenuti nella pagina istituzionale della Protezione Civile della Provincia di Pavia",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.paginebianche.it/lombardia/pavia/protezione-civile.html",
+   "titolo": "Protezione Civile della zona di Pavia",
+   "descrizione": "Anche a Pavia, troverai la sede territoriale della CGIL Sindacati di Categoria, per la difesa dei diritti di tutti i lavoratori. ... Groupama Assicurazioni garantisce protezione in ogni settore: salute, casa, lavoro, previdenza, auto e vita",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.provincia.pv.it/it/page/u-o-protezione-civile-risorse-idriche-e-difesa-idro",
+   "titolo": "U.O. Risorse idriche, difesa idrogeologica e Protezione civile - Provincia di Pavia",
+   "descrizione": "Ultimo aggiornamento: 4 maggio 2022, 14:33 · Piazza Italia 2 - 27100 Pavia Codice Fiscale: 80000030181 P.Iva: 02265610184",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.retiscuoleprotezionecivilelombardia.it/cppc-di-pavia/",
+   "titolo": "CPPC DI PAVIA – CENTRI DI PROMOZIONE DELLA PROTEZIONE CIVILE DELLA LOMBARDIA",
+   "descrizione": "I.I.S. A. Volta di Pavia · Stazione meteorologica installata presso il nostro istituto. ... Per ulteriori informazioni inerenti le nostre attività puoi consultare la pagina sul sito della scuola capofila e il nostro blog. Sei un istituto di questa provincia? Vuoi entrare nella rete e partecipare alle attività di promozione della Protezione Civile...",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.facebook.com/ccvpavia/",
+   "titolo": "CCV PV | Pavia | Facebook",
+   "descrizione": "L&#x27;atteggiamento di chi si nasconde dietro l&#x27;anonimato, diffondendo ignominia e discredito, è assolutamente estraneo ai principi del Volontariato che da sempre caratterizzano il nostro operato. Il Comitato di Coordinamento della Protezione Civile di Pavia non può e non tollererà più simili attacchi, né tanto meno che vengano minate la reputazione e la serietà di chi lavora con passione e dedizione per il bene della collettività.",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://fad.servizirl.it/course/index.php?categoryid=29",
+   "titolo": "Provincia Pavia - Corsi - Piattaforma FaD",
+   "descrizione": "Protezione Civile RL / Provincia Pavia · Protezione Civile RL / Provincia Sondrio · Protezione Civile RL / Provincia Varese · Protezione Civile RL - corsi liberi · Protezione Civile RL – Formazione personale provinciale · Registrazione libera · Infezioni correlate alla assistenza (ICA)-Modulo B teorico ·",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://www.facebook.com/Protezionecivilecertosadipavia/?locale=it_IT",
+   "titolo": "Gruppo Volontari Protezione Civile di Certosa di Pavia",
+   "descrizione": "Gruppo Volontari Protezione Civile di Certosa di Pavia, Certosa di Pavia. 557 likes · 3 talking about this · 10 were here. Ogni volontario è chiamato a prendere parte alle attività del gruppo con...",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 1,
+   "url": "https://4x4pavia.it/protezione-civile/",
+   "titolo": "Protezione Civile - 4x4 Pavia",
+   "descrizione": "Il complesso intervento si è concluso con la partecipazione, il 22 dicembre 1997 all’allestimento di una mostra fotografica in Piazza della Vittoria a Pavia, mostra relativa agli interventi di protezione civile svolti nel comune di Nocera Umbra.",
+   "data": "2017-06-26T14:21:12",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/pavia/emergenze-protezione-civile",
+   "titolo": "Emergenze Protezione Civile | Prefettura - Ufficio Territoriale del Governo di Pavia",
+   "descrizione": "Quando la situazione è più complessa e richiede interventi coordinati delle diverse componenti del sistema di protezione civile, a livello provinciale viene attivato, presso la Prefettura-U.T.G., un &quot; Centro di coordinamento dei soccorsi&quot; (CCS), quale struttura provvisoria per il tempo dell&#x27;emergenza, con funzioni di raccordo ed armonizzazione delle misure che fanno capo ad amministrazioni ed enti diversi.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www.interno.gov.it/it/notizie/pavia-focus-sulle-misure-attivare-emergenze-protezione-civile",
+   "titolo": "Pavia, focus sulle misure da attivare per le emergenze di Protezione civile | Ministero dell‘Interno",
+   "descrizione": "Gestione delle possibili criticità, massima diffusione delle informazioni e tempestiva attivazione in caso di eventi avversi. Questi i principi fondamentali di ogni tipo di emergenza di Protezione civile che hanno costituito l’oggetto della riunione - presieduta dal prefetto Francesca De Carlini- convocata oggi a Pavia presso il palazzo di Governo.",
+   "data": "2023-10-12T14:30:05",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://prefettura.interno.gov.it/sites/default/files/60/2025-04/1-piano-emergenza-esterna.pdf",
+   "titolo": "Prefettura - Ufficio Territoriale del Governo di Pavia Ufficio di Gabinetto",
+   "descrizione": "In caso di emergenza, partecipa con propri rappresentanti al CCS ed al COC. ... collabora nella predisposizione e aggiornamento del PEE ai sensi ai sensi dell&#x27;art. 26-bis del decreto · legge 4 ottobre 2018, n.113, convertito in legge, con modificazioni, dalla Legge n. 132 del I 0 ... cura ...",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/pavia/piani-emergenza-esterna",
+   "titolo": "Piani Emergenza Esterna | Prefettura - Ufficio Territoriale del Governo di Pavia",
+   "descrizione": "Il Piano di Emergenza Esterna è un documento che organizza, con procedure condivise con gli enti del sistema di protezione civile, le azioni da mettere in atto in caso di un evento incidentale nelle fasi di preallarme, allarme e cessato allarme. Una volta classificata la magnitudo esterna, il piano si occupa anche di definire le competenze e gli strumenti in materia di comunicazione, in modo da assicurare una corretta informazione alla popolazione interessata.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://www1.interno.gov.it/mininterno/export/sites/default/it/assets/files/23/0733_Pavia.pdf",
+   "titolo": "PAVIA, più sicurezza in caso di emergenze di protezione civile.",
+   "descrizione": "del volontariato, componente assai preziosa del sistema provinciale di protezione civile, e garantirà · all’occorrenza il richiamo in servizio straordinario del personale permanente necessario a far fronte ... Vigili del Fuoco con un contributo di 35.000 €. Pavia, 17 maggio 2012.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 2,
+   "url": "https://pavia.app/protezione-civile/",
+   "titolo": "Protezione Civile — Pavia.app",
+   "descrizione": "Possibili fenomeni meteo che generano situazioni di pericolo diffuso ma di entità modesta (piccoli allagamenti, cadute di rami, disagi alla viabilità). ... Fenomeni più intensi, con rischi concreti per la sicurezza delle persone e possibili danni a cose e infrastrutture: è opportuno seguire con attenzione l&#x27;evoluzione della situazione.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://laprovinciapavese.gelocal.it/pavia/cronaca/2026/06/30/video/protezione_civile_in_360_per_arginare_le_piene_del_po-15675893/",
+   "titolo": "Protezione civile, in 360 per arginare le piene del Po - La Provincia Pavese",
+   "descrizione": "Copiato negli appunti &lt;iframe src=&quot;https://laprovinciapavese.gelocal.it/embed/pavia/cronaca/2026/06/30/video/protezione_civile_in_360_per_arginare_le_piene_del_po-15675893/&quot; width=&quot;640&quot; height=&quot;360&quot; frameborder=&quot;0&quot; scrolling=&quot;no&quot;&gt;&lt;/iframe&gt;",
+   "data": "2026-07-01T02:39:24",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.youtube.com/watch?v=5GUazxsrjrc",
+   "titolo": "La Protezione Civile di Pavia guarda al 2025: verrà aggiornato il piano di emergenza comunale - YouTube",
+   "descrizione": "Fine anno, tempo di brindisi e bilanci per la Protezione Civile di Pavia. Il 2024 è stato un anno senza grosse emergenze idrogeologiche, ha sottolineato il p...",
+   "data": "2024-12-16T13:25:16",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.paviaplaytv.it/video-notizie-live-di-lara-morano/",
+   "titolo": "Video Notizie Live di Lara Morano - Pavia Play TV",
+   "descrizione": "Lo stand della Protezione Civile di Voghera era presente alla CorriPavia per distribuire materiale informativo e di sensibilizzazione per prevenire e affrontare i terremoti ... Pavia Play TV è un progetto multimediale no-profit ideato da Stefano ...",
+   "data": "2024-10-13T09:38:24",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.iusspavia.it/it/notizie/iuss-pavia-alla-settimana-nazionale-della-protezione-civile-scienza-formazione-e",
+   "titolo": "IUSS Pavia alla Settimana Nazionale della Protezione Civile: scienza, formazione e collaborazione per la prevenzione e la resilienza | IUSS - Istituto Universitario di Studi Superiori",
+   "descrizione": "Il 9 ottobre, in occasione della Settimana Nazionale della Protezione Civile, la sede della Fondazione Eucentre a Pavia ha ospitato l’evento “La Scienza per la Prevenzione in Protezione Civile”, organizzato insieme a Università di Pavia, DICAr e IUSS Pavia.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.provincia.pv.it/it/menu/civil-defence",
+   "titolo": "Protezione civile - Provincia di Pavia",
+   "descrizione": "Piazza Italia 2 - 27100 Pavia Codice Fiscale: 80000030181 P.Iva: 02265610184 · Email: urp@provincia.pv.it",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.facebook.com/protezionecivilepv/posts/1786072840225427/",
+   "titolo": "La Protezione Civile di Pavia guarda al 2025: verrà aggiornato ...",
+   "descrizione": "Protezione Civile Provincia di Pavia, Pavia. 2,913 followers · 1 talking about this · 3 were here. Benvenuti nella pagina istituzionale della Protezione Civile della Provincia di Pavia",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 3,
+   "url": "https://www.facebook.com/protezionecivilepv/posts/1277786234387426/",
+   "titolo": "Protezione Civile Provincia di Pavia | Pavia | Facebook",
+   "descrizione": "Protezione Civile Provincia di Pavia, Pavia. 2,913 followers · 1 talking about this · 3 were here. Benvenuti nella pagina istituzionale della Protezione Civile della Provincia di Pavia",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://pavia.ordingegneri.it/ordine/commissioni/commissione-protezione-civile/",
+   "titolo": "Commissione Protezione Civile – ORDINE DEGLI INGEGNERI DELLA PROVINCIA DI PAVIA",
+   "descrizione": "“Previsione, prevenzione e mitigazione dei rischi, gestione e superamento dell&#x27;emergenza sono le attività di protezione civile individuate dalla Legge n. 225 del 1992, istitutiva del…",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "http://www.alpinipavia.it/1/protezione_civile_3003034.html",
+   "titolo": "Protezione Civile | Associazione Nazionale Alpini",
+   "descrizione": "Inaugurazione moduli scolastici ad Arquata del Tronto - Al campo di San Ginesio - Presso la base operativa del Gruppo di Pavia/Certosa ... Venerdì quattro novembre, Passarella Antonio, Poggi Massimo ed io, assieme a due volontari della Sezione di Varese, chiamati dal Segretario Nazionale Michele Longo, siamo partiti per le Marche, destinazione... ... &quot; La Protezione Civile alpina per la Chiesetta di Casatico (Giussago) Alcuni volontari dell&#x27;Unità di Protezione Civile dell&#x27;ANA di Pavia, di concerto con l&#x27;Amministrazione...",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "https://www1.prefettura.it/FILES/AllegatiPag/1202/ASM_PAVIA_Montebellino_Allegato_2_-_Scheda_Comune.pdf",
+   "titolo": "Prefettura - Ufficio Territoriale del Governo di Pavia Ufficio di Gabinetto",
+   "descrizione": "Prefettura - Ufficio Territoriale del Governo di Pavia · Ufficio di Gabinetto · - Protezione civile, difesa civile e coordinamento del soccorso pubblico – · 39 · ALLEGATO N. 2 · COMUNE DI PAVIA · 1. DATI ANAGRAFICI · Indirizzo municipio: Piazza Municipio 2, Pavia ·",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 5,
+   "url": "http://www.ccv-pv.org/",
+   "titolo": "CCV - PAVIA - Comitato di Coordinamento delle Organizzazioni di Volontariato di Protezione Civile della Provincia di Pavia",
+   "descrizione": "Comitato di Coordinamento delle Organizzazioni di Volontariato di Protezione Civile della Provincia di Pavia",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 6,
+   "url": "https://www.retiscuoleprotezionecivilelombardia.it/cppc-di-pavia-attivita-obiettivi/",
+   "titolo": "CPPC DI PAVIA attività-obiettivi – CENTRI DI PROMOZIONE DELLA PROTEZIONE CIVILE DELLA LOMBARDIA",
+   "descrizione": "Organizzazione Convegno “Io non rischio scuola” in occasione settimana “1^ settimana nazionale di Protezione civile” – 16 ottobre 2019 (Prefettura di Pavia).",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 7,
+   "url": "http://www.arirelombardia.it/arire_joomla_old/attachments/029_Piano%20provinciale%20delle%20radiocomunicazioni%20di%20emergenza.doc",
+   "titolo": "Paolo Chincarini IK2SGV Sezione A.R.I. Pavia",
+   "descrizione": "L’Ufficioo Territoriale del Governo ... RADIO A LIVELLO DI C.O.C. E DI ASSOCIAZIONE Ad ogni Comune e Associazione di Volontariato di Protezione Civile viene assegnato un canale della banda 43 MHz e della banda 27 MHz....",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 7,
+   "url": "https://www.facebook.com/protezionecivilepv/",
+   "titolo": "Protezione Civile Provincia di Pavia | Pavia | Facebook",
+   "descrizione": "Protezione Civile Provincia di Pavia, Pavia. 2,913 followers · 1 talking about this · 3 were here. Benvenuti nella pagina istituzionale della Protezione Civile della Provincia di Pavia",
+   "data": "",
+   "social": true,
+   "accessibile": false
+  },
+  {
+   "q": 10,
+   "url": "https://prefettura.interno.gov.it/sites/default/files/60/2024-10/1-piano.pdf",
+   "titolo": "Prefettura - Ufficio Territoriale del Governo di Pavia Ufficio di Gabinetto",
+   "descrizione": "Comunale di protezione civile. - Adotta ordinanze contingibili e urgenti per la tutela ... II PEE viene attivato in tutte le sue parti quando gli eventi rientrano nella tipologia di: ALLARME- EMERGENZA ESTERNA. Ai fini dell&#x27;attuazione del PEE devono essere predisposti i piani operativi. Secondo le Linee Guida i principali piani",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 10,
+   "url": "https://milanopavia.news/news-pavia/pavia-la-protezione-civile-guarda-al-2025-sara-aggiornato-il-piano-di-emergenza-comunale/",
+   "titolo": "Pavia, la Protezione Civile guarda al 2025: sarà aggiornato il piano di emergenza comunale - Milano Pavia NEWS",
+   "descrizione": "Fine anno, tempo di brindisi e bilanci per la Protezione Civile di Pavia. Il 2024 è stato un anno senza grosse emergenze idrogeologiche, ha sottolineato il presidente Andrea Salvini. Le piene del Ticino sono rimaste sempre sotto i livelli di guardia e i principali problemi sono stati causati ...",
+   "data": "2026-04-22T13:45:15",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://laprovinciapavese.gelocal.it/pavia/cronaca/2025/03/18/news/pavia_piano_emergenza_aggiornato_vento_forte_parchi_chiusi-15060226/",
+   "titolo": "Pavia, piano di emergenza aggiornato: con il vento forte parchi chiusi - La Provincia Pavese",
+   "descrizione": "Attualmente uno dei principali canali tra la protezione civile e i pavesi è costituito dall’app “municipium” che è possibile scaricare e utilizzare in maniera del tutto gratuita.",
+   "data": "2025-03-18T21:30:19",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://prefettura.interno.gov.it/it/prefetture/pavia/elenco-dei-piani-emergenza-esterna-impianti-stoccaggio-e-trattamento",
+   "titolo": "Elenco dei Piani Emergenza Esterna impianti di stoccaggio e trattamento | Prefettura - Ufficio Territoriale del Governo di Pavia",
+   "descrizione": "In esecuzione di tale norma con D.P.C.M. 27 agosto 2021 sono state approvate le &quot; Linee guida per la predisposizione del piano di emergenza esterna e per la relativa informazione della popolazione per gli impianti di stoccaggio e trattamento dei rifiuti &quot;.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://www1.prefettura.it/pavia/contenuti/Piani_di_emergenza_esterna_dei_siti_di_stoccaggio_rifiuti-6530327.htm",
+   "titolo": "PIANI DI EMERGENZA ESTERNA DEI SITI DI STOCCAGGIO RIFIUTI - Prefettura - Ufficio Territoriale del Governo di Pavia",
+   "descrizione": "Riferimento Legislativo: D.L. 4 ottobre 2018, n.113, convertito in legge con modificazioni con L. 132/2018 Versioni accessibili alla consultazione dalle quali sono state estrapolate, a tutela del trattamento dei dati personali, tutte le informazioni e gli elementi ritenuti sensibili ai sensi del D.L. 196/2003. ... ACTA S.r.l. Stabilimento di Ferrera Erbognone · AMBYENTA S.r.l. Stabilimento di Zinasco · ASM PAVIA S.p.A.",
+   "data": "",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 11,
+   "url": "https://laprovinciapavese.gelocal.it/pavia/cronaca/2019/11/27/news/poche-informazioni-ai-cittadini-la-prefettura-ma-disagi-limitati-1.38021513",
+   "titolo": "Emergenza maltempo, poche informazioni ai cittadini. La prefettura: «Ma disagi limitati» - La Provincia Pavese Pavia",
+   "descrizione": "PAVIA. Per alcuni residenti i cartelli piazzati tra via Milazzo e via Trinchera non sono bastati. Tanti hanno lamentato l’assenza di informazione prima e durante la piena del Ticino. «Ci ha sorpreso l’insofferenza dei residenti, perché il piano di emergenza è scattato tempestivamente – dice Salvatore Gengaro, vice prefetto aggiunto e funzionario responsabile dell’area Protezione civile e Coordinamento del soccorso pubblico –. Però bisogna fare tesoro di ogni esperienza e le richieste dei cittadini vanno ascoltate.",
+   "data": "2019-11-27T23:20:06",
+   "social": false,
+   "accessibile": false
+  },
+  {
+   "q": 12,
+   "url": "https://simssicurezza.it/antifurto-pavia/",
+   "titolo": "Antifurto Pavia - Sims Pavia",
+   "descrizione": "L’impianto può essere gestito completamente da smartphone tramite SMS o APP. In caso di allarme, trasmette l’allerta al cliente con l’invio di chiamate vocali, SMS o notifiche push da APP e, se richiesto, al centro di tele-sorveglianza scelto tramite chiamate vocali o ponte radio oppure alle forze dell’ordine tramite chiamate vocali.",
+   "data": "2022-02-28T12:49:38",
+   "social": false,
+   "accessibile": false
+  }
+ ],
+ "altri_c7": [
+  {
+   "q": 2,
+   "url": "https://domande-risposte.protezionecivile.it/it/approfondimento/emergenze/",
+   "titolo": "Emergenze | Dipartimento della Protezione Civile",
+   "descrizione": "Pertanto, sulla base delle allerte meteo o a seguito di incendi o terremoti, il Sindaco può disporre la chiusura delle scuole e attivare tutte le misure di salvaguardia della popolazione previste nel Piano di protezione civile.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.protezionecivile.gov.it/it/dipartimento/amministrazione-trasparente/interventi-straordinari-e-di-emergenza/",
+   "titolo": "Eventi emergenziali di protezione civile | Dipartimento della Protezione Civile",
+   "descrizione": "In caso di eventi emergenziali che possono manifestarsi con intensità tale da compromettere la vita, l’integrità fisica o beni di primaria importanza, il Presidente del Consiglio dei ministri, su proposta del Capo del Dipartimento della Protezione Civile, su richiesta del Presidente della Regione o Provincia autonoma interessata che attesti il pieno dispiegamento delle risorse territoriali disponibili, dispone la mobilitazione straordinaria del Servizio nazionale a supporto dei sistemi regionali interessati mediante il coinvolgimento coordinato delle colonne mobili delle altre regioni e province autonome e del volontariato organizzato di protezione civile, nonché delle strutture operative nazionali.",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://www.vigilfuoco.it/comando-vvf-pavia/soccorso",
+   "titolo": "Soccorso | Corpo Nazionale dei Vigili del Fuoco",
+   "descrizione": "provvede all&#x27;approntamento dei servizi relativi all&#x27;addestramento e all&#x27;impiego delle unità preposte alla protezione della popolazione civile, ivi compresa l&#x27;attività esercitativa, in caso di eventi bellici;",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://prefettura.interno.gov.it/sites/default/files/60/2025-08/allegato-5-funzioni-di-supporto.pdf",
+   "titolo": "Prefettura di Pavia 64 ALLEGATO 5 LE FUNZIONI DI SUPPORTO",
+   "descrizione": "LE FUNZIONI DI SUPPORTO · Si riportano di seguito le funzioni di supporto, individuate dal Metodo Augustus, con le",
+   "data": ""
+  },
+  {
+   "q": 2,
+   "url": "https://iononrischio.protezionecivile.gov.it/it/preparati/industriale/cosa-fare/",
+   "titolo": "Cosa fare - Industriale di incidente rilevante | Io non rischio",
+   "descrizione": "Verifica se nel tuo Comune sono presenti stabilimenti industriali e se sono inseriti nell&#x27;elenco degli impianti a rischio per i quali è previsto un piano di emergenza esterna in caso di incidente. Consulta il Piano comunale di Protezione Civile e leggi cosa fare in caso di incidente industriale.",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://www.protezionecivile.gov.it/it/foto-e-video/",
+   "titolo": "Foto e video | Dipartimento della Protezione Civile",
+   "descrizione": "Evento di lancio &quot;CapRischio – Strategie di protezione civile per i territori 21-27&quot; Foto · CapRischio streaming evento Acquario Romano 13 luglio 2026 · Video · Il Palacongresso di Rimini ospita ExpoAID dal 25 al 27 giugno 2026 · Foto · Terremoto in Venezuela 2026 ·",
+   "data": ""
+  },
+  {
+   "q": 3,
+   "url": "https://laprovinciapavese.gelocal.it/video/",
+   "titolo": "Video - La Provincia Pavese",
+   "descrizione": "Nel giorno del 252° anniversario della fondazione della Guardia di Finanza, il colonnello Michele Onorato, comandante provinciale delle Fiamme Gialle di Pavia, ha tracciato il bilancio dell’attività svolta tra il 2025 e i primi cinque mesi del 2026.",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/il-glossario-della-protezione-civile-lis-una-prevenzione-inclusiva/",
+   "titolo": "Il glossario della protezione civile in LIS per una prevenzione inclusiva | Dipartimento della Protezione Civile",
+   "descrizione": "La rubrica prevede la pubblicazione settimanale, sui canali social e sul canale YouTube di Abili a proteggere, di brevi video nei quali un termine del glossario della protezione civile viene tradotto in Lingua dei Segni Italiana (LIS).",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivile.gov.it/en/notizia/civil-protection-glossary-italian-sign-language-inclusive-prevention/index.html",
+   "titolo": "The civil protection glossary in Italian Sign Language for inclusive prevention | Dipartimento della Protezione Civile",
+   "descrizione": "The program involves the weekly publication of short videos on social media channels and the YouTube channel of Abili a proteggere, in which a term from the civil protection glossary is translated into Italian Sign Language (LIS).",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.abiliaproteggere.net/2020/02/25/conferenze-stampa-lis/",
+   "titolo": "Emergenza Coronavirus: conferenze stampa in LIS - Abili a proteggere",
+   "descrizione": "A partire da oggi 25 febbraio gli appuntamenti con la stampa saranno tradotti in Lingua dei Segni Italiana da un interprete Lis dell&#x27;Ens, Ente Nazionale Sordi, affinché anche i cittadini sordi segnanti possano essere informati riguardo alla ...",
+   "data": "2020-02-25T10:02:28"
+  },
+  {
+   "q": 4,
+   "url": "https://www.tusciaup.com/susanna-di-pietra-interprete-lingua-dei-segni-protezione-civile/161389",
+   "titolo": "Susanna Di Pietra, interprete lingua dei segni Protezione Civile | TusciaUp",
+   "descrizione": "Nata da genitori sordi, “bilingue”- ... della Protezione Civile – ha accolto con favore ed entusiasmo di incontrare l’associazione del Presidente Alfredo Boldorini. “Da dodici anni lavoro come assistente alla comunicazione e interprete LIS – ricorda Susanna –. Sono iscritta al corso di laurea in Scienze della formazione primaria. Essendo nata da genitori sordi ho subito avuto a che fare con la lingua dei segni, ma con l’aiuto ...",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.redattoresociale.it/article/notiziario/emergenza_coronavirus_gli_aggiornamenti_della_protezione_civile_in_lis",
+   "titolo": "Emergenza Coronavirus: gli aggiornamenti della Protezione civile in Lis - Redattore Sociale",
+   "descrizione": "A partire dal 25 febbraio, le conferenze stampa giornaliere della Protezione Civile sono tradotte in Lingua dei Segni Italiana con sottotitoli attivabili grazie all&#x27;intervento dell&#x27;Ens e dell&#x27;Ufficio per le politiche in favore delle persone ...",
+   "data": "2020-02-26T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://cla.unipv.it/?page_id=57637",
+   "titolo": "Corsi LIS – Lingua dei Segni Italiana | CLA | Università di Pavia",
+   "descrizione": "... A una settimana dall&#x27;apertura ... Atenei. ... CORSO AL COMPLETO] Periodo di iscrizione Le iscrizioni al corso LIS si aprono agli studenti dell&#x27;ateneo lunedì 18 settembre 2023 e si chiudono a esaurimento dei posti ......",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.donnemagazine.it/susanna-di-pietra-chi-e-linguaggio-dei-segni/",
+   "titolo": "Chi è Susanna Di Pietra, l’interprete del linguaggio dei segni | Donne Magazine",
+   "descrizione": "Chi è Susanna Di Pietra, l&#x27;interprete del linguaggio dei segni che affianca Angelo Borrelli ogni giorno alle ore 18:00 durante le conferenze della Protezione Civile.",
+   "data": "2020-04-07T14:35:12"
+  },
+  {
+   "q": 4,
+   "url": "https://tv.fanpage.it/susanna-di-pietra-interprete-linguaggio-dei-segni-protezione-civile-i-miei-genitori-sono-sordi/",
+   "titolo": "Susanna Di Pietra, interprete lingua dei segni Protezione Civile: \"I miei genitori sono sordi\"",
+   "descrizione": "Ogni giorno, alle ore 18:00, il capo del Dipartimento della Protezione Civile Angelo Borrelli comunica agli italiani i numeri dell&#x27;emergenza Coronavirus in Italia. Indica quanti sono i contagiati, i guariti e coloro che purtroppo non ce l&#x27;hanno ...",
+   "data": "2020-04-07T13:27:26"
+  },
+  {
+   "q": 4,
+   "url": "https://www.abilitychannel.tv/coronavirus-italia-aggiornamenti-protezione-civile-in-lis/",
+   "titolo": "Coronavirus Italia, aggiornamenti Protezione Civile in LIS",
+   "descrizione": "Gli aggiornamenti sul nuovo coronavirus saranno dati anche da un interprete in LIS. L’ha annunciato nella serata del 25 febbraio 2020 il premier Giuseppe Conte su Twitter. “Per assicurare una completa informazione a tutta la popolazione – afferma -, i due aggiornamenti quotidiani del Dipartimento Protezione Civile sul Coronavirus, sono supportati da un interprete della lingua dei segni”.",
+   "data": "2020-03-02T09:58:04"
+  },
+  {
+   "q": 4,
+   "url": "https://listube.it/corso-lis-pavia/",
+   "titolo": "Corso LIS Pavia 2026 GRATUITO - LISTube",
+   "descrizione": "Con chi segnerai nella LIS a Pavia? Ci sono altri corsisti lì? Come riceverai le correzioni necessarie? Non preoccuparti, siamo un grande Team!💪 Tutte le informazioni le riceverai durante il corso gratuito, abbiamo iscritti in tutta Italia, anche a Pavia! Questo Corso di lingua dei segni ha ricevuto l’onore di una intervista su Radio 24, che ha chiesto a Teresa come e perché è nato il corso online:",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.lastampa.it/topnews/primo-piano/2020/03/18/news/traduco-per-i-sordi-il-bollettino-cerco-di-tutelare-i-piu-deboli-1.38605210/",
+   "titolo": "“Traduco per i sordi il bollettino, cerco di tutelare i più deboli” - La Stampa",
+   "descrizione": "E poi, alle 18, c’è lei, la presenza silenziosa che nello scadenzare lento dei giorni senza tempo affianca il commissario Borrelli traducendo i numeri dell’epidemia nella morbida lingua dei segni.",
+   "data": "2020-03-17T21:16:45"
+  },
+  {
+   "q": 4,
+   "url": "https://www.protezionecivilegenzano.it/lis/",
+   "titolo": "Contenuti in Lingua Italiana dei Segni (LIS) — Protezione Civile Genzano di Roma",
+   "descrizione": "Progetto della Cooperativa Sociale Europe Consulting sul rapporto disabilità e protezione civile. Serie &#x27;Glossario in LIS — Lingua dei Segni&#x27; che traduce i termini chiave della PC.",
+   "data": "2026-05-24T00:00:00"
+  },
+  {
+   "q": 4,
+   "url": "https://www.laziocrea.it/laziocrea/l-i-s-lingua-dei-segni-italiana-nel-settore-delle-emergenze/",
+   "titolo": "L.I.S.- Lingua dei Segni Italiana nel settore delle Emergenze - LAZIOcrea",
+   "descrizione": "La necessità di disporre di una comunicazione sempre più inclusiva, in grado di abbattere le barriere comunicative tra il soccorritore e la persona sorda in difficoltà, è stato l’input che ha fatto pensare alla formazione specialistica “L.I.S.- Lingua dei Segni Italiana nel settore delle Emergenze” che sarà realizzata da LAZIOcrea – Ufficio di scopo Formazione su incarico dell’Agenzia regionale di Protezione Civile.",
+   "data": "2020-10-16T05:45:04"
+  },
+  {
+   "q": 4,
+   "url": "https://documenti.camera.it/_dati/leg16/lavori/stampati/html/testoarticoli/16PDL0005630.html",
+   "titolo": "Camera",
+   "descrizione": "1. L&#x27;utilizzo della LIS è consentito e agevolato nei rapporti con le amministrazioni pubbliche e con gli enti locali, nonché nei procedimenti giudiziari civili e penali. 2. È garantito l&#x27;insegnamento della LIS nelle scuole primaria e secondaria di primo grado nonché l&#x27;utilizzo dell&#x27;interprete ...",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://old.romagnafaentina.it/I-servizi/Protezione-civile/In-evidenza/Proteggersi-dai-rischi-nel-linguaggio-dei-segni",
+   "titolo": "Proteggersi dai rischi, nel linguaggio dei segni",
+   "descrizione": "La nuova collana di video prodotti dalla Protezione civile regionale in collaborazione con ENS Emilia-Romagna. La prevenzione riguarda tutti e deve essere accessibile a tutti. E&#x27; ora disponibile una nuova collezione di video sui rischi e le norme di autoprotezione realizzata per le persone con disabilità sensoriali, nel linguaggio dei segni LIS .",
+   "data": ""
+  },
+  {
+   "q": 4,
+   "url": "https://www.lissubito.com/",
+   "titolo": "Movimento LIS Subito APS -",
+   "descrizione": "Riepilogo relativo alla situazione dei fondi deliberati in riferimento alla Legge della Regione Lazio n. 6 del 28 maggio 2015, che riguarda il riconoscimento della Lingua dei Segni.",
+   "data": ""
+  },
+  {
+   "q": 5,
+   "url": "https://www.protezionecivile.servizirl.it/servizi/servizi/dettaglio?id=67",
+   "titolo": "- Servizi Online di Protezione Civile",
+   "descrizione": "Tale strumento permette la redazione dell&#x27;intero piano di protezione civile comunale, supportando attivamente la costruzione del piano mediante la compilazione una serie di campi e di mappe messe a disposizione, rendendo così autonomi i Comuni con limitate risorse, attraverso la fornitura di una guida alla compilazione del piano, una base dati controllata e uniforme per tutto il territorio regionale, tale da risultare un servizio valido e pratico al Sindaco, Autorità di Protezione Civile sul territorio.",
+   "data": ""
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/formazione/easy-to-read-scuola/",
+   "titolo": "Easy-to-Read per le scuole — Protezione Civile Genzano di Roma",
+   "descrizione": "Questa pagina raccoglie schede semplificate di protezione civile per la scuola. Sono utili quando in classe ci sono: alunni con disabilità intellettiva o disturbi dello spettro autistico; ... Le schede affiancano i kit didattici, le schede ...",
+   "data": "2026-10-23T00:00:00"
+  },
+  {
+   "q": 6,
+   "url": "https://www.protezionecivilegenzano.it/manuale/",
+   "titolo": "Manuale di Protezione Civile — Protezione Civile Genzano di Roma",
+   "descrizione": "Non è una raccolta di schede divulgative: dove il sito risponde alla domanda «cosa faccio?», questo manuale risponde a «come funziona, perché, e su quali basi normative e scientifiche». È pensato per studenti, volontari in formazione, ...",
+   "data": "2026-08-17T00:00:00"
+  },
+  {
+   "q": 7,
+   "url": "https://www.abiliaproteggere.net/2020/09/19/comunicazione-aumentativa-e-alternativa-che-cose/",
+   "titolo": "Abili a proteggere : Comunicazione Aumentativa e Alternativa: che cos’è?",
+   "descrizione": "Questo tipo di comunicazione viene denominata “Aumentativa”, in quanto non si sostituisce in toto alle potenzialità e possibilità comunicative del soggetto, ma le integra, fornendo, nel contempo, indicazioni e suggerimenti per come potenziarle ed incrementarle attraverso il ricorso alle vocalizzazioni, ai gesti e ai segni. Viene poi denominata “Alternativa”, in quanto impiega strategie e tecniche differenti, appunto alternative, rispetto al linguaggio parlato e scritto. La CAA, come detto, non si propone di sostituire il linguaggio verbale, ma, al contrario, proprio perché “aumentativa”, prevede l’intervento simultaneo di un medium o di uno strumento alternativo insieme al linguaggio orale standard, che accompagna il simbolo mediante il rinforzo da parte del partner comunicativo che pronuncia ad alta voce.",
+   "data": "2022-09-19T16:22:23"
+  },
+  {
+   "q": 7,
+   "url": "https://vocepecs.unipv.it/caa/",
+   "titolo": "CAA - Comunicazione Aumentativa ed alternativa - Voce - UniPv",
+   "descrizione": "VOCE sfrutta i principi della Comunicazione Aumentativa ed Alternativa per supportare la comunicazione tra chi non ha conoscenze pregresse di CAA:",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.ieled.it/comunicazione-aumentativa-alternativa/",
+   "titolo": "Comunicazione Aumentativa Alternativa: cos'è, a chi è rivolta | Centro Ieled",
+   "descrizione": "La Comunicazione Aumentativa Alternativa è composta da un’ampia varietà di strumenti. Utilizza simboli, ovvero immagini che rappresentano i concetti che si vogliono esprimere e che sono scritti, a loro volta, al di sopra del simbolo stesso.",
+   "data": "2020-02-21T13:54:44"
+  },
+  {
+   "q": 7,
+   "url": "https://vecchiosito.icrobbio.edu.it/wp-content/uploads/2019/12/Comunicazione-Aumentativa-Alternativa.pdf",
+   "titolo": "La C.A.A. La Comunicazione Aumentativa Alternativa",
+   "descrizione": "La Comunicazione Aumentativa · Alternativa · Utilizzo a scopo inclusivo nella scuola primaria · di Robbio · Pavia, 5-6/12/2019 · Ministero dell’ Istruzione, dell’ Università e Ricerca · ISTITUTO COMPRENSIVO ROBBIO · V.LE GRAMSCI, 56 – 27038 ROBBIO (PV) Tel.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.youtube.com/playlist?list=PL2UxculqCIVLOpJm7TuhsruIopgEvvD_G",
+   "titolo": "Comunicazione aumentativa alternativa CAA - YouTube",
+   "descrizione": "AboutPressCopyrightContact usCreatorsAdvertiseDevelopersTermsPrivacyPolicy &amp; SafetyHow YouTube worksTest new features · © 2026 Google LLC · Comunicazione aumentativa alternativa CAA - YouTube",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.protezionecivilegenzano.it/formazione/schede-stampabili/tabella-caa-emergenza-primaria/",
+   "titolo": "Scheda stampabile: Comunicare con i simboli in emergenza (CAA) — Scuola Primaria",
+   "descrizione": "Scheda fotocopiabile per la Scuola Primaria. Tabella di Comunicazione Aumentativa Alternativa con 12 pittogrammi ARASAAC da indicare quando in emergenza non si riesce a parlare.",
+   "data": ""
+  },
+  {
+   "q": 7,
+   "url": "https://www.igeacps.it/prodotto/corso-online-la-caa-comunicazione-aumentativa-alternativa-nella-pratica-quotidiana/",
+   "titolo": "CORSO ONLINE: La CAA-COMUNICAZIONE AUMENTATIVA ALTERNATIVA NELLA PRATICA QUOTIDIANA | Corsi Online Gratuiti e Riconosciuti. Master Online, Sicurezza Lavoro, Corsi Universitari",
+   "descrizione": "Il corso mira a fornire una conoscenza di base della CAA – Comunicazione Alternativa Aumentativa come strumento per intervenire sulle persone che hanno problemi di comunicazione.",
+   "data": "2024-04-30T13:33:40"
+  },
+  {
+   "q": 7,
+   "url": "https://www.icanzio3.edu.it/wp-content/uploads/2026/09/LINEE-GUIDA-CAA-A.S.-2026-2027.pdf",
+   "titolo": "LINEE-GUIDA-CAA-A.S.-2026-2027. ...",
+   "descrizione": "Alternativa (CAA) nelle scuole ... i criteri e le modalità di accesso al servizio di assistenza alla · comunicazione con le metodiche di Comunicazione Aumentativa ......",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "http://www.uiciechi.it/serviziocivile/scv_asincrona.asp",
+   "titolo": "UICI - Servizio Civile Universale - Formazione Asincrona",
+   "descrizione": "Informazioni sul programma d&#x27;intervento 2020 · Informazioni sul bando SCU 2021",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.opipavia.it/accessibilita/",
+   "titolo": "Accessibilità » Opi Pavia",
+   "descrizione": "una sezione audio-video contenente documenti accessibili agli ipovedenti – non vedenti",
+   "data": "2021-09-27T07:29:56"
+  },
+  {
+   "q": 8,
+   "url": "http://www.uicipavia.it/ausili.html",
+   "titolo": "Unione Italiana Ciechi e Ipovedenti Pavia",
+   "descrizione": "Presso i nostri uffici è presente il servizio di trascrizione Braille e di registrazione testi a favore degli iscritti. È possibile effettuare la trascrizione di testi previa comunicazione alla segreteria sezionale e il costo è di euro 0,26 a facciata. ... La Sezione Provinciale di Pavia ...",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "http://www.uicipavia.it/",
+   "titolo": "Unione Italiana dei Ciechi e degli Ipovedenti - ETS APS - Sezione Territoriale di Pavia",
+   "descrizione": "&quot;Pavia è una città che per me significa crescita ... intitolare a Braille una piazza è un&#x27;emozione forte perché il metodo Braille ha ormai quasi 200 anni ma conserva ancora oggi freschezza e versatilità, rimanendo l&#x27;unico modo di lettura e scrittura per ciechi universale&quot;.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "http://www.uicilombardia.org/index.php/cinque-per-mille",
+   "titolo": "Dona il tuo cinque per mille",
+   "descrizione": "Oggi, grazie a UICI, quelle battaglie sono state vinte e si possono cogliere opportunità un tempo impensabili: una vita autonoma e pienamente integrata nel tessuto sociale è alla portata delle persone non vedenti e ipovedenti, previa un’adeguata formazione e un percorso riabilitativo mirato. Nel tempo, UICI ha sviluppato alcuni importanti servizi e attività quali: trascrizioni in braille, registrazione audio di testi e documenti, supporto all’inclusione lavorativa, supporto pratiche sanitarie ed amministrative inerenti la condizione di cieco o invalido civile, supporto psicologico e psicopedagogico, accompagnamento ·",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://quotidianosanita.it/lavoro-e-professioni/articolo.php?articolo_id=51946",
+   "titolo": "Disabilità sensoriali: i Collegi Ipasvi in campo con un'iniziativa per sordi e ciechi a favore di infermieri e pazienti",
+   "descrizione": "I Collegi Ipasvi di Carbonia Iglesias, ... un video nella lingua dei segni con documenti accessibili ai sordi; un audio per i documenti accessibili ai non vedenti e la stampa di un testo Braille – realizzato con l’Unione ciechi ...",
+   "data": "2025-11-20T19:08:54"
+  },
+  {
+   "q": 8,
+   "url": "https://www.audioteca-adov.it/",
+   "titolo": "ADOV PAVIA Associazione DOnatori Voce Come diventare ...",
+   "descrizione": "La Biblioteca contiene oltre 3.500e opere di A.DO.V Pavia. Audiolibri, in files da circa 20 minuti l’uno, in formatoMP3. Le opere sono ad uso esclusivo e gratuito di non vedenti, ipovedenti, dislessici e persone impossibilitate a leggere per altri motivi.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.anmicpavia.it/f-a-n-d/",
+   "titolo": "F.A.N.D. – ANMIC",
+   "descrizione": "A Pavia è stata costituita nel 1997 ed, attualmente, ha la propria sede Provinciale presso l’Unione Italiana dei Ciechi e degli ipovedenti in viale Campari, 62/C. Alla Federazione aderiscono le 5 associazioni “storiche” che si occupano di disabilità: Associazione Nazionale Mutilati ...",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.ilgiorno.it/pavia/cronaca/radiofari-per-i-bastoni-elettronici-centro-citta-a-misura-di-ciechi-7795a5b2",
+   "titolo": "Radiofari per i bastoni elettronici: \"Centro città a misura di ciechi\"",
+   "descrizione": "&quot;In questo modo - ha aggiunto Egidio Carantini, presidente di Uici Pavia - la città sarà all’avanguardia nell’accessibilità urbana&quot;. Per il progetto “Un bastone elettronico per muoversi in autonomia“ sono stati raccolti fondi attraverso le caratteristiche Cene al buio; a ottobre si sono concluse le sperimentazioni del percorso e l’addestramento all’uso dello strumento, consegnato gratuitamente a 10 persone non vedenti identificate dall’Unione italiana dei ciechi, che lo useranno a Pavia e nella provincia.",
+   "data": "2024-05-25T04:33:29"
+  },
+  {
+   "q": 8,
+   "url": "https://www.uicpiemonte.it/per-vedere-oltre/manuale-per-vedere-oltre/soluzioni-per-la-fruibilita/",
+   "titolo": "Soluzioni per la Fruibilità « Unione Italiana Ciechi e Ipovedenti - Consiglio Regionale del Piemonte",
+   "descrizione": "È un piccolo volume costituito da 21 schede: nella parte alta della pagina, il disegno in rilievo dell’animale, il suo nome scientifico, una descrizione in italiano e la relativa traduzione in francese e infine la sovrascrittura in braille. In allegato si trova il CD, un approfondimento sulle caratteristiche di questi 21 animali e dell’ambiente in cui vivono. Le ultime due tracce del CD, raccontano la storia geologica del parco e per ultimo, la descrizione del percorso allestito per i non vedenti (da percorrere con walkman e cuffie a disposizione presso la sede del parco).",
+   "data": "2024-07-03T05:08:42"
+  },
+  {
+   "q": 8,
+   "url": "https://www.uicipavia.it/camminando_insieme/2010/maggio_2010.doc",
+   "titolo": "CAMMINANDO INSIEME",
+   "descrizione": "Oggi tuttavia ho ricevuto una fattura a tariffa intera, ed il servizio clienti mi ha risposto che si trattava di una promozione a tempo, che è scaduta il 4 Aprile u.s.. Nessuno mai mi aveva accennato ad una scadenza per la tariffa agevolata riservata ai non vedenti. Verrò contattato entro 48 ore e sicuramente il problema verrà risolto, però se non avessi controllato .....&quot; LUCA LIBERALI INFORMATUTTO MAGGIO 2010 &quot;BRAILLE: IL MONDO SULLA PUNTA DELLE MIE DITA&quot; Si rende noto che la nostra Sezione ha provveduto a stampare in Braille il volume &quot;Braille: Il Mondo Sulla Punta Delle Mie Dita&quot; edito dall&#x27;Unione Europea dei Ciechi e tradotto in Italiano dalla Presidenza Nazionale dell&#x27;U.I.C.I..",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.ipovedentienonvedenti.it/ausili-per-non-vedenti/",
+   "titolo": "Ausili per non vedenti: strumenti e dispositivi per ciechi e ipovedenti | IPOVEDENTI E NON VEDENTI",
+   "descrizione": "Tra questi ausili per non vedenti rientrano anche quelli che facilitano la deambulazione come carrozzine e sedie ergonomiche. ... codice Braille permette la lettura e la scrittura a ciechi e ipovedenti.",
+   "data": "2024-03-21T09:26:55"
+  },
+  {
+   "q": 8,
+   "url": "https://www.primolevi.it/it/edizioni-ciechi-ipovedenti",
+   "titolo": "Edizioni per ciechi e ipovedenti | Centro Internazionale di Studi Primo Levi",
+   "descrizione": "Come ogni catalogo, può sempre essere arricchito: chi fosse a conoscenza di altre edizioni di opere di Primo Levi accessibili a ciechi e ipovedenti può segnalarle all&#x27;indirizzo mail info@primolevi.it. Audiolibro, Centro Internazionale del Libro Parlato «A. Sernagiotto», Belluno · Audiolibro scaricabile dal sito, Progetto «Libro Parlato» Lions ... Braille, Centro Regionale Documentazione non vedenti, Torino (solo su richiesta, centrodocumentazionenonvedenti@comune.torino.it)",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.regione.toscana.it/-/emergenze-colonna-mobile-protezione-civle-l-aiuto-di-letismart-per-ipovedenti-e-non-vedenti",
+   "titolo": "Emergenze, colonna mobile Protezione civile: l'aiuto di LetiSMART per ipovedenti e non vedenti - Regione Toscana",
+   "descrizione": "Abbattere le barriere architettoniche nei campi allestiti durante le emergenze. E&#x27; questo l&#x27;obiettivo del progetto che nasce dalla collaborazione tra l&#x27;Unione italiana ciechi e ipovedenti della Toscana (UICI) e la Protezione civile regionale, coadiuvati dai volontari di Anpas, Croce Rossa, Misericordie e Vab Abbattere le barriere architettoniche nei campi allestiti durante le emergenze.",
+   "data": "2021-06-15T00:00:00"
+  },
+  {
+   "q": 8,
+   "url": "https://voicesystems.it/donazione-di-apparecchiature-per-ciechi-e-ipovedenti-e-formazione-del-personale/",
+   "titolo": "Donazione di tecnologie assistive e formazione del personale per ciechi e ipovedenti - Voice Systems",
+   "descrizione": "Il progetto prevede la donazione di quattro diverse tecnologie assistive – due per ipovedenti e due per ciechi – e la formazione del personale delle sedi provinciali lombarde dell’UICI (Bergamo, Brescia, Como, Cremona, Lecco, Lodi, Mantova, Monza e Brianza, Milano, Pavia, Sondrio, Varese) ...",
+   "data": "2025-06-24T11:24:05"
+  },
+  {
+   "q": 8,
+   "url": "https://www.unioneciechi.bz.it/218",
+   "titolo": "Leggere | Unione Italiana dei Ciechi e degli Ipovedenti ETS APS Sezione Territoriale Alto Adige",
+   "descrizione": "Questi possono essere ordinati in audioteche, di norma gratuitamente. Gli audiolibri su CD vengono spediti per posta senza bisogno di affrancatura. I ciechi che conoscono la scrittura braille possono noleggiare, presso specifiche biblioteche, libri e riviste in scrittura braille.",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://www.paginegialle.it/pavia-pv/istituti-previdenza/unione-italiana-ciechi-ipovedenti_3",
+   "titolo": "U.C.I. Unione Italiana dei Ciechi e degli Ipovedenti - Pavia",
+   "descrizione": "U.C.I. Unione Italiana dei Ciechi e degli Ipovedenti si trova in Via Campari Camillo, 62/C 27100 Pavia (PV)",
+   "data": ""
+  },
+  {
+   "q": 8,
+   "url": "https://protezionecivile.comune.fi.it/?p=8988",
+   "titolo": "Protezione civile a misura di non vedenti e ipovedenti – Protezione Civile",
+   "descrizione": "Sono disponibili e scaricabili i file audio su come prepararsi e quali comportamenti adottare in caso di rischio alluvione, terremoto, neve e ghiaccio e ondate di calore. «La collaborazione tra l’unione italiana ciechi e ipovedenti e la protezione civile – ha ricordato l’assessore Alessia ...",
+   "data": "2017-09-15T22:05:25"
+  },
+  {
+   "q": 8,
+   "url": "https://www.ilgiorno.it/pavia/cronaca/pavia-radiofari-ciechi-disabilita-v38tvutq",
+   "titolo": "Pavia, radiofari al posto dei cani guida. Ecco la mappa per i bastoni elettrici, quattro “scatolette” collocate per tessere una rete per i ciechi",
+   "descrizione": "Una decina i bastoni elettronici donati alle persone non vedenti che ora si potranno muovere in autonomia. Il progetto, inserito nella Settimana della Disabilità, rientra in una più ampia attenzione che parte da un’educazione dei ragazzi.",
+   "data": "2024-12-07T08:29:08"
+  },
+  {
+   "q": 8,
+   "url": "https://laprovinciapavese.gelocal.it/pavia/cronaca/2026/03/10/news/spettatori_disabili_alle_paralimpiadi_pavia_guida_il_progetto_inclusivita-15538393/",
+   "titolo": "Spettatori disabili alle paralimpiadi Pavia guida il progetto inclusività - La Provincia Pavese",
+   "descrizione": "Tra i servizi attivati, l’audiodescrizione per persone con disabilità visiva, ipovedenti e cieche, un video-interpretariato a distanza in Lingua dei Segni (Lis) per persone con disabilità uditiva, tecnologie per facilitare l’ascolto per persone con protesi acustiche o impianto cocleare e spazi di quiete per persone con disabilità intellettiva.",
+   "data": "2026-03-09T23:08:08"
+  },
+  {
+   "q": 9,
+   "url": "https://www.anmicpavia.it/f-a-n-d/",
+   "titolo": "F.A.N.D. – ANMIC",
+   "descrizione": "Associazione Nazionale Mutilati ed Invalidi Civili (A.N.M.I.C.) fondata a Taranto nel 1956, che rappresenta e tutela gli interessi morali e materiali delle persone con disabilità fisica e psichica · Associazione Nazionale Mutilati ed Invalidi tra Lavoratori (A.N.M.I.L.) fondata nel 1943, che rappresenta e tutela gli interessi morali e materiali delle persone che hanno contratto una invalidità sul lavoro · Ente Nazionale per la protezione dei Sordi ...",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.sportellosociale-na.fe.it/?page_id=432",
+   "titolo": "Agevolazioni specifiche per persone sorde - Sportello Sociale Non Autosufficienza",
+   "descrizione": "Le persone sorde, sordocieche o con disabilità uditiva, oltre alle altre agevolazioni e contributi già previsti in caso di possesso della certificazione di legge 104/92 in condizione di gravità, possono accedere ad agevolazioni specifiche quali: Le seguenti agevolazioni sono relative a sordi civili ex.",
+   "data": "2026-02-17T10:51:58"
+  },
+  {
+   "q": 9,
+   "url": "https://www.vita.it/storie-e-persone/emergenza-sordi-quando-unapp-ti-salva-la-vita/",
+   "titolo": "\"Emergenza sordi\": quando un'app ti salva la vita - Vita.it",
+   "descrizione": "«Il nostro obiettivo è quello di rendere inclusivi e accessibili l’ambito sanitario e socio-sanitario oltre a quello delle forze dell’ordine e della Protezione civile, permettendo ai non udenti di fruirne in eguaglianza con le altre persone». “Emergenza Sordi” da tempo crea video inclusivi con sottotitoli, voce e lingua dei segni italiana – LIS (la modalità in cui è stata realizzata anche l’intervista: «Attraverso la lingua dei segni italiana formiamo tutti, sordi e udenti, insegnando le manovre salvavita.",
+   "data": "2023-08-07T21:27:35"
+  },
+  {
+   "q": 9,
+   "url": "https://onaresponsabilitamedica.it/invalidita-civile-prestazioni-assistenziali-sordi/",
+   "titolo": "Invalidità civile: le prestazioni assistenziali per i sordi",
+   "descrizione": "L’ONA-Osservatorio Nazionale Amianto e il suo presidente, l’Avvocato Bonanni, assistono tutti i cittadini con invalidità civile, compresi i sordi. Fornisco servizi di assistenza legale e medica gratuita. La pensione ai sordi è una prestazione economica rilasciata, su domanda, alle persone a cui è stata riconosciuta una sordità congenita o acquisita durante l’età evolutiva, cioè fino al compimento di 12 anni.",
+   "data": "2022-06-08T10:01:36"
+  },
+  {
+   "q": 9,
+   "url": "https://www.disabili.com/legge-e-fisco/speciali-legge-a-fisco/invalidita-civile/pensione-per-i-sordomuti",
+   "titolo": "PENSIONE PER I SORDI | Disabili.com",
+   "descrizione": "La pensione per i sordi è una pensione non reversibile che spetta alla persona riconosciuta sorda, ossia con sordità congenita o acquisita durante l’età evolutiva ma non di natura psichica o dipendente da causa di guerra, di lavoro o di servizio, in stato di bisogno economico.",
+   "data": "2010-06-09T14:39:41"
+  },
+  {
+   "q": 9,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/contact-center-del-dipartimento--da-oggi-disponibile-un-servizio-dedicato-alle-persone-sorde/",
+   "titolo": "Contact Center del Dipartimento: da oggi disponibile un servizio dedicato alle persone sorde | Dipartimento della Protezione Civile",
+   "descrizione": "Da Ottobre 2020, il Contact Center del Dipartimento della protezione civile, che risponde al numero verde 800 840 840, può essere contattato senza intermediari anche dalle persone sorde attraverso l’App Mobile Pedius, l’applicazione che ...",
+   "data": "2020-10-26T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.pensione-ai-sordi.html",
+   "titolo": "Portale Inps - Pensione ai sordi",
+   "descrizione": "La pensione ai sordi è una prestazione economica rilasciata, su domanda, alle persone a cui è stata riconosciuta una sordità congenita o acquisita durante l&#x27;età evolutiva (cioè fino al compimento del dodicesimo anno di età), che abbia ...",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.legge104.it/invalidita-civile/sordi-civili",
+   "titolo": "Sordi civili 2026: requisiti, pensione, indennità comunicazione | Legge104.it",
+   "descrizione": "Tutto sui diritti dei sordi civili in Italia, con importi 2026 e riferimenti normativi. Definizione — ipoacusia ≥ 75 dB (media 500-1000-2000 Hz) insorta prima dei 12 anni · Indennità di comunicazione — €274,17/mese × 12 nel 2026 · Pensione sordi — €340,71/mese × 13 nel 2026 (annuo €4.429,23), limite di reddito personale €20.029,55",
+   "data": "2026-07-02T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://www.abiliaproteggere.net/2021/03/24/intervista-luca-rotondi-emergenza-sordi/",
+   "titolo": "Abili a proteggere : Intervista a Luca Rotondi, presidente di Emergenza Sordi",
+   "descrizione": "L&#x27;associazione ha poi stipulato un protocollo d&#x27;intesa con il Corpo Italiano di Soccorso dell&#x27;Ordine di Malta, Gruppo Monza Brianza, e insieme abbiamo creato Emergenza Sordi, ove collaborano persone sorde, una squadra che lavora insieme con un&#x27;unica finalità di vedere un domani proprio all&#x27;interno della squadra della Protezione civile anche persone sorde che possono lavorare non solo per i sordi, ma con i sordi.",
+   "data": "2021-07-02T08:48:23"
+  },
+  {
+   "q": 9,
+   "url": "https://www.inas.it/sordi-pensione-indennita/",
+   "titolo": "Sordi: pensione e indennità | Come chiedere il riconoscimento",
+   "descrizione": "L’indennità di comunicazione è concessa ai sordi, indipendentemente dall’età e dal requisito reddituale.",
+   "data": "2023-10-06T12:31:20"
+  },
+  {
+   "q": 9,
+   "url": "https://www.inps.it/it/it/dettaglio-approfondimento.schede-informative.indennit-di-comunicazione-ai-sordi.html",
+   "titolo": "Portale Inps - Indennità di comunicazione ai sordi",
+   "descrizione": "L’indennità viene corrisposta per 12 mensilità a decorrere dal primo giorno del mese successivo alla presentazione della domanda. L’importo per il 2026 è di 272,13 euro mensili. Hanno diritto all’indennità di comunicazione le persone ...",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.amplifon.com/it/apparecchi-acustici/prezzi/detrazioni-apparecchi-acustici/invalidita-civile-sordita",
+   "titolo": "Come ottenere l'invalidità civile per sordità: le tabelle INPS",
+   "descrizione": "Nel bambino la sordità può determinare una difficoltà di apprendimento del linguaggio parlato tale da interferire con i processi che gli consentono di imparare a parlare. La legge riconosce un sostegno economico, erogato previa domanda, alle persone a cui è stata diagnosticata una sordità congenita o acquisita durante l&#x27;età evolutiva (cioè fino al compimento del dodicesimo anno di età), che abbia compromesso il normale apprendimento del linguaggio parlato.",
+   "data": "2026-10-07T00:00:00"
+  },
+  {
+   "q": 9,
+   "url": "https://www.abiliaproteggere.net/2021/08/02/sistema-112-sordi-comunicazione-in-emergenza-per-le-persone-sorde/",
+   "titolo": "Abili a proteggere : Sistema 112 SORDI: comunicazione in emergenza per le persone sorde",
+   "descrizione": "Presentato in conferenza stampa il sistema 112 Sordi: un servizio gratuito per la comunicazione con le persone sorde in emergenza",
+   "data": "2021-08-03T09:39:39"
+  },
+  {
+   "q": 9,
+   "url": "https://www.risarcimentierimborsi.it/sordita-invalidita-civile-percentuali-benefici-come-fare-domanda/",
+   "titolo": "Sordità e invalidità civile: percentuali, benefici e come fare domanda - Risarcimenti & Rimborsi",
+   "descrizione": "La sordità – come la cecità, del resto – è una di quelle condizioni per cui la legge italiana ha previsto delle leggi e delle tutele specifiche, che differiscono almeno parzialmente da quelle dell’invalidità civile ordinaria.",
+   "data": "2026-09-23T13:41:35"
+  },
+  {
+   "q": 9,
+   "url": "https://disabilita.governo.it/it/notizie/piu-facile-accedere-al-soccorso-per-le-persone-sorde-con-il-sistema-112-sordi/",
+   "titolo": "Più facile accedere al soccorso per le persone sorde con il \"Sistema 112 sordi\"",
+   "descrizione": "Grazie al protocollo firmato dal ... il numero 800.800.112, consentirà alla persona sorda di allertare la centrale unica di risposta (Cur) gestita dagli operatori piemontesi, con i quali sarà possibile interagire attraverso ...",
+   "data": "2024-12-05T15:11:52"
+  },
+  {
+   "q": 9,
+   "url": "https://www.emergenzasordi.org/it/news/coreir-ed-emergenza-sordi-insieme-per-lassistenza-alle-persone-sorde-ed-ipoacusiche",
+   "titolo": "Coreir ed Emergenza Sordi insieme per l’assistenza alle persone sorde ed ipoacusiche - Emergenza Sordi APS",
+   "descrizione": "Altro punto è il coinvolgimento delle persone sorde alle attività di protezione civile per una migliore integrazione dei soggetti diversamente abili.",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://www.vita.it/storie-e-persone/pio-istituto-dei-sordi-dal-1854-a-milano-la-filantropia-dalla-parte-di-chi-non-sente/",
+   "titolo": "Pio Istituto dei Sordi, dal 1854 a Milano la filantropia dalla parte di chi non sente - Vita.it",
+   "descrizione": "«L’obiettivo è formare gli operatori a relazionarsi con le persone sorde, penso alla Croce rossa, alla protezione civile o ai Vigili del fuoco. Accanto al manuale c’è anche un corso di formazione, rivolto ai soccorritori. Il coordinatore del progetto è Stefano Zanut di Padova con due persone sorde.",
+   "data": "2026-08-04T08:45:26"
+  },
+  {
+   "q": 9,
+   "url": "https://asst-pavia.it/novita/notizia/3-marzo-la-sordita-un-problema-nascosto/",
+   "titolo": "3 marzo - La Sordità: un problema nascosto | Azienda Socio-Sanitaria Territoriale di Pavia",
+   "descrizione": "Ultimo aggiornamento: 03/03/2026, 14:45 · Sede Legale Viale Repubblica 34, Pavia (PV) 27100 C.F. e P.IVA: 02613080189 PEC: protocollo@pec.asst-pavia.it",
+   "data": ""
+  },
+  {
+   "q": 9,
+   "url": "https://csvcosenza.it/emergenza-sismica-incontro-di-protezione-civile-per-persone-sorde/",
+   "titolo": "Emergenza sismica. Incontro di protezione civile per persone sorde - CSV Cosenza",
+   "descrizione": "L’incontro, interamente tradotto in LIS, ha visto la collaborazione dell’Ente Nazionale Sordi di Cosenza e del Consiglio regionale ENS Calabria, e ha avuto come obiettivo principale quello di fornire un percorso formativo specifico per le persone sorde sui comportamenti da adottare in caso di emergenza sismica. Hanno partecipato Fabio Scarciglia dell’Università della Calabria, Francesco Gervasi della Protezione Civile della Regione Calabria, Giulio Iovine dell’ordine dei Geologi della Calabria, Piero Del Gaudio dell’Istituto Nazionale di Geofisica e Vulcanologia (INGV) e Aida Mongiardi della Fish Calabria.",
+   "data": "2025-03-27T11:55:40"
+  },
+  {
+   "q": 9,
+   "url": "https://superando.it/2026/10/12/come-gestire-la-relazione-con-le-persone-sorde-in-emergenza/",
+   "titolo": "Come gestire la relazione con le persone sorde in emergenza - Superando",
+   "descrizione": "L’incontro di presentazione è stato aperto dal presidente del Pio Istituto dei Sordi, Marco Petrillo, che ha evidenziato l’importanza di questa iniziativa, seguito da Stefano Zanut con un intervento finalizzato ad argomentare l’importanza ...",
+   "data": "2026-10-12T15:26:02"
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivile.servizirl.it/servizi/servizi/dettaglio?id=67",
+   "titolo": "- Servizi Online di Protezione Civile",
+   "descrizione": "Tale strumento permette la redazione dell&#x27;intero piano di protezione civile comunale, supportando attivamente la costruzione del piano mediante la compilazione una serie di campi e di mappe messe a disposizione, rendendo così autonomi i Comuni con limitate risorse, attraverso la fornitura di una guida alla compilazione del piano, una base dati controllata e uniforme per tutto il territorio regionale, tale da risultare un servizio valido e pratico al Sindaco, Autorità di Protezione Civile sul territorio.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.protezionecivilecalabria.it/?page_id=107",
+   "titolo": "» Piani di Emergenza Comunali",
+   "descrizione": "Ogni Sindaco ha il dovere di dotarsi di una struttura operativa in grado di assisterlo nelle fasi preventive ed organizzative del sistema comunale di protezione civile nonché nelle fasi operative volte al superamento dell’emergenza.",
+   "data": ""
+  },
+  {
+   "q": 10,
+   "url": "https://www.santegidio.org/downloads/guida-come-rimanere-casa-anziani-pavia-santegidio.pdf",
+   "titolo": "COME RIMANERE A CASA DA ANZIANI A PAVIA",
+   "descrizione": "Via D. Sacchi 10, Pavia",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://www.protezionecivile.servizirl.it/servizi/servizi/dettaglio?id=67",
+   "titolo": "- Servizi Online di Protezione Civile",
+   "descrizione": "Per gli altri rischi citati dal Codice e per poter aggiornare il Piano nella sua totalità, tale da essere approvato con Delibera di Consiglio Comunale, è stato predisposto un contenitore, all&#x27;interno della parte &quot;Introduzione&quot;, dove possono essere inseriti documenti PDF che esplicano le linee e le modalità operative per far fronte ad altri tipi di emergenza.",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://ilticino.it/2026/07/03/pavia-il-piano-caldo-per-lestate-2026/",
+   "titolo": "Pavia, il \"Piano Caldo\" per l'estate 2026 - Il Ticino",
+   "descrizione": "L’ATS di Pavia, attraverso il Piano Caldo, garantisce quindi un’azione coordinata di informazione, prevenzione e sensibilizzazione rivolta alla popolazione e ai servizi del territorio, con particolare attenzione ai soggetti più vulnerabili.",
+   "data": "2026-07-03T15:59:49"
+  },
+  {
+   "q": 11,
+   "url": "https://webs3.apkappa.it/casorateprimo/images/documenti/Anno2021/PoliziaLocale/PianoEmergenzaComunale/1-_RELAZIONEGENERALE.pdf",
+   "titolo": "PIANO DI PROTEZIONE CIVILE",
+   "descrizione": "We cannot provide a description for this page right now",
+   "data": ""
+  },
+  {
+   "q": 11,
+   "url": "https://www.protezionecivilecalabria.it/?page_id=107",
+   "titolo": "» Piani di Emergenza Comunali",
+   "descrizione": "Organizzare una struttura operativa ... a fronteggiare l’emergenza; Fornire adeguata informazione alla cittadinanza sul grado di esposizione al rischio ed attivare opportuni sistemi di allerta;...",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/approfondimento/it-alert-il-sistema-nazionale-di-allarme-pubblico/",
+   "titolo": "IT-alert: il sistema nazionale di allarme pubblico | Dipartimento della Protezione Civile",
+   "descrizione": "Ma IT-alert da solo non basta. Presuppone, infatti, una consapevolezza dei rischi da parte di chi riceve il messaggio, che passa attraverso la conoscenza del territorio, della pianificazione di protezione civile e dei comportamenti da adottare ...",
+   "data": "2024-02-16T00:00:00"
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/pagina-base/il-messaggio-it-alert/",
+   "titolo": "Il messaggio IT-alert | Dipartimento della Protezione Civile",
+   "descrizione": "L&#x27;11 ottobre viene testato l’invio ai cittadini del messaggio IT-alert (il sistema nazionale di allarme pubblico, operativo dal 13 febbraio 2024). Il",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.protezionecivile.gov.it/it/notizia/sistema-di-allarme-pubblico-it-alert-attivita-di-protezione-civile-pubblicata-la-direttiva-di-aggiornamento/",
+   "titolo": "Sistema di allarme pubblico IT-Alert per attività di protezione civile: pubblicata la Direttiva di aggiornamento | Dipartimento della Protezione Civile",
+   "descrizione": "È definito, inoltre, che, per valutare tecnicamente gli esiti della sperimentazione e la possibilità del passaggio all’operatività del sistema, il Dipartimento della protezione civile proceda al confronto con gli Enti territoriali coinvolti nella specifica attività, con gli operatori di telefonia, e con il settore della Commissione per la previsione e la prevenzione dei grandi rischi competente per la tipologia di rischio oggetto della fase della sperimentazione svolta. Allertamento e sistema di allarme pubblico IT – Alert in riferimento alle attività di protezione civile.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://protezionecivile.regione.puglia.it/messaggi-di-allerta",
+   "titolo": "Messaggi di allerta - Protezione Civile Puglia - Regione Puglia",
+   "descrizione": "Il Messaggio di allerta contiene una descrizione sintetica del fenomeno meteorologico atteso, le indicazioni sul livello di allerta dichiarato per zona di allerta e sulla fase operativa assunta dalla Struttura regionale di Protezione Civile, il periodo di validità della fase di allertamento*.All’emissione di un Messaggio di allerta i soggetti e gli enti interessati ricevono un SMS di notifica dell’avvenuta pubblicazione del Messaggio sul sito web.*In ottemperanza alle “Procedure di allertamento del sistema regionale di Protezione Civile per il rischio meteorologico, idrogeologico ed idraulico”, approvate con Delibera di Giunta regionale n.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.ravennatoday.it/cronaca/la-protezione-civile-si-fa-smart-le-emergenze-si-segnalano-con-un-sms.html",
+   "titolo": "La Protezione Civile si fa \"smart\": le emergenze si segnalano con un sms",
+   "descrizione": "L&#x27;Alert System consente di effettuare fino a 3.600 chiamate vocali contemporaneamente e inviare un messaggio telefonico sulle procedure da adottare per l’emergenza in corso",
+   "data": "2018-11-14T12:44:58"
+  },
+  {
+   "q": 12,
+   "url": "https://www.allertalom.regione.lombardia.it/allerta",
+   "titolo": "allertaLOM - Allerte di Protezione Civile - Regione Lombardia",
+   "descrizione": "allertaLOM · IT | EN · Archivio Allerte di Protezione Civile · Archivio Bollettini di Monitoraggio e Previsione · Archivio Comunicati Meteo · Altre Comunicazioni · Approfondimenti · Torna alla home Archivio storico dal 2009 al 2019",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://simssicurezza.it/",
+   "titolo": "Home - Sims Pavia",
+   "descrizione": "Sims sistemi di sicurezza a Pavia è specializzata nei sistemi di protezione degli ambienti domestici e professionali.",
+   "data": "2026-01-28T08:30:04"
+  },
+  {
+   "q": 12,
+   "url": "https://www.comune.massa.ms.it/servizi/iscrizione-al-servizio-di-messaggeria-elettronica-di-allerta-alert-system-della-protezione",
+   "titolo": "Comune di Massa - Iscrizione al Servizio di messaggeria elettronica di allerta (Alert System) della Protezione Civile",
+   "descrizione": "In caso di pericolo, necessità od emergenza, ventiquattrore su ventiquattro, trecentosessantacinque giorni l&#x27;anno, il servizio può essere attivato da un responsabile della protezione civile e, in pochi minuti, tutti gli iscritti a verranno contattati. Un messaggio registrato avvertirà direttamente l’utente dello stato di emergenza in corso e, in modo sintetico, spiegherà cosa fare. Richiesta di inserimento dell&#x27;utenza telefonica nella messaggeria elettronica di allerta della Protezione Civile Comunale (Alert System).",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.labassaromagna.it/Novita/Comunicati/I-sistemi-di-allerta-della-Protezione-civile-quali-sono-e-come-utilizzarli",
+   "titolo": "I sistemi di allerta della Protezione civile, quali sono e come utilizzarli / Comunicati / Novità / Homepage - Unione dei Comuni della Bassa Romagna",
+   "descrizione": "Anzitutto, è possibile iscriversi all’allertamento telefonico Alert System, già attivo da tempo e utilizzato esclusivamente per eventi di rilevante criticità: i cittadini ricevono una chiamata proveniente dal numero 0545 38300, per essere ...",
+   "data": "2026-01-28T12:37:47"
+  },
+  {
+   "q": 12,
+   "url": "https://sportellotelematico.comune.rosignano.livorno.it/action:c_h570:sistema.allerta.telefonico",
+   "titolo": "Iscriversi al sistema di allerta telefonico AlertSystem | Sportello Telematico Unificato",
+   "descrizione": "AlertSystem è un sistema di allerta telefonico per comunicare alla popolazione possibili emergenze di protezione civile o criticità meteo, attraverso messaggi vocali registrati.",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://protezionecivile.regione.emilia-romagna.it/allerte-avvisi-protezione-civile",
+   "titolo": "Sistema di allertamento - Agenzia per la sicurezza territoriale e la protezione civile",
+   "descrizione": "Per tutti gli eventi associati ... organizzativa e funzionale del sistema regionale di allertamento per il rischio meteo idrogeologico, idraulico, costiero ed il rischio valanghe, ai fini di protezione civile” DGR 1761/2020....",
+   "data": ""
+  },
+  {
+   "q": 12,
+   "url": "https://www.regione.marche.it/Regione-Utile/Protezione-Civile",
+   "titolo": "Protezione Civile e Sicurezza",
+   "descrizione": "BANDO Contributi Volontariato 2023 Pubblicato Bando per la concessione di contributi ai sensi dell’articolo 3, comma 3 bis lettera a), della L.R. 32/2001 Leggi di più · Portale AllertaMeteo Marche Nuovo Portale Allerte operativo da giugno 2023 Vai al portale",
+   "data": "2026-10-28T11:43:01"
+  }
+ ],
+ "video": [
+  {
+   "id": "9CHiaCp_N2I",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2026-06-27",
+   "titolo": "Bastida Pancarana, i test della Protezione Civile per prevenire i rischi di alluvione del fiume Po",
+   "descrizione": "Approfondimento giornalistico volto a informare e contestualizzare un tema di interesse pubblico.\n\nSono stati circa 320 i volontari, provenienti da tutta la provincia di Pavia e impegnati in questi giorni nell’esercitazione nazionale della Protezione Civile sui rischi di alluvione del fiume Po. L’ultima sessione si è tenuta sabato a Bastida Pancarana. Dal campo base sono state coordinate tutte le operazioni logistiche e le comunicazioni da adottare in caso di pericolo. \nL’esercitazione “Exe Po 2026” è stata promossa insieme ad Aipo e le Regioni Piemonte, Lombardia, Emilia Romagna e Veneto. L’o",
+   "durata": "PT2M33S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "5GUazxsrjrc",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2024-12-16",
+   "titolo": "La Protezione Civile di Pavia guarda al 2025: verrà aggiornato il piano di emergenza comunale",
+   "descrizione": "Fine anno, tempo di brindisi e bilanci per la Protezione Civile di Pavia. Il 2024 è stato un anno senza grosse emergenze idrogeologiche, ha sottolineato il presidente Andrea Salvini. Le piene del Ticino sono rimaste sempre sotto i livelli di guardia e i principali problemi sono stati causati dalle fughe di gas registrate la scorsa estate nella zona di viale Repubblica.\n\nPer il nuovo anno il comune di Pavia ha regalato un nuovo mezzo alla Protezione Civile che servirà per il trasporto di persone e beni. Il 2025 sarà ricco di sfide a cominciare dalla revisione del piano di emergenza comunale che",
+   "durata": "PT1M44S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "GFS6ymcUwbY",
+   "da": "ricerca",
+   "canale": "Fanpage.it",
+   "data": "2016-12-02",
+   "titolo": "Pavia, a fuoco la raffineria Eni. La Protezione Civile: \"Chiudete le finestre\"",
+   "descrizione": "Intorno alle 16 del 1 dicembre è andato in fiamme la raffineria di Sannazzaro de' Burgondi, una delle raffinerie più grande dell'Eni. Una enorme palla di fuoco si è sprigionata da un impianto interno e ha sollevato una enorme nube nera che è stata trascinata dal vento in direzione di Milano. La Protezione Civile ha invitato la popolazione a non uscire di casa e a chiudere le finestre.\n\nhttp://youmedia.fanpage.it/video/aa/WECSNOSwL-gUzuIw",
+   "durata": "PT50S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "eXf3C9W68R0",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2015-09-30",
+   "titolo": "Dillo a Telepavia PT 07 del 29 09 2015 Protezione Civile",
+   "descrizione": "Dillo a Telepavia PT 07 del 29-09-2015 Protezione Civile",
+   "durata": "PT10M44S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "cfvTK6Tm99A",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2023-04-12",
+   "titolo": "Domato furioso incendio a Romagnese: con le piogge la Protezione civile revoca l'allerta",
+   "descrizione": "Circa 3000 metri di quadrati di boschi e incolti sono bruciati nella serata di martedì nei pressi della frazione Gabbione di Romagnese. Ancora ignote le cause, tuttora al vaglio dei vigili del fuoco, quel che è sicuro che il forte vento che spirava nella valle ha creato le condizioni per il rapido propagarsi delle fiamme che hanno messo a rischio anche alcune abitazioni. I Vigili del fuoco di Broni e Voghera e i volontari dell’Antincendio Boschivo della Protezione civile della Comunità montana hanno dovuto faticare non poco per avere ragione dell’incendio. L’area è stata dichiarata in sicurezz",
+   "durata": "PT54S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "5fpU3hDc6zE",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2023-03-28",
+   "titolo": "Magenta, nove gruppi e quasi 150 volontari all’esercitazione della protezione civile",
+   "descrizione": "Nove gruppi di Protezione Civile, 122 volontari, quattro diversi interventi suddivisi in un weekend. È stata una successo la \"Tre giorni di Magenta\", l’esercitazione di Protezione Civile organizzata e coordinata dal gruppo magentino guidato da Fabio Abbiati. In piazza Mercato, si  sono ritrovati oltre a quello di Magenta, altri 8 gruppi di tute gialle di Corbetta, Arluno, Vittuone, Bareggio, Se-driano, Cornaredo, Settimo Milanese e Buscate per dare il via alla maxi esercitazione.",
+   "durata": "PT3M8S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "kJ51hYie-8s",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2025-07-14",
+   "titolo": "S. Maria della Versa, a lezione di  protezione civile con l'Esercito: ecco l'Autieri Camp",
+   "descrizione": "Prevenzione degli incendi, sicurezza stradale e allestimento di un campo d’emergenza con la guida degli esperti della protezione civile, dell’esercito e della polizia locale. Queste alcune delle attività che hanno sperimentato i ragazzi tra i 7 e i 17 anni che hanno partecipato al tradizionale campo estivo organizzato dall’associazione nazionale Autieri d’Italia, sezione Oltrepò Pavese, nei giorni scorsi a Santa Maria della Versa.\nL’iniziativa, che è diventata ormai una tradizione per l’associazione, quest’anno ha visto come detto il contributo dell’Esercito che ha fornito alcuni veicoli impie",
+   "durata": "PT1M28S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "h3l2WNgYKpk",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2026-10-14",
+   "titolo": "Pavia, rischio esondazioni del Ticino? ''Se qualcuno ha la sfera di cristallo ci contatti''",
+   "descrizione": "Approfondimento giornalistico volto a informare e contestualizzare un tema di interesse pubblico.\n\nNon le manda di certo a dire il delegato alla Protezione Civile del Comune di Pavia Roberto Rizzardi. Nelle ultime settimane, del resto, associazioni remiere e residenti dei quartieri a ridosso del Ticino hanno manifestato tutta la loro preoccupazione per una possibile esondazione del fiume nelle prossime settimane. \n\nIl clima caldo e l’assenza di precipitazioni dell’ultimo periodo fanno pensare infatti ad un accumulo di energia in atmosfera pronto a scaricarsi a breve. Rizzardi però predica calm",
+   "durata": "PT2M9S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "2ridpIpaw-E",
+   "da": "ricerca",
+   "canale": "cppc lombardia",
+   "data": "2021-03-17",
+   "titolo": "Protezione Civile Volta Pavia",
+   "descrizione": "In rete per proteggere passato, presente e futuro.\nA.S. 2017/2018",
+   "durata": "PT3M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "hUVh4mkHr-s",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2017-12-27",
+   "titolo": "Sannazzaro, la Provincia dona 5mila euro alla Protezione Civile vittima di un furto",
+   "descrizione": "A Sannazzaro il presidente della Provincia di Pavia, Vittorio Poma, la dirigente provinciale Elisabetta Pozzi della protezione civile e Massimiliano Milano quale coordinatore dei volontari provinciali alla sede di via San Francesco, devastata dai ladri e dai vandali, hanno assegnato al presidente del Glpi, Gianpiero Magnani, il contributo provinciale di 5mila euro.",
+   "durata": "PT2M46S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "wKB9YcYDuws",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2015-05-12",
+   "titolo": "Protezione civile simula terremoto a Bastida Pancarana",
+   "descrizione": "Maxi esercitazione della protezione civile a Bastida Pancarana: simulata, con la collaborazione del centro ricerche Eucentre di Pavia, l'assistenza agli sfollati in caso di terremoto.",
+   "durata": "PT2M55S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "q6XrjYSsvjE",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2024-07-04",
+   "titolo": "Santa Maria della Versa, a scuola di protezione civile con gli Autieri dell'Oltrepò",
+   "descrizione": "Educazione civica, esercitazioni in caso di emergenza ma anche tanto divertimento. Anche quest’anno a Santa Maria della Versa l’associazione Autieri d’Italia sezione Oltrepò pavese si è messa a disposizione delle famiglie per organizzare un campo estivo per i giovani. Una cinquantina i giovani che hanno preso parte all’iniziativa. Dopo aver montato tende e lettini per la notte i ragazzi hanno seguito le lezioni teoriche di protezione civile, di gestione delle emergenze e appreso nozioni sui rischi che derivano da calamità naturali e sulla sicurezza stradale. A seguire una breve escursione - fa",
+   "durata": "PT1M21S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "8QTvSAPPvNg",
+   "da": "ricerca",
+   "canale": "Radio Gold",
+   "data": "2026-08-29",
+   "titolo": "Maltempo a Pavia: riaperto viale Matteotti, l’Allea resta chiusa per precauzione",
+   "descrizione": "Nuovo aggiornamento del sindaco di Pavia Michele Lissia sulle conseguenze del maltempo che venerdì ha colpito la città. Come ha sottolineato il primo cittadino sui suoi canali social, Polizia locale, Asm e Vigili del fuoco hanno lavorato per mettere in sicurezza diverse aree interessate dal temporale. Uno degli interventi più impegnativi ha riguardato viale Matteotti, dove le squadre sono riuscite ad abbattere un albero di oltre 30 metri, sradicato dal maltempo. L’operazione ha consentito di riaprire il viale alla circolazione. I tecnici hanno inoltre valutato le condizioni di un altro albero,",
+   "durata": "PT9S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "pJJvsGlpTUk",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2023-12-15",
+   "titolo": "Tromello, la Protezione Civile attiva anche nelle emergenze fuori regione",
+   "descrizione": "Un’attività che, dalla morte del principale fondatore dell’associazione, non conosce sosta, nel momento in cui il volontariato fatica ad avvicinare sempre più giovani. \nÈ quella della Protezione Civile di Tromello, fondata nel 2014 su iniziativa di Giuseppe Faè, deceduto poi nel 2022. \nIl gruppo Vo.Lo.Ge, nell’ultimo anno, quando è avvenuto il ricambio del direttivo, ha fronteggiato diverse emergenze sul territorio e non solo, offrendo il proprio supporto logistico per ridurre al minimo i danni dopo le calamità. \nUn’attività che, come spiega l’attuale presidente Paola Canazza, è in costante au",
+   "durata": "PT2M36S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "KT0igDIvAJI",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2025-05-22",
+   "titolo": "Piene Ticino, remiere pronte a collaborare con la Protezione Civile: giovedì sera consiglio aperto",
+   "descrizione": "Sono giorni piuttosto caldi rispetto al tema Ticino e alla gestione delle piene. Nella giornata di mercoledì, a distanza di un mese dall’ultima esondazione, si è riunito il tavolo tecnico permanente in comune a Pavia e non è stato il classico incontro interlocutorio. \n\nLe associazioni remiere hanno infatti proposto all’amministrazione del Mezzabarba soluzioni concrete in vista di nuove piene del fiume. Si sono rese disponibili a collaborare in modo ufficiale con la Protezione Civile nella gestione dei soccorsi. \n\nGià ora, come si è potuto vedere nell’emergenza di metà aprile, i barcè e le imba",
+   "durata": "PT1M16S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "VCO-X1y21F4",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2017-02-01",
+   "titolo": "Pavia, premiati i volontari della Protezione Civile inviati in Abruzzo",
+   "descrizione": "Premiati i volontari della Protezione Civile della provincia di Pavia che hanno prestato servizio durante l'emergenza neve nelle zone terremotate",
+   "durata": "PT1M24S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "BwfpY6nY5x0",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2025-05-27",
+   "titolo": "Nubifragio nel pavese, allagamenti a San Genesio: residenti esasperati",
+   "descrizione": "Acqua nei garage e nelle cantine, mobili da buttare, guasti agli impianti elettrici. Ha causato diversi danni soprattutto a San Genesio il forte temporale che si è scatenato nella notte tra lunedì e martedì. I vigili del fuoco hanno rimosso rami e alberi caduti sulle strade, ma i problemi maggiori li hanno avuti i residenti di alcune vie del paese.\n\nPer molti è stato un risveglio traumatico: c'è chi ha passato ore a cercare di fare uscire l'acqua anche dalle case.\n\nA San Genesio sono intervenuti anche i volontari della Protezione Civile che, con le pompe, hanno svuotato cantine e garage. Gli a",
+   "durata": "PT2M32S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "X1mR7Kkq9hk",
+   "da": "ricerca",
+   "canale": "GastoneCRM",
+   "data": "2011-09-29",
+   "titolo": "Case History - Protezione Civile Provincia di Pavia",
+   "descrizione": "Gastone CRM - Case History - Protezione Civile Provincia di Pavia - Ponte della Becca - Pavia (PV)",
+   "durata": "PT3M36S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "RmOBonufngc",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2020-03-19",
+   "titolo": "Appello della Protezione civile: \"State a casa\"",
+   "descrizione": "",
+   "durata": "PT1M23S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "WY4Zk1M2P6U",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2025-04-18",
+   "titolo": "Maltempo a Pavia, la piena del Ticino vissuta tra le abitazioni di via Milazzo in Borgo Basso",
+   "descrizione": "Da mezzanotte alle dieci del mattino di venerdì l’altezza del Ticino è più che raddoppiata, secondo quanto registrato al ponte Coperto, passando da un 1,50 metri a 3,20 metri. Una crescita costante proseguita fino a metà pomeriggio con un dato registrato di quasi 4 metri. \n\nQuindi un rallentamento e, intorno alle 16, il Ticino ha iniziato a fermarsi al ponte della Becca. Una piena inusuale per il periodo.\n\nLe operazioni sono state coordinate dal COC, il centro operativo comunale. Protezione Civile, Vigili del Fuoco e Polizia Locale hanno aiutato i residenti sotto la supervisione del sindaco ch",
+   "durata": "PT2M17S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "oaebENEbRec",
+   "da": "ricerca",
+   "canale": "Milano Pavia NEWS, l'informazione di MilanoPaviaTV",
+   "data": "2026-03-17",
+   "titolo": "Protezione civile, il nuovo gruppo di Montalto cresce: obiettivo prevenzione dei rischi",
+   "descrizione": "Protezione civile, il nuovo gruppo di Montalto cresce e scommette sulla prevenzione\nIn meno di un anno dalla fondazione, sono già 14 i volontari che hanno aderito al gruppo di\nprotezione civile di Montalto Pavese ed altri - assicura il coordinatore Lorenzo Martini - sono\npronti ad entrare. Solidarietà, prevenzione dei rischi (soprattutto idrogeologici) ma anche\ndivertimento e comunità sono i pilastri del sodalizio che, per i prossimi mesi ha già messo in\ncalendario diversi eventi. L’obiettivo è sensibilizzare la popolazione sull’importanza della\nprevenzione dei rischi e sulle diverse attività ",
+   "durata": "PT3M49S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "XbXHHK78FXk",
+   "da": "ricerca",
+   "canale": "La Repubblica",
+   "data": "2019-11-25",
+   "titolo": "Maltempo a Pavia, esonda il Ticino: cittadini costretti a muoversi con i gommoni",
+   "descrizione": "Esonda il Ticino, a Pavia, con l'acqua che ha invaso la zona di via Milazzo. Cittadini costretti a muoversi con l'aiuto dei gommoni dei vigili del fuoco e protezione civile. .Video di Davide Bevilacqua\n\nAbbonati a Repubblica: https://s.repubblica.it/scopridipiu . Podcast, inchieste, newsletter e tanto altro.",
+   "durata": "PT1M43S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "GEr8vnZAN8E",
+   "da": "ricerca",
+   "canale": "Antenna Tre",
+   "data": "2013-12-07",
+   "titolo": "PROTEZIONE CIVILE, TREMILA IN FESTA",
+   "descrizione": "MARTIGNACCO - tremila volontari della protezione civile in festa per la XVI giornata del volontariato. \"La prevenzione - dice la governatrice Serracchiani - deve restare dal patto di stabilità\". Sentiamo le testimonianze di chi salva ogni giorno le vite umane - Intervistati: PAOLO PANONTIN (Assessore Protezione Civile Fvg) - Servizio di Davide Vicedomini, riprese di Giancarlo Virgilio, montaggio di Giancarlo Virgilio",
+   "durata": "PT2M28S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Emak6KX4d9Y",
+   "da": "ricerca",
+   "canale": "Gianpiero Bellucci",
+   "data": "2010-10-07",
+   "titolo": "\"Campo Friuli\" dimostrazione degli alpini della Protezione civile a Pavia di Udine",
+   "descrizione": "Il campo friuli che la protezione civile del Friuli Venezia Giulia ha portato in Abruzzo in occasione del terremoto del 2009 è stato ricostruito a inizio ottobre a Pavia di Udine. Nell'intervista di FREE la descrizione delle sue varie componenti",
+   "durata": "PT1M58S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "_bErbqghnFc",
+   "da": "ricerca",
+   "canale": "LaVocediPavia",
+   "data": "2025-10-24",
+   "titolo": "Baywatch del Ticino: la nuova squadra di Pavia che sfida le alluvioni 💦",
+   "descrizione": "Pavia si prepara alle emergenze con una nuova squadra speciale: la task force del Ticino. Un gruppo di volontari, formati dalla Protezione Civile, sarà pronto ad intervenire durante le piene e le alluvioni per garantire sicurezza e supporto alla città. L’iniziativa nasce dal tavolo tecnico di settembre e segna un passo importante verso una Pavia più sicura e pronta ad affrontare le sfide del cambiamento climatico.\n#pavia #reels #notizie #climatechange #news #ticino",
+   "durata": "PT59S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "wIYspBhaE8E",
+   "da": "ricerca",
+   "canale": "Alberto Bellelli",
+   "data": "2020-03-31",
+   "titolo": "Omaggio all'Ospedale di Carpi",
+   "descrizione": "Omaggio agli infermieri, medici, Oss, ed a tutto il personale del nostro Ospedale. Con Polizia Locale, Carabinieri, Polizia di Stato, Guardia di Finanza e CRI.\n#teniamoBotta #UnitiVinciamo",
+   "durata": "PT2M47S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "nUyewFwTz2w",
+   "da": "ricerca",
+   "canale": "Filippo Minolfi",
+   "data": "2014-10-31",
+   "titolo": "Vigili polizia municipale 2 livello x amore LIS.",
+   "descrizione": "",
+   "durata": "PT3M35S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "2prukd2PiQ4",
+   "da": "ricerca",
+   "canale": "alanews",
+   "data": "2022-04-03",
+   "titolo": "Ucraina, la polizia aiuta un gruppo di profughi sordomuti in A21",
+   "descrizione": "Ucraina, la polizia aiuta un gruppo di profughi sordomuti in A21\r\n\r\nAvevano difficoltà a contattare i parenti residenti in Italia\r\n\r\n (Milano). La Polizia di Stato ha fornito assistenza ad un gruppo di profughi ucraini sordomuti in autostrada A21. Si sono incrociate in un'area di servizio le strade di Manuel e Michele, giovani agenti della Polizia di Stato, e di Vasyl, Dariia, Marika, Ludmila, Galina, Serghei e Vasyl, profughi in fuga dall'Ucraina. I 7 viaggiavano a bordo di un pullman romeno sul quale hanno portato tutto ciò che le bombe avevano risparmiato, anche tre gattini. Provenienti da ",
+   "durata": "PT24S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "qC2sGgfA7lU",
+   "da": "ricerca",
+   "canale": "Ente Nazionale Sordi",
+   "data": "2022-04-08",
+   "titolo": "13 Marzo 2022 - Gropello Cairoli (PV) la commemorazione dell'ex Presidente ENS Furio Bonora",
+   "descrizione": "Ente Nazionale Sordi ONLUS - http://www.ens.it/ -",
+   "durata": "PT8M51S",
+   "sottotitoli_traccia": true
+  },
+  {
+   "id": "3NqbrUMQAGw",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2026-09-07",
+   "titolo": "Al mio fianco sulla mia strada",
+   "descrizione": "Dimostrazione di addestramento dei cani guida, a parlarne sono l'Assessora alla Cura e Benessere degli Animali Angela Gregorini, la Presidente di Lions Club Pavia Host Maria Luisa De Margheriti e Alberto Piovani - Unione Italiana dei Ciechi e degli Ipovedenti ETS - APS",
+   "durata": "PT2M52S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "qWRWzlNOqdk",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2026-07-09",
+   "titolo": "I City Angels a Pavia",
+   "descrizione": "Comune di Pavia e City Angels: presentato l'accordo di collaborazione per attività di prossimità, presidio civico e supporto alle fragilità. Parlano  Rodolfo Faldini assessore alla Polizia Locale, Francesco Brendolise Assessore alle Politiche Sociali e Mario Furlan Presidente dei City Angels",
+   "durata": "PT5M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "PLtl6oVdQ_8",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2025-12-19",
+   "titolo": "Progetto InScena. Inclusione creatività per giovani con disabilità",
+   "descrizione": "A parlare del progetto sono l' Assessore alle Politiche Sociali Francesco Brendolise, il Presidente della Fondazione Le Vele Giovanbattista Bernardo e Katia Verzica Presidente  Associazione Genitori Istituto Dosso Verde",
+   "durata": "PT3M17S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "dO807-BMH1A",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2025-06-03",
+   "titolo": "Convenzione con CISOM per il Servizio Volontario di Prossimità",
+   "descrizione": "A favore di persone senza fissa dimora e a rischio emarginazione sociale presso il centro d'accoglienza comunale \"San Carlo\". ne parlano l' Assessore ai Servizi Sociali Francesco Brendolise e Vincenzo Nobile di Cisom",
+   "durata": "PT2M36S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "nXqwa8I_VSU",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2024-12-02",
+   "titolo": "Iniziative per la Giornata Internazionale delle Persone con Disabilità",
+   "descrizione": "A Parlarne è l'assessore alle Politiche Sociali Francesco Brendolise",
+   "durata": "PT3M39S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "r5-zfpXqR-g",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2024-01-23",
+   "titolo": "Campagna informativa della Rete Territoriale Antiviolenza",
+   "descrizione": "A parlarne sono Mara Torti assessore alle Pari Opportunità del Comune di Pavia e Paola Tavazzi Presidente Cooperativa Liberamente di Pavia",
+   "durata": "PT3M26S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "fK68TuFV5ZY",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2023-12-06",
+   "titolo": "Mostra Fotografica “Siamo un’opera d’arte”",
+   "descrizione": "In occasione della Giornata internazionale delle persone con disabilità.\nA parlare sono il Presidente di UILDM Pavia Fabio Pirastu e l' Assessore alle Pari Opportunità Mara Torti",
+   "durata": "PT2M26S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "jJoK7suGI_Y",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2023-10-16",
+   "titolo": "Verde giallo e... stop",
+   "descrizione": "Un opuscolo distribuito nelle scuole sull'educazione stradale. Ne parlano gli Assessori alla Polizia Locale Pietro Trivi e Chiara Valsini all'Istruzione con l' autrice del libro Nadia Cattaneo e Flaviano Crocco Comandante della Polizia Locale ed il Funzionario Simona Salvati",
+   "durata": "PT4M53S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "2K030-Q7E9w",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2023-06-15",
+   "titolo": "La casa della luna a Villa Maria",
+   "descrizione": "Progetto per la coabitazione di ragazzi autistici a basso funzionamento. Ne parlano l'assessore ai Servizi Sociali Anna Zucconi, Elena Lucchini assessore alla Famiglia e Disabilità di Regione Lombardia e Ilaria Marzi Direttore Sociosanitario di ATS Pavia",
+   "durata": "PT5M20S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "N5yEKfFDxJ8",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2023-06-07",
+   "titolo": "Una cena al buio",
+   "descrizione": "Per donareai ciechi un bastone elettronico. Ne parlano l'Assessore ai Servizi Sociali Anna Zucconi, il Presidente Provinciale  di A.N.M.I.C. Angelo Achilli e Egidio Carantini dell'Unione Italiana Ciechi",
+   "durata": "PT5M37S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "iadr7PteSIQ",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2023-03-29",
+   "titolo": "Disabilità e Formazione Professionale",
+   "descrizione": "Progetto del Comune di Pavia con APOLF a parlarne sono l' Assessore ai Servizi Sociali Anna Zucconi e il Direttore Generale di APOLF Piero Giacomo Iannello",
+   "durata": "PT3M40S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "8NtO_uMM2QQ",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2021-08-10",
+   "titolo": "Contributo alle famiglie con bebè",
+   "descrizione": "Consegnati generi alimentari per l'infanzia e circa 100 biberon destinati alle famiglie bisognose. Ne parlano Andrea Salvini, coordinatore protezione civile comunale con Anna Zucconi assessore ai Servizi Sociale e Sandro Assanelli presidente del Centro Pavese di Accoglienza alla Vita (C.A.V.)",
+   "durata": "PT4M8S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "3yX1GO1hjUY",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2021-08-05",
+   "titolo": "Tavolo fragilita Firma del protocollo",
+   "descrizione": "",
+   "durata": "PT5M9S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "46IAclvz0Eg",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2021-03-29",
+   "titolo": "Uova di Pasqua per i bimbi del Villaggio San Francesco e via De Motis",
+   "descrizione": "A parlarne in conferenza stampa il Sindaco di Pavia Mario Fabrizio Fracassi con gli Assessori ai Servizi Sociali Anna Zucconi e alla Protezione Civile, Pietro Trivi e i rappresentanti di UNCI Pavia Franco Mocchi Presidente e Paolo Virciglio, Consigliere. Presente alla conferenza anche Andrea Salvini Coordinatore della Protezione Civile comunale",
+   "durata": "PT5M56S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "PLX3WQNENFs",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2019-10-30",
+   "titolo": "\"Badante di condominio\"  al via il progetto sperimentale",
+   "descrizione": "Una figura qualificata ad assistere gli inquilini più fragili. Ne parlano l' assessore ai Servizi Sociali Anna Zucconi e Giovan Battista Sansica Coordinatore Onlus \"I vasi di creta\"",
+   "durata": "PT3M13S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "7goaMJ6XCZc",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2019-08-05",
+   "titolo": "Morosità incolpevole",
+   "descrizione": "Contributi di sostegno economico alle famiglie in affitto che vivono una situazione di fragilità economica. Ne parla l' assessore ai Servizi Sociali Anna Zucconi",
+   "durata": "PT6M22S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "J2PZo4J72PY",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2019-03-25",
+   "titolo": "Progetto n 11 - RI-FACCIO COSE VEDO GENTE",
+   "descrizione": "Una serie di laboratori e percorsi finalizzati a favorire l'ascolto, socializzazione, autonomia, espressività e empowerment personale. Continua un'idea realizzata in \"Faccio cose vedo gente\": spazi socializzanti inclusivi che promuovano benessere psico-fisico e corretti stili di vita per adolescenti, 11-16 anni, con fragilità, e possibilità per i familiari di relazioni non giudicanti, accoglienti, di condivisione e di confronto.\nhttps://partecipa.comune.pv.it",
+   "durata": "PT49S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "Hpa921eFwAE",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2019-03-25",
+   "titolo": "Progetto n 20 - UN PULMINO PER IL PAVIA SPECIAL TEAM",
+   "descrizione": "L'associazione Sportiva Dilettantistica Pavia Special Team, fondata nell'ottobre 2018, è una squadra di calcio SPECIALE, formata da atleti diversamente abili (disabilità intellettivo cognitiva), che partecipa a tornei regionali e nazionali. Viste le adesioni in costante aumento, cresce l'esigenza di aggiungere alle auto dei volontari un pulmino 9 posti per raggiungere campi da gioco spesso distanti, nell’ottica di essere sempre più autonomi e appetibili e aumentare la partecipazione dei ragazzi.\nhttps://partecipa.comune.pv.it",
+   "durata": "PT35S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "HcvmqqvpQuc",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2019-03-14",
+   "titolo": "Sport e disabilità",
+   "descrizione": "Progetti di spor per tutti sostenuti dal Comune di Pavia",
+   "durata": "PT2M26S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "DdSZMDWjZ5A",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2018-12-19",
+   "titolo": "Festività e animali domestici, ecco come comportarsi",
+   "descrizione": "Resi noti gli ultimi dati aggiornati relativi agli abbandoni. Ne parla il consigliere comunale con delega alla tutela degli animali Sergio Maggi",
+   "durata": "PT1M40S",
+   "sottotitoli_traccia": false
+  },
+  {
+   "id": "NRG9azw1w4w",
+   "da": "canale",
+   "canale": "Comune di Pavia",
+   "data": "2018-07-10",
+   "titolo": "Municipium - la app del Comune di Pavia",
+   "descrizione": "Un facile punto d’accesso per comunicazioni, eventi, info rifiuti, punti di interesse, segnalazioni, sondaggi e tutti i servizi comunali. Ne parlano Ilaria Cristiani assessore all'Innovazione ed il consigliere Alberto Rizzardi  Protezione Civile di Pavia",
+   "durata": "PT2M54S",
+   "sottotitoli_traccia": false
+  }
+ ],
+ "ostacoli": [
+  {
+   "url": "https://www.comune.pavia.it/sitemap.xml",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": ""
+  },
+  {
+   "url": "https://www.comune.pavia.it/",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "home"
+  },
+  {
+   "url": "https://www.comune.pavia.it/argomenti/protezione-civile",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Protezione civile | Comune di Pavia"
+  },
+  {
+   "url": "https://www.comune.pavia.it/schede-informative/campagna-sensibilizzazione-anticontraffazione",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Campagna di sensibilizzazione Anticontraffazione | Comune di Pavia"
+  },
+  {
+   "url": "https://www.comune.pavia.it/servizi/iscriversi-al-gruppo-comunale-dei-volontari-protezione-civile",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Iscriversi al gruppo comunale dei volontari di protezione civile | Comune di Pavia"
+  },
+  {
+   "url": "https://www.comune.pavia.it/allerte-meteo",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Allerte di Protezione civile | Comune di Pavia"
+  },
+  {
+   "url": "https://www.comune.pavia.it/amministrazione/fino-al-15062025-settore-8-polizia-locale-protezione-civile-trasporti",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Fino al 15/06/2025 - Settore 8 – Polizia Locale, Protezione civile e Trasporti | Comune di Pavia"
+  },
+  {
+   "url": "https://www.comune.pavia.it/novita/comunicati/una-stazione-sismica-della-protezione-civile-pavia",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Una stazione sismica della Protezione Civile a Pavia | Comune di Pavia"
+  },
+  {
+   "url": "https://www.comune.pavia.it/amministrazione/servizio-sicurezza-protezione-civile",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Servizio Sicurezza e Protezione Civile | Comune di Pavia"
+  },
+  {
+   "url": "https://www.comune.pavia.it/amministrazione/servizio-polizia-stradale-amministrativa-protezione-civile",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Servizio Polizia Stradale, Amministrativa e Protezione Civile | Comune di Pavia"
+  },
+  {
+   "url": "https://www.comune.pavia.it/media/4572",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "COMUNE DI PAVIA"
+  },
+  {
+   "url": "https://www.comune.pavia.it/schede-informative/servizi-promozione-sociale",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Servizi di promozione sociale | Comune di Pavia"
+  },
+  {
+   "url": "https://www.comune.pavia.it/media/3743",
+   "esito": "robots_blocco (regola: /)",
+   "etichetta": "Piano di Protezione Civile Comunale"
+  }
+ ],
+ "secondi": 38
+}

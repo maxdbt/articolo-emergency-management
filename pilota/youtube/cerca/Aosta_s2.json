@@ -1,0 +1,134 @@
+{
+ "kind": "youtube#searchListResponse",
+ "etag": "BG2JyFIPah_8jwkNOHQ9v1J8ty0",
+ "regionCode": "IT",
+ "pageInfo": {
+  "totalResults": 3,
+  "resultsPerPage": 3
+ },
+ "items": [
+  {
+   "kind": "youtube#searchResult",
+   "etag": "kL4xysO-SogUbO12t2RmMwio_bo",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "7v5b5pVbGzg"
+   },
+   "snippet": {
+    "publishedAt": "2013-01-31T00:06:25Z",
+    "channelId": "UCT_ibOnQ79FD6UX9nUwl1Fw",
+    "title": "n.9/2013 - WEB TV - Progetto 118",
+    "description": "Trascrizione del video: Il 13 Dicembre 2012 la Regione Lombardia ha fatto partire il progetto 118-SMS per i sordi, delegando ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/7v5b5pVbGzg/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/7v5b5pVbGzg/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/7v5b5pVbGzg/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     }
+    },
+    "channelTitle": "MultimediaEnsMilano",
+    "liveBroadcastContent": "none",
+    "publishTime": "2013-01-31T00:06:25Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "sXnatufN7Xp9_DYvKqdS4O72hHU",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "QOR8SBMXVrc"
+   },
+   "snippet": {
+    "publishedAt": "2015-10-19T07:19:01Z",
+    "channelId": "UC-9sSSXD1J9QHFws3RUf5qg",
+    "title": "Io non rischio 2015, le piazze Anpas",
+    "description": "Dalla Valle d'Aosta a Enna, da Bolzano a Pula: le piazze Anpas di tutta Italia #iononrischio Musica: Si va.",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/QOR8SBMXVrc/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Anpasnazionale",
+    "liveBroadcastContent": "none",
+    "publishTime": "2015-10-19T07:19:01Z"
+   }
+  },
+  {
+   "kind": "youtube#searchResult",
+   "etag": "2XCon0s3-ZH9qNcvF_AO-stsJtc",
+   "id": {
+    "kind": "youtube#video",
+    "videoId": "g8gvt97MNwo"
+   },
+   "snippet": {
+    "publishedAt": "2024-08-02T23:37:29Z",
+    "channelId": "UCOps5_6IGFNcC4nY6t_2AoQ",
+    "title": "The House of the Missing 🏚️ Classic Mystery Audiobook by Sinclair Gluck",
+    "description": "Step into a world of secrets, danger, and suspense with The House of the Missing by Sinclair Gluck, a gripping classic mystery ...",
+    "thumbnails": {
+     "default": {
+      "url": "https://i.ytimg.com/vi/g8gvt97MNwo/default.jpg",
+      "width": 120,
+      "height": 90
+     },
+     "medium": {
+      "url": "https://i.ytimg.com/vi/g8gvt97MNwo/mqdefault.jpg",
+      "width": 320,
+      "height": 180
+     },
+     "high": {
+      "url": "https://i.ytimg.com/vi/g8gvt97MNwo/hqdefault.jpg",
+      "width": 480,
+      "height": 360
+     },
+     "standard": {
+      "url": "https://i.ytimg.com/vi/g8gvt97MNwo/sddefault.jpg",
+      "width": 640,
+      "height": 480
+     },
+     "maxres": {
+      "url": "https://i.ytimg.com/vi/g8gvt97MNwo/maxresdefault.jpg",
+      "width": 1280,
+      "height": 720
+     }
+    },
+    "channelTitle": "Storytime Haven",
+    "liveBroadcastContent": "none",
+    "publishTime": "2024-08-02T23:37:29Z"
+   }
+  }
+ ],
+ "query": "Aosta\r protezione civile LIS lingua dei segni"
+}

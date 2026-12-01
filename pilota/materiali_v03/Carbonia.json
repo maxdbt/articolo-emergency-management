@@ -1,0 +1,68 @@
+{
+  "comune": "Carbonia", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-15",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "esplorato",
+    "C2_video": "esplorato",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "Sito WordPress (Design Comuni) leggibile; il dossier ha raggiunto il tetto di 100 richieste. Argomento 'Protezione civile' rimanda a bollettini regionali (sardegnaambiente.it), bollettino incendi e alla pagina del Piano (atterraggio del piano: delibera, piano, allegati, cartografie, più un PDF 'Comportamento e cautele' sugli incendi). Gli avvisi di allerta pubblicati dal comune allegano ogni volta le schede 'Misure di autoprotezione in caso di alluvione / frana / temporali e fulmini / forti venti' e 'Comportamenti e cautele in caso d'incendio': sono materiali del «SISTEMA DELLA PROTEZIONE CIVILE REGIONALE» (Regione Sardegna), generici e non specifici per Carbonia (il testo non nomina il comune), quindi non artefatti del comune; la scheda alluvione nomina la disabilità in chiave assistenziale («Aiuta gli anziani e le persone con disabilità che si trovano nell'edificio»), testo estraibile sì. Pagina 'IT Alert fase di sperimentazione' (2023): rimanda al sistema nazionale. Pagina 'Test allerta meteo': vuota. Canale YouTube ufficiale del comune: 133 video letti, l'unico in tema riguarda la ristorazione collettiva, nessun video di protezione civile. C7: articolo di Tentazioni della Penna (20/10/2016) con il testo integrale della lettera aperta della sindaca che attesta un opuscolo comunale; partecipazione del comune a 'Io non rischio' 2024 (campagna nazionale, non prodotta dal comune). Il vecchio dominio comune.carbonia.ci.it (dove l'opuscolo 2016 era pubblicato) è BLOCCATO (robots.txt non raggiungibile, timeout): non tentate altre vie. La ricerca interna del sito attuale per 'opuscolo' restituisce 0 risultati (ricerca forse dipendente da JavaScript: non probante). Articolo Unione Sarda 2018 sul potenziamento del sistema di protezione civile: 404."
+  },
+  "artefatti": [
+    {
+      "url": "http://www.tentazionidellapenna.com/attualita/36-attualita-locale/4310-carbonia-il-sindaco-di-carbonia-scrive-una-lettera-aperta-ai-cittadini-in-caso-di-rischi-da-calamit%C3%A0-naturali.html",
+      "provenienza": "C7 [q1] dal dossier; testo della lettera aperta della sindaca (19/10/2016) riprodotto integralmente dalla testata",
+      "canale": "C7",
+      "titolo": "Opuscolo sulle buone regole di comportamento in caso di allerta meteo (codice rosso)",
+      "data": "2016-10",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "Noto da resoconto: la lettera del comune attesta un opuscolo predisposto dal comune con suggerimenti di comportamento in caso di allerta meteo e spiegazione dei codici colore, pubblicato sul sito istituzionale (allora comune.carbonia.ci.it, sezione Protezione civile) e diffuso presso uffici, scuole e luoghi pubblici: funzione informativa e destinazione ai cittadini risultano dal resoconto.",
+      "noto_da_resoconto": true,
+      "raggiungibilita": "bloccata_da_noi", "contesto_trasparenza": false, "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«abbiamo predisposto un opuscolo con alcuni suggerimenti utili in caso di allerta meteo con criticità elevata (codice rosso) ... è disponibile nel sito istituzionale e sarà diffuso presso gli uffici comunali, nelle scuole e nei luoghi pubblici»"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Avvisi di allerta pubblicati sul sito comunale (Novità/Avvisi, argomento Protezione civile)",
+      "url": "https://www.comune.carbonia.su.it/argomento/protezione-civile/",
+      "canali": [],
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "no",
+      "evidenza": "Il comune ripubblica gli avvisi del Centro funzionale con consigli («E' consigliabile: - restare nelle proprie abitazioni - se ti trovi in un locale seminterrato o al piano terra, salire ai piani superiori ...») e allega le schede regionali di autoprotezione. Nessun canale dichiarato per persone sorde o cieche."
+    },
+    {
+      "nome": "Canale Telegram del Comune",
+      "url": "https://t.me/comunedicarbonia",
+      "canali": ["telegram"],
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "Linkato nel piè di pagina ('Seguici su ... Telegram'); canale istituzionale generale, non dichiarato come sistema di allertamento. Non aperto."
+    }
+  ],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "http://www.comune.carbonia.ci.it/urbiportal/Content/it_IT/6856.html", "motivo": "Vecchio sito comunale (sezione Protezione civile) dove nel 2016 era pubblicato l'opuscolo sulle allerte meteo: host non raggiungibile dallo strumento (robots.txt in timeout). Verificare se l'opuscolo è ancora online e in quale formato."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "Un artefatto sopra soglia, noto da resoconto: l'opuscolo comunale del 2016 sulle regole di comportamento in caso di allerta meteo, attestato dalla lettera aperta della sindaca. Sul sito attuale i materiali di autoprotezione presenti sono schede del sistema regionale sardo allegate agli avvisi (materiali di altro ente, non artefatti); nessun video di protezione civile sul canale YouTube del comune.",
+  "dubbi": [
+    {
+      "caso": "L'unico artefatto sopra soglia è un opuscolo del 2016 noto solo da un resoconto giornalistico della lettera della sindaca, pubblicato su un sito comunale dismesso; sul sito attuale non risulta. Non so se un materiale di dieci anni fa, forse non più diffuso, debba contare per l'esito attuale.",
+      "frase_del_brief_insufficiente": "«Se un comunicato del comune attesta un opuscolo che non è online, registralo ... Può essere sopra soglia ...: quel materiale esiste, anche se noi non lo vediamo.» Il brief non fissa una finestra temporale, né dice se la fonte può essere una testata che riproduce integralmente un testo del comune invece di un comunicato sul sito comunale."
+    },
+    {
+      "caso": "Le schede regionali di autoprotezione (alluvione, frana, temporali, venti, incendi) sono allegate sistematicamente dal comune a ogni avviso di allerta, e una ('Comportamento e cautele', incendi) è linkata anche dalla pagina comunale del Piano. Le ho trattate come materiali generici di altro ente, non artefatti.",
+      "frase_del_brief_insufficiente": "«materiali generici di altre istituzioni ospitati o linkati dal comune (... norme regionali non specifiche per quel territorio)» vs «materiali generati da un template regionale per quel comune, se il comune non li promuove da una sua pagina»: non è detto se la ripubblicazione sistematica sulle proprie pagine di avviso trasformi il materiale regionale in materiale promosso dal comune."
+    }
+  ]
+}

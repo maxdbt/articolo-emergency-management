@@ -1,0 +1,51 @@
+{
+  "comune": "Latina", "protocollo": "v0.3", "codificatore": "claude-opus-5-5", "data": "2026-11-16",
+  "prelievi_aggiuntivi": 7,
+  "canali": {"C1_sito": "esplorato", "C2_video": "esplorato", "C4_allertamento": "esplorato", "C7_motore": "esplorato",
+    "note": "Sito Magnolia (Design Italia), sitemap 404 ma 34 URL pertinenti e 75 richieste nel dossier. Argomento 'Protezione civile' (048) contiene solo comunicati di allerta/COC, l'ufficio, il piano, la pagina del Gruppo comunale. La sezione 'Protezione civile informa' della pagina Gruppo Comunale è una definizione generica delle attività di protezione civile (previsione, prevenzione, gestione, superamento) senza norme di comportamento: non registrata come artefatto. Ricerca interna del sito (5 prelievi: autoprotezione, opuscolo protezione civile, cosa fare terremoto, allertamento, rischio idrogeologico comportamenti): nessuna pagina di autoprotezione, nessun opuscolo; solo PEE Lanxess (piano della Prefettura in consultazione: non artefatto del comune), notizie di allerta e pagina del Gruppo. Elenco siti tematici: nessun dominio di protezione civile. I comunicati di allerta (es. 'Allerta gialla per vento', 2 novembre 2026; 'Emergenza meteo... Avviso alla cittadinanza', 9 ottobre 2026) contengono raccomandazioni ('Si raccomanda di mettere in sicurezza vasi...') ma sono avvisi: contenuto dell'avviso, non materiale. Piano comunale 2021 (allegati A-H) in pagina documenti: non artefatto; Allegato D 'Piano della formazione' è rivolto a Polizia locale, tecnici e volontari. YouTube: 3 canali comunali; sul tema solo la serie 'Emergenza Covid-19, il punto del Sindaco' (2020-2021) sul Canale ufficiale; nessun video di autoprotezione. Pagina Facebook 'Gruppo Protezione Civile - Comune di Latina' trovata da C7: non aperta (vincolo). Nessun sistema di allertamento alla popolazione (SMS/app/telefonate) trovato sul sito né in C7."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.youtube.com/channel/UC_ZYEwE_n009Lunz0rVnC1A",
+      "provenienza": "Canale YouTube 'Comune di Latina Canale ufficiale' (dati del dossier, C2); es. video MtbB3sRCx5I, KP9Pt4F145A, zXlJEDbTZvE",
+      "canale": "C2", "titolo": "Emergenza Covid-19, il punto del Sindaco (serie, versioni con interprete LIS dichiarato)", "data": "2020-10-23 / 2021-05-29",
+      "tipo": "video", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Aggiornamenti in diretta del Sindaco alla popolazione sull'emergenza Covid-19 sul canale ufficiale del Comune: funzione informativa dichiarata e contesto rivolto ai cittadini. Codificato sopra soglia per lettura letterale della soglia, ma è comunicazione di crisi sanitaria e non materiale di autoprotezione: vedi dubbi.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 27,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "si", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "Descrizioni: 'Aggiornamento in diretta del Sindaco ... sull'emergenza Covid-19 ... Interprete LIS: [nome interprete]' (27 video su 31 della serie)."
+    },
+    {
+      "url": "https://www.youtube.com/channel/UC_ZYEwE_n009Lunz0rVnC1A",
+      "provenienza": "Canale YouTube 'Comune di Latina Canale ufficiale' (dati del dossier, C2); video -taaXFUNs-8, E2vuFW6kAf4, _Fhm821jTKo, avf4m3LVm_0",
+      "canale": "C2", "titolo": "Emergenza Covid-19, il punto del Sindaco (serie, versioni senza LIS dichiarato in descrizione)", "data": "2020-11-04 / 2021-05-22",
+      "tipo": "video", "autore": "comune", "destinatario": "cittadinanza",
+      "sopra_soglia": "si", "motivo_soglia": "Stessa serie dell'artefatto precedente, registrata separatamente perché il formato LIS non è dichiarato nella descrizione. Stesso dubbio sulla soglia.",
+      "noto_da_resoconto": false, "raggiungibilita": "verificata", "contesto_trasparenza": false, "n_elementi": 4,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato", "fmt_sottotitoli": "non_accertato", "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato", "fmt_caa": "non_accertato", "fmt_braille_audio": "non_accertato", "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a", "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "'Aggiornamento in diretta del Sindaco ... su emergenza epidemiologica e vaccino anti-Covid19. Con la partecipazione...' (descrizione troncata nel dossier, nessuna menzione LIS nel testo disponibile)."
+    }
+  ],
+  "sistemi_allerta": [],
+  "altri_enti_accessibili": [],
+  "da_verificare_umano": [
+    {"dove": "Canale YouTube UC_ZYEwE_n009Lunz0rVnC1A, serie 'Emergenza Covid-19, il punto del Sindaco'", "motivo": "fmt_lis 'si' da descrizione dell'autore ('Interprete LIS: ...'): verificare la presenza effettiva dell'interprete in video; verificare anche i 4 video senza menzione e se i video sono ancora pubblici."},
+    {"dove": "https://www.facebook.com/protezionecivilecomunelatina/", "motivo": "Pagina Facebook del Gruppo comunale di protezione civile, non apribile per vincolo: possibili materiali divulgativi non visti."}
+  ],
+  "esito": "E1_sopra_soglia",
+  "motivazione_esito": "L'esito E1 poggia unicamente sulla serie di dirette Covid-19 del Sindaco (2020-2021, 31 video, 27 con interprete LIS dichiarato). Se la regola esclude la comunicazione di crisi sanitaria dagli artefatti di protezione civile, l'esito diventa E3_assenza_documentata: sito esplorato (anche con ricerca interna), ricerca C7 e video eseguiti, nessun materiale di autoprotezione, opuscolo o pagina di norme di comportamento prodotto dal comune.",
+  "dubbi": [
+    {"caso": "Serie 'Emergenza Covid-19, il punto del Sindaco' con interprete LIS sul canale ufficiale: è un materiale comunicativo di protezione civile (video informativo alla popolazione su un'emergenza nazionale) o una comunicazione di crisi assimilabile alle notizie/comunicati? L'ho codificata sopra soglia per lettura letterale; decide l'esito del comune.", "frase_del_brief_insufficiente": "La funzione dichiarata è informare la popolazione: norme di comportamento, consigli di autoprotezione, schede «cosa fare se», guide, video informativi. / notizie su eventi, convegni, esercitazioni"},
+    {"caso": "Comunicati di allerta pubblicati sul sito con raccomandazioni di comportamento: non c'è un 'sistema' di allertamento (SMS/app) a cui attribuirle; li ho lasciati in nota, senza voce in sistemi_allerta.", "frase_del_brief_insufficiente": "Le norme di comportamento contenute negli avvisi di allerta sono contenuto del sistema e vanno lì."}
+  ]
+}

@@ -1,0 +1,367 @@
+{
+  "comune": "Roma",
+  "protocollo": "v0.3.4",
+  "codificatore": "claude-opus-5-5",
+  "data": "2026-11-30",
+  "prelievi_aggiuntivi": 4,
+  "canali": {
+    "C1_sito": "bloccato",
+    "C2_video": "parziale",
+    "C4_allertamento": "parziale",
+    "C7_motore": "esplorato",
+    "note": "www.comune.roma.it: robots.txt risponde HTTP 500 (trattato come divieto) alla raccolta del 09/11, al tentativo del 19/11 e al mio del 20/11; nessuna pagina del sito comunale aperta. protezionecivilecomuneroma.it irraggiungibile (19/11). Il C1 del dossier contiene solo pagine di terzi (soprattutto Protezione Civile di Genzano di Roma, altro comune: ignorate). C2: il dossier ha scelto come canale ufficiale 'Musei in Comune Roma' (fuori tema); il canale 'Roma Capitale' compare solo dalla ricerca e la playlist 'Protezione Civile di Roma Capitale' (C7 q3) non è stata enumerata. Sistema di allertamento descritto da pagine di terzi (UNITALSI, Roma Tre, Sapienza, Camelot). Note non artefatti: avvisi di allerta (Allerta Aniene, allerte arancioni) e notizie di approvazione del piano; Linee guida CAA e 'Guida facile ai servizi socio-sanitari' del comune non riguardano la protezione civile. Revisione v0.3.4: un tentativo di prelievo della pagina degli opuscoli (IDS1321626) il 30/11 è stato BLOCCATO dallo strumento (robots.txt ancora HTTP 500), nessuna richiesta inviata. Nel dossier nessun audiovisivo del comune durante emergenze in corso (i servizi su Covid, caldo e incendi sono di testate terze o del Dipartimento); nessuna ordinanza e nessuna pagina del comune leggibile da cui ricavare link verso siti di altri enti."
+  },
+  "artefatti": [
+    {
+      "url": "https://www.comune.roma.it/web/it/informazione-di-servizio.page?contentId=IDS1321626",
+      "provenienza": "etichetta di pagina del comune raccolta dal dossier (risultati di ricerca); pagina non apribile (robots.txt HTTP 500)",
+      "canale": "C7",
+      "titolo": "Opuscoli della Protezione Civile di Roma Capitale (serie)",
+      "data": "",
+      "tipo": "opuscolo",
+      "autore": "comune",
+      "ente": "Roma Capitale",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "etichette di pagine del comune: 'Online tutti gli opuscoli e le video pillole della Protezione Civile di Roma Capitale'; 'Rischi e pericoli, i consigli della Protezione civile' (notizia conoscere-rischi-opuscoli-protezione-civile-roma-capitale)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Online tutti gli opuscoli e le video pillole della Protezione Civile di Roma Capitale»; «Rischi e pericoli, i consigli della Protezione civile»"
+    },
+    {
+      "url": "https://www.comune.roma.it/web/it/scheda-servizi.page?contentId=INF1176084&stem=protezione_civile",
+      "provenienza": "etichetta di pagina del comune (scheda servizi 'Pillole di protezione civile'), non apribile (robots.txt HTTP 500)",
+      "canale": "C7",
+      "titolo": "Video pillole di protezione civile (serie)",
+      "data": "",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Roma Capitale",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "etichetta del comune: 'Online tutti gli opuscoli e le video pillole della Protezione Civile'; scheda 'Pillole di protezione civile' nella sezione Protezione civile",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Pillole di protezione civile | Protezione civile | Sicurezza Urbana e Protezione Civile»"
+    },
+    {
+      "url": "https://www.comune.roma.it/web/it/informazione-di-servizio.page?contentId=IDS1099218",
+      "provenienza": "etichetta di pagina del comune raccolta dal dossier, non apribile (robots.txt HTTP 500)",
+      "canale": "C7",
+      "titolo": "Cosa sapere e cosa fare durante i periodi di forte pioggia",
+      "data": "",
+      "tipo": "pagina_web",
+      "autore": "comune",
+      "ente": "Roma Capitale",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "il titolo dichiara indicazioni di comportamento ('cosa fare') per il rischio meteo-idrogeologico",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "bloccata_da_noi",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«Cosa sapere e cosa fare durante i periodi di forte pioggia»"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=LBvarYDGdZw",
+      "provenienza": "C2, canale YouTube 'Roma Capitale' (da ricerca)",
+      "canale": "C2",
+      "titolo": "Punto Lis / Punto Lis Protezione Civile del 27 marzo 2016 / Punti LIS Madre Teresa Calcutta",
+      "data": "2016-03-21/2016-09-01",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Roma Capitale",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "si",
+      "motivo_soglia": "video informativi della Protezione Civile di Roma Capitale che segnalano ai cittadini le postazioni LIS (canale di assistenza per persone sorde segnanti) nei grandi eventi; il primo trasmesso nelle stazioni della metropolitana; equiparato a tutorial su canale bidirezionale (v0.3.2 n.5)",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 3,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "«la Protezione Civile di Roma Capitale ha inaugurato una postazione L.I.S. ... realizzato un video informativo che è stato trasmesso ... in tutte le stazioni della metropolitana»"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=hUSuxU9NXm0",
+      "provenienza": "C2, canale YouTube 'Roma Capitale' (da ricerca)",
+      "canale": "C2",
+      "titolo": "Piano di Protezione Civile di Roma Capitale",
+      "data": "2021-12-20",
+      "tipo": "video",
+      "autore": "comune",
+      "ente": "Roma Capitale",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "cittadinanza",
+      "sopra_soglia": "no",
+      "motivo_soglia": "funzione non accertabile: video di 3 min senza descrizione, YouTube non raggiungibile; dal titolo può essere presentazione del piano (non artefatto) o divulgazione",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "non_accertato",
+      "sottotitoli_traccia": "no",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "non_accertato",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "non_accertato",
+      "orientamento": [],
+      "evidenza": "titolo «Piano di Protezione Civile di Roma Capitale», descrizione vuota"
+    },
+    {
+      "url": "https://www.marcoaurelio.comune.roma.it/web/guest/w/roma-capitale-pillole-formative-sull-uso-della-lingua-dei-segni-italiana-lis-",
+      "provenienza": "seme del dossier (portale formativo del personale di Roma Capitale)",
+      "canale": "C1",
+      "titolo": "Roma Capitale: Pillole formative sull'uso della Lingua dei Segni Italiana (LIS)",
+      "data": "2024-02-22",
+      "tipo": "altro",
+      "autore": "comune",
+      "ente": "Roma Capitale",
+      "delega": "n/a",
+      "emergenza_sanitaria": false,
+      "comunicazione_di_crisi": false,
+      "destinatario": "altro",
+      "sopra_soglia": "no",
+      "motivo_soglia": "corso e-learning per il personale (accoglienza del pubblico e gestione delle emergenze), non per i cittadini",
+      "noto_da_resoconto": false,
+      "raggiungibilita": "verificata",
+      "contesto_trasparenza": false,
+      "n_elementi": 1,
+      "dichiarazione_accessibilita": "no",
+      "fmt_lis": "non_accertato",
+      "fmt_sottotitoli": "n/a",
+      "sottotitoli_traccia": "n/a",
+      "fmt_easy_to_read": "non_accertato",
+      "fmt_caa": "non_accertato",
+      "fmt_braille_audio": "non_accertato",
+      "fmt_audiodescrizione": "n/a",
+      "fmt_lingua_straniera": [],
+      "testo_estraibile": "n/a",
+      "info_solo_visiva": "non_accertato",
+      "disabilita_nominata": "si",
+      "orientamento": [],
+      "evidenza": "«4 moduli formativi offre le prime nozioni di LIS e un vademecum delle frasi più utili per agevolare la comunicazione con le persone sorde»"
+    }
+  ],
+  "sistemi_allerta": [
+    {
+      "nome": "Piattaforma di comunicazione/avvisi di Protezione Civile (SMS ed email geolocalizzati, campagna 'Roma ha un SMS per te')",
+      "url": "https://cloud.comunicazione.comune.roma.it/formProtezioneCivileRoma",
+      "canali": [
+        "sms",
+        "email"
+      ],
+      "direzione": "ente_cittadino",
+      "attenzione_mobilita": "non_accertato",
+      "attenzione_sensoriale": "no",
+      "evidenza": "«piattaforma di invio di posta elettronica e sms massivi, per informare la popolazione ... e per diffondere, in termini preventivi, i comportamenti di autoprotezione» (UNITALSI, 16/04/2025); «tramite SMS o email, secondo le preferenze indicate dall'utente» (Roma Tre). Nessuna dichiarazione per persone sorde o cieche nelle fonti viste; pagine del comune non apribili"
+    },
+    {
+      "nome": "Punti LIS della Protezione Civile nei grandi eventi",
+      "url": "https://www.youtube.com/watch?v=LBvarYDGdZw",
+      "canali": [
+        "postazione con interprete LIS"
+      ],
+      "direzione": "bidirezionale",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "si",
+      "evidenza": "«la Protezione Civile di Roma Capitale ha inaugurato una postazione L.I.S. (Lingua dei Segni Italiana)» (2016); limitato a singoli eventi, continuità non accertata"
+    },
+    {
+      "nome": "Chiamate di persone sorde tramite app Pedius (collaborazione dichiarata da Pedius)",
+      "url": "https://www.pedius.org/it/i-servizi-di-emergenza-per-le-persone-sorde-ai-tempi-del-covid-19/",
+      "canali": [
+        "app"
+      ],
+      "direzione": "bidirezionale",
+      "attenzione_mobilita": "no",
+      "attenzione_sensoriale": "non_accertato",
+      "evidenza": "«è arrivato alla collaborazione con la Protezione Civile di Roma Capitale» (Pedius, 2020): attestazione di terzi, contenuto e attualità non accertati; la notizia comunale 'Comunicazione fra persone udenti e persone sorde: attivo servizio web e app dedicata' non è apribile"
+    }
+  ],
+  "altri_enti_accessibili": [
+    {
+      "url": "https://www.youtube.com/watch?v=DbGSeVbDLCg",
+      "ente": "Dipartimento della Protezione Civile / Io non rischio (video in LIS con audiodescrizione; trovati dal motore, nessun link del comune accertato)",
+      "formato": "LIS, audiodescrizione"
+    },
+    {
+      "url": "https://www.protezionecivile.gov.it/it/notizia/il-glossario-della-protezione-civile-lis-una-prevenzione-inclusiva/",
+      "ente": "Dipartimento della Protezione Civile / Abili a proteggere (Glossario in LIS)",
+      "formato": "LIS"
+    }
+  ],
+  "da_verificare_umano": [
+    {
+      "dove": "https://www.comune.roma.it/web/it/protezione-civile.page",
+      "motivo": "intero sito comunale bloccato (robots.txt HTTP 500): sezione Protezione civile, 'Pillole di protezione civile' (INF1176084), opuscoli (IDS1321626, notizia conoscere-rischi-opuscoli), 'Cosa fare durante forte pioggia' (IDS1099218), 'Avvisi di Protezione Civile' (INF1296667), 'Emergenze' (numeri-utili-emergenze.page): aprire e verificare formati"
+    },
+    {
+      "dove": "https://www.comune.roma.it/web/it/notizia/comunicazione-udenti-sordi-servizio-web-app.page",
+      "motivo": "possibile canale bidirezionale per persone sorde; non apribile"
+    },
+    {
+      "dove": "https://www.comune.roma.it/web/it/informazione-di-servizio.page?contentId=IDS670664",
+      "motivo": "'Lingua dei segni, al via il servizio di interpretariato per gli eventi di Roma Capitale' e 'Roma Capitale in LIS' (NWS1029921): verificare se riguardano la protezione civile"
+    },
+    {
+      "dove": "https://www.youtube.com/playlist?list=PLzgfTNsC84ouDuLmlYmJzvSakQxARKBzg",
+      "motivo": "playlist 'Protezione Civile di Roma Capitale' non enumerata dal dossier: probabile sede delle video pillole; verificare LIS e sottotitoli"
+    },
+    {
+      "dove": "https://www.youtube.com/watch?v=LBvarYDGdZw",
+      "motivo": "verificare se i video 'Punto Lis' sono in LIS e se sottotitolati"
+    },
+    {
+      "dove": "https://www.youtube.com/watch?v=hUSuxU9NXm0",
+      "motivo": "stabilire la funzione del video 'Piano di Protezione Civile di Roma Capitale'"
+    },
+    {
+      "dove": "https://www.comune.roma.it/web/it/protezione-civile.page (e albo pretorio / ordinanze del comune)",
+      "motivo": "v0.3.4-3 e v0.3.4-7: con il sito bloccato non è stato possibile cercare i link del comune a siti di altri enti (portale di allerta regionale, Io non rischio, IT-alert) né le ordinanze con prescrizioni in emergenza (caldo, incendi, aria, arbovirosi): da verificare"
+    }
+  ],
+  "esito": "E1_sopra_soglia",
+  "esito_precedente": "E1_sopra_soglia",
+  "motivazione_esito": "Sopra soglia per attestazione: tre materiali del comune noti da etichette di sue pagine bloccate da robots.txt (opuscoli, video pillole, 'cosa fare durante forte pioggia'), trattati come 'attestato ma bloccato', più la serie di 3 video 'Punto LIS' sul canale YouTube Roma Capitale: quattro artefatti sopra soglia, due sotto. Nessun formato accessibile accertato: i formati dei materiali principali restano non_accertato perché il sito non è apribile per un limite nostro (robots.txt ancora HTTP 500 il 30/11). Le regole v0.3.4 non hanno prodotto variazioni: nessun audiovisivo di crisi o Covid del comune, nessuna ordinanza e nessun link del comune verso altri enti ricavabili dal dossier.",
+  "dubbi": [
+    {
+      "caso": "Le etichette delle pagine bloccate vengono dai titoli dei risultati di ricerca e dai link raccolti dal dossier, non da una pagina del comune che io abbia visto linkare il materiale.",
+      "frase_del_brief_insufficiente": "Se una pagina del comune linka un materiale che noi non possiamo aprire (robots.txt, 403), e l'etichetta o il contesto ne dicono la funzione, trattalo come il materiale noto da resoconto"
+    },
+    {
+      "caso": "Video 'Punto LIS': informano su una postazione di assistenza in LIS durante grandi eventi; incerto se siano tutorial su un canale bidirezionale (sopra soglia) o notizie su eventi (non artefatti).",
+      "frase_del_brief_insufficiente": "Un tutorial che spiega ai cittadini come usare un canale bidirezionale vale come un tutorial su un sistema di allerta. / notizie su eventi, convegni, esercitazioni"
+    },
+    {
+      "caso": "Il dossier indica come unico canale ufficiale 'Musei in Comune Roma'; il canale 'Roma Capitale' e la playlist 'Protezione Civile di Roma Capitale' esistono ma non sono stati enumerati: non è un'assenza.",
+      "frase_del_brief_insufficiente": "Se il dossier dice che nessun canale è stato trovato ma tu ne vedi uno linkato dal sito, scrivilo in dubbi: non è un'assenza."
+    },
+    {
+      "caso": "Collaborazione Pedius-Protezione Civile di Roma Capitale per chiamate di persone sorde attestata solo da Pedius (2020): dichiarazione del fornitore, non del comune.",
+      "frase_del_brief_insufficiente": "attenzione_sensoriale si giudica per entrambi, sempre solo se il canale è dichiarato per persone sorde o cieche"
+    }
+  ],
+  "revisione_di": "v0.3.3",
+  "modifiche_revisione": [
+    {
+      "regola": "v0.3.4-1, v0.3.4-2",
+      "che_cosa": "cercati nel dossier audiovisivi del comune durante emergenze in corso, anche notiziari e punti stampa",
+      "effetto": "nessuno: i video Roma Capitale sono i 3 'Punto LIS' e il video sul piano; i servizi su Covid, caldo e incendi sono di testate terze, del Dipartimento o dell'ENS"
+    },
+    {
+      "regola": "v0.3.4-3",
+      "che_cosa": "link del comune verso siti o raccolte di altri enti",
+      "effetto": "nessun artefatto: nessuna pagina del comune leggibile (robots.txt HTTP 500); Io non rischio e Glossario LIS restano in altri_enti_accessibili; voce aggiunta in da_verificare_umano"
+    },
+    {
+      "regola": "v0.3.4-4, v0.3.4-7",
+      "che_cosa": "ordinanze e misure di episodio per l'aria nel dossier e nell'archivio",
+      "effetto": "nessuna trovata; voce aggiunta in da_verificare_umano"
+    },
+    {
+      "regola": "v0.3.4-5",
+      "che_cosa": "fmt_audiodescrizione aggiunto a tutti gli artefatti; nessun formato dichiarato dall'autore nelle etichette viste",
+      "effetto": "non_accertato per i 3 artefatti video, n/a per gli altri 3"
+    },
+    {
+      "regola": "v0.3.4-6, v0.3.4-8, v0.3.4-9",
+      "che_cosa": "ricontrollati",
+      "effetto": "nessuna variazione"
+    },
+    {
+      "regola": "correzione decisa (brief di revisione)",
+      "che_cosa": "artefatti[1] 'Video pillole di protezione civile': sottotitoli_traccia = non_accertato, fuori schema",
+      "effetto": "sottotitoli_traccia = n/a (la serie non è stata enumerata, non esiste un dato di traccia dall'API); fmt_sottotitoli resta non_accertato"
+    },
+    {
+      "regola": "rete",
+      "che_cosa": "1 tentativo di prelievo, bloccato dallo strumento senza richieste",
+      "effetto": "prelievi_aggiuntivi da 3 a 4"
+    }
+  ],
+  "errori_segnalati": [
+    {
+      "dove": "artefatti[1] 'Video pillole di protezione civile', campo sottotitoli_traccia",
+      "che_cosa": "valore 'non_accertato' fuori schema (si|no|n/a); corretto in n/a come deciso nel brief di revisione"
+    },
+    {
+      "dove": "artefatti[5] 'Pillole formative sull'uso della LIS'",
+      "che_cosa": "disabilita_nominata = si con orientamento vuoto, mentre il brief vuole la lista vuota solo se la disabilità non è nominata. Non corretto (artefatto sotto soglia, giudizio non toccato dalle regole nuove), segnalato"
+    }
+  ]
+}
