@@ -5,8 +5,22 @@ capoluogo** italiani rispetto alle *Indicazioni operative del Capo Dipartimento 
 Protezione Civile per la pianificazione degli interventi di protezione civile a favore di
 persone con specifiche necessità* (10 marzo 2025, G.U. n. 68 del 22 marzo 2025).
 
-**Stato: Fase 1 chiusa.** 109 comuni su 109, codebook v1.24, QA a 0 errori.
-Che cosa resta e perché: **`RUNBOOK.md`**, da leggere per primo.
+**Stato al 01/12/2026:**
+- **Fase 1 chiusa** (109 su 109, QA a 0 errori).
+- **Materiali comunicativi (domanda 3) chiusi**: `pilota/`, fuso in `master` il 01/12.
+- **Fase 2** (misure di inclusione nei piani) da completare per censimento, dal 02/12.
+
+**Da leggere per primi, in quest'ordine:**
+1. **`consegne/PIANO_DI_LAVORO.md`**: che cosa manca per chiudere il paper, con le decisioni
+   dell'utente;
+2. i file in **`consegne/`**: una consegna per sessione, ciascuna con il proprio stato e la data.
+
+`RUNBOOK.md` è fermo al 30/10.
+
+**Chi lavora in parallelo** (per esempio il coautore con un altro Claude):
+- scrive la propria consegna in `consegne/`, con «stato al GG/MM» in testa, e non tocca quelle degli
+  altri;
+- committa per percorso, mai con `git add -A`.
 
 ---
 
@@ -66,7 +80,10 @@ Tutti gli script si eseguono con `python -I`.
 | `RISULTATI_fase1.md` | l'analisi distesa · `SINTESI_esecutiva.md` la sintesi |
 | `log/arbitraggio.md` | i verbali delle decisioni: perché un caso è stato deciso così |
 | `log/statistiche.md`, `log/coerenza.md`, `log/raggiungibilita.md` | **generati**, non si modificano a mano |
-| `RUNBOOK.md` | che cosa resta da fare |
+| `consegne/PIANO_DI_LAVORO.md` | **che cosa resta da fare**, aggiornato |
+| `pilota/` | **domanda 3, materiali comunicativi e formati accessibili.** Dati in `pilota/materiali_v034/`, risultati in `pilota/RISULTATI_materiali_v034.md` (generato), guida in `consegne/sessione_analisi_clone.md` |
+| `FASE2_codebook_bozza.md`, `fase2/` | Fase 2: lo strumento (codebook v0.7) e le codifiche dei piani |
+| `RUNBOOK.md` | storico, fermo al 30/10 |
 
 `piani/`, `materiali/` e `snapshot/` contengono i documenti scaricati e **non stanno su
 GitHub** (si rigenerano con `scripts/scarica.py`). Ne sono versionati solo gli indici —
