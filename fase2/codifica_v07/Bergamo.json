@@ -1,0 +1,106 @@
+{
+  "comune": "Bergamo",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-02",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_parziale",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Regola 6.6a: contenuti del piano = 0 (nessuna accessibilita' del documento ne' pubblicazione accessibile; i riscontri di 'accessibilita' sono viari o il nome della funzione 'Accessibilita e Mobilita', 7.2 e 7.3-bis); informazioni alla popolazione = 1 (la modalita' easy to read e' nominata per le persone con disabilita' intellettiva). Un oggetto 0 e l'altro >= 1 vale 1. Anche a p. 68 il gruppo ('specifiche necessita' assistenziali') e' nominato fra i destinatari di canali informativi, in registro deontico ('dovranno essere predisposti'). Test D fallisce ('e' opportuno utilizzare'), quindi non 2.",
+      "citazioni": [
+        {"pagina": 74, "testo": "Per comunicare con la popolazione è opportuno utili zzare una modalità di comunicazione delle informazioni così detta “easy to read”, ossia tale da consentire a tutti, ma in modo particolare alle persone con disabilità intellettiva, di aver access o alle informazioni e quindi di imparare, partecipare alla società, conoscere i propri diritti e difenderli, fare le proprie scelte."},
+        {"pagina": 68, "testo": "In parti colare, dovranno essere predisposti canali e contenuti informativi rivolti: o a tutta la popolazione via media (radio, televisio ni, giornali); o a tutta la popolazione tramite le risorse comunali (call-center, numero verde per emergenze, sito web, sportello in Comune, …); o alle scuole (Istituti Comprensivi Scolastici e/o s ingole scuole); o ad eventuali soggetti con specifiche necessità ass istenziali che risultano in qualche modo coinvolte nell’emergenza"}
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": "nr",
+      "motivo": "R11 e 6.2: la Relazione rinvia le azioni di ciascun componente dell'UCL nel COC agli Allegati VI-XIV (procedura generale e scenari di rischio), che non sono nel corpus e il cui titolo copre le misure di tutela della popolazione. Nella Relazione le persone con specifiche necessita' non sono nominate in nessuna misura di tutela.",
+      "citazioni": []
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": "nr",
+      "motivo": "R11 e 6.2: le aree e strutture di accoglienza/ricovero sono descritte negli Allegati Va e Vb (carta e schede di dettaglio delle aree e strutture di emergenza), non nel corpus. La Relazione ne descrive solo i criteri generali, senza nominare le persone con specifiche necessita'.",
+      "citazioni": []
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 0,
+      "motivo": "Sonda esaustiva sui 10 termini senza riscontri pertinenti ('ossigeno' e' la combustione degli incendi, p. 29); nessun allegato nominato ha un titolo che copra la continuita' terapeutica. Piano letto, nulla per questa popolazione ne' gruppo nominato in relazione al requisito. Confidenza bassa per il corpus parziale.",
+      "citazioni": []
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 0,
+      "motivo": "Nessun coordinamento locale per le specifiche necessita'. La Funzione 'Sanita' e Assistenza Sociale' del COC (raccordo con il Servizio Sanitario Regionale) non ha alcun compito pertinente per questa popolazione (6.6d): vale 0. Sul COC/UCL la composizione e' nella Relazione.",
+      "citazioni": []
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "I 12 riscontri di 'prossimita'' sono geografici o geologici (7.2: svincoli, torrenti, sedi del COC); nessuna rete di supporto per persone con specifiche necessita'.",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 0,
+      "motivo": "La funzione Assistenza alla popolazione raccoglie dati sulla 'popolazione che necessita di assistenza' in modo generico: non nomina le persone con specifiche necessita' (Test A fallisce, 6.1), quindi misura generica. 'privacy', 'garante', 'forma aggregata' e 'registro' sono falsi positivi (7.2).",
+      "citazioni": []
+    },
+    "req_censimento_risorse": {
+      "codice": "nr",
+      "motivo": "R11 e 6.2: l'elenco delle risorse disponibili e' rinviato all'Allegato XVII (Rubrica Risorse) e le schede delle strutture all'Allegato Vb, non nel corpus. Nella Relazione compaiono solo criteri generici di aree e strutture di accoglienza (alberghi, campeggi, scuole), non le tre categorie del 2.3.",
+      "citazioni": []
+    },
+    "req_informazione_sul_piano": {
+      "codice": 0,
+      "motivo": "Informazione preventiva e canali (sito web, numero verde, sportello) sono generici e non nominano le persone con specifiche necessita' ne' la pubblicazione accessibile del piano (Test A fallisce, 6.1). Elenco di canali senza chi li attiva.",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "Il gruppo (persone con disabilita' intellettiva) e' nominato come destinatario di un formato di comunicazione in emergenza, nella tabella dei messaggi alla popolazione. Test D fallisce: 'e' opportuno utilizzare' e' registro di indirizzo, e manca la procedura per quel gruppo (Test C). Nessun documento specifico per questa popolazione. Nomina, non provvede. Il gruppo e' nominato come destinatario di canali e contenuti anche a p. 68 ('soggetti con specifiche necessita' assistenziali'), ma in registro deontico ('dovranno essere predisposti') e senza canale specifico.",
+      "citazioni": [
+        {"pagina": 74, "testo": "Per comunicare con la popolazione è opportuno utili zzare una modalità di comunicazione delle informazioni così detta “easy to read”, ossia tale da consentire a tutti, ma in modo particolare alle persone con disabilità intellettiva, di aver access o alle informazioni"},
+        {"pagina": 68, "testo": "dovranno essere predisposti canali e contenuti informativi rivolti: o a tutta la popolazione via media (radio, televisio ni, giornali); o a tutta la popolazione tramite le risorse comunali (call-center, numero verde per emergenze, sito web, sportello in Comune, …); o alle scuole (Istituti Comprensivi Scolastici e/o s ingole scuole); o ad eventuali soggetti con specifiche necessità ass istenziali che risultano in qualche modo coinvolte nell’emergenza"}
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "La riflessione sulle esercitazioni (p. 91) e' generica; nessun riferimento alla disabilita' ne' a persone con specifiche necessita' o rappresentanti. Test A fallisce, 0. 'formazione' ricorre in sensi geografici o storici (7.2).",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": "nr",
+      "motivo": "R11 e 6.2: le azioni della Funzione Sanita' e Assistenza Sociale e degli altri componenti nel COC sono rinviate agli Allegati VI-XIV, non nel corpus. Nella Relazione 'presidio' e' di monitoraggio e il Posto Medico Avanzato e' una misura sanitaria generica (p. 52).",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "La parola caregiver non compare; nessuna misura per chi assiste la persona. Sonda sul testo completo senza riscontri.",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 1,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "previsto_futuro",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": 0,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 1,
+    "tipo_sanitaria": 0
+  },
+  "confidenza": "bassa",
+  "da_riaprire": ["ob_applicabilita_misure", "ob_sistemazione_alloggiativa", "req_censimento_risorse", "req_valutazione_necessita"],
+  "ostacoli_tecnici": "Corpus parziale: solo la Relazione (100 pagine, giugno 2025); gli Allegati I-XVII, citati dalla Relazione come portatori di procedure, schede di aree e rubrica risorse, non sono nel corpus.",
+  "note": "Letto il dossier per intero e, con la ricerca sul testo completo, i passi su disabilita', specifiche necessita', popolazione vulnerabile, anziani, easy to read, funzioni di supporto, informazione preventiva ed esercitazioni, e l'elenco degli allegati. Il piano e' la Relazione del giugno 2025; gli allegati non acquisiti sono nominati dalla Relazione (p. 62: Allegato XVII; p. 65: Allegati Va e Vb; p. 76-87: Allegati VI-XIV), da cui i nr. Gli zeri sono un minimo dichiarato per il corpus parziale. La parola 'disabilita'' compare solo nella premessa antidiscriminatoria (p. 2) e nel passo easy to read (p. 74); 'anziani' non compare. 'popolazione vulnerabile' (p. 19) designa i luoghi di concentrazione di popolazione, non una misura. fmt_easy_to_read previsto_futuro perche' 'e' opportuno utilizzare' e' registro di indirizzo (R9); il formato non e' riscontrato attuato. Componenti del decreto: solo il servizio sanitario (raccordo con il SSR) e' nominato nella funzione Sanita' e Assistenza Sociale. Il piano e' posteriore alle Indicazioni del 10/03/2025 e le cita come norma in elenco (p. 96, 'Indicazioni operative per la pianificazione ... a favore di persone con specifiche necessita'') e come fonte dell'obiettivo generale della comunicazione in emergenza (p. 68), senza recepirne operativamente le misure. Correzione di lavoro: 'specifiche necessita'' compare a p. 68 (soggetti con specifiche necessita' assistenziali, destinatari di canali informativi), non 'zero volte'."
+}

@@ -1,0 +1,116 @@
+{
+  "comune": "Biella",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-02",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_parziale",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Regola 6.6a: contenuti del piano = 0 (nessuna accessibilita' del documento ne' formati; 'accessibilita' ai magazzini comunali e' logistica, 7.2); informazioni alla popolazione = 1 (persone sole, anziane o fragili nominate come destinatarie di comunicazione personalizzata, nel capitolo COVID). Un oggetto 0 e l'altro >= 1 vale 1. Test D fallisce ('Sara' compito del Sindaco', futuro senza termine) e manca la procedura (Test C).",
+      "citazioni": [
+        {"pagina": 26, "testo": "Sarà compito del Sindaco intercettare, con il suppo rto delle Politiche Sociali del Comune, le persone sole, anziane o appartenenti a categorie fr agili, studiando modalità personalizzate di comunicazione."}
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Quattro test superati: A (persone disabili o con ridotta capacita' motoria nominate come destinatarie, nello stesso passo della misura), B (Funzione 2 con responsabile di funzione; enti esterni nominati: Volontariato, CRI, ASL), C (catena di passi: verifica dell'elenco, allerta telefonica della popolazione, messa in sicurezza con l'aiuto di volontariato, CRI e ASL, verifica dei mezzi di soccorso), D (indicativo presente). Non 3: nessun termine, periodicita', indicatore o risorsa dedicata. Testo ripetuto per fasi e scenari (protocollo Augustus).",
+      "citazioni": [
+        {"pagina": 115, "testo": "FUNZIONE 2 SANITA’, ASS. SOCIALE E VETERINARIA - Si coordina con Prefettura e Strutture preposte, per le attività necessarie alla gestione dell’evento. - Verifica l’elenco delle persone con ridotta capacità motoria. - Allerta telefonicamente, se necessario, la popolazi one con ridotta capacità motoria, predisponendo qua nto necessario per la loro assistenza e/o messa in sicurezza."},
+        {"pagina": 121, "testo": "Predispone la messa in sicurezza delle persone disabili o con ridotta capacità motoria con l’aiuto del Volontariato, CRI e ASL. - Fornisce supporto alle squadre di volontari in collaborazione con le Forze dell’Ordine, CRI per l’assistenza e la messa in sicurezza delle persone disabili o con ridotta capacità motoria. - Verifica l’effettiva ed immediata disponibilità ai mezzi di soccorso al CCS."}
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Il gruppo (disabili) e' nominato in relazione a ricoveri e trasporto verso strutture sanitarie esterne, che sono posti letto sanitari e non sistemazione alloggiativa accessibile; le aree di accoglienza e le strutture ricettive sono descritte in modo generico. Test C fallisce per la sistemazione alloggiativa. Le risorse sono rinviate alla Parte D e al sistema METIS, non nel corpus (R11 non applicato perche' un riscontro >= 1 esiste).",
+      "citazioni": [
+        {"pagina": 107, "testo": "Mantiene i contatti con le strutture sanitarie esterne per eventuali ricoveri, comunicando le eventuali carenze a Regione, Provincia e Prefettura e specificando anche le esigenze di trasporto, con particolare riguardo ai disabili. - Valuta insieme al SOP/CCS l’eventuale disponibilità di posti letto presso le strutture sanitarie."}
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 2,
+      "motivo": "Quattro test superati sul black-out: A (pazienti in terapia con apparecchiature elettromedicali e salvavita nominati nel passo), B (Funzione 9, ruolo individuato; ASL, PAT e assistenti sociali, enti esterni), C (verifica della presenza, attuazione delle misure, raccordo con ASL: passi collegati con il mezzo), D (indicativo presente). Non 3: nessun termine, indicatore o risorsa dedicata; 'le misure per salvaguardare la loro incolumita'' non e' specificato (confidenza media). Un solo scenario.",
+      "citazioni": [
+        {"pagina": 102, "testo": "In caso di black-out elettrico, provvede alla verif ica della presenza sul territorio comunale della po polazione più a rischio (ad es. persone non autosufficienti, pazienti in terapia co n impiego di apparecchiature elettromedicali, pazie nti in terapia domiciliare che dipendono da apparecchiature salvavita, etc.) e attua le misure per salvaguardare la loro incolumità, raccordandosi anche con ASL e assistenti sociali."}
+      ]
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Nessun coordinamento locale costituito. Le Funzioni 2 (Sanita', ass. sociale e veterinaria) e 9 (Assistenza alla popolazione) del COC hanno compiti pertinenti per le persone con disabilita' e a rischio (6.6d), ma la composizione non e' dichiarata (nessuno 'siede' o e' convocato nella funzione: ASL, CRI e assistenti sociali compaiono come soggetti di raccordo): Test C fallisce, massimo 1. Componenti nominate: servizio sanitario (ASL), servizi sociali (assistenti sociali), volontariato (CRI, Volontariato): 3.",
+      "citazioni": [
+        {"pagina": 98, "testo": "FUNZIONE 9 ASSISTENZA ALLA POPOLAZIONE - Si coordina con Prefettura e Strutture preposte, per le attività necessarie alla gestione dell’evento. - Si coordina con la rispettiva Funzione di livello superiore per le eventuali richieste e necessità. - Provvede alla verifica della presenza sul territorio comunale della popolazione più a rischio (ad es. anziani, persone senza dimora o con problemi gravi di marginalità, disagio sociale e povertà, bambini molto piccoli, persone affette da malattie croniche, etc.) e attua le misure per salvaguardare la loro incolumità, raccordandosi anche con ASL e assistenti sociali."}
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "I 6 riscontri di 'prossimita'' sono 'in prossimita' di' infrastrutture o alberi (7.2); nessuna rete di supporto per le persone con specifiche necessita'.",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "Regola 6.6c: l'unico meccanismo e' un elenco delle persone con ridotta capacita' motoria (e informazioni sulla popolazione residente con ridotta capacita' motoria alle squadre di soccorso), senza conteggi aggregati ne' auto segnalazione: non e' il meccanismo del 2.2. Nomina il gruppo; reperto in note. I censimenti della popolazione nelle aree a rischio sono generici.",
+      "citazioni": [
+        {"pagina": 115, "testo": "Verifica l’elenco delle persone con ridotta capacità motoria."},
+        {"pagina": 165, "testo": "Fornisce informazioni utili sulla popolazione res idente e con ridotta capacità motoria alle squadre di soccorso e gestione dell’emergenza."}
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": "nr",
+      "motivo": "R11 e 6.2: la Parte D del piano (Risorse: informazioni sulle risorse umane e strumentali, schede di dettaglio) e le schede sono contenute nel sistema informatizzato METIS, accessibile con credenziali agli Enti aventi diritto, non nel corpus. Nel corpus 'case di riposo' e 'strutture alberghiere' compaiono solo come utenze vulnerabili al black-out e come popolazione variabile.",
+      "citazioni": []
+    },
+    "req_informazione_sul_piano": {
+      "codice": 0,
+      "motivo": "L'informazione alla popolazione (norme di comportamento, schede, canali del Comune) e' generica: non nomina le persone con specifiche necessita' ne' la pubblicazione accessibile del piano (Test A fallisce, 6.1). Elenco di canali senza chi li attiva.",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "Il gruppo (persone sole, anziane o fragili) e' nominato come destinatario di modalita' di comunicazione personalizzate, ma in futuro senza termine (Test D) e senza canale ne' procedura (Test C); nessun documento specifico di comunicazione per questa popolazione. Nomina, non provvede.",
+      "citazioni": [
+        {"pagina": 26, "testo": "Sarà compito del Sindaco intercettare, con il suppo rto delle Politiche Sociali del Comune, le persone sole, anziane o appartenenti a categorie fr agili, studiando modalità personalizzate di comunicazione."}
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "Formazione ed esercitazioni compaiono solo come aggiornamento del piano con semplici esercitazioni (p. 41), senza riferimento a disabilita' o persone con specifiche necessita' (Test A fallisce); gli altri riscontri di 'formazione' sono meteorologici o dell'uso delle sale (7.2).",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "La scheda SVEI e' citata nel capitolo COVID come riferimento per la valutazione delle esigenze immediate nella Funzione 2, in registro deontico ('occorre fare riferimento') e senza nominare le persone con specifiche necessita' ne' presidi nelle aree di emergenza: Test A fallisce e Test D fallisce, e la citazione della SVEI non basta (7.1); R9 nel dubbio fra 0 e 1. 'presidio' e' di viabilita' o territoriale (7.2).",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "La parola caregiver non compare; nessuna misura per chi assiste la persona; gli assistenti sociali sono operatori professionali, non caregiver (5.3-ter).",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": 2,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 0,
+    "tipo_sanitaria": 2
+  },
+  "confidenza": "media",
+  "da_riaprire": ["req_censimento_risorse", "ob_sistemazione_alloggiativa"],
+  "ostacoli_tecnici": "Il sistema informatizzato METIS (Parti D, E e F del piano: schede di risorse, schede di scenario e modulistica) e' accessibile solo con credenziali e non e' nel corpus.",
+  "note": "Letto il dossier per intero e, con la ricerca sul testo completo (179 pagine), le funzioni 2 e 9 nelle procedure per fase e scenario, il capitolo COVID (p. 26), SVEI, METIS, formati e lingue. Il corpus e' il Piano intercomunale di protezione civile della Citta' di Biella e comuni in convenzione, aggiornamento ottobre 2020 (antecedente alle Indicazioni 2025, che non cita). Il documento dichiara che risorse (Parte D), scenari con schede (Parte E) e modulistica (Parte F) stanno in METIS: le procedure per fase e funzione sono pero' nel testo letto. Reperto: elenco delle persone con ridotta capacita' motoria tenuto/verificato dal Comune (p. 115), non e' un conteggio aggregato (6.6c). Lessico datato: 'inabili' (p. 133) e 'persone inabilitate' (p. 175). tipo_motoria 2 e tipo_sanitaria 2 (messa in sicurezza di disabili con ridotta capacita' motoria; black-out con apparecchiature elettromedicali e salvavita); intellettiva, uditiva e visiva 0 (nessun riscontro). Falsi positivi scartati: 'pittogrammi' e 'simboli' (ADR e sostanze chimiche, p. 125 e 171), 'sirena' (stabilimento, p. 176), 'prossimita' geografica. Il piano non ha misure su lingue, LIS o altri formati."
+}

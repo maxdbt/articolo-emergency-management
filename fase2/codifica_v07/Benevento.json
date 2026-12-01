@@ -1,0 +1,118 @@
+{
+  "comune": "Benevento",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-02",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Regola 6.6a: contenuti del piano = 0 (nessun formato, nessuna accessibilita' del documento; i riscontri di 'accessibilita' e 'linguaggio semplice' sono viari o software, 7.2); informazioni alla popolazione = 1 (informazione mirata alle persone a rischio, solo per il rischio caldo, senza accessibilita' di formato). Un oggetto 0 e l'altro >= 1 vale 1. Test D passa (infinito di lista) ma manca il Test B (soggetto collettivo) e C.",
+      "citazioni": [
+        {"pagina": 238, "testo": "Mantenere i contatti con l’ASL per identif icare e censire le persone a rischio (anagrafe delle fragilità), ed attivare la loro informazione circa il possibile rischio di arrivo di ondate di calore, indicando i rimedi preventivi raccomandati."}
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 1,
+      "motivo": "Test A passa (disabili, inabili e non autosufficienti nominati nello stesso passo della misura) ma il Test B fallisce: la Funzione 2 non ha un responsabile individuato (p. 182: 'l'amministrazione comunale provvederà ad individuare le figure'), e il Test C e' debole (compito di una riga in tabella di funzione, 'provvede al loro aiuto' senza come). Testo di template Augustus. Nomina il gruppo, non provvede in modo operativo.",
+      "citazioni": [
+        {"pagina": 179, "testo": "Controlla le possibilità di ricovero della popolazione eventualmente da evacuare, e specificando anche le esigenze di trasporto, con particolare riguardo ai disabili F.2 - SANITÀ, ASSISTENZA SOCIALE E VETERINARIA Preallarme AZIONE 1. Verifica la presenza di inabili e persone non autosufficienti che vivono nel Comune e che necessitano di aiuto 2. Si informa presso gli ospedali e le altre strutture ricettive per avere la situazione delle disponibilità di posti letto 3. Verifica la presenza di inabili tra la popolazione colpita e provvede al loro aiuto"},
+        {"pagina": 182, "testo": "Coordina i soccorsi alle categorie deboli"}
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Il gruppo (disabili) e' nominato in relazione al ricovero e al trasporto, ma e' un controllo delle possibilita' di ricovero con 'particolare riguardo ai disabili', senza strutture accessibili ne' procedura: Test C fallisce e il Test B anche (funzione senza referente individuato). Nomina e non provvede.",
+      "citazioni": [
+        {"pagina": 179, "testo": "Controlla le possibilità di ricovero della popolazione eventualmente da evacuare, e specificando anche le esigenze di trasporto, con particolare riguardo ai disabili"}
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 2,
+      "motivo": "Quattro test superati sul black out programmato: A (persone che necessitano di apparecchiature elettriche per la sopravvivenza), B (il Sindaco, ruolo individuato, e la Societa' Elettrica, ente esterno), C (due passi collegati: richiesta alla societa' di pianificare l'interruzione, poi reperimento di generatori presso volontariato o ditte), D (indicativo presente). Non 3: nessun termine, periodicita' o indicatore. Limitato a un solo scenario (black out).",
+      "citazioni": [
+        {"pagina": 236, "testo": "Nel caso del black -out programmato, i l Sindaco richiede alla Società Elettrica, gestore della fonte energetica, di pianificare l'interruzione dell'erogazione dell'energia elettrica in modo da salvaguardare i luoghi vulnerabili (strutture sanitarie e socio -assistenziali, uffici pubblici, ecc.) o luoghi in cui dimorino persone che necessitano di apparecchiature elettriche per la sopravvivenza. Qualora anche i punti sensibili fossero coinvolti dalla mancata erogazione della corrente elettrica, si reperiranno alcuni generatori elettrici presso le organizzazioni di volontariato o c/o ditte del territorio."},
+        {"pagina": 114, "testo": "edifici privati dove le persone necessitano di attrezzature elettriche per curare particolari patologie, ecc.)"}
+      ]
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Nessun coordinamento locale costituito; la Funzione 2 (Sanita', assistenza sociale e veterinaria) del COC ha compiti pertinenti per inabili e non autosufficienti, quindi 1 (6.6d). Composizione non dichiarata: Test C fallisce, massimo 1. Componenti nominate come parte della funzione: ASL e volontariato socioassistenziale (2).",
+      "citazioni": [
+        {"pagina": 203, "testo": "Allerta la A.S.L. e le associazioni di volontariato che si occupano di assistenza sociale"},
+        {"pagina": 179, "testo": "Verifica la presenza di inabili e persone non autosufficienti che vivono nel Comune e che necessitano di aiuto"}
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "Sonda esaustiva sul termine: gli 8 riscontri di 'prossimita'' sono geografici o geologici (7.2: buffer stradali, sirena in prossimita' della casa di guardia, stabilimento RIR). Nessuna rete di supporto per le persone con specifiche necessita'.",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "Regola 6.6c: l'unico meccanismo di individuazione e' un elenco/censimento nominativo in fase di pianificazione (elenchi della popolazione anziana e dei portatori di handicap; censimento delle persone non autosufficienti; anagrafe delle fragilita'), non conforme al 2.2; nessun conteggio aggregato ne' auto segnalazione. Nomina il gruppo, non ha il meccanismo prescritto. Reperto in note.",
+      "citazioni": [
+        {"pagina": 160, "testo": "formare elenchi della popolazione anziana e dei portatori di handicap"},
+        {"pagina": 165, "testo": "l'aggiornamento periodico in collaborazione con gli Uffici competenti dell'Amministrazione con particolare attenzione al censimento delle persone anziane, ai portatori di handicap, alle persone non autosufficienti (dializzati, cardiopatici, epilettici, asmatici, emofiliaci) in collaborazione con la Funzione 2 e 3"}
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 0,
+      "motivo": "Sonda esaustiva: case di riposo e campeggi compaiono solo come utenze da alimentare con generatori o come ricettivita' generica per i 'senza tetto'; nessuna delle tre categorie del 2.3 (strutture a elevata intensita' di sostegno, alloggi senza barriere, mezzi accessibili) riferita alle persone con specifiche necessita'. Misura generica: ricettivita' turistica da censire.",
+      "citazioni": []
+    },
+    "req_informazione_sul_piano": {
+      "codice": 0,
+      "motivo": "La diffusione del piano alla cittadinanza (p. 252) e' generica e non nomina le persone con specifiche necessita' ne' formati accessibili; nessun riferimento alla pubblicazione accessibile. Test A fallisce, vale 0 (6.1); misura generica dichiarata.",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "Il gruppo (persone a rischio, anagrafe delle fragilita') e' nominato come destinatario di informazione solo nel rischio ondate di calore; nessun documento specifico di comunicazione, soggetto collettivo (Test B), nessun canale dedicato (Test C). Nomina, non provvede.",
+      "citazioni": [
+        {"pagina": 238, "testo": "Mantenere i contatti con l’ASL per identif icare e censire le persone a rischio (anagrafe delle fragilità), ed attivare la loro informazione circa il possibile rischio di arrivo di ondate di calore, indicando i rimedi preventivi raccomandati."}
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "Formazione e esercitazioni riguardano volontari, sindaco, tecnici e referenti di funzione (p. 204, 252); nessun riferimento alla disabilita', alle persone con specifiche necessita' o a loro rappresentanti. Test A fallisce, 0 (6.2); capitolo generico registrato nelle misure generiche.",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "Sonda esaustiva: 'presidio' e' territoriale o di monitoraggio, 'aree di accoglienza' sono aree logistiche; nessun presidio sociosanitario nelle aree di emergenza ne' SVEI. Il Posto Medico Avanzato e' una misura sanitaria generica.",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "La parola caregiver non compare e nessun passo prevede qualcosa per chi assiste la persona; sonda sul testo completo senza riscontri pertinenti.",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": 1,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 1,
+    "tipo_sanitaria": 2
+  },
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Letto il dossier per intero e, con la ricerca sul testo completo (295 pagine), i passi su inabili/non autosufficienti, ondate di calore, black out, elenchi e censimento, allegati. Il piano e' la Relazione Generale 2022 (aggiornamento del 24/10/2022), con tabelle di funzioni di supporto in stile Augustus. Gli allegati nominati (A.1-A.5 e oltre) riguardano dighe, impianto RIR e decreto di costituzione del COC: nessuno e' nominato come portatore di requisiti sulle persone con specifiche necessita', quindi nessun nr. Reperto: il piano prescrive elenchi/censimento nominativo di anziani e portatori di handicap in fase di pianificazione (non conforme al 2.2); lessico datato (portatori di handicap, handicappati, inabili, invalidi). tipo_motoria 1 (ridotta mobilita' e non autosufficienti nominati nel rischio caldo, senza misura propria), tipo_intellettiva 1 (autismo e Alzheimer solo nel questionario sulle persone scomparse, p. 231, e disturbi psichici nel rischio caldo), tipo_sanitaria 2 (procedura black out per apparecchiature elettriche). Falsi positivi scartati: 'linguaggio semplice' (software OpenQuake), 'sirena' (diga), 'visiva' (ricognizione visiva), 'ossigeno' (combustione). Piano precedente al decreto del 10/03/2025; zero pagine non estraibili."
+}
