@@ -1,0 +1,46 @@
+{
+  "comune": "Agrigento",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-02",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Nessuno dei due oggetti: ne' l'accessibilita' dei contenuti del piano ne' le informazioni alla popolazione nominano persone con specifiche necessita' come destinatarie (Test A fallito, §6.1); le sezioni di comunicazione sono generiche e valgono 0 per entrambi gli oggetti (§6.6a).", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo (handicap, gravi patologie, anziani, inabili, invalidi) e' nominato come destinatario di compiti delle funzioni di supporto, ma ciascun compito e' una riga di tabella di funzione senza procedura descritta: Test C fallito (§6.3, 'un compito enunciato in una riga dentro una tabella'). La scheda ondate di calore ha una catena di funzioni ma il destinatario e' 'soggetti/persone a rischio', senza nominare il gruppo nello stesso passo (Test A debole): R9, codice 1.", "citazioni": [
+      {"pagina": 28, "testo": "Acquisisce ed aggiorna con cadenza annuale, gli elenchi delle persone affette da handicap, gravi patologie, anziani privi di nucleo familiare predisponendo le relative procedure per l’assistenza e l’evacuazione."},
+      {"pagina": 65, "testo": "Verifica la presenza degli inabili nell’area a rischio e si assicura della messa in sicurezza."},
+      {"pagina": 24, "testo": "Particolare riguardo deve essere dato alle persone con ridotta autonomia (anziani, disabili, bambini)."}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Il gruppo e' nominato in relazione al ricovero (assistenza di invalidi e anziani nei centri di ricovero; trasferimento dei soggetti a rischio nei centri di accoglienza), ma non c'e' alcuna sistemazione adeguata alle specifiche necessita' (nessun alloggio accessibile, nessuna struttura per elevata intensita' di sostegno): nomina senza provvedere.", "citazioni": [
+      {"pagina": 41, "testo": "provvede al ricovero e all’assistenza degli invalidi e degli anziani."},
+      {"pagina": 74, "testo": "Dispone al bisogno, l’invio delle persone a rischio nei centri di accoglienza."}
+    ]},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Nessun passo su continuita' o ripristino di protocolli terapeutici/riabilitativi per le persone con specifiche necessita': 'farmaci' compare solo per le squadre sanitarie di manifestazioni e per consigli sul caldo (§6.2, sonda esaustiva sul termine).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "Esiste la Funzione 2 Sanita'-Assistenza sociale con compito pertinente al gruppo (elenchi e procedure per handicap e gravi patologie), e responsabili di ruolo nominati, ma non e' dichiarata composizione ne' procedura propria del coordinamento: Test C fallito, massimo 1 (§6.6d).", "citazioni": [
+      {"pagina": 28, "testo": "Elabora le procedure per il coordinamento delle varie componenti, istituzionali o appartenenti al volontariato, impegnate nel soccorso alla popolazione in emergenza."},
+      {"pagina": 28, "testo": "Acquisisce ed aggiorna con cadenza annuale, gli elenchi delle persone affette da handicap, gravi patologie, anziani privi di nucleo familiare predisponendo le relative procedure per l’assistenza e l’evacuazione."}
+    ]},
+    "req_reti_supporto": {"codice": 0, "motivo": "Nessuna rete di supporto/prossimita' in capo al Comune per le persone con specifiche necessita'; le 'reti di supporto sociale' riguardano il ripristino sociale post-evento dell'equipe psico-sociale e 'prossimita'' e' geografia (§7.2). Gruppo non nominato in relazione al requisito.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "L'unico meccanismo di individuazione e' un elenco nominativo (banca dati riservata di persone con handicap, gravi patologie) tenuto gia' in pianificazione, non conforme al §2.2; nessun conteggio aggregato ne' auto segnalazione: vale 1 (§6.6c). Reperto: dati nominativi in fase di pianificazione.", "citazioni": [
+      {"pagina": 32, "testo": "Predispone, ed aggiorna annualmente l’elenco delle persone con handicap, gravi patologie e anziani privi di nucleo familiare e predispone i protocolli di assistenza."},
+      {"pagina": 43, "testo": "Accede alla banca dati riservata contenente l’elenco delle persone residenti nell'area interessata dal fenomeno ed affette da handicap, gravi patologie e anziani privi di nucleo familiari"}
+    ]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Esistono inventari generici (strutture ricettive con numero di camere, case di cura come edifici sensibili) senza alcun riferimento ad accessibilita' o alle persone con specifiche necessita': Test A fallito, e un inventario non e' la ricognizione del §2.3.", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Incontri scolastici e segnaletica verticale delle aree di emergenza sono misure generiche, mai riferite a persone con specifiche necessita' (Test A); nessun riferimento ad accessibilita' della pubblicazione.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Sezione di comunicazione/informazione alla popolazione generica, che non nomina il gruppo come destinatario (Test A fallito, §6.6f); nessun documento specifico.", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Formazione e prove di evacuazione riguardano scuole e personale in generale, senza disabilita' ne' coinvolgimento di persone con specifiche necessita' o caregiver (Test A fallito).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Il 'presidio fisso di pronto soccorso' nei centri di ricovero e' un presidio sanitario generico, non un presidio di valutazione sistematica delle priorita' assistenziali, e non e' riferito al gruppo (Test A); R9 sul dubbio.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "'Caregiver' e 'assistenti personali' assenti; 'familiari' riguarda vittime e superstiti, non chi assiste persone con specifiche necessita'.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 5,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0, "tipo_intellettiva": 1, "tipo_sanitaria": 1},
+  "confidenza": "alta",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano 2022 (95 pagine, un file), anteriore alle Indicazioni 2025, lessico datato (invalidi, inabili, portatori di handicap). Letto dal dossier e con ricerche mirate (caregiver, familiari, handicap, inabili, ridotta autonomia, ondate di calore, funzione 2/9, lingue, sordi/ciechi): nessuna occorrenza per formati e caregiver. componenti_decreto_nominate=3: ASP (servizio sanitario), responsabile assistenza sociale del Settore Solidarieta' Sociale (servizi sociali), associazioni di volontariato sanitario/CRI; mancano associazioni di rappresentanza delle persone con disabilita' e MMG/PLS. tipo_intellettiva=1: nominati 'soggetti gia' sofferenti di disturbi mentali' con priorita' di supporto in forma 'verra' data' (futuro), senza misura; tipo_sanitaria=1: 'gravi patologie' nominate con elenco e protocolli non descritti. Reperto: elenco nominativo di persone con handicap in fase di pianificazione (non aperto, nessun contenuto citato). Scheda ondate di calore (pp. 70-74): catena Funzione 2/ASP/Funzione 3/Funzione 9 per 'persone a rischio', senza definire il gruppo: ho tenuto 1 su ob_applicabilita_misure. Allegati elenchi ditte/strutture ricettive e cartografia su dvd non portatori nominati di requisiti. Le pagine non intercettate dalla sonda (24) sono in gran parte cartografia/tabelle."
+}

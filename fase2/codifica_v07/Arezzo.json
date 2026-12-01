@@ -1,0 +1,45 @@
+{
+  "comune": "Arezzo",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-02",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_parziale",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Ne' l'accessibilita' dei contenuti del piano ne' le informazioni alla popolazione nominano persone con specifiche necessita' come destinatarie: la parte sesta descrive sito, app e campagne in modo generico, e il lessico dell'accessibilita' non compare mai (Test A fallito, §6.1; sonda esaustiva sul termine).", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo (persone disabili o non autosufficienti, con gravi invalidita', in terapia domiciliare) e' nominato come destinatario di assistenza nello scenario black-out, ma al deontico futuro ('si dovra' garantire'): Test D fallito, nomina senza provvedere. Le procedure per scenario stanno nell'Allegato D, fascicolo esterno non acquisito: il codice e' un minimo.", "citazioni": [
+      {"pagina": 148, "testo": "Si dovrà garantire l’assistenza alle persone disabili o non autosufficienti, nonché alle persone con gravi invalidità o pazienti in terapia domiciliare, anche per ricovero temporaneo in strutture idonee."},
+      {"pagina": 52, "testo": "Organizza interventi a tutela di categorie deboli in collaborazione con ASL, Servizi Sociali Comunali e Volontariato"}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Il ricovero temporaneo in strutture idonee per disabili e non autosufficienti e' nominato solo al deontico futuro, senza alcuna struttura o criterio di idoneita' individuato (nomina senza provvedere). Allegato D non acquisito: minimo.", "citazioni": [
+      {"pagina": 148, "testo": "Si dovrà garantire l’assistenza alle persone disabili o non autosufficienti, nonché alle persone con gravi invalidità o pazienti in terapia domiciliare, anche per ricovero temporaneo in strutture idonee."}
+    ]},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Lo scenario black-out nomina pazienti in terapia domiciliare e dispositivi elettromedicali con gruppi di continuita', ma al deontico futuro ('si dovra' garantire'): Test D fallito, nomina senza provvedere.", "citazioni": [
+      {"pagina": 148, "testo": "Si dovrà garantire l’assistenza di tipo domiciliare con distribuzione, ove necessario, di generi di prima necessità e la predisposizione di gruppi di continuità od elettrogeni per garantire l'utilizzo dei dispositivi elettromedicali."},
+      {"pagina": 145, "testo": "interruzione del funzionamento di apparecchiature mediche (es. ossigenoterapia)"}
+    ]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "La Funzione 2 Sanita' e veterinaria (responsabile di ruolo) organizza interventi per 'categorie deboli' con ASL, Servizi Sociali Comunali e Volontariato: composizione parziale e compito pertinente, ma il gruppo e' nominato con formula generica e non c'e' procedura (chi convoca, in quale fase): Test C fallito, massimo 1. La funzione e' dichiarata di sanita' pubblica e ambiente. Allegato D (organizzazione) non acquisito: minimo.", "citazioni": [
+      {"pagina": 52, "testo": "Organizza interventi a tutela di categorie deboli in collaborazione con ASL, Servizi Sociali Comunali e Volontariato"}
+    ]},
+    "req_reti_supporto": {"codice": "nr", "motivo": "R11, §6.2: il piano rinvia all'Allegato D (fascicolo esterno, non acquisito) 'azioni, procedure e organizzazione' per ogni scenario; titolo che copre l'organizzazione delle reti di supporto. Nel testo disponibile 'prossimita'' e' sempre geografia (§7.2) e nessuna rete e' nominata.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "La Funzione 9 tiene il quadro delle persone assistite per classi di eta', nuclei e particolari necessita' correlate a invalidita' o disabilita' (conteggio per categorie, non nominativo), ma e' una riga di descrizione di funzione, senza procedura, e riguarda le persone gia' assistite in emergenza, senza dati aggregati in pianificazione ne' auto segnalazione: Test C fallito, gruppo nominato.", "citazioni": [
+      {"pagina": 50, "testo": "tiene aggiornato il quadro delle persone che vengono assistite dividendole per classi di età, per numero di nuclei familiari ed in base a particolari necessità correlate ad invalidità o disabilità."}
+    ]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Il quadro degli edifici con capacita' di accoglienza e le case di riposo come strutture con soggetti fragili sono inventari generici, senza accessibilita' ne' le tre categorie del §2.3 e senza nominare il gruppo come destinatario (Test A fallito).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Sezione web, app 'Cittadino Informato', campagna 'Io non rischio' e scuole sono misure generiche, mai riferite a persone con specifiche necessita' (Test A); nessun cenno ad accessibilita' della pubblicazione.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "L'informazione alla popolazione (propedeutica, preventiva, in emergenza) e' descritta senza il gruppo come destinatario: Test A fallito (§6.6f), nessun documento specifico.", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Formazione del personale, sensibilizzazione nelle scuole ed esercitazioni con il volontariato non nominano disabilita' ne' persone con specifiche necessita' o caregiver (Test A fallito).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": "nr", "motivo": "R11, §6.2: le procedure operative per scenario sono nell'Allegato D (fascicolo esterno, non acquisito), il cui titolo copre azioni e procedure di emergenza; nel testo disponibile 'presidio' e' solo presidio territoriale o del COC e non ci sono presidi sociosanitari nelle aree.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "'Caregiver' assente; 'familiari' e 'nuclei familiari' sono dati anagrafici o rapporti di parentela di vittime e dispersi, non chi assiste persone con specifiche necessita'.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 6,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0, "tipo_intellettiva": 0, "tipo_sanitaria": 1},
+  "confidenza": "bassa",
+  "da_riaprire": ["ob_applicabilita_misure", "ob_sistemazione_alloggiativa", "req_coordinamento", "req_reti_supporto", "req_valutazione_necessita"],
+  "ostacoli_tecnici": "Allegato D (Azioni, procedure, organizzazione per scenario, fascicolo esterno), Allegato E e Allegato F nominati nell'indice ma non presenti fra i file acquisiti; il corpus e' il solo volume principale (156 pagine).",
+  "note": "Piano Rev. 2023 (156 pagine, un file), anteriore alle Indicazioni 2025, con lessico datato solo nell'elenco dei compiti del Sindaco ('portatori di handicap', p. 28, ripresa della norma). Letto dal dossier e con ricerche mirate (funzioni 2 e 9, categorie deboli, accessibilita', Cittadino Informato, elenco, familiari, Allegato D). Il piano rimanda a piu' riprese all'Allegato D per le azioni, procedure e organizzazione di ogni scenario (pp. 67, 92, 96, 100, 104, 105, 113, 118, 121, 124, 127, 130, 133, 136): per questo nr su reti di supporto e valutazione necessita' (zeri che sarebbero un limite nostro, R11), e codici 1 come minimo dichiarato su applicabilita', sistemazione e coordinamento. componenti_decreto_nominate=3: ASL, servizi sociali comunali, volontariato (p. 52); mancano associazioni di rappresentanza delle persone con disabilita' e MMG/PLS. 'Categorie deboli' (p. 52) non e' una formula del §6.1-bis e ho usato per il gruppo le formule piu' precise dello scenario black-out. tipo_sanitaria=1: elettromedicali e ossigenoterapia nominati con gruppi di continuita' al futuro deontico; nessun altro tipo identificabile ('disabili', 'fragili', 'categorie deboli' sono etichette larghe). Nessun formato accessibile: la parte sesta non nomina LIS, sottotitoli, CAA, easy-to-read, braille, lingue straniere, pittogrammi ne' segnali sonori. Misure generiche su 6 requisiti (coordinamento, dati sulla popolazione per frazione, edifici e capacita' di accoglienza, informazione e app, allertamento, formazione e esercitazioni con il volontariato). Nessun elenco nominativo ne' indirizzo citato."
+}

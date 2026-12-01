@@ -1,0 +1,40 @@
+{
+  "comune": "Alessandria",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-02",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_parziale",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Nessuno dei due oggetti nomina persone con specifiche necessita' come destinatarie: l'informazione alla popolazione e la divulgazione del piano sono generiche; 'accessibile in forma elettronica' e' il riassunto della direttiva sull'accesso all'informazione ambientale (Seveso), non una misura per il gruppo (Test A fallito, §6.1; §7.1).", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo e' nominato come destinatario di una misura di evacuazione ('disabili' nel piano idraulico) ma la proposizione e' una valutazione di possibilita' ('valuta la possibilita' di procedere') senza soggetto individuato ne' procedura (Test B e C falliti); nel piano industriale i provvedimenti specifici per le persone vulnerabili sono al condizionale ('dovrebbero'), Test D fallito.", "citazioni": [
+      {"pagina": 42, "testo": "valuta la possibilità di procedere all’ evacuazione di zone a rischio e in via prioritaria e preventiva all’allontanamento di disabili eventualmente residenti;"},
+      {"pagina": 22, "testo": "Eventuali luoghi di elevata concentrazione di persone vulnerabili dovrebbero essere presi in particolare considerazione per provvedimenti specifici, quali ad esempio le costruzioni di locali chiusi idonei al rifugio, formazione e addestramento del per sonale responsabile, evacuazione mirata, attrezzature di protezione individuale."}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 0, "motivo": "Le aree e i centri di assistenza della popolazione (alberghi, scuole, case di riposo) sono descritti per la popolazione in generale; nessun passo nomina persone con specifiche necessita' in relazione alla sistemazione alloggiativa (§6.1, §6.2). Le schede di censimento D/F non sono nel corpus ma coprono l'inventario delle strutture, non la sistemazione per il gruppo: non applico nr su questo obiettivo.", "citazioni": []},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Nessun passo su continuita' o ripristino di protocolli terapeutici/riabilitativi per il gruppo: 'farmaci' compare solo nell'elenco generico di attivita' della funzione sanita' (distribuzione di farmaci alle popolazioni colpite), senza il gruppo (Test A).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 0, "motivo": "La Funzione 2 Sanita', assistenza sociale e veterinaria e' l'ordinaria funzione Augustus, con attivita' generiche che non nominano il gruppo; nessun coordinamento locale e nessuna componente del §2.1.2 nominata come parte della funzione (§6.6d).", "citazioni": []},
+    "req_reti_supporto": {"codice": 0, "motivo": "'Prossimita'' e' sempre geografia (§7.2); nessuna rete di supporto per persone con specifiche necessita'.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Il piano nomina l'elenco delle persone disabili e dice che e' consultato solo in emergenza (coerente col §2.2 sul dato personale in fase emergenziale), ma il soggetto e' un nome collettivo ('Autorita' Competenti', Test B fallito) e non c'e' alcun dato aggregato per il gruppo in pianificazione ne' auto segnalazione: gruppo nominato, 1. La scheda demografica ha solo classi di eta' generiche.", "citazioni": [
+      {"pagina": 85, "testo": "L’elenco delle persone disabili residenti nel terr itorio comunale viene consultato delle Autorità Com petenti solo in condizioni di EMERGENZA."}
+    ]},
+    "req_censimento_risorse": {"codice": "nr", "motivo": "R11, §6.2: la Relazione rinvia all'Allegato 3 'Schede di censimento' (scheda B Strutture sanitarie, D Strutture ricettive, F Case di riposo), il cui titolo copre le categorie del §2.3 (strutture sociosanitarie, alloggi); l'allegato non e' fra i file acquisiti. Nel testo disponibile ci sono solo elenchi generici di risorse alloggiative.", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "La divulgazione del piano e l'informazione scolastica sono generiche e non nominano il gruppo (Test A); nessuna indicazione di accessibilita' della pubblicazione.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Allertamento, informazione e canali (sms, media) descritti senza il gruppo come destinatario (Test A fallito, §6.6f); nessun documento specifico.", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 1, "motivo": "Nel piano industriale i luoghi di concentrazione di persone vulnerabili (neonati, bambini, malati, anziani) sono nominati con formazione e addestramento del personale responsabile, ma al condizionale ('dovrebbero', 'sarebbe auspicabile'): Test D fallito, nomina senza provvedere. Le esercitazioni del piano generale non nominano il gruppo.", "citazioni": [
+      {"pagina": 21, "testo": "Per i punti particolarmente vul nerabili, sarebbe auspicabile prevedere azioni specifiche di formazione e di addestramento del personale responsabile."}
+    ]},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "'Presidio' indica presidi ospedalieri, di sala operativa o territoriali (§7.2) e 'valutazione delle esigenze' e' la verifica generale delle risorse; nessun presidio sociosanitario nelle aree di emergenza.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Unica menzione di chi assiste e' 'il personale che li assiste' come criterio di classificazione territoriale nel piano industriale: personale professionale, destinatario di nulla (e §5.3-ter lo esclude).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 5,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0, "tipo_intellettiva": 0, "tipo_sanitaria": 0},
+  "confidenza": "media",
+  "da_riaprire": ["req_censimento_risorse"],
+  "ostacoli_tecnici": "Allegato 3 (Schede di censimento A-V, fra cui B, D, F) nominato dalla Relazione ma non presente fra i file acquisiti; nel corpus ci sono relazione generale (110 pp.), piani per rischio (sismico, idraulico, industriale), schede fiumi e cartografie con OCR.",
+  "note": "Piano 2022 anteriore alle Indicazioni 2025, nessun lessico datato. 370 pagine in 24 file, molte tavole cartografiche (OCR rumoroso). Letto dal dossier e con ricerche mirate (disabilita', disabili, non autosufficienti, specifiche necessita', handicap, invalidi, caregiver, anziani, fragilita', vulnerabili, malati, stranieri, lingua, funzione 2, Allegato 3, dati demografici). Il gruppo e' nominato in tre punti: 'disabili' nell'evacuazione preventiva del piano idraulico, l'elenco delle persone disabili consultato solo in emergenza, le persone vulnerabili del piano industriale; le citazioni dell'art. 12 del Codice sulla 'fragilita' sociale e con disabilita'' (p. 17) sono ricopiate dalla legge e non contano (§6.1-bis, §7.1). Nessuna componente del §2.1.2 e' nominata nella funzione sanita'; l'ASL compare solo come elenco di strutture. Misure generiche su 5 requisiti (comunicazione/allertamento, informazione sul piano, esercitazioni, funzione sanita', schede demografiche aggregate). Nessun formato accessibile e nessun tipo di disabilita' identificabile ('disabili', 'malati', 'anziani' sono etichette larghe). Zip degli allegati: letti i contenuti estratti, non i duplicati."
+}
