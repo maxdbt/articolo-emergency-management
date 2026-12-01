@@ -16,6 +16,7 @@ I formati si contano in due versioni: solo 'visto' (si / impressi / traccia_comu
 """
 import argparse
 import collections
+import copy
 import json
 import pathlib
 
@@ -48,12 +49,42 @@ def elenco(xs):
     return ", ".join(xs) if xs else "nessuno"
 
 
+def applica_verifiche(dati, ver):
+    """Applica in memoria le verifiche a vista dell'utente. Restituisce (dati, registro)."""
+    dati = copy.deepcopy(dati)
+    per = {d["comune"]: d for d in dati}
+    reg = []
+    for c in ver["correzioni"]:
+        d = per[c["comune"]]
+        trovati = [a for a in d["artefatti"]
+                   if ("url_contiene" in c and c["url_contiene"] in a["url"])
+                   or ("titolo_contiene" in c and c["titolo_contiene"] in a["titolo"])]
+        if not trovati:
+            raise SystemExit(f"verifica senza artefatto: {c}")
+        for a in trovati:
+            for k, v in c["imposta"].items():
+                if a.get(k) != v:
+                    reg.append(f"{c['comune']}, «{a['titolo'][:50]}»: {k} {a.get(k)} → {v}. Fonte: {c['fonte']}")
+                    a[k] = v
+    for x in ver["artefatti_aggiunti"]:
+        per[x["comune"]]["artefatti"].append(x["artefatto"])
+        reg.append(f"{x['comune']}: aggiunto «{x['artefatto']['titolo']}». Fonte: {x['fonte']}")
+    for x in ver["esiti"]:
+        d = per[x["comune"]]
+        if d["esito"] != x["esito"]:
+            reg.append(f"{x['comune']}: esito {d['esito'][:2]} → {x['esito'][:2]}. Fonte: {x['fonte']}")
+            d["esito"] = x["esito"]
+    return dati, reg
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--fuori", default=str(BASE / "RISULTATI_materiali_v034.md"))
     args = ap.parse_args()
 
-    dati = [json.load(open(f, encoding="utf-8")) for f in sorted(DIR.glob("*.json"))]
+    ciechi = [json.load(open(f, encoding="utf-8")) for f in sorted(DIR.glob("*.json"))]
+    ver = json.load(open(BASE / "verifiche_umane_v034.json", encoding="utf-8"))
+    dati, registro = applica_verifiche(ciechi, ver)
     n = len(dati)
     out = []
     w = out.append
@@ -142,6 +173,18 @@ def main():
     w(f"- Dubbi dei revisori: {nd}.")
     w("- Limite noto: `raggiungibilita: verificata` è stata usata anche per link non aperti "
       "(lo schema non ha un valore «non provato»): il campo non prova che un link funzioni.")
+
+    w("\n## Verifiche a vista applicate\n")
+    w(f"{len(registro)} correzioni dai file VERIFICA_UMANA: prevalgono sulla codifica, "
+      "mentre i JSON dei revisori restano invariati.\n")
+    for r in registro:
+        w(f"- {r}")
+    w("\n**Non applicate, e perché:**\n")
+    for x in ver["non_applicate"]:
+        w(f"- {x['comune']}: {x['perche']}")
+    ec = collections.Counter(d["esito"] for d in ciechi)
+    w("\n**Esiti della sola codifica dei revisori, prima delle verifiche:** "
+      + " · ".join(f"{e[:2]} {ec.get(e, 0)}" for e in ESITI) + "\n")
 
     pathlib.Path(args.fuori).write_text("\n".join(out) + "\n", encoding="utf-8")
     print(f"{n} comuni -> {args.fuori}")

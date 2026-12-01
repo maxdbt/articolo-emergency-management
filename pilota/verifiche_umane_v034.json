@@ -1,0 +1,154 @@
+{
+ "_nota": "Verifiche a vista dell'utente gia' registrate in VERIFICA_UMANA.md (31/10/2026) e VERIFICA_UMANA_v03.md (19/11/2026), tradotte in correzioni puntuali della codifica v0.3.4. I JSON dei revisori non si toccano: scripts/pilota_risultati_v034.py applica queste righe in memoria e dichiara che cosa cambia. Si applica solo cio' che l'utente ha visto: una verifica su un video non si estende alla serie. Compilato il 01/12/2026.",
+ "correzioni": [
+  {
+   "comune": "Trento",
+   "imposta": {
+    "fmt_sottotitoli": "impressi"
+   },
+   "fonte": "VERIFICA_UMANA.md, 31/10: interprete LIS e sottotitoli impressi nel video all'origine",
+   "titolo_contiene": "Lingua dei segni"
+  },
+  {
+   "comune": "Cagliari",
+   "url_contiene": "5MnMYVnlbyE",
+   "imposta": {
+    "fmt_sottotitoli": "no"
+   },
+   "fonte": "VERIFICA_UMANA.md, 31/10: LIS confermata; sottotitoli automatici di YouTube, non del comune"
+  },
+  {
+   "comune": "Lecco",
+   "url_contiene": "hOw3H5FDAVQ",
+   "imposta": {
+    "fmt_sottotitoli": "impressi"
+   },
+   "fonte": "VERIFICA_UMANA_v03.md §C, 19/11: LIS e sottotitoli impressi"
+  },
+  {
+   "comune": "Latina",
+   "titolo_contiene": "serie, interp",
+   "imposta": {
+    "fmt_sottotitoli": "no"
+   },
+   "fonte": "VERIFICA_UMANA_v03.md §C, 19/11: LIS confermata, nessun sottotitolo impresso"
+  },
+  {
+   "comune": "L'Aquila",
+   "url_contiene": "lIYZu3SuCjk",
+   "imposta": {
+    "fmt_sottotitoli": "no"
+   },
+   "fonte": "VERIFICA_UMANA_v03.md §C, 19/11: LIS confermata, nessun sottotitolo"
+  },
+  {
+   "comune": "Padova",
+   "url_contiene": "FWfFKFESdoo",
+   "imposta": {
+    "fmt_sottotitoli": "no"
+   },
+   "fonte": "VERIFICA_UMANA_v03.md §C, 19/11: LIS confermata, nessun sottotitolo, video senza audio"
+  },
+  {
+   "comune": "Lucca",
+   "url_contiene": "DbGSeVbDLCg",
+   "imposta": {
+    "fmt_lis": "si",
+    "fmt_sottotitoli": "no"
+   },
+   "fonte": "VERIFICA_UMANA_v03.md §C, 19/11: i 3 video Io non rischio (alluvione, terremoto, incendio) sono in LIS, senza sottotitoli impressi"
+  },
+  {
+   "comune": "Massa",
+   "url_contiene": "eYJF3ou_2fM",
+   "imposta": {
+    "fmt_sottotitoli": "no"
+   },
+   "fonte": "VERIFICA_UMANA_v03.md §C, 19/11: LIS confermata, nessun sottotitolo impresso"
+  }
+ ],
+ "artefatti_aggiunti": [
+  {
+   "comune": "Pavia",
+   "fonte": "VERIFICA_UMANA_v03.md §A e §D, 19/11: l'«Elaborato 4 - Norme di comportamento per la popolazione» (feb. 2025) e' proposto ai cittadini come documento a se' sul sito del comune (media/3743). La v0.3.4 non lo ha perche' il sito e' escluso da robots.txt per il nostro strumento",
+   "artefatto": {
+    "url": "https://www.comune.pavia.it/media/3743",
+    "provenienza": "verifica umana 19/11/2026",
+    "canale": "C1",
+    "titolo": "Elaborato 4 - Norme di comportamento per la popolazione",
+    "data": "2025-02",
+    "tipo": "opuscolo",
+    "autore": "comune",
+    "ente": "Comune di Pavia",
+    "delega": "n/a",
+    "emergenza_sanitaria": false,
+    "comunicazione_di_crisi": false,
+    "destinatario": "cittadinanza",
+    "sopra_soglia": "si",
+    "motivo_soglia": "norme di comportamento (verifica umana)",
+    "noto_da_resoconto": false,
+    "raggiungibilita": "verificata",
+    "contesto_trasparenza": false,
+    "n_elementi": 1,
+    "dichiarazione_accessibilita": "no",
+    "fmt_lis": "non_accertato",
+    "fmt_sottotitoli": "n/a",
+    "sottotitoli_traccia": "n/a",
+    "fmt_easy_to_read": "non_accertato",
+    "fmt_caa": "non_accertato",
+    "fmt_braille_audio": "non_accertato",
+    "fmt_audiodescrizione": "n/a",
+    "fmt_lingua_straniera": [],
+    "testo_estraibile": "si",
+    "info_solo_visiva": "non_accertato",
+    "disabilita_nominata": "non_accertato",
+    "orientamento": [
+     "autoprotettivo"
+    ],
+    "evidenza": "verifica a vista dell'utente"
+   }
+  }
+ ],
+ "esiti": [
+  {
+   "comune": "Pavia",
+   "esito": "E1_sopra_soglia",
+   "fonte": "conseguenza dell'artefatto aggiunto sopra"
+  },
+  {
+   "comune": "Campobasso",
+   "esito": "E3_assenza_documentata",
+   "fonte": "VERIFICA_UMANA_v03.md §B e §D, 19/11: sezione di protezione civile vista dall'utente, contiene solo il piano, non rivolto ai cittadini"
+  }
+ ],
+ "non_applicate": [
+  {
+   "comune": "Livorno",
+   "perche": "Il video «io non rischio 2020 in LIS» e' in LIS (19/11) ma nessuna pagina del comune lo linka: per la regola resta in altri_enti_accessibili e non conta. La v0.3.4 e' gia' cosi'."
+  },
+  {
+   "comune": "Cagliari",
+   "perche": "«Come chiedere aiuto» (numeri solo per immagine, senza LIS) e' uno degli otto tutorial: la verifica riguarda un solo video e non si estende alla serie."
+  },
+  {
+   "comune": "Ascoli Piceno",
+   "perche": "Link Vimeo rotto (19/11): la LIS resta non confermata, e la v0.3.4 la registra gia' come dichiarato."
+  },
+  {
+   "comune": "Nuoro",
+   "perche": "Il 19/11 la sezione attuale conteneva solo il piano (E3), ma le revisioni v0.3.3 e v0.3.4 hanno trovato altri materiali con regole nuove (link ad altri enti, ordinanze). La verifica non li smentisce: resta l'esito della v0.3.4."
+  },
+  {
+   "comune": "Belluno",
+   "perche": "Il PPT visto il 19/11 e' sotto soglia, ma l'E1 della v0.3.4 poggia su altri artefatti (audiovisivi di crisi): nessun contrasto."
+  },
+  {
+   "comune": "Novara",
+   "perche": "Verifica in attesa: non e' chiaro se la nota dell'utente («Macerata non ha materiale») si riferisse a Novara."
+  },
+  {
+   "comune": "Roma, Torino, Potenza, Treviso, Vercelli, Vibo Valentia, Varese, Siena, Viterbo, Ragusa",
+   "perche": "Parte 2 della verifica (VERIFICA_UMANA_v03_parte2.md) non ancora compilata."
+  }
+ ]
+}

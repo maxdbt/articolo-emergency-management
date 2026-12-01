@@ -1,6 +1,23 @@
-# Stato della codifica v0.3 — aggiornato al 24/11/2026
+# Stato della codifica v0.3 — aggiornato al 01/12/2026
 
-## PER RIPARTIRE (sessione sospesa il 24/11/2026 sera: restano circa 5 euro di budget API)
+## PER RIPARTIRE (01/12/2026): la revisione v0.3.4 è COMPLETA, 109 su 109
+
+- **Dati:** `pilota/materiali_v034/`, 109 JSON, schema a 0 difetti (`scripts/pilota_valida_v034.py`).
+- **Risultati:** `pilota/RISULTATI_materiali_v034.md`, GENERATO da `scripts/pilota_risultati_v034.py`.
+  Include le verifiche a vista dell'utente (`pilota/verifiche_umane_v034.json`), che prevalgono sulla
+  codifica dei revisori senza toccarne i JSON.
+- **Regole:** brief v0.3.4 più i chiarimenti v0.3.4.2 del 26/11 (formati di altri enti; ordinanze
+  antincendio stagionali), registrati in `REGISTRO_brief.md`.
+- **Decisioni dell'utente del 27/11:** niente doppia codifica cieca dei materiali (si dichiara il
+  codificatore singolo); per il resto vedi `consegne/PIANO_DI_LAVORO.md` nella cartella condivisa.
+- **Errori noti e non corretti:** a Parma e Pisa i conteggi scritti in `motivazione_esito` sono
+  sbagliati di uno; i risultati contano dagli artefatti, quindi non ne risentono.
+- **Prossimo passo:** la fusione nel ramo `master` (passo C del piano), poi la Fase 2 nella cartella
+  condivisa.
+
+---
+
+## (storico) PER RIPARTIRE (sessione sospesa il 24/11/2026 sera: restano circa 5 euro di budget API)
 
 **Dove siamo.**
 - La revisione v0.3.3 è completa: 109 su 109 in `pilota/materiali_v033/`, tutto committato.
