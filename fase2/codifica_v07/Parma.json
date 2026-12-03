@@ -1,0 +1,45 @@
+{
+  "comune": "Parma",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): manuale di autoprotezione, allerta telefonica e comunicati sono generici, senza il gruppo come destinatario; nulla sull'accessibilita' del piano.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passano i quattro test (§6.3): nella procedura di fase il soggetto (Sindaco/struttura, Funzione 2) coordina, all'indicativo, le squadre di volontari presso le abitazioni dei non autosufficienti, in catena col censimento dei soggetti vulnerabili. Caso al limite del Test C.", "citazioni": [
+      {"pagina": 6, "testo": "coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti; − coordina l'assistenza sanitaria presso le aree di attesa e di accoglienza"},
+      {"pagina": 5, "testo": "aggiorna in tempo reale il censimento della popolazione presente nelle aree a rischio, con particolare riferimento ai soggetti vulnerabili"}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Il gruppo e' nominato nell'assistenza agli evacuati, ma la disponibilita' di alloggio e' generica e non c'e' sistemazione adeguata alle specifiche necessita' (Test A fallito per la parte alloggio).", "citazioni": [
+      {"pagina": 6, "testo": "concorrendo alla sua evacuazione, con particolare riferimento alle persone fragili, come anziani, minori, persone diversamente abili, con disturbi psichici, non autosufficienti"}
+    ]},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Sono nominate le persone sottoposte a specifiche terapie mediche solo come voce di un elenco da predisporre, senza procedura di continuita' o ripristino: Test C fallito.", "citazioni": [
+      {"pagina": 5, "testo": "coordinamento nella predisposizione di elenchi riguardanti le persone più fragili (anziani, minori, persone non autosufficienti, persone diversamente abili, persone sottoposte a specifiche terapie mediche specialistiche"}
+    ]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "La Funzione 2 ha compiti pertinenti al gruppo (elenchi, strutture sanitarie, volontariato) ma non e' descritto un coordinamento locale con composizione e convocazione: Test C fallito, massimo 1 (§6.6d).", "citazioni": [
+      {"pagina": 6, "testo": "attività di assistenza sociale e relazionale in genere, in favore della popolazione colpita dall'evento, concorrendo alla sua evacuazione, con particolare riferimento alle persone fragili"}
+    ]},
+    "req_reti_supporto": {"codice": 0, "motivo": "Nessuna rete di supporto per le persone con specifiche necessita'; 'prossimita'' e' sempre geografica (§7.2).", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Il gruppo e' nominato in relazione a elenchi/censimento (persone fragili, soggetti vulnerabili), senza dati aggregati conformi ne' auto segnalazione: nomina senza meccanismo (§6.6c).", "citazioni": [
+      {"pagina": 5, "testo": "coordinamento nella predisposizione di elenchi riguardanti le persone più fragili (anziani, minori, persone non autosufficienti, persone diversamente abili"}
+    ]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Gli elenchi di strutture recettive e posti letto sono generici e non nominano il gruppo ne' le tre categorie del §2.3 (Test A, §6.1).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Diffusione del piano (portale, scuole, app) generica, senza il gruppo come destinatario (§6.1).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Comunicazione e allertamento (Alert System, SMS, comunicati, manuale) generici senza il gruppo (§6.6f).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Formazione, esercitazioni e 'Io non rischio' generici, senza persone con disabilita' (§6.2).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Nessun presidio sociosanitario di valutazione nelle aree di emergenza; 'presidio' e' territoriale o della viabilita' (§7.2).", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessuna misura per chi assiste la persona (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente",
+              "fmt_braille": "assente", "fmt_lingua_straniera": "prescritto", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: relazione 2024 con allegati (allerte, incendio, funzioni di supporto, trasporto merci, aeroporto); letto il dossier e 2 ricerche. fmt_lingua_straniera: il manuale di autoprotezione risulta tradotto in cinque lingue ma e' un'autodichiarazione, il manuale non e' nel corpus (prescritto, non attuato). Componenti: servizio sanitario e volontariato nella F2 (stima). Lessico datato (diversamente abili). Generiche: comunicazione, formazione, informazione sul piano."
+}

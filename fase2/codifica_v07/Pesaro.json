@@ -1,0 +1,45 @@
+{
+  "comune": "Pesaro",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): campagne informative, norme di comportamento e avvisi sono generici; il riguardo per le persone di lingua straniera non nomina il gruppo e non e' un formato (§6.6e).", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passano i quattro test (§6.3): nel modello di intervento una funzione con responsabile individua, tramite le ASL, le abitazioni con non autosufficienti e attiva i volontari per il trasporto: catena di passi collegati con il mezzo, all'indicativo.", "citazioni": [
+      {"pagina": 1, "testo": "Individua, tramite indicazioni delle A.S. L. , le abitazioni a rischio in cui sono presenti persone non autosufficienti - Attiva i volontari necessari per II trasporto di persone non autosufficienti"},
+      {"pagina": 1, "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti"}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Il gruppo (fasce deboli) e' nominato nel trasporto e nell'assistenza ai centri di accoglienza, ma non c'e' alcuna sistemazione adeguata alle specifiche necessita': nomina senza provvedere.", "citazioni": [
+      {"pagina": 123, "testo": "volontariato individuate in fase di pianificazione per il trasporto e l’assistenza alla popolazione ed alle fasce deboli."}
+    ]},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Le persone in terapia sono nominate solo in un consiglio al cittadino sul kit di emergenza (onere sulla persona), senza alcuna misura del comune: nomina senza provvedere (§6.1, §7.4).", "citazioni": [
+      {"pagina": 70, "testo": "set di pronto soccorso (m edicinali indispensabili per ma lati o persone in terapia)"}
+    ]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "La Funzione Sanita', assistenza sociale e veterinaria ha un responsabile e compiti sul gruppo, con componenti sanitarie locali e volontariato, ma non e' descritto un coordinamento locale con composizione e convocazione: Test C fallito, massimo 1 (§6.6d).", "citazioni": [
+      {"pagina": 1, "testo": "Coordina l’attività delle diverse componenti sanitarie locali - Assicura l’assistenza sanitaria e psicologica agli evacuati - Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti"}
+    ]},
+    "req_reti_supporto": {"codice": 0, "motivo": "Nessuna rete di supporto per le persone con specifiche necessita'; 'prossimita'' e' sempre geografica (§7.2).", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Il gruppo (soggetti vulnerabili) e' nominato nel censimento della popolazione a rischio, senza dati aggregati conformi ne' auto segnalazione: nomina senza meccanismo (§6.6c).", "citazioni": [
+      {"pagina": 123, "testo": "Aggiorna in tempo reale il censimento della popolazione presente nelle aree a rischio, soggetti vulnerabili."}
+    ]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Nessun censimento di strutture sociosanitarie, alloggi accessibili o mezzi accessibili riferito al gruppo (Test A, §6.1).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Diffusione del piano (albo pretorio, opuscoli, sito) generica, senza il gruppo come destinatario (§6.1).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Comunicazione e allertamento generici senza il gruppo; il riguardo per la lingua straniera non e' il gruppo (§6.6f).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Esercitazioni e formazione generiche fra funzioni di supporto, senza persone con disabilita' (§6.2).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Nessun presidio sociosanitario di valutazione nelle aree di emergenza; 'presidio sanitario' e' di uno schema di modulo per sversamenti (§7.2).", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessuna misura per chi assiste la persona (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente",
+              "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "un file (M2-Modello-Intervento) ha testo con caratteri corrotti, ma i suoi contenuti sono ripetuti negli altri modelli di intervento",
+  "note": "Corpus: relazione generale 2023 e 23 allegati (modelli di intervento, planimetrie); letto il dossier, nessuna ricerca necessaria. Piano da template regionale. fmt_lingua_straniera assente per §6.6e (solo 'tenendo in considerazione' la lingua straniera). Lessico datato (inabili, diversamente abili). Componenti: sanitarie locali e volontariato. Generiche: comunicazione, formazione, informazione sul piano."
+}

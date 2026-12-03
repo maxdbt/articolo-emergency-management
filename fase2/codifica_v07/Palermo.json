@@ -1,0 +1,46 @@
+{
+  "comune": "Palermo",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 1, "motivo": "Informazione alla popolazione: il gruppo e' nominato (riguardo alle persone con ridotta autonomia) senza alcuna misura (Test D fallito: futuro); accessibilita' dei contenuti del piano 0, quindi per il §6.6a l'obiettivo vale 1.", "citazioni": [
+      {"pagina": 25, "testo": "Informazione alla popolazione Particolare riguardo sarà dato alle persone con ridotta autonomia (anziani e disabili) e alla popolazione scolastica."}
+    ]},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo e' nominato come destinatario di compiti, ma in forma deontica/futura o come riga di elenco, senza procedura: Test C e Test D falliti (§6.3).", "citazioni": [
+      {"pagina": 10, "testo": "assicurare l'assistenza ai minori, agli anziani, alle perso ne portatori di handicap o affette da gravi patologie; o prestare i primi interventi operativi."},
+      {"pagina": 65, "testo": "evitare la confusione, mantenere la calma, rassicurare i propri familiari, aiutare le persone inabili e gli anziani"}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "I disabili sono nominati fra gli ospiti delle aree di accoglienza, senza alcuna sistemazione adeguata alle specifiche necessita': nomina senza provvedere (§6.1).", "citazioni": [
+      {"pagina": 39, "testo": "Le suddette aree di accoglienza dovranno ospitare: i conducenti delle auto o dei mezzi fatti allontanare dalle aree a rischio; gli abitanti dei fabbricati fatti evacuare, i disabili e le altre persone che non abbiano altre possibilità di ricovero"}
+    ]},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Sonda esaustiva (§6.2): nessun passo su continuita' terapeutica; la 'terapia utilizzata' e' solo un dato di un elenco che i servizi sociali forniscono, non una misura (R9).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 0, "motivo": "La funzione sanitaria/assistenza sociale (F2) ha un compito generico di raccordo del soccorso sanitario, senza compito pertinente al gruppo (§6.6d): vale 0.", "citazioni": []},
+    "req_reti_supporto": {"codice": 0, "motivo": "Nessuna rete di supporto per le persone con specifiche necessita'; 'prossimita'' e' sempre geografica (§7.2).", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Il gruppo e' nominato in relazione alla raccolta dati (banca dati nominativa dei servizi sociali; scheda di segnalazione da parte dei capifamiglia), ma tutto al futuro e senza termine: Test D fallito; parte conforme non operante (§6.6c).", "citazioni": [
+      {"pagina": 88, "testo": "il censimento delle persone con ridotta autonomia nelle aree interessate dalla calamità. A tale scopo il S ettore Attività Sociali fornirà semestralmente copia della banca dati sui portatori di handicap di cui dispone."},
+      {"pagina": 92, "testo": "la scheda relativa alla segnalazione di persone con ridotta autonomia."}
+    ]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Nessun censimento di strutture sociosanitarie, alloggi accessibili o mezzi accessibili riferito al gruppo (Test A fallito, §6.1).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Diffusione del piano (sito, scuole) generica, senza il gruppo come destinatario (§6.1).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 1, "motivo": "Il gruppo e' nominato nella sezione informazione alla popolazione ('particolare riguardo') senza misura ne' documento specifico: nomina senza provvedere (Test D fallito).", "citazioni": [
+      {"pagina": 25, "testo": "Informazione alla popolazione Particolare riguardo sarà dato alle persone con ridotta autonomia (anziani e disabili) e alla popolazione scolastica."}
+    ]},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Formazione degli operatori ed esercitazioni generiche, senza persone con disabilita' (§6.2).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Nessun presidio sociosanitario di valutazione nelle aree di emergenza; 'presidio' e' operativo/viabilita' (§7.2).", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessuna misura per chi assiste la persona (§5.3-ter); il capofamiglia compare solo come fonte di segnalazione dati.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente",
+              "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: piano generale 2016 con regolamento, piano sismico e tre piani di rischio idrogeologico (Boccadifalco, Oreto, salvaguardia); molte pagine sono indici. Letto il dossier e 2 ricerche. Reperti: banca dati nominativa dei servizi sociali con residenza e terapia (piano 2016, non conforme al §2.2); lessico datato (portatori di handicap, inabili). Componenti F2: ASL e volontariato sociosanitario. Generiche: comunicazione, formazione, informazione sul piano."
+}

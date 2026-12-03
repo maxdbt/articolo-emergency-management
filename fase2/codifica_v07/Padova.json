@@ -1,0 +1,50 @@
+{
+  "comune": "Padova",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_parziale",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): i canali di informazione (sito, social, SMS, megafoni) e le norme di comportamento sono generici, senza le persone con specifiche necessita' come destinatarie; nulla sull'accessibilita' del piano.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passano i quattro test (§6.3): F2 con referente di ruolo e indicativo presente, il gruppo (disabili, non autosufficienti) e' destinatario di un passo piu' il mezzo (rapporti con le strutture e associazioni di volontariato per gli spostamenti).", "citazioni": [
+      {"pagina": 8, "testo": "Mantiene i rapporti con le strutture sanitarie pubbliche e private per eventuali ricoveri o spostamenti di degenti e disabili, anche attraverso le Associazioni di volonta riato (Croce Verde, SOGIT etc.)."},
+      {"pagina": 72, "testo": "sostegno alle fasce di Popolazione sensibile e ai disabili contatta i famigliari dei non autosufficienti"}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Il gruppo e' nominato solo in una scheda di centro di accoglienza in bianco (portatori di handicap?, farmaci salvavita?): modulo non compilato (§6.3), e nessuna sistemazione adeguata alle specifiche necessita'.", "citazioni": [
+      {"pagina": 100, "testo": "possiede animali domestici? ci sono portatori di handicap? necessitano di farmaci salvavita? necessitano di ricovero ospedaliero? la famiglia ha un luogo di autonoma sistemazione ove recarsi?"}
+    ]},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Gli elettromedicali domiciliari e i farmaci salvavita sono nominati (contatto con chi detiene l'elenco, voce 'elettromedicali prioritari?'), ma senza procedura di ripristino: Test C fallito.", "citazioni": [
+      {"pagina": 8, "testo": "Mantiene contatto con chi deti ene l’elenco delle persone inabili, ADI o con necessità elettromedicali domiciliari."},
+      {"pagina": 71, "testo": "interviene presso la Popolazione disabile e in difficoltà elettromedicali prioritari? M9"}
+    ]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "F2 Assistenza sociosanitaria ha compiti sul gruppo e coinvolge ULSS, medici di MG e volontariato, ma non e' descritto un coordinamento locale con composizione e convocazione: Test C fallito, massimo 1 (§6.6d).", "citazioni": [
+      {"pagina": 8, "testo": "F2 Sanità Umana e Veterinaria Assistenza Sociosanitaria Referente nominato Supporta il Sindaco, quale Autorità sanitaria locale, per gli interventi praticabili di natura igienico-sanitaria."}
+    ]},
+    "req_reti_supporto": {"codice": 1, "motivo": "Il gruppo e' nominato con il solo contatto ai familiari dei non autosufficienti, in una riga di tabella di procedura: nomina senza rete organizzata (Test C fallito).", "citazioni": [
+      {"pagina": 72, "testo": "sostegno alle fasce di Popolazione sensibile e ai disabili contatta i famigliari dei non autosufficienti"}
+    ]},
+    "req_dati": {"codice": 1, "motivo": "Il gruppo e' nominato come oggetto di elenchi detenuti dal Distretto/servizi e di uno strato riservato con localizzazione; nessun dato aggregato ne' auto segnalazione in pianificazione (§6.6c).", "citazioni": [
+      {"pagina": 13, "testo": "dati da anagrafe/numeri civici - localizzazione persone fragili - elenco numeri di cellulare degli aderenti al sistema di messaggistica comunale COMUNE ALLERTA"}
+    ]},
+    "req_censimento_risorse": {"codice": 1, "motivo": "La sezione 4.4.6 elenca strutture socio-sanitarie e RSA con ospiti non autosufficienti: inventario che non e' la ricognizione per intensita' di sostegno (squalificante §6.3); nessun alloggio senza barriere ne' mezzi accessibili.", "citazioni": [
+      {"pagina": 32, "testo": "La struttura accoglie 108 ospiti non autosufficienti (in carrozzina o allettati)."}
+    ]},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Diffusione del piano (parte pubblica, sito) generica, senza il gruppo come destinatario (Test A, §6.1).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Comunicazione (SMS, social, call-center) generica senza il gruppo (§6.6f); nessun documento specifico.", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Esercitazioni e formazione generiche senza persone con disabilita' (§6.2).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Nessun presidio sociosanitario di valutazione nelle aree di emergenza; 'presidio' e' territoriale o delle aree (§7.2).", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessuna misura per chi assiste la persona; il contatto ai familiari e' un passo del comune verso il gruppo, non una misura per i caregiver (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente",
+              "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: Parte 3 (risorse e procedure) e Parte 4 (idraulico, addendum) del piano 2023; le altre parti non sono nominate come portatrici di requisiti. Piano da template regionale (tabelle di procedura a X). Letto il dossier e 2 ricerche. Componenti: servizio sanitario, medici di MG, volontariato. Lessico datato (inabili, handicap). Generiche: comunicazione, formazione, informazione sul piano, censimento."
+}

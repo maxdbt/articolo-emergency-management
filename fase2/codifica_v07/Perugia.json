@@ -1,0 +1,100 @@
+{
+ "comune": "Perugia",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-03",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "no_parziale",
+ "fonte_contenuto": "estratto",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": "nr",
+   "motivo": "Il corpus e' una sintesi di 17 pagine (volumi 1 e 3 di un piano multirischio, definizioni e organigramma), non il piano: R11 e §6.2, documento non leggibile nel suo contenuto operativo, quindi nr e non 0.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": "nr",
+   "motivo": "Il corpus e' una sintesi di 17 pagine (volumi 1 e 3 di un piano multirischio, definizioni e organigramma), non il piano: R11 e §6.2, documento non leggibile nel suo contenuto operativo, quindi nr e non 0.",
+   "citazioni": []
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": "nr",
+   "motivo": "Il corpus e' una sintesi di 17 pagine (volumi 1 e 3 di un piano multirischio, definizioni e organigramma), non il piano: R11 e §6.2, documento non leggibile nel suo contenuto operativo, quindi nr e non 0.",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": "nr",
+   "motivo": "Il corpus e' una sintesi di 17 pagine (volumi 1 e 3 di un piano multirischio, definizioni e organigramma), non il piano: R11 e §6.2, documento non leggibile nel suo contenuto operativo, quindi nr e non 0.",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": "nr",
+   "motivo": "Il corpus e' una sintesi di 17 pagine (volumi 1 e 3 di un piano multirischio, definizioni e organigramma), non il piano: R11 e §6.2, documento non leggibile nel suo contenuto operativo, quindi nr e non 0.",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": "nr",
+   "motivo": "Il corpus e' una sintesi di 17 pagine (volumi 1 e 3 di un piano multirischio, definizioni e organigramma), non il piano: R11 e §6.2, documento non leggibile nel suo contenuto operativo, quindi nr e non 0.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": "nr",
+   "motivo": "Il corpus e' una sintesi di 17 pagine (volumi 1 e 3 di un piano multirischio, definizioni e organigramma), non il piano: R11 e §6.2, documento non leggibile nel suo contenuto operativo, quindi nr e non 0.",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": "nr",
+   "motivo": "Il corpus e' una sintesi di 17 pagine (volumi 1 e 3 di un piano multirischio, definizioni e organigramma), non il piano: R11 e §6.2, documento non leggibile nel suo contenuto operativo, quindi nr e non 0.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": "nr",
+   "motivo": "Il corpus e' una sintesi di 17 pagine (volumi 1 e 3 di un piano multirischio, definizioni e organigramma), non il piano: R11 e §6.2, documento non leggibile nel suo contenuto operativo, quindi nr e non 0.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": "nr",
+   "motivo": "Il corpus e' una sintesi di 17 pagine (volumi 1 e 3 di un piano multirischio, definizioni e organigramma), non il piano: R11 e §6.2, documento non leggibile nel suo contenuto operativo, quindi nr e non 0.",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": "nr",
+   "motivo": "Il corpus e' una sintesi di 17 pagine (volumi 1 e 3 di un piano multirischio, definizioni e organigramma), non il piano: R11 e §6.2, documento non leggibile nel suo contenuto operativo, quindi nr e non 0.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": "nr",
+   "motivo": "Il corpus e' una sintesi di 17 pagine (volumi 1 e 3 di un piano multirischio, definizioni e organigramma), non il piano: R11 e §6.2, documento non leggibile nel suo contenuto operativo, quindi nr e non 0.",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": "nr",
+   "motivo": "Il corpus e' una sintesi di 17 pagine (volumi 1 e 3 di un piano multirischio, definizioni e organigramma), non il piano: R11 e §6.2, documento non leggibile nel suo contenuto operativo, quindi nr e non 0.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 0,
+ "misure_generiche_su_requisiti": 0,
+ "formati": {
+  "fmt_lis": "nr",
+  "fmt_sottotitoli": "nr",
+  "fmt_caa": "nr",
+  "fmt_easy_to_read": "nr",
+  "fmt_braille": "nr",
+  "fmt_lingua_straniera": "nr",
+  "fmt_pittogrammi": "nr",
+  "fmt_segnale_sonoro": "nr"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "corpus_troppo_corto: documento di 17 pagine (12269 caratteri) che sintetizza il piano; un file 2024 'Perugia_2024_PianoComunaleDiProtezioneCivile' risulta escluso come superato dagli strumenti",
+ "note": "Letto per intero il documento (dossier piu' 3 ricerche): definizioni, struttura comunale, funzioni di supporto in una riga ciascuna (F2 e F9 senza compiti per il gruppo, solo 'fragilita sociale e sanitaria' monitorata), schede dei rischi. Nessun passo operativo sul gruppo. componenti e misure_generiche valgono 0 per obbligo di campo, non sono misure. Da decidere dal responsabile: il file 2024 escluso come superato potrebbe essere il piano completo."
+}

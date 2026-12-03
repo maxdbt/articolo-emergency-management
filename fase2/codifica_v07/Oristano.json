@@ -1,0 +1,44 @@
+{
+  "comune": "Oristano",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_parziale",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): le norme di comportamento e l'informazione alla popolazione sono generiche e non nominano le persone con specifiche necessita' come destinatarie; nessun cenno all'accessibilita' del piano.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passano i quattro test (§6.3): il trasferimento dei disabili e' compito di una funzione con dirigente, in catena con soccorritori e tipologia di mezzo, all'indicativo/infinito di lista. Resta il reperto dei dati nominativi (vedi req_dati).", "citazioni": [
+      {"pagina": 58, "testo": "Organizza il trasferimento dei disabili; 7. Collabora con la Finzione F9 nell’a pprontare le aree di ammassamento e di accoglienza."},
+      {"pagina": 50, "testo": "DISABILI GRAVI – Rif. Tav. 14 Codice Nominativo ( vedi tabella riservata Funzione F2) Ubicazione (via e civico) N. soccorritori Tipologia mezzo per evacuazione"}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Il gruppo e' nominato nell'assistenza ai evacuati (Test A passa) ma non c'e' alcuna sistemazione adeguata alle specifiche necessita' (alloggi accessibili, strutture per alta intensita'): nomina senza provvedere.", "citazioni": [
+      {"pagina": 61, "testo": "Coordina le squadre di volontari 2. Assicura l’assistenza ai disabili 3. Provvede alla distribuzione dei pasti alla popolazione evacuata"}
+    ]},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Sonda esaustiva (§6.2): nessun passo su continuita' o ripristino di protocolli terapeutici per le persone con specifiche necessita'.", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "Esiste la funzione F2 con compiti pertinenti ai disabili ma il referente 'potra' essere' un rappresentante del SSL (Test B debole) e non c'e' composizione/procedura propria del coordinamento: Test C fallito, massimo 1 (§6.6d).", "citazioni": [
+      {"pagina": 37, "testo": "Saranno presenti i responsabili della Sanità locale, le Organizzazioni di volontariato che operano nel settore sociale. Il referente potrà essere il rappresentante del Servizio Sanitario Locale ENTI COINVOLTI AA.SS.LL. C.R.I. VOLONTARIATO SETTORE SOCIALE"},
+      {"pagina": 53, "testo": "Verifica la presenza di persone, disabili e non nelle, aree a rischio 5. Censisce, con le Autorita' responsabili, la popolazione presente nelle strutture sanitarie a rischio"}
+    ]},
+    "req_reti_supporto": {"codice": 0, "motivo": "Nessuna rete di supporto per le persone con specifiche necessita' (§6.2): 'prossimita'' e' sempre geografica (§7.2).", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Unico meccanismo e' il censimento/elenco nominativo dei disabili gravi in pianificazione (INPS, tabelle riservate con nominativo), non conforme al §2.2: vale 1 per il §6.6c; nessun dato aggregato conforme o auto segnalazione.", "citazioni": [
+      {"pagina": 41, "testo": "Provvede periodicamente al censimento dei disabili gravi presenti nel territorio comunale e, all’occorrenza , nelle strutture sanitarie, al fine dell’utilizzo dei dati necessari alla pianificazione d’emergenza nel rispetto del D. Lgs. 196/93"}
+    ]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Test A fallito (§6.1): i censimenti di strutture ricettive e sanitarie sono generici e non nominano il gruppo ne' le tre categorie del §2.3.", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Nessuna diffusione del piano ne' pubblicazione accessibile riferita al gruppo (§6.1); la segnaletica e' solo stradale.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Comunicazione e informazione generiche (sportello, norme di comportamento) senza il gruppo come destinatario: Test A fallito (§6.6f).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Le esercitazioni citate sono generiche tra enti e volontariato, senza persone con disabilita' (§6.2); nessuna formazione sul tema.", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Nessun presidio sociosanitario di valutazione nelle aree di emergenza; 'presidio' e' territoriale/PMA (§7.2) e il PMA e' escluso.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessuna misura per chi assiste la persona (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente",
+              "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: due piani di rischio del 2015 (idraulico; incendio di interfaccia), non un piano generale; zeri sono minimi dichiarati. Letto il dossier e 3 ricerche. Reperto: elenchi nominativi di disabili gravi (INPS), con tabelle riservate omesse; lessico datato (portatori di handicap). Componenti: servizio sanitario, servizi sociali, volontariato sociale (F2). Funzioni generiche: comunicazione, formazione/esercitazioni, censimento risorse, informazione."
+}
