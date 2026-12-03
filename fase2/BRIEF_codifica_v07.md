@@ -91,6 +91,21 @@ Valori ammessi:
 - **`componenti_decreto_nominate`:** un intero, come stabilisce il §6.6d.
 - **`misure_generiche_su_requisiti`:** un intero da 0 a 9 (§6.1).
 
+## Modalità risparmio (dal 03/12/2026, decisione dell'utente: analisi entro il 7/12)
+
+Valgono per tutti i comuni codificati da questa data in poi. Non toccano i 13 campi ordinali, cioè
+4 obiettivi e 9 requisiti, su cui è misurata l'affidabilità.
+- **`tipi_disabilita`:** tutti `"nr"`. Il campo non va nel paper (decisione del 27/11) e non si
+  codifica più.
+- **`motivo`:** al massimo 2 frasi. Nomina il test (A-D del §6.3, oppure il paragrafo) che decide il
+  codice.
+- **`citazioni`:** al massimo 2 per campo, ciascuna di 300 caratteri al massimo, con la pagina.
+- **Ricerche con `fase2_cerca.py`:** al massimo 8 per comune, solo dove il dossier non basta a
+  decidere fra due codici adiacenti. Il dossier è stato costruito per bastare quasi sempre.
+- **`note`:** al massimo 5 righe. Che cosa manca dal corpus e che cosa hai letto per intero.
+- **Resoconto finale:** una riga per comune, con eleggibilità e somma su N. I casi indecisi vanno in
+  una riga ciascuno.
+
 ## Regole che non si violano (dal `CLAUDE.md` del progetto)
 
 - **R11: un ostacolo nostro non è un deficit del comune.** Se il corpus è parziale e il
