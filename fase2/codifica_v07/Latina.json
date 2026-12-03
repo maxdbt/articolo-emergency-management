@@ -1,0 +1,40 @@
+{
+  "comune": "Latina",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Piano letto: ne' i contenuti del piano ne' le informazioni alla popolazione sono trattati per le persone con specifiche necessita'. Resta la sola 'diffusione delle norme di comportamento', generica (Test A fallito, 6.1); i due oggetti sono entrambi 0.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Nelle procedure per scenario il Responsabile della Funzione 2 (ruolo individuato, Test B) individua le abitazioni con persone non autosufficienti su indicazione di ASL o servizi sociali e attiva i volontari per il loro trasporto (catena di passi, C), all'indicativo (D), con le persone non autosufficienti come destinatarie (A). Nessun elemento del 3: l'elenco e' conservato in Comune e non e' in corpus.", "citazioni": [
+      {"pagina": 13, "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti avvalendosi della collaborazione della protezione civile locale ."},
+      {"pagina": 10, "testo": "Attiva i volontari necessari per il trasporto di persone non"},
+      {"pagina": 8, "testo": "Individua la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini) sulla base delle informazioni possedute ed avvalendosi della collaborazione con la FUNZIONE VOLONTARIATO"}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Il Responsabile della Funzione Assistenza alla popolazione assiste anziani, bambini e portatori di handicap presso le aree di attesa e di accoglienza: gruppo e soggetto ci sono, ma e' un compito di una riga dentro la tabella di funzione senza procedura (Test C fallito), e riguarda l'assistenza nelle aree, non una sistemazione alloggiativa adeguata. Nessuna struttura ricettiva o area accessibile.", "citazioni": [
+      {"pagina": 35, "testo": "Assiste persone anziane, bambini e soggetti portatori di handicap (elenco presente presso la sede comunale), dapprima presso le aree di attesa ed accoglienza (vedi allegato “ Organizzazione e Risorse”) avvalendosi della collaborazione della protezione civile locale"}]},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Piano letto: la Funzione 2 coordina componenti sanitarie e distribuzione di farmaci in modo generico; nessun riferimento a protocolli terapeutici, farmaci salvavita o apparecchiature per le persone con specifiche necessita'.", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "Esiste solo la Funzione 2 Sanita', assistenza sociale e veterinaria, la funzione ordinaria Augustus, con un compito pertinente (persone non autosufficienti) ma senza composizione dichiarata ne' coordinamento locale ex 2.1.2 (6.6d): vale 1, non 2. Nominati solo ASL e servizi sociali del Comune come fonti di indicazione (2 componenti).", "citazioni": [
+      {"pagina": 13, "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti avvalendosi della collaborazione della protezione civile locale ."}]},
+    "req_reti_supporto": {"codice": 1, "motivo": "Squadre di volontari presso le abitazioni delle persone non autosufficienti: nominano il gruppo e un meccanismo di verifica sul posto, ma la rete non e' descritta (composizione, ambito di quartiere o municipio, chi la convoca): Test C fallito per gli organismi (6.3). Caso incerto, vedi note.", "citazioni": [
+      {"pagina": 13, "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti avvalendosi della collaborazione della protezione civile locale ."}]},
+    "req_dati": {"codice": 1, "motivo": "Unico meccanismo di individuazione e' un elenco di persone (anziani, bambini, portatori di handicap, non autosufficienti) conservato presso la sede comunale, gia' in pianificazione: trattamento non conforme al 2.2, che non concorre al codice (6.6c) e lo porta a 1. Nessun conteggio aggregato ne' auto segnalazione.", "citazioni": [
+      {"pagina": 35, "testo": "Assiste persone anziane, bambini e soggetti portatori di handicap (elenco presente presso la sede comunale)"}]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Piano letto: l'Allegato B e l'Allegato G censiscono aree e strutture di accoglienza con moduli generici, senza strutture sociosanitarie per alta intensita' di sostegno, alloggi senza barriere o mezzi accessibili (nessuna occorrenza di barriere architettoniche, RSA, casa di riposo, carrozzina).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Nessuna previsione di diffusione del piano alla popolazione ne' di pubblicazione accessibile; il Piano della formazione (Allegato D) e' rivolto a polizia municipale, tecnici e volontari.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Solo la generica diffusione delle norme di comportamento da parte della funzione Assistenza alla popolazione, senza persone con specifiche necessita' (Test A fallito, 6.1); nessun documento specifico di comunicazione.", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "L'Allegato D prevede corsi per polizia municipale, tecnici e volontari su piano, scenari e GIS, senza spazio dedicato a disabilita' e inclusione ne' coinvolgimento delle persone con disabilita' (Test A fallito).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Piano letto: l'assistenza sanitaria nelle aree di attesa e di accoglienza e' generica; nessun presidio sociosanitario di valutazione delle priorita' ne' SVEI.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a caregiver, assistenti personali o familiari come destinatari di formazione, istruzioni o canali.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0, "tipo_intellettiva": 0, "tipo_sanitaria": 0},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "Nelle tabelle di procedura le colonne risultano interleaved nell'estrazione (ruolo e azioni mescolati) e i nomi dei responsabili sono in parte omessi con puntini; testo leggibile, non mojibake.",
+  "note": "Sette file (2021, DGR Lazio 363/2014 e 415/2015): Allegato A procedure di emergenza, B organizzazione e risorse, C maremoto, D formazione, E schemi di ordinanza, G moduli di censimento, H inquadramento del territorio (305 pagine). Manca l'Allegato F, un modulo di censimento per area di attesa, che non e' nominato come portatore di alcun requisito: non giustifica nr (R11). Nessun riferimento al decreto del 2025. Letti a pieno i passi con non autosufficienti, ridotta autonomia, portatori di handicap (pp. 8, 10, 13, 35), l'Allegato D e l'Allegato G; il resto solo con la ricerca (formati, barriere, RSA, caregiver, accessibil*: nessuna occorrenza significativa; 'easy' e' un marchio di distributore). Nell'Allegato C (p. 12) 'misure di salvaguardia specifiche per la popolazione vulnerabile' e' testo di indirizzo ripreso dalla direttiva nazionale e non conta. Citazione della p. 10 troncata perche' le colonne sono mescolate; ometto nomi propri e recapiti presenti nell'Allegato H. Reperto: elenchi nominativi di persone (anziani, bambini, portatori di handicap, non autosufficienti) conservati in Comune. Lessico datato: 'portatori di handicap'. Casi incerti: req_reti_supporto (0 o 1)."
+}

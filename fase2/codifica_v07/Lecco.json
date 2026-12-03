@@ -1,0 +1,100 @@
+{
+  "comune": "Lecco",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "no_parziale",
+  "fonte_contenuto": "estratto",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": "nr",
+      "motivo": "Il corpus e' fatto solo di sei volantini di norme di comportamento, non del piano comunale: non e' leggibile il documento che porta il requisito, quindi nr e non 0 (R11, 6.2).",
+      "citazioni": []
+    },
+    "ob_applicabilita_misure": {
+      "codice": "nr",
+      "motivo": "Il corpus e' fatto solo di sei volantini di norme di comportamento, non del piano comunale: non e' leggibile il documento che porta il requisito, quindi nr e non 0 (R11, 6.2).",
+      "citazioni": []
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": "nr",
+      "motivo": "Il corpus e' fatto solo di sei volantini di norme di comportamento, non del piano comunale: non e' leggibile il documento che porta il requisito, quindi nr e non 0 (R11, 6.2).",
+      "citazioni": []
+    },
+    "ob_continuita_terapeutica": {
+      "codice": "nr",
+      "motivo": "Il corpus e' fatto solo di sei volantini di norme di comportamento, non del piano comunale: non e' leggibile il documento che porta il requisito, quindi nr e non 0 (R11, 6.2).",
+      "citazioni": []
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": "nr",
+      "motivo": "Il corpus e' fatto solo di sei volantini di norme di comportamento, non del piano comunale: non e' leggibile il documento che porta il requisito, quindi nr e non 0 (R11, 6.2).",
+      "citazioni": []
+    },
+    "req_reti_supporto": {
+      "codice": "nr",
+      "motivo": "Il corpus e' fatto solo di sei volantini di norme di comportamento, non del piano comunale: non e' leggibile il documento che porta il requisito, quindi nr e non 0 (R11, 6.2).",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": "nr",
+      "motivo": "Il corpus e' fatto solo di sei volantini di norme di comportamento, non del piano comunale: non e' leggibile il documento che porta il requisito, quindi nr e non 0 (R11, 6.2).",
+      "citazioni": []
+    },
+    "req_censimento_risorse": {
+      "codice": "nr",
+      "motivo": "Il corpus e' fatto solo di sei volantini di norme di comportamento, non del piano comunale: non e' leggibile il documento che porta il requisito, quindi nr e non 0 (R11, 6.2).",
+      "citazioni": []
+    },
+    "req_informazione_sul_piano": {
+      "codice": "nr",
+      "motivo": "Il corpus e' fatto solo di sei volantini di norme di comportamento, non del piano comunale: non e' leggibile il documento che porta il requisito, quindi nr e non 0 (R11, 6.2).",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": "nr",
+      "motivo": "Il corpus e' fatto solo di sei volantini di norme di comportamento, non del piano comunale: non e' leggibile il documento che porta il requisito, quindi nr e non 0 (R11, 6.2).",
+      "citazioni": []
+    },
+    "req_formazione_esercitazioni": {
+      "codice": "nr",
+      "motivo": "Il corpus e' fatto solo di sei volantini di norme di comportamento, non del piano comunale: non e' leggibile il documento che porta il requisito, quindi nr e non 0 (R11, 6.2).",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": "nr",
+      "motivo": "Il corpus e' fatto solo di sei volantini di norme di comportamento, non del piano comunale: non e' leggibile il documento che porta il requisito, quindi nr e non 0 (R11, 6.2).",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": "nr",
+      "motivo": "Il corpus e' fatto solo di sei volantini di norme di comportamento, non del piano comunale: non e' leggibile il documento che porta il requisito, quindi nr e non 0 (R11, 6.2).",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 0,
+  "formati": {
+    "fmt_lis": "nr",
+    "fmt_sottotitoli": "nr",
+    "fmt_caa": "nr",
+    "fmt_easy_to_read": "nr",
+    "fmt_braille": "nr",
+    "fmt_lingua_straniera": "nr",
+    "fmt_pittogrammi": "nr",
+    "fmt_segnale_sonoro": "nr"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": "nr",
+    "tipo_uditiva": "nr",
+    "tipo_visiva": "nr",
+    "tipo_intellettiva": "nr",
+    "tipo_sanitaria": "nr"
+  },
+  "confidenza": "alta",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "Il piano comunale non e' nel corpus: acquisiti solo sei volantini di norme di comportamento (11 pagine, 2024), con alcuni caratteri corrotti da ligature.",
+  "note": "Letti per intero tutti gli 11 pagine: frana, alluvione, incendio boschivo, terremoto, incidente industriale, valanghe. Sono materiale informativo generico rivolto ai cittadini (con rinvii al Piano comunale, che non e' acquisito), non il piano: eleggibilita' no_parziale e nr su tutto, nessuno zero (R11). Le citazioni dei volantini su persone disabili e familiari sono norme di comportamento e non misure del Comune. Piano comunale da reperire e ricodificare."
+}

@@ -1,0 +1,36 @@
+{
+  "comune": "Isernia",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Nessuno dei due oggetti (contenuti del piano, informazioni alla popolazione) e' trattato per le persone con specifiche necessita'; l'unico 'accessibilita' e' viaria (zona boschiva, p. 32). Il solo sportello informazioni e' generico e al futuro.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Gruppo nominato (persone con ridotta autonomia: anziani, disabili, bambini) come destinatario di un riguardo, ma al deontico ('deve essere dato'), senza soggetto ne' procedura: Test B, C e D falliti. L'allontanamento di 'disabili, anziani e minori' (rischio idraulico) e' una raccomandazione senza soggetto ne' procedura: stesso esito.", "citazioni": [
+      {"pagina": 2, "testo": "particolare riguardo deve essere da to alle persone con ridotta autonomia (anziani, disabili, bambini)"},
+      {"pagina": 29, "testo": "Gli interventi di salvaguardia dell'incolumità fisica delle persone si restringono alla raccomandazione di circolare con attenzione e all'allontanamento di disa bili, anziani e minori da abitazioni che siano già state nel passato invase dalle acque."}]},
+    "ob_sistemazione_alloggiativa": {"codice": 0, "motivo": "Le aree di ricovero e i centri di accoglienza sono descritti senza riferimento alle persone con specifiche necessita'. Resta solo un elenco di abitazioni 'da destinare alle fasce più sensibili della popolazione', locuzione che non e' nella lista del 6.1-bis: non nomina il gruppo. Caso al margine, vedi note.", "citazioni": []},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Piano letto: nessuna misura ne' menzione di protocolli terapeutici, farmaci o apparecchiature elettromedicali (ricerca su farmac*, dializ*, ossigeno: nessuna occorrenza).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 0, "motivo": "La Funzione 2 'Sanita', assistenza sociale e veterinaria' e' la funzione ordinaria Augustus, con compiti generici (posto medico avanzato, squadre sanitarie, elenco allevamenti) e senza alcun riferimento alle persone con specifiche necessita': Test A fallito, nessun coordinamento locale ex 2.1.2 (6.6d). Nominati ASL e volontariato socio-sanitario fra i soggetti (2 componenti su 5).", "citazioni": []},
+    "req_reti_supporto": {"codice": 0, "motivo": "Piano letto: 'prossimita' compare solo in senso geografico; nessuna rete di supporto per le persone con specifiche necessita' (falso positivo 7.2).", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Unico meccanismo di individuazione e' un elenco nominativo di persone anziane e portatori di handicap da aggiornare in fase di pianificazione: trattamento non conforme al 2.2, che non concorre al codice (6.6c) e lo porta a 1; nessun conteggio aggregato ne' auto segnalazione.", "citazioni": [
+      {"pagina": 34, "testo": "Aggiornare l’elenco nominativi di persone anziane, sole, in situazioni di disagio e portatori di handicap, eventualmente predisponendo anche un programma di intervento"}]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Nessun riscontro per le tre categorie del 2.3 (strutture sociosanitarie per alta intensita' di sostegno, alloggi senza barriere, mezzi accessibili); le schede delle aree di ricovero non hanno il campo accessibilita'.", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Piano letto: solo uno sportello informazioni da istituire ('provvedera''), generico e al futuro; nessuna forma di diffusione ne' pubblicazione accessibile.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Esiste solo la linea telefonica diretta del COC per tutti i cittadini: misura generica, Test A fallito (6.1); nessun documento specifico di comunicazione.", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Esercitazioni e formazione del volontariato generiche, mai riferite alle persone con disabilita' ne' al loro coinvolgimento (Test A fallito).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "'Presidio' e' presidio territoriale o delle aree di attesa; nessun presidio sociosanitario di valutazione delle priorita' nelle aree di emergenza (falso positivo 7.2).", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a familiari o assistenti personali come destinatari di formazione, istruzioni o canali.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0, "tipo_intellettiva": 0, "tipo_sanitaria": 0},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "Testo OCR con errori di riconoscimento (caratteri spuri, parole spezzate), ma leggibile e non mojibake; 82 pagine su 192 non intercettate da alcun termine della sonda.",
+  "note": "Quattro file (parte generale, lineamenti, modello di intervento, procedure): piano completo, di impianto Augustus/Vigilpro, con tracce di aggiornamento al 2012; nessun riferimento al decreto 2025. Letto per intero il dossier; con la ricerca ho verificato disabil*, anzian*, handicap, autosufficien*, fragil*, stranier*, sociale, farmac*, dializ*, ossigeno, sportello e il testo delle Funzioni 2 e 9. Le pagine citate sono quelle del singolo file di origine (p. 2 = lineamenti; p. 29 = parte generale; p. 34 = modello di intervento, Funzione 9). Lessico datato: 'portatori di handicap'. Caso al margine: l'elenco di abitazioni per 'fasce piu' sensibili' (Funzione 9, p. 34) non nomina il gruppo e vale 0 su ob_sistemazione_alloggiativa. Orientamento prevalente assistenziale. Reperto: elenco nominativo di anziani e portatori di handicap da tenere aggiornato in pianificazione, non conforme al 2.2. Piano non allineato al decreto: gli zeri sono pieni, la sonda e' esaustiva sui termini."
+}
