@@ -1,0 +1,129 @@
+{
+  "comune": "Matera",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_parziale",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 0,
+      "motivo": "Nessuna informazione alla popolazione ne contenuto del piano reso accessibile a persone con specifiche necessita: Test A fallito su entrambi gli oggetti (0 e 0 quindi 0, §6.6a).",
+      "citazioni": []
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Nel Piano neve il Sindaco (ruolo individuato) dispone assistenza a persone disabili o non autosufficienti con elenco e mezzi, via F5-F7: passano i Test A-D (§6.3). Misura limitata al rischio neve, nessun elemento del codice 3.",
+      "citazioni": [
+        {
+          "pagina": 6,
+          "testo": "Il Sindaco dispone provvedimenti atti a garantire l'assistenza necessaria a persone disabili o non autosufficienti, rintracciate mediante l'elenco anagrafico dei portatori di invalidità reso a disposizione dalle F5-F7, utilizzando mezzi appropriati alla necessità"
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Alloggio per anziani e portatori di handicap solo in una FAQ del Piano neve («nei casi di maggiore disagio»), senza trasferimento della popolazione ne strutture accessibili: Test C non passa (una riga di compito). Il modello di intervento non collega gruppo e centri di accoglienza.",
+      "citazioni": [
+        {
+          "pagina": 13,
+          "testo": "Cosa fa il Comune per gli anziani, portatori di handicap ed i soggetti disagiati? Il Comune tramite il Servizio Politiche Sociali provvede a monitorare la situazione e nei casi di maggiore disagio provvede a fornire assistenza ed a fornire alloggio e ristoro tramite anche l'utilizzo delle Associazioni di Volontariato."
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 0,
+      "motivo": "Ricerca su dialisi, elettromedicali, ossigeno: nessun riscontro; il solo servizio autoambulanze del Piano neve e trasporto, non continuita di protocolli terapeutici (Test A fallito).",
+      "citazioni": []
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Esiste solo la F2 Sanita/assistenza sociale del COC con un compito sul gruppo (§6.6d), ma senza composizione: Test C fallito, massimo 1.",
+      "citazioni": [
+        {
+          "pagina": 7,
+          "testo": "Aggiorna l'elenco nominativi di persone anziane, sole, in situazioni di disagio e portatori di handicap, predisponendo un programma di intervento in base alla vulnerabilità dei soggetti sopra citati."
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "Nessuna rete di supporto: «prossimita» ha solo senso geografico (§7.2, Test A fallito).",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "L'unico meccanismo e l'elenco nominativo/anagrafico in fase di pianificazione, non conforme al §2.2: vale 1 (§6.6c). Schede di nuclei familiari con colonna handicap solo in bianco.",
+      "citazioni": [
+        {
+          "pagina": 6,
+          "testo": "rintracciate mediante l'elenco anagrafico dei portatori di invalidità reso a disposizione dalle F5-F7"
+        },
+        {
+          "pagina": 7,
+          "testo": "Aggiorna l'elenco nominativi di persone anziane, sole, in situazioni di disagio e portatori di handicap"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Le schede delle aree di ricovero riportano bagni e docce per disabili, ma e un inventario di strutture, non la ricognizione delle tre categorie del §2.3 (squalificante §6.3).",
+      "citazioni": [
+        {
+          "pagina": 74,
+          "testo": "Presenza di barriere architettoniche No Presenza di bgni disabili/numero 2 Presenza di docce disabili/numero 2"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 0,
+      "motivo": "Diffusione del piano e segnaletica senza riferimento al gruppo; l'informazione Seveso e generica (Test A fallito).",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": 0,
+      "motivo": "Allertamento e comunicazione generici, nessun documento specifico ne riferimento al gruppo (§6.1, §6.6f).",
+      "citazioni": []
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "«Formazione» solo in senso geologico o industriale (§7.2); nessuna formazione o esercitazione sul tema.",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "I «presidi» sono territoriali o ospedalieri (§7.2); nessun presidio sociosanitario nelle aree di accoglienza.",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "Nessun riferimento a caregiver o familiari assistenti (ricerca «familiar» senza riscontri).",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": "nr",
+    "tipo_uditiva": "nr",
+    "tipo_visiva": "nr",
+    "tipo_intellettiva": "nr",
+    "tipo_sanitaria": "nr"
+  },
+  "confidenza": "bassa",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "Corpus molto parziale: 13 file acquisiti su 55 enumerati; i documenti mancanti non sono nominati come portatori di un requisito specifico, quindi gli zeri sono minimi dichiarati.",
+  "note": "Piano 2017 parziale (13 file su 55 enumerati) (918 pagine in 13 file: modello di intervento, schede Augustus, Piano neve, dighe, Seveso). Letto il dossier, 2 ricerche mirate. Lessico datato (portatori di handicap). Reperto: elenco nominativo di persone in pianificazione (non conforme). Segnale sirena solo di diga: fmt_segnale_sonoro assente. 631 pagine non intercettate dalla sonda."
+}

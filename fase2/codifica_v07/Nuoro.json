@@ -1,0 +1,33 @@
+{
+  "comune": "Nuoro",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Informazione alla popolazione e norme di comportamento generiche, senza riferimento a persone con specifiche necessita: Test A fallito su entrambi gli oggetti (§6.6a).", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Nelle procedure per incendio di interfaccia la funzione Sanita e assistenza alla popolazione coordina squadre di volontari presso i non autosufficienti, con elenco soggetti sensibili come strumento: Test A-D passati (soggetto, catena, indicativo). Nessun elemento del codice 3.", "citazioni": [{"pagina": 19, "testo": "Elenco soggetti sensibili Elenco presidi sanitari • Raccorda l'attività delle diverse componenti sanitarie locali. • Assicura l'assistenza sanitaria e psicologica degli evacuati. • Coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti."}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "I soggetti vulnerabili sono nominati solo per il rientro ordinato dopo l'evacuazione, in una riga senza strutture ne passi collegati (Test C fallito); l'accoglienza e generica.", "citazioni": [{"pagina": 46, "testo": "Coordina il rientro ordinato della popolazione nelle zone evacuate, curando in particolare il rientro dei soggetti vulnerabili."}]},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Gli emodializzati sono nominati fra i destinatari di soccorso e trasporto nello scenario neve, senza procedura per la continuita terapeutica (Test A passa, B-C falliti).", "citazioni": [{"pagina": 8, "testo": "5. isolamento di comuni o frazioni montane o di aziende agricole e di allevamento; 6. soccorso e trasporto di anziani, disabili, emodializzati ecc."}]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "Presidio Operativo Locale e COC con funzione Sanita e assistenza alla popolazione che ha un compito sul gruppo (§6.6d), ma senza composizione ne coordinamento locale dichiarato: Test C fallito.", "citazioni": [{"pagina": 19, "testo": "Raccorda l'attività delle diverse componenti sanitarie locali. [...] Coordina le squadre di volontari presso le abitazioni delle persone non autosufficienti. • Coordina l'assistenza sanitaria presso le aree di attesa e di accoglienza."}]},
+    "req_reti_supporto": {"codice": 0, "motivo": "«Prossimita» ha solo senso geografico (§7.2); nessuna rete di supporto per il gruppo.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Compare solo uno strumento «Elenco soggetti sensibili» a supporto della funzione, senza conteggi aggregati ne auto segnalazione: gruppo nominato senza meccanismo conforme (caso borderline, il termine e ambiguo).", "citazioni": [{"pagina": 19, "testo": "Elenco soggetti sensibili Elenco presidi sanitari • Raccorda l'attività delle diverse componenti sanitarie locali."}]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Nessun riscontro su 24 termini; aree di accoglienza non sono la ricognizione del §2.3 e non nominano il gruppo (Test A fallito).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Segnaletica e sito istituzionale solo per bollettini e allerte, senza riferimento al gruppo (Test A fallito).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "SMS, social e sportello informativo sono generici e non nominano il gruppo (§6.1, §6.6f).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Esercitazioni e formazione generiche (§7.2), senza riferimento al gruppo (Test A fallito).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "I «presidi» sono territoriali e operativi (§7.2); nessun presidio sociosanitario per la valutazione delle necessita.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a caregiver o assistenti.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 1,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano 2024 (260 pagine, 7 file: relazione generale e procedure per neve, incendio di interfaccia, idrogeologico). Letto il dossier e 3 ricerche mirate. Testo dello stesso tipo ripetuto su decine di pagine (procedure per fase): il conteggio dei riscontri non misura il contenuto. Nessun lessico datato. Il censimento dei presenti riguarda gli stranieri evacuati, non un formato (fmt_lingua_straniera assente)."
+}

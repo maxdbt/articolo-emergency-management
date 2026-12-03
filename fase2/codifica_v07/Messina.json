@@ -1,0 +1,33 @@
+{
+  "comune": "Messina",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 1, "motivo": "La Sezione 15 consiglia ai soccorritori semplici simboli e scrittura per sordi e persone con disabilita cognitiva, ma e registro deontico e senza soggetto (Test B e D falliti); nessuna informazione accessibile alla popolazione.", "citazioni": [{"pagina": 12, "testo": "bisogna usare segnali semplici o simboli immediatamente comprensibili, ad esempio segnali grafici universali"}]},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Nelle procedure per rischio idrogeologico una funzione di assistenza coordina squadre di volontari presso i non autosufficienti e verifica gli alloggi: Test A-D passati (catena di passi, indicativo). Nessun elemento del codice 3.", "citazioni": [{"pagina": 62, "testo": "Coordina le squadre di volontari presso le abitazioni dei soggetti non autosufficienti in cooperazione con la F3-Volontariato; Garantisce l'assistenza alla popolazione relativa alle fasce deboli informandole sull'evoluzione del fenomeno in atto"}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "La verifica degli alloggi e generica e il gruppo e nominato solo nel programma futuro («aree di attesa idonee», Sezione 15): Test A e D falliti per la misura sull'alloggio.", "citazioni": [{"pagina": 5, "testo": "ESERCITAZIONE CON I DISABILI • AREE DI ATTESA IDONEE PER I SOGGETTI DIVERSAMENTE ABILI"}]},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Gli utenti di apparecchiature elettromedicali sono nominati fra i vulnerabili al blackout, senza misura (Test A passa, B-C falliti).", "citazioni": [{"pagina": 3, "testo": "Risultano in situazione di vulnerabilità: • Ospedali, case di cura, ambulatori, cliniche private; • Case di riposo, case per anziani; • Utenti di apparecchiature elettro-medicali;"}]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "Nessun coordinamento locale costituito: la Sezione 15 programma incontri con la Consulta e le associazioni dei disabili (§6.6d, Test C e D falliti).", "citazioni": [{"pagina": 5, "testo": "FASE 1 INCONTRO CON: • I RAPPRESENTANTI DELLA CONSULTA DELLE ASSOCIAZIONI DI VOLONTARIATO DI PROTEZIONE CIVILE E SOCIALE; • I RAPPRESENTANTI DELLE ASSOCIAZIONI DELLE CATEGORIE DEI DISABILI PRESENTI SUL TERRITORIO"}]},
+    "req_reti_supporto": {"codice": 1, "motivo": "Il programma Emergenza caldo (servizi domiciliari per anziani e persone diversamente abili) e solo per ondate di calore e riferito a edizioni passate: caso borderline, per R9 vale 1 (Test D non chiaro).", "citazioni": [{"pagina": 18, "testo": "unità mobili di intervento sul territorio pronte ad attivarsi in base alle richieste degli utenti (anziani e persone diversamente abili) per il disbrigo di servizi domiciliari inderogabili ed urgenti"}]},
+    "req_dati": {"codice": 1, "motivo": "Unico meccanismo: archivio nominativo dei portatori di handicap e censimento con mappa della posizione, non conformi al §2.2 (§6.6c).", "citazioni": [{"pagina": 55, "testo": "Archivio dei portatori di handicap assistiti dal Comune di Messina (Servizi Sociali) (allegato 7) L'archivio contiene i dati personali, l'ubicazione, il quartiere di appartenenza"}, {"pagina": 5, "testo": "REALIZZAZIONE DI UN CENSIMENTO DELLE PERSONE NON AUTOSUFFICIENTI, PER COSTRUIRE UNA MAPPA DETTAGLIATA, DELLA LORO POSIZIONE SUL TERRITORIO"}]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Gli archivi di strutture ricettive e mezzi sono generici e non nominano il gruppo (Test A fallito, §6.1).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Diffusione e informazione preventiva generiche, senza riferimento al gruppo (Test A fallito).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 1, "motivo": "Le fasce deboli sono nominate come destinatarie di informazione e la Sezione 15 dà consigli di comunicazione, ma senza documento specifico ne procedura (Test B e C falliti).", "citazioni": [{"pagina": 62, "testo": "Garantisce l'assistenza alla popolazione relativa alle fasce deboli informandole sull'evoluzione del fenomeno in atto e delle norme di comportamento da adottare"}]},
+    "req_formazione_esercitazioni": {"codice": 1, "motivo": "L'esercitazione con i disabili e solo una voce del programma futuro senza data (§6.5, Test D fallito); il piano esercitazioni non nomina il gruppo.", "citazioni": [{"pagina": 5, "testo": "MISURE DA ATTUARSI AL MOMENTO DEL VERIFICARSI DELL'EMERGENZA • PROCEDURA PER L'EVACUAZIONE DELLE PERSONE DISABILI • ESERCITAZIONE CON I DISABILI"}]},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Presidi e Posti Medici Avanzati sono generici, nessun presidio sociosanitario per la valutazione delle necessita (Test A fallito).", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a caregiver o assistenti (ricerca senza riscontri).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 6,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "prescritto", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano 2023 (594 pagine, 17 file, sezioni per rischio). Letto il dossier e 5 ricerche mirate; Sezione 15 Emergenza e disabilita letta solo nei passi trovati (programma di redazione, procedura per soccorritori). Lessico datato (portatori di handicap, diversamente abili). Componenti: servizi sociali e volontariato nelle funzioni (2). Un allegato 7 con dati personali esiste: non aperto."
+}

@@ -1,0 +1,33 @@
+{
+  "comune": "Napoli",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Informazione alla popolazione e contenuti del piano senza alcun riferimento a persone con specifiche necessita: Test A fallito su entrambi gli oggetti (§6.6a).", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "La F2 allerta il volontariato socio-sanitario per trasporto e assistenza nelle abitazioni dei malati gravi: soggetto individuato, passo piu mezzo, indicativo (Test A-D). Resta confinata al rischio idrogeologico e ai soli malati gravi.", "citazioni": [{"pagina": 56, "testo": "allerta le associazioni di volontariato socio-sanitario per il trasporto, l'assistenza alla popolazione presente nelle strutture sanitarie e nelle abitazioni in cui sono malati gravi."}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "La verifica degli alloggi della F8 e generica e il riferimento ai soggetti vulnerabili sta in un'altra riga: gruppo e misura non saldati (§6.1, Test A fallito).", "citazioni": [{"pagina": 56, "testo": "aggiorna in tempo reale il censimento della popolazione presente nelle aree a rischio, con particolare riferimento ai soggetti vulnerabili; [...] verifica la reale disponibilità di alloggio presso i centri e le aree di accoglienza individuate nel piano"}]},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Nessun riscontro pertinente: «apparecchiature» riguarda la centrale operativa; nessuna misura sulla continuita di protocolli terapeutici (Test A fallito).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "Solo le funzioni di supporto F2 e F8 con compiti sul gruppo (§6.6d), senza composizione ne coordinamento locale: Test C fallito, massimo 1.", "citazioni": [{"pagina": 198, "testo": "Assistenza alla popolazione F8 Assistenza alla Popolazione Servizi competenti per le attività sociali. Responsabile di struttura apicale F8 (Predisposizione misure di salvaguardia) - aggiorna in tempo reale il censimento della popolazione presente nelle aree a rischio, con particolare riferimento ai soggetti vulnerabili"}]},
+    "req_reti_supporto": {"codice": 0, "motivo": "«Prossimita» solo geografica (§7.2); nessuna rete di supporto.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Uno sportello web per l'auto segnalazione di condizioni che richiedono assistenza e dichiarato esistente senza prova nel corpus (§6.5, terzo caso): vale 1. Il censimento dei soggetti vulnerabili non e dichiarato aggregato.", "citazioni": [{"pagina": 52, "testo": "predispone uno “sportello” accessibile tramite il sito web, dedicato all’acquisizione delle informazioni inoltrate direttamente dai cittadini relative a situazioni e condizioni che necessitano particolare assistenza"}]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Nessun riscontro su 24 termini; gli elenchi di edifici strategici sono inventari generici (§6.3, Test A fallito).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Sito web e informazione generici, senza riferimento al gruppo (Test A fallito).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Allertamento, sms futuro e informazione alla popolazione generici, nessun riferimento al gruppo (§6.6f).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "«Formazione» solo geologica o di volontari (§7.2); nessun riferimento al gruppo.", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "I presidi sanitari con assistenti sociali nelle aree di attesa e accoglienza sono per la popolazione in generale, senza nominare il gruppo (Test A fallito, §6.1).", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a caregiver o assistenti.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 5,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: regolamento e piano generale (2012, con allegati) e piano rischio idrogeologico (2012), 473 pagine. Letto il dossier e 5 ricerche mirate. Piano datato, anteriore alle Indicazioni 2025. Componenti: servizi sociali (F8) e volontariato socio-sanitario (2). Lessico datato solo nella denominazione di un ente (§7.3, non conta). Sirena e strada «Corso Sirena»: formati assenti."
+}

@@ -1,0 +1,33 @@
+{
+  "comune": "Novara",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_parziale",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": "nr", "motivo": "L'indice del piano nomina il «Piano di comunicazione e informazione alla popolazione» (3.A), che non e nel corpus: §6.2, primo caso, e R11.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": "nr", "motivo": "Le procedure operative generali e per scenario stanno nel Modello di intervento, descritto dalle linee guida ma assente dal corpus (§6.2, R11).", "citazioni": []},
+    "ob_sistemazione_alloggiativa": {"codice": "nr", "motivo": "Le procedure di accoglienza e la scheda di gestione delle persone evacuate (2.D) sono nel Modello di intervento e negli strumenti operativi, non acquisiti (§6.2, R11).", "citazioni": []},
+    "ob_continuita_terapeutica": {"codice": "nr", "motivo": "Le procedure per scenario, dove andrebbe cercata la continuita terapeutica, sono nel Modello di intervento non acquisito (§6.2, R11).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 0, "motivo": "Il mansionario del COC e presente per intero: la funzione Sanita e assistenza sociale ha compiti generici e non nomina il gruppo (§6.6d, Test A fallito). Zero come minimo dichiarato, confidenza bassa.", "citazioni": []},
+    "req_reti_supporto": {"codice": 0, "motivo": "Nessun riscontro («prossimita» solo geografica, §7.2) e nessun documento nominato nell'indice con titolo pertinente; zero come minimo dichiarato.", "citazioni": []},
+    "req_dati": {"codice": 0, "motivo": "Nessun riscontro nel corpus; nessun documento mancante nominato con titolo sui dati della popolazione con specifiche necessita; zero come minimo dichiarato.", "citazioni": []},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Nessun riscontro su 24 termini; gli elenchi di strutture e mezzi citati dall'indice sono generici (Test A fallito). Zero come minimo dichiarato.", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Nel corpus solo funzioni di stampa generiche e sito web, senza riferimento al gruppo (Test A fallito).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": "nr", "motivo": "Il «Piano di comunicazione e informazione alla popolazione» (3.A) e nominato nell'indice e non acquisito (§6.2, R11).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": "nr", "motivo": "La sezione «Formazione e comunicazione» (con il modello del registro della formazione, 3.B) e nominata e non acquisita (§6.2, R11).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "«Presidio» e «valutazione delle necessita» riguardano il presidio a vista e le risorse sanitarie (§7.2); nessun presidio sociosanitario per il gruppo.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a caregiver o assistenti; zero come minimo dichiarato.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 2,
+  "formati": {"fmt_lis": "nr", "fmt_sottotitoli": "nr", "fmt_caa": "nr", "fmt_easy_to_read": "nr", "fmt_braille": "nr", "fmt_lingua_straniera": "nr", "fmt_pittogrammi": "nr", "fmt_segnale_sonoro": "nr"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "bassa",
+  "da_riaprire": ["ob_accessibilita_informazioni", "ob_applicabilita_misure", "ob_sistemazione_alloggiativa", "ob_continuita_terapeutica", "req_piano_comunicazione", "req_formazione_esercitazioni"],
+  "ostacoli_tecnici": "Corpus parziale: acquisiti indici, linee guida generali e sui rischi, composizione e mansionario del COC, legende; mancano il Modello di intervento, gli strumenti operativi e la sezione Formazione e comunicazione nominati dall'indice.",
+  "note": "Piano 2025 (142 pagine in 8 file), letto il dossier e 6 ricerche mirate; le ricerche con radice senza parola intera non trovano nulla. Nessuna occorrenza di disabili, disabilita, anziani, fasce deboli. Gli zeri sono minimi dichiarati e il comune non va in nessun conteggio di assenza. Sul formato dei file: un decimo dei file risulta di materiale (segnalato dallo script di eleggibilita)."
+}

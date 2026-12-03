@@ -1,0 +1,33 @@
+{
+  "comune": "Modena",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 1, "motivo": "Il sistema di allerta ha liste di contatto per persone fragili come esempio, ma e il nome di una piattaforma (Test B fallito) e non c'e nulla sull'accessibilita dei contenuti; l'altro oggetto vale 0, quindi 1 (§6.6a).", "citazioni": [{"pagina": 70, "testo": "I contatti presenti a sistema possono essere gestiti in una o più liste, in grado di raggruppare logicamente tipologie di contatti con elementi di aggregazione comuni, ad esempio: Lista persone fragili; Lista popolazione a rischio idraulico; ecc."}]},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Una riga di tabella di fase assegna la messa in sicurezza e l'evacuazione delle persone fragili senza passi collegati ne mezzi: Test C fallito (compito di una riga).", "citazioni": [{"pagina": 89, "testo": "Predispone la messa in sicurezza e, se possibile, l'evacuazione delle persone fragili. Rif. capitolo 2.2 – STRUTTURA DEL CENTRO OPERATIVO COMUNALE approvata con DGC n. 716/2023"}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Nella tabella di gestione dell'evacuazione compare solo l'annotazione «Tenere presente Malati/disabili»: gruppo nominato senza misura (Test C fallito).", "citazioni": [{"pagina": 95, "testo": "Gestione evacuazione/assistenza alla popolazione Referenti funzione Assistenza alla Popolazione [...] 100-300 Area accoglienza coperta Tenere presente Malati/disabili."}]},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Nessun riscontro su 10 termini; il piano non nomina il gruppo in relazione ai protocolli terapeutici (Test A fallito).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "Solo la funzione Sanita, assistenza sociale e veterinaria del COC con compito sugli elementi sensibili (§6.6d): nessuna composizione dichiarata, Test C fallito.", "citazioni": [{"pagina": 79, "testo": "Verifica elementi sensibili: - Edifici in aree a rischio - Soggetti fragili - Lifelines (Servizi essenziali) [...] Referenti funzioni: - Materiali - mezzi e Servizi essenziali - Assistenza alla popolazione - Sanità, assistenza sociale e veterinaria"}]},
+    "req_reti_supporto": {"codice": 0, "motivo": "«Prossimita» solo geografica (§7.2); nessuna rete di supporto per il gruppo.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "L'unico riferimento e una lista nominativa di persone fragili nella piattaforma di allerta, senza conteggi aggregati ne auto segnalazione: meccanismo non conforme al §2.2 (§6.6c).", "citazioni": [{"pagina": 70, "testo": "ad esempio: Lista persone fragili; Lista popolazione a rischio idraulico; ecc. Le liste così create consentono di gestire una moltitudine di contatti in modo rapido e intuitivo."}]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Nessun riscontro su 24 termini; le aree di emergenza non sono la ricognizione del §2.3 e non nominano il gruppo (Test A fallito).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Canali e opuscolo generici, nessun riferimento al gruppo (Test A fallito).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 1, "motivo": "La lista persone fragili e il contatto telefonico dopo censimento puntuale nominano un canale per il gruppo ma senza documento specifico, soggetto o procedura (Test B e C falliti).", "citazioni": [{"pagina": 70, "testo": "Lista persone fragili; Lista popolazione a rischio idraulico; ecc. Le liste così create consentono di gestire una moltitudine di contatti in modo rapido e intuitivo."}]},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Il capitolo su formazione ed esercitazioni risulta «In fase di elaborazione» e non nomina il gruppo (Test A fallito, §6.1).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "I «presidi» sono territoriali (§7.2); nessun presidio sociosanitario nelle aree di accoglienza.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a caregiver o assistenti.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano 2024 di 116 pagine in un file; dossier e 3 ricerche mirate. Gli allegati (per esempio le schede delle funzioni del COC, 2.2.B) sono solo elencati e non nel corpus: non nominati come portatori del requisito, quindi 0 con confidenza media. Nessun lessico datato. Nessun elenco nominativo presente."
+}
