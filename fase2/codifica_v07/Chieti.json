@@ -1,0 +1,100 @@
+{
+ "comune": "Chieti",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-02",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "no_parziale",
+ "fonte_contenuto": "piano_parziale",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": "nr",
+   "motivo": "Non codificato (R11, §7.5): il solo documento acquisito per Chieti è il Piano di protezione civile della PROVINCIA, non il piano comunale; nr.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": "nr",
+   "motivo": "Non codificato (R11, §7.5): il solo documento acquisito per Chieti è il Piano di protezione civile della PROVINCIA, non il piano comunale; nr.",
+   "citazioni": []
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": "nr",
+   "motivo": "Non codificato (R11, §7.5): il solo documento acquisito per Chieti è il Piano di protezione civile della PROVINCIA, non il piano comunale; nr.",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": "nr",
+   "motivo": "Non codificato (R11, §7.5): il solo documento acquisito per Chieti è il Piano di protezione civile della PROVINCIA, non il piano comunale; nr.",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": "nr",
+   "motivo": "Non codificato (R11, §7.5): il solo documento acquisito per Chieti è il Piano di protezione civile della PROVINCIA, non il piano comunale; nr.",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": "nr",
+   "motivo": "Non codificato (R11, §7.5): il solo documento acquisito per Chieti è il Piano di protezione civile della PROVINCIA, non il piano comunale; nr.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": "nr",
+   "motivo": "Non codificato (R11, §7.5): il solo documento acquisito per Chieti è il Piano di protezione civile della PROVINCIA, non il piano comunale; nr.",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": "nr",
+   "motivo": "Non codificato (R11, §7.5): il solo documento acquisito per Chieti è il Piano di protezione civile della PROVINCIA, non il piano comunale; nr.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": "nr",
+   "motivo": "Non codificato (R11, §7.5): il solo documento acquisito per Chieti è il Piano di protezione civile della PROVINCIA, non il piano comunale; nr.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": "nr",
+   "motivo": "Non codificato (R11, §7.5): il solo documento acquisito per Chieti è il Piano di protezione civile della PROVINCIA, non il piano comunale; nr.",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": "nr",
+   "motivo": "Non codificato (R11, §7.5): il solo documento acquisito per Chieti è il Piano di protezione civile della PROVINCIA, non il piano comunale; nr.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": "nr",
+   "motivo": "Non codificato (R11, §7.5): il solo documento acquisito per Chieti è il Piano di protezione civile della PROVINCIA, non il piano comunale; nr.",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": "nr",
+   "motivo": "Non codificato (R11, §7.5): il solo documento acquisito per Chieti è il Piano di protezione civile della PROVINCIA, non il piano comunale; nr.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 0,
+ "misure_generiche_su_requisiti": 0,
+ "formati": {
+  "fmt_lis": "nr",
+  "fmt_sottotitoli": "nr",
+  "fmt_caa": "nr",
+  "fmt_easy_to_read": "nr",
+  "fmt_braille": "nr",
+  "fmt_lingua_straniera": "nr",
+  "fmt_pittogrammi": "nr",
+  "fmt_segnale_sonoro": "nr"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "alta",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "nessuno tecnico: il corpus del comune non contiene il piano comunale",
+ "note": "Il manifest dei piani non ha alcun documento per Chieti. L'unico file acquisito, 'Chieti_sd_01_ALLAPianoProtezioneCivileProvinciaCHIETI.pdf', è il piano della Provincia di Chieti (192 pagine di testo) ed è stato spostato in piani/_superati/ il 30/10; la cache testuale del comune è vuota. Il dossier fase2/dossier/Chieti.md, del 28/10, è stantio: poggia su quel file provinciale e non è stato usato per alcun codice. Come da §7.5 il piano provinciale non è il piano comunale: fase2_eleggibile = no_parziale, tutti i codici nr, formati nr, tipi nr, copertura_sovracomunale = si (campo non previsto dallo schema, qui solo in nota). Non si sa se un piano comunale vigente esista e non sia stato raccolto: da riprendere l'acquisizione (non è un deficit del comune, R11). Il campo fonte_contenuto = piano_parziale è la voce più vicina disponibile, ma il contenuto non è del comune. Nessuna ricerca testuale possibile: fase2_cerca.py legge 0 pagine."
+}

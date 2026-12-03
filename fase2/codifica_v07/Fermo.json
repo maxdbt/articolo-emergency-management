@@ -1,0 +1,122 @@
+{
+  "comune": "Fermo",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-02",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "Le due metà dell'obiettivo (§6.6a): i contenuti del piano non sono accessibili (nessun formato, 0); le informazioni alla popolazione includono un capitolo dedicato del Manuale delle norme comportamentali ('Emergenza e disabilità', p. 34-35), allegato al piano e pubblicato dal comune, che nomina il gruppo come destinatario dell'informazione (almeno 1). Un oggetto 0 e uno ≥ 1 danno 1. Non 2: il capitolo trasferisce l'onere sulla persona (§7.4) e nessun formato accessibile e' attestato (Test A passa, Test C fallisce).",
+      "citazioni": [
+        {"pagina": 34, "testo": "EMERGENZA E DISABILITÀ Indicazioni sui comportamenti da adottare in ordinario ed in emergenza. Sei una persona con disabilità? Ti trovi a soccorrere una persona con disabilità?"},
+        {"pagina": 148, "testo": "INFORMAZIONE ALLA POPOLAZIONE Allegati al Piano è presente la seguente documentazione per l’informazione alla popolazione: – Schema della segnaletica da adottare per l’individuazione delle aree di attesa; – Manuale sulle norme comportamentali da adottare in caso di emergenza; – Planimetria delle aree di attesa."}
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Test A: persone con patologie segnalate dai servizi ASUR e categorie vulnerabili della popolazione sono destinatarie delle misure nello stesso passo; B: Responsabile del Servizio di protezione civile o suo delegato (Coordinatore del Gruppo di Volontariato nel COC), Responsabile della Funzione 2 e della Funzione 9, ASUR (ente esterno); C: catena di passi (l'ASUR segnala, i volontari trasportano il personale medico e infermieristico; la Funzione 2 monitora e con la Funzione 9 individua le soluzioni); D: indicativo/liste di compiti. Non 3. Le misure sono confinate a due scenari (neve, ondata di calore); la misura di evacuazione dei soggetti più vulnerabili del rischio maremoto/meteo (p. 99) e' al deontico e senza soggetto e non concorre.",
+      "citazioni": [
+        {"pagina": 111, "testo": "– Trasporto personale medico e infermieristico presso abitazioni di persone con patologie segnalate dai competenti Servizi della ASUR;"},
+        {"pagina": 138, "testo": "In caso di avviso per disagio climatico, il Sindaco provvede ad allertare il Centro Operativo Comunale secondo la procedura del paragrafo 1.6. In particolare, il Responsabile della Funzione 2 provvede al monitoraggio delle situazioni che necessitano di attenzione e, di concerto con il Responsabile della Funzione 9, ad individuare le soluzioni per un eventuale trasferimento temporaneo della popolazione a rischio presso strutture di accoglienza refrigerate."}
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Il gruppo (categorie vulnerabili, popolazione a rischio di ondata di calore) e' nominato in relazione a un trasferimento temporaneo in strutture di accoglienza, ma l'esecuzione e il contenuto sono rinviati ('individuare le soluzioni per un eventuale trasferimento'): non ci sono strutture indicate ne' alloggi per persone con specifiche necessità (F1, Test C fallito). Misura limitata allo scenario di caldo.",
+      "citazioni": [
+        {"pagina": 138, "testo": "Può capitare, specialmente nel periodo estivo, che ondate di calore possano generare problemi di vario tipo, in particolare alle categorie vulnerabili della popolazione. In caso di avviso per disagio climatico, il Sindaco provvede ad allertare il Centro Operativo Comunale secondo la procedura del paragrafo 1.6. In particolare, il Responsabile della Funzione 2 provvede al monitoraggio delle situazioni che necessitano di attenzione e, di concerto con il Responsabile della Funzione 9, ad individuare le soluzioni per un eventuale trasferimento temporaneo della popolazione a rischio presso strutture di accoglienza refrigerate."}
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 2,
+      "motivo": "Test A: le persone con patologie segnalate dai servizi sanitari sono destinatarie della misura; B: servizi ASUR (ente esterno nominato) e volontariato sotto il Responsabile del Servizio; C: passo piu' mezzo (l'ASUR segnala le patologie, il volontariato trasporta personale medico e infermieristico a domicilio); D: voce di elenco di compiti, ammessa. Non 3. Misura limitata allo scenario neve, e consiste nel raggiungere il paziente con il personale sanitario, non in protocolli terapeutici o apparecchiature; caso al limite fra 1 e 2, vedi note.",
+      "citazioni": [
+        {"pagina": 111, "testo": "– Trasporto personale medico e infermieristico presso abitazioni di persone con patologie segnalate dai competenti Servizi della ASUR; – Ogni altro intervento di assistenza e soccorso concordato con le Centrali Operative degli organi competenti."}
+      ]
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "Non c'e' un coordinamento locale. La funzione 2.1 'Sanità e assistenza sociale' ha un compito pertinente ('coordina gli interventi a favore delle categorie vulnerabili') e il raccordo con le componenti del SSN, ma non dichiara chi la compone ne' chi la convoca (Test C fallito, §6.6d): vale 1. Componenti del §2.1.2 nominate: 1 su 5 (servizio sanitario territoriale).",
+      "citazioni": [
+        {"pagina": 30, "testo": "2.1 Sanità e assistenza sociale Facilita il raccordo tra il Comune e le varie componenti territoriali del Servizio Sanitario Nazionale. Raccoglie le informazioni e coordina gli interventi a favore delle categorie vulnerabili della popolazione."}
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 1,
+      "motivo": "L'unica attestazione e' il Manuale: 'Se sei una persona con disabilità, crea una rete di supporto', cioè l'onere rovesciato sulla persona, che il §7.4 fissa a 1 e mai a 2 (e il §2.1.3 mette le reti in capo al Comune). Orientamento autoprotettivo. Nessuna rete organizzata dal comune.",
+      "citazioni": [
+        {"pagina": 35, "testo": "Se sei una persona con disabilità Crea una rete di supporto che possa aiutarti in caso di emergenza: familiari, vicini di casar amici, colleghi, medico di base, organizzazioni di volontariato, associazioni di rappresentanzar ecc."}
+      ]
+    },
+    "req_dati": {
+      "codice": 2,
+      "motivo": "Test A: il gruppo e' quantificato in forma aggregata (non autosufficienti in assistenza domiciliare, persone con problemi psichiatrici ospitate, titolari del contrassegno), cioè il trattamento anonimo che il §2.2 ammette in pianificazione; B: Settore Servizi Socio-Sanitari del comune (ufficio individuato, e responsabile dell'aggiornamento della sezione); C: fonte (servizio) piu' dato piu' attribuzione dell'aggiornamento; D: indicativo ('stima'). Non 3: dati datati 2015, nessuna cadenza dell'aggiornamento ne' indicatore. Il Manuale invita la persona a segnalarsi al Comune ('Comunica al Comune quali sono le tue esigenze'), senza canale: auto segnalazione solo nominata, non concorre. Nessun elenco nominativo rilevato.",
+      "citazioni": [
+        {"pagina": 57, "testo": "2.4.2 Popolazione vulnerabile Il Settore Servizi Socio-Sanitari del Comune di Fermo stima la presenza di n. 46 persone che fruiscono del Servizio di Assistenza Domiciliare alla data del 31 -12-2015 in quanto in condizione di totale o parziale non autosufficienza. Le strutture casa famiglia femminile e casa famiglia maschile ospitano in totale n° 8 persone con problemi di tipo psichiatrico. Nell’anno 2015, inoltre, risultano titolari del contrassegno “parcheggio invalidi” circa 700 soggetti."},
+        {"pagina": 34, "testo": "Se sci una persona con disabilità Comunica al Comune quali sono le tue esigenze. Fornisci i tuoi contatti cosi da ricevere assistenza adeguata in caso di evento."}
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Il piano censisce le strutture di assistenza e riabilitazione comunali e private (denominazione, ospiti, equipe, note), ma e' un inventario di strutture esistenti e non la ricognizione prescritta dal §2.3 (capacità di accoglienza per elevata intensità di sostegno, alloggi privi di barriere, mezzi di trasporto accessibili): squalificante del §6.3. Nessuna struttura ricettiva senza barriere e nessun mezzo accessibile.",
+      "citazioni": [
+        {"pagina": 57, "testo": "Sono censite anche le seguenti strutture di assistenza e/o riabilitazione di competenza comunale: Denominazione Localizzazione Ospiti Note"}
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 1,
+      "motivo": "Il capitolo del Manuale per le persone con disabilità, che e' fra i materiali informativi allegati al piano, rimanda la persona a consultare il Piano e a chiedere al Comune (onere sulla persona), e il piano e' pubblicato sul sito in formato scaricabile; nessun formato accessibile, nessuna alternativa testuale, nessun incontro dedicato al gruppo: nomina il gruppo come destinatario senza provvedere (Test C fallito). La diffusione generale (incontri periodici, scuole, sito) e' misura generica.",
+      "citazioni": [
+        {"pagina": 35, "testo": "Chiedi al Comune o a un'associazione locale di protezione civile a quali rischi è esposto il territorio in cui vivii Consulta il Piano di protezione civile comunale e il piano di emergenza della tua scuola o del luogo in cui lavori."},
+        {"pagina": 148, "testo": "Il materiale viene utilizzato negli incontri che il Servizio Protezione Civile provvede ad organizzare periodicamente con la popolazione e le istituzioni scolastiche. Esso viene pubblicato sul sito web istituzionale in formato scaricabile (www.comune.fermo.it)."}
+      ]
+    },
+    "req_piano_comunicazione": {
+      "codice": 0,
+      "motivo": "Test A fallito: la piattaforma di allertamento (email e SMS), gli avvisi per scenario e il sistema di allertamento sono generici, senza destinatari con specifiche necessità e senza documento dedicato (§6.6f). Il capitolo del Manuale e' contato su req_informazione_sul_piano e req_reti_supporto, non qui.",
+      "citazioni": []
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "Formazione e esercitazioni sono generiche (programmi di sensibilizzazione, formazione degli operatori, attività addestrativa dei volontari) e non nominano la disabilità; le altre occorrenze sono definizioni o 'formazione' in senso diverso.",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "Nessun presidio sociosanitario nelle aree di emergenza per la valutazione delle necessità, nessuna SVEI: 'presidio sanitario' ricorre solo nel modulo operativo per l'inquinamento costiero (stazione di decontaminazione) e 'presidio' e' di vigilanza.",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "Nessuna misura per caregiver o assistenti personali: i familiari compaiono solo come destinatari del consiglio di verificare le esigenze di congiunti anziani o bambini (onere rovesciato, p. 16 del Manuale) e nella rete di supporto che la persona deve crearsi (p. 35).",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 1,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": 1,
+    "tipo_uditiva": 0,
+    "tipo_visiva": 0,
+    "tipo_intellettiva": 1,
+    "tipo_sanitaria": 2
+  },
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: Relazione del Piano di emergenza comunale 2022 (file 01, 160 pagine circa), Manuale delle norme comportamentali (file 05), Modulo operativo rischio inquinamento costiero (file 07); tre file piu' vecchi (File1, File2, Manuale) sono stati dichiarati superati e esclusi dal dossier dal nostro script. Letto con il dossier e con la ricerca sul testo completo (disabili, disabilità, non autosufficien*, anziani, categorie vulnerabili, popolazione vulnerabile, ridotta mobilità, patologie, ASUR, Funzione 2, comunicazione, sms, esercitazioni). Il gruppo e' nominato in modo operativo in due soli passi (p. 111 neve, p. 138 ondate di calore) e nei dati di p. 57. Il Manuale ripete la formula della campagna nazionale ('crea una rete di supporto', 'organizza un kit'): onere rovesciato, orientamento autoprotettivo, §7.4. Il passo di p. 99 ('dovranno essere allontanati ... persone a ridotta mobilità e anziani') e' al deontico e senza soggetto: motiva tipo_motoria 1 e non concorre ad ob_applicabilita_misure. tipo_intellettiva 1 per le persone con problemi psichiatrici in casa famiglia (solo conteggio). Lessico datato: 'parcheggio invalidi' (denominazione del contrassegno), 'inabili' (p. 149, avvisi del Dipartimento); 'diversamente abili' compare nel dossier a p. 9, 60, 145 in elenchi di schede e denominazioni di enti (§7.3: non conta). Casi dubbi: ob_continuita_terapeutica 2 vs 1 (trasporto di personale sanitario al domicilio, solo neve); ob_applicabilita_misure 2 poggia su due scenari; req_informazione_sul_piano 1 vs 0 (Manuale). Nessun elenco nominativo e nessun indirizzo di aree riportati. Orientamento prevalente: assistenziale con componente autoprotettiva."
+}

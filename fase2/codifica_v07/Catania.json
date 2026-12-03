@@ -1,0 +1,201 @@
+{
+ "comune": "Catania",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-02",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "§6.6a: due oggetti codificati separatamente. Contenuti del piano: nessuna misura di accessibilita' del piano (nessuna versione accessibile, nessun formato, 0). Informazione alla popolazione: nell'allegato sul caldo un passo con soggetto (funzioni 2 e 3 con l'ASP), mezzo (avviso telefonico tramite assistenti sociali e medici di medicina generale) e destinatari nominati (soggetti a rischio), almeno 1. Un oggetto a 0 e l'altro >= 1: l'obiettivo vale 1. L'informazione preventiva del cap. 6 e' generica e non nomina il gruppo.",
+   "citazioni": [
+    {
+     "pagina": 13,
+     "testo": "In collaborazione con l’ASP intensifica l’attività di sorveglianza e assistenza presso i soggetti a rischio (Avvisando telefonicamente, attraverso gli Assistenti Sociali, i Mas Media, i medici di medicina generale) dell’evento e delle precauzioni da mettere in atto."
+    },
+    {
+     "pagina": 11,
+     "testo": "Identificazione delle persone a rischio (anagrafe della fragilità), attivando la loro informazione riguardante i rischi a cui sono soggetti e i rimedi raccomandati."
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Passa i quattro test del §6.3 (allegati revisione 2024): A) soggetti sensibili, disabili e persone non autosufficienti sono destinatari della misura nello stesso passo; B) funzione 2 con responsabile nominato dall'Amministrazione, ASP e associazioni di volontariato specializzato come soggetti; C) catena Sindaco attiva strutture sanitarie e associazioni con mezzi idonei, funzione 2 attiva il trasporto assistito con volontariato attrezzato; D) indicativo presente. Non 3: nessun termine, risorsa quantificata o indicatore. Il verbo 'sara' di indirizzo del cap. 6 (particolare riguardo) non e' stato usato per salire.",
+   "citazioni": [
+    {
+     "pagina": 32,
+     "testo": "nel caso in cui in tali aree risiedano soggetti sensibili (portatori di handicap, malati, allettati, ecc..) attiva le strutture sanitarie presenti sul territorio e le associazioni che detengono mezzi idonei al trasporto di persone non autosufficienti"
+    },
+    {
+     "pagina": 33,
+     "testo": "Attiva il trasporto assistito dei soggetti non autosufficienti domiciliate nelle aree di maggiore impatto dell’evento, attraverso il volontariato specializzato attrezzato con mezzi idonei, personale sanitario e quant’altro necessario per svolgere le operazioni in condizioni di sicurezza;"
+    },
+    {
+     "pagina": 19,
+     "testo": "Organizza il trasferimento dei disabili e dei soggetti non autosufficienti bisognosi di assistenza e/o soccorso nelle aree di ricovero anche attraverso le associazioni di volontariato sanitario specializzato;"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "Allegato E (caldo, rev. 2024): A) soggetti a rischio, anziani e chi vive in ambienti non adeguati sono destinatari; B) funzione 2 (dispone) e funzione 9 (esegue), con centri di accoglienza climatizzati; C) due passi collegati (funzione 2 su richiesta dispone, funzione 9 esegue con supporto di funzioni 3 e 4); D) indicativo presente. Nel cap. 4 la funzione 9 mantiene un elenco di abitazioni per le fasce piu' sensibili con ordine di priorita'. Limite: l'adeguatezza per disabilita' (accessibilita' degli alloggi) non e' mai trattata, la misura riguarda il caldo.",
+   "citazioni": [
+    {
+     "pagina": 12,
+     "testo": "identifica luoghi appositi (Centri di Accoglienza provvisti di impianti d’aria condizionata) per l’assistenza agli anziani e di coloro che ne facciano esplicita richiesta."
+    },
+    {
+     "pagina": 13,
+     "testo": "Su richiesta, dispone il trasferimento dei soggetti a rischio nei centri di accoglienza."
+    },
+    {
+     "pagina": 13,
+     "testo": "Su richiesta della Funzione 2 e nei limiti delle capacità operative esegue il trasferimento nelle aree di accoglienza dei soggetti che hanno manifestato particolari disagi o che vivono in ambienti non adeguati (luoghi poco ventilati, non condizionati, insalubri)."
+    },
+    {
+     "pagina": 71,
+     "testo": "mantiene un elenco delle abitazioni di proprietà dell’Amministrazione Comunale e di altri Enti locali da destinare in caso di emergenza alle fasce più sensibili della popolazione con ordine di priorità."
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato nei termini del decreto (ossigenoterapia ad alti flussi, presidi elettromedicali), ma il passo e' una richiesta all'ASP di elenchi di assistiti, senza una misura di continuita' (nessun farmaco, protocollo, alimentazione di emergenza): Test C e D non passano, codice 1. L'allegato sul caldo ricorda la presa in carico del medico di base ma al registro 'sara necessario'.",
+   "citazioni": [
+    {
+     "pagina": 76,
+     "testo": "la disponibilità di elenchi aggiornati degli assistiti nel proprio domicilio per quanto concerne: ✓ persone ammalate e impossibilitate ad abbandonare la propria abitazione autonomamente in caso di necessità; ✓ ossigenoterapia ad alti flussi; ✓ utilizzo di presidi elettromedicali collegati alla rete di energia elettrica."
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "motivo": "§6.6d: la funzione 2 (sanita', assistenza sociale, veterinaria) ha un responsabile nominato dall'Amministrazione e opera con ASP, assistenti sociali, volontariato (funzione 3) e medici di medicina generale nelle procedure per i soggetti a rischio, con chi la attiva (tecnico reperibile) e in quale fase (livelli 1-3): passa A, B, C, D. Manca l'etichetta 'coordinamento locale' e le associazioni di rappresentanza delle persone con disabilita': conta il contenuto. Quattro componenti su cinque nominate (conteggio in componenti_decreto_nominate, calcolato soprattutto sull'allegato E). Non 3.",
+   "citazioni": [
+    {
+     "pagina": 67,
+     "testo": "F2 - SANITÀ/ASSISTENZA SOCIALE/VETERINARIA È il Dirigente o Responsabile, appositamente nominato dall’Amministrazione Comunale, che coordina le attività di assistenza sociale, d’intesa con il “118”, secondo specifica, concordata e preventiva pianificazione"
+    },
+    {
+     "pagina": 13,
+     "testo": "In collaborazione con l’ASP intensifica l’attività di sorveglianza e assistenza presso i soggetti a rischio (Avvisando telefonicamente, attraverso gli Assistenti Sociali, i Mas Media, i medici di medicina generale) dell’evento e delle precauzioni da mettere in atto."
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 1,
+   "motivo": "Nessun riscontro per 'rete di supporto' (i 51 riscontri di 'prossimita'' sono geografici). La funzione 9 predispone un programma di intervento per le persone vulnerabili con le associazioni socio sanitarie e l'allegato E organizza la sorveglianza dei soggetti a rischio: equivalenti parziali, ma limitati a elenchi e al rischio caldo, senza reti per ambito di prossimita' sviluppate dal Comune. Il consiglio alla popolazione 'accertati delle condizioni di parenti, vicini e amici' e' onere rovesciato (§7.4) e non conta. Codice 1, caso dubbio fra 1 e 2.",
+   "citazioni": [
+    {
+     "pagina": 71,
+     "testo": "curando anche un programma di intervento in base alla vulnerabilità dei soggetti sopra citati in collaborazione alle Associazioni di volontariato di socio sanitarie;"
+    },
+    {
+     "pagina": 13,
+     "testo": "In collaborazione con l’ASP intensifica l’attività di sorveglianza e assistenza presso i soggetti a rischio (Avvisando telefonicamente, attraverso gli Assistenti Sociali, i Mas Media, i medici di medicina generale) dell’evento e delle precauzioni da mettere in atto."
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Il piano nomina il gruppo in relazione a dati e censimenti, ma il meccanismo di individuazione e' nominativo e in fase di pianificazione: la funzione 9 'predispone ed aggiorna l'elenco nominativi', gli elenchi dei soggetti sensibili sono aggiornati nell'allegato B, l'anagrafe della fragilita' dell'allegato E. §6.6c: il trattamento non conforme non concorre al codice, e non c'e' una parte conforme (aggregato, auto segnalazione): 1. Reperto: elenchi nominativi in pianificazione, di cui non compaiono nomi nel corpus. Le schede dei nodi a cui l'allegato B rinvia non sono nel corpus.",
+   "citazioni": [
+    {
+     "pagina": 71,
+     "testo": "riceve costantemente aggiornamenti da ufficio Anagrafe e Servizi Sociali sulla situazione residenziale di tutti i cittadini, bisognosi di assistenza e non, onde avere sempre il quadro del numero e della collocazione degli abitanti da assistere o spostare in caso di emergenza;"
+    },
+    {
+     "pagina": 43,
+     "testo": "il Piano prevede un aggiornamento costante del censimento della popolazione presente nelle aree a rischio, con particolare riguardo alla individuazione delle persone non autosufficienti"
+    },
+    {
+     "pagina": 29,
+     "testo": "Aggiorna costantemente gli elenchi dei soggetti sensibili (portatori di handicap, malati, allettati, ecc..) residenti o domiciliati nelle aree a maggiore rischio (vedi allegate schede dei nodi);"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": "nr",
+   "motivo": "§6.2: l'indice del piano (p. 5 e p. 30) nomina tre elenchi in allegato il cui titolo copre le categorie del §2.3, 'strutture alloggiative e ricettive' (Tab. 3), 'strutture residenziali private per anziani' (Tab. 4) e 'mezzi di proprieta' privata per l'emergenza' (Tab. 7), e nessuno e' nel corpus. Il codice resta nr e il campo va riaperto (R11). Dal testo si vede soltanto che le funzioni citano 'associazioni che detengono mezzi idonei al trasporto di persone non autosufficienti' senza censirle.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Test A fallito: il cap. 6 (pubblicazione sul sito del Comune, incontri, brochure, programma scuole) non nomina persone con specifiche necessita' (§6.1). Il decreto chiede la diffusione del piano in formato accessibile: nessun riscontro. Misura generica registrata a parte.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 2,
+   "motivo": "L'allegato E (caldo) descrive per i soggetti a rischio un passo con soggetto, mezzo e destinatari (avviso telefonico tramite assistenti sociali e medici di medicina generale, funzioni 2 e 3 con l'ASP), all'indicativo presente, e l'identificazione delle persone a rischio per attivarne l'informazione: passa i quattro test su un paragrafo, quindi 2 e non 3 (§6.6f: manca un documento dedicato). Il resto della comunicazione (cap. 6, funzione 11) e' generico.",
+   "citazioni": [
+    {
+     "pagina": 13,
+     "testo": "In collaborazione con l’ASP intensifica l’attività di sorveglianza e assistenza presso i soggetti a rischio (Avvisando telefonicamente, attraverso gli Assistenti Sociali, i Mas Media, i medici di medicina generale) dell’evento e delle precauzioni da mettere in atto."
+    },
+    {
+     "pagina": 11,
+     "testo": "Identificazione delle persone a rischio (anagrafe della fragilità), attivando la loro informazione riguardante i rischi a cui sono soggetti e i rimedi raccomandati."
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Test A fallito: la formazione del personale, le prove simulate di evacuazione nelle scuole e lo schema di esercitazione dei capp. 6-7 non nominano persone con specifiche necessita' ne' le loro associazioni (§6.1, §6.2). Esistono misure dello stesso tipo, registrate a parte.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "Nell'allegato sismico personale medico e volontariato socio sanitario sono inviati nelle aree di attesa e di ricovero, nello stesso blocco della misura per disabili e non autosufficienti: il presidio c'e' e il gruppo e' nominato, ma non e' una valutazione sistematica delle priorita' e delle modalita' di sostegno (§4 del decreto), quindi 1. Il termine 'presidio' e' per lo piu' territoriale (§7.2). Nessun riscontro per SVEI.",
+   "citazioni": [
+    {
+     "pagina": 19,
+     "testo": "Organizza il trasferimento dei disabili e dei soggetti non autosufficienti bisognosi di assistenza e/o soccorso nelle aree di ricovero anche attraverso le associazioni di volontariato sanitario specializzato;"
+    },
+    {
+     "pagina": 19,
+     "testo": "Invia personale medico, paramedico e volontariato socio sanitario (se necessario richiede l’apporto di psicologi) presso le aree di attesa e di ricovero;"
+    }
+   ]
+  },
+  "req_caregiver": {
+   "codice": 1,
+   "motivo": "Le 'badanti' (assistenti personali) sono nominate come destinatarie di un opuscolo ministeriale multilingue, segnalato fra le 'informazioni utili' dell'allegato E: il gruppo c'e', ma il Comune non prevede formazione, dotazione o istruzioni proprie per chi assiste. Codice 1.",
+   "citazioni": [
+    {
+     "pagina": 12,
+     "testo": "Il Centro nazionale per la Prevenzione e il controllo delle malattie del Ministero della Salute ha predisposto 4 opuscoli informativi multilingue ( Consigli per la popolazione – Consigli per le “badanti” – Consigli per i medici di base – Consigli per le strutture di assistenza anziani )"
+    }
+   ]
+  }
+ },
+ "componenti_decreto_nominate": 4,
+ "misure_generiche_su_requisiti": 2,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 1,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 2
+ },
+ "confidenza": "media",
+ "da_riaprire": [
+  "req_censimento_risorse",
+  "req_dati"
+ ],
+ "ostacoli_tecnici": "tabelle in allegato, tavole, modulistica e schede dei nodi non presenti nel corpus; un file escluso come superato; testo estratto con spazi spuri nelle parole",
+ "note": "Corpus di 23 file (712 pagine): piano comunale di protezione civile (107 pagine) con gli allegati per rischio (A sismico, B idraulico e geomorfologico, D incendi di interfaccia, E caldo, M dighe e altri, revisione 2024) piu' versioni precedenti del 2012-2013 (piano di emergenza, allegati M, N, T, caldo 2013). Eleggibile, piano completo. Le citazioni sono prese dal piano e dagli allegati 2024; le versioni 2012-2013 sono superate e non sono state usate per salire di codice. Un file (allegato B parte 2) era escluso dal dossier come superato. Mancano dal corpus le tabelle in allegato (strutture ricettive Tab. 3, residenze per anziani Tab. 4, mezzi privati Tab. 7), le tavole, la modulistica e le schede dei nodi: per questo req_censimento_risorse e' nr, e req_dati e' da riaprire (le schede dei nodi potrebbero contenere conteggi). Nel corpus ci sono riferimenti a elenchi nominativi di persone (funzione 9, allegato B, anagrafe della fragilita'): reperto di trattamento non conforme in pianificazione (§6.6c), senza nomi ne' indirizzi riportati. Lessico datato presente: 'portatori di handicap' (piano cap. 4 e allegati B e D); 'soggetti sensibili' come etichetta. fmt_lingua_straniera 'prescritto': la funzione 11 forma il personale con mediatori culturali per dialogare con la popolazione; non attuato nel corpus; l'opuscolo ministeriale multilingue e l'IT-alert con versione in inglese sono riferiti ma non assunti dal Comune e non sono stati contati. fmt_segnale_sonoro assente: sirena, megafono e campane sono allarme generico. tipo_sanitaria 2 (malati gravi a domicilio, ossigenoterapia e presidi elettromedicali, con verifica della presenza e trasporto assistito); tipo_motoria 1 (allettati e non autosufficienti, ma dentro etichette larghe come soggetti sensibili o portatori di handicap); uditiva, visiva e intellettiva non compaiono nei documenti vigenti (i 'disturbi psichici' sono solo nella versione 2013 del caldo). componenti_decreto_nominate 4: ASP, assistenti sociali e servizi sociali, volontariato, medici di medicina generale (allegato E); non le associazioni di rappresentanza delle persone con disabilita'. Somma dei requisiti: 7 su 8 campi (req_censimento_risorse nr escluso). Casi al limite dichiarati nei motivi: req_coordinamento 2, req_reti_supporto 1 o 2, req_piano_comunicazione 2, ob_continuita_terapeutica 1 o 2."
+}

@@ -1,0 +1,140 @@
+{
+ "comune": "Catanzaro",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-02",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 0,
+   "motivo": "Codice 0 (§6.2, §6.6a): entrambi gli oggetti a 0. Nessun riscontro su accessibilità dei contenuti del piano né delle informazioni alla popolazione per persone con specifiche necessità; l'informazione alla popolazione (sito, social media, p. 67-68) è generica e non nomina il gruppo (Test A fallito, §6.1).",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 1,
+   "motivo": "Gruppo nominato in relazione alle misure di tutela (ricognizione dei non autosufficienti, verifica della presenza di inabili, esigenze di trasporto dei disabili nel ricovero), ma il Test C fallisce: sono compiti di una riga nella tabella della Funzione 2 (§6.3, «non sono procedure»), senza catena di passi propria; Test D e B passerebbero. R9: nel dubbio 1.",
+   "citazioni": [
+    {
+     "pagina": 68,
+     "testo": "Effettuare la ricognizione delle persone non autosufficienti in situazioni di emergenza."
+    },
+    {
+     "pagina": 102,
+     "testo": "Verifica la presenza di inabili tra la popolazione colpita e provvede al loro aiuto."
+    },
+    {
+     "pagina": 102,
+     "testo": "Controlla le possibilità di ricovero della popolazione eventualmente da evacuare, comunicando le eventuali carenze alla Prefettura [...] con particolare riguardo ai disabili"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Il piano nomina i disabili nel passo sul ricovero degli evacuati, ma solo per le esigenze di trasporto da comunicare alla Prefettura: nessuna sistemazione alloggiativa dedicata alle persone con specifiche necessità (Test A fallito per l'alloggio, Test C fallito: compito di una riga). Codice 1, gruppo nominato senza misura (§6.1).",
+   "citazioni": [
+    {
+     "pagina": 102,
+     "testo": "Controlla le possibilità di ricovero della popolazione eventualmente da evacuare, comunicando le eventuali carenze alla Prefettura [...] con particolare riguardo ai disabili"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 0,
+   "motivo": "Codice 0 (§6.2): sonda su 10 termini senza riscontri (farmaci, ossigeno, elettromedicali, terapie); le sole voci sanitarie sono posti letto e PMA per la popolazione generica.",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "Non c'è un coordinamento locale ex §2.1.2: c'è la sola Funzione 2 del COC (§6.6d), con referente individuato (Test B passa) e compito pertinente al gruppo (censimento degli inabili). Test A fallisce nel passo sul coordinamento con ASL, CRI e volontariato (non nomina il gruppo) e Test C fallisce: composizione non dichiarata, solo «rapporti». Massimo 1.",
+   "citazioni": [
+    {
+     "pagina": 102,
+     "testo": "FUNZIONE DI SUPPORTO 2 – SANITÀ, ASSISTENZA SOCIALE E VETERINARIA Questa funzione afferisce al Settore Politiche Sociali ed al Settore Igiene del Territorio. Il referente sarà il Dirigente del Settore Politiche Sociali"
+    },
+    {
+     "pagina": 102,
+     "testo": "Censisce gli inabili residenti nel Comune, le strutture sanitarie e ospedaliere."
+    },
+    {
+     "pagina": 102,
+     "testo": "Dovrà mantenere e coordinare i rapporti con i responsabili del Servizio Sanitario Locale, la C.R.I. e le Organizzazioni di volontariato che operano nel settore socio -sanitario per eventuali interventi di assistenza."
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Codice 0: «prossimità» ha solo senso geografico (§7.2, pp. 13, 81, 83); nessuna rete di supporto per persone con specifiche necessità.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Il piano nomina il gruppo in relazione al dato: censimento degli inabili residenti e ricognizione dei non autosufficienti, senza distinguere aggregato e personale e senza auto segnalazione. Il censimento nel tempo di pace non ha la parte conforme del §2.2 (§6.6c): 1. Test C fallito (riga unica).",
+   "citazioni": [
+    {
+     "pagina": 102,
+     "testo": "Censisce gli inabili residenti nel Comune, le strutture sanitarie e ospedaliere."
+    },
+    {
+     "pagina": 68,
+     "testo": "Effettuare la ricognizione delle persone non autosufficienti in situazioni di emergenza."
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 0,
+   "motivo": "Codice 0: l'elenco di strutture sanitarie e di strutture idonee al ricovero è un inventario generico, non le tre categorie del §2.3 e non nomina il gruppo (§6.3, squalificante dell'inventario; Test A fallito). Registrato in misure_generiche.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Codice 0: «segnaletica» è segnaletica stradale dei cancelli e danni da vento (§7.2); nessuna forma di diffusione del piano né accessibilità della pubblicazione.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 0,
+   "motivo": "Codice 0 (§6.6f): solo comunicazione generica (informare i cittadini tramite sito e social media, p. 67; allertamento) senza alcun riferimento alle persone con specifiche necessità: Test A fallito. Va in misure_generiche.",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Codice 0: l'unica occorrenza è l'organizzazione di esercitazioni congiunte del volontariato (p. 103), senza disabilità né formazione sul tema; Test A fallito. Va in misure_generiche.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 0,
+   "motivo": "Codice 0: «presidio» è il presidio territoriale di monitoraggio (§7.2, pp. 75, 88); nessun presidio sociosanitario nelle aree di emergenza.",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Codice 0: nessuna occorrenza di caregiver, familiari o assistenti personali come destinatari di alcunché.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 3,
+ "misure_generiche_su_requisiti": 3,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 0,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 0
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "nessuno",
+ "note": "Piano Comunale Speditivo di emergenza (2014), file unico di 118 pagine, 101.000 caratteri estratti, testo leggibile (illeggibile 0,1%). La cache testuale ha 70 pagine (1-19 scheda 1, 60-112 schede 4 e 6): le pagine intermedie e finali non hanno testo estratto (verosimilmente cartografia), nessun documento mancante è nominato come portatore di un requisito, quindi gli zeri sono minimi dichiarati e non nr (§6.2). Letto con dossier più ricerche mirate (inabil*, disabil*, autosufficien*, anzian*, funzione di supporto 2, terzo settore, medici di, pediatri), tutte senza altre occorrenze. Unico riferimento alle persone con specifiche necessità: Funzione 2 (pp. 102, 68). Lessico datato: «inabili» (p. 102), «disabili» generico. componenti_decreto_nominate = 3 (servizi sociali comunali, servizio sanitario locale, volontariato socio-sanitario, nominati come soggetti con cui la funzione tiene e coordina rapporti, non come membri di un coordinamento: lettura larga ma conservata a 1 il codice). misure_generiche = 3 (censimento_risorse, piano_comunicazione, formazione_esercitazioni). Tipi di disabilità tutti 0: solo «disabili», «inabili», «non autosufficienti» (etichette larghe, §6.1-bis). Piano di 12 anni prima del decreto: nessun recepimento atteso."
+}

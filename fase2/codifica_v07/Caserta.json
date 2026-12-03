@@ -1,0 +1,174 @@
+{
+ "comune": "Caserta",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-02",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "§6.6a: due oggetti codificati separatamente. Contenuti del piano: nulla sull'accessibilita' del piano (0). Informazione alla popolazione in emergenza: un passo con soggetto (funzione sanita'), mezzo (telefono, volontari) e destinatari nominati (famiglie dei disabili), almeno 1. Un oggetto a 0 e l'altro >= 1: l'obiettivo vale 1, manca la meta' sul piano stesso. Il resto dell'informazione (Allegato III, vol. 1) e' generico e non nomina il gruppo.",
+   "citazioni": [
+    {
+     "pagina": 8,
+     "testo": "Avvisa telefonicamente le famiglie dei disabili da trasferire fuori dalle aree a rischio, mettendo loro a disposizione dei volontari per gli eventuali preparativi."
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Passa i quattro test del §6.3: A) persone a ridotta mobilita' o non autosufficienti e famiglie dei disabili sono destinatarie; B) 'Referente della funzione di supporto sanita'' e' un ruolo individuato, con ASL e 118 come enti esterni; C) catena verifica della presenza, invio di personale qualificato, coordinamento dell'evacuazione con i volontari, avviso telefonico; D) indicativo presente e infiniti di lista di compiti. Non 3: nessun termine, risorsa dedicata o indicatore.",
+   "citazioni": [
+    {
+     "pagina": 55,
+     "testo": "Verifica la presenza di persone a ridotta mobilità o non a utosufficienti e, nel caso, invia personale tecnico qualificato."
+    },
+    {
+     "pagina": 45,
+     "testo": "coordina l’assistenza all’evacuazione per le persone non autosufficienti."
+    },
+    {
+     "pagina": 8,
+     "testo": "Avvisa telefonicamente le famiglie dei disabili da trasferire fuori dalle aree a rischio, mettendo loro a disposizione dei volontari per gli eventuali preparativi."
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Il piano nomina pazienti da trasferire e alloggiamento dei cittadini, ma la misura riguarda l'accoglienza in strutture sanitarie e non la sistemazione di persone con specifiche necessita' (Test A dubbio, R9). Il campo 'Accessibilita' port. Invalidi' delle schede delle aree di accoglienza esiste ma non risulta compilato (§7.3-bis): nominato, non dato.",
+   "citazioni": [
+    {
+     "pagina": 55,
+     "testo": "Verifica la disponibilità delle strutture per l’accoglienza dei pazienti da trasferire in caso di allarme."
+    },
+    {
+     "pagina": 111,
+     "testo": "Accessibilità port,. Invalidi . Capacità ricettiva NO evacuati NO posti tenda att."
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato (cittadini con esigenze specifiche per motivi di salute, terapie in corso) ma il passo e' di indirizzo, al registro 'si rende necessario l'attivazione', senza soggetto ne' procedura (Test B e D non passano): codice 1. Nessuna ricerca su farmaci, dialisi, ossigeno, apparecchiature elettromedicali ha dato riscontri.",
+   "citazioni": [
+    {
+     "pagina": 16,
+     "testo": "assistenza ai cittadini con esigenze specifiche e/o particolari per motivi di salute, terapie in corso, ridotta mobilità ecc.;"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "motivo": "§6.6d: la funzione sanita', assistenza sociale e veterinaria ha una composizione dichiarata (ASL, CRI, volontariato socio sanitario, 118) e una procedura propria che nomina il gruppo (persone non autosufficienti, a ridotta mobilita'), con referente di funzione individuato e enti esterni nominati: passa A, B, C, D. Non c'e' l'etichetta 'coordinamento locale' ne' le associazioni di disabilita': conta il contenuto, il numero delle componenti va in componenti_decreto_nominate. B non e' scontato: il testo regionale dice che il responsabile 'puo' essere individuato' in un rappresentante sanitario.",
+   "citazioni": [
+    {
+     "pagina": 25,
+     "testo": "Funzione sanità, assistenza sociale e veterinaria (A.S.L., C.R.I., V olontariato Socio Sanitario, 118)"
+    },
+    {
+     "pagina": 45,
+     "testo": "coordina l’assistenza all’evacuazione per le persone non autosufficienti."
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 1,
+   "motivo": "Nessun riscontro per 'rete di supporto' o ambiti di prossimita' (i 13 riscontri di 'prossimita' sono geografici). Squadre di volontari presso le abitazioni delle persone non autosufficienti: il gruppo e' nominato in relazione a un supporto domiciliare, ma non c'e' una rete organizzata per ambito, ne' verifica delle condizioni: codice 1 (caso dubbio fra 0 e 1).",
+   "citazioni": [
+    {
+     "pagina": 58,
+     "testo": "Coordina le squadre di volontari sanitari presso le abitazioni delle persone non autosufficienti."
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Il piano nomina il gruppo in relazione al censimento ('considerando la presenza ... di eventuali allettati, disabili gravi'; 'soggetti vulnerabili') ma solo come conteggio in emergenza e come presenza ipotetica: nessun meccanismo di acquisizione in pianificazione (aggregato, auto segnalazione), nessuna fonte dei dati. Test C non passa. Nessun elenco nominativo nel piano.",
+   "citazioni": [
+    {
+     "pagina": 35,
+     "testo": "effettua un censimento del numero di persone potenzialmente coinvolte, anche al fine di una stima del numero di soccorritori eventualmente necessario, considerando la presenza sul territorio di eventuali allettati, disabili gravi."
+    },
+    {
+     "pagina": 57,
+     "testo": "Aggiorna in tempo reale il censimento della popolazione presente nelle aree a rischio, soggetti vulnerabili."
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Inventario, non la ricognizione prescritta (squalificante del §6.3): schede delle aree e delle strutture ricettive con un campo 'Accessibilita' port. Invalidi' non compilato (§7.3-bis); nessun censimento di strutture a elevata intensita' di sostegno, di alloggi senza barriere o di mezzi accessibili. Il testo regionale sulle 'strutture di accoglienza per categorie di popolazione speciali' e' indirizzo (§7.1). Il gruppo e' nominato: 1.",
+   "citazioni": [
+    {
+     "pagina": 16,
+     "testo": "Individuazione cartografica, riferimenti telefonici di strutture di accoglienza per categorie di popolazione speciali (case di riposo per anziani, centri di riabilitazione, ecc.)."
+    },
+    {
+     "pagina": 111,
+     "testo": "Accessibilità port,. Invalidi . Capacità ricettiva NO evacuati NO posti tenda att."
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Test A fallito: assemblee popolari, volantini, cartografia affissa e comunicazione dell'avviso sono misure generiche che non nominano persone con specifiche necessita' (§6.1). Nessuna forma accessibile della pubblicazione, nessun sito: 0, con misura generica in misure_generiche_su_requisiti.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 2,
+   "motivo": "Un passo con soggetto, mezzo e destinatari nominati passa i quattro test (§6.3, Test C: 'avvisa telefonicamente ... mettendo a disposizione volontari'): comunicazione di emergenza rivolta alle famiglie dei disabili. E' un paragrafo e non un documento dedicato: al massimo 2 (§6.6f). Caso al limite fra 1 e 2: e' una riga dentro la procedura di una funzione, il resto della comunicazione (Allegato III) e' generico.",
+   "citazioni": [
+    {
+     "pagina": 8,
+     "testo": "Avvisa telefonicamente le famiglie dei disabili da trasferire fuori dalle aree a rischio, mettendo loro a disposizione dei volontari per gli eventuali preparativi."
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Test A fallito: le esercitazioni sul piano di evacuazione 'nelle quali e' coinvolta anche la popolazione' e la formazione del personale non nominano persone con specifiche necessita' (§6.1, §6.2). Misura generica registrata a parte.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 0,
+   "motivo": "Test A fallito: il posto medico avanzato e l'assistenza sanitaria nelle aree di attesa e di ricovero sono generici, non nominano il gruppo e non sono presidi sociosanitari di valutazione delle priorita' (§4 del decreto). Il termine 'presidio' e' territoriale o stradale (§7.2). Nessun riscontro per SVEI.",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": 1,
+   "motivo": "Le 'famiglie dei disabili' sono destinatarie di un avviso telefonico con volontari a disposizione, ma non sono identificate come chi assiste (caregiver familiare o assistente personale) e non c'e' formazione, dotazione o istruzione dedicata: 1 per R9. Nessuna occorrenza di caregiver, assistente, badante, accompagnatore.",
+   "citazioni": [
+    {
+     "pagina": 8,
+     "testo": "Avvisa telefonicamente le famiglie dei disabili da trasferire fuori dalle aree a rischio, mettendo loro a disposizione dei volontari per gli eventuali preparativi."
+    }
+   ]
+  }
+ },
+ "componenti_decreto_nominate": 2,
+ "misure_generiche_su_requisiti": 3,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 2,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 1
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "due archivi .zip di allegati e due cartografie (T06, T07) non estratti o non leggibili; tre pagine con testo corrotto (mojibake) su 348; testo estratto con spazi spuri nelle parole",
+ "note": "Piano comunale in quattro volumi (ottobre 2015: vol. 1 riferimenti e normativa, vol. 2 analisi territoriale, vol. 3 lineamenti, vol. 4 modello di intervento) piu' due documenti piu' brevi (PEC e piano per la gestione delle emergenze con schede delle strutture): eleggibile, piano completo. Letto il dossier e verificato con la ricerca su gruppi, caregiver, dati, formati, informazione, formazione, funzioni di supporto. Il vol. 1 riproduce le linee guida regionali (Del. 146/2013) con integrazioni locali e il vol. 3 conserva riferimenti a un altro comune (testo da template, F2): le citazioni operative sono prese dal vol. 4 (modello di intervento) e dalle procedure degli Allegati I-II, con gli infiniti di lista di compiti ammessi dal Test D. Il testo di indirizzo regionale (vol. 1, sez. II e III) non e' stato usato per salire di codice. Lessico datato presente: 'portatori di handicap', 'invalidi' (anche come etichetta di campo delle schede, §7.3-bis); 'disabili' come termine prevalente. fmt_lingua_straniera: 'tenendo in considerazione l'eventuale presenza di persone di lingua straniera' e' un riguardo, quindi assente (§6.6e); sirena e megafono sono allarme generico e non un segnale mirato. tipo_motoria 2 (persone a ridotta mobilita' e allettati, con soggetto e procedura); tipo_sanitaria 1 (malati gravi, terapie in corso, pazienti, senza misura mirata); gli altri tipi non compaiono. Nessun elenco nominativo di persone ne' indirizzi di aree sono riportati. Allegati zip non letti: nessuno e' nominato come portatore di un requisito. Somma dei requisiti: 8 su 9 campi (nessun nr). Casi al limite dichiarati nei motivi: req_coordinamento 2 (Test B), req_piano_comunicazione 2 (una riga), req_reti_supporto 1 o 0."
+}

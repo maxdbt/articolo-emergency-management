@@ -1,0 +1,192 @@
+{
+ "comune": "Como",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-02",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "§6.6a: contenuti del piano 0 (nessuna accessibilità del documento o dei contenuti per persone con specifiche necessità; «accessibilità» è il nome della funzione «Accessibilità e mobilità», §7.3-bis); informazioni alla popolazione ≥ 1 (gruppo nominato come destinatario di una modalità di comunicazione, ma Test C fallito: una riga, senza canale accessibile né procedura). Un oggetto 0 e l'altro ≥ 1 vale 1. Fonte: Allegato 30b (epidemia).",
+   "citazioni": [
+    {
+     "pagina": 5,
+     "testo": "individua le opportune modalità di comunicazione verso i soggetti più difficilmente raggiungibili a causa dell’emergenza epidemiologica (persone sole, anziane o appartenenti a categorie fragili), eventualmente servendosi anche del supporto del Volontariato di Protezione Civile"
+    },
+    {
+     "pagina": 7,
+     "testo": "se necessario attiva il Volontariato per l’informazione puntuale ai soggetti più difficilmente raggiungibili a causa dell’emergenza epidemiologica (persone sole, anziane o appartenenti a categorie fragili)"
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Passa i quattro test (§6.3). A: «persone affette da disabilità» e «famiglie dei disabili» nello stesso passo della misura. B: Funzione 2 (Sanità e assistenza sociale, con dirigente dei Servizi Sociali individuato) e Funzione Volontariato, più i Servizi Sociali come ente. C: catena di passi collegati (i Servizi Sociali verificano il quadro, la Funzione 2 attiva il soccorso sanitario per l'evacuazione; su richiesta del Responsabile comunale il Volontariato invia volontari presso le famiglie per il trasferimento), come nelle tabelle di procedura per scenario del §6.3. D: indicativo presente. Non 3: nessun termine, indicatore o risorsa dedicata. Fonti: Allegato26b p. 6 (rischio sismico), Allegato28b p. 6 e 10 (incendi di interfaccia), Allegato25b p. 5 (esondazione lago), Piano p. 90 e 106 (scenari idraulici).",
+   "citazioni": [
+    {
+     "pagina": 6,
+     "testo": "si coordina con i Servizi Sociali, per verificare il quadro delle persone affette da disabilità residenti in area critica e, se necessario, attiva il soccorso sanitario per eventuale evacuazione"
+    },
+    {
+     "pagina": 6,
+     "testo": "verifica il quadro delle persone affette da disabilità colpite e attiva il soccorso sanitario per l’assistenza"
+    },
+    {
+     "pagina": 6,
+     "testo": "se necessario e su richiesta del RESPONSABILE COMUNALE DI PROTEZIONE CIVILE invia Volontari presso le famiglie dei disabili da trasferire fuori dalle aree"
+    },
+    {
+     "pagina": 5,
+     "testo": "si attiva per gestire l’eventuale evacuazione di persone con disabilità"
+    },
+    {
+     "pagina": 90,
+     "testo": "Eventuale evacuazione preventiva delle persone con fragilità"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Il gruppo («cittadini con problematiche sanitarie») è nominato in relazione alla «tipologia di alloggio fornito», ma Test C fallito: un compito di una riga nella lista della Funzione 2, senza chi attiva chi e con quali strutture; nessun alloggio senza barriere, nessuna struttura dedicata. R9: 1. Fonte: Allegato28b p. 6 e 10.",
+   "citazioni": [
+    {
+     "pagina": 6,
+     "testo": "gestisce le pratiche riguardanti richieste di assistenza particolare per cittadini con problematiche sanitarie (dalla tipologia di alloggio fornito alle eventuali terapie specifiche)"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Nomina il gruppo e «le eventuali terapie specifiche» in un solo compito di una riga (Test C fallito: nessun protocollo terapeutico, farmaci salvavita o apparecchiature elettromedicali con un meccanismo). Il campo «Elettromedicali» delle schede scenario è un modulo senza valori leggibili (§6.3, il campo che esiste non è il dato). Fonte: Allegato28b p. 6 e 10.",
+   "citazioni": [
+    {
+     "pagina": 6,
+     "testo": "gestisce le pratiche riguardanti richieste di assistenza particolare per cittadini con problematiche sanitarie (dalla tipologia di alloggio fornito alle eventuali terapie specifiche)"
+    },
+    {
+     "pagina": 18,
+     "testo": "Popolazione coinvolta Di cui: - Elettromedicali - Disabili - Portatori di Handicap - Bambini - Anziani - Altro Popolazione totale coinvolta * 0"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "Non c'è un coordinamento locale ex §2.1.2: c'è la Funzione 2 del COC (§6.6d), con ruolo individuato (Dirigente dei Servizi Sociali, Test B passa) e compito pertinente al gruppo (verifica con i Servizi Sociali delle persone con disabilità). I rapporti con strutture sanitarie, 118 e volontariato sanitario sono «raccordi» e «attivazioni», non una composizione dichiarata di chi siede: Test C fallito. Massimo 1.",
+   "citazioni": [
+    {
+     "pagina": 7,
+     "testo": "Ruolo* Dirigente Settore Servizi Sociali Funzione* Sanità e assistenza sociale Ufficio di appartenenza* Servizi Sociali"
+    },
+    {
+     "pagina": 6,
+     "testo": "si coordina con i Servizi Sociali, per verificare il quadro delle persone affette da disabilità residenti in area critica e, se necessario, attiva il soccorso sanitario per eventuale evacuazione"
+    },
+    {
+     "pagina": 6,
+     "testo": "garantisce il raccordo con le Strutture Sanitarie regionali ed il Sistema 118 • attiva le Organizzazioni locali di Volontariato Sanitario, per interventi urgenti"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 1,
+   "motivo": "Solo nell'Allegato 30b (epidemia): il Volontariato coordina l'assistenza domiciliare ai «fragili» in quarantena sulla base di elenchi forniti dal referente della Funzione 2. Nomina il gruppo con una misura di assistenza, ma non è una rete di supporto di quartiere o ambito ex §2.1.3 (è un servizio di consegna a domicilio legato alla pandemia): R9, 1. «Prossimità» ha solo senso geografico (§7.2). Campo da riaprire.",
+   "citazioni": [
+    {
+     "pagina": 3,
+     "testo": "coordina le attività di assistenza dei Volontariato ai seguenti soggetti (i cui elenchi sono forniti dal referente di Funzione 2)"
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Le schede scenario del modello regionale prevedono conteggi aggregati per categoria (elettromedicali, disabili, portatori di handicap, bambini, anziani) ma i campi specifici risultano senza valori leggibili: il modulo non è il dato (§6.3). In emergenza i Servizi Sociali verificano le persone con disabilità residenti in area critica: è la fase emergenziale, ma senza aggregato di pianificazione né auto segnalazione e senza procedura (Test C fallito). 1. Nessun elenco nominativo aperto.",
+   "citazioni": [
+    {
+     "pagina": 18,
+     "testo": "Popolazione coinvolta Di cui: - Elettromedicali - Disabili - Portatori di Handicap - Bambini - Anziani - Altro Popolazione totale coinvolta * 0"
+    },
+    {
+     "pagina": 6,
+     "testo": "si coordina con i Servizi Sociali, per verificare il quadro delle persone affette da disabilità residenti in area critica e, se necessario, attiva il soccorso sanitario per eventuale evacuazione"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 0,
+   "motivo": "Codice 0: l'elenco di RSA, case di riposo e comunità alloggio nella scheda delle risorse (Piano comunale, p. 92) è un inventario di elementi esposti con indirizzi, non il censimento di capacità di accoglienza ad alta intensità di sostegno (squalificante del §6.3); manca ogni alloggio senza barriere e ogni mezzo accessibile. Nessun gruppo nominato come destinatario. «Villaggi turistici» compare solo in un elenco generico di strutture ricettive per persone in quarantena (Allegato 30b, p. 6).",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Codice 0 (Test A e D): la diffusione del piano è descritta al futuro («sarà pubblicato», «verranno effettuate») e senza riferimento alle persone con specifiche necessità né a formati accessibili (Piano, p. 12-13). Registrato in misure_generiche.",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "Gruppo nominato come destinatario di una modalità di comunicazione (persone sole, anziane o appartenenti a categorie fragili; Allegato 30b, epidemia), ma Test C fallito (una riga, nessun canale né documento specifico). Il resto della comunicazione (LibraRisk, social, porta a porta, megafoni) è generico e vale 0 (§6.6f). Il campo «Esiste un piano di comunicazione? SI NO» della scheda non è leggibile e nessun documento dedicato è nel corpus.",
+   "citazioni": [
+    {
+     "pagina": 5,
+     "testo": "individua le opportune modalità di comunicazione verso i soggetti più difficilmente raggiungibili a causa dell’emergenza epidemiologica (persone sole, anziane o appartenenti a categorie fragili), eventualmente servendosi anche del supporto del Volontariato di Protezione Civile"
+    },
+    {
+     "pagina": 7,
+     "testo": "se necessario attiva il Volontariato per l’informazione puntuale ai soggetti più difficilmente raggiungibili a causa dell’emergenza epidemiologica (persone sole, anziane o appartenenti a categorie fragili)"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Codice 0: nel piano comunale l'elenco delle esercitazioni passate è generico, e la formazione e le esercitazioni del PEI galleria sono di RFI, fuori perimetro; nessuna formazione sui temi della disabilità né esercitazione con persone con disabilità. Registrato in misure_generiche.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "Nessun presidio sociosanitario per la valutazione sistematica nelle aree di emergenza (§4): «presidio» è presidio territoriale (§7.2). Resta, nella stessa Funzione 2, l'assistenza sanitaria di base presso le strutture di ricovero (generica) e la gestione delle richieste di assistenza particolare per cittadini con problematiche sanitarie: gruppo nominato, misura non corrispondente al requisito, Test C fallito. R9: 1. Campo da riaprire.",
+   "citazioni": [
+    {
+     "pagina": 6,
+     "testo": "garantisce l’assistenza sanitaria di base presso le Strutture Strategiche di accoglienza eventualmente attivate"
+    },
+    {
+     "pagina": 6,
+     "testo": "gestisce le pratiche riguardanti richieste di assistenza particolare per cittadini con problematiche sanitarie (dalla tipologia di alloggio fornito alle eventuali terapie specifiche)"
+    }
+   ]
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Codice 0: nessuna occorrenza di caregiver, assistenti personali o familiari come destinatari di formazione, dotazione o istruzioni; le «famiglie dei disabili» sono il luogo dove i volontari vanno a prelevare la persona, non destinatarie di una misura.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 3,
+ "misure_generiche_su_requisiti": 4,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": 0,
+  "tipo_uditiva": 0,
+  "tipo_visiva": 0,
+  "tipo_intellettiva": 0,
+  "tipo_sanitaria": 1
+ },
+ "confidenza": "media",
+ "da_riaprire": [
+  "req_reti_supporto",
+  "req_valutazione_necessita"
+ ],
+ "ostacoli_tecnici": "nessuno",
+ "note": "Corpus di 15 file (736 pagine di testo, leggibile): Relazione tecnica principale in formato modulo regionale lombardo (393 p.), Piano comunale (98 p.), Piano di emergenza Monte Olimpino (RFI e Prefettura, 162 p.), documenti di strategia post-pandemia (Gestisco MAC), procedure neve 2023 e allegati 24b-32b con le procedure per scenario. Non letto per intero: letto il dossier più ricerche mirate su disabil*, handicap, fragil*, anzian*, elettromedical*, farmac*, terapi*, caregiver, familiari, svei, tavolo, rappresentanza, medici di medicina generale, formazione, esercitazion*, LibraRisk, stranier*, e le pagine degli allegati citati. Perimetro: il PEI galleria Monte Olimpino 2 (RFI, Prefettura, «viaggiatori con disabilità o mobilità ridotta», «disabili con carrozzella») è un piano sovracomunale con soggetti RFI e non è stato contato né per i requisiti né per tipo_motoria (decisione da verificare: se contasse, tipo_motoria passerebbe a 1 e ob_applicabilita resterebbe 2). Il documento «Gestisco MAC» (strategie post-Covid, con citazioni di fragili e disabili) è un documento di studio, non misure del comune. L'Allegato 30b è la procedura per epidemia e fornisce le sole misure su comunicazione e reti per i «fragili». Lessico datato: «Portatori di Handicap» nelle schede del modello regionale, «disabili». componenti_decreto_nominate = 3 (servizi sociali, strutture sanitarie e 118, volontariato sanitario, nominati come soggetti della Funzione 2; mancano associazioni di rappresentanza dei disabili e MMG/PLS nel piano comunale). misure_generiche = 4 (censimento_risorse, informazione_sul_piano, piano_comunicazione, formazione_esercitazioni). Le schede scenario del modello regionale contengono i campi «Disabili», «Portatori di Handicap», «Elettromedicali» senza valori leggibili: da riaprire solo disponendo dei PDF compilabili con i valori dei campi. Nessuna citazione contiene nomi di persone, indirizzi di aree di emergenza o elenchi nominativi."
+}
