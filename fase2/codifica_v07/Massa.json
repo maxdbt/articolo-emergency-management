@@ -1,0 +1,33 @@
+{
+  "comune": "Massa",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Nessun passo sull'accessibilita' dei contenuti o dell'informazione per il gruppo: 'accessibilita' e' viaria (§7.2) e l'invito a verificare la presenza di disabili e' un onere sui cittadini, non informazione rivolta al gruppo. Entrambi gli oggetti valgono 0.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passa i quattro test: la Funzione 2 Sanita' e assistenza sociale (Test B) verifica con ASL e Servizi Sociali il quadro delle persone con disabilita' e attiva il soccorso sanitario per l'evacuazione (due passi collegati, Test C), all'indicativo (Test D). Senza termine o indicatore, quindi non 3.", "citazioni": [{"pagina": 12, "testo": "con il supporto dell’ASL e coordinandosi con i Servizi Sociali: o verifica il quadro delle persone affette da disabilità residenti in area critica e, se necessario, attiva il soccorso sanitario per eventuale evacuazione"}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Il gruppo (cittadini con problematiche sanitarie) e' nominato con la gestione delle richieste sul tipo di alloggio, ma e' una riga di funzione senza procedura (Test C fallito); il resto e' testo della direttiva 2019 riportato. Vale 1.", "citazioni": [{"pagina": 12, "testo": "gestisce le pratiche riguardanti richieste di assistenza particolare per cittadini con problematiche sanitarie (dalla tipologia di alloggio fornito alle eventuali terapie specifiche)"}]},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Le terapie specifiche dei cittadini con problematiche sanitarie sono nominate nella stessa riga di funzione, senza procedura per garantirne la continuita' (Test C fallito); vale 1.", "citazioni": [{"pagina": 12, "testo": "richieste di assistenza particolare per cittadini con problematiche sanitarie (dalla tipologia di alloggio fornito alle eventuali terapie specifiche)"}]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 2, "motivo": "La Funzione 2 ha composizione dichiarata (ASL, Servizi Sociali, volontariato sanitario, 118) e procedura propria con compito per le persone con disabilita' (§6.6d, v0.5); passa i quattro test; senza termine, quindi non 3.", "citazioni": [{"pagina": 12, "testo": "2. Sanità e assistenza sociale • garantisce il raccordo con le Strutture Sanitarie regionali e il Sistema 118 • attiva le Organizzazioni locali di Volontariato Sanitario, per interventi urgenti"}, {"pagina": 12, "testo": "con il supporto dell’ASL e coordinandosi con i Servizi Sociali: o verifica il quadro delle persone affette da disabilità residenti in area critica"}]},
+    "req_reti_supporto": {"codice": 0, "motivo": "Le occorrenze di prossimita' sono geografiche (§7.2); nessuna rete di supporto di quartiere o ambito.", "citazioni": []},
+    "req_dati": {"codice": 2, "motivo": "Le informazioni sulle persone non autosufficienti sono presso l'ASL e rese al COC, e la Funzione 2 verifica con ASL e Servizi Sociali il quadro delle persone con disabilita' in area critica: soggetto, due passi, indicativo (Test A-D). Manca il dato aggregato in pianificazione; indeciso con 1.", "citazioni": [{"pagina": 15, "testo": "Persone non autosufficienti Le informazioni aggiornate sono a disposizione della ASL competente per il territorio che, in caso di necessità, le renderà disponibili per il C.O.C."}]},
+    "req_censimento_risorse": {"codice": 1, "motivo": "Nomina l'individuazione di ricoveri per persone con disabilita', ma come testo della direttiva 2019 riportato e senza ricognizione delle tre categorie del §2.3 (§7.1); vale 1.", "citazioni": [{"pagina": 248, "testo": "supporta il personale medico della ASL nella individuazione di ricoveri per le persone assistite con disabilità o con specifiche necessità"}]},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Sito, app e social sono canali generici senza riferimento al gruppo (Test A, §6.1).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "La comunicazione (Stampa e Comunicazione, social, chiamate massive) e' generica; le 'strutture piu' vulnerabili' sono edifici, non persone (Test A, §6.6f).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Formazione di personale tecnico, politico e volontariato ed esercitazioni sono generiche, senza disabilita' o inclusione (Test A).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 1, "motivo": "SVEI e valutazione socio sanitaria nelle aree di accoglienza sono nominate, ma come testo della direttiva 2019 riportato e non come misura del comune (§7.1); vale 1.", "citazioni": [{"pagina": 248, "testo": "favorisce, nelle strutture preposte all'accoglienza (aree e centri assistenza), la valutazione socio sanitaria per le persone assistite attraverso l'utilizzo della scheda per la Valutazione delle esigenze immediate (SVEI)"}]},
+    "req_caregiver": {"codice": 0, "motivo": "Nessuna occorrenza di caregiver ne' di assistenti familiari o personali come destinatari di misure.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Letto il dossier (721 pagine, 34 file) e 8 ricerche; Funzione 2 (p. 12 delle procedure operative, ripetuta in ogni rischio) e p. 245-248 letti in contesto. 303 pagine non intercettate dalla sonda. Componenti del §2.1.2 nominate: ASL, Servizi Sociali, volontariato sanitario. Il testo della direttiva 2019 (SVEI, ASL) e' riportato alla lettera ai p. 247-248. Lessico datato: 'diversamente abile' (p. 14 piano neve). Indeciso: req_dati 1 o 2 (manca il dato aggregato in pianificazione)."
+}

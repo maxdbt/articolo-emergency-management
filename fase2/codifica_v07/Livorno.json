@@ -1,0 +1,33 @@
+{
+  "comune": "Livorno",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Nessun passo sull'accessibilita' dei contenuti o delle informazioni per persone con specifiche necessita' (le occorrenze di accessibilita' sono viarie, §7.2). Valgono 0 entrambi gli oggetti del §6.6a.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo e' nominato come destinatario di supporto, ma il passo e' al condizionale (\"potrebbe essere necessario\") e fallisce il Test D; vale 1.", "citazioni": [{"pagina": 293, "testo": "potrebbe essere necessario, secondo gli eventi, un supporto ai servizi locali di emergenza per attivita' di soccorso sanitario alla popolazione sottoposta a cure semi- intensive o palliative domiciliari e di assistenza sociale e sanitaria alla popolazione disabile e disagiata"}]},
+    "ob_sistemazione_alloggiativa": {"codice": 0, "motivo": "Ricovero e accoglienza sono generici, senza alcun riferimento a persone con specifiche necessita' (Test A fallito, §6.1); vale 0.", "citazioni": []},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Il piano nomina chi dipende da apparecchiature elettromedicali, ma solo come consiglio di autoprotezione alla persona e senza misura del comune (§7.4); vale 1.", "citazioni": [{"pagina": 26, "testo": "a chi necessita di energia elettrica per il funzionamento di apparecchiature elettromedicali di vitale importanza"}]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 0, "motivo": "Esistono COC e funzioni di supporto generiche, ma nessun coordinamento per le specifiche necessita' ne' alcuna delle cinque componenti (§6.6d, Test A).", "citazioni": []},
+    "req_reti_supporto": {"codice": 0, "motivo": "Le occorrenze di prossimita' sono geografiche (§7.2); nessuna rete di supporto per la popolazione con specifiche necessita'.", "citazioni": []},
+    "req_dati": {"codice": 0, "motivo": "Nessun dato aggregato o auto segnalazione sulle persone con specifiche necessita'; l'unico elenco nominativo riguarda i COVID+ in quarantena, non il gruppo del decreto.", "citazioni": []},
+    "req_censimento_risorse": {"codice": 1, "motivo": "Le schede elencano strutture socioassistenziali (RSA, comunita' alloggio per disabili): e' un inventario e non la ricognizione delle tre categorie del §2.3 (squalificante §6.3); vale 1.", "citazioni": [{"pagina": 308, "testo": "RSA - Residenza Sanitaria Assistenziale per anziani non autosufficienti Villa Serena"}, {"pagina": 309, "testo": "CENTRO DIURNO per disabili gravi"}]},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Solo canali generici di allertamento (app Cittadino Informato, pannelli) senza riferimento al gruppo (Test A, §6.1).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Il §5.8 sulla comunicazione e' generico e non nomina persone con specifiche necessita' (§6.6f); la menzione dei cittadini stranieri non e' il gruppo.", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Le esercitazioni del volontariato sono generiche, senza alcun riferimento a disabilita' o inclusione (§6.2, Test A).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Presidio e aree di accoglienza sono termini generici o territoriali; nessun presidio sociosanitario di valutazione e nessuna SVEI.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessuna occorrenza di caregiver ne' di assistenti personali o familiari come destinatari di una misura.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Letto per intero il dossier (395 pagine, 4 file); 3 ricerche con fase2_cerca. 139 pagine non intercettate dalla sonda. Il corpus contiene la Relazione Generale e gli allegati A3-A5; nessun documento mancante e' nominato come portatore di requisiti. Il piano e' un impianto per rischio con liste di strutture; fmt_lingua_straniera assente per §6.6e (\"informazione in emergenza, anche per i cittadini stranieri\" e' un riguardo, p. 50). Misure generiche: COC/funzioni, app Cittadino Informato, §5.8, esercitazioni."
+}

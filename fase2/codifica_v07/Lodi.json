@@ -1,0 +1,33 @@
+{
+  "comune": "Lodi",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 1, "motivo": "Per le informazioni alla popolazione il gruppo e' nominato con una comunicazione personalizzata, ma al futuro deontico (Test D fallito); i contenuti del piano valgono 0, quindi per §6.6a l'obiettivo vale 1.", "citazioni": [{"pagina": 35, "testo": "sarà compito del Sindaco intercetta re, con il supporto delle politiche sociali del Com une, le persone sole, anziane o appartenenti a categorie fr agili, studiando modalità personalizzate di comunic azione che tengano conto delle loro specifiche esigenze"}]},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo e' nominato come destinatario di una priorita' di allontanamento, ma e' una riga dentro un elenco di compiti del Sindaco, senza procedura (Test C fallito); vale 1.", "citazioni": [{"pagina": 52, "testo": "procedendo, se così deciso, all’allon tanamento della stessa dalle aree a rischio, dando priorità alle persone con ridotta autonomia"}]},
+    "ob_sistemazione_alloggiativa": {"codice": 0, "motivo": "Accoglienza e ricovero sono generici; le strutture dedicate riguardano la quarantena COVID, non persone con specifiche necessita' (Test A fallito).", "citazioni": []},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Le persone che necessitano attrezzature elettriche per patologie sono nominate come criterio di priorita' del ripristino, ma il criterio e' provinciale e la segnalazione locale e' solo demandata (Test C fallito); vale 1.", "citazioni": [{"pagina": 31, "testo": "edifici pr ivati dove le persone necessitano attrezzature elettriche per curare particolari patologie"}]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 0, "motivo": "COC e funzioni di supporto sono generici, senza alcun compito per le specifiche necessita' ne' componenti del §2.1.2 (§6.6d).", "citazioni": []},
+    "req_reti_supporto": {"codice": 0, "motivo": "Le occorrenze di prossimita' sono geografiche o tra operatori (§7.2); nessuna rete di supporto per il gruppo.", "citazioni": []},
+    "req_dati": {"codice": 0, "motivo": "Nessun conteggio aggregato ne' auto segnalazione; l'unico elenco nominativo riguarda i COVID+ in quarantena, non il gruppo del decreto.", "citazioni": []},
+    "req_censimento_risorse": {"codice": 1, "motivo": "Strutture di ricovero per disabili e anziani sono localizzate in cartografia come edifici sensibili: inventario e non ricognizione delle tre categorie del §2.3 (squalificante §6.3); vale 1.", "citazioni": [{"pagina": 27, "testo": "le strutture scolastiche, gli osp edali e le strutture di ricovero disabili ed anziani. Per l’ub icazione si rimanda alla cartografia allegata"}]},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "L'informazione sui rischi e sul piano e' generica e non nomina il gruppo (Test A, §6.1).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 1, "motivo": "Nomina anziani e categorie fragili come destinatari di una comunicazione personalizzata con soggetto e supporto indicati, ma al futuro (Test D fallito); vale 1.", "citazioni": [{"pagina": 35, "testo": "modalità personalizzate di comunic azione che tengano conto delle loro specifiche esigenze, a nche di concerto con le associazioni di categoria d el territorio"}]},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "La formazione prevista e' per il volontariato di protezione civile, senza riferimento a disabilita' o inclusione (Test A).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 1, "motivo": "Il piano richiama infermieri ASL e scheda SVEI nella funzione Sanita', ma e' un richiamo alla direttiva senza presidio nelle aree ne' gruppo nominato (§7.1); vale 1 per conservativita'.", "citazioni": [{"pagina": 35, "testo": "degli infermieri ASL per l’assistenz a alla popolazione e la Scheda SVEI per la valutazi one delle esigenze immediate della popolazione assistit a"}]},
+    "req_caregiver": {"codice": 0, "motivo": "Nessuna occorrenza di caregiver ne' di assistenti familiari o personali come destinatari di misure.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Letto il dossier (240 pagine, 6 file: Introduzione e stralci idraulico, industriale, trasporti, sismico, altre emergenze); 4 ricerche. 100 pagine non intercettate dalla sonda. Quasi tutto il contenuto sulle persone e' nell'annesso COVID (p. 35 del file Altre emergenze). Nessun documento mancante e' nominato come portatore di requisiti. Misure generiche: COC, banca dati risorse, formazione volontari, informazione sui rischi."
+}

@@ -1,0 +1,33 @@
+{
+  "comune": "Mantova",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 1, "motivo": "Le persone vulnerabili sono nominate come destinatarie di un'attenzione nell'informazione, ma senza dire come (Test C fallito) e senza alcun formato accessibile; i contenuti del piano valgono 0, quindi l'obiettivo vale 1 (§6.6a).", "citazioni": [{"pagina": 97, "testo": "Informa la popolazione sui comportamenti da adottare con agenti della Polizia Locale, associazioni di volontariato e l’utilizzo di megafoni, con particolare attenzione alle persone vulnerabili in collaborazione con il titolare della funzione n. 2 (Sanità e Assistenza sociale)"}]},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo e' nominato come oggetto di attenzione nell'evacuazione e nella bonifica bellica, ma senza procedura per il gruppo (Test C fallito, 'attenzione' non e' un come); vale 1, indeciso con 2 per p. 177.", "citazioni": [{"pagina": 106, "testo": "azioni finalizzate all’informazione o all’evacuazi one di gruppi numerosi di persone non residenti presenti nelle aree a rischio di allagamento, con particolare attenzione alle persone vulnerabili"}, {"pagina": 177, "testo": "individuazione delle persone residenti all’interno della zona interessata def inita dal Genio Civile, con particolare attenzione alle categorie piø vulnerabili (persone non deambulanti, persone con gravi problemi di salute)"}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Il Settore Servizi Sociali e' incaricato dell'alloggio di anziani e disagiati, ma al deontico (\"deve organizzarsi\", Test D fallito); vale 1.", "citazioni": [{"pagina": 165, "testo": "l’assistenza e sistemazione alloggiativa in luoghi di ricovero, già individuati dal settore stesso, di persone anziane e disagiate e di eventuali sfollati"}]},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Nomina le persone con elettromedicali salvavita, ma al futuro deontico (\"sarà necessario individuare\", Test D fallito) e senza misura di continuita'; vale 1.", "citazioni": [{"pagina": 173, "testo": "sarà necessario individuare le eventuali situazioni di emergenza che possono riguardare strut ture sensibili quali ospedali, case di riposo, persone che necessitano per motivi d i salute di elettromedicali salvavita"}]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "La Funzione 2 Sanita' e assistenza sociale ha un compito socio-sanitario e concorda con 112 e AST, ma senza composizione ne' procedura per il gruppo (§6.6d, Test C); vale 1.", "citazioni": [{"pagina": 206, "testo": "Funzione sanità, assistenza sociale Pianifica e gestisce tutte le problematiche relative agli aspetti socio – sanitari dell’emergenza. Il titolare della funzione concorda gli interventi in emergenza con i referenti del Soccorso sanitario 112 e dell’AST"}]},
+    "req_reti_supporto": {"codice": 0, "motivo": "'Reti di prossimita'' indica la riforma dell'assistenza sanitaria territoriale e le altre occorrenze sono geografiche (§7.2); nessuna rete di supporto.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Le schede di scenario dichiarano che il dato sulle categorie vulnerabili e' presso l'Ufficio Servizi Sociali, senza che sia nel corpus: autodichiarazione di esistenza (§6.5); vale 1.", "citazioni": [{"pagina": 94, "testo": "Categorie vulnerabili: dato disponibile presso l’Ufficio Servizi Sociali."}]},
+    "req_censimento_risorse": {"codice": 1, "motivo": "Elenca case di riposo e strutture sanitarie assistenziali come edifici vulnerabili: inventario e non ricognizione delle tre categorie del §2.3 (squalificante §6.3); vale 1.", "citazioni": [{"pagina": 66, "testo": "Case di riposo, strutture sanitarie assistenziali (VAS) Codice Nome struttura Ubicazione Telefono Persone Presenti"}]},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Nessuna diffusione del piano ne' pubblicazione accessibile; le occorrenze di scuole e segnaletica sono altro (§7.2).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 1, "motivo": "Nomina le persone vulnerabili con soggetto (Referente Operativo) e mezzi (megafoni, Polizia Locale), ma la 'attenzione' non dice come si comunica al gruppo (Test C fallito); vale 1.", "citazioni": [{"pagina": 105, "testo": "Informa la popolazione sui comportamenti da adottare con gli agenti della Polizia Locale, le associazioni di volontariato e l’utilizzo di megafoni, con particolare attenzione alle persone vulnerabili"}]},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Il percorso formativo riguarda volontari e beni culturali, senza disabilita' o inclusione (Test A).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Triage e presidi sono citati come direttive o presidi viari, senza presidio sociosanitario nelle aree ne' gruppo nominato (§7.1).", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessuna occorrenza di caregiver ne' di assistenti familiari o personali come destinatari di misure.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 1,
+  "misure_generiche_su_requisiti": 2,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Letto il dossier (211 pagine, un solo file) e 3 ricerche in contesto (p. 94-106, 165, 173, 206). 100 pagine non intercettate dalla sonda; il testo ha caratteri corrotti ma leggibili. Piano senza termini 'disabili/disabilita' (una sola occorrenza); il gruppo e' nominato come 'persone vulnerabili'. Nessun documento mancante e' nominato come portatore di requisiti. Indeciso: ob_applicabilita_misure 1 o 2 (p. 177, scenario di bonifica bellica)."
+}
