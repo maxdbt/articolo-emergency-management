@@ -1,0 +1,33 @@
+{
+  "comune": "Gorizia",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Nessuno dei due oggetti nomina persone con specifiche necessita' come destinatarie: informazione generica (volantini, social, app MoPiC). I riscontri 'accessible' sono falsi positivi (veicoli, online, aree). Zero su entrambi i lati, quindi 0 (6.6a).", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo (persone con ridotta autonomia: anziani, disabili, minori) e' nominato come destinatario della misura di allontanamento dalle aree di pericolo, ma il soggetto e' collettivo ('Municipal Division of the Civil Protection Department', 'the Mayor'), non c'e' procedura (Test B e C falliti) e il registro e' futuro ('will give instructions'). Codice 1.", "citazioni": [{"pagina": 27, "testo": "The measures for safeguarding the population against foreseeable events are aimed at moving them away from the danger areas, with particular regard to people with reduced autonomy (the elderly, the disabled, minors). For this purpose, the Mayor will give instructions to his/her Municipal Division of the Civil Protection Department with regard to assistance to be given to the population in the waiting areas and in the appropriate hospitalisation areas identified by the Plan"}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Lo stesso passo nomina il gruppo con ridotta autonomia e le aree di attesa e di ricovero, senza prevedere alcuna sistemazione specifica per le persone con specifiche necessita': gruppo nominato, senza misura.", "citazioni": [{"pagina": 27, "testo": "with particular regard to people with reduced autonomy (the elderly, the disabled, minors). For this purpose, the Mayor will give instructions to his/her Municipal Division of the Civil Protection Department with regard to assistance to be given to the population in the waiting areas and in the appropriate hospitalisation areas identified by the Plan"}]},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Nessun riscontro su continuita' terapeutica, farmaci, elettromedicali (italiano e inglese). Piano letto, sonda esaustiva sul termine.", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 0, "motivo": "'Coordinamento locale' compare solo come 'struttura di coordinamento locale fa capo al Prefetto' (ricerca persone scomparse): falso positivo. Nessun coordinamento per le persone con specifiche necessita' ne' funzione di sanita' e assistenza sociale.", "citazioni": []},
+    "req_reti_supporto": {"codice": 0, "motivo": "Nessun riscontro su 11 termini, ne' in italiano ne' in inglese.", "citazioni": []},
+    "req_dati": {"codice": 0, "motivo": "Solo la tabella ISTAT 2011 sulla popolazione residente generica, senza gruppi con specifiche necessita': misura generica, non nomina il gruppo.", "citazioni": []},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Riscontri 'albergo' sono toponimi di aree di attesa (Albergo Isonzo): nome proprio, 7.3. Nessuna ricognizione delle tre categorie del 2.3.", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Volantini sulle aree di attesa e app regionale rivolti alla popolazione in generale, senza nominare persone con specifiche necessita' (Test A fallito).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Paragrafi su allerta e modalita' di diffusione generici, senza gruppi destinatari ne' documento dedicato (6.6f).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Esercitazioni con popolazione e volontari previste in generale, senza riferimento a disabilita', inclusione, famiglie o caregiver. Il riscontro 'formazione' e' un Centro di Formazione Professionale (nome di ente).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Nessun riscontro su 16 termini: nessun presidio sociosanitario ne' SVEI.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessuna occorrenza di caregiver, familiari o assistenti personali come destinatari di alcunche'.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0, "tipo_intellettiva": 0, "tipo_sanitaria": 0},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: un solo PDF di 47 pagine, la stampa (19/10/2026) dell'export del piano comunale dalla piattaforma regionale, approvato con DCC n. 33/2017: testo prevalentemente in inglese con tabelle e riquadri in italiano. Il documento e' tutto il piano disponibile e non nomina altri documenti portatori dei requisiti (gli 'Allegati comunali' elencati a p. 49 sono la delibera e i pieghevoli delle aree di attesa), quindi nessun nr. Per il 7.5 sul testo bilingue la sonda e' stata riaperta con il lessico inglese (disab*, elderly, reduced, wheelchair, blind, deaf, vulnerab*, special need*, caregiver*, accessib*, impair*, handicap*, language*, health*) oltre all'italiano: l'unica occorrenza utile e' a p. 27. 'Sordomuti' compare solo in un toponimo (Campo ex Sordomuti): non conta ne' come lessico ne' come tipo. Il testo e' in gran parte boilerplate della piattaforma regionale (F2), non verificato per similarita'. Misure generiche: informazione sul piano, piano di comunicazione, esercitazioni."
+}

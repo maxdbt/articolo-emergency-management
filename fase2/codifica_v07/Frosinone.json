@@ -1,0 +1,33 @@
+{
+  "comune": "Frosinone",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Nessuno dei due oggetti (contenuti del piano, informazioni alla popolazione) nomina persone con specifiche necessita' ne' un gruppo del 5.4-bis come destinatario: solo campagne informative generiche. Zero su entrambi i lati, quindi 0 (6.6a).", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Nomina il gruppo 'minori' (6.1-bis, popolazione con necessita' specifiche in senso dell'atto) con una misura (aree dedicate, spazio in ogni area di accoglienza), ma il Test C fallisce (nessuna procedura: chi attiva chi) e il Test D e' debole ('potranno svolgersi'); il soggetto, il Coordinatore dedicato ai minori, sta in un passo diverso (p. 11). Disabilita' e non autosufficienti mai nominati: l'1 poggia solo sui minori. Codice 1 per R9.", "citazioni": [{"pagina": 48, "testo": "Le aree dedicate ai minori costituiscono appositi Spazi a Misura di Bambino predisposti con l’obiettivo di garantire la tutela, la sicurezza e la protezione di bambini ed adolescenti durante le emergenze."}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Come sopra: 'minori' nominati come destinatari di uno spazio in ogni area di accoglienza e di aree per moduli scolastici, ma senza procedura (Test C fallito) e senza soggetto nello stesso passo (Test B). Nessuna menzione di disabilita' o alloggi privi di barriere. Codice 1.", "citazioni": [{"pagina": 48, "testo": "Ciascuna area di accoglienza individuata è stata dotata di uno spazio dedicato ai minori."}]},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Nessun riscontro su continuita' terapeutica, farmaci, elettromedicali: l'unico riscontro lessicale ('apparecchiature radio') e' un falso positivo. Piano letto, sonda esaustiva sul termine.", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "Test A passa solo per i minori (figura del Coordinatore dedicato ai minori, ruolo individuato = responsabile F9), ma non e' il coordinamento locale del 2.1.2: nessuna composizione, quindi per il 6.6d massimo 1; la F2 'Sanita', assistenza sociale e veterinaria' da sola non e' il coordinamento. Test C fallito.", "citazioni": [{"pagina": 11, "testo": "Coordinatore dedicato ai minori per la gestione dell’emergenza, prevista dalla DGR 795/2018, coincide con il Responsabile della Funzione 9 (Assistenza alla popolazione)."}]},
+    "req_reti_supporto": {"codice": 0, "motivo": "Unici riscontri 'prossimita'' in senso geografico (incendio in prossimita' dell'insediamento, sorgente): falso positivo del 7.2. Nessuna rete di supporto.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Tabella demografica con dato aggregato sugli anziani e 'Popolazione disabile nd': il gruppo e' nominato in relazione ai dati di pianificazione, ma non c'e' soggetto ne' procedura ne' dato per le disabilita' (Test B e C falliti). Nessun elenco nominativo ne' auto segnalazione.", "citazioni": [{"pagina": 11, "testo": "Popolazione straniera 3.472 8,1% 01/01/2024 Dati Istat Popolazione anziana (> 65 anni) 11.039 25,7% 01/01/2024 Dati Istat Popolazione disabile nd"}]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Nessun riscontro su 24 termini; le aree di accoglienza sono elencate senza alcun riferimento ad accessibilita' o alle tre categorie del 2.3 (squalificante dell'inventario).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Campagne informative sul PEC e nelle scuole rivolte alla popolazione in generale, senza nominare persone con specifiche necessita' (Test A fallito, 6.1): misura generica.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Paragrafo su formazione, informazione e comunicazione generico, senza gruppi destinatari ne' documento dedicato (6.6f): vale 0 per il Test A.", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Formazione dei soggetti operativi e esercitazioni descritte senza alcun riferimento a disabilita', inclusione, famiglie o caregiver: capitolo generico, vale 0 (6.2).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Riscontri solo 'presidio' di monitoraggio meteo e 'area di accoglienza': nessun presidio sociosanitario nelle aree di emergenza ne' SVEI.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessuna occorrenza di caregiver, familiari o assistenti personali come destinatari di alcunche'.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 1,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": 0, "tipo_uditiva": 0, "tipo_visiva": 0, "tipo_intellettiva": 0, "tipo_sanitaria": 0},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: 7 fascicoli, 185 pagine, PEC aggiornamento 2025 approvato con DCC n. 21 del 27/05/2026; letto il dossier piu' le ricerche sul testo completo (disabil*, anzian*, non autosufficien*, fragil*, caregiver*, specifiche necessita', handicap*, inclusiv*, minori, stranier*, lingu*, sirena*). Il piano non nomina mai disabilita' fuori da una cella 'Popolazione disabile nd'; le sole popolazioni con misura sono i minori (DGR Lazio 795/2018). Il codice 1 su ob_applicabilita, ob_sistemazione e req_coordinamento poggia interamente sulla regola 6.1-bis che include i minori: se la regola fosse ristretta, questi tre diventano 0. Occorrenze di 'sord*' = cognome/via, 'cognitivo' riferito allo sviluppo dei bambini: non popolano i tipi. Misure generiche: informazione sul piano, piano di comunicazione, formazione/esercitazioni. 125 pagine non intercettate dalla sonda (cartografia, schede, procedure per rischio)."
+}
