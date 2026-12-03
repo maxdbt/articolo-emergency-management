@@ -5,10 +5,10 @@ capoluogo** italiani rispetto alle *Indicazioni operative del Capo Dipartimento 
 Protezione Civile per la pianificazione degli interventi di protezione civile a favore di
 persone con specifiche necessità* (10 marzo 2025, G.U. n. 68 del 22 marzo 2025).
 
-**Stato al 01/12/2026:**
+**Stato al 03/12/2026:**
 - **Fase 1 chiusa** (109 su 109, QA a 0 errori).
 - **Materiali comunicativi (domanda 3) chiusi**: `pilota/`, fuso in `master` il 01/12.
-- **Fase 2** (misure di inclusione nei piani) da completare per censimento, dal 02/12.
+- **Fase 2** (misure di inclusione nei piani): censimento in corso dal 02/12 (46 su 95 al 03/12), analisi attesa per il 7/12. Guida: `consegne/sessione_fase2_censimento.md`.
 
 **Da leggere per primi, in quest'ordine:**
 1. **`consegne/PIANO_DI_LAVORO.md`**: che cosa manca per chiudere il paper, con le decisioni
