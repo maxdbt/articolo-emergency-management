@@ -1,0 +1,45 @@
+{
+  "comune": "Ragusa",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito su entrambi gli oggetti (§6.1, §6.6a): le informazioni alla popolazione sono generiche; i messaggi con le persone non autosufficienti sono del volume Seveso, fuori perimetro.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passano A-D (§6.3): il Responsabile dell'Ufficio di PC organizza il piano di distribuzione dell'acqua con priorità per i disabili, in catena (aree, priorità, autobotti) e all'indicativo.", "citazioni": [
+      {"pagina": 39, "testo": "le priorità di intervento, con riferimento alle attività sensibili (scuole, ospedali, case di cura, disabili, ecc.) e le attività relative di distribuzione diretta"},
+      {"pagina": 45, "testo": "individua le priorità di intervento e le annota sul foglio di calcolo:  ospedali, strutture sanitarie, RSA, case di riposo case, di cura, case famiglia  istituti scolastici  disabili, anziani, allettati"}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 0, "motivo": "Aree di accoglienza generiche, il gruppo non è nominato in relazione alla sistemazione (Test A fallito, §6.1); il riguardo per la ridotta autonomia sta nel volume Seveso, fuori perimetro.", "citazioni": []},
+    "ob_continuita_terapeutica": {"codice": 2, "motivo": "Passano A-D (§6.3): il Coordinatore dei volontari organizza, su richiesta di farmacie o sistema sanitario, il recapito di farmaci ad anziani e soggetti deboli. Caso dubbio con 1 (volume epidemiologico, gruppo largo).", "citazioni": [
+      {"pagina": 13, "testo": "Organizza su richiesta delle farmacie o del sistema sanitario il recapito di farmaci e presidi per i soggetti in quarantena che ne richiedono il servizio o per anziani e soggetti deboli"}
+    ]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "La Funzione Sanità e assistenza sociale ha responsabile di ruolo ma nessun compito proprio sul gruppo e nessuna composizione; resta solo la formula di legge sulla fragilità sociale, che non basta (§6.1-bis, §6.6d).", "citazioni": [
+      {"pagina": 12, "testo": "g. Il servizio sanitario e l’assistenza alle persone in condizioni di fragilità sociale, con disabilità e la tutela dei minori."}
+    ]},
+    "req_reti_supporto": {"codice": 0, "motivo": "Nessuna rete di supporto: le occorrenze di 'prossimità' sono geografiche (§7.2).", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Dati numerici sui disabili nelle schede delle aree di attesa, compilati solo in parte, e un elenco con 'sarà cura' al futuro: Test D fallito, nessun meccanismo descritto (§6.3).", "citazioni": [
+      {"pagina": 11, "testo": "11-13 anni 205 di cui 7 Disabili 14-18 anni 0"},
+      {"pagina": 76, "testo": "presenza di persone fragili (anziani, disabili, bambini, ecc.; sarà cura dell’Ufficio comunale di Protezione Civile comp letare ed aggiornare i suddetti elenchi."}
+    ]},
+    "req_censimento_risorse": {"codice": 1, "motivo": "Elenco di RSA, case di riposo e case famiglia: è un inventario senza capacità per elevata intensità di sostegno né alloggi senza barriere (squalificante §6.3). Caso dubbio con 0.", "citazioni": [
+      {"pagina": 1, "testo": "ALLEGATO 10.4 – R.S.A., CASE DI CURA , CASE DI RIPOSO , CASE FAMIGLIA E COMUNITÀ DI RECUPERO"}
+    ]},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Diffusione del piano via sito e pieghevoli, senza forme per il gruppo (Test A, §6.1).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Comunicazione e informazione generiche, il gruppo non è destinatario (§6.6f, Test A).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Formazione ed esercitazioni non nominano il gruppo (§6.2).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "'Presidio' è territoriale e il triage è sanitario generale: nessun presidio sociosanitario per la valutazione delle necessità (§7.2).", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a chi assiste: 'caregiver' non compare (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 1,
+  "misure_generiche_su_requisiti": 5,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: 803 pp in 30 file (Parti I-XII e allegati). Letto il dossier; 6 ricerche (non autosufficien*/allettat*, soggetti deboli/anziani/fragilità, recapito di farmaci, priorità di intervento, funzione sanità).\nFuori perimetro, non usati nei codici: volume Seveso (Parte 6, 'persone con ridotta autonomia', 'diversamente abili') e Allegato 6.2 con il messaggio sulle persone non autosufficienti. Componenti §2.1.2: solo i servizi sociali (responsabile della funzione).\nDubbi: ob_continuita 2 vs 1; req_censimento_risorse 1 vs 0. Tipi_disabilita non codificati (modalità risparmio)."
+}

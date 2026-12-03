@@ -1,0 +1,51 @@
+{
+  "comune": "Pisa",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito su entrambi gli oggetti (§6.1, §6.6a): né il piano né l'informazione alla popolazione hanno formati o contenuti rivolti alle persone con specifiche necessità; 'accessibilità' è viaria (§7.2).", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passano A-D (§6.3): la Funzione Sanità e assistenza sociale (Direzione 7) all'indicativo rintraccia le famiglie e le trasferisce alle aree di ricovero, passo più mezzo.", "citazioni": [
+      {"pagina": 15, "testo": "Rintraccia telefonicamente e/o con altri mezzi le f amiglie dei disabili e non autosufficienti e/o bisognose di assistenza per un loro possibile preli evo e trasferimento nelle aree di ricovero ARP e/o soccorso."}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Il gruppo è nominato e l'ASL è soggetto, ma la misura è un compito di una riga e la scelta dell'alloggio non ha procedura propria (Test C fallito, §6.3). Caso dubbio, R9.", "citazioni": [
+      {"pagina": 35, "testo": "concorrere ai criteri di scelta per l'idonea destinazione alloggiativa degli assistiti con disabilità o specifiche necessità"}
+    ]},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Nessun passo su continuità o ripristino di protocolli terapeutici (Test A fallito, §6.1); 'riorganizzare l'assistenza sanitaria di base' è generico.", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 2, "motivo": "Passano A-D (§6.6d): la Funzione Sanità e assistenza sociale ha composizione dichiarata, referente di Direzione e compito sul gruppo; tre componenti su cinque nominate.", "citazioni": [
+      {"pagina": 23, "testo": "Sanità e Assistenza Sociale Referente: Comune di Pisa Direzione 7 (Sociale- Disabilità-Politiche della Casa) • Comune di Pisa Direzione 7 (Sociale- Disabilità-Politiche della Casa) • Società della Salute Zona Pisana Eventuale attivazione enti esterni: • Azienda USL Toscana Nordovest"},
+      {"pagina": 35, "testo": "costituire il riferimento del Sindaco per la localizzazione e il soccorso dei cittadini con disabilità permanenti o temporanee e con specifiche necessità sociosanitarie"}
+    ]},
+    "req_reti_supporto": {"codice": 0, "motivo": "Nessuna rete di supporto: 'prossimità' è geografica (§7.2).", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Auto segnalazione prevista ma al deontico ('dovranno segnalare') e in un testo di comportamento: Test D fallito e onere sul cittadino (§6.3, §7.4).", "citazioni": [
+      {"pagina": 62, "testo": "i cittadini residenti in zona soggetta a rischio di alluvione dovranno segnalare alla Società della Salute di Pisa la presenza di persone disabil i o portatrici di gravi handicap"}
+    ]},
+    "req_censimento_risorse": {"codice": 1, "motivo": "Le schede delle aree di ricovero hanno campi su accesso e servizi igienici per disabili, ma è un inventario non le tre categorie del §2.3 (squalificante §6.3).", "citazioni": [
+      {"pagina": 49, "testo": "ARP-03 Palestra geodetica I Passi NORD Arno"},
+      {"pagina": 49, "testo": "Accesso disabili SI Area manovra autobus NO Montascale disabili NO"}
+    ]},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Diffusione del piano senza forme per persone con specifiche necessità (Test A, §6.1).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 1, "motivo": "Il gruppo è destinatario di un avviso ma è una riga di tabella di funzione, senza documento né canali (Test C, §6.6f).", "citazioni": [
+      {"pagina": 19, "testo": "Avvisa le famiglie dei disabili non autosufficienti e/o bisognose di assistenza."}
+    ]},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Formazione ed esercitazioni non nominano la disabilità nei passi del dossier (§6.2).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 2, "motivo": "Passano A-D (§6.3): personale infermieristico ASL nelle strutture di accoglienza valuta con la SVEI, sul modello del §4; non solo elenco normativo.", "citazioni": [
+      {"pagina": 35, "testo": "provvedere con proprio personale infermieristico, nelle strutture preposte all'accoglienza (aree e/o centri assistenza), alla valutazione socio -sanitaria delle persone assistite attraverso l'impiego della scheda per la Valutazione delle Esigenze Immediate (SVEI)"}
+    ]},
+    "req_caregiver": {"codice": 1, "motivo": "Le famiglie delle persone non autosufficienti sono destinatarie di avviso e rintraccio, ma nulla per formazione o dotazione (Test A passa, resto no).", "citazioni": [
+      {"pagina": 19, "testo": "Avvisa le famiglie dei disabili non autosufficienti e/o bisognose di assistenza."}
+    ]}
+  },
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: 11 volumi (parte generale più volumi per rischio, 342 pp). Letto il dossier; 3 ricerche (disabil*, riorganizzare/protocolli, caregiver/familiari).\nDubbi: ob_sistemazione_alloggiativa 1 vs 2 (compito ASL di una riga, ma schede ARP con accessibilità compilata); req_caregiver 1 vs 0 (solo 'famiglie' come destinatarie).\nTesto con spazi spuri dall'estrazione, citazioni copiate come sono. Tipi_disabilita non codificati (modalità risparmio)."
+}

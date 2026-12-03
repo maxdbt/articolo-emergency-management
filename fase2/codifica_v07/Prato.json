@@ -1,0 +1,43 @@
+{
+  "comune": "Prato",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 1, "motivo": "I minori sono nominati come destinatari di una versione semplificata del piano, ma al modale 'può essere esplicata' e senza soggetto: Test B e D falliti (§6.3). Informazione generale alla popolazione senza formati per altri gruppi.", "citazioni": [
+      {"pagina": 10, "testo": "semplificazione del Piano di Protezione Civile Co munale tramite l’utilizzo di un linguaggio semplice e più comprensibile per i cittadini (versione child-friendly del Piano, realizzazione di opuscoli di informazione alla popolazione, ecc.);"}
+    ]},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo è nominato come priorità di soccorso, ma è un compito di una riga in elenchi di fase, senza soggetto individuato né catena (Test B e C falliti, §6.3). Caso dubbio con 2, R9.", "citazioni": [
+      {"pagina": 22, "testo": "approntare i primi soccorsi alla popolazione, con priorità alle persone con disabilità particolari o che necessitano di assistenza o cure particolari;"}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 0, "motivo": "Aree di ricovero e elenco di alberghi senza alcun riferimento al gruppo (Test A fallito, §6.1; l'inventario non è accessibilità, §6.3).", "citazioni": []},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Nessun passo su continuità terapeutica; 'cure particolari' compare solo come priorità di soccorso (§6.2).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "La Funzione 2 Sanità e Veterinaria ha un compito pertinente ma nessuna composizione dichiarata né componenti del §2.1.2 (§6.6d, Test C).", "citazioni": [
+      {"pagina": 24, "testo": "Funzione 2 • verifica strutture sensibili e soggetti con disabilità/ necessità di cure particolari"}
+    ]},
+    "req_reti_supporto": {"codice": 0, "motivo": "Nessuna rete di supporto; 'prossimità' è geografica (§7.2).", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Il gruppo è nominato in relazione alla sua individuazione, ma come riga di tabella di funzione senza meccanismo né dati aggregati (Test C fallito, §6.3).", "citazioni": [
+      {"pagina": 29, "testo": "Fase intermedia Funzione 2 • verifica strutture sensibili e soggetti con disabilità/ necessità di cure particolari"}
+    ]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Elenco alberghi con posti letto e RSA come strutture sensibili: inventario senza accessibilità né gruppo (squalificante §6.3, Test A).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 1, "motivo": "Versione child-friendly del piano per i minori solo come possibilità ('può essere esplicata'): Test D fallito (§6.3).", "citazioni": [
+      {"pagina": 10, "testo": "semplificazione del Piano di Protezione Civile Co munale tramite l’utilizzo di un linguaggio semplice e più comprensibile per i cittadini (versione child-friendly del Piano, realizzazione di opuscoli di informazione alla popolazione, ecc.);"}
+    ]},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "L'Allegato 9 Informazione alla popolazione è dedicato ma generico, senza il gruppo come destinatario (§6.6f, Test A).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Formazione ed esercitazioni non nominano il gruppo nei passi del dossier (§6.2).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "'Presidio' è territoriale (§7.2); nessun presidio sociosanitario nelle aree di emergenza.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a chi assiste (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 5,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "prescritto", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: 591 pp in più allegati (Piano operativo, Allegati 1-11). Letto il dossier; 5 ricerche (disabil*/deambulant*/specifiche necessità, Funzione 2, linguaggio semplice/anziani).\nFmt_lingua_straniera prescritto: telefonata di allerta registrata in italiano, inglese e cinese (Allegato 2, p. 30), attuazione non attestata fuori dal piano; easy-to-read assente (child-friendly non è easy-to-read).\nReperto non usato nei codici (PEE Seveso, fuori perimetro): Allegato 4 prevede il censimento preventivo dei 'disabili e/o non deambulanti' e usa 'diversamente abili'.\nAllegato 11 sui minori è un quadro di azioni al modale ('è fondamentale prevedere')."
+}

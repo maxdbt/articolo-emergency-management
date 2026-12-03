@@ -1,0 +1,39 @@
+{
+  "comune": "Piacenza",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito su entrambi gli oggetti (§6.1, §6.6a): informazione alla popolazione e contenuti del piano non nominano persone con specifiche necessità come destinatarie.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo (fragilità, grave handicap) è nominato ma il registro è deontico e il soggetto collettivo: Test B e D falliti (§6.3).", "citazioni": [
+      {"pagina": 226, "testo": "ricognizione nominativa della popolazione con particolare riferimento alle fragilità, comunicazione ed informazione sui comportamenti da adottare, organizzazione dell’evacuazione"}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 0, "motivo": "Aree e centri di assistenza sono generici, il gruppo non è nominato in relazione alla sistemazione (Test A fallito, §6.1).", "citazioni": []},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Le persone con elettromedicali salvavita sono nominate ma al futuro deontico ('sarà necessario individuare'): Test D fallito (§6.3).", "citazioni": [
+      {"pagina": 224, "testo": "sarà necessario individuare le eventuali situazioni di emergenza che possono riguardare strutture sensibili quali ospedali, case di riposo, persone che necessitano per motivi di salute di elettromedicali salvavita."}
+    ]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 0, "motivo": "Esiste il COC ma nessun coordinamento locale né compito pertinente alle specifiche necessità (§6.6d, §6.1).", "citazioni": []},
+    "req_reti_supporto": {"codice": 0, "motivo": "I 'Gruppi di Vicinato' sono solo destinatari di allerta, non reti di supporto per persone con specifiche necessità (Test A, §6.1).", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Un'unica via di auto segnalazione per persone con grave handicap, ma in un regolamento neve, senza soggetto individuato né procedura (Test B e C falliti, §6.3).", "citazioni": [
+      {"pagina": 129, "testo": "Le persone che non sono in grado, per comprovati motivi clinici, patologie croniche o situazioni di grave handicap, di provvedere all’adempimento degli obblighi indicati nel presente articolo possono comunicare la loro situazione al Comune e chiederne l'intervento."}
+    ]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Solo inventari di strutture e alberghi senza accessibilità né capacità per elevata intensità di sostegno: squalificante dell'inventario (§6.3) e gruppo non nominato (§6.1).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Diffusione del piano generica, nessuna forma o accessibilità per persone con specifiche necessità (Test A, §6.1).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Comunicazione e allertamento generici, il gruppo non è mai destinatario (§6.6f, Test A).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Formazione e esercitazioni generiche, senza temi della disabilità (§6.2).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Nessun presidio sociosanitario nelle aree di emergenza; 'presidio' è territoriale (§7.2).", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a chi assiste (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus: un solo file, Relazione del Piano 2024 (237 pp). Letto il dossier; 2 ricerche (disabil*, fragilit*, anzian*, non autosufficien*, handicap): 'disabil*' non compare mai.\nDocumento mancante nominato come portatore di requisiti: nessuno rilevato.\nMisure generiche: coordinamento COC, allertamento/comunicazione, formazione, censimento strutture. Tipi_disabilita non codificati (modalità risparmio)."
+}

@@ -1,0 +1,35 @@
+{
+  "comune": "Pordenone",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "estratto",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito su entrambi gli oggetti (§6.1, §6.6a): informazione e contenuti non nominano il gruppo come destinatario.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo è nominato ('reduced autonomy') ma la misura è al futuro e senza soggetto individuato: Test B e D falliti (§6.3).", "citazioni": [
+      {"pagina": 25, "testo": "The measures for safeguarding the population against foreseeable events are aimed at moving them away from the danger areas, with particular regard to people with reduced autonomy (the elderly, the disabled, minors)."}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 0, "motivo": "Il gruppo non è nominato in relazione alla sistemazione: aree di attesa e ricovero sono per 'la popolazione' (Test A fallito, §6.1).", "citazioni": []},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Nessun passo su continuità terapeutica (§6.2).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 0, "motivo": "Compare solo la sede del COC, nessun coordinamento né compito sul gruppo (§6.6d).", "citazioni": []},
+    "req_reti_supporto": {"codice": 0, "motivo": "Nessuna rete di supporto; 'prossimità' è toponomastica di aree (§7.2).", "citazioni": []},
+    "req_dati": {"codice": 0, "motivo": "Solo dati censuari generali sulla popolazione, nulla sul gruppo (Test A, §6.1).", "citazioni": []},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Nessuna ricognizione di strutture sociosanitarie, alloggi accessibili o mezzi accessibili (§2.3).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Diffusione e app di allerta generiche, nulla per il gruppo (Test A, §6.1).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Allertamento e social generici: misura generica vale 0 (§6.6f).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Le esercitazioni non nominano il gruppo (§6.2).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Nessun presidio sociosanitario nelle aree di emergenza.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a chi assiste (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "bassa",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "testo in inglese (stampa 2026 di una scheda di piano 2018, 42 pp): la sonda lessicale italiana non lo copre",
+  "note": "Corpus: stampa in inglese di una piattaforma di piano (42 pp), non il piano esteso. Letto il dossier e 2 ricerche in inglese (disabled, reduced autonomy, elderly, hospital, drill).\nNessun allegato mancante nominato come portatore di requisiti: gli zeri sono un minimo dichiarato, confidenza bassa.\nTipi_disabilita non codificati (modalità risparmio)."
+}

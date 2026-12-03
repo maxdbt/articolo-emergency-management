@@ -1,0 +1,100 @@
+{
+ "comune": "Potenza",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-03",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "no_parziale",
+ "fonte_contenuto": "dispositivo_delibera",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": "nr",
+   "motivo": "Il corpus è un Regolamento comunale del 2010 (13 pp), non il piano: R11, nr e non 0 (§6.2, §7.5).",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": "nr",
+   "motivo": "Il corpus è un Regolamento comunale del 2010 (13 pp), non il piano: R11, nr e non 0 (§6.2, §7.5).",
+   "citazioni": []
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": "nr",
+   "motivo": "Il corpus è un Regolamento comunale del 2010 (13 pp), non il piano: R11, nr e non 0 (§6.2, §7.5).",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": "nr",
+   "motivo": "Il corpus è un Regolamento comunale del 2010 (13 pp), non il piano: R11, nr e non 0 (§6.2, §7.5).",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": "nr",
+   "motivo": "Il corpus è un Regolamento comunale del 2010 (13 pp), non il piano: R11, nr e non 0 (§6.2, §7.5).",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": "nr",
+   "motivo": "Il corpus è un Regolamento comunale del 2010 (13 pp), non il piano: R11, nr e non 0 (§6.2, §7.5).",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": "nr",
+   "motivo": "Il corpus è un Regolamento comunale del 2010 (13 pp), non il piano: R11, nr e non 0 (§6.2, §7.5).",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": "nr",
+   "motivo": "Il corpus è un Regolamento comunale del 2010 (13 pp), non il piano: R11, nr e non 0 (§6.2, §7.5).",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": "nr",
+   "motivo": "Il corpus è un Regolamento comunale del 2010 (13 pp), non il piano: R11, nr e non 0 (§6.2, §7.5).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": "nr",
+   "motivo": "Il corpus è un Regolamento comunale del 2010 (13 pp), non il piano: R11, nr e non 0 (§6.2, §7.5).",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": "nr",
+   "motivo": "Il corpus è un Regolamento comunale del 2010 (13 pp), non il piano: R11, nr e non 0 (§6.2, §7.5).",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": "nr",
+   "motivo": "Il corpus è un Regolamento comunale del 2010 (13 pp), non il piano: R11, nr e non 0 (§6.2, §7.5).",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": "nr",
+   "motivo": "Il corpus è un Regolamento comunale del 2010 (13 pp), non il piano: R11, nr e non 0 (§6.2, §7.5).",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 0,
+ "misure_generiche_su_requisiti": 0,
+ "formati": {
+  "fmt_lis": "nr",
+  "fmt_sottotitoli": "nr",
+  "fmt_caa": "nr",
+  "fmt_easy_to_read": "nr",
+  "fmt_braille": "nr",
+  "fmt_lingua_straniera": "nr",
+  "fmt_pittogrammi": "nr",
+  "fmt_segnale_sonoro": "nr"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "alta",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "il corpus non contiene il piano: solo il Regolamento comunale di protezione civile del 2010 (13 pp)",
+ "note": "Letto per intero il dossier (13 pp): articoli su Comitato, Unità di progetto, funzioni di supporto, COC, volontariato; nessuna parola sul gruppo.\nIl Regolamento rinvia al Piano comunale di emergenza e ai suoi allegati, non acquisiti. Nessuna ricerca eseguita (inutile su un regolamento).\nTipi_disabilita non codificati (modalità risparmio)."
+}
