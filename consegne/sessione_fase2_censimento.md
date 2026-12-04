@@ -48,7 +48,14 @@ comuni con un piano leggibile (decisione del 26/11).
 - **R11:** se manca il documento che porta il requisito, il codice è `nr`, mai 0. I `nr` sono esclusi
   dalle somme e ogni somma dichiara il suo denominatore.
 - **Non eleggibili** (tutto `nr`), 11 comuni:
-  - Bologna: solo i piani stralcio;
+  - Bologna: solo i piani stralcio. Il piano generale 2016 (DGC 125/2016, 155 pp.) è online ma non
+    linkato dalla pagina del piano:
+    `archivio-notizie.comune.bologna.it/wp-content/uploads/2016/04/2016-04-15-Piano-Comunale-ProtCiv.pdf`
+    (vedi la scheda `raccolta/037006.json`), da recuperare. Il 04/12/2026 l'utente segnala che il
+    Comune ha annunciato un nuovo piano comunale
+    (`comune.bologna.it/novita/notizie/nuovo-piano-comunale-protezione-civile`), senza bozza
+    pubblicata. Finché non è approvato e pubblicato vale il 2016, quindi Bologna resta «pre»;
+
   - Bolzano: un opuscolo;
   - Caltanissetta: solo la parte sul rischio industriale;
   - Carbonia: mancano gli Allegati 1 e 2;
