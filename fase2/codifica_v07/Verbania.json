@@ -1,0 +1,142 @@
+{
+ "comune": "Verbania",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-04",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 0,
+   "motivo": "Nessun passo sull'accessibilita' del piano o dell'informazione per il gruppo (Test A fallito, §6.1); l'informazione alla popolazione e' generica.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Il referente F2 verifica le persone disabili nelle aree da evacuare e coordina la loro evacuazione, F9 avvisa le famiglie con i volontari: ruoli individuati, passi collegati con il mezzo, indicativo (Test A-D superati, §6.3).",
+   "citazioni": [
+    {
+     "pagina": 31,
+     "testo": "nel caso sia stata ordinata l’evacuazione di part e della popolazione, verifica se nelle aree da evac uare risiedano persone disabili o comunque soggette a terapie particolari e si preoccupa di verificarne le esigenze;"
+    },
+    {
+     "pagina": 33,
+     "testo": "coordina le operazioni di evacuazione dei disabili; - collabora con F9 per reperire sistemazione idonee ai disabili o agli ammalati evacuati;"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "F2 collabora con F9 per reperire sistemazioni idonee ai disabili e agli ammalati evacuati, dopo averli individuati nelle aree da evacuare: due funzioni con ruolo, passi collegati, indicativo (Test A-D, §6.3). Non 3: nessun termine, indicatore o risorsa dedicata.",
+   "citazioni": [
+    {
+     "pagina": 33,
+     "testo": "coordina le operazioni di evacuazione dei disabili; - collabora con F9 per reperire sistemazione idonee ai disabili o agli ammalati evacuati;"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 2,
+   "motivo": "F2 individua le persone soggette a terapie particolari nelle aree da evacuare, ne verifica le esigenze e chiede alle Organizzazioni sanitarie l'invio di personale: passi collegati, ruolo individuato e ente esterno nominato (Test B e C superati, §6.3).",
+   "citazioni": [
+    {
+     "pagina": 31,
+     "testo": "nel caso sia stata ordinata l’evacuazione di part e della popolazione, verifica se nelle aree da evac uare risiedano persone disabili o comunque soggette a terapie particolari e si preoccupa di verificarne le esigenze;"
+    },
+    {
+     "pagina": 31,
+     "testo": "nel caso sia stata ordinata l’evacuazione di part e della popolazione, richiede alle Organizzazioni s anitarie l’invio di personale presso le aree di attesa o ricovero."
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "La F2 Sanita', assistenza sociale coordina gli interventi delle Aziende Sanitarie a favore di disabili e fragili, ma l'unica componente del §2.1.2 nominata e' l'Azienda sanitaria e non ci sono composizione ne' convocazione (Test C fallito, §6.6d).",
+   "citazioni": [
+    {
+     "pagina": 11,
+     "testo": "Coordinamento degli interventi delle Aziende Sanita rie a favore di disabili o persone \"fragili\"."
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "Nessun riscontro sulle 11 formule cercate; nessuna rete di supporto per il gruppo.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Il piano nomina l'aggiornamento dell''elenco delle persone a rischio' con i servizi sanitari e gli elenchi ASL di assistiti a domicilio (ossigenoterapia, elettromedicali): gruppo nominato, solo elenchi nominativi, senza dati aggregati ne' auto segnalazione ne' soggetto individuato (§6.6c, Test B fallito).",
+   "citazioni": [
+    {
+     "pagina": 35,
+     "testo": "prende contatti con i Servizi Sanitari Locali per la predisposizione delle misure di intervento e l’aggiornamento dell’elenco delle persone a rischio;"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 0,
+   "motivo": "'Campeggi' e 'case di riposo' sono destinatari di avvisi o utenze vulnerabili, non ricognizione delle tre categorie del §2.3 (Test A, §6.3 squalificante dell'inventario).",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Informazione alla popolazione in tempo normale tramite incontri nelle scuole, senza il gruppo come destinatario (Test A fallito, §6.1).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 0,
+   "motivo": "Comunicazione e allertamento generici (avvisi, messaggi preventivi), senza il gruppo come destinatario (§6.6f: paragrafo generico vale 0).",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "'Formazione' e' fenomeno fisico o formazione di volontari, esercitazioni generiche senza disabilita' (§7.2); nessun percorso con il gruppo.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "La F2 verifica le esigenze delle persone disabili o in terapia e richiede alle Organizzazioni sanitarie personale presso le aree di attesa o ricovero, ma il presidio non e' descritto come valutazione sistematica ne' ha procedura (Test C fallito, §6.3).",
+   "citazioni": [
+    {
+     "pagina": 31,
+     "testo": "nel caso sia stata ordinata l’evacuazione di part e della popolazione, verifica se nelle aree da evac uare risiedano persone disabili o comunque soggette a terapie particolari e si preoccupa di verificarne le esigenze;"
+    },
+    {
+     "pagina": 31,
+     "testo": "nel caso sia stata ordinata l’evacuazione di part e della popolazione, richiede alle Organizzazioni s anitarie l’invio di personale presso le aree di attesa o ricovero."
+    }
+   ]
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Nessuna occorrenza di caregiver ne' di misure per chi assiste.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 1,
+ "misure_generiche_su_requisiti": 3,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "nessuno",
+ "note": "Corpus: Piano di PC 2016 (All. 11) e Manuale operativo 2017 (All. 10 DCC 85/2017), 86 pp. complessive, testi in larga parte duplicati. Piano anteriore alle Indicazioni 2025, nessun lessico datato. Letto il dossier e 3 ricerche (disabili, caregiver, non autosufficienti). I 'PPC campeggi' sono nominati ma non nel corpus (non portano requisiti del decreto). Misure generiche su 3 requisiti. Elenchi ASL nominativi richiesti all'ASL: reperto per req_dati (§6.6c)."
+}

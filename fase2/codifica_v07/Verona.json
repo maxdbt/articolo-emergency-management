@@ -1,0 +1,152 @@
+{
+ "comune": "Verona",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-04",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_parziale",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 0,
+   "motivo": "Nessun passo sull'accessibilita' del piano o dell'informazione per il gruppo (Test A fallito, §6.1); 'accessibilita' e' viaria (CLE) e 'norme di comportamento' sono generiche.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Le tabelle di procedura per scenario concatenano passi con funzioni e referenti nominati: valutazione dei non autosufficienti con MMG e COT, contatto dei familiari, evacuazione della popolazione disabile (Test A-D superati, §6.3, catena di righe). Non 3: nessun termine, indicatore o risorsa dedicata.",
+   "citazioni": [
+    {
+     "pagina": 74,
+     "testo": "Medici di MG e COT ULSSvaluta numero e dislocazione dei \"non autosufficienti\" verifica disponibilità di persone, mezzi e materiali utili all'emergenza"
+    },
+    {
+     "pagina": 80,
+     "testo": "se necessario evacua Popolazione disabile e in difficoltà distribuire vademecum M10 coordinamento con il DOSfornitura dei servizi essenziali in aree di ricovero"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 2,
+   "motivo": "I Servizi Sociali comunali (Funzione 2) censiscono i soggetti fragili e identificano le strutture piu' opportune per la loro accoglienza, con l'elenco ASL e il trasporto: ruolo individuato, passi collegati, infinito delle liste di compiti (Test A-D, §6.3). Non 3: nessuna capacita' o risorsa quantificata.",
+   "citazioni": [
+    {
+     "pagina": 24,
+     "testo": "censimento dei soggetti fragili gi à in carico ai servizi sociali e all’identificazione delle strutture più opportune per la loro accoglienza;"
+    },
+    {
+     "pagina": 24,
+     "testo": "I Servizi possono pertanto fornire l'elenco delle persone fragili categorizzate per gravità, e le caratteristiche sociosanitarie utili per definire dove è opportuno che siano trasportate, eventualmente con il supporto della scheda SVEI"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Il gruppo (elettromedicali, farmaci salvavita) e' nominato in prompt di tabella ('elettromedicali prioritari? M9') e nella scheda di accoglienza ('necessitano di farmaci salvavita?'), ma senza procedura di continuita' (Test C fallito; modulo non compilato, §6.3).",
+   "citazioni": [
+    {
+     "pagina": 101,
+     "testo": "ci sono portatori di handicap? necessitano di farmaci salvavita? necessitano di ricovero ospedaliero?"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "motivo": "La Funzione 2 con i Servizi Sociali coordina con strutture comunali e sovracomunali, COT/ULSS e medici di medicina generale per la popolazione fragile, con compiti e chi contattare dichiarati (Test A-D superati, §6.6d). Nessuna associazione di persone con disabilita' nominata.",
+   "citazioni": [
+    {
+     "pagina": 24,
+     "testo": "Attività di pertinenza dei Servizi Sociali comunali: - definire le necessità socio-assistenziali in emergenza della popolazione fragile; - coordinamento con le strutture comunali e sovracomunali per la definizione delle strategie d’intervento per la popolazione fragile"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "'Prossimita'' e' sempre geografia (§7.2); contattare i familiari dei non autosufficienti non e' una rete di supporto organizzata dal Comune.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Il piano individua le fonti dell'elenco di fragili (COT, Servizi sociali, Anagrafe) e una tabella 'elenco non autosufficienti' allegata e da compilare, ma elenchi nominativi e modulo in bianco senza dati aggregati o auto segnalazione (§6.3 squalificante del modulo, §6.6c); verbo deontico (Test D).",
+   "citazioni": [
+    {
+     "pagina": 24,
+     "testo": "Per ottenere l'elenco delle persone fragili e “non autosufficienti” si dovranno contattare: - COT (Centrale Operativa Territoriale) con sede in Via Poloni a Verona."
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Identificazione delle 'strutture piu' opportune' per l'accoglienza dei fragili: gruppo nominato, ma nessuna ricognizione delle tre categorie del §2.3 (inventario non prescritto, §6.3).",
+   "citazioni": [
+    {
+     "pagina": 24,
+     "testo": "censimento dei soggetti fragili gi à in carico ai servizi sociali e all’identificazione delle strutture più opportune per la loro accoglienza;"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Parte pubblica del piano e canali (sito, app, social) senza il gruppo come destinatario (Test A fallito, §6.1).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 0,
+   "motivo": "Comunicazione e allertamento generici (sito, social, call center), senza il gruppo come destinatario (§6.6f: paragrafo generico vale 0).",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Esercitazioni e formazione generiche, mai riferite a disabilita' o inclusione (Test A fallito).",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "Servizi sociali con SVEI e presidio medico nelle aree di emergenza e/o squadre sanitarie dove sono censite persone non autosufficienti/disabili, ma il presidio e' al deontico ('dovrà essere predisposto') e la SVEI 'eventualmente' (Test D fallito, §6.3).",
+   "citazioni": [
+    {
+     "pagina": 24,
+     "testo": "I Servizi possono pertanto fornire l'elenco delle persone fragili categorizzate per gravità, e le caratteristiche sociosanitarie utili per definire dove è opportuno che siano trasportate, eventualmente con il supporto della scheda SVEI"
+    },
+    {
+     "pagina": 24,
+     "testo": "Nei casi più gravi dovrà essere predisposto un presidio medico nelle aree di emergenza e/o l’invio di squadre sanitarie nei punti di raccolta o nelle abitazioni in cui sono state censite persone non autosufficienti/disabili."
+    }
+   ]
+  },
+  "req_caregiver": {
+   "codice": 1,
+   "motivo": "I familiari dei non autosufficienti sono destinatari di un contatto nelle tabelle di procedura ('contatta famigliari dei non autosufficienti'), ma e' un compito in una riga senza formazione, dotazione o canale dedicato (Test C fallito, §5.3-ter).",
+   "citazioni": [
+    {
+     "pagina": 77,
+     "testo": "sostegno alle fasce di Popolazione sensibile e ai disabili contatta famigliari dei non autosufficienti valuta se istituire aree di attesa e ricovero (A - R)"
+    }
+   ]
+  }
+ },
+ "componenti_decreto_nominate": 3,
+ "misure_generiche_su_requisiti": 3,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto_attuato",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "Corpus ridotto a 2 file su 12 enumerati (Relazione Parte 1 e Parte 3); Parte 2 cartografie e cartella moduli M1-M14 assenti.",
+ "note": "Piano 2025 (Rev. 2 anno 2024). Letto il dossier e 6 ricerche (SVEI, non autosufficienti, soggetti fragili, caregiver/familiari, farmaci salvavita). Il corpus ha Parte 1 e Parte 3; la tabella 'elenco non autosufficienti' e i moduli M9-M10 sono allegati nominati e assenti (dati nominativi, non aperti). Componenti §2.1.2 nominate: servizi sociali, ULSS/COT, MMG. Misure generiche su 3 requisiti."
+}

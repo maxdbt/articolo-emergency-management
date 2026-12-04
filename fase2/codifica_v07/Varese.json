@@ -1,0 +1,124 @@
+{
+ "comune": "Varese",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-04",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_parziale",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 0,
+   "motivo": "Nessun passo sull'accessibilita' del piano o dell'informazione per il gruppo (Test A fallito, §6.1); 'Accessibilità e mobilità' e' il nome di una funzione (§7.3-bis) e la guida alle persone disabili (p. 181-182) e' rivolta a chi soccorre, non e' un formato accessibile.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Nel rischio idrico il Sindaco (ruolo individuato) verifica in Preallarme le persone non autosufficienti e in Allarme provvede al loro aiuto a domicilio: due passi collegati con il mezzo, all'indicativo (Test A-D superati, §6.3). La misura e' limitata a un solo scenario, quindi non 3.",
+   "citazioni": [
+    {
+     "pagina": 139,
+     "testo": "verifica la presenza di persone non autosufficienti che necessitano di aiuto, per la fornitura a domicilio di acqua potabile;"
+    },
+    {
+     "pagina": 140,
+     "testo": "provvede all’aiuto (es. fornitura a domicilio di ac qua potabile) delle persone non autosufficienti individuate nella fase di Preallarme;"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 0,
+   "motivo": "Aree di attesa e di ricovero e strutture ricettive descritte per la popolazione generale, senza il gruppo come destinatario (Test A fallito, §6.1).",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "Il gruppo ('persone che necessitano di apparecchiature elettromedicali') e' nominato come oggetto del censimento delle necessita' della Funzione sanita', ma nessuna misura di continuita' terapeutica e' descritta (Test C fallito: compito in una riga, §6.3).",
+   "citazioni": [
+    {
+     "pagina": 93,
+     "testo": "Supporta le attività di censimento dei soggetti fragili (es. persone disabili, persone che necessitano di apparecchiature elettromedicali) e d elle loro necessità."
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "La Funzione sanita' e assistenza sociale del COC ha un compito pertinente (censimento dei fragili) ma non e' il coordinamento del §2.1.2 e non ha procedura propria per il gruppo (Test C fallito, §6.6d); componenti nominate: ATS/ASST e volontariato sanitario.",
+   "citazioni": [
+    {
+     "pagina": 93,
+     "testo": "Supporta le attività di censimento dei soggetti fragili (es. persone disabili, persone che necessitano di apparecchiature elettromedicali) e d elle loro necessità."
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "'Prossimita'' e' sempre geografia (§7.2); nessuna rete di supporto per il gruppo.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato nel compito di censimento dei soggetti fragili della Funzione 2, ma e' un compito in una riga senza procedura (Test C fallito); le schede-scenario hanno campi Disabili/Elettromedicali (§7.3-bis: il campo che esiste non e' il dato che c'e', valorizzati a 0 o vuoti).",
+   "citazioni": [
+    {
+     "pagina": 93,
+     "testo": "Supporta le attività di censimento dei soggetti fragili (es. persone disabili, persone che necessitano di apparecchiature elettromedicali) e d elle loro necessità."
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 0,
+   "motivo": "'Barriere architettoniche' compare solo in un consiglio al soccorritore (p. 182) e 'struttura alberghiera' e' descrizione di scenario; nessuna ricognizione delle tre categorie del §2.3 (Test A).",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Canali di diffusione e informazione generici (sito, scuole, app di allerta), senza il gruppo come destinatario (Test A fallito, §6.1).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 0,
+   "motivo": "Comunicazione e allertamento generici (megafono, social, newsletter), senza il gruppo come destinatario (§6.6f: paragrafo generico vale 0).",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "'Formazione' ed 'esercitazione' non sono mai riferite a disabilita' o inclusione (§7.2); nessun percorso con il gruppo.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 0,
+   "motivo": "'Presidio' e' presidio territoriale (§7.2); la SVEI compare solo nell'elenco delle norme (p. 26, §7.1) e in una descrizione generale (p. 179), senza presidio nelle aree di emergenza.",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Nessuna occorrenza di caregiver ne' di misure per chi assiste.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 2,
+ "misure_generiche_su_requisiti": 3,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "nessuno",
+ "note": "Corpus: Relazione generale (Piano 2022, ca. 190 pp.) e PPC online Regione Lombardia (486 pp.), ma solo 2 file su 97 enumerati: gli zeri sono minimi dichiarati. Letto il dossier e 5 ricerche (soggetti fragili, non autosufficienti, specifiche necessita', caregiver, persone con disabilita'/disabili, SVEI). Schede-scenario con campi Disabili/Elettromedicali a 0. F2 nomina ATS/ASST, AREU, CRI e volontariato sanitario (2 componenti su 5). Misure generiche su 3 requisiti."
+}

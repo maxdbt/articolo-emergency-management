@@ -1,0 +1,105 @@
+{
+ "comune": "Trieste",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-04",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_parziale",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 0,
+   "motivo": "Nessun passo su accessibilita' dei contenuti del piano o delle informazioni per il gruppo (Test A fallito, §6.1); solo informazione generica con volantini e allerta via social.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato come destinatario con particolare riguardo nelle misure di allontanamento, ma il soggetto e' un nome collettivo ('Municipal Division') e non c'e' procedura (Test B e C falliti, §6.3); il passo e' al futuro ('will give instructions').",
+   "citazioni": [
+    {
+     "pagina": 35,
+     "testo": "The measures for safeguarding the population against foreseeable events are aimed at moving them away from the danger areas, with particular regard to people with reduced autonomy (the elderly, the disabled, minors)."
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 0,
+   "motivo": "Aree di attesa e di ricovero descritte per la popolazione generale, senza il gruppo come destinatario della sistemazione (Test A, §6.1); il passo p. 35 nomina il gruppo solo per l'allontanamento.",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 0,
+   "motivo": "Nessun riscontro e nessun passo su protocolli terapeutici (Test A, §6.2).",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 0,
+   "motivo": "Nessun coordinamento locale ne' funzione sanita'/sociale con il gruppo nel corpus (§6.6d).",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "'Prossimita'' e' solo geografia (§7.2); nessuna rete di supporto.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 0,
+   "motivo": "Solo dati del censimento generale della popolazione, nessun dato sul gruppo (Test A, §7.2 'censimento della popolazione').",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": 0,
+   "motivo": "Nessun riscontro sulle tre categorie del §2.3.",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "L'app MoPiC e' un canale di allerta generico, non diffusione del piano ne' accessibilita' per il gruppo (Test A).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 0,
+   "motivo": "Comunicazione e allerta generiche (volantini, social), senza il gruppo come destinatario (Test A, §6.6f).",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "'Formazione' solo come toponimo (centro di formazione professionale, §7.3); nessuna formazione sulla disabilita'.",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 0,
+   "motivo": "'Presidio' e' solo viabilita' (§7.2); nessun presidio sociosanitario nelle aree di emergenza.",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Nessun riferimento ai caregiver.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 0,
+ "misure_generiche_su_requisiti": 2,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "bassa",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "nessuno",
+ "note": "Corpus: un solo file (59 pp.), stampa in inglese della piattaforma del piano ('Pagina x di 20'), con aree di emergenza e schede; sezioni A-... nominate ma non tutte presenti, quindi ogni zero e' un minimo dichiarato. Letto il dossier e 1 ricerca (disabled, disabilities, vulnerable, elderly): l'unico passo e' p. 35. Il piano e' in inglese: non cercati i termini italiani oltre al dossier. Misure generiche su 2 requisiti (allertamento e informazione)."
+}

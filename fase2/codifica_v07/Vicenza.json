@@ -1,0 +1,143 @@
+{
+ "comune": "Vicenza",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-04",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_parziale",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 0,
+   "motivo": "Nessun passo sull'accessibilita' del piano o dell'informazione per il gruppo (Test A fallito, §6.1); 'accessibilita' e' viaria e 'norme di comportamento' generiche.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "La F2 (referente nominato) tiene i contatti con chi detiene l'elenco di inabili/ADI/elettromedicali e con le strutture sanitarie per ricoveri e trasferimenti di disabili tramite le associazioni di volontariato: ruolo, passi collegati con il mezzo, indicativo (Test A-D, §6.3). Non 3: nessun termine o indicatore.",
+   "citazioni": [
+    {
+     "pagina": 9,
+     "testo": "Mantiene contatto con ch i detiene l’elenco delle persone inabili, ADI o con necessità elettromedical i domiciliari."
+    },
+    {
+     "pagina": 9,
+     "testo": "Mantiene i rapporti con le strutture sanitarie pubbliche e pri vate per eventuali ricoveri o trasferimenti di degenti e disabili, anche attraver so le Associazioni di volontariato abilitate (Croce Verde, SOGIT etc.)."
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato per la sistemazione (tendopoli inidonee, da collocare in strutture adeguate) ma al deontico e con 'magari' (Test D fallito); i 'ricoveri o trasferimenti di disabili' della F2 sono sanitari, non sistemazione alloggiativa (§6.3).",
+   "citazioni": [
+    {
+     "pagina": 35,
+     "testo": "NOTA: le aree “tendopoli” non sono idonee ad ospitare persone con disabilità o anziane oltre 80 anni, che dovranno essere collocate presso strutture adeguate, magari tramite il COM."
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "La F2 tiene i contatti con chi detiene l'elenco delle persone con necessita' elettromedicali domiciliari e l'Allegato 6 (segnalazione all'ENEL) e' solo titolo di modello in bianco: nessuna procedura di continuita' descritta (Test C fallito; modulo non compilato, §6.3).",
+   "citazioni": [
+    {
+     "pagina": 9,
+     "testo": "Mantiene contatto con ch i detiene l’elenco delle persone inabili, ADI o con necessità elettromedical i domiciliari."
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "La F2 e i servizi sociali (F13) hanno compiti pertinenti con ULSS, MMG e volontariato abilitato, ma non c'e' coordinamento locale con composizione, convocazione e fase (Test C fallito, §6.6d); 3 componenti nominate (ULSS, servizi sociali, volontariato).",
+   "citazioni": [
+    {
+     "pagina": 9,
+     "testo": "Mantiene i rapporti con le strutture sanitarie pubbliche e pri vate per eventuali ricoveri o trasferimenti di degenti e disabili, anche attraver so le Associazioni di volontariato abilitate (Croce Verde, SOGIT etc.)."
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "'Prossimita'' e' geografia e 'vicinato' compare in un elenco di canali di allerta (§7.2); nessuna rete di supporto per il gruppo.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Il piano vieta liste nominative e rinvia al futuro ('Sarà necessario concordare') le procedure di elencazione con ULSS, MMG e servizi sociali: gruppo nominato, contenuto rinviato (F1, Test D fallito); nessun dato aggregato ne' auto segnalazione.",
+   "citazioni": [
+    {
+     "pagina": 4,
+     "testo": "Sarà necessario concordare con l’ULSS, i Medici di Medicina Generale e i Servizi Sociali, detentori di tali informazioni, le procedure di elencazione di tali soggetti in caso di necessità."
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Scheda delle residenze socio-sanitarie con capacita' e vari gradi di fragilita', ma inventario di strutture esistenti, solo una delle tre categorie del §2.3 e nessun alloggio senza barriere ne' mezzi accessibili (squalificante dell'inventario, §6.3).",
+   "citazioni": [
+    {
+     "pagina": 28,
+     "testo": "Possono ospitare complessivamente più di 1000 persone con vari gradi di fragilità ( allettati, in carrozzina, deambulanti non autosufficienti)"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Parte pubblica del piano e canali (sito, app, social) senza il gruppo come destinatario (Test A fallito, §6.1).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 0,
+   "motivo": "Comunicazione e allertamento generici (SMS, numero verde, social), senza il gruppo come destinatario (§6.6f: paragrafo generico vale 0).",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Esercitazioni e formazione generiche, mai riferite a disabilita' o inclusione (Test A fallito).",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 1,
+   "motivo": "Servizi con SVEI e presidio medico nelle aree di emergenza e/o squadre sanitarie dove sono censite persone non autosufficienti/disabili, ma il presidio e' al deontico ('dovrà essere predisposto') e la SVEI 'eventualmente' (Test D fallito, §6.3).",
+   "citazioni": [
+    {
+     "pagina": 27,
+     "testo": "I Servizi possono fornire l'elenco delle persone fr agili categorizzate per gravità, e le caratteristiche sociosanitarie utili per definire d ove è opportuno che siano trasportate, eventualmente con il supporto della scheda SVEI"
+    },
+    {
+     "pagina": 27,
+     "testo": "Nei casi più gravi dovrà essere predisposto un presidio medico nelle aree di emergenza e/o l’invio di squadre sanitarie nei punti di raccolta o nelle abitazioni in cui sono state censite persone non autosufficienti/disabili."
+    }
+   ]
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Nessuna occorrenza di caregiver ne' misure per chi assiste.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 3,
+ "misure_generiche_su_requisiti": 3,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "Corpus ridotto a 2 file su 13 enumerati (Parte 2 risorse e procedure, Parte 3 procedura operativa); mancano la Parte 1 e gli allegati.",
+ "note": "Piano Rev. 4 anno 2026, stesso impianto del piano di Verona. Letto il dossier e 6 ricerche (persone fragili, inabili, SVEI, caregiver/familiari, servizi sociali/MMG). Allegato 6 (modello segnalazione ENEL per elettromedicali) nominato e assente. Componenti §2.1.2 nominate: ULSS, servizi sociali, volontariato (e MMG come detentori di dati). Misure generiche su 3 requisiti."
+}
