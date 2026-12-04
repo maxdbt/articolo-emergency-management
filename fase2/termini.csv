@@ -183,6 +183,23 @@
 072006;Bari;Bari_2024_PianoProtezioneCivile60MB.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;2;2;1189 1196
 072006;Bari;Bari_2024_PianoProtezioneCivile60MB.pdf;misure_per_tipo;caregiver;3;2;1299 1300
 072006;Bari;Bari_2024_PianoProtezioneCivile60MB.pdf;misure_per_tipo;elettromedical\w*;1;1;1217
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;disabilita;disabil\w*;15;13;171 208 324 376 377 388 394 418 421 428 442 446 475
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;disabilita;portator\w+\s+di\s+handicap;2;2;391 472
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;disabilita;diversamente abil\w*;1;1;404
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;fragilita;fragil\w*;11;7;179 209 382 391 392 394 446
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;fragilita;non autosufficien\w*;10;9;384 390 398 400 417 422 426 430 432
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;ambigui_da_disambiguare;vulnerabil\w*;17;15;18 208 213 229 271 394 403 415 436 437 438 456 494 495 511
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;491
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;altri_gruppi;anzian\w*;16;12;208 209 210 388 393 394 404 421 428 446 472 475
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;altri_gruppi;stranier\w*;1;1;364
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;tipo_motoria;deambulazion\w*;1;1;328
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;tipo_motoria;allettat\w*;1;1;210
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;tipo_uditiva;sord\w*;2;1;293
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;tipo_visiva;ciech[ie]\b;1;1;28
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;misure_per_tipo;\bsms\b;6;3;221 229 351
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;2;2;414 416
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;misure_per_tipo;caregiver;3;2;516 517
+110002;Barletta;Barletta_2024_01_PPCREVISIONEGENNAIO2024.pdf;misure_per_tipo;elettromedical\w*;1;1;438
 025006;Belluno;Belluno_2025_01_PianoComunaleDiPianoProtezioneCivileComu.pdf;disabilita;disabil\w*;8;5;1 28 127 137 158
 025006;Belluno;Belluno_2025_01_PianoComunaleDiPianoProtezioneCivileComu.pdf;fragilita;fragil\w*;2;2;65 82
 025006;Belluno;Belluno_2025_01_PianoComunaleDiPianoProtezioneCivileComu.pdf;fragilita;non autosufficien\w*;7;5;1 28 82 128 137

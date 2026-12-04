@@ -149,6 +149,86 @@
     ],
     "evidenza": "PDF letti il 04/12/2026: DEPLIA_4 italiano, DEPLIA_1 inglese, testo estraibile"
    }
+  },
+  {
+   "comune": "Novara",
+   "fonte": "recupero dell'utente del 04/12/2026 dal sito del Comune di Novara, che e' escluso da robots.txt per il nostro strumento (per questo la v0.3.4 dava E4, limite nostro). I file sono in recupero_manuale/Novara/",
+   "artefatto": {
+    "provenienza": "recupero dell'utente 04/12/2026",
+    "canale": "C1",
+    "delega": "n/a",
+    "emergenza_sanitaria": false,
+    "comunicazione_di_crisi": false,
+    "destinatario": "cittadinanza",
+    "sopra_soglia": "si",
+    "noto_da_resoconto": false,
+    "raggiungibilita": "verificata",
+    "contesto_trasparenza": false,
+    "dichiarazione_accessibilita": "no",
+    "fmt_lis": "no",
+    "fmt_sottotitoli": "n/a",
+    "sottotitoli_traccia": "n/a",
+    "fmt_easy_to_read": "no",
+    "fmt_caa": "no",
+    "fmt_braille_audio": "no",
+    "fmt_audiodescrizione": "n/a",
+    "fmt_lingua_straniera": [],
+    "info_solo_visiva": "non_accertato",
+    "disabilita_nominata": "non_accertato",
+    "url": "sito del Comune di Novara, pagina di protezione civile (recupero manuale)",
+    "titolo": "Protezione civile in famiglia (vademecum del Dipartimento della Protezione Civile)",
+    "data": "s.d.",
+    "tipo": "opuscolo",
+    "autore": "altro_ente",
+    "ente": "Dipartimento della Protezione Civile",
+    "motivo_soglia": "norme di autoprotezione per le famiglie",
+    "n_elementi": 1,
+    "testo_estraibile": "si",
+    "orientamento": [
+     "autoprotettivo"
+    ],
+    "evidenza": "PDF letto il 04/12/2026, 67 pp., testo estraibile"
+   }
+  },
+  {
+   "comune": "Novara",
+   "fonte": "recupero dell'utente del 04/12/2026 dal sito del Comune di Novara, che e' escluso da robots.txt per il nostro strumento (per questo la v0.3.4 dava E4, limite nostro). I file sono in recupero_manuale/Novara/",
+   "artefatto": {
+    "provenienza": "recupero dell'utente 04/12/2026",
+    "canale": "C1",
+    "delega": "n/a",
+    "emergenza_sanitaria": false,
+    "comunicazione_di_crisi": false,
+    "destinatario": "cittadinanza",
+    "sopra_soglia": "si",
+    "noto_da_resoconto": false,
+    "raggiungibilita": "verificata",
+    "contesto_trasparenza": false,
+    "dichiarazione_accessibilita": "no",
+    "fmt_lis": "no",
+    "fmt_sottotitoli": "n/a",
+    "sottotitoli_traccia": "n/a",
+    "fmt_easy_to_read": "no",
+    "fmt_caa": "no",
+    "fmt_braille_audio": "no",
+    "fmt_audiodescrizione": "n/a",
+    "fmt_lingua_straniera": [],
+    "info_solo_visiva": "non_accertato",
+    "disabilita_nominata": "non_accertato",
+    "url": "sito del Comune di Novara (recupero manuale)",
+    "titolo": "Campagna anti-incendi boschivi 2026: DD Regione Piemonte 1300/A1821A/2026, stato di massima pericolosita' dall'08/07/2026",
+    "data": "2026-07-05",
+    "tipo": "ordinanza",
+    "autore": "altro_ente",
+    "ente": "Regione Piemonte",
+    "motivo_soglia": "atto stagionale antincendio (v0.3.4.2)",
+    "n_elementi": 1,
+    "testo_estraibile": "no",
+    "orientamento": [
+     "prescrittivo"
+    ],
+    "evidenza": "PDF in scansione, 5 pp., letto con il nostro OCR il 04/12/2026"
+   }
   }
  ],
  "esiti": [
@@ -161,6 +241,11 @@
    "comune": "Campobasso",
    "esito": "E3_assenza_documentata",
    "fonte": "VERIFICA_UMANA_v03.md §B e §D, 19/11: sezione di protezione civile vista dall'utente, contiene solo il piano, non rivolto ai cittadini"
+  },
+  {
+   "comune": "Novara",
+   "esito": "E1_sopra_soglia",
+   "fonte": "conseguenza dei due artefatti aggiunti sopra: entrambi di altri enti, messi a disposizione dal Comune (v0.3.4.2)"
   }
  ],
  "non_applicate": [
@@ -183,10 +268,6 @@
   {
    "comune": "Belluno",
    "perche": "Il PPT visto il 19/11 e' sotto soglia, ma l'E1 della v0.3.4 poggia su altri artefatti (audiovisivi di crisi): nessun contrasto."
-  },
-  {
-   "comune": "Novara",
-   "perche": "Verifica in attesa: non e' chiaro se la nota dell'utente («Macerata non ha materiale») si riferisse a Novara."
   },
   {
    "comune": "Roma, Torino, Potenza, Treviso, Vercelli, Vibo Valentia, Varese, Siena, Viterbo, Ragusa",
