@@ -15,14 +15,14 @@ Decisioni dell'utente su cui poggia il piano (26/11/2026):
 
 ## Dove siamo, parametro per parametro
 
-| parametro dell'abstract | dove | stato al 01/12 |
+| parametro dell'abstract | dove | stato al 04/12 |
 |---|---|---|
 | 1. partecipazione delle persone con disabilità alla redazione | Fase 1, `raccolta/` | ✅ chiuso: 102 zeri su 109 |
 | 2. accessibilità tecnica del piano come documento | Fase 2, `fase2/RISULTATI_accessibilita.md` | ✅ rimisurato il 03/12 sul corpus attuale: 94 comuni con testo leggibile, 25 con tutti i file taggati, 26 con almeno un file scansione o corrotto |
-| 3. misure di inclusione in allerta ed evacuazione | Fase 2, `fase2/codifica/` | ❌ **il buco principale**: strumento pronto (v0.7, accordo 0,731), 32 comuni codificati con la v0.6, di cui 6 tutti `nr`; mancano circa 66 comuni |
+| 3. misure di inclusione in allerta ed evacuazione | Fase 2, `fase2/codifica_v07/` | ✅ **chiuso il 04/12**: censimento di 98 comuni, 92 valutabili; risultati in `fase2/RISULTATI_fase2_v07.md`, guida in `consegne/sessione_fase2_censimento.md` |
 | 4. materiali e formati accessibili | `pilota/materiali_v034/` | ✅ **chiuso il 01/12**: 109 su 109, risultati in `pilota/RISULTATI_materiali_v034.md`, guida in `consegne/sessione_analisi_clone.md` |
 | doppia codifica cieca | Fase 2 sì (6 comuni); materiali no | tagliata sui materiali il 27/11: si dichiara il codificatore singolo |
-| confronto prima/dopo il decreto | dai dati della Fase 2 | ❌ dipende dalla Fase 2 |
+| confronto prima/dopo il decreto | dai dati della Fase 2 | ✅ 0,44 contro 0,33 (19 piani post, 72 pre), Mann-Whitney p = 0,074: tendenza, non effetto |
 
 **Sui materiali.** I 109 comuni sono stati codificati tutti già due volte: v0.3 entro il 20/11, poi
 la revisione v0.3.3 chiusa il 24/11. La v0.3.4 è la terza passata. Applica le decisioni
