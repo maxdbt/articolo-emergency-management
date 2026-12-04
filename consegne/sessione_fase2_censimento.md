@@ -68,7 +68,7 @@ comuni con un piano leggibile (decisione del 26/11).
   - Caltanissetta: solo la parte sul rischio industriale;
   - Carbonia: mancavano gli Allegati 1 e 2. **Recuperati dall'utente il 04/12** (c'è anche l'Allegato 2 con il modello di intervento, 97 pp. di testo leggibile), da ricodificare;
   - Chieti;
-  - Lecco: solo volantini;
+  - Lecco: solo volantini. Verificato il 04/12 con la pagina del piano salvata dall'utente: il piano (DCC n. 42 del 26/11/2024) è pubblicato solo come «estratto per la consultazione dei cittadini», cioè aree a rischio e norme di comportamento. Resta `no_parziale`. Le norme di comportamento sono già fra i materiali (domanda 3), sono testi standard del Dipartimento e scaricano sulla famiglia il controllo («Se nella tua famiglia ci sono persone che hanno bisogno di particolare assistenza verifica che nel Piano … siano previste misure specifiche»);
   - Perugia: una sintesi di 17 pagine;
   - Potenza: solo il regolamento del 2010;
   - Savona;
