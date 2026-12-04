@@ -1,0 +1,104 @@
+# Verifica di convergenza: il lavoro del clone contro lo stato chiuso delle analisi
+
+**Stato al 05/12/2026.** Sessione di sola lettura. Nessun dato, nessun file generato e nessuna
+consegna di altri è stata modificata. Serve a rispondere a una domanda precisa dell'utente: la
+sessione che aveva codificato i materiali nel clone (`Articolo-analisi`, ramo
+`analisi-metodologia`) si era fermata il 24/11 con la v0.3.4 **decisa e non applicata**; ora le
+analisi sono chiuse. Che cosa coincide, che cosa diverge, che cosa è rimasto fuori.
+
+## Che cosa ho verificato, e come
+
+| verifica | esito |
+|---|---|
+| i commit del clone sono in `master` | ✅ `d365cd3` (ultimo del clone) è antenato di `master`; fusione `8b8aaf1` del 01/12 |
+| il clone ha lavoro non committato | ✅ no: `git status` pulito |
+| le 9 decisioni v0.3.4-1…9 sono applicate | ✅ 109 JSON in `pilota/materiali_v034/`, `revisione_di: v0.3.3` |
+| le correzioni puntuali chieste il 24/11 | ✅ tutte: Taranto non ha più `ente: Comune di Sondrio`; Roma ha i sottotitoli rivisti; Rieti ha West Nile; Pesaro ha la brochure «persone scomparse» sotto soglia; Verona ha le ordinanze; Perugia ha `disabilita_nominata: si` sull'allegato del Piano calore; `prelievi_revisione` rimosso da Savona, Siena, Siracusa, Sondrio, Taranto |
+| lo schema v0.3.4 (`dichiarato` sui `fmt_*`, nuovo `fmt_audiodescrizione`) | ✅ presente e usato nei risultati (colonna «visto o dichiarato») |
+| i file generati si riproducono | ✅ `fase2_risultati_v07.py`, `pilota_risultati_v034.py`, `tabella_comuni.py`: nessun diff |
+| il cancello di coerenza | ✅ `coerenza.py`: 0 errori, 6 avvisi su 109 |
+
+## Che cosa coincide
+
+- **Le regole sono quelle lasciate dal clone.** Brief v0.3.4 più i chiarimenti v0.3.4.2 del 26/11,
+  registrati in `pilota/REGISTRO_brief.md`. Nessuna regola è stata cambiata dopo la fusione senza
+  registro.
+- **Gli esiti della revisione reggono.** Dalla v0.3.3 alla v0.3.4 cambiano 5 esiti nei JSON
+  (Agrigento E3→E1, Andria E2→E1, Benevento E2→E1, Frosinone E2→E1, Vibo Valentia E4→E1); altri 3
+  cambiano per le verifiche a vista dell'utente applicate in memoria dallo script (Campobasso E4→E3,
+  Novara E4→E1, Pavia E4→E1). Totale dichiarato dal file generato: 8.
+- **Il principio che le verifiche umane non toccano i JSON dei revisori** è stato mantenuto:
+  `pilota/verifiche_umane_v034.json` + `pilota_risultati_v034.py`.
+- **R11 è rispettata** nei due filoni chiusi dopo: i 6 piani non valutabili della Fase 2 (Bolzano,
+  Caltanissetta, Chieti, Lecco, Perugia, Potenza) restano fuori dalle medie, non diventano zeri.
+
+## Che cosa diverge
+
+- **I numeri dei materiali sono quelli della v0.3.4, non quelli con cui il clone si era fermato.**
+  Non è un disallineamento: è la terza passata che il piano di lavoro prevedeva. Cifre attuali:
+  105 E1, 2 E2 (Isernia, Treviso), 1 E3 (Campobasso), 1 E4 (Potenza); 102 comuni con materiali
+  propri sopra soglia; 810 artefatti.
+- **Due estensioni decise dopo la fusione**, che il clone non conosceva, e che allargano la lettura
+  dei materiali senza cambiare il protocollo: la distinzione **propri / altri enti** e la
+  segnalazione di **«Io non rischio»** (39 comuni; 8 adattamenti locali). Stanno in
+  `tabella_comuni.py`, con due aggiunte verificate a mano (Arezzo, Bari) nel dizionario
+  `INR_AGGIUNTI`.
+- **La tabella per comune mostra lo stato ATTUALE del piano**, non quello della Fase 1: 9 comuni
+  marcati †. Il clone aveva in testa solo la fotografia di ottobre.
+- **La doppia codifica cieca dei materiali non esiste**: tagliata dall'utente il 27/11. L'affidabilità
+  del paper poggia sulla sola Fase 2 (0,731, Wilson 0,615-0,823). Era il passo 5 del piano del clone.
+
+## Che cosa del lavoro del clone non è entrato nel risultato
+
+Niente è andato perduto; questi quattro pezzi sono stati **deliberatamente lasciati fuori**, e
+vanno dichiarati nei limiti del paper.
+
+1. **Doppia codifica cieca sui materiali** (A3): tagliata il 27/11. Si dichiara il codificatore
+   singolo, con le tre passate di revisione e le verifiche a vista.
+2. **La lista «Da vedere a mano»: 539 voci in 109 comuni**, di cui solo una manciata verificata
+   (`verifiche_umane_v034.json`). È il passo A4, assegnato all'utente. In particolare la
+   **conferenza di Potenza** non è stata vista: Potenza resta E4, cioè non verificabile, e non
+   entra nei conteggi dei materiali.
+3. **Il controllo di validità convergente Fase 1 ↔ `pilota/`** (passo C3, e §6 della proposta di
+   convergenza del clone): mai fatto. I campi `materiali_*` della Fase 1 non sono stati riallineati
+   per decisione dell'utente del 26/11 e servono solo da controllo — ma allora quel controllo non è
+   stato svolto.
+4. **I campi `tipo_*` della Fase 2**: codificati e non analizzati (decisione del 27/11). Nei limiti:
+   non diciamo quali tipi di disabilità i piani considerano.
+
+## Due cose da guardare, prima che finiscano nel paper
+
+Segnalate, **non corrette** (regola dell'utente).
+
+1. **`consegne/PIANO_DI_LAVORO.md`, riga del parametro 2 (accessibilità del piano)** dice:
+   «rimisurato il 03/12 sul corpus attuale: 94 comuni con testo leggibile, 25 con tutti i file
+   taggati, 26 con almeno un file scansione o corrotto». Ricalcolando da `fase2/accessibilita.csv`
+   (98 comuni con file, 97 con file PDF) non trovo né 94 né 25 con nessuna delle due definizioni:
+
+   | misura | su tutti i file (98 comuni) | solo PDF, `parziale` conta (97 comuni) |
+   |---|---|---|
+   | almeno un file leggibile | 97 | 97 |
+   | tutti i file leggibili | 72 | **76** |
+   | almeno un file non leggibile | **26** | **21** |
+   | tutti i file taggati | 24 | **23** |
+   | nessun file taggato | 43 | **43** |
+
+   La colonna di destra è la definizione usata da `tabella_comuni.py`, ed è quella che la sintesi
+   esecutiva riporta (76 / 23 / 43 / 21): la sintesi è coerente con i dati. La riga del piano di
+   lavoro mescola definizioni e due cifre su tre non si riproducono. Va riscritta o cancellata,
+   perché è l'unico posto dove quelle cifre compaiono.
+
+2. **`fase2/RISULTATI_accessibilita.md` è del 19/10** e porta ancora in testa «tutte le cifre che
+   seguono valgono su 72 comuni, non su 109, e sono da rifare dopo il riscarico». Il riscarico è
+   stato fatto, il file no. Il `PIANO_DI_LAVORO.md` però indica questo file come fonte del
+   parametro 2. Chi scrive il paper rischia di citare le cifre vecchie, che il file stesso dichiara
+   non citabili. Serve una decisione dell'utente: rigenerarlo, o marcarlo come storico come si è
+   fatto con `SINTESI_esecutiva.md` e `RUNBOOK.md`.
+
+Minore: in cartella c'è `SINTESI_esecutiva_completa - Copia.docx`, non versionato. Sembra una copia
+dell'utente; non l'ho toccata.
+
+## Dove riprendere
+
+Lo stato di partenza per la scrittura resta `SINTESI_esecutiva_completa.md` (sezione D di
+`PIANO_DI_LAVORO.md`). Da questa verifica non emerge nessun motivo per rifare un'analisi.
