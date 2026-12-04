@@ -1,0 +1,112 @@
+{
+  "comune": "Barletta",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-04",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 0,
+      "motivo": "Test A fallito (§6.1): le norme di comportamento e l'allertamento sono generici e non nominano le persone con specifiche necessità come destinatarie dell'informazione. Nessun oggetto dell'obiettivo (contenuti del piano o informazione alla popolazione) è reso accessibile (§6.6a).",
+      "citazioni": []
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Test A-D superati: la funzione Sanità, Assistenza Sociale e Veterinaria individua su indicazione di ASL o Servizi Sociali le abitazioni con persone non autosufficienti e procede al loro supporto con i volontari (catena di passi, indicativo presente). Niente termine, indicatore né risorsa dedicata, quindi non 3.",
+      "citazioni": [
+        {"pagina": 417, "testo": "Individua tramite indicazioni della A.S.L. o dei Servizi Sociali, le abitazioni a rischio in cui sono presenti persone non autosufficienti, anche col supporto delle Associazioni di Volontariato e procede al loro supporto"},
+        {"pagina": 418, "testo": "Supporta le operazioni di allontanamento della popolazione, in particolar modo l’allontanamento dei disabili e dei bambini dalla zona a rischio"}
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Il gruppo è nominato in relazione all'accoglienza (ricovero generico, trasferimento in strutture di accoglienza non qualificate come adeguate), ma il Test C non passa e «troveranno» è registro non operativo (Test D); nessuna sistemazione specifica per le necessità.",
+      "citazioni": [
+        {"pagina": 404, "testo": "Provvede a tenere sotto controllo le situazioni particolarmente disagiate che in caso di neve possono aggravarsi quali diversamente abili, anziani [...] Provvede in caso di necessità al loro trasferimento in idonee strutture di accoglienza"},
+        {"pagina": 472, "testo": "Assistenza a persone anziane, bambini e soggetti portatori di handicap: troveranno ospitalità e prima accoglienza presso l’area di ricovero già precedentemente segnalata alla popolazione"}
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Il gruppo (pazienti in terapia con apparecchiature elettromedicali) è nominato come area di particolare vulnerabilità per l'alimentazione elettrica, ma Test B e C non sono dimostrati (soggetto non individuato nel passo, nessuna procedura per la continuità terapeutica); caso al confine con 2, scelto 1 per R9.",
+      "citazioni": [
+        {"pagina": 438, "testo": "pazienti in terapia con impiego ad alti flussi di ossigeno che necessita di apparecchiature elettromedicali, pazienti in terapia domiciliare, ecc.); reperisce le risorse necessarie per l'alimentazione elettrica della aree di particolare vulnerabilità"}
+      ]
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "§6.6d: nessun coordinamento locale del §2.1.2; la funzione Sanità, Assistenza Sociale e Veterinaria ha un compito pertinente (non autosufficienti) ma ASL, Servizi Sociali e volontariato sono collaboratori nel compito, non membri con composizione e convocazione dichiarate (Test C).",
+      "citazioni": [
+        {"pagina": 417, "testo": "Sanità, Assistenza Sociale e Veterinaria Individua tramite indicazioni della A.S.L. o dei Servizi Sociali, le abitazioni a rischio in cui sono presenti persone non autosufficienti, anche col supporto delle Associazioni di Volontariato"}
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "§6.2: nessuna rete di supporto del §2.1.3; «prossimità» nel dossier è sempre geografica (§7.2).",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "§6.6c: il piano nomina il gruppo in relazione ai dati (database, elenco dei servizi sociali), ma l'unico meccanismo è un elenco/banca dati nominativo, non conteggi aggregati né auto segnalazione. Nessuna sezione conforme che porti a 2.",
+      "citazioni": [
+        {"pagina": 324, "testo": "Aggiornamento del Data Base (disabili, dializzati, infermi legati a 1. dispositivi salva-vita)"},
+        {"pagina": 391, "testo": "soggetti ultra sessantacinquenni e portatori di handicap di cui all’elenco redatto dal servizio affari sociali del Comune"}
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Squalificante dell'inventario (§6.3): l'elenco di strutture ricettive con posti letto e la menzione di mezzi per il trasporto di disabili non sono la ricognizione delle tre categorie del §2.3 (nessuna accessibilità degli alloggi, nessuna capacità sociosanitaria); i mezzi accessibili sono però nominati.",
+      "citazioni": [
+        {"pagina": 376, "testo": "n. 1 furgone per trasporto disabili – dotato di rampa di ascensione – tipo Ford mod. Transit"},
+        {"pagina": 377, "testo": "n. 1 pulmino attrezzato per il trasporto dei disabili."}
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 0,
+      "motivo": "Test A fallito (§6.1): il piano è pubblicato sul sito istituzionale ma senza alcun riferimento a persone con specifiche necessità o a formati accessibili; è una misura generica.",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": 0,
+      "motivo": "Test A fallito (§6.6f): allertamento e informazione alla popolazione sono descritti in modo generico, senza destinatari con specifiche necessità né documento dedicato.",
+      "citazioni": []
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "Test A fallito (§6.2): le menzioni di formazione ed esercitazioni sono generiche o riguardano i minori e i genitori, senza temi di disabilità e inclusione.",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 1,
+      "motivo": "Il gruppo («categorie deboli o a particolare rischio») è nominato con il censimento dei fabbisogni specifici in emergenza, ma non c'è il presidio sociosanitario nelle aree di emergenza del §4 e la procedura manca (Test C); sono tuttavia previste assistenza sanitaria nelle aree di attesa e accoglienza.",
+      "citazioni": [
+        {"pagina": 417, "testo": "Provvedere al censimento delle persone appartenenti alle categorie deboli o a particolare rischio, della loro localizzazione e dei loro immediati fabbisogni specifici nella prima fase dell’emergenza"}
+      ]
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "§5.3-ter: nessun riferimento a caregiver o assistenti personali (zero occorrenze della parola); «familiari» riguarda solo i nuclei evacuati e i minori.",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "prescritto",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": ["ob_continuita_terapeutica"],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano completo (revisione gennaio 2024, 541 pagine, un solo file; lo zip vuoto del corpus ignorato). Letti il dossier e 7 ricerche mirate; il 60% delle pagine è intercettato dalla sonda, il resto è cartografia e schede di risorse. Fmt_lingua_straniera: p. 364, testi della segnaletica tradotti in inglese per i turisti stranieri (formato adottato nel piano, attuazione non verificata fuori corpus). Il piano ha impianto Augustus con liste di compiti per funzione e poche menzioni di disabili; lessico datato presente (portatori di handicap, diversamente abili). Elenco nominativo dei servizi sociali citato ma non presente nel corpus."
+}
