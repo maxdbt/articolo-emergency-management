@@ -31,9 +31,14 @@ Cinque parametri, ripresi dall'abstract:
 ## 2. Sinossi dei risultati
 
 1. **Il piano c'è quasi sempre, ma non sempre è pubblico.**
-   - **93 capoluoghi su 109** pubblicano il piano.
-   - 7 ne attestano l'esistenza senza metterlo online.
+   - **93 capoluoghi su 109** pubblicano il piano completo.
+   - **5** ne pubblicano solo una parte: un estratto (Bolzano, Lecco), una sintesi (Perugia), una
+     sezione (Caltanissetta) o il solo regolamento (Potenza).
+   - 2 ne attestano l'esistenza senza metterlo online (Cosenza, Salerno).
    - Per 9 non c'è traccia pubblica di un piano.
+   - **Trovare il piano non è sempre facile.** Quattro piani che la Fase 1 dava per non pubblicati sono
+     stati poi trovati sui siti dei comuni (Agrigento, Campobasso, Enna, Pescara). Quattro piani che
+     sembravano pubblicati si sono rivelati incompleti alla lettura (Bolzano, Lecco, Perugia, Potenza).
    - **Su 99 piani datati, 78 sono anteriori** al decreto del marzo 2025 e 20 successivi; uno è del 2025
      con data incerta. I comuni lavorano in larga parte con piani scritti prima delle nuove regole.
 
@@ -93,7 +98,8 @@ come destinatarie di una procedura. Ricevono le informazioni quasi mai in un for
 
 | parametro | indicatore | risultato | base |
 |---|---|---|---|
-| **Piano** | pubblicato | **93** | 109 |
+| **Piano** | pubblicato completo | **93** | 109 |
+| | pubblicato solo in parte | 5 | 109 |
 | | anteriore al decreto | **78** | 99 piani datati |
 | **Accessibilità del piano** | tutti i file con testo leggibile | 76 | 97 comuni con file |
 | | tutti i file taggati per lettori di schermo | **23** | 97 |
@@ -224,7 +230,7 @@ Le guide per chi riprende il lavoro sono in `consegne/`: `PIANO_DI_LAVORO.md`,
 **GENERATO** da `scripts/tabella_comuni.py`: non si modifica a mano. La stessa tabella, con gli abitanti, è in `TABELLA_comuni.csv`.
 
 Legenda:
-- **Piano:** pubblicato / non pubblicato (esistenza attestata, testo non online) / nessuna traccia. **Anno**, e **prima/dopo** il decreto del 10/03/2025.
+- **Piano:** stato attuale: pubblicato / pubblicato solo in parte (estratto, sintesi, una parte, il regolamento) / non pubblicato (esistenza attestata, testo non online) / nessuna traccia. **†** = diverso da quanto rilevato in Fase 1 (ottobre 2026): piano trovato dopo, anche con recupero manuale dai siti pubblici, oppure riconosciuto come incompleto. **Anno**, e **prima/dopo** il decreto del 10/03/2025, dalla Fase 1.
 - **PDF leggibili / taggati:** file del piano con testo estraibile, e file con struttura per lettori di schermo, sul totale dei file del piano.
 - **Coinv.:** coinvolgimento delle persone con disabilità o delle loro associazioni nella redazione, scala 0-3 (0 nessuna evidenza, 1 menzione generica, 2 documentato, 3 strutturato). **Imp.:** impegno inclusivo deliberato.
 - **Inclusione:** media dei nove requisiti delle Indicazioni operative, scala 0-3 (0 assente, 1 gruppo nominato senza misura operativa, 2 procedura con soggetto e modalità, 3 piena). «su» = requisiti codificati; «n.r.» = non rilevabile, mai contato come zero.
@@ -237,11 +243,11 @@ Legenda:
 | **Abruzzo** | | | | | | | | | | | | | | |
 | Chieti | nessuna traccia | s.d. | n.d. | - | - | 0 | - | n.r. | 0 | - | - | sì | sì | nessuno |
 | L'Aquila | pubblicato | 2021 | pre | 1/1 | 0/1 | 0 | - | 0.33 | 9 | 1/4 | nessuno | sì | sì | nessuno |
-| Pescara | non pubblicato | 2026 | post | 4/4 | 3/4 | 0 | sì | 1.00 | 9 | 2/4 | nessuno | sì | sì | nessuno |
+| Pescara | pubblicato † | 2026 | post | 4/4 | 3/4 | 0 | sì | 1.00 | 9 | 2/4 | nessuno | sì | sì | nessuno |
 | Teramo | nessuna traccia | s.d. | n.d. | - | - | 0 | - | - | - | - | - | sì | sì | nessuno |
 | **Basilicata** | | | | | | | | | | | | | | |
 | Matera | pubblicato | 2017 | pre | 10/13 | 9/13 | 0 | - | 0.33 | 9 | 1/4 | nessuno | sì | sì | nessuno |
-| Potenza | pubblicato | 2010 | pre | 1/1 | 0/1 | 0 | - | n.r. | 0 | - | - | n.v. | no | nessuno |
+| Potenza | solo il regolamento † | 2010 | pre | 1/1 | 0/1 | 0 | - | n.r. | 0 | - | - | n.v. | no | nessuno |
 | **Calabria** | | | | | | | | | | | | | | |
 | Catanzaro | pubblicato | 2014 | pre | 1/1 | 1/1 | 0 | - | 0.22 | 9 | 0/4 | nessuno | sì | sì | nessuno |
 | Cosenza | non pubblicato | 2023 | pre | - | - | 0 | - | - | - | - | - | sì | sì | nessuno |
@@ -285,7 +291,7 @@ Legenda:
 | Brescia | pubblicato | 2022 | pre | 1/1 | 0/1 | 0 | - | 0.67 | 9 | 0/4 | nessuno | sì | sì | nessuno |
 | Como | pubblicato | 2024 | pre | 15/15 | 13/15 | 0 | - | 0.56 | 9 | 1/4 | nessuno | sì | sì | nessuno |
 | Cremona | pubblicato | 2024 | pre | 6/6 | 0/6 | 0 | - | 0.33 | 9 | 0/4 | nessuno | sì | sì | nessuno |
-| Lecco | pubblicato | 2024 | pre | 6/6 | 6/6 | 0 | - | n.r. | 0 | - | - | sì | sì | LIS, sottotitoli |
+| Lecco | solo un estratto † | 2024 | pre | 6/6 | 6/6 | 0 | - | n.r. | 0 | - | - | sì | sì | LIS, sottotitoli |
 | Lodi | pubblicato | 2022 | pre | 6/6 | 0/6 | 0 | - | 0.33 | 9 | 0/4 | nessuno | sì | sì | nessuno |
 | Mantova | pubblicato | 2024 | pre | 1/1 | 0/1 | 0 | - | 0.44 | 9 | 0/4 | nessuno | sì | sì | nessuno |
 | Milano | nessuna traccia | s.d. | n.d. | - | - | 0 | - | - | - | - | - | sì | sì | nessuno |
@@ -300,7 +306,7 @@ Legenda:
 | Macerata | pubblicato | 2021 | pre | 11/11 | 11/11 | 0 | sì | 0.44 | 9 | 1/4 | nessuno | sì | sì | nessuno |
 | Pesaro | pubblicato | 2023 | pre | 12/24 | 3/24 | 0 | - | 0.22 | 9 | 1/4 | nessuno | sì | sì | nessuno |
 | **Molise** | | | | | | | | | | | | | | |
-| Campobasso | non pubblicato | 2026 | post | 1/1 | 0/1 | 0 | - | 0.22 | 9 | 1/4 | nessuno | no | no | nessuno |
+| Campobasso | pubblicato † | 2026 | post | 1/1 | 0/1 | 0 | - | 0.22 | 9 | 1/4 | nessuno | no | no | nessuno |
 | Isernia | pubblicato | 2005 | pre | 3/4 | 0/4 | 0 | - | 0.11 | 9 | 0/4 | nessuno | solo sotto soglia | no | nessuno |
 | **Piemonte** | | | | | | | | | | | | | | |
 | Alessandria | pubblicato | 2022 | pre | 11/25 | 9/25 | 0 | - | 0.25 | 8 | 0/4 | nessuno | sì | sì | nessuno |
@@ -327,10 +333,10 @@ Legenda:
 | Oristano | pubblicato | 2015 | pre | 2/2 | 2/2 | 0 | - | 0.22 | 9 | 1/4 | nessuno | sì | sì | nessuno |
 | Sassari | pubblicato | 2020 | pre | 6/6 | 1/6 | 0 | - | 0.56 | 9 | 1/4 | nessuno | sì | sì | nessuno |
 | **Sicilia** | | | | | | | | | | | | | | |
-| Agrigento | non pubblicato | 2022 | pre | 1/1 | 0/1 | 0 | - | 0.22 | 9 | 0/4 | nessuno | sì | sì | nessuno |
-| Caltanissetta | non pubblicato | 2022 | pre | 1/1 | 1/1 | 0 | - | n.r. | 0 | - | - | sì | sì | nessuno |
+| Agrigento | pubblicato † | 2022 | pre | 1/1 | 0/1 | 0 | - | 0.22 | 9 | 0/4 | nessuno | sì | sì | nessuno |
+| Caltanissetta | solo una parte † | 2022 | pre | 1/1 | 1/1 | 0 | - | n.r. | 0 | - | - | sì | sì | nessuno |
 | Catania | pubblicato | 2025 | pre | 23/23 | 18/23 | 0 | - | 1.00 | 8 | 2/4 | lingue straniere | sì | sì | nessuno |
-| Enna | non pubblicato | 2016 | pre | 1/1 | 1/1 | 0 | - | 0.44 | 9 | 1/4 | nessuno | sì | sì | nessuno |
+| Enna | pubblicato † | 2016 | pre | 1/1 | 1/1 | 0 | - | 0.44 | 9 | 1/4 | nessuno | sì | sì | nessuno |
 | Messina | pubblicato | 2024 | pre | 16/17 | 15/17 | 1 | - | 0.56 | 9 | 1/4 | pittogrammi | sì | sì | nessuno |
 | Palermo | pubblicato | 2016 | pre | 7/7 | 7/7 | 0 | - | 0.22 | 9 | 0/4 | nessuno | sì | sì | nessuno |
 | Ragusa | pubblicato | 2022 | pre | 25/26 | 0/26 | 1 | - | 0.33 | 9 | 2/4 | nessuno | sì | sì | nessuno |
@@ -348,10 +354,10 @@ Legenda:
 | Prato | pubblicato | 2024 | pre | 15/15 | 7/15 | 0 | - | 0.33 | 9 | 0/4 | lingue straniere | sì | sì | nessuno |
 | Siena | pubblicato | 2018 | pre | 2/8 | 0/8 | 0 | - | 0.25 | 8 | 0/4 | nessuno | sì | sì | nessuno |
 | **Trentino-Alto Adige/Südtirol** | | | | | | | | | | | | | | |
-| Bolzano | pubblicato | 2017 | pre | 1/1 | 0/1 | 0 | - | n.r. | 0 | - | - | sì | sì | nessuno |
+| Bolzano | solo un estratto † | 2017 | pre | 1/1 | 0/1 | 0 | - | n.r. | 0 | - | - | sì | sì | nessuno |
 | Trento | pubblicato | 2025 | 2025_indeterminato | 2/2 | 1/2 | 2 | - | 0.78 | 9 | 2/4 | lingue straniere | sì | sì | LIS, sottotitoli |
 | **Umbria** | | | | | | | | | | | | | | |
-| Perugia | pubblicato | s.d. | n.d. | 1/1 | 1/1 | 0 | - | n.r. | 0 | - | - | sì | sì | nessuno |
+| Perugia | solo una sintesi † | s.d. | n.d. | 1/1 | 1/1 | 0 | - | n.r. | 0 | - | - | sì | sì | nessuno |
 | Terni | pubblicato | 2024 | pre | 1/1 | 0/1 | 0 | - | 0.89 | 9 | 0/4 | lingue straniere | sì | sì | nessuno |
 | **Valle d'Aosta/Vallée d'Aoste** | | | | | | | | | | | | | | |
 | Aosta | nessuna traccia | s.d. | n.d. | - | - | 0 | - | - | - | - | - | sì | sì | nessuno |

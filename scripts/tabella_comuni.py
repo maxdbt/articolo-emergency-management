@@ -54,6 +54,15 @@ FMT_PIANO = [('fmt_lis', 'LIS'), ('fmt_sottotitoli', 'sottotitoli'), ('fmt_caa',
              ('fmt_easy_to_read', 'facile da leggere'), ('fmt_braille', 'braille'),
              ('fmt_lingua_straniera', 'lingue straniere'), ('fmt_pittogrammi', 'pittogrammi'),
              ('fmt_segnale_sonoro', 'segnale sonoro')]
+# Comuni il cui materiale pubblico NON e' il piano completo (verificato in Fase 2 e nei recuperi
+# dell'utente del 04/12/2026; vedi consegne/sessione_fase2_censimento.md).
+SOLO_IN_PARTE = {
+    norm('Bolzano'): 'solo un estratto',
+    norm('Lecco'): 'solo un estratto',
+    norm('Perugia'): 'solo una sintesi',
+    norm('Caltanissetta'): 'solo una parte',
+    norm('Potenza'): 'solo il regolamento',
+}
 ESITO = {'E1_sopra_soglia': 'sì', 'E2_solo_sotto_soglia': 'solo sotto soglia',
          'E3_assenza_documentata': 'no', 'E4_non_verificabile': 'n.v.'}
 
@@ -78,11 +87,21 @@ def main():
         x['comune'] = r['comune']
         x['regione'] = r['regione']
         x['abitanti'] = r['abitanti']
-        # 1. il piano
+        # 1. il piano: stato ATTUALE, compresi i piani recuperati dopo la Fase 1 (decisione
+        # dell'utente del 04/12/2026). Il segno † marca un cambiamento rispetto alla Fase 1.
         pubblicato = r['piano_presente'] == 'si' and r['piano_reperimento'] not in (
             'attestato_non_pubblicato', 'nessuno')
-        x['piano'] = ('pubblicato' if pubblicato else
-                      'non pubblicato' if r['piano_presente'] == 'si' else 'nessuna traccia')
+        fase1 = ('pubblicato' if pubblicato else
+                 'non pubblicato' if r['piano_presente'] == 'si' else 'nessuna traccia')
+        d2 = f2.get(k)
+        if k in SOLO_IN_PARTE:
+            ora = SOLO_IN_PARTE[k]
+        elif d2 is not None and d2['fase2_eleggibile'] == 'si':
+            ora = 'pubblicato'
+        else:
+            ora = fase1
+        x['piano_fase1'] = fase1
+        x['piano'] = ora + (' †' if ora != fase1 else '')
         x['anno_piano'] = r['piano_anno']
         x['prima_dopo_decreto'] = r['piano_pre_post_2025'] or 'n.d.'
         # 2. accessibilita' tecnica dei file del piano
@@ -141,8 +160,11 @@ def main():
            '**GENERATO** da `scripts/tabella_comuni.py`: non si modifica a mano. '
            'La stessa tabella, con gli abitanti, è in `TABELLA_comuni.csv`.\n',
            'Legenda:',
-           '- **Piano:** pubblicato / non pubblicato (esistenza attestata, testo non online) / nessuna traccia. '
-           '**Anno**, e **prima/dopo** il decreto del 10/03/2025.',
+           '- **Piano:** stato attuale: pubblicato / pubblicato solo in parte (estratto, sintesi, una parte, '
+           'il regolamento) / non pubblicato (esistenza attestata, testo non online) / nessuna traccia. '
+           '**†** = diverso da quanto rilevato in Fase 1 (ottobre 2026): piano trovato dopo, anche con '
+           'recupero manuale dai siti pubblici, oppure riconosciuto come incompleto. '
+           '**Anno**, e **prima/dopo** il decreto del 10/03/2025, dalla Fase 1.',
            '- **PDF leggibili / taggati:** file del piano con testo estraibile, e file con struttura per lettori '
            'di schermo, sul totale dei file del piano.',
            '- **Coinv.:** coinvolgimento delle persone con disabilità o delle loro associazioni nella redazione, '
@@ -174,6 +196,7 @@ def main():
     c = collections.Counter
     print(f'{len(righe)} comuni -> TABELLA_comuni.md, TABELLA_comuni.csv')
     print('piano', dict(c(x['piano'] for x in righe)))
+    print('cambiati rispetto alla Fase 1', [(x['comune'], x['piano_fase1'], x['piano']) for x in righe if '†' in x['piano']])
     print('fase2', dict(c(x['fase2'].split(' (')[0] for x in righe)))
     print('coinvolgimento', dict(c(x['coinvolgimento'] for x in righe)))
     print('materiali', dict(c(x['materiali'] for x in righe)), 'propri', dict(c(x['materiali_propri'] for x in righe)))
