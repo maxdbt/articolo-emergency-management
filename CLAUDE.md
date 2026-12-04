@@ -9,6 +9,7 @@ persone con specifiche necessità* (10 marzo 2025, G.U. n. 68 del 22 marzo 2025)
 - **Fase 1 chiusa** (109 su 109, QA a 0 errori).
 - **Materiali comunicativi (domanda 3) chiusi**: `pilota/`, fuso in `master` il 01/12.
 - **Fase 2** (misure di inclusione nei piani): censimento CHIUSO il 04/12 (98 su 98, 92 eleggibili, con i recuperi manuali), risultati in `fase2/RISULTATI_fase2_v07.md`. Guida: `consegne/sessione_fase2_censimento.md`.
+- **Scrittura avviata il 04/12**: **`SINTESI_esecutiva_completa.md`** (con il `.docx`) è il quadro d'insieme di tutte le analisi, con la tabella per comune `TABELLA_comuni.md`/`.csv`. Guida: `consegne/sessione_sintesi_esecutiva.md`.
 
 **Da leggere per primi, in quest'ordine:**
 1. **`consegne/PIANO_DI_LAVORO.md`**: che cosa manca per chiudere il paper, con le decisioni
@@ -77,7 +78,9 @@ Tutti gli script si eseguono con `python -I`.
 |---|---|
 | `codebook.md` | **lo strumento di misura.** §3 la scala del coinvolgimento, §4 i falsi positivi, §8 il registro delle versioni |
 | `raccolta/*.json` | i dati, 109 file: **la fonte di verità** |
-| `RISULTATI_fase1.md` | l'analisi distesa · `SINTESI_esecutiva.md` la sintesi |
+| `SINTESI_esecutiva_completa.md` | **il quadro d'insieme di tutte le analisi** (sinossi, metodologia, tabella per comune); il `.docx` è generato da `scripts/sintesi_docx.py` |
+| `TABELLA_comuni.md` / `.csv` | i 109 comuni con i parametri dell'abstract, generati da `scripts/tabella_comuni.py` |
+| `RISULTATI_fase1.md` | l'analisi distesa della Fase 1 · `SINTESI_esecutiva.md` la sintesi della sola Fase 1 |
 | `log/arbitraggio.md` | i verbali delle decisioni: perché un caso è stato deciso così |
 | `log/statistiche.md`, `log/coerenza.md`, `log/raggiungibilita.md` | **generati**, non si modificano a mano |
 | `consegne/PIANO_DI_LAVORO.md` | **che cosa resta da fare**, aggiornato |

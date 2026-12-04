@@ -1,6 +1,6 @@
 # Piano di lavoro per chiudere il paper
 
-**Scritto il 27/11/2026 · aggiornato il 01/12/2026: A e C fatti, si parte con B il 02/12** · scadenza del paper completo: **31/01/2027** (RTSA) · budget API 30 € al
+**Scritto il 27/11/2026 · aggiornato il 04/12/2026: A, B e C fatti; D (scrittura) avviata con la sintesi esecutiva** · scadenza del paper completo: **31/01/2027** (RTSA) · budget API 30 € al
 giorno, azzerato a mezzanotte (ora di Roma). Con Opus valgono circa 1 milione di token al giorno.
 
 Decisioni dell'utente su cui poggia il piano (26/11/2026):
@@ -71,7 +71,13 @@ passata metà dei comuni seguirebbe regole diverse dall'altra metà.
    di validità convergente per il paper.
 4. Da fare: revocare le chiavi API Brave e YouTube.
 
-## D. Scrittura (gennaio)
+## D. Scrittura: avviata il 04/12/2026
+
+Fatto il 04/12: **`SINTESI_esecutiva_completa.md`** (con la versione Word, `.docx`) contiene la sinossi, la tabella dei
+parametri, la metodologia in sintesi e la tabella per comune (`TABELLA_comuni.md`/`.csv`, con lo stato
+attuale del piano e i recuperi marcati †). Guida: `consegne/sessione_sintesi_esecutiva.md`.
+
+Resta da fare: il testo del paper.
 
 Risultati per parametro, metodo (codebook e registri delle versioni come materiale
 supplementare), limiti dichiarati: siti in JavaScript, `robots.txt`, `nr` contro zero. Da

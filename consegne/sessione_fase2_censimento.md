@@ -11,23 +11,23 @@ rigenera con `python -I scripts/fase2_risultati_v07.py`. Barletta è stata aggiu
 del testo del piano è danneggiato anche sul sito del Comune. È il documento pubblicato a essere
 inutilizzabile, non un limite nostro; i contenuti restano `nr` perché non si leggono.
 
-**Risultati principali.** Le cifre sotto sono del 04/12 mattina, su 84 comuni. Su 92 comuni la
-mediana è 0,33 e il prima/dopo dà 0,44 contro 0,33 (19 piani contro 72), con p = 0,074. Vedi RISULTATI (84 comuni eleggibili; i `nr` sono esclusi dalle somme):
-- **Livello basso.** La mediana della media per requisito è 0,35 su una scala 0-3, il massimo è 1,33
+**Risultati principali (definitivi, 04/12 sera, 92 comuni eleggibili; i `nr` sono esclusi dalle somme).**
+Fonte: `fase2/RISULTATI_fase2_v07.md`.
+- **Livello basso.** La mediana della media per requisito è 0,33 su una scala 0-3; il massimo è 1,33
   (Ancona). Nessun comune ha un codice 3.
 - **Si nomina, ma senza procedura.** Il codice più frequente è 1: i piani nominano le persone con
-  disabilità ma raramente scrivono una procedura completa (2).
-  - Fa eccezione `ob_applicabilita_misure`, con il 68% di codici ≥2.
-  - `req_formazione_esercitazioni` e `req_censimento_risorse` non hanno nessun 2; informazione sul
-    piano e caregiver hanno 1-2 codici ≥2.
-- **Prima e dopo il decreto.** I piani approvati dopo il decreto hanno una mediana di 0,56 (17 piani),
-  quelli precedenti di 0,33 (66 piani). Mann-Whitney: z = 1,93, p = 0,054, cioè al limite. Il
-  confronto è descrittivo e non causale.
+  disabilità, ma raramente scrivono una procedura completa (2).
+  - Fa eccezione `ob_applicabilita_misure`, con il 67% di codici ≥2.
+  - `req_formazione_esercitazioni` e `req_censimento_risorse` non hanno nessun codice ≥2;
+    l'informazione sul piano ne ha 1, il caregiver 2.
+- **Prima e dopo il decreto.** I piani approvati dopo il decreto hanno una mediana di 0,44 (19 piani),
+  quelli precedenti 0,33 (72 piani). Mann-Whitney: U = 866, z = 1,78, p = 0,074. È una tendenza, non
+  un effetto, e il confronto è descrittivo, non causale.
 - **Formati accessibili prescritti dai piani: quasi assenti.**
-  - LIS: 3 prescritti e 1 previsto.
-  - Sottotitoli, pittogrammi: 2 ciascuno.
-  - CAA, braille, easy-to-read, segnale sonoro: 1 ciascuno.
-  - Lingua straniera: 14 prescritti e 1 attuato.
+  - LIS: 3 prescritti, 1 previsto.
+  - Sottotitoli e pittogrammi: 2 ciascuno.
+  - CAA, braille, easy-to-read e segnale sonoro: 1 ciascuno.
+  - Lingua straniera: 15 prescritti, 1 attuato.
 
 ## Che cosa si misura
 Quanto il piano comunale recepisce le Indicazioni operative del 10/03/2025: 4 obiettivi e 9 requisiti
@@ -55,7 +55,9 @@ comuni con un piano leggibile (decisione del 26/11).
 ## Regole che decidono i numeri
 - **R11:** se manca il documento che porta il requisito, il codice è `nr`, mai 0. I `nr` sono esclusi
   dalle somme e ogni somma dichiara il suo denominatore.
-- **Non eleggibili** (tutto `nr`), 11 comuni:
+- **Non eleggibili** (tutto `nr`). **Stato finale (04/12 sera): 6 comuni**, cioè Bolzano, Caltanissetta, Chieti,
+  Lecco, Perugia e Potenza. Bologna, Carbonia, Savona, Venezia e Vibo Valentia sono stati ricodificati
+  dopo i recuperi o dopo la correzione dell'OCR. Sotto c'è la storia degli 11 iniziali, che spiega ogni caso:
   - Bologna: solo i piani stralcio. Il piano generale 2016 (DGC 125/2016, 155 pp.) è online ma non
     linkato dalla pagina del piano:
     `archivio-notizie.comune.bologna.it/wp-content/uploads/2016/04/2016-04-15-Piano-Comunale-ProtCiv.pdf`
@@ -88,7 +90,9 @@ comuni con un piano leggibile (decisione del 26/11).
   - **Cosenza**: online ci sono solo la delibera CC 25/2023 di approvazione e le relazioni sul rischio sismico. Una notizia annuncia la digitalizzazione del piano, ma il piano non c'è. Resta senza dossier;
   - **Pistoia**: il piano in vigore è quello del 2020 (DCC 183/2020). Il nuovo piano è stato adottato a novembre 2024, con osservazioni fino al 30/04/2025 («una volta adottato definitivamente»): non risulta approvato. Per R6-bis si codifica il piano in vigore. I nuovi allegati, fra cui All. 11 «Programmi informazione popolazione» e All. 12 «Attività addestrative», sono in `recupero_manuale/Pistoia/nuovo piano/` e si usano solo se compare la delibera di approvazione.
 
-  Senza dossier: Barletta, Campobasso, Rimini. Da riaprire se si recupera il testo: Novara (il testo
+  *Stato finale:* Barletta e Campobasso sono stati codificati dopo i recuperi, Siena è stata ricodificata con l'OCR
+  corretto, e Novara è stata codificata con il PDF danneggiato alla fonte. Restano senza dossier, fra gli
+  altri, Rimini e Cosenza (vedi `TABELLA_comuni.md`). *Nota storica:* Senza dossier: Barletta, Campobasso, Rimini. Da riaprire se si recupera il testo: Novara (il testo
   del piano non è stato estratto), Siena (sei allegati con caratteri corrotti), Pistoia (mancano gli
   allegati). Da recuperare, se possibile, in `recupero_manuale/`.
 - **Elenchi nominativi** previsti dai piani (Avellino, Catania, Grosseto, Imperia): annotati come
