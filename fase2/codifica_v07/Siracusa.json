@@ -1,0 +1,151 @@
+{
+  "comune": "Siracusa",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "§6.6a: contenuti del piano 0 (nessun formato accessibile), informazione alla popolazione 1 perche' nomina le persone vulnerabili fra i pubblici, ma al futuro (Test D non passa). Manca la metà sui contenuti del piano.",
+      "citazioni": [
+        {
+          "pagina": 67,
+          "testo": "previa identificazione d i diversi “pubblici” a cui si rivolgono (es. residenti, turisti, studenti, persone vulnerabili, gestori e fruitori di strutture sanitarie, alberghi, strade e ferrovie, etc..)"
+        }
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 2,
+      "motivo": "Passano i test A-D: la Funzione Sanità e Assistenza Sociale organizza il trasferimento di disabili e non autosufficienti con le associazioni di volontariato sanitario (soggetto, mezzo, indicativo). Manca ogni verifica, quindi non 3.",
+      "citazioni": [
+        {
+          "pagina": 49,
+          "testo": "Organizza il trasferimento dei disabili e dei soggetti non autosufficienti bisognosi di assistenza e/o soccorso nelle aree di ricovero anche attraverso le associazioni di volontariato sanitario specializzato"
+        },
+        {
+          "pagina": 62,
+          "testo": "nel caso in cui in tali aree risiedano soggetti sensibili (portatori di handicap, malati, allettati, ecc..) attiva le strutture sanitarie presenti sul territorio e le associazio ni che detengono mezzi idonei al trasporto di persone non autosufficienti"
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Gli anziani e i portatori di handicap sono nominati nelle aree di accoglienza, ma solo come tutela assistenziale: nessuna sistemazione alloggiativa specifica (Test C non passa).",
+      "citazioni": [
+        {
+          "pagina": 54,
+          "testo": "Si accerta che sia assicurata l’assistenza medica e psicologica degli evacuati, pe r la tutela degli anziani e portatori di handicap e per ogni attività riconducibile all’assistenza sociale per la popolazione bisognosa."
+        }
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 1,
+      "motivo": "Il blackout nomina i pazienti con apparecchiature elettromedicali, ma con soggetto collettivo («Struttura Comunale») e deontico «dovrà» (Test B e D non passano).",
+      "citazioni": [
+        {
+          "pagina": 7,
+          "testo": "la Struttura Comunale di Protezione Civile dovrà: • localizzare punti e aree di vulnerabilità (strutture socio-assistenziali; scuole dell'infanzia; uffici pubblici; aree mercatali; pazienti in terapia con impiego ad alti flussi di ossigeno che necessita di apparecchiature elettromedicali; pazienti in terapia domiciliare; ecc.)"
+        }
+      ]
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "§6.6d: esiste solo la Funzione Sanità del COC con un compito pertinente (trasferimento di disabili e non autosufficienti), senza composizione dichiarata: massimo 1.",
+      "citazioni": [
+        {
+          "pagina": 54,
+          "testo": "Cura con la Funzione “Sanità Assistenza Sociale e Veterinaria” il trasferimento dei disabili e dei soggetti non autosufficienti bisognosi di assistenza e/o soccorso nelle aree di ricovero"
+        }
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "§6.2: «prossimità» ricorre solo in senso geografico (§7.2) e non c'è alcuna rete di supporto.",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "Nomina i soggetti sensibili in un censimento/elenco da aggiornare, ma non dice come si acquisiscono i dati (né aggregati né auto segnalazione): Test C non passa; l'elenco, probabilmente nominativo, è in fase operativa.",
+      "citazioni": [
+        {
+          "pagina": 37,
+          "testo": "Aggiorna in tempo reale il censimento della popolazione pre sente nelle aree a rischio, con particolare riferimento ai soggetti sensibili (portatori di handicap, malati, allettati, ecc.)"
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": "nr",
+      "motivo": "§6.2: l'Allegato 5 «Elenco delle Strutture di Accoglienza per i Disabili e gli Anziani» è nominato come portatore del requisito e non è nel corpus.",
+      "citazioni": [
+        {
+          "pagina": 60,
+          "testo": "Elenco delle Strutture di Accoglienza per i Disabili e gli Anziani (ALLEGATO 5)"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 0,
+      "motivo": "§6.1: segnaletica, scuole e sito sono generici, mai riferiti alle persone con specifiche necessità.",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": 1,
+      "motivo": "Il piano di comunicazione tsunami nomina le persone vulnerabili fra i pubblici, ma al futuro e senza misure (Test D fallito).",
+      "citazioni": [
+        {
+          "pagina": 67,
+          "testo": "previa identificazione d i diversi “pubblici” a cui si rivolgono (es. residenti, turisti, studenti, persone vulnerabili, gestori e fruitori di strutture sanitarie, alberghi, strade e ferrovie, etc..)"
+        }
+      ]
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "§6.1: formazione ed esercitazioni sono generiche e non nominano mai disabilità o persone con specifiche necessità.",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 1,
+      "motivo": "Nelle aree di accoglienza l'assistenza medica e sociale nomina anziani e portatori di handicap, ma senza presidio di valutazione (Test C non passa).",
+      "citazioni": [
+        {
+          "pagina": 54,
+          "testo": "Si accerta che sia assicurata l’assistenza medica e psicologica degli evacuati, pe r la tutela degli anziani e portatori di handicap e per ogni attività riconducibile all’assistenza sociale per la popolazione bisognosa."
+        }
+      ]
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "§5.3-ter: non c'è nulla per chi assiste; «Aiuta gli anziani e le persone con disabilità» è onere sul cittadino.",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 7,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "prescritto",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": "nr",
+    "tipo_uditiva": "nr",
+    "tipo_visiva": "nr",
+    "tipo_intellettiva": "nr",
+    "tipo_sanitaria": "nr"
+  },
+  "confidenza": "media",
+  "da_riaprire": [
+    "req_censimento_risorse"
+  ],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano 2022 (13 file, 713 pagine, precedente al decreto 2025), letto tramite dossier e 4 ricerche. Mancano dal corpus gli Allegati 4-7 della relazione sismica (nominati a p. 60); l'Allegato 5 elenca strutture di accoglienza per disabili e anziani, quindi nr su req_censimento_risorse e ob_sistemazione_alloggiativa è un minimo. fmt_lingua_straniera: la segnaletica tsunami è tradotta in inglese per i turisti (p. 78), formato di segnaletica non riferito a persone con specifiche necessità: caso dubbio. Lessico datato: «portatori di handicap», «inabili»."
+}

@@ -1,0 +1,45 @@
+{
+  "comune": "Reggio nell Emilia",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): informazione preventiva e norme di comportamento sono rivolte alla popolazione residente in generale; nulla su accessibilita' per persone con specifiche necessita'.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passano i quattro test (§6.3): le persone anziane, sole e con handicap sono destinatarie di un programma di intervento tenuto dalla funzione di supporto, con le associazioni socio sanitarie come mezzo, all'indicativo presente.", "citazioni": [
+      {"pagina": 56, "testo": "predispone ed aggiorna l’elenco nominativi di perso ne anziane, sole, in situazioni di disagio e portatori di handicap, curando anche un p rogramma di intervento in base alla vulnerabilità dei soggetti sopra citati in collaborazione alle Associazioni di volon- tariato di socio sanitarie"},
+      {"pagina": 50, "testo": "Assiste la popolazione fornendo, eventualmente, s ervizi assistenziali alla popolazione non autosufficiente o diversamente abile, tramite l’ausilio del Volontariato di protezione civile"}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Un elenco di abitazioni per le «fasce piu' sensibili» e' nominato senza criteri di adeguatezza ne' procedura di assegnazione: Test C fallito.", "citazioni": [
+      {"pagina": 56, "testo": "mantiene un elenco delle abitazioni di proprietà dell’Amministrazione Comunale e di altri Enti locali da destinare in caso di emergenza alle fasce più sensibili della popola- zione con ordine di priorità."}
+    ]},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Il piano non nomina terapie, farmaci ne' apparecchiature per le persone con necessita' sanitarie: restano solo elenchi di strutture sanitarie (§6.2).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "La funzione di assistenza ha compiti sul gruppo con le associazioni socio sanitarie, ma nessuna composizione ne' coordinamento locale con convocazione: Test C fallito, massimo 1 (§6.6d).", "citazioni": [
+      {"pagina": 56, "testo": "curando anche un p rogramma di intervento in base alla vulnerabilità dei soggetti sopra citati in collaborazione alle Associazioni di volon- tariato di socio sanitarie"}
+    ]},
+    "req_reti_supporto": {"codice": 1, "motivo": "Il gruppo (non autosufficienti soli) e' nominato con assistenza prioritaria e volontariato, ma senza rete di supporto ne' ambito: Test C fallito (futuro «assicurera'»).", "citazioni": [
+      {"pagina": 14, "testo": "il numero delle persone non autosufficienti abitanti da sole o con altri sogget ti inabili, nei cui confronti la struttura opera- tiva comunale assicurerà, in caso d’emergenza, le a deguate e prioritarie forme d’assistenza"}
+    ]},
+    "req_dati": {"codice": 1, "motivo": "L'unico meccanismo e' un elenco nominativo riservato in pianificazione, non conforme al §2.2; il conteggio sintetico non ha soggetto individuato (Test B) ne' auto segnalazione (§6.6c).", "citazioni": [
+      {"pagina": 56, "testo": "predispone ed aggiorna l’elenco nominativi di perso ne anziane, sole, in situazioni di disagio e portatori di handicap"}
+    ]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Test A fallito (§6.1): l'allegato elenca alberghi con posti letto per la protezione civile in generale, senza le tre categorie per persone con specifiche necessita' (§6.3, inventario).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Test A fallito (§6.1): sito web, opuscoli e incontri nelle scuole riguardano la popolazione in generale; nulla su accessibilita' del piano.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Test A fallito (§6.1, §6.6f): informazione preventiva e in emergenza generica, senza le persone con specifiche necessita' come destinatarie.", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): i programmi di formazione di funzionari e personale scolastico non nominano disabilita' o inclusione.", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Test A fallito (§6.1): «presidio» e' presidio territoriale e di monitoraggio, non presidio sociosanitario nelle aree di emergenza.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a caregiver o assistenti personali come destinatari (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 1,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente",
+              "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano 2019 completo con 4 allegati (285 pagine); letto il dossier e 1 ricerca. Lessico datato: «inabili», «portatori di handicap», «diversamente abile». Reperto: elenco nominativo di persone fragili in pianificazione (p. 56). Testo da template Augustus come altri comuni; sistemazione alloggiativa a 1 e' un caso al margine del Test C."
+}

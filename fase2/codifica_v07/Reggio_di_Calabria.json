@@ -1,0 +1,47 @@
+{
+  "comune": "Reggio di Calabria",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): informazione alla popolazione e norme di comportamento sono generiche, senza le persone con specifiche necessita' come destinatarie.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passano i quattro test (§6.3): le persone diversamente abili e non autosufficienti sono destinatarie di passi collegati affidati a una funzione di supporto con responsabile, con associazioni e volontari come mezzo.", "citazioni": [
+      {"pagina": 160, "testo": "Predispone con le Associazioni socio-sanitarie l’evacuazione di persone diversamente abili."},
+      {"pagina": 165, "testo": "Coordina le squadre di Volontari presso le abitazioni delle persone non autosufficienti."}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Il gruppo e' nominato solo come destinatario di assistenza costante, senza sistemazione alloggiativa adeguata: Test C fallito.", "citazioni": [
+      {"pagina": 165, "testo": "Assicura l’assistenza costante ai diversamente abili."}
+    ]},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Le apparecchiature salvavita sono nominate solo in una norma di comportamento che rovescia l'onere sul cittadino (§7.4); manca procedura del comune (Test C).", "citazioni": [
+      {"pagina": 239, "testo": "Se ci sono conviventi che utilizzano apparecchiature sanitarie salvavita funzionanti elettronicamente, informare preventivamente gli uffici preposti dell’ASL. In caso di black- out si viene assistiti in via preferenziale."}
+    ]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "La Funzione di supporto 2 ha compiti pertinenti sul gruppo ma nessuna composizione ne' coordinamento locale: Test C fallito, massimo 1 (§6.6d).", "citazioni": [
+      {"pagina": 165, "testo": "Coordina le squadre di Volontari presso le abitazioni delle persone non autosufficienti. Coordina l’assistenza sanitaria presso le aree di attesa e di accoglienza."}
+    ]},
+    "req_reti_supporto": {"codice": 1, "motivo": "Il gruppo e' nominato con squadre di volontari presso le abitazioni, ma senza rete di supporto ne' ambito di prossimita': Test C fallito.", "citazioni": [
+      {"pagina": 165, "testo": "Coordina le squadre di Volontari presso le abitazioni delle persone non autosufficienti."}
+    ]},
+    "req_dati": {"codice": 1, "motivo": "L'unico meccanismo e' un elenco nominativo di persone anziane e con handicap tenuto in pianificazione, non conforme al §2.2; nessun dato aggregato ne' auto segnalazione (§6.6c).", "citazioni": [
+      {"pagina": 94, "testo": "Aggiorna l’elenco nominativi di persone anziane, sole, in situazioni di disagio e portatori di handicap, predisponendo anche un pr ogramma di intervento in bas e alla vulnerabilità dei soggetti sopra citati."}
+    ]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "Test A fallito (§6.1): le strutture e gli alberghi censiti sono elenchi generici o moduli in bianco, senza le tre categorie per persone con specifiche necessita'.", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Test A fallito (§6.1): sito, opuscoli e scuole sono rivolti alla popolazione in generale; nulla su accessibilita' del piano.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Test A fallito (§6.1, §6.6f): la comunicazione e' generica e non nomina le persone con specifiche necessita' come destinatarie.", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): incontri formativi e esercitazioni non nominano disabilita' ne' inclusione.", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Test A fallito (§6.1): «presidio» e' presidio territoriale o delle forze dell'ordine, non presidio sociosanitario nelle aree di emergenza.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a caregiver o assistenti personali come destinatari (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 1,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente",
+              "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus di 5 file (693 pagine), piano completo con relazione, indice e allegati di schede; letto il dossier e 1 ricerca. Lessico datato: «diversamente abili», «portatori di handicap». Reperto: elenco nominativo di persone fragili tenuto in pianificazione (p. 94). componenti_decreto_nominate=1 per le associazioni socio-sanitarie e di volontariato. Misure generiche: informazione sul piano, comunicazione, formazione."
+}

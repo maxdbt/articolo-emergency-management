@@ -1,0 +1,55 @@
+{
+  "comune": "Roma",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 1, "motivo": "§6.6a: l'informazione alla popolazione nomina il video LIS fra i canali (gruppo implicito, nessun provvedimento), mentre i contenuti del piano non hanno nulla di accessibile (0): l'obiettivo vale 1.", "citazioni": [
+      {"pagina": 268, "testo": "utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)"}
+    ]},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passano i quattro test (§6.3): le persone non autosufficienti, i diversamente abili e i soggetti fragili sono destinatari di trasferimento e trasporto prioritario coordinati da una funzione con responsabile, con volontariato e ATAC come mezzo.", "citazioni": [
+      {"pagina": 281, "testo": "Coordina le attività di tutte le componenti, compreso il volontariato, per il l’assistenza e il trasferimento in luoghi sicuri delle persone non autosufficienti"},
+      {"pagina": 250, "testo": "ATAC - Navette trasporto prioritario (diversamente abili, soggetti fragili, etc.)"}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 2, "motivo": "Passano i quattro test (§6.3): la funzione di assistenza alla popolazione pianifica con F2 strutture ricettive attrezzate per i bisogni delle persone fragili e ne coordina l'assegnazione, due passi collegati all'indicativo.", "citazioni": [
+      {"pagina": 119, "testo": "Si coordina con F2 per pianificare la disponibilità di strutture ricettive attrezzate per i bisogni delle persone fragili"},
+      {"pagina": 299, "testo": "coordina con F2 l’assegnazione di persone presso le strutture ricettive attrezzate per i bisogni delle persone fragili eventualmente disponibili"}
+    ]},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Le persone molto fragili con elettromedicali a domicilio sono nominate con un coordinamento con ASL e ACEA, ma una riga di scheda senza azione concreta di ripristino: Test C fallito (§6.3).", "citazioni": [
+      {"pagina": 169, "testo": "Si coordina con ASL ed ACEA per le necessità particolari delle persone molto fragili (attrezzature elettromedicali, etc.) trattate a domicilio"}
+    ]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 2, "motivo": "Passano i quattro test (§6.3, §6.6d): F2 ha responsabile (Direttore del Dipartimento Politiche Sociali e Salute), strutture componenti dichiarate, schede per stato di attivazione e compiti sulle persone fragili con ASL, municipi e Terzo Settore.", "citazioni": [
+      {"pagina": 99, "testo": "Si coordina con le U.O. Socioeducative dei Municipi per la definizione delle necessità in emergenza della popolazione fragile già in carico, specificando ubicazione e esigenze specifiche"},
+      {"pagina": 280, "testo": "Verifica con le ASL competenti eventuali esigenze specifiche nelle aree di possibile impatto dell’evento; • Verifica quando possibile con i municipi la preparazione per eventuali interventi sulle persone fragili presenti nell’area del possibile impatto"}
+    ]},
+    "req_reti_supporto": {"codice": 1, "motivo": "Squadre di volontari presso le abitazioni delle persone non autosufficienti, ma nessuna rete di supporto ne' ambito con composizione: Test C fallito per gli organismi.", "citazioni": [
+      {"pagina": 120, "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti"}
+    ]},
+    "req_dati": {"codice": 2, "motivo": "Passano i quattro test (§6.3): F2 con ASL quantifica e localizza le necessita' della popolazione fragile nei limiti della privacy (dato aggregato, conforme al §2.2); non c'e' indicatore ne' auto segnalazione (non 3).", "citazioni": [
+      {"pagina": 169, "testo": "Si coordina con le ASL di competenza per la definizione delle specifiche di trattamento per la popolazione fragile in emergenza, anche quantificando e localizzando le necessità nei limiti delle esigenze di privacy (es: Piano Caldo)"}
+    ]},
+    "req_censimento_risorse": {"codice": 1, "motivo": "Solo una delle tre categorie del §2.3 (strutture ricettive attrezzate) e' pianificata in una riga; mancano sociosanitarie e mezzi accessibili, e la banca dati e' un inventario: Test C fallito.", "citazioni": [
+      {"pagina": 119, "testo": "Si coordina con F2 per pianificare la disponibilità di strutture ricettive attrezzate per i bisogni delle persone fragili"}
+    ]},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Test A fallito (§6.1): la diffusione del Piano e le brochure sono per la popolazione in generale; nulla di accessibile per persone con specifiche necessita'.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 1, "motivo": "Il video LIS e' nominato fra i canali ma non c'e' documento dedicato ne' procedura per il gruppo (Test C fallito, §6.6f).", "citazioni": [
+      {"pagina": 268, "testo": "utilizzando i vari canali informativi attivati dal DPC di Roma Capitale (Sito Ufficiale, media locali e nazionali, video LIS, campagne informative, brochure, etc.)"}
+    ]},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): formazione ed esercitazioni sono sulla cultura di protezione civile in generale, senza disabilita' o inclusione.", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Test A fallito (§6.1): «presidio» e «triage» riguardano presidi operativi e triage delle segnalazioni o sanitario, non presidi sociosanitari di valutazione nelle aree di emergenza.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a caregiver o assistenti personali come destinatari (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "prescritto", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente",
+              "fmt_braille": "assente", "fmt_lingua_straniera": "prescritto", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus di 10 file (2128 pagine, fascicoli per rischio piu' allegati); dossier letto, 5 ricerche. Lessico datato: «diversamente abili». fmt_lingua_straniera: brochure tradotte in inglese dichiarate a p. 163 (autodichiarazione, artefatto non nel corpus): prescritto, non attuato. fmt_lis prescritto per lo stesso motivo. componenti_decreto_nominate=3 (servizi sociali, ASL, Terzo Settore)."
+}

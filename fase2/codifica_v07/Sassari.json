@@ -1,0 +1,49 @@
+{
+  "comune": "Sassari",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 1, "motivo": "§6.6a: l'informazione alla popolazione diversamente abile e' un compito di una riga della F9 senza canale ne' formato (1), mentre i contenuti del piano non hanno nulla di accessibile (0): l'obiettivo vale 1.", "citazioni": [
+      {"pagina": 26, "testo": "Comunica immediatamente alla popolazione diversamente abile, che vivono nelle aree a rischio l’evento fenomenologico pr evisto al fine di mettere in atto le buone pratiche di comportamento preventivamene comunicate."}
+    ]},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passano i quattro test (§6.3): la F9 con responsabile coordina l'evacuazione della popolazione diversamente abile con F2, F3 e 118, e la F2 evacua le persone non autosufficienti con le associazioni, all'indicativo presente.", "citazioni": [
+      {"pagina": 26, "testo": "coordina le attività di evacuazione della popolazione diversamente abile nelle zone a rischio con la F.2 -F3 e il 118."},
+      {"pagina": 25, "testo": "con la F3 e la F9 e il 118 le associazioni di volontariato individuate in fase di pianificazione, evacua le persone non autosufficienti"}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 0, "motivo": "Aree e strutture di accoglienza e ricollocamento degli sfollati sono generici: il piano non nomina il gruppo ne' una sistemazione per esso (§6.2).", "citazioni": []},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Le «apparecchiature» riscontrate sono di comunicazione e sala operativa; nulla su terapie, farmaci o dispositivi per persone con necessita' sanitarie (§6.2).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "La F2 raccorda le componenti sanitarie locali e le associazioni nell'evacuazione dei non autosufficienti, ma senza coordinamento locale con composizione e convocazione: Test C fallito, massimo 1 (§6.6d).", "citazioni": [
+      {"pagina": 25, "testo": "raccorda l‘attività delle diverse componenti sanitarie locali - con la F3 e la F9 e il 118 le associazioni di volontariato individuate in fase di pianificazione, evacua le persone non autosufficienti"}
+    ]},
+    "req_reti_supporto": {"codice": 1, "motivo": "Squadre di volontari presso le abitazioni dei non autosufficienti, ma nessuna rete di supporto ne' ambito con composizione: Test C fallito per gli organismi.", "citazioni": [
+      {"pagina": 20, "testo": "coordina le squadre di volontari presso le abitazio ni delle persone non autosufficienti"}
+    ]},
+    "req_dati": {"codice": 1, "motivo": "L'unico meccanismo e' una tabella nominativa dei non autosufficienti (non pubblicata) in pianificazione, non conforme al §2.2: vale 1 sulla sola parte conforme (§6.6c); reperto in note.", "citazioni": [
+      {"pagina": 40, "testo": "Sarà cura della Funzione assistenza alla popolazione (F9), avvalendosi dei dati in possesso del referente della Funzione Sanità (F2), aggiornare periodicamente (con cadenza almeno annuale) l'elenco delle persone non autosufficienti e delle presenze nelle aree a rischio."}
+    ]},
+    "req_censimento_risorse": {"codice": 1, "motivo": "Compare un solo mezzo di trasporto con pedana in un elenco di mezzi, una delle tre categorie del §2.3: inventario, non ricognizione (squalificante §6.3).", "citazioni": [
+      {"pagina": 16, "testo": "Polivalente trasporto/persone/sanitario/handicappati con pedana di elevazione – 8 posti"}
+    ]},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Test A fallito (§6.1): sito, brochure e segnaletica riguardano la popolazione in generale; nulla sull'accessibilita' del piano.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 1, "motivo": "Esiste un documento di comunicazione nel corpus ma le modalita' dedicate alle persone con disabilita' sono solo da inserire (F1, rinvio del contenuto, deontico): Test C e D falliti.", "citazioni": [
+      {"pagina": 5, "testo": "Nel piano di Protezione civile comunale, infine, è necessario inserire anche le modalità di informazione dedicate alle persone con disabilità e fragilità, per garantire la massima efficienza in caso di emergenze."}
+    ]},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): la formazione riguarda volontari e personale di funzione, senza disabilita' o inclusione.", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Test A fallito (§6.1): i presidi sono territoriale e operativo, non presidi sociosanitari di valutazione nelle aree di emergenza.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a caregiver o assistenti personali come destinatari (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente",
+              "fmt_braille": "assente", "fmt_lingua_straniera": "previsto_futuro", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Corpus di 6 file (163 pagine): modello di intervento aggiornato, procedure per rischio, piano di informazione; letto il dossier e 1 ricerca. Lessico datato: «diversamente abile», «handicappati». Reperto: tabella nominativa dei non autosufficienti prevista in pianificazione, non pubblicata per privacy (p. 40). fmt_lingua_straniera: brochure «possibilmente tradotti in differenti lingue» (p. 5), formulazione ipotetica."
+}

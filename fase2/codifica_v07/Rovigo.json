@@ -1,0 +1,46 @@
+{
+  "comune": "Rovigo",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): i canali informativi (megafoni, sito, social) sono generici e nulla riguarda l'accessibilita' del piano o delle informazioni per persone con specifiche necessita'.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo (persone anziane o assistite) e' nominato in un compito del Comune al condizionale-deontico («dovra' assumere»), senza soggetto individuato ne' procedura: Test B, C e D falliti.", "citazioni": [
+      {"pagina": 98, "testo": "il Comune dovr à assumere funzioni di primo soccorso ai cittadini ( visita a persone anziane o assistite )"}
+    ]},
+    "ob_sistemazione_alloggiativa": {"codice": 0, "motivo": "Le aree di ricovero e le tendopoli sono descritte per la popolazione in generale: il piano non nomina il gruppo ne' una misura di sistemazione per esso (§6.2).", "citazioni": []},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "I pazienti con elettromedicali e le persone allettate sono nominati come priorita' nello scenario black-out, ma si prevede solo di individuarli, senza procedura di continuita': Test C fallito.", "citazioni": [
+      {"pagina": 98, "testo": "PRIORITA’ Interpellare Servizi Sociali e Medici di Medicina Generale per individuare situazioni prioritarie di anziani fragili e persone non autosufficienti. Persone allettate servite da apparati elettromedicali."}
+    ]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "Servizi sociali e medici di medicina generale sono nominati come interlocutori del COC per le persone non autosufficienti, ma non c'e' coordinamento locale con composizione ne' soggetto (il COC non e' soggetto): Test B e C falliti.", "citazioni": [
+      {"pagina": 98, "testo": "PRIORITA’ Interpellare Servizi Sociali e Medici di Medicina Generale per individuare situazioni prioritarie di anziani fragili e persone non autosufficienti."}
+    ]},
+    "req_reti_supporto": {"codice": 1, "motivo": "La visita a persone anziane o assistite e' nominata senza rete di supporto, ambito ne' soggetto: Test B e C falliti, registro deontico.", "citazioni": [
+      {"pagina": 98, "testo": "il Comune dovr à assumere funzioni di primo soccorso ai cittadini ( visita a persone anziane o assistite )"}
+    ]},
+    "req_dati": {"codice": 1, "motivo": "Il piano esclude per GDPR le liste nominative (conforme) e rinvia a procedure da concordare con ULSS, MMG e servizi sociali: nominato senza meccanismo operante, registro deontico (Test D fallito).", "citazioni": [
+      {"pagina": 75, "testo": "nel presente Piano NON devono comparire liste con nomi e indirizzi di persone non autosufficienti . E’ necessario concordare con l’ULSS, i Medici di Medicina Generale e i Servizi Sociali, detentori di tali informazioni, le procedure di elencazione di tali soggetti in caso di necessità."}
+    ]},
+    "req_censimento_risorse": {"codice": 1, "motivo": "Sono elencate residenze e centri diurni per anziani non autosufficienti, ma e' un inventario di strutture, non la ricognizione delle tre categorie del §2.3 (squalificante inventario, §6.3).", "citazioni": [
+      {"pagina": 73, "testo": "CENTRO SERVIZI CASA DI RIPOSO E CENTRO DIURNO IRAS: di gestione pubblica, è una residenza e centro diurno per anziani autosufficienti e non autosufficienti"}
+    ]},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Test A fallito (§6.1): opuscoli, incontri e sezione web riguardano i cittadini in generale; nulla sull'accessibilita' del piano.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Test A fallito (§6.1, §6.6f): le azioni informative del COC sono generiche e non nominano le persone con specifiche necessita' come destinatarie.", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): formazione e esercitazioni riguardano operatori e volontari, senza disabilita' o inclusione.", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Test A fallito (§6.1): «presidio» e' presidio territoriale; nessun presidio sociosanitario nelle aree di emergenza.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessun riferimento a caregiver o assistenti personali come destinatari (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente",
+              "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano 2022 completo (129 pagine); letto il dossier e 1 ricerca. Il piano dichiara di non contenere liste nominative di persone non autosufficienti per GDPR (p. 75), a suo favore. componenti_decreto_nominate=3 (servizi sociali, MMG, ULSS) come interlocutori. Pittogrammi riscontrati solo come cartelli ADR di pericolo, non formato accessibile."
+}

@@ -1,0 +1,119 @@
+{
+  "comune": "Sondrio",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-03",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 0,
+      "motivo": "§6.2: informazione alla popolazione e contenuti del piano non nominano mai persone con specifiche necessità.",
+      "citazioni": []
+    },
+    "ob_applicabilita_misure": {
+      "codice": 1,
+      "motivo": "Il piano nomina disabili e non deambulanti (elenchi, quadro in carico al servizio sociale) ma non prevede alcuna misura di tutela applicata a loro: Test C non passa.",
+      "citazioni": [
+        {
+          "pagina": 11,
+          "testo": "un quadro relativo a aggiornato dei soggetti disabili in carico al servizio sociale sono a disposizione degli Uffici Comunali dell’Area Sociale e scolastica, che li renderli disponibili in caso di emergenza."
+        },
+        {
+          "pagina": 104,
+          "testo": "aggiornamento continuo degli elenchi dei cittadini inabili o comunque non deambulanti, secondo le indicazioni fornite dai competenti servizi dell’A.S.L."
+        }
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 0,
+      "motivo": "§6.2: nessun riferimento a sistemazione alloggiativa per persone con specifiche necessità.",
+      "citazioni": []
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 0,
+      "motivo": "§6.2: «dialisi» è solo un reparto dell'ospedale in un elenco di prestazioni; nessuna continuità terapeutica.",
+      "citazioni": []
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 0,
+      "motivo": "§6.1: la funzione di supporto sanità/volontariato è generica e non nomina il gruppo.",
+      "citazioni": []
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "§6.2: «prossimità» solo in senso geografico (§7.2); nessuna rete di supporto.",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "§6.5 (dichiarazione che esiste già): i dati sui disabili in carico al servizio sociale «sono a disposizione» degli Uffici e saranno resi disponibili in emergenza, senza prova né modalità di acquisizione aggregata; Test C fallito. Reperto: l'elenco è nominativo.",
+      "citazioni": [
+        {
+          "pagina": 11,
+          "testo": "un quadro relativo a aggiornato dei soggetti disabili in carico al servizio sociale sono a disposizione degli Uffici Comunali dell’Area Sociale e scolastica, che li renderli disponibili in caso di emergenza."
+        }
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Tabella delle RSA con posti per ospiti non autosufficienti: inventario di strutture, non la ricognizione del §2.3 (squalificante §6.3).",
+      "citazioni": [
+        {
+          "pagina": 12,
+          "testo": "Le strutture delle diverse RSA hanno una capacità ricettiva complessiva di 273 posti letto e 65 posti di centro diurno per ospiti con diversi gradi di non autosuffic ienza fino ai non autosufficienti totali"
+        }
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 0,
+      "motivo": "§6.1: scuole, app e siti sono menzionati in modo generico, mai per persone con specifiche necessità.",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": 0,
+      "motivo": "§6.1: allertamento generico, nessun riferimento alle persone con specifiche necessità.",
+      "citazioni": []
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "§6.1: la convenzione con i volontari prevede simulazioni ed esercitazioni senza nominare disabilità.",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 0,
+      "motivo": "§6.2: nessun presidio sociosanitario di valutazione nelle aree di emergenza.",
+      "citazioni": []
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "§5.3-ter: nulla per chi assiste la persona.",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 4,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": "nr",
+    "tipo_uditiva": "nr",
+    "tipo_visiva": "nr",
+    "tipo_intellettiva": "nr",
+    "tipo_sanitaria": "nr"
+  },
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano 2022 (111 pagine) più una disposizione del Sindaco del 1988 sul torrente Mallero, letti tramite dossier e 3 ricerche. Nella disposizione i cittadini sono invitati a segnalare i nominativi delle persone impossibilitate a muoversi al Servizio di Assistenza Sociale (auto segnalazione, ma senza seguito procedurale). Il piano dichiara di non avere dati diretti sui disabili per motivi di privacy. Lessico datato: «inabili»."
+}
