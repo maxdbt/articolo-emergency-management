@@ -1,8 +1,25 @@
 # Fase 2: censimento con il codebook v0.7 (domanda 1)
 
-**Stato al 03/12/2026:** 41 comuni committati su 95 con un dossier. Tre lotti in corso (da Cremona
-a Forlì, da Isernia a Lecco, da Livorno a Massa). Codifica finita prevista il 5/12, analisi il 6/12.
-L'utente vuole l'analisi **entro il 7/12**.
+**Stato al 04/12/2026: censimento CHIUSO.** 95 comuni codificati su 95 con un dossier, 0 difetti di
+schema. Gli eleggibili sono 84; 11 non sono valutabili (tutto `nr`). Risultati in
+`fase2/RISULTATI_fase2_v07.md`, che è GENERATO: si rigenera con `python -I scripts/fase2_risultati_v07.py`.
+
+**Risultati principali** (84 comuni eleggibili; i `nr` sono esclusi dalle somme):
+- **Livello basso.** La mediana della media per requisito è 0,35 su una scala 0-3, il massimo è 1,33
+  (Ancona). Nessun comune ha un codice 3.
+- **Si nomina, ma senza procedura.** Il codice più frequente è 1: i piani nominano le persone con
+  disabilità ma raramente scrivono una procedura completa (2).
+  - Fa eccezione `ob_applicabilita_misure`, con il 68% di codici ≥2.
+  - `req_formazione_esercitazioni` e `req_censimento_risorse` non hanno nessun 2; informazione sul
+    piano e caregiver hanno 1-2 codici ≥2.
+- **Prima e dopo il decreto.** I piani approvati dopo il decreto hanno una mediana di 0,56 (17 piani),
+  quelli precedenti di 0,33 (66 piani). Mann-Whitney: z = 1,93, p = 0,054, cioè al limite. Il
+  confronto è descrittivo e non causale.
+- **Formati accessibili prescritti dai piani: quasi assenti.**
+  - LIS: 3 prescritti e 1 previsto.
+  - Sottotitoli, pittogrammi: 2 ciascuno.
+  - CAA, braille, easy-to-read, segnale sonoro: 1 ciascuno.
+  - Lingua straniera: 14 prescritti e 1 attuato.
 
 ## Che cosa si misura
 Quanto il piano comunale recepisce le Indicazioni operative del 10/03/2025: 4 obiettivi e 9 requisiti
@@ -30,10 +47,22 @@ comuni con un piano leggibile (decisione del 26/11).
 ## Regole che decidono i numeri
 - **R11:** se manca il documento che porta il requisito, il codice è `nr`, mai 0. I `nr` sono esclusi
   dalle somme e ogni somma dichiara il suo denominatore.
-- **Non eleggibili** (tutto `nr`) finora: Bologna (solo i piani stralcio), Bolzano (un opuscolo),
-  Caltanissetta (solo la parte sul rischio industriale), Carbonia (mancano gli Allegati 1 e 2),
-  Chieti. Senza dossier: Barletta, Campobasso, Rimini. Da recuperare, se possibile, in
-  `recupero_manuale/`.
+- **Non eleggibili** (tutto `nr`), 11 comuni:
+  - Bologna: solo i piani stralcio;
+  - Bolzano: un opuscolo;
+  - Caltanissetta: solo la parte sul rischio industriale;
+  - Carbonia: mancano gli Allegati 1 e 2;
+  - Chieti;
+  - Lecco: solo volantini;
+  - Perugia: una sintesi di 17 pagine;
+  - Potenza: solo il regolamento del 2010;
+  - Savona;
+  - Venezia: piano con caratteri corrotti, serve l'OCR, ed è un limite nostro;
+  - Vibo Valentia: solo l'elenco delle tavole.
+
+  Senza dossier: Barletta, Campobasso, Rimini. Da riaprire se si recupera il testo: Novara (il testo
+  del piano non è stato estratto), Siena (sei allegati con caratteri corrotti), Pistoia (mancano gli
+  allegati). Da recuperare, se possibile, in `recupero_manuale/`.
 - **Elenchi nominativi** previsti dai piani (Avellino, Catania, Grosseto, Imperia): annotati come
   reperto, mai citati.
 

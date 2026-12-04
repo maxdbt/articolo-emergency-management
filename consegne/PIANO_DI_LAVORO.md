@@ -18,7 +18,7 @@ Decisioni dell'utente su cui poggia il piano (26/11/2026):
 | parametro dell'abstract | dove | stato al 01/12 |
 |---|---|---|
 | 1. partecipazione delle persone con disabilità alla redazione | Fase 1, `raccolta/` | ✅ chiuso: 102 zeri su 109 |
-| 2. accessibilità tecnica del piano come documento | Fase 2, `fase2/RISULTATI_accessibilita.md` | ⚠️ misurato il 19/10 su 72 comuni; va rifatto sul corpus attuale (vedi B4) |
+| 2. accessibilità tecnica del piano come documento | Fase 2, `fase2/RISULTATI_accessibilita.md` | ✅ rimisurato il 03/12 sul corpus attuale: 94 comuni con testo leggibile, 25 con tutti i file taggati, 26 con almeno un file scansione o corrotto |
 | 3. misure di inclusione in allerta ed evacuazione | Fase 2, `fase2/codifica/` | ❌ **il buco principale**: strumento pronto (v0.7, accordo 0,731), 32 comuni codificati con la v0.6, di cui 6 tutti `nr`; mancano circa 66 comuni |
 | 4. materiali e formati accessibili | `pilota/materiali_v034/` | ✅ **chiuso il 01/12**: 109 su 109, risultati in `pilota/RISULTATI_materiali_v034.md`, guida in `consegne/sessione_analisi_clone.md` |
 | doppia codifica cieca | Fase 2 sì (6 comuni); materiali no | tagliata sui materiali il 27/11: si dichiara il codificatore singolo |
@@ -41,7 +41,7 @@ passata metà dei comuni seguirebbe regole diverse dall'altra metà.
 | ~~A3~~ | ~~doppia codifica cieca su circa 20 comuni~~ **tagliata il 27/11** per guadagnare tempo: l'affidabilità del paper poggia sulla doppia codifica cieca della Fase 2 (0,731). Per i materiali si dichiara il codificatore singolo, con le verifiche umane a vista e le tre passate di revisione | 0 | — |
 | A4 | verifica umana della lista «Da vedere a mano» (video LIS, conferenza di Potenza, …) | tempo dell'utente | **utente** |
 
-## B. Fase 2 (cartella condivisa): il censimento (circa 4-5 giorni di budget)
+## B. Fase 2: ✅ censimento CHIUSO il 04/12/2026 (B1, B2, B4, B5 fatti; B3 = 11 non valutabili, recupero facoltativo). Risultati: `fase2/RISULTATI_fase2_v07.md`; guida: `consegne/sessione_fase2_censimento.md`
 
 | | che cosa | costo stimato | chi |
 |---|---|---|---|

@@ -16,8 +16,10 @@ import csv
 import glob
 import io
 import json
+import math
 import os
 import statistics
+import unicodedata
 
 REQ = ['req_coordinamento', 'req_reti_supporto', 'req_dati', 'req_censimento_risorse',
        'req_informazione_sul_piano', 'req_piano_comunicazione',
@@ -30,7 +32,32 @@ VAL = [0, 1, 2, 3, 'nr']
 
 
 def norm(s):
-    return s.lower().replace("'", '').replace('-', ' ').replace('_', ' ').strip()
+    # senza accenti, apostrofi, spazi: «Forlì» = «Forli», «Reggio nell'Emilia» = «Reggio_nell_Emilia»
+    s = unicodedata.normalize('NFKD', s)
+    return ''.join(c for c in s.lower() if c.isalnum())
+
+
+def mann_whitney(a, b):
+    """U di Mann-Whitney per a contro b, approssimazione normale con correzione per i pareggi.
+    Restituisce U di a, z e p a due code."""
+    tutti = sorted([(x, 0) for x in a] + [(x, 1) for x in b])
+    ranghi = [0.0] * len(tutti)
+    i = 0
+    while i < len(tutti):
+        j = i
+        while j + 1 < len(tutti) and tutti[j + 1][0] == tutti[i][0]:
+            j += 1
+        for k in range(i, j + 1):
+            ranghi[k] = (i + j) / 2 + 1
+        i = j + 1
+    n1, n2 = len(a), len(b)
+    n = n1 + n2
+    u1 = sum(r for r, (_, g) in zip(ranghi, tutti) if g == 0) - n1 * (n1 + 1) / 2
+    pareggi = collections.Counter(x for x, _ in tutti)
+    corr = sum(t ** 3 - t for t in pareggi.values()) / (n * (n - 1))
+    sd = math.sqrt(n1 * n2 / 12 * ((n + 1) - corr))
+    z = (u1 - n1 * n2 / 2) / sd if sd else 0.0
+    return u1, z, math.erfc(abs(z) / math.sqrt(2))
 
 
 def main():
@@ -96,10 +123,13 @@ def main():
     for k in sorted(grp):
         v = grp[k]
         w(f'| {k} | {len(v)} | {statistics.median(v):.2f} | {statistics.mean(v):.2f} |')
+    if grp.get('pre') and grp.get('post'):
+        u, z, p = mann_whitney(grp['post'], grp['pre'])
+        w(f'\nMann-Whitney, post contro pre, sulla media per requisito: U = {u:.0f}, z = {z:.2f}, '
+          f'p (due code, approssimazione normale) = {p:.3f}.')
     w('\n> Confronto descrittivo: i gruppi sono piccoli e non casuali. I piani «post» sono quelli approvati '
-      'dopo il decreto secondo la Fase 1.\n')
-    for k in REQ:
-        pass
+      'dopo il decreto secondo la Fase 1. Il test non dice che il decreto sia la causa: un piano recente '
+      'è anche più aggiornato per ragioni sue.\n')
     w('### Quota di codici ≥2 per requisito, prima e dopo\n')
     w('| requisito | pre | post |\n|---|---|---|')
     for k in REQ:
