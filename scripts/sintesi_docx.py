@@ -137,8 +137,9 @@ COLONNE = [('comune', 'Comune', 2.3), ('piano', 'Piano', 2.3), ('anno_piano', 'A
            ('pdf_taggati', 'PDF taggati', 1.2), ('coinvolgimento', 'Coinv.', 1.0),
            ('impegno_inclusivo', 'Imp.', 0.8), ('inclusione_media', 'Inclusione', 1.3),
            ('inclusione_su', 'su', 0.7), ('obiettivi_procedura', 'Ob. ≥2', 1.0),
-           ('formati_nel_piano', 'Formati nel piano', 3.0), ('materiali', 'Materiali', 1.5),
-           ('materiali_propri', 'Propri', 1.0), ('formati_materiali', 'Formati nei materiali', 2.3)]
+           ('formati_nel_piano', 'Formati nel piano', 2.6), ('materiali', 'Materiali', 1.4),
+           ('materiali_propri', 'Propri', 1.0), ('materiali_altri_enti', 'Altri enti', 1.1),
+           ('formati_materiali', 'Formati nei materiali', 2.1)]
 
 
 def tabella_comuni(doc):

@@ -1,6 +1,6 @@
 # Sintesi esecutiva e tabella per comune (inizio della scrittura, D)
 
-**Stato al 04/12/2026, sera.** Tutte le analisi sono chiuse (Fase 1, Fase 2, materiali). Questa
+**Stato al 05/12/2026** (aggiunti altri enti e «Io non rischio»). Tutte le analisi sono chiuse (Fase 1, Fase 2, materiali). Questa
 sessione ha prodotto il quadro d'insieme richiesto dall'utente: la sinossi dei risultati, la tabella
 per comune con i parametri dell'abstract e la metodologia in sintesi, in Markdown e in Word. È il
 punto di partenza per scrivere il paper (sezione D di `PIANO_DI_LAVORO.md`).
@@ -38,6 +38,19 @@ sintesi, si aggiornano a mano le cifre di §2 e §3 se sono cambiate, e si esegu
   - formati prescritti dal piano;
   - materiali sopra soglia, materiali propri e formati visti nei materiali propri.
 
+- **Altri enti e «Io non rischio» (05/12).** L'utente ritiene «Io non rischio» molto usato e vuole che il dato si
+  veda. Nella tabella c'è ora una colonna **altri enti**: materiali sopra soglia di altri enti linkati dal comune.
+  L'asterisco `*` segna «Io non rischio» fra i materiali **propri** (un adattamento locale della campagna) o fra
+  quelli di **altri enti**. Il CSV ha in più la colonna `io_non_rischio` (propri / altri enti / tutti e due / no).
+  - Il riconoscimento si fa sui campi titolo, url, ente, provenienza ed evidenza, non sulle motivazioni: lì la
+    campagna compare anche come rinvio indiretto (Caltanissetta, Ragusa: il sito del Dipartimento «che contiene»
+    Io non rischio) o come ipotesi (Biella).
+  - Due aggiunte sono verificate a mano, nel dizionario `INR_AGGIUNTI` di `tabella_comuni.py`: Bari e Arezzo.
+  - Cifra di testa per i materiali: **102 comuni con materiali propri**; 105 contando quelli che offrono solo materiali
+    altrui (Barletta, Novara, Verbania).
+  - I formati accessibili si contano solo sui materiali propri. Un video LIS di «Io non rischio» linkato da un comune
+    non gli viene accreditato.
+
 ## Le cifre (fonte unica: i file generati)
 
 - **Piano:**
@@ -54,7 +67,14 @@ sintesi, si aggiornano a mano le cifre di §2 e §3 se sono cambiate, e si esegu
 - **Inclusione:** 92 piani valutabili, con una mediana di 0,33 su 3 e un massimo di 1,33 (Ancona).
   61 piani hanno almeno un obiettivo con una procedura. Formazione ed esercitazioni non hanno nessun
   codice ≥2. Prima/dopo il decreto: 0,33 contro 0,44, p = 0,074. La LIS è prescritta in 3 piani.
-- **Materiali:** 105 comuni sopra soglia, 102 con materiali propri. Un formato accessibile verificato
+- **Materiali:** 102 comuni con materiali propri sopra soglia, 105 contando anche i materiali altrui. 79 comuni linkano
+  materiali di altri enti. **«Io non rischio» compare in 39 comuni:**
+  - in 37 come materiale linkato;
+  - in 8 come adattamento locale: Arezzo, Bari, Lecco, Livorno, Monza, Napoli, Pordenone, Ragusa;
+  - 6 comuni fanno entrambe le cose.
+
+  Negli adattamenti locali non c'è nessun formato accessibile verificato. A Ragusa un video LIS è dichiarato ma non è
+  stato visto. Un formato accessibile verificato
   nei materiali propri c'è in 8 comuni (LIS in 8, sottotitoli in 2). Nessun comune ha materiali facili
   da leggere, in CAA o in braille.
 

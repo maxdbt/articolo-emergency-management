@@ -16,7 +16,10 @@ Regole:
 - 'nr' non e' zero: nella tabella compare come «n.r.» e non entra nelle medie (R11);
 - l'indice di inclusione e' la media dei codici dei nove requisiti codificati (scala 0-3),
   con il numero di requisiti codificati accanto;
-- i formati dei materiali sono quelli VISTI (non solo dichiarati) in materiali PROPRI del comune.
+- i formati dei materiali sono quelli VISTI (non solo dichiarati) in materiali PROPRI del comune;
+- i materiali sopra soglia si separano in PROPRI e di ALTRI ENTI linkati dal comune; l'asterisco *
+  segna la campagna nazionale «Io non rischio» fra quei materiali (decisione dell'utente del
+  05/12/2026). Nei propri vuol dire un adattamento locale della campagna.
 """
 import collections
 import csv
@@ -25,6 +28,7 @@ import importlib.util
 import io
 import json
 import os
+import re
 import unicodedata
 
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -63,6 +67,22 @@ SOLO_IN_PARTE = {
     norm('Caltanissetta'): 'solo una parte',
     norm('Potenza'): 'solo il regolamento',
 }
+# «Io non rischio»: si cerca nei campi che descrivono il materiale, non nelle motivazioni, dove la
+# campagna compare anche come rinvio indiretto (il sito del DPC «che contiene» Io non rischio:
+# Caltanissetta, Ragusa) o come ipotesi (Biella: «potrebbe essere materiale Io non rischio»).
+INR = re.compile(r'io\s*non\s*rischio|iononrischio', re.I)
+INR_CAMPI = ('titolo', 'url', 'ente', 'provenienza', 'evidenza')
+# Materiali propri che dichiarano la matrice Io non rischio solo nella motivazione, verificati a mano:
+INR_AGGIUNTI = {
+    norm('Bari'): 'opuscolo «Bari non rischia», detto parte della campagna nazionale',
+    norm('Arezzo'): 'pagine di rischio che ricalcano in larga parte i testi di Io non rischio',
+}
+
+
+def inr(a):
+    return bool(INR.search(' '.join(str(a.get(c) or '') for c in INR_CAMPI)))
+
+
 ESITO = {'E1_sopra_soglia': 'sì', 'E2_solo_sotto_soglia': 'solo sotto soglia',
          'E3_assenza_documentata': 'no', 'E4_non_verificabile': 'n.v.'}
 
@@ -141,11 +161,19 @@ def main():
         # 5. materiali comunicativi
         m = mat.get(k)
         if m is None:
-            x['materiali'] = x['materiali_propri'] = x['formati_materiali'] = '-'
+            x['materiali'] = x['materiali_propri'] = x['materiali_altri_enti'] = '-'
+            x['io_non_rischio'] = x['formati_materiali'] = '-'
         else:
             sopra = [a for a in m['artefatti'] if a['sopra_soglia'] == 'si']
+            propri = [a for a in sopra if pr.proprio(a)]
+            altri = [a for a in sopra if not pr.proprio(a)]
+            inr_p = bool(propri) and (any(inr(a) for a in propri) or k in INR_AGGIUNTI)
+            inr_a = any(inr(a) for a in altri)
             x['materiali'] = ESITO.get(m['esito'], m['esito'])
-            x['materiali_propri'] = 'sì' if any(pr.proprio(a) for a in sopra) else 'no'
+            x['materiali_propri'] = ('sì' if propri else 'no') + (' *' if inr_p else '')
+            x['materiali_altri_enti'] = ('sì' if altri else 'no') + (' *' if inr_a else '')
+            x['io_non_rischio'] = ('propri e altri enti' if inr_p and inr_a else 'propri' if inr_p
+                                   else 'altri enti' if inr_a else 'no')
             fm = [e for c, e, visti in FMT_MAT
                   if any(pr.proprio(a) and a.get(c) in visti for a in sopra)]
             x['formati_materiali'] = ', '.join(fm) or 'nessuno'
@@ -177,20 +205,24 @@ def main():
            'sistemazione alloggiativa, continuità terapeutica) con una procedura (codice ≥ 2).',
            '- **Formati nel piano:** formati di comunicazione accessibile che il piano prescrive.',
            '- **Materiali:** materiali comunicativi sopra soglia (sì / solo sotto soglia / no / n.v. non verificabile); '
-           '**propri:** prodotti dal comune; **formati:** formati accessibili visti nei materiali propri.\n',
+           '**propri:** prodotti dal comune, anche in coproduzione; **altri enti:** materiali di altri enti '
+           '(Dipartimento, Regione, Prefettura, associazioni) linkati dal comune; `*` = fra quei materiali c\'è '
+           'la campagna nazionale «Io non rischio» (nei propri: un adattamento locale della campagna); '
+           '**formati:** formati accessibili visti nei materiali propri.\n',
            '| comune | piano | anno | prima/dopo | PDF leggibili | PDF taggati | coinv. | imp. '
-           '| inclusione | su | ob. ≥2 | formati nel piano | materiali | propri | formati nei materiali |',
-           '|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|']
+           '| inclusione | su | ob. ≥2 | formati nel piano | materiali | propri | altri enti | formati nei materiali |',
+           '|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|']
     reg = None
     for x in righe:
         if x['regione'] != reg:
             reg = x['regione']
-            out.append(f'| **{reg}** | | | | | | | | | | | | | | |')
+            out.append(f'| **{reg}** | | | | | | | | | | | | | | | |')
         out.append('| ' + ' | '.join([x['comune'], x['piano'], x['anno_piano'], x['prima_dopo_decreto'],
                                       x['pdf_testo_leggibile'], x['pdf_taggati'], x['coinvolgimento'],
                                       x['impegno_inclusivo'], x['inclusione_media'], x['inclusione_su'],
                                       x['obiettivi_procedura'], x['formati_nel_piano'], x['materiali'],
-                                      x['materiali_propri'], x['formati_materiali']]) + ' |')
+                                      x['materiali_propri'], x['materiali_altri_enti'],
+                                      x['formati_materiali']]) + ' |')
     io.open('TABELLA_comuni.md', 'w', encoding='utf-8').write('\n'.join(out) + '\n')
 
     c = collections.Counter
@@ -200,6 +232,10 @@ def main():
     print('fase2', dict(c(x['fase2'].split(' (')[0] for x in righe)))
     print('coinvolgimento', dict(c(x['coinvolgimento'] for x in righe)))
     print('materiali', dict(c(x['materiali'] for x in righe)), 'propri', dict(c(x['materiali_propri'] for x in righe)))
+    print('altri enti', dict(c(x['materiali_altri_enti'] for x in righe)))
+    print('io non rischio', dict(c(x['io_non_rischio'] for x in righe)))
+    print('solo altri enti', [x['comune'] for x in righe
+                              if x['materiali_propri'] == 'no' and x['materiali_altri_enti'].startswith('sì')])
     print('formati materiali propri non nessuno', sum(1 for x in righe if x['formati_materiali'] not in ('nessuno', '-')))
     print('formati nel piano non nessuno', sum(1 for x in righe if x['formati_nel_piano'] not in ('nessuno', '-')))
     print('PDF tutti taggati', sum(1 for x in righe if '/' in x['pdf_taggati'] and x['pdf_taggati'].split('/')[0] == x['pdf_taggati'].split('/')[1] != '0'))
