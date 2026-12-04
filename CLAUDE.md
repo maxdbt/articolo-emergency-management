@@ -8,7 +8,7 @@ persone con specifiche necessità* (10 marzo 2025, G.U. n. 68 del 22 marzo 2025)
 **Stato al 04/12/2026:**
 - **Fase 1 chiusa** (109 su 109, QA a 0 errori).
 - **Materiali comunicativi (domanda 3) chiusi**: `pilota/`, fuso in `master` il 01/12.
-- **Fase 2** (misure di inclusione nei piani): censimento CHIUSO il 04/12 (95 su 95, 84 eleggibili), risultati in `fase2/RISULTATI_fase2_v07.md`. Guida: `consegne/sessione_fase2_censimento.md`.
+- **Fase 2** (misure di inclusione nei piani): censimento CHIUSO il 04/12 (97 su 97, 91 eleggibili, con i recuperi manuali), risultati in `fase2/RISULTATI_fase2_v07.md`. Guida: `consegne/sessione_fase2_censimento.md`.
 
 **Da leggere per primi, in quest'ordine:**
 1. **`consegne/PIANO_DI_LAVORO.md`**: che cosa manca per chiudere il paper, con le decisioni

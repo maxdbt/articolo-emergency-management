@@ -1,10 +1,16 @@
 # Fase 2: censimento con il codebook v0.7 (domanda 1)
 
-**Stato al 04/12/2026: censimento CHIUSO.** 95 comuni codificati su 95 con un dossier, 0 difetti di
-schema. Gli eleggibili sono 84; 11 non sono valutabili (tutto `nr`). Risultati in
-`fase2/RISULTATI_fase2_v07.md`, che è GENERATO: si rigenera con `python -I scripts/fase2_risultati_v07.py`.
+**Stato al 04/12/2026, sera: censimento CHIUSO, con i recuperi.** 97 comuni codificati su 97 con un
+dossier, 0 difetti di schema. Gli eleggibili sono **91**; 6 non sono valutabili (tutto `nr`): Bolzano,
+Caltanissetta, Chieti, Lecco, Perugia, Potenza. I recuperi dell'utente del 04/12 e la correzione
+dell'OCR sui file con caratteri corrotti hanno aggiunto o completato 8 comuni: Bologna, Campobasso,
+Carbonia, L'Aquila, Savona, Siena, Venezia, Vibo Valentia. Le loro codifiche precedenti sono in
+`fase2/codifica_v07_superate/`. Risultati in `fase2/RISULTATI_fase2_v07.md`, che è GENERATO: si
+rigenera con `python -I scripts/fase2_risultati_v07.py`. Da riscaricare: Barletta (lo zip era di
+0 byte) e Novara (il testo del piano è troncato).
 
-**Risultati principali** (84 comuni eleggibili; i `nr` sono esclusi dalle somme):
+**Risultati principali.** Le cifre sotto sono del 04/12 mattina, su 84 comuni. Su 91 comuni la
+mediana è 0,33 e il prima/dopo dà 0,44 contro 0,33, con p = 0,073. Vedi RISULTATI (84 comuni eleggibili; i `nr` sono esclusi dalle somme):
 - **Livello basso.** La mediana della media per requisito è 0,35 su una scala 0-3, il massimo è 1,33
   (Ancona). Nessun comune ha un codice 3.
 - **Si nomina, ma senza procedura.** Il codice più frequente è 1: i piani nominano le persone con

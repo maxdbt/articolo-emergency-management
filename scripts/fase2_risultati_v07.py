@@ -72,7 +72,8 @@ def main():
     w = out.append
     w('# Fase 2 alla v0.7: risultati\n')
     w('**GENERATO** da `scripts/fase2_risultati_v07.py`: non si modifica a mano.\n')
-    w(f'Comuni codificati: **{len(rec)}** su 95 con un dossier. Eleggibili: **{len(el)}**; '
+    n_dossier = len(glob.glob(os.path.join('fase2', 'dossier', '*.md')))
+    w(f'Comuni codificati: **{len(rec)}** su {n_dossier} con un dossier (109 capoluoghi). Eleggibili: **{len(el)}**; '
       f'non eleggibili (piano non nel corpus o non leggibile, quindi tutto `nr`): {len(rec) - len(el)} '
       f'({", ".join(sorted(d["comune"] for d in rec if d not in el)) or "nessuno"}).\n')
     if len(rec) < 95:

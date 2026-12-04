@@ -41,7 +41,7 @@ passata metà dei comuni seguirebbe regole diverse dall'altra metà.
 | ~~A3~~ | ~~doppia codifica cieca su circa 20 comuni~~ **tagliata il 27/11** per guadagnare tempo: l'affidabilità del paper poggia sulla doppia codifica cieca della Fase 2 (0,731). Per i materiali si dichiara il codificatore singolo, con le verifiche umane a vista e le tre passate di revisione | 0 | — |
 | A4 | verifica umana della lista «Da vedere a mano» (video LIS, conferenza di Potenza, …) | tempo dell'utente | **utente** |
 
-## B. Fase 2: ✅ censimento CHIUSO il 04/12/2026 (B1, B2, B4, B5 fatti; B3 = 11 non valutabili, recupero facoltativo). Risultati: `fase2/RISULTATI_fase2_v07.md`; guida: `consegne/sessione_fase2_censimento.md`
+## B. Fase 2: ✅ censimento CHIUSO il 04/12/2026 (B1, B2, B4, B5 fatti; B3: recuperi dell'utente del 04/12 fatti, restano 6 non valutabili). Risultati: `fase2/RISULTATI_fase2_v07.md`; guida: `consegne/sessione_fase2_censimento.md`
 
 | | che cosa | costo stimato | chi |
 |---|---|---|---|
