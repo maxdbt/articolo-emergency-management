@@ -234,6 +234,15 @@
 096004;Biella;Biella_2020_ProtezioneCivilePianoIntercomunale.pdf;tipo_sanitaria;malatti\w*\s+(?:cronic|rar|degenerativ)\w*;3;3;97 98 106
 096004;Biella;Biella_2020_ProtezioneCivilePianoIntercomunale.pdf;misure_per_tipo;\bsms\b;1;1;26
 096004;Biella;Biella_2020_ProtezioneCivilePianoIntercomunale.pdf;misure_per_tipo;elettromedical\w*;2;2;102 104
+037006;Bologna;Bologna_2016_01_PianoComunaleProtezioneCivile2016.pdf;disabilita;diversamente abil\w*;6;6;42 49 54 63 83 93
+037006;Bologna;Bologna_2016_01_PianoComunaleProtezioneCivile2016.pdf;fragilita;fragil\w*;19;13;27 42 49 53 54 80 93 108 111 114 136 142 151
+037006;Bologna;Bologna_2016_01_PianoComunaleProtezioneCivile2016.pdf;fragilita;non autosufficien\w*;4;4;49 54 67 72
+037006;Bologna;Bologna_2016_01_PianoComunaleProtezioneCivile2016.pdf;ambigui_da_disambiguare;vulnerabil\w*;24;16;5 10 29 32 33 35 45 53 77 78 100 109 134 136 140 141
+037006;Bologna;Bologna_2016_01_PianoComunaleProtezioneCivile2016.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;63
+037006;Bologna;Bologna_2016_01_PianoComunaleProtezioneCivile2016.pdf;altri_gruppi;anzian\w*;14;12;32 42 49 54 63 76 77 78 83 93 140 141
+037006;Bologna;Bologna_2016_01_PianoComunaleProtezioneCivile2016.pdf;tipo_intellettiva;(?:disabilit|disturb|deficit|menomazion)\w*\s+(?:intellettiv|psichic|cognitiv|mental)\w*;1;1;54
+037006;Bologna;Bologna_2016_01_PianoComunaleProtezioneCivile2016.pdf;tipo_sanitaria;malatti\w*\s+(?:cronic|rar|degenerativ)\w*;1;1;78
+037006;Bologna;Bologna_2016_01_PianoComunaleProtezioneCivile2016.pdf;misure_per_tipo;elettromedical\w*;1;1;75
 037006;Bologna;Bologna_2016_01_PianoStralcioIdraulicoPianoDiProtezioneC.pdf;fragilita;fragil\w*;5;2;41 44
 037006;Bologna;Bologna_2016_01_PianoStralcioIdraulicoPianoDiProtezioneC.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;18
 037006;Bologna;Bologna_2016_01_PianoStralcioIdraulicoPianoDiProtezioneC.pdf;ambigui_da_disambiguare;accessibil\w*;4;4;33 42 43 45
@@ -334,7 +343,26 @@
 085004;Caltanissetta;Caltanissetta_2022_01_D52EcorecuperiProcedureOperativePEErifiutiDEF.pdf;fragilita;non autosufficien\w*;2;1;23
 085004;Caltanissetta;Caltanissetta_2022_01_D52EcorecuperiProcedureOperativePEErifiutiDEF.pdf;altri_gruppi;anzian\w*;1;1;23
 085004;Caltanissetta;Caltanissetta_2022_01_D52EcorecuperiProcedureOperativePEErifiutiDEF.pdf;tipo_motoria;allettat\w*;1;1;23
+070006;Campobasso;Campobasso_2026_01_PIANOCOMUNALEDIPROTEZIONECIVILECOMUNEDICAMPOBA.pdf;disabilita;disabil\w*;9;6;70 98 105 117 172 209
+070006;Campobasso;Campobasso_2026_01_PIANOCOMUNALEDIPROTEZIONECIVILECOMUNEDICAMPOBA.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);1;1;91
+070006;Campobasso;Campobasso_2026_01_PIANOCOMUNALEDIPROTEZIONECIVILECOMUNEDICAMPOBA.pdf;fragilita;fragil\w*;4;4;11 15 145 154
+070006;Campobasso;Campobasso_2026_01_PIANOCOMUNALEDIPROTEZIONECIVILECOMUNEDICAMPOBA.pdf;ambigui_da_disambiguare;vulnerabil\w*;34;23;9 11 18 72 73 74 75 76 77 78 79 109 135 137 144 145 147 177 196 197 208 210 211
+070006;Campobasso;Campobasso_2026_01_PIANOCOMUNALEDIPROTEZIONECIVILECOMUNEDICAMPOBA.pdf;ambigui_da_disambiguare;accessibil\w*;3;3;152 179 203
+070006;Campobasso;Campobasso_2026_01_PIANOCOMUNALEDIPROTEZIONECIVILECOMUNEDICAMPOBA.pdf;altri_gruppi;anzian\w*;6;6;90 105 148 172 175 185
+070006;Campobasso;Campobasso_2026_01_PIANOCOMUNALEDIPROTEZIONECIVILECOMUNEDICAMPOBA.pdf;tipo_motoria;allettat\w*;3;2;185 201
+070006;Campobasso;Campobasso_2026_01_PIANOCOMUNALEDIPROTEZIONECIVILECOMUNEDICAMPOBA.pdf;tipo_uditiva;sord\w*;2;1;110
+070006;Campobasso;Campobasso_2026_01_PIANOCOMUNALEDIPROTEZIONECIVILECOMUNEDICAMPOBA.pdf;tipo_visiva;ipovedent\w*;1;1;70
+070006;Campobasso;Campobasso_2026_01_PIANOCOMUNALEDIPROTEZIONECIVILECOMUNEDICAMPOBA.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;4;2;128 129
+111009;Carbonia;Carbonia_2020_01_ALLEGATO1InquadramentoTerritorialeGeneralePdf.pdf;disabilita;disabil\w*;40;17;10 11 12 13 14 15 16 17 18 19 22 23 24 25 26 27 28
+111009;Carbonia;Carbonia_2020_01_ALLEGATO1InquadramentoTerritorialeGeneralePdf.pdf;fragilita;non autosufficien\w*;1;1;44
+111009;Carbonia;Carbonia_2020_01_ALLEGATO1InquadramentoTerritorialeGeneralePdf.pdf;misure_per_tipo;\bsms\b;2;2;21 45
 111009;Carbonia;Carbonia_2020_01_PianoDiProtezioneCivileCarbonia.pdf;ambigui_da_disambiguare;vulnerabil\w*;4;1;3
+111009;Carbonia;Carbonia_2020_02_Allegato2.pdf;disabilita;disabil\w*;28;20;27 34 35 36 37 43 45 46 49 53 62 67 68 71 73 79 84 86 90 94
+111009;Carbonia;Carbonia_2020_02_Allegato2.pdf;fragilita;non autosufficien\w*;12;7;37 46 49 53 86 90 94
+111009;Carbonia;Carbonia_2020_02_Allegato2.pdf;ambigui_da_disambiguare;vulnerabil\w*;19;9;24 27 28 31 32 64 69 76 77
+111009;Carbonia;Carbonia_2020_02_Allegato2.pdf;ambigui_da_disambiguare;accessibil\w*;4;4;48 52 89 93
+111009;Carbonia;Carbonia_2020_02_Allegato2.pdf;altri_gruppi;anzian\w*;4;4;43 45 84 86
+111009;Carbonia;Carbonia_2020_02_Allegato2.pdf;misure_per_tipo;\bsms\b;1;1;38
 111009;Carbonia;Carbonia_2020_02_Allegato3CensimentoRisorseEContatti.pdf;disabilita;disabil\w*;1;1;32
 111009;Carbonia;Carbonia_2020_02_Allegato3CensimentoRisorseEContatti.pdf;misure_per_tipo;trasport\w*\s+(?:special\w*|dedicat\w*|attrezzat\w*);1;1;28
 061022;Caserta;Caserta_2015_01_PianoDiEmergenzaComunalePdf20097Kb.pdf;fragilita;fragil\w*;1;1;1
@@ -803,6 +831,19 @@
 094023;Isernia;Isernia_s.d._03_PianoDiProtezioneCivileModelloDiInterven.pdf;ambigui_da_disambiguare;vulnerabil\w*;6;5;4 8 22 33 49
 094023;Isernia;Isernia_s.d._03_PianoDiProtezioneCivileModelloDiInterven.pdf;altri_gruppi;anzian\w*;2;2;34 35
 094023;Isernia;Isernia_s.d._04_ProcedurePerLAttivazioneDelSistemaDiProt.pdf;ambigui_da_disambiguare;vulnerabil\w*;7;4;7 9 32 37
+066049;L'Aquila;L'Aquila_2021_01_PianoDiEmergenzaComunaleDiProtezioneCivileRel2.pdf;disabilita;disabil\w*;3;3;91 97 138
+066049;L'Aquila;L'Aquila_2021_01_PianoDiEmergenzaComunaleDiProtezioneCivileRel2.pdf;disabilita;invalid(?:[oiae]\b|it[àa]\w*);1;1;109
+066049;L'Aquila;L'Aquila_2021_01_PianoDiEmergenzaComunaleDiProtezioneCivileRel2.pdf;fragilita;fragil\w*;24;20;4 18 23 36 37 48 56 59 61 64 74 81 90 91 93 97 98 138 157 165
+066049;L'Aquila;L'Aquila_2021_01_PianoDiEmergenzaComunaleDiProtezioneCivileRel2.pdf;fragilita;non autosufficien\w*;3;3;114 149 155
+066049;L'Aquila;L'Aquila_2021_01_PianoDiEmergenzaComunaleDiProtezioneCivileRel2.pdf;ambigui_da_disambiguare;vulnerabil\w*;8;7;76 79 80 95 157 163 164
+066049;L'Aquila;L'Aquila_2021_01_PianoDiEmergenzaComunaleDiProtezioneCivileRel2.pdf;ambigui_da_disambiguare;accessibil\w*;9;7;54 76 89 127 138 140 153
+066049;L'Aquila;L'Aquila_2021_01_PianoDiEmergenzaComunaleDiProtezioneCivileRel2.pdf;altri_gruppi;anzian\w*;4;4;8 109 138 158
+066049;L'Aquila;L'Aquila_2021_01_PianoDiEmergenzaComunaleDiProtezioneCivileRel2.pdf;altri_gruppi;stranier\w*;6;6;48 74 86 118 155 170
+066049;L'Aquila;L'Aquila_2021_01_PianoDiEmergenzaComunaleDiProtezioneCivileRel2.pdf;procedure;evacuazion\w* preventiv\w*;1;1;138
+066049;L'Aquila;L'Aquila_2021_01_PianoDiEmergenzaComunaleDiProtezioneCivileRel2.pdf;tipo_sanitaria;ossigeno[\s-]?terapi\w*;1;1;158
+066049;L'Aquila;L'Aquila_2021_01_PianoDiEmergenzaComunaleDiProtezioneCivileRel2.pdf;misure_per_tipo;\bsms\b;12;8;22 55 58 101 113 122 135 160
+066049;L'Aquila;L'Aquila_2021_01_PianoDiEmergenzaComunaleDiProtezioneCivileRel2.pdf;misure_per_tipo;elettromedical\w*;3;3;91 97 158
+066049;L'Aquila;L'Aquila_2021_01_PianoDiEmergenzaComunaleDiProtezioneCivileRel2.pdf;misure_per_tipo;(?:farmac|terapi|medicinal)\w*\s+salvavita;1;1;149
 011015;La Spezia;La-Spezia_2026_01_PianoDiProtezioneCivileComunale.pdf;disabilita;disabil\w*;57;35;17 20 43 44 45 46 47 48 167 216 218 219 221 334 347 358 388 442 471 480 487 531 538 554 555
 011015;La Spezia;La-Spezia_2026_01_PianoDiProtezioneCivileComunale.pdf;fragilita;fragil\w*;87;61;3 8 14 17 21 25 31 42 43 44 45 46 47 48 62 88 217 218 219 221 222 234 235 261 263
 011015;La Spezia;La-Spezia_2026_01_PianoDiProtezioneCivileComunale.pdf;fragilita;non autosufficien\w*;6;6;45 315 316 379 398 506
@@ -1204,6 +1245,7 @@
 003106;Novara;Novara_2025_05_03LineeguidaPC2024.pdf;ambigui_da_disambiguare;vulnerabil\w*;2;2;11 21
 003106;Novara;Novara_2025_05_03LineeguidaPC2024.pdf;ambigui_da_disambiguare;accessibil\w*;3;2;27 28
 003106;Novara;Novara_2025_07_1B1COC.pdf;ambigui_da_disambiguare;accessibil\w*;3;3;3 13 14
+003106;Novara;Novara_2025_08_2025VerbConvComm02072025.pdf;altri_gruppi;stranier\w*;1;1;9
 003106;Novara;Novara_2025_09_Dlc0004324072025.pdf;ambigui_da_disambiguare;vulnerabil\w*;2;2;6 10
 003106;Novara;Novara_2025_09_Dlc0004324072025.pdf;altri_gruppi;stranier\w*;10;3;3 4 8
 091051;Nuoro;Nuoro_2024_02_NUOROGHIACCIOENEVE2020V1r2.pdf;disabilita;disabil\w*;1;1;8
@@ -1624,9 +1666,36 @@
 090064;Sassari;Sassari_2020_06_PianificazioneDelSistemaDiInformazioneEC.pdf;altri_gruppi;anzian\w*;2;1;7
 090064;Sassari;Sassari_2020_06_PianificazioneDelSistemaDiInformazioneEC.pdf;altri_gruppi;stranier\w*;1;1;7
 090064;Sassari;Sassari_2020_06_PianificazioneDelSistemaDiInformazioneEC.pdf;misure_per_tipo;\bsms\b;2;2;7 8
+009056;Savona;Savona_2020_02_PartePrimaNoteGeneraliEScenariDiRischio.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;22
+009056;Savona;Savona_2020_03_PartePrimaProcedureERegolamentiOperativi.pdf;disabilita;disabil\w*;3;3;65 72 112
+009056;Savona;Savona_2020_03_PartePrimaProcedureERegolamentiOperativi.pdf;fragilita;fragil\w*;2;2;36 38
+009056;Savona;Savona_2020_03_PartePrimaProcedureERegolamentiOperativi.pdf;fragilita;non autosufficien\w*;5;4;43 62 73 112
+009056;Savona;Savona_2020_03_PartePrimaProcedureERegolamentiOperativi.pdf;ambigui_da_disambiguare;vulnerabil\w*;12;9;12 13 16 28 62 64 78 79 80
+009056;Savona;Savona_2020_03_PartePrimaProcedureERegolamentiOperativi.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;93
+009056;Savona;Savona_2020_03_PartePrimaProcedureERegolamentiOperativi.pdf;altri_gruppi;anzian\w*;7;5;43 62 65 72 73
+009056;Savona;Savona_2020_03_PartePrimaProcedureERegolamentiOperativi.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:luminos|visiv)\w*;1;1;82
+009056;Savona;Savona_2020_03_PartePrimaProcedureERegolamentiOperativi.pdf;misure_per_tipo;trasport\w*\s+(?:special\w*|dedicat\w*|attrezzat\w*);1;1;90
+009056;Savona;Savona_2020_04_PianoComunaleDiProtezioneCivile.pdf;disabilita;disabil\w*;3;3;65 72 112
+009056;Savona;Savona_2020_04_PianoComunaleDiProtezioneCivile.pdf;fragilita;fragil\w*;2;2;36 38
+009056;Savona;Savona_2020_04_PianoComunaleDiProtezioneCivile.pdf;fragilita;non autosufficien\w*;5;4;43 62 73 112
+009056;Savona;Savona_2020_04_PianoComunaleDiProtezioneCivile.pdf;ambigui_da_disambiguare;vulnerabil\w*;12;9;12 13 16 28 62 64 78 79 80
+009056;Savona;Savona_2020_04_PianoComunaleDiProtezioneCivile.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;93
+009056;Savona;Savona_2020_04_PianoComunaleDiProtezioneCivile.pdf;altri_gruppi;anzian\w*;7;5;43 62 65 72 73
+009056;Savona;Savona_2020_04_PianoComunaleDiProtezioneCivile.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:luminos|visiv)\w*;1;1;82
+009056;Savona;Savona_2020_04_PianoComunaleDiProtezioneCivile.pdf;misure_per_tipo;trasport\w*\s+(?:special\w*|dedicat\w*|attrezzat\w*);1;1;90
 052032;Siena;Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSienaP.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;11
 052032;Siena;Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSienaP.pdf;ambigui_da_disambiguare;accessibil\w*;1;1;24
 052032;Siena;Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSienaP.pdf;altri_gruppi;anzian\w*;1;1;6
+052032;Siena;Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf;disabilita;disabil\w*;4;4;27 35 41 49
+052032;Siena;Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf;fragilita;fragil\w*;2;2;5 6
+052032;Siena;Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf;ambigui_da_disambiguare;vulnerabil\w*;6;5;12 27 35 41 49
+052032;Siena;Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf;altri_gruppi;anzian\w*;3;3;28 42 50
+052032;Siena;Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf;procedure;evacuazion\w* preventiv\w*;1;1;20
+052032;Siena;Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf;tipo_motoria;(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+motor\w*;4;4;27 35 41 49
+052032;Siena;Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf;misure_per_tipo;\bsms\b;5;5;9 26 34 40 48
+052032;Siena;Siena_2018_07_ALL13ProgrammiInformazionePopolazione.pdf;disabilita;disabil\w*;1;1;5
+052032;Siena;Siena_2018_07_ALL13ProgrammiInformazionePopolazione.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;5
+052032;Siena;Siena_2018_07_ALL13ProgrammiInformazionePopolazione.pdf;altri_gruppi;anzian\w*;1;1;5
 089017;Siracusa;Siracusa_2022_01_RE01RELAZIONEGENERALE1.pdf;fragilita;fragil\w*;1;1;8
 089017;Siracusa;Siracusa_2022_01_RE01RELAZIONEGENERALE1.pdf;ambigui_da_disambiguare;vulnerabil\w*;14;8;4 5 6 7 9 11 15 26
 089017;Siracusa;Siracusa_2022_01_RE01RELAZIONEGENERALE1.pdf;procedure;evacuazion\w* preventiv\w*;1;1;4
@@ -1858,6 +1927,16 @@
 012133;Varese;Varese_2023_02_RelazioneGeneralePdfPiano202249MB.pdf;misure_per_tipo;\bsms\b;1;1;30
 012133;Varese;Varese_2023_02_RelazioneGeneralePdfPiano202249MB.pdf;misure_per_tipo;can[ei]\s+guida;1;1;183
 012133;Varese;Varese_2023_02_RelazioneGeneralePdfPiano202249MB.pdf;misure_per_tipo;elettromedical\w*;2;2;93 142
+027042;Venezia;Venezia_2026_01_362026Piano2025.pdf;disabilita;disabil\w*;5;3;28 30 40
+027042;Venezia;Venezia_2026_01_362026Piano2025.pdf;fragilita;fragil\w*;10;6;5 29 30 40 41 57
+027042;Venezia;Venezia_2026_01_362026Piano2025.pdf;fragilita;non autosufficien\w*;1;1;57
+027042;Venezia;Venezia_2026_01_362026Piano2025.pdf;ambigui_da_disambiguare;vulnerabil\w*;23;9;26 28 29 53 54 68 78 83 92
+027042;Venezia;Venezia_2026_01_362026Piano2025.pdf;ambigui_da_disambiguare;accessibil\w*;6;5;30 43 48 78 82
+027042;Venezia;Venezia_2026_01_362026Piano2025.pdf;altri_gruppi;anzian\w*;17;5;28 29 30 40 57
+027042;Venezia;Venezia_2026_01_362026Piano2025.pdf;altri_gruppi;stranier\w*;8;2;27 29
+027042;Venezia;Venezia_2026_01_362026Piano2025.pdf;misure_per_tipo;\bsms\b;3;3;49 66 68
+027042;Venezia;Venezia_2026_01_362026Piano2025.pdf;misure_per_tipo;(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*;2;2;45 68
+027042;Venezia;Venezia_2026_01_362026Piano2025.pdf;misure_per_tipo;telesoccorso;1;1;57
 027042;Venezia;Venezia_2026_03_Allegato2QuadroDemografico.pdf;altri_gruppi;anzian\w*;4;3;25 27 28
 027042;Venezia;Venezia_2026_03_Allegato2QuadroDemografico.pdf;altri_gruppi;stranier\w*;6;4;4 5 6 24
 027042;Venezia;Venezia_2026_05_Allegato4PEEPortoMarghera.pdf;ambigui_da_disambiguare;vulnerabil\w*;15;14;3 7 18 42 60 73 74 77 82 87 93 98 103 111
@@ -1914,6 +1993,10 @@
 023091;Verona;Verona_2025_02_Parte3RisorseEdElenchiProcedure.pdf;misure_per_tipo;elettromedical\w*;20;18;9 62 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82
 023091;Verona;Verona_2025_02_Parte3RisorseEdElenchiProcedure.pdf;misure_per_tipo;(?:farmac|terapi|medicinal)\w*\s+salvavita;1;1;101
 102047;Vibo Valentia;Vibo-Valentia_2023_01_ELENCOTAVOLE.pdf;ambigui_da_disambiguare;vulnerabil\w*;1;1;2
+102047;Vibo Valentia;Vibo-Valentia_2023_01_RelazioneGeneralePianoEmergenzaComunale.pdf;fragilita;fragil\w*;2;1;3
+102047;Vibo Valentia;Vibo-Valentia_2023_01_RelazioneGeneralePianoEmergenzaComunale.pdf;fragilita;non autosufficien\w*;1;1;53
+102047;Vibo Valentia;Vibo-Valentia_2023_01_RelazioneGeneralePianoEmergenzaComunale.pdf;ambigui_da_disambiguare;vulnerabil\w*;7;5;3 40 41 43 51
+102047;Vibo Valentia;Vibo-Valentia_2023_01_RelazioneGeneralePianoEmergenzaComunale.pdf;altri_gruppi;anzian\w*;1;1;41
 024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;disabilita;disabil\w*;5;5;9 27 35 59 67
 024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;fragilita;fragil\w*;13;6;2 26 28 29 30 67
 024116;Vicenza;Vicenza_2026_01_PCPCPARTE2RISORSELOCALIPROCEDUREDIINTERV.pdf;fragilita;non autosufficien\w*;16;10;4 26 27 28 29 45 47 59 67 70

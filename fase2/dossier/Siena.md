@@ -1,7 +1,7 @@
 # Dossier di evidenze - Fase 2
 ## Siena
 
-Pagine con testo in cache: **28**, su 2 file.
+Pagine con testo in cache: **107**, su 8 file.
 
 > ⚠️ **Come si legge.** Ogni passo e' citato ALLA LETTERA con il suo
 > numero di pagina: la citazione del codebook si copia da qui, non si
@@ -19,16 +19,20 @@ Pagine con testo in cache: **28**, su 2 file.
 ### `pop_disabilita`
 *8.2 - dove il piano nomina le persone, in qualunque forma*
 
-riscontri: **4** su 4 pagine distinte - termini: minor* (2), anzian* (1), vulnerabil* (1)
+riscontri: **26** su 18 pagine distinte - termini: minor* (7), vulnerabil* (7), anzian* (5), disabil* (5), fragil* (2)
 
-- **p. 6** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *anzian**
-  > maschi n. 1156 femmine n. 1124 Popolazione non maggiorenne n. 7480 maschi n. 3857 femmine n. 3623 Popolazione ultrasessantenne n. 18394 maschi n. 7640 femmine n. 10754 INDICE DI VECCHIAIA Indica quante persone anziane vivono ogni 100 giovani 244,19 Numero medio dei componenti nucleo familiare 2,06 A.2. ENTI PREPOSTI AL MONITORAGGIO A.2.1. INGV Negli ultimi 20 anni il territorio nazionale è stato colpito da 5 terr
-- **p. 11** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *vulnerabil**
-  > omune abitazione. Il terremoto del 1798 rappresenta un caso emblematico di quello che può accadere quando una pericolosità sismica medio-bassa, come quella dell’area senese, si combina con un alto valore di beni esposti, sovente anche molto vulnerabili (Fonte: Blog INGVterremoti). Tracce e memorie del terremoto del 26 maggio 1798 nel centro storico di Siena sono disponibili sul sito web “lapicidata” al link: htt
-- **p. 10** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *minor**
-  > PIANO DI PROTEZIONE CIVILE COMUNALE A – PARTE GENERALE PAGINA 10 DI 27 (che possono quindi dar luogo a fenomeni franosi e alluvionali), dei livelli idrometrici dei corsi d’acqua della rete idrografica minore e di smaltimento delle acque piovane con conseguenti fenomeni di esondazione e allagamenti;  il rischio idrogeologico con temporali forti prevede analoghi effetti a quelli del punto preceden
-- **p. 9** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *minor**
-  > ORTI Secondo quanto riportato nell'Allegato 1 della DGRT n. 395/2015, i rischi idrogeologico e idraulico sono caratterizzati, in linea con le direttive nazionali, come segue:  il rischio idrogeologico, anche esplicitato come idrogeologico-idraulico reticolo minore, corrisponde agli effetti indotti sul territorio dal superamento delle soglie pluviometriche critiche lungo i versanti
+- **p. 5** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *fragil**
+  > e coinvolgimento delle aree urbane depresse. Caduta massi. Anche in assenza di precipitazioni, si possono verificare occasionali fenomeni franosi anche rapidi legati a condizioni idrogeologiche particolarmente fragili, per effetto della saturazione dei suoli. Lo scenario è caratterizzato da elevata incertezza previsionale. Si può verificare quanto previsto per lo scenario idrogeologico, ma con fenomeni caratterizzati
+- **p. 5** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *minor**
+  > ciali e colate rapide di detriti o di fango in bacini di dimensioni limitate; ruscellamenti superficiali con possibili fenomeni di trasporto di materiale; innalzamento dei livelli idrometrici dei corsi d'acqua minori, con inondazioni delle aree limitrofe, anche per effetto di criticità locali (tombature, restringimenti, occlusioni delle luci dei ponti, ecc); scorrimento superficiale delle acque nelle strade e possibi
+- **p. 6** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *fragil**
+  > nza di precipitazioni, si possono di detriti o in zone depresse in verificare significativi fenomeni franosi anche prossimità del reticolo rapidi legati a condizioni idrogeologiche idrografico; particolarmente fragili, per effetto della - danni alle opere di saturazione dei suoli. contenimento, regimazione e Lo scenario è caratterizzato da elevata attraversamento dei corsi incertezza previsionale. d'acqua; Si può ver
+- **p. 6** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *minor**
+  > ate con trasporto di materiale, possibili voragini da deflussi idrici; per fenomeni di erosione; - danni e allagamenti a singoli innalzamento dei livelli idrometrici dei corsi edifici o centri abitati, d'acqua minori, con fenomeni di inondazione infrastrutture, edifici e attività delle aree limitrofe, anche per effetto di agricole, cantieri, insediamenti criticità locali (tombature, restringimenti, civili e industria
+- **p. 12** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *vulnerabil**
+  > l Responsabile della Protezione Civile e al Sindaco o al suo vice del contenuto del Bollettino; attiva la fase di vigilanza con la struttura tecnica comunale; verifica la sussistenza di eventuali condizioni di vulnerabilità locali (strutture temporanee instabili, piante indebolite) e di esposizione (attività all'aperto con presenza di persone in zone potenzialmente a rischio). Se le condizioni meteo registrano un peg
+- **p. 5** (`Siena_2018_07_ALL13ProgrammiInformazionePopolazione.`) - *anzian**
+  > beni: rischi la vita. Non uscire assolutamente per mettere al sicuro l'automobile. Se ti trovi in un locale seminterrato o al piano terra, sali ai piani superiori. Evita l'ascensore: si può bloccare. Aiuta gli anziani e le persone con disabilità che si trovano nell'edificio. Chiudi il gas e disattiva l'impianto elettrico solo se non comporta un rischio per la tua incolumità. Non bere acqua dal rubinetto: potrebbe ess
 
 ---
 
@@ -37,26 +41,32 @@ riscontri: **4** su 4 pagine distinte - termini: minor* (2), anzian* (1), vulner
 ### `req_coordinamento`
 *2.1.2 - coordinamento locale costituito dal Sindaco*
 
-riscontri: **21** su 12 pagine distinte - termini: c.o.c (10), centro operativo comunale (8), funzione di supporto (3)
+riscontri: **39** su 26 pagine distinte - termini: c.o.c (22), centro operativo comunale (11), funzione di supporto (3), coc (3)
 
 - **p. 26** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *c.o.c*
   > PIANO DI PROTEZIONE CIVILE COMUNALE GLOSSARIO PAGINA 26 DI 27 GLOSSARIO Ce.Si.: Centro Situazioni CFC: Centro Funzionale Centrale CFR: Centro Funzionale Regionale C.O.C.: Centro Operativo Comunale DGRT: Delibera di Giunta della Regione Toscana D. L.: Decreto Legge D. Lgs.: Decreto Legislativo DPCM: Decreto del Presidente del Consiglio dei Ministri INGV: Istituto Nazionale di Geofisica e Vulcanologia L.: Legge L. Cost
 - **p. 26** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *centro operativo comunale*
   > PIANO DI PROTEZIONE CIVILE COMUNALE GLOSSARIO PAGINA 26 DI 27 GLOSSARIO Ce.Si.: Centro Situazioni CFC: Centro Funzionale Centrale CFR: Centro Funzionale Regionale C.O.C.: Centro Operativo Comunale DGRT: Delibera di Giunta della Regione Toscana D. L.: Decreto Legge D. Lgs.: Decreto Legislativo DPCM: Decreto del Presidente del Consiglio dei Ministri INGV: Istituto Nazionale di Geofisica e Vulcanologia L.: Legge L. Cost
-- **p. 18** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *funzione di supporto*
-  > l personale che ne fanno parte attraverso la struttura tecnica comunale; o coordinare l'attività di verifica della pianificazione; o gestire i rapporti con le Organizzazioni di Volontariato della Protezione Civile avvalendosi della competente Funzione di supporto; o promuovere le attività addestrative; o supportare il Sindaco per le attività relative all’informazione alla popolazione;  in emergenza: o coordinare i
-- **p. 1** (`Siena_2018_02_ComposizionePiano.pdf`) - *c.o.c*
-  > - Aree di Emergenza Allegato 4 - Reperibilità Allegato 5 - Normative Allegato 6 - Elenco Componenti e Strutture Operative Allegato 7 - Scheda Centro Situazioni (Ce.Si.) Allegato 8 - Centro Operativo Comunale (C.O.C.) Allegato 9 - Elenco del Personale dell’Amministrazione Comunale Allegato 10 - Piano Neve Allegato 11 - Piani della Prefettura di Siena Allegato 12 - Attività addestrative Allegato 13 - Programmi per l
-- **p. 1** (`Siena_2018_02_ComposizionePiano.pdf`) - *centro operativo comunale*
-  > 2 - Cartografia Allegato 3 - Aree di Emergenza Allegato 4 - Reperibilità Allegato 5 - Normative Allegato 6 - Elenco Componenti e Strutture Operative Allegato 7 - Scheda Centro Situazioni (Ce.Si.) Allegato 8 - Centro Operativo Comunale (C.O.C.) Allegato 9 - Elenco del Personale dell’Amministrazione Comunale Allegato 10 - Piano Neve Allegato 11 - Piani della Prefettura di Siena Allegato 12 - Attività addestrative Al
-- **p. 20** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *centro operativo comunale*
-  > resso il Comando di Polizia Municipale. L’Unità di Crisi Comunale ha il compito di dare disposizioni all’interno della struttura comunale e mantenere contatti con i livelli sovracomunali per il supporto sussidiario. C.4. – IL CENTRO OPERATIVO COMUNALE Il Centro Operativo Comunale (C.O.C.) ha sede, in ordinario, presso il Comando di Polizia Municipale, mentre, in caso di inagibilità della struttura, si riunirà nel
+- **p. 10** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *c.o.c*
+  > ento negativi rilevati dai Presidi, il Res onsabile della Protezione Civile, sentito il Sindaco, attiva le procedure della ASE Dl ALLARM di seguito dettagliate e avvia la fase di sorveglianza continua resso il C.O.C. con i Res onsabili di Funzione. Questa fase scatta con la motivata convinzione che l'evento possa verificarsi. Si attiva quando la situazione meteo rimane avversa e non sono previsti miglioramenti a brev
+- **p. 12** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *c.o.c*
+  > o delle attrezzature necessarie; garantisce il contatto con la Prefettura-UTG di Siena e la Provincia di Siena. II Sindaco o suo delegato, sentito il Responsabile della Protezione Civile: valuta se attivare il C.O.C. con le Funzioni di Supporto attivate a ragion veduta; attiva l'informazione alla popolazione circa la situazione prevista o in atto, le misure di auto-protezione, i canali ufficiali di informazione per g
+- **p. 16** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *c.o.c*
+  > so di danni alla struttura, presso la sede secondaria individuata nella scuola secondaria di I grado "P.A. Mattioli", Via D. di Boninsegna, 76. Tutti i Responsabili delle Funzioni di Supporto che compongono il C.O.C. dovranno recarsi senza attendere convocazioni presso la sede del C.O.C.. II Sindaco o suo delegato, avvalendosi del supporto del C.O.C., prenderà i seguenti provvedimenti: 1. 2. 3. 4. 5. 6. 7. 8. 9. Assu
+- **p. 22** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *c.o.c*
+  > ione e di concerto con il Sindaco, pone in essere tutte le azioni necessarie ad espletare quanto necessario ed in particolare garantisce il massimo impegno del Comune. II Sindaco convoca l'Unità di Crisi ed il C.O.C. tramite il Responsabile della Protezione Civile con l'attivazione, a ragion veduta, delle necessarie Funzioni di Supporto per lo svolgimento dei seguenti compiti: a. Informazione dettagliata e continua v
 
 ### `req_reti_supporto`
 *2.1.3 - reti di supporto e ambiti di prossimita*
 
-riscontri: **1** su 1 pagine distinte - termini: prossimita (1)
+riscontri: **4** su 4 pagine distinte - termini: prossimita (4)
 
+- **p. 5** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *prossimita*
+  > attività agricole, cantieri, insediamenti civili e industriali interessati da frane, colate rapide o dallo scorrimento superficiale delle acque; - temporanee interruzioni della rete stradale e/o ferroviaria in prossimità di impluvi, canali, zone depresse (sottopassi, tunnel, avvallamenti stradali, ecc.) e a valle di porzioni di versante interessate da fenomeni franosi; - limitati danni alle opere idrauliche e di dife
+- **p. 6** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *prossimita*
+  > ringimenti, civili e industriali interessati da occlusioni delle luci dei ponti, etc.). frane o da colate rapide; - interruzioni della rete stradale Caduta massi in più punti del territorio. e/o ferroviaria in prossimità di impluvi e a valle di frane e colate Anche in assenza di precipitazioni, si possono di detriti o in zone depresse in verificare significativi fenomeni franosi anche prossimità del reticolo rapidi l
+- **p. 19** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *prossimita*
+  > ree naturali è molto stretta, luoghi geografici dove il sistema urbano e quello rurale si incontrano ed interagiscono, così da considerarsi a rischio di incendio. Tale tipo di incendio può avere origine sia in prossimità dell'insediamento (ad es. dovuto a residui vegetali o all'accensione di fuochi durante attività ricreative in parchi urbani e/o periurbani) sia come derivazione da un incendio boschivo. In generale è
 - **p. 12** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *prossimita*
   > averso il montaggio e l’installazione di tende, cucine da campo, moduli bagno e docce con le necessarie forniture dei servizi essenziali. Nelle prime 72 ore dell’emergenza, tali aree saranno utilizzate come aree di attesa per la popolazione;  Aree di ammassamento: sono aree, poste in prossimità di grandi viabilità, in cui trovano sistemazione i soccorritori e le risorse quali tende, gruppi elettr
 
@@ -75,56 +85,84 @@ riscontri: **3** su 3 pagine distinte - termini: banca dati (2), schedatura (1)
 ### `req_censimento_risorse`
 *2.3 - ricognizione delle risorse: strutture sociosanitarie, alloggi senza barriere, mezzi accessibili*
 
-**nessun riscontro lessicale** su 24 termini cercati.
+riscontri: **2** su 2 pagine distinte - termini: campeggi (2)
+
+- **p. 3** (`Siena_2018_08_ALL15SchedeSegnalazioneDelComune.pdf`) - *campeggi*
+  > di interesse pubblico danneggiati (indicare tipologia, gravità de/ danno, situazioni di evacuazione/inagibi/ità): [2 Edifici privati: evacuazione/inagibilità (indicare strutture evacuate/inagibi/i: abitazioni, campeggi, ecc., numero e attuale sistemazione alternativa): [2 Edifici privati: altri gravi danneggiamenti [2 Servizi essenziali interrotti (acqua, energia elettrica, gas, telefonia fissa): n Opere idrauliche/o
+- **p. 4** (`Siena_2018_08_ALL15SchedeSegnalazioneDelComune.pdf`) - *campeggi*
+  > e pubbliche/di interesse pubblico (indicare tipologia, gravità de/ danno, situazioni di evacuazione/inagibi/ità): [2 Edifici privati: evacuazione/inagibilità (indicare strutture evacuate/inagibi/i: abitazioni, campeggi, ecc., numero e attuale sistemazione alternativa): CRITICITA' RESIDUE ATTIVITA' Dl SUPERAMENTO IN ESSERE Descrivere intervento in corso e tempi di conclusione ATTIVITA' Dl SUPERAMENTO DA AVVIARE Descri
 
 ### `req_informazione_sul_piano`
 *2.4 - diffusione del Piano e accessibilita della sua pubblicazione*
 
-riscontri: **5** su 5 pagine distinte - termini: scuole (3), sito istituzionale (1), sito web (1)
+riscontri: **31** su 22 pagine distinte - termini: scuole (14), app (8), sito web (5), segnaletica (3), sito istituzionale (1)
 
-- **p. 11** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *sito web*
-  > ssa, come quella dell’area senese, si combina con un alto valore di beni esposti, sovente anche molto vulnerabili (Fonte: Blog INGVterremoti). Tracce e memorie del terremoto del 26 maggio 1798 nel centro storico di Siena sono disponibili sul sito web “lapicidata” al link: https://lapicidata.wordpress.com/2016/05/26/speciale-26-maggio-1798/. - RISCHIO TEMPESTE DI VENTO Comprende fenomeni generalmente associati a d
-- **p. 8** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *sito istituzionale*
-  > istema di Protezione Civile Comunale di Siena organizzerà specifiche azioni (vedi “Parte C - Modello d’intervento”) e provvederà, tramite lo Staff del Sindaco, a dare comunicazione ai mass media e alla pubblicazione dell’avviso stesso sul sito istituzionale del Comune di Siena. In base all’elaborato A dell’Allegato 1 alla DGRT n. 395/2015, il Comune di Siena ricade nella zona di allerta O1 (Ombrone Gr-Alto).
-- **p. 23** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *scuole*
-  > sanitarie, la Società della Salute Senese, Azienda Ospedaliera Senese, il 118, il Volontariato Sanitario, relativamente alla gestione dei servizi socio-sanitari; 2 - Mantiene un costante collegamento con i Dirigenti Scolastici delle scuole pubbliche e private, di ogni ordine e grado, presenti all’interno del territorio comunale; 3 - Provvede ad eseguire ed aggiornare l’inventario degli immobili comunali; 4
-- **p. 12** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *scuole*
-  > i servizi essenziali (luce, acqua, fognature, ecc.) in cui la popolazione risiederà per brevi, medi e lunghi periodi. Le aree di ricovero per la popolazione si distinguono in “strutture esistenti”, cioè strutture pubbliche e/o private (alberghi, centri sportivi, scuole, ecc.) in cui la permanenza è temporanea e finalizzata al rientro della popolazione nelle proprie abitazioni, alla sistemazione in
-- **p. 9** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *scuole*
-  > li, beni culturali, ecc.) e si ricava dalle carte di pericolosità relative ai vari rischi, sovrapponendoci il valore esposto inteso come abitanti residenti, attività produttive e commerciali, rete dei servizi, beni culturali, scuole, etc.. Carte di pericolosità idraulica: 1. RU4 - Quadrante I 2. RU4 - Quadrante II 3. RU4 - Quadrante III 4. RU4 - Quadrante IV Carte di pericolosità geomorfologica
+- **p. 5** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *segnaletica*
+  > in caso di fenomeni temporaleschi: - danni alle coperture e alle strutture provvisorie con trasporto di materiali a causa di forti raffiche di vento; - rottura di rami, caduta di alberi e abbattimento di pali, segnaletica e impalcature con conseguenti effetti sulla viabilità e sulle reti aeree di comunicazione e di distribuzione di servizi (in particolare telefonia, elettricità); - danni alle colture agricole, alle c
+- **p. 6** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *segnaletica*
+  > nomeni diffusi di: di materiali a causa di forti raffiche di vento; significativi dei livelli innalzamenti - rottura di rami, caduta di alberi e idrometrici dei corsi d'acqua maggiori con abbattimento di pali, segnaletica fenomeni di inondazione delle aree e impalcature con conseguenti limitrofe delle golenali, zone effetti sulla viabilità e sulle reti interessamento degli argini; aeree di comunicazione e di - fenome
+- **p. 7** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *segnaletica*
+  > auliche; - danni a beni e servizi; - danni alle coperture e alle strutture provvisorie con trasporto di materiali a causa di forti raffiche di vento; - rottura di rami, caduta di alberi e abbattimento di pali, segnaletica e impalcature con conseguenti effetti sulla viabilità e sulle reti aeree di comunicazione e di distribuzione di servizi; - danni alle colture agricole, alle coperture di edifici e agli automezzi a c
+- **p. 8** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *sito web*
+  > ino viene convenzionalmente rappresentato lo scenario con il livello di allerta più gravoso. x. FASI OPERATIVE II Referente Ce.Si. (reperibile cat. D) consulta, all'inizio del proprio turno di reperibilità, il sito web del CFR (ai sensi del Capo V, art. 17, comma 3 della D.G.R.T. 395/2015) per verificare se sono presenti livelli di criticità che interessano il territorio comunale. CODICE GIALLO ALLERTA CODICE ARANCIO
+- **p. 9** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *app*
+  > raulico: ponte sul Fiume Arbia a Taverne d'Arbia). II responsabile della Funzione Tecnico-Scientifica presta particolare cura alla consultazione dei dati pluviometrici e idrometrici pubblicati sul sito e sulla App del Cfr della Regione relativi al territorio del Comune di Siena; ogni Responsabile di Funzione si attiva per quanto di competenza della propria funzione e secondo quanto previsto dal presente piano; valuta
+- **p. 27** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *scuole*
+  > icolari necessità assistenziali, distinti per via) Tessuto produttivo (Numero di aziende e attività commerciali e uffici siti al piano terra) Edifici ed opere infrastrutturali strategici e rilevanti (ospedali, scuole, caserme, ecc.) Luoghi di aggregazione (luoghi ludico- ricreativi/sportivi/culturali, di culto, case famiglia, ecc.) Viabilità da interdire e possibili alternative Area di Ricovero coperta per ospitare e
 
 ### `req_piano_comunicazione`
 *3 - comunicazione e informazione in ordinario e in emergenza*
 
-riscontri: **10** su 8 pagine distinte - termini: informazione alla popolazione (6), allertamento (2), ufficio stampa (1), social (1)
+riscontri: **30** su 25 pagine distinte - termini: allertamento (11), informazione alla popolazione (10), sms (5), ufficio stampa (1), social (1), numero verde (1), informazione preventiva (1)
 
-- **p. 22** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *informazione alla popolazione*
-  > ioni con le associazioni del volontariato mantenendo i necessari rapporti; 2 - Partecipa attivando le associazioni del volontariato alle attività di soccorso organizzate dalle altre funzioni di supporto (sanità, assistenza ed informazione alla popolazione, viabilità, etc.). FUNZ. 5 - RIPRISTINO VIABILITA’ COMUNALE Compiti: 1 - Mantiene costanti rapporti con gli Enti Gestori delle strade; 2 - Partecipa alle attività
-- **p. 24** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *ufficio stampa*
-  > , conosciuto e accessibile alla popolazione ma fuori dal Palazzo Comunale (furgone o camper in Piazza); 2 - monitora i social network, la stampa, la comunicazione radio e televisiva locale; 3 - mantiene il collegamento con l’Ufficio Stampa della Regione; 4 - Gestisce la comunicazione nelle Aree di attesa e di Ricovero per la popolazione. FUNZ. 13 - AMMINISTRATIVA Compiti: 1 - Assicura il supporto amministrativo-fin
-- **p. 18** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *informazione alla popolazione*
-  > pianificazione; o gestire i rapporti con le Organizzazioni di Volontariato della Protezione Civile avvalendosi della competente Funzione di supporto; o promuovere le attività addestrative; o supportare il Sindaco per le attività relative all’informazione alla popolazione;  in emergenza: o coordinare il Centro Operativo Comunale per fronteggiare l’emergenza; o mantenere la comunicazione H24 con il Sindaco; o infor
-- **p. 24** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *social*
-  > genza, informa in maniera costante la popolazione residente nel Comune, operando in un apposito edificio, conosciuto e accessibile alla popolazione ma fuori dal Palazzo Comunale (furgone o camper in Piazza); 2 - monitora i social network, la stampa, la comunicazione radio e televisiva locale; 3 - mantiene il collegamento con l’Ufficio Stampa della Regione; 4 - Gestisce la comunicazione nelle Aree di attesa e di R
-- **p. 8** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *allertamento*
-  > ate con DGRT n. 395/2015 - Approvazione aggiornamento delle disposizioni regionali in attuazione dell’art. 3 bis della Legge 225/1992 e della Direttiva del Presidente del Consiglio dei Ministri del 27.02.2004 “Sistema di Allertamento Regionale e Centro Funzionale Regionale”. Il servizio svolto dalla rete dei Centri Funzionali comprende anche la gestione della rete di rilevamento dati in tempo reale ed in tempo d
-- **p. 15** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *informazione alla popolazione*
-  > rt. 12, comma 5, D. Lgs. n. 1/2018): a) dell’adozione di provvedimenti contingibili ed urgenti (Ordinanze) al fine di prevenire ed eliminare gravi pericoli per l’incolumità pubblica; b) dello svolgimento, a cura del Comune, dell’attività di informazione alla popolazione sugli scenari di rischio, sulla pianificazione di protezione civile e sulle situazioni di pericolo determinate dai rischi naturali o di natura
+- **p. 2** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *allertamento*
+  > o di Criticità cenario revisto Codice ARANCIO Emissione Avviso di Criticità cenaro revs -Co ce OSS attivata da Regione (minima da garantire) NORMALITÀ' FASE Dl VIGILANZA FASE Dl ATTENZIONE FASE Dl PRE-ALLARME (allertamento) NORMALITA' Codice GIALLO - VIGILANZA ALLERTA codice ARANCIO - FASE Dl ATTENZIONE ALLERTA codico ROSSO FASE Dl PRE-ALLARME I rischi, contemplati dal Sistema di Allertamento della Regione Toscana, c
+- **p. 12** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *informazione alla popolazione*
+  > ura-UTG di Siena e la Provincia di Siena. II Sindaco o suo delegato, sentito il Responsabile della Protezione Civile: valuta se attivare il C.O.C. con le Funzioni di Supporto attivate a ragion veduta; attiva l'informazione alla popolazione circa la situazione prevista o in atto, le misure di auto-protezione, i canali ufficiali di informazione per gli aggiornamenti sull'evoluzione dell'evento. Se le condizioni meteo r
+- **p. 18** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *numero verde*
+  > nterventi a livello regionale e il raccordo con i centri operativi provinciali. In SOUP opera personale della Regione Toscana, dei Vigili del Fuoco e delle Associazioni di Volontariato AIB. La SOUP dispone del numero verde 800 425 425, per la ricezione delle segnalazioni di incendio da parte dei cittadini e delle centrali operative dei Vigili del Fuoco (numero telefono 115). Considerate le caratteristiche del fenomen
+- **p. 19** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *allertamento*
+  > uito dalla parte boschiva lato Comune di Cecina a Ovest. Non si registrano ad oggi, però, incendi particolarmente significativi che abbiano coinvolto il territorio comunale. Le "Disposizioni sperimentali per l'allertamento e l'organizzazione del Sistema regionale di Protezione Civile relativamente a incendi boschivi che interessano o minacciano insediamenti e infrastrutture" sono state approvate con DGRT n. 526 del 7
+- **p. 26** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *sms*
+  > bia; valuta se chiudere in via precauzionale le scuole comunali; in tal caso informa telefonicamente e via fax il Dirigente scolastico e i genitori degli alunni, sia telefonicamente sia con l'invio di messaggi SMS Evento in atto (Fase di allarme) II Sindaco o suo delegato, con il supporto del C.O.C.: mantiene lo stato di massima allerta, proseguendo le attività della fase precedente, con particolare riguardo al monit
+- **p. 34** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *sms*
+  > bia; valuta se chiudere in via precauzionale le scuole comunali; in tal caso informa telefonicamente e via fax il Dirigente scolastico e i genitori degli alunni, sia telefonicamente sia con l'invio di messaggi SMS Evento in atto (Fase di allarme) II Sindaco o suo delegato, con il supporto del C.O.C.: mantiene lo stato di massima allerta, proseguendo le attività della fase precedente, con particolare riguardo al monit
 
 ### `req_formazione_esercitazioni`
 *2.5 - formazione e esercitazioni, con le persone con disabilita*
 
-**nessun riscontro lessicale** su 11 termini cercati.
+riscontri: **10** su 6 pagine distinte - termini: esercitazioni (5), esercitazione (5)
+
+- **p. 5** (`Siena_2018_04_ALL05Normative.pdf`) - *esercitazioni*
+  > le e disciplina della relativa attività)". D.G.R.T. 17 novembre 2008, n. 931 - Art.26 del DPGR n.69/R/2004 - Approvazione delle modalità per l'organizzazione, la redazione e la presentazione alla Regione delle esercitazioni ai fini dell'ammissione ai contributi regionali - Criteri per la relativa concessione D.G.R.T. 17 novembre 2008, n. 931, Allegato 1 - Modalità per l'organizzazione, la redazione e la presentazione
+- **p. 2** (`Siena_2018_06_ALL12AttivitaAddestrative.pdf`) - *esercitazione*
+  > amenti regionali, pure ai fini di una successiva pianificazione di emergenza. Le esercitazioni vengono programmate in funzione di un evento di riferimento, individuando i soggetti maggiormente interessati dall'esercitazione. In relazione alla tipologia dell'evento di riferimento, l'ambito delle esercitazioni può essere di tre tipi: Internazionali: programmate ed organizzate dal Dipartimento della Protezione Civile d'
+- **p. 3** (`Siena_2018_06_ALL12AttivitaAddestrative.pdf`) - *esercitazione*
+  > ivi come nelle esercitazioni per posti di comando, anche azioni reali sul territorio, con l'eventuale coinvolgimento della popolazione. Gli elementi fondamentali da definire nella fase di progettazione di una "esercitazione di protezione civile" sono: ambito di riferimento (internazionale, nazionale o locale); data di svolgimento e località interessate; obiettivi dell'esercitazione; definizione di uno scenario di ris
+- **p. 4** (`Siena_2018_06_ALL12AttivitaAddestrative.pdf`) - *esercitazione*
+  > ello svolgimento; componente o struttura operativa che promuove e svolge la prova; definizione della modalità di coinvolgimento della popolazione; cronoprogramma e descrizione delle attività; il Direttore dell'esercitazione; il Nucleo Valutatori Esterni. Programmazione delle attività addestrative e autorizzazioni del DPR 194/2001 In accordo con quanto espresso nella circolare del Capo del Dipartimento della protezion
+- **p. 5** (`Siena_2018_06_ALL12AttivitaAddestrative.pdf`) - *esercitazione*
+  > che i limiti massimi di contributo per le spese sostenute dall'Ente. Ai sensi del Decreto Dirigenziale n. 4562 del 19 ottobre 2011, alla richiesta di contributo deve essere allegata la "Scheda di presentazione esercitazione" (Allegato 1 del suddetto Decreto Dirigenziale). II Decreto Dirigenziale n. 937 del 8 marzo 2010 definisce la "Scheda di valutazione dell'esercitazione", come documento conclusivo essenziale da tr
+- **p. 2** (`Siena_2018_06_ALL12AttivitaAddestrative.pdf`) - *esercitazioni*
+  > Le attività addestrative sono considerate parti integranti del presente Piano di Emergenza e si distinguono in "esercitazioni di protezione civile" e "prove di soccorso" (circolare del Capo del Dipartimento della protezione civile del 28 maggio 2010 prot. DPC/EME/41948): le prime prevedono la partecipazione di Enti, Amministrazioni e Strutture Operative del Servizio Nazionale della Protezione Civile, le seconde sono
 
 ### `req_valutazione_necessita`
 *4 - presidi di valutazione delle necessita assistenziali*
 
-riscontri: **2** su 2 pagine distinte - termini: presidio (2)
+riscontri: **14** su 10 pagine distinte - termini: presidio (9), aree di accoglienza (5)
 
-- **p. 21** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *presidio*
-  > della viabilità lungo le vie di comunicazione; 2 - Redige e aggiorna le procedure per il concorso degli Enti per il soccorso e gli organi di Polizia; 3 - Coordina le Strutture Operative locali preposte alla viabilità; 4 - Organizza il presidio della viabilità nei punti critici, impedendo in caso di emergenza l’accesso alle aree a rischio; 5 - Indirizza e regola gli afflussi dei soccorsi. FUNZ. 3 - LOGISTICA, MATER
-- **p. 15** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *presidio*
-  > ive preposte all’esercizio delle funzioni di protezione civile e dell’attribuzione, alle medesime strutture, di Personale adeguato e munito di specifiche professionalità, anche con riferimento alle attività di presidio delle sale operative e dei presidi territoriali; e) della disciplina di procedure e modalità di organizzazione dell’azione amministrativa della struttura comunale, peculiari
+- **p. 8** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *presidio*
+  > i competenza ed in particolare nell'area di pertinenza fluviale, nelle zone depresse, di ristagno, le tombature e nelle aree suscettibili dal punto di vista idrogeologico. II Responsabile del Ce.Si.: attiva il Presidio Territoriale, presidiando il ponte sul Fiume Arbia a Taverne d'Arbia e altro personale nel territorio per segnalare eventuali criticità; dà comunicazione dell'emissione dell'allerta codice arancio al S
+- **p. 9** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *presidio*
+  > C.. II Sindaco o suo delegato, tramite il Responsabile della Protezione Civile: convoca il COC nella configurazione ritenuta necessaria nel periodo di validità dell'allerta; convoca l'Unità di Crisi; attiva il Presidio Territoriale, dando priorità ai punti critici noti (per il rischio idraulico: ponte sul Fiume Arbia a Taverne d'Arbia). II responsabile della Funzione Tecnico-Scientifica presta particolare cura alla c
+- **p. 26** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *aree di accoglienza*
+  > luta tutte le misure necessarie per garantire l'incolumità delle persone presenti in quel momento nell'area a rischio, anche attraverso l'emissione di ordinanze di evacuazione della popolazione a rischio nelle aree di accoglienza individuate nel presente piano; procede all'attività di informazione tramite gli strumenti comunicativi di cui è dotata l'Amministrazione comunale (App e Alert System, sito internet comunale
+- **p. 34** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *aree di accoglienza*
+  > luta tutte le misure necessarie per garantire l'incolumità delle persone presenti in quel momento nell'area a rischio, anche attraverso l'emissione di ordinanze di evacuazione della popolazione a rischio nelle aree di accoglienza individuate nel presente piano; procede all'attività di informazione tramite gli strumenti comunicativi di cui è dotata l'Amministrazione comunale (App e Alert System, sito internet comunale
+- **p. 40** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *aree di accoglienza*
+  > luta tutte le misure necessarie per garantire l'incolumità delle persone presenti in quel momento nell'area a rischio, anche attraverso l'emissione di ordinanze di evacuazione della popolazione a rischio nelle aree di accoglienza individuate nel presente piano; procede all'attività di informazione tramite gli strumenti comunicativi di cui è dotata l'Amministrazione comunale (App e Alert System, sito internet comunale
+- **p. 48** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *aree di accoglienza*
+  > luta tutte le misure necessarie per garantire l'incolumità delle persone presenti in quel momento nell'area a rischio, anche attraverso l'emissione di ordinanze di evacuazione della popolazione a rischio nelle aree di accoglienza individuate nel presente piano; procede all'attività di informazione tramite gli strumenti comunicativi di cui è dotata l'Amministrazione comunale (App e Alert System, sito internet comunale
 
 ---
 
@@ -132,45 +170,61 @@ riscontri: **2** su 2 pagine distinte - termini: presidio (2)
 
 ### `ob_accessibilita_informazioni`
 
-**nessun riscontro lessicale** su 7 termini cercati.
+riscontri: **3** su 3 pagine distinte - termini: comportamenti corretti (2), norme di comportamento (1)
+
+- **p. 2** (`Siena_2018_07_ALL13ProgrammiInformazionePopolazione.`) - *norme di comportamento*
+  > a localizzazione del COC, con le informazioni di contatto Conoscenza della perimetrazione del Piano Alluvioni e del PAI Conoscenza degli stati di allerta diramati dal CFR della Regione Toscana e delle relative norme di comportamento da adottare per ciascuna tipologia di rischio Conoscenza delle informazioni di contatto delle associazioni di volontariato del territorio Avere accesso in tempo reale alle Comunicazioni d
+- **p. 5** (`Siena_2018_07_ALL13ProgrammiInformazionePopolazione.`) - *comportamenti corretti*
+  > devi spostare, valuta prima il percorso ed evita le zone allagabili. Valuta bene se mettere al sicuro l'automobile o altri beni: in certi casi può essere pericoloso. Condividi quello che sai sull'allerta e sui comportamenti corretti con chi conosci Verifica, se sei interessato, quali disposizioni il Comune ha emesso per le scuole del territorio. Cosa fare durante l'alluvione Se sei in un edificio Non scendere in cant
+- **p. 7** (`Siena_2018_07_ALL13ProgrammiInformazionePopolazione.`) - *comportamenti corretti*
+  > moto soltanto se sussistono le condizioni di sicurezza, dare quindi priorità all'uscita dall'edificio e al raggiungimento di un posto sicuro); tieni in casa borsa di emergenza (vedi sopra); impara quali sono i comportamenti corretti durante e dopo un terremoto e, in particolare, individua i punti sicuri dell'abitazione dove ripararti durante la scossa. Cosa fare durante un terremoto Se sei in un edificio Mettiti nel
 
 ### `ob_applicabilita_misure`
 
-riscontri: **11** su 8 pagine distinte - termini: soccorso (5), assistenza alla popolazione (4), messa in sicurezza (2)
+riscontri: **37** su 30 pagine distinte - termini: soccorso (18), evacuazione (10), assistenza alla popolazione (5), messa in sicurezza (3), allontanamento (1)
 
-- **p. 21** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *soccorso*
-  > sanità, assistenza, viabilità, rilevamento dei danni, etc...). FUNZ. 2 - VIABILITA’ Compiti: 1 - Monitora la situazione della viabilità lungo le vie di comunicazione; 2 - Redige e aggiorna le procedure per il concorso degli Enti per il soccorso e gli organi di Polizia; 3 - Coordina le Strutture Operative locali preposte alla viabilità; 4 - Organizza il presidio della viabilità nei punti critici, impedendo in caso di
-- **p. 22** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *soccorso*
-  > i raccolta rifiuti. FUNZ. 4 - VOLONTARIATO Compiti: 1 - Predispone le convenzioni con le associazioni del volontariato mantenendo i necessari rapporti; 2 - Partecipa attivando le associazioni del volontariato alle attività di soccorso organizzate dalle altre funzioni di supporto (sanità, assistenza ed informazione alla popolazione, viabilità, etc.). FUNZ. 5 - RIPRISTINO VIABILITA’ COMUNALE Compiti: 1 - Mantiene cos
-- **p. 23** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *soccorso*
-  > cui al punto uno verifica l'adeguata copertura delle esigenze socio-sanitarie alla popolazione; 5 - In emergenza, collabora con i Dirigenti Scolastici per garantire la ripresa e la continuità del servizio e dell’attività scolastica. FUNZ. 10 - SOCCORSO TECNICO URGENTE Compiti: 1 - Mantiene il collegamento del concorso provinciale e regionale dei Vigili del Fuoco; 2 - Provvede all’attivazione del SAR (Search And Re
-- **p. 23** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *assistenza alla popolazione*
-  > sabile della Protezione Civile Comunale tutti gli esiti degli interventi tecnici urgenti eseguiti per la salvaguardia della popolazione; 4 - Provvede a mettere in sicurezza tramite opere provvisionali e a delimitare le aree pericolose. FUNZ. 11 - ASSISTENZA ALLA POPOLAZIONE E ALLE ATTIVITA’ COMMERCIALI, PRODUTTIVE E TURISTICO-RICETTIVE Compiti: 1 - Assiste la popolazione dislocata nelle aree di attesa e recepisce
-- **p. 24** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *soccorso*
-  > ento delle attività autorizzative alle spese di Enti ed Amministrazioni esterne, relative all’emergenza in atto; 5 - Mantiene i rapporti con gli altri enti (Prefettura, Questura, Carabinieri, etc..) per coordinare le attività di soccorso. Nell’apposito Allegato che dettaglia i componenti del C.O.C., vengono individuati i Referenti di ciascuna Funzione di Supporto e chi partecipa, anche tramite la stipula di con
-- **p. 12** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *assistenza alla popolazione*
-  > permanenza è temporanea e finalizzata al rientro della popolazione nelle proprie abitazioni, alla sistemazione in affitto, alla realizzazione ed allestimento di insediamenti abitativi provvisori, e “aree campali”, cioè aree che consentono di offrire in breve tempo i servizi di assistenza alla popolazione attraverso il montaggio e l’installazione di tende, cucine da campo, moduli bagno e docce con le necessa
+- **p. 13** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *messa in sicurezza*
+  > resenti presso il C.O.C.. L'Unità di Crisi è attivata. In questa fase il Sindaco o suo delegato mantiene lo stato di massima allerta proseguendo le attività della fase precedente, con particolare riguardo alla messa in sicurezza della popolazione e alla sua costante informazione sull'evento in corso e le attività intraprese. In questa fase i soccorritori saranno impegnati in particolare a supporto della popolazione d
+- **p. 21** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *soccorso*
+  > r compiere negli scenari indicati. SCENARI MICRO LOCALI Le quantità di materiale radioattivo e le dinamiche attraverso le quali lo stesso possa venir diffuso nell'ambiente afferiscono alla gestione diretta del Soccorso Tecnico Urgente e sono di competenza della Prefettura e dei servizi di soccorso tecnico urgente (VVF — Forze dell'Ordine). In questo scenario il Comune potrebbe essere chiamato in causa dagli stessi Vi
+- **p. 26** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *evacuazione*
+  > munale della Protezione Civile, anche nell'ambito del C.O.C. se attivato, provvede a prendere le misure previste nella successiva fase con codice rosso con particolare riguardo a: la valutazione dell'eventuale evacuazione della popolazione a rischio; il potenziamento dell'informazione alla cittadinanza. II Sindaco o suo delegato, sentito il Responsabile della Protezione Civile, valuta se: e attivare il C.O.C. nella c
+- **p. 28** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *soccorso*
+  > orrente, chiudere la valvola del gas. Evitare, se possibile, l'uso del telefono. Oggetti da tenere a portata di mano: Chiavi di casa Fotocopia dei documenti di identità dei componenti della famiglia Kit pronto soccorso e medicinali per malati o persone in terapia Torcia elettrica con pile di riserva, radio a pile Denaro Impermeabili leggeri, cerate, vestiario di ricambio, scarpe Inoltre, è molto importante poter disp
+- **p. 34** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *evacuazione*
+  > omunale della Protezione Civile, anche nell'ambito del C.O.C. se attivato, provvede a prendere le misure previste nella successiva fase con codice rosso con particolare riguardo a:la valutazione dell'eventuale evacuazione della popolazione a rischio;il potenziamento dell'informazione alla cittadinanza.ll Sindaco o suo delegato, sentito il Responsabile della Protezione Civile, valuta se: e attivare il C.O.C. nella con
+- **p. 40** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *evacuazione*
+  > nale della Protezione Civile, anche nell'ambito del C.O.C. se attivato, provvede a prendere le misure previste nella successiva fase con codice rosso con particolare riguardo a: ' la valutazione dell'eventuale evacuazione della popolazione a rischio; ' il potenziamento dell'informazione alla cittadinanza. II Sindaco o suo delegato, sentito il Responsabile della Protezione Civile, valuta se: e attivare il C.O.C. nella
 
 ### `ob_sistemazione_alloggiativa`
 
-riscontri: **6** su 6 pagine distinte - termini: ricovero (6)
+riscontri: **27** su 22 pagine distinte - termini: ricovero (15), accoglienza (7), aree di accoglienza (5)
 
-- **p. 24** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *ricovero*
-  > camper in Piazza); 2 - monitora i social network, la stampa, la comunicazione radio e televisiva locale; 3 - mantiene il collegamento con l’Ufficio Stampa della Regione; 4 - Gestisce la comunicazione nelle Aree di attesa e di Ricovero per la popolazione. FUNZ. 13 - AMMINISTRATIVA Compiti: 1 - Assicura il supporto amministrativo-finanziario individuando, ove del caso, i fornitori di beni e servizi per le attività d
-- **p. 12** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *ricovero*
-  > luoghi, raggiungibili attraverso un percorso sicuro, in cui la popolazione viene censita e riceve le prime informazioni sull’evento ed i primi generi di conforto; sono identificate lungo grandi viabilità o grandi aree di parcheggi, mercati, ecc.;  Aree di ricovero della popolazione: sono luoghi situati in aree non a rischio e facilmente collegabili con i servizi essenziali (luce, acqua, fognature, ecc.) in cu
-- **p. 22** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *ricovero*
-  > de all’attivazione dei materiali sussidiari dai vari Enti pubblici (Regione, Ministeri, etc.); 4 - Organizza, in caso di emergenza, la fornitura dei beni di prima necessità e l’allestimento di strutture per il ricovero della popolazione evacuata (roulotte, tende, containers, etc.); 5 - Partecipa alle attività di rilevamento dei danni di loro competenza; 6 - Coordina le operazioni per la messa in sicurezza d
-- **p. 23** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *ricovero*
-  > ee pericolose. FUNZ. 11 - ASSISTENZA ALLA POPOLAZIONE E ALLE ATTIVITA’ COMMERCIALI, PRODUTTIVE E TURISTICO-RICETTIVE Compiti: 1 - Assiste la popolazione dislocata nelle aree di attesa e recepisce i dati sulla disponibilità di strutture da adibire a ricovero della popolazione; 2 - Mantiene aggiornati gli elenchi delle attività commerciali, produttive e turistico-ricettive in collegamento con le rispetti
-- **p. 2** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *ricovero*
-  > bilistico del Centro Funzionale della Regione Toscana, i riferimenti alla cartografia di base e a quella tematica e degli scenari di rischio, l’individuazione nei territori non a rischio delle Aree di Emergenza (attesa, ricovero, ammassamento soccorritori) eseguita dall’Amministrazione Comunale. – Lineamenti della Pianificazione che comprendono: le Componenti e le Strutture Operative (artt. 4 e 13, D.
-- **p. 13** (`Siena_2018_01_PianoDiProtezioneCivileDelComuneDiSien`) - *ricovero*
-  > PIANO DI PROTEZIONE CIVILE COMUNALE A – PARTE GENERALE PAGINA 13 DI 27 Tutte le esigenze riguardanti il ricovero della popolazione nelle zone definite “area di attesa/ricovero” saranno ulteriormente servite anche nelle aree disponibili a lato della viabilità principale di grande scorrimento di accesso alle aree stesse. Le Aree di Emergenza del Comune di Siena sono individuate nelle apposit
+- **p. 21** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *ricovero*
+  > assistere 2. Tempo previsto per l'assistenza (in considerazione dei possibili effetti di uno scenario simile si dovrà preferire una sistemazione in strutture ricettive piuttosto che l'attivazione di un'area di ricovero coperta) SCENARI NAZIONALI Questa evenienza, definita nel citato piano nazionale, prevede due distinte fasi operative, cosi come indicato nella seguente tabella. SCENARIO Incidente in una centrale nucl
+- **p. 26** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *aree di accoglienza*
+  > luta tutte le misure necessarie per garantire l'incolumità delle persone presenti in quel momento nell'area a rischio, anche attraverso l'emissione di ordinanze di evacuazione della popolazione a rischio nelle aree di accoglienza individuate nel presente piano; procede all'attività di informazione tramite gli strumenti comunicativi di cui è dotata l'Amministrazione comunale (App e Alert System, sito internet comunale
+- **p. 26** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *accoglienza*
+  > te le misure necessarie per garantire l'incolumità delle persone presenti in quel momento nell'area a rischio, anche attraverso l'emissione di ordinanze di evacuazione della popolazione a rischio nelle aree di accoglienza individuate nel presente piano; procede all'attività di informazione tramite gli strumenti comunicativi di cui è dotata l'Amministrazione comunale (App e Alert System, sito internet comunale) ma anc
+- **p. 27** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *ricovero*
+  > ategici e rilevanti (ospedali, scuole, caserme, ecc.) Luoghi di aggregazione (luoghi ludico- ricreativi/sportivi/culturali, di culto, case famiglia, ecc.) Viabilità da interdire e possibili alternative Area di Ricovero coperta per ospitare eventuali evacuati Elementi soggetti al rischio nessuna 61 Via della Biccherna 10 Via Cassia Sud Individuati e aggiornati annualmente a cura del Servizio competente nessuno Impiant
+- **p. 34** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *aree di accoglienza*
+  > luta tutte le misure necessarie per garantire l'incolumità delle persone presenti in quel momento nell'area a rischio, anche attraverso l'emissione di ordinanze di evacuazione della popolazione a rischio nelle aree di accoglienza individuate nel presente piano; procede all'attività di informazione tramite gli strumenti comunicativi di cui è dotata l'Amministrazione comunale (App e Alert System, sito internet comunale
+- **p. 34** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *accoglienza*
+  > te le misure necessarie per garantire l'incolumità delle persone presenti in quel momento nell'area a rischio, anche attraverso l'emissione di ordinanze di evacuazione della popolazione a rischio nelle aree di accoglienza individuate nel presente piano; procede all'attività di informazione tramite gli strumenti comunicativi di cui è dotata l'Amministrazione comunale (App e Alert System, sito internet comunale) ma anc
 
 ### `ob_continuita_terapeutica`
 
-**nessun riscontro lessicale** su 10 termini cercati.
+riscontri: **4** su 4 pagine distinte - termini: terapi* (3), farmaci (1)
+
+- **p. 4** (`Siena_2018_07_ALL13ProgrammiInformazionePopolazione.`) - *farmaci*
+  > dati utili: a. Durante una situazione di emergenza può essere importante possedere un elenco di informazioni su te stesso e sui componenti del tuo nucleo familiare (dati anagrafici, C.F., patologie specifiche, farmaci necessari...) b. Informazioni sulla tua residenza (dati catastali, dati sui proprietari, eventuale copia del contratto di affitto, numeri e intestatari delle utenze...) Come e dove mettersi al sicuro (q
+- **p. 28** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *terapi**
+  > se possibile, l'uso del telefono. Oggetti da tenere a portata di mano: Chiavi di casa Fotocopia dei documenti di identità dei componenti della famiglia Kit pronto soccorso e medicinali per malati o persone in terapia Torcia elettrica con pile di riserva, radio a pile Denaro Impermeabili leggeri, cerate, vestiario di ricambio, scarpe Inoltre, è molto importante poter disporre di una scorta di acqua potabile (è possib
+- **p. 42** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *terapi**
+  > se possibile, l'uso del telefono. Oggetti da tenere a portata di mano: Chiavi di casa Fotocopia dei documenti di identità dei componenti della famiglia Kit pronto soccorso e medicinali per malati o persone in terapia Torcia elettrica con pile di riserva, radio a pile Denaro Impermeabili leggeri, cerate, vestiario di ricambio, scarpe Inoltre, è molto importante poter disporre di una scorta di acqua potabile (è possib
+- **p. 50** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *terapi**
+  > se possibile, l'uso del telefono. Oggetti da tenere a portata di mano: Chiavi di casa Fotocopia dei documenti di identità dei componenti della famiglia Kit pronto soccorso e medicinali per malati o persone in terapia Torcia elettrica con pile di riserva, radio a pile Denaro Impermeabili leggeri, cerate, vestiario di ricambio, scarpe Inoltre, è molto importante poter disporre di una scorta di acqua potabile (è possib
 
 ---
 
@@ -214,7 +268,20 @@ riscontri: **6** su 6 pagine distinte - termini: ricovero (6)
 
 ### `tipo_motoria`
 
-**nessun riscontro lessicale** su 8 termini cercati.
+riscontri: **8** su 4 pagine distinte - termini: disabilita motoria (4), motoria (4)
+
+- **p. 27** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *disabilita motoria*
+  > Abitazioni ad un piano distinte per vie Residenti (Numero di abitanti distinti per via) Soggetti "vulnerabili" (Numero di abitanti con disabilità motoria o con particolari necessità assistenziali, distinti per via) Tessuto produttivo (Numero di aziende e attività commerciali e uffici siti al piano terra) Edifici ed opere infrastrutturali strategici e rilevanti (ospedali, scuole, caserme, ecc.) Luoghi di aggregazione
+- **p. 27** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *motoria*
+  > Abitazioni ad un piano distinte per vie Residenti (Numero di abitanti distinti per via) Soggetti "vulnerabili" (Numero di abitanti con disabilità motoria o con particolari necessità assistenziali, distinti per via) Tessuto produttivo (Numero di aziende e attività commerciali e uffici siti al piano terra) Edifici ed opere infrastrutturali strategici e rilevanti (ospedali, scuole, caserme, ecc.) Luoghi di aggregazione
+- **p. 35** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *disabilita motoria*
+  > Abitazioni ad un piano distinte per vie Residenti (Numero di abitanti distinti per via) Soggetti "vulnerabili" (Numero di abitanti con disabilità motoria o con particolari necessità assistenziali, distinti per via) Tessuto produttivo (Numero di aziende e attività commerciali e uffici siti al piano terra) Edifici ed opere infrastrutturali strategici e rilevanti (ospedali, scuole, caserme, ecc.) Luoghi di aggregazione
+- **p. 35** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *motoria*
+  > Abitazioni ad un piano distinte per vie Residenti (Numero di abitanti distinti per via) Soggetti "vulnerabili" (Numero di abitanti con disabilità motoria o con particolari necessità assistenziali, distinti per via) Tessuto produttivo (Numero di aziende e attività commerciali e uffici siti al piano terra) Edifici ed opere infrastrutturali strategici e rilevanti (ospedali, scuole, caserme, ecc.) Luoghi di aggregazione
+- **p. 41** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *disabilita motoria*
+  > Abitazioni ad un piano distinte per vie Residenti (Numero di abitanti distinti per via) Soggetti "vulnerabili" (Numero di abitanti con disabilità motoria o con particolari necessità assistenziali, distinti per via) Tessuto produttivo (Numero di aziende e attività commerciali e uffici siti al piano terra) Edifici ed opere infrastrutturali strategici e rilevanti (ospedali, scuole, caserme, ecc.) Luoghi di aggregazione
+- **p. 41** (`Siena_2018_03_ALL01ProcedurePerGestioneRischi.pdf`) - *motoria*
+  > Abitazioni ad un piano distinte per vie Residenti (Numero di abitanti distinti per via) Soggetti "vulnerabili" (Numero di abitanti con disabilità motoria o con particolari necessità assistenziali, distinti per via) Tessuto produttivo (Numero di aziende e attività commerciali e uffici siti al piano terra) Edifici ed opere infrastrutturali strategici e rilevanti (ospedali, scuole, caserme, ecc.) Luoghi di aggregazione
 
 ### `tipo_uditiva`
 
@@ -242,9 +309,9 @@ nessuno dei 10 termini datati compare.
 
 ## Copertura della sonda
 
-Pagine intercettate da almeno un termine: **21 su 28** (75%).
+Pagine intercettate da almeno un termine: **72 su 107** (67%).
 
-⚠️ Il complemento - **7 pagine** - non e' stato letto da nessuna
+⚠️ Il complemento - **35 pagine** - non e' stato letto da nessuna
 sonda. In un piano di protezione civile e' in gran parte cartografia,
 tabelle di risorse e procedure per rischio, ma **non si puo' dare per
 scontato**: se i requisiti risultano quasi tutti a zero, la prima

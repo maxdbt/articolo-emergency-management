@@ -345,7 +345,10 @@ def file_ammessi():
     if not os.path.isfile(p):
         return None
     for r in csv.DictReader(io.open(p, encoding='utf-8-sig'), delimiter=';'):
-        if (r.get('testo_estraibile') or '') == 'no_mojibake':
+        # ...salvo che il testo venga dal nostro OCR (04/12/2026): in quel
+        # caso la cache contiene le pagine OCR, non la spazzatura del font.
+        if ((r.get('testo_estraibile') or '') == 'no_mojibake'
+                and (r.get('testo_da_ocr') or '') != 'si'):
             continue
         amm[r['comune']].add(r['file'])
     return amm

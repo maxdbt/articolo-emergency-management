@@ -660,7 +660,13 @@ def analizza(path, avvisi=None):
     # costruito noi -- R11 col segno invertito. `testo_da_ocr` dice che il
     # contenuto l'abbiamo letto per questa via, e che le citazioni da qui
     # vanno riscontrate a vista.
-    if m['testo_estraibile'] in ('no_scansione', 'parziale'):
+    # ⚠️ Anche `no_mojibake` (04/12/2026): un PDF con un font a codifica
+    # propria e' illeggibile come una scansione, e l'OCR delle immagini
+    # delle pagine lo legge. Prima il ramo lo escludeva: Venezia (piano 2025,
+    # 94 pp.) e sei allegati di Siena avevano il testo OCR accanto, ma non
+    # veniva usato, e i due comuni risultavano non leggibili per un limite
+    # nostro.
+    if m['testo_estraibile'] in ('no_scansione', 'parziale', 'no_mojibake'):
         da_ocr = leggi_ocr(path)
         if da_ocr:
             pagine = da_ocr
