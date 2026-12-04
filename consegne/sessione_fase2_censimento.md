@@ -70,10 +70,15 @@ comuni con un piano leggibile (decisione del 26/11).
   - Chieti;
   - Lecco: solo volantini. Verificato il 04/12 con la pagina del piano salvata dall'utente: il piano (DCC n. 42 del 26/11/2024) è pubblicato solo come «estratto per la consultazione dei cittadini», cioè aree a rischio e norme di comportamento. Resta `no_parziale`. Le norme di comportamento sono già fra i materiali (domanda 3), sono testi standard del Dipartimento e scaricano sulla famiglia il controllo («Se nella tua famiglia ci sono persone che hanno bisogno di particolare assistenza verifica che nel Piano … siano previste misure specifiche»);
   - Perugia: una sintesi di 17 pagine;
-  - Potenza: solo il regolamento del 2010;
-  - Savona;
+  - Potenza: solo il regolamento del 2010. L'utente conferma il 04/12 che online non c'è altro;
+  - Savona: **recuperati dall'utente il 04/12** il piano e la Parte prima (note generali, scenari, procedure e regolamenti operativi). Da ricodificare;
   - Venezia: piano con caratteri corrotti, serve l'OCR, ed è un limite nostro;
   - Vibo Valentia: solo l'elenco delle tavole.
+
+  Recuperi dell'utente del 04/12, fuori dagli 11:
+  - **L'Aquila**, senza dossier finora: recuperata la Relazione del Piano di emergenza comunale (dicembre 2021, 171 pp.), da codificare. L'informativa Seveso INFN-LNGS (in italiano e in inglese) è stata aggiunta ai materiali come verifica umana;
+  - **Cosenza**: online ci sono solo la delibera CC 25/2023 di approvazione e le relazioni sul rischio sismico. Una notizia annuncia la digitalizzazione del piano, ma il piano non c'è. Resta senza dossier;
+  - **Pistoia**: il piano in vigore è quello del 2020 (DCC 183/2020). Il nuovo piano è stato adottato a novembre 2024, con osservazioni fino al 30/04/2025 («una volta adottato definitivamente»): non risulta approvato. Per R6-bis si codifica il piano in vigore. I nuovi allegati, fra cui All. 11 «Programmi informazione popolazione» e All. 12 «Attività addestrative», sono in `recupero_manuale/Pistoia/nuovo piano/` e si usano solo se compare la delibera di approvazione.
 
   Senza dossier: Barletta, Campobasso, Rimini. Da riaprire se si recupera il testo: Novara (il testo
   del piano non è stato estratto), Siena (sei allegati con caratteri corrotti), Pistoia (mancano gli

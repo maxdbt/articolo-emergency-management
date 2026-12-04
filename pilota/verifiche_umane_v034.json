@@ -107,6 +107,48 @@
     ],
     "evidenza": "verifica a vista dell'utente"
    }
+  },
+  {
+   "comune": "L'Aquila",
+   "fonte": "recupero dell'utente del 04/12/2026: la pagina comunale «Rischio di Incidente Rilevante - INFN (L'Aquila)» (Ufficio Protezione Civile) mette a disposizione l'informativa Seveso dei Laboratori del Gran Sasso, in italiano (DEPLIA_4) e in inglese (DEPLIA_1). La v0.3.4 non l'aveva",
+   "artefatto": {
+    "url": "pagina comunale «Rischio di Incidente Rilevante - INFN (L'Aquila)», salvata dall'utente il 04/12/2026",
+    "provenienza": "recupero dell'utente 04/12/2026",
+    "canale": "C1",
+    "titolo": "Cosa fare in caso di emergenza - Informazioni sulle attività con pericolo di incidente rilevante (INFN-LNGS), in italiano e in inglese",
+    "data": "s.d.",
+    "tipo": "opuscolo",
+    "autore": "altro_ente",
+    "ente": "INFN - Laboratori Nazionali del Gran Sasso",
+    "delega": "n/a",
+    "emergenza_sanitaria": false,
+    "comunicazione_di_crisi": false,
+    "destinatario": "cittadinanza",
+    "sopra_soglia": "si",
+    "motivo_soglia": "norme di comportamento in caso di emergenza (informativa Seveso)",
+    "noto_da_resoconto": false,
+    "raggiungibilita": "verificata",
+    "contesto_trasparenza": false,
+    "n_elementi": 2,
+    "dichiarazione_accessibilita": "no",
+    "fmt_lis": "no",
+    "fmt_sottotitoli": "n/a",
+    "sottotitoli_traccia": "n/a",
+    "fmt_easy_to_read": "no",
+    "fmt_caa": "no",
+    "fmt_braille_audio": "no",
+    "fmt_audiodescrizione": "n/a",
+    "fmt_lingua_straniera": [
+     "en"
+    ],
+    "testo_estraibile": "si",
+    "info_solo_visiva": "no",
+    "disabilita_nominata": "non_accertato",
+    "orientamento": [
+     "autoprotettivo"
+    ],
+    "evidenza": "PDF letti il 04/12/2026: DEPLIA_4 italiano, DEPLIA_1 inglese, testo estraibile"
+   }
   }
  ],
  "esiti": [

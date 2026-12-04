@@ -21,12 +21,12 @@ Comuni con la codifica v0.3.4: **109 su 109**.
 
 ## Artefatti sopra soglia
 
-Totale **807** (un artefatto può essere una serie: `n_elementi`).
+Totale **808** (un artefatto può essere una serie: `n_elementi`).
 
 | autore | artefatti |
 |---|---|
 | comune | 399 |
-| altro_ente | 327 |
+| altro_ente | 328 |
 | coproduzione_ente | 61 |
 | intercomunale | 8 |
 | associazione | 7 |
@@ -73,7 +73,7 @@ Per ogni cella: comuni con almeno un artefatto sopra soglia nel formato. «Visto
 
 ## Verifiche a vista applicate
 
-13 correzioni dai file VERIFICA_UMANA: prevalgono sulla codifica, mentre i JSON dei revisori restano invariati.
+14 correzioni dai file VERIFICA_UMANA: prevalgono sulla codifica, mentre i JSON dei revisori restano invariati.
 
 - Trento, «Il Piano di protezione civile comunale in Lingua d»: fmt_sottotitoli non_accertato → impressi. Fonte: VERIFICA_UMANA.md, 31/10: interprete LIS e sottotitoli impressi nel video all'origine
 - Cagliari, «LIS Tutorial. Come registrarsi al servizio SMS All»: fmt_sottotitoli non_accertato → no. Fonte: VERIFICA_UMANA.md, 31/10: LIS confermata; sottotitoli automatici di YouTube, non del comune
@@ -86,6 +86,7 @@ Per ogni cella: comuni con almeno un artefatto sopra soglia nel formato. «Visto
 - Lucca, «Video sui rischi alluvione, terremoto, incendio bo»: fmt_sottotitoli dichiarato → no. Fonte: VERIFICA_UMANA_v03.md §C, 19/11: i 3 video Io non rischio (alluvione, terremoto, incendio) sono in LIS, senza sottotitoli impressi
 - Massa, «IT-alert: che cos'è e come funziona (Versione LIS)»: fmt_sottotitoli non_accertato → no. Fonte: VERIFICA_UMANA_v03.md §C, 19/11: LIS confermata, nessun sottotitolo impresso
 - Pavia: aggiunto «Elaborato 4 - Norme di comportamento per la popolazione». Fonte: VERIFICA_UMANA_v03.md §A e §D, 19/11: l'«Elaborato 4 - Norme di comportamento per la popolazione» (feb. 2025) e' proposto ai cittadini come documento a se' sul sito del comune (media/3743). La v0.3.4 non lo ha perche' il sito e' escluso da robots.txt per il nostro strumento
+- L'Aquila: aggiunto «Cosa fare in caso di emergenza - Informazioni sulle attività con pericolo di incidente rilevante (INFN-LNGS), in italiano e in inglese». Fonte: recupero dell'utente del 04/12/2026: la pagina comunale «Rischio di Incidente Rilevante - INFN (L'Aquila)» (Ufficio Protezione Civile) mette a disposizione l'informativa Seveso dei Laboratori del Gran Sasso, in italiano (DEPLIA_4) e in inglese (DEPLIA_1). La v0.3.4 non l'aveva
 - Pavia: esito E4 → E1. Fonte: conseguenza dell'artefatto aggiunto sopra
 - Campobasso: esito E4 → E3. Fonte: VERIFICA_UMANA_v03.md §B e §D, 19/11: sezione di protezione civile vista dall'utente, contiene solo il piano, non rivolto ai cittadini
 
