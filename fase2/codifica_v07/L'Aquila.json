@@ -1,0 +1,33 @@
+{
+  "comune": "L'Aquila",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-04",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): le comunicazioni alla popolazione e il sito/app sono generici e non nominano persone con specifiche necessità; entrambi gli oggetti sono 0 (§6.6a).", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passa i test A-D: assistenza domiciliare alle persone non autosufficienti, con ruoli individuati (Responsabile Funzione Volontariato) e catena di passi. Il rinvio della evacuazione dei fragili (p. 4) riguarda solo un caso.", "citazioni": [{"pagina": 114, "testo": "Collabora con il Responsabile della funzione Volontariato per fornire assistenza presso le abitazioni delle persone non autosufficienti."}, {"pagina": 4, "testo": "le modalità di evacuazione dei fragili verranno, in concorso con le altre componenti del Sistema Nazionale di Protezione Civile, di volta in volta definite"}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Gruppo nominato senza misura: Test D fallito, il registro è deontico («dovrà … individuare») e manca un soggetto che provvede (§6.3 Test D).", "citazioni": [{"pagina": 158, "testo": "il Settore OO.PP del Comune dovrà, in tempo di pace, individuare nelle immediate vicinanze delle strutture di primo ricovero in caso di evacuazione"}, {"pagina": 157, "testo": "cittadini che, per motivi di salute o particolari fragilità, non potrà essere ospitata in tendopoli o soluzioni abitative diverse"}]},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Gruppo nominato (dializzati, apparecchiature salvavita) ma Test B e D falliti: soggetto «il Comune» e registro auspicativo («sarebbe auspicabile»).", "citazioni": [{"pagina": 91, "testo": "Censimento della cosiddetta popolazione fragile (disabili, dializzati, utilizzatori di apparecchiature elettromedicali etc.) che necessita di una evacuazione con personale sanitario ovvero con mezzi di trasporto in grado di sostenere eventualmente l’alimentazione di apparecchiature salvavita"}, {"pagina": 158, "testo": "I malati Non Covid-19 che necessitano di supporti vitali ovvero di ossigenoterapia, ventilatori polmonari, defibrillatori, etc., sarebbe auspicabile che"}]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "La Funzione 2 Sanità del COC ha un compito pertinente (assistenza domiciliare ai non autosufficienti) ma nessuna delle cinque componenti è nominata come membro: Test C fallito, massimo 1 (§6.6d).", "citazioni": [{"pagina": 149, "testo": "Organizza il servizio e lo fornisce al Responsabile della funzione Volontariato per fornire assistenza presso le abitazioni delle persone non autosufficienti o in osservazione domiciliare/quarantena."}]},
+    "req_reti_supporto": {"codice": 0, "motivo": "§6.2: l'unico riscontro lessicale è «prossimità» in senso geografico o di scelta delle associazioni di volontariato (§7.2); nessuna rete di supporto per le persone.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Gruppo nominato e censimento previsto solo dal Comune per uno scenario (Test B fallito); il piano dichiara i dati dei fragili non accessibili per privacy, senza auto segnalazione né conteggi aggregati (§6.6c).", "citazioni": [{"pagina": 138, "testo": "a causa della mutata normativa in materia di privacy, i dati della popolazione fragile non risultano accessibili."}, {"pagina": 91, "testo": "Censimento della cosiddetta popolazione fragile (disabili, dializzati, utilizzatori di apparecchiature elettromedicali etc.)"}]},
+    "req_censimento_risorse": {"codice": 1, "motivo": "Gruppo nominato (residenze per anziani, evacuazione di invalidi e anziani) senza ricognizione delle tre categorie del §2.3; Test D fallito («dovrà»).", "citazioni": [{"pagina": 158, "testo": "dovranno essere considerate le Residenze per anziani ovvero cliniche ricadenti nel territorio del comune"}, {"pagina": 109, "testo": "Predisporre adeguata risposta all’eventuale evacuazione di invalidi, anziani, etc."}]},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Test A fallito (§6.1): la diffusione del piano (sito, app) è generica e non riferita a persone con specifiche necessità né a formati accessibili.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Test A fallito (§6.6f): la comunicazione in emergenza è generica e non nomina persone con specifiche necessità.", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): formazione ed esercitazioni sull'evacuazione assistita non nominano come destinatarie le persone con specifiche necessità nello stesso passo (caso limite, vedi note).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "§6.2: «presidio» è solo presidio territoriale o ospedaliero (§7.2); nessun presidio sociosanitario nelle aree di emergenza.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "§6.2: nessun riscontro su caregiver o assistenti personali.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 3,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano comunale 2021 (171 pagine, un solo file) letto tramite dossier e una ricerca; è precedente alle Indicazioni 2025. Caso indeciso: p. 91 e 97 (formazione del personale su evacuazione assistita accanto al censimento dei fragili) valutato 0 su formazione per R9. Nessun documento mancante nominato. Formati: «stranieri» riguarda solo il censimento degli evacuati, non un formato."
+}

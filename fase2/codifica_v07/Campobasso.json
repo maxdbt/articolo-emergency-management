@@ -1,0 +1,33 @@
+{
+  "comune": "Campobasso",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-04",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): norme di comportamento e allertamento sono generici e non nominano persone con specifiche necessità; entrambi gli oggetti sono 0 (§6.6a).", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passa i test A-D: la Funzione 2 ha ufficio di riferimento e catena di passi (liste, schede, comunicazione al 118) per allettati e infermi; il passo è all'infinito di lista compiti (§6.3 Test D).", "citazioni": [{"pagina": 185, "testo": "Aggiornare a scadenza programmata le schede degli infermi e anziani da evacuare . Comunicare al servizio 118 elenchi e schede delle persone allettate o in difficoltà da ricoverare - presso gli ospedali o i centri protetti."}, {"pagina": 172, "testo": "particolare riguardo deve essere dato alle persone con ridotta autonomia (anziani, disabili, bambini)."}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Gruppo nominato con un rinvio a ospedali o «centri protetti» non individuati e senza capacità: Test C fallito (§6.3).", "citazioni": [{"pagina": 185, "testo": "Stimare e comunicare agli organi preposti il numero delle persone da accogliere in caso di"}, {"pagina": 172, "testo": "Dovranno essere attuati piani particolareggiati per l’assistenza alla popolazione (aree di accoglienza, etc.)"}]},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "§6.2: le descrizioni dei servizi ASL e il servizio farmaceutico d'urgenza sono generici e non riferiti a persone con specifiche necessità; nessuna misura di continuità o ripristino dei protocolli.", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "La Funzione 2 con Ufficio Assistenza ha un compito pertinente, ma il piano non dice chi la compone né chi la convoca: Test C fallito, massimo 1 (§6.6d).", "citazioni": [{"pagina": 185, "testo": "2^ FUNZIONE SANITA', ASSISTENZA SOCIALE E VETERINARIA SETTORE POLITICHE SOCIALI (Ufficio di riferimento UFFICIO ASSISTENZA)"}, {"pagina": 185, "testo": "Aggiornare le liste delle persone allettate o in difficoltà con le informazioni fornite dai medici di base."}]},
+    "req_reti_supporto": {"codice": 0, "motivo": "§6.2: «prossimità» ha solo senso geografico (§7.2); nessuna rete di supporto per le persone.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "L'unico meccanismo è l'elenco nominativo di allettati e infermi in pianificazione, non conforme al §2.2; senza parte conforme vale 1 (§6.6c).", "citazioni": [{"pagina": 185, "testo": "Aggiornare le liste delle persone allettate o in difficoltà con le informazioni fornite dai medici di base."}]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "§6.1: alberghi, campeggi e case di riposo compaiono come inventario generico o scheda di edificio, senza riferimento a persone con specifiche necessità né alle tre categorie del §2.3.", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Test A fallito (§6.1): nessuna diffusione del piano né pubblicazione accessibile riferita alle persone con specifiche necessità.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Test A fallito (§6.6f): allertamento e informazione alla popolazione sono generici e non nominano il gruppo.", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): esercitazioni e formazione sono generiche e non nominano il gruppo.", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "§6.2: «presidio» è territoriale o ospedaliero (§7.2); nessun presidio sociosanitario nelle aree di emergenza.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "§6.2: nessun riscontro su caregiver o assistenti personali.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 2,
+  "misure_generiche_su_requisiti": 2,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano comunale (210 pagine, un solo file), impianto Augustus precedente alle Indicazioni 2025; letto tramite dossier e una ricerca. Nessun piano provinciale o prefettizio usato. Casi indecisi: ob_sistemazione_alloggiativa 1 contro 2 (centri protetti non individuati); componenti 2 = servizi sociali e medici di base nominati come interlocutori della Funzione 2. Formati: la sirena (p. 128) è allarme generico, non segnale accessibile."
+}

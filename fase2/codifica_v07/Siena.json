@@ -1,0 +1,33 @@
+{
+  "comune": "Siena",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-04",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_parziale",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): i programmi di informazione e le norme di comportamento sono generici; il gruppo compare solo come oggetto dell'aiuto altrui, non come destinatario dell'informazione.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo è nominato solo come oggetto dell'aiuto del cittadino (orientamento autoprotettivo, §7.4) e nella tabella di scenario come elemento esposto; nessuna misura del comune: Test A e B falliti.", "citazioni": [{"pagina": 5, "testo": "Aiuta gli anziani e le persone con disabilità che si trovano nell'edificio."}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Il gruppo è nominato nella tabella di scenario accanto a un'area di ricovero generica, senza misura riferita a esso: Test A fallito (§6.1, scarto annotato).", "citazioni": [{"pagina": 27, "testo": "Area di Ricovero coperta per ospitare eventuali evacuati"}]},
+    "ob_continuita_terapeutica": {"codice": 1, "motivo": "Gruppo nominato (persone in terapia) ma onere sulla persona, che prepara il proprio kit: orientamento autoprotettivo, mai 2 (§7.4).", "citazioni": [{"pagina": 28, "testo": "Kit pronto soccorso e medicinali per malati o persone in terapia"}, {"pagina": 4, "testo": "un elenco di informazioni su te stesso e sui componenti del tuo nucleo familiare (dati anagrafici, C.F., patologie specifiche, farmaci necessari...)"}]}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": "nr", "motivo": "§6.2: il piano rinvia all'Allegato 8 (C.O.C.) per i componenti e i referenti delle funzioni, e quell'allegato non è nel corpus.", "citazioni": []},
+    "req_reti_supporto": {"codice": 0, "motivo": "§6.2: «prossimità» ha solo senso geografico (§7.2); nessuna rete di supporto.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Conteggi aggregati per via dei soggetti con disabilità motoria o necessità assistenziali, ma il soggetto è «il Servizio competente» (Test B fallito) e la compilazione è incerta (§7.3-bis).", "citazioni": [{"pagina": 27, "testo": "Soggetti \"vulnerabili\" (Numero di abitanti con disabilità motoria o con particolari necessità assistenziali, distinti per via)"}, {"pagina": 27, "testo": "Individuati e aggiornati annualmente a cura del Servizio competente"}]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "§6.1: nessuna ricognizione delle tre categorie del §2.3; «campeggi» compare solo in una scheda di segnalazione dei danni.", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Test A fallito (§6.1): pubblicazione sul sito e app generiche, senza riferimento a persone con specifiche necessità né a formati accessibili.", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 1, "motivo": "Il programma di informazione alla popolazione nomina il gruppo solo come oggetto dell'aiuto altrui: gruppo nominato senza misura per esso, Test A fallito (§6.1).", "citazioni": [{"pagina": 5, "testo": "Aiuta gli anziani e le persone con disabilità che si trovano nell'edificio."}]},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Test A fallito (§6.1): le attività addestrative sono generiche e non nominano il gruppo.", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "§6.2: «presidio» è territoriale (§7.2); nessun presidio sociosanitario nelle aree di emergenza.", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "§6.2: nessun riscontro su caregiver o assistenti personali; l'aiuto fra vicini non è caregiving.", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 0,
+  "misure_generiche_su_requisiti": 2,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "bassa",
+  "da_riaprire": ["req_coordinamento"],
+  "ostacoli_tecnici": "Sei allegati (Allegati 1, 5, 6, 12, 13, 15) letti con il nostro OCR: le citazioni da quei file sono copiate come sono e il testo è OCR, con possibili errori di riconoscimento.",
+  "note": "Corpus: piano (parte generale), elenco della composizione e sei allegati OCR; mancano gli Allegati 2, 3, 4, 7, 8 (C.O.C.), 9, 10, 11, 14. Gli zeri sono minimi dichiarati; solo il C.O.C. è nominato come portatore di un requisito (nr). componenti_decreto_nominate 0 non determinabile senza l'Allegato 8. Casi limite: req_piano_comunicazione 1 contro 0; ob_sistemazione_alloggiativa 1 contro 0."
+}
