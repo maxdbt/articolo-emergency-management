@@ -1,0 +1,33 @@
+{
+  "comune": "Venezia",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-04",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 1, "motivo": "Oggetto «piano»: 0. Oggetto «informazioni alla popolazione»: il gruppo e' nominato come destinatario dell'informazione ma senza misura di accessibilita' (§6.1, nominare senza provvedere); per §6.6a l'obiettivo vale 1.", "citazioni": [{"pagina": 30, "testo": "risulta determinate per una corretta attività di informazione e per poter attivare, in funzione della tipologia del rischio atteso, le più mirate e idonee attività di assistenza e soccorso."}]},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passano i test A-D del §6.3: gruppo nominato, soggetto (funzione con Servizio Anziani/Disabili dell'Area Coesione Sociale), catena elenchi-accesso-attivazione, indicativo presente. Nessun termine o indicatore, quindi non 3.", "citazioni": [{"pagina": 40, "testo": "Tiene aggiornati mettendoli a disposizione delle funzioni preposte per le necessarie attività di informazione, assistenza e soccorso, gli elenchi delle persone anziane in grave perdita di autonomia, delle persone anziane fragili, e delle persone disabili adulte"}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Compito di una riga nella tabella di funzione per le persone fragili nelle aree di ricovero, senza procedura (Test C del §6.3 fallito).", "citazioni": [{"pagina": 41, "testo": "Collabora nella gestione delle aree di attesa e ricovero della popolazione per l'assistenza alle persone maggiormente fragili."}]},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Nessun passo su terapie, farmaci o apparecchiature per il gruppo; le apparecchiature elettriche citate riguardano i nuclei familiari in generale (§6.1).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "La funzione sanita'/assistenza sociale del COC ha un compito pertinente sul gruppo ma non e' il coordinamento del §2.1.2 e non dichiara composizione ne' convocazione (§6.6d).", "citazioni": [{"pagina": 40, "testo": "Mantiene i contatti con le strutture sanitarie al fine di coordinare gli interventi di assistenza e soccorso."}]},
+    "req_reti_supporto": {"codice": 0, "motivo": "Le occorrenze di «prossimità» sono geografiche (§7.2); nessuna rete di supporto per il gruppo.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "L'unico meccanismo e' un elenco nominativo di persone in carico ai servizi, non conforme al §2.2: per §6.6c vale 1, e il reperto si annota. Nessun dato aggregato ne' autosegnalazione.", "citazioni": [{"pagina": 30, "testo": "Dette informazioni (indirizzo di residenza e recapiti telefonici sia della persona fragile, sia di altra persona di riferimento per la stessa) saranno rese accessibili alle funzioni preposte"}]},
+    "req_censimento_risorse": {"codice": 1, "motivo": "L'Allegato 7 e' un inventario di centri di assistenza con note di accessibilita' per disabili, non la ricognizione delle tre categorie del §2.3 (squalificante inventario, §6.3).", "citazioni": [{"pagina": 32, "testo": "Note struttura su 2 paini con accesso per disabili"}]},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Diffusione del piano via sito, scuole e punti informativi senza il gruppo come destinatario (Test A, §6.1).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "La sezione 6 descrive canali generici (sito, social, IT-Alert) senza misure per il gruppo (§6.6f: 0 per Test A).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Esercitazioni e formazione del volontariato non nominano disabilita' o inclusione (§6.1).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Il triage citato appartiene al PEE Porto Marghera (fuori perimetro) e non c'e' un presidio sociosanitario nelle aree di emergenza (§4).", "citazioni": []},
+    "req_caregiver": {"codice": 1, "motivo": "Il piano nomina la persona di riferimento della persona fragile come contatto da registrare, senza formazione, istruzioni o procedura per chi assiste (§5.3-ter; Test C fallito).", "citazioni": [{"pagina": 30, "testo": "sia della persona fragile, sia di altra persona di riferimento per la stessa"}]}
+  },
+  "componenti_decreto_nominate": 1,
+  "misure_generiche_su_requisiti": 5,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "Testo del piano principale ottenuto con OCR nostro: errori di riconoscimento possibili.",
+  "note": "Il testo del piano principale (Revisione 2025, 94 pagine) e' OCR: le citazioni da quel file sono copiate come estratte, con errori di riconoscimento (es. «paini», «domicili»). Corpus: piano 2025 con allegati (normativa, demografia, aziende Seveso, PEE Porto Marghera, aree di assistenza, acqua alta); PEE Seveso fuori perimetro e non usati. Dossier letto per intero, 3 ricerche. Il piano contiene elenchi nominativi dei fragili in carico ai servizi (reperto, non copiati)."
+}

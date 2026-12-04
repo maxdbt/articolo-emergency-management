@@ -1,0 +1,33 @@
+{
+  "comune": "Carbonia",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-04",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Entrambi gli oggetti sono a 0 (§6.6a): l'informazione alla popolazione (sportello, altoparlanti, volantini) non nomina le persone con specifiche necessita' e il piano non e' reso accessibile.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 2, "motivo": "Passano i test A-D del §6.3: gruppo nominato (disabili, non autosufficienti), soggetto (F2, ASL), catena individua-attiva trasporto, indicativo presente. Nessun termine, risorsa o indicatore, quindi non 3.", "citazioni": [{"pagina": 53, "testo": "Individua, tramite indicazioni delle A.S.L. se non presente e/o aggiornato il Data Base delle persone disabili, le abitazioni a rischio in cui sono presenti persone non autosufficienti e/o disabili."}, {"pagina": 35, "testo": "Squadre per Censimento danno – Evacuazione – Evacuazioni assistite per disabili e no n autosufficienti"}]},
+    "ob_sistemazione_alloggiativa": {"codice": 1, "motivo": "Si verifica la disponibilita' di strutture per i pazienti in trasferimento, ma senza soggetto distinto ne' procedura e senza riferimento a esigenze di accessibilita' (Test A/C del §6.3 non superati).", "citazioni": [{"pagina": 53, "testo": "Verifica la disponibilità delle strutture deputate ad accogliere i pazienti in trasferimento."}]},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "Nessun riscontro su terapie, farmaci o apparecchiature; ne' il gruppo ne' la misura sono presenti su questo obiettivo (§6.2).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 1, "motivo": "Esiste la funzione F2 di assistenza con compiti pertinenti, ma nessun coordinamento locale con composizione (§6.6d, max 1; Test C).", "citazioni": [{"pagina": 43, "testo": "Individua la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini) Supporto burocratico: Servizio anagrafe, referente di funzione F2."}]},
+    "req_reti_supporto": {"codice": 0, "motivo": "Nessun riscontro lessicale su reti di supporto o prossimita' e nessun equivalente.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Il gruppo e' nominato (database ASL delle persone disabili, colonna «Disabile») ma i campi aggregati sono D.N.D. e il modulo non e' compilato (§6.3, modulo in bianco); il database nominativo non concorre.", "citazioni": [{"pagina": 27, "testo": "*Per il n° di disabili il Comune inserirà il n° non appena gli enti preposti forniranno l’elenco;"}, {"pagina": 43, "testo": "Individua la dislocazione della popolazione con ridotta autonomia (anziani, disabili, bambini)"}]},
+    "req_censimento_risorse": {"codice": 1, "motivo": "Inventario di strutture con campo «Accesso disabili» e un solo minibus con pedana: non e' la ricognizione delle tre categorie del §2.3 (squalificante inventario, §6.3).", "citazioni": [{"pagina": 32, "testo": "MINIBUS PEUGEOT BOXER MH2 FB839FA Descrizione posti n. 9 compreso autista DOTATO DI PEDANA PER DISABILI"}]},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "La diffusione del piano (sezione web, volantini) e' generica e al futuro; non nomina le persone con specifiche necessita' (Test A, §6.1).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Comunicazione generica (sportello informativo, altoparlanti) senza gruppo destinatario (§6.6f).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Formazione ed esercitazioni sono previste per funzionari e volontari ma non nominano disabilita' o inclusione (§6.1).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Nessun presidio sociosanitario di valutazione nelle aree di emergenza e nessun gruppo nominato in relazione ad esso (§6.2).", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessuna previsione per chi assiste la persona (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 1,
+  "misure_generiche_su_requisiti": 6,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "PEC 2020 con allegati 1 (territorio), 2 (modelli di intervento), 3 (risorse): corpus completo. Dossier letto per intero, 2 ricerche (disabili/barriere, Persone:). Reperto: il piano richiama un database nominativo ASL delle persone disabili e riporta nominativi di scuole con numeri di alunni disabili; non copiati. Indeciso: req_dati 1 (se la procedura ASL/INPS in emergenza valesse come auto/segnalazione, potrebbe essere 2). Lessico datato assente. componenti=1 (ASL)."
+}

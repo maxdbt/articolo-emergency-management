@@ -1,0 +1,33 @@
+{
+  "comune": "Savona",
+  "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+  "data_codifica": "2026-12-04",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {"codice": 0, "motivo": "Entrambi gli oggetti sono a 0 (§6.6a): informazioni alla popolazione (sito, pieghevoli, norme di comportamento) generiche, senza accessibilita' ne' gruppo destinatario.", "citazioni": []},
+    "ob_applicabilita_misure": {"codice": 1, "motivo": "Il gruppo (persone disabili non autosufficienti) e' nominato con una misura di soccorso su scenario industriale, ma il meccanismo e' una lista con registro modale («potrà essere utilizzata»): non passa il Test D del §6.3.", "citazioni": [{"pagina": 112, "testo": "soccorso a persone disabili. In tal senso le stesse, qualora non autosufficienti e prive di assistenza famigliare, anche a mezzo persona delegata,"}]},
+    "ob_sistemazione_alloggiativa": {"codice": 0, "motivo": "Accoglienza e ricovero degli sfollati sono generici: il gruppo non e' nominato in relazione all'alloggio (§6.1, Test A).", "citazioni": []},
+    "ob_continuita_terapeutica": {"codice": 0, "motivo": "I farmaci compaiono solo come fattore di rischio nelle norme sul caldo, senza gruppo destinatario di una misura (§6.1).", "citazioni": []}
+  },
+  "requisiti": {
+    "req_coordinamento": {"codice": 0, "motivo": "La funzione Servizi Sociali con il suo dirigente esiste ma il passo non nomina le persone con specifiche necessita' (§6.1, Test A; §6.6d).", "citazioni": []},
+    "req_reti_supporto": {"codice": 0, "motivo": "Le occorrenze di «prossimità» sono geografiche (§7.2); nessuna rete di supporto.", "citazioni": []},
+    "req_dati": {"codice": 1, "motivo": "Previsti autosegnalazione e un elenco delle persone vulnerabili con assenso, ma il registro e' modale («potrà») e non passa il Test D del §6.3; per l'elenco nominativo vale §6.6c.", "citazioni": [{"pagina": 112, "testo": "possono comunicare i loro recapiti via e-mail"}, {"pagina": 62, "testo": "potrà predisporre un elenco delle persone “vulnerabili” in base ai parametri succitati, previo comunque assenso dall'interessato"}]},
+    "req_censimento_risorse": {"codice": 0, "motivo": "L'accordo con le strutture alberghiere e' generico e non riguarda alloggi privi di barriere (Test A, §6.1).", "citazioni": []},
+    "req_informazione_sul_piano": {"codice": 0, "motivo": "Informazioni pubblicate sul sito e con pieghevoli, senza il gruppo come destinatario (Test A).", "citazioni": []},
+    "req_piano_comunicazione": {"codice": 0, "motivo": "Comunicazione e allertamento generici, senza riferimento alle persone con specifiche necessita' (§6.6f).", "citazioni": []},
+    "req_formazione_esercitazioni": {"codice": 0, "motivo": "Esercitazioni e formazione non nominano disabilita' o inclusione (§6.1).", "citazioni": []},
+    "req_valutazione_necessita": {"codice": 0, "motivo": "Gli assistenti sociali sono nella funzione ma non sono presidiati nelle aree di emergenza per valutare le necessita' del gruppo (§4; Test A).", "citazioni": []},
+    "req_caregiver": {"codice": 0, "motivo": "Nessuna misura per chi assiste; «prive di assistenza famigliare» descrive solo una condizione dell'assistito (§5.3-ter).", "citazioni": []}
+  },
+  "componenti_decreto_nominate": 1,
+  "misure_generiche_su_requisiti": 6,
+  "formati": {"fmt_lis": "assente", "fmt_sottotitoli": "assente", "fmt_caa": "assente", "fmt_easy_to_read": "assente", "fmt_braille": "assente", "fmt_lingua_straniera": "assente", "fmt_pittogrammi": "assente", "fmt_segnale_sonoro": "assente"},
+  "tipi_disabilita": {"tipo_motoria": "nr", "tipo_uditiva": "nr", "tipo_visiva": "nr", "tipo_intellettiva": "nr", "tipo_sanitaria": "nr"},
+  "confidenza": "media",
+  "da_riaprire": [],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Piano comunale rev. 6 del 12/2019 (corpus 2020): parte prima procedure, note generali e scenari; i file sono in gran parte copie duplicate dello stesso piano. Controllo di eleggibilita': e' il piano, non volantini; liste di personale con omissis. Dossier letto per intero, 3 ricerche. Il passo del p.112 e' nella sezione sul rischio industriale (stabilimento) del piano comunale; il perimetro Seveso e' escluso solo per i PEE. Indecisi: req_dati (1/2) e ob_applicabilita (1/2) sul p.112."
+}
