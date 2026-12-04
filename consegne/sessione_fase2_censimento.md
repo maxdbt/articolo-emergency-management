@@ -56,9 +56,17 @@ comuni con un piano leggibile (decisione del 26/11).
     (`comune.bologna.it/novita/notizie/nuovo-piano-comunale-protezione-civile`), senza bozza
     pubblicata. Finché non è approvato e pubblicato vale il 2016, quindi Bologna resta «pre»;
 
-  - Bolzano: un opuscolo;
+  - Bolzano: un opuscolo (estratto del piano 2017) e una relazione di attività, recuperati
+    dall'utente il 04/12. Il piano completo non è pubblicato: la relazione stessa dice che online c'è
+    solo «un estratto». Il Browser di protezione civile della Provincia
+    (`protezione-civile.provincia.bz.it/it/area-protezione-civile/browser-protezione-civile`)
+    pubblica dei piani comunali solo i **dati geografici** (aree, risorse, beni vulnerabili), non
+    procedure né funzioni. Quindi non basta per la Fase 2, e Bolzano resta `no_parziale`. Nel paper
+    è un limite da dire: in Alto Adige il piano si pubblica come strato GIS, non come documento.
+    Il browser contiene anche «indirizzi e abitanti»: non si scarica (regola 3). La normativa
+    provinciale (LP 15/2002 e direttive) è in `bibliografia/fonti/normativa_bolzano/`;
   - Caltanissetta: solo la parte sul rischio industriale;
-  - Carbonia: mancano gli Allegati 1 e 2;
+  - Carbonia: mancavano gli Allegati 1 e 2. **Recuperati dall'utente il 04/12** (c'è anche l'Allegato 2 con il modello di intervento, 97 pp. di testo leggibile), da ricodificare;
   - Chieti;
   - Lecco: solo volantini;
   - Perugia: una sintesi di 17 pagine;
