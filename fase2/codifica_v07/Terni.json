@@ -1,0 +1,163 @@
+{
+ "comune": "Terni",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-04",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Contenuti del piano non accessibili (0); l'informazione alla popolazione nomina la disabilita' solo come consiglio di auto segnalazione a carico della persona, senza soggetto ne' procedura (Test B/C falliti): minimo dei due oggetti con altro oggetto >=1 da' 1 (§6.6a).",
+   "citazioni": [
+    {
+     "pagina": 203,
+     "testo": "sarebbe molto utile “ auto- segnalarsi” presso l’amministrazione comunicando, oltre all’indirizzo, le esigenze specifiche e le necessità in caso di emergenza, le modalità di avviso e allertamento più adatte per la specifica disabilità"
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 1,
+   "motivo": "Il gruppo (cittadini con problematiche sanitarie, residenze assistenziali) e' nominato nei compiti della Funzione Sanita' ma come singola riga di elenco senza procedura (Test C fallito).",
+   "citazioni": [
+    {
+     "pagina": 231,
+     "testo": "2. avanzare richieste per le esigenze di soccorso alla popolazione, di evacuazione di strutture ospedaliere o di qualunque tipo di residenza assistenziale; 3. gestire le pratiche riguardanti richieste di assistenza particolare per cittadini con problematiche sanitarie"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato per l'accoglienza (bagni per disabili, cittadini con particolari bisogni assistenziali) ma al futuro/deontico e senza soggetto individuato (Test B e D falliti).",
+   "citazioni": [
+    {
+     "pagina": 220,
+     "testo": "di prevedere la presenza di eventuali strutture che siano idonee all’accoglienza di eventuali cittadini evacuati con particolari bisogni assistenziali."
+    },
+    {
+     "pagina": 214,
+     "testo": "si dovranno tener presenti le seguenti esigenze specifiche: presenza di bagni per disabili utilizzabili anche dagli anziani con difficol tà nella deambulazione"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "La Funzione Sanita' gestisce richieste di assistenza particolare con 'terapie farmacologiche specifiche' e chiede un servizio farmaceutico di emergenza, ma in righe di elenco senza procedura (Test C fallito).",
+   "citazioni": [
+    {
+     "pagina": 231,
+     "testo": "3. gestire le pratiche riguardanti richieste di assistenza particolare per cittadini con problematiche sanitarie (tipologia alloggio fornito, terapie farmacologiche specifiche, etc.)"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "La Funzione Sanita' ha compiti pertinenti e nomina l'USL, ma non c'e' un coordinamento locale ne' composizione dichiarata come membri (Test C, §6.6d).",
+   "citazioni": [
+    {
+     "pagina": 231,
+     "testo": "4. interfacciarsi con la Funzione Assistenza alla popolazione, con l'USL e/o con eventuali gruppi di psicologi operanti sul territorio, per acquisire i dati sulle situazioni di criticità sociale e sanitaria"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 1,
+   "motivo": "Il piano rovescia l'onere sulla persona ('Crea una rete di supporto'): gruppo nominato, nessuna rete in capo al Comune, orientamento autoprotettivo (§7.4: codice 1).",
+   "citazioni": [
+    {
+     "pagina": 204,
+     "testo": "Crea una rete di supporto in tempo di pace in modo che possa essere utile in emergenza ✓ Segnala le tue esigenze all’amministrazione comunale"
+    }
+   ]
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Auto segnalazione solo suggerita alla persona ('sarebbe molto utile') e conteggio degli alunni disabili limitato alle scuole, senza procedura generale (Test C/D falliti).",
+   "citazioni": [
+    {
+     "pagina": 203,
+     "testo": "sarebbe molto utile “ auto- segnalarsi” presso l’amministrazione comunicando, oltre all’indirizzo, le esigenze specifiche e le necessità in caso di emergenza"
+    },
+    {
+     "pagina": 238,
+     "testo": "In fase ordinaria Acquisisce il numero degli alunni e del personale docente e non docente, suddiviso per istituti, come da tabella presente al Vol. 2; inoltre, acquisisce il numero di alunni con disabilità mentale e motoria."
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Esiste un elenco di centri di assistenza per la disabilita' con numero di ospiti: inventario che non e' la ricognizione di capacita' del §2.3 (squalificante, §6.3).",
+   "citazioni": [
+    {
+     "pagina": 276,
+     "testo": "CENTRI ASSISTENZA DISABILITÀ Struttura Indirizzo Referente Recapito fisso N° ospiti Centro Socio Riabilitativo ed Educativo Diurno Agorà"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Le occorrenze di sito web e scuole riguardano allerta e aree di emergenza, mai la diffusione del piano al gruppo (Test A fallito).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato rispetto alle modalita' di avviso, ma l'onere e' sulla persona che si segnala e non c'e' una misura del Comune (Test B/C falliti).",
+   "citazioni": [
+    {
+     "pagina": 203,
+     "testo": "le modalità di avviso e allertamento più adatte per la specifica disabilità in modo da ottimizzare la comunicazione, l’assistenza e il soccorso dell’intera popolazione"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato come destinatario di formazione ('devono poter partecipare') ma al deontico, senza soggetto ne' procedura (Test B/C/D falliti).",
+   "citazioni": [
+    {
+     "pagina": 203,
+     "testo": "Le persone più vulnerabili devono poter partecipare a momenti di formazione e preparazione all’emergenza"
+    }
+   ]
+  },
+  "req_valutazione_necessita": {
+   "codice": 2,
+   "motivo": "Test A-D passati: la Funzione Sanita' usa la SVEI per le persone fragili e con disabilita', con l'USL e con assistenza nelle aree di attesa e accoglienza, in lista di compiti all'infinito (§6.3, v0.5).",
+   "citazioni": [
+    {
+     "pagina": 231,
+     "testo": "5. utilizzare la scheda S.V.E.I. - Scheda di Valutazione delle Esigenze Immediate delle persone fragili e con disabilità coinvolte nell’emergenza; 6. assicurare ove possibile, l’assistenza sanitaria e psicologica durante la fase di soccorso ed evacuazione della popolazione (anche nelle aree di attesa e di accoglienza)"
+    }
+   ]
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Nessuna misura per chi assiste: la rete di supporto e' a carico della persona (§5.3-ter, onere rovesciato) e nessuna occorrenza di caregiver.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 1,
+ "misure_generiche_su_requisiti": 4,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "nessuno",
+ "note": "Piano 2024 (281 pp.) letto da dossier e 4 ricerche. fmt_lingua_straniera prescritto per il mediatore culturale (p. 247, 'dove e' opportuno': caso al limite del §6.6e). Il Vol. 5 contiene consigli di autoprotezione e per assistere persone disabili per tipo, rivolti al cittadino (orientamento autoprotettivo). Lessico datato: 'diversamente abili'. Letti anche elenchi scolastici (solo conteggi) senza riportare dati."
+}

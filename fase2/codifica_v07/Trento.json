@@ -1,0 +1,166 @@
+{
+ "comune": "Trento",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-04",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Il piano riconosce l'accessibilita' dei contenuti come obiettivo ancora da definire (futuro, F1) e i video in LIS sono 'in corso' senza data (§6.5): nomina senza provvedere.",
+   "citazioni": [
+    {
+     "pagina": 48,
+     "testo": "porta con sé la definizione di altri obiettivi legati, ad esempio, all’accessibilità dei contenuti del Piano e all’adeguata sistemazione alloggiativa per le persone con specifiche necessità. Questi temi saranno di conseguenza oggetto delle continue attività di miglioramento del Piano."
+    },
+    {
+     "pagina": 151,
+     "testo": "VIDEO INFORMATIVI IN LINGUA LIS Progettazione e realizzazione con ENS di brevi filmati sul piano di protezione civile per la pubblicazione sul sito. In corso."
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Passa i test A-D: l'evacuazione diretta dei soggetti con necessita' specifiche ha squadre, elenchi georeferenziati, trasporto protetto con il 118 e priorita' ai non deambulanti, in procedura a catena e all'infinito.",
+   "citazioni": [
+    {
+     "pagina": 70,
+     "testo": "Evacuazione diretta dei soggetti protetti o con necessità specifiche In aggiunta alle procedure e cautele previste sopra: Dotarsi di elenchi dettagliati delle persone da soccorrere. Dotarsi di stradari con i civici delle persone da soccorrere. Soccorrere prioritariamente il paziente non deambulante;"
+    },
+    {
+     "pagina": 70,
+     "testo": "Per emergenze riguardanti l’evacuazione di una struttura assistenziale (ospedale, casa di cura/di riposo, struttura per disabili etc) CONTATTARE IMMEDIATAMENTE LA STRUTTURA E FARE RIFERIMENTO AL SISTEMA 118 (CO. 118)"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "L'adeguata sistemazione alloggiativa per le persone con specifiche necessita' e' nominata come obiettivo futuro di miglioramento del piano, senza misura (F1, §6.5).",
+   "citazioni": [
+    {
+     "pagina": 48,
+     "testo": "porta con sé la definizione di altri obiettivi legati, ad esempio, all’accessibilità dei contenuti del Piano e all’adeguata sistemazione alloggiativa per le persone con specifiche necessità."
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 2,
+   "motivo": "Test A-D passati: elenchi APSS di allettati e utenti di dispositivi elettromedicali trasmessi ai referenti comunali (Responsabile e Coordinatore) e priorita' nel ripristino elettrico per gli utenti di apparecchiature elettromedicali.",
+   "citazioni": [
+    {
+     "pagina": 47,
+     "testo": "elenco dei cittadini allettati e dipendenti da dispositivi elettromedicali; Vengono trasmessi protetti da password bimestralmente dal referente APSS ai referenti comunali del Piano, Responsabile e Coordinatore. Vengono poi georeferenziati"
+    },
+    {
+     "pagina": 135,
+     "testo": "fissando la seguente priorità: 1. ospedali; case di cura; ambulatori; cliniche private; 2. case di riposo; case per anziani; 3. utenti di apparecchiature elettromedicali;"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "La mappatura nasce da un'attivita' congiunta di Servizio Welfare, APSS e Tavolo di associazioni e cooperative, ma il Tavolo non ha convocazione ne' fase dichiarate (Test C, §6.3 sugli organismi).",
+   "citazioni": [
+    {
+     "pagina": 34,
+     "testo": "La mappatura delle persone con necessità specifiche è il prodotto di un’attività congiunta con il Servizio Welfare e coesione sociale e le associazioni e cooperative aderenti al Tavolo Graziella Anesi."
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "'Prossimita'' e' solo geografia (§7.2); nessuna rete di supporto del §2.1.3 per il gruppo.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 2,
+   "motivo": "Parte conforme: mappatura per auto segnalazione con modulo online georeferenziata, gestita da Servizio Welfare e Tavolo, piu' conteggi aggregati per scenario (Test A-D); gli elenchi nominativi APSS restano reperto (§6.6c).",
+   "citazioni": [
+    {
+     "pagina": 48,
+     "testo": "la mappatura è stata proposta alle persone rappresentate dalle organizzazioni partecipanti al Tavolo, che hanno collaborato e volontariamente compilato un modulo online, trasmettendo all’Amministrazione alcuni dati relativi alle proprie necessità specifiche"
+    },
+    {
+     "pagina": 114,
+     "testo": "TIPO INTERVENTO MESSA IN SICUREZZA – EVACUAZIONE PIANI TERRA TOTALI 762 di cui DISABILI 67 ANZIANI 46"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "La mappatura delle residenze socio assistenziali e' 'in corso di aggiornamento' senza termine (§6.5) e l'allegato risorse ha una colonna 'accessibilita'' che vale aperto/chiuso (squalificante, §6.3).",
+   "citazioni": [
+    {
+     "pagina": 48,
+     "testo": "Parallelamente, sempre in collaborazione con Servizio Welfare e coesione sociale , Tavolo Graziella Anesi e APSS -DSM, è in corso di aggiornamento anche la mappatura delle residenze socio assistenziali."
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 1,
+   "motivo": "I video sul piano in LIS con ENS sono 'in corso' senza data: gruppo nominato senza provvedimento compiuto (§6.5, F1).",
+   "citazioni": [
+    {
+     "pagina": 151,
+     "testo": "VIDEO INFORMATIVI IN LINGUA LIS Progettazione e realizzazione con ENS di brevi filmati sul piano di protezione civile per la pubblicazione sul sito. In corso."
+    }
+   ]
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "La mappatura serve all'informazione preventiva diretta delle persone con specifiche necessita' ma non c'e' un documento ne' una procedura di comunicazione descritta (Test C fallito).",
+   "citazioni": [
+    {
+     "pagina": 48,
+     "testo": "la cui conoscenza è molto utile in caso di necessità di informazione preventiva diretta o evacuazione."
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Io non rischio, esercitazioni e attivita' nelle scuole sono generiche e non nominano il gruppo (§6.2: vale 0).",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 0,
+   "motivo": "'Presidio' e' operativo o di monitoraggio e il PMA e' sanitario generico; nessun presidio sociosanitario per il gruppo (Test A).",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": 1,
+   "motivo": "La procedura di evacuazione ammette che segua il paziente non deambulante 'un parente/badante': chi assiste e' nominato ma in una sola clausola senza soggetto individuato (Test B/C).",
+   "citazioni": [
+    {
+     "pagina": 70,
+     "testo": "Soccorrere prioritariamente il paziente non deambulante; solo se necessario far seguire, al massimo, un parente/badante."
+    }
+   ]
+  }
+ },
+ "componenti_decreto_nominate": 3,
+ "misure_generiche_su_requisiti": 3,
+ "formati": {
+  "fmt_lis": "previsto_futuro",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "nessuno",
+ "note": "Piano 2025 (197 pp., 2 file piu' presentazione sintetica) letto da dossier e 5 ricerche; il piano riprende il linguaggio del decreto. Reperto: elenchi nominativi APSS di non autosufficienti e over 85 con protocollo privacy (non aperti). fmt_lis previsto_futuro (video 'in corso'); fmt_lingua_straniera prescritto (avvisi in piu' lingue, p. 63). 'Braille' e' solo un toponimo. Lessico datato: 'diversamente abili' (p. 18, elenco di convivenze)."
+}

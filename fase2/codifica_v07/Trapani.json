@@ -1,0 +1,126 @@
+{
+ "comune": "Trapani",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-04",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_parziale",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato solo come destinatario di 'iniziative di formazione ed informazione' sull'area di ricovero, al futuro e senza procedura (Test C/D falliti); contenuti del piano non accessibili.",
+   "citazioni": [
+    {
+     "pagina": 70,
+     "testo": "Assistenza a persone anziane, bambini e soggetti portatori di handicap. Tali soggetti troveranno ospitalità e prima accoglienza presso l’ area di ricovero indicata sulla cartellonistica in colore rosso, e già precentemente segnalata alla popolazione anche con iniziative di formazione ed informazione."
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 1,
+   "motivo": "Il Sindaco 'predispone la messa in sicurezza delle persone disabili' in una riga di elenco, senza procedura ne' mezzo (Test C fallito); altrove 'particolare riguardo' al deontico (Test D).",
+   "citazioni": [
+    {
+     "pagina": 122,
+     "testo": "Il Sindaco: decide e dichiara la fase di Allarme; attiva tutte le strutture di protezione civile; convoca e presiede il Centro Operativo Comunale (C.O.C.); comunica alla popolazione la previsione di forti piogge; predispone la messa in sicurezza delle persone disabili;"
+    },
+    {
+     "pagina": 114,
+     "testo": "particolare riguardo deve essere dato alle persone con ridotta autonomia (anziani, disabili, bambini). Occorre predisporre un piano di evacuazione"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato per l'accoglienza nell'area di ricovero, coordinata dalla funzione Assistenza alla popolazione, ma al futuro ('troveranno') e senza procedura (Test C/D falliti).",
+   "citazioni": [
+    {
+     "pagina": 70,
+     "testo": "Tali soggetti troveranno ospitalità e prima accoglienza presso l’ area di ricovero indicata sulla cartellonistica in colore rosso. Il coordinamento dell’operazione è affidato alla funzione di supporto “assistenza alla popolazione” attivata all’interno del C.O.C.."
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 0,
+   "motivo": "'Apparecchiature' e' solo strumentazione di monitoraggio e industriale (§7.2); nessun passo su continuita' terapeutica per il gruppo (Test A).",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 0,
+   "motivo": "Le funzioni di supporto del COC sono generiche e la funzione Sanita' coordina il PMA senza nominare il gruppo ne' componenti del §2.1.2 (Test A, §6.6d).",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "'Prossimita'' e' solo geografia (§7.2); nessuna rete di supporto per il gruppo.",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "La funzione Assistenza alla popolazione deve censire le 'categorie deboli o a particolare rischio' e la loro dislocazione nella fase di emergenza: gruppo nominato in una riga, senza dati aggregati in pianificazione ne' auto segnalazione (Test C fallito).",
+   "citazioni": [
+    {
+     "pagina": 46,
+     "testo": "provvedere ad un censimento degli appartenenti alle categorie deboli o a particolare rischio, della loro dislocazione e dei loro immediati fabbisogni specifici nella prima fase dell’emergenza;"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": "nr",
+   "motivo": "I dati sugli edifici sensibili (case di riposo, case di cura) sono rinviati all'allegato A, nominato dal piano e non acquisito (§6.2, R11).",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Le occorrenze di 'scuole' sono edifici o toponimi; nessuna misura di diffusione del piano per il gruppo (Test A).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 0,
+   "motivo": "Informazione alla popolazione e locandine sono misure generiche che non nominano il gruppo (§6.1: vale 0).",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Le esercitazioni del cap. D sono generiche e non nominano il gruppo (§6.2: vale 0).",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 0,
+   "motivo": "Il PMA con medici e infermieri e' soccorso sanitario generico, non presidio sociosanitario per il gruppo (Test A); 'presidio' e' di monitoraggio.",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Nessuna occorrenza di caregiver o assistenti; nessuna misura per chi assiste.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 0,
+ "misure_generiche_su_requisiti": 3,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "bassa",
+ "da_riaprire": [
+  "req_censimento_risorse"
+ ],
+ "ostacoli_tecnici": "Allegato A (dati informatizzati sugli edifici strategici, tattici e sensibili) nominato dal piano e non presente nel corpus.",
+ "note": "Piano comunale 2006 (164 pp., ben anteriore alle Indicazioni 2025) letto da dossier e 3 ricerche. Lessico datato: 'portatori di handicap'. Il passo D1.2.h (anziani, bambini e portatori di handicap nell'area di ricovero) e' formula standard come in altri piani. Zeri a confidenza bassa: 76 pagine non intercettate dalla sonda. Misure generiche: comunicazione, esercitazioni, informazione."
+}

@@ -1,0 +1,139 @@
+{
+ "comune": "Treviso",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-04",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_parziale",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 0,
+   "motivo": "Ne' i contenuti del piano ne' l'informazione alla popolazione nominano il gruppo; 'accessibilita'' e' viaria o ferroviaria e 'comprensibile' riguarda l'obbligo Seveso (Test A, §7.2).",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Passa i test A-D: la Funzione 2 (responsabile: dirigente Servizi Sociali) verifica la presenza di inabili tra la popolazione colpita e provvede al loro aiuto, in raccordo con ASL e Prefettura, all'indicativo.",
+   "citazioni": [
+    {
+     "pagina": 115,
+     "testo": "Tempo di emergenza Coordina l’attività d’intervento delle strutture sanitarie e delle associazioni di volontariato a carattere sanitario  Verifica la presenza di inabili tra la popolazione colpita e provvede al loro aiuto, con particolare riferimento alla presenza di persone con patologie a rischio"
+    },
+    {
+     "pagina": 115,
+     "testo": "FUNZIONE 2: SANITA’, ASSISTENZA SOCIALE E VETERINARIA La funzione sanità, assistenza sociale e veterinaria pianifica e gestisce tutte le problematiche relative agli aspetti socio – sanitari dell’emergenza."
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "La Funzione 2 controlla le possibilita' di ricovero e le esigenze di trasporto 'con particolare riguardo ai disabili': il gruppo e' nominato come riguardo, non come destinatario di una sistemazione (Test A debole).",
+   "citazioni": [
+    {
+     "pagina": 115,
+     "testo": "Controlla le possibilità di ricovero della popolazione eventualmente da evacuare, comunicando le eventuali carenze alla Prefettura e specificando anche le esigenze di trasporto, con particolare riguardo ai disabil"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 2,
+   "motivo": "Test A-D passati: banca dati dei Servizi Sociali delle persone con disabilita' collegate a macchine vitali, consultata in emergenza da Servizi Sociali, Polizia Locale e S.I.T., con priorita' di ripristino elettrico per pazienti con apparecchiature elettromedicali.",
+   "citazioni": [
+    {
+     "pagina": 24,
+     "testo": "fondamentale per la conoscenza delle persone con disabilità collegate a macchine vitali. La consultazione in caso di emergenza è del Settore Servizi Sociali, della Polizia Locale e del Servizio S.I.T. (Sistemi Informativi Territoriali)."
+    },
+    {
+     "pagina": 69,
+     "testo": "ripristino prioritario <3 ore: edifici ed opere infrastrutturali strategiche, sedi Protezione Civile, Ospedali con e senza pronto soccorso, Sedi Amministrative, Case di Riposo, Aeroporto, Ferrovia, ecc…, oltre pazienti in terapia domiciliare che necessitano di apparecchiature elettromedicali;"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 2,
+   "motivo": "La Funzione 2 ha responsabile, composizione dichiarata (rappresentante del Servizio Sanitario Locale, volontariato sanitario, Servizi Sociali) e procedura per gli inabili: passa i test come funzione del §6.6d, senza l'etichetta 'coordinamento locale'.",
+   "citazioni": [
+    {
+     "pagina": 5,
+     "testo": "2) Sanità, Assistenza Sociale e Veterinaria: coordinerà, insieme al rappresentante del Servizio Sanitario Locale, gli interventi e le attività di natura sanitaria, organizzerà i materiali, mezzi e personale sanitario"
+    },
+    {
+     "pagina": 115,
+     "testo": "Tempo di pace  Censisce gli inabili residenti nel Comune  Censisce le strutture sanitarie e ospedaliere  Si raccorda con gli ospedali e con la pianificazione sanitaria dell’A.S.L. per pianificare le attività coordinate in emergenza"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "'Prossimita'' e' solo geografia (§7.2); nessuna rete di supporto per il gruppo (Test A).",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Il solo meccanismo e' una banca dati nominativa 'elenco dei beneficiari' (683 persone) georeferenziata e un censimento degli inabili in pianificazione: non conforme al §2.2 (§6.6c); nessuna auto segnalazione.",
+   "citazioni": [
+    {
+     "pagina": 23,
+     "testo": "La banca dati denominata “elenco dei beneficiari”. Nel Piano di Protezione Civile si pone particolare attenzione alle persone con disabilità ricadenti nelle categorie “Impegnativa di Cura Domiciliare (ICD) e Servizio di Assistenza Domiciliare (SAD)”"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 0,
+   "motivo": "Il censimento delle strutture sanitarie e ospedaliere e' un inventario generico non legato al gruppo ne' alle tre categorie del §2.3 (§6.1).",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Le occorrenze di scuole e sito web sono formazione generica o fonti; nessuna diffusione del piano per il gruppo (Test A).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 0,
+   "motivo": "Il sistema di informazione alla popolazione e' generico e non nomina il gruppo (§6.1: vale 0).",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 0,
+   "motivo": "Formazione e esercitazioni sono generiche (volontariato, scuole) e non nominano il gruppo (§6.2: vale 0).",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 0,
+   "motivo": "'Presidio' e' di sala operativa e 'assistenza domiciliare' appartiene alla descrizione della banca dati; nessun presidio sociosanitario nelle aree (Test A).",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Nessuna occorrenza di caregiver o assistenti nel corpus.",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 3,
+ "misure_generiche_su_requisiti": 4,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "assente",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "media",
+ "da_riaprire": [
+  "req_dati"
+ ],
+ "ostacoli_tecnici": "Il corpus ha 3 file su 18 elaborati enumerati: mancano le tavole cartografiche, tra cui la Tav. 4 'Analisi di Rischio Black-Out con mappatura delle persone con disabilita'' (non apribile qui), e i file shape.",
+ "note": "Piano 2021 (Relazione 157 pp., Allegato 11 DGC, microzonazione) letto da dossier e 6 ricerche. Lessico datato: 'inabili'. Reperto: banca dati nominativa dei Servizi Sociali (non aperta). Componenti §2.1.2: 3 (Servizio Sanitario Locale, volontariato sanitario, Servizi Sociali). Zeri a confidenza media: 57 pagine non intercettate. Responsabile della Funzione 2: dirigente Servizi Sociali (Allegato 11, p. 9)."
+}

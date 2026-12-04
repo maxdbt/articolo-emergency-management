@@ -1,0 +1,149 @@
+{
+ "comune": "Trani",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-04",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_completo",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": 1,
+   "motivo": "Contenuti del piano non accessibili; l'informazione ha misure solo per minori/genitori (guida) e un cenno a 'iniziative di formazione ed informazione' per anziani e portatori di handicap, senza procedura (Test C fallito); minimo dei due oggetti con altro >=1 da' 1 (§6.6a).",
+   "citazioni": [
+    {
+     "pagina": 632,
+     "testo": "Assistenza a persone anziane, bambini e soggetti portatori di handicap: troveranno ospitalità e prima accoglienza presso l’area di ricovero già precedentemente segnalata alla popolazione anche con iniziative di formazione ed informazione."
+    }
+   ]
+  },
+  "ob_applicabilita_misure": {
+   "codice": 2,
+   "motivo": "Passa i test A-D: la Funzione Sanita' individua, su indicazione ASL o servizi sociali, le abitazioni di non autosufficienti e procede al supporto con le associazioni di volontariato, all'indicativo.",
+   "citazioni": [
+    {
+     "pagina": 574,
+     "testo": "Sanità, Assistenza Sociale e Veterinaria Individua tramite indicazioni della A.S.L. o dei Servizi Sociali, le abitazioni a rischio in cui sono presenti persone non autosufficienti, anche col supporto delle Associazioni di Volontariato e procede al loro supporto;"
+    },
+    {
+     "pagina": 540,
+     "testo": "Coordina l’attività delle squadre di volontari presso le abitazioni delle persone non autosufficienti;"
+    }
+   ]
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 1,
+   "motivo": "Il gruppo e' nominato per l'accoglienza nell'area di ricovero con coordinamento della funzione Assistenza alla popolazione, ma al futuro ('troveranno') e senza procedura (Test C/D falliti).",
+   "citazioni": [
+    {
+     "pagina": 632,
+     "testo": "Assistenza a persone anziane, bambini e soggetti portatori di handicap: troveranno ospitalità e prima accoglienza presso l’area di ricovero già precedentemente segnalata alla popolazione"
+    }
+   ]
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 1,
+   "motivo": "La Funzione Sanita' coordina evacuazione e trasferimento di chi ha patologie con assistenza sanitaria, ma in una riga di compiti senza procedura (Test C fallito); il resto e' blackout generico.",
+   "citazioni": [
+    {
+     "pagina": 599,
+     "testo": "Sanità, Assistenza Sociale e Veterinaria coordina le operazioni di evacuazione della popolazione con particolare riferimento a patologie richiedenti assistenza sanitaria; coordina il trasferimento dei degenti da e per le strutture ospedaliere;"
+    }
+   ]
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": 1,
+   "motivo": "La Funzione Sanita' coordina le componenti sanitarie locali e opera con ASL, servizi sociali e volontariato, ma nessun coordinamento locale ne' membri dichiarati (Test C, §6.6d).",
+   "citazioni": [
+    {
+     "pagina": 540,
+     "testo": "Sanità, Assistenza Sociale e Veterinaria Coordina l’attività delle diverse componenti sanitarie locali; Assicura l’assistenza sanitaria e psicologica agli evacuati;"
+    }
+   ]
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "'Prossimita'' e' solo geografia (§7.2); nessuna rete di supporto per il gruppo (Test A).",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 1,
+   "motivo": "Gli unici meccanismi sono un elenco nominativo del servizio affari sociali e indicazioni ASL in emergenza, nessun dato aggregato ne' auto segnalazione (§6.6c).",
+   "citazioni": [
+    {
+     "pagina": 541,
+     "testo": "L ’intervento di Protezione Civile dovrà essere mirato all’individuazione di situazioni di particolare rischio sui soggetti ultra sessantacinquenni e portatori di handicap di cui all’elenco redatto dal servizio affari sociali del Comune"
+    }
+   ]
+  },
+  "req_censimento_risorse": {
+   "codice": 1,
+   "motivo": "Solo inventari di strutture (sanitarie, ricettive) e la verifica del censimento dei servizi per minori: non le tre categorie del §2.3 (squalificante, §6.3).",
+   "citazioni": [
+    {
+     "pagina": 651,
+     "testo": "Verificare l’esistenza del censimento e della mappatura di tutti i servizi dedicati ai minori"
+    }
+   ]
+  },
+  "req_informazione_sul_piano": {
+   "codice": 0,
+   "motivo": "Le occorrenze riguardano siti delle strutture e allerta; la diffusione del piano non nomina il gruppo (Test A fallito).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": 1,
+   "motivo": "Il capitolo minori prevede la verifica delle procedure di allertamento per i minori da parte dell'Autorita' comunale, senza descriverle (Test C fallito).",
+   "citazioni": [
+    {
+     "pagina": 651,
+     "testo": "Verificare che siano state predisposte le procedure di allertamento in caso di emergenza per i minori da parte dell’Autorità comunale di Protezione Civile"
+    }
+   ]
+  },
+  "req_formazione_esercitazioni": {
+   "codice": 1,
+   "motivo": "Formazione/informazione per minori e genitori solo da 'raccordare' e 'programmare' senza termine ne' soggetto operante (Test C/D falliti, §6.5).",
+   "citazioni": [
+    {
+     "pagina": 651,
+     "testo": "Raccordare e coordinare le diverse iniziative di formazione e informazione del PPC e di ulteriori procedure operative allegate alle Linee Guida Regionali a favore dei minori e dei loro genitori"
+    }
+   ]
+  },
+  "req_valutazione_necessita": {
+   "codice": 0,
+   "motivo": "'Presidio' e' territoriale; 'triage' e PMA sono emergenza sanitaria generica (§7.2); nessuna valutazione sociosanitaria nelle aree per il gruppo (Test A).",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Nessuna misura per chi assiste persone con specifiche necessita'; la guida per i genitori riguarda i minori e non e' il caregiver del decreto (caso indeciso in note).",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 3,
+ "misure_generiche_su_requisiti": 4,
+ "formati": {
+  "fmt_lis": "assente",
+  "fmt_sottotitoli": "assente",
+  "fmt_caa": "assente",
+  "fmt_easy_to_read": "assente",
+  "fmt_braille": "assente",
+  "fmt_lingua_straniera": "prescritto",
+  "fmt_pittogrammi": "assente",
+  "fmt_segnale_sonoro": "assente"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "media",
+ "da_riaprire": [],
+ "ostacoli_tecnici": "nessuno",
+ "note": "Piano 2022 (704 pp.) letto da dossier e 5 ricerche. Lessico datato: 'invalidi' (anche in toponimi), 'portatori di handicap', 'diversamente abili'. Il capitolo minori (p. 651-656) conta come gruppo per §6.1-bis. Indeciso: guida per i genitori di minori come req_caregiver (messo 0). fmt_lingua_straniera: segnaletica maremoto tradotta in inglese (p. 520), senza attuazione verificabile: prescritto. Componenti §2.1.2: 3 (ASL, servizi sociali, volontariato)."
+}

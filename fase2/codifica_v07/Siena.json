@@ -1,0 +1,107 @@
+{
+ "comune": "Siena",
+ "codificatore": "Claude Sonnet 5.5, censimento v0.7",
+ "data_codifica": "2026-12-04",
+ "codebook_versione": "0.7 (copia redatta)",
+ "fase2_eleggibile": "si",
+ "fonte_contenuto": "piano_parziale",
+ "obiettivi": {
+  "ob_accessibilita_informazioni": {
+   "codice": "nr",
+   "motivo": "Il programma di informazione alla popolazione e' nell'Allegato 13, nominato dall'indice e presente solo come file illeggibile (mojibake): R11, §6.2. Nel corpo del piano nessun riferimento al gruppo.",
+   "citazioni": []
+  },
+  "ob_applicabilita_misure": {
+   "codice": "nr",
+   "motivo": "L'Allegato 1 (procedure per la gestione dei rischi) e' nominato e illeggibile (mojibake); il suo titolo copre le misure di tutela (§6.2). Nel corpo del piano nessun passo nomina il gruppo.",
+   "citazioni": []
+  },
+  "ob_sistemazione_alloggiativa": {
+   "codice": 0,
+   "motivo": "Aree di ricovero descritte per la popolazione in generale; nessun passo nomina persone con specifiche necessita' (Test A fallito, §6.1).",
+   "citazioni": []
+  },
+  "ob_continuita_terapeutica": {
+   "codice": 0,
+   "motivo": "Nessun riscontro e nessun passo sul gruppo: il corpo del piano non tratta continuita' terapeutica (Test A).",
+   "citazioni": []
+  }
+ },
+ "requisiti": {
+  "req_coordinamento": {
+   "codice": "nr",
+   "motivo": "Elenco componenti e strutture operative (All. 6) e scheda COC (All. 8) sono nominati dall'indice; il primo e' illeggibile, il secondo non acquisito (§6.2).",
+   "citazioni": []
+  },
+  "req_reti_supporto": {
+   "codice": 0,
+   "motivo": "'Prossimita'' e' solo geografia (§7.2); nessuna rete di supporto per il gruppo (Test A).",
+   "citazioni": []
+  },
+  "req_dati": {
+   "codice": 0,
+   "motivo": "Le sole occorrenze sono banche dati sismiche e schedature danni (§7.2); nessun dato sul gruppo. L'All. 14 'Banca dati' non e' acquisito ma il titolo e' generico: 0 a confidenza bassa.",
+   "citazioni": []
+  },
+  "req_censimento_risorse": {
+   "codice": 0,
+   "motivo": "Nessun riscontro sulle tre categorie del §2.3; le aree di ricovero e l'inventario immobili sono inventario generico (§6.3, squalificante).",
+   "citazioni": []
+  },
+  "req_informazione_sul_piano": {
+   "codice": "nr",
+   "motivo": "La diffusione del piano e' affidata all'Allegato 13 (programmi per l'informazione alla popolazione), illeggibile (§6.2).",
+   "citazioni": []
+  },
+  "req_piano_comunicazione": {
+   "codice": "nr",
+   "motivo": "Il documento specifico e' l'Allegato 13, nominato e illeggibile; la funzione comunicazione del corpo del piano e' generica (§6.2, §6.6f).",
+   "citazioni": []
+  },
+  "req_formazione_esercitazioni": {
+   "codice": "nr",
+   "motivo": "L'Allegato 12 (attivita' addestrative) e' nominato dall'indice e presente solo come file illeggibile (§6.2).",
+   "citazioni": []
+  },
+  "req_valutazione_necessita": {
+   "codice": 0,
+   "motivo": "'Presidio' e' solo presidio viabilita' o di sale operative (§7.2); nessun presidio sociosanitario nelle aree (Test A).",
+   "citazioni": []
+  },
+  "req_caregiver": {
+   "codice": 0,
+   "motivo": "Nessuna occorrenza di caregiver o assistenti nel corpo del piano (§6.2).",
+   "citazioni": []
+  }
+ },
+ "componenti_decreto_nominate": 0,
+ "misure_generiche_su_requisiti": 2,
+ "formati": {
+  "fmt_lis": "nr",
+  "fmt_sottotitoli": "nr",
+  "fmt_caa": "nr",
+  "fmt_easy_to_read": "nr",
+  "fmt_braille": "nr",
+  "fmt_lingua_straniera": "nr",
+  "fmt_pittogrammi": "nr",
+  "fmt_segnale_sonoro": "nr"
+ },
+ "tipi_disabilita": {
+  "tipo_motoria": "nr",
+  "tipo_uditiva": "nr",
+  "tipo_visiva": "nr",
+  "tipo_intellettiva": "nr",
+  "tipo_sanitaria": "nr"
+ },
+ "confidenza": "bassa",
+ "da_riaprire": [
+  "ob_accessibilita_informazioni",
+  "ob_applicabilita_misure",
+  "req_coordinamento",
+  "req_informazione_sul_piano",
+  "req_piano_comunicazione",
+  "req_formazione_esercitazioni"
+ ],
+ "ostacoli_tecnici": "Mojibake: 6 allegati su 8 file (All. 1, 5, 6, 12; con 13 e 15 secondo indice) illeggibili; leggibili solo il piano parte A (27 pp.) e l'indice.",
+ "note": "Piano 2018. Letto dal dossier (28 pp. leggibili) e 1 ricerca (disabili, non autosufficienti: nessuna occorrenza). Il gruppo non e' mai nominato nel corpo del piano; nessun lessico datato. Gli zeri sono minimi dichiarati: le procedure per rischio e gli allegati 12-13 sono illeggibili. Formati nr perche' la sede probabile e' l'All. 13. Misure generiche: funzione sanita' e comunicazione."
+}
