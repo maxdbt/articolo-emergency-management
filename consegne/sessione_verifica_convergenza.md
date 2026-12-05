@@ -1,6 +1,6 @@
 # Verifica di convergenza: il lavoro del clone contro lo stato chiuso delle analisi
 
-**Stato al 05/12/2026.** Sessione di sola lettura. Nessun dato, nessun file generato e nessuna
+**Stato al 05/12/2026** (aggiornato: su richiesta dell’utente ho riscritto la riga 2 del piano di lavoro). Sessione di sola lettura sui dati. Nessun dato, nessun file generato e nessuna
 consegna di altri è stata modificata. Serve a rispondere a una domanda precisa dell'utente: la
 sessione che aveva codificato i materiali nel clone (`Articolo-analisi`, ramo
 `analisi-metodologia`) si era fermata il 24/11 con la v0.3.4 **decisa e non applicata**; ora le
@@ -68,7 +68,8 @@ vanno dichiarati nei limiti del paper.
 
 ## Due cose da guardare, prima che finiscano nel paper
 
-Segnalate, **non corrette** (regola dell'utente).
+Segnalate e **non corrette nei dati**: la prima l’utente ha chiesto di riscriverla, e l’ho fatto
+nel solo `PIANO_DI_LAVORO.md` (prosa, non un file generato). La seconda resta da decidere.
 
 1. **`consegne/PIANO_DI_LAVORO.md`, riga del parametro 2 (accessibilità del piano)** dice:
    «rimisurato il 03/12 sul corpus attuale: 94 comuni con testo leggibile, 25 con tutti i file
@@ -83,6 +84,10 @@ Segnalate, **non corrette** (regola dell'utente).
    | tutti i file taggati | 24 | **23** |
    | nessun file taggato | 43 | **43** |
 
+   **Risolto il 05/12 su richiesta dell’utente:** la riga 2 del piano di lavoro ora riporta 97 / 76 /
+   21 / 23 / 43 con la definizione dichiarata, indica `fase2/accessibilita.csv` come fonte e porta
+   una nota che spiega la correzione. Non è stato toccato nessun dato.
+
    La colonna di destra è la definizione usata da `tabella_comuni.py`, ed è quella che la sintesi
    esecutiva riporta (76 / 23 / 43 / 21): la sintesi è coerente con i dati. La riga del piano di
    lavoro mescola definizioni e due cifre su tre non si riproducono. Va riscritta o cancellata,
@@ -93,7 +98,9 @@ Segnalate, **non corrette** (regola dell'utente).
    stato fatto, il file no. Il `PIANO_DI_LAVORO.md` però indica questo file come fonte del
    parametro 2. Chi scrive il paper rischia di citare le cifre vecchie, che il file stesso dichiara
    non citabili. Serve una decisione dell'utente: rigenerarlo, o marcarlo come storico come si è
-   fatto con `SINTESI_esecutiva.md` e `RUNBOOK.md`.
+   fatto con `SINTESI_esecutiva.md` e `RUNBOOK.md`. Intanto il piano di lavoro non lo indica più
+   come fonte della riga 2, quindi il rischio immediato per chi scrive è chiuso; il file resta però
+   in repository con le cifre vecchie in testa. **In attesa di decisione dell’utente.**
 
 Minore: in cartella c'è `SINTESI_esecutiva_completa - Copia.docx`, non versionato. Sembra una copia
 dell'utente; non l'ho toccata.

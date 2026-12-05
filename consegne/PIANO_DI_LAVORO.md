@@ -18,11 +18,19 @@ Decisioni dell'utente su cui poggia il piano (26/11/2026):
 | parametro dell'abstract | dove | stato al 04/12 |
 |---|---|---|
 | 1. partecipazione delle persone con disabilità alla redazione | Fase 1, `raccolta/` | ✅ chiuso: 102 zeri su 109 |
-| 2. accessibilità tecnica del piano come documento | Fase 2, `fase2/RISULTATI_accessibilita.md` | ✅ rimisurato il 03/12 sul corpus attuale: 94 comuni con testo leggibile, 25 con tutti i file taggati, 26 con almeno un file scansione o corrotto |
+| 2. accessibilità tecnica del piano come documento | `fase2/accessibilita.csv` (generato), riportato in `TABELLA_comuni.*` e nella sintesi esecutiva | ✅ chiuso: su **97 comuni con file PDF del piano**, 76 hanno tutti i file con testo leggibile, 21 almeno un file illeggibile (scansione o caratteri corrotti), 23 tutti i file taggati per i lettori di schermo e 43 nessun file taggato |
 | 3. misure di inclusione in allerta ed evacuazione | Fase 2, `fase2/codifica_v07/` | ✅ **chiuso il 04/12**: censimento di 98 comuni, 92 valutabili; risultati in `fase2/RISULTATI_fase2_v07.md`, guida in `consegne/sessione_fase2_censimento.md` |
 | 4. materiali e formati accessibili | `pilota/materiali_v034/` | ✅ **chiuso il 01/12**: 109 su 109, risultati in `pilota/RISULTATI_materiali_v034.md`, guida in `consegne/sessione_analisi_clone.md` |
 | doppia codifica cieca | Fase 2 sì (6 comuni); materiali no | tagliata sui materiali il 27/11: si dichiara il codificatore singolo |
 | confronto prima/dopo il decreto | dai dati della Fase 2 | ✅ 0,44 contro 0,33 (19 piani post, 72 pre), Mann-Whitney p = 0,074: tendenza, non effetto |
+
+**Nota del 05/12 sulla riga 2.** Le cifre precedenti (94 / 25 / 26) non si riproducevano da
+`fase2/accessibilita.csv` con nessuna definizione: mescolavano il conteggio su tutti i file con
+quello sui soli PDF. Le cifre qui sopra sono quelle di `scripts/tabella_comuni.py`, cioè solo i file
+PDF del piano, con `testo_estraibile` `si` oppure `parziale`: sono le stesse della sintesi esecutiva
+e della tabella per comune, e sono la versione da citare. **`fase2/RISULTATI_accessibilita.md` non è
+più la fonte di questo parametro:** è fermo al 19/10, su 72 comuni, e dichiara da sé che le sue cifre
+non vanno citate. Verbale in `consegne/sessione_verifica_convergenza.md`.
 
 **Sui materiali.** I 109 comuni sono stati codificati tutti già due volte: v0.3 entro il 20/11, poi
 la revisione v0.3.3 chiusa il 24/11. La v0.3.4 è la terza passata. Applica le decisioni
