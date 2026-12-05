@@ -1,5 +1,26 @@
 # Fase 2, primi risultati: i tipi di disabilità, i formati accessibili, l'accessibilità dei documenti
 
+> ## ⚠️ STORICO — nessuna cifra di questo file va citata
+>
+> **Marcato storico il 05/12/2026**, su decisione dell'utente. Il file fotografa il 19/10/2026,
+> quando il corpus era di **72 comuni su 109** e lo Stadio 4 non aveva ancora scaricato 25 piani
+> esistenti: le sue cifre le dichiara non pubblicabili da sé (§ «Il perimetro»), e il riscarico
+> che chiedeva è stato fatto. Resta in repository come diario metodologico: è qui che sono nate
+> la regola «il denominatore massimo è 91, non 97» e le voci 11-12 e 16-23 di
+> `log/difetti_strumenti.md`.
+>
+> **Dove stanno adesso le cifre valide:**
+>
+> | che cosa | fonte attuale |
+> |---|---|
+> | accessibilità tecnica dei file del piano (§3) | `fase2/accessibilita.csv`, generato da `scripts/fase2_accessibilita.py`; aggregata in `TABELLA_comuni.*` e nella sintesi esecutiva: 97 comuni con file PDF, 76 con tutti i file leggibili, 23 tutti taggati, 43 nessuno |
+> | tipi di disabilità nominati e formati prescritti dal piano (§1, §2) | `fase2/RISULTATI_fase2_v07.md`, generato da `scripts/fase2_risultati_v07.py`, sul censimento di 98 comuni (92 eleggibili). I campi `tipo_*` sono codificati e, per decisione del 27/11, **non analizzati nel paper** |
+> | quadro d'insieme | `SINTESI_esecutiva_completa.md` |
+>
+> Il §4 («il lavoro che resta») e il § finale («che cosa va fatto prima di pubblicare queste cifre»)
+> sono **esauditi**: la Fase 2 è chiusa dal 04/12. Verbale in
+> `consegne/sessione_verifica_convergenza.md`.
+
 Misurato il 19/10/2026 da `scripts/fase2_accessibilita.py` su `piani/`. **Nessun giudizio
 umano**: sono misure sulla struttura dei file e conteggi di occorrenze su testo estratto.
 

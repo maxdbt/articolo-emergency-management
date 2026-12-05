@@ -69,7 +69,9 @@ vanno dichiarati nei limiti del paper.
 ## Due cose da guardare, prima che finiscano nel paper
 
 Segnalate e **non corrette nei dati**: la prima l’utente ha chiesto di riscriverla, e l’ho fatto
-nel solo `PIANO_DI_LAVORO.md` (prosa, non un file generato). La seconda resta da decidere.
+nel solo `PIANO_DI_LAVORO.md` (prosa, non un file generato); la seconda ha chiesto di marcare il
+file come storico, e l’ho fatto. **Entrambe chiuse il 05/12. Nessun dato e nessun file generato
+è stato toccato.**
 
 1. **`consegne/PIANO_DI_LAVORO.md`, riga del parametro 2 (accessibilità del piano)** dice:
    «rimisurato il 03/12 sul corpus attuale: 94 comuni con testo leggibile, 25 con tutti i file
@@ -99,8 +101,16 @@ nel solo `PIANO_DI_LAVORO.md` (prosa, non un file generato). La seconda resta da
    parametro 2. Chi scrive il paper rischia di citare le cifre vecchie, che il file stesso dichiara
    non citabili. Serve una decisione dell'utente: rigenerarlo, o marcarlo come storico come si è
    fatto con `SINTESI_esecutiva.md` e `RUNBOOK.md`. Intanto il piano di lavoro non lo indica più
-   come fonte della riga 2, quindi il rischio immediato per chi scrive è chiuso; il file resta però
-   in repository con le cifre vecchie in testa. **In attesa di decisione dell’utente.**
+   come fonte della riga 2.
+
+   **Risolto il 05/12 su richiesta dell’utente:** il file porta ora in testa un riquadro
+   **STORICO** che dice di non citarne nessuna cifra, spiega perché (72 comuni su 109, prima del
+   riscarico dello Stadio 4) e rimanda alle fonti attuali, parametro per parametro:
+   `fase2/accessibilita.csv` per l’accessibilità tecnica, `fase2/RISULTATI_fase2_v07.md` per i tipi
+   e i formati prescritti, `SINTESI_esecutiva_completa.md` per il quadro d’insieme. Il testo sotto
+   non è stato toccato: resta come diario metodologico, perché è lì che sono nate la regola del
+   denominatore massimo 91 e le voci 11-12 e 16-23 di `log/difetti_strumenti.md`.
+   Nessun altro file lo indicava come fonte (verificato con una ricerca sul repository).
 
 Minore: in cartella c'è `SINTESI_esecutiva_completa - Copia.docx`, non versionato. Sembra una copia
 dell'utente; non l'ho toccata.
