@@ -1,0 +1,86 @@
+{
+  "_nota": "Decisioni dell'utente del 07/12/2026 sui sistemi di allertamento (protocollo materiali v0.3.5). Due informazioni ortogonali: canale_di dice ATTRAVERSO CHE COSA l'allerta raggiunge il cittadino, contenuto_di dice CHI LA SCRIVE. La regola dell'utente: non conta chi scrive l'allerta ma che arrivi al cittadino, quindi un bollettino di un altro ente ripubblicato su una pagina o un'app del comune e' canale del comune (contenuto_di = altro_ente, conservato); un rinvio al portale di un altro ente, IT-alert compreso, NON e' canale del comune, ma va censito e annotato. Questo file e' rivedibile: ogni riga porta il motivo. Lo applica scripts/pilota_allerta.py senza toccare i JSON dei codificatori.",
+
+  "_regola_canale": "canale_di si decide dal DOMINIO dell'indirizzo, che e' un fatto e non un'interpretazione: i domini elencati in domini_altro_ente sono servizi di altri enti dove il cittadino esce dal perimetro comunale; ogni altro dominio e' canale del comune, comprese le piattaforme su cui il comune ha un proprio spazio (Telegram, WhatsApp, app IO, Alert System, Pedius verso il centralino del comune). Le eccezioni che il dominio non cattura stanno in override.",
+
+  "_regola_contenuto": "contenuto_di = altro_ente quando il record nomina un altro ente come fonte dell'allerta (Regione, ARPA, Centro Funzionale, LaMMA, Ministero, Dipartimento, Prefettura, Provincia, IT-alert); altrimenti comune. E' una lettura del testo del record, dichiarata e verificabile.",
+
+  "domini_altro_ente": [
+    "allertameteo.regione.emilia-romagna.it",
+    "regione.toscana.it",
+    "allertalom.regione.lombardia.it",
+    "allertaliguria.regione.liguria.it",
+    "protezionecivile.puglia.it",
+    "protezionecivilesicilia.it",
+    "salute.gov.it",
+    "arpae.it",
+    "arpat.toscana.it",
+    "arpa.piemonte.it",
+    "radaralert.arpa.veneto.it",
+    "sardegnaambiente.it",
+    "regione.veneto.it",
+    "regione.marche.it",
+    "allertameteo.regione.marche.it",
+    "bollettinimeteo.regione.campania.it",
+    "allarmeteo.regione.abruzzo.it",
+    "protezionecivile.regione.basilicata.it",
+    "infoaria.regione.lombardia.it",
+    "geoportale.lamma.rete.toscana.it",
+    "cfr.toscana.it",
+    "cfd.calabria.it",
+    "cfumbria.regione.umbria.it"
+  ],
+
+  "_nota_domini": "myportal-cl407polizialoc.regione.veneto.it NON e' in elenco pur stando sotto regione.veneto.it: e' il portale della Polizia locale di Treviso ospitato su una piattaforma regionale, quindi canale del comune. Per questo il confronto e' esatto e non per sottostringa.",
+
+  "override": [
+    {"comune": "Foggia", "nome_contiene": "IT-alert", "canale_di": "altro_ente", "contenuto_di": "altro_ente",
+     "motivo": "Il comune rimanda al servizio nazionale IT-alert del Dipartimento: il canale non e' suo. L'indirizzo e' una pagina del comune, quindi il dominio da solo sbaglierebbe. Caso previsto dall'utente il 07/12: si censisce e si annota."},
+    {"comune": "Reggio nell'Emilia", "nome_contiene": "IT-alert", "canale_di": "altro_ente", "contenuto_di": "altro_ente",
+     "motivo": "Come Foggia: rinvio al servizio nazionale."},
+    {"comune": "Terni", "nome_contiene": "IT-alert", "canale_di": "altro_ente", "contenuto_di": "altro_ente",
+     "motivo": "Come Foggia: rinvio al servizio nazionale, attestato in esercitazione."},
+    {"comune": "Lucca", "nome_contiene": "Canale WhatsApp della Regione Toscana", "canale_di": "altro_ente", "contenuto_di": "altro_ente",
+     "motivo": "E' il canale WhatsApp della Regione, che il comune si limita a promuovere: il dominio (whatsapp.com) direbbe comune, ma lo spazio non e' del comune."}
+  ],
+
+  "_nota_stampa": "Per quattro sistemi l'indirizzo registrato e' un articolo di stampa, cioe' la FONTE dell'evidenza e non il canale: Brindisi (Meteo City Alert), Livorno (servizio Covid in LIS), Palermo (auto con megafono), Sassari (app AllertaMi). Il canale resta del comune, perche' il servizio e' suo; l'indirizzo non va letto come il canale.",
+
+  "fuori_perimetro": [
+    {"comune": "Roma", "nome_contiene": "Punti LIS", "motivo": "Decisione dell'utente del 07/12: un canale non digitale conta se e' dedicato all'emergenza. La postazione LIS e' della Protezione Civile 'nei grandi eventi', cioe' assistenza in manifestazione e non allertamento, e l'evidenza e' del 2016 con continuita' non accertata. Esce dal conteggio dei canali, resta nell'elenco dei casi."}
+  ],
+
+  "covid": [
+    {"comune": "Livorno", "nome_contiene": "Servizio Covid", "tipo": "solo_covid",
+     "motivo": "Servizio nato come misura pandemica (stampa del 20/03/2020). Da verificare a mano."},
+    {"comune": "Palermo", "nome_contiene": "megafono", "tipo": "solo_covid",
+     "motivo": "Auto con megafono 'Restate a casa', marzo 2020. Da verificare a mano."},
+    {"comune": "Vercelli", "nome_contiene": "Altoparlante", "tipo": "solo_covid",
+     "motivo": "Altoparlante durante il lockdown, video del 24/03/2020. Da verificare a mano."},
+    {"comune": "Andria", "nome_contiene": "Sala operativa", "tipo": "attestato_in_epoca_covid",
+     "motivo": "Il servizio e' l'accessibilita' del centralino, non una misura pandemica: l'epoca e' solo quella dell'attestazione (Pedius, periodo Covid)."},
+    {"comune": "Bergamo", "nome_contiene": "Alert System", "tipo": "attestato_in_epoca_covid",
+     "motivo": "Sistema di allertamento generale, attivato nel periodo Covid e in uso ordinario."}
+  ],
+
+  "_nota_attualita": "Regola dell'utente del 07/12: un servizio vale se nessuna fonte ne dichiara la chiusura. Verificati tutti i 218 sistemi: nessuna fonte di cessazione (l'unica occorrenza di 'cessato', ad Ancona, e' la frase 'CESSATO ALLARME' del piano, cioe' il segnale di fine emergenza). Quindi tutti i servizi risultano in essere, e il filtro e' il controllo a vista dell'utente sulla lista covid qui sopra.",
+
+  "scopo": [
+    {"comune": "Andria", "nome_contiene": "Sala operativa", "scopo": "richiesta di soccorso"},
+    {"comune": "Ascoli Piceno", "nome_contiene": "MAC", "scopo": "allerta alla popolazione"},
+    {"comune": "Fermo", "nome_contiene": "Servizio di allertamento", "scopo": "allerta alla popolazione"},
+    {"comune": "Lecco", "nome_contiene": "Emergenza Sordi", "scopo": "richiesta di soccorso"},
+    {"comune": "Livorno", "nome_contiene": "Informa Livorno", "scopo": "allerta alla popolazione"},
+    {"comune": "Livorno", "nome_contiene": "Servizio Covid", "scopo": "assistenza e interpretariato"},
+    {"comune": "Monza", "nome_contiene": "SOS Polizia Locale", "scopo": "richiesta di soccorso"},
+    {"comune": "Pescara", "nome_contiene": "WhatsApp per videochiamate", "scopo": "richiesta di soccorso"},
+    {"comune": "Prato", "nome_contiene": "Sala operativa", "scopo": "richiesta di soccorso"},
+    {"comune": "Roma", "nome_contiene": "Punti LIS", "scopo": "assistenza e interpretariato"},
+    {"comune": "Sassari", "nome_contiene": "Sistema di comunicazione", "scopo": "allerta alla popolazione"},
+    {"comune": "Treviso", "nome_contiene": "SOS Telegram", "scopo": "richiesta di soccorso"},
+    {"comune": "Trieste", "nome_contiene": "Pedius", "scopo": "richiesta di soccorso"},
+    {"comune": "Viterbo", "nome_contiene": "SOS Polizia Locale", "scopo": "richiesta di soccorso"}
+  ],
+
+  "_nota_scopo": "Quattro valori chiusi proposti da Claude e non ancora confermati dall'utente: 'allerta alla popolazione', 'richiesta di soccorso', 'assistenza e interpretariato', 'informazione di servizio'. Assegnati qui ai soli 14 casi di accessibilita' dichiarata, leggendo nome ed evidenza. Estenderli ai 218 sistemi e' una passata di codifica non ancora chiesta."
+}

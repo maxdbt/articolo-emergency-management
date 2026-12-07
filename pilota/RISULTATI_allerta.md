@@ -1,10 +1,10 @@
-# Sistemi di allertamento: canali e accessibilita' dichiarata
+# Sistemi di allertamento: canali, titolarita' e accessibilita' dichiarata
 
-**GENERATO** da `scripts/pilota_allerta.py`: non si modifica a mano.
+**GENERATO** da `scripts/pilota_allerta.py`: non si modifica a mano. Le decisioni dell'utente stanno in `pilota/allerta_titolarita.json`, rivedibile riga per riga; i JSON dei codificatori non sono toccati.
 
-Fonte: il campo `sistemi_allerta` dei 109 JSON in `pilota/materiali_v034/`. I sistemi di allertamento sono esclusi dai «materiali» per il codebook §2.5 e vivono solo in questo campo.
+Protocollo materiali **v0.3.5** (decisioni del 07/12/2026, registro in `pilota/REGISTRO_brief.md`). Fonte: il campo `sistemi_allerta` dei 109 JSON in `pilota/materiali_v034/`.
 
-> ⚠️ **Nessun criterio di attualita' e' applicato, e i canali non digitali non sono esclusi:** sono decisioni dell'utente non ancora prese. Per questo i casi di accessibilita' dichiarata (§4) sono **elencati e non contati**. Vedi la testa dello script.
+**Le due informazioni che questo file tiene distinte.** `canale_di` dice **attraverso che cosa** l'allerta raggiunge il cittadino; `contenuto_di` dice **chi la scrive**. Un bollettino regionale ripubblicato su una pagina del comune e' canale del comune con contenuto di altro ente, e conta: quello che importa e' che l'allerta arrivi. Un rinvio al portale di un altro ente, IT-alert compreso, **non e' canale del comune**: si censisce e si annota, senza accreditarlo.
 
 ## 1. Il perimetro, prima di ogni cifra
 
@@ -15,151 +15,156 @@ Fonte: il campo `sistemi_allerta` dei 109 JSON in `pilota/materiali_v034/`. I si
 | Sistemi registrati | **218** |
 | di cui in uscita (`ente_cittadino`) | 203 |
 | di cui in entrata o bidirezionali | 15 |
-| Comuni con almeno un sistema **in uscita** | 90 |
+| Sistemi in uscita che sono **canale del comune** | 150 |
+| Sistemi in uscita che sono **rinvii a canali di altri enti** | 53 |
+| di cui con contenuto scritto da un altro ente | 70 |
 
-**I 18 comuni senza sistemi registrati non sono tutti uno zero** (R11): l'assenza vale come dato sul comune solo dove la ricerca del canale di allertamento risulta conclusa.
+**I 18 comuni senza sistemi registrati non sono tutti uno zero** (R11): l'assenza vale come dato sul comune solo dove la ricerca del canale risulta conclusa.
 
 - **ricerca conclusa, nessun sistema trovato — 12 comuni:** Aosta, Caserta, Catania, Chieti, Cosenza, Isernia, Latina, Perugia, Rieti, Trani, Trapani, Udine.
-- **limite nostro, non un dato sul comune — 6 comuni:** Asti (bloccato), Belluno (parziale), Novara (bloccato), Pavia (bloccato), Potenza (non_accertato), Rovigo (non accertato). Qui il valore e' «non rilevabile».
+- **limite nostro, non un dato sul comune — 6 comuni:** Asti (bloccato), Belluno (parziale), Novara (bloccato), Pavia (bloccato), Potenza (non_accertato), Rovigo (non accertato). Valgono «non rilevabile» e non entrano negli zeri.
 
-## 2. I canali dell'allertamento in uscita, per comune
+`web` **inferito** su 19 sistemi del comune che avevano `canali` vuoto (regola v0.3.5-1): sono avvisi pubblicati su una pagina. Sui sistemi di altri enti non si inferisce nulla.
 
-Un comune puo' avere piu' sistemi: i canali sono l'unione dei suoi sistemi **in uscita**. I canali in entrata (SOS verso la Polizia Locale) stanno in §4, non qui.
+## 2. I canali propri dell'allertamento in uscita, per comune
 
-Legenda. **testuale** = sms, email, Telegram, app, web, WhatsApp: si legge, quindi lo usa una persona sorda, e lo usa una persona cieca con un lettore di schermo o la sintesi vocale del telefono. **vocale** = chiamata: lo usa chi non vede, non chi non sente. **acustico** = sirena. «non registrato» = il sistema esiste ma `canali` e' vuoto nel dato: non vuol dire che non abbia canali.
+I canali sono l'unione dei sistemi **in uscita** che sono **canale del comune**. I rinvii ai portali di altri enti stanno nella colonna a parte, censiti e non accreditati. I canali in entrata (SOS verso la Polizia Locale) stanno in §4.
 
-| comune | sistemi in uscita | canali | testuale | vocale | acustico | sistemi senza canali registrati |
+Legenda. **testuale** = sms, email, Telegram, app, web, WhatsApp: si legge, quindi lo usa una persona sorda, e lo usa una persona cieca con un lettore di schermo o la sintesi vocale del telefono. **vocale** = chiamata: lo usa chi non vede, non chi non sente. **acustico** = sirena. `(web)` = inferito. «—» su un comune senza sistemi vuol dire zero documentato, «n.r.» un limite nostro.
+
+| comune | canali propri | testuale | vocale | acustico | rinvii ad altri enti | contenuto di altri enti |
 |---|---|---|---|---|---|---|
-| Agrigento | 1 | non registrato | ? | ? | ? | 1 |
-| Alessandria | 2 | app | sì | — | — | 1 |
-| Ancona | 2 | sirena, voce | — | sì | sì | 1 |
-| Andria | 2 | app | sì | — | — | — |
-| Aosta | 0 | — | — | — | — | — |
-| Arezzo | 3 | app | sì | — | — | 2 |
-| Ascoli Piceno | 2 | app, email, sms, voce | sì | sì | — | 1 |
-| Asti | 0 | n.r. | n.r. | n.r. | n.r. | — |
-| Avellino | 1 | non registrato | ? | ? | ? | 1 |
-| Bari | 4 | app, email, sms, telegram | sì | — | — | 2 |
-| Barletta | 1 | app, telegram | sì | — | — | — |
-| Belluno | 0 | n.r. | n.r. | n.r. | n.r. | — |
-| Benevento | 3 | app, email | sì | — | — | 1 |
-| Bergamo | 3 | voce | — | sì | — | 2 |
-| Biella | 1 | non registrato | ? | ? | ? | 1 |
-| Bologna | 1 | sms, voce | sì | sì | — | — |
-| Bolzano | 1 | sirena | — | — | sì | — |
-| Brescia | 3 | app, sms, telegram, voce, web | sì | sì | — | — |
-| Brindisi | 2 | app, sms | sì | — | — | — |
-| Cagliari | 2 | sms, telegram | sì | — | — | — |
-| Caltanissetta | 3 | app, web | sì | — | — | — |
-| Campobasso | 1 | app | sì | — | — | — |
-| Carbonia | 2 | telegram | sì | — | — | 1 |
-| Caserta | 0 | — | — | — | — | — |
-| Catania | 0 | — | — | — | — | — |
-| Catanzaro | 1 | app, telegram | sì | — | — | — |
-| Chieti | 0 | — | — | — | — | — |
-| Como | 1 | app | sì | — | — | — |
-| Cosenza | 0 | — | — | — | — | — |
-| Cremona | 1 | non registrato | ? | ? | ? | 1 |
-| Crotone | 1 | non registrato | ? | ? | ? | 1 |
-| Cuneo | 1 | app | sì | — | — | — |
-| Enna | 1 | app | sì | — | — | — |
-| Fermo | 2 | email, sms, telegram, voce | sì | sì | — | — |
-| Ferrara | 2 | email, telegram | sì | — | — | — |
-| Firenze | 3 | app, email, telegram, voce, web | sì | sì | — | — |
-| Foggia | 4 | web | sì | — | — | 3 |
-| Forlì | 2 | app, voce, web | sì | sì | — | — |
-| Frosinone | 2 | telegram | sì | — | — | 1 |
-| Genova | 4 | sms, telegram, voce, web | sì | sì | — | — |
-| Gorizia | 1 | non registrato | ? | ? | ? | 1 |
-| Grosseto | 2 | app | sì | — | — | — |
-| Imperia | 2 | email, sms, voce, web | sì | sì | — | — |
-| Isernia | 0 | — | — | — | — | — |
-| L'Aquila | 1 | app | sì | — | — | — |
-| La Spezia | 2 | app, email, sms, voce, web | sì | sì | — | — |
-| Latina | 0 | — | — | — | — | — |
-| Lecce | 1 | app, telegram | sì | — | — | — |
-| Lecco | 2 | app, telegram | sì | — | — | — |
-| Livorno | 4 | app, sms, voce | sì | sì | — | 1 |
-| Lodi | 3 | app, voce | sì | sì | — | 1 |
-| Lucca | 5 | app, sms, telegram, voce, web | sì | sì | — | — |
-| Macerata | 1 | app, sms, voce | sì | sì | — | — |
-| Mantova | 6 | app, email, sirena, sms, telegram, voce, web | sì | sì | sì | — |
-| Massa | 2 | app, voce, web | sì | sì | — | — |
-| Matera | 2 | telegram, web | sì | — | — | — |
-| Messina | 3 | app, email, sirena, sms, voce | sì | sì | sì | — |
-| Milano | 1 | app, email, voce | sì | sì | — | — |
-| Modena | 2 | app, email, sms, telegram, voce | sì | sì | — | — |
-| Monza | 3 | app, sms, voce, web | sì | sì | — | — |
-| Napoli | 2 | app, telegram, voce | sì | sì | — | — |
-| Novara | 0 | n.r. | n.r. | n.r. | n.r. | — |
-| Nuoro | 2 | app, voce | sì | sì | — | 1 |
-| Oristano | 2 | sirena, voce, web | sì | sì | sì | — |
-| Padova | 2 | sms, telegram | sì | — | — | — |
-| Palermo | 4 | app, telegram, voce, web | sì | sì | — | — |
-| Parma | 4 | app, sms, voce, web | sì | sì | — | — |
-| Pavia | 0 | n.r. | n.r. | n.r. | n.r. | — |
-| Perugia | 0 | — | — | — | — | — |
-| Pesaro | 2 | voce, web | sì | sì | — | — |
-| Pescara | 2 | email, sms, voce, web | sì | sì | — | — |
-| Piacenza | 4 | app, email, sms, telegram, voce, web | sì | sì | — | — |
-| Pisa | 2 | app, email, sms, voce, web | sì | sì | — | — |
-| Pistoia | 4 | app, sms, voce, web | sì | sì | — | — |
-| Pordenone | 1 | voce | — | sì | — | — |
-| Potenza | 0 | n.r. | n.r. | n.r. | n.r. | — |
-| Prato | 3 | app, voce, web | sì | sì | — | — |
-| Ragusa | 4 | app, email, telegram, web | sì | — | — | — |
-| Ravenna | 3 | sms, voce, web | sì | sì | — | — |
-| Reggio di Calabria | 3 | voce, web | sì | sì | — | — |
-| Reggio nell'Emilia | 3 | sms, telegram, web | sì | — | — | — |
-| Rieti | 0 | — | — | — | — | — |
-| Rimini | 5 | app, sms, telegram, voce, web, whatsapp | sì | sì | — | — |
-| Roma | 1 | email, sms | sì | — | — | — |
-| Rovigo | 0 | n.r. | n.r. | n.r. | n.r. | — |
-| Salerno | 1 | app | sì | — | — | — |
-| Sassari | 2 | web | sì | — | — | 1 |
-| Savona | 2 | telegram, web | sì | — | — | — |
-| Siena | 1 | app | sì | — | — | — |
-| Siracusa | 2 | app, web | sì | — | — | — |
-| Sondrio | 2 | app, web | sì | — | — | — |
-| Taranto | 4 | app, email, sms, telegram, voce, web | sì | sì | — | — |
-| Teramo | 1 | app | sì | — | — | — |
-| Terni | 2 | sms, web | sì | — | — | — |
-| Torino | 1 | non registrato | ? | ? | ? | 1 |
-| Trani | 0 | — | — | — | — | — |
-| Trapani | 0 | — | — | — | — | — |
-| Trento | 1 | sirena, voce | — | sì | sì | — |
-| Treviso | 0 | solo sistemi in entrata | ? | ? | ? | — |
-| Trieste | 1 | telegram | sì | — | — | — |
-| Udine | 0 | — | — | — | — | — |
-| Varese | 1 | app | sì | — | — | — |
-| Venezia | 8 | app, email, sirena, sms, telegram, voce, web | sì | sì | sì | — |
-| Verbania | 1 | non registrato | ? | ? | ? | 1 |
-| Vercelli | 3 | telegram, voce, web | sì | sì | — | — |
-| Verona | 3 | voce, web | sì | sì | — | — |
-| Vibo Valentia | 1 | app, telegram, web | sì | — | — | — |
-| Vicenza | 4 | app, sirena, sms, telegram, voce | sì | sì | sì | — |
-| Viterbo | 1 | app | sì | — | — | — |
+| Agrigento | (web) | sì | — | — | — | — |
+| Alessandria | app, (web) | sì | — | — | — | — |
+| Ancona | sirena, voce, (web) | sì | sì | sì | — | — |
+| Andria | app | sì | — | — | — | — |
+| Aosta | — | — | — | — | — | — |
+| Arezzo | app | sì | — | — | 2 | 1 |
+| Ascoli Piceno | app, email, sms, voce | sì | sì | — | 1 | — |
+| Asti | n.r. | n.r. | n.r. | n.r. | — | — |
+| Avellino | rinvii ad altri enti | ? | ? | ? | 1 | — |
+| Bari | app, email, sms, telegram | sì | — | — | 2 | — |
+| Barletta | app, telegram | sì | — | — | — | — |
+| Belluno | n.r. | n.r. | n.r. | n.r. | — | — |
+| Benevento | app, email, (web) | sì | — | — | — | — |
+| Bergamo | voce, (web) | sì | sì | — | — | 1 |
+| Biella | (web) | sì | — | — | — | 1 |
+| Bologna | sms, voce | sì | sì | — | — | — |
+| Bolzano | sirena | — | — | sì | — | 1 |
+| Brescia | app, sms, telegram, voce | sì | sì | — | 1 | — |
+| Brindisi | app, sms | sì | — | — | — | — |
+| Cagliari | sms, telegram | sì | — | — | — | — |
+| Caltanissetta | app | sì | — | — | 1 | — |
+| Campobasso | app | sì | — | — | — | — |
+| Carbonia | telegram, (web) | sì | — | — | — | — |
+| Caserta | — | — | — | — | — | — |
+| Catania | — | — | — | — | — | — |
+| Catanzaro | app, telegram | sì | — | — | — | — |
+| Chieti | — | — | — | — | — | — |
+| Como | app | sì | — | — | — | — |
+| Cosenza | — | — | — | — | — | — |
+| Cremona | (web) | sì | — | — | — | — |
+| Crotone | (web) | sì | — | — | — | — |
+| Cuneo | app | sì | — | — | — | — |
+| Enna | app | sì | — | — | — | — |
+| Fermo | email, sms, telegram, voce | sì | sì | — | — | — |
+| Ferrara | email, telegram | sì | — | — | — | 1 |
+| Firenze | app, email, telegram, voce | sì | sì | — | 1 | — |
+| Foggia | (web) | sì | — | — | 2 | — |
+| Forlì | app, voce | sì | sì | — | 1 | — |
+| Frosinone | telegram, (web) | sì | — | — | — | — |
+| Genova | sms, telegram, voce | sì | sì | — | 1 | 1 |
+| Gorizia | (web) | sì | — | — | — | — |
+| Grosseto | app | sì | — | — | — | — |
+| Imperia | email, sms, voce | sì | sì | — | 1 | — |
+| Isernia | — | — | — | — | — | — |
+| L'Aquila | app | sì | — | — | — | — |
+| La Spezia | app, email, sms, voce | sì | sì | — | 1 | — |
+| Latina | — | — | — | — | — | — |
+| Lecce | app, telegram | sì | — | — | — | — |
+| Lecco | app, telegram | sì | — | — | — | 1 |
+| Livorno | app, sms, voce, (web) | sì | sì | — | — | — |
+| Lodi | voce, (web) | sì | sì | — | 1 | 1 |
+| Lucca | app, sms, telegram, voce | sì | sì | — | 2 | 1 |
+| Macerata | app, sms, voce | sì | sì | — | — | — |
+| Mantova | app, email, sirena, sms, telegram, voce | sì | sì | sì | 2 | — |
+| Massa | app, voce | sì | sì | — | 1 | — |
+| Matera | telegram | sì | — | — | 1 | — |
+| Messina | app, email, sirena, sms, voce | sì | sì | sì | — | — |
+| Milano | app, email, voce | sì | sì | — | — | — |
+| Modena | app, email, sms, telegram, voce | sì | sì | — | — | — |
+| Monza | sms, voce | sì | sì | — | 1 | — |
+| Napoli | app, telegram, voce | sì | sì | — | — | — |
+| Novara | n.r. | n.r. | n.r. | n.r. | — | — |
+| Nuoro | app, voce, (web) | sì | sì | — | — | 1 |
+| Oristano | sirena, voce | — | sì | sì | 1 | — |
+| Padova | sms, telegram | sì | — | — | — | 1 |
+| Palermo | app, telegram, voce | sì | sì | — | 1 | 1 |
+| Parma | app, sms, voce | sì | sì | — | 2 | — |
+| Pavia | n.r. | n.r. | n.r. | n.r. | — | — |
+| Perugia | — | — | — | — | — | — |
+| Pesaro | voce | — | sì | — | 1 | — |
+| Pescara | email, sms, voce | sì | sì | — | 1 | — |
+| Piacenza | app, email, sms, telegram, voce | sì | sì | — | 2 | — |
+| Pisa | app, email, sms, voce | sì | sì | — | 1 | — |
+| Pistoia | app, sms, voce | sì | sì | — | 1 | 1 |
+| Pordenone | voce | — | sì | — | — | — |
+| Potenza | n.r. | n.r. | n.r. | n.r. | — | — |
+| Prato | app, voce | sì | sì | — | 1 | — |
+| Ragusa | app, email, telegram | sì | — | — | 1 | — |
+| Ravenna | sms, voce | sì | sì | — | 1 | — |
+| Reggio di Calabria | voce | — | sì | — | 2 | — |
+| Reggio nell'Emilia | telegram | sì | — | — | 2 | — |
+| Rieti | — | — | — | — | — | — |
+| Rimini | app, sms, telegram, voce, whatsapp | sì | sì | — | 2 | — |
+| Roma | email, sms | sì | — | — | — | — |
+| Rovigo | n.r. | n.r. | n.r. | n.r. | — | — |
+| Salerno | app | sì | — | — | — | — |
+| Sassari | (web) | sì | — | — | 1 | — |
+| Savona | telegram | sì | — | — | 1 | — |
+| Siena | app | sì | — | — | — | — |
+| Siracusa | app | sì | — | — | 1 | — |
+| Sondrio | app | sì | — | — | 1 | 1 |
+| Taranto | app, email, sms, telegram, voce | sì | sì | — | 1 | — |
+| Teramo | app | sì | — | — | — | — |
+| Terni | rinvii ad altri enti | ? | ? | ? | 2 | — |
+| Torino | (web) | sì | — | — | — | — |
+| Trani | — | — | — | — | — | — |
+| Trapani | — | — | — | — | — | — |
+| Trento | sirena, voce | — | sì | sì | — | — |
+| Treviso | solo sistemi in entrata | ? | ? | ? | — | — |
+| Trieste | telegram | sì | — | — | — | — |
+| Udine | — | — | — | — | — | — |
+| Varese | app | sì | — | — | — | 1 |
+| Venezia | app, email, sirena, sms, telegram, voce | sì | sì | sì | 1 | 2 |
+| Verbania | rinvii ad altri enti | ? | ? | ? | 1 | — |
+| Vercelli | telegram, voce, web | sì | sì | — | — | — |
+| Verona | voce | — | sì | — | 2 | — |
+| Vibo Valentia | app, telegram, web | sì | — | — | — | — |
+| Vicenza | app, sirena, sms, telegram, voce | sì | sì | sì | — | — |
+| Viterbo | app | sì | — | — | — | — |
 
 ## 3. Aggregati, con il denominatore accanto
 
-Il denominatore della ricerca e' **il comune su 109**, non il sistema.
+Il denominatore e' **il comune su 109** (regola v0.3.5-5): e' l'unita' della ricerca, ed e' quello usato nel resto del paper. Gli n.r. sono una riga a parte e **non** sono contati come «no», altrimenti un limite nostro diventerebbe un deficit del comune (R11).
 
 | misura | comuni | su | quali |
 |---|---|---|---|
-| con canale testuale | **77** | 109 | — |
-| solo vocale o acustico | **5** | 109 | Ancona, Bergamo, Bolzano, Pordenone, Trento |
-| in uscita, ma canali non registrati | **8** | 109 | Agrigento, Avellino, Biella, Cremona, Crotone, Gorizia, Torino, Verbania |
-| ha solo canali in entrata, nessun allertamento in uscita | **1** | 109 | Treviso |
-| nessun sistema, zero documentato | **12** | 109 | Aosta, Caserta, Catania, Chieti, Cosenza, Isernia, Latina, Perugia, Rieti, Trani, Trapani, Udine |
-| nessun sistema, n.r. | **6** | 109 | Asti, Belluno, Novara, Pavia, Potenza, Rovigo |
+| con canale testuale proprio | **80** | 109 | — |
+| solo vocale o acustico | **7** | 109 | Bolzano, Oristano, Pesaro, Pordenone, Reggio di Calabria, Trento, Verona |
+| solo rinvii a canali di altri enti | **3** | 109 | Avellino, Terni, Verbania |
+| canali propri non registrati | **0** | 109 | — |
+| solo canali in entrata | **1** | 109 | Treviso |
+| nessun sistema: zero documentato | **12** | 109 | Aosta, Caserta, Catania, Chieti, Cosenza, Isernia, Latina, Perugia, Rieti, Trani, Trapani, Udine |
+| nessun sistema: n.r. (limite nostro) | **6** | 109 | Asti, Belluno, Novara, Pavia, Potenza, Rovigo |
 
-Occorrenze di canale sui 218 sistemi (un sistema puo' averne piu' di uno, quindi la somma supera il numero dei sistemi: 267 occorrenze; 27 sistemi non ne dichiarano nessuno):
+Occorrenze di canale sui 218 sistemi: un sistema puo' averne piu' di uno, quindi la somma (286) supera il numero dei sistemi.
 
 | canale | sistemi |
 |---|---|
 | app | 75 |
+| web | 62 |
 | voce | 46 |
-| web | 43 |
 | telegram | 37 |
 | sms | 34 |
 | email | 21 |
@@ -169,24 +174,24 @@ Occorrenze di canale sui 218 sistemi (un sistema puo' averne piu' di uno, quindi
 
 ## 4. I casi di accessibilita' dichiarata: 14 sistemi in 13 comuni
 
-**Elenco, non conteggio.** Ogni riga porta l'evidenza alla lettera e l'indirizzo, perche' epoca e solidita' della fonte sono molto disuguali e i criteri non sono ancora fissati: alcune righe sono attestate solo dal fornitore del servizio, una e' di un servizio Covid, una non e' un canale digitale. Sono i fatti, non una misura.
+**Elenco, non conteggio.** Epoca e solidita' delle fonti sono molto disuguali: alcune righe sono attestate solo dal fornitore del servizio, una e' un servizio nato nel Covid, una non e' dedicata all'emergenza. Con la regola v0.3.5-2 nessuna risulta chiusa, quindi il filtro e' il controllo a vista dell'utente.
 
-| comune | servizio | direzione | canali | sensoriale | mobilita' |
-|---|---|---|---|---|---|
-| Andria | Sala operativa della Polizia Locale abilitata a ricevere chiamate di persone sorde (serviz | bidirezionale | app | si | non_accertato |
-| Ascoli Piceno | MAC - Municipium Alert Center (servizio Alert di Protezione Civile comunale) | ente_cittadino | sms, voce, app, email | no | si |
-| Fermo | Servizio di allertamento e prevenzione della Protezione Civile di Fermo (iscrizione SMS/e- | ente_cittadino | sms, email, voce | non_accertato | si |
-| Lecco | Emergenza Sordi - segnalazione di emergenze alla Polizia Locale via Telegram (servizio spe | bidirezionale | telegram | si | non_accertato |
-| Livorno | Informa Livorno - Sistema di allertamento telefonico | ente_cittadino | voce, sms | si | no |
-| Livorno | Servizio Covid di assistenza in LIS per persone sorde (SMS e videochiamata, con Croce Ross | bidirezionale | sms | si | non_accertato |
-| Monza | SOS Polizia Locale su Telegram per persone sorde (protocollo con Emergenza Sordi APS, 2019 | bidirezionale | telegram | si | no |
-| Pescara | Numero WhatsApp per videochiamate delle persone sorde verso il COC | bidirezionale | app | si | no |
-| Prato | Sala operativa della polizia locale abilitata alle chiamate di persone sorde (Pedius) | bidirezionale | app | si | no |
-| Roma | Punti LIS della Protezione Civile nei grandi eventi | bidirezionale | postazione con interprete LIS | si | no |
-| Sassari | Sistema di comunicazione e allerta alla popolazione previsto dal piano (delib. C.C. 56/202 | ente_cittadino | non registrato | non_accertato | si |
-| Treviso | SOS Telegram (Polizia locale con Emergenza Sordi APS) | bidirezionale | telegram | si | non_accertato |
-| Trieste | Pedius - chiamate di persone sorde alla sala operativa della Polizia Locale | bidirezionale | app | si | no |
-| Viterbo | SOS Polizia Locale tramite app Municipium per persone sorde e ipoacustiche | bidirezionale | app | si | no |
+| comune | servizio | scopo | direzione | canali | canale di | sensoriale | mobilita' | note |
+|---|---|---|---|---|---|---|---|---|
+| Andria | Sala operativa della Polizia Locale abilitata a ricevere chiamate di persone sor | richiesta di soccorso | bidirezionale | app | comune | si | non_accertato | attestato in epoca Covid, servizio ordinario |
+| Ascoli Piceno | MAC - Municipium Alert Center (servizio Alert di Protezione Civile comunale) | allerta alla popolazione | ente_cittadino | sms, voce, app, email | comune | no | si | — |
+| Fermo | Servizio di allertamento e prevenzione della Protezione Civile di Fermo (iscrizi | allerta alla popolazione | ente_cittadino | sms, email, voce | comune | non_accertato | si | — |
+| Lecco | Emergenza Sordi - segnalazione di emergenze alla Polizia Locale via Telegram (se | richiesta di soccorso | bidirezionale | telegram | comune | si | non_accertato | — |
+| Livorno | Informa Livorno - Sistema di allertamento telefonico | allerta alla popolazione | ente_cittadino | voce, sms | comune | si | no | — |
+| Livorno | Servizio Covid di assistenza in LIS per persone sorde (SMS e videochiamata, con  | assistenza e interpretariato | bidirezionale | sms | comune | si | non_accertato | servizio Covid, da verificare a mano |
+| Monza | SOS Polizia Locale su Telegram per persone sorde (protocollo con Emergenza Sordi | richiesta di soccorso | bidirezionale | telegram | comune | si | no | — |
+| Pescara | Numero WhatsApp per videochiamate delle persone sorde verso il COC | richiesta di soccorso | bidirezionale | app | comune | si | no | — |
+| Prato | Sala operativa della polizia locale abilitata alle chiamate di persone sorde (Pe | richiesta di soccorso | bidirezionale | app | comune | si | no | — |
+| Roma | Punti LIS della Protezione Civile nei grandi eventi | assistenza e interpretariato | bidirezionale | postazione con interprete LIS | comune | si | no | fuori perimetro: non dedicata all'emergenza |
+| Sassari | Sistema di comunicazione e allerta alla popolazione previsto dal piano (delib. C | allerta alla popolazione | ente_cittadino | web | comune | non_accertato | si | — |
+| Treviso | SOS Telegram (Polizia locale con Emergenza Sordi APS) | richiesta di soccorso | bidirezionale | telegram | comune | si | non_accertato | — |
+| Trieste | Pedius - chiamate di persone sorde alla sala operativa della Polizia Locale | richiesta di soccorso | bidirezionale | app | comune | si | no | — |
+| Viterbo | SOS Polizia Locale tramite app Municipium per persone sorde e ipoacustiche | richiesta di soccorso | bidirezionale | app | comune | si | no | — |
 
 ### L'evidenza di ciascun caso, alla lettera
 
@@ -246,11 +251,25 @@ Pedius (2020): «partendo dai comuni di Trieste, Prato e Andria per cui ha abili
 `https://comune.viterbo.it/novita/da-oggi-10-marzo-attivo-il-servizio-a-supporto-dei-cittadini-sordi-tramite-la-app-municipium/`  
 «rende accessibili le chiamate alle persone sorde e ipoacustiche»; area riservata per persone sorde, messaggio alla Polizia Locale; protocollo d'intesa con Emergenza Sordi APS
 
-## 5. Limiti dello strumento su questo campo
+## 5. Da verificare a mano: i servizi legati al Covid
 
-1. **`attenzione_sensoriale` registra cio' che il comune DICHIARA, non l'usabilita' di fatto.** Un SMS di allerta lo legge una persona sorda, e una persona cieca con un lettore di schermo, che il comune lo dica o no. Quindi un `no` non vuol dire «servizio inaccessibile»: vuol dire «nessuna previsione dichiarata». Distribuzione sui 218 sistemi — sensoriale: {'no': 84, 'non_accertato': 123, 'si': 11}; mobilita': {'non_accertato': 139, 'si': 3, 'no': 76}. I `non_accertato` non sono dei `no`.
-2. **Nessun campo per la data, per «e' ancora attivo» o per il Covid.** Gli artefatti hanno `emergenza_sanitaria` (da cui le colonne «senza Covid» dei risultati dei materiali); i sistemi di allertamento no. L'epoca del servizio vive solo come prosa dentro `evidenza`, quindi nessuno script la puo' aggregare: e' la ragione per cui §4 e' un elenco.
-3. **Due valori di canale fuori dall'enumerazione del brief**, e `scripts/pilota_valida_v034.py` non controlla i valori di `canali` (controlla i nomi dei campi e l'enumerazione di `direzione`), quindi passano senza difetto: `postazione con interprete LIS` (Roma, e non e' un canale digitale) e `whatsapp` (Rimini).
-4. **Un'etichetta di canale e' un artefatto dell'enumerazione:** il servizio Covid di Livorno e' registrato come `sms` perche' «videochiamata» non era previsto, come annota il codificatore stesso.
-5. **I sistemi con `canali` vuoto restano vuoti.** Il controllo v0.3.4.1 proponeva di portarli a `web`: e' un cambio di regola e non e' stato deciso, quindi qui non e' applicato.
+Regola v0.3.5-2: nessuna fonte dichiara chiuso alcun servizio, quindi tutti risultano in essere. Qui sono separati i servizi **nati come misura pandemica** da quelli ordinari solo **attestati** in quell'epoca. Il verdetto dell'utente andra' registrato come per le verifiche umane dei materiali.
+
+| comune | servizio | tipo | fonte |
+|---|---|---|---|
+| Andria | Sala operativa della Polizia Locale abilitata a ricevere chiamate di p | attestato_in_epoca_covid | Fonte terza (Pedius, periodo Covid): 'partendo dai comuni di Trieste, Prato e Andria per cui ha abilitato la sala operat |
+| Bergamo | Alert System (chiamate vocali registrate, Comunica Italia), attivato n | attestato_in_epoca_covid | La telefonata raggiunge tutti i numeri della citta' presenti sull'elenco Pagine Bianche, ma e' possibile segnalare il pr |
+| Livorno | Servizio Covid di assistenza in LIS per persone sorde (SMS e videochia | solo_covid | noto da un articolo di stampa (20/03/2020) che riprende una nota del Comune: «una serie di numeri che le persone sorde p |
+| Palermo | Auto della protezione civile municipale con megafono (Covid-19, 'Resta | solo_covid | Noto solo dal titolo di un articolo di stampa (C7, q3): «Non è l'arrotino, l'abbanniata della Protezione civile dallo Ze |
+| Vercelli | Altoparlante della Polizia locale durante il lockdown Covid-19 | solo_covid | Video La Stampa 24/03/2020: 'una pattuglia della polizia locale di Vercelli percorre le strade con un altoparlante che d |
+
+## 6. Limiti dello strumento su questo campo
+
+1. **`attenzione_sensoriale` registra cio' che il comune DICHIARA, non l'usabilita' di fatto.** Un SMS di allerta lo legge una persona sorda, e una persona cieca con un lettore di schermo, che il comune lo dica o no. Un `no` vuol dire «nessuna previsione dichiarata», non «servizio inaccessibile». Sui 218 sistemi — sensoriale: {'no': 84, 'non_accertato': 123, 'si': 11}; mobilita': {'non_accertato': 139, 'si': 3, 'no': 76}. I `non_accertato` non sono dei `no`.
+2. **Nessun campo per la data o per «e' ancora attivo».** Gli artefatti hanno `emergenza_sanitaria`; i sistemi di allertamento no. L'epoca vive solo come prosa dentro `evidenza`: per questo il Covid e' stato classificato a mano (§5) e i casi di §4 sono un elenco. Aggiungere i campi allo schema e' il passo successivo.
+3. **`canale_di` si decide dal dominio dell'indirizzo**, che e' un fatto; le eccezioni che il dominio non cattura sono negli `override` del file delle decisioni, con il motivo. Per quattro sistemi l'indirizzo registrato e' un articolo di stampa, cioe' la fonte dell'evidenza e non il canale (Brindisi, Livorno, Palermo, Sassari): il canale resta del comune perche' il servizio e' suo.
+4. **`contenuto_di` e' una lettura del testo del record** (i nomi degli enti citati come fonte dell'allerta), non un campo raccolto: va riletto se diventa una cifra del paper.
+5. **Due valori di canale fuori dall'enumerazione del brief**, e `scripts/pilota_valida_v034.py` non controlla i valori di `canali`: passano senza difetto `postazione con interprete LIS` (Roma) e `whatsapp` (Rimini).
+6. **Un'etichetta di canale e' un artefatto dell'enumerazione:** il servizio Covid di Livorno e' registrato `sms` perche' «videochiamata» non era previsto, come annota il codificatore stesso.
+7. **Gli scopi di §4 sono una proposta di Claude**, non una decisione dell'utente, e coprono i soli 14 casi.
 

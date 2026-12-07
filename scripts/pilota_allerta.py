@@ -1,226 +1,289 @@
-"""Sistemi di allertamento e di contatto: canali e casi di accessibilita' dichiarata.
+"""Sistemi di allertamento e di contatto: canali, titolarita' e accessibilita' dichiarata.
 
 Uso: python -I scripts/pilota_allerta.py [--fuori pilota/RISULTATI_allerta.md]
 
-Legge pilota/materiali_v034/*.json (campo `sistemi_allerta`, piu' `canali.C4_allertamento`)
-e scrive un file GENERATO: non si modifica a mano.
+Legge pilota/materiali_v034/*.json (campo `sistemi_allerta`, piu' `canali.C4_allertamento`) e
+pilota/allerta_titolarita.json (le decisioni dell'utente, rivedibili) e scrive un file
+GENERATO: non si modifica a mano. I JSON dei codificatori non si toccano: le decisioni si
+applicano in memoria, come per le verifiche umane dei materiali.
 
 PERCHE' QUESTO FILE ESISTE. Il codebook §2.5 esclude i sistemi di allertamento dai
 «materiali» — non sono contenuti divulgativi derivati dal piano — e li manda in un campo
 separato. Sono stati raccolti per tutti i 109 comuni e mai aggregati: in
-pilota/RISULTATI_materiali_v034.md compaiono in una sola riga di controllo. Il canale di
+pilota/RISULTATI_materiali_v034.md comparivano in una sola riga di controllo. Il canale di
 allerta e' pero' lo strato che decide se una persona sorda riceva l'avviso, e un canale
-testuale e' leggibile da una persona cieca con un lettore di schermo: va riportato.
+testuale e' leggibile da una persona cieca con un lettore di schermo.
 
-CHE COSA QUESTO SCRIPT NON FA, DI PROPOSITO. Non applica nessun criterio di attualita' e non
-esclude i canali non digitali: sono decisioni dell'utente, non ancora prese (05-07/12/2026).
-Percio' qui non si contano i casi di accessibilita' dichiarata: si elencano, con l'evidenza
-alla lettera e l'indirizzo, perche' siano giudicabili uno per uno. Quando i criteri saranno
-fissati andranno a registro come cambio di regola del protocollo dei materiali (quinta regola
-del progetto), e allora questo script potra' derivarne un conteggio.
-
-R11. L'assenza di sistemi registrati non e' sempre un dato sul comune: dove
-`canali.C4_allertamento` dice «bloccato», «parziale» o «non accertato» e' un limite nostro, e
-va dichiarato come tale invece di diventare uno zero.
+DECISIONI DELL'UTENTE, 07/12/2026 (protocollo materiali v0.3.5, registro in
+pilota/REGISTRO_brief.md):
+- v0.3.5-1 I canali vanno riportati, e si classificano per cio' che chiedono a chi riceve.
+- v0.3.5-2 Attualita': un servizio vale se nessuna fonte ne dichiara la chiusura. I servizi
+  nati come misura Covid si classificano a parte, per il controllo a vista dell'utente.
+- v0.3.5-3 Un canale non digitale conta se e' dedicato all'emergenza.
+- v0.3.5-4 Non conta chi scrive l'allerta ma che arrivi al cittadino: `canale_di` e
+  `contenuto_di` sono due informazioni distinte, e il contenuto di altri enti si conserva.
+  Un rinvio al portale di un altro ente (IT-alert compreso) non e' canale del comune, ma si
+  censisce e si annota.
+- v0.3.5-5 Il denominatore e' il comune su 109, con gli n.r. dichiarati a parte (R11).
+- Non deciso: gli scopi sono una proposta applicata ai soli 14 casi (vedi il file delle
+  decisioni), e non sono estesi ai 218 sistemi.
 """
 import argparse
 import collections
 import io
 import json
 import pathlib
+import re
 
 BASE = pathlib.Path(__file__).resolve().parent.parent / "pilota"
 DIR = BASE / "materiali_v034"
+DECISIONI = BASE / "allerta_titolarita.json"
 
-# Enumerazione dei canali prevista dal brief v0.3 (pilota/BRIEF_v0.3.md).
 ENUM = ["sms", "voce", "app", "email", "telegram", "sirena", "web"]
-# Raggruppamento per quello che il canale richiede a chi lo riceve. Non e' un giudizio sul
-# comune: e' una proprieta' del canale.
+# Raggruppamento per quello che il canale chiede a chi lo riceve. E' una proprieta' del
+# canale, non un giudizio sul comune.
 TESTUALI = {"sms", "email", "telegram", "app", "web", "whatsapp"}
 VOCALI = {"voce"}
 ACUSTICI = {"sirena"}
-
-# Stati di C4_allertamento che rendono l'assenza un limite nostro e non un dato sul comune.
+# Altri enti nominati come fonte dell'allerta (per contenuto_di).
+FONTE_ALTRUI = re.compile(
+    r"region|arpa\b|arpae|arpat|centro funzional|lamma|minister|dipartiment|prefettur|"
+    r"provincia|it[- ]?alert|cfd|cfr\b|anci", re.I)
 INCERTI = ("blocc", "parzial", "non accertato", "non_accertato")
+
+CAT = ["con canale testuale proprio",
+       "solo vocale o acustico",
+       "solo rinvii a canali di altri enti",
+       "canali propri non registrati",
+       "solo canali in entrata",
+       "nessun sistema: zero documentato",
+       "nessun sistema: n.r. (limite nostro)"]
+
+
+def dominio(url):
+    m = re.match(r"https?://(?:www\.)?([^/]+)", str(url or ""))
+    return m.group(1).lower() if m else ""
 
 
 def stato_esplorazione(testo):
     t = (testo or "").strip().lower()
     if not t:
         return "non dichiarato"
-    for s in INCERTI:
-        if s in t:
-            return "incerto"
-    return "esplorato"
+    return "incerto" if any(s in t for s in INCERTI) else "esplorato"
 
 
-def carica():
-    comuni = []
-    for p in sorted(DIR.glob("*.json")):
-        d = json.load(io.open(str(p), encoding="utf-8"))
-        sistemi = [s for s in (d.get("sistemi_allerta") or []) if isinstance(s, dict)]
-        comuni.append({
-            "comune": d.get("comune", p.stem),
-            "c4": (d.get("canali") or {}).get("C4_allertamento", ""),
-            "sistemi": sistemi,
-        })
-    return comuni
+def trova(regole, comune, nome):
+    for r in regole:
+        if r.get("comune") == comune and r.get("nome_contiene", "") in (nome or ""):
+            return r
+    return None
 
 
-def canali_di(sistemi, solo_uscita=True):
-    """Insieme dei canali del comune, e quanti sistemi non ne dichiarano nessuno."""
-    ch, muti = set(), 0
-    for s in sistemi:
-        if solo_uscita and s.get("direzione") != "ente_cittadino":
-            continue
-        c = s.get("canali") or []
-        if not c:
-            muti += 1
-        ch |= set(c)
-    return ch, muti
+def classifica(comune, s, dec):
+    """canale_di, contenuto_di, e le marche decise dall'utente."""
+    nome = str(s.get("nome") or "")
+    ov = trova(dec.get("override", []), comune, nome)
+    if ov:
+        canale, contenuto = ov["canale_di"], ov["contenuto_di"]
+    else:
+        altrui = dominio(s.get("url")) in set(dec.get("domini_altro_ente", []))
+        canale = "altro_ente" if altrui else "comune"
+        contenuto = "altro_ente" if (altrui or FONTE_ALTRUI.search(nome)) else "comune"
+    fuori = trova(dec.get("fuori_perimetro", []), comune, nome) is not None
+    cov = trova(dec.get("covid", []), comune, nome)
+    sco = trova(dec.get("scopo", []), comune, nome)
+    return {
+        "canale_di": canale,
+        "contenuto_di": contenuto,
+        "fuori_perimetro": fuori,
+        "covid": cov.get("tipo") if cov else None,
+        "scopo": sco.get("scopo") if sco else None,
+    }
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--fuori", default=str(BASE / "RISULTATI_allerta.md"))
     arg = ap.parse_args()
+    dec = json.load(io.open(str(DECISIONI), encoding="utf-8"))
 
-    comuni = carica()
+    comuni = []
+    for p in sorted(DIR.glob("*.json")):
+        d = json.load(io.open(str(p), encoding="utf-8"))
+        nome_comune = d.get("comune", p.stem)
+        sistemi = []
+        for s in (d.get("sistemi_allerta") or []):
+            if not isinstance(s, dict):
+                continue
+            s = dict(s)
+            s["_c"] = classifica(nome_comune, s, dec)
+            # v0.3.5-1: `canali` vuoto su un sistema del comune vale `web`, perche' sono
+            # avvisi pubblicati su una pagina. Sui sistemi di altri enti non si inferisce.
+            s["_web_inferito"] = False
+            if not (s.get("canali") or []) and s["_c"]["canale_di"] == "comune":
+                s["canali"] = ["web"]
+                s["_web_inferito"] = True
+            sistemi.append(s)
+        comuni.append({"comune": nome_comune,
+                       "c4": (d.get("canali") or {}).get("C4_allertamento", ""),
+                       "sistemi": sistemi})
+
     righe = []
     w = righe.append
-
-    tutti_sistemi = [s for c in comuni for s in c["sistemi"]]
-    con_sistemi = [c for c in comuni if c["sistemi"]]
+    tutti = [s for c in comuni for s in c["sistemi"]]
+    uscita = [s for s in tutti if s.get("direzione") == "ente_cittadino"]
+    entrata = [s for s in tutti if s.get("direzione") == "bidirezionale"]
     senza = [c for c in comuni if not c["sistemi"]]
-    senza_esplorato = [c for c in senza if stato_esplorazione(c["c4"]) == "esplorato"]
-    senza_incerto = [c for c in senza if stato_esplorazione(c["c4"]) != "esplorato"]
-    uscita = [s for s in tutti_sistemi if s.get("direzione") == "ente_cittadino"]
-    entrata = [s for s in tutti_sistemi if s.get("direzione") == "bidirezionale"]
-    com_uscita = [c for c in comuni if any(s.get("direzione") == "ente_cittadino" for s in c["sistemi"])]
+    senza_zero = [c for c in senza if stato_esplorazione(c["c4"]) == "esplorato"]
+    senza_nr = [c for c in senza if stato_esplorazione(c["c4"]) != "esplorato"]
+    inferiti = [s for s in tutti if s["_web_inferito"]]
 
-    w("# Sistemi di allertamento: canali e accessibilita' dichiarata\n")
-    w("**GENERATO** da `scripts/pilota_allerta.py`: non si modifica a mano.\n")
-    w("Fonte: il campo `sistemi_allerta` dei 109 JSON in `pilota/materiali_v034/`. I sistemi di "
-      "allertamento sono esclusi dai «materiali» per il codebook §2.5 e vivono solo in questo campo.\n")
-    w("> ⚠️ **Nessun criterio di attualita' e' applicato, e i canali non digitali non sono esclusi:** "
-      "sono decisioni dell'utente non ancora prese. Per questo i casi di accessibilita' dichiarata "
-      "(§4) sono **elencati e non contati**. Vedi la testa dello script.\n")
+    w("# Sistemi di allertamento: canali, titolarita' e accessibilita' dichiarata\n")
+    w("**GENERATO** da `scripts/pilota_allerta.py`: non si modifica a mano. Le decisioni "
+      "dell'utente stanno in `pilota/allerta_titolarita.json`, rivedibile riga per riga; i JSON "
+      "dei codificatori non sono toccati.\n")
+    w("Protocollo materiali **v0.3.5** (decisioni del 07/12/2026, registro in "
+      "`pilota/REGISTRO_brief.md`). Fonte: il campo `sistemi_allerta` dei 109 JSON in "
+      "`pilota/materiali_v034/`.\n")
+    w("**Le due informazioni che questo file tiene distinte.** `canale_di` dice **attraverso "
+      "che cosa** l'allerta raggiunge il cittadino; `contenuto_di` dice **chi la scrive**. Un "
+      "bollettino regionale ripubblicato su una pagina del comune e' canale del comune con "
+      "contenuto di altro ente, e conta: quello che importa e' che l'allerta arrivi. Un rinvio "
+      "al portale di un altro ente, IT-alert compreso, **non e' canale del comune**: si "
+      "censisce e si annota, senza accreditarlo.\n")
 
-    # ---------------------------------------------------------------- §1 perimetro
+    # ------------------------------------------------------------------ §1
     w("## 1. Il perimetro, prima di ogni cifra\n")
     w("| | n |")
     w("|---|---|")
     w("| Comuni capoluogo | 109 |")
-    w("| Comuni con almeno un sistema registrato | **%d** |" % len(con_sistemi))
-    w("| Sistemi registrati | **%d** |" % len(tutti_sistemi))
+    w("| Comuni con almeno un sistema registrato | **%d** |" % len([c for c in comuni if c["sistemi"]]))
+    w("| Sistemi registrati | **%d** |" % len(tutti))
     w("| di cui in uscita (`ente_cittadino`) | %d |" % len(uscita))
     w("| di cui in entrata o bidirezionali | %d |" % len(entrata))
-    w("| Comuni con almeno un sistema **in uscita** | %d |" % len(com_uscita))
+    w("| Sistemi in uscita che sono **canale del comune** | %d |"
+      % len([s for s in uscita if s["_c"]["canale_di"] == "comune"]))
+    w("| Sistemi in uscita che sono **rinvii a canali di altri enti** | %d |"
+      % len([s for s in uscita if s["_c"]["canale_di"] == "altro_ente"]))
+    w("| di cui con contenuto scritto da un altro ente | %d |"
+      % len([s for s in uscita if s["_c"]["contenuto_di"] == "altro_ente"]))
     w("")
-    w("**I %d comuni senza sistemi registrati non sono tutti uno zero** (R11): l'assenza vale come "
-      "dato sul comune solo dove la ricerca del canale di allertamento risulta conclusa.\n"
-      % len(senza))
+    w("**I %d comuni senza sistemi registrati non sono tutti uno zero** (R11): l'assenza vale "
+      "come dato sul comune solo dove la ricerca del canale risulta conclusa.\n" % len(senza))
     w("- **ricerca conclusa, nessun sistema trovato — %d comuni:** %s."
-      % (len(senza_esplorato), ", ".join(sorted(c["comune"] for c in senza_esplorato))))
-    w("- **limite nostro, non un dato sul comune — %d comuni:** %s. Qui il valore e' «non "
-      "rilevabile»."
-      % (len(senza_incerto),
-         ", ".join("%s (%s)" % (c["comune"], (c["c4"] or "non dichiarato").strip()[:40])
-                   for c in sorted(senza_incerto, key=lambda x: x["comune"]))))
+      % (len(senza_zero), ", ".join(sorted(c["comune"] for c in senza_zero))))
+    w("- **limite nostro, non un dato sul comune — %d comuni:** %s. Valgono «non rilevabile» e "
+      "non entrano negli zeri."
+      % (len(senza_nr), ", ".join("%s (%s)" % (c["comune"], (c["c4"] or "non dichiarato").strip()[:30])
+                                  for c in sorted(senza_nr, key=lambda x: x["comune"]))))
     w("")
+    w("`web` **inferito** su %d sistemi del comune che avevano `canali` vuoto (regola v0.3.5-1): "
+      "sono avvisi pubblicati su una pagina. Sui sistemi di altri enti non si inferisce nulla.\n"
+      % len(inferiti))
 
-    # ---------------------------------------------------------------- §2 canali
-    w("## 2. I canali dell'allertamento in uscita, per comune\n")
-    w("Un comune puo' avere piu' sistemi: i canali sono l'unione dei suoi sistemi **in uscita**. "
-      "I canali in entrata (SOS verso la Polizia Locale) stanno in §4, non qui.\n")
-    w("Legenda. **testuale** = sms, email, Telegram, app, web, WhatsApp: si legge, quindi lo usa una "
-      "persona sorda, e lo usa una persona cieca con un lettore di schermo o la sintesi vocale del "
-      "telefono. **vocale** = chiamata: lo usa chi non vede, non chi non sente. **acustico** = "
-      "sirena. «non registrato» = il sistema esiste ma `canali` e' vuoto nel dato: non vuol dire "
-      "che non abbia canali.\n")
-    w("| comune | sistemi in uscita | canali | testuale | vocale | acustico | sistemi senza canali registrati |")
+    # ------------------------------------------------------------------ §2
+    w("## 2. I canali propri dell'allertamento in uscita, per comune\n")
+    w("I canali sono l'unione dei sistemi **in uscita** che sono **canale del comune**. I rinvii "
+      "ai portali di altri enti stanno nella colonna a parte, censiti e non accreditati. I canali "
+      "in entrata (SOS verso la Polizia Locale) stanno in §4.\n")
+    w("Legenda. **testuale** = sms, email, Telegram, app, web, WhatsApp: si legge, quindi lo usa "
+      "una persona sorda, e lo usa una persona cieca con un lettore di schermo o la sintesi vocale "
+      "del telefono. **vocale** = chiamata: lo usa chi non vede, non chi non sente. **acustico** = "
+      "sirena. `(web)` = inferito. «—» su un comune senza sistemi vuol dire zero documentato, "
+      "«n.r.» un limite nostro.\n")
+    w("| comune | canali propri | testuale | vocale | acustico | rinvii ad altri enti | contenuto di altri enti |")
     w("|---|---|---|---|---|---|---|")
     conta = collections.Counter()
     elenco = collections.defaultdict(list)
     for c in sorted(comuni, key=lambda x: x["comune"]):
         su = [s for s in c["sistemi"] if s.get("direzione") == "ente_cittadino"]
-        ch, muti = canali_di(c["sistemi"])
+        propri = [s for s in su if s["_c"]["canale_di"] == "comune" and not s["_c"]["fuori_perimetro"]]
+        altrui = [s for s in su if s["_c"]["canale_di"] == "altro_ente"]
+        ch = set()
+        inf = False
+        for s in propri:
+            ch |= set(s.get("canali") or [])
+            inf = inf or s["_web_inferito"]
+        cont_altrui = sum(1 for s in propri if s["_c"]["contenuto_di"] == "altro_ente")
         if not c["sistemi"]:
-            stato = "—" if stato_esplorazione(c["c4"]) == "esplorato" else "n.r."
-            w("| %s | 0 | %s | %s | %s | %s | — |" % (c["comune"], stato, stato, stato, stato))
-            cat = "nessun sistema, zero documentato" if stato == "—" else "nessun sistema, n.r."
-            conta[cat] += 1
-            elenco[cat].append(c["comune"])
-            continue
-        t = "sì" if ch & TESTUALI else ("—" if ch else "?")
-        v = "sì" if ch & VOCALI else ("—" if ch else "?")
-        a = "sì" if ch & ACUSTICI else ("—" if ch else "?")
-        w("| %s | %d | %s | %s | %s | %s | %s |"
-          % (c["comune"], len(su), ", ".join(sorted(ch)) or ("solo sistemi in entrata" if not su
-                                                             else "non registrato"), t, v, a,
-             muti or "—"))
-        if not su:
-            cat = "ha solo canali in entrata, nessun allertamento in uscita"
-        elif ch & TESTUALI:
-            cat = "con canale testuale"
-        elif ch:
-            cat = "solo vocale o acustico"
+            cat = ("nessun sistema: zero documentato" if stato_esplorazione(c["c4"]) == "esplorato"
+                   else "nessun sistema: n.r. (limite nostro)")
+            seg = "—" if cat.endswith("documentato") else "n.r."
+            w("| %s | %s | %s | %s | %s | — | — |" % (c["comune"], seg, seg, seg, seg))
         else:
-            cat = "in uscita, ma canali non registrati"
+            if not su:
+                cat = "solo canali in entrata"
+            elif not propri:
+                cat = "solo rinvii a canali di altri enti"
+            elif ch & TESTUALI:
+                cat = "con canale testuale proprio"
+            elif ch:
+                cat = "solo vocale o acustico"
+            else:
+                cat = "canali propri non registrati"
+            etich = ", ".join(sorted(ch)) or ("solo sistemi in entrata" if not su else
+                                              "rinvii ad altri enti" if not propri else "non registrato")
+            if inf:
+                etich = etich.replace("web", "(web)")
+            w("| %s | %s | %s | %s | %s | %s | %s |"
+              % (c["comune"], etich,
+                 "sì" if ch & TESTUALI else ("—" if ch else "?"),
+                 "sì" if ch & VOCALI else ("—" if ch else "?"),
+                 "sì" if ch & ACUSTICI else ("—" if ch else "?"),
+                 len(altrui) or "—", cont_altrui or "—"))
         conta[cat] += 1
         elenco[cat].append(c["comune"])
     w("")
 
-    # ---------------------------------------------------------------- §3 aggregati
+    # ------------------------------------------------------------------ §3
     w("## 3. Aggregati, con il denominatore accanto\n")
-    w("Il denominatore della ricerca e' **il comune su 109**, non il sistema.\n")
+    w("Il denominatore e' **il comune su 109** (regola v0.3.5-5): e' l'unita' della ricerca, ed e' "
+      "quello usato nel resto del paper. Gli n.r. sono una riga a parte e **non** sono contati come "
+      "«no», altrimenti un limite nostro diventerebbe un deficit del comune (R11).\n")
     w("| misura | comuni | su | quali |")
     w("|---|---|---|---|")
-    ORDINE = ["con canale testuale",
-              "solo vocale o acustico",
-              "in uscita, ma canali non registrati",
-              "ha solo canali in entrata, nessun allertamento in uscita",
-              "nessun sistema, zero documentato",
-              "nessun sistema, n.r."]
-    for et in ORDINE:
+    for et in CAT:
         quali = ", ".join(sorted(elenco[et]))
-        w("| %s | **%d** | 109 | %s |"
-          % (et, conta[et], quali if conta[et] <= 20 else "—"))
+        w("| %s | **%d** | 109 | %s |" % (et, conta[et], quali if 0 < conta[et] <= 20 else "—"))
     w("")
-    assert sum(conta[e] for e in ORDINE) == len(comuni), "le categorie non coprono i 109 comuni"
+    assert sum(conta[e] for e in CAT) == len(comuni), "le categorie non coprono i 109 comuni"
     occ = collections.Counter()
-    for s in tutti_sistemi:
+    for s in tutti:
         for ch in (s.get("canali") or []):
             occ[ch] += 1
-    w("Occorrenze di canale sui %d sistemi (un sistema puo' averne piu' di uno, quindi la somma "
-      "supera il numero dei sistemi: %d occorrenze; %d sistemi non ne dichiarano nessuno):\n"
-      % (len(tutti_sistemi), sum(occ.values()), sum(1 for s in tutti_sistemi if not s.get("canali"))))
+    w("Occorrenze di canale sui %d sistemi: un sistema puo' averne piu' di uno, quindi la somma "
+      "(%d) supera il numero dei sistemi.\n" % (len(tutti), sum(occ.values())))
     w("| canale | sistemi |")
     w("|---|---|")
     for ch, n in occ.most_common():
-        fuori = "" if ch in ENUM else "  ⚠️ fuori dall'enumerazione del brief"
-        w("| %s%s | %d |" % (ch, fuori, n))
+        w("| %s%s | %d |" % (ch, "" if ch in ENUM else "  ⚠️ fuori dall'enumerazione del brief", n))
     w("")
 
-    # ---------------------------------------------------------------- §4 casi
-    casi = []
-    for c in comuni:
-        for s in c["sistemi"]:
-            if s.get("attenzione_sensoriale") == "si" or s.get("attenzione_mobilita") == "si":
-                casi.append((c["comune"], s))
+    # ------------------------------------------------------------------ §4
+    casi = [(c["comune"], s) for c in comuni for s in c["sistemi"]
+            if s.get("attenzione_sensoriale") == "si" or s.get("attenzione_mobilita") == "si"]
     w("## 4. I casi di accessibilita' dichiarata: %d sistemi in %d comuni\n"
       % (len(casi), len({c for c, _ in casi})))
-    w("**Elenco, non conteggio.** Ogni riga porta l'evidenza alla lettera e l'indirizzo, perche' "
-      "epoca e solidita' della fonte sono molto disuguali e i criteri non sono ancora fissati: "
-      "alcune righe sono attestate solo dal fornitore del servizio, una e' di un servizio Covid, "
-      "una non e' un canale digitale. Sono i fatti, non una misura.\n")
-    w("| comune | servizio | direzione | canali | sensoriale | mobilita' |")
-    w("|---|---|---|---|---|---|")
+    w("**Elenco, non conteggio.** Epoca e solidita' delle fonti sono molto disuguali: alcune righe "
+      "sono attestate solo dal fornitore del servizio, una e' un servizio nato nel Covid, una non "
+      "e' dedicata all'emergenza. Con la regola v0.3.5-2 nessuna risulta chiusa, quindi il filtro "
+      "e' il controllo a vista dell'utente.\n")
+    w("| comune | servizio | scopo | direzione | canali | canale di | sensoriale | mobilita' | note |")
+    w("|---|---|---|---|---|---|---|---|---|")
     for com, s in sorted(casi, key=lambda x: (x[0], str(x[1].get("nome")))):
-        w("| %s | %s | %s | %s | %s | %s |"
-          % (com, str(s.get("nome") or "").replace("|", "/")[:90], s.get("direzione"),
-             ", ".join(s.get("canali") or []) or "non registrato",
-             s.get("attenzione_sensoriale"), s.get("attenzione_mobilita")))
+        cc = s["_c"]
+        note = []
+        if cc["fuori_perimetro"]:
+            note.append("fuori perimetro: non dedicata all'emergenza")
+        if cc["covid"] == "solo_covid":
+            note.append("servizio Covid, da verificare a mano")
+        if cc["covid"] == "attestato_in_epoca_covid":
+            note.append("attestato in epoca Covid, servizio ordinario")
+        w("| %s | %s | %s | %s | %s | %s | %s | %s | %s |"
+          % (com, str(s.get("nome") or "").replace("|", "/")[:80], cc["scopo"] or "—",
+             s.get("direzione"), ", ".join(s.get("canali") or []) or "non registrato",
+             cc["canale_di"], s.get("attenzione_sensoriale"), s.get("attenzione_mobilita"),
+             "; ".join(note) or "—"))
     w("")
     w("### L'evidenza di ciascun caso, alla lettera\n")
     for com, s in sorted(casi, key=lambda x: (x[0], str(x[1].get("nome")))):
@@ -228,36 +291,58 @@ def main():
         w("`%s`  " % (s.get("url") or "nessun indirizzo registrato"))
         w("%s\n" % (str(s.get("evidenza") or "").replace("\n", " ") or "nessuna evidenza registrata"))
 
-    # ---------------------------------------------------------------- §5 limiti
-    sens = collections.Counter(s.get("attenzione_sensoriale") for s in tutti_sistemi)
-    mob = collections.Counter(s.get("attenzione_mobilita") for s in tutti_sistemi)
-    w("## 5. Limiti dello strumento su questo campo\n")
-    w("1. **`attenzione_sensoriale` registra cio' che il comune DICHIARA, non l'usabilita' di "
-      "fatto.** Un SMS di allerta lo legge una persona sorda, e una persona cieca con un lettore "
-      "di schermo, che il comune lo dica o no. Quindi un `no` non vuol dire «servizio "
-      "inaccessibile»: vuol dire «nessuna previsione dichiarata». Distribuzione sui %d sistemi — "
-      "sensoriale: %s; mobilita': %s. I `non_accertato` non sono dei `no`."
-      % (len(tutti_sistemi), dict(sens), dict(mob)))
-    w("2. **Nessun campo per la data, per «e' ancora attivo» o per il Covid.** Gli artefatti hanno "
-      "`emergenza_sanitaria` (da cui le colonne «senza Covid» dei risultati dei materiali); i "
-      "sistemi di allertamento no. L'epoca del servizio vive solo come prosa dentro `evidenza`, "
-      "quindi nessuno script la puo' aggregare: e' la ragione per cui §4 e' un elenco.")
-    w("3. **Due valori di canale fuori dall'enumerazione del brief**, e `scripts/pilota_valida_v034.py` "
-      "non controlla i valori di `canali` (controlla i nomi dei campi e l'enumerazione di "
-      "`direzione`), quindi passano senza difetto: `postazione con interprete LIS` (Roma, e non e' "
-      "un canale digitale) e `whatsapp` (Rimini).")
-    w("4. **Un'etichetta di canale e' un artefatto dell'enumerazione:** il servizio Covid di Livorno "
-      "e' registrato come `sms` perche' «videochiamata» non era previsto, come annota il "
-      "codificatore stesso.")
-    w("5. **I sistemi con `canali` vuoto restano vuoti.** Il controllo v0.3.4.1 proponeva di "
-      "portarli a `web`: e' un cambio di regola e non e' stato deciso, quindi qui non e' applicato.")
+    # ------------------------------------------------------------------ §5 Covid
+    cov = [(c["comune"], s) for c in comuni for s in c["sistemi"] if s["_c"]["covid"]]
+    w("## 5. Da verificare a mano: i servizi legati al Covid\n")
+    w("Regola v0.3.5-2: nessuna fonte dichiara chiuso alcun servizio, quindi tutti risultano in "
+      "essere. Qui sono separati i servizi **nati come misura pandemica** da quelli ordinari solo "
+      "**attestati** in quell'epoca. Il verdetto dell'utente andra' registrato come per le "
+      "verifiche umane dei materiali.\n")
+    w("| comune | servizio | tipo | fonte |")
+    w("|---|---|---|---|")
+    for com, s in sorted(cov, key=lambda x: (x[1]["_c"]["covid"], x[0])):
+        w("| %s | %s | %s | %s |"
+          % (com, str(s.get("nome") or "")[:70], s["_c"]["covid"],
+             str(s.get("evidenza") or "")[:120].replace("|", "/")))
     w("")
 
-    testo = "\n".join(righe) + "\n"
-    io.open(arg.fuori, "w", encoding="utf-8", newline="\n").write(testo)
+    # ------------------------------------------------------------------ §6 limiti
+    sens = collections.Counter(s.get("attenzione_sensoriale") for s in tutti)
+    mob = collections.Counter(s.get("attenzione_mobilita") for s in tutti)
+    w("## 6. Limiti dello strumento su questo campo\n")
+    w("1. **`attenzione_sensoriale` registra cio' che il comune DICHIARA, non l'usabilita' di "
+      "fatto.** Un SMS di allerta lo legge una persona sorda, e una persona cieca con un lettore "
+      "di schermo, che il comune lo dica o no. Un `no` vuol dire «nessuna previsione dichiarata», "
+      "non «servizio inaccessibile». Sui %d sistemi — sensoriale: %s; mobilita': %s. I "
+      "`non_accertato` non sono dei `no`." % (len(tutti), dict(sens), dict(mob)))
+    w("2. **Nessun campo per la data o per «e' ancora attivo».** Gli artefatti hanno "
+      "`emergenza_sanitaria`; i sistemi di allertamento no. L'epoca vive solo come prosa dentro "
+      "`evidenza`: per questo il Covid e' stato classificato a mano (§5) e i casi di §4 sono un "
+      "elenco. Aggiungere i campi allo schema e' il passo successivo.")
+    w("3. **`canale_di` si decide dal dominio dell'indirizzo**, che e' un fatto; le eccezioni che "
+      "il dominio non cattura sono negli `override` del file delle decisioni, con il motivo. Per "
+      "quattro sistemi l'indirizzo registrato e' un articolo di stampa, cioe' la fonte "
+      "dell'evidenza e non il canale (Brindisi, Livorno, Palermo, Sassari): il canale resta del "
+      "comune perche' il servizio e' suo.")
+    w("4. **`contenuto_di` e' una lettura del testo del record** (i nomi degli enti citati come "
+      "fonte dell'allerta), non un campo raccolto: va riletto se diventa una cifra del paper.")
+    w("5. **Due valori di canale fuori dall'enumerazione del brief**, e "
+      "`scripts/pilota_valida_v034.py` non controlla i valori di `canali`: passano senza difetto "
+      "`postazione con interprete LIS` (Roma) e `whatsapp` (Rimini).")
+    w("6. **Un'etichetta di canale e' un artefatto dell'enumerazione:** il servizio Covid di "
+      "Livorno e' registrato `sms` perche' «videochiamata» non era previsto, come annota il "
+      "codificatore stesso.")
+    w("7. **Gli scopi di §4 sono una proposta di Claude**, non una decisione dell'utente, e "
+      "coprono i soli 14 casi.")
+    w("")
+
+    io.open(arg.fuori, "w", encoding="utf-8", newline="\n").write("\n".join(righe) + "\n")
     print("Scritto: %s" % arg.fuori)
-    print("%d comuni, %d sistemi, %d casi di accessibilita' dichiarata in %d comuni"
-          % (len(comuni), len(tutti_sistemi), len(casi), len({c for c, _ in casi})))
+    print("109 comuni, %d sistemi (%d in uscita di cui %d canale del comune), %d casi in %d comuni, "
+          "%d `web` inferiti"
+          % (len(tutti), len(uscita),
+             len([s for s in uscita if s["_c"]["canale_di"] == "comune"]),
+             len(casi), len({c for c, _ in casi}), len(inferiti)))
 
 
 if __name__ == "__main__":
