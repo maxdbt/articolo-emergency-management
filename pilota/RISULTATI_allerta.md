@@ -271,5 +271,5 @@ Regola v0.3.5-2: nessuna fonte dichiara chiuso alcun servizio, quindi tutti risu
 4. **`contenuto_di` e' una lettura del testo del record** (i nomi degli enti citati come fonte dell'allerta), non un campo raccolto: va riletto se diventa una cifra del paper.
 5. **Due valori di canale fuori dall'enumerazione del brief**, e `scripts/pilota_valida_v034.py` non controlla i valori di `canali`: passano senza difetto `postazione con interprete LIS` (Roma) e `whatsapp` (Rimini).
 6. **Un'etichetta di canale e' un artefatto dell'enumerazione:** il servizio Covid di Livorno e' registrato `sms` perche' «videochiamata» non era previsto, come annota il codificatore stesso.
-7. **Gli scopi di §4 sono una proposta di Claude**, non una decisione dell'utente, e coprono i soli 14 casi.
+7. **Gli scopi (v0.3.5-7, quattro valori chiusi) coprono i soli 14 casi** di §4. Sugli altri 204 sistemi il campo non e' popolato: non e' «informazione di servizio», e' non codificato.
 

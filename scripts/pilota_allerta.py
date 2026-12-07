@@ -25,8 +25,9 @@ pilota/REGISTRO_brief.md):
   Un rinvio al portale di un altro ente (IT-alert compreso) non e' canale del comune, ma si
   censisce e si annota.
 - v0.3.5-5 Il denominatore e' il comune su 109, con gli n.r. dichiarati a parte (R11).
-- Non deciso: gli scopi sono una proposta applicata ai soli 14 casi (vedi il file delle
-  decisioni), e non sono estesi ai 218 sistemi.
+- v0.3.5-7 Lo scopo di un sistema si codifica con quattro valori chiusi: allerta alla
+  popolazione, richiesta di soccorso, assistenza e interpretariato, informazione di servizio.
+  Applicati ai soli 14 casi di accessibilita' dichiarata; i 218 sistemi non sono codificati.
 """
 import argparse
 import collections
@@ -332,8 +333,8 @@ def main():
     w("6. **Un'etichetta di canale e' un artefatto dell'enumerazione:** il servizio Covid di "
       "Livorno e' registrato `sms` perche' «videochiamata» non era previsto, come annota il "
       "codificatore stesso.")
-    w("7. **Gli scopi di §4 sono una proposta di Claude**, non una decisione dell'utente, e "
-      "coprono i soli 14 casi.")
+    w("7. **Gli scopi (v0.3.5-7, quattro valori chiusi) coprono i soli 14 casi** di §4. Sugli altri "
+      "204 sistemi il campo non e' popolato: non e' «informazione di servizio», e' non codificato.")
     w("")
 
     io.open(arg.fuori, "w", encoding="utf-8", newline="\n").write("\n".join(righe) + "\n")

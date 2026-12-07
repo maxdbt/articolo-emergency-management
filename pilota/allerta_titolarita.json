@@ -82,5 +82,5 @@
     {"comune": "Viterbo", "nome_contiene": "SOS Polizia Locale", "scopo": "richiesta di soccorso"}
   ],
 
-  "_nota_scopo": "Quattro valori chiusi proposti da Claude e non ancora confermati dall'utente: 'allerta alla popolazione', 'richiesta di soccorso', 'assistenza e interpretariato', 'informazione di servizio'. Assegnati qui ai soli 14 casi di accessibilita' dichiarata, leggendo nome ed evidenza. Estenderli ai 218 sistemi e' una passata di codifica non ancora chiesta."
+  "_nota_scopo": "Quattro valori chiusi, CONFERMATI dall'utente il 07/12/2026 (regola v0.3.5-7): 'allerta alla popolazione', 'richiesta di soccorso', 'assistenza e interpretariato', 'informazione di servizio'. Assegnati qui ai soli 14 casi di accessibilita' dichiarata, leggendo nome ed evidenza. Estenderli ai 218 sistemi resta una passata di codifica, non ancora chiesta: fuori dai 14 casi il campo scopo non e' popolato."
 }

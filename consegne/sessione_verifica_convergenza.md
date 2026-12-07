@@ -151,6 +151,7 @@ per le verifiche umane dei materiali.
 | v0.3.5-4 | **`canale_di` e `contenuto_di` sono distinti**: il bollettino altrui ripubblicato dal comune e' canale del comune e conta; il rinvio a un portale altrui, IT-alert compreso, no — ma si censisce e si annota |
 | v0.3.5-5 | denominatore **109 con gli n.r. a parte** (scelta di Claude su delega: «fai tu») |
 | v0.3.5-6 | `canali` vuoto di un sistema **del comune** vale `web`; sui sistemi altrui non si inferisce |
+| v0.3.5-7 | lo **scopo** ha quattro valori chiusi: allerta alla popolazione, richiesta di soccorso, assistenza e interpretariato, informazione di servizio |
 
 **Verifica dell'attualita':** controllati tutti i 218 sistemi, **nessuna fonte dichiara chiuso un
 servizio**. L'unica occorrenza di «cessato» e' «CESSATO ALLARME» nel piano di Ancona, cioe' il
@@ -169,8 +170,9 @@ segnale di fine emergenza: falso positivo.
 
 1. **Il controllo a vista dell'utente sui 3 servizi solo-Covid** (Livorno, Palermo, Vercelli): il
    verdetto va registrato come per le verifiche umane dei materiali.
-2. **I quattro valori di `scopo` non sono confermati**: sono una proposta, applicata ai soli 14
-   casi. Estenderli ai 218 sistemi e' una passata di codifica non chiesta.
+2. **Gli scopi sono confermati (v0.3.5-7) ma coprono i soli 14 casi.** Sugli altri 204 sistemi il
+   campo non e' popolato: va letto come «non codificato», non come un valore. Estenderlo e' una
+   passata di codifica non ancora chiesta.
 3. **Lo schema di `sistemi_allerta` resta povero:** `canale_di`, `contenuto_di`, la data e «e'
    ancora attivo» vivono fuori dai JSON. Portarli nello schema, con il validatore aggiornato, e' il
    passo successivo.
