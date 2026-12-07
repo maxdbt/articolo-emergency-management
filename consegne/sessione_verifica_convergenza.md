@@ -1,6 +1,6 @@
 # Verifica di convergenza, e i sistemi di allertamento (parametro nuovo)
 
-**Stato al 07/12/2026** (aggiornato: su richiesta dell’utente ho riscritto la riga 2 del piano di lavoro). Sessione di sola lettura sui dati. Nessun dato, nessun file generato e nessuna
+**Stato al 07/12/2026** (aggiornato: su richiesta dell’utente ho riscritto la riga 2 del piano di lavoro). Il 07/12 il protocollo dei materiali passa alla v0.3.5 sui sistemi di allertamento. Nessun dato raccolto e stato modificato. Nessun dato, nessun file generato e nessuna
 consegna di altri è stata modificata. Serve a rispondere a una domanda precisa dell'utente: la
 sessione che aveva codificato i materiali nel clone (`Articolo-analisi`, ramo
 `analisi-metodologia`) si era fermata il 24/11 con la v0.3.4 **decisa e non applicata**; ora le
@@ -136,7 +136,46 @@ dichiarata con l'evidenza alla lettera, e i limiti dello strumento.
   6 sono **n.r.** per un limite nostro (Asti, Belluno, Novara, Pavia, Potenza, Rovigo).
 - **14 casi di accessibilita' dichiarata in 13 comuni**, elencati e **non contati**.
 
-### Decisioni dell'utente su questo parametro
+### Decisioni dell'utente del 07/12: chiuse, e applicate nella v0.3.5
+
+Il protocollo dei materiali passa alla **v0.3.5**, con le righe v0.3.5-1...6 in
+`pilota/REGISTRO_brief.md`. **Nessuna ricodifica dei JSON:** le decisioni stanno in
+`pilota/allerta_titolarita.json`, rivedibile riga per riga, e lo script le applica in memoria come
+per le verifiche umane dei materiali.
+
+| regola | che cosa ha deciso l'utente |
+|---|---|
+| v0.3.5-1 | i canali vanno nel report, classificati per cio' che chiedono a chi riceve: **un sms lo legge una persona sorda e una persona cieca con uno screen reader** |
+| v0.3.5-2 | un servizio vale **se nessuna fonte ne dichiara la chiusura**; i soli-Covid si classificano a parte per il controllo a vista |
+| v0.3.5-3 | il **non digitale** conta se e' dedicato all'emergenza: Roma (postazione LIS nei grandi eventi) esce dai canali e resta in elenco |
+| v0.3.5-4 | **`canale_di` e `contenuto_di` sono distinti**: il bollettino altrui ripubblicato dal comune e' canale del comune e conta; il rinvio a un portale altrui, IT-alert compreso, no — ma si censisce e si annota |
+| v0.3.5-5 | denominatore **109 con gli n.r. a parte** (scelta di Claude su delega: «fai tu») |
+| v0.3.5-6 | `canali` vuoto di un sistema **del comune** vale `web`; sui sistemi altrui non si inferisce |
+
+**Verifica dell'attualita':** controllati tutti i 218 sistemi, **nessuna fonte dichiara chiuso un
+servizio**. L'unica occorrenza di «cessato» e' «CESSATO ALLARME» nel piano di Ancona, cioe' il
+segnale di fine emergenza: falso positivo.
+
+### Le cifre dopo la v0.3.5 (fonte unica: il file generato)
+
+- **150 dei 203 sistemi in uscita sono canale del comune**; gli altri sono rinvii a portali di altri
+  enti, censiti e non accreditati. **19 `web` inferiti.**
+- Per comune, su 109: **80 hanno un canale testuale proprio**; 7 solo vocale o acustico (Bolzano,
+  Oristano, Pesaro, Pordenone, Reggio di Calabria, Trento, Verona); 3 solo rinvii ad altri enti
+  (Avellino, Terni, Verbania); 1 solo canali in entrata (Treviso); 12 zero documentato; **6 n.r.**
+- **14 casi di accessibilita' dichiarata in 13 comuni**, con scopo, `canale_di` e le marche.
+
+### Che cosa resta aperto su questo parametro
+
+1. **Il controllo a vista dell'utente sui 3 servizi solo-Covid** (Livorno, Palermo, Vercelli): il
+   verdetto va registrato come per le verifiche umane dei materiali.
+2. **I quattro valori di `scopo` non sono confermati**: sono una proposta, applicata ai soli 14
+   casi. Estenderli ai 218 sistemi e' una passata di codifica non chiesta.
+3. **Lo schema di `sistemi_allerta` resta povero:** `canale_di`, `contenuto_di`, la data e «e'
+   ancora attivo» vivono fuori dai JSON. Portarli nello schema, con il validatore aggiornato, e' il
+   passo successivo.
+
+### Storico delle decisioni del 05-07/12 su questo parametro
 
 - **07/12: i canali sono importanti e vanno nel report.** Non si riducono a un dettaglio tecnico: un
   canale testuale e' leggibile da una persona sorda **e** da una persona cieca con un lettore di
