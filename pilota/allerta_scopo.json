@@ -1,0 +1,1331 @@
+{
+ "_nota": "Codifica dello scopo dei 218 sistemi di allertamento (regola v0.3.5-7, estesa il 07/12/2026 su richiesta dell'utente: 'a me interessa sapere di tutti i canali, solo su 14 e' un'inferenza'). Una riga per sistema, identificata da comune e indice nella lista sistemi_allerta del JSON del codificatore, con il nome ripetuto perche' la riga sia verificabile a vista e perche' lo script si fermi se i dati cambiano sotto. Applicata in memoria da scripts/pilota_allerta.py: i JSON dei codificatori non si toccano.",
+ "_regole": [
+  "Lo scopo si legge da nome ed evidenza del record, non si deduce dai canali.",
+  "allerta alla popolazione: il sistema avvisa i cittadini di un rischio o di un evento di protezione civile (meteo, idraulico, industriale, sismico, incendi, ondate di calore, emergenza sanitaria), o ne gestisce il comportamento durante l'evento.",
+  "richiesta di soccorso: il canale va dal cittadino all'ente per chiedere aiuto o segnalare un'emergenza.",
+  "assistenza e interpretariato: il servizio fornisce assistenza o interpretariato, non un avviso.",
+  "informazione di servizio: il sistema comunica misure e restrizioni di un episodio ambientale (qualita' dell'aria, PM10, ozono, antismog) e non un rischio per l'incolumita'. E' la categoria ammessa nel perimetro dalla regola v0.3.4-4.",
+  "non determinabile (v0.3.5-8): l'evidenza non dice a che cosa serva il sistema. Vale per i canali istituzionali generali di cui la fonte non dichiara l'uso per le allerte e per le pagine non lette (robots.txt, SPA, 404). NON si assegna 'allerta alla popolazione' per difetto: sarebbe un dato nostro attribuito al comune, e la regola 4 del progetto lo vieta.",
+  "Un canale istituzionale generale vale 'allerta alla popolazione' se la fonte nomina allerte o emergenze fra cio' che manda; vale 'informazione di servizio' se nomina solo notizie o servizi; vale 'non determinabile' se non lo dice.",
+  "Nei sistemi con due funzioni si codifica quella prevalente e si scrive il motivo."
+ ],
+ "codifica": [
+  {
+   "comune": "Agrigento",
+   "indice": 0,
+   "nome": "Avvisi alla cittadinanza pubblicati sul sito comunale (allerta meteo DRPC, rischio incendi e ondate di calore)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Alessandria",
+   "indice": 0,
+   "nome": "Servizio Protezione civile del Comune di Alessandria sull'app IO",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Alessandria",
+   "indice": 1,
+   "nome": "Pagina 'Collegati con la protezione civile' (contenuto non visto)",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Ancona",
+   "indice": 0,
+   "nome": "Segnale di allarme dello stabilimento SOL e altoparlanti (Piano di emergenza esterna)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Ancona",
+   "indice": 1,
+   "nome": "Avvisi di allerta meteo pubblicati come notizie sul sito",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Andria",
+   "indice": 0,
+   "nome": "Sezione Protezione civile del sito/app Municipium (Livelli d'allerta, Avvisi di criticita) e avvisi pubblicati sul sito",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Andria",
+   "indice": 1,
+   "nome": "App IO - servizio Protezione civile del Comune di Andria",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Andria",
+   "indice": 2,
+   "nome": "Sala operativa della Polizia Locale abilitata a ricevere chiamate di persone sorde (servizio Pedius)",
+   "scopo": "richiesta di soccorso"
+  },
+  {
+   "comune": "Arezzo",
+   "indice": 0,
+   "nome": "App 'Cittadino Informato' (ANCI Toscana)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Arezzo",
+   "indice": 1,
+   "nome": "Portale Allerta Meteo della Regione Toscana",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Arezzo",
+   "indice": 2,
+   "nome": "Bollettino Rischio Incendi Boschivi (Regione Toscana, LaMMA)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Ascoli Piceno",
+   "indice": 0,
+   "nome": "MAC - Municipium Alert Center (servizio Alert di Protezione Civile comunale)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Ascoli Piceno",
+   "indice": 1,
+   "nome": "Portale Allerta Meteo Marche (Regione Marche)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Avellino",
+   "indice": 0,
+   "nome": "Bollettini e Allerte Meteo della Protezione Civile della Regione Campania",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Bari",
+   "indice": 0,
+   "nome": "Bariallerta",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Bari",
+   "indice": 1,
+   "nome": "APP24 della Protezione civile",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Bari",
+   "indice": 2,
+   "nome": "Messaggi di allerta della Protezione Civile della Regione Puglia",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Bari",
+   "indice": 3,
+   "nome": "Bollettini sulle ondate di calore del Ministero della Salute",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Barletta",
+   "indice": 0,
+   "nome": "InfoALERT365 BARLETTA",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Benevento",
+   "indice": 0,
+   "nome": "Notifiche e-mail degli stati di allerta (registrazione al portale SIT Protezione civile)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Benevento",
+   "indice": 1,
+   "nome": "Avvisi di criticita del sindaco pubblicati sul sito (allerta meteo, ondate di calore)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Benevento",
+   "indice": 2,
+   "nome": "App PAGIS (citata nel portale SIT)",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Bergamo",
+   "indice": 0,
+   "nome": "Alert System (chiamate vocali registrate, Comunica Italia), attivato nel marzo 2020 per l'emergenza COVID",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Bergamo",
+   "indice": 1,
+   "nome": "Pagina 'Allerte di Protezione Civile' collegata dalla homepage",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Bergamo",
+   "indice": 2,
+   "nome": "Avvisi di allerta pubblicati come notizie, con i documenti di allerta di Regione Lombardia allegati",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Biella",
+   "indice": 0,
+   "nome": "Riquadro 'Protocollo operativo antismog' (semaforo PM10 della Regione Piemonte) nella home del Comune",
+   "scopo": "informazione di servizio"
+  },
+  {
+   "comune": "Bologna",
+   "indice": 0,
+   "nome": "Alert System del Comune di Bologna",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Bolzano",
+   "indice": 0,
+   "nome": "Sirene di protezione civile (sistema provinciale, spiegato da un avviso del comune)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Brescia",
+   "indice": 0,
+   "nome": "AvvisaBrescia",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Brescia",
+   "indice": 1,
+   "nome": "Canali Telegram 'bresciagram' e WhatsApp del Comune",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Brescia",
+   "indice": 2,
+   "nome": "allertaLOM (Regione Lombardia)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Brindisi",
+   "indice": 0,
+   "nome": "APP24 (app comunale di allerta)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Brindisi",
+   "indice": 1,
+   "nome": "Allerta via SMS e WhatsApp (Meteo City Alert)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Cagliari",
+   "indice": 0,
+   "nome": "SMS allerta meteo",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Cagliari",
+   "indice": 1,
+   "nome": "Canale Telegram del Comune",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Caltanissetta",
+   "indice": 0,
+   "nome": "Messaggi su app IO e social media del comune (procedura del piano speditivo Fungirello)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Caltanissetta",
+   "indice": 1,
+   "nome": "Canale WhatsApp del Comune",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Caltanissetta",
+   "indice": 2,
+   "nome": "Avvisi regionali di protezione civile (portale DRPC Sicilia)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Campobasso",
+   "indice": 0,
+   "nome": "Campobasso Informa (canale WhatsApp broadcast del Comune)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Carbonia",
+   "indice": 0,
+   "nome": "Avvisi di allerta pubblicati sul sito comunale (Novità/Avvisi, argomento Protezione civile)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Carbonia",
+   "indice": 1,
+   "nome": "Canale Telegram del Comune",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Catanzaro",
+   "indice": 0,
+   "nome": "Canale WhatsApp e canale Telegram del Comune 'per aggiornamenti in diretta'",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Como",
+   "indice": 0,
+   "nome": "LibraRisk",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Cremona",
+   "indice": 0,
+   "nome": "Allerte di Protezione Civile (pagina comunale, contenuto ignoto)",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Crotone",
+   "indice": 0,
+   "nome": "Avvisi di allerta e provvedimenti di protezione civile pubblicati sul sito (Novita') e sui canali social del comune (Facebook, canale WhatsApp)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Cuneo",
+   "indice": 0,
+   "nome": "Servizio ALERT Protezione Civile - canale WhatsApp 'Comune Cuneo - Protezione Civile'",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Enna",
+   "indice": 0,
+   "nome": "App Comune di Enna (Comune.Digital) - notifiche push",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Fermo",
+   "indice": 0,
+   "nome": "Servizio di allertamento e prevenzione della Protezione Civile di Fermo (iscrizione SMS/e-mail, piattaforma Paddy)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Fermo",
+   "indice": 1,
+   "nome": "Canale Telegram @ProtezioneCivileFermo",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Ferrara",
+   "indice": 0,
+   "nome": "Portale Allerta Meteo Emilia-Romagna (regionale), presentato come servizio dal comune",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Ferrara",
+   "indice": 1,
+   "nome": "Canale Telegram @PROTCIVFE",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Firenze",
+   "indice": 0,
+   "nome": "Firenze Alert",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Firenze",
+   "indice": 1,
+   "nome": "Canali WhatsApp e Telegram della Protezione Civile",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Firenze",
+   "indice": 2,
+   "nome": "Allerta Meteo Regione Toscana (portale regionale, linkato da ogni pagina del sito PC)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Foggia",
+   "indice": 0,
+   "nome": "Comunicati di allerta meteo della Polizia Locale (sito polizialocale.comune.foggia.it)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Foggia",
+   "indice": 1,
+   "nome": "Avvisi per le ondate di calore sul sito comunale e della Polizia Locale",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Foggia",
+   "indice": 2,
+   "nome": "IT-alert (nazionale)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Foggia",
+   "indice": 3,
+   "nome": "Portale della Protezione Civile della Regione Puglia (allerta regionale), linkato dalla pagina dell'ufficio comunale",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Forlì",
+   "indice": 0,
+   "nome": "Alert System - Servizio di chiamata di Protezione Civile",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Forlì",
+   "indice": 1,
+   "nome": "Allerta Meteo Emilia-Romagna (portale regionale di allerta, pagina di Forli')",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Frosinone",
+   "indice": 0,
+   "nome": "Avvisi di allerta meteo pubblicati come notizie sul sito, con consigli utili e norme di comportamento",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Frosinone",
+   "indice": 1,
+   "nome": "Canali WhatsApp e Telegram del Comune (generalisti) e numero verde protezione civile 800 689868",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Genova",
+   "indice": 0,
+   "nome": "GenovaAlert - canale Telegram del Comune (@GenovaAlert / t.me/ComGeGenovaAlert)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Genova",
+   "indice": 1,
+   "nome": "Notifiche per allerta meteo via SMS (allerte arancioni e rosse, iscrizione con SPID/CIE dal Fascicolo del Cittadino)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Genova",
+   "indice": 2,
+   "nome": "Sistema di chiamata vocale informativa ai residenti; numero verde di protezione civile 800177797; pannelli a messaggio variabile e display alle fermate",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Genova",
+   "indice": 3,
+   "nome": "AllertaLiguria (portale regionale di allerta di Regione Liguria e ARPAL), linkato dalle pagine comunali",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Gorizia",
+   "indice": 0,
+   "nome": "Alert System (servizio per la sicurezza dei cittadini)",
+   "scopo": "allerta alla popolazione",
+   "motivo": "Canali non accertati, ma il nome del servizio ('Alert System - servizio per la sicurezza dei cittadini') dichiara lo scopo."
+  },
+  {
+   "comune": "Grosseto",
+   "indice": 0,
+   "nome": "Canale WhatsApp 'Protezione Civile Comune di Grosseto'",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Grosseto",
+   "indice": 1,
+   "nome": "Informabene / Cittadino informato (app e registrazione online) con censimento della popolazione ai fini di protezione civile",
+   "scopo": "allerta alla popolazione",
+   "motivo": "Il record unisce l'app 'Cittadino informato' (che notifica le allerte) a un censimento delle necessita'; lo scopo e' dell'app, il censimento non e' un canale."
+  },
+  {
+   "comune": "Imperia",
+   "indice": 0,
+   "nome": "Sindaci in Contatto 2.0",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Imperia",
+   "indice": 1,
+   "nome": "AllertaLiguria (Regione Liguria e ARPAL)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "L'Aquila",
+   "indice": 0,
+   "nome": "App 'Comunicare per Proteggere AQ' (app di protezione civile del Comune)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "La Spezia",
+   "indice": 0,
+   "nome": "Alert System (ComunicaItalia)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "La Spezia",
+   "indice": 1,
+   "nome": "AllertaLiguria (Regione Liguria e ARPAL)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Lecce",
+   "indice": 0,
+   "nome": "infoALERT365 LECCE (web app) + Canale Telegram Polizia Locale Lecce",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Lecco",
+   "indice": 0,
+   "nome": "Canale Telegram del Comune di Lecco (allerte)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Lecco",
+   "indice": 1,
+   "nome": "AllertaLOM (Regione Lombardia), promosso dalla pagina 'Allerte di Protezione Civile'",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Lecco",
+   "indice": 2,
+   "nome": "Emergenza Sordi - segnalazione di emergenze alla Polizia Locale via Telegram (servizio sperimentale)",
+   "scopo": "richiesta di soccorso"
+  },
+  {
+   "comune": "Livorno",
+   "indice": 0,
+   "nome": "Informa Livorno - Sistema di allertamento telefonico",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Livorno",
+   "indice": 1,
+   "nome": "App Cittadino Informato",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Livorno",
+   "indice": 2,
+   "nome": "Canale WhatsApp del comune",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Livorno",
+   "indice": 3,
+   "nome": "Comunicati di allerta sul sito con 'I consigli della Protezione civile'",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Livorno",
+   "indice": 4,
+   "nome": "Servizio Covid di assistenza in LIS per persone sorde (SMS e videochiamata, con Croce Rossa Italiana)",
+   "scopo": "assistenza e interpretariato"
+  },
+  {
+   "comune": "Lodi",
+   "indice": 0,
+   "nome": "Alert System - Sistema di informazione telefonica in Emergenza (ComunicaItalia)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Lodi",
+   "indice": 1,
+   "nome": "Avvisi 'ALLERTA di PROTEZIONE CIVILE' pubblicati sul sito (bollettini regionali e avvisi locali)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Lodi",
+   "indice": 2,
+   "nome": "AllertaLOM (Regione Lombardia), linkato dalla home",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Lucca",
+   "indice": 0,
+   "nome": "Alert Lucca",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Lucca",
+   "indice": 1,
+   "nome": "Canale Telegram Comune di Lucca",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Lucca",
+   "indice": 2,
+   "nome": "App Cittadino informato (Anci/Regione Toscana)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Lucca",
+   "indice": 3,
+   "nome": "Canale WhatsApp della Regione Toscana per le allerte, promosso dalla pagina 'Conosci le allerte'",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Lucca",
+   "indice": 4,
+   "nome": "Allerta Meteo Regione Toscana e Centro Funzionale Regionale (portali)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Macerata",
+   "indice": 0,
+   "nome": "Alert System (chiamate del sindaco)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Mantova",
+   "indice": 0,
+   "nome": "Nowtice / Allerte Italia",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Mantova",
+   "indice": 1,
+   "nome": "App IO",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Mantova",
+   "indice": 2,
+   "nome": "Canali Telegram e WhatsApp del Comune",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Mantova",
+   "indice": 3,
+   "nome": "Segnale di rifugio al chiuso (sirene, rischio industriale)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Mantova",
+   "indice": 4,
+   "nome": "Infoaria Regione Lombardia (stato di attivazione delle misure temporanee)",
+   "scopo": "informazione di servizio"
+  },
+  {
+   "comune": "Mantova",
+   "indice": 5,
+   "nome": "allertaLOM (Protezione civile Regione Lombardia)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Massa",
+   "indice": 0,
+   "nome": "Alert System (messaggeria elettronica di allerta della Protezione Civile Comunale)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Massa",
+   "indice": 1,
+   "nome": "Allerta Meteo Regione Toscana e Centro Funzionale Regionale (portali)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Matera",
+   "indice": 0,
+   "nome": "Comunicazioni di allerta meteo del Comune (canali social del Comune: Facebook, Twitter, Telegram)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Matera",
+   "indice": 1,
+   "nome": "Portale Protezione Civile Regione Basilicata (bollettini e avvisi di criticita')",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Messina",
+   "indice": 0,
+   "nome": "AlertME - Servizio avvisi di emergenza (con Portale Emergenze)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Messina",
+   "indice": 1,
+   "nome": "Alert System (servizio automatico di allerta, annualità 2024-2025; attivo a Messina dal 2014)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Messina",
+   "indice": 2,
+   "nome": "Rete di sirene di allertamento (meteo e tsunami) e pannelli informativi a LED con il livello di allerta",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Milano",
+   "indice": 0,
+   "nome": "Sistema di Allerta della Protezione Civile di Milano",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Modena",
+   "indice": 0,
+   "nome": "Nowtice / Allerte Italia (avvisi di protezione civile del Comune) e App IO",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Modena",
+   "indice": 1,
+   "nome": "Canale Telegram @ComuneMO-allert (misure emergenziali per la qualita' dell'aria)",
+   "scopo": "informazione di servizio"
+  },
+  {
+   "comune": "Monza",
+   "indice": 0,
+   "nome": "Alert System (ComunicaItalia) - messaggi vocali preregistrati",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Monza",
+   "indice": 1,
+   "nome": "Monza SMS",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Monza",
+   "indice": 2,
+   "nome": "SOS Polizia Locale su Telegram per persone sorde (protocollo con Emergenza Sordi APS, 2019)",
+   "scopo": "richiesta di soccorso"
+  },
+  {
+   "comune": "Monza",
+   "indice": 3,
+   "nome": "allertaLOM (portale e app delle allerte di protezione civile di Regione Lombardia)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Napoli",
+   "indice": 0,
+   "nome": "Informati e Sicuri (chiamate vocali automatiche del Comune)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Napoli",
+   "indice": 1,
+   "nome": "Diffusione degli avvisi di allerta sui canali istituzionali (WhatsApp, Telegram, social) e pagine 'Avviso di allerta meteo' con norme comportamentali",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Nuoro",
+   "indice": 0,
+   "nome": "Alert System (ComunicaItalia) – messaggi vocali preregistrati su fisso/mobile e app",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Nuoro",
+   "indice": 1,
+   "nome": "Avvisi di allerta pubblicati come notizie sul sito, con norme di comportamento e rinvio alle norme regionali",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Oristano",
+   "indice": 0,
+   "nome": "Allarme alla popolazione del PEE Ultragas: sirena dello stabilimento e automezzi del Comune con altoparlanti",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Oristano",
+   "indice": 1,
+   "nome": "Portale SardegnaProtezioneCivile - Centro Funzionale Decentrato (bollettini e avvisi regionali)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Padova",
+   "indice": 0,
+   "nome": "Comune allerta - sistema di allarme SMS in caso di emergenza (oltre a IT-alert)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Padova",
+   "indice": 1,
+   "nome": "Bot Telegram 'Allerta PM10 Veneto' (livelli di allerta per l'inquinamento da PM10)",
+   "scopo": "informazione di servizio"
+  },
+  {
+   "comune": "Palermo",
+   "indice": 0,
+   "nome": "Canale Telegram @ProtezioneCivilePalermo",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Palermo",
+   "indice": 1,
+   "nome": "App AMAP Safe Palermo (sottopassi di viale Regione Siciliana)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Palermo",
+   "indice": 2,
+   "nome": "Auto della protezione civile municipale con megafono (Covid-19, 'Restate a casa')",
+   "scopo": "allerta alla popolazione",
+   "motivo": "Megafono del lockdown: prescrive un comportamento protettivo durante un'emergenza dichiarata, non comunica una misura ambientale."
+  },
+  {
+   "comune": "Palermo",
+   "indice": 3,
+   "nome": "Bollettini sulle ondate di calore del Sistema nazionale di previsione e allarme (Ministero della Salute)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Parma",
+   "indice": 0,
+   "nome": "Alert System (Allertati e protetti)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Parma",
+   "indice": 1,
+   "nome": "Canale WhatsApp della Protezione civile",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Parma",
+   "indice": 2,
+   "nome": "Allerta Meteo Emilia-Romagna (portale regionale di allerta)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Parma",
+   "indice": 3,
+   "nome": "Bollettino ARPAE delle misure emergenziali per la qualità dell'aria",
+   "scopo": "informazione di servizio"
+  },
+  {
+   "comune": "Pesaro",
+   "indice": 0,
+   "nome": "Altoparlanti automontati (rischio industriale Fox Petroli)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Pesaro",
+   "indice": 1,
+   "nome": "Bollettini e avvisi della Protezione civile della Regione Marche (allerta meteo)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Pescara",
+   "indice": 0,
+   "nome": "Allertamento previsto dal piano comunale (SMS, mail, messaggi vocali) e pubblicazione degli avvisi sul sito",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Pescara",
+   "indice": 1,
+   "nome": "Numero WhatsApp per videochiamate delle persone sorde verso il COC",
+   "scopo": "richiesta di soccorso"
+  },
+  {
+   "comune": "Pescara",
+   "indice": 2,
+   "nome": "AllarMeteo - piattaforma di allertamento regionale del Centro Funzionale d'Abruzzo",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Piacenza",
+   "indice": 0,
+   "nome": "Alert System – Allerte e avvisi in caso di emergenza",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Piacenza",
+   "indice": 1,
+   "nome": "Canale Telegram @comunedipiacenza (avvisi e allerte)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Piacenza",
+   "indice": 2,
+   "nome": "Allerta Meteo Emilia-Romagna (portale regionale e canale WhatsApp AllertaMeteoER)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Piacenza",
+   "indice": 3,
+   "nome": "Bollettino delle misure emergenziali per la qualita' dell'aria (Arpae, Liberiamo l'aria)",
+   "scopo": "informazione di servizio"
+  },
+  {
+   "comune": "Pisa",
+   "indice": 0,
+   "nome": "AlertPisa (piattaforma Everbridge)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Pisa",
+   "indice": 1,
+   "nome": "Allerta Meteo Regione Toscana (portale regionale)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Pistoia",
+   "indice": 0,
+   "nome": "Alert System (ComunicaItalia)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Pistoia",
+   "indice": 1,
+   "nome": "Canale WhatsApp 'Pistoia Alert'",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Pistoia",
+   "indice": 2,
+   "nome": "App Cittadino Informato (ANCI Toscana)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Pistoia",
+   "indice": 3,
+   "nome": "Bollettini regionali sulla qualita' dell'aria e sull'ozono (ARPAT, LaMMA)",
+   "scopo": "informazione di servizio"
+  },
+  {
+   "comune": "Pordenone",
+   "indice": 0,
+   "nome": "Alert System (avvisi telefonici con la voce del sindaco)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Prato",
+   "indice": 0,
+   "nome": "ProCiv Pas (app e webGIS)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Prato",
+   "indice": 1,
+   "nome": "Allertamento telefonico della protezione civile",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Prato",
+   "indice": 2,
+   "nome": "Sala operativa della polizia locale abilitata alle chiamate di persone sorde (Pedius)",
+   "scopo": "richiesta di soccorso"
+  },
+  {
+   "comune": "Prato",
+   "indice": 3,
+   "nome": "Numero verde per criticita ed emergenze",
+   "scopo": "richiesta di soccorso"
+  },
+  {
+   "comune": "Prato",
+   "indice": 4,
+   "nome": "Allerta Meteo Regione Toscana (bollettini e avvisi del Centro Funzionale)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Ragusa",
+   "indice": 0,
+   "nome": "Rischio Zero: newsletter, alert, Telegram e WhatsApp",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Ragusa",
+   "indice": 1,
+   "nome": "Allerte di Protezione civile (modulo Municipium del sito/app comunale)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Ragusa",
+   "indice": 2,
+   "nome": "Canale WhatsApp del Comune",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Ragusa",
+   "indice": 3,
+   "nome": "Avvisi regionali di protezione civile (Dipartimento regionale della Protezione Civile Siciliana)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Ravenna",
+   "indice": 0,
+   "nome": "Alert System (Comune di Ravenna)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Ravenna",
+   "indice": 1,
+   "nome": "Allarme rischio industriale (piano di emergenza esterna)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Ravenna",
+   "indice": 2,
+   "nome": "Allerta meteo Emilia-Romagna (portale regionale di allertamento, Agenzia regionale di protezione civile e Arpae)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Reggio di Calabria",
+   "indice": 0,
+   "nome": "Sindaci in Contatto 2.0 - servizio di comunicazione vocale (Citta' Metropolitana, adesione del Comune)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Reggio di Calabria",
+   "indice": 1,
+   "nome": "ARPACAL - Centro Funzionale Multirischi (sistema di allertamento regionale)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Reggio di Calabria",
+   "indice": 2,
+   "nome": "Bollettini sulle ondate di calore (Ministero della Salute)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Reggio nell'Emilia",
+   "indice": 0,
+   "nome": "Bot Telegram del Comune (@ComuneREbot)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Reggio nell'Emilia",
+   "indice": 1,
+   "nome": "IT-alert",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Reggio nell'Emilia",
+   "indice": 2,
+   "nome": "Portale Allerta Meteo Emilia-Romagna",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Rimini",
+   "indice": 0,
+   "nome": "Alert System®",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Rimini",
+   "indice": 1,
+   "nome": "WhatsUrp (WhatsApp del Comune, sezione #EMERGENZE)",
+   "scopo": "allerta alla popolazione",
+   "motivo": "WhatsUrp ha una sezione #EMERGENZE in broadcast; l'evidenza dice espressamente che non e' un canale di soccorso."
+  },
+  {
+   "comune": "Rimini",
+   "indice": 2,
+   "nome": "Canale Telegram del Comune",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Rimini",
+   "indice": 3,
+   "nome": "Allerta Meteo Emilia-Romagna (portale regionale di allerta, canali Telegram @AllertaMeteoEMR e X @allertameteoRER)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Rimini",
+   "indice": 4,
+   "nome": "Bollettino delle misure emergenziali per la qualità dell'aria (Arpae, Liberiamo l'aria)",
+   "scopo": "informazione di servizio"
+  },
+  {
+   "comune": "Roma",
+   "indice": 0,
+   "nome": "Piattaforma di comunicazione/avvisi di Protezione Civile (SMS ed email geolocalizzati, campagna 'Roma ha un SMS per te')",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Roma",
+   "indice": 1,
+   "nome": "Punti LIS della Protezione Civile nei grandi eventi",
+   "scopo": "assistenza e interpretariato"
+  },
+  {
+   "comune": "Roma",
+   "indice": 2,
+   "nome": "Chiamate di persone sorde tramite app Pedius (collaborazione dichiarata da Pedius)",
+   "scopo": "richiesta di soccorso"
+  },
+  {
+   "comune": "Salerno",
+   "indice": 0,
+   "nome": "Città Sicura Salerno (portale/app installabile)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Salerno",
+   "indice": 1,
+   "nome": "Richiesta assistenza per emergenze (email del Servizio Protezione Civile)",
+   "scopo": "richiesta di soccorso"
+  },
+  {
+   "comune": "Sassari",
+   "indice": 0,
+   "nome": "AllertaMi (app della Protezione Civile comunale, con inoltro su Telegram/Facebook)",
+   "scopo": "allerta alla popolazione",
+   "motivo": "AllertaMi riceve gli avvisi e ha una sezione SOS: scopo prevalente l'allerta, ma il sistema ha anche una funzione di richiesta di soccorso."
+  },
+  {
+   "comune": "Sassari",
+   "indice": 1,
+   "nome": "Sistema di comunicazione e allerta alla popolazione previsto dal piano (delib. C.C. 56/2024)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Sassari",
+   "indice": 2,
+   "nome": "Bollettini e avvisi del Centro Funzionale Decentrato della Regione Sardegna (rischio idrogeologico, pericolo incendi)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Savona",
+   "indice": 0,
+   "nome": "Canale Telegram protezionecivilesv",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Savona",
+   "indice": 1,
+   "nome": "AllertaLiguria (messaggi di allerta di Regione Liguria e ARPAL)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Siena",
+   "indice": 0,
+   "nome": "App 'Cittadino informato' (notizia del 2017, esistenza attuale non verificata)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Siracusa",
+   "indice": 0,
+   "nome": "Canale pubblico WhatsApp del Comune di Siracusa",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Siracusa",
+   "indice": 1,
+   "nome": "Linee telefoniche e WhatsApp della Protezione Civile comunale (numero verde 800187500; Linea 2 / Sala operativa COC 3389381109 e 3484990692; 'numero whatsapp Siracusa PC' 3356199401)",
+   "scopo": "richiesta di soccorso"
+  },
+  {
+   "comune": "Siracusa",
+   "indice": 2,
+   "nome": "Avvisi regionali di protezione civile del DRPC Sicilia",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Sondrio",
+   "indice": 0,
+   "nome": "Allerte meteo regionali su sito e app 'Vivi Sondrio' (notifiche)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Sondrio",
+   "indice": 1,
+   "nome": "AllertaLOM - documenti di allertamento di Regione Lombardia",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Taranto",
+   "indice": 0,
+   "nome": "Municipium Alert Center - sistema integrato di comunicazione e protezione civile",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Taranto",
+   "indice": 1,
+   "nome": "InfoALERT365 Taranto (web app) e canale Telegram Polizia Locale e Protezione Civile Taranto",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Taranto",
+   "indice": 2,
+   "nome": "Canale WhatsApp del Comune",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Taranto",
+   "indice": 3,
+   "nome": "Portale di allerta della Protezione civile della Regione Puglia",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Teramo",
+   "indice": 0,
+   "nome": "Comunica Teramo (app e sito comunicateramo.it)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Terni",
+   "indice": 0,
+   "nome": "IT-alert (sistema nazionale), attivato nell'esercitazione PEE AST",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Terni",
+   "indice": 1,
+   "nome": "Portale Allerta Meteo Umbria (Centro Funzionale regionale)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Torino",
+   "indice": 0,
+   "nome": "Sistema di allertamento della Protezione Civile della Citta di Torino (portale 'Allerte Italia', publicalerts.nowtice.it)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Trento",
+   "indice": 0,
+   "nome": "Allarme inondazione fiume Adige (piano di emergenza)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Treviso",
+   "indice": 0,
+   "nome": "SOS Telegram (Polizia locale con Emergenza Sordi APS)",
+   "scopo": "richiesta di soccorso"
+  },
+  {
+   "comune": "Trieste",
+   "indice": 0,
+   "nome": "Canale Telegram del Comune di Trieste (e pagine social, hashtag #AllertameteoFVG)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Trieste",
+   "indice": 1,
+   "nome": "Pedius - chiamate di persone sorde alla sala operativa della Polizia Locale",
+   "scopo": "richiesta di soccorso"
+  },
+  {
+   "comune": "Varese",
+   "indice": 0,
+   "nome": "allertaLOM (Regione Lombardia), richiamato da una pagina di servizio comunale",
+   "scopo": "allerta alla popolazione",
+   "motivo": "Pagina bloccata da robots.txt, ma il sistema linkato e' allertaLOM, il portale regionale delle allerte: lo scopo e' noto dal sistema, non dalla pagina."
+  },
+  {
+   "comune": "Venezia",
+   "indice": 0,
+   "nome": "SMS ed email di allerta marea (Centro Maree)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Venezia",
+   "indice": 1,
+   "nome": "Sirene allertamento acqua alta (segnali a livelli)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Venezia",
+   "indice": 2,
+   "nome": "Servizio di allerta rischio idraulico via SMS/email (registrazione SPID)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Venezia",
+   "indice": 3,
+   "nome": "Sirene e SMS S.I.M.A.G.E. per il rischio industriale di Porto Marghera (ARPAV/Prefettura)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Venezia",
+   "indice": 4,
+   "nome": "Alert System - chiamate vocali (sperimentazione)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Venezia",
+   "indice": 5,
+   "nome": "Sito, canali social, Telegram del Comune e pannelli a messaggio variabile; IT-alert citato",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Venezia",
+   "indice": 6,
+   "nome": "Bot Telegram Allerta PM10 Venezia (ARPAV / Comune di Padova)",
+   "scopo": "informazione di servizio"
+  },
+  {
+   "comune": "Venezia",
+   "indice": 7,
+   "nome": "Bollettini e avvisi del Centro Funzionale Decentrato (Regione Veneto)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Verbania",
+   "indice": 0,
+   "nome": "Bollettino di allerta meteoidrologica e idraulica di Arpa Piemonte (consultazione web), proposto da una scheda servizio comunale",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Vercelli",
+   "indice": 0,
+   "nome": "Canale Telegram 'Protezione Civile Citta' di Vercelli'",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Vercelli",
+   "indice": 1,
+   "nome": "Widget del livello di allerta meteo in home page",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Vercelli",
+   "indice": 2,
+   "nome": "Altoparlante della Polizia locale durante il lockdown Covid-19",
+   "scopo": "allerta alla popolazione",
+   "motivo": "Altoparlante del lockdown: come Palermo."
+  },
+  {
+   "comune": "Verona",
+   "indice": 0,
+   "nome": "Alert System",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Verona",
+   "indice": 1,
+   "nome": "Bollettini del Centro Funzionale Decentrato (Regione Veneto)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Verona",
+   "indice": 2,
+   "nome": "Radar Alert ARPAV",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Vibo Valentia",
+   "indice": 0,
+   "nome": "Avvisi di allerta meteo pubblicati sul sito e sui canali ufficiali Telegram e WhatsApp del Comune",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Vicenza",
+   "indice": 0,
+   "nome": "SMS di allarme (nuovo servizio, iscrizione online per vie di interesse)",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Vicenza",
+   "indice": 1,
+   "nome": "Canale Telegram del Comune",
+   "scopo": "non determinabile"
+  },
+  {
+   "comune": "Vicenza",
+   "indice": 2,
+   "nome": "Sirene fisse (zone periferiche Bacchiglione) e mezzi con sirene e altoparlanti",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Vicenza",
+   "indice": 3,
+   "nome": "COapp - Osservatorio dei cittadini sulle piene (Autorita' di Bacino Distrettuale delle Alpi Orientali), adottato dal Comune",
+   "scopo": "allerta alla popolazione",
+   "motivo": "COapp notifica le allerte e raccoglie segnalazioni dei cittadini: scopo prevalente l'allerta."
+  },
+  {
+   "comune": "Viterbo",
+   "indice": 0,
+   "nome": "App Protezione Civile Viterbo",
+   "scopo": "allerta alla popolazione"
+  },
+  {
+   "comune": "Viterbo",
+   "indice": 1,
+   "nome": "SOS Polizia Locale tramite app Municipium per persone sorde e ipoacustiche",
+   "scopo": "richiesta di soccorso"
+  }
+ ]
+}

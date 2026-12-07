@@ -152,6 +152,8 @@ per le verifiche umane dei materiali.
 | v0.3.5-5 | denominatore **109 con gli n.r. a parte** (scelta di Claude su delega: «fai tu») |
 | v0.3.5-6 | `canali` vuoto di un sistema **del comune** vale `web`; sui sistemi altrui non si inferisce |
 | v0.3.5-7 | lo **scopo** ha quattro valori chiusi: allerta alla popolazione, richiesta di soccorso, assistenza e interpretariato, informazione di servizio |
+| v0.3.5-8 | dove l'evidenza non dice a che cosa serva il sistema, lo scopo vale `non determinabile`: non si assegna «allerta» per difetto (R11) |
+| v0.3.5-9 | lo scopo si codifica su **tutti** i 218 sistemi, non sui soli 14 casi |
 
 **Verifica dell'attualita':** controllati tutti i 218 sistemi, **nessuna fonte dichiara chiuso un
 servizio**. L'unica occorrenza di «cessato» e' «CESSATO ALLARME» nel piano di Ancona, cioe' il
@@ -165,14 +167,18 @@ segnale di fine emergenza: falso positivo.
   Oristano, Pesaro, Pordenone, Reggio di Calabria, Trento, Verona); 3 solo rinvii ad altri enti
   (Avellino, Terni, Verbania); 1 solo canali in entrata (Treviso); 12 zero documentato; **6 n.r.**
 - **14 casi di accessibilita' dichiarata in 13 comuni**, con scopo, `canale_di` e le marche.
+- **Lo scopo dei 218 sistemi (v0.3.5-9, §6 del file generato):** 178 avvisano la popolazione, 12
+  servono a chiedere soccorso, 9 comunicano misure sulla qualita' dell'aria, 2 sono assistenza e
+  interpretariato, 17 `non determinabile`. **L'accessibilita' dichiarata sta in 4 dei 178 e in 8
+  dei 12**: e' arrivata al centralino della Polizia Locale, non al sistema di allerta.
 
 ### Che cosa resta aperto su questo parametro
 
 1. **Il controllo a vista dell'utente sui 3 servizi solo-Covid** (Livorno, Palermo, Vercelli): il
    verdetto va registrato come per le verifiche umane dei materiali.
-2. **Gli scopi sono confermati (v0.3.5-7) ma coprono i soli 14 casi.** Sugli altri 204 sistemi il
-   campo non e' popolato: va letto come «non codificato», non come un valore. Estenderlo e' una
-   passata di codifica non ancora chiesta.
+2. **La v0.3.5-8 («non determinabile») e' mia, non dell'utente, e aspetta conferma.** Nasce
+   dall'estensione: 17 record su 218 non dicono a che cosa serva il sistema. Senza quel valore
+   avrei scritto 195 allerte invece di 178.
 3. **Lo schema di `sistemi_allerta` resta povero:** `canale_di`, `contenuto_di`, la data e «e'
    ancora attivo» vivono fuori dai JSON. Portarli nello schema, con il validatore aggiornato, e' il
    passo successivo.
@@ -203,6 +209,21 @@ segnale di fine emergenza: falso positivo.
    registrato `sms` perche' «videochiamata» non era previsto. Lo annota il codificatore stesso.
 4. **`attenzione_sensoriale` misura cio' che il comune DICHIARA**, non l'usabilita' di fatto. Un `no`
    non vuol dire «servizio inaccessibile». Sui 218 sistemi: 11 `si`, 84 `no`, 123 `non_accertato`.
+
+5. **`materiali/` non e' l'archivio delle prove dei materiali, e nessun indice dice che cosa
+   contenga** (segnalato dall'utente il 07/12, verificato). I JSON della v0.3.4 codificano **1093
+   artefatti** in 105 comuni; sotto `materiali/` ci sono **231 file in 56 cartelle**. **51 comuni
+   con artefatti codificati non hanno nessuna cartella** — fra loro 10 dei 20 comuni con piano
+   posteriore al decreto (Bergamo, Cagliari, Campobasso, Cuneo, Foggia, Frosinone, Imperia, La
+   Spezia, Rieti, Vicenza) — e le 56 cartelle che esistono hanno 1-3 file ciascuna. **Non e' un
+   buco del censimento:** tutti i 109 comuni hanno il loro JSON, i 20 post sono codificati, e le
+   cifre della domanda 3 si generano dai JSON, dove ogni artefatto porta `url`, `provenienza`,
+   `data`, `raggiungibilita` e l'evidenza alla lettera. E' un buco della **conservazione**:
+   `piani/` ha `_manifest.csv` (1067 righe) e `snapshot/` ha `_stato.csv` (368 righe) come prova di
+   che cosa e' stato acquisito e quando, `materiali/` non ha nessun indice versionato, e degli
+   snapshot solo 51 indirizzi su 1093 coincidono con un artefatto. Se un URL muore, la nostra prova
+   e' la citazione nel JSON, non il documento. **Decisione dell'utente attesa**: dichiararlo in
+   metodologia, oppure una passata di acquisizione sui 1093 indirizzi con il suo manifest.
 
 ### Il reperto, in una frase
 

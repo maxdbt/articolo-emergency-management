@@ -27,7 +27,11 @@ pilota/REGISTRO_brief.md):
 - v0.3.5-5 Il denominatore e' il comune su 109, con gli n.r. dichiarati a parte (R11).
 - v0.3.5-7 Lo scopo di un sistema si codifica con quattro valori chiusi: allerta alla
   popolazione, richiesta di soccorso, assistenza e interpretariato, informazione di servizio.
-  Applicati ai soli 14 casi di accessibilita' dichiarata; i 218 sistemi non sono codificati.
+  Esteso il 07/12 a TUTTI i sistemi («a me interessa sapere di tutti i canali, solo su 14 e'
+  un'inferenza»): la codifica sta in pilota/allerta_scopo.json, una riga per sistema.
+- v0.3.5-8 Dove l'evidenza non dice a che cosa serva il sistema, lo scopo vale
+  `non determinabile`. Non si assegna «allerta alla popolazione» per difetto: sarebbe un dato
+  nostro attribuito al comune (regola 4 del progetto, R11).
 """
 import argparse
 import collections
@@ -39,6 +43,7 @@ import re
 BASE = pathlib.Path(__file__).resolve().parent.parent / "pilota"
 DIR = BASE / "materiali_v034"
 DECISIONI = BASE / "allerta_titolarita.json"
+SCOPI = BASE / "allerta_scopo.json"
 
 ENUM = ["sms", "voce", "app", "email", "telegram", "sirena", "web"]
 # Raggruppamento per quello che il canale chiede a chi lo riceve. E' una proprieta' del
@@ -59,6 +64,14 @@ CAT = ["con canale testuale proprio",
        "solo canali in entrata",
        "nessun sistema: zero documentato",
        "nessun sistema: n.r. (limite nostro)"]
+
+
+def taglia(nome, n=64):
+    """Nome accorciato all'ultima parola intera, perche' un elenco resti leggibile."""
+    t = str(nome or "")
+    if len(t) <= n:
+        return t
+    return t[:n].rsplit(" ", 1)[0] + "\u2026"
 
 
 def dominio(url):
@@ -92,13 +105,12 @@ def classifica(comune, s, dec):
         contenuto = "altro_ente" if (altrui or FONTE_ALTRUI.search(nome)) else "comune"
     fuori = trova(dec.get("fuori_perimetro", []), comune, nome) is not None
     cov = trova(dec.get("covid", []), comune, nome)
-    sco = trova(dec.get("scopo", []), comune, nome)
     return {
         "canale_di": canale,
         "contenuto_di": contenuto,
         "fuori_perimetro": fuori,
         "covid": cov.get("tipo") if cov else None,
-        "scopo": sco.get("scopo") if sco else None,
+        "scopo": None,  # riempito da allerta_scopo.json, per indice
     }
 
 
@@ -107,6 +119,10 @@ def main():
     ap.add_argument("--fuori", default=str(BASE / "RISULTATI_allerta.md"))
     arg = ap.parse_args()
     dec = json.load(io.open(str(DECISIONI), encoding="utf-8"))
+    # v0.3.5-7/8: lo scopo di ciascuno dei 218 sistemi, una riga per sistema, con il nome
+    # ripetuto perche' lo script si fermi se i dati cambiano sotto la codifica.
+    sco = json.load(io.open(str(SCOPI), encoding="utf-8"))
+    SC = {(r["comune"], r["indice"]): r for r in sco["codifica"]}
 
     comuni = []
     for p in sorted(DIR.glob("*.json")):
@@ -118,6 +134,15 @@ def main():
                 continue
             s = dict(s)
             s["_c"] = classifica(nome_comune, s, dec)
+            r = SC.get((nome_comune, len(sistemi)))
+            if r is None:
+                raise SystemExit("scopo non codificato: %s #%d (%s)"
+                                 % (nome_comune, len(sistemi), s.get("nome")))
+            if (r.get("nome") or "") != (s.get("nome") or ""):
+                raise SystemExit("allerta_scopo.json non combacia piu' con i dati: %s #%d"
+                                 % (nome_comune, len(sistemi)))
+            s["_c"]["scopo"] = r["scopo"]
+            s["_c"]["scopo_motivo"] = r.get("motivo")
             # v0.3.5-1: `canali` vuoto su un sistema del comune vale `web`, perche' sono
             # avvisi pubblicati su una pagina. Sui sistemi di altri enti non si inferisce.
             s["_web_inferito"] = False
@@ -307,10 +332,59 @@ def main():
              str(s.get("evidenza") or "")[:120].replace("|", "/")))
     w("")
 
-    # ------------------------------------------------------------------ §6 limiti
+    # ------------------------------------------------------------------ §6 scopi
+    # Controllo incrociato: i 14 casi decisi in allerta_titolarita.json devono coincidere con
+    # la codifica estesa. Se divergono e' un difetto, non una sfumatura: ci si ferma.
+    for v in dec.get("scopo", []):
+        tro = [x for c in comuni for x in c["sistemi"]
+               if c["comune"] == v["comune"] and v["nome_contiene"] in str(x.get("nome") or "")]
+        if len(tro) == 1 and tro[0]["_c"]["scopo"] != v["scopo"]:
+            raise SystemExit("scopo discordante su %s: %s vs %s"
+                             % (v["comune"], tro[0]["_c"]["scopo"], v["scopo"]))
+
+    ORD = ["allerta alla popolazione", "richiesta di soccorso",
+           "assistenza e interpretariato", "informazione di servizio", "non determinabile"]
+    cs = collections.Counter(x["_c"]["scopo"] for x in tutti)
+    acc = {id(x) for _, x in casi}
+
+    def quanti(k, solo_acc=False):
+        return len([x for x in tutti if x["_c"]["scopo"] == k
+                    and (not solo_acc or id(x) in acc)])
+
+    w("## 6. A che cosa serve ciascun sistema (v0.3.5-7, tutti i %d)\n" % len(tutti))
+    w("Lo scopo e' letto da nome ed evidenza di ogni record: la codifica sta in "
+      "`pilota/allerta_scopo.json`, una riga per sistema, rivedibile. **`direzione` non basta**: "
+      "dice chi parla a chi, non se il canale serva ad avvisare la popolazione o a chiedere "
+      "soccorso. L'ultima colonna incrocia lo scopo con i %d casi di accessibilita' dichiarata "
+      "di §4.\n" % len(casi))
+    w("| scopo | sistemi | su %d | di cui con accessibilita' dichiarata |" % len(tutti))
+    w("|---|---|---|---|")
+    for k in ORD:
+        w("| %s | %d | %.0f%% | %d |"
+          % (k, cs.get(k, 0), 100.0 * cs.get(k, 0) / len(tutti), quanti(k, True)))
+    w("")
+    w("**Il reperto.** I sistemi che avvisano la popolazione sono %d, quelli con cui il cittadino "
+      "chiede soccorso %d. Ma fra i primi solo %d dichiarano un'attenzione sensoriale o motoria, "
+      "fra i secondi %d. Il canale accessibile, dove c'e', e' quasi sempre quello per **chiedere "
+      "aiuto**, non quello per **essere avvisati**: l'accessibilita' e' arrivata al centralino "
+      "della Polizia Locale, non al sistema di allerta.\n"
+      % (cs.get(ORD[0], 0), cs.get(ORD[1], 0), quanti(ORD[0], True), quanti(ORD[1], True)))
+    for k in ORD[1:]:
+        el = [(c["comune"], x) for c in comuni for x in c["sistemi"]
+              if x["_c"]["scopo"] == k]
+        w("**%s (%d)**  " % (k, len(el)))
+        w("%s\n" % "; ".join("%s — %s" % (c, taglia(x.get("nome")))
+                             for c, x in sorted(el, key=lambda y: y[0])))
+    w("I %d `non determinabile` sono un limite della nostra evidenza, non un'assenza di scopo del "
+      "comune: canali istituzionali generali di cui la fonte non dichiara l'uso per le allerte, e "
+      "pagine che non abbiamo potuto leggere (robots.txt, pagine in JavaScript, 404). Contarli "
+      "fra le allerte gonfierebbe la cifra nella direzione che fa comodo alla tesi.\n"
+      % cs.get("non determinabile", 0))
+
+    # ------------------------------------------------------------------ §7 limiti
     sens = collections.Counter(s.get("attenzione_sensoriale") for s in tutti)
     mob = collections.Counter(s.get("attenzione_mobilita") for s in tutti)
-    w("## 6. Limiti dello strumento su questo campo\n")
+    w("## 7. Limiti dello strumento su questo campo\n")
     w("1. **`attenzione_sensoriale` registra cio' che il comune DICHIARA, non l'usabilita' di "
       "fatto.** Un SMS di allerta lo legge una persona sorda, e una persona cieca con un lettore "
       "di schermo, che il comune lo dica o no. Un `no` vuol dire «nessuna previsione dichiarata», "
@@ -333,8 +407,14 @@ def main():
     w("6. **Un'etichetta di canale e' un artefatto dell'enumerazione:** il servizio Covid di "
       "Livorno e' registrato `sms` perche' «videochiamata» non era previsto, come annota il "
       "codificatore stesso.")
-    w("7. **Gli scopi (v0.3.5-7, quattro valori chiusi) coprono i soli 14 casi** di §4. Sugli altri "
-      "204 sistemi il campo non e' popolato: non e' «informazione di servizio», e' non codificato.")
+    w("7. **Lo scopo (§6) e' una lettura del nome e dell'evidenza di ogni record, non un campo "
+      "raccolto.** Copre tutti i %d sistemi, ma %d restano `non determinabile` perche' la fonte "
+      "non dice a che cosa servano. Nei sistemi con due funzioni e' codificata la prevalente, con "
+      "il motivo nel file delle decisioni: AllertaMi di Sassari riceve gli avvisi e ha un SOS, "
+      "COapp di Vicenza notifica e raccoglie segnalazioni. I sistemi della qualita' dell'aria "
+      "valgono «informazione di servizio» perche' comunicano misure e restrizioni, non un rischio "
+      "per l'incolumita' (regola v0.3.4-4): e' una scelta di confine, e va riletta se diventa una "
+      "cifra del paper." % (len(tutti), cs.get("non determinabile", 0)))
     w("")
 
     io.open(arg.fuori, "w", encoding="utf-8", newline="\n").write("\n".join(righe) + "\n")

@@ -263,7 +263,35 @@ Regola v0.3.5-2: nessuna fonte dichiara chiuso alcun servizio, quindi tutti risu
 | Palermo | Auto della protezione civile municipale con megafono (Covid-19, 'Resta | solo_covid | Noto solo dal titolo di un articolo di stampa (C7, q3): «Non è l'arrotino, l'abbanniata della Protezione civile dallo Ze |
 | Vercelli | Altoparlante della Polizia locale durante il lockdown Covid-19 | solo_covid | Video La Stampa 24/03/2020: 'una pattuglia della polizia locale di Vercelli percorre le strade con un altoparlante che d |
 
-## 6. Limiti dello strumento su questo campo
+## 6. A che cosa serve ciascun sistema (v0.3.5-7, tutti i 218)
+
+Lo scopo e' letto da nome ed evidenza di ogni record: la codifica sta in `pilota/allerta_scopo.json`, una riga per sistema, rivedibile. **`direzione` non basta**: dice chi parla a chi, non se il canale serva ad avvisare la popolazione o a chiedere soccorso. L'ultima colonna incrocia lo scopo con i 14 casi di accessibilita' dichiarata di §4.
+
+| scopo | sistemi | su 218 | di cui con accessibilita' dichiarata |
+|---|---|---|---|
+| allerta alla popolazione | 178 | 82% | 4 |
+| richiesta di soccorso | 12 | 6% | 8 |
+| assistenza e interpretariato | 2 | 1% | 2 |
+| informazione di servizio | 9 | 4% | 0 |
+| non determinabile | 17 | 8% | 0 |
+
+**Il reperto.** I sistemi che avvisano la popolazione sono 178, quelli con cui il cittadino chiede soccorso 12. Ma fra i primi solo 4 dichiarano un'attenzione sensoriale o motoria, fra i secondi 8. Il canale accessibile, dove c'e', e' quasi sempre quello per **chiedere aiuto**, non quello per **essere avvisati**: l'accessibilita' e' arrivata al centralino della Polizia Locale, non al sistema di allerta.
+
+**richiesta di soccorso (12)**  
+Andria — Sala operativa della Polizia Locale abilitata a ricevere…; Lecco — Emergenza Sordi - segnalazione di emergenze alla Polizia Locale…; Monza — SOS Polizia Locale su Telegram per persone sorde (protocollo…; Pescara — Numero WhatsApp per videochiamate delle persone sorde verso il…; Prato — Sala operativa della polizia locale abilitata alle chiamate di…; Prato — Numero verde per criticita ed emergenze; Roma — Chiamate di persone sorde tramite app Pedius (collaborazione…; Salerno — Richiesta assistenza per emergenze (email del Servizio…; Siracusa — Linee telefoniche e WhatsApp della Protezione Civile comunale…; Treviso — SOS Telegram (Polizia locale con Emergenza Sordi APS); Trieste — Pedius - chiamate di persone sorde alla sala operativa della…; Viterbo — SOS Polizia Locale tramite app Municipium per persone sorde e…
+
+**assistenza e interpretariato (2)**  
+Livorno — Servizio Covid di assistenza in LIS per persone sorde (SMS e…; Roma — Punti LIS della Protezione Civile nei grandi eventi
+
+**informazione di servizio (9)**  
+Biella — Riquadro 'Protocollo operativo antismog' (semaforo PM10 della…; Mantova — Infoaria Regione Lombardia (stato di attivazione delle misure…; Modena — Canale Telegram @ComuneMO-allert (misure emergenziali per la…; Padova — Bot Telegram 'Allerta PM10 Veneto' (livelli di allerta per…; Parma — Bollettino ARPAE delle misure emergenziali per la qualità…; Piacenza — Bollettino delle misure emergenziali per la qualita' dell'aria…; Pistoia — Bollettini regionali sulla qualita' dell'aria e sull'ozono…; Rimini — Bollettino delle misure emergenziali per la qualità dell'aria…; Venezia — Bot Telegram Allerta PM10 Venezia (ARPAV / Comune di Padova)
+
+**non determinabile (17)**  
+Alessandria — Pagina 'Collegati con la protezione civile' (contenuto non…; Benevento — App PAGIS (citata nel portale SIT); Bergamo — Pagina 'Allerte di Protezione Civile' collegata dalla homepage; Brescia — Canali Telegram 'bresciagram' e WhatsApp del Comune; Cagliari — Canale Telegram del Comune; Caltanissetta — Canale WhatsApp del Comune; Carbonia — Canale Telegram del Comune; Cremona — Allerte di Protezione Civile (pagina comunale, contenuto ignoto); Enna — App Comune di Enna (Comune.Digital) - notifiche push; Ferrara — Canale Telegram @PROTCIVFE; Frosinone — Canali WhatsApp e Telegram del Comune (generalisti) e numero…; Livorno — Canale WhatsApp del comune; Mantova — Canali Telegram e WhatsApp del Comune; Parma — Canale WhatsApp della Protezione civile; Ragusa — Canale WhatsApp del Comune; Taranto — Canale WhatsApp del Comune; Vicenza — Canale Telegram del Comune
+
+I 17 `non determinabile` sono un limite della nostra evidenza, non un'assenza di scopo del comune: canali istituzionali generali di cui la fonte non dichiara l'uso per le allerte, e pagine che non abbiamo potuto leggere (robots.txt, pagine in JavaScript, 404). Contarli fra le allerte gonfierebbe la cifra nella direzione che fa comodo alla tesi.
+
+## 7. Limiti dello strumento su questo campo
 
 1. **`attenzione_sensoriale` registra cio' che il comune DICHIARA, non l'usabilita' di fatto.** Un SMS di allerta lo legge una persona sorda, e una persona cieca con un lettore di schermo, che il comune lo dica o no. Un `no` vuol dire «nessuna previsione dichiarata», non «servizio inaccessibile». Sui 218 sistemi — sensoriale: {'no': 84, 'non_accertato': 123, 'si': 11}; mobilita': {'non_accertato': 139, 'si': 3, 'no': 76}. I `non_accertato` non sono dei `no`.
 2. **Nessun campo per la data o per «e' ancora attivo».** Gli artefatti hanno `emergenza_sanitaria`; i sistemi di allertamento no. L'epoca vive solo come prosa dentro `evidenza`: per questo il Covid e' stato classificato a mano (§5) e i casi di §4 sono un elenco. Aggiungere i campi allo schema e' il passo successivo.
@@ -271,5 +299,5 @@ Regola v0.3.5-2: nessuna fonte dichiara chiuso alcun servizio, quindi tutti risu
 4. **`contenuto_di` e' una lettura del testo del record** (i nomi degli enti citati come fonte dell'allerta), non un campo raccolto: va riletto se diventa una cifra del paper.
 5. **Due valori di canale fuori dall'enumerazione del brief**, e `scripts/pilota_valida_v034.py` non controlla i valori di `canali`: passano senza difetto `postazione con interprete LIS` (Roma) e `whatsapp` (Rimini).
 6. **Un'etichetta di canale e' un artefatto dell'enumerazione:** il servizio Covid di Livorno e' registrato `sms` perche' «videochiamata» non era previsto, come annota il codificatore stesso.
-7. **Gli scopi (v0.3.5-7, quattro valori chiusi) coprono i soli 14 casi** di §4. Sugli altri 204 sistemi il campo non e' popolato: non e' «informazione di servizio», e' non codificato.
+7. **Lo scopo (§6) e' una lettura del nome e dell'evidenza di ogni record, non un campo raccolto.** Copre tutti i 218 sistemi, ma 17 restano `non determinabile` perche' la fonte non dice a che cosa servano. Nei sistemi con due funzioni e' codificata la prevalente, con il motivo nel file delle decisioni: AllertaMi di Sassari riceve gli avvisi e ha un SOS, COapp di Vicenza notifica e raccoglie segnalazioni. I sistemi della qualita' dell'aria valgono «informazione di servizio» perche' comunicano misure e restrizioni, non un rischio per l'incolumita' (regola v0.3.4-4): e' una scelta di confine, e va riletta se diventa una cifra del paper.
 

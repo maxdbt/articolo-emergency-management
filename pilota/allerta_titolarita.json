@@ -82,5 +82,5 @@
     {"comune": "Viterbo", "nome_contiene": "SOS Polizia Locale", "scopo": "richiesta di soccorso"}
   ],
 
-  "_nota_scopo": "Quattro valori chiusi, CONFERMATI dall'utente il 07/12/2026 (regola v0.3.5-7): 'allerta alla popolazione', 'richiesta di soccorso', 'assistenza e interpretariato', 'informazione di servizio'. Assegnati qui ai soli 14 casi di accessibilita' dichiarata, leggendo nome ed evidenza. Estenderli ai 218 sistemi resta una passata di codifica, non ancora chiesta: fuori dai 14 casi il campo scopo non e' popolato."
+  "_nota_scopo": "Quattro valori chiusi, CONFERMATI dall'utente il 07/12/2026 (regola v0.3.5-7): 'allerta alla popolazione', 'richiesta di soccorso', 'assistenza e interpretariato', 'informazione di servizio'. Le 14 righe qui sotto sono i casi di accessibilita' dichiarata, decisi per primi. Il 07/12 l'utente ha chiesto di estendere lo scopo a TUTTI i sistemi ('a me interessa sapere di tutti i canali, solo su 14 e' un'inferenza'): la codifica dei 218 sta in pilota/allerta_scopo.json, e queste 14 righe restano come CONTROLLO INCROCIATO, perche' pilota_allerta.py si ferma se divergono."
 }
