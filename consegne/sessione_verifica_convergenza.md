@@ -1,6 +1,6 @@
-# Verifica di convergenza: il lavoro del clone contro lo stato chiuso delle analisi
+# Verifica di convergenza, e i sistemi di allertamento (parametro nuovo)
 
-**Stato al 05/12/2026** (aggiornato: su richiesta dell’utente ho riscritto la riga 2 del piano di lavoro). Sessione di sola lettura sui dati. Nessun dato, nessun file generato e nessuna
+**Stato al 07/12/2026** (aggiornato: su richiesta dell’utente ho riscritto la riga 2 del piano di lavoro). Sessione di sola lettura sui dati. Nessun dato, nessun file generato e nessuna
 consegna di altri è stata modificata. Serve a rispondere a una domanda precisa dell'utente: la
 sessione che aveva codificato i materiali nel clone (`Articolo-analisi`, ramo
 `analisi-metodologia`) si era fermata il 24/11 con la v0.3.4 **decisa e non applicata**; ora le
@@ -114,6 +114,63 @@ file come storico, e l’ho fatto. **Entrambe chiuse il 05/12. Nessun dato e nes
 
 Minore: in cartella c'è `SINTESI_esecutiva_completa - Copia.docx`, non versionato. Sembra una copia
 dell'utente; non l'ho toccata.
+
+## I sistemi di allertamento: un parametro raccolto e mai analizzato (07/12)
+
+L'utente ha notato che dal quadro d'insieme mancano i servizi di allerta. Ha ragione, e non per una
+dimenticanza della codifica: il **codebook §2.5 esclude per regola i sistemi di allertamento dai
+«materiali»** e li manda nel campo `sistemi_allerta`, dove sono stati raccolti per tutti i 109 comuni.
+Poi nessuno script li ha aggregati: in `pilota/RISULTATI_materiali_v034.md` comparivano in **una sola
+riga di controllo**. E' la stessa categoria dei campi `tipo_*`: dato buono, analisi mancante.
+
+**Fatto il 07/12:** `scripts/pilota_allerta.py` genera `pilota/RISULTATI_allerta.md` — perimetro con
+R11, canali per comune, aggregati con il denominatore accanto, l'elenco dei casi di accessibilita'
+dichiarata con l'evidenza alla lettera, e i limiti dello strumento.
+
+### Le cifre (fonte unica: il file generato)
+
+- **218 sistemi in 91 comuni**; 203 in uscita (`ente_cittadino`), 15 bidirezionali.
+- Per comune, su 109: **77 hanno almeno un canale testuale** (sms, email, Telegram, app, web), 5 hanno
+  **solo voce o sirena** (Ancona, Bergamo, Bolzano, Pordenone, Trento), 8 hanno un sistema in uscita con
+  i canali non registrati, 1 ha solo canali in entrata (Treviso), 12 sono uno **zero documentato**,
+  6 sono **n.r.** per un limite nostro (Asti, Belluno, Novara, Pavia, Potenza, Rovigo).
+- **14 casi di accessibilita' dichiarata in 13 comuni**, elencati e **non contati**.
+
+### Decisioni dell'utente su questo parametro
+
+- **07/12: i canali sono importanti e vanno nel report.** Non si riducono a un dettaglio tecnico: un
+  canale testuale e' leggibile da una persona sorda **e** da una persona cieca con un lettore di
+  schermo. La classificazione testuale / vocale / acustico nasce da qui.
+- **I criteri li decide l'utente**, e non sono ancora decisi. Lo script quindi **non** applica:
+  1. nessun **criterio di attualita'** (ci sono servizi Covid e attestazioni del solo fornitore,
+     circa 2020, con l'attualita' non accertata);
+  2. nessuna **esclusione del non digitale** (la postazione LIS di Roma, 2016, eventi singoli);
+  3. non porta a `web` i 27 sistemi con `canali` vuoto (proposta v0.3.4.1, mai decisa).
+  Quando saranno fissati, sono **cambi di regola** del protocollo dei materiali: versione alzata e
+  riga nel registro, come vuole la quinta regola. Solo allora §4 potra' diventare un conteggio.
+
+### Difetti trovati per strada, segnalati e non corretti
+
+1. **`sistemi_allerta` non ha nessun campo per la data, per «e' ancora attivo» o per il Covid.** Gli
+   artefatti hanno `emergenza_sanitaria` (da cui le colonne «senza Covid»); i sistemi no. L'epoca vive
+   solo come prosa in `evidenza`: nessuno script la puo' aggregare. E' la ragione per cui i casi sono
+   un elenco.
+2. **`scripts/pilota_valida_v034.py` non controlla i valori di `canali`** (controlla i nomi dei campi e
+   l'enumerazione di `direzione`). Passano senza difetto due valori fuori enumerazione, che la v0.3.4
+   voleva vietare: `postazione con interprete LIS` (Roma) e `whatsapp` (Rimini).
+3. **Un'etichetta di canale e' un artefatto dell'enumerazione:** il servizio Covid di Livorno e'
+   registrato `sms` perche' «videochiamata» non era previsto. Lo annota il codificatore stesso.
+4. **`attenzione_sensoriale` misura cio' che il comune DICHIARA**, non l'usabilita' di fatto. Un `no`
+   non vuol dire «servizio inaccessibile». Sui 218 sistemi: 11 `si`, 84 `no`, 123 `non_accertato`.
+
+### Il reperto, in una frase
+
+Un solo capoluogo su 109 — **Livorno**, con *Informa Livorno* — dichiara un canale di allertamento **in
+uscita** accessibile alle persone sorde (fax o SMS al posto della chiamata). Gli altri casi sono canali
+**in entrata**, per chiedere soccorso alla Polizia Locale, con solidita' e attualita' molto disuguali.
+Il canale testuale c'e' di fatto in 77 comuni: quello che manca non e' il canale, e' la progettazione e
+la dichiarazione. Per le persone cieche non c'e' nulla di dedicato, e nei materiali braille e audio
+sono a zero in tutti i 109.
 
 ## Dove riprendere
 
