@@ -8,7 +8,8 @@
   "informazione di servizio: il sistema comunica misure e restrizioni di un episodio ambientale (qualita' dell'aria, PM10, ozono, antismog) e non un rischio per l'incolumita'. E' la categoria ammessa nel perimetro dalla regola v0.3.4-4.",
   "non determinabile (v0.3.5-8): l'evidenza non dice a che cosa serva il sistema. Vale per i canali istituzionali generali di cui la fonte non dichiara l'uso per le allerte e per le pagine non lette (robots.txt, SPA, 404). NON si assegna 'allerta alla popolazione' per difetto: sarebbe un dato nostro attribuito al comune, e la regola 4 del progetto lo vieta.",
   "Un canale istituzionale generale vale 'allerta alla popolazione' se la fonte nomina allerte o emergenze fra cio' che manda; vale 'informazione di servizio' se nomina solo notizie o servizi; vale 'non determinabile' se non lo dice.",
-  "Nei sistemi con due funzioni si codifica quella prevalente e si scrive il motivo."
+  "Nei sistemi con due funzioni si codifica quella prevalente e si scrive il motivo.",
+  "Verifica dell'08/12/2026 (richiesta dell'utente: «entrambe le scelte sono sbagliate perche' portano a dare un dato inesatto, vanno verificate»). Dei 17 `non determinabile`, 10 sono stati risolti andando a guardare la fonte dove robots.txt lo permette: 7 canali Telegram con l'anteprima pubblica t.me/s/<canale>, la guida del fornitore per Benevento, la pagina comunale per Bergamo, l'archivio delle notifiche push per Enna. Ogni riga risolta porta `verificato` (la fonte e la data) ed `evidenza_verifica` (la citazione). I 7 restanti sono VIETATI a noi da robots.txt per esclusione nominale di ClaudeBot: vanno guardati da una persona, elenco in pilota/VERIFICA_scopo_restanti.md. Finche' non sono guardati restano `non determinabile`."
  ],
  "codifica": [
   {
@@ -141,7 +142,9 @@
    "comune": "Benevento",
    "indice": 2,
    "nome": "App PAGIS (citata nel portale SIT)",
-   "scopo": "non determinabile"
+   "scopo": "allerta alla popolazione",
+   "verificato": "documentazione del fornitore, services.servizigis.it, 08/12/2026",
+   "evidenza_verifica": "La guida della piattaforma elenca il modulo 'Protezione Civile - Notifiche e Stati di Allerta: Gestione del livello di Stato di Allerta in caso di evento atteso o in corso' e la scheda 'Invio notifiche Protezione Civile'. ATTENZIONE: e' documentazione del fornitore, non una pagina del comune."
   },
   {
    "comune": "Bergamo",
@@ -153,7 +156,9 @@
    "comune": "Bergamo",
    "indice": 1,
    "nome": "Pagina 'Allerte di Protezione Civile' collegata dalla homepage",
-   "scopo": "non determinabile"
+   "scopo": "allerta alla popolazione",
+   "verificato": "pagina del comune, 08/12/2026 (robots.txt dell host ora Allow: /)",
+   "evidenza_verifica": "La pagina e' 'Allerte di Protezione civile - Comune di Bergamo' e pubblica i livelli di criticita' regionali: 'In caso siano previsti diversi livelli di criticita' per la stessa giornata, verra' mostrato il colore della criticita' piu' alta'."
   },
   {
    "comune": "Bergamo",
@@ -189,7 +194,9 @@
    "comune": "Brescia",
    "indice": 1,
    "nome": "Canali Telegram 'bresciagram' e WhatsApp del Comune",
-   "scopo": "non determinabile"
+   "scopo": "informazione di servizio",
+   "verificato": "anteprima pubblica t.me/s/bresciagram, 08/12/2026",
+   "evidenza_verifica": "Descrizione del canale: 'Canale Comune di Brescia. Tutto sulla citta' e i quartieri'. Nei 7 messaggi dell'anteprima nessuna allerta di protezione civile: il sistema di allertamento di Brescia e' AvvisaBrescia, registrato a parte."
   },
   {
    "comune": "Brescia",
@@ -219,7 +226,9 @@
    "comune": "Cagliari",
    "indice": 1,
    "nome": "Canale Telegram del Comune",
-   "scopo": "non determinabile"
+   "scopo": "allerta alla popolazione",
+   "verificato": "anteprima pubblica t.me/s/comunecagliari, 08/12/2026",
+   "evidenza_verifica": "Messaggio nell'anteprima: 'Basse temperature e ghiaccio, avviso di condizioni meteo avverse della Protezione civile regionale. Avvertenze valide dalle 18 di lunedi' 7 sino alle 8 di martedi' 8 dicembre'."
   },
   {
    "comune": "Caltanissetta",
@@ -255,7 +264,9 @@
    "comune": "Carbonia",
    "indice": 1,
    "nome": "Canale Telegram del Comune",
-   "scopo": "non determinabile"
+   "scopo": "allerta alla popolazione",
+   "verificato": "anteprima pubblica t.me/s/comunedicarbonia, 08/12/2026",
+   "evidenza_verifica": "Messaggio nell'anteprima: 'AVVISO DI CONDIZIONI METEOROLOGICHE AVVERSE MERCOLEDI' 08 DICEMBRE: BOLLETTINO GIALLO. Il Comune di Carbonia informa che il Centro Polifunzionale Decentrato...'. ATTENZIONE: i messaggi visibili nell'anteprima sono del 2021, quindi l'attualita' del canale non e' accertata."
   },
   {
    "comune": "Catanzaro",
@@ -291,7 +302,9 @@
    "comune": "Enna",
    "indice": 0,
    "nome": "App Comune di Enna (Comune.Digital) - notifiche push",
-   "scopo": "non determinabile"
+   "scopo": "allerta alla popolazione",
+   "verificato": "archivio pubblico delle notifiche push, 08/12/2026",
+   "evidenza_verifica": "Cercando 'allerta' nell'archivio: notifica del 01/12/2026 ore 14:30, categoria 'Allerta': 'Info: allerta GIALLA nella nostra zona. Scorri in basso nella Home per consultare il bollettino'. La ricerca copre le sole notifiche caricate nella pagina, quindi il numero di allerte non e' misurabile."
   },
   {
    "comune": "Fermo",
@@ -315,7 +328,9 @@
    "comune": "Ferrara",
    "indice": 1,
    "nome": "Canale Telegram @PROTCIVFE",
-   "scopo": "non determinabile"
+   "scopo": "allerta alla popolazione",
+   "verificato": "anteprima pubblica t.me/s/PROTCIVFE, 08/12/2026",
+   "evidenza_verifica": "Descrizione del canale: 'Canale ufficiale della Protezione Civile ... per allerta e attivita' di Protezione Civile'. Tutti e 20 i messaggi dell'anteprima sono allerte: 'PROTEZIONE CIVILE - ALLERTA GIALLA PER temporali sparsi N.073/2026'."
   },
   {
    "comune": "Firenze",
@@ -381,7 +396,9 @@
    "comune": "Frosinone",
    "indice": 1,
    "nome": "Canali WhatsApp e Telegram del Comune (generalisti) e numero verde protezione civile 800 689868",
-   "scopo": "non determinabile"
+   "scopo": "informazione di servizio",
+   "verificato": "anteprima pubblica t.me/s/cittadifrosinone, 08/12/2026",
+   "evidenza_verifica": "Descrizione del canale: 'rimani aggiornato su news, eventi, serate, mostre, manifestazioni e tanto altro'. Nei 15 messaggi dell'anteprima nessuna allerta di protezione civile. Il canale WhatsApp e il numero verde dello stesso record restano non verificati."
   },
   {
    "comune": "Genova",
@@ -581,7 +598,9 @@
    "comune": "Mantova",
    "indice": 2,
    "nome": "Canali Telegram e WhatsApp del Comune",
-   "scopo": "non determinabile"
+   "scopo": "informazione di servizio",
+   "verificato": "anteprima pubblica t.me/s/comunemantova, 08/12/2026",
+   "evidenza_verifica": "Descrizione: 'Notizie, aggiornamenti e informazioni utili'. Nei 19 messaggi dell'anteprima i riscontri sono viabilita' e accensione del riscaldamento, nessuna allerta di protezione civile. Il canale WhatsApp dello stesso record resta non verificato."
   },
   {
    "comune": "Mantova",
@@ -1300,7 +1319,9 @@
    "comune": "Vicenza",
    "indice": 1,
    "nome": "Canale Telegram del Comune",
-   "scopo": "non determinabile"
+   "scopo": "informazione di servizio",
+   "verificato": "anteprima pubblica t.me/s/ComuneVicenza, 08/12/2026",
+   "evidenza_verifica": "Descrizione: 'per informazioni su bandi, avvisi pubblici, servizi comunali e modifiche alla viabilita' per lavori e cantieri'. L'unico messaggio pertinente dei 20 e' il livello verde di allerta Pm10, cioe' una misura sulla qualita' dell'aria (v0.3.4-4)."
   },
   {
    "comune": "Vicenza",

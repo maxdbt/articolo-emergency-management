@@ -154,6 +154,7 @@ per le verifiche umane dei materiali.
 | v0.3.5-7 | lo **scopo** ha quattro valori chiusi: allerta alla popolazione, richiesta di soccorso, assistenza e interpretariato, informazione di servizio |
 | v0.3.5-8 | dove l'evidenza non dice a che cosa serva il sistema, lo scopo vale `non determinabile`: non si assegna «allerta» per difetto (R11) |
 | v0.3.5-9 | lo scopo si codifica su **tutti** i 218 sistemi, non sui soli 14 casi |
+| v0.3.5-10 | uno scopo `non determinabile` si **verifica alla fonte**; dove `robots.txt` ci esclude per nome, si chiede la verifica umana |
 
 **Verifica dell'attualita':** controllati tutti i 218 sistemi, **nessuna fonte dichiara chiuso un
 servizio**. L'unica occorrenza di «cessato» e' «CESSATO ALLARME» nel piano di Ancona, cioe' il
@@ -167,18 +168,26 @@ segnale di fine emergenza: falso positivo.
   Oristano, Pesaro, Pordenone, Reggio di Calabria, Trento, Verona); 3 solo rinvii ad altri enti
   (Avellino, Terni, Verbania); 1 solo canali in entrata (Treviso); 12 zero documentato; **6 n.r.**
 - **14 casi di accessibilita' dichiarata in 13 comuni**, con scopo, `canale_di` e le marche.
-- **Lo scopo dei 218 sistemi (v0.3.5-9, §6 del file generato):** 178 avvisano la popolazione, 12
-  servono a chiedere soccorso, 9 comunicano misure sulla qualita' dell'aria, 2 sono assistenza e
-  interpretariato, 17 `non determinabile`. **L'accessibilita' dichiarata sta in 4 dei 178 e in 8
+- **Lo scopo dei 218 sistemi (v0.3.5-9 e v0.3.5-10, §6 del file generato):** 184 avvisano la
+  popolazione, 12 servono a chiedere soccorso, 13 comunicano misure sulla qualita' dell'aria, 2
+  sono assistenza e interpretariato, 7 `non determinabile` in attesa del controllo a mano. **L'accessibilita' dichiarata sta in 4 dei 178 e in 8
   dei 12**: e' arrivata al centralino della Polizia Locale, non al sistema di allerta.
 
 ### Che cosa resta aperto su questo parametro
 
 1. **Il controllo a vista dell'utente sui 3 servizi solo-Covid** (Livorno, Palermo, Vercelli): il
    verdetto va registrato come per le verifiche umane dei materiali.
-2. **La v0.3.5-8 («non determinabile») e' mia, non dell'utente, e aspetta conferma.** Nasce
-   dall'estensione: 17 record su 218 non dicono a che cosa serva il sistema. Senza quel valore
-   avrei scritto 195 allerte invece di 178.
+2. **I 7 `non determinabile` che restano aspettano il controllo a mano dell'utente**, elenco in
+   `pilota/VERIFICA_scopo_restanti.md`. L'08/12 l'utente ha rifiutato le due strade che gli avevo
+   proposto — il valore piu' probabile, oppure «non lo sappiamo» — con l'argomento giusto:
+   «entrambe le scelte sono sbagliate perche' portano a dare un dato inesatto. Vanno verificate»
+   (regola v0.3.5-10). Dei 17 iniziali **10 sono risolti** andando a guardare la fonte: 7 canali
+   Telegram dall'anteprima pubblica (Cagliari, Carbonia e Ferrara portano allerte; Brescia,
+   Frosinone, Mantova e Vicenza no), la guida del fornitore per Benevento, la pagina comunale per
+   Bergamo, l'archivio delle notifiche push per Enna. I 7 restanti — 5 canali WhatsApp piu' le
+   pagine di Alessandria e Cremona — sono **vietati a noi** per esclusione nominale di
+   `ClaudeBot`: li puo' guardare solo una persona. Le cifre: **184** allerte alla popolazione
+   (erano 178) e **13** informazioni di servizio (erano 9).
 3. **Lo schema di `sistemi_allerta` resta povero:** `canale_di`, `contenuto_di`, la data e «e'
    ancora attivo» vivono fuori dai JSON. Portarli nello schema, con il validatore aggiornato, e' il
    passo successivo.

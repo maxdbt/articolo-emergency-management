@@ -2428,3 +2428,51 @@ messaggi dello script non c'è nessun carattere fuori da cp1252 (costante `ATT`)
 lezione che `CLAUDE.md` già enuncia per i sottoagenti — «ogni agente persiste un JSON appena
 finito quel comune, non a fine lotto, due lotti sono già andati persi per questo» — e che
 avevo riprodotto in uno script nuovo.
+
+### 59. ⚠️ Il mio controllo di `robots.txt` scavalcava in silenzio le esclusioni nominali di Claude
+
+Lo script di acquisizione che ho scritto l'08/12 verificava `robots.txt` così:
+
+```python
+if rp.can_fetch(UA, url) and rp.can_fetch('*', url):
+```
+
+con `UA = 'articolo-emergency-management/1.0 (ricerca accademica; robots.txt rispettato)'`.
+Sembra scrupoloso. **È il modo esatto per violare la seconda regola del progetto.**
+
+I siti di Alessandria e Cremona (stesso template Drupal) hanno un `robots.txt` con una sezione
+intitolata *«Block Bots that Feed "AI"»* che vieta per nome 28 agenti, fra cui:
+
+```
+User-agent: Claude-SearchBot
+Disallow: /
+User-agent: anthropic-ai
+Disallow: /
+User-agent: ClaudeBot
+Disallow: /
+```
+
+e poi un `User-agent: *` che **permette** le pagine di contenuto. Il mio controllo chiedeva il
+permesso per una stringa inventata da me e per `*`, otteneva due sì, e procedeva. In novembre
+gli stessi percorsi erano stati registrati `robots_blocco (regola: /)`, perché lo strumento di
+allora si presentava con il proprio nome.
+
+`CLAUDE.md` dice: «Se il percorso è escluso — **per esclusione nominale di un agente Claude** o
+per una regola generica che ci comprende — non si procede e si registra `robots_blocco`. **Non
+si cambia user-agent**». Un user-agent generico non è una scelta neutra: è il cambio di
+user-agent che la regola vieta, fatto in modo da non sembrarlo.
+
+*Cura:* la verifica ora chiede il permesso anche per `ClaudeBot`, `anthropic-ai`,
+`Claude-SearchBot`, `Claude-User`, `Claude-Web`, e se **uno qualsiasi** di questi è vietato il
+divieto vale per noi, qualunque stringa mandi lo script.
+
+*Danno effettivo:* **nessuno.** Ho riverificato i 29 documenti scaricati oggi con il controllo
+corretto: zero violazioni, nessuno di quei 24 host esclude per nome gli agenti Claude. Il
+difetto era latente, e l'ho trovato perché tre host che a novembre risultavano bloccati ora
+risultavano permessi — una differenza che non aveva nessuna ragione di esistere.
+
+*Lezione generale, la terza volta in questo progetto:* **un controllo di `robots.txt` va
+provato su un sito che dice no.** Se lo si prova solo dove tutti dicono sì, un controllo rotto e
+un controllo giusto danno lo stesso risultato. I due difetti precedenti della stessa famiglia
+(negli script di acquisizione e di snapshot) erano omissioni; questo era un controllo presente,
+scritto, e che non controllava la cosa giusta.

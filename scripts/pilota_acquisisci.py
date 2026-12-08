@@ -58,6 +58,9 @@ ARCHIVIO = os.path.join(PILOTA, 'archivio')
 CENSIMENTO = os.path.join(BASE, 'censimento_fase1.csv')
 
 UA = 'articolo-emergency-management/1.0 (ricerca accademica; robots.txt rispettato)'
+# I nomi con cui un sito puo' vietare un agente Claude. Siamo uno di questi: se il
+# robots.txt ne vieta uno, il divieto vale per noi anche quando `User-agent: *` passa.
+AGENTI = ['ClaudeBot', 'anthropic-ai', 'Claude-SearchBot', 'Claude-User', 'Claude-Web']
 PAUSA = 1.0
 TIMEOUT = 30
 TENTATIVI = 2
@@ -148,6 +151,17 @@ class Robots(object):
         rp, nota = self.cache[chiave]
         if rp is None:
             return False, nota
+        # CLAUDE.md, regola 2: il percorso e' escluso anche «per esclusione nominale
+        # di un agente Claude», e NON si cambia user-agent per sfuggirgli. Siamo un
+        # agente Claude: se il sito vieta uno di questi nomi, il divieto vale per noi,
+        # qualunque stringa mandi questo script. Senza questo controllo il mio
+        # user-agent generico scavalcava in silenzio i siti che bloccano
+        # `ClaudeBot`/`anthropic-ai` ma lasciano passare `*` — ed e' la terza volta che
+        # questo difetto compare nel progetto (difetti 59, e prima gli script di
+        # acquisizione e di snapshot).
+        for agente in AGENTI:
+            if not rp.can_fetch(agente, url):
+                return False, 'robots_blocco (nome: %s)' % agente
         if rp.can_fetch(UA, url) and rp.can_fetch('*', url):
             return True, ''
         return False, 'robots_blocco'

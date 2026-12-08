@@ -375,11 +375,17 @@ def main():
         w("**%s (%d)**  " % (k, len(el)))
         w("%s\n" % "; ".join("%s — %s" % (c, taglia(x.get("nome")))
                              for c, x in sorted(el, key=lambda y: y[0])))
-    w("I %d `non determinabile` sono un limite della nostra evidenza, non un'assenza di scopo del "
-      "comune: canali istituzionali generali di cui la fonte non dichiara l'uso per le allerte, e "
-      "pagine che non abbiamo potuto leggere (robots.txt, pagine in JavaScript, 404). Contarli "
-      "fra le allerte gonfierebbe la cifra nella direzione che fa comodo alla tesi.\n"
-      % cs.get("non determinabile", 0))
+    w("**I %d `non determinabile` sono un limite della nostra evidenza, non un'assenza di scopo "
+      "del comune.** L'08/12 l'utente ha rifiutato sia il valore piu' probabile sia lo zero "
+      "(«entrambe le scelte portano a dare un dato inesatto, vanno verificate»): dei 17 iniziali, "
+      "**10 sono stati risolti andando a guardare la fonte** dove `robots.txt` lo permette — 7 "
+      "canali Telegram dall'anteprima pubblica, la guida del fornitore per Benevento, la pagina "
+      "comunale per Bergamo, l'archivio delle notifiche push per Enna — e ogni riga risolta porta "
+      "la citazione in `pilota/allerta_scopo.json`. I %d restanti sono **vietati a noi**: il "
+      "`robots.txt` di quegli host esclude per nome `ClaudeBot` e `anthropic-ai`, e la regola 2 "
+      "del progetto vieta di cambiare user-agent per sfuggirgli. L'elenco per il controllo umano "
+      "e' in `pilota/VERIFICA_scopo_restanti.md`.\n"
+      % (cs.get("non determinabile", 0), cs.get("non determinabile", 0)))
 
     # ------------------------------------------------------------------ §7 limiti
     sens = collections.Counter(s.get("attenzione_sensoriale") for s in tutti)
