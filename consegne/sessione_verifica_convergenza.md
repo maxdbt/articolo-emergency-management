@@ -210,20 +210,48 @@ segnale di fine emergenza: falso positivo.
 4. **`attenzione_sensoriale` misura cio' che il comune DICHIARA**, non l'usabilita' di fatto. Un `no`
    non vuol dire «servizio inaccessibile». Sui 218 sistemi: 11 `si`, 84 `no`, 123 `non_accertato`.
 
-5. **`materiali/` non e' l'archivio delle prove dei materiali, e nessun indice dice che cosa
-   contenga** (segnalato dall'utente il 07/12, verificato). I JSON della v0.3.4 codificano **1093
-   artefatti** in 105 comuni; sotto `materiali/` ci sono **231 file in 56 cartelle**. **51 comuni
-   con artefatti codificati non hanno nessuna cartella** — fra loro 10 dei 20 comuni con piano
-   posteriore al decreto (Bergamo, Cagliari, Campobasso, Cuneo, Foggia, Frosinone, Imperia, La
-   Spezia, Rieti, Vicenza) — e le 56 cartelle che esistono hanno 1-3 file ciascuna. **Non e' un
-   buco del censimento:** tutti i 109 comuni hanno il loro JSON, i 20 post sono codificati, e le
-   cifre della domanda 3 si generano dai JSON, dove ogni artefatto porta `url`, `provenienza`,
-   `data`, `raggiungibilita` e l'evidenza alla lettera. E' un buco della **conservazione**:
-   `piani/` ha `_manifest.csv` (1067 righe) e `snapshot/` ha `_stato.csv` (368 righe) come prova di
-   che cosa e' stato acquisito e quando, `materiali/` non ha nessun indice versionato, e degli
-   snapshot solo 51 indirizzi su 1093 coincidono con un artefatto. Se un URL muore, la nostra prova
-   e' la citazione nel JSON, non il documento. **Decisione dell'utente attesa**: dichiararlo in
-   metodologia, oppure una passata di acquisizione sui 1093 indirizzi con il suo manifest.
+5. ~~**`materiali/` non e' l'archivio delle prove dei materiali, e nessun indice dice che cosa
+   contenga.**~~ **SBAGLIATO. Corretto l'08/12.** Lo avevo scritto il 07/12 misurando `materiali/`
+   con il metro sbagliato, e la conclusione — «se un URL muore, la nostra prova e' la citazione nel
+   JSON» — era falsa. I fatti:
+   - **`materiali/` e' l'archivio della FASE 1**, non della domanda 3: lo riempie lo script dello
+     Stadio 4, che legge `raccolta/*.json` (`piano_file_elenco`, `materiali_elenco`), e gli
+     artefatti del pilota non sono mai stati nel suo input. Le **175 voci** di `materiali_elenco`
+     stanno in 56 comuni, e sotto `materiali/` ci sono **56 cartelle e 231 file**: e' completo per
+     cio' che gli compete.
+   - **La domanda 3 ha il suo registro di acquisizione, ed e' versionato:**
+     `pilota/archivio/<Comune>/_index.csv`, **12.604 righe di prelievo in tutti i 109 comuni**, con
+     URL, URL finale, esito, byte e sha256, e con i `robots_blocco` messi a verbale — esattamente
+     la stessa logica di `snapshot/_stato.csv`. La prova di che cosa e' stato acquisito e quando
+     **c'e'**.
+   - Dei 1093 artefatti: **627 hanno una copia locale con hash** nell'indice, 427 non sono mai
+     stati prelevati, 39 risultano bloccati o falliti (11 `robots_blocco`, 11
+     `robots_non_verificabile`, 5 HTTP 404, 4 HTTP 403, 2 troppo grandi, 1 URLError).
+   - **I 10 comuni post-decreto che l'utente non trovava** in `materiali/` non hanno nessuna voce
+     in `materiali_elenco` di Fase 1: la cartella manca perche' non c'era niente da scaricare, non
+     perche' un prelievo sia stato saltato. L'eccezione e' **Cagliari**, che ha 1 voce e nessuna
+     cartella. Che la Fase 1 dicesse «nessun materiale» dove il pilota v0.3.4 ha poi trovato
+     artefatti (Frosinone 3, Vicenza 16, Foggia 10) **non e' un difetto di acquisizione**: e' la
+     divergenza fra i due strumenti, cioe' il passo C3 di validita' convergente, ancora in pausa.
+   - **Anche i materiali di Fase 1 hanno il loro indice versionato**, e l'avevo negato:
+     `piani/_manifest.csv` ha **162 righe con `genere = materiale`** in 56 comuni, con file, URL,
+     byte e sha256. Le 175 voci meno le 162 acquisite sono i percorsi che `robots.txt` vieta.
+   - **I 3 comuni con voci di Fase 1 e nessuna cartella sono spiegati, non dimenticati:**
+     Alessandria ha 29 righe nel suo indice e sono **29 `robots_blocco`** (l'intero sito e'
+     escluso, regola `/`); Macerata ne ha 40 su 45; l'unica voce di Cagliari e' un **video
+     YouTube**, che il protocollo non scarica. Nessuno dei tre e' un prelievo salto.
+   - Resta da guardare, ed e' piccolo: **3 cartelle senza voci** in `materiali_elenco` (Caserta,
+     Novara, Pavia).
+   - **Che cosa mi ha fatto sbagliare:** ho contato le cartelle di `materiali/` contro gli
+     artefatti del pilota senza prima leggere che cosa lo script dello Stadio 4 prende in input, e
+     senza cercare se il pilota avesse un registro proprio. Lo aveva.
+
+6. **Quattro `url` di artefatto non sono URL** (trovati l'08/12 preparando l'acquisizione): il
+   campo contiene due indirizzi uniti da « ; » (Ancona: una `pagina_web` e due `opuscolo`) oppure
+   un indirizzo seguito da prosa fra parentesi (Bergamo: la pagina delle notizie piu' il titolo
+   della notizia). Nessuno script li puo' prelevare, e `pilota_valida_v034.py` non li segnala,
+   perche' non controlla la forma degli URL. Segnalati e non corretti: toccare i JSON dei
+   codificatori e' una ri-codifica, e la decide l'utente.
 
 ### Il reperto, in una frase
 

@@ -2351,3 +2351,80 @@ l'autore è la sessione del §6, non questa.**
 percorsi espliciti del proprio lavoro, mai `-A`. Due sessioni nella stessa cartella non hanno
 nulla che le fermi dal sovrascriversi, e `git` non se ne accorge perché non c'è nessun merge in
 mezzo.
+
+### 56. ⚠️ Ho misurato una cartella con il metro di un'altra, e ho dichiarato un buco che non c'era
+
+Il 07/12 l'utente segnala che in `materiali/` mancano alcuni comuni con piano posteriore al
+decreto. Verifico, trovo 56 cartelle e 231 file contro i **1093 artefatti** codificati in
+`pilota/materiali_v034/*.json`, e concludo: «51 comuni con artefatti codificati non hanno
+nessuna cartella», «`materiali/` non ha nessun indice versionato», «se un URL muore, la nostra
+prova è la citazione nel JSON, non il documento». Lo metto a verbale nella mia consegna e lo
+riferisco all'utente, che su quella base decide come trattare la cosa in metodologia.
+
+**Era sbagliato.** L'08/12, prima di scaricare qualunque cosa, leggo che cosa prende in input lo
+script dello Stadio 4: `raccolta/*.json`, campi `piano_file_elenco` e `materiali_elenco`. Gli
+artefatti del pilota **non sono mai stati nel suo input**. `materiali/` è l'archivio della
+Fase 1: 175 voci in 56 comuni, 56 cartelle, 231 file. È completo per ciò che gli compete.
+
+E gli indici versionati ci sono entrambi:
+
+- per i materiali di Fase 1, le **162 righe con `genere = materiale`** di `piani/_manifest.csv`,
+  con file, URL, byte e `sha256` (175 meno 162 sono i percorsi che `robots.txt` vieta);
+- per gli artefatti della domanda 3, **`pilota/archivio/<Comune>/_index.csv`**: **12.604 righe di
+  prelievo in tutti i 109 comuni**, con URL, URL finale, esito, byte e `sha256`, e con i
+  `robots_blocco` a verbale. Dei 1093 artefatti, **627 hanno una copia locale con hash**.
+
+Anche i tre comuni che restavano senza cartella sono spiegati e non dimenticati: l'indice di
+**Alessandria** ha 29 righe e sono **29 `robots_blocco`** (regola `/`, sito intero escluso),
+**Macerata** ne ha 40 su 45, e l'unica voce di **Cagliari** è un video YouTube, che il protocollo
+non scarica.
+
+*Il meccanismo dell'errore:* ho contato due insiemi che si assomigliavano — «cartelle di
+materiali» e «artefatti di materiali» — senza prima leggere quale script riempie quale cartella,
+e senza cercare se il pilota avesse un registro proprio. Lo aveva, con 12.604 righe.
+
+*Perché è un difetto e non una sbavatura:* l'utente ha preso una decisione metodologica su un
+fatto che gli avevo riferito come verificato. Un numero sbagliato detto con la parola
+«verificato» è peggio di un numero mancante, e in questo registro il precedente esiste già
+(difetto 54: avevo attribuito una verifica mai fatta).
+
+*Lezione generale:* **prima di dichiarare un buco, leggere che cosa riempie il contenitore.** Un
+confronto fra due elenchi non è una verifica finché non si sa che i due elenchi parlino della
+stessa cosa.
+
+### 57. Quattro `url` di artefatto non sono URL, e il validatore non lo vede
+
+Preparando l'acquisizione dell'08/12, quattro record su 1093 non si possono prelevare perché il
+campo `url` non contiene un indirizzo: in tre casi (Ancona, una `pagina_web` e due `opuscolo`)
+contiene **due indirizzi uniti da « ; »**, in uno (Bergamo, `pagina_web`) un indirizzo **seguito
+da prosa fra parentesi** con il titolo della notizia.
+
+`scripts/pilota_valida_v034.py` non li segnala: controlla i nomi dei campi e l'enumerazione di
+`direzione`, non la forma degli URL — lo stesso buco per cui passavano `postazione con
+interprete LIS` e `whatsapp` fra i valori di `canali` (difetto già annotato nella consegna dei
+sistemi di allertamento).
+
+*Effetto sulla misura:* nessuno sui conteggi, perché la codifica si regge sull'evidenza
+verbatim. L'effetto è sulla **catena della prova**: quei quattro artefatti non avranno mai una
+copia locale finché il campo resta così.
+
+*Segnalati e non corretti:* toccare i JSON dei codificatori è una ri-codifica, e la decide
+l'utente.
+
+### 58. ⚠️ Un carattere nel mio messaggio di avviso ha lasciato byte su disco senza il loro record
+
+La prima esecuzione di `scripts/pilota_acquisisci.py` è morta dopo cinque prelievi riusciti con
+`UnicodeEncodeError: 'charmap' codec can't encode character '\u26a0'`: la console di Windows
+usa cp1252 e il carattere `⚠` del mio messaggio di avviso non esiste in quella codifica. Il
+`PYTHONIOENCODING=utf-8` non era arrivato al processo in background.
+
+**Il difetto non è il carattere, è dove stava la scrittura dell'indice.** Scrivevo i file man
+mano e le righe dell'`_index.csv` **a fine lotto**: il crash ha lasciato sei documenti su disco
+— fra cui un PDF di 115 MB e un video di 77 MB — **senza nessuna riga che dicesse da dove
+venissero**. Byte senza provenienza non sono una prova: sono un file anonimo in una cartella.
+
+*Cura, due parti:* la riga dell'indice ora si scrive **subito dopo ogni prelievo**, e nei
+messaggi dello script non c'è nessun carattere fuori da cp1252 (costante `ATT`). È la stessa
+lezione che `CLAUDE.md` già enuncia per i sottoagenti — «ogni agente persiste un JSON appena
+finito quel comune, non a fine lotto, due lotti sono già andati persi per questo» — e che
+avevo riprodotto in uno script nuovo.
