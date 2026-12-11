@@ -375,17 +375,20 @@ def main():
         w("**%s (%d)**  " % (k, len(el)))
         w("%s\n" % "; ".join("%s — %s" % (c, taglia(x.get("nome")))
                              for c, x in sorted(el, key=lambda y: y[0])))
-    w("**I %d `non determinabile` sono un limite della nostra evidenza, non un'assenza di scopo "
-      "del comune.** L'08/12 l'utente ha rifiutato sia il valore piu' probabile sia lo zero "
-      "(«entrambe le scelte portano a dare un dato inesatto, vanno verificate»): dei 17 iniziali, "
-      "**10 sono stati risolti andando a guardare la fonte** dove `robots.txt` lo permette — 7 "
-      "canali Telegram dall'anteprima pubblica, la guida del fornitore per Benevento, la pagina "
-      "comunale per Bergamo, l'archivio delle notifiche push per Enna — e ogni riga risolta porta "
-      "la citazione in `pilota/allerta_scopo.json`. I %d restanti sono **vietati a noi**: il "
-      "`robots.txt` di quegli host esclude per nome `ClaudeBot` e `anthropic-ai`, e la regola 2 "
-      "del progetto vieta di cambiare user-agent per sfuggirgli. L'elenco per il controllo umano "
-      "e' in `pilota/VERIFICA_scopo_restanti.md`.\n"
-      % (cs.get("non determinabile", 0), cs.get("non determinabile", 0)))
+    w("**I %d `non determinabile` che restano sono un limite della nostra evidenza, non "
+      "un'assenza di scopo del comune.** L'08/12 l'utente ha rifiutato sia il valore piu' "
+      "probabile sia lo zero («entrambe le scelte portano a dare un dato inesatto, vanno "
+      "verificate», regola v0.3.5-10). Dei 17 iniziali, **10 risolti l'08/12** guardando la fonte "
+      "dove `robots.txt` lo permette (7 anteprime pubbliche di canali Telegram, la guida del "
+      "fornitore per Benevento, la pagina comunale per Bergamo, l'archivio delle notifiche push "
+      "per Enna) e **5 risolti l'11/12 dalla verifica umana** dell'utente sui canali che "
+      "escludono per nome `ClaudeBot` e che quindi una persona deve guardare al nostro posto. "
+      "Ogni riga risolta porta in `pilota/allerta_scopo.json` la fonte, la data e la citazione. "
+      "I due che restano non si risolvono guardando: il canale di **Taranto** non mostra lo "
+      "storico degli aggiornamenti, e l'indirizzo di **Alessandria** risponde ora 404 perche' il "
+      "sito e' stato rifatto, senza che risulti esistere un servizio di avviso che lo "
+      "sostituisca.\n"
+      % cs.get("non determinabile", 0))
 
     # ------------------------------------------------------------------ §7 limiti
     sens = collections.Counter(s.get("attenzione_sensoriale") for s in tutti)

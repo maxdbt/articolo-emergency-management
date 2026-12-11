@@ -9,7 +9,8 @@
   "non determinabile (v0.3.5-8): l'evidenza non dice a che cosa serva il sistema. Vale per i canali istituzionali generali di cui la fonte non dichiara l'uso per le allerte e per le pagine non lette (robots.txt, SPA, 404). NON si assegna 'allerta alla popolazione' per difetto: sarebbe un dato nostro attribuito al comune, e la regola 4 del progetto lo vieta.",
   "Un canale istituzionale generale vale 'allerta alla popolazione' se la fonte nomina allerte o emergenze fra cio' che manda; vale 'informazione di servizio' se nomina solo notizie o servizi; vale 'non determinabile' se non lo dice.",
   "Nei sistemi con due funzioni si codifica quella prevalente e si scrive il motivo.",
-  "Verifica dell'08/12/2026 (richiesta dell'utente: «entrambe le scelte sono sbagliate perche' portano a dare un dato inesatto, vanno verificate»). Dei 17 `non determinabile`, 10 sono stati risolti andando a guardare la fonte dove robots.txt lo permette: 7 canali Telegram con l'anteprima pubblica t.me/s/<canale>, la guida del fornitore per Benevento, la pagina comunale per Bergamo, l'archivio delle notifiche push per Enna. Ogni riga risolta porta `verificato` (la fonte e la data) ed `evidenza_verifica` (la citazione). I 7 restanti sono VIETATI a noi da robots.txt per esclusione nominale di ClaudeBot: vanno guardati da una persona, elenco in pilota/VERIFICA_scopo_restanti.md. Finche' non sono guardati restano `non determinabile`."
+  "Verifica dell'08/12/2026 (richiesta dell'utente: «entrambe le scelte sono sbagliate perche' portano a dare un dato inesatto, vanno verificate»). Dei 17 `non determinabile`, 10 sono stati risolti andando a guardare la fonte dove robots.txt lo permette: 7 canali Telegram con l'anteprima pubblica t.me/s/<canale>, la guida del fornitore per Benevento, la pagina comunale per Bergamo, l'archivio delle notifiche push per Enna. Ogni riga risolta porta `verificato` (la fonte e la data) ed `evidenza_verifica` (la citazione). I 7 restanti sono VIETATI a noi da robots.txt per esclusione nominale di ClaudeBot: vanno guardati da una persona, elenco in pilota/VERIFICA_scopo_restanti.md. Finche' non sono guardati restano `non determinabile`.",
+  "Verifica umana dell'11/12/2026 sui 7 casi vietati a noi da robots.txt: 5 risolti (Parma, Livorno, Caltanissetta, Ragusa e il WhatsApp di Mantova sono avvisi generali sulla citta' = informazione di servizio; Cremona rinvia ad allertaLOM = allerta alla popolazione), 2 NON risolti (Taranto non mostra lo storico del canale; l'indirizzo di Alessandria risponde 404 e nessun servizio di avviso risulta esistere). Due conseguenze restano decisioni dell'utente: l'override di canale per Cremona (rinvio ad altro ente) e il fuori_perimetro per Alessandria."
  ],
  "codifica": [
   {
@@ -28,7 +29,9 @@
    "comune": "Alessandria",
    "indice": 1,
    "nome": "Pagina 'Collegati con la protezione civile' (contenuto non visto)",
-   "scopo": "non determinabile"
+   "scopo": "non determinabile",
+   "verificato": "verifica umana dell utente, 11/12/2026",
+   "evidenza_verifica": "Verifica umana dell'11/12: l'indirizzo registrato ora risponde 404 perche' il sito e' stato rifatto; l'utente non trova ne' un servizio SMS ne' un'app, 'solo il piano e delle schede informative prodotte dal comune' (che sono materiali, non sistemi di allertamento). Quindi il referente di questo record non esiste piu' come servizio di avviso: la via corretta e' fuori_perimetro, ma e' una decisione dell'utente e non la prendo io."
   },
   {
    "comune": "Ancona",
@@ -240,7 +243,9 @@
    "comune": "Caltanissetta",
    "indice": 1,
    "nome": "Canale WhatsApp del Comune",
-   "scopo": "non determinabile"
+   "scopo": "informazione di servizio",
+   "verificato": "verifica umana dell utente, 11/12/2026",
+   "evidenza_verifica": "Verifica umana: avvisi generali sulla citta'."
   },
   {
    "comune": "Caltanissetta",
@@ -284,7 +289,9 @@
    "comune": "Cremona",
    "indice": 0,
    "nome": "Allerte di Protezione Civile (pagina comunale, contenuto ignoto)",
-   "scopo": "non determinabile"
+   "scopo": "allerta alla popolazione",
+   "verificato": "verifica umana dell utente, 11/12/2026",
+   "evidenza_verifica": "Verifica umana dell'11/12: 'Cremona linka l'app della regione Lombardia e pagina web relativa. Specifica per le emergenze.' La pagina pubblica i livelli di allerta rinviando ad allertaLOM. ATTENZIONE: essendo un rinvio al portale di un altro ente, per la regola v0.3.5-4 il canale NON e' del comune: serve un override in allerta_titolarita.json, deciso dall'utente."
   },
   {
    "comune": "Crotone",
@@ -514,7 +521,9 @@
    "comune": "Livorno",
    "indice": 2,
    "nome": "Canale WhatsApp del comune",
-   "scopo": "non determinabile"
+   "scopo": "informazione di servizio",
+   "verificato": "verifica umana dell utente, 11/12/2026",
+   "evidenza_verifica": "Verifica umana: 'Livorno avvisi sulla citta''."
   },
   {
    "comune": "Livorno",
@@ -599,8 +608,8 @@
    "indice": 2,
    "nome": "Canali Telegram e WhatsApp del Comune",
    "scopo": "informazione di servizio",
-   "verificato": "anteprima pubblica t.me/s/comunemantova, 08/12/2026",
-   "evidenza_verifica": "Descrizione: 'Notizie, aggiornamenti e informazioni utili'. Nei 19 messaggi dell'anteprima i riscontri sono viabilita' e accensione del riscaldamento, nessuna allerta di protezione civile. Il canale WhatsApp dello stesso record resta non verificato."
+   "verificato": "verifica umana dell utente, 11/12/2026",
+   "evidenza_verifica": "Due verifiche concordi: l'anteprima Telegram dell'08/12 (notizie e viabilita') e il controllo umano dell'11/12 sul canale WhatsApp dello stesso record, anch'esso avvisi generali sulla citta'."
   },
   {
    "comune": "Mantova",
@@ -787,7 +796,9 @@
    "comune": "Parma",
    "indice": 1,
    "nome": "Canale WhatsApp della Protezione civile",
-   "scopo": "non determinabile"
+   "scopo": "informazione di servizio",
+   "verificato": "verifica umana dell utente, 11/12/2026",
+   "evidenza_verifica": "Verifica umana: 'Parma avvisi sulla citta''. Il canale e' quello della Protezione civile, ma cio' che vi passa sono avvisi generali, non allerte. L'utente aggiunge: 'possiamo pensare che diano informazioni anche in caso di emergenza' - e' una supposizione, non un'evidenza, e per la regola v0.3.5-8 non si codifica."
   },
   {
    "comune": "Parma",
@@ -943,7 +954,9 @@
    "comune": "Ragusa",
    "indice": 2,
    "nome": "Canale WhatsApp del Comune",
-   "scopo": "non determinabile"
+   "scopo": "informazione di servizio",
+   "verificato": "verifica umana dell utente, 11/12/2026",
+   "evidenza_verifica": "Verifica umana: avvisi generali sulla citta'."
   },
   {
    "comune": "Ragusa",
@@ -1149,7 +1162,9 @@
    "comune": "Taranto",
    "indice": 2,
    "nome": "Canale WhatsApp del Comune",
-   "scopo": "non determinabile"
+   "scopo": "non determinabile",
+   "verificato": "verifica umana dell utente, 11/12/2026",
+   "evidenza_verifica": "Verifica umana dell'11/12 TENTATA E NON CONCLUSA: 'Taranto non carica lo storico'. Il canale esiste ma gli aggiornamenti passati non sono visibili, quindi non si puo' dire che cosa vi passi. Resta non determinabile per limite della fonte, non del comune."
   },
   {
    "comune": "Taranto",
