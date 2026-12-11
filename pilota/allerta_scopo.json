@@ -31,7 +31,7 @@
    "nome": "Pagina 'Collegati con la protezione civile' (contenuto non visto)",
    "scopo": "non determinabile",
    "verificato": "verifica umana dell utente, 11/12/2026",
-   "evidenza_verifica": "Verifica umana dell'11/12: l'indirizzo registrato ora risponde 404 perche' il sito e' stato rifatto; l'utente non trova ne' un servizio SMS ne' un'app, 'solo il piano e delle schede informative prodotte dal comune' (che sono materiali, non sistemi di allertamento). Quindi il referente di questo record non esiste piu' come servizio di avviso: la via corretta e' fuori_perimetro, ma e' una decisione dell'utente e non la prendo io."
+   "evidenza_verifica": "Verifica umana dell'11/12, con la precisazione dell'utente: 'la classificazione corretta e' che c'e' un sito nuovo con piano e schede, il 404 e' un errore dovuto al fatto che il sito sia stato rifatto'. Quindi il 404 e' ruggine di collegamento NOSTRA, non un'assenza del comune (R11), e la pagina porta il piano e delle schede informative: documentazione, non un canale attraverso cui un avviso raggiunge qualcuno. Lo scopo resta non determinabile solo in attesa della decisione sul perimetro: se questo record non e' un sistema di allertamento, la via e' fuori_perimetro. Nota: avendo `canali: []`, per la v0.3.5-6 questo record vale oggi `web`, cioe' il canale che la verifica umana non trova e' un canale INFERITO DA NOI, non osservato."
   },
   {
    "comune": "Ancona",

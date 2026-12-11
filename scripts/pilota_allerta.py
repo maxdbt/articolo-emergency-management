@@ -385,9 +385,13 @@ def main():
       "escludono per nome `ClaudeBot` e che quindi una persona deve guardare al nostro posto. "
       "Ogni riga risolta porta in `pilota/allerta_scopo.json` la fonte, la data e la citazione. "
       "I due che restano non si risolvono guardando: il canale di **Taranto** non mostra lo "
-      "storico degli aggiornamenti, e l'indirizzo di **Alessandria** risponde ora 404 perche' il "
-      "sito e' stato rifatto, senza che risulti esistere un servizio di avviso che lo "
-      "sostituisca.\n"
+      "storico degli aggiornamenti, e l'indirizzo registrato di **Alessandria** risponde 404 "
+      "perche' il sito e' stato rifatto. La verifica umana trova il sito nuovo, con il piano e "
+      "delle schede informative, e nessun servizio di avviso: il 404 e' dunque ruggine di "
+      "collegamento nostra e non un'assenza del comune (R11), e cio' che la pagina porta e' "
+      "documentazione, non un canale. Resta da decidere se quel record esca dal perimetro: "
+      "avendo `canali: []` vale oggi `web` per la v0.3.5-6, cioe' e' un canale **inferito da "
+      "noi**, non osservato.\n"
       % cs.get("non determinabile", 0))
 
     # ------------------------------------------------------------------ §7 limiti
