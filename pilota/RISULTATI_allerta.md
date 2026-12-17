@@ -15,16 +15,16 @@ Protocollo materiali **v0.3.5** (decisioni del 07/12/2026, registro in `pilota/R
 | Sistemi registrati | **218** |
 | di cui in uscita (`ente_cittadino`) | 203 |
 | di cui in entrata o bidirezionali | 15 |
-| Sistemi in uscita che sono **canale del comune** | 150 |
-| Sistemi in uscita che sono **rinvii a canali di altri enti** | 53 |
-| di cui con contenuto scritto da un altro ente | 70 |
+| Sistemi in uscita che sono **canale del comune** | 149 |
+| Sistemi in uscita che sono **rinvii a canali di altri enti** | 54 |
+| di cui con contenuto scritto da un altro ente | 71 |
 
 **I 18 comuni senza sistemi registrati non sono tutti uno zero** (R11): l'assenza vale come dato sul comune solo dove la ricerca del canale risulta conclusa.
 
 - **ricerca conclusa, nessun sistema trovato — 12 comuni:** Aosta, Caserta, Catania, Chieti, Cosenza, Isernia, Latina, Perugia, Rieti, Trani, Trapani, Udine.
 - **limite nostro, non un dato sul comune — 6 comuni:** Asti (bloccato), Belluno (parziale), Novara (bloccato), Pavia (bloccato), Potenza (non_accertato), Rovigo (non accertato). Valgono «non rilevabile» e non entrano negli zeri.
 
-`web` **inferito** su 18 sistemi del comune che avevano `canali` vuoto (regola v0.3.5-1): sono avvisi pubblicati su una pagina. Sui sistemi di altri enti non si inferisce nulla.
+`web` **inferito** su 17 sistemi del comune che avevano `canali` vuoto (regola v0.3.5-1): sono avvisi pubblicati su una pagina. Sui sistemi di altri enti non si inferisce nulla.
 
 ## 2. I canali propri dell'allertamento in uscita, per comune
 
@@ -63,7 +63,7 @@ Legenda. **testuale** = sms, email, Telegram, app, web, WhatsApp: si legge, quin
 | Chieti | — | — | — | — | — | — |
 | Como | app | sì | — | — | — | — |
 | Cosenza | — | — | — | — | — | — |
-| Cremona | (web) | sì | — | — | — | — |
+| Cremona | rinvii ad altri enti | ? | ? | ? | 1 | — |
 | Crotone | (web) | sì | — | — | — | — |
 | Cuneo | app | sì | — | — | — | — |
 | Enna | app | sì | — | — | — | — |
@@ -155,20 +155,20 @@ Il denominatore e' **il comune su 109** (regola v0.3.5-5): e' l'unita' della ric
 
 | misura | comuni | su | quali |
 |---|---|---|---|
-| con canale testuale proprio | **80** | 109 | — |
+| con canale testuale proprio | **79** | 109 | — |
 | solo vocale o acustico | **7** | 109 | Bolzano, Oristano, Pesaro, Pordenone, Reggio di Calabria, Trento, Verona |
-| solo rinvii a canali di altri enti | **3** | 109 | Avellino, Terni, Verbania |
+| solo rinvii a canali di altri enti | **4** | 109 | Avellino, Cremona, Terni, Verbania |
 | canali propri non registrati | **0** | 109 | — |
 | solo canali in entrata | **1** | 109 | Treviso |
 | nessun sistema: zero documentato | **12** | 109 | Aosta, Caserta, Catania, Chieti, Cosenza, Isernia, Latina, Perugia, Rieti, Trani, Trapani, Udine |
 | nessun sistema: n.r. (limite nostro) | **6** | 109 | Asti, Belluno, Novara, Pavia, Potenza, Rovigo |
 
-Occorrenze di canale sui 218 sistemi: un sistema puo' averne piu' di uno, quindi la somma (286) supera il numero dei sistemi.
+Occorrenze di canale sui 218 sistemi: un sistema puo' averne piu' di uno, quindi la somma (285) supera il numero dei sistemi.
 
 | canale | sistemi |
 |---|---|
 | app | 75 |
-| web | 62 |
+| web | 61 |
 | voce | 46 |
 | telegram | 37 |
 | sms | 34 |

@@ -56,6 +56,13 @@
    "canale_di": "altro_ente",
    "contenuto_di": "altro_ente",
    "motivo": "E' il canale WhatsApp della Regione, che il comune si limita a promuovere: il dominio (whatsapp.com) direbbe comune, ma lo spazio non e' del comune."
+  },
+  {
+   "comune": "Cremona",
+   "nome_contiene": "Allerte di Protezione Civile",
+   "canale_di": "altro_ente",
+   "contenuto_di": "altro_ente",
+   "motivo": "Decisione dell'utente del 17/12/2026, dopo la sua verifica umana dell'11/12: 'Cremona linka l'app della regione Lombardia e pagina web relativa. Specifica per le emergenze.' L'indirizzo e' su comune.cremona.it, quindi il dominio da solo direbbe 'canale del comune'; cio' che la pagina contiene e' pero' un rinvio ad allertaLOM, il portale della Regione Lombardia. Stesso caso di IT-alert a Foggia, Reggio nell'Emilia e Terni: il comune non avvisa, indica chi avvisa. Lasciarlo come canale proprio accrediterebbe al Comune di Cremona un servizio della Regione. Conseguenza: Cremona passa a 'solo rinvii a canali di altri enti' e perde il `(web)` che mostrava, il quale era comunque un canale INFERITO da noi per la v0.3.5-6 (il record ha `canali: []`), non osservato."
   }
  ],
  "_nota_stampa": "Per quattro sistemi l'indirizzo registrato e' un articolo di stampa, cioe' la FONTE dell'evidenza e non il canale: Brindisi (Meteo City Alert), Livorno (servizio Covid in LIS), Palermo (auto con megafono), Sassari (app AllertaMi). Il canale resta del comune, perche' il servizio e' suo; l'indirizzo non va letto come il canale.",
