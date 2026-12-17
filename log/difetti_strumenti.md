@@ -124,6 +124,29 @@ esistevano per l'acquisizione.
 contiene il campo e li rende **tutti** come link, perché chi controlla a mano li apra.
 **Cura ancora da fare:** `pilota_valida_v034.py` continua a non controllare la forma dell'URL.
 
+### 61. ⚠️ Ho chiamato «in copia locale» 144 documenti di cui ne esistono 29
+
+**17 dicembre 2026.** Il primo elenco dei materiali post-decreto diceva «**144 artefatti in
+copia locale (70%)**». Avevo contato le righe di `_index.csv` che portano uno `sha256`, cioè
+le acquisizioni **riuscite**, e le avevo chiamate copie. Ma l'indice prova che un documento
+è stato scaricato, non che il file sia ancora qui: in tutto `pilota/archivio/` ci sono
+**30 file in 7 cartelle su 109**, i soli presi in locale l'8 dicembre.
+
+Gli altri sono stati acquisiti in sessione cloud. Gli indici erano committati — e infatti
+ci sono tutti, 12.604 righe — ma i byte se ne sono andati con il container, che è
+esattamente quello di cui CLAUDE.md avverte in una riga: *ciò che non è committato e spinto
+è perduto*.
+
+**Perché conta.** Il file era destinato al coautore, che lo avrebbe letto come «di questi
+abbiamo la copia, questi no», e avrebbe cercato 115 documenti che sul disco non ci sono. In
+più la cifra sbagliata andava nella direzione che fa comodo: 70% invece di 14%.
+
+**Cura.** Lo stato della copia ora si decide guardando il disco (`os.path.isfile`), non
+l'indice, e i due stati hanno due nomi diversi: `in copia` quando il file c'è, **`copia non
+conservata`** quando l'indice lo documenta ma il byte non c'è più. Il secondo è una perdita
+nostra e il file lo dice esplicitamente, perché non venga letto come un'assenza del comune
+(R11). Resta da decidere se riacquisire i 115.
+
 ## Come si usa questo registro
 
 Nel paper, la sezione sui metodi può dirlo in una riga: gli strumenti di raccolta sono stati

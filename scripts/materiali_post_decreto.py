@@ -1,6 +1,6 @@
 """Che cosa abbiamo in copia locale dei materiali dei comuni con piano post-decreto.
 
-Uso: python -I scripts/materiali_post_decreto.py
+Uso: python -I scripts/materiali_post_decreto.py [--copia]
 
 Genera `materiali/MATERIALI_post_decreto.md` e `.csv`: un elenco per il controllo a
 mano del coautore, con il link di ogni artefatto e che cosa ne e' stato della copia.
@@ -80,18 +80,24 @@ def cartella(comune):
 
 def indice(comune):
     """url -> la riga piu' informativa fra i tentativi su quell'indirizzo."""
-    p = os.path.join(BASE, 'pilota', 'archivio', cartella(comune), '_index.csv')
+    cart = os.path.join(BASE, 'pilota', 'archivio', cartella(comune))
+    p = os.path.join(cart, '_index.csv')
     out = {}
     if not os.path.isfile(p):
         return out
     with io.open(p, encoding='utf-8', newline='') as f:
         for r in csv.DictReader(f, delimiter=';'):
+            r['_file_su_disco'] = bool(r.get('file')) and os.path.isfile(
+                os.path.join(cart, r['file']))
             for u in (r.get('url'), r.get('url_finale')):
                 if not u:
                     continue
-                vecchia = out.get(u)
-                # una riga con hash batte sempre un tentativo fallito
-                if vecchia is None or (not vecchia.get('sha256') and r.get('sha256')):
+                v = out.get(u)
+                # Ordine di preferenza fra i tentativi sullo stesso indirizzo: una copia
+                # che c'e' ancora, poi una acquisita, poi un fallimento.
+                def peso(x):
+                    return (2 if x.get('_file_su_disco') else 0) + (1 if x.get('sha256') else 0)
+                if v is None or peso(r) > peso(v):
                     out[u] = r
     return out
 
@@ -123,16 +129,118 @@ def stato(a, idx):
         return 'mai tentato', 'nessuna riga nell\'indice di acquisizione'
     if r.get('sha256'):
         kb = int(r.get('bytes') or 0) // 1024
-        return 'scaricato', '%s, %d KB, sha256 %s' % (r.get('data', '')[:10], kb,
-                                                      r['sha256'][:12])
+        det = '%s, %d KB, sha256 %s' % (r.get('data', '')[:10], kb, r['sha256'][:12])
+        # Acquisito non vuol dire presente: l'indice e' versionato, i byte no, e quelli
+        # presi in sessione cloud sono andati via con il container.
+        if r.get('_file_su_disco'):
+            return 'in copia', det
+        return 'copia non conservata', det + ' (byte non piu\' sul disco)'
     e = str(r.get('esito') or '')
     if e.startswith('robots'):
         return 'robots_blocco', 'robots.txt ci esclude: non si aggira (regola 2)'
     return 'non riuscito', '%s %s' % (e, r.get('http') or '')
 
 
-ORD = ['scaricato', 'video non scaricato', 'robots_blocco', 'non riuscito',
-       'url inutilizzabile', 'mai tentato']
+ORD = ['in copia', 'copia non conservata', 'video non scaricato', 'robots_blocco',
+       'non riuscito', 'url inutilizzabile', 'mai tentato']
+CARTELLA = os.path.join(BASE, 'materiali', 'post_decreto')
+
+
+def nome_leggibile(i, a, orig):
+    """<nn>_<titolo>.<est>: il numero e' quello della tabella, cosi' una persona che
+    guarda la cartella e l'elenco sa sempre quale riga sta aprendo."""
+    est = os.path.splitext(orig)[1] or '.bin'
+    t = re.sub(r'[^A-Za-z0-9]+', '_', str(a.get('titolo') or 'senza_titolo'))
+    return '%02d_%s%s' % (i, t.strip('_')[:70], est)
+
+
+def copia(per_comune, idx_di):
+    """Mette in `materiali/post_decreto/` le copie che esistono ancora, con nomi
+    leggibili e un indice per comune. I byte restano fuori da git (`materiali/*`):
+    questa cartella serve a essere messa su Drive, non nel repository."""
+    import shutil
+    if not os.path.isdir(CARTELLA):
+        os.makedirs(CARTELLA)
+    fatti = 0
+    for c in sorted(per_comune):
+        data, voci, cc, esito, _ = per_comune[c]
+        if not cc['in copia']:
+            continue
+        # Qui il nome del comune si tiene com'e' (`Forli`+accento, non `Forl_`): la
+        # cartella la legge una persona. Si sostituiscono solo i caratteri che Windows
+        # non ammette in un nome di file.
+        dest = os.path.join(CARTELLA, re.sub(r'[\\/:*?"<>|]+', '-', c).strip())
+        if not os.path.isdir(dest):
+            os.makedirs(dest)
+        righe = []
+        for i, (a, cod, det) in enumerate(voci, 1):
+            if cod != 'in copia':
+                continue
+            r = idx_di[c][str(a.get('url')).strip()]
+            src = os.path.join(BASE, 'pilota', 'archivio', cartella(c), r['file'])
+            nome = nome_leggibile(i, a, r['file'])
+            shutil.copyfile(src, os.path.join(dest, nome))
+            fatti += 1
+            righe.append({'n': i, 'file': nome, 'titolo': a.get('titolo'),
+                          'data': a.get('data'), 'tipo': a.get('tipo'),
+                          'canale': a.get('canale'), 'sopra_soglia': a.get('sopra_soglia'),
+                          'acquisito': r.get('data', '')[:10], 'sha256': r.get('sha256'),
+                          'url': a.get('url')})
+        with io.open(os.path.join(dest, '_indice.csv'), 'w', encoding='utf-8',
+                     newline='') as f:
+            campi = ['n', 'file', 'titolo', 'data', 'tipo', 'canale', 'sopra_soglia',
+                     'acquisito', 'sha256', 'url']
+            s = csv.DictWriter(f, fieldnames=campi, delimiter=';')
+            s.writeheader()
+            for r in righe:
+                s.writerow(r)
+    return fatti
+
+
+def leggimi(per_comune, tot, n):
+    """La spiegazione per chi apre la cartella su Drive senza avere il repository."""
+    import shutil
+    L = []
+    w = L.append
+    acq = tot['in copia'] + tot['copia non conservata']
+    w('# Materiali dei comuni con piano post-decreto\n')
+    w('Cartella preparata per il controllo a mano, da leggere senza bisogno del '
+      'repository. **Generata** da `scripts/materiali_post_decreto.py --copia`: se la '
+      'modifichi a mano, la prossima esecuzione sovrascrive.\n')
+    w('## Che cosa c\'e\' qui dentro\n')
+    w('Una sottocartella per comune, con dentro i documenti che abbiamo ancora in copia e '
+      'un `_indice.csv` che per ogni file dice titolo, data, tipo, canale, se e\' sopra '
+      'soglia, quando lo abbiamo acquisito, il suo sha256 e **l\'indirizzo da cui viene**. '
+      'Il numero in testa al nome del file e\' lo stesso della colonna `#` '
+      'nell\'elenco generale, cosi\' si sa sempre quale riga si sta aprendo.\n')
+    w('`MATERIALI_post_decreto.md` e\' l\'elenco **completo**: tutti i %d artefatti dei %d '
+      'comuni, anche quelli che qui non ci sono, ciascuno con il suo link. '
+      '`MATERIALI_post_decreto.csv` e\' lo stesso in forma filtrabile.\n'
+      % (n, len(per_comune)))
+    w('## Perche\' i file sono molti meno degli artefatti\n')
+    w('Dei %d artefatti censiti, **%d sono stati acquisiti** con hash e data, ma **solo %d '
+      'sono ancora in copia**: i byte presi nelle sessioni cloud sono andati via con il '
+      'container, mentre l\'indice che li documenta e\' versionato ed e\' rimasto. '
+      'Degli altri, %d sono video su YouTube o Vimeo (non si scaricano, si guardano dal '
+      'link), %d hanno dato un errore HTTP, %d sono vietati dal `robots.txt` del sito e %d '
+      'hanno un campo indirizzo malformato nel censimento.\n'
+      % (n, acq, tot['in copia'], tot['video non scaricato'], tot['non riuscito'],
+         tot['robots_blocco'], tot['url inutilizzabile']))
+    w('**Una copia che manca non e\' un deficit del comune.** E\' una perdita nostra, e '
+      'nell\'elenco si chiama `copia non conservata`: il documento c\'era ed e\' '
+      'documentato. Quello che il comune non ha fatto si legge nella colonna `esito` del '
+      'censimento, non nella presenza di un file in questa cartella.\n')
+    w('## Due avvertenze\n')
+    w('1. **I link muoiono.** Un indirizzo che oggi risponde 404 non vuol dire che il '
+      'documento non sia mai esistito: spesso il sito e\' stato rifatto. E\' gia\' '
+      'successo con Alessandria.\n')
+    w('2. **Dove `robots.txt` ci esclude non si insiste.** Non cambiamo user-agent e non '
+      'aggiriamo i blocchi: quei documenti li deve aprire una persona, ed e\' uno dei '
+      'motivi per cui questa cartella esiste.\n')
+    io.open(os.path.join(CARTELLA, 'LEGGIMI.md'), 'w', encoding='utf-8',
+            newline=chr(10)).write('\n'.join(L) + '\n')
+    for f in (USCITA_MD, USCITA_CSV):
+        shutil.copyfile(f, os.path.join(CARTELLA, os.path.basename(f)))
 
 
 def main():
@@ -144,10 +252,12 @@ def main():
     righe = []
     tot = collections.Counter()
     per_comune = {}
+    idx_di = {}
     for c, data in sorted(comuni.items()):
         d = leggi(sch[c])
         art = d.get('artefatti') or []
         idx = indice(c)
+        idx_di[c] = idx
         cc = collections.Counter()
         voci = []
         for a in art:
@@ -183,14 +293,23 @@ def main():
       'quelli che avevano le Indicazioni operative a disposizione. Sono il sottoinsieme '
       'su cui il confronto prima/dopo il decreto poggia, ed e\' per questo che vale la '
       'pena controllarne i materiali a mano.\n' % (len(comuni), SOGLIA))
-    w('**%d artefatti in tutto, %d in copia locale (%.0f%%).** Il resto si apre dal link: '
-      'la colonna «stato» dice per ciascuno perche\' la copia non c\'e\'.\n'
-      % (n, tot['scaricato'], 100.0 * tot['scaricato'] / n if n else 0))
+    acq = tot['in copia'] + tot['copia non conservata']
+    w('**%d artefatti in tutto. %d sono stati acquisiti** con il loro hash e la loro data '
+      '(%.0f%%), ma **solo %d sono ancora in copia sul disco**: i byte presi nelle sessioni '
+      'cloud sono andati via con il container, mentre l\'indice che li documenta e\' '
+      'versionato ed e\' rimasto. Il resto si apre dal link: la colonna «stato» dice per '
+      'ciascuno che cosa c\'e\' e che cosa no.\n'
+      % (n, acq, 100.0 * acq / n if n else 0, tot['in copia']))
     w('| stato della copia | artefatti | che cosa vuol dire |')
     w('|---|---|---|')
     SPIEGA = {
-        'scaricato': 'byte sul disco in `pilota/archivio/<Comune>/`, con hash e data '
-                     'nell\'indice: verificabile',
+        'in copia': 'byte sul disco in `pilota/archivio/<Comune>/`, con hash e data '
+                    'nell\'indice: si apre senza rete, ed e\' quello che finisce in '
+                    '`materiali/post_decreto/`',
+        'copia non conservata': 'l\'indice prova che e\' stato acquisito, con hash, data e '
+                                'dimensione, ma il file non e\' piu\' sul disco. **Non e\' un '
+                                'deficit del comune**: e\' una perdita nostra. Si riacquisisce '
+                                'con `scripts/pilota_acquisisci.py`',
         'video non scaricato': 'YouTube o Vimeo. Non si scarica: si guarda dal link '
                                '(e l\'analisi dei formati accessibili li tratta a parte)',
         'robots_blocco': '`robots.txt` esclude gli agenti Claude da quel percorso. '
@@ -222,13 +341,13 @@ def main():
       'non vanno letti come «non ha prodotto materiali» (R11): sono i primi da guardare a '
       'mano, perche\' e\' li\' che la verifica umana puo\' aggiungere cio\' che lo strumento '
       'non vede.\n')
-    w('| comune | piano approvato | esito censimento | artefatti | in copia | da aprire a mano |')
+    w('| comune | piano approvato | esito censimento | artefatti | in copia ora | da aprire a mano |')
     w('|---|---|---|---|---|---|')
     for c in sorted(per_comune):
         data, voci, cc, esito, _ = per_comune[c]
-        mano = sum(cc[k] for k in ORD if k != 'scaricato')
+        mano = sum(cc[k] for k in ORD if k != 'in copia')
         w('| %s | %s | %s | %d | %d | %s |'
-          % (c, data, esito, sum(cc.values()), cc['scaricato'], mano or '—'))
+          % (c, data, esito, sum(cc.values()), cc['in copia'], mano or '—'))
     w('')
 
     w('## Gli artefatti, uno per uno\n')
@@ -243,8 +362,8 @@ def main():
             w('**Nessun artefatto censito**, esito `%s`. Motivazione del codificatore: '
               '%s\n' % (esito, perche[:600]))
             continue
-        w('%d artefatti, %d in copia. Esito del censimento: `%s`.\n'
-          % (len(voci), cc['scaricato'], esito))
+        w('%d artefatti, %d in copia sul disco. Esito del censimento: `%s`.\n'
+          % (len(voci), cc['in copia'], esito))
         w('| # | canale | titolo | data | sopra soglia | stato | dettaglio | link |')
         w('|---|---|---|---|---|---|---|---|')
         for i, (a, cod, det) in enumerate(voci, 1):
@@ -264,11 +383,15 @@ def main():
     sys.stdout.write('Scritto: %s\n' % USCITA_MD)
     sys.stdout.write('Scritto: %s\n' % USCITA_CSV)
     sys.stdout.write('%d comuni post-decreto, %d artefatti, %d in copia (%.0f%%)\n'
-                     % (len(comuni), n, tot['scaricato'],
-                        100.0 * tot['scaricato'] / n if n else 0))
+                     % (len(comuni), n, tot['in copia'],
+                        100.0 * tot['in copia'] / n if n else 0))
     for k in ORD:
         if tot[k]:
             sys.stdout.write('  %-22s %d\n' % (k, tot[k]))
+    if '--copia' in sys.argv:
+        fatti = copia(per_comune, idx_di)
+        leggimi(per_comune, tot, n)
+        sys.stdout.write('Copiati %d file in %s\n' % (fatti, CARTELLA))
 
 
 if __name__ == '__main__':
