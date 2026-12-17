@@ -37,6 +37,12 @@ desktop.ini
 !snapshot/_stato.csv
 !piani/_manifest.csv
 !piani/_cartografie.csv
+
+# L'elenco per il controllo a mano dei materiali post-decreto: e' un indice, non
+# byte, e serve al coautore, che lo trova solo se sta nel repository. Generato da
+# `scripts/materiali_post_decreto.py`.
+!materiali/MATERIALI_post_decreto.md
+!materiali/MATERIALI_post_decreto.csv
 tmp_*/
 
 # ambiente virtuale locale, si ricrea

@@ -87,6 +87,43 @@ sbagliate nel paper**. Chiarito nel codebook §3, v1.24.
 
 ---
 
+### 60. ⚠️ Ho cercato le schede per nome del comune, e ho prodotto due zeri falsi
+
+**17 dicembre 2026.** Scrivendo `scripts/materiali_post_decreto.py` ho costruito il percorso
+della scheda di ogni comune come `pilota/materiali_v034/<comune>.json`. Sul disco i nomi sono
+traslitterati: `Forl_.json`, `La_Spezia.json`. Quindi per **Forlì** e **La Spezia** il file non
+veniva trovato, e il mio generatore scriveva **0 artefatti** invece di 12 e 5.
+
+Il punto non è il bug, è la direzione dell'errore. Un file mancante diventava «questo comune
+non ha materiali», cioè esattamente il deficit che la ricerca misura, attribuito a un comune
+per un apostrofo nel nome. È la quarta regola (R11) violata da una `os.path.join`. E sarebbe
+passato inosservato: due righe a zero in una tabella di venti non stonano, e il coautore le
+avrebbe lette come un dato.
+
+**Come l'ho trovato.** Non dal codice: dalla tabella. Cinque comuni post-decreto a zero
+artefatti erano troppi, e due di quei cinque erano proprio i due con un nome non ASCII.
+
+**Cura.** Le schede si indicizzano sul **campo** `comune`, mai sul nome del file, e lo script
+ora si ferma (`SystemExit`) se un comune del perimetro non ha una scheda, invece di contarlo
+come zero. La regola generale: *un dato mancante non si scrive mai come uno zero.*
+
+### 57-bis. I campi `url` malformati sono almeno sei, non quattro
+
+**17 dicembre 2026.** Il difetto 57 contava quattro `url` di artefatto che non sono indirizzi.
+Il controllo che avevo usato allora era «non comincia per `http`». Ma un campo può cominciare
+per `http` e non essere comunque interrogabile: ne ho trovati sei nei soli 20 comuni
+post-decreto, dove il campo contiene **due indirizzi separati da `;`** (Ancona, Belluno,
+Bergamo) oppure **un indirizzo seguito da un commento** fra parentesi (Ancona, Bergamo).
+
+Conseguenza pratica: quei documenti non sono mai stati chiesti a un server, e nessuno se n'era
+accorto perché non comparivano né fra gli scaricati né fra i falliti — semplicemente non
+esistevano per l'acquisizione.
+
+**Cura applicata:** un indirizzo è un token solo, quindi uno spazio nel campo lo squalifica;
+`materiali/MATERIALI_post_decreto.md` li marca `url inutilizzabile`, dice quanti indirizzi
+contiene il campo e li rende **tutti** come link, perché chi controlla a mano li apra.
+**Cura ancora da fare:** `pilota_valida_v034.py` continua a non controllare la forma dell'URL.
+
 ## Come si usa questo registro
 
 Nel paper, la sezione sui metodi può dirlo in una riga: gli strumenti di raccolta sono stati
