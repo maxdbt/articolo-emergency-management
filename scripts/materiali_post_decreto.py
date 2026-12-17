@@ -93,12 +93,20 @@ def indice(comune):
                 if not u:
                     continue
                 v = out.get(u)
+                # L'ultimo tentativo in ordine di tempo, qualunque esito abbia avuto:
+                # serve a dire se una riacquisizione e' gia' stata provata e com'e'
+                # andata, invece di consigliarla a vuoto.
+                if v is None or str(r.get('data') or '') >= str(v.get('_ultima_data') or ''):
+                    ultimo = (str(r.get('esito') or ''), str(r.get('data') or '')[:10])
+                else:
+                    ultimo = (v.get('_ultimo_esito'), v.get('_ultima_data'))
                 # Ordine di preferenza fra i tentativi sullo stesso indirizzo: una copia
                 # che c'e' ancora, poi una acquisita, poi un fallimento.
                 def peso(x):
                     return (2 if x.get('_file_su_disco') else 0) + (1 if x.get('sha256') else 0)
                 if v is None or peso(r) > peso(v):
                     out[u] = r
+                out[u]['_ultimo_esito'], out[u]['_ultima_data'] = ultimo
     return out
 
 
@@ -134,7 +142,11 @@ def stato(a, idx):
         # presi in sessione cloud sono andati via con il container.
         if r.get('_file_su_disco'):
             return 'in copia', det
-        return 'copia non conservata', det + ' (byte non piu\' sul disco)'
+        det += ' (byte non piu\' sul disco'
+        ue, ud = r.get('_ultimo_esito'), r.get('_ultima_data')
+        if ue and ue != 'ok':
+            det += '; riacquisizione tentata il %s: %s' % (ud, ue)
+        return 'copia non conservata', det + ')'
     e = str(r.get('esito') or '')
     if e.startswith('robots'):
         return 'robots_blocco', 'robots.txt ci esclude: non si aggira (regola 2)'

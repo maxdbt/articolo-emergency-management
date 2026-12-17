@@ -193,10 +193,20 @@ def bersagli(gruppo, solo_comune):
     """Gli artefatti senza copia locale, con il motivo di ogni esclusione."""
     idx = {}
     for p in glob.glob(os.path.join(ARCHIVIO, '*', '_index.csv')):
-        com = norm(os.path.basename(os.path.dirname(p)))
+        cart = os.path.dirname(p)
+        com = norm(os.path.basename(cart))
         d = idx.setdefault(com, {})
         for r in csv.DictReader(io.open(p, encoding='utf-8-sig'), delimiter=';'):
-            d[(r['url'] or '').strip()] = r
+            # Un hash nell'indice prova che il documento E' STATO scaricato, non che il
+            # file sia ancora qui: i byte presi in sessione cloud se ne sono andati con
+            # il container, gli indici no. La copia c'e' solo se il file c'e' (difetto
+            # 61). La riga con il file in carne e ossa ha la precedenza sulle altre.
+            r['_su_disco'] = bool(r.get('file')) and os.path.isfile(
+                os.path.join(cart, r['file']))
+            u = (r['url'] or '').strip()
+            v = d.get(u)
+            if v is None or (r['_su_disco'] and not v.get('_su_disco')):
+                d[u] = r
     pp = {}
     for r in csv.DictReader(io.open(CENSIMENTO, encoding='utf-8-sig'), delimiter=';'):
         pp[norm(r['comune'])] = r.get('piano_pre_post_2025', '')
@@ -211,7 +221,7 @@ def bersagli(gruppo, solo_comune):
         for i, a in enumerate(d.get('artefatti') or []):
             u = (a.get('url') or '').strip()
             r = idx.get(k, {}).get(u)
-            if r and r.get('sha256'):
+            if r and r.get('_su_disco'):
                 scarti.append((d['comune'], u, 'copia locale gia presente'))
                 continue
             if VIDEO.search(u):
