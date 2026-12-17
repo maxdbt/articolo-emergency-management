@@ -24,7 +24,7 @@ Protocollo materiali **v0.3.5** (decisioni del 07/12/2026, registro in `pilota/R
 - **ricerca conclusa, nessun sistema trovato — 12 comuni:** Aosta, Caserta, Catania, Chieti, Cosenza, Isernia, Latina, Perugia, Rieti, Trani, Trapani, Udine.
 - **limite nostro, non un dato sul comune — 6 comuni:** Asti (bloccato), Belluno (parziale), Novara (bloccato), Pavia (bloccato), Potenza (non_accertato), Rovigo (non accertato). Valgono «non rilevabile» e non entrano negli zeri.
 
-`web` **inferito** su 19 sistemi del comune che avevano `canali` vuoto (regola v0.3.5-1): sono avvisi pubblicati su una pagina. Sui sistemi di altri enti non si inferisce nulla.
+`web` **inferito** su 18 sistemi del comune che avevano `canali` vuoto (regola v0.3.5-1): sono avvisi pubblicati su una pagina. Sui sistemi di altri enti non si inferisce nulla.
 
 ## 2. I canali propri dell'allertamento in uscita, per comune
 
@@ -35,7 +35,7 @@ Legenda. **testuale** = sms, email, Telegram, app, web, WhatsApp: si legge, quin
 | comune | canali propri | testuale | vocale | acustico | rinvii ad altri enti | contenuto di altri enti |
 |---|---|---|---|---|---|---|
 | Agrigento | (web) | sì | — | — | — | — |
-| Alessandria | app, (web) | sì | — | — | — | — |
+| Alessandria | app | sì | — | — | — | — |
 | Ancona | sirena, voce, (web) | sì | sì | sì | — | — |
 | Andria | app | sì | — | — | — | — |
 | Aosta | — | — | — | — | — | — |
@@ -143,6 +143,11 @@ Legenda. **testuale** = sms, email, Telegram, app, web, WhatsApp: si legge, quin
 | Vibo Valentia | app, telegram, web | sì | — | — | — | — |
 | Vicenza | app, sirena, sms, telegram, voce | sì | sì | sì | — | — |
 | Viterbo | app | sì | — | — | — | — |
+
+**2 record sono fuori perimetro**, cioe' restano censiti con il loro reperto ma non contano fra i canali, perche' non sono sistemi di allertamento. Non e' un «no» e non e' un n.r.: e' dire che l'oggetto non e' della specie che si sta misurando. Ogni esclusione e' una decisione dell'utente, motivata in `pilota/allerta_titolarita.json`.
+
+- **Alessandria** — Pagina 'Collegati con la protezione civile' (contenuto non visto): Decisione dell'utente del 17/12/2026, dopo la sua verifica umana dell'11/12. L'indirizzo registrato risponde 404 perche' il sito e' stato rifatto; il sito nuovo c'e' e porta il piano e delle schede informative, non un servizio di avviso. Due conseguenze: (1) il 404 e' ruggine di collegamento NOSTRA e non un'assenza del comune, quindi non produce nr (R11); (2) piano e schede sono documentazione, non un canale attraverso cui un avviso raggiunge qualcuno, e rientrano nella domanda sui materiali comunicativi, dove Alessandria e' gia' censita. Contarli come canale di allertamento equivarrebbe a dire che pubblicare il piano e' avvisare la popolazione. Esce dal conteggio dei canali, resta nell'elenco dei casi.
+- **Roma** — Punti LIS della Protezione Civile nei grandi eventi: Decisione dell'utente del 07/12: un canale non digitale conta se e' dedicato all'emergenza. La postazione LIS e' della Protezione Civile 'nei grandi eventi', cioe' assistenza in manifestazione e non allertamento, e l'evidenza e' del 2016 con continuita' non accertata. Esce dal conteggio dei canali, resta nell'elenco dei casi.
 
 ## 3. Aggregati, con il denominatore accanto
 
@@ -289,7 +294,7 @@ Biella — Riquadro 'Protocollo operativo antismog' (semaforo PM10 della…; Bre
 **non determinabile (2)**  
 Alessandria — Pagina 'Collegati con la protezione civile' (contenuto non…; Taranto — Canale WhatsApp del Comune
 
-**I 2 `non determinabile` che restano sono un limite della nostra evidenza, non un'assenza di scopo del comune.** L'08/12 l'utente ha rifiutato sia il valore piu' probabile sia lo zero («entrambe le scelte portano a dare un dato inesatto, vanno verificate», regola v0.3.5-10). Dei 17 iniziali, **10 risolti l'08/12** guardando la fonte dove `robots.txt` lo permette (7 anteprime pubbliche di canali Telegram, la guida del fornitore per Benevento, la pagina comunale per Bergamo, l'archivio delle notifiche push per Enna) e **5 risolti l'11/12 dalla verifica umana** dell'utente sui canali che escludono per nome `ClaudeBot` e che quindi una persona deve guardare al nostro posto. Ogni riga risolta porta in `pilota/allerta_scopo.json` la fonte, la data e la citazione. I due che restano non si risolvono guardando: il canale di **Taranto** non mostra lo storico degli aggiornamenti, e l'indirizzo registrato di **Alessandria** risponde 404 perche' il sito e' stato rifatto. La verifica umana trova il sito nuovo, con il piano e delle schede informative, e nessun servizio di avviso: il 404 e' dunque ruggine di collegamento nostra e non un'assenza del comune (R11), e cio' che la pagina porta e' documentazione, non un canale. Resta da decidere se quel record esca dal perimetro: avendo `canali: []` vale oggi `web` per la v0.3.5-6, cioe' e' un canale **inferito da noi**, non osservato.
+**I 2 `non determinabile` che restano sono un limite della nostra evidenza, non un'assenza di scopo del comune.** L'08/12 l'utente ha rifiutato sia il valore piu' probabile sia lo zero («entrambe le scelte portano a dare un dato inesatto, vanno verificate», regola v0.3.5-10). Dei 17 iniziali, **10 risolti l'08/12** guardando la fonte dove `robots.txt` lo permette (7 anteprime pubbliche di canali Telegram, la guida del fornitore per Benevento, la pagina comunale per Bergamo, l'archivio delle notifiche push per Enna) e **5 risolti l'11/12 dalla verifica umana** dell'utente sui canali che escludono per nome `ClaudeBot` e che quindi una persona deve guardare al nostro posto. Ogni riga risolta porta in `pilota/allerta_scopo.json` la fonte, la data e la citazione. I due che restano non si risolvono guardando, e uno dei due non e' piu' nel perimetro: il canale di **Taranto** non mostra lo storico degli aggiornamenti, e l'indirizzo registrato di **Alessandria** risponde 404 perche' il sito e' stato rifatto. La verifica umana trova il sito nuovo, con il piano e delle schede informative, e nessun servizio di avviso: il 404 e' dunque ruggine di collegamento nostra e non un'assenza del comune (R11), e cio' che la pagina porta e' documentazione, non un canale: **il 17/12 l'utente lo ha portato fuori perimetro** (§2), e il canale che perde era comunque un `web` inferito da noi, non osservato. Quindi fra i sistemi che restano nel perimetro l'unico scopo ignoto e' quello di Taranto.
 
 ## 7. Limiti dello strumento su questo campo
 

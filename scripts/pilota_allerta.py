@@ -103,12 +103,13 @@ def classifica(comune, s, dec):
         altrui = dominio(s.get("url")) in set(dec.get("domini_altro_ente", []))
         canale = "altro_ente" if altrui else "comune"
         contenuto = "altro_ente" if (altrui or FONTE_ALTRUI.search(nome)) else "comune"
-    fuori = trova(dec.get("fuori_perimetro", []), comune, nome) is not None
+    fuori = trova(dec.get("fuori_perimetro", []), comune, nome)
     cov = trova(dec.get("covid", []), comune, nome)
     return {
         "canale_di": canale,
         "contenuto_di": contenuto,
-        "fuori_perimetro": fuori,
+        "fuori_perimetro": fuori is not None,
+        "fuori_motivo": (fuori or {}).get("motivo"),
         "covid": cov.get("tipo") if cov else None,
         "scopo": None,  # riempito da allerta_scopo.json, per indice
     }
@@ -162,7 +163,10 @@ def main():
     senza = [c for c in comuni if not c["sistemi"]]
     senza_zero = [c for c in senza if stato_esplorazione(c["c4"]) == "esplorato"]
     senza_nr = [c for c in senza if stato_esplorazione(c["c4"]) != "esplorato"]
-    inferiti = [s for s in tutti if s["_web_inferito"]]
+    # Un record fuori perimetro non e' un sistema di allertamento: non si conta neppure fra i
+    # `web` inferiti, altrimenti l'aggregato direbbe una cosa e la tabella per comune un'altra.
+    inferiti = [s for s in tutti if s["_web_inferito"] and not s["_c"]["fuori_perimetro"]]
+    fuori = [(c["comune"], s) for c in comuni for s in c["sistemi"] if s["_c"]["fuori_perimetro"]]
 
     w("# Sistemi di allertamento: canali, titolarita' e accessibilita' dichiarata\n")
     w("**GENERATO** da `scripts/pilota_allerta.py`: non si modifica a mano. Le decisioni "
@@ -260,6 +264,17 @@ def main():
         conta[cat] += 1
         elenco[cat].append(c["comune"])
     w("")
+    if fuori:
+        w("**%d record sono fuori perimetro**, cioe' restano censiti con il loro reperto ma non "
+          "contano fra i canali, perche' non sono sistemi di allertamento. Non e' un «no» e non e' "
+          "un n.r.: e' dire che l'oggetto non e' della specie che si sta misurando. Ogni esclusione "
+          "e' una decisione dell'utente, motivata in `pilota/allerta_titolarita.json`.\n"
+          % len(fuori))
+        for com, s in sorted(fuori, key=lambda x: x[0]):
+            w("- **%s** — %s: %s" % (com, taglia(s.get("nome"), 70),
+                                     (s["_c"].get("fuori_motivo") or "motivo nel file"
+                                      ).split("Nota sul peso")[0].strip()))
+        w("")
 
     # ------------------------------------------------------------------ §3
     w("## 3. Aggregati, con il denominatore accanto\n")
@@ -384,14 +399,15 @@ def main():
       "per Enna) e **5 risolti l'11/12 dalla verifica umana** dell'utente sui canali che "
       "escludono per nome `ClaudeBot` e che quindi una persona deve guardare al nostro posto. "
       "Ogni riga risolta porta in `pilota/allerta_scopo.json` la fonte, la data e la citazione. "
-      "I due che restano non si risolvono guardando: il canale di **Taranto** non mostra lo "
+      "I due che restano non si risolvono guardando, e uno dei due non e' piu' nel perimetro: il "
+      "canale di **Taranto** non mostra lo "
       "storico degli aggiornamenti, e l'indirizzo registrato di **Alessandria** risponde 404 "
       "perche' il sito e' stato rifatto. La verifica umana trova il sito nuovo, con il piano e "
       "delle schede informative, e nessun servizio di avviso: il 404 e' dunque ruggine di "
       "collegamento nostra e non un'assenza del comune (R11), e cio' che la pagina porta e' "
-      "documentazione, non un canale. Resta da decidere se quel record esca dal perimetro: "
-      "avendo `canali: []` vale oggi `web` per la v0.3.5-6, cioe' e' un canale **inferito da "
-      "noi**, non osservato.\n"
+      "documentazione, non un canale: **il 17/12 l'utente lo ha portato fuori perimetro** (§2), "
+      "e il canale che perde era comunque un `web` inferito da noi, non osservato. "
+      "Quindi fra i sistemi che restano nel perimetro l'unico scopo ignoto e' quello di Taranto.\n"
       % cs.get("non determinabile", 0))
 
     # ------------------------------------------------------------------ §7 limiti
