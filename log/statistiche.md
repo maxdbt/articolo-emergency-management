@@ -170,12 +170,12 @@ Su 109 comuni codificati.
 
 ### Formato tecnico dei documenti acquisiti
 
-Rilevato sui 1020 documenti conservati in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader. Per 825 di essi il formato viene dalla misura di `fase2_accessibilita.py`, che apre il documento; per i restanti dall'euristica del manifest, che legge i primi 3 MB e sui file grandi sbaglia (difetto 31).
+Rilevato sui 1037 documenti conservati in `piani/` e `materiali/`. Una scansione è inaccessibile a uno screen reader. Per 836 di essi il formato viene dalla misura di `fase2_accessibilita.py`, che apre il documento; per i restanti dall'euristica del manifest, che legge i primi 3 MB e sui file grandi sbaglia (difetto 31).
 
 | Valore | n | % |
 |---|---|---|
-| pdf_testo | 685 | 67% |
-| pdf_scansione | 84 | 8% |
+| pdf_testo | 701 | 68% |
+| pdf_scansione | 85 | 8% |
 | documento | 75 | 7% |
 | pagina_html | 59 | 6% |
 | p7m_firmato | 52 | 5% |

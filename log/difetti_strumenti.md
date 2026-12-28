@@ -147,6 +147,38 @@ conservata`** quando l'indice lo documenta ma il byte non c'è più. Il secondo
 nostra e il file lo dice esplicitamente, perché non venga letto come un'assenza del comune
 (R11). Resta da decidere se riacquisire i 115.
 
+### 62. ⚠️ Il recupero manuale non ha un passo di chiusura: a Milano 17 file del piano stanno su disco e in nessun dato
+
+Quando il nostro strumento non arriva — esclusione nominale in `robots.txt`, WAF, sito in
+JavaScript — il protocollo prescrive di registrare l'ostacolo e cercare l'atto altrove, e
+l'utente apre il sito dal proprio browser. I file finiscono in `recupero_manuale/<Comune>/`.
+Ma **non esiste un passo che chiuda il giro**: nessuno script verifica che un file recuperato
+arrivi fino a `piani/_manifest.csv`, alla nota del comune in `raccolta/` e, dove serve, alla
+correzione del pilota. Il giro si chiude a mano, e a mano si dimentica.
+
+Confronto fatto il 28/12/2026 fra le 36 cartelle con file, le righe `recupero_manuale` del
+manifest e i JSON: il caso grave è **Milano**. Il 30/10/2026 sono stati recuperati 17 PDF —
+`PianoProtezioneCivile-volume1.pdf`, i capitoli 1-5 del Volume 1, i capitoli 1-9 del Volume 2,
+`Volume2.pdf` — cioè **il piano completo**. Nel manifest: nessuna riga. In `raccolta/`:
+`piano_presente = nr`, con la nota che dichiara che il piano «**non è scaricabile da nessuna
+fonte pubblica reperita**». È il comune più grande del campione, e la sua codifica era stata
+arbitrata da un secondo codificatore cieco (correzione v1.12 del par. 2.2), che però
+ragionava sulla sola via dell'attestazione — all'epoca nessun documento era raggiungibile.
+
+Nelle altre cartelle non registrate nel manifest (Bolzano, Chieti, Lecco, Perugia, Pistoia) il
+danno è minore o nullo: a **Chieti** il file recuperato è il piano **provinciale**, che per il
+par. 2.2 non vale come piano comunale, quindi `nr` regge.
+
+*Da non ripetere, e l'ho ripetuto io stesso in questa sessione:* leggendo i JSON dei revisori
+del pilota avevo concluso che anche Pavia, Campobasso e Novara fossero rimasti a zero, e
+l'avevo detto all'utente. Era **falso**: le correzioni erano già in
+`pilota/verifiche_umane_v034.json`, che gli script applicano in memoria. Il dato pubblicato non
+sta nel JSON del revisore né nel file delle correzioni, ma nella loro composizione: si legge
+l'output generato, non la metà che si è aperta per prima.
+
+*Cura minima:* un controllo in `coerenza.py` che, per ogni file in `recupero_manuale/`, chieda
+una riga nel manifest o una nota che spieghi perché non c'è.
+
 ## Come si usa questo registro
 
 Nel paper, la sezione sui metodi può dirlo in una riga: gli strumenti di raccolta sono stati
