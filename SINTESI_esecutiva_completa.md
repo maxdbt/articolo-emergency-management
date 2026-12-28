@@ -78,8 +78,8 @@ Cinque parametri, ripresi dall'abstract:
    - Un caso estremo è Novara: il PDF del testo del piano è danneggiato anche alla fonte.
 
 6. **I comuni comunicano, ma quasi mai in formati accessibili.**
-   - **102 capoluoghi su 109** producono materiali comunicativi propri sopra soglia, cioè norme di
-     comportamento, guide e video. Con i materiali di altri enti linkati dal comune si arriva a **105**:
+   - **101 capoluoghi su 109** producono materiali comunicativi propri sopra soglia, cioè norme di
+     comportamento, guide e video. Con i materiali di altri enti linkati dal comune si arriva a **104**:
      tre comuni (Barletta, Novara, Verbania) offrono solo materiali altrui.
    - **79 comuni** linkano anche materiali di altri enti (Dipartimento, Regioni, Prefetture,
      associazioni).
@@ -125,8 +125,8 @@ come destinatarie di una procedura. Ricevono le informazioni quasi mai in un for
 | | piani con una procedura per formazione ed esercitazioni | **0** | 92 |
 | | prima / dopo il decreto (mediana) | 0,33 / 0,44 (p = 0,074) | 72 / 19 |
 | | piani che prescrivono la LIS | 3 | 92 |
-| **Materiali comunicativi** | materiali propri del comune sopra soglia | **102** | 109 |
-| | materiali sopra soglia, propri o di altri enti | 105 | 109 |
+| **Materiali comunicativi** | materiali propri del comune sopra soglia | **101** | 109 |
+| | materiali sopra soglia, propri o di altri enti | 104 | 109 |
 | | materiali di altri enti linkati dal comune | 79 | 109 |
 | | «Io non rischio» presente (linkato o adattato) | **39** | 109 |
 | | «Io non rischio» adattato dal comune | 8 | 109 |

@@ -69,7 +69,7 @@ Legenda:
 | Mantova | pubblicato | 2024 | pre | 1/1 | 0/1 | 0 | - | 0.44 | 9 | 0/4 | nessuno | sì | sì | sì | nessuno |
 | Milano | nessuna traccia | s.d. | n.d. | - | - | 0 | - | - | - | - | - | sì | sì | no | nessuno |
 | Monza | nessuna traccia | s.d. | n.d. | - | - | 0 | - | - | - | - | - | sì | sì * | sì * | nessuno |
-| Pavia | nessuna traccia | s.d. | n.d. | - | - | 0 | - | - | - | - | - | sì | sì | no | nessuno |
+| Pavia | nessuna traccia | s.d. | n.d. | - | - | 0 | - | - | - | - | - | no | no | no | nessuno |
 | Sondrio | pubblicato | 2022 | pre | 1/2 | 1/2 | 0 | - | 0.22 | 9 | 0/4 | nessuno | sì | sì | sì * | nessuno |
 | Varese | pubblicato | 2023 | pre | 2/2 | 0/2 | 0 | - | 0.22 | 9 | 1/4 | lingue straniere | sì | sì | no | nessuno |
 | **Marche** | | | | | | | | | | | | | | | |
