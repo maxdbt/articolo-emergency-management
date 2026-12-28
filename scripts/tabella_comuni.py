@@ -28,7 +28,6 @@ import importlib.util
 import io
 import json
 import os
-import re
 import unicodedata
 
 QUI = os.path.dirname(os.path.abspath(__file__))
@@ -40,10 +39,18 @@ def norm(s):
     return ''.join(c for c in s.lower() if c.isalnum())
 
 
-def carica_pilota():
+def carica_modulo_pilota():
+    """Il modulo del pilota, caricato una volta: tiene anche la regola di «Io non rischio»."""
     spec = importlib.util.spec_from_file_location('pr', os.path.join(QUI, 'pilota_risultati_v034.py'))
-    pr = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(pr)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+pr = carica_modulo_pilota()
+
+
+def carica_pilota():
     ciechi = [json.load(io.open(f, encoding='utf-8'))
               for f in sorted(glob.glob(os.path.join(RADICE, 'pilota', 'materiali_v034', '*.json')))]
     ver = json.load(io.open(os.path.join(RADICE, 'pilota', 'verifiche_umane_v034.json'), encoding='utf-8'))
@@ -67,20 +74,12 @@ SOLO_IN_PARTE = {
     norm('Caltanissetta'): 'solo una parte',
     norm('Potenza'): 'solo il regolamento',
 }
-# «Io non rischio»: si cerca nei campi che descrivono il materiale, non nelle motivazioni, dove la
-# campagna compare anche come rinvio indiretto (il sito del DPC «che contiene» Io non rischio:
-# Caltanissetta, Ragusa) o come ipotesi (Biella: «potrebbe essere materiale Io non rischio»).
-INR = re.compile(r'io\s*non\s*rischio|iononrischio', re.I)
-INR_CAMPI = ('titolo', 'url', 'ente', 'provenienza', 'evidenza')
-# Materiali propri che dichiarano la matrice Io non rischio solo nella motivazione, verificati a mano:
-INR_AGGIUNTI = {
-    norm('Bari'): 'opuscolo «Bari non rischia», detto parte della campagna nazionale',
-    norm('Arezzo'): 'pagine di rischio che ricalcano in larga parte i testi di Io non rischio',
-}
-
-
-def inr(a):
-    return bool(INR.search(' '.join(str(a.get(c) or '') for c in INR_CAMPI)))
+# «Io non rischio»: la regola (il regex, i campi su cui si applica e le eccezioni verificate a
+# mano) sta in pilota_risultati_v034.py e si importa da li'. Stava qui, e il file generato del
+# pilota non la aveva: due file generati con due regole diverse per la stessa campagna darebbero
+# due cifre diverse, e nel 12/2026 e' successo.
+INR_AGGIUNTI = pr.INR_AGGIUNTI
+inr = pr.inr
 
 
 ESITO = {'E1_sopra_soglia': 'sì', 'E2_solo_sotto_soglia': 'solo sotto soglia',

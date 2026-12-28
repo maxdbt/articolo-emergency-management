@@ -13,12 +13,20 @@ almeno un artefatto con quella proprieta'), separando chi PRODUCE da chi METTE A
 - altri enti: altro_ente, oppure associazione senza delega accertata.
 I formati si contano in due versioni: solo 'visto' (si / impressi / traccia_comune) e
 'visto o dichiarato'. E con e senza i materiali Covid (emergenza_sanitaria).
+
+La campagna «Io non rischio» si riconosce dai campi che descrivono il materiale (RE_INR su
+INR_CAMPI) piu' le eccezioni verificate a mano (INR_AGGIUNTI), e si separa fra chi la ADATTA
+(artefatto proprio) e chi la LINKA (altri enti). La regola sta qui e non in tabella_comuni.py,
+che la importa da qui: le quattro cifre erano scritte a mano nella sintesi e nessuno script le
+produceva, cioe' nessuno poteva controllarle.
 """
 import argparse
 import collections
 import copy
 import json
 import pathlib
+import re
+import unicodedata
 
 BASE = pathlib.Path(__file__).resolve().parent.parent / "pilota"
 DIR = BASE / "materiali_v034"
@@ -32,6 +40,30 @@ FORMATI = [  # campo, etichetta, valori 'visto'
     ("fmt_braille_audio", "braille o audio", {"si"}),
     ("fmt_audiodescrizione", "audiodescrizione", {"si"}),
 ]
+# «Io non rischio». La regola sta qui, e `tabella_comuni.py` la importa da qui, perche' due
+# regole in due file generati darebbero due cifre diverse per la stessa campagna.
+# Si cerca nei campi che descrivono il materiale e NON nelle motivazioni, dove la campagna
+# compare anche come rinvio indiretto (il sito del DPC «che contiene» Io non rischio:
+# Caltanissetta, Ragusa) o come ipotesi (Biella: «potrebbe essere materiale Io non rischio»).
+RE_INR = re.compile(r"io\s*non\s*rischio|iononrischio", re.I)
+INR_CAMPI = ("titolo", "url", "ente", "provenienza", "evidenza")
+# Materiali propri che dichiarano la matrice Io non rischio solo nella motivazione, verificati
+# a mano. Senza questi due il conteggio degli adattamenti scende da 8 a 6, perche' il loro
+# titolo non nomina la campagna: sono il motivo per cui la regola non puo' essere il solo regex.
+INR_AGGIUNTI = {
+    "bari": "opuscolo «Bari non rischia», detto parte della campagna nazionale",
+    "arezzo": "pagine di rischio che ricalcano in larga parte i testi di Io non rischio",
+}
+
+
+def norm_comune(s):
+    s = unicodedata.normalize("NFKD", s or "")
+    return "".join(c for c in s.lower() if c.isalnum())
+
+
+def inr(a):
+    """L'artefatto appartiene alla campagna «Io non rischio»."""
+    return bool(RE_INR.search(" ".join(str(a.get(c) or "") for c in INR_CAMPI)))
 
 
 def proprio(a):
@@ -128,6 +160,32 @@ def main():
     w(f"- Comuni con un materiale proprio che **nomina la disabilità**: **{len(disab)}**.")
     dest = {nome(d) for d, a in sopra if a.get("destinatario") == "persone_con_disabilita"}
     w(f"- Comuni con un materiale **rivolto alle persone con disabilità**: **{len(dest)}** ({elenco(dest)}).\n")
+
+    # «Io non rischio»
+    campagna = [(d, a) for d, a in sopra if inr(a)]
+    linka = {nome(d) for d, a in campagna if not proprio(a)}
+    adatta = {nome(d) for d, a in campagna if proprio(a)}
+    a_mano = {nome(d) for d in dati if norm_comune(nome(d)) in INR_AGGIUNTI
+              and any(proprio(a) for a in d["artefatti"] if a["sopra_soglia"] == "si")}
+    adatta |= a_mano
+    w("## La campagna «Io non rischio»\n")
+    w("**Regola di appaiamento, dichiarata perché sia contestabile.** Un artefatto sopra soglia "
+      "appartiene alla campagna se «io non rischio» o «iononrischio» compare in uno dei campi che "
+      "*descrivono il materiale* — `titolo`, `url`, `ente`, `provenienza`, `evidenza` — e **non** "
+      "nelle motivazioni, dove la campagna compare anche come rinvio indiretto (il sito del "
+      "Dipartimento «che contiene» Io non rischio: Caltanissetta, Ragusa) o come ipotesi (Biella: "
+      "«potrebbe essere materiale Io non rischio»). Chi la **adatta** ha un artefatto della campagna "
+      "di autore proprio; chi la **linka** ce l'ha di altri enti.\n")
+    w(f"A questi si aggiungono **{len(a_mano)}** comuni verificati a mano, il cui materiale proprio "
+      "dichiara la matrice della campagna solo nella motivazione e che il regex non prende: "
+      + "; ".join(f"**{nome(d)}**, {INR_AGGIUNTI[norm_comune(nome(d))]}"
+                  for d in sorted(dati, key=nome) if nome(d) in a_mano) + ".\n")
+    w(f"- Artefatti della campagna sopra soglia: **{len(campagna)}**.")
+    w(f"- Comuni in cui la campagna è presente (linkata o adattata): **{len(adatta | linka)}**.")
+    w(f"- Comuni che la **linkano**: **{len(linka)}**.")
+    w(f"- Comuni che la **adattano** con un materiale proprio: **{len(adatta)}** ({elenco(adatta)}).")
+    w(f"- Comuni che fanno **entrambe** le cose: **{len(adatta & linka)}** "
+      f"({elenco(adatta & linka)}).\n")
 
     # Formati
     w("## Formati accessibili: numero di comuni\n")

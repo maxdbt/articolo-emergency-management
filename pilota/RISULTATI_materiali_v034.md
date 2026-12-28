@@ -39,6 +39,18 @@ Totale **809** (un artefatto può essere una serie: `n_elementi`).
 - Comuni con un materiale proprio che **nomina la disabilità**: **24**.
 - Comuni con un materiale **rivolto alle persone con disabilità**: **11** (Ascoli Piceno, Bologna, Cagliari, Fermo, Lecco, Lucca, Monza, Padova, Ragusa, Trento, Viterbo).
 
+## La campagna «Io non rischio»
+
+**Regola di appaiamento, dichiarata perché sia contestabile.** Un artefatto sopra soglia appartiene alla campagna se «io non rischio» o «iononrischio» compare in uno dei campi che *descrivono il materiale* — `titolo`, `url`, `ente`, `provenienza`, `evidenza` — e **non** nelle motivazioni, dove la campagna compare anche come rinvio indiretto (il sito del Dipartimento «che contiene» Io non rischio: Caltanissetta, Ragusa) o come ipotesi (Biella: «potrebbe essere materiale Io non rischio»). Chi la **adatta** ha un artefatto della campagna di autore proprio; chi la **linka** ce l'ha di altri enti.
+
+A questi si aggiungono **2** comuni verificati a mano, il cui materiale proprio dichiara la matrice della campagna solo nella motivazione e che il regex non prende: **Arezzo**, pagine di rischio che ricalcano in larga parte i testi di Io non rischio; **Bari**, opuscolo «Bari non rischia», detto parte della campagna nazionale.
+
+- Artefatti della campagna sopra soglia: **67**.
+- Comuni in cui la campagna è presente (linkata o adattata): **39**.
+- Comuni che la **linkano**: **37**.
+- Comuni che la **adattano** con un materiale proprio: **8** (Arezzo, Bari, Lecco, Livorno, Monza, Napoli, Pordenone, Ragusa).
+- Comuni che fanno **entrambe** le cose: **6** (Arezzo, Bari, Livorno, Monza, Napoli, Pordenone).
+
 ## Formati accessibili: numero di comuni
 
 Per ogni cella: comuni con almeno un artefatto sopra soglia nel formato. «Visto» esclude i `dichiarato`; «senza Covid» esclude `emergenza_sanitaria: true`.
