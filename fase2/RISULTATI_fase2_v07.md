@@ -2,7 +2,7 @@
 
 **GENERATO** da `scripts/fase2_risultati_v07.py`: non si modifica a mano.
 
-Comuni codificati: **98** su 98 con un dossier (109 capoluoghi). Eleggibili: **92**; non eleggibili (piano non nel corpus o non leggibile, quindi tutto `nr`): 6 (Bolzano, Caltanissetta, Chieti, Lecco, Perugia, Potenza).
+Comuni codificati: **99** su 99 con un dossier (109 capoluoghi). Eleggibili: **93**; non eleggibili (piano non nel corpus o non leggibile, quindi tutto `nr`): 6 (Bolzano, Caltanissetta, Chieti, Lecco, Perugia, Potenza).
 
 Strumento: codebook v0.7, copia redatta. Affidabilità (doppia codifica cieca, 10/11/2026, 6 comuni): accordo esatto sul confine 1/2 **0,731**, intervallo di Wilson [0,615-0,823]. I `nr` sono esclusi dalle somme, non contati come zero.
 
@@ -10,24 +10,24 @@ Strumento: codebook v0.7, copia redatta. Affidabilità (doppia codifica cieca, 1
 
 | campo | 0 | 1 | 2 | 3 | nr | quota ≥2 sui codificati |
 |---|---|---|---|---|---|---|
-| req_coordinamento | 15 | 63 | 12 | 0 | 2 | 13% |
-| req_reti_supporto | 61 | 26 | 4 | 0 | 1 | 4% |
-| req_dati | 9 | 73 | 7 | 0 | 3 | 8% |
-| req_censimento_risorse | 39 | 45 | 0 | 0 | 8 | 0% |
-| req_informazione_sul_piano | 80 | 9 | 1 | 0 | 2 | 1% |
-| req_piano_comunicazione | 53 | 31 | 6 | 0 | 2 | 7% |
-| req_formazione_esercitazioni | 79 | 11 | 0 | 0 | 2 | 0% |
-| req_valutazione_necessita | 63 | 22 | 5 | 0 | 2 | 6% |
-| req_caregiver | 80 | 10 | 2 | 0 | 0 | 2% |
+| req_coordinamento | 15 | 64 | 12 | 0 | 2 | 13% |
+| req_reti_supporto | 62 | 26 | 4 | 0 | 1 | 4% |
+| req_dati | 9 | 74 | 7 | 0 | 3 | 8% |
+| req_censimento_risorse | 39 | 46 | 0 | 0 | 8 | 0% |
+| req_informazione_sul_piano | 81 | 9 | 1 | 0 | 2 | 1% |
+| req_piano_comunicazione | 54 | 31 | 6 | 0 | 2 | 7% |
+| req_formazione_esercitazioni | 80 | 11 | 0 | 0 | 2 | 0% |
+| req_valutazione_necessita | 63 | 23 | 5 | 0 | 2 | 5% |
+| req_caregiver | 81 | 10 | 2 | 0 | 0 | 2% |
 
 ## Obiettivi (§5.2): distribuzione dei codici (comuni eleggibili)
 
 | campo | 0 | 1 | 2 | 3 | nr | quota ≥2 sui codificati |
 |---|---|---|---|---|---|---|
-| ob_accessibilita_informazioni | 51 | 38 | 0 | 0 | 3 | 0% |
-| ob_applicabilita_misure | 0 | 29 | 60 | 0 | 3 | 67% |
-| ob_sistemazione_alloggiativa | 20 | 60 | 9 | 0 | 3 | 10% |
-| ob_continuita_terapeutica | 32 | 46 | 13 | 0 | 1 | 14% |
+| ob_accessibilita_informazioni | 51 | 39 | 0 | 0 | 3 | 0% |
+| ob_applicabilita_misure | 0 | 30 | 60 | 0 | 3 | 67% |
+| ob_sistemazione_alloggiativa | 20 | 61 | 9 | 0 | 3 | 10% |
+| ob_continuita_terapeutica | 33 | 46 | 13 | 0 | 1 | 14% |
 
 ## Somma dei nove requisiti, per comune
 
@@ -75,6 +75,7 @@ Somma non pesata; massimo teorico 27. «su» è il numero di requisiti codificat
 | Mantova | 4 | 9 | 0.44 | pre |
 | Padova | 4 | 9 | 0.44 | pre |
 | Rieti | 4 | 9 | 0.44 | post |
+| Rimini | 4 | 9 | 0.44 | post |
 | Rovigo | 4 | 9 | 0.44 | pre |
 | Venezia | 4 | 9 | 0.44 | post |
 | Vicenza | 4 | 9 | 0.44 | post |
@@ -135,10 +136,10 @@ Media per requisito: mediana **0.33** su una scala 0-3; massimo 1.33. Comuni con
 | piano | comuni | mediana della media per requisito | media |
 |---|---|---|---|
 | 2025_indeterminato | 1 | 0.78 | 0.78 |
-| post | 19 | 0.44 | 0.59 |
+| post | 20 | 0.44 | 0.58 |
 | pre | 72 | 0.33 | 0.41 |
 
-Mann-Whitney, post contro pre, sulla media per requisito: U = 866, z = 1.78, p (due code, approssimazione normale) = 0.074.
+Mann-Whitney, post contro pre, sulla media per requisito: U = 912, z = 1.83, p (due code, approssimazione normale) = 0.067.
 
 > Confronto descrittivo: i gruppi sono piccoli e non casuali. I piani «post» sono quelli approvati dopo il decreto secondo la Fase 1. Il test non dice che il decreto sia la causa: un piano recente è anche più aggiornato per ragioni sue.
 
@@ -146,31 +147,31 @@ Mann-Whitney, post contro pre, sulla media per requisito: U = 866, z = 1.78, p (
 
 | requisito | pre | post |
 |---|---|---|
-| req_coordinamento | 9/70 | 3/19 |
-| req_reti_supporto | 1/71 | 3/19 |
-| req_dati | 4/70 | 2/18 |
-| req_censimento_risorse | 0/66 | 0/17 |
-| req_informazione_sul_piano | 0/70 | 1/19 |
-| req_piano_comunicazione | 2/71 | 4/18 |
-| req_formazione_esercitazioni | 0/71 | 0/18 |
-| req_valutazione_necessita | 4/71 | 1/18 |
-| req_caregiver | 0/72 | 2/19 |
+| req_coordinamento | 9/70 | 3/20 |
+| req_reti_supporto | 1/71 | 3/20 |
+| req_dati | 4/70 | 2/19 |
+| req_censimento_risorse | 0/66 | 0/18 |
+| req_informazione_sul_piano | 0/70 | 1/20 |
+| req_piano_comunicazione | 2/71 | 4/19 |
+| req_formazione_esercitazioni | 0/71 | 0/19 |
+| req_valutazione_necessita | 4/71 | 1/19 |
+| req_caregiver | 0/72 | 2/20 |
 
 ## Formati di comunicazione accessibile prescritti dal piano
 
 | formato | prescritto_attuato | prescritto | previsto_futuro | assente | nr |
 |---|---|---|---|---|---|
-| fmt_lis | 0 | 3 | 1 | 87 | 1 |
-| fmt_sottotitoli | 0 | 2 | 0 | 89 | 1 |
-| fmt_caa | 0 | 1 | 0 | 90 | 1 |
-| fmt_easy_to_read | 0 | 1 | 1 | 89 | 1 |
-| fmt_braille | 0 | 1 | 0 | 90 | 1 |
-| fmt_lingua_straniera | 1 | 15 | 2 | 73 | 1 |
-| fmt_pittogrammi | 0 | 2 | 0 | 89 | 1 |
-| fmt_segnale_sonoro | 0 | 1 | 0 | 90 | 1 |
+| fmt_lis | 0 | 3 | 1 | 88 | 1 |
+| fmt_sottotitoli | 0 | 2 | 0 | 90 | 1 |
+| fmt_caa | 0 | 1 | 0 | 91 | 1 |
+| fmt_easy_to_read | 0 | 1 | 1 | 90 | 1 |
+| fmt_braille | 0 | 1 | 0 | 91 | 1 |
+| fmt_lingua_straniera | 1 | 15 | 2 | 74 | 1 |
+| fmt_pittogrammi | 0 | 2 | 0 | 90 | 1 |
+| fmt_segnale_sonoro | 0 | 1 | 0 | 91 | 1 |
 
 ## Controlli
 
-- Misure generiche su requisiti (capacità presente senza nominare il gruppo, §6.1): mediana 4.0.
-- Comuni con campi da riaprire: 23.
-- Confidenza: {'alta': 2, 'media': 79, 'bassa': 11}.
+- Misure generiche su requisiti (capacità presente senza nominare il gruppo, §6.1): mediana 4.
+- Comuni con campi da riaprire: 24.
+- Confidenza: {'alta': 2, 'media': 80, 'bassa': 11}.

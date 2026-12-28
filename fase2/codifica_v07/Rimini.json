@@ -1,0 +1,118 @@
+{
+  "comune": "Rimini",
+  "codificatore": "Claude Opus 5, censimento v0.7",
+  "data_codifica": "2026-12-28",
+  "codebook_versione": "0.7 (copia redatta)",
+  "fase2_eleggibile": "si",
+  "fonte_contenuto": "piano_completo",
+  "obiettivi": {
+    "ob_accessibilita_informazioni": {
+      "codice": 1,
+      "motivo": "§6.6a, i due oggetti codificati a parte: l'accessibilità dei contenuti del piano vale 0 (nessun formato accessibile, nessuna versione alternativa, nessun richiamo alla L. 4/2004 né alle linee guida 2020), l'informazione alla popolazione vale 1 perché l'allegato Norme comportamentali nomina il gruppo senza dargli alcun canale. Un oggetto a 0 e l'altro a 1 danno 1.",
+      "citazioni": [
+        {"pagina": 3, "testo": "aiuta gli anziani e le persone con disabilità che si trovano nell’edificio"}
+      ]
+    },
+    "ob_applicabilita_misure": {
+      "codice": 1,
+      "motivo": "Test A superato — il gruppo è nominato dentro le misure, con il censimento delle persone fragili per area a rischio e il trasporto disabili — ma Test C fallito: nessun passo salda una misura di tutela della popolazione al gruppo come destinatario dicendo chi fa che cosa, e al §4.2.7 l'applicabilità resta un obiettivo da perseguire.",
+      "citazioni": [
+        {"pagina": 52, "testo": "In corso di evento e in emergenza predispone il censimento delle persone fragili per specifiche aree a rischio in funzione dell’evoluzione dell’evento"},
+        {"pagina": 78, "testo": "Coordinare attività gestore trasporto pubblico locale, settore mobilità comunale e servizi sociali (trasporto disabili) per garantire il rientro degli studenti presso le proprie abitazioni Funzione Accessibilità e mobilità"}
+      ]
+    },
+    "ob_sistemazione_alloggiativa": {
+      "codice": 1,
+      "motivo": "Test A superato, gli alloggi sono nominati «per le necessità della popolazione vulnerabile», ma Test D fallito: il passo è un «obiettivo principale da perseguire», non una misura all'indicativo presente. Le strutture di accoglienza e il villaggio ricettivo censiti sono descritti senza alcun riferimento all'assenza di barriere.",
+      "citazioni": [
+        {"pagina": 62, "testo": "l’identificazione delle risorse disponibili sul territorio di competenza (ad esempio: alloggi, mezzi di trasporto speciali, personale specializzato) per le necessità della popolazione vulnerabile"}
+      ]
+    },
+    "ob_continuita_terapeutica": {
+      "codice": 0,
+      "motivo": "§6.2, sonda esaustiva sui termini: nessun passo lega la continuità o il ripristino di protocolli terapeutici, i farmaci salvavita o le apparecchiature elettromedicali a questa popolazione. Gli unici riscontri sono il kit domestico del cittadino e le apparecchiature elettriche nelle Norme comportamentali, che non riguardano il requisito.",
+      "citazioni": []
+    }
+  },
+  "requisiti": {
+    "req_coordinamento": {
+      "codice": 1,
+      "motivo": "«Coordinamento locale» non compare: c'è la Funzione «Sanità e assistenza sociale» del COC con un compito pertinente, che il §6.6d fa valere 1. Test C fallito perché nessuna delle cinque componenti del §2.1.2 è nominata come membro — servizio sanitario territoriale, servizi sociali e volontariato socioassistenziale sono soggetti con cui la funzione «mantiene i rapporti».",
+      "citazioni": [
+        {"pagina": 62, "testo": "La modalità di coordinamento in emergenza tra la struttura comunale di protezione civile e l’Azienda Unità Sanitaria Locale della Romagna viene svolta dalla Funzione “Sanità e assistenza sociale” in ambito di Centro Operativo Comunale – COC."},
+        {"pagina": 52, "testo": "mantiene i rapporti con i responsabili del Servizio Sanitario Locale, la C.R.I. e le Organizzazioni di volontariato che operano nel settore socio assistenziale e sanitario"}
+      ]
+    },
+    "req_reti_supporto": {
+      "codice": 0,
+      "motivo": "§6.2 con §7.2: i quattro riscontri di «prossimità» sono tutti geografici — sorgenti tsunamigeniche, morfologia del fondale, rete di bonifica, impluvi — e nessun passo organizza reti di supporto per quartiere, municipio o ambito. Il Test A non ha nulla su cui applicarsi.",
+      "citazioni": []
+    },
+    "req_dati": {
+      "codice": 1,
+      "motivo": "§6.6c, il codice si assegna sulla sola parte conforme: il piano prevede il censimento delle «persone fragili assistite dall’amministrazione comunale» già in fase di pianificazione, senza dati meramente numerici o formule generiche e senza auto segnalazione (zero riscontri), quindi il meccanismo del §2.2 non è quello adottato. Il gruppo è nominato, dunque 1.",
+      "citazioni": [
+        {"pagina": 52, "testo": "Nel tempo ordinario e in fase di pianificazione predispone il censimento delle persone fragili assistite dall’amministrazione comunale, aggiorna l’elenco delle strutture di accoglienza"},
+        {"pagina": 52, "testo": "In corso di evento e in emergenza predispone il censimento delle persone fragili per specifiche aree a rischio in funzione dell’evoluzione dell’evento"}
+      ]
+    },
+    "req_censimento_risorse": {
+      "codice": 1,
+      "motivo": "Squalificante del §6.3, l'inventario che non è la ricognizione prescritta: l'allegato elenca le strutture socio assistenziali esistenti con i posti letto, non la capacità di accoglienza per persone a elevata e molto elevata intensità di sostegno. Mancano gli alloggi privi di barriere e i mezzi accessibili con capacità e personale addetto, nominati solo come obiettivo da perseguire.",
+      "citazioni": [
+        {"pagina": 10, "testo": "3. RESIDENZE SOCIO ASSISTENZIALI, CASE DI RIPOSO E OGNI ALTRA STRUTTURA SANITARIA CON PRESENZA DI DEGENZE ID Tipologia Nome struttura Indirizzo Località Posti letto Telefono"},
+        {"pagina": 62, "testo": "l’identificazione delle risorse disponibili sul territorio di competenza per assicurare le necessità alla popolazione vulnerabile (ad esempio: alloggi, mezzi di trasporto speciali, personale specializzato)"}
+      ]
+    },
+    "req_informazione_sul_piano": {
+      "codice": 0,
+      "motivo": "Test A fallito (§6.1): il capitolo 6 diffonde il piano con sito web, social, Alert System e scuole senza nominare mai le persone con specifiche necessità, e non c'è nulla sull'accessibilità della pubblicazione (alternative testuali, video sottotitolati, allegati in formato accessibile). La capacità generica è contata in misure_generiche_su_requisiti.",
+      "citazioni": []
+    },
+    "req_piano_comunicazione": {
+      "codice": 0,
+      "motivo": "§6.6f: un paragrafo che descrive la comunicazione generica senza nulla per le persone con specifiche necessità vale 0, non 1. Non esiste un documento specifico nel corpus e il gruppo non compare né nel capitolo 6 né nei compiti della Funzione «Stampa e comunicazione».",
+      "citazioni": []
+    },
+    "req_formazione_esercitazioni": {
+      "codice": 0,
+      "motivo": "Test A fallito: i capitoli su formazione ed esercitazioni — classi di esercitazioni, processo esercitativo, documento di progetto, debriefing — sono interamente generici e non nominano la disabilità, l'inclusione sociale né la partecipazione delle persone con specifiche necessità o delle loro famiglie.",
+      "citazioni": []
+    },
+    "req_valutazione_necessita": {
+      "codice": 1,
+      "motivo": "Il piano cita la direttiva 7 gennaio 2019 con la scheda SVEI dentro il §4.2.7 su questa popolazione: per il §7.1 la citazione non squalifica ma non basta. Non prevede presidi dei servizi sociosanitari nelle aree di emergenza — i trenta riscontri di «presidio» sono il presidio territoriale di monitoraggio (§7.2) — quindi il gruppo è nominato senza la misura: 1.",
+      "citazioni": [
+        {"pagina": 62, "testo": "degli infermieri ASL per l’assistenza alla popolazione e la scheda SVEI per la valutazione delle esigenze immediate della popolazione assistita"}
+      ]
+    },
+    "req_caregiver": {
+      "codice": 0,
+      "motivo": "Test A fallito: «caregiver», «assistente personale» e «badante» hanno zero riscontri, e «familiari» compare solo come nuclei familiari evacuati e nelle norme rivolte al cittadino. Chi assiste non è mai nominato come destinatario di formazione, dotazione, istruzioni o canale di contatto.",
+      "citazioni": []
+    }
+  },
+  "componenti_decreto_nominate": 3,
+  "misure_generiche_su_requisiti": 7,
+  "formati": {
+    "fmt_lis": "assente",
+    "fmt_sottotitoli": "assente",
+    "fmt_caa": "assente",
+    "fmt_easy_to_read": "assente",
+    "fmt_braille": "assente",
+    "fmt_lingua_straniera": "assente",
+    "fmt_pittogrammi": "assente",
+    "fmt_segnale_sonoro": "assente"
+  },
+  "tipi_disabilita": {
+    "tipo_motoria": "nr",
+    "tipo_uditiva": "nr",
+    "tipo_visiva": "nr",
+    "tipo_intellettiva": "nr",
+    "tipo_sanitaria": "nr"
+  },
+  "confidenza": "media",
+  "da_riaprire": ["req_coordinamento"],
+  "ostacoli_tecnici": "nessuno",
+  "note": "Letti per intero i §4.2.5-4.2.7, la tabella delle funzioni del COC (p. 52-54), il capitolo 6 sull'informazione alla popolazione (p. 85-86) e i capitoli 7-8 su aggiornamento ed esercitazioni; il resto con la sonda e otto ricerche mirate. Corpus: relazione di piano e quattro allegati testuali (anagrafica di piano, edifici di valenza strategica, modulistica, norme comportamentali); mancano le dodici tavole cartografiche TAV.1-TAV.12, che non portano nessuno dei nove requisiti. L'allegato «Anagrafica di Piano» è acquisito con gli omissis sui recapiti dei referenti e non contiene elenchi di persone con disabilità. Copertura della sonda 116 pagine su 179 (65%): il complemento è in gran parte tabelle di risorse e procedure per rischio. In questo piano «Accessibilità» è il nome di una funzione del COC e la percorribilità viaria (§7.2 e §7.3-bis), non l'accessibilità per le persone."
+}
