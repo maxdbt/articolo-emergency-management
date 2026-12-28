@@ -8,34 +8,31 @@
 
 ⚠️⚠️ **La colonna «ambigue» non è un dettaglio.** Raccoglie le coesistenze in cui l'unica etichetta presente è `fragil*` o `vulnerabil*`, che il §6.1-bis **non decide**: la prima non compare fra le espressioni che contano, della seconda si dice che conta «solo quando il contesto riguarda inequivocabilmente le persone». Due codificatori indipendenti le hanno segnalate come primo punto, e su cinque record su dieci di una tornata il codice poggiava sulla deduzione che «persone fragili» contasse. **Il numero in quella colonna è il valore della decisione che resta da prendere.**
 
-- ⚠️ `Barletta`: nessuna pagina leggibile in cache, salto.
-- ⚠️ `Campobasso`: nessuna pagina leggibile in cache, salto.
 - ⚠️ `Chieti`: nessuna pagina leggibile in cache, salto.
-- ⚠️ `Rimini`: nessuna pagina leggibile in cache, salto.
 ## Il conto, e che cosa resta da comprare
 
-Comuni passati: **94**. Celle comune×requisito: **752**.
+Comuni passati: **98**. Celle comune×requisito: **784**.
 
 | esito | celle | % |
 |---|---|---|
-| **zero** — nessuna coesistenza, nessun lettore necessario | 155 | 20.6% |
-| **da giudicare** — 1 o 2, serve un lettore | 566 | 75.3% |
-| ⚠️ **ambiguo** — solo `fragil*` o `vulnerabil*`, il §6.1-bis non decide | 31 | 4.1% |
+| **zero** — nessuna coesistenza, nessun lettore necessario | 133 | 17.0% |
+| **da giudicare** — 1 o 2, serve un lettore | 617 | 78.7% |
+| ⚠️ **ambiguo** — solo `fragil*` o `vulnerabil*`, il §6.1-bis non decide | 34 | 4.3% |
 
-**Il 21% delle celle non richiede un lettore.** È la quota di lavoro che lo screening toglie dal conto, e non per approssimazione: sono celle in cui il requisito e il gruppo non si incontrano su nessuna pagina del piano.
+**Il 17% delle celle non richiede un lettore.** È la quota di lavoro che lo screening toglie dal conto, e non per approssimazione: sono celle in cui il requisito e il gruppo non si incontrano su nessuna pagina del piano.
 
 ## Per requisito
 
 | requisito | zero | da giudicare | ambiguo |
 |---|---|---|---|
-| `req_coordinamento` | 12 | 81 | 1 |
-| `req_reti_supporto` | 21 | 67 | 6 |
-| `req_dati` | 26 | 61 | 7 |
-| `req_censimento_risorse` | 32 | 58 | 4 |
-| `req_informazione_sul_piano` | 13 | 79 | 2 |
-| `req_piano_comunicazione` | 16 | 77 | 1 |
-| `req_formazione_esercitazioni` | 18 | 71 | 5 |
-| `req_valutazione_necessita` | 17 | 72 | 5 |
+| `req_coordinamento` | 8 | 89 | 1 |
+| `req_reti_supporto` | 19 | 72 | 7 |
+| `req_dati` | 22 | 68 | 8 |
+| `req_censimento_risorse` | 32 | 62 | 4 |
+| `req_informazione_sul_piano` | 11 | 85 | 2 |
+| `req_piano_comunicazione` | 13 | 83 | 2 |
+| `req_formazione_esercitazioni` | 15 | 77 | 6 |
+| `req_valutazione_necessita` | 13 | 81 | 4 |
 
 ## Dove guardare, comune per comune
 
@@ -170,6 +167,25 @@ Comuni passati: **94**. Celle comune×requisito: **752**.
 - **`req_valutazione_necessita`** — da giudicare, 17 pagine: 660, 987, 993, 1141, 1145, 1155, 1205, 1211, 1225, 1250, 1252, 1254, 1270, 1271
   - gruppo: `minor*`, `autosufficien*`, `non autosufficien*`, `disabil*` · requisito: `aree di accoglienza`, `presidio`, `triage`, `area di accoglienza`
 
+### Barletta — 541 pagine
+
+- **`req_coordinamento`** — da giudicare, 28 pagine: 209, 324, 328, 384, 388, 390, 393, 398, 400, 404, 417, 421, 422, 428
+  - gruppo: `anzian*`, `autosufficien*`, `non autosufficien*`, `disabil*` · requisito: `assistenza sociale`, `coc`, `c.o.c`, `centro operativo comunale`
+- **`req_reti_supporto`** — da giudicare, 1 pagine: 505
+  - gruppo: `cognitiv*`, `minor*` · requisito: `prossimita`
+- **`req_dati`** — da giudicare, 10 pagine: 384, 388, 390, 394, 400, 421, 422, 428, 475, 516
+  - gruppo: `anzian*`, `disabil*`, `autosufficien*`, `non autosufficien*` · requisito: `censimento della popolazione`, `anonim*`, `elenco delle persone`, `privacy`
+- **`req_censimento_risorse`** — da giudicare, 3 pagine: 393, 442, 485
+  - gruppo: `fragil*`, `anzian*`, `disabil*`, `ausil*` · requisito: `albergo`, `strutture alberghiere`, `case di riposo`, `rsa`
+- **`req_informazione_sul_piano`** — da giudicare, 13 pagine: 171, 328, 463, 519, 520, 521, 523, 526, 531, 532, 538, 539, 540
+  - gruppo: `minor*`, `vulnerabil*`, `disabil*`, `deambul*` · requisito: `sito web`, `scuole`, `segnaletica`, `app`
+- **`req_piano_comunicazione`** — da giudicare, 5 pagine: 180, 218, 328, 485, 501
+  - gruppo: `vulnerabil*`, `minor*`, `deambul*`, `ausil*` · requisito: `allertamento`, `informazione alla popolazione`, `informazione preventiva`, `sms`
+- **`req_formazione_esercitazioni`** — da giudicare, 5 pagine: 12, 324, 472, 501, 505
+  - gruppo: `minor*`, `dializzat*`, `disabil*`, `anzian*` · requisito: `formazione`, `esercitazioni`, `addestramento`, `corsi di formazione`
+- **`req_valutazione_necessita`** — da giudicare, 19 pagine: 171, 235, 324, 328, 386, 390, 400, 426, 430, 432, 446, 464, 472, 475
+  - gruppo: `minor*`, `autosufficien*`, `non autosufficien*`, `disabil*` · requisito: `aree di accoglienza`, `presidio`, `triage`, `area di accoglienza`
+
 ### Belluno — 203 pagine
 
 - **`req_coordinamento`** — da giudicare, 3 pagine: 28, 128, 137
@@ -244,18 +260,24 @@ Comuni passati: **94**. Celle comune×requisito: **752**.
 - **`req_valutazione_necessita`** — da giudicare, 19 pagine: 26, 98, 100, 101, 102, 104, 106, 107, 115, 116, 118, 119, 122, 128
   - gruppo: `ausil*`, `anzian*`, `motori*`, `disabil*` · requisito: `presidio`, `aree di accoglienza`, `area di accoglienza`, `assistenti sociali`
 
-### Bologna — 166 pagine
+### Bologna — 308 pagine
 
-- **`req_coordinamento`** — da giudicare, 1 pagine: 31
-  - gruppo: `fragil*`, `specifiche esigenze` · requisito: `coc`, `centro operativo comunale`, `assistenza sociale`, `c.o.c`
-- **`req_reti_supporto`** — da giudicare, 1 pagine: 18
-  - gruppo: `minor*` · requisito: `prossimita`
-- **`req_informazione_sul_piano`** — da giudicare, 3 pagine: 1, 14, 15
-  - gruppo: `fragil*`, `minor*`, `vulnerabil*`, `ausil*` · requisito: `sito web`, `segnaletica`, `app`, `scuole`
-- **`req_piano_comunicazione`** — da giudicare, 4 pagine: 14, 15, 20, 31
-  - gruppo: `fragil*`, `minor*`, `specifiche esigenze`, `vulnerabil*` · requisito: `ufficio stampa`, `allertamento`, `social`, `informazione alla popolazione`
-- **`req_valutazione_necessita`** — ambiguo, 3 pagine: 5, 40, 44
-  - gruppo: `fragil*` · requisito: `presidio`, `presidio sanitario`
+- **`req_coordinamento`** — da giudicare, 10 pagine: 3, 31, 42, 45, 49, 54, 91, 92, 93, 132
+  - gruppo: `fragil*`, `vulnerabil*`, `minor*`, `ausil*` · requisito: `c.o.c`, `coc`, `centro operativo comunale`, `assistenza sociale`
+- **`req_reti_supporto`** — da giudicare, 3 pagine: 18, 26, 70
+  - gruppo: `minor*`, `motori*` · requisito: `prossimita`
+- **`req_dati`** — da giudicare, 1 pagine: 42
+  - gruppo: `anzian*`, `diversamente abil*`, `minor*`, `psichic*` · requisito: `censimento della popolazione`, `banca dati`, `dati personali`
+- **`req_censimento_risorse`** — da giudicare, 1 pagine: 54
+  - gruppo: `vulnerabil*`, `anzian*`, `autosufficien*`, `diversamente abil*` · requisito: `case di riposo`, `campeggi`
+- **`req_informazione_sul_piano`** — da giudicare, 6 pagine: 1, 14, 15, 67, 76, 92
+  - gruppo: `fragil*`, `vulnerabil*`, `ausil*`, `minor*` · requisito: `scuole`, `sito web`, `segnaletica`, `app`
+- **`req_piano_comunicazione`** — da giudicare, 7 pagine: 14, 15, 20, 31, 54, 74
+  - gruppo: `minor*`, `fragil*`, `vulnerabil*`, `anzian*` · requisito: `ufficio stampa`, `informazione alla popolazione`, `allertamento`, `social`
+- **`req_formazione_esercitazioni`** — da giudicare, 1 pagine: 33
+  - gruppo: `fragil*`, `vulnerabil*`, `minor*`, `motori*` · requisito: `formazione`, `esercitazioni`, `addestramento`, `sensibilizzazione`
+- **`req_valutazione_necessita`** — da giudicare, 2 pagine: 49, 132
+  - gruppo: `fragil*`, `anzian*`, `autosufficien*`, `diversamente abil*` · requisito: `presidio`, `aree di accoglienza`, `presidio sanitario`
 
 ### Bolzano — 12 pagine
 
@@ -323,14 +345,39 @@ Comuni passati: **94**. Celle comune×requisito: **752**.
 - **`req_valutazione_necessita`** — ambiguo, 2 pagine: 15, 16
   - gruppo: `fragil*` · requisito: `presidio`, `area di accoglienza`
 
-### Carbonia — 53 pagine
+### Campobasso — 210 pagine
 
+- **`req_coordinamento`** — da giudicare, 6 pagine: 90, 148, 172, 175, 185, 201
+  - gruppo: `vulnerabil*`, `anzian*`, `allettat*`, `disabil*` · requisito: `c.o.c`, `funzione di supporto`, `centro operativo comunale`, `assistenza sociale`
+- **`req_dati`** — da giudicare, 1 pagine: 78
+  - gruppo: `motori*` · requisito: `registro`
+- **`req_censimento_risorse`** — da giudicare, 2 pagine: 78, 84
+  - gruppo: `vulnerabil*`, `motori*` · requisito: `casa di riposo`, `campeggi`, `r.s.a`, `albergo`
+- **`req_informazione_sul_piano`** — da giudicare, 4 pagine: 78, 117, 148, 185
+  - gruppo: `anzian*`, `vulnerabil*`, `motori*`, `disabil*` · requisito: `scuole`, `segnaletica`, `app`
+- **`req_piano_comunicazione`** — da giudicare, 1 pagine: 172
+  - gruppo: `vulnerabil*`, `anzian*`, `disabil*`, `ridotta autonomia` · requisito: `allertamento`, `informazione alla popolazione`
+- **`req_formazione_esercitazioni`** — da giudicare, 2 pagine: 31, 201
+  - gruppo: `vulnerabil*`, `ausil*`, `allettat*` · requisito: `esercitazioni`, `formazione`, `addestramento`, `corsi di formazione`
+- **`req_valutazione_necessita`** — da giudicare, 2 pagine: 90, 172
+  - gruppo: `vulnerabil*`, `anzian*`, `disabil*`, `ridotta autonomia` · requisito: `presidio`, `presidio sanitario`, `assistenti sociali`, `assistenza domiciliare`
+
+### Carbonia — 195 pagine
+
+- **`req_coordinamento`** — da giudicare, 15 pagine: 18, 43, 44, 45, 46, 48, 49, 52, 53, 84, 86, 89, 90, 93
+  - gruppo: `autosufficien*`, `disabil*`, `non autosufficien*`, `anzian*` · requisito: `coc`, `assistenza sociale`, `c.o.c`, `centro operativo comunale`
+- **`req_dati`** — da giudicare, 3 pagine: 27, 43, 45
+  - gruppo: `disabil*`, `anzian*`, `ridotta autonomia` · requisito: `censimento della popolazione`, `dati personali`
 - **`req_censimento_risorse`** — da giudicare, 1 pagine: 32
-  - gruppo: `disabil*` · requisito: `pedana`
-- **`req_piano_comunicazione`** — da giudicare, 1 pagine: 3
-  - gruppo: `ausil*` · requisito: `allertamento`
-- **`req_formazione_esercitazioni`** — da giudicare, 1 pagine: 3
-  - gruppo: `ausil*` · requisito: `formazione`, `esercitazione`, `esercitazioni`
+  - gruppo: `disabil*` · requisito: `albergo`, `pedana`
+- **`req_informazione_sul_piano`** — da giudicare, 4 pagine: 18, 19, 30, 71
+  - gruppo: `disabil*`, `ausil*` · requisito: `scuole`, `sito istituzionale`, `segnaletica`, `sito web`
+- **`req_piano_comunicazione`** — da giudicare, 11 pagine: 3, 18, 19, 24, 30, 35, 37, 44, 46, 49, 90
+  - gruppo: `autosufficien*`, `non autosufficien*`, `disabil*`, `ausil*` · requisito: `allertamento`, `informazione alla popolazione`, `sportello`, `sms`
+- **`req_formazione_esercitazioni`** — da giudicare, 4 pagine: 3, 18, 30, 44
+  - gruppo: `ausil*`, `autosufficien*`, `non autosufficien*` · requisito: `formazione`, `esercitazione`, `esercitazioni`
+- **`req_valutazione_necessita`** — da giudicare, 12 pagine: 35, 37, 44, 45, 46, 48, 49, 53, 84, 89, 90, 94
+  - gruppo: `autosufficien*`, `disabil*`, `non autosufficien*`, `anzian*` · requisito: `presidio`, `aree di accoglienza`, `area di accoglienza`
 
 ### Caserta — 340 pagine
 
@@ -639,6 +686,23 @@ Comuni passati: **94**. Celle comune×requisito: **752**.
 - **`req_valutazione_necessita`** — da giudicare, 1 pagine: 2
   - gruppo: `vulnerabil*`, `anzian*`, `disabil*`, `ridotta autonomia` · requisito: `presidio`, `presidio medico`, `triage`, `aree di accoglienza`
 
+### L'Aquila — 171 pagine
+
+- **`req_coordinamento`** — da giudicare, 13 pagine: 91, 93, 97, 98, 109, 114, 128, 136, 138, 145, 149, 155, 158
+  - gruppo: `fragil*`, `vulnerabil*`, `salvavita`, `ausil*` · requisito: `c.o.c`, `coc`, `centro operativo comunale`, `assistenza sociale`
+- **`req_reti_supporto`** — da giudicare, 1 pagine: 54
+  - gruppo: `motori*` · requisito: `prossimita`
+- **`req_dati`** — da giudicare, 5 pagine: 91, 97, 136, 138, 155
+  - gruppo: `fragil*`, `disabil*`, `dializzat*`, `elettromedical*` · requisito: `censimento della popolazione`, `banca dati`, `privacy`
+- **`req_informazione_sul_piano`** — da giudicare, 4 pagine: 8, 91, 97, 158
+  - gruppo: `fragil*`, `elettromedical*`, `salvavita`, `anzian*` · requisito: `scuole`, `segnaletica`, `app`, `sito web`
+- **`req_piano_comunicazione`** — da giudicare, 4 pagine: 54, 91, 97, 138
+  - gruppo: `disabil*`, `fragil*`, `vulnerabil*`, `dializzat*` · requisito: `allertamento`, `informazione alla popolazione`, `social`, `sms`
+- **`req_formazione_esercitazioni`** — da giudicare, 2 pagine: 91, 97
+  - gruppo: `dializzat*`, `disabil*`, `elettromedical*`, `salvavita` · requisito: `esercitazioni`, `formazione`
+- **`req_valutazione_necessita`** — da giudicare, 4 pagine: 97, 109, 128, 149
+  - gruppo: `fragil*`, `salvavita`, `dializzat*`, `disabil*` · requisito: `presidio`, `aree di accoglienza`, `triage`
+
 ### La-Spezia — 1894 pagine
 
 - **`req_coordinamento`** — da giudicare, 63 pagine: 4, 20, 44, 46, 62, 70, 148, 198, 216, 218, 219, 221, 226, 252
@@ -876,10 +940,10 @@ Comuni passati: **94**. Celle comune×requisito: **752**.
 - **`req_valutazione_necessita`** — da giudicare, 4 pagine: 21, 48, 54, 199
   - gruppo: `vulnerabil*`, `ausil*`, `minor*`, `autosufficien*` · requisito: `presidio`, `aree di accoglienza`, `assistenti sociali`, `presidio sanitario`
 
-### Novara — 142 pagine
+### Novara — 153 pagine
 
 - **`req_coordinamento`** — da giudicare, 1 pagine: 9
-  - gruppo: `ausil*` · requisito: `coc`, `c.o.c`, `centro operativo comunale`, `assistenza sociale`
+  - gruppo: `ausil*` · requisito: `c.o.c`, `coc`, `centro operativo comunale`, `assistenza sociale`
 - **`req_reti_supporto`** — da giudicare, 1 pagine: 26
   - gruppo: `ausil*`, `minor*` · requisito: `prossimita`
 - **`req_piano_comunicazione`** — da giudicare, 1 pagine: 9
@@ -1174,6 +1238,25 @@ Comuni passati: **94**. Celle comune×requisito: **752**.
 - **`req_valutazione_necessita`** — da giudicare, 13 pagine: 1, 12, 16, 19, 23, 29, 33, 42, 44, 51, 157, 190
   - gruppo: `autosufficien*`, `non autosufficien*`, `minor*`, `anzian*` · requisito: `aree di accoglienza`, `presidio`, `area di accoglienza`
 
+### Rimini — 179 pagine
+
+- **`req_coordinamento`** — da giudicare, 4 pagine: 3, 13, 62, 78
+  - gruppo: `fragil*`, `disabil*`, `condizioni di fragilita`, `fragilita sociale` · requisito: `coc`, `centro operativo comunale`, `assistenza sociale`, `sanita e assistenza sociale`
+- **`req_reti_supporto`** — da giudicare, 1 pagine: 22
+  - gruppo: `minor*` · requisito: `prossimita`
+- **`req_dati`** — ambiguo, 1 pagine: 53
+  - gruppo: `vulnerabil*` · requisito: `censimento della popolazione`, `registro`, `banca dati`, `dati personali`
+- **`req_censimento_risorse`** — da giudicare, 3 pagine: 10, 11, 12
+  - gruppo: `anzian*`, `disabil*`, `fragil*` · requisito: `case di riposo`, `albergo`, `casa famiglia`, `campeggi`
+- **`req_informazione_sul_piano`** — da giudicare, 5 pagine: 2, 6, 11, 23, 78
+  - gruppo: `autosufficien*`, `non autosufficien*`, `vulnerabil*`, `fragil*` · requisito: `scuole`, `segnaletica`, `sito web`, `app`
+- **`req_piano_comunicazione`** — da giudicare, 2 pagine: 3, 23
+  - gruppo: `fragil*`, `minor*`, `condizioni di fragilita`, `disabil*` · requisito: `allertamento`, `informazione alla popolazione`, `sms`, `social`
+- **`req_formazione_esercitazioni`** — ambiguo, 2 pagine: 26, 52
+  - gruppo: `vulnerabil*`, `fragil*` · requisito: `formazione`, `esercitazioni`, `esercitazione`, `addestramento`
+- **`req_valutazione_necessita`** — da giudicare, 2 pagine: 3, 62
+  - gruppo: `fragil*`, `condizioni di fragilita`, `disabil*`, `fragilita sociale` · requisito: `presidio`, `esigenze immediate`, `svei`, `valutazione delle esigenze`
+
 ### Roma — 2128 pagine
 
 - **`req_coordinamento`** — da giudicare, 30 pagine: 27, 36, 41, 44, 52, 57, 65, 76, 86, 88, 90, 99, 107, 120
@@ -1231,16 +1314,37 @@ Comuni passati: **94**. Celle comune×requisito: **752**.
 - **`req_valutazione_necessita`** — da giudicare, 12 pagine: 5, 7, 8, 10, 11, 15, 18, 20, 22, 25, 26, 27
   - gruppo: `ausil*`, `handicap*`, `motori*`, `vulnerabil*` · requisito: `presidio`, `aree di accoglienza`, `assistenza domiciliare`
 
-### Savona — 32 pagine
+### Savona — 301 pagine
 
-⚠️ **Nessun requisito ha una coesistenza**: zero su tutti e otto, senza bisogno di un lettore.
+- **`req_coordinamento`** — da giudicare, 15 pagine: 6, 62, 63, 89, 90, 109, 111, 113
+  - gruppo: `ausil*`, `vulnerabil*`, `minor*`, `anzian*` · requisito: `c.o.c`, `servizi sociali`, `funzione di supporto`, `centro operativo comunale`
+- **`req_reti_supporto`** — da giudicare, 2 pagine: 62
+  - gruppo: `fragil*`, `anzian*`, `autosufficien*`, `non autosufficien*` · requisito: `prossimita`
+- **`req_dati`** — da giudicare, 2 pagine: 62
+  - gruppo: `anzian*`, `autosufficien*`, `non autosufficien*` · requisito: `privacy`, `elenco delle persone`, `dati personali`
+- **`req_informazione_sul_piano`** — da giudicare, 8 pagine: 39, 60, 61, 63
+  - gruppo: `ausil*`, `fragil*`, `minor*` · requisito: `segnaletica`, `scuole`, `sito web`, `sito istituzionale`
+- **`req_piano_comunicazione`** — da giudicare, 6 pagine: 33, 34, 39
+  - gruppo: `minor*`, `vulnerabil*` · requisito: `allertamento`, `informazione alla popolazione`, `addetto stampa`, `ufficio stampa`
+- **`req_formazione_esercitazioni`** — da giudicare, 2 pagine: 61
+  - gruppo: `ausil*` · requisito: `formazione`, `esercitazioni`, `io non rischio`
+- **`req_valutazione_necessita`** — da giudicare, 4 pagine: 112, 113
+  - gruppo: `autosufficien*`, `disabil*`, `non autosufficien*`, `ausil*` · requisito: `presidio`, `assistenti sociali`
 
-### Siena — 28 pagine
+### Siena — 107 pagine
 
+- **`req_coordinamento`** — da giudicare, 1 pagine: 2
+  - gruppo: `vulnerabil*`, `minor*` · requisito: `c.o.c`, `centro operativo comunale`, `funzione di supporto`, `coc`
+- **`req_reti_supporto`** — da giudicare, 2 pagine: 5, 6
+  - gruppo: `minor*` · requisito: `prossimita`
 - **`req_dati`** — ambiguo, 1 pagine: 11
   - gruppo: `vulnerabil*` · requisito: `banca dati`, `schedatura`
-- **`req_informazione_sul_piano`** — da giudicare, 1 pagine: 9
-  - gruppo: `minor*`, `vulnerabil*` · requisito: `scuole`, `sito istituzionale`, `sito web`
+- **`req_informazione_sul_piano`** — da giudicare, 10 pagine: 5, 6, 7, 8, 9, 27, 35, 41, 49
+  - gruppo: `minor*`, `disabil*`, `motori*`, `vulnerabil*` · requisito: `scuole`, `app`, `sito web`, `segnaletica`
+- **`req_piano_comunicazione`** — da giudicare, 1 pagine: 7
+  - gruppo: `minor*`, `vulnerabil*` · requisito: `allertamento`, `informazione alla popolazione`, `sms`, `social`
+- **`req_valutazione_necessita`** — da giudicare, 1 pagine: 8
+  - gruppo: `minor*`, `vulnerabil*` · requisito: `presidio`, `aree di accoglienza`
 
 ### Siracusa — 713 pagine
 
@@ -1432,21 +1536,23 @@ Comuni passati: **94**. Celle comune×requisito: **752**.
 - **`req_valutazione_necessita`** — da giudicare, 6 pagine: 177, 301, 307, 319, 325, 467
   - gruppo: `disabil*`, `anzian*`, `elettromedical*`, `handicap*` · requisito: `presidio`, `triage`, `infermieri`, `svei`
 
-### Venezia — 455 pagine
+### Venezia — 549 pagine
 
-- **`req_coordinamento`** — da giudicare, 7 pagine: 13, 19, 121, 123, 153, 154, 155
-  - gruppo: `minor*`, `ausil*` · requisito: `coc`, `centro operativo comunale`, `c.o.c`
-- **`req_reti_supporto`** — da giudicare, 1 pagine: 142
+- **`req_coordinamento`** — da giudicare, 9 pagine: 13, 19, 57, 83, 121, 123, 153, 154, 155
+  - gruppo: `minor*`, `fragil*`, `vulnerabil*`, `anzian*` · requisito: `coc`, `centro operativo comunale`, `assistenza sociale`, `servizi sociali`
+- **`req_reti_supporto`** — da giudicare, 2 pagine: 80, 142
   - gruppo: `minor*` · requisito: `prossimita`
+- **`req_dati`** — da giudicare, 1 pagine: 30
+  - gruppo: `anzian*`, `disabil*` · requisito: `dati personali`, `censimento della popolazione`, `gdpr`, `privacy`
 - **`req_censimento_risorse`** — da giudicare, 1 pagine: 74
   - gruppo: `anzian*`, `vulnerabil*` · requisito: `albergo`, `pedana`
 - **`req_informazione_sul_piano`** — da giudicare, 2 pagine: 61, 74
   - gruppo: `vulnerabil*`, `ausil*`, `anzian*` · requisito: `scuole`, `sito web`, `sito istituzionale`, `pubblicato sul sito`
-- **`req_piano_comunicazione`** — da giudicare, 6 pagine: 4, 13, 55, 61, 154, 155
-  - gruppo: `ausil*`, `minor*`, `vulnerabil*` · requisito: `allertamento`, `informazione alla popolazione`, `ufficio stampa`, `sms`
-- **`req_formazione_esercitazioni`** — da giudicare, 1 pagine: 12
-  - gruppo: `vulnerabil*`, `specifiche esigenze` · requisito: `esercitazioni`, `formazione`, `addestramento`, `esercitazione`
-- **`req_valutazione_necessita`** — da giudicare, 9 pagine: 4, 13, 25, 26, 27, 28, 120, 121, 155
+- **`req_piano_comunicazione`** — da giudicare, 11 pagine: 4, 13, 28, 40, 47, 52, 55, 60, 61, 154, 155
+  - gruppo: `minor*`, `vulnerabil*`, `ausil*`, `anzian*` · requisito: `informazione alla popolazione`, `allertamento`, `ufficio stampa`, `sms`
+- **`req_formazione_esercitazioni`** — da giudicare, 3 pagine: 12, 82, 83
+  - gruppo: `vulnerabil*`, `ausil*`, `minor*`, `specifiche esigenze` · requisito: `formazione`, `esercitazioni`, `sensibilizzazione`, `corsi di formazione`
+- **`req_valutazione_necessita`** — da giudicare, 11 pagine: 4, 13, 25, 26, 27, 28, 78, 82, 120, 121, 155
   - gruppo: `minor*`, `ausil*` · requisito: `presidio`, `presidio sanitario`, `triage`
 
 ### Verbania — 84 pagine
@@ -1485,9 +1591,18 @@ Comuni passati: **94**. Celle comune×requisito: **752**.
 - **`req_valutazione_necessita`** — da giudicare, 17 pagine: 24, 25, 32, 48, 58, 67, 70, 73, 74, 76, 77, 78, 79, 80
   - gruppo: `disabil*`, `autosufficien*`, `non autosufficien*`, `elettromedical*` · requisito: `presidio`, `assistente sociale`, `assistenti sociali`, `esigenze immediate`
 
-### Vibo-Valentia — 3 pagine
+### Vibo-Valentia — 61 pagine
 
-⚠️ **Nessun requisito ha una coesistenza**: zero su tutti e otto, senza bisogno di un lettore.
+- **`req_coordinamento`** — da giudicare, 1 pagine: 53
+  - gruppo: `vulnerabil*`, `autosufficien*`, `non autosufficien*` · requisito: `coc`, `centro operativo comunale`, `assistenza sociale`, `funzione di supporto`
+- **`req_reti_supporto`** — ambiguo, 1 pagine: 40
+  - gruppo: `vulnerabil*` · requisito: `prossimita`
+- **`req_piano_comunicazione`** — ambiguo, 3 pagine: 40, 43, 51
+  - gruppo: `vulnerabil*` · requisito: `allertamento`, `comunicazione in emergenza`, `informazione alla popolazione`
+- **`req_formazione_esercitazioni`** — da giudicare, 1 pagine: 5
+  - gruppo: `minor*` · requisito: `formazione`, `esercitazioni`
+- **`req_valutazione_necessita`** — da giudicare, 1 pagine: 53
+  - gruppo: `vulnerabil*`, `autosufficien*`, `non autosufficien*` · requisito: `presidio`, `aree di accoglienza`
 
 ### Vicenza — 131 pagine
 

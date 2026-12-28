@@ -199,6 +199,45 @@ lei, e questa volta ha tratto in inganno me. È ora annotata.
 manifest, per due mesi. Se fossero stati il piano del Comune, nessun controllo se ne sarebbe
 accorto.
 
+### 63. `fase2_screening.py <Comune>` riscrive tutto il file generato, e io ci sono cascato
+
+Lo screening accetta un elenco di comuni. Dandogli `Rimini` ha fatto esattamente
+quello che gli ho chiesto — ha screenato Rimini — e ha **riscritto
+`fase2/SCREENING.md` e `fase2/screening.csv` con quel solo comune**: da 1.587 righe
+a 118, e da 94 righe di dati a 1. Nessun avviso. Ripristinato con `git checkout` e
+rieseguito con `--tutti`, che è l'invocazione giusta quando l'uscita è un file
+aggregato.
+
+*Cura:* o il filtro per comune fonde con l'uscita esistente, o rifiuta di scrivere
+il file aggregato e stampa soltanto. Finché non lo fa, `--tutti` è l'unico modo
+sicuro di eseguirlo.
+
+**La cosa seria che il riesecuzione ha fatto emergere, e che non è un difetto dello
+screening.** Rieseguito su tutti, il filtro è cambiato per più di Rimini:
+
+- i comuni screenati passano da **94 a 98**. Entrano Barletta, Campobasso e
+  L'Aquila, che prima erano saltati con «nessuna pagina leggibile in cache». I loro
+  file erano in `piani/` da sempre: mancava il **testo nella nostra cache**, che la
+  passata di `fase2_accessibilita.py` ha riempito. Tre comuni esclusi da uno stadio
+  della Fase 2 per una ragione nostra, in un punto in cui nessuno aveva guardato;
+- in sei comuni già codificati (Bologna, Carbonia, Savona, Siena, Venezia, Vibo
+  Valentia) **22 celle requisito passano da `zero` a `da giudicare`**: con più testo
+  estratto, il requisito e l'etichetta del gruppo ora coesistono su qualche pagina.
+  A Savona sono sette requisiti su otto, fino a 15 pagine certe.
+
+Lo screening dichiara che dove non c'è coesistenza il codice è **0 senza bisogno di
+un lettore**: se il testo era incompleto, quegli zeri sarebbero stati nostri e non
+del comune. **Ho controllato, e non lo sono.** Delle 22 celle, 9 erano già
+codificate 1 o `nr`, e tutte e 13 quelle codificate 0 portano un motivo sostanziale
+che cita un passo letto e il test che fallisce (Test A del §6.1, §6.2, oppure il
+§7.2 sul senso geografico di «prossimità» e «presidio»). Nessuna dice «nessuna
+coesistenza». I codificatori hanno letto i piani invece di fidarsi del filtro, ed
+è la ragione per cui questo episodio non invalida nulla.
+
+Resta vero che le **percentuali dello screening** cambiano — celle senza bisogno di
+lettore dal 20,6% al 17,0% — ma sono una misura di quanto lavoro il filtro
+risparmia, non una misura sui comuni.
+
 ## Come si usa questo registro
 
 Nel paper, la sezione sui metodi può dirlo in una riga: gli strumenti di raccolta sono stati
