@@ -2,7 +2,7 @@
 
 Generato da `scripts/fase2_accessibilita.py`. **Non modificare a mano.**
 
-727 file esaminati: **638 documenti leggibili**, 41 PDF illeggibili, 48 senza contenuto utilizzabile.
+732 file esaminati: **643 documenti leggibili**, 41 PDF illeggibili, 48 senza contenuto utilizzabile.
 
 
 
@@ -12,15 +12,15 @@ Generato da `scripts/fase2_accessibilita.py`. **Non modificare a mano.**
 
 | Misura | n | % dei leggibili |
 |---|---|---|
-| PDF taggato (`/StructTreeRoot`) | 322 | 50% |
-| lingua dichiarata (`/Lang`) | 336 | 53% |
-| titolo nei metadati | 253 | 40% |
-| testo estraibile | 551 | 86% |
+| PDF taggato (`/StructTreeRoot`) | 327 | 51% |
+| lingua dichiarata (`/Lang`) | 341 | 53% |
+| titolo nei metadati | 253 | 39% |
+| testo estraibile | 556 | 86% |
 | scansione senza testo | 65 | 10% |
 
 Peso: mediana **1.4 MB**, massimo **117.0 MB**.
 
-Pagine: totale **35736**, mediana **19**, massimo **1383**.
+Pagine: totale **35915**, mediana **19**, massimo **1383**.
 
 
 ## Sonda di fattibilita della codifica di contenuto
@@ -29,26 +29,26 @@ Pagine da leggere **per singolo termine**. L'aggregato per gruppo nascondeva che
 
 | Gruppo | Termine | file | occorrenze | pagine | quota |
 |---|---|---|---|---|---|
-| `ambigui_da_disambiguare` | `vulnerabil\w*` | 292 | 3664 | **2291** | 27.1% |
-| `ambigui_da_disambiguare` | `accessibil\w*` | 225 | 1430 | **1025** | 12.1% |
-| `disabilita` | `disabil\w*` | 195 | 2062 | **1016** | 12.0% |
-| `altri_gruppi` | `anzian\w*` | 213 | 1305 | **945** | 11.2% |
-| `fragilita` | `fragil\w*` | 150 | 905 | **623** | 7.4% |
-| `misure_per_tipo` | `\bsms\b` | 160 | 1459 | **584** | 6.9% |
-| `fragilita` | `non autosufficien\w*` | 133 | 651 | **477** | 5.6% |
+| `ambigui_da_disambiguare` | `vulnerabil\w*` | 294 | 3679 | **2301** | 27.0% |
+| `ambigui_da_disambiguare` | `accessibil\w*` | 228 | 1467 | **1043** | 12.2% |
+| `disabilita` | `disabil\w*` | 198 | 2083 | **1023** | 12.0% |
+| `altri_gruppi` | `anzian\w*` | 215 | 1332 | **952** | 11.2% |
+| `fragilita` | `fragil\w*` | 152 | 919 | **633** | 7.4% |
+| `misure_per_tipo` | `\bsms\b` | 161 | 1463 | **588** | 6.9% |
+| `fragilita` | `non autosufficien\w*` | 135 | 654 | **480** | 5.6% |
 | `altri_gruppi` | `stranier\w*` | 75 | 466 | **341** | 4.0% |
 | `misure_per_tipo` | `elettromedical\w*` | 43 | 202 | **181** | 2.1% |
 | `disabilita` | `portator\w+\s+di\s+handicap` | 47 | 149 | **147** | 1.7% |
 | `disabilita` | `diversamente abil\w*` | 36 | 75 | **67** | 0.8% |
-| `tipo_uditiva` | `sord\w*` | 35 | 85 | **65** | 0.8% |
-| `fragilita` | `specifiche necessit\w*` | 25 | 104 | **65** | 0.8% |
+| `tipo_uditiva` | `sord\w*` | 36 | 86 | **66** | 0.8% |
+| `fragilita` | `specifiche necessit\w*` | 26 | 105 | **66** | 0.8% |
 | `misure_per_tipo` | `(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:sonor|acustic)\w*` | 28 | 82 | **59** | 0.7% |
 | `procedure` | `evacuazion\w* preventiv\w*` | 33 | 65 | **54** | 0.6% |
 | `tipo_motoria` | `allettat\w*` | 26 | 54 | **38** | 0.4% |
 | `tipo_intellettiva` | `(?:disabilit|disturb|deficit|menomazion)\w*\s+(?:intellettiv|psichic|cognitiv|mental)\w*` | 20 | 43 | **37** | 0.4% |
 | `formati_accessibili` | `pittogramm\w*` | 13 | 51 | **34** | 0.4% |
 | `disabilita` | `invalid(?:[oiae]\b|it[àa]\w*)` | 16 | 39 | **33** | 0.4% |
-| `procedure` | `\bSVEI\b` | 18 | 32 | **27** | 0.3% |
+| `procedure` | `\bSVEI\b` | 19 | 34 | **29** | 0.3% |
 | `accessibilita` | `barriere architettonich\w*` | 14 | 24 | **24** | 0.3% |
 | `tipo_motoria` | `(?:disabilit|difficolt|menomazion|minorazion|deficit)\w*\s+motor\w*` | 12 | 21 | **21** | 0.2% |
 | `misure_per_tipo` | `(?:segnal[ei]\b|segnalazion\w*|allarm\w*|avvisator\w*)\s+(?:luminos|visiv)\w*` | 16 | 19 | **19** | 0.2% |
@@ -56,10 +56,10 @@ Pagine da leggere **per singolo termine**. L'aggregato per gruppo nascondeva che
 | `tipo_sanitaria` | `malatti\w*\s+(?:cronic|rar|degenerativ)\w*` | 12 | 17 | **17** | 0.2% |
 | `tipo_motoria` | `mobilit\w*\s+ridott\w*` | 6 | 30 | **17** | 0.2% |
 | `tipo_visiva` | `ciech[ie]\b` | 12 | 18 | **16** | 0.2% |
+| `misure_per_tipo` | `trasport\w*\s+(?:special\w*|dedicat\w*|attrezzat\w*)` | 14 | 21 | **15** | 0.2% |
 | `tipo_motoria` | `deambulazion\w*` | 15 | 15 | **15** | 0.2% |
 | `tipo_intellettiva` | `alzheimer` | 9 | 21 | **15** | 0.2% |
 | `tipo_motoria` | `deambulant\w*` | 10 | 20 | **15** | 0.2% |
-| `misure_per_tipo` | `trasport\w*\s+(?:special\w*|dedicat\w*|attrezzat\w*)` | 13 | 19 | **14** | 0.2% |
 | `tipo_visiva` | `non\s+vedent\w*` | 9 | 12 | **12** | 0.1% |
 | `misure_per_tipo` | `caregiver` | 6 | 17 | **12** | 0.1% |
 | `misure_per_tipo` | `mezz\w*\s+idone\w*\s+al\s+trasporto` | 8 | 13 | **12** | 0.1% |
@@ -96,23 +96,23 @@ Pagine da leggere **per singolo termine**. L'aggregato per gruppo nascondeva che
 | `tipo_sanitaria` | `effett\w*\s+invalidant\w*` | 1 | 1 | **1** | 0.0% |
 | `lessico_datato` | `subnormal\w*` | 1 | 1 | **1** | 0.0% |
 
-⚠️ **La colonna `pagine` qui sopra non si somma.** Una pagina che contiene due termini compare in due righe: sommarle conta la stessa pagina due volte. La somma ingenua darebbe **8459**.
+⚠️ **La colonna `pagine` qui sopra non si somma.** Una pagina che contiene due termini compare in due righe: sommarle conta la stessa pagina due volte. La somma ingenua darebbe **8523**.
 
-**Pagine distinte da leggere: 2629** — unione degli insiemi, contate una volta per file, sui soli gruppi che nominano persone.
+**Pagine distinte da leggere: 2650** — unione degli insiemi, contate una volta per file, sui soli gruppi che nominano persone.
 
-Comprendendo anche formati accessibili, misure per tipo, procedure e barriere architettoniche: **3296 pagine**. Resta fuori `ambigui_da_disambiguare`.
+Comprendendo anche formati accessibili, misure per tipo, procedure e barriere architettoniche: **3322 pagine**. Resta fuori `ambigui_da_disambiguare`.
 
 
 ## I cinque tipi di disabilita, e se il piano da a ciascuno il suo canale
 
 Le Indicazioni 2025 elencano i tipi in modo chiuso e, per ognuno, nominano la misura che gli serve. Sono due domande distinte: **il piano nomina il gruppo?** e **gli da il canale?** Un piano che scrive «disabili» e chiude la questione non puo fare ne una ne l altra.
 
-Comuni con almeno un documento leggibile: **97**.
+Comuni con almeno un documento leggibile: **98**.
 
 | Tipo (lessico della norma) | comuni che lo nominano | misura che la norma gli associa | ...sulla **stessa pagina** | ...da qualche parte nel comune |
 |---|---|---|---|---|
 | `motoria` | **39** | trasporto senza barriere, servizi igienici accessibili | **3** | 8 |
-| `uditiva` | **31** | sms o avvisi testuali, segnale luminoso, LIS, sottotitoli | **3** | 24 |
+| `uditiva` | **32** | sms o avvisi testuali, segnale luminoso, LIS, sottotitoli | **3** | 25 |
 | `visiva` | **21** | segnale sonoro riconoscibile, braille | **7** | 15 |
 | `intellettiva` | **25** | easy to read, CAA, figure di prossimita | **2** | 2 |
 | `sanitaria` | **23** | apparecchiature elettromedicali, farmaci salvavita, continuita terapeutica | **6** | 16 |
@@ -126,13 +126,13 @@ Entrambe restano conteggi di parole, non verifiche che la misura sia operativa: 
 | tipi nominati | comuni |
 |---|---|
 | 0 | 29 |
-| 1 | 29 |
+| 1 | 30 |
 | 2 | 19 |
 | 3 | 11 |
 | 4 | 6 |
 | 5 | 3 |
 
-**29 comuni su 97 non nominano nemmeno un tipo.** Di questi, **23** usano solo il lessico generico (`disabil*`, `fragil*`) e **6** non nominano affatto la disabilita in questi termini. Nominare i tipi non e una raffinatezza lessicale: le misure che la norma prescrive sono **diverse per tipo**, e un piano che non distingue i gruppi non puo prescrivere misure distinte.
+**29 comuni su 98 non nominano nemmeno un tipo.** Di questi, **23** usano solo il lessico generico (`disabil*`, `fragil*`) e **6** non nominano affatto la disabilita in questi termini. Nominare i tipi non e una raffinatezza lessicale: le misure che la norma prescrive sono **diverse per tipo**, e un piano che non distingue i gruppi non puo prescrivere misure distinte.
 
-**Lessico datato:** 52 comuni su 97 usa almeno una fra «handicappati», «portatori di handicap», «invalidi», «sordomuti», «minorati», «diversamente abili». Il lessico e un indicatore in se (§5.6 del codebook di Fase 2): non misura la qualita della misura, misura l aggiornamento del documento.
+**Lessico datato:** 52 comuni su 98 usa almeno una fra «handicappati», «portatori di handicap», «invalidi», «sordomuti», «minorati», «diversamente abili». Il lessico e un indicatore in se (§5.6 del codebook di Fase 2): non misura la qualita della misura, misura l aggiornamento del documento.
 
