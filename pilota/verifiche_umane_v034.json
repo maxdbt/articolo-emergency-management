@@ -69,46 +69,6 @@
  ],
  "artefatti_aggiunti": [
   {
-   "comune": "Pavia",
-   "fonte": "VERIFICA_UMANA_v03.md §A e §D, 19/11: l'«Elaborato 4 - Norme di comportamento per la popolazione» (feb. 2025) e' proposto ai cittadini come documento a se' sul sito del comune (media/3743). La v0.3.4 non lo ha perche' il sito e' escluso da robots.txt per il nostro strumento",
-   "artefatto": {
-    "url": "https://www.comune.pavia.it/media/3743",
-    "provenienza": "verifica umana 19/11/2026",
-    "canale": "C1",
-    "titolo": "Elaborato 4 - Norme di comportamento per la popolazione",
-    "data": "2025-02",
-    "tipo": "opuscolo",
-    "autore": "comune",
-    "ente": "Comune di Pavia",
-    "delega": "n/a",
-    "emergenza_sanitaria": false,
-    "comunicazione_di_crisi": false,
-    "destinatario": "cittadinanza",
-    "sopra_soglia": "si",
-    "motivo_soglia": "norme di comportamento (verifica umana)",
-    "noto_da_resoconto": false,
-    "raggiungibilita": "verificata",
-    "contesto_trasparenza": false,
-    "n_elementi": 1,
-    "dichiarazione_accessibilita": "no",
-    "fmt_lis": "non_accertato",
-    "fmt_sottotitoli": "n/a",
-    "sottotitoli_traccia": "n/a",
-    "fmt_easy_to_read": "non_accertato",
-    "fmt_caa": "non_accertato",
-    "fmt_braille_audio": "non_accertato",
-    "fmt_audiodescrizione": "n/a",
-    "fmt_lingua_straniera": [],
-    "testo_estraibile": "si",
-    "info_solo_visiva": "non_accertato",
-    "disabilita_nominata": "non_accertato",
-    "orientamento": [
-     "autoprotettivo"
-    ],
-    "evidenza": "verifica a vista dell'utente"
-   }
-  },
-  {
    "comune": "L'Aquila",
    "fonte": "recupero dell'utente del 04/12/2026: la pagina comunale «Rischio di Incidente Rilevante - INFN (L'Aquila)» (Ufficio Protezione Civile) mette a disposizione l'informativa Seveso dei Laboratori del Gran Sasso, in italiano (DEPLIA_4) e in inglese (DEPLIA_1). La v0.3.4 non l'aveva",
    "artefatto": {
@@ -234,8 +194,8 @@
  "esiti": [
   {
    "comune": "Pavia",
-   "esito": "E1_sopra_soglia",
-   "fonte": "conseguenza dell'artefatto aggiunto sopra"
+   "esito": "E3_assenza_documentata",
+   "fonte": "decisione dell'utente del 28/12/2026: sul sito del comune c'è il piano e il suo allegato, nessun prodotto rivolto ai cittadini. Non E4: l'esclusione nominale in robots.txt è stata superata dalla verifica a mano dell'utente (19/11), quindi lo zero è constatato e non è un limite nostro (R11). Stesso caso di Campobasso."
   },
   {
    "comune": "Campobasso",
@@ -272,6 +232,10 @@
   {
    "comune": "Roma, Torino, Potenza, Treviso, Vercelli, Vibo Valentia, Varese, Siena, Viterbo, Ragusa",
    "perche": "Parte 2 della verifica (VERIFICA_UMANA_v03_parte2.md) non ancora compilata."
+  },
+  {
+   "comune": "Pavia",
+   "perche": "L'«Elaborato 4 - Norme di comportamento per la popolazione» (feb. 2025, media/3743) NON è un materiale comunicativo: è un pezzo del piano che il comune reputa di pubblicare. Decisione dell'utente del 28/12/2026, che conferma il §4 del codebook (falso positivo: l'allegato «informazione alla popolazione» interno al piano). La v0.3.4.2 lo aveva aggiunto il 19/11 leggendolo come documento a sé proposto ai cittadini: era la lettura sbagliata, e l'artefatto esce dal censimento."
   }
  ]
 }

@@ -147,7 +147,7 @@ conservata`** quando l'indice lo documenta ma il byte non c'è più. Il secondo
 nostra e il file lo dice esplicitamente, perché non venga letto come un'assenza del comune
 (R11). Resta da decidere se riacquisire i 115.
 
-### 62. ⚠️ Il recupero manuale non ha un passo di chiusura: a Milano 17 file del piano stanno su disco e in nessun dato
+### 62. ⚠️ Il recupero manuale non ha un passo di chiusura, e io ho letto 17 PDF come il piano di un comune che non li ha
 
 Quando il nostro strumento non arriva — esclusione nominale in `robots.txt`, WAF, sito in
 JavaScript — il protocollo prescrive di registrare l'ostacolo e cercare l'atto altrove, e
@@ -178,6 +178,26 @@ l'output generato, non la metà che si è aperta per prima.
 
 *Cura minima:* un controllo in `coerenza.py` che, per ogni file in `recupero_manuale/`, chieda
 una riga nel manifest o una nota che spieghi perché non c'è.
+
+*Correzione del 28/12/2026, poche ore dopo aver scritto quanto sopra.* L'utente ha chiarito che
+i 17 PDF di Milano **sono il piano della Città metropolitana, non del Comune**. Per il §2.2 un
+piano sovracomunale non vale come piano comunale — è la stessa regola che tiene in piedi l'`nr`
+di Chieti, dove il file recuperato è il piano provinciale. Quindi **`piano_presente = nr` di
+Milano era ed è corretto**, la correzione v1.12 regge, e non c'era nessun dato da cambiare.
+
+Che cosa ho sbagliato: ho dedotto il contenuto dai **nomi dei file**
+(`PianoProtezioneCivile-volume1.pdf`, `Volume2-Capitolo9.pdf`) senza aprirli e senza chiedere
+di chi fossero, e l'ho presentato all'utente come un reperto. È la stessa classe del difetto 60,
+dove avevo dedotto l'esistenza di una scheda dal nome del suo file: **il nome di un file non è
+una fonte.** Peggio: nel messaggio precedente avevo anche scritto all'utente che Milano andava
+elencata nell'articolo fra i comuni che hanno un piano e non lo pubblicano. Lo dice la *nota* di
+`raccolta/015146.json`, che è rimasta alla famiglia v1.5 «*piano descritto ma non pubblicato*»
+che la v1.12 ha esplicitamente rovesciata. La nota contraddice il valore codificato accanto a
+lei, e questa volta ha tratto in inganno me. È ora annotata.
+
+*Resta valido* il difetto che dà il titolo alla voce: 17 file su disco, in nessuna riga del
+manifest, per due mesi. Se fossero stati il piano del Comune, nessun controllo se ne sarebbe
+accorto.
 
 ## Come si usa questo registro
 
