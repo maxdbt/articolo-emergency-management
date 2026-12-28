@@ -42,7 +42,7 @@ Legenda:
 | Piacenza | pubblicato | 2024 | pre | 1/1 | 1/1 | 0 | - | 0.11 | 9 | 0/4 | nessuno | sì | sì | sì | nessuno |
 | Ravenna | pubblicato | 2022 | pre | 1/1 | 0/1 | 0 | - | 0.33 | 9 | 2/4 | nessuno | sì | sì | sì | nessuno |
 | Reggio nell'Emilia | pubblicato | 2019 | pre | 4/4 | 0/4 | 0 | - | 0.33 | 9 | 1/4 | nessuno | sì | sì | sì | nessuno |
-| Rimini | pubblicato | 2025 | post | - | - | 0 | - | - | - | - | - | sì | sì | sì * | nessuno |
+| Rimini | pubblicato | 2025 | post | 5/5 | 5/5 | 0 | - | - | - | - | - | sì | sì | sì * | nessuno |
 | **Friuli-Venezia Giulia** | | | | | | | | | | | | | | | |
 | Gorizia | pubblicato | 2017 | pre | 1/1 | 0/1 | 0 | - | 0.00 | 9 | 0/4 | nessuno | sì | sì | sì | nessuno |
 | Pordenone | pubblicato | 2018 | pre | 1/1 | 0/1 | 0 | - | 0.00 | 9 | 0/4 | nessuno | sì | sì * | sì * | nessuno |

@@ -71,9 +71,9 @@ Cinque parametri, ripresi dall'abstract:
      ragioni sue, e i gruppi sono piccoli.
 
 5. **I piani sono documenti poco accessibili.**
-   - In 21 dei 97 comuni di cui abbiamo i file, almeno un file del piano non ha testo leggibile: è una
+   - In 21 dei 98 comuni di cui abbiamo i file, almeno un file del piano non ha testo leggibile: è una
      scansione o ha caratteri corrotti.
-   - **Solo 23 comuni** pubblicano tutti i file con la struttura (tag) che serve a un lettore di
+   - **Solo 24 comuni** pubblicano tutti i file con la struttura (tag) che serve a un lettore di
      schermo; in **43 nessun file** ce l'ha.
    - Un caso estremo è Novara: il PDF del testo del piano è danneggiato anche alla fonte.
 
@@ -113,9 +113,9 @@ come destinatarie di una procedura. Ricevono le informazioni quasi mai in un for
 | **Piano** | pubblicato completo | **93** | 109 |
 | | pubblicato solo in parte | 5 | 109 |
 | | anteriore al decreto | **78** | 99 piani datati |
-| **Accessibilità del piano** | tutti i file con testo leggibile | 76 | 97 comuni con file |
-| | tutti i file taggati per lettori di schermo | **23** | 97 |
-| | nessun file taggato | 43 | 97 |
+| **Accessibilità del piano** | tutti i file con testo leggibile | 77 | 98 comuni con file |
+| | tutti i file taggati per lettori di schermo | **24** | 98 |
+| | nessun file taggato | 43 | 98 |
 | **Coinvolgimento** | nessuna evidenza (codice 0) | **102** | 109 |
 | | coinvolgimento documentato (codice ≥ 2) | 4 | 109 |
 | | impegno inclusivo deliberato | 5 | 109 |

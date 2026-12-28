@@ -25,6 +25,7 @@ verificata, resta verificata.
 Uso:  python -I scripts/cifre_prosa.py        (chiamato anche da coerenza.py)
 """
 import glob
+import collections
 import io
 import json
 import os
@@ -52,6 +53,64 @@ def _zeri(r):
 
 def _conta(r, campo, valore):
     return sum(1 for d in r if d.get(campo) == valore)
+
+
+# --- sorgenti oltre a raccolta/. Le cifre della sintesi completa vengono anche
+# dalla misura di accessibilita' e dal censimento dei materiali: si ricalcolano
+# con la STESSA regola dei file generati, non con una riscritta qui.
+def _acc():
+    """(base, tutti leggibili, almeno uno illeggibile, tutti taggati, nessuno taggato).
+
+    Filtro identico a scripts/tabella_comuni.py: contano i soli file PDF, percio'
+    il guscio di SPA salvato come .html non fa media (caso Rimini)."""
+    import csv
+    per = collections.defaultdict(list)
+    with io.open(os.path.join('fase2', 'accessibilita.csv'), encoding='utf-8-sig') as fh:
+        for r in csv.DictReader(fh, delimiter=';'):
+            per[r['comune']].append(r)
+    base = leg_t = ill = tag_t = tag_0 = 0
+    for rs in per.values():
+        fs = [a for a in rs
+              if a['formato'] in ('pdf', '') or a['file'].lower().endswith('.pdf')]
+        if not fs:
+            continue
+        base += 1
+        leg = sum(1 for a in fs if a['testo_estraibile'] in ('si', 'parziale'))
+        tag = sum(1 for a in fs if a['pdf_taggato'] == 'si')
+        leg_t += leg == len(fs)
+        ill += leg != len(fs)
+        tag_t += tag == len(fs)
+        tag_0 += tag == 0
+    return base, leg_t, ill, tag_t, tag_0
+
+
+def _mat():
+    """(propri, sopra soglia, linkano altri enti, Io non rischio presente, la adattano).
+
+    Importa scripts/pilota_risultati_v034.py: la composizione fra i JSON dei
+    revisori e verifiche_umane_v034.json, e la regola di «Io non rischio», stanno
+    li' e non si riscrivono. Averne una seconda copia e' gia' costato una giornata."""
+    import importlib.util
+    sp = importlib.util.spec_from_file_location(
+        'pr_cifre', os.path.join('scripts', 'pilota_risultati_v034.py'))
+    pr = importlib.util.module_from_spec(sp)
+    sp.loader.exec_module(pr)
+    dati, _ = pr.applica_verifiche(
+        [json.load(io.open(f, encoding='utf-8')) for f in sorted(pr.DIR.glob('*.json'))],
+        json.load(io.open(pr.BASE / 'verifiche_umane_v034.json', encoding='utf-8')))
+    sopra = [(d, a) for d in dati for a in d['artefatti'] if a['sopra_soglia'] == 'si']
+    propri = {d['comune'] for d, a in sopra if pr.proprio(a)}
+    altri = {d['comune'] for d, a in sopra if not pr.proprio(a)}
+    inr_a = {d['comune'] for d, a in sopra if pr.proprio(a) and pr.inr(a)}
+    # le due eccezioni verificate a mano valgono solo dove il comune ha davvero un
+    # materiale proprio sopra soglia, e la chiave di INR_AGGIUNTI e' normalizzata:
+    # prenderla cruda aggiungeva due nomi inesistenti. Stessa guardia del generatore.
+    inr_a |= {d['comune'] for d in dati
+              if pr.norm_comune(d['comune']) in pr.INR_AGGIUNTI
+              and any(pr.proprio(a) for a in d['artefatti'] if a['sopra_soglia'] == 'si')}
+    inr_l = {d['comune'] for d, a in sopra if not pr.proprio(a) and pr.inr(a)}
+    return (len(propri), len({d['comune'] for d, _ in sopra}), len(altri),
+            len(inr_a | inr_l), len(inr_a))
 
 
 # Il registro. Ogni voce: (file, etichetta, regex con un gruppo per cifra,
@@ -93,6 +152,46 @@ REGISTRO = [
      r"\*\*La delibera di approvazione è stata letta in (\d+) comuni su "
      r"109\*\*",
      lambda r: (_conta(r, 'delibera_stato', 'letta'),)),
+    # --- SINTESI_esecutiva_completa.md: e' il documento che legge il coautore, e
+    # fino al 28/12/2026 nessuna delle sue cifre era controllata. Tre sono derivate
+    # in silenzio appena Rimini e' stata recuperata a mano.
+    ('SINTESI_esecutiva_completa.md', 'comuni con almeno un file illeggibile',
+     r'In (\d+) dei (\d+) comuni di cui abbiamo i file',
+     lambda r: (_acc()[2], _acc()[0])),
+    ('SINTESI_esecutiva_completa.md', 'tutti i file taggati / nessuno taggato (prosa)',
+     r'\*\*Solo (\d+) comuni\*\* pubblicano tutti i file[\s\S]*?'
+     r'in \*\*(\d+) nessun file\*\*',
+     lambda r: (_acc()[3], _acc()[4])),
+    ('SINTESI_esecutiva_completa.md', 'tabella: tutti i file con testo leggibile',
+     r'\| tutti i file con testo leggibile \| (\d+) \| (\d+) comuni con file \|',
+     lambda r: (_acc()[1], _acc()[0])),
+    ('SINTESI_esecutiva_completa.md', 'tabella: tutti i file taggati',
+     r'\| tutti i file taggati per lettori di schermo \| \*\*(\d+)\*\* \| (\d+) \|',
+     lambda r: (_acc()[3], _acc()[0])),
+    ('SINTESI_esecutiva_completa.md', 'tabella: nessun file taggato',
+     r'\| nessun file taggato \| (\d+) \| (\d+) \|',
+     lambda r: (_acc()[4], _acc()[0])),
+    ('SINTESI_esecutiva_completa.md', 'materiali propri (prosa)',
+     r'\*\*(\d+) capoluoghi su 109\*\* producono materiali comunicativi propri',
+     lambda r: (_mat()[0],)),
+    ('SINTESI_esecutiva_completa.md', 'materiali propri o di altri enti (prosa)',
+     r'altri enti linkati dal comune si arriva a \*\*(\d+)\*\*',
+     lambda r: (_mat()[1],)),
+    ('SINTESI_esecutiva_completa.md', 'tabella: materiali propri',
+     r'\| materiali propri del comune sopra soglia \| \*\*(\d+)\*\* \| 109 \|',
+     lambda r: (_mat()[0],)),
+    ('SINTESI_esecutiva_completa.md', 'tabella: materiali propri o di altri enti',
+     r'\| materiali sopra soglia, propri o di altri enti \| (\d+) \| 109 \|',
+     lambda r: (_mat()[1],)),
+    ('SINTESI_esecutiva_completa.md', 'tabella: materiali di altri enti',
+     r'\| materiali di altri enti linkati dal comune \| (\d+) \| 109 \|',
+     lambda r: (_mat()[2],)),
+    ('SINTESI_esecutiva_completa.md', '«Io non rischio»: comuni in cui compare',
+     r'compare in \*\*(\d+) comuni\*\*',
+     lambda r: (_mat()[3],)),
+    ('SINTESI_esecutiva_completa.md', '«Io non rischio»: comuni che la adattano',
+     r'in (\d+) come adattamento locale prodotto dal comune',
+     lambda r: (_mat()[4],)),
 ]
 
 
