@@ -120,6 +120,39 @@ def _mat():
 # altrimenti smette di corrispondere invece di segnalare, e un controllo che
 # non corrisponde e' un controllo che non c'e'. Per questo ogni voce fallisce
 # rumorosamente se la regex non morde.
+def _fase2():
+    """(eleggibili, con almeno un obiettivo a 2, formazione a 2, LIS prescritta).
+
+    Si ricalcola dalle codifiche in fase2/codifica_v07/, che sono il dato; il
+    numero di piani «pre» e «post» invece si legge dal file generato (_f2prepost),
+    perche' la classificazione per anno la fa fase2_risultati_v07.py e qui
+    rifarla introdurrebbe una seconda definizione di «post decreto»."""
+    el = []
+    for p in glob.glob(os.path.join('fase2', 'codifica_v07', '*.json')):
+        d = json.load(io.open(p, encoding='utf-8'))
+        if d.get('fase2_eleggibile') == 'si':
+            el.append(d)
+    def c(q):
+        return q.get('codice') if isinstance(q, dict) else q
+    ob2 = sum(1 for d in el if any(c(q) == 2 for q in d['obiettivi'].values()))
+    fo2 = sum(1 for d in el
+              if c(d['requisiti']['req_formazione_esercitazioni']) == 2)
+    lis = sum(1 for d in el if d['formati'].get('fmt_lis') == 'prescritto')
+    return len(el), ob2, fo2, lis
+
+
+def _f2prepost():
+    """(pre, post) come li conta il file generato della Fase 2."""
+    testo = io.open(os.path.join('fase2', 'RISULTATI_fase2_v07.md'),
+                    encoding='utf-8').read()
+    def riga(nome):
+        m = re.search(r'\|\s*%s\s*\|\s*(\d+)\s*\|' % nome, testo)
+        if not m:
+            raise AssertionError('riga %s assente dai risultati di Fase 2' % nome)
+        return int(m.group(1))
+    return riga('pre'), riga('post')
+
+
 REGISTRO = [
     ('RISULTATI_fase1.md', 'materiali comunicativi',
      r'(\d+) `si`, (\d+) `no` \(sotto soglia\), (\d+) `nr`',
@@ -192,6 +225,30 @@ REGISTRO = [
     ('SINTESI_esecutiva_completa.md', '«Io non rischio»: comuni che la adattano',
      r'in (\d+) come adattamento locale prodotto dal comune',
      lambda r: (_mat()[4],)),
+    ('SINTESI_esecutiva_completa.md', 'Fase 2: piani valutabili (prosa)',
+     r'Su \*\*(\d+) piani valutabili\*\*',
+     lambda r: (_fase2()[0],)),
+    ('SINTESI_esecutiva_completa.md', 'Fase 2: piani valutabili (tabella)',
+     r'\| \*\*Misure di inclusione nel piano\*\* \| piani valutabili \| (\d+) \| 109 \|',
+     lambda r: (_fase2()[0],)),
+    ('SINTESI_esecutiva_completa.md', 'Fase 2: base dell\'indice mediano',
+     r'\| \| indice mediano \(scala 0-3\) \| \*\*0,33\*\* \| (\d+) \|',
+     lambda r: (_fase2()[0],)),
+    ('SINTESI_esecutiva_completa.md', 'Fase 2: almeno un obiettivo in procedura',
+     r'\| \| piani con almeno un obiettivo tradotto in procedura \| (\d+) \| (\d+) \|',
+     lambda r: (_fase2()[1], _fase2()[0])),
+    ('SINTESI_esecutiva_completa.md', 'Fase 2: procedura per formazione ed esercitazioni',
+     r'\| \| piani con una procedura per formazione ed esercitazioni \| \*\*(\d+)\*\* \| (\d+) \|',
+     lambda r: (_fase2()[2], _fase2()[0])),
+    ('SINTESI_esecutiva_completa.md', 'Fase 2: piani che prescrivono la LIS',
+     r'\| \| piani che prescrivono la LIS \| (\d+) \| (\d+) \|',
+     lambda r: (_fase2()[3], _fase2()[0])),
+    ('SINTESI_esecutiva_completa.md', 'Fase 2: piani post e pre decreto (prosa)',
+     r'\*\*0,44 nei (\d+) piani successivi\*\* al decreto e \*\*0,33 nei (\d+) anteriori\*\*',
+     lambda r: (_f2prepost()[1], _f2prepost()[0])),
+    ('SINTESI_esecutiva_completa.md', 'Fase 2: pre / post nella tabella',
+     r'\| \| prima / dopo il decreto \(mediana\) \| 0,33 / 0,44 \(p = 0,067\) \| (\d+) / (\d+) \|',
+     lambda r: (_f2prepost()[0], _f2prepost()[1])),
 ]
 
 

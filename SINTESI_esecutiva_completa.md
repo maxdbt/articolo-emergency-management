@@ -52,7 +52,7 @@ Cinque parametri, ripresi dall'abstract:
      Grosseto, Macerata, Pescara). L'intenzione c'è, il processo partecipativo no.
 
 3. **Nei piani le persone con disabilità sono nominate, ma quasi mai c'è una procedura.**
-   - Su **92 piani valutabili**, la mediana dell'indice di inclusione è **0,33 su una scala 0-3**. Il
+   - Su **93 piani valutabili**, la mediana dell'indice di inclusione è **0,33 su una scala 0-3**. Il
      valore più frequente per requisito è 1: il gruppo è nominato, ma senza una misura operativa.
    - Il piano più alto è Ancona con 1,33, seguito da Forlì e La Spezia (1,22). **Nessun piano ottiene il
      punteggio pieno su alcun requisito.**
@@ -65,8 +65,8 @@ Cinque parametri, ripresi dall'abstract:
      (2 piani).
 
 4. **Il decreto è associato a piani un po' più inclusivi, ma la differenza non è dimostrata.**
-   - L'indice ha mediana **0,44 nei 19 piani successivi** al decreto e **0,33 nei 72 anteriori**
-     (Mann-Whitney, p = 0,074).
+   - L'indice ha mediana **0,44 nei 20 piani successivi** al decreto e **0,33 nei 72 anteriori**
+     (Mann-Whitney, p = 0,067).
    - È una tendenza nella direzione attesa, non un effetto. Un piano recente è anche più aggiornato per
      ragioni sue, e i gruppi sono piccoli.
 
@@ -119,12 +119,12 @@ come destinatarie di una procedura. Ricevono le informazioni quasi mai in un for
 | **Coinvolgimento** | nessuna evidenza (codice 0) | **102** | 109 |
 | | coinvolgimento documentato (codice ≥ 2) | 4 | 109 |
 | | impegno inclusivo deliberato | 5 | 109 |
-| **Misure di inclusione nel piano** | piani valutabili | 92 | 109 |
-| | indice mediano (scala 0-3) | **0,33** | 92 |
-| | piani con almeno un obiettivo tradotto in procedura | 61 | 92 |
-| | piani con una procedura per formazione ed esercitazioni | **0** | 92 |
-| | prima / dopo il decreto (mediana) | 0,33 / 0,44 (p = 0,074) | 72 / 19 |
-| | piani che prescrivono la LIS | 3 | 92 |
+| **Misure di inclusione nel piano** | piani valutabili | 93 | 109 |
+| | indice mediano (scala 0-3) | **0,33** | 93 |
+| | piani con almeno un obiettivo tradotto in procedura | 61 | 93 |
+| | piani con una procedura per formazione ed esercitazioni | **0** | 93 |
+| | prima / dopo il decreto (mediana) | 0,33 / 0,44 (p = 0,067) | 72 / 20 |
+| | piani che prescrivono la LIS | 3 | 93 |
 | **Materiali comunicativi** | materiali propri del comune sopra soglia | **101** | 109 |
 | | materiali sopra soglia, propri o di altri enti | 104 | 109 |
 | | materiali di altri enti linkati dal comune | 79 | 109 |
