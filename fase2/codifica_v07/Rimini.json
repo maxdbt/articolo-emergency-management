@@ -10,22 +10,34 @@
       "codice": 1,
       "motivo": "§6.6a, i due oggetti codificati a parte: l'accessibilità dei contenuti del piano vale 0 (nessun formato accessibile, nessuna versione alternativa, nessun richiamo alla L. 4/2004 né alle linee guida 2020), l'informazione alla popolazione vale 1 perché l'allegato Norme comportamentali nomina il gruppo senza dargli alcun canale. Un oggetto a 0 e l'altro a 1 danno 1.",
       "citazioni": [
-        {"pagina": 3, "testo": "aiuta gli anziani e le persone con disabilità che si trovano nell’edificio"}
+        {
+          "pagina": 3,
+          "testo": "aiuta gli anziani e le persone con disabilità che si trovano nell’edificio"
+        }
       ]
     },
     "ob_applicabilita_misure": {
-      "codice": 1,
-      "motivo": "Test A superato — il gruppo è nominato dentro le misure, con il censimento delle persone fragili per area a rischio e il trasporto disabili — ma Test C fallito: nessun passo salda una misura di tutela della popolazione al gruppo come destinatario dicendo chi fa che cosa, e al §4.2.7 l'applicabilità resta un obiettivo da perseguire.",
+      "codice": 2,
+      "motivo": "Corretto in sede di riapertura: le tabelle di procedura per scenario saldano la misura al gruppo nello stesso passo — assistenza sanitaria alla popolazione fragile nelle aree di attesa, censimento speditivo con attenzione ai soggetti fragili — con la funzione che agisce e la fase in cui agisce. È la catena di righe che il §6.3 ammette: Test A-D superati.",
       "citazioni": [
-        {"pagina": 52, "testo": "In corso di evento e in emergenza predispone il censimento delle persone fragili per specifiche aree a rischio in funzione dell’evoluzione dell’evento"},
-        {"pagina": 78, "testo": "Coordinare attività gestore trasporto pubblico locale, settore mobilità comunale e servizi sociali (trasporto disabili) per garantire il rientro degli studenti presso le proprie abitazioni Funzione Accessibilità e mobilità"}
+        {
+          "pagina": 83,
+          "testo": "Censire speditivamente la popolazione interessata dallo scenario di incendio di interfaccia con particolare attenzione ai soggetti fragili Funzione Assistenza alla popolazione Funzione Sanità e assistenza sociale"
+        },
+        {
+          "pagina": 80,
+          "testo": "Coordinare misure di assistenza sanitaria alla popolazione fragile nelle aree di attesa per maremoto Funzione Sanità e assistenza sociale"
+        }
       ]
     },
     "ob_sistemazione_alloggiativa": {
       "codice": 1,
       "motivo": "Test A superato, gli alloggi sono nominati «per le necessità della popolazione vulnerabile», ma Test D fallito: il passo è un «obiettivo principale da perseguire», non una misura all'indicativo presente. Le strutture di accoglienza e il villaggio ricettivo censiti sono descritti senza alcun riferimento all'assenza di barriere.",
       "citazioni": [
-        {"pagina": 62, "testo": "l’identificazione delle risorse disponibili sul territorio di competenza (ad esempio: alloggi, mezzi di trasporto speciali, personale specializzato) per le necessità della popolazione vulnerabile"}
+        {
+          "pagina": 62,
+          "testo": "l’identificazione delle risorse disponibili sul territorio di competenza (ad esempio: alloggi, mezzi di trasporto speciali, personale specializzato) per le necessità della popolazione vulnerabile"
+        }
       ]
     },
     "ob_continuita_terapeutica": {
@@ -36,11 +48,17 @@
   },
   "requisiti": {
     "req_coordinamento": {
-      "codice": 1,
-      "motivo": "«Coordinamento locale» non compare: c'è la Funzione «Sanità e assistenza sociale» del COC con un compito pertinente, che il §6.6d fa valere 1. Test C fallito perché nessuna delle cinque componenti del §2.1.2 è nominata come membro — servizio sanitario territoriale, servizi sociali e volontariato socioassistenziale sono soggetti con cui la funzione «mantiene i rapporti».",
+      "codice": 2,
+      "motivo": "Riaperto: l'organigramma dell'Anagrafica di Piano dichiara per la Funzione «Sanità e assistenza sociale» responsabile, vice responsabile e collaboratore, e sono i servizi sociali comunali — una delle cinque componenti del §2.1.2 — a comporla, quindi non si applica il tetto a 1 del §6.6d. Le tabelle di procedura per scenario le assegnano azioni sulla «popolazione fragile» per fase, con il Coordinatore COC che attiva le funzioni: Test A-D superati.",
       "citazioni": [
-        {"pagina": 62, "testo": "La modalità di coordinamento in emergenza tra la struttura comunale di protezione civile e l’Azienda Unità Sanitaria Locale della Romagna viene svolta dalla Funzione “Sanità e assistenza sociale” in ambito di Centro Operativo Comunale – COC."},
-        {"pagina": 52, "testo": "mantiene i rapporti con i responsabili del Servizio Sanitario Locale, la C.R.I. e le Organizzazioni di volontariato che operano nel settore socio assistenziale e sanitario"}
+        {
+          "pagina": 4,
+          "testo": "CENTRO OPERATIVO COMUNALE - COC FUNZIONE RESPONSABILE FUNZIONE VICE RESPONSABILE FUNZIONE COLLABORATORE DI FUNZIONE"
+        },
+        {
+          "pagina": 80,
+          "testo": "Coordinare misure di assistenza sanitaria alla popolazione fragile nelle aree di attesa per maremoto Funzione Sanità e assistenza sociale"
+        }
       ]
     },
     "req_reti_supporto": {
@@ -50,18 +68,30 @@
     },
     "req_dati": {
       "codice": 1,
-      "motivo": "§6.6c, il codice si assegna sulla sola parte conforme: il piano prevede il censimento delle «persone fragili assistite dall’amministrazione comunale» già in fase di pianificazione, senza dati meramente numerici o formule generiche e senza auto segnalazione (zero riscontri), quindi il meccanismo del §2.2 non è quello adottato. Il gruppo è nominato, dunque 1.",
+      "motivo": "§6.6c, il codice si assegna sulla sola parte conforme: in fase di pianificazione il piano censisce le «persone fragili assistite dall’amministrazione comunale», senza dati meramente numerici né formule generiche e senza auto segnalazione (zero riscontri), mentre il §2.2 chiede l’anonimato proprio in quella fase. Il censimento speditivo in emergenza è conforme nella forma ma non dice né metodo né categorie di dato: resta 1, e il dubbio 1/2 va in da_riaprire.",
       "citazioni": [
-        {"pagina": 52, "testo": "Nel tempo ordinario e in fase di pianificazione predispone il censimento delle persone fragili assistite dall’amministrazione comunale, aggiorna l’elenco delle strutture di accoglienza"},
-        {"pagina": 52, "testo": "In corso di evento e in emergenza predispone il censimento delle persone fragili per specifiche aree a rischio in funzione dell’evoluzione dell’evento"}
+        {
+          "pagina": 52,
+          "testo": "Nel tempo ordinario e in fase di pianificazione predispone il censimento delle persone fragili assistite dall’amministrazione comunale, aggiorna l’elenco delle strutture di accoglienza"
+        },
+        {
+          "pagina": 52,
+          "testo": "In corso di evento e in emergenza predispone il censimento delle persone fragili per specifiche aree a rischio in funzione dell’evoluzione dell’evento"
+        }
       ]
     },
     "req_censimento_risorse": {
       "codice": 1,
       "motivo": "Squalificante del §6.3, l'inventario che non è la ricognizione prescritta: l'allegato elenca le strutture socio assistenziali esistenti con i posti letto, non la capacità di accoglienza per persone a elevata e molto elevata intensità di sostegno. Mancano gli alloggi privi di barriere e i mezzi accessibili con capacità e personale addetto, nominati solo come obiettivo da perseguire.",
       "citazioni": [
-        {"pagina": 10, "testo": "3. RESIDENZE SOCIO ASSISTENZIALI, CASE DI RIPOSO E OGNI ALTRA STRUTTURA SANITARIA CON PRESENZA DI DEGENZE ID Tipologia Nome struttura Indirizzo Località Posti letto Telefono"},
-        {"pagina": 62, "testo": "l’identificazione delle risorse disponibili sul territorio di competenza per assicurare le necessità alla popolazione vulnerabile (ad esempio: alloggi, mezzi di trasporto speciali, personale specializzato)"}
+        {
+          "pagina": 10,
+          "testo": "3. RESIDENZE SOCIO ASSISTENZIALI, CASE DI RIPOSO E OGNI ALTRA STRUTTURA SANITARIA CON PRESENZA DI DEGENZE ID Tipologia Nome struttura Indirizzo Località Posti letto Telefono"
+        },
+        {
+          "pagina": 62,
+          "testo": "l’identificazione delle risorse disponibili sul territorio di competenza per assicurare le necessità alla popolazione vulnerabile (ad esempio: alloggi, mezzi di trasporto speciali, personale specializzato)"
+        }
       ]
     },
     "req_informazione_sul_piano": {
@@ -83,7 +113,10 @@
       "codice": 1,
       "motivo": "Il piano cita la direttiva 7 gennaio 2019 con la scheda SVEI dentro il §4.2.7 su questa popolazione: per il §7.1 la citazione non squalifica ma non basta. Non prevede presidi dei servizi sociosanitari nelle aree di emergenza — i trenta riscontri di «presidio» sono il presidio territoriale di monitoraggio (§7.2) — quindi il gruppo è nominato senza la misura: 1.",
       "citazioni": [
-        {"pagina": 62, "testo": "degli infermieri ASL per l’assistenza alla popolazione e la scheda SVEI per la valutazione delle esigenze immediate della popolazione assistita"}
+        {
+          "pagina": 62,
+          "testo": "degli infermieri ASL per l’assistenza alla popolazione e la scheda SVEI per la valutazione delle esigenze immediate della popolazione assistita"
+        }
       ]
     },
     "req_caregiver": {
@@ -112,7 +145,9 @@
     "tipo_sanitaria": "nr"
   },
   "confidenza": "media",
-  "da_riaprire": ["req_coordinamento"],
+  "da_riaprire": [
+    "req_dati"
+  ],
   "ostacoli_tecnici": "nessuno",
-  "note": "Letti per intero i §4.2.5-4.2.7, la tabella delle funzioni del COC (p. 52-54), il capitolo 6 sull'informazione alla popolazione (p. 85-86) e i capitoli 7-8 su aggiornamento ed esercitazioni; il resto con la sonda e otto ricerche mirate. Corpus: relazione di piano e quattro allegati testuali (anagrafica di piano, edifici di valenza strategica, modulistica, norme comportamentali); mancano le dodici tavole cartografiche TAV.1-TAV.12, che non portano nessuno dei nove requisiti. L'allegato «Anagrafica di Piano» è acquisito con gli omissis sui recapiti dei referenti e non contiene elenchi di persone con disabilità. Copertura della sonda 116 pagine su 179 (65%): il complemento è in gran parte tabelle di risorse e procedure per rischio. In questo piano «Accessibilità» è il nome di una funzione del COC e la percorribilità viaria (§7.2 e §7.3-bis), non l'accessibilità per le persone."
+  "note": "Letti per intero i §4.2.5-4.2.7, la tabella delle funzioni del COC (p. 52-54), l’organigramma nell’Anagrafica di Piano (p. 4), le tabelle di procedura per scenario (p. 73-84), il capitolo 6 sull’informazione alla popolazione (p. 85-86) e i capitoli 7-8; il resto con la sonda e nove ricerche mirate. Riapertura del 29/12/2026: req_coordinamento da 1 a 2 e ob_applicabilita_misure da 1 a 2, sull’organigramma e sulle procedure per scenario, che il dossier non copriva; req_dati resta 1 e passa in da_riaprire. Corpus: relazione di piano e quattro allegati testuali; mancano le dodici tavole cartografiche TAV.1-TAV.12, che non portano nessuno dei nove requisiti. L’allegato «Anagrafica di Piano» è acquisito con gli omissis sui cellulari dei referenti e non contiene elenchi di persone con disabilità. In questo piano «Accessibilità» è il nome di una funzione del COC e la percorribilità viaria (§7.2 e §7.3-bis), non l’accessibilità per le persone; copertura della sonda 116 pagine su 179."
 }

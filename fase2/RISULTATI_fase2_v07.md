@@ -10,7 +10,7 @@ Strumento: codebook v0.7, copia redatta. Affidabilità (doppia codifica cieca, 1
 
 | campo | 0 | 1 | 2 | 3 | nr | quota ≥2 sui codificati |
 |---|---|---|---|---|---|---|
-| req_coordinamento | 15 | 64 | 12 | 0 | 2 | 13% |
+| req_coordinamento | 15 | 63 | 13 | 0 | 2 | 14% |
 | req_reti_supporto | 62 | 26 | 4 | 0 | 1 | 4% |
 | req_dati | 9 | 74 | 7 | 0 | 3 | 8% |
 | req_censimento_risorse | 39 | 46 | 0 | 0 | 8 | 0% |
@@ -25,7 +25,7 @@ Strumento: codebook v0.7, copia redatta. Affidabilità (doppia codifica cieca, 1
 | campo | 0 | 1 | 2 | 3 | nr | quota ≥2 sui codificati |
 |---|---|---|---|---|---|---|
 | ob_accessibilita_informazioni | 51 | 39 | 0 | 0 | 3 | 0% |
-| ob_applicabilita_misure | 0 | 30 | 60 | 0 | 3 | 67% |
+| ob_applicabilita_misure | 0 | 29 | 61 | 0 | 3 | 68% |
 | ob_sistemazione_alloggiativa | 20 | 61 | 9 | 0 | 3 | 10% |
 | ob_continuita_terapeutica | 33 | 46 | 13 | 0 | 1 | 14% |
 
@@ -64,6 +64,7 @@ Somma non pesata; massimo teorico 27. «su» è il numero di requisiti codificat
 | Cuneo | 5 | 9 | 0.56 | post |
 | Grosseto | 5 | 9 | 0.56 | pre |
 | Messina | 5 | 9 | 0.56 | pre |
+| Rimini | 5 | 9 | 0.56 | post |
 | Sassari | 5 | 9 | 0.56 | pre |
 | Trani | 5 | 9 | 0.56 | pre |
 | Siracusa | 4 | 8 | 0.50 | pre |
@@ -75,7 +76,6 @@ Somma non pesata; massimo teorico 27. «su» è il numero di requisiti codificat
 | Mantova | 4 | 9 | 0.44 | pre |
 | Padova | 4 | 9 | 0.44 | pre |
 | Rieti | 4 | 9 | 0.44 | post |
-| Rimini | 4 | 9 | 0.44 | post |
 | Rovigo | 4 | 9 | 0.44 | pre |
 | Venezia | 4 | 9 | 0.44 | post |
 | Vicenza | 4 | 9 | 0.44 | post |
@@ -136,10 +136,10 @@ Media per requisito: mediana **0.33** su una scala 0-3; massimo 1.33. Comuni con
 | piano | comuni | mediana della media per requisito | media |
 |---|---|---|---|
 | 2025_indeterminato | 1 | 0.78 | 0.78 |
-| post | 20 | 0.44 | 0.58 |
+| post | 20 | 0.50 | 0.58 |
 | pre | 72 | 0.33 | 0.41 |
 
-Mann-Whitney, post contro pre, sulla media per requisito: U = 912, z = 1.83, p (due code, approssimazione normale) = 0.067.
+Mann-Whitney, post contro pre, sulla media per requisito: U = 919, z = 1.90, p (due code, approssimazione normale) = 0.058.
 
 > Confronto descrittivo: i gruppi sono piccoli e non casuali. I piani «post» sono quelli approvati dopo il decreto secondo la Fase 1. Il test non dice che il decreto sia la causa: un piano recente è anche più aggiornato per ragioni sue.
 
@@ -147,7 +147,7 @@ Mann-Whitney, post contro pre, sulla media per requisito: U = 912, z = 1.83, p (
 
 | requisito | pre | post |
 |---|---|---|
-| req_coordinamento | 9/70 | 3/20 |
+| req_coordinamento | 9/70 | 4/20 |
 | req_reti_supporto | 1/71 | 3/20 |
 | req_dati | 4/70 | 2/19 |
 | req_censimento_risorse | 0/66 | 0/18 |
