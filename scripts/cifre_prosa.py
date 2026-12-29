@@ -141,6 +141,27 @@ def _fase2():
     return len(el), ob2, fo2, lis
 
 
+def _ob_applicabilita_quota():
+    """La quota di piani con l'applicabilita' delle misure in procedura (%).
+
+    Scritta a mano nella prosa della sintesi e da nessuna parte altrove: il
+    generato della Fase 2 la stampa in tabella, ma la prosa la ripete e nel
+    12/2026 la ricodifica di Rimini l'ha spostata senza che niente mordesse."""
+    due = cod = 0
+    for p in glob.glob(os.path.join('fase2', 'codifica_v07', '*.json')):
+        d = json.load(io.open(p, encoding='utf-8'))
+        if d.get('fase2_eleggibile') != 'si':
+            continue
+        q = d['obiettivi']['ob_applicabilita_misure']
+        v = q.get('codice') if isinstance(q, dict) else q
+        if not isinstance(v, int):
+            continue
+        cod += 1
+        if v >= 2:
+            due += 1
+    return int(round(100.0 * due / cod))
+
+
 def _f2prepost():
     """(pre, post) come li conta il file generato della Fase 2."""
     testo = io.open(os.path.join('fase2', 'RISULTATI_fase2_v07.md'),
@@ -243,11 +264,15 @@ REGISTRO = [
     ('SINTESI_esecutiva_completa.md', 'Fase 2: piani che prescrivono la LIS',
      r'\| \| piani che prescrivono la LIS \| (\d+) \| (\d+) \|',
      lambda r: (_fase2()[3], _fase2()[0])),
+    ('SINTESI_esecutiva_completa.md',
+     'Fase 2: applicabilita\' delle misure in procedura (prosa)',
+     r'l\'\*\*applicabilit\w+ delle misure\*\*: il (\d+)% dei piani',
+     lambda r: (_ob_applicabilita_quota(),)),
     ('SINTESI_esecutiva_completa.md', 'Fase 2: piani post e pre decreto (prosa)',
-     r'\*\*0,44 nei (\d+) piani successivi\*\* al decreto e \*\*0,33 nei (\d+) anteriori\*\*',
+     r'\*\*0,50 nei (\d+) piani successivi\*\* al decreto e \*\*0,33 nei (\d+) anteriori\*\*',
      lambda r: (_f2prepost()[1], _f2prepost()[0])),
     ('SINTESI_esecutiva_completa.md', 'Fase 2: pre / post nella tabella',
-     r'\| \| prima / dopo il decreto \(mediana\) \| 0,33 / 0,44 \(p = 0,067\) \| (\d+) / (\d+) \|',
+     r'\| \| prima / dopo il decreto \(mediana\) \| 0,33 / 0,50 \(p = 0,058\) \| (\d+) / (\d+) \|',
      lambda r: (_f2prepost()[0], _f2prepost()[1])),
 ]
 
