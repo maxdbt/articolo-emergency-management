@@ -56,7 +56,7 @@ Cinque parametri, ripresi dall'abstract:
      valore più frequente per requisito è 1: il gruppo è nominato, ma senza una misura operativa.
    - Il piano più alto è Ancona con 1,33, seguito da Forlì e La Spezia (1,22). **Nessun piano ottiene il
      punteggio pieno su alcun requisito.**
-   - L'unico obiettivo spesso tradotto in procedura è l'**applicabilità delle misure**: il 67% dei piani
+   - L'unico obiettivo spesso tradotto in procedura è l'**applicabilità delle misure**: il 68% dei piani
      dice chi raggiunge le persone non autosufficienti e come, di solito con squadre di volontari alle
      abitazioni.
    - Sono quasi del tutto assenti: la **formazione e le esercitazioni** con le persone con disabilità
@@ -65,8 +65,8 @@ Cinque parametri, ripresi dall'abstract:
      (2 piani).
 
 4. **Il decreto è associato a piani un po' più inclusivi, ma la differenza non è dimostrata.**
-   - L'indice ha mediana **0,44 nei 20 piani successivi** al decreto e **0,33 nei 72 anteriori**
-     (Mann-Whitney, p = 0,067).
+   - L'indice ha mediana **0,50 nei 20 piani successivi** al decreto e **0,33 nei 72 anteriori**
+     (Mann-Whitney, p = 0,058).
    - È una tendenza nella direzione attesa, non un effetto. Un piano recente è anche più aggiornato per
      ragioni sue, e i gruppi sono piccoli.
 
@@ -121,9 +121,9 @@ come destinatarie di una procedura. Ricevono le informazioni quasi mai in un for
 | | impegno inclusivo deliberato | 5 | 109 |
 | **Misure di inclusione nel piano** | piani valutabili | 93 | 109 |
 | | indice mediano (scala 0-3) | **0,33** | 93 |
-| | piani con almeno un obiettivo tradotto in procedura | 61 | 93 |
+| | piani con almeno un obiettivo tradotto in procedura | 62 | 93 |
 | | piani con una procedura per formazione ed esercitazioni | **0** | 93 |
-| | prima / dopo il decreto (mediana) | 0,33 / 0,44 (p = 0,067) | 72 / 20 |
+| | prima / dopo il decreto (mediana) | 0,33 / 0,50 (p = 0,058) | 72 / 20 |
 | | piani che prescrivono la LIS | 3 | 93 |
 | **Materiali comunicativi** | materiali propri del comune sopra soglia | **101** | 109 |
 | | materiali sopra soglia, propri o di altri enti | 104 | 109 |
